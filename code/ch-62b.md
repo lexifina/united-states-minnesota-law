@@ -1,4 +1,4 @@
-### CHAPTER 62B. Credit life and accident and health insurance
+### CHAPTER 62B. Credit insurance
 
 Section | Headnote
 
