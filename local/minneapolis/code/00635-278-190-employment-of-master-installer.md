@@ -1,0 +1,3 @@
+# 278.190. Employment of master installer.
+
+No contractor shall engage in the business of contracting in any of the trades regulated in this chapter, except as a duct cleaner, unless the contractor employs a master installer holding a current, unrevoked, certificate of competency in the appropriate trade or trades, and who is in responsible charge of all work performed by the contractor. Each contractor shall, upon application for a contractor license and at each subsequent renewal of the license, designate the master installer in responsible charge of the work. An individual master installer may not, at any time, be designated as the person in responsible charge of work by more than one contractor. (98-Or-021, § 1, 3-6-98)
