@@ -44,11 +44,11 @@ Section | Headnote
 
 60J.05 Repealed, 1992 c 540 art 1 s 7
 
-60J.06 Short title. Sections 60J.06 to 60J.11 may be cited as the "Business Transacted With Producer Controlled Insurer Act." HIST: 1992 c 540 art 1 s 1
+60J.06 Short title. Sections 60J.06 to 60J.11 may be cited as the "Business Transacted with Producer Controlled Insurer Act." HIST: 1992 c 540 art 1 s 1
 
-60J.06 Short title. Sections 60J.06 to 60J.11 may be cited as the "Business Transacted With Producer Controlled Insurer Act." HIST: 1992 c 540 art 1 s 1
+60J.06 Short title. Sections 60J.06 to 60J.11 may be cited as the "Business Transacted with Producer Controlled Insurer Act." HIST: 1992 c 540 art 1 s 1
 
-Sections 60J.06 to 60J.11 may be cited as the "Business Transacted With Producer Controlled Insurer Act." HIST: 1992 c 540 art 1 s 1
+Sections 60J.06 to 60J.11 may be cited as the "Business Transacted with Producer Controlled Insurer Act." HIST: 1992 c 540 art 1 s 1
 
 HIST: 1992 c 540 art 1 s 1
 
