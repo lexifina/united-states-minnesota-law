@@ -1,0 +1,3 @@
+# 30.30. Private use prohibited.
+
+The use of motor vehicles owned by the city for private purposes and benefit is prohibited, except that use of such motor vehicle may be made to accomplish personal tasks or business which are incidental to official use, within an area of or an area not unreasonably distant from official use and is accomplished at time of official use. The head of any department, or any person having charge of any motor vehicles owned by the city, who knowingly permits any person to use said motor vehicle for private business, shall be guilty of violating this chapter. (Code 1960, As Amend., § 478.010; 81-Or-273, § 1, 11-13-81; Pet. No. 249854, § 87, 7-14-89)
