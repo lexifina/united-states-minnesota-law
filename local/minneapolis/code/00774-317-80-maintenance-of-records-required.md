@@ -1,0 +1,3 @@
+# 317.80. Maintenance of records required.
+
+Every motor vehicle repair garage licensee shall maintain records which shall include all work orders, estimates, invoices and names of all customers for whom motor vehicle repairs have been performed. As used in this section, the term "invoice" shall contain that information required in Minnesota Statutes Section 325F.60. Such records shall be available for inspection and copying by enforcement officials and shall be retained for at least two (2) years. A customer has a right to a copy of documents maintained by the motor vehicle repair garage reflecting any transaction to which he or she was a party. (84-Or-177, § 1, 9-28-84; Pet. No. 251179, § 201, 12-29-89)
