@@ -252,13 +252,13 @@ Subd. 4. Hearings. Hearings authorized or required by law must be conducted by t
 
 HIST: 1989 c 326 art 6 s 6 ; 1997 c 7 art 5 s 1
 
-18C.131 Fertilizer inspection account. A fertilizer inspection account is established in the state treasury. The fees collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the fertilizer inspection account. HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24
+18C.131 Fertilizer inspection account. A fertilizer inspection account is established in the state treasury. The fees collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the fertilizer inspection account in the agricultural fund. Money in the account, including interest earned, is appropriated to the commissioner for the administration and enforcement of this chapter. HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24 ; 1999 c 231 s 40
 
-18C.131 Fertilizer inspection account. A fertilizer inspection account is established in the state treasury. The fees collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the fertilizer inspection account. HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24
+18C.131 Fertilizer inspection account. A fertilizer inspection account is established in the state treasury. The fees collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the fertilizer inspection account in the agricultural fund. Money in the account, including interest earned, is appropriated to the commissioner for the administration and enforcement of this chapter. HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24 ; 1999 c 231 s 40
 
-A fertilizer inspection account is established in the state treasury. The fees collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the fertilizer inspection account. HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24
+A fertilizer inspection account is established in the state treasury. The fees collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the fertilizer inspection account in the agricultural fund. Money in the account, including interest earned, is appropriated to the commissioner for the administration and enforcement of this chapter. HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24 ; 1999 c 231 s 40
 
-HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24
+HIST: 1989 c 326 art 6 s 7 ; 1993 c 172 s 24 ; 1999 c 231 s 40
 
 18C.135 Application of requirements to sewage sludge and compost. Subdivision 1. Sewage sludge without charge exempt. Sewage sludge that is transferred between parties without compensation is exempt from the requirements of this chapter except the labeling requirements of this chapter. Subd. 2. Sewage sludge analysis meets labeling requirements. A copy of the sewage sludge analysis required by the rules of the pollution control agency is sufficient to meet the labeling requirements. Subd. 3. Compost without charge exempt. Compost that is transferred between parties without compensation is exempt from all requirements of this chapter. HIST: 1989 c 326 art 6 s 8
 
