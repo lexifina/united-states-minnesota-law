@@ -34,11 +34,11 @@ Section | Headnote
 
 86A.24 | Financing of harbors and facilities.
 
-86A.01 Citation. Laws 1975, chapter 353 may be cited as the outdoor recreation act of 1975. HIST: 1975 c 353 s 1
+86A.01 Citation. Laws 1975, chapter 353, may be cited as the Outdoor Recreation Act of 1975. HIST: 1975 c 353 s 1
 
-86A.01 Citation. Laws 1975, chapter 353 may be cited as the outdoor recreation act of 1975. HIST: 1975 c 353 s 1
+86A.01 Citation. Laws 1975, chapter 353, may be cited as the Outdoor Recreation Act of 1975. HIST: 1975 c 353 s 1
 
-Laws 1975, chapter 353 may be cited as the outdoor recreation act of 1975. HIST: 1975 c 353 s 1
+Laws 1975, chapter 353, may be cited as the Outdoor Recreation Act of 1975. HIST: 1975 c 353 s 1
 
 HIST: 1975 c 353 s 1
 
@@ -334,17 +334,17 @@ Subd. 5. Establishment. When, in the opinion of the managing agency, acquisition
 
 HIST: 1975 c 353 s 9 ; 1981 c 356 s 106 -109; 1983 c 289 s 115 subd 1; 1986 c 444 ; 1987 c 312 art 1 s 26 subd 2; 1992 c 566 s 17 ; 1993 c 163 art 1 s 5 -8
 
-86A.10 Subdivision 1. MS 1992 Repealed, 1993 c 163 art 1 s 35 ; 1993 c 337 s 20 Subd. 2. MS 1982 Repealed, 1983 c 260 s 68 ; 1993 c 163 art 1 s 35 Subd. 3. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
+86A.10 Subdivision 1. Repealed, 1993 c 163 art 1 s 35 ; 1993 c 337 s 20 Subd. 2. Repealed, 1983 c 260 s 68 ; 1993 c 163 art 1 s 35 Subd. 3. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 
-86A.10 Subdivision 1. MS 1992 Repealed, 1993 c 163 art 1 s 35 ; 1993 c 337 s 20 Subd. 2. MS 1982 Repealed, 1983 c 260 s 68 ; 1993 c 163 art 1 s 35 Subd. 3. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
+86A.10 Subdivision 1. Repealed, 1993 c 163 art 1 s 35 ; 1993 c 337 s 20 Subd. 2. Repealed, 1983 c 260 s 68 ; 1993 c 163 art 1 s 35 Subd. 3. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 
-Subd. 2. MS 1982 Repealed, 1983 c 260 s 68 ; 1993 c 163 art 1 s 35 Subd. 3. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
+Subd. 2. Repealed, 1983 c 260 s 68 ; 1993 c 163 art 1 s 35 Subd. 3. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 
-Subd. 3. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
+Subd. 3. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 4. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 
-Subd. 4. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
+Subd. 4. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35 Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 
-Subd. 5. MS 1975 SUPP Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
+Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 
 86A.11 Registry of units. The commissioner of natural resources shall compile and maintain a current registry of the name, location, size, and description of all units of the outdoor recreation system under the commissioner's jurisdiction and under the jurisdiction of the Minnesota historical society and the commissioner of transportation. The commissioner of natural resources shall publish and distribute the information contained in the registry in a form and manner suitable to assist persons wishing to use these units. The Minnesota historical society and the commissioner of transportation shall cooperate with and assist the commissioner of natural resources in preparing and distributing the registry. HIST: 1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444
 
