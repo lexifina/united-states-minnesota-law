@@ -42,6 +42,8 @@ Section | Headnote
 
 82B.20 | Prohibited practices.
 
+82B.201 | Criminal penalty.
+
 82B.21 | Classification of services.
 
 82B.22 | Contingent fees.
@@ -449,6 +451,20 @@ Subd. 2. Conduct prohibited. No person may: (1) obtain or try to obtain a licens
 (17) engage in other acts the commissioner by rule prohibits. HIST: 1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10
 
 HIST: 1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10
+
+82B.201 Criminal penalty. A person is guilty of a gross misdemeanor and may be sentenced to imprisonment for not more than one year or to payment of a fine of not more than $3,000, or both, if the person: (1) violates section 82B.20 , subdivision 2, clause (4); (2) performs unlicensed activities, if a license is required under this chapter; or (3) violates any order issued by the commissioner related to conduct prohibited by clause (1). HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+
+82B.201 Criminal penalty. A person is guilty of a gross misdemeanor and may be sentenced to imprisonment for not more than one year or to payment of a fine of not more than $3,000, or both, if the person: (1) violates section 82B.20 , subdivision 2, clause (4); (2) performs unlicensed activities, if a license is required under this chapter; or (3) violates any order issued by the commissioner related to conduct prohibited by clause (1). HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+
+A person is guilty of a gross misdemeanor and may be sentenced to imprisonment for not more than one year or to payment of a fine of not more than $3,000, or both, if the person: (1) violates section 82B.20 , subdivision 2, clause (4); (2) performs unlicensed activities, if a license is required under this chapter; or (3) violates any order issued by the commissioner related to conduct prohibited by clause (1). HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+
+(1) violates section 82B.20 , subdivision 2, clause (4); (2) performs unlicensed activities, if a license is required under this chapter; or (3) violates any order issued by the commissioner related to conduct prohibited by clause (1). HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+
+(2) performs unlicensed activities, if a license is required under this chapter; or (3) violates any order issued by the commissioner related to conduct prohibited by clause (1). HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+
+(3) violates any order issued by the commissioner related to conduct prohibited by clause (1). HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+
+HIST: 1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
 
 82B.21 Classification of services. A client or employer may retain or employ a licensed real estate appraiser to act as a disinterested third party in giving an unbiased estimate of value or analysis. A client or employer may also retain or employ a licensed real estate appraiser to provide a market analysis to facilitate the client's or employer's objectives. In either case, the appraisal and the appraisal report must comply with the provisions of this chapter. HIST: 1989 c 341 art 1 s 21
 
