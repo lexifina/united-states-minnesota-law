@@ -20,11 +20,11 @@ Section | Headnote
 
 60H.09 | Rules.
 
-60H.01 Short title. This chapter may be cited as the managing general agents act. HIST: 1991 c 325 art 4 s 1
+60H.01 Short title. This chapter may be cited as the Managing General Agents Act. HIST: 1991 c 325 art 4 s 1
 
-60H.01 Short title. This chapter may be cited as the managing general agents act. HIST: 1991 c 325 art 4 s 1
+60H.01 Short title. This chapter may be cited as the Managing General Agents Act. HIST: 1991 c 325 art 4 s 1
 
-This chapter may be cited as the managing general agents act. HIST: 1991 c 325 art 4 s 1
+This chapter may be cited as the Managing General Agents Act. HIST: 1991 c 325 art 4 s 1
 
 HIST: 1991 c 325 art 4 s 1
 
