@@ -1,0 +1,3 @@
+# 289.106. Installation and maintenance to comply with applicable standards.
+
+All portable fire extinguishers shall be kept serviced, maintained and hydrostatically tested according to National Fire Protection Association Standard #10, current edition. No property owner, manager or any other person who has control or ownership of a portable fire extinguisher may require that a portable fire extinguisher be serviced, maintained, hydrostatically tested, selected or installed in contradiction to the standards of National Fire Protection Association #10, latest edition or other applicable standards. (76-Or-091, § 11, 6-25-76)
