@@ -36,7 +36,7 @@ Section | Headnote
 
 17A.145 | Civil penalty procedures.
 
-17A.15 | Powers and duties of the commissioner.
+17A.15 | Powers and duties of commissioner.
 
 17A.151 | Duty to prosecute.
 
@@ -286,9 +286,9 @@ Subd. 5. Contested case hearing. Notwithstanding chapter 14, after an answer has
 
 HIST: 1991 c 288 s 7
 
-17A.15 Powers and duties of the commissioner. The commissioner shall enforce the provisions of Laws 1974, chapter 347 and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15. The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding. HIST: 1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444
+17A.15 Powers and duties of commissioner. The commissioner shall enforce the provisions of Laws 1974, chapter 347 and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15. The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding. HIST: 1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444
 
-17A.15 Powers and duties of the commissioner. The commissioner shall enforce the provisions of Laws 1974, chapter 347 and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15. The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding. HIST: 1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444
+17A.15 Powers and duties of commissioner. The commissioner shall enforce the provisions of Laws 1974, chapter 347 and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15. The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding. HIST: 1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444
 
 The commissioner shall enforce the provisions of Laws 1974, chapter 347 and shall promulgate, in the manner provided by law, such rules as the commissioner deems necessary or desirable, and may cooperate with any department of state or government, to carry out the provisions of sections 17A.01 to 17A.15. The commissioner or a duly authorized agent shall have the power to issue subpoenas, administer oaths and affirmations, examine witnesses, receive evidence, and shall have the power to require by subpoena the attendance and testimony of witnesses and the production of all such documentary evidence relating to any matter under investigation or administrative proceeding. HIST: 1974 c 347 s 15 ; 1985 c 248 s 70 ; 1986 c 444
 
