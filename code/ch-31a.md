@@ -522,10 +522,10 @@ HIST: 1969 c 225 s 29 ; 1986 c 444 ; 1988 c 469 art 2 s 1
 
 31A.30 Repealed, 1996 c 310 s 1
 
-31A.31 Citation. This chapter may be cited as the Minnesota meat inspection act. HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
+31A.31 Citation. This chapter may be cited as the Minnesota Meat Inspection Act. HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
 
-31A.31 Citation. This chapter may be cited as the Minnesota meat inspection act. HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
+31A.31 Citation. This chapter may be cited as the Minnesota Meat Inspection Act. HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
 
-This chapter may be cited as the Minnesota meat inspection act. HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
+This chapter may be cited as the Minnesota Meat Inspection Act. HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
 
 HIST: 1969 c 225 s 31 ; 1988 c 469 art 2 s 1
