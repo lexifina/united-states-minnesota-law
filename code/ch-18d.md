@@ -44,7 +44,7 @@ ENFORCEMENT
 
 18D.305 | Administrative action.
 
-18D.311 | Damages against state for administrative action without cause.
+18D.311 | Damages for administrative action without cause.
 
 18D.315 | Administrative penalties.
 
@@ -354,9 +354,9 @@ Subd. 6. Service of order or notice. (a) If a person is not available for servic
 
 HIST: 1989 c 326 art 7 s 9
 
-18D.311 Damages against state for administrative action without cause. If the commissioner did not have probable cause for an administrative action, including the issuance of a stop-sale, stop-use, or removal order, a court may allow recovery for damages caused by the administrative action. HIST: 1989 c 326 art 7 s 10
+18D.311 Damages for administrative action without cause. If the commissioner did not have probable cause for an administrative action, including the issuance of a stop-sale, stop-use, or removal order, a court may allow recovery for damages caused by the administrative action. HIST: 1989 c 326 art 7 s 10
 
-18D.311 Damages against state for administrative action without cause. If the commissioner did not have probable cause for an administrative action, including the issuance of a stop-sale, stop-use, or removal order, a court may allow recovery for damages caused by the administrative action. HIST: 1989 c 326 art 7 s 10
+18D.311 Damages for administrative action without cause. If the commissioner did not have probable cause for an administrative action, including the issuance of a stop-sale, stop-use, or removal order, a court may allow recovery for damages caused by the administrative action. HIST: 1989 c 326 art 7 s 10
 
 If the commissioner did not have probable cause for an administrative action, including the issuance of a stop-sale, stop-use, or removal order, a court may allow recovery for damages caused by the administrative action. HIST: 1989 c 326 art 7 s 10
 
