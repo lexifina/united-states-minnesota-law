@@ -1,4 +1,4 @@
-### CHAPTER 60L. Investments of insurers act
+### CHAPTER 60L. Investments of insurers
 
 Section | Headnote
 
