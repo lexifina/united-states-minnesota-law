@@ -1,4 +1,4 @@
-### CHAPTER 60J. Business transacted with producer controlled insurer act
+### CHAPTER 60J. Business transacted with producer controlled insurer
 
 Section | Headnote
 
