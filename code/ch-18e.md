@@ -14,11 +14,11 @@ Section | Headnote
 
 18E.06 | Report to water commission.
 
-18E.01 Citation. This chapter may be cited as the agricultural chemical response and reimbursement law. HIST: 1989 c 326 art 8 s 1
+18E.01 Citation. This chapter may be cited as the Agricultural Chemical Response and Reimbursement Law. HIST: 1989 c 326 art 8 s 1
 
-18E.01 Citation. This chapter may be cited as the agricultural chemical response and reimbursement law. HIST: 1989 c 326 art 8 s 1
+18E.01 Citation. This chapter may be cited as the Agricultural Chemical Response and Reimbursement Law. HIST: 1989 c 326 art 8 s 1
 
-This chapter may be cited as the agricultural chemical response and reimbursement law. HIST: 1989 c 326 art 8 s 1
+This chapter may be cited as the Agricultural Chemical Response and Reimbursement Law. HIST: 1989 c 326 art 8 s 1
 
 HIST: 1989 c 326 art 8 s 1
 
