@@ -86,7 +86,7 @@ Section | Headnote
 
 62N.38 | Repealed, 1997 c 225 art 2 s 63
 
-62N.381 | EXPIRED
+62N.381 | Expired
 
 62N.40 | Chemical dependency services.
 
@@ -444,9 +444,9 @@ HIST: 1994 c 625 art 1 s 15
 
 62N.38 Repealed, 1997 c 225 art 2 s 63
 
-62N.381 EXPIRED
+62N.381 Expired
 
-62N.381 EXPIRED
+62N.381 Expired
 
 62N.40 Chemical dependency services. Each community integrated service network regulated under this chapter must ensure that chemically dependent individuals have access to cost-effective treatment options that address the specific needs of individuals. These include, but are not limited to, the need for: treatment that takes into account severity of illness and comorbidities; provision of a continuum of care, including treatment and rehabilitation programs licensed under Minnesota Rules, parts 9530.4100 to 9530.4410 and 9530.5000 to 9530.6500 ; the safety of the individual's domestic and community environment; gender appropriate and culturally appropriate programs; and access to appropriate social services. HIST: 1995 c 234 art 1 s 28 ; 1997 c 225 art 2 s 36
 
