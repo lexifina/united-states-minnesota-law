@@ -1,0 +1,5 @@
+# 456.10. Establishment.
+
+Pursuant to the authority granted by the legislature in Laws of Minnesota, 1985, Chapter 302 as amended in Laws of Minnesota, 1993, Chapter 375 and in Laws of Minnesota, 1995, Chapter 264, there is hereby established a special service district (otherwise referred to herein as the "district") wherein the city may provide, or contract for public services to be provided, of a kind or to a degree not required or performed elsewhere in the city. Said special service district shall consist of the following area, except that portion consisting of those zoning districts in which business, commercial and industrial uses are not permitted under the Minneapolis Zoning Code:
+
+A line one hundred twenty (120) feet north of the north right-of-way line of Franklin Avenue East and one hundred twenty (120) feet south of the south right-of-way line of Franklin Avenue East, extending from the centerline of Chicago Avenue South to the northerly extension of the centerline of 16th Avenue South, that lies south of Franklin Avenue East. (2000-Or-007, § 1, 2-18-00)
