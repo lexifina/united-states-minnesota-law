@@ -12,6 +12,8 @@ Section | Headnote
 
 4A.05 | Land management information center.
 
+4A.055 | Commission on the economic status of women.
+
 4A.06 | Firearms report required.
 
 4A.07 | Sustainable development for local government.
@@ -105,6 +107,14 @@ Subd. 1a. Statewide nitrate database. The director, through the center, shall ma
 Subd. 2. Fees. The director shall set fees under section 16A.1285 reflecting the actual costs of providing the center's information products and services to clients. Fees collected must be deposited in the state treasury and credited to the land management information center revolving account. Money in the account is appropriated to the director for operation of the land management information system, including the cost of services, supplies, materials, labor, and equipment, as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the land management information system. The director may require a state agency to make an advance payment to the revolving fund sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving fund is abolished or liquidated, the total net profit from operations must be distributed to the funds from which purchases were made. The amount to be distributed to each fund must bear to the net profit the same ratio as the total purchases from each fund bear to the total purchases from all the funds during a period of time that fairly reflects the amount of net profit each fund is entitled to receive under this distribution. HIST: 1993 c 192 s 73 ,74; 1995 c 233 art 2 s 4
 
 HIST: 1993 c 192 s 73 ,74; 1995 c 233 art 2 s 4
+
+4A.055 Commission on the economic status of women. The director must provide staff, office space, and administrative support for the commission on the economic status of women. HIST: 1Sp2001 c 10 art 2 s 14
+
+4A.055 Commission on the economic status of women. The director must provide staff, office space, and administrative support for the commission on the economic status of women. HIST: 1Sp2001 c 10 art 2 s 14
+
+The director must provide staff, office space, and administrative support for the commission on the economic status of women. HIST: 1Sp2001 c 10 art 2 s 14
+
+HIST: 1Sp2001 c 10 art 2 s 14
 
 4A.06 Firearms report required. The criminal justice statistical analysis center of the office of strategic and long-range planning shall report to the legislature no later than January 31 of each year on the number of persons arrested, charged, convicted, and sentenced for violations of each state law affecting the use or possession of firearms. The report must include complete statistics, including the make, model, and serial number of each firearm involved, where that information is available, on each crime committed affecting the use or possession of firearms and a breakdown by county of the crimes committed. HIST: 1994 c 636 art 3 s 44
 
