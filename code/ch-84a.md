@@ -2,6 +2,10 @@
 
 Section | Headnote
 
+RED LAKE GAME PRESERVE
+
+RED LAKE GAME PRESERVE
+
 84A.01 | Red Lake game preserve.
 
 84A.02 | Department to manage preserve.
@@ -26,6 +30,10 @@ Section | Headnote
 
 84A.11 | When bonds paid in part by counties.
 
+REFORESTATION AREAS AND PROJECTS, 1931
+
+REFORESTATION AREAS AND PROJECTS, 1931
+
 84A.20 | County action to set off areas.
 
 84A.21 | Department to manage projects.
@@ -47,6 +55,10 @@ Section | Headnote
 84A.29 | Eminent domain.
 
 84A.30 | Rules violation a misdemeanor.
+
+REFORESTATION AREAS AND PROJECTS, 1933
+
+REFORESTATION AREAS AND PROJECTS, 1933
 
 84A.31 | State reforestation projects.
 
@@ -72,6 +84,10 @@ Section | Headnote
 
 84A.42 | Rules violation a misdemeanor.
 
+FINANCES
+
+FINANCES
+
 84A.50 | Certain certificates accepted and validated.
 
 84A.51 | Consolidated conservation areas account.
@@ -82,11 +98,19 @@ Section | Headnote
 
 84A.54 | Collections deposited in consolidated account.
 
+ADMINISTRATION
+
+ADMINISTRATION
+
 84A.55 | Commissioner's control of conservation lands.
 
 84A.56 | Consolidated conservation land acquisition and disposition.
 
 84A.57 | Certain tax-forfeited land held in trust for county.
+
+## RED LAKE GAME PRESERVE
+
+RED LAKE GAME PRESERVE
 
 84A.01 Red Lake game preserve. There is created a state wildlife preserve and hunting ground to be known as the Red Lake game preserve. It is created for the purpose of vesting and revesting the state with title to lands in the area that are suitable primarily for state use and development for the purpose of preserving, protecting, propagating, and breeding wildlife of all suitable kinds, including all species of game and fish and fur-bearing animals and birds of rare and useful species, and for the development of forests and prevention of forest fires, and the preservation and development of rare and distinctive plant species native in the area. It includes all lands and waters in Lake of the Woods county lying south of Rainy River, and south of Lake of the Woods, and all full and fractional townships in Beltrami county lying north of the north line of township 151, excluding the lands and waters within Red Lake Indian Reservation. It also includes the part of Koochiching county lying west and northwesterly of the following line: Beginning at a point where the range line between ranges 26 and 27 west of the fifth principal meridian intersects the southerly bank of Rainy River; thence south on this range line to the point formed by the intersection of this range line with the easterly boundary line of the original Red Lake Indian Reservation; thence southwesterly along the easterly boundary line of the original Red Lake Indian Reservation to a point formed by the intersection of the boundary line with the range line between ranges 29 and 30 west of the fifth principal meridian. HIST: ( 5620-1 ) 1929 c 258 s 1 ; 1987 c 229 art 1 s 1
 
@@ -234,6 +258,10 @@ If any bonds remain unpaid at maturity, upon the demand of the governing body of
 
 HIST: ( 5620-11 , 5620-12 ) 1929 c 258 s 11 ,12; 1969 c 1129 art 10 s 2; 1973 c 492 s 14 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1
 
+## REFORESTATION AREAS AND PROJECTS, 1931
+
+REFORESTATION AREAS AND PROJECTS, 1931
+
 84A.20 County action to set off areas. Subdivision 1. Purposes. The powers in this section are granted for the purpose of: (1) vesting and revesting the state with title to lands suitable primarily for the development of forests and the prevention of forest fires, and for experimenting in and practically advancing afforestation and reforestation; (2) impounding, controlling, and regulating the waters of meandered lakes and the flow of natural streams in the state; or (3) other state purposes. Subd. 2. County proposal to state. Under certain conditions, the board of county commissioners of any county may by resolution propose to the state that one or more areas in the county be taken over by the state for afforestation, reforestation, flood control projects, or other state purposes. The projects are to be managed, controlled, and used for the purposes in subdivision 1 on lands to be acquired by the state within the projects, as set forth in sections 84A.20 to 84A.30 . The county board may propose this if (1) the county contains lands suitable for the purposes in subdivision 1, (2) on January 1, 1931, the taxes on more than 35 percent of the taxable land in the county are delinquent, (3) on January 1, 1931, the county's bonded ditch indebtedness, including accrued interest, equals or exceeds nine percent of the assessed valuation of the county, exclusive of money and credits. The area taken over must include lands that have been assessed for all or part of the cost of the establishment and construction of public drainage ditches under state law, and on which the assessments or installments are delinquent. A certified copy of the county board's resolution must be filed with the department and considered and acted upon by the department. If approved by the department, it must then be submitted to, considered, and acted upon by the executive council. If approved by the executive council, the proposition must be formally accepted by the governor. Acceptance must be communicated in writing to and filed with the county auditor. Subd. 3. Definitions. State lands that have been sold as provided by law and for which certificates of sale have been issued are taxable lands within the meaning of this section. If the taxes against the lands or the interest of the purchaser in them are delinquent, they are delinquent within the meaning of subdivision 2 until the title of the certificate holder has been terminated by the commissioner in accordance with section 92.16 . HIST: ( 6452-1 ) 1931 c 407 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1
 
 84A.20 County action to set off areas. Subdivision 1. Purposes. The powers in this section are granted for the purpose of: (1) vesting and revesting the state with title to lands suitable primarily for the development of forests and the prevention of forest fires, and for experimenting in and practically advancing afforestation and reforestation; (2) impounding, controlling, and regulating the waters of meandered lakes and the flow of natural streams in the state; or (3) other state purposes. Subd. 2. County proposal to state. Under certain conditions, the board of county commissioners of any county may by resolution propose to the state that one or more areas in the county be taken over by the state for afforestation, reforestation, flood control projects, or other state purposes. The projects are to be managed, controlled, and used for the purposes in subdivision 1 on lands to be acquired by the state within the projects, as set forth in sections 84A.20 to 84A.30 . The county board may propose this if (1) the county contains lands suitable for the purposes in subdivision 1, (2) on January 1, 1931, the taxes on more than 35 percent of the taxable land in the county are delinquent, (3) on January 1, 1931, the county's bonded ditch indebtedness, including accrued interest, equals or exceeds nine percent of the assessed valuation of the county, exclusive of money and credits. The area taken over must include lands that have been assessed for all or part of the cost of the establishment and construction of public drainage ditches under state law, and on which the assessments or installments are delinquent. A certified copy of the county board's resolution must be filed with the department and considered and acted upon by the department. If approved by the department, it must then be submitted to, considered, and acted upon by the executive council. If approved by the executive council, the proposition must be formally accepted by the governor. Acceptance must be communicated in writing to and filed with the county auditor. Subd. 3. Definitions. State lands that have been sold as provided by law and for which certificates of sale have been issued are taxable lands within the meaning of this section. If the taxes against the lands or the interest of the purchaser in them are delinquent, they are delinquent within the meaning of subdivision 2 until the title of the certificate holder has been terminated by the commissioner in accordance with section 92.16 . HIST: ( 6452-1 ) 1931 c 407 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1
@@ -371,6 +399,10 @@ HIST: ( 6452-10 ) 1931 c 407 s 10 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1
 Within the limits of a project, a willful violation of a rule of the department adopted under sections 84A.20 to 84A.30 is a misdemeanor. HIST: ( 6452-12 ) 1931 c 407 s 12 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1
 
 HIST: ( 6452-12 ) 1931 c 407 s 12 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1
+
+## REFORESTATION AREAS AND PROJECTS, 1933
+
+REFORESTATION AREAS AND PROJECTS, 1933
 
 84A.31 State reforestation projects. Subdivision 1. Purposes. The powers in this section are granted for the purpose of: (1) vesting and revesting the state with title to lands suitable primarily for the development of forests and prevention of forest fires, and for experimenting in and practically advancing afforestation and reforestation; (2) impounding, controlling, and regulating the water of meandered lakes and the flow of natural streams of the state; (3) creating and establishing wild game and fishing reserves; or (4) any other public state purpose. Subd. 2. County proposal to state. Under certain conditions, the board of county commissioners of any county may by resolution propose that the state take over part of the tax-delinquent lands in the county. The board may propose this if: (1) the county contains land suitable for the purposes in subdivision 1; (2) on January 1, 1933, the taxes on more than 25 percent of the acreage of the lands in a town in the county are delinquent, as shown by its tax books; (3) on January 1, 1933, the taxes or ditch assessments on more than 50 percent of the acreage of the lands to be taken over are delinquent, as shown by the county's tax books; and (4) on January 1, 1933, the bonded ditch indebtedness of the county equals or exceeds 15 percent of the assessed value of the county for 1932 as fixed by the Minnesota tax commission, exclusive of money and credits. Subd. 3. Form. Specifically, the board may propose that any "area in the county consisting of one or more townships, or part of any township, containing such lands be taken over by the state for afforestation, reforestation, flood control projects, wild game and fishing reserves, or other public state purpose, to be managed, controlled, and used for the development of forests and prevention of forest fires, and for the purpose of experimenting in and practically advancing afforestation, reforestation, or for the purpose of impounding, controlling, and regulating the waters of meandered lakes and the flow of natural streams, or for the purpose of creating and establishing wild game and fishing reserves, or for either or any such purposes," or for any other public state purpose, on lands to be acquired by the state within such projects, as set forth in this section. Each area must include lands assessed for all or part of the cost of the establishment, construction, or repair of public drainage ditches under state law, and on which the assessments or installments on them are delinquent. Subd. 4. Action on resolutions. A copy of the resolutions must be filed with the department and considered and acted upon by the department. If approved by the department, it must then be submitted to, considered, and acted upon by the executive council. If approved by the executive council, the proposition must be formally accepted by the governor. Acceptance must be communicated in writing to and filed with the auditor of the county. Subd. 5. Definitions. State school, swamp, indemnity, and institutional lands that are sold as provided by law and for which certificates of sale have been issued at the time of the passage of the resolution by the county board, and lands owned by the conservator of rural credit are taxable lands within the meaning of this section. If the taxes or ditch lien installments on the lands or the interest of the purchaser in them are delinquent, they are lands on which the taxes are delinquent within the meaning of subdivision 2. HIST: ( 4031-75 ) 1933 c 402 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1
 
@@ -544,6 +576,10 @@ A person who within the limits of any project established in accordance with sec
 
 HIST: ( 4031-87 ) 1933 c 402 s 13 ; 1969 c 1129 art 10 s 2; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1
 
+## FINANCES
+
+FINANCES
+
 84A.50 Certain certificates accepted and validated. Certificates relating to bonds issued to finance or refinance public drainage ditches, the principal and interest of the bonds, the amount of money collected from drainage assessments and credited to ditches, and the amount of the deficit in the ditch fund made by a county auditor under section 84A.04 , 84A.23 , or 84A.33 to the commissioner of finance on which payment has been made by the state are accepted as correct and are validated. HIST: 1949 c 498 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1
 
 84A.50 Certain certificates accepted and validated. Certificates relating to bonds issued to finance or refinance public drainage ditches, the principal and interest of the bonds, the amount of money collected from drainage assessments and credited to ditches, and the amount of the deficit in the ditch fund made by a county auditor under section 84A.04 , 84A.23 , or 84A.33 to the commissioner of finance on which payment has been made by the state are accepted as correct and are validated. HIST: 1949 c 498 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1
@@ -605,6 +641,10 @@ HIST: 1949 c 498 s 4 ; 1969 c 399 s 1 ; 1973 c 492 s 14 ; 1984 c 654 art 2 s 80 
 Except as provided in section 84A.53 , money received after April 18, 1949, under this chapter must be deposited in the consolidated account. HIST: 1949 c 498 s 5 ; 1984 c 654 art 2 s 81 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 106
 
 HIST: 1949 c 498 s 5 ; 1984 c 654 art 2 s 81 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 106
+
+## ADMINISTRATION
+
+ADMINISTRATION
 
 84A.55 Commissioner's control of conservation lands. Subdivision 1. General control. Game preserves, areas, and projects established under section 84A.01 , 84A.20 , or 84A.31 , are under the management, operation, and control of the commissioner of natural resources. The commissioner has the powers and duties provided in this section. Subd. 2. Forest protection. The commissioner shall care for, preserve, protect, and develop the forests in preserves, areas, and projects; shall prevent forest fires in them so far as means are available; and may experiment in and practically advance afforestation and reforestation there. Subd. 3. Timber sales. The commissioner may sell merchantable timber on lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . It must be sold in the same way as timber on other state lands. Subd. 4. Waters. The commissioner may impound, control, and regulate the waters of meandered and other public lakes in preserves, areas, and projects and the flow of natural streams. Subd. 5. Wildlife. The commissioner shall care for, protect, and preserve any species of wildlife there, so far as means are available. Subd. 6. Regulation; licensing. The commissioner may regulate and license, subject to revocation for violation of any state law relating to wild animals or of this section, the breeding, propagation, and disposition of wildlife in preserves, areas, or projects by any person as necessary to execute subdivision 5. Subd. 7. Hunting and other licenses. The commissioner may issue, subject to revocation for violation of state law relating to wild animals or of sections 84A.50 to 84A.55, special licenses or permits for hunting, fishing, camping, or other uses consistent with those sections or any other applicable state law. Subd. 7a. Snowmobiles on certain lands. Unless specifically prohibited by a rule of the commissioner, snowmobiles may be operated on lands subject to this section that have been identified by the commissioner as wildlife management areas. Subd. 8. Policing. The commissioner may police the game preserves, areas, and projects as necessary to carry out this section. Persons assigned to the policing have the powers of police officers while so engaged. Subd. 9. Drainage. The commissioner may make necessary investigations and surveys for and may undertake projects for the drainage of state-owned lands within a game preserve, conservation area, or other area subject to this section so far as the commissioner determines that the lands will benefit from the project for the purposes for which the area was established. The commissioner may pay the cost of drainage projects out of funds appropriated and available for them. If the commissioner finds after investigation that a project for the construction, repair, or improvement of a public ditch or ditch system undertaken by a county or other public agency as otherwise provided by law will benefit the lands for those purposes, the commissioner may cooperate in the project by joining in the petition for the project or consenting to or approving it on any conditions the commissioner determines. The commissioner shall authorize the imposition of assessments for the projects on the lands in any amounts the commissioner determines, or may make lump sum contributions to the county or other public funds established for the payment of the cost of the project. The assessments or contributions must not exceed the value of benefits to the state-owned lands as determined by the commissioner and specified by written certificates or other statement filed in the proceedings. Assessments or contributions are payable only out of funds appropriated and available for them in amounts the commissioner determines. The commissioner of natural resources shall establish by rule before January 1, 1986, the criteria for determining benefits to state-owned lands held or used to protect or propagate wildlife, provide hunting or fishing for the public, or serve other purposes relating to conservation, development, or use of soil, water, forests, wild animals, or related natural resources. Subd. 10. Roads; landing strips. The commissioner may construct and maintain and contribute funds for construction and maintenance of roads and airplane landing fields or strips within a game preserve, conservation area, or other area subject to this section. Payments for highway purposes under this subdivision may be made to any governmental subdivision or to the United States in amounts set by the commissioner from the account created by section 84A.51 . Subd. 11. Rules. The commissioner may promulgate rules necessary for the execution of this section, including the conditions of licenses and permits under subdivision 7 and the amount of license fees. In addition to notice required by other law, the commissioner must give 30 days' notice posted in each township affected by the rules. The rules have the force of law, and any violation of rules is a misdemeanor. Lands within a game preserve, area, or project referred to in subdivision 1, whether owned privately or by the state or any governmental subdivision, are subject to the rules consistent with the constitutional rights of private owners or other applicable state law. Subd. 12. Compensation. Nothing shall be done under this section that will interfere with the operation of ditches or drainage systems existing in any game preserve, area, or project referred to in subdivision 1, or damage or destroy any existing road or highway in it, so far as constructed, improved, or maintained by any governmental subdivision or public agency or person other than the commissioner, unless the right to them is first acquired by the commissioner by purchase or condemnation, upon payment of just compensation to the political subdivision, public agency, or person affected and damaged. Subd. 13. Buying land. The commissioner may acquire by purchase or condemnation any land or interest in land or any public work or project or right in it necessary for any purpose authorized in this section. Subd. 14. Source of funds. Salaries and expenses incurred to carry out this section must be paid from money appropriated from the consolidated account or other fund or account designated in the applicable appropriation. HIST: 1949 c 498 s 6 ; 1953 c 654 s 1 ; 1955 c 792 s 1 ; 1969 c 1129 art 10 s 2; 1978 c 674 s 14 ; 1984 c 654 art 2 s 82 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 21 ,106; 1992 c 573 s 3
 
