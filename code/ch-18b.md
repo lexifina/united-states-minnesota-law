@@ -4,7 +4,7 @@ Section | Headnote
 
 18B.01 | Definitions.
 
-18B.02 | Preemption of other law.
+18B.02 | Preemption of local law.
 
 18B.03 | Powers and duties of commissioner.
 
@@ -30,9 +30,9 @@ Section | Headnote
 
 18B.10 | Action to prevent ground water contamination.
 
-18B.11 | Sale and use of TCDD.
+18B.11 | Sale or use of TCDD.
 
-18B.115 | Use of chlordane prohibited.
+18B.115 | Sale or use of chlordane or heptachlor.
 
 18B.12 | Sale and distribution of adulterated pesticides.
 
@@ -210,9 +210,9 @@ Subd. 32. Wildlife. "Wildlife" means all living things that are not human, domes
 
 HIST: 1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2
 
-18B.02 Preemption of other law. Except as specifically provided in this chapter, the provisions of this chapter preempt ordinances by local governments that prohibit or regulate any matter relating to the registration, labeling, distribution, sale, handling, use, application, or disposal of pesticides. It is not the intent of this section to preempt local responsibilities for zoning, fire codes, or hazardous waste disposal. HIST: 1987 c 358 s 44
+18B.02 Preemption of local law. Except as specifically provided in this chapter, the provisions of this chapter preempt ordinances by local governments that prohibit or regulate any matter relating to the registration, labeling, distribution, sale, handling, use, application, or disposal of pesticides. It is not the intent of this section to preempt local responsibilities for zoning, fire codes, or hazardous waste disposal. HIST: 1987 c 358 s 44
 
-18B.02 Preemption of other law. Except as specifically provided in this chapter, the provisions of this chapter preempt ordinances by local governments that prohibit or regulate any matter relating to the registration, labeling, distribution, sale, handling, use, application, or disposal of pesticides. It is not the intent of this section to preempt local responsibilities for zoning, fire codes, or hazardous waste disposal. HIST: 1987 c 358 s 44
+18B.02 Preemption of local law. Except as specifically provided in this chapter, the provisions of this chapter preempt ordinances by local governments that prohibit or regulate any matter relating to the registration, labeling, distribution, sale, handling, use, application, or disposal of pesticides. It is not the intent of this section to preempt local responsibilities for zoning, fire codes, or hazardous waste disposal. HIST: 1987 c 358 s 44
 
 Except as specifically provided in this chapter, the provisions of this chapter preempt ordinances by local governments that prohibit or regulate any matter relating to the registration, labeling, distribution, sale, handling, use, application, or disposal of pesticides. It is not the intent of this section to preempt local responsibilities for zoning, fire codes, or hazardous waste disposal. HIST: 1987 c 358 s 44
 
@@ -414,17 +414,17 @@ The commissioner may, by rule, special order, or delegation through written regu
 
 HIST: 1987 c 358 s 52
 
-18B.11 Sale and use of TCDD. A person may not sell, offer for sale, or use a pesticide containing in excess of 0.1 parts per million of 2,3,7, 8-tetrachlorodibenzo-para-dioxin (TCDD). HIST: 1987 c 358 s 53
+18B.11 Sale or use of TCDD. A person may not sell, offer for sale, or use a pesticide containing in excess of 0.1 parts per million of 2,3,7, 8-tetrachlorodibenzo-para-dioxin (TCDD). HIST: 1987 c 358 s 53
 
-18B.11 Sale and use of TCDD. A person may not sell, offer for sale, or use a pesticide containing in excess of 0.1 parts per million of 2,3,7, 8-tetrachlorodibenzo-para-dioxin (TCDD). HIST: 1987 c 358 s 53
+18B.11 Sale or use of TCDD. A person may not sell, offer for sale, or use a pesticide containing in excess of 0.1 parts per million of 2,3,7, 8-tetrachlorodibenzo-para-dioxin (TCDD). HIST: 1987 c 358 s 53
 
 A person may not sell, offer for sale, or use a pesticide containing in excess of 0.1 parts per million of 2,3,7, 8-tetrachlorodibenzo-para-dioxin (TCDD). HIST: 1987 c 358 s 53
 
 HIST: 1987 c 358 s 53
 
-18B.115 Use of chlordane prohibited. The state, a state agency, a political subdivision of the state, a person, or other legal entity may not sell, use, or apply the pesticide chlordane or its derivative heptachlor within the state. HIST: 1989 c 326 art 5 s 28
+18B.115 Sale or use of chlordane or heptachlor. The state, a state agency, a political subdivision of the state, a person, or other legal entity may not sell, use, or apply the pesticide chlordane or its derivative heptachlor within the state. HIST: 1989 c 326 art 5 s 28
 
-18B.115 Use of chlordane prohibited. The state, a state agency, a political subdivision of the state, a person, or other legal entity may not sell, use, or apply the pesticide chlordane or its derivative heptachlor within the state. HIST: 1989 c 326 art 5 s 28
+18B.115 Sale or use of chlordane or heptachlor. The state, a state agency, a political subdivision of the state, a person, or other legal entity may not sell, use, or apply the pesticide chlordane or its derivative heptachlor within the state. HIST: 1989 c 326 art 5 s 28
 
 The state, a state agency, a political subdivision of the state, a person, or other legal entity may not sell, use, or apply the pesticide chlordane or its derivative heptachlor within the state. HIST: 1989 c 326 art 5 s 28
 
