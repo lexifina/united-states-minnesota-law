@@ -568,13 +568,15 @@ No application or petition for injunction against any domestic, foreign, or alie
 
 HIST: 1985 c 49 s 32
 
-64B.33 Licensing of agents. Agents of societies shall be licensed in accordance with the provisions of chapters 60A and 60K regulating the licensing, revocation, suspension, or termination of license of resident and nonresident agents, except as otherwise provided in section 60K.05 . HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24
+64B.33 Licensing of agents. Agents of societies shall be licensed in accordance with the provisions of chapters 60A and 60K regulating the licensing, revocation, suspension, or termination of license of resident and nonresident agents, except as otherwise provided in section 60K.35 . HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24 ; 2001 c 117 art 2 s 13 * NOTE: The amendment to this section by Laws 2001, chapter *117, article 2, section 13, is effective July 1, 2002. Laws *2001, chapter 117, article 2, section 19.
 
-64B.33 Licensing of agents. Agents of societies shall be licensed in accordance with the provisions of chapters 60A and 60K regulating the licensing, revocation, suspension, or termination of license of resident and nonresident agents, except as otherwise provided in section 60K.05 . HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24
+64B.33 Licensing of agents. Agents of societies shall be licensed in accordance with the provisions of chapters 60A and 60K regulating the licensing, revocation, suspension, or termination of license of resident and nonresident agents, except as otherwise provided in section 60K.35 . HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24 ; 2001 c 117 art 2 s 13 * NOTE: The amendment to this section by Laws 2001, chapter *117, article 2, section 13, is effective July 1, 2002. Laws *2001, chapter 117, article 2, section 19.
 
-Agents of societies shall be licensed in accordance with the provisions of chapters 60A and 60K regulating the licensing, revocation, suspension, or termination of license of resident and nonresident agents, except as otherwise provided in section 60K.05 . HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24
+Agents of societies shall be licensed in accordance with the provisions of chapters 60A and 60K regulating the licensing, revocation, suspension, or termination of license of resident and nonresident agents, except as otherwise provided in section 60K.35 . HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24 ; 2001 c 117 art 2 s 13 * NOTE: The amendment to this section by Laws 2001, chapter *117, article 2, section 13, is effective July 1, 2002. Laws *2001, chapter 117, article 2, section 19.
 
-HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24
+HIST: 1985 c 49 s 33 ; 1992 c 564 art 3 s 24 ; 2001 c 117 art 2 s 13 * NOTE: The amendment to this section by Laws 2001, chapter *117, article 2, section 13, is effective July 1, 2002. Laws *2001, chapter 117, article 2, section 19.
+
+* NOTE: The amendment to this section by Laws 2001, chapter *117, article 2, section 13, is effective July 1, 2002. Laws *2001, chapter 117, article 2, section 19.
 
 64B.34 Unfair methods of competition and unfair and deceptive acts and practices. Every society authorized to do business in this state shall be subject to the provisions of chapter 72A relating to prohibitions and penalties in general and the regulation of trade practices; provided, however, that nothing in those provisions shall be construed as applying to or affecting the right of any society to determine its eligibility requirements for membership, or be construed as applying to or affecting the offering of benefits exclusively to members or persons eligible for membership in the society by a subsidiary corporation or affiliated organization of the society. HIST: 1985 c 49 s 34
 
