@@ -24,6 +24,10 @@ Section | Headnote
 
 86A.11 | Registry of units.
 
+LAKE SUPERIOR SAFE HARBORS PROGRAM
+
+LAKE SUPERIOR SAFE HARBORS PROGRAM
+
 86A.20 | Definitions.
 
 86A.21 | Powers and duties of commissioner.
@@ -353,6 +357,10 @@ Subd. 5. Repealed, 1976 c 149 s 63 ; 1993 c 163 art 1 s 35
 The commissioner of natural resources shall compile and maintain a current registry of the name, location, size, and description of all units of the outdoor recreation system under the commissioner's jurisdiction and under the jurisdiction of the Minnesota historical society and the commissioner of transportation. The commissioner of natural resources shall publish and distribute the information contained in the registry in a form and manner suitable to assist persons wishing to use these units. The Minnesota historical society and the commissioner of transportation shall cooperate with and assist the commissioner of natural resources in preparing and distributing the registry. HIST: 1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444
 
 HIST: 1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444
+
+## LAKE SUPERIOR SAFE HARBORS PROGRAM
+
+LAKE SUPERIOR SAFE HARBORS PROGRAM
 
 86A.20 Definitions. Subdivision 1. Applicability. For the purposes of sections 86A.20 to 86A.24 , the terms defined in this section have the meanings given them. Subd. 2. Commissioner. "Commissioner" means the commissioner of natural resources. Subd. 3. Mooring facility. "Mooring facility" means one or more anchorage or boat slips provided for the safe and convenient docking of boats, which may also provide utility, fuel, or sewage pump-out services to the docked boats. Subd. 4. Small craft harbor. "Small craft harbor" means a protected harbor with boat tie-ups consisting of piers or moorings, boat launches, and support facilities such as roads and parking areas. Subd. 5. Marina. "Marina" means a mooring facility providing additional services to boats, such as repairs, haul-out, winter storage, food and beverage service, and services and facilities of a related nature. HIST: 1993 c 333 s 2
 
