@@ -14,11 +14,11 @@ Section | Headnote
 
 31B.06 | Packer and processor accounting requirements.
 
-31B.01 Citation. This chapter is known and may be cited as the "Minnesota packers and stockyards act." HIST: 1990 c 530 s 20
+31B.01 Citation. This chapter is known and may be cited as the "Minnesota Packers and Stockyards Act." HIST: 1990 c 530 s 20
 
-31B.01 Citation. This chapter is known and may be cited as the "Minnesota packers and stockyards act." HIST: 1990 c 530 s 20
+31B.01 Citation. This chapter is known and may be cited as the "Minnesota Packers and Stockyards Act." HIST: 1990 c 530 s 20
 
-This chapter is known and may be cited as the "Minnesota packers and stockyards act." HIST: 1990 c 530 s 20
+This chapter is known and may be cited as the "Minnesota Packers and Stockyards Act." HIST: 1990 c 530 s 20
 
 HIST: 1990 c 530 s 20
 
