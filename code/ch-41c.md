@@ -28,11 +28,11 @@ Section | Headnote
 
 41C.13 | Rules.
 
-41C.01 Short title. This chapter shall be called and may be cited as the "Minnesota agricultural development act." HIST: 1991 c 332 s 6
+41C.01 Short title. This chapter shall be called and may be cited as the "Minnesota Agricultural Development Act." HIST: 1991 c 332 s 6
 
-41C.01 Short title. This chapter shall be called and may be cited as the "Minnesota agricultural development act." HIST: 1991 c 332 s 6
+41C.01 Short title. This chapter shall be called and may be cited as the "Minnesota Agricultural Development Act." HIST: 1991 c 332 s 6
 
-This chapter shall be called and may be cited as the "Minnesota agricultural development act." HIST: 1991 c 332 s 6
+This chapter shall be called and may be cited as the "Minnesota Agricultural Development Act." HIST: 1991 c 332 s 6
 
 HIST: 1991 c 332 s 6
 
