@@ -28,23 +28,23 @@ Section | Headnote
 
 15B.21 | Responsibilities to legislature.
 
-15B.22 | [Reserved for future use.]
+15B.22 | Reserved for future use.
 
 15B.23 | Conveyances to and from St. Paul and its HRA.
 
 15B.24 | Capitol Area tax-forfeited lands.
 
-15B.25 | [Reserved for future use.]
+15B.25 | Reserved for future use.
 
 15B.26 | Conflict of interest.
 
-15B.27 | [Reserved for future use.]
+15B.27 | Reserved for future use.
 
 15B.28 | Control of outdoor advertising.
 
-15B.29 | [Reserved for future use.]
+15B.29 | Reserved for future use.
 
-15B.30 | [Reserved for future use.]
+15B.30 | Reserved for future use.
 
 15B.31 | Capitol Area land acquisition.
 
@@ -384,9 +384,9 @@ Subd. 3. Testimony on memorials. (a) The board must give testimony to the legisl
 
 HIST: 1974 c 580 s 5 ; 1980 c 614 s 48 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 31-33;2
 
-15B.22 [Reserved for future use.]
+15B.22 Reserved for future use.
 
-15B.22 [Reserved for future use.]
+15B.22 Reserved for future use.
 
 15B.23 Conveyances to and from St. Paul and its HRA. Subdivision 1. Property to, from St. Paul. (a) The city of St. Paul may convey to the state, without compensation, any property within the Capitol Area that is owned by the city. (b) The state may transfer to the city, without compensation, any property acquired for the purposes in section 15B.01 within the street lines of streets established as a part of the city's part of the comprehensive plan. (c) Capitol Area tax-forfeited land held by the state in trust for its taxing subdivisions is not subject to sale or repurchase except as provided in this section and section 15B.24 unless a law expressly changes or supersedes this section or section 15B.24 to provide otherwise. Subd. 2. Conveyances to St. Paul HRA. (a) The board may direct the commissioner of administration to convey a parcel to the St. Paul Housing and Redevelopment Agency after the parcel vests, unencumbered, in the state under this section or section 15B.24 . (b) The conveyance must be without compensation and made by quitclaim deed, and is subject to any restrictive easements the board determines to be necessary to implement the comprehensive plan. HIST: 1969 c 1150 s 4; 1971 c 25 s 10 ; 1971 c 926 s 2 ; 1982 c 422 s 1 ; 2003 c 17 s 1 , subds 42,44;2
 
@@ -438,9 +438,9 @@ Subd. 7. Trust release; certification; AG forms. (a) When the board directs the 
 
 HIST: 1969 c 1150 s 4; 1981 c 301 s 5 ; 1982 c 422 s 1 ; 2003 c 17 s 1 , subd 43;2
 
-15B.25 [Reserved for future use.]
+15B.25 Reserved for future use.
 
-15B.25 [Reserved for future use.]
+15B.25 Reserved for future use.
 
 15B.26 Conflict of interest. Subdivision 1. Elements of financial conflict. (a) A person has a conflict of interest under this section if: (1) the person is a board member, or is employed or retained by the board; (2) the person has a financial interest in a business enterprise or activity within the Capitol Area, or in constructing or maintaining a facility within the Capitol Area for the enterprise or activity; and (3) the board's approval is in any way required by law for the business enterprise or activity or for constructing or maintaining the facility. (b) For purposes of this section, it does not matter whether the financial interest mentioned in paragraph (a), clause (2), is direct or indirect. Subd. 2. Conflict is gross misdemeanor. A person who has a conflict of interest under subdivision 1 is guilty of a gross misdemeanor. HIST: 1969 c 1150 s 4; 1974 c 580 s 7 ; 2003 c 17 s 1 , subds 45,46;2
 
@@ -460,9 +460,9 @@ Subd. 2. Conflict is gross misdemeanor. A person who has a conflict of interest 
 
 HIST: 1969 c 1150 s 4; 1974 c 580 s 7 ; 2003 c 17 s 1 , subds 45,46;2
 
-15B.27 [Reserved for future use.]
+15B.27 Reserved for future use.
 
-15B.27 [Reserved for future use.]
+15B.27 Reserved for future use.
 
 15B.28 Control of outdoor advertising. Subdivision 1. Board rules control. No advertising devices may be erected within the boundaries of the Capitol Area unless done so pursuant to rules of the board. Subd. 2. Advertising device defined. "Advertising device" means any billboard, sign, poster, display, or other device visible to and primarily intended to advertise or to attract, and includes: (1) a structure erected primarily for use in connection with the display of an advertising device; and (2) all lighting and other attachments used in connection with the advertising device. Subd. 3. Advertising a business on its premises. Advertising devices to advertise a business conducted on the premises where the advertising is located may be permitted and erected according to rules adopted by the board. Subd. 4. Removal of devices. Advertising devices that do not comply with the board's rules may be ordered by the board to be removed. Subd. 5. Just compensation for owners. The owner of the advertising device and the owner of the real property involved must be paid just compensation for their interests that are affected by the removal. Subd. 6. Advertising violation is misdemeanor. A person who violates this section is guilty of a misdemeanor. HIST: 1969 c 1150 s 5; 1971 c 926 s 3 ; 2003 c 17 s 1 , subds 47,48;2
 
@@ -486,13 +486,13 @@ Subd. 6. Advertising violation is misdemeanor. A person who violates this sectio
 
 HIST: 1969 c 1150 s 5; 1971 c 926 s 3 ; 2003 c 17 s 1 , subds 47,48;2
 
-15B.29 [Reserved for future use.]
+15B.29 Reserved for future use.
 
-15B.29 [Reserved for future use.]
+15B.29 Reserved for future use.
 
-15B.30 [Reserved for future use.]
+15B.30 Reserved for future use.
 
-15B.30 [Reserved for future use.]
+15B.30 Reserved for future use.
 
 15B.31 Capitol Area land acquisition. (a) The state, on recommendation of the board and within appropriations available for the purpose, must acquire by gift, purchase, or eminent domain proceedings, any real property in the Capitol Area if the board finds that the property is needed to expand or beautify the area. The acquisition may be of less than a fee simple interest in the property. (b) The acquisition must be made for the state by the attorney general. HIST: Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1993 c 144 s 1 ; 2003 c 17 s 1 , subd 34;2
 
