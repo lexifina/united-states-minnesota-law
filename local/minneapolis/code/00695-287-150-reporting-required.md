@@ -1,0 +1,3 @@
+# 287.150. Reporting required.
+
+Each gasoline filling station that has installed a stage I vapor recovery system as defined in this chapter shall report in writing to the Minneapolis department of licenses and consumer services that the system has been installed. The report shall be in a form approved by the department of licenses and consumer services and shall include a copy of the receipts for the work and documentation as to the type of system installed and the precise location thereof on the lot. The report shall be filed within forty-five (45) days of completion of installation. (2002-Or-193, § 7, 12-13-02)
