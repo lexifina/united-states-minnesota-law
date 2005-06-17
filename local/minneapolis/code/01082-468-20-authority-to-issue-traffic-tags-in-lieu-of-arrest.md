@@ -1,0 +1,3 @@
+# 468.20. Authority to issue traffic tags in lieu of arrest.
+
+In lieu of taking a person into custody for a violation of the provisions of the traffic code, a police officer or any other person duly authorized by ordinance may serve or authorize to be served a written notice upon such person to appear before the traffic violations bureau of the district court at a time and place fixed in said notice. The notice shall contain the name and address of the person charged with such violation, the license number of the vehicle involved and the offense charged. (Code 1960, As Amend., § 425.020; 90-Or-127, § 1, 5-11-90; 2005-Or-048, § 2, 6-17-05)
