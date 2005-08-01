@@ -58,6 +58,8 @@ Section | Headnote
 
 60D.29 | Conflict with other laws.
 
+60D.30 | Eligibility determination.
+
 60D.01 Repealed, 1991 c 325 art 14 s 18
 
 60D.01 Repealed, 1991 c 325 art 14 s 18
@@ -659,3 +661,11 @@ HIST: 1991 c 325 art 14 s 15
 All laws and parts of laws of this state inconsistent with this chapter are superseded with respect to matters covered by this chapter. HIST: 1991 c 325 art 14 s 16
 
 HIST: 1991 c 325 art 14 s 16
+
+60D.30 Eligibility determination. Section 302A.521 , subdivision 3, applies to a corporation that is a member of an insurance holding company system, except if a determination for advancement is not made under section 302A.521 , subdivision 6, clauses (1) to (4), the corporation that is a member of an insurance holding company system may make the determination that a person is entitled to payment or reimbursement of expenses in advance of the final disposition of a proceeding upon receipt of a written affirmation as provided in section 302A.521 , subdivision 3. HIST: 2005 c 74 s 7
+
+60D.30 Eligibility determination. Section 302A.521 , subdivision 3, applies to a corporation that is a member of an insurance holding company system, except if a determination for advancement is not made under section 302A.521 , subdivision 6, clauses (1) to (4), the corporation that is a member of an insurance holding company system may make the determination that a person is entitled to payment or reimbursement of expenses in advance of the final disposition of a proceeding upon receipt of a written affirmation as provided in section 302A.521 , subdivision 3. HIST: 2005 c 74 s 7
+
+Section 302A.521 , subdivision 3, applies to a corporation that is a member of an insurance holding company system, except if a determination for advancement is not made under section 302A.521 , subdivision 6, clauses (1) to (4), the corporation that is a member of an insurance holding company system may make the determination that a person is entitled to payment or reimbursement of expenses in advance of the final disposition of a proceeding upon receipt of a written affirmation as provided in section 302A.521 , subdivision 3. HIST: 2005 c 74 s 7
+
+HIST: 2005 c 74 s 7
