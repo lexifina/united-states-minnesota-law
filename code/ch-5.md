@@ -54,6 +54,8 @@ Section | Headnote
 
 5.30 | Help America Vote Act account.
 
+5.31 | Statewide voter registration system.
+
 5.01 Custodian of records and state seal. The secretary of state shall be the custodian of the state seal and of all records and documents of the state not expressly required by law to be kept by other state officials. HIST: ( 59 ) RL s 30
 
 5.01 Custodian of records and state seal. The secretary of state shall be the custodian of the state seal and of all records and documents of the state not expressly required by law to be kept by other state officials. HIST: ( 59 ) RL s 30
@@ -367,3 +369,11 @@ Subdivision 1. Establishment. The Help America Vote Act account is established a
 Subd. 2. Appropriation. Notwithstanding section 4.07 , money in the Help America Vote Act account may be spent only pursuant to direct appropriations enacted from time to time by law. Money in the account must be spent to improve administration of elections in accordance with the Help America Vote Act, the state plan certified by the governor under the act, and for reporting and administrative requirements under the act and plan. Money in the account must be used in a manner that is consistent with the maintenance of effort requirements of section 254(a)(7) of the Help America Vote Act, Public Law 107-252, based on the level of state expenditures for the fiscal year ending June 30, 2000. HIST: 1Sp2003 c 7 s 1
 
 HIST: 1Sp2003 c 7 s 1
+
+5.31 Statewide voter registration system. The secretary of state may sell intellectual property rights associated with the statewide voter registration system to other states or to units of local government in other states. Receipts from the sale must be deposited in the state treasury and credited to the Help America Vote Act account. HIST: 2005 c 156 art 2 s 1
+
+5.31 Statewide voter registration system. The secretary of state may sell intellectual property rights associated with the statewide voter registration system to other states or to units of local government in other states. Receipts from the sale must be deposited in the state treasury and credited to the Help America Vote Act account. HIST: 2005 c 156 art 2 s 1
+
+The secretary of state may sell intellectual property rights associated with the statewide voter registration system to other states or to units of local government in other states. Receipts from the sale must be deposited in the state treasury and credited to the Help America Vote Act account. HIST: 2005 c 156 art 2 s 1
+
+HIST: 2005 c 156 art 2 s 1
