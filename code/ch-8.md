@@ -22,6 +22,8 @@ Section | Headnote
 
 8.06 | Attorney for state officers, boards, or commissions; employ counsel.
 
+8.065 | Private attorney contracts.
+
 8.07 | Opinions; county, city, town, public pension fund, school attorneys, commissioner of education.
 
 8.08 | Report.
@@ -137,6 +139,14 @@ The attorney general shall act as the attorney for all state officers and all bo
 Whenever the attorney general, the governor, and the chief justice of the Supreme Court shall certify, in writing, filed in the Office of the Secretary of State, that it is necessary, in the proper conduct of the legal business of the state, either civil or criminal, that the state employ additional counsel, the attorney general shall thereupon be authorized to employ such counsel and, with the governor and the chief justice, fix the additional counsel's compensation. The governor, if in the governor's opinion the public interest requires such action, may employ counsel to act in any action or proceeding if the attorney general is in any way interested adversely to the state. Except as herein stated, no additional counsel shall be employed and the legal business of the state shall be performed exclusively by the attorney general and the attorney general's assistants. HIST: ( 114 ) 1905 c 227 s 6 ; 1911 c 56 s 2 ; 1955 c 861 s 1 ; 1986 c 444 ; 1991 c 345 art 1 s 42 ; 1994 c 636 art 10 s 1 ; 1Sp2003 c 1 art 2 s 17
 
 HIST: ( 114 ) 1905 c 227 s 6 ; 1911 c 56 s 2 ; 1955 c 861 s 1 ; 1986 c 444 ; 1991 c 345 art 1 s 42 ; 1994 c 636 art 10 s 1 ; 1Sp2003 c 1 art 2 s 17
+
+8.065 Private attorney contracts. The attorney general may not enter into a contract for legal services in which the fees and expenses paid by the state exceed, or can reasonably be expected to exceed, $1,000,000 unless the attorney general first submits the proposed contract to the Legislative Advisory Commission, and waits at least 20 days to receive a possible recommendation from the commission. HIST: 2005 c 156 art 2 s 5
+
+8.065 Private attorney contracts. The attorney general may not enter into a contract for legal services in which the fees and expenses paid by the state exceed, or can reasonably be expected to exceed, $1,000,000 unless the attorney general first submits the proposed contract to the Legislative Advisory Commission, and waits at least 20 days to receive a possible recommendation from the commission. HIST: 2005 c 156 art 2 s 5
+
+The attorney general may not enter into a contract for legal services in which the fees and expenses paid by the state exceed, or can reasonably be expected to exceed, $1,000,000 unless the attorney general first submits the proposed contract to the Legislative Advisory Commission, and waits at least 20 days to receive a possible recommendation from the commission. HIST: 2005 c 156 art 2 s 5
+
+HIST: 2005 c 156 art 2 s 5
 
 8.07 Opinions; county, city, town, public pension fund, school attorneys, commissioner of education. The attorney general on application shall give an opinion, in writing, to county, city, town, public pension fund attorneys, or the attorneys for the board of a school district or unorganized territory on questions of public importance; and on application of the commissioner of education shall give an opinion, in writing, upon any question arising under the laws relating to public schools. On all school matters such opinion shall be decisive until the question involved shall be decided otherwise by a court of competent jurisdiction. HIST: ( 115 ) 1905 c 227 s 7 ; 1971 c 67 s 1 ; 1973 c 123 art 5 s 7 ; 1986 c 444 ; 1987 c 372 art 10 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 2003 c 130 s 12
 
