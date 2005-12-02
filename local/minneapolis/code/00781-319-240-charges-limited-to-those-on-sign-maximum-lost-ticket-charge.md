@@ -1,0 +1,3 @@
+# 319.240. Charges limited to those on sign; maximum lost ticket charge.
+
+No parking lot shall charge any greater sum for parking a motor vehicle than is provided for on the entrance signs. No parking lot shall charge a lost ticket charge greater than the maximum rate for each twenty-four-hour period in which a car was actually parked in the lot. No parking lot shall impose any charge greater than the maximum rate for each twenty-four-hour period in which a car was actually parked in the lot, based upon failure to pay the parking fee. No parking lot shall charge any additional parking fee or increase any parking fee based on whether or not a vehicle has been booted or towed while parked in the lot. (82-Or-162, § 2, 8-13-82; 2005-Or-135, § 1, 12-2-05)
