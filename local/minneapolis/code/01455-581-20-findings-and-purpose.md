@@ -1,0 +1,3 @@
+# 581.20. Findings and purpose.
+
+The city council is concerned about the scale of development projects in the area of the Uptown Small Area Plan and has enacted an interim ordinance in order to allow for the completion of a study to inform future development in this area. The Uptown Small Area Plan, along with appropriate revisions to the city’s official controls, can ensure that the height of new development in the area will not undermine the future orderly development of the area. The city finds that this interim ordinance should be adopted to protect this planning process and the health, safety, and welfare of the citizens. (2006-0r-119, § 1, 10-20-06)
