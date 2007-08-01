@@ -136,7 +136,7 @@ POLICIES, RATES, AND COVERAGES
 
 62A.30 | COVERAGE FOR DIAGNOSTIC PROCEDURES FOR CANCER.
 
-62A.301 | COVERAGE OF FULL-TIME STUDENTS.
+62A.301 | Repealed, 2007 c 147 art 12 s 16
 
 62A.302 | COVERAGE OF DEPENDENTS.
 
@@ -392,13 +392,13 @@ POLICIES, RATES, AND COVERAGES
 
 62A.13 COMMERCIAL TRAVELER INSURANCE COMPANIES. Any domestic assessment, health or accident association now licensed to do business in this state, which confines its membership to commercial travelers, professionals, and others whose occupation is of such character as to be ordinarily classified as no more hazardous than commercial travelers, and which does not pay any other commissions or compensations, other than prizes to members of nominal value in proportion to the membership fees charged for securing new members, may issue certificates of membership, which, with the application of the member and the bylaws of the association, shall constitute the contract between the association and the member. A printed copy of the bylaws and a copy of the application shall be attached to the membership certificate when issued, and a copy of any amendment to the bylaws shall be mailed to the members following their adoption. Certified copies of certificate, bylaws and amendments shall be filed with the commissioner of commerce and subject to the commissioner's approval. The bylaws shall conform to the requirements of this chapter, so far as applicable, and wherever the word "policy" appears in this chapter, it shall, for the purpose of this section, be construed to mean the contract as herein defined. History: 1967 c 395 art 3 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444
 
- | Type of Coverage | Renewal Provision
+Type of Coverage | Renewal Provision
 
- |  | Guaranteed Renewable | Noncancelable
+ | Guaranteed Renewable | Noncancelable
 
- | Group | 75% | 70%
+Group | 75% | 70%
 
- | Individual | 65% | 60%
+Individual | 65% | 60%
 
 62A.136 DENTAL AND VISION PLAN COVERAGE. The following provisions do not apply to health plans as defined in section 62A.011, subdivision 3 , clause (6), providing dental or vision coverage only: sections 62A.041 ; 62A.0411 ; 62A.047 ; 62A.149 ; 62A.151 ; 62A.152 ; 62A.154 ; 62A.155 ; 62A.17, subdivision 6 ; 62A.21, subdivision 2b ; 62A.26 ; 62A.28 ; 62A.285 ; 62A.30 ; 62A.304 ; 62A.3093 ; and 62E.16 . History: 1994 c 485 s 28 ; 1995 c 258 s 25 ; 2000 c 483 s 11 ; 2005 c 132 s 9
 
@@ -460,17 +460,21 @@ POLICIES, RATES, AND COVERAGES
 
 SURETY BOND
 
- | Signed, sealed and delivered |  | 
+Signed, sealed and delivered |  | 
 
- | in the presence of: |  | Corporation Name
+in the presence of: |  | Corporation Name
 
- |  |  | Bonding Company Name
+___ |  | ___
 
- |  |  | By:
+___ |  | ___
 
-62A.30 COVERAGE FOR DIAGNOSTIC PROCEDURES FOR CANCER. Subdivision 1. Scope of coverage. This section applies to all policies of accident and health insurance, health maintenance contracts regulated under chapter 62D, health benefit certificates offered through a fraternal benefit society regulated under chapter 64B, and subscriber contracts offered by nonprofit health service plan corporations regulated under chapter 62C, but does not apply to policies designed primarily to provide coverage payable on a per diem, fixed indemnity or nonexpense incurred basis, or policies that provide only accident coverage. Subd. 2. Required coverage. Every policy, plan, certificate, or contract referred to in subdivision 1 that provides coverage to a Minnesota resident must provide coverage for routine screening procedures for cancer, including mammograms, surveillance tests for ovarian cancer for women who are at risk for ovarian cancer as defined in subdivision 3, and pap smears, when ordered or provided by a physician in accordance with the standard practice of medicine. Subd. 3. Ovarian cancer surveillance tests. For purposes of subdivision 2: (a) "At risk for ovarian cancer" means: (1) having a family history: (i) with one or more first or second degree relatives with ovarian cancer; (ii) of clusters of women relatives with breast cancer; or (iii) of nonpolyposis colorectal cancer; or (2) testing positive for BRCA1 or BRCA2 mutations. (b) "Surveillance tests for ovarian cancer" means annual screening using: (1) CA-125 serum tumor marker testing; (2) transvaginal ultrasound; (3) pelvic examination; or (4) other proven ovarian cancer screening tests currently being evaluated by the federal Food and Drug Administration or by the National Cancer Institute. History: 1988 c 441 s 2 ; 1988 c 642 s 5 ; 1992 c 564 art 1 s 32 ,54; 1994 c 465 art 3 s 11; 2004 c 288 art 6 s 2 ,3
+___ |  | Bonding Company Name
 
-62A.301 COVERAGE OF FULL-TIME STUDENTS. If an insurer provides individual or group accident and health coverage for dependents after what otherwise would be the limiting age based on full-time student status the insurer must include in its definition of full-time student, any student who by reason of illness, injury, or physical or mental disability as documented by a physician is unable to carry what the educational institution considers a full-time course load so long as the student's course load is at least 60 percent of what otherwise is considered by the institution to be a full-time course load. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this provision. For purposes of this section, "insurer" means an insurer providing accident and health insurance regulated under this chapter, a nonprofit health service plan corporation regulated under chapter 62C, a health maintenance organization regulated under chapter 62D, or a fraternal benefit society regulated under chapter 64B. History: 1991 c 95 s 1 ; 2003 c 40 s 2
+___ |  | By: ___
+
+62A.30 COVERAGE FOR DIAGNOSTIC PROCEDURES FOR CANCER. Subdivision 1. Scope of coverage. This section applies to all policies of accident and health insurance, health maintenance contracts regulated under chapter 62D, health benefit certificates offered through a fraternal benefit society regulated under chapter 64B, and subscriber contracts offered by nonprofit health service plan corporations regulated under chapter 62C, but does not apply to policies designed primarily to provide coverage payable on a per diem, fixed indemnity or nonexpense incurred basis, or policies that provide only accident coverage. Subd. 2. Required coverage. Every policy, plan, certificate, or contract referred to in subdivision 1 that provides coverage to a Minnesota resident must provide coverage for routine screening procedures for cancer, including mammograms, surveillance tests for ovarian cancer for women who are at risk for ovarian cancer as defined in subdivision 3, pap smears, and colorectal screening tests for men and women, when ordered or provided by a physician in accordance with the standard practice of medicine. Subd. 3. Ovarian cancer surveillance tests. For purposes of subdivision 2: (a) "At risk for ovarian cancer" means: (1) having a family history: (i) with one or more first or second degree relatives with ovarian cancer; (ii) of clusters of women relatives with breast cancer; or (iii) of nonpolyposis colorectal cancer; or (2) testing positive for BRCA1 or BRCA2 mutations. (b) "Surveillance tests for ovarian cancer" means annual screening using: (1) CA-125 serum tumor marker testing; (2) transvaginal ultrasound; (3) pelvic examination; or (4) other proven ovarian cancer screening tests currently being evaluated by the federal Food and Drug Administration or by the National Cancer Institute. History: 1988 c 441 s 2 ; 1988 c 642 s 5 ; 1992 c 564 art 1 s 32 ,54; 1994 c 465 art 3 s 11 ; 2004 c 288 art 6 s 2 ,3; 2007 c 66 s 1
+
+62A.301 [Repealed, 2007 c 147 art 12 s 16 ]
 
 62A.302 COVERAGE OF DEPENDENTS. Subdivision 1. Scope of coverage. This section applies to: (1) a health plan as defined in section 62A.011 ; (2) coverage described in section 62A.011, subdivision 3 , clauses (4), (6), (7), (8), (9), and (10); and (3) a policy, contract, or certificate issued by a community integrated service network licensed under chapter 62N. Subd. 2. Required coverage. Every health plan included in subdivision 1 that provides dependent coverage must define "dependent" no more restrictively than the definition provided in section 62L.02 . History: 1992 c 549 art 3 s 9 ; 2001 c 215 s 12
 
