@@ -94,23 +94,23 @@ Section | Headnote
 
 1.32 | Repealed, 2003 c 128 art 1 s 176
 
-1.33 | REPRESENTATIVES, SELECTION.
+1.33 | Repealed, 2007 c 13 art 2 s 1
 
 1.331 | Repealed, 1996 c 310 s 1
 
-1.34 | LEGISLATIVE ADVISORY COMMITTEE.
+1.34 | Repealed, 2007 c 13 art 2 s 1
 
-1.35 | TECHNICAL ADVISORY TASK FORCE.
+1.35 | Repealed, 2007 c 13 art 2 s 1
 
-1.36 | COMPENSATION AND REIMBURSEMENT FOR EXPENSES.
+1.36 | Repealed, 2007 c 13 art 2 s 1
 
-1.37 | COOPERATION OF STATE OFFICERS.
+1.37 | Repealed, 2007 c 13 art 2 s 1
 
-1.38 | GIFTS.
+1.38 | Repealed, 2007 c 13 art 2 s 1
 
-1.39 | BUDGET.
+1.39 | Repealed, 2007 c 13 art 2 s 1
 
-1.40 | APPROPRIATION.
+1.40 | Repealed, 2007 c 13 art 2 s 1
 
 1.50 | FREEDOM FROM VIOLENCE.
 
@@ -184,57 +184,57 @@ Section | Headnote
 
 A COMPACT
 
- |  | Point A - | Latitude | 42 degrees 29' 37"
+ | Point A - | Latitude | 42 degrees 29' 37"
 
- |  |  | Longitude | 87 degrees 01' 15"
+ |  | Longitude | 87 degrees 01' 15"
 
- |  | Point B - | Latitude | 43 degrees 22' 50"
+ | Point B - | Latitude | 43 degrees 22' 50"
 
- |  |  | Longitude | 87 degrees 08' 50"
+ |  | Longitude | 87 degrees 08' 50"
 
- |  | Point C - | Latitude | 43 degrees 42' 00"
+ | Point C - | Latitude | 43 degrees 42' 00"
 
- |  |  | Longitude | 87 degrees 07' 20"
+ |  | Longitude | 87 degrees 07' 20"
 
- |  | Point D - | Latitude | 44 degrees 07' 55"
+ | Point D - | Latitude | 44 degrees 07' 55"
 
- |  |  | Longitude | 87 degrees 00' 45"
+ |  | Longitude | 87 degrees 00' 45"
 
- |  | Point E - | Latitude | 44 degrees 52' 50"
+ | Point E - | Latitude | 44 degrees 52' 50"
 
- |  |  | Longitude | 86 degrees 41' 10"
+ |  | Longitude | 86 degrees 41' 10"
 
- |  | Point F - | Latitude | 45 degrees 05' 20"
+ | Point F - | Latitude | 45 degrees 05' 20"
 
- |  |  | Longitude | 86 degrees 29' 30"
+ |  | Longitude | 86 degrees 29' 30"
 
- |  | Point G - | Latitude | 45 degrees 14' 10"
+ | Point G - | Latitude | 45 degrees 14' 10"
 
- |  |  | Longitude | 86 degrees 14' 55"
+ |  | Longitude | 86 degrees 14' 55"
 
- |  | Point M - | Latitude | 46 degrees 34' 05"
+ | Point M - | Latitude | 46 degrees 34' 05"
 
- |  |  | Longitude | 90 degrees 25' 05"
+ |  | Longitude | 90 degrees 25' 05"
 
- |  | Point N - | Latitude | 48 degrees 00' 50"
+ | Point N - | Latitude | 48 degrees 00' 50"
 
- |  |  | Longitude | 89 degrees 29' 00"
+ |  | Longitude | 89 degrees 29' 00"
 
- |  | Point A - | Latitude | 47 degrees 17' 30"
+ | Point A - | Latitude | 47 degrees 17' 30"
 
- |  |  | Longitude | 89 degrees 57' 00"
+ |  | Longitude | 89 degrees 57' 00"
 
- |  | Point B - | Latitude | 47 degrees 18' 35"
+ | Point B - | Latitude | 47 degrees 18' 35"
 
- |  |  | Longitude | 90 degrees 39' 15"
+ |  | Longitude | 90 degrees 39' 15"
 
- |  | Point C - | Latitude | 46 degrees 54' 10"
+ | Point C - | Latitude | 46 degrees 54' 10"
 
- |  |  | Longitude | 91 degrees 31' 25"
+ |  | Longitude | 91 degrees 31' 25"
 
- |  | Point D - | Latitude | 46 degrees 42' 39.875"
+ | Point D - | Latitude | 46 degrees 42' 39.875"
 
- |  |  | Longitude | 92 degrees 00' 24.571"
+ |  | Longitude | 92 degrees 00' 24.571"
 
 1.16 MAPS ON FILE. The maps referred to in the compact in section 1.15 as Exhibits A, B, and C are the original maps on file with the report of the Michigan-Minnesota-Wisconsin boundary conference in the Office of the Secretary of State of Wisconsin, of which duplicate original maps are on file in the Office of the Secretary of State of Minnesota. History: 1947 c 589 s 2 ; 1984 c 628 art 1 s 1
 
@@ -276,23 +276,23 @@ ARTICLE IX
 
 1.32 [Repealed, 2003 c 128 art 1 s 176 ]
 
-1.33 REPRESENTATIVES, SELECTION. The Minnesota representation on the Minnesota-Wisconsin Boundary Area Commission shall consist of five commissioners appointed by the governor, each for a four-year term. The terms of the commissioners shall be staggered. Vacancies shall be filled by appointment by the governor for the unexpired term. History: 1965 c 807 s 3 ; 1980 c 476 s 1 ; 1983 c 305 s 1 ; 1984 c 628 art 1 s 1
+1.33 [Repealed, 2007 c 13 art 2 s 1 ]
 
 1.331 [Repealed, 1996 c 310 s 1 ]
 
-1.34 LEGISLATIVE ADVISORY COMMITTEE. Subdivision 1. Members; selection. To assist the Minnesota-Wisconsin Boundary Area Commission in the performance of its duties, a Legislative Advisory Committee is created to be comprised of five members of the house of representatives appointed by the speaker, and five members of the senate appointed by the Committee on Committees. The members of the advisory committee shall be selected by January 31 of each odd numbered year. Vacancies, when the legislature is not in regular session, shall be filled by appointment of the last duly elected speaker, in the case of members of the house of representatives, and the last duly elected members of the committee on committees, in the case of members of the senate. Subd. 2. Officers. The members of the Legislative Advisory Committee shall select a chair and other officers as deemed necessary. The chair of the commission shall rotate every two years between the house and the senate. History: 1965 c 807 s 4 ; 1973 c 705 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444 ; 1997 c 202 art 2 s 1
+1.34 [Repealed, 2007 c 13 art 2 s 1 ]
 
-1.35 TECHNICAL ADVISORY TASK FORCE. Subdivision 1. Appointed by commission. To assist the Minnesota-Wisconsin Boundary Area Commission in the performance of its duties, a technical advisory task force comprised of ten members is created, to be appointed, as found necessary, by the commission and serve at its pleasure. Each member of the technical advisory task force shall have expertise in the subject matter of the duties of the Minnesota-Wisconsin Boundary Area Commission and be an officer or employee of the executive branch of the state government, or of a governmental subdivision, or body politic and corporate of the state. Subd. 2. Officers. The members of the technical advisory task force shall select a chair and other officers as deemed necessary. History: 1965 c 807 s 5 ; 1984 c 531 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444
+1.35 [Repealed, 2007 c 13 art 2 s 1 ]
 
-1.36 COMPENSATION AND REIMBURSEMENT FOR EXPENSES. Subdivision 1. Commission. Members of the commission shall serve without compensation, but the actual and necessary expenses incurred by any member in the performance of its duties shall be reimbursed from the appropriations made for the support of the commission. Subd. 2. Advisory committee. Members of the Legislative Advisory Committee shall be compensated and reimbursed for expenses in the same manner that members of legislative standing committees are compensated and reimbursed under section 3.101 . History: 1965 c 807 s 6 ; 1971 c 25 s 1 ; 1973 c 705 s 2 ; 1974 c 355 s 63 ; 1984 c 628 art 1 s 1; 1987 c 384 art 2 s 1
+1.36 [Repealed, 2007 c 13 art 2 s 1 ]
 
-1.37 COOPERATION OF STATE OFFICERS. All departments and agencies of the state shall cooperate with the commission and its advisory committees in the execution of their functions, and assist the commission to carry out its duties. History: 1965 c 807 s 7 ; 1984 c 628 art 1 s 1
+1.37 [Repealed, 2007 c 13 art 2 s 1 ]
 
-1.38 GIFTS. The Minnesota commissioners may accept on behalf of the state a gift from any source, private or public, and use it for the purposes for which it is tendered, consistent with the duties of the Minnesota-Wisconsin Boundary Area Commission. Money so received shall be deposited in the state treasury and is appropriated annually to the commissioners to carry out the terms of the gift. History: 1965 c 807 s 8 ; 1984 c 628 art 1 s 1
+1.38 [Repealed, 2007 c 13 art 2 s 1 ]
 
-1.39 BUDGET. The Minnesota commissioners shall submit a budget of the estimated expenditures of the commission from time to time to the commissioner of administration for the period and in the form the commissioner of administration requires. History: 1965 c 807 s 9 ; 1984 c 628 art 1 s 1 ; 1986 c 444
+1.39 [Repealed, 2007 c 13 art 2 s 1 ]
 
-1.40 APPROPRIATION. Money appropriated by Minnesota for the support of the commission shall be paid in amounts and at times as the Minnesota commissioners direct. A sufficient amount of the money appropriated shall be withheld to reimburse the Minnesota members of the commission and the members of the advisory committees for their expenses. Expenses of the commissioners shall be paid on the authorization of the chair of the commission, or upon the authorization of any other person designated by it. Expenses of the members of the two advisory committees shall be paid on the authorization of the respective chairs or any other member designated by the respective committees. History: 1965 c 807 s 10 ; 1969 c 399 s 1 ; 1971 c 25 s 2 ; 1984 c 628 art 1 s 1 ; 1986 c 444
+1.40 [Repealed, 2007 c 13 art 2 s 1 ]
 
 1.50 FREEDOM FROM VIOLENCE. The state of Minnesota hereby adopts a policy of zero tolerance of violence. It is state policy that every person in the state has a right to live free from violence. History: 1992 c 452 s 1
 
