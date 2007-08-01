@@ -100,61 +100,87 @@ COMMERCIAL SELF-INSURANCE GROUPS
 
 79A.13 AUDIT; ANNUAL REPORT. The trustees shall annually contract for an independent certified audit of the financial activities of the fund. An annual report on the financial status of the fund as of June 30 shall be submitted to the commissioner and to each member. The security fund shall be established on July 1, 1988, or 90 days after July 1, 1988, whichever occurs later. All applications for private self-insurers which are made after July 1, 1988, prior to the establishment of the security fund, shall comply with all requirements of this chapter. Applications for private self-insurers which are made after January 1, 1988, but prior to July 1, 1988, shall, prior to the establishment of the security fund, comply with the requirements of this chapter. The security fund shall be liable for payment of benefits only for members where there has been a declaration of bankruptcy or insolvency by a court of competent jurisdiction after the date on which the security fund is established, or where the commissioner has issued a certificate of default which has occurred after the date on which the security fund is established. History: 1988 c 674 s 13
 
-79A.14 LETTER OF CREDIT FORM. The form for the letter of credit under this chapter shall be: Effective Date State of Minnesota (Beneficiary) (Address) Dear Sirs: By order of ....................(Self-Insurer) we are instructed to open a clean irrevocable Letter of Credit in your favor for United States $.................(Amount). We undertake that drawings under this Letter of Credit will be honored upon presentation of your draft drawn on ...............(issuing bank), at ...............(Address) prior to expiration date. The Letter of Credit expires on ..............., but will automatically extend for an additional one year if you have not received by registered mail notification of intention not to renew 60 days prior to the original expiration date and each subsequent expiration date. Except as expressly stated herein, this undertaking is not subject to any condition or qualification. The obligation of .................(issuing bank) under this letter of credit shall be the individual obligation of .................(issuing bank), in no way contingent upon reimbursement with respect thereto. Very truly yours, (Signature) History: 1988 c 674 s 14 ; 1990 c 426 art 1 s 11
+79A.14 LETTER OF CREDIT FORM. The form for the letter of credit under this chapter shall be: Effective Date State of Minnesota (Beneficiary) (Address) Dear Sirs: By order of ....................(Self-Insurer) we are instructed to open a clean irrevocable Letter of Credit in your favor for United States $.................(Amount). We undertake that drawings under this Letter of Credit will be honored upon presentation of your draft drawn on ...............(issuing bank), at ...............(Address) prior to expiration date. The Letter of Credit expires on ..............., but will automatically extend for an additional one year if you have not received by registered mail notification of intention not to renew 60 days prior to the original expiration date and each subsequent expiration date. Except as expressly stated herein, this undertaking is not subject to any condition or qualification. The obligation of .................(issuing bank) under this letter of credit shall be the individual obligation of .................(issuing bank), in no way contingent upon reimbursement with respect thereto. Very truly yours, ..... (Signature) History: 1988 c 674 s 14 ; 1990 c 426 art 1 s 11
 
 STATE OF MINNESOTA
 
- | IN THE MATTER OF THE CERTIFICATE OF | ) | 
+IN THE MATTER OF THE CERTIFICATE OF | ) | 
 
- |  | ) | 
+ | ) | 
 
- |  | ) | SURETY BOND
+ | ) | SURETY BOND
 
- |  | ) | NO.
+ | ) | NO. .....
 
- |  | ) | PREMIUM:
+ | ) | PREMIUM: .....
 
- |  | ) | 
+ | ) | 
 
- | Employer, Certificate No: | ) | 
+Employer, Certificate No: ..... | ) | 
 
- | KNOW ALL PERSONS BY THESE PRESENTS:
+KNOW ALL PERSONS BY THESE PRESENTS:
 
- | That
+That .....
 
- | (Employer)
+(Employer)
 
- | whose address is
+whose address is .....
 
- | as Principal, and
+as Principal, and .....
 
- | (Surety)
+(Surety)
 
- |  | Name of Surety
+ | .....
 
- |  | To the attention of Person or Position
+ | Name of Surety
 
- |  | Address
+ | .....
 
- |  | City, State, Zip
+ | To the attention of Person or Position
 
- |  | Name of Principal
+ | .....
 
- |  | To the attention of Person or Position
+ | Address
 
- |  | Address
+ | .....
 
- |  | City, State, Zip
+ | City, State, Zip
 
- |  | Name of Surety
+ | .....
 
- |  | Address
+ | Name of Principal
 
- |  | City, State, Zip
+ | .....
 
- | Date | Signature of Attorney-In-Fact
+ | To the attention of Person or Position
 
- |  | Printed or Typed Name of Attorney-In-Fact
+ | .....
+
+ | Address
+
+ | .....
+
+ | City, State, Zip
+
+ | .....
+
+ | Name of Surety
+
+ | .....
+
+ | Address
+
+ | .....
+
+ | City, State, Zip
+
+..... | .....
+
+Date | Signature of Attorney-In-Fact
+
+ | .....
+
+ | Printed or Typed Name of Attorney-In-Fact
 
 79A.16 OPEN MEETING; ADMINISTRATIVE PROCEDURE ACT. The security fund and its board of trustees shall not be subject to (1) the Open Meeting Law, (2) the Open Appointments Law, (3) the Data Privacy Law, and (4) except where specifically set forth, the Administrative Procedure Act. The Self-Insurers' Advisory Committee shall not be subject to clauses (2) and (4). History: 1988 c 674 s 16
 
@@ -184,11 +210,11 @@ COMMERCIAL SELF-INSURANCE GROUPS
 
 INDIVIDUAL AND PROPORTIONATE INDEMNITY AGREEMENT
 
- | Commercial Self-Insurance Group Name |  | Company Name
+Commercial Self-Insurance Group Name |  | Company Name
 
- | By: |  | By:
+By: ..... |  | By: .....
 
- | date: |  | date:
+date: ..... |  | date: .....
 
 79A.28 OPEN MEETING; ADMINISTRATIVE PROCEDURE ACT. The commercial self-insurance group security fund and its board of trustees shall not be subject to: (1) the Open Meeting Law; (2) the Open Appointments Law; (3) the Data Privacy Law; and (4) except where specifically set forth, the Administrative Procedure Act. History: 1995 c 231 art 2 s 37
 
