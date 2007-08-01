@@ -56,6 +56,8 @@ Section | Headnote
 
 82B.23 | FEDERAL CERTIFICATION.
 
+82B.24 | 82B.24 PRIVATE RIGHT OF ACTION.
+
 82B.02 DEFINITIONS. Subdivision 1. Scope. For the purposes of this chapter, the terms in this section have the meanings given them. Subd. 2. Analysis. "Analysis" means a study of real estate or real property other than estimating value. Subd. 3. Appraisal or real estate appraisal. "Appraisal" or "real estate appraisal" means an analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate for purposes of preparing an appraisal report. An appraisal may be classified by subject matter into either a valuation or an analysis. Subd. 4. Appraisal assignment. "Appraisal assignment" means an engagement for which an appraiser is employed or retained to act, or would be perceived by third parties or the public as acting, as a disinterested third party in giving an unbiased analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate. Subd. 5. Appraisal report. "Appraisal report" means an oral or written communication of an appraisal for compensation that is not a contingent fee as defined in section 82B.22 given or signed by a licensed real estate appraiser. Subd. 6. Board. "Board" means the Real Estate Appraisal Advisory Board established under section 82B.05 . Subd. 7. Commissioner. "Commissioner" means the commissioner of commerce. Subd. 8. Real estate appraiser. "Real estate appraiser" means a person who develops and communicates real estate appraisals and who holds a current, valid license issued under this chapter. Subd. 9. Market analysis. "Market analysis" means a price opinion prepared by a licensed real estate salesperson or broker for marketing purposes. Subd. 10. Real estate. "Real estate" means an identified parcel or tract of land, including improvements, if any. Subd. 11. Real property. "Real property" means one or more defined interests, benefits, and rights inherent in the ownership of real estate. Subd. 12. Standards of professional practice. "Standards of professional practice" means the uniform standards of professional appraisal practice of the Appraisers Standards Board of the Appraisal Foundation in effect as of January 1, 1991, or other version of these standards the commissioner may by order designate. Subd. 13. Valuation. "Valuation" means an estimate of value of real estate or real property. Subd. 14. Transaction value. "Transaction value" means: (1) for loans or other extensions of credit, the amount of the loan or extension of credit; (2) for sales, leases, purchases, and investments in or exchanges of real property, the market value of the real property interest involved; and (3) for the pooling of loans or interests in real property for resale or purchase, the amount of the loan or market value of the real property calculated with respect to each such loan or interest in real property. Subd. 15. Residential real property or residential real estate. "Residential real property" or "residential real estate" means property occupied by, or intended to be occupied by, one to four families as their residence. Subd. 16. USPAP. "USPAP" means the Uniform Standards of Professional Appraisal Practice established by the Appraisal Foundation. History: 1989 c 341 art 1 s 1 ; 1991 c 97 s 1 ,2; 1993 c 309 s 22 ; 1994 c 461 s 3 ; 2005 c 100 s 8
 
 82B.03 PROHIBITIONS. Subdivision 1. License required. (a) It is unlawful for a person to act as a real estate appraiser in this state unless licensed under this chapter. (b) Only persons licensed under this chapter may advertise or represent themselves to be real estate appraisers. (c) No person, other than a licensed real estate appraiser, may assume or use that title or a title, designation, or abbreviation likely to create the impression of licensure as a real estate appraiser by this state. Subd. 2. License not required. (a) An officer or employee of a corporation, partnership, or other business entity may act as a real estate appraiser without obtaining a license under this chapter if the corporation, partnership, or other business entity in which the person is employed or is an officer has an interest in the real estate that is the subject of the appraisal as owners, lenders, investors, or insurers. (b) Notwithstanding licensure under this chapter, any appraisal conducted by a person exempt under this subdivision is only subject to the guidelines for real estate appraisal policies and review procedures of the Federal Deposit Insurance Corporation, the Office of Thrift Supervision, the Federal Reserve Board, the Farm Credit Administration, the National Credit Union Administration, or the comptroller of the currency, if the appraisal was conducted only within the scope and purpose of this subdivision. (c) If a real estate appraisal is made by a person who is exempt from licensing under this subdivision, the person for whom the appraisal is conducted must be given written notice that the appraisal was not conducted by a licensed appraiser, and the appraisal report must clearly state that it was conducted by an interested party and not by a licensed real estate appraiser. History: 1989 c 341 art 1 s 2 ; 1993 c 257 s 44
@@ -72,7 +74,7 @@ Section | Headnote
 
 82B.08 LICENSING REQUIREMENTS. Subdivision 1. Generally. The commissioner shall issue a license as a real estate appraiser to a person who qualifies for the license under the terms of this chapter. Subd. 2. Qualification of applicants. An applicant must be at least 18 years of age when making application. Subd. 3. Application for license; contents. (a) An applicant for a license must apply in writing upon forms prescribed by the commissioner. Each application must be signed and sworn to by the applicant and must be accompanied by the license fee required by this chapter. (b) An application must contain information required by the commissioner consistent with the provisions and purposes of this chapter. (c) An application must give the applicant's name, age, residence address, and the name and place of business. (d) The commissioner may require additional information the commissioner considers appropriate to administer this chapter. (e) When filing an initial application or application for renewal for a license, the applicant shall state that the person agrees to comply with the standards set forth in this chapter and that the person understands the types of misconduct for which disciplinary proceedings may be started against a licensed real estate appraiser. (f) The application for original licensing, renewal licensing, and examination must specify the classification of licensing being applied for and previously granted. Subd. 4. Effective date of license. Initial licenses issued under this chapter are valid for a period not to exceed two years. The commissioner shall assign an expiration date to each initial license so that approximately one-half of all licenses expire each year. Each initial license must expire on August 31 of the expiration year assigned by the commissioner. Subd. 5. Renewals. (a) Licenses renewed under this chapter are valid for a period of 24 months. Persons whose applications have been properly and timely filed who have not received notice of denial of renewal are considered to have been approved for renewal and may continue to transact business as a real estate appraiser whether or not the renewed license has been received on or before September 1 of the renewal year. Application for renewal of a license is considered to have been timely filed if received by the commissioner by, or mailed with proper postage and postmarked by, August 1 of the renewal year. Applications for renewal are considered properly filed if made upon forms duly executed and sworn to, accompanied by fees prescribed by this chapter and containing information the commissioner requires. (b) Persons who have failed to make a timely application for renewal of a license and who have not received the renewal license as of September 1 of the renewal year are unlicensed until the time the license has been issued by the commissioner and is received. Subd. 6. Notice. Notice in writing must be given to the commissioner by each licensee of any change in personal name, trade name, address or business location not later than ten days after the change. The commissioner shall issue a new license if required for the unexpired period. Subd. 7. Nonresidents. A nonresident of Minnesota may be licensed as a real estate appraiser upon compliance with all provisions of this chapter. History: 1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40
 
-82B.09 FEES. Subdivision 1. Amounts. The following fees must be paid to the commissioner: (1) $150 for each initial individual real estate appraiser's license; and (2) $100 for each renewal. Subd. 2. Forfeiture. All fees must be kept by the commissioner and are nonreturnable, except that an overpayment of a fee shall be refunded upon proper application. History: 1989 c 341 art 1 s 9 ; 1992 c 513 art 3 s 29 ; 1994 c 632 art 4 s 41 ; 1997 c 200 art 1 s 49; 1Sp2005 c 1 art 4 s 9
+82B.09 FEES. Subdivision 1. Amounts. (a) The following fees must be paid to the commissioner: (1) $150 for each initial individual real estate appraiser's license; and (2) $100 for each renewal. (b) In addition to the fees required under this subdivision, individual real estate appraisers shall pay a technology surcharge of up to $40 under section 45.24 , unless the commissioner has adjusted the surcharge as permitted under that section. Subd. 2. Forfeiture. All fees must be kept by the commissioner and are nonreturnable, except that an overpayment of a fee shall be refunded upon proper application. History: 1989 c 341 art 1 s 9 ; 1992 c 513 art 3 s 29 ; 1994 c 632 art 4 s 41 ; 1997 c 200 art 1 s 49; 1Sp2005 c 1 art 4 s 9 ; 2007 c 57 art 3 s 38
 
 82B.095 APPRAISER QUALIFICATION COMPONENTS. Subdivision 1. Components before January 1, 2009. The three components required for a real property appraiser license are education, experience, and examination. Applicants for a class of license must document that they have met at least the component criteria that were in effect at the time they completed that component, provided that at a minimum, the January 1, 2003, criteria has been met. Subd. 2. Components on or after January 1, 2009. (a) On or after January 1, 2009, an applicant for a class of license must document that the applicant has met the education, experience, and examination components in effect after January 1, 2008. (b) Qualifications for all levels of licensing must conform to the Real Property Qualification Criteria established by the Appraisal Qualifications Board for implementation effective January 1, 2008. History: 2005 c 100 s 9 ; 2006 c 235 s 1
 
@@ -82,85 +84,85 @@ Section | Headnote
 
 82B.12 EXAMINATION REQUIREMENT. An original license as a licensed real estate appraiser must be issued to a person who has demonstrated through a written examination process that the appraiser has the following qualifications: (1) appropriate knowledge of technical terms commonly used in or related to real estate appraising, appraisal report writing, and economic concepts applicable to real estate; (2) understanding the principles of land economics, real estate appraisal processes, and problems likely to be encountered in gathering, interpreting, and processing of data in carrying out appraisal disciplines; (3) understanding the standards for the development and communication of real estate appraisals as provided in this chapter; (4) knowledge of theories of depreciation, cost estimating, methods of capitalization, and the mathematics of real estate appraisal that are appropriate for the classification of license for which the person is applying; (5) knowledge of other principles and procedures appropriate for the classification of license for which the person is applying; (6) basic understanding of real estate law; and (7) understanding the types of misconduct and ethical considerations for which disciplinary proceedings may be started against a licensed real estate appraiser. History: 1989 c 341 art 1 s 12
 
- | Trainee | 
+Trainee | 
 
- | Basic appraisal principles | 30 hours
+Basic appraisal principles | 30 hours
 
- | Basic appraisal procedures | 30 hours
+Basic appraisal procedures | 30 hours
 
- | The 15-hour national USPAP course or its equivalent | 15 hours
+The 15-hour national USPAP course or its equivalent | 15 hours
 
- | Trainee level total education requirements | 75 hours
+Trainee level total education requirements | 75 hours
 
- | Licensed | 
+Licensed | 
 
- | Basic appraisal principles | 30 hours
+Basic appraisal principles | 30 hours
 
- | Basic appraisal procedures | 30 hours
+Basic appraisal procedures | 30 hours
 
- | The 15-hour national USPAP course or its equivalent | 15 hours
+The 15-hour national USPAP course or its equivalent | 15 hours
 
- | Residential market analysis and highest and best use | 15 hours
+Residential market analysis and highest and best use | 15 hours
 
- | Residential appraiser site valuation and cost approach | 15 hours
+Residential appraiser site valuation and cost approach | 15 hours
 
- | Residential sales comparison and income approaches | 30 hours
+Residential sales comparison and income approaches | 30 hours
 
- | Residential report writing and case studies | 15 hours
+Residential report writing and case studies | 15 hours
 
- | Licensed level total education requirements | 150 hours
+Licensed level total education requirements | 150 hours
 
- | Certified residential | 
+Certified residential | 
 
- | Basic appraisal principles | 30 hours
+Basic appraisal principles | 30 hours
 
- | Basic appraisal procedures | 30 hours
+Basic appraisal procedures | 30 hours
 
- | The 15-hour national USPAP course or its equivalent | 15 hours
+The 15-hour national USPAP course or its equivalent | 15 hours
 
- | Residential market analysis and highest and best use | 15 hours
+Residential market analysis and highest and best use | 15 hours
 
- | Residential appraiser site valuation and cost approach | 15 hours
+Residential appraiser site valuation and cost approach | 15 hours
 
- | Residential sales comparison and income approaches | 30 hours
+Residential sales comparison and income approaches | 30 hours
 
- | Residential report writing and case studies | 15 hours
+Residential report writing and case studies | 15 hours
 
- | Statistics, modeling, and finance | 15 hours
+Statistics, modeling, and finance | 15 hours
 
- | Advanced residential applications and case studies | 15 hours
+Advanced residential applications and case studies | 15 hours
 
- | Appraisal subject matter electives | 20 hours
+Appraisal subject matter electives | 20 hours
 
- | (May include hours over minimum shown above in other modules) | 
+(May include hours over minimum shown above in other modules) | 
 
- | Certified residential level total education requirements | 200 hours
+Certified residential level total education requirements | 200 hours
 
- | Certified general | 
+Certified general | 
 
- | Basic appraisal principles | 30 hours
+Basic appraisal principles | 30 hours
 
- | Basic appraisal procedures | 30 hours
+Basic appraisal procedures | 30 hours
 
- | The 15-hour national USPAP course or its equivalent | 15 hours
+The 15-hour national USPAP course or its equivalent | 15 hours
 
- | General appraiser market analysis and highest and best use | 30 hours
+General appraiser market analysis and highest and best use | 30 hours
 
- | Statistics, modeling, and finance | 15 hours
+Statistics, modeling, and finance | 15 hours
 
- | General appraiser sales comparison approach | 30 hours
+General appraiser sales comparison approach | 30 hours
 
- | General appraiser site valuation and cost approach | 30 hours
+General appraiser site valuation and cost approach | 30 hours
 
- | General appraiser income approach | 60 hours
+General appraiser income approach | 60 hours
 
- | General appraiser report writing and case studies | 30 hours
+General appraiser report writing and case studies | 30 hours
 
- | Appraisal subject matter electives | 30 hours
+Appraisal subject matter electives | 30 hours
 
- | (May include hours over minimum shown above in other modules) | 
+(May include hours over minimum shown above in other modules) | 
 
- | Certified general level total education requirements | 300 hours
+Certified general level total education requirements | 300 hours
 
 82B.14 EXPERIENCE REQUIREMENT. (a) As a prerequisite for licensing as a licensed real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has obtained 2,000 hours of experience in real property appraisal obtained in no fewer than 12 months. As a prerequisite for licensing as a certified residential real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has obtained 2,500 hours of experience in real property appraisal obtained in no fewer than 24 months. As a prerequisite for licensing as a certified general real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has obtained 3,000 hours of experience in real property appraisal obtained in no fewer than 30 months. At least 50 percent, or 1,500 hours, must be in nonresidential appraisal work. (b) Each applicant for license under section 82B.11, subdivision 3 , 4, or 5, shall give under oath a detailed listing of the real estate appraisal reports or file memoranda for which experience is claimed by the applicant. Upon request, the applicant shall make available to the commissioner for examination, a sample of appraisal reports that the applicant has prepared in the course of appraisal practice. (c) Applicants may not receive credit for experience accumulated while unlicensed, if the experience is based on activities which required a license under this section. (d) Experience for all classifications must be obtained after January 30, 1989, and must be USPAP compliant. History: 1989 c 341 art 1 s 14 ; 1991 c 97 s 8 ; 1992 c 587 art 4 s 4 ; 1993 c 309 s 26 ; 1997 c 222 s 40; 2000 c 483 s 47 ; 2001 c 208 s 19 ; 2005 c 100 s 16 ; 2006 c 235 s 9
 
@@ -187,3 +189,5 @@ Section | Headnote
 82B.225 [Repealed, 1989 c 341 art 1 s 26 ; 1991 c 97 s 17 ; 1992 c 363 art 1 s 6 ]
 
 82B.23 FEDERAL CERTIFICATION. Subdivision 1. Requirement. The commissioner shall certify and transmit to the appraisal subcommittee established pursuant to the Federal Institutions Reform, Recovery, and Enforcement Act of 1989, Public Law 100-73, the names of those licensees who have satisfied the requirements for certification established by the appraisal subcommittee and to collect and transmit any required fees. Subd. 2. Publication of federal certification criteria. The commissioner shall file the federal certification criteria with the revisor of statutes for publication in Minnesota Rules. The revisor has the same editorial power over these criteria as the revisor has for rules adopted pursuant to chapter 14. History: 1991 c 97 s 14
+
+82B.24 PRIVATE RIGHT OF ACTION. Subdivision 1. Remedies. Any person injured by a violation of the standards, duties, prohibitions, or requirements of section 82B.20 or 82B.22 shall have a private right of action and the court shall award: (1) actual, incidental, and consequential damages; (2) statutory damages of no less than $1,000 nor more than $2,000; (3) punitive damages if appropriate, and as provided in sections 549.191 and 549.20 ; and (4) court costs and reasonable attorney fees. Subd. 2. Private attorney general statute. A person injured by a violation of the standards, duties, prohibitions, or requirements of section 82B.20 or 82B.22 also may bring an action under section 8.31 . A private right of action by a borrower under this chapter is in the public interest. Subd. 3. Remedies cumulative. The remedies provided in this section are cumulative and do not restrict any other right or remedy otherwise available to the borrower. History: 2007 c 74 s 6
