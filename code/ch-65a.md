@@ -142,9 +142,13 @@ REAL PROPERTY FIRE LOSS ESCROW ACCOUNT
 
 STANDARD FIRE INSURANCE POLICY
 
- | (Signature) |  | (Signature)
+..... |  | .....
 
- | (Name of office) |  | (Name of office)
+(Signature) |  | (Signature)
+
+..... |  | .....
+
+(Name of office) |  | (Name of office)
 
 ## PROVISIONS RELATING TO OPERATIONS
 
