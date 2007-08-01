@@ -14,18 +14,18 @@ Section | Headnote
 
 68A.02 HISTORIC STATUTORY PREMIUM RESERVE. Subdivision 1. 1964-2001 premium reserve. Upon issuance of each contract of title insurance issued on or after January 1, 1964, through January 1, 2001, by a domestic real estate title insurance company, there shall be reserved initially a sum equal to ten percent of the original premium charged therefor. At the end of each calendar year following the year in which the contract of title insurance is issued, there shall be a reduction in the sum so reserved in the amount of one-twentieth of such sum. On any contract of title insurance issued prior to January 1, 1964, by a domestic real estate title insurance company, a reserve shall be set up on January 1, 1964, and thereafter maintained in such sum as would have been required if the foregoing requirements with respect to title insurance reserves had existed at and after the date of the contract of title insurance. Such sums herein required to be reserved shall at all times and for all purposes be considered and constitute unearned portions of the original premiums on such contracts of title insurance, shall be charged as a reserve liability of the real estate title insurance company in determining its financial condition, and, for the purpose of applying the provisions of section 60A.23, subdivision 4 , shall be deemed to constitute the whole amount of the premiums on the unexpired risks of such real estate title insurance company. Subd. 2. 2001-2004 premium reserve. (a) Additions to the reserve after January 1, 2001, and through January 1, 2004, must be made out of total charges for title insurance policies and guarantees written, equal to the sum of the following items, as set forth in the title insurer's most recent annual statement filed with the commissioner: (1) for each title insurance policy on a single risk written or assumed after January 1, 2001, a minimum rate of $0.36 per $1,000 of net retained liability for policies under $500,000 and $0.16 per $1,000 of net retained liability for policies of $500,000 or greater; and (2) a minimum of eight percent of escrow, settlement, and closing fees collected in contemplation of the issuance of title insurance policies or guarantees. (b) The amounts in paragraph (a) must be released from the reserve in accordance with section 68A.03, subdivision 3 , paragraph (b). History: 1967 c 395 art 9 s 2 ; 2000 c 350 s 13 ; 2004 c 227 s 1
 
- |  | Year of addition | Release
+ | Year of addition | Release
 
- |  | Year 1* | Equally over ten years
+ | Year 1* | Equally over ten years
 
- |  | Year 2 | Equally over nine years
+ | Year 2 | Equally over nine years
 
- |  | Year 3 | Equally over eight years
+ | Year 3 | Equally over eight years
 
- |  | Year 4 | Equally over seven years
+ | Year 4 | Equally over seven years
 
- |  | Year 5 | Equally over six years
+ | Year 5 | Equally over six years
 
- |  | Year 6 | Equally over five years
+ | Year 6 | Equally over five years
 
 68A.04 DEFINITION OF DIRECT RISK PREMIUMS. For purposes of this chapter, "direct risk premiums" means the charge for title insurance made by a title insurance company or its agents according to the company's rate filing approved by the commissioner of commerce without a deduction for commissions paid to or retained by the agent and is that portion of the fee charged by a title insurance company to an insured or an applicant for insurance for the assumption by the title insurance company of the risk created by the issuance of the title insurance policy. Direct risk premiums of a title insurance company do not include any other charge or fee for abstracting, searching, or examining the title, or for escrow, closing, or other related services. History: 2004 c 227 s 3
