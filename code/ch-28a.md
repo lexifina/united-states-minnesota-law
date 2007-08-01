@@ -12,7 +12,7 @@ Section | Headnote
 
 28A.05 | CLASSIFICATION.
 
-28A.06 | EXTENT OF LICENSE.
+28A.06 | 28A.06 EXTENT OF LICENSE.
 
 28A.065 | LICENSE REQUIREMENTS FOR A CARNIVAL, CIRCUS, OR FAIR.
 
@@ -50,17 +50,19 @@ Section | Headnote
 
 28A.20 | MS 2002 Expired, 2001 c 161 s 10
 
+28A.21 | 28A.21 FOOD SAFETY AND DEFENSE TASK FORCE.
+
 28A.01 CITATION, MINNESOTA CONSOLIDATED FOOD LICENSING LAW. Sections 28A.01 to 28A.16 shall be known as the "Minnesota Consolidated Food Licensing Law." History: 1971 c 339 s 1
 
 28A.02 DECLARATION OF POLICY. It is hereby declared to be the policy of the legislature, recognizing that food in its various forms is essential to the health and well-being of the people of this state and that its production, processing, packaging, labeling, handling, distribution and sale may create health hazards, misinform consumers, perpetuate frauds or otherwise jeopardize the public health and welfare and in order to effect an efficient and simple form of licensing, to require that every person who handles food in a manner described herein, shall obtain a license therefor from the commissioner and that all producers, processors, packagers, labelers, handlers, distributors and vendors of food, whether or not subject to licensing, shall be required to comply with all applicable rules adopted by the commissioner. History: 1971 c 339 s 2 ; 1985 c 248 s 70
 
 28A.03 DEFINITIONS. Subdivision 1. Scope. The definitions in this section apply to sections 28A.01 to 28A.16 . Subd. 2. Commissioner. "Commissioner" means the commissioner of agriculture. Subd. 3. Person. "Person" means any individual, firm, corporation, company, association, cooperative, or partnership and includes any trustee, receiver, assignee, or other similar representative thereof. Subd. 4. Place of business. "Place of business" means every location where food or food items are manufactured, processed, sold, stored, or handled, including buildings, locations, permanent or portable structures, carnivals, circuses, fairs, or any other permanent or temporary location. Any vehicle or similar mobile unit from which food is sold shall be considered a place of business for purposes of this section if the food therefrom has been manufactured, packaged or dispensed from bulk, or processed in any manner thereon. Subd. 5. Food. "Food" includes every article used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans, whether simple, mixed or compound. (a) "Perishable food" is food which includes, but is not limited to fresh fruits, fresh vegetables, and other products which need protection from extremes of temperatures in order to avoid decomposition by microbial growth or otherwise. (b) "Readily perishable food" is food or a food ingredient consisting in whole or in part of milk, milk products, eggs, meat, fish, poultry or other food or food ingredient which is capable of supporting rapid and progressive growth of infectious or toxigenic microorganisms. (c) "Frozen food" is food which is processed and preserved by freezing in accordance with good commercial practices and which is intended to be sold in the frozen state. (d) For the purposes of this definition, packaged food in hermetically sealed containers processed by heat to prevent spoilage; packaged pickles; jellies, jams and condiments in sealed containers; bakery products such as bread, rolls, buns, donuts, fruit-filled pies and pastries; dehydrated packaged food; and dry or packaged food so low in moisture content as to preclude development of microorganisms are not "perishable food," "readily perishable food," or "frozen food" within the meaning of paragraphs (a), (b), and (c), when they are stored and handled in accordance with good commercial practices. (e) "Nonperishable food" is food described in paragraph (d) with a shelf life of more than 90 days. Subd. 6. Sell; sale. "Sell" and "sale" include the keeping, offering, or exposing for sale, use, transporting, transferring, negotiating, soliciting, or exchange of food, the having in possession with intent to sell, use, transport, negotiate, solicit, or exchange the same and the storing, or carrying thereof in aid of traffic therein whether done or permitted in person or through others. Subd. 7. Principal mode of business. "Principal mode of business" means that type of business described under paragraph (a), (b), (c) or (d) in section 28A.05 within which category the greatest amount of the applicant's food business lies. Subd. 8. Custom processor. "Custom processor" means a person who slaughters animals or processes noninspected meat for the owner of the animals, and returns the meat products derived from the slaughter or processing to the owner. "Custom processor" does not include a person who slaughters animals or poultry or processes meat for the owner of the animals or poultry on the farm or premises of the owner of the animals, meat, or poultry. For the purpose of this clause, "animals" or "meat" do not include poultry or game animals or meat derived therefrom. Subd. 9. Major violations. "Major violation" includes conditions that cause food products to become adulterated, as defined in section 31.121 , or fraudulently misbranded, as defined in section 31.123 . History: 1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17
 
-28A.04 LICENSE REQUIRED; CUSTOM PROCESSING PERMIT APPLICATIONS; RENEWALS. Subdivision 1. Application; date of issuance. (a) No person shall engage in the business of manufacturing, processing, selling, handling, or storing food without having first obtained from the commissioner a license for doing such business. Applications for such license shall be made to the commissioner in such manner and time as required and upon such forms as provided by the commissioner and shall contain the name and address of the applicant, address or description of each place of business, and the nature of the business to be conducted at each place, and such other pertinent information as the commissioner may require. (b) A retail or wholesale food handler license shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 each year, except that licenses for all mobile food concession units and retail mobile units shall be issued for the period April 1 to March 31, and shall be renewed thereafter by the licensee on or before April 1 each year. A license for a food broker or for a food processor or manufacturer shall be issued for the period January 1 to December 31 following and shall be renewed thereafter by the licensee on or before January 1 of each year, except that a license for a wholesale food processor or manufacturer operating only at the state fair shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 of each year. A penalty for a late renewal shall be assessed in accordance with section 28A.08 . (c) A person applying for a new license up to 14 calendar days before the effective date of the new license period under paragraph (b) must be issued a license for the 14 days and the next license year as a single license and pay a single license fee as if the 14 days were part of the upcoming license period. Subd. 2. Custom processing permit. In addition to the license requirements set forth in subdivision 1, every custom processor shall obtain a custom processing permit. Application for a permit shall be made on forms provided by the commissioner. The commissioner shall cause the custom processor's place of business to be inspected and if the commissioner finds that the applicant's place of business complies with state standards relating to meat processing plants, a custom processing permit shall be issued to the applicant. No additional fee shall be charged for a custom processing permit. History: 1971 c 339 s 4 ; 1975 c 412 s 10 ; 1977 c 160 s 2 ; 1996 c 407 s 18 ; 1999 c 59 s 1; 1Sp2001 c 2 s 43
+28A.04 LICENSE REQUIRED; CUSTOM PROCESSING PERMIT APPLICATIONS; RENEWALS. Subdivision 1. Application; date of issuance. (a) No person shall engage in the business of manufacturing, processing, selling, handling, or storing food without having first obtained from the commissioner a license for doing such business. Applications for such license shall be made to the commissioner in such manner and time as required and upon such forms as provided by the commissioner and shall contain the name and address of the applicant, address or description of each place of business, and the nature of the business to be conducted at each place, and such other pertinent information as the commissioner may require. (b) A retail or wholesale food handler license shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 each year, except that: (1) licenses for all mobile food concession units and retail mobile units must be issued for the period April 1 to March 31, and must be renewed thereafter by the licensee on or before April 1 each year; and (2) a license issued for a temporary food concession stand must have a license issuance and renewal date consistent with appropriate statutory provisions. A license for a food broker or for a food processor or manufacturer shall be issued for the period January 1 to December 31 following and shall be renewed thereafter by the licensee on or before January 1 of each year, except that a license for a wholesale food processor or manufacturer operating only at the state fair shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 of each year. A penalty for a late renewal shall be assessed in accordance with section 28A.08 . (c) A person applying for a new license up to 14 calendar days before the effective date of the new license period under paragraph (b) must be issued a license for the 14 days and the next license year as a single license and pay a single license fee as if the 14 days were part of the upcoming license period. Subd. 2. Custom processing permit. In addition to the license requirements set forth in subdivision 1, every custom processor shall obtain a custom processing permit. Application for a permit shall be made on forms provided by the commissioner. The commissioner shall cause the custom processor's place of business to be inspected and if the commissioner finds that the applicant's place of business complies with state standards relating to meat processing plants, a custom processing permit shall be issued to the applicant. No additional fee shall be charged for a custom processing permit. History: 1971 c 339 s 4 ; 1975 c 412 s 10 ; 1977 c 160 s 2 ; 1996 c 407 s 18 ; 1999 c 59 s 1; 1Sp2001 c 2 s 43 ; 2007 c 45 art 1 s 36
 
 28A.05 CLASSIFICATION. All persons required to have a license under section 28A.04 shall be classified into one of the following classes of food handlers, according to their principal mode of business. (a) Retail food handlers are persons who sell or process and sell food directly to the ultimate consumer or who custom process meat or poultry. The term includes a person who sells food directly to the ultimate consumer through the use of coin actuated vending machines, and a person who sells food for consumption on-site or off-site if the sale is conducted on the premises that are part of a grocery or convenience store operation. (b) Wholesale food handlers are persons who sell to others for resale. A person who handles food in job lots (jobbers) is included in this classification. (c) Wholesale food processors or manufacturers are persons who process or manufacture raw materials and other food ingredients into food items, or who reprocess food items, or who package food for sale to others for resale, or who commercially slaughter animals or poultry. Included herein are persons who can, extract, ferment, distill, pickle, bake, freeze, dry, smoke, grind, mix, stuff, pack, bottle, recondition, or otherwise treat or preserve food for sale to others for resale, cold storage warehouse operators as defined in section 28.01, subdivision 3 , salvage food processors as defined in section 31.495, subdivision 1 , dairy plants as defined in section 32.01, subdivision 6 , and nonresident manufacturers of frozen foods as described in section 32.59 . (d) A food broker is a person who buys and sells food and who negotiates between a buyer and a seller of food, but who at no time has custody of the food being bought and sold. History: 1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1
 
-28A.06 EXTENT OF LICENSE. No person, except as described in sections 27.03 and 27.04 , shall be required to hold more than one license in order to engage in any aspect of food handling described in section 28A.05 provided, that each issued license shall be valid for no more than one place of business, except that a license for a mobile unit or a portable structure is valid statewide and is required to be issued only once each year unless the licensee fails to display the license as required by section 28A.07 . History: 1971 c 339 s 6
+28A.06 EXTENT OF LICENSE. No person, except as described in sections 27.03 and 27.04 , shall be required to hold more than one license in order to engage in any aspect of food handling described in section 28A.05 provided, that each issued license shall be valid for no more than one place of business, except that a license for a mobile unit or a retail food vehicle, portable structure, or cart is valid statewide and is required to be issued only once each year unless the licensee fails to display the license as required by section 28A.07 or it is a seasonal permanent food stand, seasonal temporary food stand, food cart, or special event food stand as defined in section 157.15 , in which case the duration of the license is restricted by the limitations found in the definitions in section 157.15 . History: 1971 c 339 s 6 ; 2007 c 45 art 1 s 37
 
 28A.065 LICENSE REQUIREMENTS FOR A CARNIVAL, CIRCUS, OR FAIR. No person whose place of business is a carnival, circus, or fair and who holds a license pursuant to this chapter or chapter 157 shall be required to obtain any additional license or permit pursuant to the provisions of an ordinance or rule of a political subdivision in order to engage in any aspect of food handling or to operate a restaurant. This section does not exempt the person from compliance with the provisions of chapters 37 and 38, any sanitation, public health or zoning ordinance, privilege license requirements or other rule of the fair or political subdivision having jurisdiction over the area in which the carnival, circus, or fair is conducted. History: 1982 c 625 s 1 ; 1985 c 248 s 70
 
@@ -70,117 +72,123 @@ Section | Headnote
 
 28A.0752 DELEGATION OF POWERS AND DUTIES. Subdivision 1. Agreements to perform duties of the commissioner. (a) Agreements to delegate licensing and inspection duties pertaining to retail grocery or convenience stores shall include licensing, inspection, reporting, and enforcement duties authorized under sections 17.04 , 28A.13 , 29.21 , 29.23 , 29.235 , 29.236 , 29.237 , 29.24 , 29.25 , 29.26 , 29.27 , 29.28 , 30.003 , 30.01 , 30.099 , 30.103 , 30.104 , 30.15 , 30.19 , 30.49 , 30.55 , 30.56 , 30.57 , 30.58 , and 30.59 , appropriate sections of the Minnesota Food Law, chapter 31, and applicable Minnesota food rules. (b) Agreements are subject to subdivision 3. (c) This subdivision does not affect agreements entered into under section 28A.075 or current cooperative agreements which base inspections and licensing responsibility on the firm's most predominant mode of business. Subd. 2. Agreements to perform duties of the commissioner. An agreement to delegate licensing and inspection of retail food handlers that are grocery or convenience stores to a local board of health must be approved by the commissioner and is subject to subdivision 3. Subd. 3. Terms of agreements. (a) Agreements authorized under this section must be in writing and signed by the delegating authority and the designated agent. (b) The agreement must list criteria the delegating authority will use to determine if the designated agent's performance meets appropriate standards and is sufficient to replace performance by the delegating authority. (c) The agreement may specify minimum staff requirements and qualifications, set procedures for the assessment of costs, and provide for termination procedures if the delegating authority determines that the designated agent has failed to comply with the agreement. (d) The delegating authority and the designated agent are required to perform inspections utilizing the Minnesota Food Code's minimum and maximum standards. (e) A designated agent must not perform licensing, inspection, or enforcement duties under the agreement in territory outside its jurisdiction unless approved by the commissioner and governing body for that territory through a separate agreement. (f) The scope of agreements established under this section is limited to duties and responsibilities agreed upon by the parties. The agreement may provide for automatic renewal and for notice of intent to terminate by either party. (g) During the life of the agreement, the delegating authority shall not perform duties that the designated agent is required to perform under the agreement, except inspections necessary to determine compliance with the agreement and this section or as agreed to by the parties. (h) The delegating authority shall consult with, advise, and assist a designated agent in the performance of its duties under the agreement. (i) This section does not alter the responsibility of the delegating authority for the performance of duties specified by law and rule. History: 1999 c 231 s 51 ; 1Sp2001 c 2 s 45
 
- |  |  |  |  | Penalties
+ |  |  |  | Penalties
 
- | Type of food handler | License Fee Effective July 1, 2003 | Late Renewal | No License
+Type of food handler | License Fee Effective July 1, 2003 | Late Renewal | No License
 
- | 1. | Retail food handler |  |  |  | 
+1. | Retail food handler |  |  |  | 
 
- |  | (a) Having gross sales of only prepackaged nonperishable food of less than $15,000 for the immediately previous license or fiscal year and filing a statement with the commissioner |  | $ 50 | $ 17 | $ 33
+ | (a) Having gross sales of only prepackaged nonperishable food of less than $15,000 for the immediately previous license or fiscal year and filing a statement with the commissioner |  | $ 50 | $ 17 | $ 33
 
- |  | (b) Having under $15,000 gross sales including food preparation or having $15,000 to $50,000 gross sales for the immediately previous license or fiscal year |  | $ 77 | $ 25 | $ 51
+ | (b) Having under $15,000 gross sales including food preparation or having $15,000 to $50,000 gross sales for the immediately previous license or fiscal year |  | $ 77 | $ 25 | $ 51
 
- |  | (c) Having $50,001 to $250,000 gross sales for the immediately previous license or fiscal year |  | $155 | $ 51 | $102
+ | (c) Having $50,001 to $250,000 gross sales for the immediately previous license or fiscal year |  | $155 | $ 51 | $102
 
- |  | (d) Having $250,001 to $1,000,000 gross sales for the immediately previous license or fiscal year |  | $276 | $ 91 | $ 182
+ | (d) Having $250,001 to $1,000,000 gross sales for the immediately previous license or fiscal year |  | $276 | $ 91 | $ 182
 
- |  | (e) Having $1,000,001 to $5,000,000 gross sales for the immediately previous license or fiscal year |  | $799 | $264 | $527
+ | (e) Having $1,000,001 to $5,000,000 gross sales for the immediately previous license or fiscal year |  | $799 | $264 | $527
 
- |  | (f) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $1,162 | $383 | $767
+ | (f) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $1,162 | $383 | $767
 
- |  | (g) Having $10,000,001 to $15,000,000 gross sales for the immediately previous license or fiscal year |  | $1,376 | $454 | $908
+ | (g) Having $10,000,001 to $15,000,000 gross sales for the immediately previous license or fiscal year |  | $1,376 | $454 | $908
 
- |  | (h) Having $15,000,001 to $20,000,000 gross sales for the immediately previous license or fiscal year |  | $1,607 | $530 | $1,061
+ | (h) Having $15,000,001 to $20,000,000 gross sales for the immediately previous license or fiscal year |  | $1,607 | $530 | $1,061
 
- |  | (i) Having $20,000,001 to $25,000,000 gross sales for the immediately previous license or fiscal year |  | $1,847 | $610 | $1,219
+ | (i) Having $20,000,001 to $25,000,000 gross sales for the immediately previous license or fiscal year |  | $1,847 | $610 | $1,219
 
- |  | (j) Having over $25,000,001 gross sales for the immediately previous license or fiscal year |  | $2,001 | $660 | $1,321
+ | (j) Having over $25,000,001 gross sales for the immediately previous license or fiscal year |  | $2,001 | $660 | $1,321
 
- | 2. | Wholesale food handler |  |  |  | 
+2. | Wholesale food handler |  |  |  | 
 
- |  | (a) Having gross sales or service of less than $25,000 for the immediately previous license or fiscal year |  | $ 57 | $ 19 | $ 38
+ | (a) Having gross sales or service of less than $25,000 for the immediately previous license or fiscal year |  | $ 57 | $ 19 | $ 38
 
- |  | (b) Having $25,001 to $250,000 gross sales or service for the immediately previous license or fiscal year |  | $284 | $ 94 | $187
+ | (b) Having $25,001 to $250,000 gross sales or service for the immediately previous license or fiscal year |  | $284 | $ 94 | $187
 
- |  | (c) Having $250,001 to $1,000,000 gross sales or service from a mobile unit without a separate food facility for the immediately previous license or fiscal year |  | $444 | $147 | $293
+ | (c) Having $250,001 to $1,000,000 gross sales or service from a mobile unit without a separate food facility for the immediately previous license or fiscal year |  | $444 | $147 | $293
 
- |  | (d) Having $250,001 to $1,000,000 gross sales or service not covered under paragraph (c) for the immediately previous license or fiscal year |  | $590 | $195 | $389
+ | (d) Having $250,001 to $1,000,000 gross sales or service not covered under paragraph (c) for the immediately previous license or fiscal year |  | $590 | $195 | $389
 
- |  | (e) Having $1,000,001 to $5,000,000 gross sales or service for the immediately previous license or fiscal year |  | $769 | $254 | $508
+ | (e) Having $1,000,001 to $5,000,000 gross sales or service for the immediately previous license or fiscal year |  | $769 | $254 | $508
 
- |  | (f) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $920 | $304 | $607
+ | (f) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $920 | $304 | $607
 
- |  | (g) Having $10,000,001 to $15,000,000 gross sales or service for the immediately previous license or fiscal year |  | $990 | $327 | $653
+ | (g) Having $10,000,001 to $15,000,000 gross sales or service for the immediately previous license or fiscal year |  | $990 | $327 | $653
 
- |  | (h) Having $15,000,001 to $20,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,156 | $381 | $763
+ | (h) Having $15,000,001 to $20,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,156 | $381 | $763
 
- |  | (i) Having $20,000,001 to $25,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,329 | $439 | $877
+ | (i) Having $20,000,001 to $25,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,329 | $439 | $877
 
- |  | (j) Having over $25,000,001 or more gross sales or service for the immediately previous license or fiscal year |  | $1,502 | $496 | $991
+ | (j) Having over $25,000,001 or more gross sales or service for the immediately previous license or fiscal year |  | $1,502 | $496 | $991
 
- | 3. | Food broker |  | $150 | $ 50 | $ 99
+3. | Food broker |  | $150 | $ 50 | $ 99
 
- | 4. | Wholesale food processor or manufacturer |  |  |  | 
+4. | Wholesale food processor or manufacturer |  |  |  | 
 
- |  | (a) Having gross sales of less than $125,000 for the immediately previous license or fiscal year |  | $169 | $ 56 | $112
+ | (a) Having gross sales of less than $125,000 for the immediately previous license or fiscal year |  | $169 | $ 56 | $112
 
- |  | (b) Having $125,001 to $250,000 gross sales for the immediately previous license or fiscal year |  | $392 | $129 | $259
+ | (b) Having $125,001 to $250,000 gross sales for the immediately previous license or fiscal year |  | $392 | $129 | $259
 
- |  | (c) Having $250,001 to $1,000,000 gross sales for the immediately previous license or fiscal year |  | $590 | $195 | $389
+ | (c) Having $250,001 to $1,000,000 gross sales for the immediately previous license or fiscal year |  | $590 | $195 | $389
 
- |  | (d) Having $1,000,001 to $5,000,000 gross sales for the immediately previous license or fiscal year |  | $769 | $254 | $508
+ | (d) Having $1,000,001 to $5,000,000 gross sales for the immediately previous license or fiscal year |  | $769 | $254 | $508
 
- |  | (e) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $920 | $304 | $607
+ | (e) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $920 | $304 | $607
 
- |  | (f) Having $10,000,001 to $15,000,000 gross sales for the immediately previous license or fiscal year |  | $1,377 | $454 | $909
+ | (f) Having $10,000,001 to $15,000,000 gross sales for the immediately previous license or fiscal year |  | $1,377 | $454 | $909
 
- |  | (g) Having $15,000,001 to $20,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,608 | $531 | $1,061
+ | (g) Having $15,000,001 to $20,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,608 | $531 | $1,061
 
- |  | (h) Having $20,000,001 to $25,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,849 | $610 | $1,220
+ | (h) Having $20,000,001 to $25,000,000 gross sales or service for the immediately previous license or fiscal year |  | $1,849 | $610 | $1,220
 
- |  | (i) Having $25,000,001 to $50,000,000 gross sales or service for the immediately previous license or fiscal year |  | $2,090 | $690 | $1,379
+ | (i) Having $25,000,001 to $50,000,000 gross sales or service for the immediately previous license or fiscal year |  | $2,090 | $690 | $1,379
 
- |  | (j) Having $50,000,001 to $100,000,000 gross sales or service for the immediately previous license or fiscal year |  | $2,330 | $769 | $1,538
+ | (j) Having $50,000,001 to $100,000,000 gross sales or service for the immediately previous license or fiscal year |  | $2,330 | $769 | $1,538
 
- |  | (k) Having $100,000,000 or more gross sales or service for the immediately previous license or fiscal year |  | $2,571 | $848 | $1,697
+ | (k) Having $100,000,000 or more gross sales or service for the immediately previous license or fiscal year |  | $2,571 | $848 | $1,697
 
- | 5. | Wholesale food processor of meat or poultry products under supervision of the U.S. Department of Agriculture |  |  |  | 
+5. | Wholesale food processor of meat or poultry products under supervision of the U.S. Department of Agriculture |  |  |  | 
 
- |  | (a) Having gross sales of less than $125,000 for the immediately previous license or fiscal year |  | $112 | $ 37 | $ 74
+ | (a) Having gross sales of less than $125,000 for the immediately previous license or fiscal year |  | $112 | $ 37 | $ 74
 
- |  | (b) Having $125,001 to $250,000 gross sales for the immediately previous license or fiscal year |  | $214 | $ 71 | $141
+ | (b) Having $125,001 to $250,000 gross sales for the immediately previous license or fiscal year |  | $214 | $ 71 | $141
 
- |  | (c) Having $250,001 to $1,000,000 gross sales for the immediately previous license or fiscal year |  | $333 | $110 | $220
+ | (c) Having $250,001 to $1,000,000 gross sales for the immediately previous license or fiscal year |  | $333 | $110 | $220
 
- |  | (d) Having $1,000,001 to $5,000,000 gross sales for the immediately previous license or fiscal year |  | $425 | $140 | $281
+ | (d) Having $1,000,001 to $5,000,000 gross sales for the immediately previous license or fiscal year |  | $425 | $140 | $281
 
- |  | (e) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $521 | $172 | $344
+ | (e) Having $5,000,001 to $10,000,000 gross sales for the immediately previous license or fiscal year |  | $521 | $172 | $344
 
- |  | (f) Having over $10,000,001 gross sales for the immediately previous license or fiscal year |  | $765 | $252 | $505
+ | (f) Having over $10,000,001 gross sales for the immediately previous license or fiscal year |  | $765 | $252 | $505
 
- |  | (g) Having $15,000,001 to $20,000,000 gross sales for the immediately previous license or fiscal year |  | $893 | $295 | $589
+ | (g) Having $15,000,001 to $20,000,000 gross sales for the immediately previous license or fiscal year |  | $893 | $295 | $589
 
- |  | (h) Having $20,000,001 to $25,000,000 gross sales for the immediately previous license or fiscal year |  | $1,027 | $339 | $678
+ | (h) Having $20,000,001 to $25,000,000 gross sales for the immediately previous license or fiscal year |  | $1,027 | $339 | $678
 
- |  | (i) Having $25,000,001 to $50,000,000 gross sales for the immediately previous license or fiscal year |  | $1,161 | $383 | $766
+ | (i) Having $25,000,001 to $50,000,000 gross sales for the immediately previous license or fiscal year |  | $1,161 | $383 | $766
 
- |  | (j) Having $50,000,001 to $100,000,000 gross sales for the immediately previous license or fiscal year |  | $1,295 | $427 | $855
+ | (j) Having $50,000,001 to $100,000,000 gross sales for the immediately previous license or fiscal year |  | $1,295 | $427 | $855
 
- |  | (k) Having $100,000,001 or more gross sales for the immediately previous license or fiscal year |  | $1,428 | $471 | $942
+ | (k) Having $100,000,001 or more gross sales for the immediately previous license or fiscal year |  | $1,428 | $471 | $942
 
- | 6. | Wholesale food processor or manufacturer operating only at the State Fair |  | $125 | $ 40 | $ 50
+6. | Wholesale food processor or manufacturer operating only at the State Fair |  | $125 | $ 40 | $ 50
 
- | 7. | Wholesale food manufacturer having the permission of the commissioner to use the name Minnesota Farmstead cheese |  | $ 30 | $ 10 | $ 15
+7. | Wholesale food manufacturer having the permission of the commissioner to use the name Minnesota Farmstead cheese |  | $ 30 | $ 10 | $ 15
 
- | 8. | Nonresident frozen dairy manufacturer |  | $200 | $ 50 | $ 75
+8. | Nonresident frozen dairy manufacturer |  | $200 | $ 50 | $ 75
 
- | 9. | Wholesale food manufacturer processing less than 700,000 pounds per year of raw milk |  | $ 30 | $ 10 | $ 15
+9. | Wholesale food manufacturer processing less than 700,000 pounds per year of raw milk |  | $ 30 | $ 10 | $ 15
 
- | 10. | A milk marketing organization without facilities for processing or manufacturing that purchases milk from milk producers for delivery to a licensed wholesale food processor or manufacturer |  | $ 50 | $ 15 | $ 25
+10. | A milk marketing organization without facilities for processing or manufacturing that purchases milk from milk producers for delivery to a licensed wholesale food processor or manufacturer |  | $ 50 | $ 15 | $ 25
 
 28A.081 CERTIFICATE FEES. A fee of $75 for each certificate shall be charged to all food establishments that request certificates issued by the Minnesota Department of Agriculture to facilitate the movement of Minnesota processed and manufactured foods destined for export from the state of Minnesota. Certificates include, but are not limited to, a certificate of free sale, certificate of export, certificate of sanitation, sanitary certificate, certificate of origin and/or free sale, certificate of health and/or free sale, sanitation, and purity, certificate of free trade, certificate of free sale, sanitation, purity, and origin, certificate of health, sanitation, purity, and free sale, and letter of plant certification. The commissioner shall bill a food establishment within seven days after issuing a certificate to the establishment. The operator of the food establishment must submit payment for a certificate within ten days of the billing date. If a certificate fee payment is not received within 15 days of the billing date, the commissioner may not issue any future certificates until previous fees due are paid in full. History: 1999 c 231 s 53
 
-28A.082 FOOD HANDLER PLAN REVIEW FEES. Subdivision 1. Fees; application. The fees for review of food handler facility floor plans under the Minnesota Food Code are based upon the square footage of the structure being newly constructed, remodeled, or converted. The fees for the review shall be: square footage .. review fee 0 - 4,999 .......... $156.25 5,000 - 24,999 ..... $218.75 25,000 plus ........ $343.75 The applicant must submit the required fee, review application, plans, equipment specifications, materials lists, and other required information on forms supplied by the department at least 30 days prior to commencement of construction, remodeling, or conversion. Subd. 2. Food handler plan review account; appropriation. A food handler plan review account is created in the agricultural fund. Fees paid under subdivision 1 must be deposited in the food handler plan review account. Money in the account, including interest accrued, is appropriated to the commissioner for the costs of the food handler plan review program. History: 1Sp2001 c 2 s 46
+ | square footage |  | review fee
+
+ | 0 - 4,999 ..... | $ | 200.00
+
+ | 5,000 - 24,999 ..... | $ | 275.00
+
+ | 25,000 plus ..... | $ | 425.00
 
 28A.085 REINSPECTION FEES. Subdivision 1. Violations; prohibited acts. The commissioner may charge a reinspection fee for each reinspection of a food handler that: (1) is found with a major violation of requirements in chapter 28, 29, 30, 31, 31A, 32, 33, or 34, or rules adopted under one of those chapters; (2) is found with a violation of section 31.02 , 31.161 , or 31.165 , and requires a follow-up inspection after an administrative meeting held pursuant to section 31.14 ; or (3) fails to correct equipment and facility deficiencies as required in rules adopted under chapter 28, 29, 30, 31, 31A, 32, or 34. The first reinspection of a firm with gross food sales under $1,000,000 must be assessed at $75. The fee for a firm with gross food sales over $1,000,000 is $100. The fee for a subsequent reinspection of a firm for the same violation is 50 percent of their current license fee or $200, whichever is greater. The establishment must be issued written notice of violations with a reasonable date for compliance listed on the notice. An initial inspection relating to a complaint is not a reinspection. Subd. 2. Market withdrawal; food safety emergency. A food handler that requires a reinspection due to adulteration or misbranded foods that result in a food being recalled from commerce may be assessed for reasonable and direct reinspection costs incurred by the commissioner, including personnel, travel, laboratory analysis, and attorney general costs. Reinspection related to floods, earthquakes, storms, accidental fires, and power outages are excluded. The commissioner, upon request of the food handler, shall provide, within a reasonable time, an estimate of the anticipated cost for resolving the food safety emergency. Subd. 3. Manner and timing of payment. Unless an appeal is filed under subdivision 5, a food handler must pay all fees and assessments in the manner and timing requested by the commissioner. If a timely appeal is requested, the fees and assessments are stayed until a decision on the appeal is issued by the hearing officer. A license may not be renewed until all fees and penalties under this chapter are paid. Subd. 4. Food handler reinspection account; appropriation. A food handler reinspection account is established in the agricultural fund. All reinspection fees and assessments collected must be deposited in the state treasury and are credited to the food handler reinspection account. Money in the account, including interest accrued, is appropriated to the commissioner to pay the expenses relating to reinspections conducted under the chapters listed in subdivision 1. Subd. 5. Appeals. Food handlers may appeal reinspection fees and assessments to the department hearing officer within 30 days of receipt of the notice of fee assessment. The appeal must be submitted to the commissioner in writing. History: 1995 c 220 s 44 ; 1Sp2001 c 2 s 47 ; 2003 c 128 art 3 s 29
 
@@ -203,3 +211,5 @@ Section | Headnote
 28A.17 LICENSE RENEWAL. Licenses for food processors or manufacturers or food brokers shall be renewed annually on January 1. Licenses for retail and wholesale food handlers shall be renewed annually on July 1. Licenses for mobile food concessions and for retail mobile units shall be renewed annually on April 1. History: 1976 c 2 s 7 ; 1996 c 407 s 25
 
 28A.20 MS 2002 [Expired, 2001 c 161 s 10 ]
+
+28A.21 FOOD SAFETY AND DEFENSE TASK FORCE. Subdivision 1. Establishment. The Food Safety and Defense Task Force is established to advise the commissioner and the legislature on food issues and food safety. Subd. 2. Membership. (a) The Food Safety and Defense Task Force consists of: (1) the commissioner of agriculture or the commissioner's designee; (2) the commissioner of health or the commissioner's designee; (3) a representative of the United States Food and Drug Administration; (4) a representative of the United States Department of Agriculture; (5) a representative of the Agricultural Utilization Research Institute; (6) one member of the Minnesota Grocers Association; (7) one member from the University of Minnesota knowledgeable in food and food safety issues; and (8) nine members appointed by the governor who are interested in food and food safety, of whom: (i) two persons are health or food professionals; (ii) one person represents a statewide general farm organization; (iii) one person represents a local food inspection agency; (iv) one person represents a food-oriented consumer group; and (v) one person represents a Minnesota-based manufacturer of microbial detection equipment and remediation products. (b) Members shall serve without compensation. Members appointed by the governor shall serve four-year terms. Subd. 3. Organization. (a) The commissioner or the commissioner's designee shall convene the first meeting of the task force. (b) The task force shall meet monthly or as determined by the chair. (c) The members of the task force shall annually elect a chair and other officers as the members deem necessary. Subd. 4. Staff. The commissioner shall provide support staff, office space, and administrative services for the task force. Subd. 5. Duties. The task force shall: (1) coordinate educational efforts regarding food safety; (2) provide advice and coordination to state agencies as requested by the agencies; (3) serve as a source of information and referral for the public, news media, and others concerned with food safety; and (4) make recommendations to Congress, the legislative committees with jurisdiction over agriculture finance and policy, the legislature, and others about appropriate action to improve food safety in the state. Subd. 6. Expiration. Notwithstanding section 15.059, subdivision 5 , this section expires June 30, 2012. History: 2007 c 45 art 1 s 39
