@@ -1,0 +1,3 @@
+# 584.20. Findings and purpose.
+
+The city council is concerned about the number of foreclosed commercial properties within the study area and has enacted an interim ordinance in order to allow for the completion of a study to inform regulation of future uses in this area. The appropriate revisions to the city’s official controls can ensure that the establishment or change of retail sales and services uses in the area will not undermine the future orderly development of the area. The city finds that this interim ordinance should be adopted to protect this planning process and the health, safety, and welfare of the citizens. (2007-0r-060, § 1, 8-17-07)
