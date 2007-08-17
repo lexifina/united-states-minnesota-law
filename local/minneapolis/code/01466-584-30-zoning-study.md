@@ -1,0 +1,3 @@
+# 584.30. Zoning study.
+
+All parcels within the area bounded by Lyndale Avenue North, 45th Avenue North, Upton Avenue North and 41st Avenue North, are hereby declared to be an interim zoning study area with respect to the establishment or change of retail sales and services uses. The planning division of the community planning and economic development department (CPED) is hereby directed to authorize and oversee the development of a study, in cooperation with the business licensing services division of regulatory services department, to inform the future development of the area and to propose such amendments to the city’s comprehensive plan, official zoning controls, and other regulatory devices that the planning division deems advisable. (2007-0r-060, § 1, 8-17-07)
