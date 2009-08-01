@@ -98,13 +98,17 @@ As used in sections 80E.01 to 80E.17 , unless the context otherwise requires, th
 
 "Designated family member" means the spouse, child, grandchild, parent, brother, or sister of the owner of a new motor vehicle dealer who, in the case of the owner's death, is entitled to inherit the ownership interest in the new motor vehicle dealer under the terms of the owner's will or who, in the case of an incapacitated owner of a new motor vehicle dealer, has been appointed by a court as the legal representative of the new motor vehicle dealer's property.
 
+### Subd. 10a. Line-make.
+
+"Line-make" means motor vehicles that are offered for sale, lease, or distribution under a common name, trademark, service mark, or brand name of the manufacturer, distributor, or factory branch.
+
 ### Subd. 11.
 
 [Repealed, 1985 c 34 s 6 ]
 
 ### History:
 
-1981 c 59 s 4 ; 1982 c 452 s 1
+1981 c 59 s 4 ; 1982 c 452 s 1 ; 2009 c 34 s 1
 
 ## 80E.04 WARRANTY OBLIGATIONS TO DEALERS.
 
@@ -246,7 +250,9 @@ Upon the termination, cancellation, or nonrenewal of any franchise, the new moto
 
 (e) a sum equal to the current fair rental value of the dealership facilities as an ongoing new motor vehicle dealership for a period of one year from the effective date of the termination, cancellation, or nonrenewal, or until the facilities are leased or sold, whichever is less, if the dealer owns the facilities. If the facilities are leased from a lessor other than the manufacturer, a sum equivalent to rent for the remainder of the term of the lease or one year, whichever is less. Payment under this clause shall not be required if the termination, cancellation, or nonrenewal was for good cause based on a conviction or plea of nolo contendere of the dealer or one of its principal owners for a crime which constitutes a felony as described in section 609.02, subdivision 2 , or if it has been demonstrated that the dealer has exhibited a course of conduct constituting fraud with respect to the manufacturer or the general public. Nothing in this subdivision relieves the dealer from the obligation to mitigate damages upon termination, cancellation, or nonrenewal. Any amount due under this paragraph is reduced to the extent the dealership makes other use of the property, sells, leases or subleases the property, or secures release from a lease. If the dealer rejects reduction of facility rental value compensation as described in this paragraph, the manufacturer is entitled to use of the premises for the period for which compensation is to be provided or the dealer may elect to receive no compensation;
 
-(f) fair and reasonable compensation as applied to paragraphs (a) and (d) means the manufacturer shall reimburse the dealer for 100 percent of the net cost to the dealer, including transportation, of all new current model year motor vehicle inventory acquired from the manufacturer which has not been materially altered or substantially damaged, and all new motor vehicle inventory not of the current model year which has not been materially altered or substantially damaged; provided the noncurrent model year vehicles were acquired from the manufacturer and drafted on the dealer's financing source or paid for within 120 days prior to the effective date of the termination, cancellation, or nonrenewal. The manufacturer shall reimburse the dealer for 100 percent of the current net prices on motor vehicle accessories and parts, including superseded parts listed in current price lists or catalogues plus five percent of the current net price of all accessories and parts returned to compensate the dealer for handling, packing, and loading the parts.
+(f) fair and reasonable compensation as applied to paragraphs (a) and (d) means the manufacturer shall reimburse the dealer for 100 percent of the net cost to the dealer, including transportation, of all new current model year motor vehicle inventory acquired from the manufacturer which has not been materially altered or substantially damaged, and all new motor vehicle inventory not of the current model year which has not been materially altered or substantially damaged; provided the noncurrent model year vehicles were acquired from the manufacturer and drafted on the dealer's financing source or paid for within 120 days prior to the effective date of the termination, cancellation, or nonrenewal. The manufacturer shall reimburse the dealer for 100 percent of the current net prices on motor vehicle accessories and parts, including superseded parts listed in current price lists or catalogues plus five percent of the current net price of all accessories and parts returned to compensate the dealer for handling, packing, and loading the parts;
+
+(g) if the termination, cancellation, or nonrenewal of the dealer's franchise is the result of the termination, elimination, or cessation of a line-make by the manufacturer, distributor, or factory branch, the franchiser shall compensate the dealer an amount equal to the fair market value of the franchise for the line-make as of the date the franchiser announces the action that results in termination, cancellation, or nonrenewal, provided that this paragraph does not apply with respect to a dealer's franchise for distribution of recreational vehicles as defined in section 168.002, subdivision 27 .
 
 ### Subd. 2. Time in which payments must be made.
 
@@ -254,11 +260,11 @@ Fair and reasonable compensation shall be paid by the manufacturer when possible
 
 ### Subd. 3. Voluntary terminations, cancellations, or nonrenewals.
 
-For the purposes of reimbursement under this section, termination, cancellation, or nonrenewal includes a voluntary termination, cancellation, or nonrenewal by the dealer, and the compensation provided for in subdivision 1, except clause (e) thereof, shall be paid to the dealer.
+For the purposes of reimbursement under this section, termination, cancellation, or nonrenewal includes a voluntary termination, cancellation, or nonrenewal by the dealer, and the compensation provided for in subdivision 1, except clauses (e) and (g) thereof, shall be paid to the dealer.
 
 ### History:
 
-1981 c 59 s 10 ; 1Sp1981 c 4 art 4 s 1 ; 1982 c 452 s 3 -5; 1983 c 57 s 1 ; 1988 c 611 s 7 ; 1992 c 472 s 1 ; 1993 c 13 art 2 s 5
+1981 c 59 s 10 ; 1Sp1981 c 4 art 4 s 1 ; 1982 c 452 s 3 -5; 1983 c 57 s 1 ; 1988 c 611 s 7 ; 1992 c 472 s 1 ; 1993 c 13 art 2 s 5 ; 2009 c 34 s 2 ,3
 
 80E.10 [Repealed, 1987 c 150 s 3 ]
 
@@ -314,7 +320,7 @@ It shall be unlawful for any manufacturer, distributor, or factory branch to req
 
 (g) prevent or attempt to prevent, by contract or otherwise, any motor vehicle dealer from changing the executive management control of the new motor vehicle dealer unless the franchisor proves that the change of executive management will result in executive management control by a person who is not of good moral character or who does not meet the franchisor's existing reasonable capital standards and, with consideration given to the volume of sales and services of the new motor vehicle dealer, uniformly applied minimum business experience standards in the market area; provided, that where the manufacturer, distributor, or factory branch rejects a proposed change in executive management control, the manufacturer, distributor, or factory branch shall give written notice of its reasons to the dealer;
 
-(h) refrain from participation in the management of, investment in, or the acquisition of, any other line of new motor vehicle or related products; provided, however, that this clause does not apply unless the new motor vehicle dealer maintains a reasonable line of credit for each make or line of new motor vehicle, and that the new motor vehicle dealer remains in substantial compliance with the terms and conditions of the franchise and with any reasonable facilities requirements of the manufacturer;
+(h) refrain from participation in the management of, investment in, or the acquisition of, any other line of new motor vehicle or related products or establishment of another make or line of new motor vehicles in the same dealership facilities as those of the manufacturer; provided, however, that this clause does not apply unless the new motor vehicle dealer maintains a reasonable line of credit for each make or line of new motor vehicle, and that the new motor vehicle dealer remains in substantial compliance with the terms and conditions of the franchise and with any reasonable facilities requirements of the manufacturer and that the acquisition or addition is not unreasonable in light of all existing circumstances; provided further that if a manufacturer determines to deny a dealer's request for a change described in this paragraph, such denial must be in writing, must offer an analysis of the grounds for the denial addressing the criteria contained in this paragraph, and must be delivered to the new motor vehicle dealer within 60 days after the manufacturer receives the completed application or documents customarily used by the manufacturer for dealer actions described in this paragraph. If a denial that meets the requirements of this paragraph is not sent within this period, the manufacturer shall be deemed to have given its consent to the proposed change;
 
 (i) during the course of the agreement, change the location of the new motor vehicle dealership or make any substantial alterations to the dealership premises during the course of the agreement, when to do so would be unreasonable; or
 
@@ -322,7 +328,7 @@ It shall be unlawful for any manufacturer, distributor, or factory branch to req
 
 ### History:
 
-1981 c 59 s 13 ; 1985 c 34 s 4 ; 1991 c 69 s 5
+1981 c 59 s 13 ; 1985 c 34 s 4 ; 1991 c 69 s 5 ; 2009 c 34 s 4
 
 ## 80E.13 UNFAIR PRACTICES BY MANUFACTURERS, DISTRIBUTORS, FACTORY BRANCHES.
 
@@ -378,11 +384,23 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 ## 80E.135 WAIVERS AND MODIFICATIONS PROHIBITED.
 
-No manufacturer, distributor, or factory branch shall, before entering into a franchise with a new motor vehicle dealer or during the franchise term, use any written instrument, agreement, or waiver, to attempt to nullify or modify any provision of this chapter, or prevent a new motor vehicle dealer from bringing an action in a particular forum otherwise available under law. These instruments, agreements, and waivers are null and void.
+### Subdivision 1. Prohibition.
+
+No manufacturer, distributor, or factory branch shall, before entering into a franchise with a new motor vehicle dealer or during the franchise term, use any written instrument, agreement, or waiver, to attempt to nullify or modify any provision of this chapter, restrict a dealer from participation in the management of, investment in, or the acquisition or establishment of any other line of new motor vehicle or related product as provided in section 80E.12 , paragraph (h), or prevent a new motor vehicle dealer from bringing an action in a particular forum otherwise available under law. These instruments, agreements, and waivers are null and void.
+
+### Subd. 2. Applicability.
+
+This section does not apply to an agreement between a dealer and a manufacturer, distributor, or factory branch that restricts or prohibits a dealer from participation in the management of, investment in, or the acquisition or establishment of any other line of new motor vehicle or related product if the agreement:
+
+(1) is voluntarily entered into by the dealer and its execution is not a condition of approval of the transaction by a manufacturer, distributor, or factory branch;
+
+(2) clearly and conspicuously discloses that the agreement is voluntary; and
+
+(3) provides for a separate consideration to the dealer.
 
 ### History:
 
-1988 c 611 s 9
+1988 c 611 s 9 ; 2009 c 34 s 5
 
 ## 80E.14 LIMITATIONS ON ESTABLISHING OR RELOCATING DEALERSHIPS.
 
@@ -418,9 +436,13 @@ In determining whether good cause has been established for entering into or relo
 
 (i) the effect the proposed new dealership would have on the stability of existing franchises of the same line make in the relevant market area.
 
+### Subd. 3. Successor manufacturers.
+
+If an entity other than the original manufacturer or distributor of a line-make becomes the manufacturer or distributor for the line-make and intends to distribute motor vehicles of that line-make in this state, the entity shall offer those dealers a new franchise agreement for the line-make on substantially similar terms and conditions.
+
 ### History:
 
-1981 c 59 s 15 ; 1Sp1981 c 4 art 4 s 3 ; 1982 c 452 s 8 ; 1985 c 34 s 5 ; 1987 c 150 s 1 ,2; 1995 c 107 s 1 ; 2000 c 409 s 2
+1981 c 59 s 15 ; 1Sp1981 c 4 art 4 s 3 ; 1982 c 452 s 8 ; 1985 c 34 s 5 ; 1987 c 150 s 1 ,2; 1995 c 107 s 1 ; 2000 c 409 s 2 ; 2009 c 34 s 6
 
 ## 80E.15 MANUFACTURERS, DISTRIBUTORS, FACTORY BRANCHES ACTING AS LESSORS.
 
