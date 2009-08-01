@@ -4,6 +4,8 @@ Section | Headnote
 
 16E.01 | OFFICE OF ENTERPRISE TECHNOLOGY.
 
+16E.015 | DEFINITIONS.
+
 16E.02 | OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
 
 16E.03 | STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
@@ -48,6 +50,8 @@ Section | Headnote
 
 16E.21 | INFORMATION AND TELECOMMUNICATIONS ACCOUNT.
 
+16E.22 | STATEWIDE ELECTRONIC LICENSING SYSTEM.
+
 ## 16E.01 OFFICE OF ENTERPRISE TECHNOLOGY.
 
 ### Subdivision 1. Creation; chief information officer.
@@ -56,7 +60,7 @@ The Office of Enterprise Technology, referred to in this chapter as the "office,
 
 ### Subd. 1a. Responsibilities.
 
-The office shall provide oversight, leadership, and direction for information and telecommunications technology policy and the management, delivery, and security of information and telecommunications technology systems and services in Minnesota. The office shall manage strategic investments in information and telecommunications technology systems and services to encourage the development of a technically literate society, to ensure sufficient access to and efficient delivery of government services, and to maximize benefits for the state government as an enterprise.
+The office shall provide oversight, leadership, and direction for information and telecommunications technology policy and the management, delivery, accessibility, and security of information and telecommunications technology systems and services in Minnesota. The office shall manage strategic investments in information and telecommunications technology systems and services to encourage the development of a technically literate society, to ensure sufficient access to and efficient delivery of accessible government services, and to maximize benefits for the state government as an enterprise.
 
 ### Subd. 2. Discretionary powers.
 
@@ -110,11 +114,13 @@ The office may:
 
 (12) eliminate unnecessary duplication of existing information and telecommunications technology systems and services provided by other public and private organizations while building on the existing governmental, educational, business, health care, and economic development infrastructures;
 
-(13) identify, sponsor, develop, and execute shared information and telecommunications technology projects and ongoing operations; and
+(13) identify, sponsor, develop, and execute shared information and telecommunications technology projects and ongoing operations;
 
-(14) ensure overall security of the state's information and technology systems and services.
+(14) ensure overall security of the state's information and technology systems and services; and
 
-(b) The chief information officer, in consultation with the commissioner of finance, must determine when it is cost-effective for agencies to develop and use shared information and telecommunications technology systems and services for the delivery of electronic government services. The chief information officer may require agencies to use shared information and telecommunications technology systems and services. The chief information officer shall establish reimbursement rates in cooperation with the commissioner of finance to be billed to agencies and other governmental entities sufficient to cover the actual development, operating, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
+(15) manage and direct compliance with accessibility standards for informational technology, including hardware, software, Web sites, online forms, and online surveys.
+
+(b) The chief information officer, in consultation with the commissioner of management and budget, must determine when it is cost-effective for agencies to develop and use shared information and telecommunications technology systems and services for the delivery of electronic government services. The chief information officer may require agencies to use shared information and telecommunications technology systems and services. The chief information officer shall establish reimbursement rates in cooperation with the commissioner of management and budget to be billed to agencies and other governmental entities sufficient to cover the actual development, operating, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
 
 (c) A state agency that has an information and telecommunications technology project with a total expected project cost of more than $1,000,000, whether funded as part of the biennial budget or by any other means, shall register with the office by submitting basic project startup documentation, as specified by the chief information officer in both format and content, before any project funding is requested or committed and before the project commences. State agency project leaders must demonstrate that the project will be properly managed, provide updates to the project documentation as changes are proposed, and regularly report on the current status of the project on a schedule agreed to with the chief information officer.
 
@@ -126,7 +132,29 @@ The office may:
 
 ### History:
 
-1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8
+1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5
+
+## 16E.015 DEFINITIONS.
+
+### Subdivision 1. Applicability.
+
+For the purposes of this chapter, the following terms have the meanings given them.
+
+### Subd. 2. Accessibility; accessible.
+
+"Accessibility" and "accessible" are defined by the accessibility standards developed and required under section 16E.03 .
+
+### Subd. 3. Infrastructure hardware.
+
+"Infrastructure hardware" means servers, routers, switches, and non-end-user platform devices and their operating systems.
+
+### Subd. 4. Undue burden.
+
+"Undue burden" means significant difficulty or expense determined and documented by the funding agency, including but not limited to difficulty or expense associated with technical feasibility.
+
+### History:
+
+2009 c 131 s 6
 
 ## 16E.02 OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
 
@@ -134,11 +162,11 @@ The office may:
 
 (a) The chief information officer is appointed by the governor. The chief information officer serves in the unclassified service at the pleasure of the governor. The chief information officer must have experience leading enterprise-level information technology organizations. The chief information officer is the state's chief information officer and information and telecommunications technology advisor to the governor.
 
-(b) The chief information officer may appoint other employees of the office. The staff of the office must include individuals knowledgeable in information and telecommunications technology systems and services and individuals with specialized training in information security.
+(b) The chief information officer may appoint other employees of the office. The staff of the office must include individuals knowledgeable in information and telecommunications technology systems and services and individuals with specialized training in information security and accessibility.
 
 ### Subd. 1a. Accountability.
 
-The chief information officer reports to the governor. The chief information officer must consult regularly with the commissioners of administration, finance, human services, revenue, and other commissioners as designated by the governor, on technology projects, standards, and services as well as management of resources and staff utilization.
+The chief information officer reports to the governor. The chief information officer must consult regularly with the commissioners of administration, management and budget, human services, revenue, and other commissioners as designated by the governor, on technology projects, standards, and services as well as management of resources and staff utilization.
 
 ### Subd. 2. Intergovernmental participation.
 
@@ -150,7 +178,7 @@ The commissioner of administration must provide office space and administrative 
 
 ### History:
 
-1997 c 202 art 3 s 8 ; 1999 c 250 art 1 s 69 ; 2000 c 260 s 8 ; 2005 c 156 art 5 s 8
+1997 c 202 art 3 s 8 ; 1999 c 250 art 1 s 69 ; 2000 c 260 s 8 ; 2005 c 156 art 5 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 7
 
 ## 16E.03 STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
 
@@ -178,7 +206,7 @@ The chief information officer shall coordinate the state's information and telec
 
 (2) coordinate, review, and approve all information and telecommunications technology projects and oversee the state's information and telecommunications technology systems and services;
 
-(3) establish and enforce compliance with standards for information and telecommunications technology systems and services that are cost-effective and support open systems environments and that are compatible with state, national, and international standards;
+(3) establish and enforce compliance with standards for information and telecommunications technology systems and services that are cost-effective and support open systems environments and that are compatible with state, national, and international standards, including accessibility standards;
 
 (4) maintain a library of systems and programs developed by the state and its political subdivisions for use by agencies of government;
 
@@ -188,11 +216,11 @@ The chief information officer shall coordinate the state's information and telec
 
 ### Subd. 3. Evaluation and approval.
 
-A state agency may not undertake an information and telecommunications technology project until it has been evaluated according to the procedures developed under subdivision 4. The chief information officer shall give written approval of the proposed project. When notified by the chief information officer that a project has not been approved, the commissioner of finance shall cancel the unencumbered balance of any appropriation allotted for the project.
+A state agency may not undertake an information and telecommunications technology project until it has been evaluated according to the procedures developed under subdivision 4. The chief information officer shall give written approval of the proposed project. When notified by the chief information officer that a project has not been approved, the commissioner of management and budget shall cancel the unencumbered balance of any appropriation allotted for the project.
 
 ### Subd. 4. Evaluation procedure.
 
-The chief information officer shall establish and, as necessary, update and modify procedures to evaluate information and communications projects proposed by state agencies. The evaluation procedure must assess the necessity, design and plan for development, ability to meet user requirements, feasibility, and flexibility of the proposed data processing device or system, its relationship to other state data processing devices or systems, and its costs and benefits when considered by itself and when compared with other options.
+The chief information officer shall establish and, as necessary, update and modify procedures to evaluate information and communications projects proposed by state agencies. The evaluation procedure must assess the necessity, design and plan for development, ability to meet user requirements, accessibility, feasibility, and flexibility of the proposed data processing device or system, its relationship to other state data processing devices or systems, and its costs and benefits when considered by itself and when compared with other options.
 
 ### Subd. 5. Report to legislature.
 
@@ -210,9 +238,21 @@ In consultation with the attorney general and appropriate agency heads, the chie
 
 The chief information officer may join with the federal government, other states, local governments, and organizations representing those groups either jointly or severally in the development and implementation of systems analysis, information services, and computerization projects.
 
+### Subd. 9. Accessibility standards.
+
+(a) The chief information officer shall develop accessibility standards applicable to technology, software, and hardware procurement, with the exception of infrastructure hardware. The standards shall not impose an undue burden on the state.
+
+(b) The chief information officer shall require state agencies to adhere to the standards developed under this subdivision unless an exception is approved pursuant to subdivision 10. Except as provided in paragraph (c), the standards developed under this section must incorporate section 508 of the Rehabilitation Act, United States Code, title 29, section 794d, as amended by the Workforce Investment Act of 1998, Public Law 105-220, August 7, 1998, and the Web Content Accessibility Guidelines, 2.0. The chief information officer must review subsequent revisions to section 508 of the Rehabilitation Act and to the Web Content Accessibility Guidelines and may incorporate the revisions in the accessibility standards.
+
+(c) If the chief information officer, in consultation with the advisory committee established under Laws 2009, chapter 131, section 12 , determines that any standard developed under this subdivision poses an undue burden to the state, the chief information officer may modify the burdensome standard, provided written findings and rationale are made explaining the deviation.
+
+### Subd. 10. Exceptions to accessibility standards.
+
+Exceptions to the standards may be granted by the chief information officer based upon a request by an agency made in accordance with the thresholds and process established under Laws 2009, chapter 131, section 12 , subdivision 2.
+
 ### History:
 
-1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9
+1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11
 
 ## 16E.035 TECHNOLOGY INVENTORY.
 
@@ -254,11 +294,11 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 (a) A risk assessment and risk mitigation plan are required for all information systems development projects undertaken by a state agency in the executive or judicial branch or by a constitutional officer. The chief information officer must contract with an entity outside of state government to conduct the initial assessment and prepare the mitigation plan for a project estimated to cost more than $5,000,000. The outside entity conducting the risk assessment and preparing the mitigation plan must not have any other direct or indirect financial interest in the project. The risk assessment and risk mitigation plan must provide for periodic monitoring by the commissioner until the project is completed.
 
-(b) The risk assessment and risk mitigation plan must be paid for with money appropriated for the information and telecommunications technology project. The chief information officer must notify the commissioner of finance when work has begun on a project and must identify the proposed budget for the project. The commissioner of finance shall ensure that no more than ten percent of the proposed budget be spent on the project, other than the money spent on the risk assessment and risk mitigation plan, is spent until the risk assessment and mitigation plan are reported to the chief information officer and the chief information officer has approved the risk mitigation plan.
+(b) The risk assessment and risk mitigation plan must be paid for with money appropriated for the information and telecommunications technology project. The chief information officer must notify the commissioner of management and budget when work has begun on a project and must identify the proposed budget for the project. The commissioner of management and budget shall ensure that no more than ten percent of the proposed budget be spent on the project, other than the money spent on the risk assessment and risk mitigation plan, is spent until the risk assessment and mitigation plan are reported to the chief information officer and the chief information officer has approved the risk mitigation plan.
 
 ### History:
 
-1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10
+1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109
 
 ## 16E.0465 TECHNOLOGY APPROVAL.
 
@@ -276,7 +316,7 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 
 (a) A state agency receiving an appropriation for an information and telecommunications technology project subject to this section must divide the project into phases.
 
-(b) The commissioner of finance may not authorize the encumbrance or expenditure of an appropriation of state funds to a state agency for any phase of a project, device, or system subject to this section unless the Office of Enterprise Technology has reviewed each phase of the project, device, or system, and based on this review, the chief information officer has determined for each phase that:
+(b) The commissioner of management and budget may not authorize the encumbrance or expenditure of an appropriation of state funds to a state agency for any phase of a project, device, or system subject to this section unless the Office of Enterprise Technology has reviewed each phase of the project, device, or system, and based on this review, the chief information officer has determined for each phase that:
 
 (1) the project is compatible with the state information architecture and other policies and standards established by the chief information officer;
 
@@ -290,7 +330,7 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 
 ### History:
 
-1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15
+1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15; 2009 c 101 art 2 s 109
 
 ## 16E.05 GOVERNMENT INFORMATION ACCESS.
 
@@ -342,7 +382,7 @@ The following data submitted to the office by businesses are private data on ind
 
 (a) The definitions in this subdivision apply to this section.
 
-(b) Core services. "Core services" means information system applications required to provide secure information services and online applications and content to the public from government units. Online applications may include, but are not limited to:
+(b) "Core services" means accessible information system applications required to provide secure information services and online applications and content to the public from government units. Online applications may include, but are not limited to:
 
 (1) standardized public directory services and standardized content services;
 
@@ -358,7 +398,7 @@ The following data submitted to the office by businesses are private data on ind
 
 (7) government intranet content and service development.
 
-(c) Government unit. "Government unit" means a state department, agency, commission, council, board, task force, or committee; a constitutional office; a court entity; the Minnesota State Colleges and Universities; a county, statutory or home rule charter city, or town; a school district; a special district; or any other board, commission, district, or authority created under law, local ordinance, or charter provision.
+(c) "Government unit" means a state department, agency, commission, council, board, task force, or committee; a constitutional office; a court entity; the Minnesota State Colleges and Universities; a county, statutory or home rule charter city, or town; a school district; a special district; or any other board, commission, district, or authority created under law, local ordinance, or charter provision.
 
 ### Subd. 2. Established.
 
@@ -430,7 +470,7 @@ The office shall identify information technology services with broad public impa
 
 ### History:
 
-1997 c 202 art 2 s 63 ; art 3 s 13; 1998 c 366 s 46 ; 1998 c 386 art 2 s 15 ; 1999 c 250 art 1 s 114 ; 1Sp2003 c 1 art 2 s 59 ; 2005 c 156 art 5 s 17 ,23
+1997 c 202 art 2 s 63 ; art 3 s 13; 1998 c 366 s 46 ; 1998 c 386 art 2 s 15 ; 1999 c 250 art 1 s 114 ; 1Sp2003 c 1 art 2 s 59 ; 2005 c 156 art 5 s 17 ,23; 2009 c 131 s 13
 
 16E.08 [Repealed, 1Sp2001 c 10 art 2 s 102 ]
 
@@ -458,7 +498,7 @@ Except as specifically provided otherwise by law, each agency shall reimburse th
 
 ### Subd. 4. Cash flow.
 
-The commissioner of finance shall make appropriate transfers to the revolving fund when requested by the chief information officer. The chief information officer may make allotments and encumbrances in anticipation of such transfers. In addition, the chief information officer, with the approval of the commissioner of finance, may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the chief information officer under this section must be deposited in the enterprise technology revolving fund.
+The commissioner of management and budget shall make appropriate transfers to the revolving fund when requested by the chief information officer. The chief information officer may make allotments and encumbrances in anticipation of such transfers. In addition, the chief information officer, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the chief information officer under this section must be deposited in the enterprise technology revolving fund.
 
 ### Subd. 5. Liquidation.
 
@@ -466,7 +506,7 @@ If the enterprise technology revolving fund is abolished or liquidated, the tota
 
 ### History:
 
-2005 c 156 art 5 s 18
+2005 c 156 art 5 s 18 ; 2009 c 101 art 2 s 109
 
 ## 16E.15 SOFTWARE SALES.
 
@@ -564,7 +604,7 @@ The chief information officer may, but is not required to, approve community-bas
 
 ### Subd. 6. Rates.
 
-(a) The chief information officer shall establish reimbursement rates in cooperation with the commissioner of finance to be billed to participating agencies and educational institutions sufficient to cover the operating, maintenance, and administrative costs of the system.
+(a) The chief information officer shall establish reimbursement rates in cooperation with the commissioner of management and budget to be billed to participating agencies and educational institutions sufficient to cover the operating, maintenance, and administrative costs of the system.
 
 (b) Except as otherwise provided in subdivision 4, a direct appropriation made to an educational institution for usage costs associated with the state information infrastructure must only be used by the educational institution for payment of usage costs of the network as billed by the chief information officer.
 
@@ -578,7 +618,7 @@ The system is exempt from the five-year limitation on contracts set by sections 
 
 ### History:
 
-1989 c 246 s 2 ; 1989 c 335 art 1 s 64 ; 1990 c 594 art 1 s 47 ; 1991 c 345 art 1 s 64 ; 1992 c 514 s 10 -12; 1994 c 634 art 1 s 8 ,9; 1Sp1995 c 3 art 12 s 1 ; 1996 c 398 s 15 ; 1997 c 202 art 3 s 4 ; 1998 c 359 s 9 ; 1998 c 386 art 2 s 14 ; 1998 c 397 art 11 s 3 ; 1998 c 398 art 5 s 55 ; 1999 c 86 art 1 s 10 ; 1999 c 214 art 2 s 1 ; 1999 c 250 art 1 s 61 ; 2001 c 162 s 5 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 41 ,42; 2005 c 156 art 5 s 23 ; 2007 c 100 s 2 -4
+1989 c 246 s 2 ; 1989 c 335 art 1 s 64 ; 1990 c 594 art 1 s 47 ; 1991 c 345 art 1 s 64 ; 1992 c 514 s 10 -12; 1994 c 634 art 1 s 8 ,9; 1Sp1995 c 3 art 12 s 1 ; 1996 c 398 s 15 ; 1997 c 202 art 3 s 4 ; 1998 c 359 s 9 ; 1998 c 386 art 2 s 14 ; 1998 c 397 art 11 s 3 ; 1998 c 398 art 5 s 55 ; 1999 c 86 art 1 s 10 ; 1999 c 214 art 2 s 1 ; 1999 c 250 art 1 s 61 ; 2001 c 162 s 5 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 41 ,42; 2005 c 156 art 5 s 23 ; 2007 c 100 s 2 -4; 2009 c 101 art 2 s 109
 
 ## 16E.19 ADMINISTRATION OF STATE COMPUTER FACILITIES.
 
@@ -619,3 +659,49 @@ Upon agreement of the participating agency, the Office of Enterprise Technology 
 ### History:
 
 2006 c 282 art 14 s 9
+
+## 16E.22 STATEWIDE ELECTRONIC LICENSING SYSTEM.
+
+### Subdivision 1. Account established; appropriation.
+
+The statewide electronic licensing account is created in the special revenue fund. Receipts and transfers credited to the account are appropriated to the state chief information officer for completion of the Minnesota electronic licensing system, for transferring licensing agencies to the system, and for operation and maintenance of the system during the completion and transfer period.
+
+### Subd. 2. Requirements.
+
+The transfer of an existing electronic licensing system to the Minnesota electronic licensing system may not reduce the critical functionality provided by the existing system.
+
+### Subd. 3. Temporary licensing surcharge.
+
+(a) Except as provided in this subdivision, executive branch state agencies shall collect a temporary surcharge of ten percent of the licensing fee, but no less than $5 and no more than $150 on each business, commercial, professional, or occupational license that:
+
+(1) requires a fee; and
+
+(2) will be transferred to the Minnesota electronic licensing system, as determined by the state chief information officer.
+
+The surcharge applies to initial license applications and license renewals. Each agency that issues a license subject to this subdivision shall collect the surcharge for the license for up to six years between July 1, 2009, and June 30, 2015, as directed by the state chief information officer. Receipts from the surcharge shall be deposited in the statewide licensing account established in subdivision 1.
+
+(b) An agency may transfer an amount equivalent to the surcharge imposed under this section from existing license accounts to the statewide electronic licensing system account in lieu of collecting the surcharge required under this section. If a transfer is made under this subdivision or under section 45.24 , the temporary surcharge required under paragraph (a) does not apply to the relevant license. Transfers received under this paragraph shall be deposited in the statewide licensing account established in subdivision 1.
+
+(c) In lieu of collecting the surcharge imposed in paragraph (a), during each fiscal year beginning July 1, 2009, and ending June 30, 2015, one or more health-related boards established in chapter 214 may transfer funds from the health occupations licensing account in the state government special revenue fund to the statewide electronic licensing system account to meet the requirements under paragraph (b). If the commissioner of management and budget determines that the balance of the health occupations licensing account established in section 214.06, subdivision 1a , is insufficient to make transfers under paragraph (b), then the temporary surcharge required under paragraph (a) must be applied to the relevant licenses.
+
+(d) Department of Commerce licensees who are paying for an existing electronic licensing database system under section 45.24 must not be required to pay the surcharge under this section.
+
+### Subd. 4. Contract authority.
+
+The state chief information officer may enter into a risk-share or phased agreement with a vendor to complete the Minnesota electronic licensing system and to transfer licensing agencies to the system, provided that the payment for the vendor's services under the agreement is limited to the revenue from the surcharge enacted under subdivision 3, after payment of state operating and maintenance costs. The agreement must clearly indicate that the state chief information officer may only expend amounts actually collected from the surcharge, after state operations and maintenance costs have been paid, in payment for the vendor's services and that the vendor assumes this risk when performing work under the contract. This section does not require the state chief information officer to pay the vendor the entire amount of the surcharge revenue that remains after payment of state operations and maintenance costs. Before entering into a contract under this subdivision, the state chief information officer must consult with the commissioner of management and budget regarding the implementation of the surcharge and the terms of the contract.
+
+### Subd. 5. Unused funds.
+
+Money remaining in the statewide electronic licensing account after payment of all costs of completing the Minnesota electronic licensing system, transferring licensing agencies to the system, and operating and maintaining the system during the completion and transfer period is appropriated to the state chief information officer for the costs of operating and maintaining the Minnesota electronic licensing system after the system has been completed.
+
+### Subd. 6. Priority.
+
+To the extent possible, in completing the Minnesota electronic licensing system, the state chief information officer must give priority to licenses that are not issued electronically. Licenses regulated by a health board under chapter 214 must not be transferred to the Minnesota electronic licensing system before July 1, 2011.
+
+### Subd. 7. Expiration.
+
+This section expires on June 30, 2017.
+
+### History:
+
+2009 c 101 art 2 s 59 ,109
