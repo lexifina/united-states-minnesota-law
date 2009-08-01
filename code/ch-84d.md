@@ -592,7 +592,7 @@ The invasive species account is created in the state treasury in the natural res
 
 ### Subd. 2. Receipts.
 
-Money received from surcharges on watercraft licenses under section 86B.415, subdivision 7 , and civil penalties under section 84D.13 shall be deposited in the invasive species account. Each year, the commissioner of finance shall transfer from the game and fish fund to the invasive species account, the annual surcharge collected on nonresident fishing licenses under section 97A.475, subdivision 7 , paragraph (b).
+Money received from surcharges on watercraft licenses under section 86B.415, subdivision 7 , and civil penalties under section 84D.13 shall be deposited in the invasive species account. Each year, the commissioner of management and budget shall transfer from the game and fish fund to the invasive species account, the annual surcharge collected on nonresident fishing licenses under section 97A.475, subdivision 7 , paragraph (b). In fiscal years 2010 and 2011, the commissioner of management and budget shall transfer $725,000 from the water recreation account under section 86B.706 to the invasive species account.
 
 ### Subd. 3. Use of money in account.
 
@@ -600,4 +600,4 @@ Money credited to the invasive species account in subdivision 2 shall be used fo
 
 ### History:
 
-2007 c 57 art 1 s 38
+2007 c 57 art 1 s 38 ; 2009 c 37 art 1 s 19 ; 2009 c 101 art 2 s 109
