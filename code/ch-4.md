@@ -158,11 +158,11 @@ The governor may delegate to the lieutenant governor such powers, duties, respon
 
 ## 4.045 CHILDREN'S CABINET.
 
-The Children's Cabinet shall consist of the commissioners of education, human services, employment and economic development, public safety, corrections, finance, health, administration, Housing Finance Agency, and transportation, and the director of the Office of Strategic and Long-Range Planning. The governor shall designate one member to serve as cabinet chair. The chair is responsible for ensuring that the duties of the Children's Cabinet are performed.
+The Children's Cabinet shall consist of the commissioners of education, human services, employment and economic development, public safety, corrections, management and budget, health, administration, Housing Finance Agency, and transportation, and the director of the Office of Strategic and Long-Range Planning. The governor shall designate one member to serve as cabinet chair. The chair is responsible for ensuring that the duties of the Children's Cabinet are performed.
 
 ### History:
 
-1993 c 224 art 4 s 6 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 2003 c 130 s 12 ; 2004 c 206 s 52
+1993 c 224 art 4 s 6 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 2003 c 130 s 12 ; 2004 c 206 s 52 ; 2009 c 101 art 2 s 109
 
 4.05 [Repealed, 1961 c 561 s 17 ]
 
@@ -438,11 +438,11 @@ Provided, however, that the state of Minnesota is not and shall not be held liab
 
 ## 4.46 WASHINGTON OFFICE.
 
-The governor may appoint employees for the Washington, D.C., office of the state of Minnesota and may prescribe their duties. In the operation of the office, the governor may expend money appropriated by the legislature for promotional purposes in the same manner as private persons, firms, corporations, and associations expend money for promotional purposes. Promotional expenditures for food, lodging, or travel are not governed by the travel rules of the commissioner of finance.
+The governor may appoint employees for the Washington, D.C., office of the state of Minnesota and may prescribe their duties. In the operation of the office, the governor may expend money appropriated by the legislature for promotional purposes in the same manner as private persons, firms, corporations, and associations expend money for promotional purposes. Promotional expenditures for food, lodging, or travel are not governed by the travel rules of the commissioner of management and budget.
 
 ### History:
 
-1991 c 345 art 2 s 7 ; 2008 c 204 s 42
+1991 c 345 art 2 s 7 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 4.47 REPORT ON COMPULSIVE GAMBLING.
 
@@ -480,10 +480,10 @@ This section applies after a state general election in which a person who is not
 
 ## 4.60 POET LAUREATE.
 
-(a) The position of poet laureate of the state of Minnesota is established. The Minnesota Humanities Commission must solicit nominations for the poet laureate appointment and must make recommendations to the governor. After receiving recommendations from the Minnesota Humanities Commission, the governor shall appoint a state poet laureate and conduct appropriate ceremonies to honor the person appointed. The person appointed as poet laureate continues to serve in this position until the governor appoints another person.
+(a) The position of poet laureate of the state of Minnesota is established. The Minnesota Humanities Center must solicit nominations for the poet laureate appointment and must make recommendations to the governor. After receiving recommendations from the Minnesota Humanities Center, the governor shall appoint a state poet laureate and conduct appropriate ceremonies to honor the person appointed. The person appointed as poet laureate continues to serve in this position until the governor appoints another person.
 
 (b) State agencies and officers are encouraged to use the services of the poet laureate for appropriate ceremonies and celebrations.
 
 ### History:
 
-2007 c 148 art 2 s 4
+2007 c 148 art 2 s 4 ; 2009 c 78 art 9 s 8
