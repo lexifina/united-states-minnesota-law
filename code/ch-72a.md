@@ -92,6 +92,8 @@ REGULATION OF TRADE PRACTICES
 
 72A.202 | [Repealed, 2002 c 283 s 3 ]
 
+72A.204 | PROHIBITED USES OF SENIOR-SPECIFIC CERTIFICATIONS AND PROFESSIONAL DESIGNATIONS.
+
 72A.205 | [Repealed, 1996 c 446 art 1 s 72 ; 1998 c 339 s 72 ]
 
 72A.206 | [Repealed, 1992 c 540 art 2 s 22 ]
@@ -718,19 +720,11 @@ Nothing in subdivision 8, 9, or 10, or in section 72A.12, subdivisions 3 and 4 ,
 
 (3) readjustment of the rate of premium for a group insurance policy based on the loss or expense experienced thereunder, at the end of the first or any subsequent policy year of insurance thereunder, which may be made retroactive only for such policy year;
 
-(4) in the case of an individual or group health insurance policy, the payment of differing amounts of reimbursement to insureds who elect to receive health care goods or services from providers designated by the insurer, provided that each insurer shall on or before August 1 of each year file with the commissioner summary data regarding the financial reimbursement offered to providers so designated.
+(4) in the case of an individual or group health insurance policy, the payment of differing amounts of reimbursement to insureds who elect to receive health care goods or services from providers designated by the insurer; and
 
-Any insurer which proposes to offer an arrangement authorized under this clause shall disclose prior to its initial offering and on or before August 1 of each year thereafter as a supplement to its annual statement submitted to the commissioner pursuant to section 60A.13, subdivision 1 , the following information:
+(5) in the case of an individual or group health insurance policy, offering incentives to individuals for taking part in preventive health care services, medical management incentive programs, or activities designed to improve the health of the individual.
 
-(a) the name which the arrangement intends to use and its business address;
-
-(b) the name, address, and nature of any separate organization which administers the arrangement on the behalf of the insurers; and
-
-(c) the names and addresses of all providers designated by the insurer under this clause and the terms of the agreements with designated health care providers.
-
-The commissioner shall maintain a record of arrangements proposed under this clause, including a record of any complaints submitted relative to the arrangements.
-
-If the commissioner requests copies of contracts with a provider under this clause and the provider requests a determination, all information contained in the contracts that the commissioner determines may place the provider or health care plan at a competitive disadvantage is nonpublic data.
+If the commissioner requests copies of contracts with a provider under clause (4) and the provider requests a determination, all information contained in the contracts that the commissioner determines may place the provider or health care plan at a competitive disadvantage is nonpublic data.
 
 ### Subd. 16. Discrimination based on sex or marital status.
 
@@ -828,7 +822,7 @@ No statement of a minor or information obtained by an insurer or a representativ
 
 ### Subd. 26. Loss experience.
 
-An insurer shall without cost to the insured provide an insured with the loss or claims experience of that insured for the current policy period and for the two policy periods preceding the current one for which the insurer has provided coverage, within 30 days of a request for the information by the policyholder. Claims experience data must be provided to the insured in accordance with state and federal requirements regarding the confidentiality of medical data. The insurer shall not be responsible for providing information without cost more often than once in a 12-month period. The insurer is not required to provide the information if the policy covers the employee of more than one employer and the information is not maintained separately for each employer and not all employers request the data.
+An insurer shall without cost to the insured provide an insured with the loss or claims experience of that insured for the current policy period and for the two policy periods preceding the current one for which the insurer has provided coverage, within 30 days of a request for the information by the policyholder. Whenever reporting loss experience data, actual claims paid on behalf of the insured must be reported separately from claims incurred but not paid, pooling charges for catastrophic claim protection, and any other administrative fees or charges that may be charged as an incurred claim expense. Claims experience data must be provided to the insured in accordance with state and federal requirements regarding the confidentiality of medical data. The insurer shall not be responsible for providing information without cost more often than once in a 12-month period. The insurer is not required to provide the information if the policy covers the employee of more than one employer and the information is not maintained separately for each employer and not all employers request the data.
 
 An insurer, health maintenance organization, or a third-party administrator may not request more than three years of loss or claims experience as a condition of submitting an application or providing coverage.
 
@@ -978,7 +972,9 @@ For purposes of this subdivision, "health care provider" and "provider" have the
 
 ### History:
 
-1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4
+1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41
+
+NOTE: The amendment to subdivision 26, by Laws 2009, chapter 178, article 1, section 41, is effective for policy renewal proposals delivered on or after August 1, 2010. Laws 2009, chapter 178, article 1, section 41, the effective date.
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
@@ -1276,11 +1272,77 @@ If a judgment is entered against an insured, the principal amount of which is wi
 
 (d) No insurer or community integrated service network that has entered into an agreement with a health care provider that involves discounted fees, prices, or other charges shall disclose the discounts to another entity, with the knowledge or expectation that the disclosure will result in claims for discounts prohibited under paragraphs (a) and (b).
 
+### Subd. 14. Uniform electronic transaction standards.
+
+Claims for medical expenses under a property and casualty insurance policy subject to the uniform electronic transaction standards required by section 62J.536 shall be submitted to an insurer by a health care provider subject to that section pursuant to the uniform electronic transaction standards and rules promulgated under that section. The exchange of information related to such claims pursuant to the electronic transaction standards by an insurer shall not be the sole basis for a finding that the insurer is not in compliance with the requirements of this section, section 72A.20 , and any rules promulgated under these sections.
+
 ### History:
 
-1984 c 555 s 3 ; 1987 c 64 s 1 ; 1989 c 193 s 1 ; 1989 c 260 s 21 -23; 1991 c 115 s 1 ,2; 1991 c 131 s 2 ; 1991 c 207 s 7 ; 1992 c 413 s 1 ; 1992 c 524 s 2 ; 1992 c 564 art 1 s 47 ; art 3 s 27; 1994 c 485 s 56 ,65; 1995 c 234 art 7 s 27 ; 1997 c 77 s 4 ; 1997 c 225 art 2 s 62 ; 1999 c 239 s 41 ; 2000 c 342 s 1 ; 2001 c 117 art 2 s 17 ; 2002 c 283 s 1 ; 2005 c 77 s 5 ; 2005 c 140 s 1 ; 2006 c 255 s 60 ; 2008 c 305 s 10
+1984 c 555 s 3 ; 1987 c 64 s 1 ; 1989 c 193 s 1 ; 1989 c 260 s 21 -23; 1991 c 115 s 1 ,2; 1991 c 131 s 2 ; 1991 c 207 s 7 ; 1992 c 413 s 1 ; 1992 c 524 s 2 ; 1992 c 564 art 1 s 47 ; art 3 s 27; 1994 c 485 s 56 ,65; 1995 c 234 art 7 s 27 ; 1997 c 77 s 4 ; 1997 c 225 art 2 s 62 ; 1999 c 239 s 41 ; 2000 c 342 s 1 ; 2001 c 117 art 2 s 17 ; 2002 c 283 s 1 ; 2005 c 77 s 5 ; 2005 c 140 s 1 ; 2006 c 255 s 60 ; 2008 c 305 s 10 ; 2009 c 178 art 1 s 42
 
 72A.202 [Repealed, 2002 c 283 s 3 ]
+
+## 72A.204 PROHIBITED USES OF SENIOR-SPECIFIC CERTIFICATIONS AND PROFESSIONAL DESIGNATIONS.
+
+### Subdivision 1. Purpose and scope.
+
+The purpose of this section is to set forth standards to protect consumers from misleading and fraudulent marketing practices with respect to the use of senior-specific certifications and professional designations in:
+
+(1) the solicitation, sale, or purchase of a life insurance or annuity product; or
+
+(2) the provision of advice in connection with the solicitation, sale, or purchase of a life insurance or annuity product.
+
+### Subd. 2. Insurance producer.
+
+For purposes of this section, "insurance producer" means a person required to be licensed under the laws of this state to sell, solicit, or negotiate insurance, including annuities.
+
+### Subd. 3. Prohibited uses of senior-specific certifications and professional designations.
+
+(a) It is an unfair and deceptive act or practice in the business of insurance for an insurance producer to use a senior-specific certification or professional designation that indicates or implies in such a way as to mislead a client or prospective client that the insurance producer has special certification or training in advising or servicing seniors in connection with the solicitation, sale, or purchase of a life insurance or annuity product or in the provision of advice as to the value of or the advisability of purchasing or selling a life insurance or annuity product, either directly or indirectly, including the provision of advice through publications or writings or by issuing or promulgating analyses or reports related to a life insurance or annuity product.
+
+(b) The prohibited use of senior-specific certifications or professional designations includes, but is not limited to, the following:
+
+(1) use of a certification or professional designation by an insurance producer who has not actually earned or is otherwise ineligible to use such certification or designation;
+
+(2) use of a nonexistent or self-conferred certification or professional designation;
+
+(3) use of a certification or professional designation that indicates or implies a level of occupational qualifications obtained through education, training, or experience that the insurance producer using the certification or designation does not have; and
+
+(4) use of a certification or professional designation that was obtained from a certifying or designating organization that:
+
+(i) is primarily engaged in the business of instruction in sales or marketing;
+
+(ii) does not have reasonable standards or procedures for ensuring the competency of its certificants or designees;
+
+(iii) does not have reasonable standards or procedures for monitoring and disciplining its certificants or designees for improper or unethical conduct; or
+
+(iv) does not have reasonable continuing education requirements for its certificants or designees in order to maintain the certificate or designation.
+
+(c) There is a rebuttable presumption that a certifying or designating organization is not disqualified solely for the purposes of paragraph (b), clause (4), when the certification or designation issued from the organization does not primarily apply to sales or marketing and when the organization or the certification or designation in question has been accredited by:
+
+(1) the American National Standards Institute (ANSI);
+
+(2) the National Commission for Certifying Agencies; or
+
+(3) any organization that is on the United States Department of Education list entitled "Accrediting Agencies Recognized for Title IV Purposes."
+
+(d) In determining whether a combination of words or an acronym standing for a combination of words constitutes a certification or professional designation indicating or implying that a person has special certification or training in advising or servicing seniors, factors to be considered must include:
+
+(1) use of one or more words such as "senior," "retirement," "elder," or like words combined with one or more words such as "certified," "registered," "chartered," "adviser," "specialist," "consultant," "planner," or like words, in the name of the certification or professional designation; and
+
+(2) the manner in which those words are combined.
+
+(e) For purposes of this section, a job title within an organization that is licensed or registered by a state or federal financial services regulatory agency is not a certification or professional designation, unless it is used in a manner that would confuse or mislead a reasonable consumer, when the job title:
+
+(1) indicates seniority or standing within the organization; or
+
+(2) specifies an individual's area of specialization within the organization.
+
+(f) For purposes of paragraph (e), "financial services regulatory agency" includes, but is not limited to, an agency that regulates insurers, insurance producers, broker-dealers, investment advisers, or investment companies as defined under the Investment Company Act of 1940.
+
+### History:
+
+2009 c 178 art 1 s 43
 
 72A.205 [Repealed, 1996 c 446 art 1 s 72 ; 1998 c 339 s 72 ]
 
