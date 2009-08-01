@@ -72,7 +72,7 @@ POLICIES, RATES, AND COVERAGES
 
 62A.135 | FIXED INDEMNITY POLICIES; MINIMUM LOSS RATIOS.
 
-62A.136 | DENTAL AND VISION PLAN COVERAGE.
+62A.136 | HEARING, DENTAL, AND VISION PLAN COVERAGE.
 
 62A.14 | DISABLED CHILDREN.
 
@@ -171,6 +171,12 @@ MEDICARE SUPPLEMENT INSURANCE
 62A.3161 | MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT COVERAGE.
 
 62A.3162 | MEDICARE SUPPLEMENT PLAN WITH 75 PERCENT COVERAGE.
+
+62A.3163 | MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT PART A DEDUCTIBLE COVERAGE.
+
+62A.3164 | MEDICARE SUPPLEMENT PLAN WITH $20 AND $50 CO-PAYMENT MEDICARE PART B COVERAGE.
+
+62A.3165 | MEDICARE SUPPLEMENT PLAN WITH HIGH DEDUCTIBLE COVERAGE.
 
 62A.317 | STANDARDS FOR CLAIMS PAYMENT.
 
@@ -364,7 +370,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 (5) credit accident and health insurance as defined in section 62B.02 ;
 
-(6) designed solely to provide dental or vision care;
+(6) designed solely to provide hearing, dental, or vision care;
 
 (7) blanket accident and sickness insurance as defined in section 62A.11 ;
 
@@ -380,7 +386,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### History:
 
-1992 c 549 art 3 s 2 ; 1993 c 247 art 3 s 4 ; 1994 c 625 art 10 s 3 ; 1997 c 71 art 2 s 3 ; 2005 c 17 art 1 s 14
+1992 c 549 art 3 s 2 ; 1993 c 247 art 3 s 4 ; 1994 c 625 art 10 s 3 ; 1997 c 71 art 2 s 3 ; 2005 c 17 art 1 s 14 ; 2009 c 178 art 1 s 20
 
 ## 62A.02 POLICY FORMS.
 
@@ -1204,13 +1210,13 @@ For purposes of this section, fixed indemnity policies issued without the use of
 
 1991 c 325 art 21 s 5 ; 1995 c 258 s 24 ; 1996 c 446 art 1 s 26 ; 1999 c 177 s 38
 
-## 62A.136 DENTAL AND VISION PLAN COVERAGE.
+## 62A.136 HEARING, DENTAL, AND VISION PLAN COVERAGE.
 
-The following provisions do not apply to health plans as defined in section 62A.011, subdivision 3 , clause (6), providing dental or vision coverage only: sections 62A.041 ; 62A.0411 ; 62A.047 ; 62A.149 ; 62A.151 ; 62A.152 ; 62A.154 ; 62A.155 ; 62A.17, subdivision 6 ; 62A.21, subdivision 2b ; 62A.26 ; 62A.28 ; 62A.285 ; 62A.30 ; 62A.304 ; 62A.3093 ; and 62E.16 .
+The following provisions do not apply to health plans as defined in section 62A.011, subdivision 3 , clause (6), providing hearing, dental, or vision coverage only: sections 62A.041 ; 62A.0411 ; 62A.047 ; 62A.149 ; 62A.151 ; 62A.152 ; 62A.154 ; 62A.155 ; 62A.17, subdivision 6 ; 62A.21, subdivision 2b ; 62A.26 ; 62A.28 ; 62A.285 ; 62A.30 ; 62A.304 ; 62A.3093 ; and 62E.16 .
 
 ### History:
 
-1994 c 485 s 28 ; 1995 c 258 s 25 ; 2000 c 483 s 11 ; 2005 c 132 s 9
+1994 c 485 s 28 ; 1995 c 258 s 25 ; 2000 c 483 s 11 ; 2005 c 132 s 9 ; 2009 c 178 art 1 s 21
 
 ## 62A.14 DISABLED CHILDREN.
 
@@ -1338,15 +1344,27 @@ All benefits provided by a policy or contract referred to in subdivision 1, rela
 
 This subdivision is intended to provide payment of benefits for treatment and services by an advanced practice registered nurse as defined in this subdivision and is not intended to add to the benefits provided for in these policies or contracts.
 
+### Subd. 3b. Acupuncture services.
+
+(a) This subdivision, subdivision 4, and section 62D.107 may be cited as the Equal Access to Acupuncture Act and as a memorial to Edith R. Davis, Minnesota's pioneer acupuncturist.
+
+(b) All benefits provided by a policy or contract referred to in subdivision 1 relating to expenses for acupuncture services that are provided by a physician must also include acupuncture treatment and services of a licensed acupuncture practitioner to the extent that the acupuncture services and treatment are within the scope of acupuncture practitioner licensure.
+
+This subdivision is intended to provide equal access to benefits for insureds and subscribers who choose to directly obtain treatment for illness or injury from a licensed acupuncture practitioner, as long as the treatment falls within the scope of practice of the licensed acupuncture practitioner.
+
+This subdivision is not intended to change or add to the benefits provided for in these policies or contracts.
+
 ### Subd. 4. Denial of benefits.
 
-(a) No carrier referred to in subdivision 1 may, in the payment of claims to employees in this state, deny benefits payable for services covered by the policy or contract if the services are lawfully performed by a licensed chiropractor, licensed optometrist, or a registered nurse meeting the requirements of subdivision 3a.
+(a) No carrier referred to in subdivision 1 may, in the payment of claims to employees in this state, deny benefits payable for services covered by the policy or contract if the services are lawfully performed by a licensed chiropractor, licensed optometrist, a registered nurse meeting the requirements of subdivision 3a, or a licensed acupuncture practitioner.
 
 (b) When carriers referred to in subdivision 1 make claim determinations concerning the appropriateness, quality, or utilization of chiropractic health care for Minnesotans, any of these determinations that are made by health care professionals must be made by, or under the direction of, or subject to the review of licensed doctors of chiropractic.
 
+(c) When a carrier referred to in subdivision 1 makes a denial of payment claim determination concerning the appropriateness, quality, or utilization of acupuncture services for individuals in this state performed by a licensed acupuncture practitioner, a denial of payment claim determination that is made by a health professional must be made by, under the direction of, or subject to the review of a licensed acupuncture practitioner.
+
 ### History:
 
-1973 c 252 s 1 ; 1976 c 192 s 1 ,2; 1976 c 242 s 1 ; 1983 c 221 s 2 ; 1988 c 441 s 1 ; 1988 c 642 s 2 -4; 1989 c 330 s 13 ,14; 1999 c 172 s 1 ,18
+1973 c 252 s 1 ; 1976 c 192 s 1 ,2; 1976 c 242 s 1 ; 1983 c 221 s 2 ; 1988 c 441 s 1 ; 1988 c 642 s 2 -4; 1989 c 330 s 13 ,14; 1999 c 172 s 1 ,18; 2009 c 45 s 1 ,2
 
 ## 62A.151 HEALTH INSURANCE BENEFITS FOR EMOTIONALLY DISABLED CHILDREN.
 
@@ -1476,6 +1494,30 @@ Notice must be in writing and sent by first class mail to the employee's last kn
 
 A notice in substantially the following form shall be sufficient: "As a terminated or laid off employee, the law authorizes you to maintain your group medical insurance for a period of up to 18 months. To do so you must notify your former employer within 60 days of your receipt of this notice that you intend to retain this coverage and must make a monthly payment of $.......... to ........... at .......... by the ............... of each month."
 
+### Subd. 5a. Limited extension of continuation election period.
+
+(a) An individual who did not have an election of continuation coverage under subdivision 1 in effect on February 17, 2009, but who would be an assistance eligible individual as defined in section 3001(a)(3) of the American Recovery and Reinvestment Act of 2009, if such an election were in effect, may elect the continuation coverage during the period beginning February 17, 2009, and ending 60 days after the date on which a notification which meets the notice requirements of the American Recovery and Reinvestment Act is provided to the individual.
+
+(b) Any continuation coverage elected during the extended election period in paragraph (a) shall:
+
+(1) commence with the first period of coverage beginning on or after February 17, 2009; and
+
+(2) not extend beyond 18 months from the earliest date continuation could have been effective if the coverage had been elected when the individual was initially eligible for continuation coverage under this section.
+
+(c) With respect to an assistance eligible individual who elects continuation coverage under paragraph (a), the period:
+
+(1) beginning on the date of the qualifying event; and
+
+(2) ending with the beginning of the period described in paragraph (b), clause (1), shall be disregarded for purposes of determining the 63-day periods referred to in section 701(c)(2) of the Employee Retirement Income Security Act of 1974, section 9801(c)(2) of the Internal Revenue Code of 1986, and section 2701(c)(2) of the Public Health Service Act.
+
+### Subd. 5b. Notices required by the American Recovery and Reinvestment Act of 2009 (ARRA).
+
+(a) An employer that maintains a group health plan that is not described in Internal Revenue Code, section 6432(b)(1) or (2), as added by section 3001(a)(12)(A) of the American Recovery and Reinvestment Act of 2009 (ARRA), must notify the health carrier of the termination of, or the layoff from, employment of a covered employee, and the name and last known address of the employee, within the later of ten days after the termination or layoff event, or June 8, 2009.
+
+(b) The health carrier for a group health plan that is not described in Internal Revenue Code, section 6432(b)(1) or (2), as added by section 3001(a)(12)(A) of the ARRA, must provide the notice of extended election rights which is required by subdivision 5a, paragraph (a), as well as any other notice that is required by the ARRA regarding the availability of premium reduction rights, to the individual within 30 days after the employer notifies the health carrier as required by paragraph (a).
+
+(c) The notice responsibilities set forth in this subdivision end when the premium reduction provisions under ARRA expire.
+
 ### Subd. 6. Conversion to individual policy.
 
 A group insurance policy that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a covered employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided by subdivision 2 to obtain from the insurer offering the group policy or group subscriber contract, at the employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual policy of insurance or an individual subscriber contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, and a number one qualified plan as provided by section 62E.06, subdivisions 1 to 3 , provided application is made to the insurer within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate premium. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. A health maintenance contract issued by a health maintenance organization that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a former employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided in subdivision 2 to obtain from the health maintenance organization, at the former employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual health maintenance contract. Effective January 1, 1985, enrollees who have become nonresidents of the health maintenance organization's service area shall be given the option, to be arranged by the health maintenance organization, of a number three qualified plan, a number two qualified plan, or a number one qualified plan as provided by section 62E.06, subdivisions 1 to 3 . This option shall be made available at the enrollee's expense, without further evidence of insurability and without interruption of coverage.
@@ -1486,7 +1528,9 @@ The individual policy or contract shall be renewable at the option of the indivi
 
 ### History:
 
-1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9
+1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22
+
+NOTE: Subdivision 5a, as added by Laws 2009, chapter 33, section 1, expires June 30, 2010. Laws 2009, chapter 33, section 1, the effective date.
 
 ## 62A.18 PROHIBITION AGAINST DISABILITY OFFSETS.
 
@@ -2094,7 +2138,7 @@ The definitions provided in this section apply to sections 62A.3099 to 62A.44.
 
 ### Subd. 18. Medicare supplement policy or certificate.
 
-"Medicare supplement policy or certificate" means a group or individual policy of accident and sickness insurance or a subscriber contract of hospital and medical service associations or health maintenance organizations, other than those policies or certificates covered by section 1833 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., or an issued policy under a demonstration project specified under amendments to the federal Social Security Act, which is advertised, marketed, or designed primarily as a supplement to reimbursements under Medicare for the hospital, medical, or surgical expenses of persons eligible for Medicare. "Medicare supplement policy" does not include Medicare Advantage plans established under Medicare Part C, outpatient prescription drug plans established under Medicare Part D, or any health care prepayment plan that provides benefits under an agreement under section 1833(a)(1)(A) of the Social Security Act.
+"Medicare supplement policy or certificate" means a group or individual policy of accident and sickness insurance or a subscriber contract of hospital and medical service associations or health maintenance organizations, other than those policies or certificates covered by section 1833 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., or an issued policy under a demonstration project specified under amendments to the federal Social Security Act, which is advertised, marketed, or designed primarily as a supplement to reimbursements under Medicare for the hospital, medical, or surgical expenses of persons eligible for Medicare or as a supplement to Medicare Advantage plans established under Medicare Part C. "Medicare supplement policy" does not include Medicare Advantage plans established under Medicare Part C, outpatient prescription drug plans established under Medicare Part D, or any health care prepayment plan that provides benefits under an agreement under section 1833(a)(1)(A) of the Social Security Act.
 
 ### Subd. 19. Outpatient prescription drug.
 
@@ -2122,13 +2166,13 @@ The definition may be further modified to exclude sicknesses or diseases for whi
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23
 
 ## 62A.31 MEDICARE SUPPLEMENT BENEFITS; MINIMUM STANDARDS.
 
 ### Subdivision 1. Policy requirements.
 
-No individual or group policy, certificate, subscriber contract issued by a health service plan corporation regulated under chapter 62C, or other evidence of accident and health insurance the effect or purpose of which is to supplement Medicare coverage issued or delivered in this state or offered to a resident of this state shall be sold or issued to an individual covered by Medicare unless the requirements in subdivisions 1a to 1u are met.
+No individual or group policy, certificate, subscriber contract issued by a health service plan corporation regulated under chapter 62C, or other evidence of accident and health insurance the effect or purpose of which is to supplement Medicare coverage, including to supplement coverage under Medicare Advantage plans established under Medicare Part C, issued or delivered in this state or offered to a resident of this state shall be sold or issued to an individual covered by Medicare unless the requirements in subdivisions 1a to 1u are met.
 
 ### Subd. 1a. Minimum coverage.
 
@@ -2426,9 +2470,75 @@ An association may apply to the commissioner for a waiver of the 30-day waiting 
 
 If Congress enacts legislation creating a prescription drug benefit in the Medicare program, nothing in this section or any other section shall prohibit an issuer of a Medicare supplement policy from offering this prescription drug benefit consistent with the applicable federal law or regulations.
 
+### Subd. 8. Prohibition against use of genetic information and requests for genetic information.
+
+This subdivision applies to all policies with policy years beginning on or after May 21, 2009.
+
+(a) An issuer of a Medicare supplement policy or certificate:
+
+(1) shall not deny or condition the issuance or effectiveness of the policy or certificate, including the imposition of any exclusion of benefits under the policy based on a preexisting condition, on the basis of the genetic information with respect to such individual; and
+
+(2) shall not discriminate in the pricing of the policy or certificate, including the adjustment of premium rates, of an individual on the basis of the genetic information with respect to such individual.
+
+(b) Nothing in paragraph (a) shall be construed to limit the ability of an issuer, to the extent otherwise permitted by law, from:
+
+(1) denying or conditioning the issuance or effectiveness of the policy or certificate or increasing the premium for a group based on the manifestation of a disease or disorder of an insured or applicant; or
+
+(2) increasing the premium for any policy issued to an individual based on the manifestation of a disease or disorder of an individual who is covered under the policy. In such case, the manifestation of a disease or disorder in one individual cannot also be used as genetic information about other group members and to further increase the premium for the group.
+
+(c) An issuer of a Medicare supplement policy or certificate shall not request or require an individual or a family member of such individual to undergo a genetic test.
+
+(d) Paragraph (c) shall not be construed to preclude an issuer of a Medicare supplement policy or certificate from obtaining and using the results of a genetic test in making a determination regarding payment, as defined for the purposes of applying the regulations promulgated under Part C of title XI and section 264 of the Health Insurance Portability and Accountability Act of 1996 as they may be revised from time to time, and consistent with paragraph (a).
+
+(e) For purposes of carrying out paragraph (d), an issuer of a Medicare supplement policy or certificate may request only the minimum amount of information necessary to accomplish the intended purpose.
+
+(f) Notwithstanding paragraph (c), an issuer of a Medicare supplement policy may request, but not require, that an individual or a family member of such individual undergo a genetic test if each of the following conditions are met:
+
+(1) the request is made pursuant to research that complies with Code of Federal Regulations, title 45, part 46, or equivalent federal regulations, and any applicable state or local law or regulations for the protection of human subjects in research;
+
+(2) the issuer clearly indicates to each individual, or in the case of a minor child, to the legal guardian of such child, to whom the request is made that:
+
+(i) compliance with the request is voluntary; and
+
+(ii) noncompliance will have no effect on enrollment status or premium or contribution amounts;
+
+(3) no genetic information collected or acquired under this paragraph shall be used for underwriting, determination of eligibility to enroll or maintain enrollment status, premium rates, or the issuance, renewal, or replacement of a policy or certificate;
+
+(4) the issuer notifies the secretary in writing that the issuer is conducting activities pursuant to the exception provided for under this paragraph, including a description of the activities conducted; and
+
+(5) the issuer complies with such other conditions as the secretary may by regulation require for activities under this paragraph.
+
+(g) An issuer of a Medicare supplement policy or certificate shall not request, require, or purchase genetic information for underwriting purposes.
+
+(h) An issuer of a Medicare supplement policy or certificate shall not request, require, or purchase genetic information with respect to any individual prior to such individual's enrollment under the policy in connection with such enrollment.
+
+(i) An issuer of a Medicare supplement policy or certificate that obtains genetic information incidental to the requesting, requiring, or purchasing of other information concerning any individual, such request, requirement, or purchase shall not be considered a violation of paragraph (h) if such request, requirement, or purchase is not in violation of paragraph (g).
+
+(j) For purposes of this subdivision only:
+
+(1) "family member" means, with respect to an individual, any other individual who is a first-degree, second-degree, third-degree, or fourth-degree relative of such individual;
+
+(2) "genetic information" means, with respect to any individual, information about such individual's genetic tests, the genetic test of family members of such individual, and the manifestation of a disease or disorder in family members of such individual. Such terms include, with respect to any individual, any request for, or receipt of, genetic services, or participation in clinical research that includes genetic services, by such individual or any family member of such individual. Any reference to genetic information concerning an individual or family member of an individual who is a pregnant woman, includes genetic information of any fetus carried by such pregnant woman, or with respect to an individual or family member utilizing reproductive technology, includes genetic information of any embryo legally held by an individual or family member. The term genetic information does not include information about the sex or age of any individual;
+
+(3) "genetic services" means a genetic test or genetic counseling, including obtaining, interpreting, or assessing genetic information or genetic education;
+
+(4) "genetic test" means an analysis of human DNA, RNA, chromosomes, proteins, or metabolites, that detect genotypes, mutations, or chromosomal changes. The term genetic test does not mean an analysis of proteins or metabolites that does not detect genotypes, mutations, or chromosomal changes; or an analysis of proteins or metabolites that is directly related to a manifested disease, disorder, or pathological condition that could reasonably be detected by a health care professional with appropriate training and expertise in the field of medicine involved;
+
+(5) "issuer of a Medicare supplement policy or certificate" includes a third-party administrator or other person acting for or on behalf of such issuer; and
+
+(6) "underwriting purposes" means:
+
+(i) rules for, or determination of, eligibility including enrollment and continued eligibility, for benefits under the policy;
+
+(ii) the computation of premium or contribution amounts under the policy;
+
+(iii) the application of any preexisting condition exclusion under the policy; and
+
+(iv) other activities related to the creation, renewal, or replacement of a contract of health insurance or health benefits.
+
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25
 
 ## 62A.315 EXTENDED BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -2454,51 +2564,15 @@ The extended basic Medicare supplement plan must have a level of coverage so tha
 
 Reimbursement shall be for the actual charges up to 100 percent of the Medicare-approved amount for each service as if Medicare were to cover the service as identified in American Medical Association current procedural terminology (AMA CPT) codes to a maximum of $120 annually under this benefit. This benefit shall not include payment for any procedure covered by Medicare;
 
-(8) at-home recovery benefit: coverage for services to provide short-term at-home assistance with activities of daily living for those recovering from an illness, injury, or surgery:
+(8) coverage of cost sharing for all Medicare Part A eligible hospice care and respite care expenses; and
 
-(i) for purposes of this benefit, the following definitions shall apply:
-
-(A) "activities of daily living" include, but are not limited to, bathing, dressing, personal hygiene, transferring, eating, ambulating, assistance with drugs that are normally self-administered, and changing bandages or other dressings;
-
-(B) "care provider" means a duly qualified or licensed home health aide/homemaker, personal care aide, or nurse provided through a licensed home health care agency or referred by a licensed referral agency or licensed nurses registry;
-
-(C) "home" means a place used by the insured as a place of residence, provided that the place would qualify as a residence for home health care services covered by Medicare. A hospital or skilled nursing facility shall not be considered the insured's place of residence;
-
-(D) "at-home recovery visit" means the period of a visit required to provide at-home recovery care, without limit on the duration of the visit, except each consecutive four hours in a 24-hour period of services provided by a care provider is one visit;
-
-(ii) coverage requirements and limitations:
-
-(A) at-home recovery services provided must be primarily services that assist in activities of daily living;
-
-(B) the insured's attending physician must certify that the specific type and frequency of at-home recovery services are necessary because of a condition for which a home care plan of treatment was approved by Medicare;
-
-(C) coverage is limited to:
-
-(I) no more than the number and type of at-home recovery visits certified as medically necessary by the insured's attending physician. The total number of at-home recovery visits shall not exceed the number of Medicare-approved home health care visits under a Medicare-approved home care plan of treatment;
-
-(II) the actual charges for each visit up to a maximum reimbursement of $100 per visit;
-
-(III) $4,000 per calendar year;
-
-(IV) seven visits in any one week;
-
-(V) care furnished on a visiting basis in the insured's home;
-
-(VI) services provided by a care provider as defined in this section;
-
-(VII) at-home recovery visits while the insured is covered under the policy or certificate and not otherwise excluded;
-
-(VIII) at-home recovery visits received during the period the insured is receiving Medicare-approved home care services or no more than eight weeks after the service date of the last Medicare-approved home health care visit;
-
-(iii) coverage is excluded for:
-
-(A) home care visits paid for by Medicare or other government programs; and
-
-(B) care provided by unpaid volunteers or providers who are not care providers.
+(9) coverage for cost sharing for Medicare Part A or B home health care services and medical supplies.
 
 ### History:
 
-1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11
+1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26
+
+NOTE: The amendment to this section by Laws 2009, chapter 178, article 1, section 26, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
 
 ## 62A.316 BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -2514,75 +2588,35 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 (5) coverage for the reasonable cost of the first three pints of blood, or equivalent quantities of packed red blood cells as defined under federal regulations under Medicare Parts A and B, unless replaced in accordance with federal regulations;
 
-(6) 100 percent of the cost of immunizations not otherwise covered under Part D of the Medicare program and routine screening procedures for cancer screening including mammograms and pap smears; and
+(6) 100 percent of the cost of immunizations not otherwise covered under Part D of the Medicare program and routine screening procedures for cancer screening including mammograms and pap smears;
 
-(7) 80 percent of coverage for all physician prescribed medically appropriate and necessary equipment and supplies used in the management and treatment of diabetes not otherwise covered under Part D of the Medicare program. Coverage must include persons with gestational, type I, or type II diabetes. Coverage under this clause is subject to section 62A.3093 , subdivision 2.
+(7) 80 percent of coverage for all physician prescribed medically appropriate and necessary equipment and supplies used in the management and treatment of diabetes not otherwise covered under Part D of the Medicare program. Coverage must include persons with gestational, type I, or type II diabetes. Coverage under this clause is subject to section 62A.3093 , subdivision 2;
 
-(b) Only the following optional benefit riders may be added to this plan:
+(8) coverage of cost sharing for all Medicare Part A eligible hospice care and respite care expenses; and
+
+(9) coverage for cost sharing for Medicare Part A or B home health care services and medical supplies subject to the Medicare Part B deductible amount.
+
+(b) The following benefit riders must be offered with this plan:
 
 (1) coverage for all of the Medicare Part A inpatient hospital deductible amount;
 
-(2) a minimum of 80 percent of eligible medical expenses and supplies not covered by Medicare Part B, not to exceed any charge limitation established by the Medicare program or state law;
+(2) 100 percent of the Medicare Part B excess charges coverage for all of the difference between the actual Medicare Part B charges as billed, not to exceed any charge limitation established by the Medicare program or state law, and the Medicare-approved Part B charge;
 
-(3) coverage for all of the Medicare Part B annual deductible;
+(3) coverage for all of the Medicare Part B annual deductible; and
 
-(4) coverage for at least 50 percent, or the equivalent of 50 percent, of usual and customary prescription drug expenses. An outpatient prescription drug benefit must not be included for sale or issuance in a Medicare policy or certificate issued on or after January 1, 2006;
+(4) preventive medical care benefit coverage for the following preventative health services not covered by Medicare:
 
-(5) preventive medical care benefit coverage for the following preventative health services not covered by Medicare:
-
-(i) an annual clinical preventive medical history and physical examination that may include tests and services from clause (ii) and patient education to address preventive health care measures;
+(i) an annual clinical preventive medical history and physical examination that may include tests and services from item (ii) and patient education to address preventive health care measures;
 
 (ii) preventive screening tests or preventive services, the selection and frequency of which is determined to be medically appropriate by the attending physician.
 
-Reimbursement shall be for the actual charges up to 100 percent of the Medicare-approved amount for each service, as if Medicare were to cover the service as identified in American Medical Association current procedural terminology (AMA CPT) codes, to a maximum of $120 annually under this benefit. This benefit shall not include payment for a procedure covered by Medicare;
-
-(6) coverage for services to provide short-term at-home assistance with activities of daily living for those recovering from an illness, injury, or surgery:
-
-(i) For purposes of this benefit, the following definitions apply:
-
-(A) "activities of daily living" include, but are not limited to, bathing, dressing, personal hygiene, transferring, eating, ambulating, assistance with drugs that are normally self-administered, and changing bandages or other dressings;
-
-(B) "care provider" means a duly qualified or licensed home health aide/homemaker, personal care aid, or nurse provided through a licensed home health care agency or referred by a licensed referral agency or licensed nurses registry;
-
-(C) "home" means a place used by the insured as a place of residence, provided that the place would qualify as a residence for home health care services covered by Medicare. A hospital or skilled nursing facility shall not be considered the insured's place of residence;
-
-(D) "at-home recovery visit" means the period of a visit required to provide at-home recovery care, without limit on the duration of the visit, except each consecutive four hours in a 24-hour period of services provided by a care provider is one visit;
-
-(ii) Coverage requirements and limitations:
-
-(A) at-home recovery services provided must be primarily services that assist in activities of daily living;
-
-(B) the insured's attending physician must certify that the specific type and frequency of at-home recovery services are necessary because of a condition for which a home care plan of treatment was approved by Medicare;
-
-(C) coverage is limited to:
-
-(I) no more than the number and type of at-home recovery visits certified as necessary by the insured's attending physician. The total number of at-home recovery visits shall not exceed the number of Medicare-approved home care visits under a Medicare-approved home care plan of treatment;
-
-(II) the actual charges for each visit up to a maximum reimbursement of $40 per visit;
-
-(III) $1,600 per calendar year;
-
-(IV) seven visits in any one week;
-
-(V) care furnished on a visiting basis in the insured's home;
-
-(VI) services provided by a care provider as defined in this section;
-
-(VII) at-home recovery visits while the insured is covered under the policy or certificate and not otherwise excluded;
-
-(VIII) at-home recovery visits received during the period the insured is receiving Medicare-approved home care services or no more than eight weeks after the service date of the last Medicare-approved home health care visit;
-
-(iii) Coverage is excluded for:
-
-(A) home care visits paid for by Medicare or other government programs; and
-
-(B) care provided by family members, unpaid volunteers, or providers who are not care providers;
-
-(7) coverage for at least 50 percent, or the equivalent of 50 percent, of usual and customary prescription drug expenses to a maximum of $1,200 paid by the issuer annually under this benefit. An issuer of Medicare supplement insurance policies that elects to offer this benefit rider shall also make available coverage that contains the rider specified in clause (4). An outpatient prescription drug benefit must not be included for sale or issuance in a Medicare policy or certificate issued on or after January 1, 2006.
+Reimbursement shall be for the actual charges up to 100 percent of the Medicare-approved amount for each service, as if Medicare were to cover the service as identified in American Medical Association current procedural terminology (AMA CPT) codes, to a maximum of $120 annually under this benefit. This benefit shall not include payment for a procedure covered by Medicare.
 
 ### History:
 
-1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13
+1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27
+
+NOTE: The amendment to this section by Laws 2009, chapter 178, article 1, section 27, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
 
 ## 62A.3161 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT COVERAGE.
 
@@ -2631,6 +2665,92 @@ The basic Medicare supplement plan with 75 percent coverage must have a level of
 ### History:
 
 2006 c 255 s 15
+
+## 62A.3163 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT PART A DEDUCTIBLE COVERAGE.
+
+The Medicare supplement plan with 50 percent Medicare Part A deductible coverage must have a level of coverage that will provide:
+
+(1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
+
+(2) coverage for 50 percent of the Medicare Part A inpatient hospital deductible amount per benefit period;
+
+(3) coverage for the coinsurance amount for each day used from the 21st through the 100th day in a Medicare benefit period for posthospital skilled nursing care eligible under Medicare Part A;
+
+(4) coverage for cost sharing for all Medicare Part A eligible hospice and respite care expenses;
+
+(5) coverage under Medicare Part A or B for the reasonable cost of the first three pints of blood, or equivalent quantities of packed red blood cells, as defined under federal regulations;
+
+(6) coverage for 100 percent of the cost sharing otherwise applicable under Medicare Part B, after the policyholder pays the Medicare Part B deductible;
+
+(7) coverage of 100 percent of the cost sharing for Medicare Part B preventive services and diagnostic procedures for cancer screening described in section 62A.30 after the policyholder pays the Medicare Part B deductible;
+
+(8) coverage of 80 percent of the hospital and medical expenses and supplies incurred during travel outside of the United States as a result of a medical emergency; and
+
+(9) coverage for 100 percent of the Medicare Part A or B home health care services and medical supplies after the policyholder pays the Medicare Part B deductible.
+
+### History:
+
+2009 c 178 art 1 s 28
+
+NOTE: This section, as added by Laws 2009, article 1, section 28, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+
+## 62A.3164 MEDICARE SUPPLEMENT PLAN WITH $20 AND $50 CO-PAYMENT MEDICARE PART B COVERAGE.
+
+The Medicare supplement plan with $20 and $50 co-payment Medicare Part B coverage must have a level of coverage that will provide:
+
+(1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
+
+(2) coverage for the Medicare Part A inpatient hospital deductible amount per benefit period;
+
+(3) coverage for the coinsurance amount for each day used from the 21st through the 100th day in a Medicare benefit period for posthospital skilled nursing care eligible under Medicare Part A;
+
+(4) coverage for the cost sharing for all Medicare Part A eligible hospice and respite care expenses;
+
+(5) coverage for Medicare Part A or B of the reasonable cost of the first three pints of blood, or equivalent quantities of packed red blood cells, as defined under federal regulations, unless replaced according to federal regulations;
+
+(6) coverage for 100 percent of the cost sharing otherwise applicable under Medicare Part B except for the lesser of $20 or the Medicare Part B coinsurance or co-payment for each covered health care provider office visit and the lesser of $50 or the Medicare Part B coinsurance or co-payment for each covered emergency room visit; however, this co-payment shall be waived if the insured is admitted to any hospital and the emergency visit is subsequently covered as a Medicare Part A expense;
+
+(7) coverage of 100 percent of the cost sharing for Medicare Part B preventive services and diagnostic procedures for cancer screening described in section 62A.30 after the policyholder pays the Medicare Part B deductible;
+
+(8) coverage of 80 percent of the hospital and medical expenses and supplies incurred during travel outside of the United States as a result of a medical emergency; and
+
+(9) coverage for Medicare Part A or B home health care services and medical supplies after the policyholder pays the Medicare Part B deductible.
+
+### History:
+
+2009 c 178 art 1 s 29
+
+NOTE: This section, as added by Laws 2009, article 1, section 29, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+
+## 62A.3165 MEDICARE SUPPLEMENT PLAN WITH HIGH DEDUCTIBLE COVERAGE.
+
+The Medicare supplement plan will pay 100 percent coverage upon payment of the annual high deductible. The annual deductible shall consist of out-of-pocket expenses, other than premiums, for services covered. This plan must have a level of coverage that will provide:
+
+(1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
+
+(2) coverage for 100 percent of the Medicare Part A inpatient hospital deductible amount per benefit period;
+
+(3) coverage for 100 percent of the coinsurance amount for each day used from the 21st through the 100th day in a Medicare benefit period for posthospital skilled nursing care eligible under Medicare Part A;
+
+(4) coverage for 100 percent of cost sharing for all Medicare Part A eligible expenses and respite care;
+
+(5) coverage for 100 percent, under Medicare Part A or B, of the reasonable cost of the first three pints of blood, or equivalent quantities of packed red blood cells, as defined under federal regulations, unless replaced according to federal regulations;
+
+(6) except for coverage provided in this clause, coverage for 100 percent of the cost sharing otherwise applicable under Medicare Part B;
+
+(7) coverage of 100 percent of the cost sharing for Medicare Part B preventive services and diagnostic procedures for cancer screening described in section 62A.30 after the policyholder pays the Medicare Part B deductible;
+
+(8) coverage of 100 percent of the hospital and medical expenses and supplies incurred during travel outside of the United States as a result of a medical emergency;
+
+(9) coverage for 100 percent of Medicare Part A and B home health care services and medical supplies; and
+
+(10) the basis for the deductible shall be $1,860 and shall be adjusted annually from 2010 by the secretary of the United States Department of Health and Human Services to reflect the change in the Consumer Price Index for all urban consumers for the 12-month period ending with August of the preceding year, and rounded to the nearest multiple of $10.
+
+### History:
+
+2009 c 178 art 1 s 30
+
+NOTE: This section, as added by Laws 2009, article 1, section 30, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
 
 ## 62A.317 STANDARDS FOR CLAIMS PAYMENT.
 
@@ -4036,7 +4156,9 @@ No individual health plan may be offered, sold, issued, or renewed to a Minnesot
 
 ### Subd. 4. Gender rating prohibited.
 
-No individual health plan offered, sold, issued, or renewed to a Minnesota resident may determine the premium rate or any other underwriting decision, including initial issuance, through a method that is in any way based upon the gender of any person covered or to be covered under the health plan. This subdivision prohibits the use of marital status or generalized differences in expected costs between principal insureds and their spouses.
+(a) No individual health plan offered, sold, issued, or renewed to a Minnesota resident may determine the premium rate or any other underwriting decision, including initial issuance, through a method that is in any way based upon the gender of any person covered or to be covered under the health plan. This subdivision prohibits the use of marital status or generalized differences in expected costs between principal insureds and their spouses.
+
+(b) No health carrier may refuse to initially offer, sell, or issue an individual health plan to a Minnesota resident solely on the basis that the individual had a previous cesarean delivery.
 
 ### Subd. 5. Portability and conversion of coverage.
 
@@ -4078,7 +4200,7 @@ Notwithstanding the provisions of subdivisions 1 to 7, a health carrier may elec
 
 ### History:
 
-1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16
+1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1
 
 62A.651 [Repealed, 2000 c 483 s 55 ]
 
