@@ -1682,13 +1682,13 @@ The following sections apply to federal associations, except to the extent they 
 
 ## 51A.51 FEES.
 
-### Subdivision 1. Fees to be paid to commissioner of finance.
+### Subdivision 1. Fees to be paid to commissioner of management and budget.
 
-An association shall pay fees by delivering to the commissioner a check payable to the commissioner of finance.
+An association shall pay fees by delivering to the commissioner a check payable to the commissioner of management and budget.
 
 ### Subd. 2. Incorporation fee.
 
-At the time of filing the application for a certificate of incorporation, the incorporators shall pay a $1,000 filing fee which shall be paid into the state treasury and credited to the general fund, and shall pay to the banking department a $500 investigation fee. If an application is contested, 50 percent of an additional fee equal to the actual costs incurred by the Department of Commerce in approving or disapproving the application, payable to the commissioner of finance and credited by the commissioner of finance to the general fund, shall be paid by the applicant and 50 percent equally by the intervening parties.
+At the time of filing the application for a certificate of incorporation, the incorporators shall pay a $1,000 filing fee which shall be paid into the state treasury and credited to the general fund, and shall pay to the banking department a $500 investigation fee. If an application is contested, 50 percent of an additional fee equal to the actual costs incurred by the Department of Commerce in approving or disapproving the application, payable to the commissioner of management and budget and credited by the commissioner of management and budget to the general fund, shall be paid by the applicant and 50 percent equally by the intervening parties.
 
 ### Subd. 3. Fee for change of location of an established office.
 
@@ -1696,7 +1696,7 @@ There shall accompany each application to the commissioner for leave to change t
 
 ### Subd. 3a. Fee for establishment of other than principal office.
 
-There shall accompany each application to the commissioner for establishment of other than the principal office a $1,000 filing fee payable to the state treasury and $500 payable to the banking department. If an application is contested, 50 percent of an additional fee equal to the actual costs incurred by the Department of Commerce in approving or disapproving the application, payable to the commissioner of finance and credited by the commissioner of finance to the general fund, shall be paid by the applicant and 50 percent equally by the intervening parties.
+There shall accompany each application to the commissioner for establishment of other than the principal office a $1,000 filing fee payable to the state treasury and $500 payable to the banking department. If an application is contested, 50 percent of an additional fee equal to the actual costs incurred by the Department of Commerce in approving or disapproving the application, payable to the commissioner of management and budget and credited by the commissioner of management and budget to the general fund, shall be paid by the applicant and 50 percent equally by the intervening parties.
 
 ### Subd. 4. Supervision and examination fee.
 
@@ -1708,7 +1708,7 @@ At the time of filing with the commissioner of any proposed merger or consolidat
 
 ### History:
 
-1969 c 399 s 1 ; 1969 c 490 s 51 ; 1971 c 387 s 8 -10; 1973 c 35 s 19 ; 1983 c 250 s 16 ,17; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 10 ,11,92; 1988 c 666 s 71 ; 1989 c 217 s 13 ; 1996 c 414 art 1 s 44 ; 1997 c 157 s 67 ; 1998 c 260 s 1 ; 2003 c 112 art 2 s 50
+1969 c 399 s 1 ; 1969 c 490 s 51 ; 1971 c 387 s 8 -10; 1973 c 35 s 19 ; 1983 c 250 s 16 ,17; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 10 ,11,92; 1988 c 666 s 71 ; 1989 c 217 s 13 ; 1996 c 414 art 1 s 44 ; 1997 c 157 s 67 ; 1998 c 260 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 51A.52 DIRECTORS, EMPLOYEES, MEMBERS, AND STOCKHOLDERS OF ASSOCIATION MAY ACKNOWLEDGE INSTRUMENTS TO WHICH IT IS A PARTY.
 
