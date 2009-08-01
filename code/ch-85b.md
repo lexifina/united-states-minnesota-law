@@ -40,7 +40,7 @@ The Lake Superior Center Authority is established as a public corporation. The b
 
 ### Subd. 2. Board of directors.
 
-The corporation is governed by a board of five directors. The term of a director, except as otherwise provided below, is six years. One of the five directors is the commissioner of the Department of Natural Resources. The other four members of the board shall be appointed by the governor. Two members of the initial board of directors shall be appointed for terms of four years, and two for terms of two years. Vacancies on the board shall be filled by appointment of the governor. Board members shall not be compensated for their service as board members other than to be reimbursed for reasonable expenses incurred in connection with their duties as board members. This reimbursement shall be reviewed each year by the commissioner of finance.
+The corporation is governed by a board of five directors. The term of a director, except as otherwise provided below, is six years. One of the five directors is the commissioner of the Department of Natural Resources. The other four members of the board shall be appointed by the governor. Two members of the initial board of directors shall be appointed for terms of four years, and two for terms of two years. Vacancies on the board shall be filled by appointment of the governor. Board members shall not be compensated for their service as board members other than to be reimbursed for reasonable expenses incurred in connection with their duties as board members. This reimbursement shall be reviewed each year by the commissioner of management and budget.
 
 ### Subd. 3. Bylaws.
 
@@ -72,7 +72,7 @@ This corporation shall not afford pecuniary gain, incidental or otherwise, to an
 
 ### History:
 
-1990 c 535 s 2 ; 1997 c 202 art 2 s 63
+1990 c 535 s 2 ; 1997 c 202 art 2 s 63 ; 2009 c 101 art 2 s 109
 
 ## 85B.03 POWERS.
 
