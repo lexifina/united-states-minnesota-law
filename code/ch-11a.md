@@ -10,7 +10,7 @@ Section | Headnote
 
 11A.04 | DUTIES AND POWERS.
 
-11A.041 | REPORT ON POSTRETIREMENT INVESTMENT FUND INVESTMENT PERFORMANCE AND ADJUSTMENT CALCULATION.
+11A.041 | [Repealed, 2009 c 169 art 1 s 77 ]
 
 11A.07 | EXECUTIVE DIRECTOR.
 
@@ -36,9 +36,9 @@ Section | Headnote
 
 11A.17 | MINNESOTA SUPPLEMENTAL INVESTMENT FUND.
 
-11A.18 | MINNESOTA POSTRETIREMENT INVESTMENT FUND.
+11A.18 | [Repealed, 2009 c 169 art 1 s 77 ]
 
-11A.181 | DISSOLUTION OF MINNESOTA POSTRETIREMENT INVESTMENT FUND.
+11A.181 | [Repealed, 2009 c 169 art 1 s 77 ]
 
 11A.19 | Subdivisions renumbered, repealed, or no longer in effect
 
@@ -57,6 +57,8 @@ Section | Headnote
 11A.241 | INVESTMENT IN NORTHERN IRELAND.
 
 11A.243 | INVESTMENT IN SUDAN.
+
+11A.244 | INVESTMENT IN IRAN.
 
 11A.25 | ADDITIONAL INVESTMENT PROVISIONS.
 
@@ -128,7 +130,7 @@ The state board shall:
 
 (8) Not permit state funds to be used for the underwriting or direct purchase of municipal securities from the issuer or the issuer's agent.
 
-(9) Direct the commissioner of finance to sell property other than money that has escheated to the state when the board determines that sale of the property is in the best interest of the state. Escheated property must be sold to the highest bidder in the manner and upon terms and conditions prescribed by the board.
+(9) Direct the commissioner of management and budget to sell property other than money that has escheated to the state when the board determines that sale of the property is in the best interest of the state. Escheated property must be sold to the highest bidder in the manner and upon terms and conditions prescribed by the board.
 
 (10) Undertake any other activities necessary to implement the duties and powers set forth in this section.
 
@@ -140,19 +142,13 @@ The state board shall:
 
 (14) Adopt a compensation plan setting the terms and conditions of employment for unclassified board employees who are not covered by a collective bargaining agreement.
 
-There is annually appropriated to the state board, from the assets of the funds for which the state board provides investment services, sums sufficient to pay the costs of all necessary expenses for the administration of the board. These sums will be deposited in the State Board of Investment operating account, which must be established by the commissioner of finance.
+There is annually appropriated to the state board, from the assets of the funds for which the state board provides investment services, sums sufficient to pay the costs of all necessary expenses for the administration of the board. These sums will be deposited in the State Board of Investment operating account, which must be established by the commissioner of management and budget.
 
 ### History:
 
-1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2
+1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109
 
-## 11A.041 REPORT ON POSTRETIREMENT INVESTMENT FUND INVESTMENT PERFORMANCE AND ADJUSTMENT CALCULATION.
-
-The State Board of Investment shall annually report to the Legislative Commission on Pensions and Retirement, the house of representatives Governmental Operations and Gaming Committee, and the senate Governmental Operations and Reform Committee on the investment performance investment activities, and postretirement adjustment calculations of the Minnesota postretirement investment fund established under section 11A.18 . The annual report must be filed before January 1. The contents of the report must include the reporting requirements specified by the Legislative Commission on Pensions and Retirement as part of the standards adopted by the commission under section 3.85, subdivision 10 . The report also may include any additional information that the State Board of Investment determines is appropriate.
-
-### History:
-
-1992 c 530 s 3 ; 1993 c 4 s 7
+11A.041 [Repealed, 2009 c 169 art 1 s 77 ]
 
 ## 11A.07 EXECUTIVE DIRECTOR.
 
@@ -174,7 +170,7 @@ The director, at the direction of the state board, shall:
 
 (1) plan, direct, coordinate, and execute administrative and investment functions in conformity with the policies and directives of the state board and the requirements of this chapter and of chapter 356A;
 
-(2) prepare and submit biennial and annual budgets to the board and with the approval of the board submit the budgets to the Department of Finance;
+(2) prepare and submit biennial and annual budgets to the board and with the approval of the board submit the budgets to the Department of Management and Budget;
 
 (3) employ professional and clerical staff as necessary. Employees whose primary responsibility is to invest or manage money or employees who hold positions designated as unclassified under section 43A.08, subdivision 1a , are in the unclassified service of the state. Other employees are in the classified service. Unclassified employees who are not covered by a collective bargaining agreement are employed under the terms and conditions of the compensation plan approved under section 43A.18, subdivision 3b ;
 
@@ -184,31 +180,33 @@ The director, at the direction of the state board, shall:
 
 (6) establish a policy relating to the purchase and sale of securities on the basis of competitive offerings or bids. The policy is subject to board approval;
 
-(7) cause securities acquired to be kept in the custody of the commissioner of finance or other depositories consistent with chapter 356A, as the state board deems appropriate;
+(7) cause securities acquired to be kept in the custody of the commissioner of management and budget or other depositories consistent with chapter 356A, as the state board deems appropriate;
 
-(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year. The report must be prepared so as to provide the legislature and the people of the state with a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds whose assets are invested by the state board, and the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, and brokerage organizations. The report must contain financial statements for funds managed by the board prepared in accordance with generally accepted accounting principles;
+(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year. The report must be prepared so as to provide the legislature and the people of the state with a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds whose assets are invested by the state board, and the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, money managers, and brokerage organizations and the amount of these commissions or other fees. The report must contain financial statements for funds managed by the board prepared in accordance with generally accepted accounting principles. The report must include an executive summary;
 
-(9) require state officials from any department or agency to produce and provide access to any financial documents the state board deems necessary in the conduct of its investment activities;
+(9) include on the state board's Web site its annual report and an executive summary of its quarterly reports;
 
-(10) receive and expend legislative appropriations; and
+(10) require state officials from any department or agency to produce and provide access to any financial documents the state board deems necessary in the conduct of its investment activities;
 
-(11) undertake any other activities necessary to implement the duties and powers set forth in this subdivision consistent with chapter 356A.
+(11) receive and expend legislative appropriations; and
+
+(12) undertake any other activities necessary to implement the duties and powers set forth in this subdivision consistent with chapter 356A.
 
 ### Subd. 5. Apportionment of expenses.
 
 The annual expenses incurred by the State Board of Investment will be apportioned among the state general fund, the retirement funds administered by the Minnesota State Retirement System, Public Employees Retirement Association, and Teachers Retirement Association, and all other funds as follows:
 
-(1) on a biennial basis, the State Board of Investment, in accordance with biennial budget procedures established by the commissioner of finance, may request a direct appropriation that represents the portion of the State Board of Investment expenses necessary to provide investment services to the state general fund. This appropriation must be deposited in the State Board of Investment operating account;
+(1) on a biennial basis, the State Board of Investment, in accordance with biennial budget procedures established by the commissioner of management and budget, may request a direct appropriation that represents the portion of the State Board of Investment expenses necessary to provide investment services to the state general fund. This appropriation must be deposited in the State Board of Investment operating account;
 
 (2) the executive director shall apportion the actual expenses incurred by the State Board of Investment, less the charge to the state general fund, among the funds whose assets are invested by the State Board of Investment, with the exception of the state general fund, based on the weighted average assets under management during the fiscal year. The amounts necessary to pay these charges are apportioned from the investment earnings of each fund. Receipts must be credited to the State Board of Investment operating account;
 
-(3) the actual expenses apportioned and charged to the funds, with the exception of the state general fund and the retirement funds administered by the Minnesota State Retirement System, Public Employees Retirement Association, and Teachers Retirement Association, must be calculated, billed, and paid on a quarterly basis in accordance with procedures for interdepartmental payments established by the commissioner of finance; and
+(3) the actual expenses apportioned and charged to the funds, with the exception of the state general fund and the retirement funds administered by the Minnesota State Retirement System, Public Employees Retirement Association, and Teachers Retirement Association, must be calculated, billed, and paid on a quarterly basis in accordance with procedures for interdepartmental payments established by the commissioner of management and budget; and
 
 (4) the annual estimated expenses to be incurred by the State Board of Investment that will be payable by the retirement funds administered by the Minnesota State Retirement System, Public Employees Retirement Association, and Teachers Retirement Association must be deposited in the State Board of Investment operating account on the first business day of each fiscal year. A reconciliation of the actual expenses compared to the estimated costs must occur at the end of each fiscal year with any surplus or deficit being credited or debited to each of the respective funds. The State Board of Investment must present a statement of accrued actual expenses to each fund at the end of each quarter during each fiscal year.
 
 ### History:
 
-1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4
+1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109
 
 ## 11A.075 DISCLOSURE OF EXPENSE REIMBURSEMENT.
 
@@ -226,7 +224,7 @@ The annual expenses incurred by the State Board of Investment will be apportione
 
 ### Subdivision 1. Membership.
 
-There is created an Investment Advisory Council consisting of 17 members. Ten of these members shall be experienced in general investment matters. They shall be appointed by the state board. The other seven members shall be: the commissioner of finance; the executive director of the Minnesota State Retirement System; the executive director of the Public Employees Retirement Association; the executive director of the Teachers Retirement Association; a retiree currently receiving benefits from the postretirement investment fund; and two public employees who are active members of funds whose assets are invested by the state board. The retiree and the public employees shall be appointed by the governor for four-year terms.
+There is created an Investment Advisory Council consisting of 17 members. Ten of these members must be experienced in general investment matters. The state board must appoint the ten members. The other seven members are: the commissioner of management and budget; the executive director of the Minnesota State Retirement System; the executive director of the Public Employees Retirement Association; the executive director of the Teachers Retirement Association; a retiree currently receiving benefits from a statewide retirement plan; and two public employees who are active members of funds whose assets are invested by the state board. The governor must appoint the retiree and the public employees for four-year terms.
 
 ### Subd. 2. Duties and powers.
 
@@ -258,7 +256,7 @@ No member of the council may participate in deliberations or vote on any matter 
 
 ### History:
 
-1980 c 607 art 14 s 6 ; 1981 c 298 s 3 ; 3Sp1982 c 1 art 2 s 3 ; 1983 c 260 s 4 ; 1983 c 324 s 2 ; 1984 c 654 art 2 s 38 ; 1986 c 444 ; 1993 c 300 s 1
+1980 c 607 art 14 s 6 ; 1981 c 298 s 3 ; 3Sp1982 c 1 art 2 s 3 ; 1983 c 260 s 4 ; 1983 c 324 s 2 ; 1984 c 654 art 2 s 38 ; 1986 c 444 ; 1993 c 300 s 1 ; 2009 c 169 art 1 s 6 ,109
 
 ## 11A.09 STANDARD OF CARE.
 
@@ -272,11 +270,11 @@ In the discharge of their respective duties, the members of the state board, dir
 
 ### Subdivision 1. Custody of securities.
 
-The commissioner of finance and other custodians of securities belonging to the various funds shall provide in the appropriate cases the state board and its delegates with reasonable access thereto. Each security shall be held as an asset of the fund from which the investment expenditure was made.
+The commissioner of management and budget and other custodians of securities belonging to the various funds shall provide in the appropriate cases the state board and its delegates with reasonable access thereto. Each security shall be held as an asset of the fund from which the investment expenditure was made.
 
 ### Subd. 2. Escheated property.
 
-The commissioner of finance shall report immediately to the state board all personal property other than money received by the state of Minnesota as escheated property. If the state board elects to sell escheated property, all money received from the sale shall be credited to the general fund of the state.
+The commissioner of management and budget shall report immediately to the state board all personal property other than money received by the state of Minnesota as escheated property. If the state board elects to sell escheated property, all money received from the sale shall be credited to the general fund of the state.
 
 ### Subd. 3. Audits.
 
@@ -284,11 +282,11 @@ State audits of the activities of the state board and its delegates shall be con
 
 ### Subd. 4. Office space.
 
-The commissioner of administration shall provide the director and staff with suitable office and storage space in the State Capitol complex as near as practicable to the office of the commissioner of finance.
+The commissioner of administration shall provide the director and staff with suitable office and storage space in the State Capitol complex as near as practicable to the office of the commissioner of management and budget.
 
 ### History:
 
-1980 c 607 art 14 s 8 ; 2003 c 112 art 2 s 50
+1980 c 607 art 14 s 8 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 11A.11 INVESTMENT AND EXPENSE APPROPRIATION.
 
@@ -412,7 +410,7 @@ Any money appropriated to the state bond fund, any income arising from the inves
 
 ### Subd. 3. Management.
 
-The state bond fund shall be managed by the commissioner of finance who shall, from time to time, certify to the state board those portions of the state bond fund which in the judgment of the commissioner of finance are not required for immediate use.
+The state bond fund shall be managed by the commissioner of management and budget who shall, from time to time, certify to the state board those portions of the state bond fund which in the judgment of the commissioner of management and budget are not required for immediate use.
 
 ### Subd. 4. Investment.
 
@@ -420,7 +418,7 @@ The state board shall invest assets of the state bond fund subject to the provis
 
 ### Subd. 5. Withdrawal of assets.
 
-Securities sufficient to equal the amount of money certified by the commissioner of finance as necessary to pay the principal or interest due on state bonds in excess of any cash on hand shall be sold at the request of the commissioner of finance and the certified amount of money shall be transferred to the commissioner of finance.
+Securities sufficient to equal the amount of money certified by the commissioner of management and budget as necessary to pay the principal or interest due on state bonds in excess of any cash on hand shall be sold at the request of the commissioner of management and budget and the certified amount of money shall be transferred to the commissioner of management and budget.
 
 ### Subd. 6. Credit of income towards subsequent appropriations.
 
@@ -428,7 +426,7 @@ Notwithstanding provisions of section 11A.12 , the net income of the state bond 
 
 ### History:
 
-1980 c 607 art 14 s 13 ; 2003 c 112 art 2 s 50
+1980 c 607 art 14 s 13 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 11A.16 PERMANENT SCHOOL FUND.
 
@@ -442,7 +440,7 @@ The permanent school fund shall consist of the proceeds derived from the school 
 
 ### Subd. 3. Management.
 
-The permanent school fund shall be managed by the commissioner of finance.
+The permanent school fund shall be managed by the commissioner of management and budget.
 
 ### Subd. 4. Investment.
 
@@ -462,17 +460,25 @@ Notwithstanding provisions of section 11A.12 , the income of the permanent schoo
 
 ### History:
 
-1980 c 607 art 14 s 14 ; 1984 c 482 s 3 ; 1992 c 539 s 2 ; 1999 c 86 art 1 s 3
+1980 c 607 art 14 s 14 ; 1984 c 482 s 3 ; 1992 c 539 s 2 ; 1999 c 86 art 1 s 3 ; 2009 c 101 art 2 s 109
 
 ## 11A.17 MINNESOTA SUPPLEMENTAL INVESTMENT FUND.
 
-### Subdivision 1. Purpose.
+### Subdivision 1. Purpose; accounts; continuation.
 
-The purpose of the supplemental investment fund is to provide an investment vehicle for the assets of various public retirement plans and funds. The fund consists of seven investment accounts: an income share account, a growth share account, an international share account, a money market account, a fixed interest account, a bond market account, and a common stock index account. The supplemental investment fund is a continuation of the supplemental retirement fund in existence on January 1, 1980.
+(a) The purpose of the supplemental investment fund is to provide an investment vehicle for the assets of various public retirement plans and funds.
+
+(b) The fund consists of eight investment accounts: an income share account, a growth share account, an international share account, a money market account, a fixed interest account, a bond market account, a common stock index account, and a volunteer firefighter account.
+
+(c) The supplemental investment fund is a continuation of the supplemental retirement fund in existence on January 1, 1980.
 
 ### Subd. 2. Assets.
 
-The assets of the supplemental investment fund shall consist of the money certified and transmitted to the state board from the participating public retirement plans and funds or from the board of the Minnesota State Colleges and Universities under section 136F.45 . The assets must be used to purchase investment shares in the investment accounts specified by the plan or fund. These accounts must be valued at least on a monthly basis but may be valued more frequently as determined by the State Board of Investment.
+(a) The assets of the supplemental investment fund consist of the money certified and transmitted to the state board from the participating public retirement plans and funds and from the voluntary statewide lump-sum volunteer firefighter retirement plan under section 353G.08 .
+
+(b) With the exception of the assets of the voluntary statewide lump-sum volunteer firefighter retirement fund, the assets must be used to purchase investment shares in the investment accounts as specified by the plan or fund. The assets of the voluntary statewide lump-sum volunteer firefighter retirement fund must be invested in the volunteer firefighter account.
+
+(c) These accounts must be valued at least on a monthly basis but may be valued more frequently as determined by the State Board of Investment.
 
 ### Subd. 3. Management.
 
@@ -530,7 +536,7 @@ Annually, by July 2, the state board shall prepare and shall issue a prospectus 
 
 (4) the rating of a debt security issued by a nationally recognized rating agency if it is other than a security issued or guaranteed by the United States government.
 
-The state board shall transmit sufficient copies of the prospectus to each public retirement plan or fund participating in the supplemental investment account to meet the plan or fund's distribution requirements. Ten copies of the prospectus must be filed with the director of the legislative reference library.
+The state board shall transmit sufficient copies of the prospectus to each public retirement plan or fund participating in the supplemental investment account to meet the plan or fund's distribution requirements. The prospectus must be filed with the director of the Legislative Reference Library as provided by section 3.195 .
 
 ### Subd. 12.
 
@@ -546,195 +552,11 @@ The state board shall transmit sufficient copies of the prospectus to each publi
 
 ### History:
 
-1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1
+1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2
 
-## 11A.18 MINNESOTA POSTRETIREMENT INVESTMENT FUND.
+11A.18 [Repealed, 2009 c 169 art 1 s 77 ]
 
-### Subdivision 1. Establishment.
-
-There is hereby established a postretirement investment fund for the purpose of providing an investment vehicle for the reserves for various retirement annuities and benefits payable by the participating retirement funds and plans. The postretirement investment fund shall be a continuation of the Minnesota adjustable fixed benefit fund in existence on January 1, 1980.
-
-### Subd. 2. Assets.
-
-The assets of the postretirement investment fund shall consist of the money representing the reserves for various retirement annuities and benefits payable by participating retirement funds and plans which have been certified to and received by the state board from the participating public retirement funds and plans.
-
-### Subd. 2a. Composite funded ratio.
-
-(a) Annually, following June 30, the executive director of the State Board of Investment shall determine the composite funded ratio of the postretirement investment fund. The composite funded ratio must be stated as a percentage and must be calculated using:
-
-(1) the total fair market value of the postretirement investment fund as of June 30, calculated in accordance with generally accepted accounting principles; divided by
-
-(2) the total reserves required as of June 30 for the annuities or benefits payable from the postretirement investment fund on that June 30 to all recipients of participating public pension plans or funds, as determined by the actuary retained under section 356.214 using the applicable assumptions in section 356.215 .
-
-(b) The executive director of the State Board of Investment shall certify the composite funded ratio to the executive directors of the plans participating in the Minnesota postretirement investment fund and to the executive director of the Legislative Commission on Pensions and Retirement by November 30 annually.
-
-### Subd. 3. Management.
-
-The postretirement investment fund shall be managed by the state board.
-
-### Subd. 4. Investment.
-
-The assets of the postretirement investment fund shall be invested by the state board subject to the provisions of section 11A.24 .
-
-### Subd. 5. Deferred yield adjustment account.
-
-There is hereby established a deferred yield adjustment account which shall be increased by the sale or disposition of any debt securities at less than book value and shall be decreased by the sale or disposition of debt securities at more than book value. At the end of each fiscal year, a portion of the balance of this account shall be offset against the investment income for that year. The annual portion of the balance to be offset shall be proportional to the reciprocal of the average remaining life of the bonds sold, unless the amounts are offset by gains on the future sales of these securities. The amount of this account shall be included in the recognized value of assets other than corporate stocks and all other equity investments. In any fiscal year in which the gains on the sales of debt securities exceed the discounts realized on the sales of such securities, the excess shall be used to reduce the balance of the account. If the realized capital gains are sufficient to reduce the balance of the account to zero, any excess gains shall be available for the calculation of postretirement adjustments made according to subdivision 9.
-
-### Subd. 6. Participating public retirement funds or plans; transfer of required reserves.
-
-(a) Any public retirement fund or plan authorized by law to participate in the postretirement investment fund shall no later than the last business day of the month in which the benefit payment from the postretirement investment fund begins to accrue, certify and transfer to the state board money equal to the reserves required for those retirement annuities and benefits which are payable by the public retirement fund or plan and which are specified in law to be included in the participation in the fund as determined by or determined under a procedure specified by the actuary retained under section 356.214 .
-
-(b) If the exact amount of the actuarially determined required reserves is not readily calculable on the required transfer date, the initial transfer must be based on the best estimate for the teachers retirement fund and the public employees retirement fund and may be based on the best estimate for the other participating funds. Any necessary adjustments based on specific calculations of actuarially determined required reserves must be made in later transfers. If a transfer is insufficient, the later transfer from the retirement fund must include interest on the amount of the required reserve insufficiency at the preretirement interest assumption for the retirement fund as specified in section 356.215, subdivision 8 , stated as a monthly rate.
-
-Interest on the amount of a required reserve insufficiency payable by a retirement fund shall be compounded on a monthly basis. No interest shall be payable from the postretirement investment fund in the event of a required reserve oversufficiency.
-
-(c) The state board shall confirm in writing each certification and transfer of money made by a participating public retirement fund or plan. Each participating public retirement fund or plan shall maintain adequate records to account for money transferred to or from the postretirement investment fund.
-
-### Subd. 7. Participation and financial reporting in fund.
-
-(a) Each participating public retirement fund or plan which has transferred money to the state board for investment in the postretirement investment fund shall have an undivided participation in the fund. The participation on any valuation date must be determined by adding to the participation on the prior valuation date:
-
-(1) funds transferred in accordance with subdivision 6;
-
-(2) the amount of required investment income on its participation as defined in subdivision 9, paragraph (c), clause (1); and
-
-(3) the reserves for any benefit adjustment made as of the current valuation date with the result adjusted for any mortality gains or losses determined under subdivision 11.
-
-(b) The total fair market value of the postretirement fund as of June 30 must be calculated in accordance with generally accepted accounting principles. The fair market value share of each fund participating in the postretirement investment fund must be allocated by adding to the fair market value at the beginning of the fiscal year:
-
-(1) 100 percent of the funds transferred in accordance with subdivision 6; and
-
-(2) a pro rata distribution of unrealized gains or losses, based on a weighted percentage of participation at the end of each month of the fiscal year.
-
-### Subd. 8. Withdrawal of money.
-
-Upon certification by the applicable executive director that a portion of the certified money representing the required reserves for various retirement annuities or benefits payable from the participating public retirement fund or plan are required for the payment of a retirement annuity or benefit, the state board shall sell sufficient securities or transfer sufficient available cash to equal the amount of money certified as required and shall order the transfer of that amount to the appropriate executive director.
-
-### Subd. 9. Calculation of postretirement adjustment.
-
-(a) Annually, following June 30, the state board shall use the procedures in paragraphs (b), (c), and (d) to determine whether a postretirement adjustment under this subdivision is payable and to determine the amount of any postretirement adjustment under this subdivision.
-
-(b) (1) If the Consumer Price Index for urban wage earners and clerical workers all items index published by the Bureau of Labor Statistics of the United States Department of Labor increases from June 30 of the preceding year to June 30 of the current year, the state board shall certify the percentage increase.
-
-(2) The amount certified must not exceed 2.5 percent.
-
-(c) If the amount calculated under paragraph (b), clause (1), is greater than the maximum amount allowable under paragraph (b), clause (2), in addition to any percentage increase certified under paragraph (b), the board shall use the following procedures to determine if a postretirement adjustment is payable under this paragraph:
-
-(1) the state board shall determine the total fair market value of the fund on June 30 of that year;
-
-(2) the amount of reserves required as of the current June 30 for the annuity or benefit payable to an annuitant and benefit recipient of the participating public pension plans or funds must be determined by the actuary retained under section 356.214 . An annuitant or benefit recipient who has been receiving an annuity or benefit for at least 12 full months as of the current June 30 is eligible to receive a full postretirement adjustment. An annuitant or benefit recipient who has been receiving an annuity or benefit for at least one full month, but less than 12 full months as of the current June 30, is eligible to receive a partial postretirement adjustment. Each fund shall report separately the amount of the reserves for those annuitants and benefit recipients who are eligible to receive a full postretirement benefit adjustment. This amount is known as "eligible reserves." Each fund shall also report separately the amount of the reserves for those annuitants and benefit recipients who are not eligible to receive a postretirement adjustment. This amount is known as "noneligible reserves." For an annuitant or benefit recipient who is eligible to receive a partial postretirement adjustment, each fund shall report separately as additional "eligible reserves" an amount that bears the same ratio to the total reserves required for the annuitant or benefit recipient as the number of full months of annuity or benefit receipt as of the current June 30 bears to 12 full months. The remainder of the annuitant's or benefit recipient's reserves must be separately reported as additional "noneligible reserves." The amount of "eligible" and "noneligible" required reserves must be certified to the board by the actuary retained under section 356.214 as soon as is practical following the current June 30;
-
-(3) the state board shall determine the percentage increase certified under paragraph (b) multiplied by the eligible required reserves, as adjusted for mortality gains and losses under subdivision 11, determined under clause (2);
-
-(4) the state board shall add the amount of reserves required for the annuities or benefits payable to annuitants and benefit recipients of the participating public pension plans or funds as of the current June 30 to the amount determined under clause (3);
-
-(5) the state board shall subtract the amount determined under clause (4) from the total fair market value of the fund determined under clause (1);
-
-(6) the state board shall adjust the amount determined under clause (5) by the cumulative current balance determined under clause (8) and any negative balance carried forward under clause (9);
-
-(7) a positive amount resulting from the calculations in clauses (1) to (6) is the excess market value. A negative amount is the negative balance;
-
-(8) the state board shall allocate one-fifth of the excess market value or one-fifth of the negative balance to each of five consecutive years, beginning with the fiscal year ending the current June 30; and
-
-(9) to calculate the postretirement adjustment under this paragraph, the state board shall add together all excess market value allocated to that year and subtract from the sum all negative balances allocated to that year. If this calculation results in a negative number, the entire negative balance must be carried forward and allocated to the next year. If the resulting amount is positive, a postretirement adjustment is payable under this paragraph. The board shall express a positive amount as a percentage of the total eligible required reserves certified to the board under clause (2). The percentage determined under this paragraph is not payable unless the amount calculated under paragraph (b), clause (1), is greater than 2.5 percent and must not exceed the difference by which the amount calculated under paragraph (b), clause (1), exceeds 2.5 percent.
-
-(d) The state board shall determine the amount of any postretirement adjustment which is payable using the following procedure:
-
-(1) The total "eligible" required reserves as of the first of January next following the end of the fiscal year for the annuitants and benefit recipients eligible to receive a full or partial postretirement adjustment as determined by clause (2) must be certified to the state board by the actuary retained under section 356.214 . The total "eligible" required reserves must be determined by the actuary retained under section 356.214 on the assumption that all annuitants and benefit recipients eligible to receive a full or partial postretirement adjustment will be alive on the January 1 in question; and
-
-(2) The state board shall add the percentage certified under paragraph (b) to any positive percentage calculated under paragraph (c). The board shall not subtract from the percentage certified under paragraph (b) any negative amount calculated under paragraph (c). The sum of these percentages must be certified to each participating public pension fund or plan as the full postretirement adjustment percentage. The full postretirement adjustment percentage certified to each participating public pension plan or fund must not exceed five percent.
-
-(e) A retirement annuity payable in the event of retirement before becoming eligible for Social Security benefits as provided in section 352.116 , subdivision 3; 353.29, subdivision 6 ; or 354.35 must be treated as the sum of a period certain retirement annuity and a life retirement annuity for the purposes of any postretirement adjustment. The period certain retirement annuity plus the life retirement annuity must be the annuity amount payable until age 62 or 65, whichever applies. A postretirement adjustment granted on the period certain retirement annuity must terminate when the period certain retirement annuity terminates.
-
-### Subd. 9a. Lost purchasing power increase.
-
-(a) This subdivision applies for fiscal years ending June 30 in which all of the following conditions exist:
-
-(1) the composite funded ratio for the postretirement investment fund as of June 30 as certified by the executive director of the State Board of Investment under subdivision 2a is more than 90 percent;
-
-(2) the State Board of Investment determines that the time-weighted total rate of return on investment of assets in the postretirement investment fund for the fiscal year ending June 30 exceeds 8.5 percent; and
-
-(3) the postretirement adjustment percentage certified under subdivision 9, paragraph (b), is less than 2.5 percent.
-
-(b) The lost purchasing power postretirement increase is payable the following January 1.
-
-(c) Each participating public pension plan must annually calculate:
-
-(1) the cumulative postretirement adjustment percentage applied to the annuity or benefit paid to each eligible annuitant and benefit recipient since the person first received a postretirement adjustment; and
-
-(2) the increase in the Consumer Price Index for urban wage earners and clerical workers all items index published by the Bureau of Labor Statistics of the United States Department of Labor from June 30 of the year before the person first received a postretirement adjustment to June 30 of the current year. If a person received a prorated increase under subdivision 9, paragraph (c), clause (2), the same ratio of the number of months receiving a monthly benefit to 12 months must be applied to the inflation calculation for the fiscal year used to calculate the prorated amount of lost purchasing power for that period.
-
-(d) If the percentage in paragraph (c), clause (2), is greater than the percentage in paragraph (c), clause (1), with respect to an eligible annuitant or benefit recipient, and the conditions in paragraph (a) exist, that person is eligible to receive an increase under this subdivision.
-
-(e) The percentage increase payable to an eligible annuitant or benefit recipient under this subdivision may not exceed the difference between 2.5 percent and the amount certified under subdivision 9 or the amount calculated under paragraph (c), whichever is lower. The percentage increase otherwise payable under this subdivision must be reduced as provided in paragraph (f).
-
-(f) The actuary retained under section 356.214 must determine:
-
-(1) the reserves that would be required to pay in full the adjustments determined under paragraph (c); and
-
-(2) the excess market value necessary to maintain the accrued liability composite funding ratio determined under subdivision 2a is at least 90 percent. If the calculated result under clause (1) is greater than the calculated result under this clause, the increase payable to each eligible annuitant or benefit recipient under this subdivision must be reduced to that portion of the full potential increase amount that equals the ratio that the calculated result under this clause bears to the calculated result under clause (1).
-
-(g) A percentage increase certified under this subdivision must be added to the percentage certified under subdivision 9 and the total resulting percentage must be certified to each participating public pension plan as the full postretirement adjustment percentage.
-
-### Subd. 9b. Excess assets trigger.
-
-If the composite funded ratio of the postretirement investment fund determined under subdivision 2a is 115 percent or greater as of June 30 of any year, the governing bodies of the retirement plans participating in the postretirement investment fund must jointly report to the Legislative Commission on Pensions and Retirement by the next January 15. The report must evaluate and make recommendations with respect to the overall benefits and funding of the retirement funds for both active employees and benefit recipients.
-
-### Subd. 10. Payment of postretirement adjustment.
-
-Upon receiving the certification of the amount of the full postretirement adjustment from the state board, each participating public pension fund or plan shall determine the amount of the postretirement adjustment payable to each eligible annuitant and benefit recipient. The dollar amount of the postretirement adjustment shall be calculated by applying the certified postretirement adjustment percentage to the amount of the monthly annuity or benefit payable to each eligible annuitant or benefit recipient eligible for a full adjustment.
-
-The dollar amount of the partial postretirement adjustment payable to each annuitant or benefit recipient eligible for a partial adjustment shall be calculated by first determining a partial percentage amount that bears the same ratio to the certified full adjustment percentage amount as the number of full months of annuity or benefit receipt as of the current June 30 bears to 12 full months. The partial percentage amount determined shall then be applied to the amount of the monthly annuity or benefit payable to each annuitant or benefit recipient eligible to receive a partial postretirement adjustment. The postretirement adjustments shall commence to be paid on January 1 following the calculations required pursuant to this section and shall thereafter be included in the monthly annuity or benefit paid to the recipient. Any adjustments pursuant to this section shall be paid automatically unless the intended recipient files a written notice with the applicable participating public pension fund or plan requesting that the adjustment not be paid.
-
-### Subd. 11. Adjustment for mortality gains and losses.
-
-As of June 30 annually, the actuary retained under section 356.214 shall calculate the amount of required reserves representing any mortality gains and any mortality losses incurred by each participating public pension fund or plan during the fiscal year and report the results of those calculations to the applicable participating public pension fund or plan. The actuary shall report separately the amount of the reserves for annuitants and benefit recipients who are eligible for a postretirement benefit adjustment and the amount of reserves for annuitants and benefit recipients who are not eligible for a postretirement benefit adjustment. If the net amount of required reserves represents a mortality gain, the participating public pension fund or plan shall certify that amount to the state board, which shall sell sufficient securities or transfer sufficient available cash to equal the amount of money certified. If the amount of required reserves represents a mortality loss, the participating public pension fund or plan shall transfer to the state board an amount equal to the amount of the net mortality loss. The amount of the transfers shall be determined before any postretirement benefit adjustments have been made. All transfers resulting from mortality adjustments shall be completed annually by December 31 for the preceding June 30. Interest shall be charged or credited on any transfers after December 31 based upon the preretirement interest assumption for the participating plan or fund as specified in section 356.215, subdivision 8 , stated as a monthly rate. Book values of the assets of the fund for the purposes of subdivision 9 shall be determined only after all adjustments for mortality gains and losses for the fiscal year have been made.
-
-### Subd. 12. Appropriation of required amounts.
-
-All money necessary to meet the requirements of the certification of withdrawals and all money necessary to pay postretirement adjustments pursuant to this section are hereby and from time to time appropriated from the postretirement investment fund to the state board.
-
-### History:
-
-1980 c 607 art 14 s 16 ; 1981 c 208 s 2 ; 1982 c 424 s 1 ; 1983 c 324 s 4 -6; 1987 c 259 s 3 -5; 1989 c 319 art 14 s 1 ,2; 1990 c 570 art 9 s 1 ; 1992 c 530 s 1 ; 1992 c 539 s 8 ; 1994 c 604 art 1 s 6 ; 1995 c 186 s 6 ; 1997 c 233 art 1 s 5 ; 1Sp2001 c 10 art 3 s 2 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 3 s 47 ; 2006 c 277 art 1 s 1 ; 2008 c 349 art 1 s 1 -4
-
-NOTE: The amendment to subdivision 9 by Laws 2006, chapter 277, article 1, section 1, is effective July 1, 2010. Laws 2006, chapter 277, article 1, section 3.
-
-## 11A.181 DISSOLUTION OF MINNESOTA POSTRETIREMENT INVESTMENT FUND.
-
-### Subdivision 1. Conditions for dissolution.
-
-The postretirement investment fund established in section 11A.18 must be dissolved according to the schedule in subdivision 2 if the composite funded ratio calculated as of June 30 of that year under section 11A.18 , subdivision 2a, is:
-
-(1) less than 85 percent and was less than 85 percent as of June 30 of the immediately preceding year; or
-
-(2) less than 80 percent.
-
-### Subd. 2. Transition.
-
-If conditions for dissolution of the postretirement investment fund under subdivision 1 apply:
-
-(1) the retirement plans shall not transfer reserves as required under sections 11A.18 , subdivision 6; 352.119, subdivision 2 ; 352B.26, subdivision 3 ; 353.271, subdivision 2 ; 354.63, subdivision 2 ; and 490.123, subdivision 1e , to the postretirement investment fund after December 31 of the calendar year in which conditions for dissolution under subdivision 1 occur;
-
-(2) the retirement plans shall not transfer additional funds to the Minnesota postretirement investment fund as a result of the calculation by the actuary retained under section 356.214 of net mortality losses under section 11A.18, subdivision 11 ;
-
-(3) the assets of the postretirement investment fund must be transferred back to each participating public retirement plan on June 30 of the year following the year in which conditions for dissolution under subdivision 1 occur. The assets to be transferred to each public retirement plan must be based on each plan's participation in the postretirement fund as determined under section 11A.18, subdivision 7 , on the June 30 when the transfer back to the plan occurs; and
-
-(4) the postretirement investment fund ceases to exist upon the transfer of all assets as required in clause (3).
-
-### Subd. 3. Postretirement adjustments.
-
-(a) Notwithstanding section 11A.18 or any other law to the contrary, if the postretirement investment fund is dissolved, postretirement adjustments are payable only as follows:
-
-(1) a postretirement increase of 2.5 percent must be applied each year, effective January 1, to the monthly annuity or benefit of each annuitant and benefit recipient who has been receiving an annuity or a benefit for at least 12 full months as of the prior January 1; and
-
-(2) for each annuitant or benefit recipient who has been receiving an annuity or a benefit for at least one full month, an annual postretirement increase of 1/12 of 2.5 percent for each month the person has been receiving an annuity or benefit must be applied, effective January 1 of the year in which the person has been retired for less than 12 months.
-
-(b) The increases provided by this subdivision commence on the first January 1 occurring after the postretirement fund is dissolved under subdivision 2.
-
-### History:
-
-2008 c 349 art 2 s 1
+11A.181 [Repealed, 2009 c 169 art 1 s 77 ]
 
 ## 11A.19
 
@@ -778,7 +600,7 @@ If conditions for dissolution of the postretirement investment fund under subdiv
 
 ### Subdivision 1. Certification of state treasury funds not currently needed.
 
-When there are funds in the state treasury over and above the amount that the commissioner of finance has determined are currently needed, the commissioner shall certify to the state board the amount thereof.
+When there are funds in the state treasury over and above the amount that the commissioner of management and budget has determined are currently needed, the commissioner shall certify to the state board the amount thereof.
 
 ### Subd. 2. Investment.
 
@@ -790,7 +612,7 @@ Notwithstanding provisions of section 11A.12 , all investment income and all inv
 
 ### History:
 
-1980 c 607 art 14 s 18 ; 1981 c 356 s 254 ; 1Sp1985 c 13 s 77
+1980 c 607 art 14 s 18 ; 1981 c 356 s 254 ; 1Sp1985 c 13 s 77 ; 2009 c 101 art 2 s 109
 
 ## 11A.21 INVESTMENT OF HIGHWAY FUNDS.
 
@@ -812,11 +634,11 @@ The certified amount of highway funds not currently needed shall be invested by 
 
 ### Subdivision 1. Certification of assets not needed for immediate use.
 
-Each executive director administering a retirement fund or plan enumerated in subdivision 4 shall, from time to time, certify to the state board for investment those portions of the assets of the retirement fund or plan which in the judgment of the executive director are not required for immediate use. Assets of the fund or plan required for participation in the Minnesota postretirement adjustment fund, the combined investment fund, or the supplemental investment fund shall be transferred to those funds as provided by sections 11A.01 to 11A.25 .
+Each executive director administering a retirement fund or plan enumerated in subdivision 4 shall, from time to time, certify to the state board for investment those portions of the assets of the retirement fund or plan which in the judgment of the executive director are not required for immediate use.
 
 ### Subd. 2. Investment.
 
-Retirement fund assets certified to the state board pursuant to subdivision 1 shall be invested by the state board subject to the provisions of section 11A.24 . Retirement fund assets transferred to the Minnesota postretirement investment fund, the combined investment fund or the supplemental investment fund shall be invested by the state board as part of those funds.
+Retirement fund assets certified to the state board under subdivision 1 must be invested by the state board subject to the provisions of section 11A.24 . Retirement fund assets transferred to the combined investment fund or the supplemental investment fund must be invested by the state board as part of those funds.
 
 ### Subd. 3. Withdrawal of assets.
 
@@ -848,7 +670,7 @@ The provisions of this section shall apply to the following retirement funds and
 
 ### History:
 
-1980 c 607 art 14 s 21 ; 1981 c 37 s 2 ; 1981 c 208 s 10 ; 1981 c 224 s 15 ; 1992 c 464 art 1 s 2 ; art 2 s 1; 1993 c 13 art 1 s 8 ; 1995 c 141 art 4 s 1 ; 1995 c 212 art 4 s 64
+1980 c 607 art 14 s 21 ; 1981 c 37 s 2 ; 1981 c 208 s 10 ; 1981 c 224 s 15 ; 1992 c 464 art 1 s 2 ; art 2 s 1; 1993 c 13 art 1 s 8 ; 1995 c 141 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 2009 c 169 art 1 s 7 ,8
 
 ## 11A.235 ACCOUNT FOR INVESTMENT OF CERTAIN DULUTH FUNDS OR ASSETS.
 
@@ -966,45 +788,7 @@ There is annually appropriated to the state board, from the assets of the funds 
 
 ### History:
 
-1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7
-
-NOTE: Subdivision 6 was also amended by Laws 2005, chapter 163, section 2, to read as follows:
-
-"Subd. 6. Other investments. (a) In addition to the investments authorized in subdivisions 1 to 5, and subject to the provisions in paragraph (b), the state board may invest funds in:
-
-(1) venture capital investment businesses through participation in limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations;
-
-(2) real estate ownership interests or loans secured by mortgages or deeds of trust or shares of real estate investment trusts through investment in limited partnerships, bank sponsored collective funds, trusts, mortgage participation agreements, and insurance company commingled accounts, including separate accounts;
-
-(3) regional and mutual funds through bank sponsored collective funds and open-end investment companies registered under the Federal Investment Company Act of 1940, and closed-end mutual funds listed on an exchange regulated by a governmental agency;
-
-(4) resource investments through limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations; and
-
-(5) international securities.
-
-(b) The investments authorized in paragraph (a) must conform to the following provisions:
-
-(1) the aggregate value of all investments made according to paragraph (a), clauses (1) to (4), may not exceed 35 percent of the market value of the fund for which the state board is investing;
-
-(2) there must be at least four unrelated owners of the investment other than the state board for investments made under paragraph (a), clause (1), (2), (3), or (4);
-
-(3) state board participation in an investment vehicle is limited to 20 percent thereof for investments made under paragraph (a), clause (1), (2), (3), or (4); and
-
-(4) state board participation in a limited partnership does not include a general partnership interest or other interest involving general liability. The state board may not engage in any activity as a limited partner which creates general liability.
-
-(c) All financial, business, or proprietary data collected, created, received, or maintained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (4), are nonpublic data under section 13.02, subdivision 9 . As used in this section, "financial, business, or proprietary data" means data, as determined by the responsible authority for the state board: (i) that is of a financial, business, or proprietary nature; and (ii) the release of which could cause competitive harm to the state board, the legal entity in which the state board has invested or has considered an investment, the managing entity of an investment, or a portfolio company in which the legal entity holds an interest. As used in this section, "business data" is data described in section 13.591, subdivision 1 . Regardless of whether they could be considered financial, business, or proprietary data, the following data received, prepared, used, or retained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (4), are public at all times:
-
-(1) the name and industry group classification of the legal entity in which the state board has invested or in which the state board has considered an investment;
-
-(2) the state board commitment amount, if any;
-
-(3) the funded amount of the state board's commitment to date, if any;
-
-(4) the market value of the investment by the state board;
-
-(5) the state board's internal rate of return for the investment, including expenditures and receipts used in the calculation of the investment's internal rate of return; and
-
-(6) the age of the investment in years."
+1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90
 
 ## 11A.241 INVESTMENT IN NORTHERN IRELAND.
 
@@ -1191,6 +975,118 @@ Notwithstanding any provision of this section to the contrary, the State Board o
 ### History:
 
 2007 c 117 s 1
+
+## 11A.244 INVESTMENT IN IRAN.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the following terms have the meanings given them in this subdivision.
+
+(b) "Active business operations" means all business operations that are not inactive business operations.
+
+(c) "Company" means any sole proprietorship, organization, association, corporation, partnership, joint venture, limited partnership, limited liability partnership, limited liability company, or other entity or business association, including all wholly owned subsidiaries, majority-owned subsidiaries, parent companies, or affiliates of such entities or business associations, that exists for profit-making purposes.
+
+(d) "Direct holdings" means all publicly traded debt and equity securities of a company that are held directly by the State Board of Investment or held in an account or fund in which the State Board of Investment owns all shares or interests.
+
+(e) "Government of Iran" means the government of the Islamic Republic of Iran or its instrumentalities or political subdivisions and companies owned or controlled by the Islamic Republic of Iran.
+
+(f) "Inactive business operations" means the continued holding or renewal of rights to property previously operated for the purpose of generating revenues but not presently deployed for such a purpose.
+
+(g) "Indirect holdings" means all investments held in an account or fund, including a mutual fund, a real estate fund, a private equity fund, or a commingled fund, managed by one or more persons who are not employed by the State Board of Investment, in which the public funds own shares or interests together with other investors who are not subject to this section.
+
+(h) "Scrutinized company" means any company engaging in scrutinized business operations.
+
+(i) "Scrutinized business operations" means any and all active business operations that are subject or liable to sanctions under Public Law 104-172, as amended, the Iran Sanctions Act of 1996, and that involve the maintenance of a company's existing assets or investments in Iran, or the deployment of new investments to Iran that meet or exceed the $20,000,000 threshold referred to in Public Law 104-172, as amended, the Iran Sanctions Act of 1996. "Scrutinized business operations" does not include the retail sale of gasoline and related products.
+
+(j) "Substantial action specific to Iran" means adopting, publicizing, and implementing a formal plan to cease scrutinized business operations within one year and to refrain from any such new business operations.
+
+### Subd. 2. Identification of scrutinized companies.
+
+(a) Within 90 days following August 1, 2009, the State Board of Investment shall make its best efforts to identify all scrutinized companies in which it has direct holdings. These efforts shall include, as appropriate:
+
+(1) reviewing and relying, as appropriate, on publicly available information regarding companies with business operations in Iran, including information provided by nonprofit organizations, research firms, international organizations, and government entities;
+
+(2) contacting asset managers contracting with the State Board of Investment who invest in companies with business operations in Iran; and
+
+(3) contacting other institutional investors that have divested from or engaged with companies with business operations in Iran.
+
+(b) At the first meeting of the State Board of Investment after it has completed the requirements of paragraph (a), the State Board of Investment shall assemble a list of scrutinized companies in which it has direct holdings.
+
+(c) The State Board of Investment shall update the scrutinized companies list each quarter based on continuing information, including but not limited to information from sources identified in paragraph (a).
+
+### Subd. 3. Engagement of scrutinized companies.
+
+The State Board of Investment shall use the following procedures with respect to companies on the scrutinized companies list:
+
+(1) for each company newly identified in subdivision 2 with scrutinized business operations, the State Board of Investment shall, within 90 days following its assembly of the scrutinized companies list, send a written notice informing the company of its scrutinized company status and that it may become subject to divestment by the State Board of Investment. The notice shall offer the company the opportunity to clarify its scrutinized business operations and shall encourage the company to cease, within 90 days of the date of the notice, its scrutinized business operations, or to convert them to inactive business operations in order to avoid divestment by the State Board of Investment; and
+
+(2) if, within 90 days following the State Board of Investment's first engagement with a company under clause (1), that company publicly announces its commitment to substantial action specific to Iran, that company shall be removed from the scrutinized companies list and the provisions of this section shall cease to apply to it unless it resumes active business operations in Iran.
+
+### Subd. 4. Divestment.
+
+(a) If, after 90 days following the State Board of Investment's first engagement with a company under subdivision 3, clause (1), the company continues to have scrutinized business operations, and only while the company continues to have scrutinized business operations, the State Board of Investment shall sell, redeem, divest, or withdraw all publicly traded securities of the company, according to the following schedule:
+
+(1) at least 50 percent of the holdings in the company shall be removed from the State Board of Investment's assets under management by nine months after the company's initial appearance on the scrutinized companies list; and
+
+(2) 100 percent of the holdings in the company shall be removed from the State Board of Investment's assets under management within 15 months after the company's initial appearance on the scrutinized companies list.
+
+(b) If a company that ceased scrutinized business operations following engagement under subdivision 3, clause (1), resumes such operations, paragraph (a) immediately applies to the company and the State Board of Investment shall send a written notice to the company. The company shall also be immediately reintroduced onto the scrutinized companies list.
+
+### Subd. 5. Prohibition on new acquisitions.
+
+The State Board of Investment may not acquire securities of companies on the scrutinized companies list that have scrutinized business operations, except as provided in this section.
+
+### Subd. 6. Relation to federal action.
+
+If the federal government excludes a company from its present or any future federal sanctions relating to Iran, that company is exempt from the divestment requirements and the investment prohibitions in this section.
+
+### Subd. 7. Exemptions.
+
+Subdivisions 4 and 5 do not apply to any of the following:
+
+(1) investments in a company that is primarily engaged in supplying goods or services intended to relieve human suffering in Iran;
+
+(2) investments in a company that is primarily engaged in promoting health, education, or journalistic, religious, or welfare activities in Iran; and
+
+(3) investments in a United States company that is authorized by the federal government to have active business operations in Iran.
+
+### Subd. 8. Excluded securities.
+
+Subdivisions 4 and 5 do not apply to indirect holdings in actively managed investment funds. The State Board of Investment shall submit letters to the managers of investment funds containing companies with scrutinized active business operations requesting the managers to consider removing such companies from the fund or to create a similar actively managed fund with indirect holdings that do not include the companies. If a manager creates a similar fund, the State Board of Investment shall promptly replace all applicable investments with investments in the similar fund consistent with prudent investing standards. For the purposes of this section, "private equity" funds shall be deemed to be actively managed investment funds.
+
+### Subd. 9. Reporting.
+
+By January 15 of each calendar year, the State Board of Investment shall submit a report to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the State Board of Investment. The report must include:
+
+(1) a copy of the most recent list of scrutinized companies;
+
+(2) a summary of correspondence with companies engaged by the State Board of Investment under subdivision 3;
+
+(3) a list of all investments sold, redeemed, divested, or withdrawn in compliance with subdivision 4;
+
+(4) a list of all prohibited investments under subdivision 5; and
+
+(5) a description of any progress made under subdivision 8.
+
+### Subd. 10. Expiration.
+
+This section ceases to be operative if either of the following apply:
+
+(1) Iran is removed from the United States Department of State's list of countries that have been determined to repeatedly provide support for acts of international terrorism; or
+
+(2) the president of the United States determines and certifies that state legislation similar to this section interferes with the conduct of United States foreign policy.
+
+### Subd. 11. Other legal obligations.
+
+The State Board of Investment is exempt from any statutory or common law obligations that conflict with actions taken in compliance with this section, including all good faith determinations regarding companies as required by this section, including any obligations regarding the choice of asset managers, investment funds, or investments for the State Board of Investment's securities portfolios.
+
+### Subd. 12. Severability.
+
+The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity does not affect other provisions or applications that can be given effect without the invalid provision or application.
+
+### History:
+
+2009 c 90 s 1
 
 ## 11A.25 ADDITIONAL INVESTMENT PROVISIONS.
 
