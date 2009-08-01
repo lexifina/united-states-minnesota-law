@@ -348,7 +348,7 @@ The revisor shall distribute without charge copies of each edition of Minnesota 
 
 (f) 100 copies to the Office of the Attorney General;
 
-(g) ten copies each to the governor's office, the Departments of Agriculture, Corrections, Education, Finance, Health, Transportation, Labor and Industry, Employment and Economic Development, Natural Resources, Public Safety, Human Services, Revenue, and the Pollution Control Agency;
+(g) ten copies each to the governor's office, the Departments of Agriculture, Corrections, Education, Management and Budget, Health, Transportation, Labor and Industry, Employment and Economic Development, Natural Resources, Public Safety, Human Services, Revenue, and the Pollution Control Agency;
 
 (h) two copies to the lieutenant governor;
 
@@ -398,7 +398,7 @@ The revisor shall fix a reasonable sale price of an edition of Minnesota Statute
 
 ### History:
 
-1984 c 480 s 12 ; 1984 c 654 art 5 s 58 ; 1985 c 14 s 1 ; 1985 c 248 s 1 ; 1Sp1985 c 13 s 73 ; 1Sp1985 c 14 art 9 s 75 ; 1Sp1986 c 3 art 1 s 82 ; 1987 c 275 s 1 ; 1987 c 404 s 67 ; 1988 c 686 art 5 s 3 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 1998 c 254 art 2 s 2 ; 1999 c 250 art 1 s 37 ; 1Sp2001 c 4 art 6 s 2 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 2004 c 206 s 52
+1984 c 480 s 12 ; 1984 c 654 art 5 s 58 ; 1985 c 14 s 1 ; 1985 c 248 s 1 ; 1Sp1985 c 13 s 73 ; 1Sp1985 c 14 art 9 s 75 ; 1Sp1986 c 3 art 1 s 82 ; 1987 c 275 s 1 ; 1987 c 404 s 67 ; 1988 c 686 art 5 s 3 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 1998 c 254 art 2 s 2 ; 1999 c 250 art 1 s 37 ; 1Sp2001 c 4 art 6 s 2 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 2004 c 206 s 52 ; 2009 c 101 art 2 s 109
 
 ## 3C.13 LEGAL STATUS OF STATUTES.
 
