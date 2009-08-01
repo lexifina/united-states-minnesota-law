@@ -142,6 +142,8 @@ FEDERAL MONEY; REVIEW OF EXPENDITURES
 
 3.3005 | FEDERAL MONEY; EXPENDITURE REVIEW.
 
+3.3006 | APPLICATION.
+
 LEGISLATIVE REFERENCE LIBRARY
 
 3.301 | [Repealed, 1973 c 598 s 5 ]
@@ -796,7 +798,7 @@ Each member shall receive mileage for necessary travel to the place of meeting a
 
 Each member shall also receive per diem living expenses during a regular or special session of the legislature in the amounts and for the purposes as determined by the senate for senate members and by the house of representatives for house members.
 
-On January 15 in the first month of each term and on the first day of each following month, the secretary of the senate and the chief clerk of the house of representatives shall certify to the commissioner of finance, in duplicate, the amount of compensation then payable to each member of their respective houses and its total.
+On January 15 in the first month of each term and on the first day of each following month, the secretary of the senate and the chief clerk of the house of representatives shall certify to the commissioner of management and budget, in duplicate, the amount of compensation then payable to each member of their respective houses and its total.
 
 ### Subd. 2.
 
@@ -812,7 +814,7 @@ The majority leader is the person elected by the caucus of members in each house
 
 ### History:
 
-Ex1971 c 32 s 22 subd 1; 1973 c 492 s 14 ; 1977 c 35 s 10 ; 1984 c 654 art 2 s 30 ; 1Sp1985 c 13 s 59 ; 1986 c 444 ; 1988 c 469 art 1 s 1
+Ex1971 c 32 s 22 subd 1; 1973 c 492 s 14 ; 1977 c 35 s 10 ; 1984 c 654 art 2 s 30 ; 1Sp1985 c 13 s 59 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 3.10 [Repealed, Ex1971 c 32 s 22 subd 2]
 
@@ -962,9 +964,9 @@ A person who fraudulently alters the engrossed copy or enrollment of a bill whic
 
 ### Subdivision 1. Distribution of reports.
 
-(a) A report to the legislature required of a department or agency shall be made, unless otherwise specifically required by law, by filing one copy with the secretary of the senate, one copy with the chief clerk of the house of representatives, and six copies with the Legislative Reference Library. The same distribution procedure shall be followed for other reports and publications unless otherwise requested by a legislator or the Legislative Reference Library.
+(a) Except as provided in subdivision 4, a report to the legislature required of a department or agency shall be made, unless otherwise specifically required by law, by filing two copies with the Legislative Reference Library, and by making the report available electronically to the Legislative Reference Library. The same distribution procedure shall be followed for other reports and publications unless otherwise requested by a legislator or the Legislative Reference Library.
 
-(b) A public entity as defined in section 16B.122 , shall not distribute a report or publication to a member or employee of the legislature, except the secretary of the senate, the chief clerk of the house of representatives, and the Legislative Reference Library, unless the entity has determined that the member or employee wants the reports or publications published by that entity or the member or employee has requested the report or publication. This prohibition applies to both mandatory and voluntary reports and publications. A report or publication may be summarized in an executive summary and distributed as the entity chooses. Distribution of a report to legislative committee or commission members during a committee or commission hearing is not prohibited by this section.
+(b) A public entity as defined in section 16B.122 , shall not distribute a report or publication to a member or employee of the legislature, except the Legislative Reference Library, unless the entity has determined that the member or employee wants the reports or publications published by that entity or the member or employee has requested the report or publication. This prohibition applies to both mandatory and voluntary reports and publications. A report or publication may be summarized in an executive summary and distributed as the entity chooses. Distribution of a report to legislative committee or commission members during a committee or commission hearing is not prohibited by this section.
 
 (c) A report or publication produced by a public entity may not be sent to both the home address and the office address of a representative or senator unless mailing to both addresses is requested by the representative or senator.
 
@@ -976,11 +978,17 @@ When a report or publication as defined in section 3.302, subdivision 3 , is sub
 
 ### Subd. 3. Checklist of state documents.
 
-The Legislative Reference Library shall monthly publish and distribute to legislators a checklist of state documents. Enough copies of the checklist for distribution to all state agencies, public, university and college libraries shall be provided by the documents section, Department of Administration.
+The Legislative Reference Library shall monthly publish on its Web site a checklist of state documents.
+
+### Subd. 4. Reports of criminal justice agencies; electronic versions only.
+
+(a) As used in this subdivision, "criminal justice agency" means the Departments of Corrections, Public Safety, and Human Rights; the Boards of Public Defense, Peace Officer Standards and Training, Private Detective and Protective Agent Services, and Judicial Standards; the Sentencing Guidelines and Uniform Laws Commissions; and the courts.
+
+(b) A criminal justice agency that submits a report to the legislature under this section shall do so by submitting an electronic version rather than a printed one. Notwithstanding subdivision 1, paragraph (a), and section 15.18 , the agency need submit only one electronic copy to the Legislative Reference Library, the State Library, and the Minnesota Historical Society. In addition, the agency shall submit one printed copy to the Legislative Reference Library.
 
 ### History:
 
-1974 c 456 s 1 ; 1976 c 30 s 1 ; 1983 c 255 s 1 ; 1988 c 469 art 1 s 1 ; 1991 c 337 s 1
+1974 c 456 s 1 ; 1976 c 30 s 1 ; 1983 c 255 s 1 ; 1988 c 469 art 1 s 1 ; 1991 c 337 s 1 ; 2009 c 32 s 1 ,2; 2009 c 83 art 3 s 1 ,2
 
 ## 3.196 AUDITS.
 
@@ -1208,19 +1216,19 @@ The commissioners serve without compensation for services as commissioners.
 
 ### Subdivision 1. Appropriation; transfers.
 
-A general contingent appropriation for each year of the biennium is authorized in the amount the legislature deems sufficient. Additional special contingent appropriations as the legislature deems necessary are authorized. Transfers from the appropriations to the appropriations of the various departments and agencies may be made by the commissioner of finance subject to the following provisions:
+A general contingent appropriation for each year of the biennium is authorized in the amount the legislature deems sufficient. Additional special contingent appropriations as the legislature deems necessary are authorized. Transfers from the appropriations to the appropriations of the various departments and agencies may be made by the commissioner of management and budget subject to the following provisions:
 
-(a) Transfers may be authorized by the commissioner of finance not exceeding $5,000 for the same purpose for any quarterly period.
+(a) Transfers may be authorized by the commissioner of management and budget not exceeding $5,000 for the same purpose for any quarterly period.
 
-(b) Transfers exceeding $5,000 but not exceeding $10,000 may be authorized by the commissioner of finance with the approval of the governor.
+(b) Transfers exceeding $5,000 but not exceeding $10,000 may be authorized by the commissioner of management and budget with the approval of the governor.
 
 (c) Transfers exceeding $10,000 may be authorized by the governor but no transfer exceeding $10,000 may be made until the governor has consulted the Legislative Advisory Commission and it has made its recommendation on the transfer. Its recommendation is advisory only. Failure or refusal of the commission to make a recommendation is a negative recommendation.
 
-The commissioner of finance shall return to the appropriate contingent account any funds transferred under this subdivision that the commissioner determines are not needed.
+The commissioner of management and budget shall return to the appropriate contingent account any funds transferred under this subdivision that the commissioner determines are not needed.
 
 ### Subd. 2. Members; duties.
 
-The majority leader of the senate or a designee, the chair of the senate Committee on Finance, and the chair of the senate Division of Finance responsible for overseeing the items being considered by the commission, the speaker of the house or a designee, the chair of the house of representatives Committee on Ways and Means, and the chair of the appropriate finance committee, or division of the house of representatives committee responsible for overseeing the items being considered by the commissioner, constitute the Legislative Advisory Commission. The division chair of the Finance Committee in the senate and the division chair of the appropriate finance committee or division in the house of representatives shall rotate according to the items being considered by the commission. If any of the members elect not to serve on the commission, the house of which they are members, if in session, shall select some other member for the vacancy. If the legislature is not in session, vacancies in the house of representatives membership of the commission shall be filled by the last speaker of the house or, if the speaker is not available, by the last chair of the house of representatives Rules Committee, and by the last senate Committee on Committees or other appointing authority designated by the senate rules in case of a senate vacancy. The commissioner of finance shall be secretary of the commission and keep a permanent record and minutes of its proceedings, which are public records. The commissioner of finance shall transmit, under section 3.195 , a report to the next legislature of all actions of the commission. Members shall receive traveling and subsistence expenses incurred attending meetings of the commission. The commission shall meet from time to time upon the call of the governor or upon the call of the secretary at the request of two or more of its members. A recommendation of the commission must be made at a meeting of the commission unless a written recommendation is signed by all the members entitled to vote on the item.
+The majority leader of the senate or a designee, the chair of the senate Committee on Finance, and the chair of the senate Division of Finance responsible for overseeing the items being considered by the commission, the speaker of the house or a designee, the chair of the house of representatives Committee on Ways and Means, and the chair of the appropriate finance committee, or division of the house of representatives committee responsible for overseeing the items being considered by the commissioner, constitute the Legislative Advisory Commission. The division chair of the Finance Committee in the senate and the division chair of the appropriate finance committee or division in the house of representatives shall rotate according to the items being considered by the commission. If any of the members elect not to serve on the commission, the house of which they are members, if in session, shall select some other member for the vacancy. If the legislature is not in session, vacancies in the house of representatives membership of the commission shall be filled by the last speaker of the house or, if the speaker is not available, by the last chair of the house of representatives Rules Committee, and by the last senate Committee on Committees or other appointing authority designated by the senate rules in case of a senate vacancy. The commissioner of management and budget shall be secretary of the commission and keep a permanent record and minutes of its proceedings, which are public records. The commissioner of management and budget shall transmit, under section 3.195 , a report to the next legislature of all actions of the commission. Members shall receive traveling and subsistence expenses incurred attending meetings of the commission. The commission shall meet from time to time upon the call of the governor or upon the call of the secretary at the request of two or more of its members. A recommendation of the commission must be made at a meeting of the commission unless a written recommendation is signed by all the members entitled to vote on the item.
 
 ### Subd. 2a.
 
@@ -1236,7 +1244,7 @@ This section does not prevent the appropriation of separate contingent funds to 
 
 ### History:
 
-1943 c 594 s 1 ; 1971 c 713 s 1 ,2; Ex1971 c 48 s 3 ; 1973 c 492 s 4 subd 2, s 14; 1975 c 271 s 6 ; 1976 c 149 s 1 ; 1976 c 231 s 1 ; 1986 c 444 ; 1987 c 404 s 60 ; 1988 c 469 art 1 s 1 ; 1989 c 139 s 1 ,2; 1993 c 4 s 2 ; 1993 c 369 s 35
+1943 c 594 s 1 ; 1971 c 713 s 1 ,2; Ex1971 c 48 s 3 ; 1973 c 492 s 4 subd 2, s 14; 1975 c 271 s 6 ; 1976 c 149 s 1 ; 1976 c 231 s 1 ; 1986 c 444 ; 1987 c 404 s 60 ; 1988 c 469 art 1 s 1 ; 1989 c 139 s 1 ,2; 1993 c 4 s 2 ; 1993 c 369 s 35 ; 2009 c 101 art 2 s 109
 
 ## FEDERAL MONEY; REVIEW OF EXPENDITURES
 
@@ -1272,15 +1280,23 @@ If federal money becomes available to the state for expenditure after the deadli
 
 ### Subd. 5. Legislative Advisory Commission review.
 
-Federal money that becomes available under subdivision 3, 3a, 3b, or 4 may be allotted after the commissioner of finance has submitted the request to the members of the Legislative Advisory Commission for their review and recommendation for further review. If a recommendation is not made within ten days, no further review by the Legislative Advisory Commission is required, and the commissioner shall approve or disapprove the request. If a recommendation by any member is for further review the governor shall submit the request to the Legislative Advisory Commission for its review and recommendation. Failure or refusal of the commission to make a recommendation promptly is a negative recommendation.
+Federal money that becomes available under subdivision 3, 3a, 3b, or 4 may be allotted after the commissioner of management and budget has submitted the request to the members of the Legislative Advisory Commission for their review and recommendation for further review. If a recommendation is not made within ten days, no further review by the Legislative Advisory Commission is required, and the commissioner shall approve or disapprove the request. If a recommendation by any member is for further review the governor shall submit the request to the Legislative Advisory Commission for its review and recommendation. Failure or refusal of the commission to make a recommendation promptly is a negative recommendation.
 
 ### Subd. 6. Interim procedures; nonurgencies.
 
-If federal money becomes available to the state for expenditure after the deadline in subdivision 2 or while the legislature is not in session, and subdivision 4 does not apply, a request to expend the federal money may be submitted by the commissioner of finance to members of the Legislative Advisory Commission for their review and recommendation. This request must be submitted by October 1 of any year. If any member of the commission makes a negative recommendation or a recommendation for further review on a request by October 20 of the same year, the commissioner shall not approve expenditure of that federal money. If a request to expend federal money submitted under this subdivision receives a negative recommendation or a recommendation for further review, the request may be submitted again under subdivision 2. If the members of the commission make a positive recommendation or no recommendation, the commissioner shall approve or disapprove the request and the federal money may be allotted for expenditure.
+If federal money becomes available to the state for expenditure after the deadline in subdivision 2 or while the legislature is not in session, and subdivision 4 does not apply, a request to expend the federal money may be submitted by the commissioner of management and budget to members of the Legislative Advisory Commission for their review and recommendation. This request must be submitted by October 1 of any year. If any member of the commission makes a negative recommendation or a recommendation for further review on a request by October 20 of the same year, the commissioner shall not approve expenditure of that federal money. If a request to expend federal money submitted under this subdivision receives a negative recommendation or a recommendation for further review, the request may be submitted again under subdivision 2. If the members of the commission make a positive recommendation or no recommendation, the commissioner shall approve or disapprove the request and the federal money may be allotted for expenditure.
 
 ### History:
 
-Ex1979 c 1 s 14 ; 1980 c 614 s 35 ; 1981 c 356 s 250 ; 1984 c 654 art 2 s 31 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 395 s 18 ; 1998 c 366 s 14 ,15; 1999 c 250 art 1 s 35 ; 1Sp2001 c 10 art 2 s 1 -7
+Ex1979 c 1 s 14 ; 1980 c 614 s 35 ; 1981 c 356 s 250 ; 1984 c 654 art 2 s 31 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 395 s 18 ; 1998 c 366 s 14 ,15; 1999 c 250 art 1 s 35 ; 1Sp2001 c 10 art 2 s 1 -7; 2009 c 101 art 2 s 109
+
+## 3.3006 APPLICATION.
+
+The definitions of "enhance," "protect," and "restore" in section 84.02 apply to all funds appropriated and purposes authorized under the clean water fund, parks and trails fund, and outdoor heritage fund.
+
+### History:
+
+2009 c 172 art 5 s 1
 
 ## LEGISLATIVE REFERENCE LIBRARY
 
@@ -1298,7 +1314,7 @@ The library shall collect, index, and make available in suitable form informatio
 
 ### Subd. 3. State documents.
 
-The library is a depository of all documents published by the state and shall receive them automatically without cost. As used in this chapter, "document" includes any publication issued by the state, constitutional officers, departments, commissions, councils, bureaus, research centers, societies, task forces, including advisory task forces created under section 15.014 or 15.0593 , or other agencies supported by state funds, or any publication prepared for the state by private individuals or organizations and issued in print, including all forms of duplicating other than by the use of carbon paper, considered to be of interest or value to the library. Intraoffice or interoffice memos and forms and information concerning only the internal operation of an agency are not included.
+The library is a depository of all documents published by the state and shall receive them automatically without cost. As used in this chapter, "document" includes any publication issued by the state, constitutional officers, departments, commissions, councils, bureaus, research centers, societies, task forces, including advisory task forces created under section 15.014 or 15.0593 , or other agencies supported by state funds, or any publication prepared for the state by private individuals or organizations considered to be of interest or value to the library. Intraoffice or interoffice memos and forms and information concerning only the internal operation of an agency are not included.
 
 ### Subd. 3a. Identification of documents.
 
@@ -1310,7 +1326,7 @@ The library may use its collection to prepare studies and reports to provide per
 
 ### History:
 
-1969 c 1130 s 2; 1973 c 598 s 3 ; 1975 c 271 s 6 ; 1976 c 30 s 2 ; 1983 c 255 s 2 ; 1Sp1985 c 13 s 61 ; 1988 c 469 art 1 s 1
+1969 c 1130 s 2; 1973 c 598 s 3 ; 1975 c 271 s 6 ; 1976 c 30 s 2 ; 1983 c 255 s 2 ; 1Sp1985 c 13 s 61 ; 1988 c 469 art 1 s 1 ; 2009 c 32 s 3
 
 ## 3.3025 DIRECTOR OF LEGISLATIVE REFERENCE LIBRARY.
 
@@ -1380,15 +1396,35 @@ The commission shall also study the adequacy of programs and services relating t
 
 ### Subd. 8. Ethnic heritage and new Americans.
 
-The commission shall undertake activities it determines are necessary to assist state government to foster an understanding and appreciation of ethnic and cultural diversity in Minnesota, to identify underutilized resources within the immigrant community, and to facilitate the full participation of immigrants in social, cultural, and political life in this state. The commission may appoint a working group under section 3.305, subdivision 6 , to assist the commission in these duties. A working group under this subdivision may include legislators and public members. The commission may provide compensation for public members as provided in section 15.0575 . In performing duties under this subdivision, the commission shall collaborate with the councils established in sections 3.9223 , 3.9225 , and 3.9226 . This subdivision expires June 30, 2009.
+The commission shall undertake activities it determines are necessary to assist state government to foster an understanding and appreciation of ethnic and cultural diversity in Minnesota, to identify underutilized resources within the immigrant community, and to facilitate the full participation of immigrants in social, cultural, and political life in this state. The commission may appoint a working group under section 3.305, subdivision 6 , to assist the commission in these duties. A working group under this subdivision may include legislators and public members. The commission may provide compensation for public members as provided in section 15.0575 . In performing duties under this subdivision, the commission shall collaborate with the councils established in sections 3.9223 , 3.9225 , and 3.9226 . This subdivision expires June 30, 2011.
 
 ### Subd. 9. Preparedness for terrorism and disasters.
 
 The commission shall undertake activities it determines are necessary to advise the legislature and oversee executive activities on issues related to homeland security, emergency management, man-made and natural disasters, terrorism, bioterrorism, public health emergencies, and vulnerabilities in public and private infrastructures. The commission may appoint a working group under section 3.305, subdivision 6 , to assist the commission in these duties. A working group under this subdivision may include legislators and public members. The commission may provide compensation for public members as provided in section 15.0575 . This subdivision expires June 30, 2011.
 
+### Subd. 10. Constitutionally dedicated funding accountability.
+
+(a) The Legislative Coordinating Commission shall develop and maintain a user-friendly, public-oriented Web site that informs, educates, and demonstrates to the public how the constitutionally dedicated funds in the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and environment and natural resources trust fund are being expended to meet the requirements established for each fund in the state constitution. Information provided on the Web site must include, but is not limited to:
+
+(1) information on all project proposals received by the Outdoor Heritage Council and the Legislative-Citizen Commission on Minnesota Resources;
+
+(2) information on all projects receiving funding, including proposed measurable outcomes and the plan for measuring and evaluating the results;
+
+(3) measured outcomes and evaluation of projects as required under sections 85.53 , subdivision 2; 114D.50, subdivision 2 ; and 129D.17, subdivision 2;
+
+(4) education about the areas and issues the projects address, including, when feasible, maps of where projects have been undertaken;
+
+(5) all frameworks developed for future uses of each fund; and
+
+(6) methods by which members of the public may apply for project funds under any of the constitutionally dedicated funds.
+
+(b) All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the Web site as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
+
+(c) The Legislative Coordinating Commission shall be responsible for receiving all ten-year plans and 25-year frameworks for each of the constitutionally dedicated funds. To the extent practicable, staff for the commission shall provide assistance and oversight to these planning efforts and shall coordinate public access to hearings and public meetings for all planning efforts.
+
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2
 
 ## 3.304 OFFICE OF LEGISLATIVE RESEARCH.
 
@@ -1596,7 +1632,7 @@ As used in this section and section 3.736 the terms defined in this section have
 
 (1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Higher Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Iron Range Resources and Rehabilitation Board, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
 
-(2) "Employee of the state" means all present or former officers, members, directors, or employees of the state, members of the Minnesota National Guard, members of a bomb disposal unit approved by the commissioner of public safety and employed by a municipality defined in section 466.01 when engaged in the disposal or neutralization of bombs or other similar hazardous explosives, as defined in section 299C.063 , outside the jurisdiction of the municipality but within the state, or persons acting on behalf of the state in an official capacity, temporarily or permanently, with or without compensation. It does not include either an independent contractor except, for purposes of this section and section 3.736 only, a guardian ad litem acting under court appointment, or members of the Minnesota National Guard while engaged in training or duty under United States Code, title 10, or title 32, section 316, 502, 503, 504, or 505, as amended through December 31, 1983. Notwithstanding sections 43A.02 and 611.263 , for purposes of this section and section 3.736 only, "employee of the state" includes a district public defender or assistant district public defender in the Second or Fourth Judicial District and a member of the Health Technology Advisory Committee.
+(2) "Employee of the state" means all present or former officers, members, directors, or employees of the state, members of the Minnesota National Guard, members of a bomb disposal unit approved by the commissioner of public safety and employed by a municipality defined in section 466.01 when engaged in the disposal or neutralization of bombs or other similar hazardous explosives, as defined in section 299C.063 , outside the jurisdiction of the municipality but within the state, or persons acting on behalf of the state in an official capacity, temporarily or permanently, with or without compensation. It does not include either an independent contractor except, for purposes of this section and section 3.736 only, a guardian ad litem acting under court appointment, or members of the Minnesota National Guard while engaged in training or duty under United States Code, title 10, or title 32, section 316, 502, 503, 504, or 505, as amended through December 31, 1983. Notwithstanding sections 43A.02 and 611.263 , for purposes of this section and section 3.736 only, "employee of the state" includes a district public defender or assistant district public defender in the Second or Fourth Judicial District, a member of the Health Technology Advisory Committee, and any officer, agent, or employee of the state of Wisconsin performing work for the state of Minnesota pursuant to a joint state initiative.
 
 (3) "Scope of office or employment" means that the employee was acting on behalf of the state in the performance of duties or tasks lawfully assigned by competent authority.
 
@@ -1624,7 +1660,7 @@ The head of each department or agency, or a designee, acting on behalf of the st
 
 ### History:
 
-1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2
+1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2
 
 3.735 [Repealed, 1976 c 331 s 42 ]
 
@@ -1722,7 +1758,7 @@ When the claim is one for death by wrongful act or omission, the notice may be p
 
 ### Subd. 7. Payment.
 
-A state agency, including an entity defined as part of the state in section 3.732, subdivision 1 , clause (1), incurring a tort claim judgment or settlement obligation or whose employees acting within the scope of their employment incur the obligation shall seek approval to make payment by submitting a written request to the commissioner of finance. The request shall contain a description of the tort claim that causes the request, specify the amount of the obligation and be accompanied by copies of judgments, settlement agreements or other documentation relevant to the obligation for which the agency seeks payment. Upon receipt of the request and review of the claim, the commissioner of finance shall determine the proper appropriation from which to make payment. If there is enough money in an appropriation or combination of appropriations to the agency for its general operations and management to pay the claim without unduly hindering the operation of the agency, the commissioner shall direct that payment be made from that source. Claims relating to activities paid for by appropriations of dedicated receipts shall be paid from those appropriations if practicable. On determining that an agency has sufficient money in these appropriations to pay only part of a claim, the commissioner shall pay the remainder of the claim from the money appropriated to the commissioner for the purpose. On determining that the agency does not have enough money to pay any part of the claim, the commissioner shall pay all of the claim from money appropriated to the commissioner for the purpose. Payment shall be made only upon receipt of a written release by the claimant in a form approved by the attorney general, or the person designated as the university attorney, as the case may be.
+A state agency, including an entity defined as part of the state in section 3.732, subdivision 1 , clause (1), incurring a tort claim judgment or settlement obligation or whose employees acting within the scope of their employment incur the obligation shall seek approval to make payment by submitting a written request to the commissioner of management and budget. The request shall contain a description of the tort claim that causes the request, specify the amount of the obligation and be accompanied by copies of judgments, settlement agreements or other documentation relevant to the obligation for which the agency seeks payment. Upon receipt of the request and review of the claim, the commissioner of management and budget shall determine the proper appropriation from which to make payment. If there is enough money in an appropriation or combination of appropriations to the agency for its general operations and management to pay the claim without unduly hindering the operation of the agency, the commissioner shall direct that payment be made from that source. Claims relating to activities paid for by appropriations of dedicated receipts shall be paid from those appropriations if practicable. On determining that an agency has sufficient money in these appropriations to pay only part of a claim, the commissioner shall pay the remainder of the claim from the money appropriated to the commissioner for the purpose. On determining that the agency does not have enough money to pay any part of the claim, the commissioner shall pay all of the claim from money appropriated to the commissioner for the purpose. Payment shall be made only upon receipt of a written release by the claimant in a form approved by the attorney general, or the person designated as the university attorney, as the case may be.
 
 No attachment or execution shall issue against the state.
 
@@ -1758,7 +1794,7 @@ The statute of limitations for all tort claims brought against the state is as p
 
 ### History:
 
-1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1
+1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109
 
 ## 3.7365 LEGAL COUNSEL; REIMBURSEMENT.
 
@@ -1772,7 +1808,7 @@ If reimbursement is requested by the officer or employee, a state department or 
 
 ### Subdivision 1. Compensation required.
 
-(a) Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a livestock owner shall be compensated by the commissioner of agriculture for livestock that is destroyed by a gray wolf or is so crippled by a gray wolf that it must be destroyed. Except as provided in this section, the owner is entitled to the fair market value of the destroyed livestock as determined by the commissioner, upon recommendation of a university extension agent or a conservation officer. In any fiscal year, a livestock owner may not be compensated for a destroyed animal claim that is less than $100 in value and may be compensated up to $20,000, as determined under this section. In any fiscal year, the commissioner may provide compensation for claims filed under this section and section 3.7371 up to a total of $100,000 for both programs combined.
+(a) Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a livestock owner shall be compensated by the commissioner of agriculture for livestock that is destroyed by a gray wolf or is so crippled by a gray wolf that it must be destroyed. Except as provided in this section, the owner is entitled to the fair market value of the destroyed livestock as determined by the commissioner, upon recommendation of a university extension agent or a conservation officer. In any fiscal year, a livestock owner may not be compensated for a destroyed animal claim that is less than $100 in value and may be compensated up to $20,000, as determined under this section. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
 (b) Either the agent or the conservation officer must make a personal inspection of the site. The agent or the conservation officer must take into account factors in addition to a visual identification of a carcass when making a recommendation to the commissioner. The commissioner, upon recommendation of the agent or conservation officer, shall determine whether the livestock was destroyed by a gray wolf and any deficiencies in the owner's adoption of the best management practices developed in subdivision 5. The commissioner may authorize payment of claims only if the agent or the conservation officer has recommended payment. The owner shall file a claim on forms provided by the commissioner and available at the university extension agent's office.
 
@@ -1800,7 +1836,7 @@ By September 1, 1999, the commissioner must develop best management practices to
 
 ### History:
 
-1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6
+1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6
 
 ## 3.7371 COMPENSATION FOR CROP DAMAGE CAUSED BY ELK.
 
@@ -1814,7 +1850,7 @@ The crop owner must prepare a claim on forms provided by the commissioner and av
 
 ### Subd. 3. Compensation.
 
-The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the county extension agent for the owner's county. The commissioner, upon recommendation of the agent, shall determine whether the crop damage or destruction is caused by elk and, if so, the amount of the crop that is damaged or destroyed. In any fiscal year, a crop owner may not be compensated for a damaged or destroyed crop that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed. In any fiscal year, the commissioner may provide compensation for claims filed under this section and section 3.737 up to a total of $100,000 for both programs combined.
+The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the county extension agent for the owner's county. The commissioner, upon recommendation of the agent, shall determine whether the crop damage or destruction is caused by elk and, if so, the amount of the crop that is damaged or destroyed. In any fiscal year, a crop owner may not be compensated for a damaged or destroyed crop that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
 ### Subd. 4. Insurance deduction.
 
@@ -1844,7 +1880,7 @@ The commissioner shall adopt rules and may adopt emergency rules and amend rules
 
 ### History:
 
-1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7
+1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7
 
 ## 3.738 INJURY OR DEATH OF PATIENT OR INMATE.
 
@@ -1972,11 +2008,13 @@ Within the limits of available appropriations, the state court administrator, in
 
 ### Subd. 3. Records.
 
-Records of the panel related to a claim filed by a survivor, an offer of settlement, or an acceptance or rejection of an offer are not accessible to the public except for:
+(a) Records of the panel related to a claim filed by a survivor, an offer of settlement, or an acceptance or rejection of an offer are not accessible to the public except for:
 
 (1) the name of the survivor; and
 
 (2) the terms of any written settlement agreement between the survivor and the state.
+
+(b) Records created by a member of the panel related to the member's service as a member of the panel are not discoverable in any civil or administrative proceeding except a record relating to any statement or conduct that may constitute a crime.
 
 ### Subd. 4. Procedure.
 
@@ -1984,11 +2022,17 @@ Consistent with sections 3.7391 to 3.7395 , the panel may adopt and modify proce
 
 ### Subd. 5. Payment of panel expenses.
 
-The state court administrator shall forward documentation of salaries, expenses, and administrative costs under this section to the commissioner of finance for payment of those amounts.
+The state court administrator shall forward documentation of salaries, expenses, and administrative costs under this section to the commissioner of management and budget for payment of those amounts.
 
-### Subd. 6. Immunity.
+### Subd. 6. Immunity; indemnification.
 
-Members of the panel and employees and consultants acting under the direction of the panel are absolutely immune from civil liability for any act or omission occurring within the scope of the performance of their duties under this section.
+(a) Members of the panel and employees and consultants acting under the direction of the panel are absolutely immune from civil liability for any act or omission occurring within the scope of the performance of their duties under this section.
+
+(b) Members of the panel, employees, and consultants acting under the direction of the panel are employees of the state for purposes of section 3.736, subdivision 9 .
+
+### Subd. 6a. Testimonial privilege.
+
+A member of the panel must not testify in any civil or administrative proceeding regarding any matter involving or arising out of the member's service as a member of the panel, except as to a statement or conduct that may constitute a crime.
 
 ### Subd. 7. General duties.
 
@@ -2010,7 +2054,7 @@ In order to be eligible to receive an offer of settlement or enter into a settle
 
 The panel shall determine the total damages incurred by a survivor. The amount of an offer of settlement under this section must be calculated based on the total damages, less:
 
-(1) payments made to the survivor up to the date the settlement offer is made from the collateral sources referred to in section 548.36, subdivision 1 ;
+(1) payments made to the survivor up to the date the settlement offer is made from the collateral sources referred to in section 548.251, subdivision 1 ;
 
 (2) any payment made to the survivor from the emergency relief fund; and
 
@@ -2046,7 +2090,7 @@ A survivor who accepts an offer of settlement from the panel must agree in writi
 
 ### Subd. 14. Payment.
 
-The panel shall promptly forward to the commissioner of finance documentation of each settlement agreement that has been entered into under this section. Except as provided in section 3.7394, subdivision 4 , paragraph (b), the commissioner of finance shall pay the agreed amount within 45 days after receiving the documentation and in the order in which the documentation from the panel was received.
+The panel shall promptly forward to the commissioner of management and budget documentation of each settlement agreement that has been entered into under this section. Except as provided in section 3.7394, subdivision 4 , paragraph (b), the commissioner of management and budget shall pay the agreed amount within 45 days after receiving the documentation and in the order in which the documentation from the panel was received.
 
 ### Subd. 15. Election to proceed in district court.
 
@@ -2056,7 +2100,7 @@ The panel shall promptly forward to the commissioner of finance documentation of
 
 ### History:
 
-2008 c 288 s 4
+2008 c 288 s 4 ; 2009 c 4 s 1 -3; 2009 c 86 art 1 s 2 ; 2009 c 101 art 2 s 109
 
 ## 3.7394 EFFECT OF SPECIAL COMPENSATION PROCESS; RELATIONSHIP TO OTHER LAW.
 
@@ -2104,9 +2148,9 @@ Payments made under section 3.7393 or from the emergency relief fund are intende
 
 ### Subd. 4. No third-party subrogation or recovery.
 
-(a) Notwithstanding any statutory or common law or agreement to the contrary, a person who has paid benefits or compensation to or on behalf of a survivor does not have a subrogation or other right to recover those benefits or compensation by making a claim, or recovering from payments made, under section 3.7393 or from the emergency relief fund.
+(a) Notwithstanding any statutory or common law or agreement to the contrary, a person who pays benefits or compensation to or on behalf of a survivor does not have a subrogation or other right, including, but not limited to, any rights otherwise provided under sections 65B.53 and 176.061 , to recover those benefits or compensation by making a claim against the state, a municipality or their employees, or by making a claim, or recovering from payments made, under section 3.7393 or from the emergency relief fund.
 
-(b) Following a settlement agreement under section 3.7393 , a person who believes that the state cannot constitutionally prohibit assertion of a subrogation claim and who is claiming a subrogation interest against the amount to be paid by the state has 40 days after the settlement agreement was entered into to provide notice to the state and the survivor of the person's intent to assert that interest, during which time the commissioner of finance must not make the payment. The subrogation claim is waived if the notice is not provided by the deadline. If no notice is received by the deadline, the commissioner of finance shall make the payment. If a notice of claim is received, the commissioner shall withhold the payment until the subrogee abandons or waives the subrogation claim.
+(b) Following a settlement agreement under section 3.7393 , a person who believes that the state cannot constitutionally prohibit assertion of a subrogation or other claim described in paragraph (a) and who claims such a subrogation or other interest against the state, a municipality or their employees, or against the amount to be paid by the state under section 3.7393 or any payment made from the emergency relief fund has 40 days after the settlement agreement was entered into to provide notice to the state and the survivor of the person's intent to assert that interest, during which time the commissioner of management and budget must not make the payment under section 3.7393 . The subrogation or other claim is waived if the notice is not provided by the deadline. If no notice is received by the deadline, the commissioner of management and budget shall make the payment. If a notice of claim is received, the commissioner shall withhold the payment until the person abandons or waives the subrogation or other claim.
 
 ### Subd. 5. Reimbursement of state; right of subrogation.
 
@@ -2122,7 +2166,7 @@ Payments made to survivors under section 3.7393 or from the emergency relief fun
 
 ### History:
 
-2008 c 288 s 5 ; 2008 c 338 s 2 ; 2008 c 370 s 11
+2008 c 288 s 5 ; 2008 c 338 s 2 ; 2008 c 370 s 11 ; 2009 c 4 s 4 ; 2009 c 101 art 2 s 109
 
 ## 3.7395 PUBLIC ASSISTANCE.
 
@@ -2410,7 +2454,7 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 ### Subd. 2. State employee negotiations.
 
-(a) The commissioner of finance shall regularly advise the commission on the progress of collective bargaining activities with state employees under the state Public Employment Labor Relations Act. During negotiations, the commission may make recommendations to the commissioner as it deems appropriate but no recommendation shall impose any obligation or grant any right or privilege to the parties.
+(a) The commissioner of management and budget shall regularly advise the commission on the progress of collective bargaining activities with state employees under the state Public Employment Labor Relations Act. During negotiations, the commission may make recommendations to the commissioner as it deems appropriate but no recommendation shall impose any obligation or grant any right or privilege to the parties.
 
 (b) The commissioner shall submit to the chair of the commission any negotiated collective bargaining agreements, arbitration awards, compensation plans, or salaries for legislative approval or disapproval. Negotiated agreements shall be submitted within five days of the date of approval by the commissioner or the date of approval by the affected state employees, whichever occurs later. Arbitration awards shall be submitted within five days of their receipt by the commissioner. If the commission disapproves a collective bargaining agreement, award, compensation plan, or salary, the commission shall specify in writing to the parties those portions with which it disagrees and its reasons. If the commission approves a collective bargaining agreement, award, compensation plan, or salary, it shall submit the matter to the legislature to be accepted or rejected under this section.
 
@@ -2422,7 +2466,7 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 The commission shall also:
 
-(1) review and approve, reject, or modify a plan for compensation and terms and conditions of employment prepared and submitted by the commissioner of finance under section 43A.18, subdivision 2 , covering all state employees who are not represented by an exclusive bargaining representative and whose compensation is not provided for by chapter 43A or other law;
+(1) review and approve, reject, or modify a plan for compensation and terms and conditions of employment prepared and submitted by the commissioner of management and budget under section 43A.18, subdivision 2 , covering all state employees who are not represented by an exclusive bargaining representative and whose compensation is not provided for by chapter 43A or other law;
 
 (2) review and approve, reject, or modify a plan for total compensation and terms and conditions of employment for employees in positions identified as being managerial under section 43A.18, subdivision 3 , whose salaries and benefits are not otherwise provided for in law or other plans established under chapter 43A;
 
@@ -2438,7 +2482,7 @@ The commission shall also:
 
 The commission shall:
 
-(1) continually monitor the state's civil service system provided for in chapter 43A, rules of the commissioner of finance, and the collective bargaining process provided for in chapter 179A, as applied to state employees;
+(1) continually monitor the state's civil service system provided for in chapter 43A, rules of the commissioner of management and budget, and the collective bargaining process provided for in chapter 179A, as applied to state employees;
 
 (2) research and analyze the need for improvements in those statutory sections;
 
@@ -2450,7 +2494,7 @@ The commission shall:
 
 ### History:
 
-1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42
+1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 3.86 [Repealed, 1983 c 301 s 235 ]
 
@@ -2558,7 +2602,7 @@ Members of the commission are compensated as provided by section 3.101 .
 
 ### Subd. 4. Agencies to cooperate.
 
-All departments, agencies, and education institutions of the executive and judicial branches must comply with a request of the commission for information, data, estimates, and statistics on the funding revenue operations, and other affairs of the department, agency, or education institution. The commissioner of finance and the commissioner of revenue shall provide the commission with full and free access to information, data, estimates, and statistics in the possession of the Finance and Revenue Departments on the state budget, revenue, expenditures, and tax expenditures.
+All departments, agencies, and education institutions of the executive and judicial branches must comply with a request of the commission for information, data, estimates, and statistics on the funding revenue operations, and other affairs of the department, agency, or education institution. The commissioner of management and budget and the commissioner of revenue shall provide the commission with full and free access to information, data, estimates, and statistics in the possession of the Management and Budget and Revenue Departments on the state budget, revenue, expenditures, and tax expenditures.
 
 ### Subd. 5. Duties.
 
@@ -2616,11 +2660,11 @@ The commission shall provide the public with printed and electronic copies of re
 
 ### Subd. 10. Subcommittee on Government Accountability.
 
-The commission must form a Subcommittee on Government Accountability under section 3.3056 to review recommendations from the commissioner of finance under section 16A.10, subdivision 1c , and to review recommendations from the commissioners of finance and administration on how to improve the use of Minnesota Milestones and other statewide goals and indicators in state planning and budget documents. The subcommittee shall consider testimony from representatives from the following organizations and agencies: (1) nonprofit organizations involved in the preparation of Minnesota Milestones; (2) the University of Minnesota and other higher education institutions; (3) the Department of Finance and other state agencies; and (4) other legislators. The subcommittee shall report to the commission by February 1 of each odd-numbered year with long-range recommendations for the further implementation and uses of Minnesota Milestones and other government accountability improvements.
+The commission must form a Subcommittee on Government Accountability under section 3.3056 to review recommendations from the commissioner of management and budget under section 16A.10, subdivision 1c , and to review recommendations from the commissioners of management and budget and administration on how to improve the use of Minnesota Milestones and other statewide goals and indicators in state planning and budget documents. The subcommittee shall consider testimony from representatives from the following organizations and agencies: (1) nonprofit organizations involved in the preparation of Minnesota Milestones; (2) the University of Minnesota and other higher education institutions; (3) the Department of Management and Budget and other state agencies; and (4) other legislators. The subcommittee shall report to the commission by February 1 of each odd-numbered year with long-range recommendations for the further implementation and uses of Minnesota Milestones and other government accountability improvements.
 
 ### History:
 
-1987 c 404 s 63 ; 1988 c 469 art 1 s 1 ; 1988 c 686 art 1 s 32 ; 1989 c 155 s 6 ; 1Sp1989 c 1 art 1 s 4 -9; 1990 c 604 art 10 s 1 ,2; 1991 c 345 art 2 s 5 ,6; 1Sp2003 c 1 art 2 s 1 ; 2008 c 204 s 42 ; 2008 c 318 art 1 s 1
+1987 c 404 s 63 ; 1988 c 469 art 1 s 1 ; 1988 c 686 art 1 s 32 ; 1989 c 155 s 6 ; 1Sp1989 c 1 art 1 s 4 -9; 1990 c 604 art 10 s 1 ,2; 1991 c 345 art 2 s 5 ,6; 1Sp2003 c 1 art 2 s 1 ; 2008 c 204 s 42 ; 2008 c 318 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## 3.8851 LEGISLATIVE ENERGY COMMISSION.
 
@@ -2716,13 +2760,13 @@ Vacancies in a committee or subcommittee during the intervals shall be filled by
 
 A standing committee of the senate that requires money to defray expenses of its operations during the interim shall prepare and submit a budget to the senate Committee on Rules and Administration for its approval. The money must not be spent by the standing committee without prior approval of the senate Committee on Rules and Administration. A standing committee of the house of representatives that requires money to defray expenses of its operations during the interim shall prepare and submit a budget to the Rules and Legislative Administration Committee of the house of representatives for its approval. The money must not be spent by the standing committee without prior approval of the Rules and Legislative Administration Committee of the house of representatives.
 
-### Subd. 4. Certification to finance commissioners.
+### Subd. 4. Certification to management and budget commissioners.
 
-The expenses of a committee shall be paid upon the certification to the commissioner of finance of their amount. Payment of the expenses is directed from any direct appropriation for them to the legislature or either branch of it.
+The expenses of a committee shall be paid upon the certification to the commissioner of management and budget of their amount. Payment of the expenses is directed from any direct appropriation for them to the legislature or either branch of it.
 
 ### History:
 
-1963 c 887 s 1 ; 1973 c 492 s 14 ; 1973 c 720 s 69 ; 1988 c 469 art 1 s 1
+1963 c 887 s 1 ; 1973 c 492 s 14 ; 1973 c 720 s 69 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## INDIAN AFFAIRS COUNCIL
 
@@ -2796,7 +2840,7 @@ Members appointed to represent the house of representatives or the senate shall 
 
 ### Subd. 3. Compensation; expenses.
 
-Compensation of members appointed under subdivision 1, clause (1), is as provided in section 15.0575 . Because the council performs functions that are not purely advisory, the expiration dates provided in section 15.059 do not apply. Expenses of the council must be approved by two of any three members of the council designated by the council and then be paid in the same manner as other state expenses. The chair shall inform the commissioner of finance in writing of the names of the persons authorized to approve expenses.
+Compensation of members appointed under subdivision 1, clause (1), is as provided in section 15.0575 . Because the council performs functions that are not purely advisory, the expiration dates provided in section 15.059 do not apply. Expenses of the council must be approved by two of any three members of the council designated by the council and then be paid in the same manner as other state expenses. The chair shall inform the commissioner of management and budget in writing of the names of the persons authorized to approve expenses.
 
 ### Subd. 4. Meetings.
 
@@ -2850,7 +2894,7 @@ Notwithstanding other law, the council does not have authority to adopt, amend, 
 
 ### History:
 
-1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1,2; 1969 c 1129 art 3 s 1; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1
+1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1,2; 1969 c 1129 art 3 s 1; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109
 
 ## 3.9221 INDIAN TRIBES; COMPACTS TO BE NEGOTIATED.
 
@@ -3056,7 +3100,7 @@ The council shall:
 
 ### Subd. 4. Review of grant applications and budget requests.
 
-State departments and agencies shall consult with the council concerning any application for federal money that will have its primary effect on Asian-Pacific Minnesotans before development of the application. The council shall advise the governor and the commissioner of finance concerning any state agency request that will have its primary effect on Asian-Pacific Minnesotans.
+State departments and agencies shall consult with the council concerning any application for federal money that will have its primary effect on Asian-Pacific Minnesotans before development of the application. The council shall advise the governor and the commissioner of management and budget concerning any state agency request that will have its primary effect on Asian-Pacific Minnesotans.
 
 ### Subd. 5. Powers.
 
@@ -3078,7 +3122,7 @@ The council shall prepare and distribute a report to the governor and legislatur
 
 ### History:
 
-1Sp1985 c 13 s 68 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 5 ; 1988 c 686 art 1 s 35 ; 1988 c 689 art 2 s 4 ; 1989 c 343 s 1 ; 1991 c 292 art 3 s 5 ; 1992 c 408 s 2 ; 1996 c 420 s 5 -8
+1Sp1985 c 13 s 68 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 5 ; 1988 c 686 art 1 s 35 ; 1988 c 689 art 2 s 4 ; 1989 c 343 s 1 ; 1991 c 292 art 3 s 5 ; 1992 c 408 s 2 ; 1996 c 420 s 5 -8; 2009 c 101 art 2 s 109
 
 3.9227 [Repealed, 1995 c 248 art 2 s 8 ]
 
@@ -3258,6 +3302,10 @@ The commission shall meet in January of each odd-numbered year to elect its chai
 
 (b) The commission is requested to direct the auditor, in response to a suggestion from an individual legislator of an evaluation topic, to estimate the scope of the proposed evaluation and the time required to complete it. The estimate must be reported to the legislator who submitted the suggestion and to the commission. The commission must determine within 60 days of receiving the estimate whether to proceed with the suggested evaluation and must convey its decision to the legislator along with the reasons for its decision.
 
+### Subd. 3b. Review of financial management and internal controls.
+
+The commission shall review legislative auditor reports and make recommendations, as the commission determines necessary, for improvements in the state's system of internal controls and financial management.
+
 ### Subd. 4.
 
 [Renumbered 3.971, subdivision 1 ]
@@ -3300,7 +3348,7 @@ The commission shall meet in January of each odd-numbered year to elect its chai
 
 ### History:
 
-1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 1 ,23; 1Sp2001 c 10 art 2 s 10 ; 2006 c 262 s 1 ; 2007 c 13 art 1 s 1
+1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 1 ,23; 1Sp2001 c 10 art 2 s 10 ; 2006 c 262 s 1 ; 2007 c 13 art 1 s 1 ; 2009 c 101 art 2 s 3
 
 ## 3.971 LEGISLATIVE AUDITOR.
 
@@ -3318,7 +3366,7 @@ The legislative auditor shall establish a Financial Audits Division and a Progra
 
 ### Subd. 3a. Transfer of powers, duties, and responsibilities.
 
-All the powers, duties, and responsibilities of the Department of Public Examiner relating to the state of Minnesota, its departments and agencies as described in Minnesota Statutes 1971, section 215.03 , and any other law concerning powers, duties, and responsibilities of the public examiner not otherwise dealt with by Laws 1973, chapter 492, are transferred to the legislative auditor. Nothing in this subdivision shall supersede the powers conferred upon the commissioner of finance under section 16A.055 .
+All the powers, duties, and responsibilities of the Department of Public Examiner relating to the state of Minnesota, its departments and agencies as described in Minnesota Statutes 1971, section 215.03 , and any other law concerning powers, duties, and responsibilities of the public examiner not otherwise dealt with by Laws 1973, chapter 492, are transferred to the legislative auditor. Nothing in this subdivision shall supersede the powers conferred upon the commissioner of management and budget under section 16A.055 .
 
 ### Subd. 4. Prescribed duties.
 
@@ -3330,7 +3378,7 @@ The legislature may, by rule, provide to the legislative auditor the testimonial
 
 ### Subd. 6. Financial audits.
 
-The legislative auditor shall audit the financial statements of the state of Minnesota required by section 16A.50 and, as resources permit, shall audit Minnesota State Colleges and Universities, the University of Minnesota, state agencies, departments, boards, commissions, courts, and other state organizations subject to audit by the legislative auditor, including the State Agricultural Society, Agricultural Utilization Research Institute, Enterprise Minnesota, Inc., Minnesota Historical Society, Labor Interpretive Center, Minnesota Partnership for Action Against Tobacco, Metropolitan Sports Facilities Commission, Metropolitan Airports Commission, and Metropolitan Mosquito Control District. Financial audits must be conducted according to generally accepted government auditing standards. The legislative auditor shall see that all provisions of law respecting the appropriate and economic use of public funds are complied with and may, as part of a financial audit or separately, investigate allegations of noncompliance by employees of departments and agencies of the state government and the other organizations listed in this subdivision.
+The legislative auditor shall audit the financial statements of the state of Minnesota required by section 16A.50 and, as resources permit, shall audit Minnesota State Colleges and Universities, the University of Minnesota, state agencies, departments, boards, commissions, courts, and other state organizations subject to audit by the legislative auditor, including the State Agricultural Society, Agricultural Utilization Research Institute, Enterprise Minnesota, Inc., Minnesota Historical Society, Labor Interpretive Center, Minnesota Partnership for Action Against Tobacco, Metropolitan Sports Facilities Commission, Metropolitan Airports Commission, and Metropolitan Mosquito Control District. Financial audits must be conducted according to generally accepted government auditing standards. The legislative auditor shall see that all provisions of law respecting the appropriate and economic use of public funds are complied with and may, as part of a financial audit or separately, investigate allegations of noncompliance.
 
 ### Subd. 7. Program evaluations.
 
@@ -3342,7 +3390,7 @@ The legislative auditor shall conduct program evaluations to determine the degre
 
 ### History:
 
-( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2
+( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109
 
 ## 3.972 AUDITS OF AGENCIES.
 
@@ -3384,7 +3432,7 @@ Notwithstanding any other law, a state department, board, commission, or other s
 
 ## 3.974 DISTRIBUTION OF WRITTEN REPORT.
 
-For each audit, evaluation, or other review completed, the legislative auditor shall provide a written report to the organization or individual audited, evaluated, or reviewed; the legislative reference library; and the legislative audit commission.
+For each audit, evaluation, or other review completed, the legislative auditor shall provide a written report to the organization or individual audited, evaluated, or reviewed; the Legislative Reference Library; and the Legislative Audit Commission.
 
 ### History:
 
@@ -3406,11 +3454,11 @@ The legislative auditor may enter into an interagency agreement with the Board o
 
 ## 3.975 DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
-If a legislative auditor's examination discloses misuse of public money or other public resources, the legislative auditor shall file a report with the Legislative Audit Commission, the attorney general, and the appropriate county attorney. The attorney general shall seek recovery of money and other resources as the evidence may warrant. The county attorney shall cause criminal proceedings to be instituted as the evidence may warrant.
+If a legislative auditor's examination discloses that a state official or employee has used money for a purpose other than the purpose for which the money was appropriated or discloses any other misuse of public money or other public resources, the legislative auditor shall file a report with the Legislative Audit Commission, the attorney general, and the appropriate county attorney. The attorney general shall seek recovery of money and other resources as the evidence may warrant. The county attorney shall cause criminal proceedings to be instituted as the evidence may warrant.
 
 ### History:
 
-( 3286-11 ) 1939 c 431 art 4 s 4 ; 1973 c 492 s 30 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1999 c 99 s 4
+( 3286-11 ) 1939 c 431 art 4 s 4 ; 1973 c 492 s 30 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1999 c 99 s 4 ; 2009 c 101 art 2 s 5
 
 3.976 [Renumbered 6.74 ]
 
@@ -3498,15 +3546,15 @@ For purposes of this subdivision, "Supreme Court" includes all agencies, committ
 
 ### Subd. 3. Distribution.
 
-A copy of the fiscal note shall be delivered to the chair of the Ways and Means Committee of the house of representatives, the chair of the Finance Committee of the senate, the chair of the standing committee to which the bill has been referred, to the chief author of the bill and to the commissioner of finance.
+A copy of the fiscal note shall be delivered to the chair of the Ways and Means Committee of the house of representatives, the chair of the Finance Committee of the senate, the chair of the standing committee to which the bill has been referred, to the chief author of the bill and to the commissioner of management and budget.
 
 ### Subd. 4. Uniform procedure.
 
-The commissioner of finance shall prescribe a uniform procedure to govern the departments and agencies of the state in complying with the requirements of this section.
+The commissioner of management and budget shall prescribe a uniform procedure to govern the departments and agencies of the state in complying with the requirements of this section.
 
 ### History:
 
-1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2
+1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2 ; 2009 c 101 art 2 s 109
 
 3.981 [Repealed, 1Sp1989 c 1 art 1 s 13 ]
 
@@ -3588,7 +3636,7 @@ A "political subdivision" is a school district, county, or home rule charter or 
 
 ### Subdivision 1. Local impact notes.
 
-The commissioner of finance shall coordinate the development of a local impact note for any proposed legislation introduced after June 30, 1997, upon request of the chair or the ranking minority member of either legislative Tax Committee. Upon receipt of a request to prepare a local impact note, the commissioner must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The commissioner shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The commissioner of finance may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the commissioner of finance with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the commissioner must provide a copy to the authors of the proposed legislation.
+The commissioner of management and budget shall coordinate the development of a local impact note for any proposed legislation introduced after June 30, 1997, upon request of the chair or the ranking minority member of either legislative Tax Committee. Upon receipt of a request to prepare a local impact note, the commissioner must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The commissioner shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The commissioner of management and budget may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the commissioner of management and budget with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the commissioner must provide a copy to the authors of the proposed legislation.
 
 ### Subd. 2. Mandate explanations.
 
@@ -3618,7 +3666,7 @@ Except as specifically provided by this article, nothing in this article restric
 
 ### History:
 
-1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1
+1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109
 
 ## 3.988 EXCEPTIONS TO LOCAL IMPACT NOTES.
 
@@ -3682,11 +3730,11 @@ In this section:
 
 ### Subd. 2. Compilation of local impact notes.
 
-The commissioner of finance shall prepare by September 1 of each even-numbered year a compilation of key impact notes requested by the legislature during the previous biennial session as provided in section 3.987 . The commissioner may consult with local government representatives and legislative fiscal staff to determine which local impact notes were key.
+The commissioner of management and budget shall prepare by September 1 of each even-numbered year a compilation of key impact notes requested by the legislature during the previous biennial session as provided in section 3.987 . The commissioner may consult with local government representatives and legislative fiscal staff to determine which local impact notes were key.
 
 ### Subd. 3. Certain political subdivisions; report.
 
-The political subdivisions that have opted to administer class B state mandates shall report to the commissioner of finance by September 1, 1998, and by September 1 of each year thereafter, identifying each instance when revenue for a class B state mandate has fallen below 85 percent of the total cost of the program and the political subdivision intends to cease administration of the program.
+The political subdivisions that have opted to administer class B state mandates shall report to the commissioner of management and budget by September 1, 1998, and by September 1 of each year thereafter, identifying each instance when revenue for a class B state mandate has fallen below 85 percent of the total cost of the program and the political subdivision intends to cease administration of the program.
 
 The commissioner shall forward a copy of the report to the chairs of the appropriate funding committees of the senate and the house of representatives.
 
@@ -3698,4 +3746,4 @@ Laws and executive orders enumerated in section 3.988 are exempted from this sec
 
 ### History:
 
-1997 c 231 art 11 s 4 ; 1998 c 389 art 16 s 6 ,7; 2008 c 154 art 16 s 3 ,4
+1997 c 231 art 11 s 4 ; 1998 c 389 art 16 s 6 ,7; 2008 c 154 art 16 s 3 ,4; 2009 c 101 art 2 s 109
