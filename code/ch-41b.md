@@ -256,7 +256,7 @@ MS 1986 [Repealed, 1987 c 396 art 1 s 32 ]
 
 ### Subdivision 1. Establishment.
 
-There is created a public body corporate and politic to be known as the "Minnesota Rural Finance Authority," which shall perform the governmental functions and exercise the sovereign powers delegated to it in sections 41B.01 to 41B.23 and chapter 41C in furtherance of the public policies and purposes declared in section 41B.01 . The board of the authority consists of the commissioners of agriculture, commerce, employment and economic development, and finance, the state auditor, and six public members appointed by the governor with the advice and consent of the senate. The state auditor may designate one staff member to serve in the auditor's place. No public member may reside within the metropolitan area, as defined in section 473.121, subdivision 2 . Each member shall hold office until a successor has been appointed and has qualified. A certificate of appointment or reappointment of any member is conclusive evidence of the proper appointment of the member.
+There is created a public body corporate and politic to be known as the "Minnesota Rural Finance Authority," which shall perform the governmental functions and exercise the sovereign powers delegated to it in sections 41B.01 to 41B.23 and chapter 41C in furtherance of the public policies and purposes declared in section 41B.01 . The board of the authority consists of the commissioners of agriculture, commerce, employment and economic development, and management and budget, the state auditor, and six public members appointed by the governor with the advice and consent of the senate. The state auditor may designate one staff member to serve in the auditor's place. No public member may reside within the metropolitan area, as defined in section 473.121, subdivision 2 . Each member shall hold office until a successor has been appointed and has qualified. A certificate of appointment or reappointment of any member is conclusive evidence of the proper appointment of the member.
 
 ### Subd. 2. Terms; compensation; removal; vacancies.
 
@@ -264,7 +264,7 @@ The membership terms, compensation, removal of members, and filling of vacancies
 
 ### Subd. 3. Chair.
 
-The commissioner of agriculture is the chair of the board. The commissioner of finance is the vice-chair of the board.
+The commissioner of agriculture is the chair of the board. The commissioner of management and budget is the vice-chair of the board.
 
 ### Subd. 4.
 
@@ -288,7 +288,7 @@ The authority must make technical assistance available to potential lenders and 
 
 ### History:
 
-1986 c 398 art 6 s 4 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 396 art 1 s 13 ,14,31; 1991 c 332 s 1 -3; 1Sp2001 c 2 s 67 ; 1Sp2003 c 4 s 1
+1986 c 398 art 6 s 4 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 396 art 1 s 13 ,14,31; 1991 c 332 s 1 -3; 1Sp2001 c 2 s 67 ; 1Sp2003 c 4 s 1 ; 2009 c 101 art 2 s 109
 
 ## 41B.026 TELEPHONE OR ELECTRONIC MEETING.
 
@@ -434,11 +434,11 @@ The authority may establish and implement a homestead redemption program under s
 
 ## 41B.038 PROGRAMS FOR COMMITMENTS TO OTHER ENTITIES.
 
-The authority may establish programs to make or purchase and enter into commitments to make or purchase qualified agricultural loans or portions of the loans issued to persons described in section 41B.03, subdivision 1 . The agricultural loans must be insured or guaranteed by the United States Department of Agriculture, Farmers Home Administration, Farm Credit System, a subdivision of the Farm Credit System, or any similar federal agency or federally chartered institution whose obligations are directly or indirectly guaranteed or insured by the United States. The commissioner of finance may not issue general obligation bonds pursuant to section 41B.19 or 41B.195 to finance any programs established under this section.
+The authority may establish programs to make or purchase and enter into commitments to make or purchase qualified agricultural loans or portions of the loans issued to persons described in section 41B.03, subdivision 1 . The agricultural loans must be insured or guaranteed by the United States Department of Agriculture, Farmers Home Administration, Farm Credit System, a subdivision of the Farm Credit System, or any similar federal agency or federally chartered institution whose obligations are directly or indirectly guaranteed or insured by the United States. The commissioner of management and budget may not issue general obligation bonds pursuant to section 41B.19 or 41B.195 to finance any programs established under this section.
 
 ### History:
 
-1987 c 396 art 1 s 16
+1987 c 396 art 1 s 16 ; 2009 c 101 art 2 s 109
 
 ## 41B.039 BEGINNING FARMER PROGRAM.
 
@@ -448,7 +448,7 @@ The authority may establish, develop criteria, and implement a beginning farmer 
 
 ### Subd. 2. State participation.
 
-The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $200,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $300,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3.
 
@@ -464,7 +464,7 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 ### History:
 
-1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16
+1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84
 
 ## 41B.04 LOAN RESTRUCTURING PROGRAM.
 
@@ -508,9 +508,9 @@ The authority shall exercise its best efforts to assure that the program provide
 
 (b) An eligible borrower may participate in the restructured loan or the homestead redemption loan, but not both loans.
 
-### Subd. 8. State's participation.
+### Subd. 8. State participation.
 
-With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $225,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
+With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $400,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
 
 ### Subd. 9. Restructured loan agreement.
 
@@ -570,7 +570,7 @@ The authority may impose a reasonable nonrefundable application fee for each app
 
 ### History:
 
-1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17
+1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85
 
 ## 41B.042 SELLER-SPONSORED PROGRAM.
 
@@ -588,11 +588,11 @@ The authority may not participate in seller-sponsored loans if the buyer or sell
 
 ### Subd. 4. Participation limit; interest.
 
-The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $200,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
+The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $300,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
 
 ### History:
 
-1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18
+1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86
 
 ## 41B.043 AGRICULTURAL IMPROVEMENT LOAN PROGRAM.
 
@@ -606,7 +606,7 @@ The authority may establish, adopt rules for, and implement an agricultural impr
 
 ### Subd. 1b. Loan participation.
 
-The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $200,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $300,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 2. Specifications.
 
@@ -630,7 +630,7 @@ A prospective borrower for an agricultural improvement loan in which the authori
 
 ### History:
 
-1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51
+1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87
 
 ## 41B.044 ETHANOL DEVELOPMENT PROGRAM.
 
@@ -672,7 +672,7 @@ The authority may establish, adopt rules for, and implement a loan program to fi
 
 The authority may participate in a livestock expansion loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $660,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
-Participation is limited to 45 percent of the principal amount of the loan or $275,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
+Participation is limited to 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3. Specifications.
 
@@ -688,7 +688,7 @@ The interest rate per annum on the livestock expansion loan participation must b
 
 ### History:
 
-1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21
+1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88
 
 ## 41B.046 VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
@@ -1132,11 +1132,11 @@ The state pledges and agrees with the holders of any bonds issued under section 
 
 ## 41B.16 SECURITY ACCOUNT.
 
-Upon determining that a default may occur in the payment of principal or interest on any issue of bonds issued under section 41B.08 , or if any debt service reserve fund established in connection with those bonds is drawn upon because the revenues of the program are not then sufficient to make any payment of the principal or interest on them, the authority shall certify those facts to the commissioner of finance and shall request that the commissioner of finance transfer from the security account established under section 41B.19, subdivision 5 , to accounts or funds designated by the authority an amount required to cure the deficiency.
+Upon determining that a default may occur in the payment of principal or interest on any issue of bonds issued under section 41B.08 , or if any debt service reserve fund established in connection with those bonds is drawn upon because the revenues of the program are not then sufficient to make any payment of the principal or interest on them, the authority shall certify those facts to the commissioner of management and budget and shall request that the commissioner of management and budget transfer from the security account established under section 41B.19, subdivision 5 , to accounts or funds designated by the authority an amount required to cure the deficiency.
 
 ### History:
 
-1986 c 398 art 6 s 16 ; 1987 c 396 art 1 s 31
+1986 c 398 art 6 s 16 ; 1987 c 396 art 1 s 31 ; 2009 c 101 art 2 s 109
 
 ## 41B.17 POWERS AND DUTIES OF TRUSTEE.
 
@@ -1160,11 +1160,11 @@ In addition to the powers in subdivision 1, the trustee has all of the powers ne
 
 ### Subd. 3. Venue; notice.
 
-The venue of any action or proceedings brought by a trustee under sections 41B.01 to 41B.23 , is in Ramsey County. Before declaring the principal of bonds due and payable, the trustee shall first give 30 days' notice in writing to the governor, the authority, and the commissioner of finance.
+The venue of any action or proceedings brought by a trustee under sections 41B.01 to 41B.23 , is in Ramsey County. Before declaring the principal of bonds due and payable, the trustee shall first give 30 days' notice in writing to the governor, the authority, and the commissioner of management and budget.
 
 ### History:
 
-1986 c 398 art 6 s 17 ; 1987 c 396 art 1 s 31 ; 2003 c 112 art 2 s 50
+1986 c 398 art 6 s 17 ; 1987 c 396 art 1 s 31 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 41B.18 REVENUE BOND FUND; REPORTS.
 
@@ -1214,23 +1214,23 @@ The books and records of the authority are subject to audit by the legislative a
 
 ### Subdivision 1. Procedure.
 
-For the purpose of developing the state's agricultural resources by providing for the extension of credit on real estate security and to assure the timely payment of the principal of and interest on the bonds or other obligations issued by the Rural Finance Authority, and upon request of the Rural Finance Authority under section 41B.08 , the commissioner of finance may at the direction of the authority, issue general obligation bonds of the state in a principal amount not exceeding $50,000,000. Additional amounts for the same purpose may be authorized from time to time by law. The bonds must be secured as provided in the Minnesota Constitution, article XI, section 7, and, except as provided in this section, must be issued and secured as provided in section 16A.641 . The proceeds of the bonds, except any premium and accrued interest, must be deposited and held in, and disbursed from, a separate account in the bond proceeds fund and used solely for the purposes specified in this section. The authority may use the proceeds of the bonds to make direct loans or to purchase participations in qualified agricultural loans as provided in this chapter. The participations purchased with the bond proceeds must be held as assets of the rural renewal bond account established by subdivision 4 in the state bond fund. The premium and accrued interest, if any, must be deposited in the rural renewal bond account in the state bond fund.
+For the purpose of developing the state's agricultural resources by providing for the extension of credit on real estate security and to assure the timely payment of the principal of and interest on the bonds or other obligations issued by the Rural Finance Authority, and upon request of the Rural Finance Authority under section 41B.08 , the commissioner of management and budget may at the direction of the authority, issue general obligation bonds of the state in a principal amount not exceeding $50,000,000. Additional amounts for the same purpose may be authorized from time to time by law. The bonds must be secured as provided in the Minnesota Constitution, article XI, section 7, and, except as provided in this section, must be issued and secured as provided in section 16A.641 . The proceeds of the bonds, except any premium and accrued interest, must be deposited and held in, and disbursed from, a separate account in the bond proceeds fund and used solely for the purposes specified in this section. The authority may use the proceeds of the bonds to make direct loans or to purchase participations in qualified agricultural loans as provided in this chapter. The participations purchased with the bond proceeds must be held as assets of the rural renewal bond account established by subdivision 4 in the state bond fund. The premium and accrued interest, if any, must be deposited in the rural renewal bond account in the state bond fund.
 
 ### Subd. 2. Terms of bonds.
 
-Notwithstanding any provision of section 16A.641 to the contrary, the commissioner of finance may fix the terms of the bonds as provided in sections 475.54, subdivision 5a , and 475.56, paragraph (b) , and may enter into on behalf of the state all agreements deemed necessary for this purpose, including those authorized to be entered into by municipalities by that section. The proceeds of the general obligation bonds may be used to reimburse the commissioner of finance for the costs of issuance of the bonds and the costs of development of programs authorized in sections 41B.01 to 41B.23 .
+Notwithstanding any provision of section 16A.641 to the contrary, the commissioner of management and budget may fix the terms of the bonds as provided in sections 475.54, subdivision 5a , and 475.56, paragraph (b) , and may enter into on behalf of the state all agreements deemed necessary for this purpose, including those authorized to be entered into by municipalities by that section. The proceeds of the general obligation bonds may be used to reimburse the commissioner of management and budget for the costs of issuance of the bonds and the costs of development of programs authorized in sections 41B.01 to 41B.23 .
 
 ### Subd. 3. Sale of bonds.
 
-If determined by the commissioner of finance to be necessary in order to reduce costs of issuance, to secure a favorable prevailing interest rate, or to receive the bond proceeds by a specified date, or if the terms of the bonds are fixed as provided in sections 475.54, subdivision 5a , and 475.56, paragraph (b) , the bonds may be sold by negotiation and without solicitation of sealed bids.
+If determined by the commissioner of management and budget to be necessary in order to reduce costs of issuance, to secure a favorable prevailing interest rate, or to receive the bond proceeds by a specified date, or if the terms of the bonds are fixed as provided in sections 475.54, subdivision 5a , and 475.56, paragraph (b) , the bonds may be sold by negotiation and without solicitation of sealed bids.
 
 ### Subd. 4. Bond fund account.
 
-The commissioner of finance shall maintain in the state bond fund a separate bookkeeping account designated as the rural renewal bond account, to record receipts and disbursements of money transferred to the account to pay bonds issued under this section and to record income from the investment of the money in the account. The income must be credited to the account in each fiscal year in an amount equal to the approximate average return that year on all funds invested by the commissioner of finance, as determined by the commissioner of finance, times the average balance in the account that year.
+The commissioner of management and budget shall maintain in the state bond fund a separate bookkeeping account designated as the rural renewal bond account, to record receipts and disbursements of money transferred to the account to pay bonds issued under this section and to record income from the investment of the money in the account. The income must be credited to the account in each fiscal year in an amount equal to the approximate average return that year on all funds invested by the commissioner of management and budget, as determined by the commissioner of management and budget, times the average balance in the account that year.
 
 ### Subd. 5. Rural Finance Authority security account.
 
-The commissioner of finance shall maintain a separate account designated as the Rural Finance Authority security account, into which must be deposited the proceeds of the rural renewal general obligation bonds issued as provided in this section. The commissioner of finance shall maintain a separate bookkeeping account to record receipts and disbursements of money transferred to or from the security account and to record income from the investment of money in the account. Upon the written request of the authority, the commissioner of finance shall transfer from the security account to an account or accounts the authority shall designate, a sum of money sufficient in amount, if available, when added to the balances then on hand in the designated accounts, to pay bonds issued by the authority under sections 41B.01 to 41B.23 and the interest on them due and to become due on the next succeeding date for the payment of the principal of and interest on the bonds of the authority or to restore to any debt service reserve fund established in connection with the bonds any amount withdrawn from the debt service reserve account to pay the bonds. When no revenue bonds secured by the security account are outstanding under the resolution authorizing their issuance, the commissioner of finance shall transfer all money and securities on hand in the security account to the state bond fund.
+The commissioner of management and budget shall maintain a separate account designated as the Rural Finance Authority security account, into which must be deposited the proceeds of the rural renewal general obligation bonds issued as provided in this section. The commissioner of management and budget shall maintain a separate bookkeeping account to record receipts and disbursements of money transferred to or from the security account and to record income from the investment of money in the account. Upon the written request of the authority, the commissioner of management and budget shall transfer from the security account to an account or accounts the authority shall designate, a sum of money sufficient in amount, if available, when added to the balances then on hand in the designated accounts, to pay bonds issued by the authority under sections 41B.01 to 41B.23 and the interest on them due and to become due on the next succeeding date for the payment of the principal of and interest on the bonds of the authority or to restore to any debt service reserve fund established in connection with the bonds any amount withdrawn from the debt service reserve account to pay the bonds. When no revenue bonds secured by the security account are outstanding under the resolution authorizing their issuance, the commissioner of management and budget shall transfer all money and securities on hand in the security account to the state bond fund.
 
 ### Subd. 6. Investment of security account.
 
@@ -1250,7 +1250,7 @@ The commissioner of finance shall maintain a separate account designated as the 
 
 ### Subd. 7. Transfers, appropriation.
 
-In addition to the money required to be transferred to the rural renewal bond account under subdivision 5, and in order to reduce the amount of taxes otherwise required by the Minnesota Constitution to be levied for the state bond fund, the commissioner of finance shall transfer from the general fund to the rural renewal bond account, on December 1 in each year, a sum of money sufficient in amount, when added to the balance then on hand in that account, to pay all bonds issued under this section and the interest on them due and to become due to and including July 1 in the second ensuing year. All money to be so credited and all income from its investment is annually appropriated for the payment of the bonds and interest on them, and shall be available in the rural renewal bond account before the levy of the tax in any year required by the Minnesota Constitution, article XI, section 7. The legislature may also appropriate to the rural renewal bond account any other money in the state treasury not otherwise appropriated, for the security of bonds issued under this section in the event that sufficient money is not available in the account from the appropriation in this section, before the levy of the tax in any year. The commissioner of finance shall make the appropriate entries in the accounts of the respective funds.
+In addition to the money required to be transferred to the rural renewal bond account under subdivision 5, and in order to reduce the amount of taxes otherwise required by the Minnesota Constitution to be levied for the state bond fund, the commissioner of management and budget shall transfer from the general fund to the rural renewal bond account, on December 1 in each year, a sum of money sufficient in amount, when added to the balance then on hand in that account, to pay all bonds issued under this section and the interest on them due and to become due to and including July 1 in the second ensuing year. All money to be so credited and all income from its investment is annually appropriated for the payment of the bonds and interest on them, and shall be available in the rural renewal bond account before the levy of the tax in any year required by the Minnesota Constitution, article XI, section 7. The legislature may also appropriate to the rural renewal bond account any other money in the state treasury not otherwise appropriated, for the security of bonds issued under this section in the event that sufficient money is not available in the account from the appropriation in this section, before the levy of the tax in any year. The commissioner of management and budget shall make the appropriate entries in the accounts of the respective funds.
 
 ### Subd. 8. Constitutional levy.
 
@@ -1258,7 +1258,7 @@ On or before December 1 in each year the state auditor shall levy on all taxable
 
 ### Subd. 9. Compliance with federal law.
 
-The commissioner of finance may covenant and agree with the holders of the bonds issued under this section that the state will comply, insofar as possible, with the provisions of the United States Internal Revenue Code now or hereafter enacted that are applicable to the bonds and that establish conditions under which the interest to be paid on the bonds will not be includable in gross income for federal tax purposes.
+The commissioner of management and budget may covenant and agree with the holders of the bonds issued under this section that the state will comply, insofar as possible, with the provisions of the United States Internal Revenue Code now or hereafter enacted that are applicable to the bonds and that establish conditions under which the interest to be paid on the bonds will not be includable in gross income for federal tax purposes.
 
 ### Subd. 10. Taxability of interest.
 
@@ -1266,7 +1266,7 @@ Interest on the bonds authorized by this section may be issued without regard to
 
 ### History:
 
-1986 c 398 art 6 s 19 ; 1987 c 396 art 1 s 27 ,28,31; 1989 c 271 s 9 ; 1996 c 463 s 36
+1986 c 398 art 6 s 19 ; 1987 c 396 art 1 s 27 ,28,31; 1989 c 271 s 9 ; 1996 c 463 s 36 ; 2009 c 101 art 2 s 109
 
 ## 41B.195 ADDITIONAL USE OF GENERAL OBLIGATION BONDS.
 
