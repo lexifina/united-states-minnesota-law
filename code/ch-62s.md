@@ -254,7 +254,7 @@ All providers of services, including but not limited to "skilled nursing facilit
 
 ### Subd. 24. Qualified long-term care insurance policy.
 
-"Qualified long-term care insurance policy" means a policy that meets the requirements of Section 7702(B) of the Internal Revenue Code, as amended, and this chapter.
+"Qualified long-term care insurance policy" means a policy that meets the requirements of Section 7702B of the Internal Revenue Code, as amended, and this chapter.
 
 ### Subd. 25. Qualified long-term care services.
 
@@ -282,7 +282,7 @@ All providers of services, including but not limited to "skilled nursing facilit
 
 ### History:
 
-1997 c 71 art 1 s 1 ; 1998 c 328 s 4 ; 1999 c 177 s 59 ; 1Sp2001 c 9 art 8 s 4 -7; 2002 c 379 art 1 s 113 ; 2008 c 344 s 18 -21
+1997 c 71 art 1 s 1 ; 1998 c 328 s 4 ; 1999 c 177 s 59 ; 1Sp2001 c 9 art 8 s 4 -7; 2002 c 379 art 1 s 113 ; 2008 c 344 s 18 -21; 2009 c 86 art 1 s 10
 
 ## 62S.02 QUALIFIED LONG-TERM CARE INSURANCE POLICY.
 
@@ -2028,7 +2028,7 @@ The insurer may limit any reduction in coverage to plans or options available fo
 
 ### Subd. 4. Written reminder.
 
-If a policy or certificate is about to lapse, the insurer shall provide a written reminder to the policyholder or certificate holder of his or her right to reduce coverage and premiums in the notice required by section 7A(3) of this regulation.
+If a policy or certificate is about to lapse, the insurer shall provide a written reminder to the policyholder or certificate holder of the right to reduce coverage and premiums in the notice required by section 62S.19, subdivision 3 .
 
 ### Subd. 5. Nonapplication.
 
@@ -2036,7 +2036,7 @@ This section does not apply to life insurance policies or riders containing acce
 
 ### History:
 
-2008 c 344 s 40
+2008 c 344 s 40 ; 2009 c 86 art 1 s 11
 
 ## 62S.30 SUITABILITY.
 
