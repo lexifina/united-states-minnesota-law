@@ -44,6 +44,8 @@ Section | Headnote
 
 41A.11 | TWENTY-FIVE BY TWENTY-FIVE GOAL.
 
+41A.12 | AGRICULTURAL GROWTH, RESEARCH, AND INNOVATION PROGRAM.
+
 ## 41A.01 PURPOSE.
 
 Sections 41A.01 to 41A.08 provide for agricultural and economic development in the state. All credit advanced pursuant to loan guaranty commitments is to be secured by subrogation of the state to mortgage security and other security interests granted to the private lender, in proportion to the amount advanced by the state. A board is established to investigate the feasibility of each project, its conformity to public policy and to environmental standards, the qualifications of the owners, operators, and lenders, and the nature and extent of the security, prior to commitment. The board shall also seek to secure financial participation by private persons not supported by the guaranty, to assure that in these respects each project satisfies and will continue to satisfy criteria which are adequate in the judgment of the board.
@@ -64,7 +66,7 @@ The definition of each term given in this section applies whenever the term is u
 
 ### Subd. 3. Minnesota Agricultural and Economic Development Board; board.
 
-"Minnesota Agricultural and Economic Development Board" or "board" consists of the commissioner of finance as chair, the commissioner of agriculture, the commissioner of employment and economic development, the commissioner of the Pollution Control Agency, the president of Enterprise Minnesota, Inc. or the president's designee, and two public members with experience in finance, appointed by Enterprise Minnesota, Inc. The membership terms, compensation, removal, and filling of vacancies of public members of the board are as provided in section 15.0575 .
+"Minnesota Agricultural and Economic Development Board" or "board" consists of the commissioner of management and budget as chair, the commissioner of agriculture, the commissioner of employment and economic development, the commissioner of the Pollution Control Agency, the president of Enterprise Minnesota, Inc. or the president's designee, and two public members with experience in finance, appointed by Enterprise Minnesota, Inc. The membership terms, compensation, removal, and filling of vacancies of public members of the board are as provided in section 15.0575 .
 
 ### Subd. 4. Minnesota agricultural and economic development account; development account.
 
@@ -128,11 +130,17 @@ The definition of each term given in this section applies whenever the term is u
 
 ### Subd. 17. Small business development loan.
 
-"Small business development loan" means a loan to a business that is an "eligible small business" to finance capital expenditures on an interim or long-term basis to acquire or improve land, acquire, construct, rehabilitate, remove, or improve buildings, or to acquire and install fixtures and equipment useful to conduct a small business, including facilities of a capital nature useful or suitable for a business engaged in an enterprise promoting employment including, without limitation, facilities included within the meaning of the term "project" as defined in sections 469.153, subdivision 2 , and 469.155, subdivision 4 .
+"Small business development loan" means a loan to a business that is an "eligible small business" to finance:
+
+(1) capital expenditures on an interim or long-term basis to acquire or improve land, acquire, construct, rehabilitate, remove, or improve buildings, or to acquire and install fixtures and equipment useful to conduct a small business, including facilities of a capital nature useful or suitable for a business engaged in an enterprise promoting employment including, without limitation, facilities included within the meaning of the term "project" as defined in sections 469.153, subdivision 2 , and 469.155, subdivision 4 ;
+
+(2) working capital; and
+
+(3) intangible property, such as any patent, copyright, formula, process, design, pattern, know-how, format, or other similar item.
 
 ### History:
 
-1984 c 502 art 10 s 2 ; 1Sp1985 c 13 s 146 -150; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 386 art 9 s 2 -7,20; 1988 c 615 s 1 ,2; 1989 c 209 art 2 s 1 ; 1989 c 335 art 4 s 12 ; 1991 c 322 s 19 ; 1993 c 337 s 3 ; 2001 c 200 s 3 ; 1Sp2003 c 4 s 1 ; 2008 c 290 s 2
+1984 c 502 art 10 s 2 ; 1Sp1985 c 13 s 146 -150; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 386 art 9 s 2 -7,20; 1988 c 615 s 1 ,2; 1989 c 209 art 2 s 1 ; 1989 c 335 art 4 s 12 ; 1991 c 322 s 19 ; 1993 c 337 s 3 ; 2001 c 200 s 3 ; 1Sp2003 c 4 s 1 ; 2008 c 290 s 2 ; 2009 c 78 art 6 s 2 ; 2009 c 101 art 2 s 109
 
 ## 41A.021 SUCCESSOR STATUS.
 
@@ -298,21 +306,21 @@ A business applying for a loan must be sponsored by a resolution of the governin
 
 ### Subd. 4. Exemption from limitation.
 
-If the board determines that a revenue-producing enterprise is eligible for special assistance, the $1,000,000 limitation established in subdivision 1 does not apply.
+If the board determines that an eligible small business is eligible for special assistance, the $1,000,000 limitation established in subdivision 1 does not apply.
 
 ### Subd. 5. Designation; criteria.
 
-A revenue-producing enterprise is not eligible to receive special assistance unless the board has passed a resolution designating the revenue-producing enterprise as being in need of special assistance. The resolution must include findings that the designation and receipt of the special assistance will be of exceptional benefit to the state of Minnesota in that at least three of the following criteria are met:
+An eligible small business is not eligible to receive special assistance unless the board has passed a resolution designating the eligible small business as being in need of special assistance. The resolution must include findings that the designation and receipt of the special assistance will be of exceptional benefit to the state of Minnesota in that at least three of the following criteria are met:
 
-(1) to expand or remain in Minnesota, the revenue-producing enterprise has demonstrated that it cannot obtain suitable financing from other sources;
+(1) to expand or remain in Minnesota, the eligible small business has demonstrated that it cannot obtain suitable financing from other sources;
 
-(2) special assistance will enable a revenue-producing enterprise not currently located in Minnesota to locate a facility in Minnesota that directly increases the number of jobs in the state;
+(2) special assistance will enable an eligible small business not currently located in Minnesota to locate a facility in Minnesota that directly increases the number of jobs in the state;
 
-(3) the revenue-producing enterprise will create or retain significant numbers of jobs in a Minnesota community;
+(3) the eligible small business will create or retain significant numbers of jobs in a Minnesota community;
 
-(4) the revenue-producing enterprise has a significant potential for growth in jobs or economic activities in Minnesota during the ensuing five-year period; and
+(4) the eligible small business has a significant potential for growth in jobs or economic activities in Minnesota during the ensuing five-year period; and
 
-(5) the revenue-producing enterprise will maintain a significant level of productivity in Minnesota during the ensuing five-year period.
+(5) the eligible small business will maintain a significant level of productivity in Minnesota during the ensuing five-year period.
 
 ### Subd. 6.
 
@@ -320,7 +328,7 @@ A revenue-producing enterprise is not eligible to receive special assistance unl
 
 ### History:
 
-1987 c 386 art 9 s 12 ; 1988 c 615 s 3 -5; 2003 c 128 art 13 s 3
+1987 c 386 art 9 s 12 ; 1988 c 615 s 3 -5; 2003 c 128 art 13 s 3 ; 2009 c 78 art 6 s 3 ,4
 
 ## 41A.04 APPLICATION AND APPROVAL.
 
@@ -398,7 +406,7 @@ In fulfillment of the state's covenant with the beneficiary of each loan guarant
 
 ### Subd. 4. Income tax exemption.
 
-In the issuance of state bonds and the making of loan guaranties for the purposes of the program, the commissioner of finance and the board may and shall make all provisions and do or cause to be done all acts and things, consistent with sections 41A.01 to 41A.06 , which are or may be effective under federal laws and regulations to comply with conditions for the exemption of interest on such bonds from federal income taxation. However, if for any reason, whether existing at the date of issue of any bonds or the date of execution of any loan guaranty or thereafter, the interest on any such bonds shall be or become subject to federal income taxes, this shall not impair or affect the validity of the bonds or of any loan guaranty or the provisions made for the security thereof, and shall not impair or affect the covenant made by the state in subdivision 3. Nothing herein affects the federal or state income tax treatment of interest on obligations of a borrower other than the state, whether or not guaranteed by the state.
+In the issuance of state bonds and the making of loan guaranties for the purposes of the program, the commissioner of management and budget and the board may and shall make all provisions and do or cause to be done all acts and things, consistent with sections 41A.01 to 41A.06 , which are or may be effective under federal laws and regulations to comply with conditions for the exemption of interest on such bonds from federal income taxation. However, if for any reason, whether existing at the date of issue of any bonds or the date of execution of any loan guaranty or thereafter, the interest on any such bonds shall be or become subject to federal income taxes, this shall not impair or affect the validity of the bonds or of any loan guaranty or the provisions made for the security thereof, and shall not impair or affect the covenant made by the state in subdivision 3. Nothing herein affects the federal or state income tax treatment of interest on obligations of a borrower other than the state, whether or not guaranteed by the state.
 
 ### Subd. 5. Guaranty fund; reduction.
 
@@ -406,7 +414,7 @@ Amounts in the guaranty fund may be transferred to the general fund if the remai
 
 ### History:
 
-1984 c 502 art 10 s 5 ; 1Sp1985 c 13 s 157 -160; 1987 c 291 s 193 ; 1987 c 384 art 2 s 9 ; art 3 s 23; 1987 c 386 art 9 s 14 ,15; 1989 c 335 art 4 s 13 ,106; 1990 c 594 art 3 s 2 ; 1994 c 465 art 2 s 4
+1984 c 502 art 10 s 5 ; 1Sp1985 c 13 s 157 -160; 1987 c 291 s 193 ; 1987 c 384 art 2 s 9 ; art 3 s 23; 1987 c 386 art 9 s 14 ,15; 1989 c 335 art 4 s 13 ,106; 1990 c 594 art 3 s 2 ; 1994 c 465 art 2 s 4 ; 2009 c 101 art 2 s 109
 
 41A.051 [Repealed, 1992 c 513 art 4 s 60 ]
 
@@ -426,15 +434,15 @@ Guaranty and commitment fees paid by borrowers pursuant to the loan guaranty pro
 
 ### Subd. 4. Sales and use taxes.
 
-All collections of the excise taxes imposed by chapter 297A upon retail sales, and upon the privilege of use, storage, or consumption in Minnesota, of personal property and services purchased for the construction or operation of any project for which a loan guaranty has been made or conditionally committed, less any refunds required by law and a proportionate share of the cost of administration and enforcement of the assessment and collection of the taxes, are appropriated and shall be deposited from the general fund into the project account in the guaranty fund at least once each year from and after the date of the conditional commitment. The commissioner of finance shall secure from each borrower the amount of taxes so imposed and from the commissioner of revenue the amount of refunds or costs to be deducted from them.
+All collections of the excise taxes imposed by chapter 297A upon retail sales, and upon the privilege of use, storage, or consumption in Minnesota, of personal property and services purchased for the construction or operation of any project for which a loan guaranty has been made or conditionally committed, less any refunds required by law and a proportionate share of the cost of administration and enforcement of the assessment and collection of the taxes, are appropriated and shall be deposited from the general fund into the project account in the guaranty fund at least once each year from and after the date of the conditional commitment. The commissioner of management and budget shall secure from each borrower the amount of taxes so imposed and from the commissioner of revenue the amount of refunds or costs to be deducted from them.
 
 ### Subd. 5. Property tax increments.
 
-If tax increment financing is to be used for the project, the applicant for a loan guaranty or bonds for any project, and the county in which the project is situated, shall do all acts and things necessary for the computation and segregation of property tax increments resulting from the construction of the project in accordance with the provisions of section 469.149 , and for the remittance to the commissioner of finance, for deposit in the loan guaranty fund, of all tax increments received from and after the date of the conditional commitment for the loan guaranty. If the project account contains an amount equal to the average annual payment of principal and interest on the bonds or for the guaranteed portion of a guaranteed loan, the board must annually return the excess tax increment to be distributed as provided by section 469.176, subdivision 2 , clause (4), until the increment has been discharged under the agreement or section 469.149 .
+If tax increment financing is to be used for the project, the applicant for a loan guaranty or bonds for any project, and the county in which the project is situated, shall do all acts and things necessary for the computation and segregation of property tax increments resulting from the construction of the project in accordance with the provisions of section 469.149 , and for the remittance to the commissioner of management and budget, for deposit in the loan guaranty fund, of all tax increments received from and after the date of the conditional commitment for the loan guaranty. If the project account contains an amount equal to the average annual payment of principal and interest on the bonds or for the guaranteed portion of a guaranteed loan, the board must annually return the excess tax increment to be distributed as provided by section 469.176, subdivision 2 , clause (4), until the increment has been discharged under the agreement or section 469.149 .
 
 ### History:
 
-1984 c 502 art 10 s 6 ; 1Sp1985 c 13 s 161 ,162; 1987 c 291 s 194
+1984 c 502 art 10 s 6 ; 1Sp1985 c 13 s 161 ,162; 1987 c 291 s 194 ; 2009 c 101 art 2 s 109
 
 41A.065 [Repealed, 1993 c 177 s 15 ]
 
@@ -502,7 +510,7 @@ For the purposes of this section, the terms defined in this subdivision have the
 
 ### Subd. 3a. Ethanol producer payments.
 
-(a) The commissioner shall make cash payments to producers of ethanol located in the state that have begun production at a specific location by June 30, 2000. For the purpose of this subdivision, an entity that holds a controlling interest in more than one ethanol plant is considered a single producer. The amount of the payment for each producer's annual production, except as provided in paragraph (c), is 20 cents per gallon for each gallon of ethanol produced at a specific location on or before June 30, 2000, or ten years after the start of production, whichever is later. Annually, within 90 days of the end of its fiscal year, an ethanol producer receiving payments under this subdivision must file a disclosure statement on a form provided by the commissioner. The initial disclosure statement must include a summary description of the organization of the business structure of the claimant, a listing of the percentages of ownership by any person or other entity with an ownership interest of five percent or greater, and a copy of its annual audited financial statements, including the auditor's report and footnotes. The disclosure statement must include information demonstrating what percentage of the entity receiving payments under this section is owned by farmers or other entities eligible to farm or own agricultural land in Minnesota under the provisions of section 500.24 . Subsequent annual reports must reflect noncumulative changes in ownership of ten percent or more of the entity. The report need not disclose the identity of the persons or entities eligible to farm or own agricultural land with ownership interests, individuals residing within 30 miles of the plant, or of any other entity with less than ten percent ownership interest, but the claimant must retain information within its files confirming the accuracy of the data provided. This data must be made available to the commissioner upon request. Not later than the 15th day of February in each year the commissioner shall deliver to the chairs of the standing committees of the senate and the house of representatives that deal with agricultural policy and agricultural finance issues an annual report summarizing aggregated data from plants receiving payments under this section during the preceding calendar year. Audited financial statements and notes and disclosure statements submitted to the commissioner are nonpublic data under section 13.02, subdivision 9 . Notwithstanding the provisions of chapter 13 relating to nonpublic data, summaries of the submitted audited financial reports and notes and disclosure statements will be contained in the report to the committee chairs and will be public data.
+(a) The commissioner shall make cash payments to producers of ethanol located in the state that have begun production at a specific location by June 30, 2000. For the purpose of this subdivision, an entity that holds a controlling interest in more than one ethanol plant is considered a single producer. The amount of the payment for each producer's annual production, except as provided in paragraph (c), is 20 cents per gallon for each gallon of ethanol produced at a specific location on or before June 30, 2000, or ten years after the start of production, whichever is later. Annually, within 90 days of the end of its fiscal year, an ethanol producer receiving payments under this subdivision must file a disclosure statement on a form provided by the commissioner. The initial disclosure statement must include a summary description of the organization of the business structure of the claimant, a listing of the percentages of ownership by any person or other entity with an ownership interest of five percent or greater, and a copy of its annual audited financial statements, including the auditor's report and footnotes. The disclosure statement must include information demonstrating what percentage of the entity receiving payments under this section is owned by farmers or other entities eligible to farm or own agricultural land in Minnesota under the provisions of section 500.24 . Subsequent annual reports must affirm that majority ownership of the entity is held by farmers or other entities eligible to farm or own agricultural land under section 500.24 or individuals residing within 30 miles of the plant. The report need not disclose the identity of the persons or entities eligible to farm or own agricultural land with ownership interests, individuals residing within 30 miles of the plant, or of any other entity with less than ten percent ownership interest, but the claimant must retain information within its files confirming the accuracy of the data provided. This data must be made available to the commissioner upon request. Not later than the 15th day of February in each year the commissioner shall deliver to the chairs of the standing committees of the senate and the house of representatives that deal with agricultural policy and agricultural finance issues an annual report summarizing aggregated data from plants receiving payments under this section during the preceding calendar year. Audited financial statements and notes and disclosure statements submitted to the commissioner are nonpublic data under section 13.02, subdivision 9 . Notwithstanding the provisions of chapter 13 relating to nonpublic data, summaries of the submitted audited financial reports and notes and disclosure statements will be contained in the report to the committee chairs and will be public data.
 
 (b) No payments shall be made for ethanol production that occurs after June 30, 2010. A producer of ethanol shall not transfer the producer's eligibility for payments under this section to an ethanol plant at a different location.
 
@@ -516,9 +524,9 @@ For the purposes of this section, the terms defined in this subdivision have the
 
 (g) Notwithstanding the quarterly payment limits of paragraph (f), the commissioner shall make an additional payment in the fourth quarter of each fiscal year to ethanol producers for the lesser of: (1) 20 cents per gallon of production in the fourth quarter of the year that is greater than 3,750,000 gallons; or (2) the total amount of payments lost during the first three quarters of the fiscal year due to plant outages, repair, or major maintenance. Total payments to an ethanol producer in a fiscal year, including any payment under this paragraph, must not exceed the total amount the producer is eligible to receive based on the producer's approved production capacity. The provisions of this paragraph apply only to production losses that occur in quarters beginning after December 31, 1999.
 
-(h) The commissioner shall reimburse ethanol producers for any deficiency in payments during earlier quarters if the deficiency occurred because of unallotment or because appropriated money was insufficient to make timely payments in the full amount provided in paragraph (a). Notwithstanding the quarterly or annual payment limitations in this subdivision, the commissioner shall begin making payments for earlier deficiencies in each fiscal year that appropriations for ethanol payments exceed the amount required to make eligible scheduled payments. Payments for earlier deficiencies must continue until the deficiencies for each producer are paid in full, except the commissioner shall not make a deficiency payment to an entity that no longer produces ethanol on a commercial scale at the location for which the entity qualified for producer payments, or to an assignee of the entity.
+(h) The commissioner shall reimburse ethanol producers for any deficiency in payments during earlier quarters if the deficiency occurred because of unallotment or because appropriated money was insufficient to make timely payments in the full amount provided in paragraph (a). Notwithstanding the quarterly or annual payment limitations in this subdivision, the commissioner shall begin making payments for earlier deficiencies in each fiscal year that appropriations for ethanol payments exceed the amount required to make eligible scheduled payments. Payments for earlier deficiencies must continue until the deficiencies for each producer are paid in full, except the commissioner shall not make a deficiency payment to an entity that no longer produces ethanol on a commercial scale at the location for which the entity qualified for producer payments or to an assignee of the entity, or an entity that is not majority owned by farmers or other entities eligible to farm or own agricultural land under section 500.24 or individuals residing within 30 miles of the plant.
 
-(i) The commissioner may make direct payments to producers of rural economic infrastructure with any amount of the annual appropriation for ethanol producer payments and rural economic infrastructure that is in excess of the amount required to make scheduled ethanol producer payments and deficiency payments under paragraphs (a) to (h).
+(i) The commissioner may provide financial assistance under the agricultural growth, research, and innovation program in section 41A.12 with any amount of the annual appropriation for ethanol producer payments that is in excess of the amount required to make scheduled ethanol producer payments and deficiency payments under paragraphs (a) to (h).
 
 ### Subd. 4. Rulemaking authority.
 
@@ -554,7 +562,7 @@ The commissioner shall establish guidelines not subject to chapter 14 for the su
 
 ### History:
 
-1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5
+1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82
 
 ## 41A.10 CELLULOSIC BIOFUEL DEVELOPMENT.
 
@@ -633,3 +641,25 @@ It is the goal of the state that no later than January 1, 2025, the state's agri
 ### History:
 
 2007 c 45 art 1 s 48
+
+## 41A.12 AGRICULTURAL GROWTH, RESEARCH, AND INNOVATION PROGRAM.
+
+### Subdivision 1. Establishment.
+
+The agricultural growth, research, and innovation program is established in order to promote the advancement of the state's agricultural and renewable energy industries.
+
+### Subd. 2. Activities authorized.
+
+For the purposes of this program, the commissioner may issue grants, loans, or other forms of financial assistance. Eligible activities include, but are not limited to, grants to livestock producers under the livestock investment grant program under section 17.118 , bioenergy awards made by the NextGen Energy Board under section 41A.105 , and financial assistance to support other rural economic infrastructure activities.
+
+### Subd. 3. Oversight.
+
+The commissioner, in consultation with the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over agriculture finance, must allocate available funds among eligible uses, develop competitive eligibility criteria, and award funds on a needs basis.
+
+### Subd. 4. Sunset.
+
+This section expires on June 30, 2013.
+
+### History:
+
+2009 c 94 art 1 s 83
