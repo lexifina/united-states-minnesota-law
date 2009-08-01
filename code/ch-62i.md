@@ -242,11 +242,11 @@ A person or entity that has been denied coverage or is unable to find an insurer
 
 ## 62I.121 BENEFITS FOR EMPLOYEES.
 
-At the option of the board, employees may participate in the state retirement plan and the state deferred compensation plan for employees in the unclassified service, and an insurance plan administered by the commissioner of finance under chapter 43A.
+At the option of the board, employees may participate in the state retirement plan and the state deferred compensation plan for employees in the unclassified service, and an insurance plan administered by the commissioner of management and budget under chapter 43A.
 
 ### History:
 
-1992 c 564 art 1 s 44 ; 2008 c 204 s 42
+1992 c 564 art 1 s 44 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 62I.13 ACTION BY THE MINNESOTA JOINT UNDERWRITING ASSOCIATION UPON THE APPLICATION.
 
