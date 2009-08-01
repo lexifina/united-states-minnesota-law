@@ -436,23 +436,9 @@ The commissioner shall prepare and maintain a long-term terrestrial invasive spe
 
 The commissioner shall seek cooperation with other states and Canadian provinces for the purposes of management and control of harmful invasive species.
 
-### Subd. 5. Invasive species annual report.
+### Subd. 5.
 
-By January 15 of each year, the commissioner shall submit a report on harmful terrestrial invasive species to the chairs of the legislative committees having jurisdiction over environmental and agricultural resource issues. The report must include:
-
-(1) detailed information on expenditures for administration, education, management, inspections, surveys, and research;
-
-(2) an overview of accomplishments achieved during the prior calendar year;
-
-(3) an analysis of the effectiveness of management activities;
-
-(4) information related to the participation of other state and local units of government;
-
-(5) information about shade tree protection efforts and results;
-
-(6) an assessment of future management needs; and
-
-(7) proposed goals for the coming year.
+[Repealed, 2009 c 94 art 1 s 107 ]
 
 ### History:
 
