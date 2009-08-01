@@ -1,8 +1,8 @@
-### CHAPTER 16A. DEPARTMENT OF FINANCE
+### CHAPTER 16A. DEPARTMENT OF MANAGEMENT AND BUDGET
 
 Section | Headnote
 
-16A.01 | DEPARTMENT OF FINANCE; COMMISSIONER; EMPLOYEES.
+16A.01 | DEPARTMENT OF MANAGEMENT AND BUDGET; COMMISSIONER; EMPLOYEES.
 
 16A.011 | DEFINITIONS.
 
@@ -25,6 +25,10 @@ Section | Headnote
 16A.05 | [Repealed, 1977 c 410 s 19 ]
 
 16A.055 | COMMISSIONER'S DUTIES.
+
+16A.056 | WEB SITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
+
+16A.057 | INTERNAL CONTROLS AND INTERNAL AUDITING.
 
 16A.06 | ADDITIONAL COMMISSIONER DUTIES AND POWERS.
 
@@ -246,6 +250,8 @@ Section | Headnote
 
 16A.646 | ZERO COUPON BONDS.
 
+16A.647 | TAX CREDIT AND INTEREST SUBSIDY BONDS.
+
 16A.65 | Subdivisions renumbered, repealed, or no longer in effect
 
 16A.651 | [Repealed, 1990 c 610 art 1 s 59 ]
@@ -312,6 +318,10 @@ Section | Headnote
 
 16A.80 | [Repealed, 1993 c 192 s 110 ]
 
+16A.81 | TECHNOLOGY DEVELOPMENT LEASE-PURCHASE FINANCING.
+
+16A.82 | TECHNOLOGY LEASE-PURCHASE APPROPRIATION.
+
 16A.85 | MASTER LEASE.
 
 16A.86 | CAPITAL PROJECT GRANTS TO POLITICAL SUBDIVISIONS.
@@ -320,11 +330,11 @@ Section | Headnote
 
 16A.88 | TRANSIT ASSISTANCE FUND.
 
-## 16A.01 DEPARTMENT OF FINANCE; COMMISSIONER; EMPLOYEES.
+## 16A.01 DEPARTMENT OF MANAGEMENT AND BUDGET; COMMISSIONER; EMPLOYEES.
 
 ### Subdivision 1. Commissioner.
 
-The commissioner of finance manages the Department of Finance. The commissioner is the state's controller and chief accounting and financial officer.
+The commissioner of management and budget manages the Department of Management and Budget, which may also be known as Minnesota Management and Budget. The commissioner is the state's controller and chief accounting and financial officer.
 
 ### Subd. 2. Appointment; qualification.
 
@@ -348,7 +358,7 @@ The commissioner shall:
 
 ### History:
 
-1973 c 492 s 1 ; 1977 c 305 s 8 ,9; 1984 c 628 art 2 s 1
+1973 c 492 s 1 ; 1977 c 305 s 8 ,9; 1984 c 628 art 2 s 1 ; 2009 c 101 art 2 s 40 ,109
 
 ## 16A.011 DEFINITIONS.
 
@@ -378,7 +388,7 @@ Except when otherwise modified, "agency" includes an office, department, board, 
 
 ### Subd. 7. Commissioner.
 
-"Commissioner" means the commissioner of finance unless a different commissioner is specified.
+"Commissioner" means the commissioner of management and budget unless a different commissioner is specified.
 
 ### Subd. 8. Constitution.
 
@@ -386,7 +396,7 @@ Except when otherwise modified, "agency" includes an office, department, board, 
 
 ### Subd. 9. Department.
 
-Except in subdivision 2, "department" means the Department of Finance unless a different department is specified.
+Except in subdivision 2, "department" means the Department of Management and Budget unless a different department is specified.
 
 ### Subd. 10. Employee.
 
@@ -432,21 +442,21 @@ Unless otherwise modified, "treasury" means the state treasury.
 
 ### History:
 
-( 48 ) 1913 c 140 s 1 ; 1969 c 399 s 1 ; 1984 c 597 s 31 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1988 c 469 art 1 s 1 ; 1993 c 192 s 43 -45; 2000 c 395 s 4 ; 2004 c 284 art 2 s 1 ,19
+( 48 ) 1913 c 140 s 1 ; 1969 c 399 s 1 ; 1984 c 597 s 31 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1988 c 469 art 1 s 1 ; 1993 c 192 s 43 -45; 2000 c 395 s 4 ; 2004 c 284 art 2 s 1 ,19; 2009 c 101 art 2 s 109
 
 ## 16A.012 WARRANTS; DISCOUNTS.
 
-The commissioner of finance shall in no case purchase, redeem, or receive any warrant at less than its face value, nor receive any fee or reward for transacting any official duty, other than the salary provided by law. If the public revenue shall suffer loss by reason of the commissioner's failure to call delinquents to account when required to do so by law, the commissioner shall be accountable for all sums due from such delinquents as if the same had been paid.
+The commissioner of management and budget shall in no case purchase, redeem, or receive any warrant at less than its face value, nor receive any fee or reward for transacting any official duty, other than the salary provided by law. If the public revenue shall suffer loss by reason of the commissioner's failure to call delinquents to account when required to do so by law, the commissioner shall be accountable for all sums due from such delinquents as if the same had been paid.
 
 ### History:
 
-RL s 46 ; 1986 c 444 ; 2003 c 112 art 2 s 50
+RL s 46 ; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.013 GIFTS; ACCEPTANCE.
 
 ### Subdivision 1. Procedure.
 
-The commissioner of finance is authorized to receive and accept, on behalf of the state, any gift, bequest, devise, or endowment which may be made by any person, by will, deed, gift, or otherwise, to or for the benefit of the state, or any of its departments or agencies, or to or in aid, or for the benefit, support, or maintenance of any educational, charitable, or other institution maintained in whole or in part by the state, or for the benefit of students, employees, or inmates thereof, or for any proper state purpose or function, and the money, property, or funds constituting such gift, bequest, devise, or endowment. No such gift, bequest, devise, or endowment shall be so accepted unless the commissioner of finance determines that it is for the interest of the state to accept it, and approve of and direct the acceptance. If a gift, bequest, devise, or endowment is money or other negotiable instruments, then the deposit of it does not constitute acceptance. In the event that the money or other negotiable instruments are deposited but not approved, the amount deposited must be refunded. When, in order to effect the purpose for which any gift, bequest, devise, or endowment has been accepted, it is necessary to sell property so received, the commissioner of finance, upon request of the authority in charge of the agency, department, or institution concerned, may sell it at a price which shall be fixed by the State Board of Investment.
+The commissioner of management and budget is authorized to receive and accept, on behalf of the state, any gift, bequest, devise, or endowment which may be made by any person, by will, deed, gift, or otherwise, to or for the benefit of the state, or any of its departments or agencies, or to or in aid, or for the benefit, support, or maintenance of any educational, charitable, or other institution maintained in whole or in part by the state, or for the benefit of students, employees, or inmates thereof, or for any proper state purpose or function, and the money, property, or funds constituting such gift, bequest, devise, or endowment. No such gift, bequest, devise, or endowment shall be so accepted unless the commissioner of management and budget determines that it is for the interest of the state to accept it, and approve of and direct the acceptance. If a gift, bequest, devise, or endowment is money or other negotiable instruments, then the deposit of it does not constitute acceptance. In the event that the money or other negotiable instruments are deposited but not approved, the amount deposited must be refunded. When, in order to effect the purpose for which any gift, bequest, devise, or endowment has been accepted, it is necessary to sell property so received, the commissioner of management and budget, upon request of the authority in charge of the agency, department, or institution concerned, may sell it at a price which shall be fixed by the State Board of Investment.
 
 ### Subd. 2. Charitable trusts; administration.
 
@@ -454,11 +464,11 @@ When a charitable trust is created by will or otherwise for the benefit of the s
 
 ### Subd. 3. Gift subject to contract.
 
-Whenever the gift, bequest, devise, or endowment referred to in subdivisions 1 and 2 consists of real property, or an interest therein, which is subject to a contract for the conveyance thereof made by the donor or a predecessor in interest with another, or of the vendor's interest, or some portion thereof, in such a contract for conveyance, the commissioner of finance is authorized, on behalf of and in the name of the state of Minnesota, upon receipt from the vendee under such contract for conveyance, or the vendee's personal representatives or assigns, of such amounts as are due the state or the department, agency, or institution involved, to execute a deed conveying to such vendee, or the vendee's personal representatives or assigns, all the right, title, and interest of the state of Minnesota in and to the real property involved.
+Whenever the gift, bequest, devise, or endowment referred to in subdivisions 1 and 2 consists of real property, or an interest therein, which is subject to a contract for the conveyance thereof made by the donor or a predecessor in interest with another, or of the vendor's interest, or some portion thereof, in such a contract for conveyance, the commissioner of management and budget is authorized, on behalf of and in the name of the state of Minnesota, upon receipt from the vendee under such contract for conveyance, or the vendee's personal representatives or assigns, of such amounts as are due the state or the department, agency, or institution involved, to execute a deed conveying to such vendee, or the vendee's personal representatives or assigns, all the right, title, and interest of the state of Minnesota in and to the real property involved.
 
 ### Subd. 4. Termination of contract.
 
-In case of default by the purchaser, or the purchaser's personal representatives or assigns, in the conditions of any such contract for the conveyance of real estate, the commissioner of finance is authorized, in the name of the state of Minnesota, to terminate such contract under and pursuant to the provisions of Minnesota Statutes 1941, section 559.21 .
+In case of default by the purchaser, or the purchaser's personal representatives or assigns, in the conditions of any such contract for the conveyance of real estate, the commissioner of management and budget is authorized, in the name of the state of Minnesota, to terminate such contract under and pursuant to the provisions of Minnesota Statutes 1941, section 559.21 .
 
 ### Subd. 5. Previous gifts.
 
@@ -466,15 +476,15 @@ The provisions of subdivisions 3 and 4 apply to gifts, bequests, devises, or end
 
 ### History:
 
-1907 c 170 s 1 ; 1941 c 353 s 1 ; 1945 c 359 s 1 ; 1973 c 492 s 14 ; 1983 c 301 s 63 ; 1986 c 444 ; 1995 c 254 art 1 s 39 ; 1Sp2001 c 10 art 2 s 15 ; 2003 c 112 art 2 s 50
+1907 c 170 s 1 ; 1941 c 353 s 1 ; 1945 c 359 s 1 ; 1973 c 492 s 14 ; 1983 c 301 s 63 ; 1986 c 444 ; 1995 c 254 art 1 s 39 ; 1Sp2001 c 10 art 2 s 15 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.014 ADMINISTRATION OF GIFTS.
 
-In case any such gift, bequest, devise, or endowment is so accepted, the same and the proceeds thereof shall be administered and applied according to the terms of the will, deed of gift, or other instrument defining, providing for, creating, or establishing the same; but all such property and funds shall be held by the commissioner of finance in an official capacity and paid out and disbursed the same as other state funds.
+In case any such gift, bequest, devise, or endowment is so accepted, the same and the proceeds thereof shall be administered and applied according to the terms of the will, deed of gift, or other instrument defining, providing for, creating, or establishing the same; but all such property and funds shall be held by the commissioner of management and budget in an official capacity and paid out and disbursed the same as other state funds.
 
 ### History:
 
-1907 c 170 s 2 ; 1986 c 444 ; 2003 c 112 art 2 s 50
+1907 c 170 s 2 ; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.015 INVESTMENT OF GIFTS.
 
@@ -488,7 +498,7 @@ In case it is provided by the terms of such will, deed of gift, or other instrum
 
 ### Subdivision 1. Payment; expenditure.
 
-In the event such gift, bequest, devise, or endowment is made or designated by the donor for a certain institution, department, or agency, the commissioner of finance shall, from time to time, pay out in the usual manner, upon the order of the board, commission, or other body charged with the direct and immediate supervision, control, or management of the designated institution, department, or agency, all money which may become available for such purpose under the terms of such will, deed or gift, or other instrument; and the same shall be expended and applied by this board, commission, or other body as nearly as may be in accordance with the terms and conditions of such gift, bequest, devise, or endowment.
+In the event such gift, bequest, devise, or endowment is made or designated by the donor for a certain institution, department, or agency, the commissioner of management and budget shall, from time to time, pay out in the usual manner, upon the order of the board, commission, or other body charged with the direct and immediate supervision, control, or management of the designated institution, department, or agency, all money which may become available for such purpose under the terms of such will, deed or gift, or other instrument; and the same shall be expended and applied by this board, commission, or other body as nearly as may be in accordance with the terms and conditions of such gift, bequest, devise, or endowment.
 
 ### Subd. 2. Appropriation.
 
@@ -496,7 +506,7 @@ There is hereby appropriated from the fund in the state treasury created under s
 
 ### History:
 
-1907 c 170 s 4 ; 1941 c 353 s 2 ; 1959 c 158 s 1 ; 2003 c 112 art 2 s 50
+1907 c 170 s 4 ; 1941 c 353 s 2 ; 1959 c 158 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 16A.02 [Repealed, 1984 c 628 art 2 s 4 ]
 
@@ -546,13 +556,15 @@ The commissioner may make rules on the powers, duties, and responsibilities give
 
 (4) keep expenditure and revenue accounts according to generally accepted government accounting principles;
 
-(5) develop, provide instructions for, prescribe, and manage a state uniform accounting system;
+(5) develop, provide instructions for, prescribe, and manage a state uniform accounting system; and
 
-(6) provide to the state the expertise to ensure that all state funds are accounted for under generally accepted government accounting principles; and
-
-(7) coordinate the development of, and maintain standards for, internal auditing in state agencies and, in cooperation with the commissioner of administration, report to the legislature and the governor by January 31 of odd-numbered years, on progress made.
+(6) provide to the state the expertise to ensure that all state funds are accounted for under generally accepted government accounting principles.
 
 (b) In addition to the duties in paragraph (a), the commissioner has the powers and duties given to the commissioner in chapter 43A.
+
+### Subd. 1a. Additional duties.
+
+The commissioner may assist state agencies by providing analytical, statistical, and organizational development services to state agencies in order to assist the agency to achieve the agency's mission and to operate efficiently and effectively.
 
 ### Subd. 2. Accounting system required.
 
@@ -590,7 +602,147 @@ It is part of the department's mission that within the department's resources th
 
 ### History:
 
-( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1
+( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1 ; 2009 c 101 art 2 s 41 ,42
+
+## 16A.056 WEB SITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
+
+### Subdivision 1. Web database requirement.
+
+The commissioner, in consultation with the commissioners of administration and revenue and the legislative auditor, must maintain a Web site with a searchable database providing the public with information on state contracts, state appropriations, state expenditures, state tax expenditures, and state entities that are the subject of audits. The Web site must not include information that is not public data, as defined in section 13.02, subdivision 8a . For each data field identified in subdivisions 2 to 6, the searchable database must allow a user of the Web site to:
+
+(1) perform a search using that field;
+
+(2) sort by that field;
+
+(3) obtain information grouped or aggregated by that field, where groups or subtotals are feasible; and
+
+(4) view information in that field by each fiscal year.
+
+The searchable database may accommodate grouping and aggregating by allowing the user to download the data into a user-controlled database.
+
+### Subd. 2. Contracts.
+
+(a) The searchable database on the Web site must include at least the following data fields on state contracts:
+
+(1) the name of the entity receiving the contract;
+
+(2) the name of the agency entering into the contract;
+
+(3) an indication if the contract is for (i) goods; (ii) professional or technical services; (iii) services other than professional and technical services; or (iv) a grant; and
+
+(4) the fund or funds from which the entity receiving the contract will be paid.
+
+(b) For each contract, the database must also include:
+
+(1) an address for each entity receiving a contract; and
+
+(2) a brief statement of the purpose of the contract or grant.
+
+(c) Information on a new contract or grant must be entered into the database within 30 days after the contract or grant is entered into.
+
+(d) For purposes of this section, a "grant" is a contract between a state agency and a recipient, the primary purpose of which is to transfer cash or a thing of value to the recipient to support a public purpose. Grant does not include aid payments to units of local government, payments to state employees, or payments made under laws providing for assistance to individuals.
+
+### Subd. 3. Appropriations.
+
+The searchable database on the Web site must include at least the following data fields on state appropriations:
+
+(1) the agency receiving the appropriation, or the name of the nonstate entity receiving state money;
+
+(2) the agency program, to the extent applicable;
+
+(3) the agency activity, to the extent applicable;
+
+(4) an item within an activity if applicable;
+
+(5) the fund from which the appropriation is made; and
+
+(6) the object of expenditure.
+
+### Subd. 4. State expenditures.
+
+The searchable database on the Web site must include at least the following data fields on state expenditures:
+
+(1) the name of the agency or nonstate entity making the expenditure;
+
+(2) the agency program, to the extent applicable;
+
+(3) the agency activity, to the extent applicable;
+
+(4) an item within an activity if applicable;
+
+(5) the fund from which the expenditure is made; and
+
+(6) the object of expenditure.
+
+### Subd. 5. Tax expenditures.
+
+The Web site must include a searchable database of state tax expenditures. For each fiscal year, the database must include data fields showing the estimated impact on state revenues of each tax expenditure item listed in the report prepared under section 270C.11 .
+
+### Subd. 6. Audits.
+
+The Web site required by this section must include a link to a Web site containing the findings and results from the audits completed by the legislative auditor that have been released to the public.
+
+### Subd. 7. Retention of data.
+
+The database required under this section must include information beginning with fiscal year 2010 appropriations and must retain data for at least ten years.
+
+### Subd. 8. Consultation.
+
+The commissioner of management and budget must consult with the chairs of the house of representatives Ways and Means and senate Finance Committees before encumbering any money appropriated on or after July 1, 2009, for the planning, development, and implementation of state accounting or procurement systems. No money appropriated for these purposes may be spent unless the commissioner certifies that the systems will allow compliance with requirements of this section.
+
+### History:
+
+2009 c 101 art 2 s 43 ,109
+
+NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 43, is effective the day following certification by the commissioner of management and budget that a new statewide accounting and procurement system has been implemented. Laws 2009, chapter 101, article 2, section 43, the effective date.
+
+## 16A.057 INTERNAL CONTROLS AND INTERNAL AUDITING.
+
+### Subdivision 1. Establishment of system.
+
+The commissioner is responsible for the system of internal controls across the executive branch. The commissioner must coordinate the design, implementation, and maintenance of an effective system of internal controls and internal auditing for all executive agencies. The system must:
+
+(1) safeguard public funds and assets and minimize incidences of fraud, waste, and abuse;
+
+(2) ensure that programs are administered in compliance with federal and state laws and rules; and
+
+(3) require documentation of internal control procedures over financial management activities, provide for analysis of risks, and provide for periodic evaluation of control procedures to satisfy the commissioner that these procedures are adequately designed, properly implemented, and functioning effectively.
+
+### Subd. 2. Standards.
+
+The commissioner must adopt internal control standards and policies that agencies must follow to meet the requirements of subdivision 1. These standards and policies may include separation of duties, safeguarding receipts, time entry, approval of travel, and other topics the commissioner determines are necessary to comply with subdivision 1.
+
+### Subd. 3. Training and assistance.
+
+The commissioner shall coordinate training for accounting personnel and financial managers in state agencies on internal controls as necessary to ensure financial integrity in the state's financial transactions. The commissioner shall provide internal control support to agencies that the commissioner determines need this assistance.
+
+### Subd. 4. Sharing internal audit resources.
+
+The commissioner must administer a program for sharing internal auditors among executive agencies that do not have their own internal auditors and for assembling interagency teams of internal auditors as necessary.
+
+### Subd. 5. Monitoring Office of the Legislative Auditor audits.
+
+The commissioner must review audit reports from the Office of the Legislative Auditor and take appropriate steps to address internal control problems found in executive agencies.
+
+### Subd. 6. Budget for internal controls.
+
+The commissioner of management and budget may require that each executive agency spend a specified percentage of its operating budget on internal control systems. The commissioner of management and budget may require that an agency transfer a portion of its operating budget to the commissioner to pay for internal control functions performed by the commissioner.
+
+### Subd. 7. Annual report.
+
+The commissioner must report to the legislative audit commission and the governor by January 31 of each odd-numbered year on the system of internal controls and internal auditing in executive agencies.
+
+### Subd. 8. Agency head responsibilities.
+
+The head of each executive agency is responsible for designing, implementing, and maintaining an effective internal control system within the agency that complies with the requirements of subdivision 1, clauses (1) to (3). The head of each executive agency must annually certify that the agency head has reviewed the agency's internal control systems, and that these systems are in compliance with standards and policies established by the commissioner. The agency head must submit the signed certification form to the commissioner of management and budget, in a form specified by the commissioner.
+
+### Subd. 9. State colleges and universities.
+
+This section does not apply to the Minnesota State Colleges and Universities system.
+
+### History:
+
+2009 c 101 art 2 s 44 ,109
 
 ## 16A.06 ADDITIONAL COMMISSIONER DUTIES AND POWERS.
 
@@ -628,7 +780,7 @@ The commissioner shall obtain from an executive agency any information needed to
 
 ### Subd. 9. First class city teacher retirement funds aids reporting.
 
-Each year, on or before April 15, the commissioner of finance shall report to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee on expenditures for state aids to the Minneapolis and Saint Paul teacher retirement fund associations under sections 354A.12 and 423A.02, subdivision 3 . This report shall include the amounts expended in the most recent fiscal year and estimates of expected expenditures for the current and next fiscal year.
+Each year, on or before April 15, the commissioner of management and budget shall report to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee on expenditures for state aids to the Minneapolis and Saint Paul teacher retirement fund associations under sections 354A.12 and 423A.02, subdivision 3 . This report shall include the amounts expended in the most recent fiscal year and estimates of expected expenditures for the current and next fiscal year.
 
 ### Subd. 10.
 
@@ -636,23 +788,23 @@ Each year, on or before April 15, the commissioner of finance shall report to th
 
 ### Subd. 11. Permanent school fund reporting.
 
-The commissioner shall biannually report to the Permanent School Fund Advisory Committee and the legislature on the management of the permanent school trust fund that shows how the commissioner maximized the long-term economic return of the permanent school trust fund.
+The commissioner shall annually report to the Permanent School Fund Advisory Committee and the legislature the amount of the permanent school fund transfer and information about the investment of the permanent school fund provided by the State Board of Investment. The State Board of Investment shall provide information about how they maximized the long-term economic return of the permanent school fund.
 
 ### History:
 
-1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1
+1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## 16A.061 MAY ISSUE COMMEMORATIVE MEDALLIONS.
 
-The commissioner of finance may issue medallions to commemorate popular contemporaneous events of statewide interest.
+The commissioner of management and budget may issue medallions to commemorate popular contemporaneous events of statewide interest.
 
-The commissioner of finance may make reasonable arrangements with public or private entities for the production, distribution, marketing, and sale of the medallions. The commissioner of finance or other entity may solicit and receive nonstate funds or in-kind contributions in connection with any part of the medallion program. Proceeds from sales, nonstate funds, and in-kind contributions must be deposited in a dedicated account.
+The commissioner of management and budget may make reasonable arrangements with public or private entities for the production, distribution, marketing, and sale of the medallions. The commissioner of management and budget or other entity may solicit and receive nonstate funds or in-kind contributions in connection with any part of the medallion program. Proceeds from sales, nonstate funds, and in-kind contributions must be deposited in a dedicated account.
 
-Money in the account is appropriated to the commissioner of finance for purposes of the program. Any profit earned on the sale of the medallions must be used for grants to support the event for which the medallions were issued. The state grant must be matched by an equal amount from private sources.
+Money in the account is appropriated to the commissioner of management and budget for purposes of the program. Any profit earned on the sale of the medallions must be used for grants to support the event for which the medallions were issued. The state grant must be matched by an equal amount from private sources.
 
 ### History:
 
-1991 c 345 art 1 s 41 ; 2003 c 112 art 2 s 50
+1991 c 345 art 1 s 41 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.065 PREPAY SOFTWARE, SUBSCRIPTIONS, UNITED STATES DOCUMENTS.
 
@@ -764,11 +916,11 @@ The state accounting system must list expenditures for professional and technica
 
 ### Subd. 4. Reporting information.
 
-At the time of a state revenue and expenditure forecast as specified in section 16A.103, subdivision 1 , and after the completion of a legislative session, the Department of Finance must report on revenue relative to personal income. The information must specify (1) the share of personal income to be collected in taxes and other revenues to pay for state and local government services and (2) the division of that revenue between state and local government revenues.
+At the time of a state revenue and expenditure forecast as specified in section 16A.103, subdivision 1 , and after the completion of a legislative session, the Department of Management and Budget must report on revenue relative to personal income. The information must specify (1) the share of personal income to be collected in taxes and other revenues to pay for state and local government services and (2) the division of that revenue between state and local government revenues.
 
 ### History:
 
-1994 c 587 art 7 s 1 ; 1998 c 389 art 16 s 8 ,9; 1999 c 250 art 1 s 45 ; 1Sp2003 c 1 art 2 s 31 ; 2004 c 284 art 2 s 4 ; 2007 c 148 art 2 s 11
+1994 c 587 art 7 s 1 ; 1998 c 389 art 16 s 8 ,9; 1999 c 250 art 1 s 45 ; 1Sp2003 c 1 art 2 s 31 ; 2004 c 284 art 2 s 4 ; 2007 c 148 art 2 s 11 ; 2009 c 101 art 2 s 109
 
 ## 16A.103 FORECASTS OF REVENUE AND EXPENDITURES.
 
@@ -814,11 +966,11 @@ In February and November of each year, the commissioner of revenue shall prepare
 
 ### Subd. 4. Report on expenditure increases.
 
-By January 10 of an odd-numbered year, the commissioner of finance must report on those programs or components of programs for which expenditures for the next biennium according to the forecast issued the previous November are projected to increase more than 15 percent over the expenditures for that program in the current biennium. The report must include an analysis of the factors that are causing the increases in expenditures.
+By January 10 of an odd-numbered year, the commissioner of management and budget must report on those programs or components of programs for which expenditures for the next biennium according to the forecast issued the previous November are projected to increase more than 15 percent over the expenditures for that program in the current biennium. The report must include an analysis of the factors that are causing the increases in expenditures.
 
 ### History:
 
-1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5
+1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109
 
 ## 16A.105 DEBT CAPACITY FORECAST.
 
@@ -842,7 +994,7 @@ Part one of the budget, the governor's message, shall include the governor's rec
 
 (a) Part two of the budget, the detailed budget estimates both of expenditures and revenues, must contain any statements on the financial plan which the governor believes desirable or which may be required by the legislature. The detailed estimates shall include the governor's budget arranged in tabular form.
 
-(b) Tables listing expenditures for the next biennium must show the appropriation base for each year. The appropriation base is the amount appropriated for the second year of the current biennium. The tables must separately show any adjustments to the base required by current law or policies of the commissioner of finance. For forecasted programs, the tables must also show the amount of the forecast adjustments, based on the most recent forecast prepared by the commissioner of finance under section 16A.103 . For all programs, the tables must show the amount of appropriation changes recommended by the governor, after adjustments to the base and forecast adjustments, and the total recommendation of the governor for that year.
+(b) Tables listing expenditures for the next biennium must show the appropriation base for each year. The appropriation base is the amount appropriated for the second year of the current biennium. The tables must separately show any adjustments to the base required by current law or policies of the commissioner of management and budget. For forecasted programs, the tables must also show the amount of the forecast adjustments, based on the most recent forecast prepared by the commissioner of management and budget under section 16A.103 . For all programs, the tables must show the amount of appropriation changes recommended by the governor, after adjustments to the base and forecast adjustments, and the total recommendation of the governor for that year.
 
 (c) The detailed estimates must include a separate line listing the total cost of professional and technical service contracts for the prior biennium and the projected costs of those contracts for the current and upcoming biennium. They must also include a summary of the personnel employed by the agency, reflected as full-time equivalent positions.
 
@@ -870,7 +1022,7 @@ The commissioner shall prepare a facilities note on each capital project, estima
 
 ### Subd. 6. Building maintenance and capital betterment.
 
-The detailed operating budget and capital budget must include amounts necessary to maintain and better state buildings. The commissioner of finance, in consultation with the commissioner of administration, the Board of Trustees of the Minnesota State Colleges and Universities, and the regents of the University of Minnesota, shall establish budget guidelines for building maintenance and betterment appropriations. Unless otherwise provided by the commissioner of finance, the combined amount to be budgeted each year for building maintenance and betterment in the operating budget and capital budget is one percent of the replacement cost of the building, adjusted up or down depending on the age and condition of the building.
+The detailed operating budget and capital budget must include amounts necessary to maintain and better state buildings. The commissioner of management and budget, in consultation with the commissioner of administration, the Board of Trustees of the Minnesota State Colleges and Universities, and the regents of the University of Minnesota, shall establish budget guidelines for building maintenance and betterment appropriations. Unless otherwise provided by the commissioner of management and budget, the combined amount to be budgeted each year for building maintenance and betterment in the operating budget and capital budget is one percent of the replacement cost of the building, adjusted up or down depending on the age and condition of the building.
 
 ### Subd. 7. Fees.
 
@@ -878,7 +1030,7 @@ The detailed operating budget for each executive branch agency must include prop
 
 ### History:
 
-( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27
+( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109
 
 ## 16A.115 RELOCATION REQUESTS.
 
@@ -920,7 +1072,7 @@ For purposes of budgetary reporting, position counts must be expressed as full-t
 
 For the purposes of this section, the following terms have the meanings here given them.
 
-(a) "Commissioner" means the commissioner of finance.
+(a) "Commissioner" means the commissioner of management and budget.
 
 (b) "State agency" has the meaning assigned to it in section 16B.01 .
 
@@ -990,7 +1142,7 @@ Subdivisions 1 to 7 apply to all agency purchases, leases, rentals, and contract
 
 ### History:
 
-1984 c 502 art 14 s 1 ; 1985 c 136 s 1 -4; 1985 c 248 s 68 ; 1992 c 549 art 5 s 1 ; 1994 c 632 art 3 s 24 ,25; 1995 c 241 s 1 ,2; 1996 c 457 s 3 ,4; 1997 c 203 art 9 s 1
+1984 c 502 art 14 s 1 ; 1985 c 136 s 1 -4; 1985 c 248 s 68 ; 1992 c 549 art 5 s 1 ; 1994 c 632 art 3 s 24 ,25; 1995 c 241 s 1 ,2; 1996 c 457 s 3 ,4; 1997 c 203 art 9 s 1 ; 2009 c 101 art 2 s 109
 
 ## 16A.1245 PROMPT PAYMENT TO SUBCONTRACTORS.
 
@@ -1022,9 +1174,9 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 (a) The term "state forest trust fund lands" as used in this subdivision, means public land in trust under the Constitution set apart as "forest lands under the authority of the commissioner" of natural resources as defined by section 89.001, subdivision 13 .
 
-(b) The commissioner of finance shall credit the revenue from the forest trust fund lands to the forest suspense account. The account must specify the trust funds interested in the lands and the respective receipts of the lands.
+(b) The commissioner of management and budget shall credit the revenue from the forest trust fund lands to the forest suspense account. The account must specify the trust funds interested in the lands and the respective receipts of the lands.
 
-(c) After a fiscal year, the commissioner of finance shall certify the total costs incurred for forestry during that year under appropriations for the protection, improvement, administration, and management of state forest trust fund lands and construction and improvement of forest roads to enhance the forest value of the lands. The certificate must specify the trust funds interested in the lands. The commissioner of natural resources shall supply the commissioner of finance with the information needed for the certificate.
+(c) After a fiscal year, the commissioner of management and budget shall certify the total costs incurred for forestry during that year under appropriations for the protection, improvement, administration, and management of state forest trust fund lands and construction and improvement of forest roads to enhance the forest value of the lands. The certificate must specify the trust funds interested in the lands. The commissioner of natural resources shall supply the commissioner of management and budget with the information needed for the certificate.
 
 (d) After a fiscal year, the commissioner shall distribute the receipts credited to the suspense account during that fiscal year as follows:
 
@@ -1038,7 +1190,7 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 Money accruing and credited to the state forest development account is appropriated to the Division of Forestry in the Department of Natural Resources to apply state forest resource management policy and plans to forest trust fund lands. The appropriation is supervised and controlled by the commissioner of natural resources.
 
-The appropriation shall be spent according to law and remains available until spent. The appropriation is not available for spending until any estimates required by law are approved by the commissioner of finance. An obligation to spend money may not be made unless there is an available balance not otherwise encumbered in the appropriation.
+The appropriation shall be spent according to law and remains available until spent. The appropriation is not available for spending until any estimates required by law are approved by the commissioner of management and budget. An obligation to spend money may not be made unless there is an available balance not otherwise encumbered in the appropriation.
 
 ### Subd. 6.
 
@@ -1066,25 +1218,25 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### History:
 
-( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12
+( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109
 
 ## 16A.126 REVOLVING FUND BILLING.
 
 ### Subdivision 1. Set rates.
 
-The commissioner shall approve the rates an agency must pay to a revolving fund for services.
+The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 4A.05 ; 14.46 ; 14.53 ; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16C.03, subdivision 11 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
 
 ### Subd. 2. Immediate needs.
 
-To reduce reserves for unforeseen needs, and so reduce these rates, the commissioner may transfer money from the general fund to a revolving fund. Before doing so, the commissioner must decide there is not enough money in the revolving fund for an immediate, necessary expenditure. The amount necessary to make the transfer is appropriated from the general fund to the commissioner of finance. The commissioner shall report the amount and purpose of the transfer to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Finance.
+To reduce reserves for unforeseen needs, and so reduce these rates, the commissioner may transfer money from the general fund to a revolving fund. Before doing so, the commissioner must decide there is not enough money in the revolving fund for an immediate, necessary expenditure. The amount necessary to make the transfer is appropriated from the general fund to the commissioner of management and budget. The commissioner shall report the amount and purpose of the transfer to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Management and Budget.
 
 ### Subd. 3. Repayment schedules.
 
-The commissioner shall make schedules for repayment to the general fund of the transferred money. A schedule to repay money used to buy equipment may extend over the equipment's useful life. Otherwise, a schedule may not extend beyond five years. The repayment must include interest at a rate comparable to the rate earned by the state on invested commissioner of finance's cash, as determined monthly by the commissioner. An amount necessary to pay the interest is appropriated from the revolving fund to which the transfer was made.
+The commissioner shall make schedules for repayment to the general fund of the transferred money. A schedule to repay money used to buy equipment may extend over the equipment's useful life. Otherwise, a schedule may not extend beyond five years. The repayment must include interest at a rate comparable to the rate earned by the state on invested commissioner of management and budget's cash, as determined monthly by the commissioner. An amount necessary to pay the interest is appropriated from the revolving fund to which the transfer was made.
 
 ### History:
 
-1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50
+1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109
 
 ## 16A.127 INDIRECT COSTS.
 
@@ -1124,7 +1276,7 @@ Agencies must supply the information required by the commissioner, as needed, to
 
 ### Subd. 7. Audit fees.
 
-The legislative auditor may recommend waiver, and the Legislative Audit Commission may waive all or part of a fee for an audit. A state audited agency whose funds are not administered by the commissioner of finance must transfer to the general fund the amount of the cost of the audit attributable to the agency's nongeneral fund receipts.
+The legislative auditor may recommend waiver, and the Legislative Audit Commission may waive all or part of a fee for an audit. A state audited agency whose funds are not administered by the commissioner of management and budget must transfer to the general fund the amount of the cost of the audit attributable to the agency's nongeneral fund receipts.
 
 ### Subd. 8. Exemptions.
 
@@ -1140,7 +1292,7 @@ The legislative auditor may recommend waiver, and the Legislative Audit Commissi
 
 ### History:
 
-1976 c 231 s 6 ; 1983 c 301 s 89 ,90; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 57 ; 1Sp1985 c 13 s 97 -100; 1987 c 264 s 1 ; 1987 c 275 s 4 ; 1987 c 404 s 76 ; 1990 c 375 s 3 ; 1Sp1993 c 2 art 3 s 2 ; 1994 c 632 art 3 s 26 ; 1995 c 254 art 1 s 46 ; 1996 c 395 s 18 ; 2003 c 112 art 1 s 5 ; art 2 s 50
+1976 c 231 s 6 ; 1983 c 301 s 89 ,90; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 57 ; 1Sp1985 c 13 s 97 -100; 1987 c 264 s 1 ; 1987 c 275 s 4 ; 1987 c 404 s 76 ; 1990 c 375 s 3 ; 1Sp1993 c 2 art 3 s 2 ; 1994 c 632 art 3 s 26 ; 1995 c 254 art 1 s 46 ; 1996 c 395 s 18 ; 2003 c 112 art 1 s 5 ; art 2 s 50; 2009 c 101 art 2 s 109
 
 16A.128 [Repealed, 1993 c 192 s 110 ]
 
@@ -1180,9 +1332,9 @@ Unless otherwise provided by law, specific charges falling within definitions st
 
 Unless specifically provided otherwise in statute, in setting, adjusting, or authorizing charges that in whole or in part recover previously unrecovered costs, recovery is limited to those unrecovered costs incurred during the two fiscal years immediately preceding the setting, adjustment, or authorization.
 
-### Subd. 3. Duties of commissioner of finance.
+### Subd. 3. Duties of commissioner of management and budget.
 
-The commissioner of finance shall classify, monitor, analyze, and report all departmental earnings that fall within the definition established in subdivision 1. Specifically, the commissioner shall:
+The commissioner of management and budget shall classify, monitor, analyze, and report all departmental earnings that fall within the definition established in subdivision 1. Specifically, the commissioner shall:
 
 (1) establish and maintain a classification system that clearly defines and distinguishes categories and types of departmental earnings and takes into account the purpose of the various earnings types and the extent to which various earnings types serve a public or private interest;
 
@@ -1202,7 +1354,7 @@ In a year following the election of a governor who had not been governor the pre
 
 ### History:
 
-1993 c 192 s 56 ; 1995 c 233 art 2 s 32 -34; 1997 c 202 art 2 s 17 ; 1Sp2003 c 1 art 2 s 33
+1993 c 192 s 56 ; 1995 c 233 art 2 s 32 -34; 1997 c 202 art 2 s 17 ; 1Sp2003 c 1 art 2 s 33 ; 2009 c 101 art 2 s 109
 
 ## 16A.1286 STATEWIDE SYSTEMS ACCOUNT.
 
@@ -1212,7 +1364,7 @@ The statewide systems account is a separate account in the special revenue fund.
 
 ### Subd. 2. Billing procedures.
 
-The commissioner may bill up to $7,520,000 in each fiscal year for statewide systems services provided to state agencies, judicial branch agencies, the University of Minnesota, the Minnesota State Colleges and Universities, and other entities. Each agency shall transfer from agency operating appropriations to the statewide systems account the amount billed by the commissioner. Billing policies and procedures related to statewide systems services must be developed by the commissioner in consultation with the commissioners of finance and administration, the University of Minnesota, and the Minnesota State Colleges and Universities.
+The commissioner may bill up to $7,520,000 in each fiscal year for statewide systems services provided to state agencies, judicial branch agencies, the University of Minnesota, the Minnesota State Colleges and Universities, and other entities. Each agency shall transfer from agency operating appropriations to the statewide systems account the amount billed by the commissioner. Billing policies and procedures related to statewide systems services must be developed by the commissioner in consultation with the commissioners of management and budget and administration, the University of Minnesota, and the Minnesota State Colleges and Universities.
 
 ### Subd. 3. Appropriation.
 
@@ -1228,7 +1380,7 @@ Money transferred into the account is appropriated to the commissioner to pay fo
 
 ### History:
 
-1Sp2001 c 10 art 2 s 22 ; 2005 c 156 art 2 s 14 ; 2007 c 148 art 2 s 13 ; 2008 c 204 s 42
+1Sp2001 c 10 art 2 s 22 ; 2005 c 156 art 2 s 14 ; 2007 c 148 art 2 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 16A.129 OTHER COMMISSIONER POWERS.
 
@@ -1242,17 +1394,17 @@ The commissioner may classify expenditures and revenue for budget making and acc
 
 ### Subd. 3. Cash advances.
 
-When the operations of any account would be impeded by projected cash deficiencies resulting from delays in the receipt of grants, dedicated income, or other similar receivables, and when the deficiencies would be corrected within the budget period involved, the commissioner of finance may use fund level cash reserves to meet cash demands. If funds are transferred from the general fund to meet cash flow needs, the cash flow transfers must be returned to the general fund as soon as sufficient cash balances are available in the account to which the transfer was made. Any interest earned on general fund cash flow transfers accrues to the general fund and not to the accounts or funds to which the transfer was made. The commissioner may advance general fund cash reserves to nongeneral fund accounts where the receipts from other governmental units cannot be collected within the budget period.
+When the operations of any account would be impeded by projected cash deficiencies resulting from delays in the receipt of grants, dedicated income, or other similar receivables, and when the deficiencies would be corrected within the budget period involved, the commissioner of management and budget may use fund level cash reserves to meet cash demands. If funds are transferred from the general fund to meet cash flow needs, the cash flow transfers must be returned to the general fund as soon as sufficient cash balances are available in the account to which the transfer was made. Any interest earned on general fund cash flow transfers accrues to the general fund and not to the accounts or funds to which the transfer was made. The commissioner may advance general fund cash reserves to nongeneral fund accounts where the receipts from other governmental units cannot be collected within the budget period.
 
 ### History:
 
-( 53-7 ) 1925 c 426 art 3 s 4 ; 1939 c 441 s 39 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1976 c 2 s 5 ; 1976 c 231 s 7 ; 1977 c 347 s 8 ; 1978 c 674 s 5 ; 1984 c 628 art 2 s 1 ; 1993 c 192 s 57 ; 1995 c 254 art 1 s 47 ; 1997 c 202 art 2 s 18 ; 1999 c 250 art 1 s 50 ; 2000 c 464 art 1 s 1 ; 2000 c 488 art 12 s 12 ; 2003 c 112 art 1 s 6
+( 53-7 ) 1925 c 426 art 3 s 4 ; 1939 c 441 s 39 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1976 c 2 s 5 ; 1976 c 231 s 7 ; 1977 c 347 s 8 ; 1978 c 674 s 5 ; 1984 c 628 art 2 s 1 ; 1993 c 192 s 57 ; 1995 c 254 art 1 s 47 ; 1997 c 202 art 2 s 18 ; 1999 c 250 art 1 s 50 ; 2000 c 464 art 1 s 1 ; 2000 c 488 art 12 s 12 ; 2003 c 112 art 1 s 6 ; 2009 c 101 art 2 s 109
 
 ## 16A.13 FEDERAL TAX WITHHOLDING.
 
 ### Subdivision 1. Custodian; bond.
 
-The commissioner of finance is the custodian of all money deposited with the commissioner of finance for federal tax withheld from the pay of any officer or employee of the state of Minnesota. The commissioner of finance's bond to the state shall cover the liability for the custodian's acts. The deposits are subject to laws on keeping and paying out state money.
+The commissioner of management and budget is the custodian of all money deposited with the commissioner of management and budget for federal tax withheld from the pay of any officer or employee of the state of Minnesota. The commissioner of management and budget's bond to the state shall cover the liability for the custodian's acts. The deposits are subject to laws on keeping and paying out state money.
 
 ### Subd. 2. Commissioner as federal agent.
 
@@ -1276,7 +1428,7 @@ An employee shall prepare and send to the commissioner the information and forms
 
 ### History:
 
-1943 c 1 s 1 -4; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 58 ,59; 1986 c 444 ; 2003 s 112 art 2 s 26
+1943 c 1 s 1 -4; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 58 ,59; 1986 c 444 ; 2003 s 112 art 2 s 26; 2009 c 101 art 2 s 109
 
 ## 16A.131 DEDUCTIONS FOR UNITED STATES SECURITIES, TRANSIT CARDS.
 
@@ -1300,7 +1452,7 @@ An employee may direct the commissioner, in writing, to deduct a stated amount f
 
 An agency head in the executive, judicial, and legislative branch shall, upon written request signed by an employee, directly deposit all or part of an employee's pay to those credit unions or financial institutions, as defined in section 47.015 , designated by the employee.
 
-An agency head may, upon written request of an employee, deduct from the pay of the employee a requested amount to be paid to the Minnesota Benefit Association, or to any organization contemplated by section 179A.06 , of which the employee is a member. If an employee has more than one account with the Minnesota Benefit Association or more than one organization under section 179A.06 , only the Minnesota Benefit Association and one organization, as defined under section 179A.06 , may be paid money by payroll deduction from the employee's pay.
+An agency head must, upon written request of an employee, deduct from the pay of the employee a requested amount to be paid to the Minnesota Benefit Association, or to any organizations contemplated by section 179A.06 , of which the employee is a member.
 
 ### Subd. 2. Parking, and the like.
 
@@ -1312,7 +1464,7 @@ With the written consent of an employee, an agency head shall deduct from the em
 
 ### History:
 
-1941 c 464 s 1 ; 1955 c 108 s 1 ; 1969 c 130 s 1 ; 1971 c 841 s 1 ,2; 1973 c 35 s 3 ; 1980 c 607 art 19 s 1 ; 1984 c 628 art 2 s 2 ; 1985 c 248 s 7 ; 1987 c 337 s 1 ; 1989 c 335 art 1 s 61 ; 1990 c 594 art 1 s 44 ; 1991 c 238 art 4 s 1 ; 2003 c 112 art 1 s 7
+1941 c 464 s 1 ; 1955 c 108 s 1 ; 1969 c 130 s 1 ; 1971 c 841 s 1 ,2; 1973 c 35 s 3 ; 1980 c 607 art 19 s 1 ; 1984 c 628 art 2 s 2 ; 1985 c 248 s 7 ; 1987 c 337 s 1 ; 1989 c 335 art 1 s 61 ; 1990 c 594 art 1 s 44 ; 1991 c 238 art 4 s 1 ; 2003 c 112 art 1 s 7 ; 2009 c 101 art 2 s 46
 
 ## 16A.134 CHARITABLE ORGANIZATIONS PAYROLL DEDUCTIONS.
 
@@ -1332,11 +1484,15 @@ When there has been an appropriation for any purpose it shall be unlawful for an
 
 ## 16A.139 MISAPPROPRIATION OF MONEY.
 
-It is illegal for any official or head of any state department, or any employee thereof, to use moneys appropriated by law, or fees collected for any other purpose than the purpose for which the moneys have been appropriated, and any such act by any head of a department, or any state official, is cause for immediate removal of the official or head of a state department from the position held with the government of this state.
+(a) No official or head of any state department in the executive, legislative, or judicial branches, or any employee of a state department in those branches, may intentionally use money appropriated by law, or fees collected knowing that the use is for a purpose other than the purpose for which the money was appropriated. Unless a greater penalty is specified elsewhere in law, a person who violates this paragraph is guilty of a gross misdemeanor.
+
+(b) A violation of paragraph (a) by a head of a department, or any state official, is cause for immediate removal of the official or head of a state department from the position held with the government of this state. A criminal conviction under paragraph (a) is not a prerequisite for removal. This paragraph does not apply to a judge, a constitutional officer, or a legislator, except as potential grounds for expulsion, impeachment, or recall in the manner specified in article IV, section 7, and article VIII of the Minnesota Constitution.
 
 ### History:
 
-( 125-14 ) 1937 c 457 s 36 ; 1979 c 333 s 60 ; 1986 c 444
+( 125-14 ) 1937 c 457 s 36 ; 1979 c 333 s 60 ; 1986 c 444; 2009 c 101 art 2 s 47
+
+NOTE: The amendments to this section by Laws 2009, chapter 101, article 2, section 47, are effective August 1, 2009, and apply to crimes committed on or after that date. Laws 2009, chapter 101, article 2, section 47, the effective date.
 
 ## 16A.14 ALLOTMENT AND ENCUMBRANCE SYSTEM.
 
@@ -1454,8 +1610,6 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (d) State agencies may accept funds as directed by a federal court for any restitution or monetary penalty under United States Code, title 18, section 3663(a)(3) or United States Code, title 18, section 3663A(a)(3). Funds received must be deposited in a special revenue account and are appropriated to the commissioner of the agency for the purpose as directed by the federal court.
 
-(e) Subdivision 1 does not apply to a recovery or settlement of less than $750,000.
-
 ### Subd. 3. Definitions.
 
 For purposes of this section:
@@ -1476,7 +1630,7 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -1486,29 +1640,29 @@ A cash flow account is created in the general fund in the state treasury. Amount
 
 ### Subd. 1a. Budget reserve.
 
-A budget reserve account is created in the general fund in the state treasury. The commissioner of finance shall transfer to the budget reserve account on July 1 of each odd-numbered year any amounts specifically appropriated by law to the budget reserve.
+A budget reserve account is created in the general fund in the state treasury. The commissioner of management and budget shall transfer to the budget reserve account on July 1 of each odd-numbered year any amounts specifically appropriated by law to the budget reserve.
 
 ### Subd. 1b. Budget reserve increase.
 
-On July 1, 2003, the commissioner of finance shall transfer $300,000,000 to the budget reserve account in the general fund. On July 1, 2004, the commissioner of finance shall transfer $296,000,000 to the budget reserve account in the general fund. The amounts necessary for this purpose are appropriated from the general fund.
+On July 1, 2003, the commissioner of management and budget shall transfer $300,000,000 to the budget reserve account in the general fund. On July 1, 2004, the commissioner of management and budget shall transfer $296,000,000 to the budget reserve account in the general fund. The amounts necessary for this purpose are appropriated from the general fund.
 
 ### Subd. 2. Additional revenues; priority.
 
-(a) If on the basis of a forecast of general fund revenues and expenditures, the commissioner of finance determines that there will be a positive unrestricted budgetary general fund balance at the close of the biennium, the commissioner of finance must allocate money to the following accounts and purposes in priority order:
+(a) If on the basis of a forecast of general fund revenues and expenditures, the commissioner of management and budget determines that there will be a positive unrestricted budgetary general fund balance at the close of the biennium, the commissioner of management and budget must allocate money to the following accounts and purposes in priority order:
 
 (1) the cash flow account established in subdivision 1 until that account reaches $350,000,000;
 
 (2) the budget reserve account established in subdivision 1a until that account reaches $653,000,000;
 
-(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve; and
+(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , paragraph (b), and Laws 2003, First Special Session chapter 9, article 5, section 34, as amended by Laws 2003, First Special Session chapter 23, section 20, by the same amount.
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , paragraph (b), and Laws 2003, First Special Session chapter 9, article 5, section 34, as amended by Laws 2003, First Special Session chapter 23, section 20, by the same amount; and
+
+(5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
-(c) To the extent that a positive unrestricted budgetary general fund balance is projected, appropriations under this section must be made before section 16A.1522 takes effect.
-
-(d) The commissioner of finance shall certify the total dollar amount of the reductions under paragraph (a), clauses (3) and (4), to the commissioner of education. The commissioner of education shall increase the aid payment percentage and reduce the property tax shift percentage by these amounts and apply those reductions to the current fiscal year and thereafter.
+(c) The commissioner of management and budget shall certify the total dollar amount of the reductions under paragraph (a), clauses (3) and (4), to the commissioner of education. The commissioner of education shall increase the aid payment percentage and reduce the property tax shift percentage by these amounts and apply those reductions to the current fiscal year and thereafter.
 
 ### Subd. 3. Use.
 
@@ -1546,9 +1700,25 @@ The commissioner shall notify the committees on finance and taxes and tax laws o
 
 The commissioner may delay paying up to 15 percent of an appropriation to a special taxing district or a system of higher education in that entity's fiscal year for up to 60 days after the start of its next fiscal year. The delayed amount is subject to allotment reduction under subdivision 4.
 
+### Subd. 8. Report on budget reserve percentage.
+
+(a) The commissioner of management and budget must periodically review the formula developed as part of the Budget Trends Study Commission authorized by Laws 2007, chapter 148, article 2, section 81, to estimate the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve.
+
+(b) The commissioner must annually review the variables and coefficients in the formula used to model the base of the general fund taxes and the mix of taxes that provide revenues to the general fund. If the commissioner determines that the variables and coefficients have changed enough to result in a change in the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve, the commissioner must update the variables and coefficients in the formula to reflect the current base and mix of general fund taxes.
+
+(c) Every ten years, the commissioner must review the methodology underlying the formula, taking into consideration relevant economic literature from the past ten years, and determine if the formula remains adequate as a tool for estimating the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve. If the commissioner determines that the methodology underlying the formula is outdated, the commissioner must revise the formula.
+
+(d) By January 15 of each year, the commissioner must report to the chairs and ranking minority members of the house of representatives Committee on Ways and Means and the senate Committee on Finance, in compliance with sections 3.195 and 3.197 , on the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve. The report must specify:
+
+(1) if the commissioner updated the variables and coefficients in the formula to reflect significant changes to either the base of one or more general fund taxes or to the mix of taxes that provide revenues to the general fund as provided in paragraph (b);
+
+(2) if the commissioner revised the formula after determining the methodology was outdated as provided in paragraph (c); and
+
+(3) if the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve has changed as a result of an update of or a revision to the formula.
+
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -1620,7 +1790,7 @@ The commissioner shall prescribe procedures to assure payment is made only for h
 
 (1) for leave under a collective bargaining agreement;
 
-(2) for leave under a plan according to section 43A.18 or the rules of the Department of Finance; or
+(2) for leave under a plan according to section 43A.18 or the rules of the Department of Management and Budget; or
 
 (3) to resolve a formal employee grievance permitted by law or collective bargaining agreement.
 
@@ -1638,7 +1808,7 @@ Notwithstanding section 177.23 , the commissioner may require direct deposit for
 
 ### History:
 
-1957 c 414 s 1 ; 1961 c 222 s 1 ,2; 1969 c 281 s 1 ; 1971 c 803 s 1 ,2; Ex1971 c 32 s 19 ; 1973 c 435 s 1 ; 1973 c 492 s 14 ; 1976 c 231 s 12 -17; 1977 c 340 s 1 ; 1977 c 410 s 6 ; 1980 c 617 s 47 ; 1981 c 210 s 49 ; 1984 c 628 art 2 s 1 ; 2003 c 112 art 1 s 9 ; 1Sp2003 c 1 art 2 s 35 ; 2008 c 204 s 42
+1957 c 414 s 1 ; 1961 c 222 s 1 ,2; 1969 c 281 s 1 ; 1971 c 803 s 1 ,2; Ex1971 c 32 s 19 ; 1973 c 435 s 1 ; 1973 c 492 s 14 ; 1976 c 231 s 12 -17; 1977 c 340 s 1 ; 1977 c 410 s 6 ; 1980 c 617 s 47 ; 1981 c 210 s 49 ; 1984 c 628 art 2 s 1 ; 2003 c 112 art 1 s 9 ; 1Sp2003 c 1 art 2 s 35 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 16A.18 ACCOUNTING, PAYROLL FOR COURTS, LEGISLATURE.
 
@@ -1652,7 +1822,7 @@ The judicial and legislative branches are not required to use the state accounti
 
 ### Subdivision 1. Procedure.
 
-If a direct appropriation for retirement contributions, benefits, or administrative expenses, or for Social Security contributions under section 355.46 , is determined by the chief administrative official of the agency to which or by the officer to whom the appropriation was made to be insufficient to meet the state's obligation under the program for which it is made for the fiscal year for which it is made, the official or the officer shall certify to the finance committee, the appropriations committee, and the commissioner the amount necessary to meet the deficiency. Upon this certification, the commissioner shall transfer the necessary amounts to the appropriate accounts.
+If a direct appropriation for retirement contributions, benefits, or administrative expenses, or for Social Security contributions under section 355.03 , is determined by the chief administrative official of the agency to which or by the officer to whom the appropriation was made to be insufficient to meet the state's obligation under the program for which it is made for the fiscal year for which it is made, the official or the officer shall certify to the finance committee, the appropriations committee, and the commissioner the amount necessary to meet the deficiency. Upon this certification, the commissioner shall transfer the necessary amounts to the appropriate accounts.
 
 ### Subd. 2. Appropriation.
 
@@ -1660,7 +1830,7 @@ The amount necessary to make the transfer under subdivision 1 is appropriated fr
 
 ### History:
 
-1980 c 614 s 57 ; 1981 c 224 s 17 ; 1984 c 628 art 2 s 1
+1980 c 614 s 57 ; 1981 c 224 s 17 ; 1984 c 628 art 2 s 1 ; 2009 c 86 art 1 s 5
 
 ## 16A.25 SALE OF SECURITIES BEFORE MATURITY.
 
@@ -1684,9 +1854,9 @@ Notwithstanding sections 297F.10 , 297G.10 , 298.17 , 298.282 , 298.39 , and 298
 
 The commissioner shall, in the public interest, control the amount and manner of deposit of state funds in depositories by the commissioner. The commissioner shall comply with the controls.
 
-### Subd. 2. Daily report.
+### Subd. 2. Daily record.
 
-By 9:00 a.m. every business day, a depository holding a total of over $100,000 in non-interest-bearing state deposits shall report the balances as of the close of the last business day to the commissioner. The commissioner shall record the balances and send a copy of them to the Legislative Reference Library.
+Each day the commissioner shall maintain a record on the department's Web site of all depositories holding noninterest bearing state deposits in excess of $100,000.
 
 ### Subd. 3. Competitive bids.
 
@@ -1702,25 +1872,25 @@ The commissioner may pay a depository a reasonable charge from appropriated mone
 
 ### History:
 
-1973 c 492 s 8 ; 1977 c 403 s 2 ; 1984 c 628 art 2 s 1 ; 1989 c 271 s 2 ; 1991 c 345 art 1 s 52 ; 1999 c 99 s 8 ; 2003 c 112 art 2 s 3 ,50
+1973 c 492 s 8 ; 1977 c 403 s 2 ; 1984 c 628 art 2 s 1 ; 1989 c 271 s 2 ; 1991 c 345 art 1 s 52 ; 1999 c 99 s 8 ; 2003 c 112 art 2 s 3 ,50; 2009 c 32 s 6
 
 ## 16A.271 DEPOSITORIES, DESIGNATION.
 
-Where any statute of this state requires or permits a bank or trust company to deposit securities with the commissioner of finance, the latter, on the request of such depositor, may designate some other bank or trust company as the depository of such securities under such depository agreement as may be prescribed and approved by the depositor, and which will not deprive the commissioner of finance of the control thereof and the charges of such depository shall be paid by the depositing bank or trust company. If such depositing bank or trust company is a member of the Federal Reserve System, the Federal Reserve Bank in this state may be the depository designated by the commissioner of finance.
+Where any statute of this state requires or permits a bank or trust company to deposit securities with the commissioner of management and budget, the latter, on the request of such depositor, may designate some other bank or trust company as the depository of such securities under such depository agreement as may be prescribed and approved by the depositor, and which will not deprive the commissioner of management and budget of the control thereof and the charges of such depository shall be paid by the depositing bank or trust company. If such depositing bank or trust company is a member of the Federal Reserve System, the Federal Reserve Bank in this state may be the depository designated by the commissioner of management and budget.
 
 ### History:
 
-1933 c 287 s 1 ; 1986 c 444 ; 2003 c 112 art 2 s 50
+1933 c 287 s 1 ; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.272 DEPOSITS OF CERTAIN FUNDS OF PUBLIC CORPORATIONS, SECURITY.
 
 ### Subdivision 1. Depository to give bond.
 
-If designated treasurer of any public corporation by any statute of this state, the commissioner of finance may deposit any public corporation funds in any bank or trust company in this state designated by the commissioner of finance unless otherwise provided in the statutes relating to such public corporation. Such deposits shall be deemed deposits of public funds, and said treasurer may require any bank or trust company in which such funds are deposited to give a corporate surety bond for the repayment of such funds or to deposit collateral securities to secure such deposits. Collateral securities so pledged shall consist of bonds and similar securities which are eligible as collateral security for deposits of state funds deposited in depositories designated by the Executive Council of this state. Such bond or collateral shall be in such amount as shall be fixed by the commissioner of finance.
+If designated treasurer of any public corporation by any statute of this state, the commissioner of management and budget may deposit any public corporation funds in any bank or trust company in this state designated by the commissioner of management and budget unless otherwise provided in the statutes relating to such public corporation. Such deposits shall be deemed deposits of public funds, and said treasurer may require any bank or trust company in which such funds are deposited to give a corporate surety bond for the repayment of such funds or to deposit collateral securities to secure such deposits. Collateral securities so pledged shall consist of bonds and similar securities which are eligible as collateral security for deposits of state funds deposited in depositories designated by the Executive Council of this state. Such bond or collateral shall be in such amount as shall be fixed by the commissioner of management and budget.
 
-### Subd. 2. Commissioner of finance relieved from liability.
+### Subd. 2. Commissioner of management and budget relieved from liability.
 
-The commissioner of finance shall not be liable for the safekeeping of money deposited by the commissioner of finance which are secured by a corporate surety bond or a pledge of collateral securities as herein provided.
+The commissioner of management and budget shall not be liable for the safekeeping of money deposited by the commissioner of management and budget which are secured by a corporate surety bond or a pledge of collateral securities as herein provided.
 
 ### Subd. 3. Section 7.19 to apply.
 
@@ -1728,15 +1898,15 @@ The provisions of Minnesota Statutes 1941, section 7.19 , shall apply to deposit
 
 ### History:
 
-1945 c 298 s 1 -3; 1986 c 444 ; 2003 c 112 art 2 s 50
+1945 c 298 s 1 -3; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.273 INDUCEMENTS TO MAKE DEPOSITS.
 
-Every person who shall give or promise to the commissioner of finance, or to any other person having the custody or control of state funds, any credit, service, or benefit, except as expressly authorized by law, as an inducement or consideration to or for the deposit, loan, or forbearance of state funds, shall be guilty of bribery or attempted bribery, as the case may be.
+Every person who shall give or promise to the commissioner of management and budget, or to any other person having the custody or control of state funds, any credit, service, or benefit, except as expressly authorized by law, as an inducement or consideration to or for the deposit, loan, or forbearance of state funds, shall be guilty of bribery or attempted bribery, as the case may be.
 
 ### History:
 
-RL s 55 ; 2003 c 112 art 2 s 50
+RL s 55 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.275 AGENCY RECEIPTS; DEPOSIT, REPORT, CREDIT.
 
@@ -1770,7 +1940,7 @@ Agencies may carry forward unexpended and unencumbered nongrant operating balanc
 
 ### Subd. 2. Use of carryforward.
 
-No money shall be carried forward without the approval of the commissioner of finance.
+No money shall be carried forward without the approval of the commissioner of management and budget.
 
 ### Subd. 3. Lapse.
 
@@ -1798,15 +1968,15 @@ Except as provided by law, an appropriation made to the Minnesota Historical Soc
 
 ### History:
 
-( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6
+( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109
 
 ## 16A.281 APPROPRIATIONS TO LEGISLATURE.
 
-Except as provided in this section, section 16A.28 applies to appropriations made to the legislature, the senate, the house of representatives, or its committees or commissions. An appropriation made to the legislature, the senate, the house of representatives, or a legislative commission or committee other than a standing committee, if not spent during the first year, may be spent during the second year of a biennium. An unexpended balance not carried forward and remaining unexpended and unencumbered at the end of a biennium lapses and shall be returned to the fund from which appropriated. Balances may be carried forward into the next biennium and credited to special accounts to be used only as follows: (1) for nonrecurring expenditures on investments that enhance efficiency or improve effectiveness; (2) to pay expenses associated with sessions, interim activities, public hearings, or other public outreach efforts and related activities; and (3) to pay severance costs of involuntary terminations. The approval of the commissioner of finance under section 16A.28, subdivision 2 , does not apply to the legislature. An appropriation made to the legislature, the senate, the house of representatives, or a standing committee for all or part of a biennium may be spent in either year of the biennium.
+Except as provided in this section, section 16A.28 applies to appropriations made to the legislature, the senate, the house of representatives, or its committees or commissions. An appropriation made to the legislature, the senate, the house of representatives, or a legislative commission or committee other than a standing committee, if not spent during the first year, may be spent during the second year of a biennium. An unexpended balance not carried forward and remaining unexpended and unencumbered at the end of a biennium lapses and shall be returned to the fund from which appropriated. Balances may be carried forward into the next biennium and credited to special accounts to be used only as follows: (1) for nonrecurring expenditures on investments that enhance efficiency or improve effectiveness; (2) to pay expenses associated with sessions, interim activities, public hearings, or other public outreach efforts and related activities; and (3) to pay severance costs of involuntary terminations. The approval of the commissioner of management and budget under section 16A.28, subdivision 2 , does not apply to the legislature. An appropriation made to the legislature, the senate, the house of representatives, or a standing committee for all or part of a biennium may be spent in either year of the biennium.
 
 ### History:
 
-1978 c 793 s 49 ; 1984 c 628 art 2 s 1 ; 1993 c 192 s 65 ; 2005 c 156 art 2 s 18
+1978 c 793 s 49 ; 1984 c 628 art 2 s 1 ; 1993 c 192 s 65 ; 2005 c 156 art 2 s 18 ; 2009 c 101 art 2 s 109
 
 ## 16A.283 APPROPRIATIONS TO COURTS.
 
@@ -1958,35 +2128,35 @@ The commissioner may issue a duplicate of an unpaid warrant to an owner if the o
 
 ## 16A.461 DUPLICATE BONDS ISSUED.
 
-When any bond, certificate of indebtedness, or other written obligation of the state, issued by the state or by any department, bureau, board, or other agency of the state government according to law, has been lost, destroyed, or stolen, a duplicate of such obligation, with unpaid interest coupons, if any, which were attached at the time of the loss, destruction, or theft, shall be issued to the owner, the owner's guardian, or the representative of the owner's estate, as hereinafter provided, upon the furnishing of satisfactory proof of ownership and of such loss, destruction, or theft to the authority empowered to approve indemnity bonds, as hereinafter provided, and upon the certification of the approval of such proof by such authority to the commissioner of finance.
+When any bond, certificate of indebtedness, or other written obligation of the state, issued by the state or by any department, bureau, board, or other agency of the state government according to law, has been lost, destroyed, or stolen, a duplicate of such obligation, with unpaid interest coupons, if any, which were attached at the time of the loss, destruction, or theft, shall be issued to the owner, the owner's guardian, or the representative of the owner's estate, as hereinafter provided, upon the furnishing of satisfactory proof of ownership and of such loss, destruction, or theft to the authority empowered to approve indemnity bonds, as hereinafter provided, and upon the certification of the approval of such proof by such authority to the commissioner of management and budget.
 
 ### History:
 
-1929 c 192 s 1 ; 1986 c 444 ; 2003 c 112 art 2 s 50
+1929 c 192 s 1 ; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.462 EXECUTION OF DUPLICATES.
 
-Such duplicate obligation shall be prepared by the commissioner of finance and shall be an exact and complete copy of the original, including the signatures, but need not be a facsimile. Each duplicate obligation shall have written or printed thereon a certificate, the form of which shall be approved by the attorney general, stating, in substance, that the obligation is a duplicate issued pursuant to sections 16A.461 to 16A.464 with like force and effect as the original. The certificate shall be signed by the commissioner of finance, attested by the secretary of state, and sealed with the great seal of the state, and bear the approval of the attorney general as to the issuance of the duplicate and the form of the certificate. Each duplicate shall have plainly written or printed thereon across the face or upon the margin the word "duplicate." Each coupon attached to the duplicate obligation shall have plainly written or printed thereon in like manner the word "duplicate," followed by the date of issue and the signature or facsimile signature of the commissioner of finance.
+Such duplicate obligation shall be prepared by the commissioner of management and budget and shall be an exact and complete copy of the original, including the signatures, but need not be a facsimile. Each duplicate obligation shall have written or printed thereon a certificate, the form of which shall be approved by the attorney general, stating, in substance, that the obligation is a duplicate issued pursuant to sections 16A.461 to 16A.464 with like force and effect as the original. The certificate shall be signed by the commissioner of management and budget, attested by the secretary of state, and sealed with the great seal of the state, and bear the approval of the attorney general as to the issuance of the duplicate and the form of the certificate. Each duplicate shall have plainly written or printed thereon across the face or upon the margin the word "duplicate." Each coupon attached to the duplicate obligation shall have plainly written or printed thereon in like manner the word "duplicate," followed by the date of issue and the signature or facsimile signature of the commissioner of management and budget.
 
 ### History:
 
-1929 c 192 s 2 ; 2003 c 112 art 2 s 50
+1929 c 192 s 2 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.463 DELIVERY OF DUPLICATES; BOND.
 
-Such duplicate obligation when executed shall be delivered by the commissioner of finance to the owner of the original obligation, the owner's guardian, or the representative of the owner's estate; provided, such owner, guardian, or representative shall first file with the commissioner a bond in the full amount of such obligation and unpaid interest to maturity, with sufficient sureties, approved by the same authority as state depository bonds, indemnifying the state against any loss thereon by reason of the existence of the original obligation or any coupon thereto attached, unless such bond is waived as hereinafter provided; and, provided, such owner, guardian, or representative shall furnish satisfactory proof to the commissioner that such original obligation and coupons have not been found or presented for payment up to the time of such delivery; and, if any thereof have been found or presented, duplicates shall be delivered only of such as have not been found or presented. A record of the issuance and delivery of each duplicate obligation and attached coupons shall be made by the commissioner. Such duplicate obligations and coupons, when issued and delivered as hereinbefore provided shall have the same force and effect as the originals.
+Such duplicate obligation when executed shall be delivered by the commissioner of management and budget to the owner of the original obligation, the owner's guardian, or the representative of the owner's estate; provided, such owner, guardian, or representative shall first file with the commissioner a bond in the full amount of such obligation and unpaid interest to maturity, with sufficient sureties, approved by the same authority as state depository bonds, indemnifying the state against any loss thereon by reason of the existence of the original obligation or any coupon thereto attached, unless such bond is waived as hereinafter provided; and, provided, such owner, guardian, or representative shall furnish satisfactory proof to the commissioner that such original obligation and coupons have not been found or presented for payment up to the time of such delivery; and, if any thereof have been found or presented, duplicates shall be delivered only of such as have not been found or presented. A record of the issuance and delivery of each duplicate obligation and attached coupons shall be made by the commissioner. Such duplicate obligations and coupons, when issued and delivered as hereinbefore provided shall have the same force and effect as the originals.
 
 ### History:
 
-1929 c 192 s 3 ; 1973 c 492 s 14 ; 1986 c 444 ; 2003 c 112 art 2 s 2 ,50
+1929 c 192 s 3 ; 1973 c 492 s 14 ; 1986 c 444 ; 2003 c 112 art 2 s 2 ,50; 2009 c 101 art 2 s 109
 
 ## 16A.464 BOND, WHEN CANCELED.
 
-The authority empowered to approve the indemnity bond required by section 16A.463 may waive such bond, in its discretion, at any time six years after the date of the maturity of such lost, destroyed, or stolen bond, certificate of indebtedness, or other written obligation of the state, in any special case where it deems that the person entitled to a duplicate is unable to furnish such indemnity bond without hardship and that it is improbable that the original obligation will ever be found or presented for payment. Such waiver shall be certified to the commissioner of finance.
+The authority empowered to approve the indemnity bond required by section 16A.463 may waive such bond, in its discretion, at any time six years after the date of the maturity of such lost, destroyed, or stolen bond, certificate of indebtedness, or other written obligation of the state, in any special case where it deems that the person entitled to a duplicate is unable to furnish such indemnity bond without hardship and that it is improbable that the original obligation will ever be found or presented for payment. Such waiver shall be certified to the commissioner of management and budget.
 
 ### History:
 
-1929 c 192 s 4 ; 2003 c 112 art 2 s 50
+1929 c 192 s 4 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.47 COMMISSIONER'S ACCOUNT, DOCUMENT DUTIES.
 
@@ -2028,11 +2198,11 @@ By December 31 of each year, the commissioner shall report to the legislature on
 
 ## 16A.501 REPORT ON EXPENDITURE OF BOND PROCEEDS.
 
-The commissioner of finance must report annually to the legislature on the degree to which entities receiving appropriations for capital projects in previous omnibus capital improvement acts have encumbered or expended that money. The report must be submitted to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee by January 1 of each year.
+The commissioner of management and budget must report annually to the legislature on the degree to which entities receiving appropriations for capital projects in previous omnibus capital improvement acts have encumbered or expended that money. The report must be submitted to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee by January 1 of each year.
 
 ### History:
 
-1994 c 643 s 33 ; 1998 c 404 s 31 ; 2002 c 393 s 33 ; 2003 c 112 art 1 s 12 ; 1Sp2003 c 1 art 2 s 37
+1994 c 643 s 33 ; 1998 c 404 s 31 ; 2002 c 393 s 33 ; 2003 c 112 art 1 s 12 ; 1Sp2003 c 1 art 2 s 37 ; 2009 c 101 art 2 s 109
 
 ## 16A.502 NONSTATE COMMITMENTS TO CAPITAL PROJECTS.
 
@@ -2102,7 +2272,7 @@ The following revenues must be deposited in the environmental fund:
 
 (3) all money collected by the Pollution Control Agency in enforcement matters as provided in section 115.073 ;
 
-(4) all revenues from license fees for individual sewage treatment systems under section 115.56 ;
+(4) all revenues from license fees for subsurface sewage treatment systems under section 115.56 ;
 
 (5) all loan repayments deposited under section 115A.0716 ;
 
@@ -2130,7 +2300,7 @@ There is created in the state treasury an agricultural fund as a special revenue
 
 ### History:
 
-1989 c 335 art 4 s 8 ; 1999 c 231 s 20 ; 2003 c 128 art 2 s 1 ,2; 2007 c 57 art 1 s 12 ; 2008 c 365 s 8 ; 2008 c 370 s 3
+1989 c 335 art 4 s 8 ; 1999 c 231 s 20 ; 2003 c 128 art 2 s 1 ,2; 2007 c 57 art 1 s 12 ; 2008 c 365 s 8 ; 2008 c 370 s 3 ; 2009 c 109 s 14
 
 ## 16A.532 MINNESOTA STATE COLLEGES AND UNIVERSITIES ENTERPRISE ACCOUNT.
 
@@ -2216,7 +2386,7 @@ Ex1967 c 48 s 97 ; 1969 c 399 s 4 ; 1984 c 628 art 2 s 1
 
 (b) Notwithstanding any other provision of law, rule, or regulation to the contrary, an agency may accept credit cards, charge cards, debit cards, or other method of electronic funds transfer for payment in government services transactions, including electronic transactions.
 
-(c) The commissioner of finance shall contract with one or more entities for the purpose of enabling agencies to accept and process credit cards and other electronic financial transactions. All agencies shall process their credit card and other electronic financial transactions through the contracts negotiated by the commissioner of finance, unless the commissioner of finance grants a waiver allowing an agency to negotiate its own contract with an entity. These contracts must be approved by the commissioner of finance.
+(c) The commissioner of management and budget shall contract with one or more entities for the purpose of enabling agencies to accept and process credit cards and other electronic financial transactions. All agencies shall process their credit card and other electronic financial transactions through the contracts negotiated by the commissioner of management and budget, unless the commissioner of management and budget grants a waiver allowing an agency to negotiate its own contract with an entity. These contracts must be approved by the commissioner of management and budget.
 
 (d) Agencies that accept credit cards, charge cards, debit cards, or other method of electronic funds transfer for payment may impose a convenience fee to be added to each transaction, except that the Department of Revenue shall not impose a fee under this section on any payment of tax that is required by law or rule to be made by electronic funds transfer. The total amount of such convenience fee must be equal to the transaction fee charged by a processing contractor for such credit services during the most recent collection period. An agency imposing a convenience fee must notify the person using the credit services of the fee before the transaction is processed. Fees collected under this section are appropriated to the agency collecting the fee for purposes of paying the processing contractor.
 
@@ -2226,7 +2396,7 @@ Ex1967 c 48 s 97 ; 1969 c 399 s 4 ; 1984 c 628 art 2 s 1
 
 ### History:
 
-2000 c 419 s 1 ; 2003 c 112 art 2 s 4
+2000 c 419 s 1 ; 2003 c 112 art 2 s 4 ; 2009 c 101 art 2 s 109
 
 16A.63 [Repealed, 1984 c 597 s 55 ]
 
@@ -2250,7 +2420,7 @@ Article XI, section 5, clause (a), of the Constitution states general obligation
 
 (a) No new land, buildings, or major new improvements will be acquired. These projects, including all capital expenditures required to permit their effective use for the intended purpose on completion, will be estimated and provided for individually through a direct appropriation for each project.
 
-(b) An expenditure will be made from the account only when it is a capital expenditure on a capital asset previously owned by the state, within the meaning of accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of finance to the extent necessary to ensure this and will furnish the commissioner of finance a list of projects to be financed from the account in order of their priority. The commissioner shall also furnish each revision of the list. The legislature assumes that many provisions for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the Constitution and capital expenditures under correct accounting principles, and will be financed more efficiently and economically under the program than by direct appropriations for specific projects. However, the purpose of the program is to accumulate data showing how additional costs may be saved by appropriating money from the general fund for preservation measures, the necessity of which is predictable over short periods.
+(b) An expenditure will be made from the account only when it is a capital expenditure on a capital asset previously owned by the state, within the meaning of accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The commissioner shall also furnish each revision of the list. The legislature assumes that many provisions for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the Constitution and capital expenditures under correct accounting principles, and will be financed more efficiently and economically under the program than by direct appropriations for specific projects. However, the purpose of the program is to accumulate data showing how additional costs may be saved by appropriating money from the general fund for preservation measures, the necessity of which is predictable over short periods.
 
 (c) The commissioner of administration will furnish instructions to agencies to apply for funding of capital expenditures for preservation and replacement from the account, will review applications, will make initial allocations among types of eligible projects enumerated below, will determine priorities, and will allocate money in priority order until the available appropriation has been committed.
 
@@ -2278,11 +2448,11 @@ Criteria can be stated only in general terms, as it is the purpose of the progra
 
 ### Subd. 4. Report.
 
-By January 15 of each year the commissioner of administration, with respect to each state agency, shall submit to the commissioner of finance, the chairs of the finance divisions that oversee the appropriations to that state agency, and to the chairs of the senate Finance Committee and the house of representatives Capital Investment Committee, a list of the projects in the agency that have been funded with money from the capital asset preservation and replacement account during the preceding calendar year, as well as a list of those priority projects for which CAPRA appropriations will be sought for the agency in that year's legislative session.
+By January 15 of each year the commissioner of administration, with respect to each state agency, shall submit to the commissioner of management and budget, the chairs of the finance divisions that oversee the appropriations to that state agency, and to the chairs of the senate Finance Committee and the house of representatives Capital Investment Committee, a list of the projects in the agency that have been funded with money from the capital asset preservation and replacement account during the preceding calendar year, as well as a list of those priority projects for which CAPRA appropriations will be sought for the agency in that year's legislative session.
 
 ### History:
 
-1990 c 610 art 1 s 34 ; 1996 c 463 s 30 ; 1997 c 187 art 3 s 1 ; 2002 c 393 s 34
+1990 c 610 art 1 s 34 ; 1996 c 463 s 30 ; 1997 c 187 art 3 s 1 ; 2002 c 393 s 34 ; 2009 c 101 art 2 s 109
 
 ## 16A.633 CAPITAL FUNDING CONTINGENT ON MAINTAINING DATA.
 
@@ -2343,6 +2513,10 @@ State bonds must be sold and issued upon competitive bids in the manner and on t
 (6) the terms, if any, on which the bonds may or must be redeemed before maturity, including notice, times, and redemption prices; and
 
 (7) the form of the bonds and the method of execution, delivery, payment, registration, conversion, and exchange, in accordance with section 16A.672 .
+
+### Subd. 4a. Negotiated sales; temporary authority.
+
+Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2011, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
 
 ### Subd. 5. Planning maturities.
 
@@ -2420,13 +2594,15 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### History:
 
-1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6
+1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22
+
+NOTE: Subdivision 4a, as added by Laws 2009, chapter 93, article 1, section 22, expires July 1, 2011. Laws 2009, chapter 93, article 1, section 22, the effective date.
 
 ## 16A.642 STATE BONDS: REPORTS; CANCELLATIONS.
 
 ### Subdivision 1. Reports.
 
-(a) The commissioner of finance shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by January 1 of each odd-numbered year on the following:
+(a) The commissioner of management and budget shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by January 1 of each odd-numbered year on the following:
 
 (1) all laws authorizing the issuance of state bonds or appropriating general fund money for state or local government capital investment projects enacted more than four years before January 1 of that odd-numbered year; the projects authorized to be acquired and constructed for which less than 100 percent of the authorized total cost has been expended, encumbered, or otherwise obligated; the cost of contracts to be let in accordance with existing plans and specifications shall be considered expended for this report; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these projects; and
 
@@ -2448,27 +2624,27 @@ All canceled general fund appropriations for capital improvement projects under 
 
 ### History:
 
-1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38
+1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109
 
 ## 16A.643 ASSESSMENTS IF AGENCY MUST PAY DEBT SERVICE.
 
 ### Subdivision 1. When payment required.
 
-The commissioner of finance shall assess each board, agency, or other public entity, other than the higher education systems described in Laws 1992, chapter 558, section 31, for the amount that would otherwise need to be paid for debt service with respect to general obligation bonds sold to finance capital improvement projects for the entity if the law authorizing the project requires debt service for the project to be paid by the agency.
+The commissioner of management and budget shall assess each board, agency, or other public entity, other than the higher education systems described in Laws 1992, chapter 558, section 31, for the amount that would otherwise need to be paid for debt service with respect to general obligation bonds sold to finance capital improvement projects for the entity if the law authorizing the project requires debt service for the project to be paid by the agency.
 
 ### Subd. 2. Method of payment.
 
-After each sale of state general obligation bonds, the commissioner of finance shall notify the entity of the amounts for which the entity is responsible under subdivision 1 for each year for the life of the bonds. Each entity shall pay its assessment of debt service payments to the commissioner of finance by December 1 each year. If an entity fails to make an assessment payment when due, the commissioner of finance shall reduce allotments for appropriations from the appropriate accounts to be used by the entity to pay the assessment payment and apply the amount of the reduction to cover the missed payment. The commissioner of finance shall credit the payments received from the entities, or the amount of the reduction made, to the bond debt service account in the state bond fund each December 1 before money is transferred from the general fund under section 16A.641, subdivision 10 .
+After each sale of state general obligation bonds, the commissioner of management and budget shall notify the entity of the amounts for which the entity is responsible under subdivision 1 for each year for the life of the bonds. Each entity shall pay its assessment of debt service payments to the commissioner of management and budget by December 1 each year. If an entity fails to make an assessment payment when due, the commissioner of management and budget shall reduce allotments for appropriations from the appropriate accounts to be used by the entity to pay the assessment payment and apply the amount of the reduction to cover the missed payment. The commissioner of management and budget shall credit the payments received from the entities, or the amount of the reduction made, to the bond debt service account in the state bond fund each December 1 before money is transferred from the general fund under section 16A.641, subdivision 10 .
 
 ### History:
 
-1992 c 558 s 32
+1992 c 558 s 32 ; 2009 c 101 art 2 s 109
 
 ## 16A.645 GOPHER STATE BONDS.
 
 ### Subdivision 1. Establishment of program.
 
-The commissioner of finance, in consultation with the University of Minnesota, the Minnesota State Colleges and Universities, and the Private College Council, shall establish a college savings bond program, to be known as "gopher state bonds" to encourage individuals to save for higher education costs by investing in state general obligation bonds. The program consists of: (1) issuing a portion of the state general obligation bonds in zero coupon form and in denominations and maturities that will be attractive to individuals saving to pay for higher education costs; and (2) developing a program for marketing the bonds to investors who are saving to pay for higher education costs. The commissioner of finance may designate all or a portion of each state general obligation bond sale as "gopher state bonds."
+The commissioner of management and budget, in consultation with the University of Minnesota, the Minnesota State Colleges and Universities, and the Private College Council, shall establish a college savings bond program, to be known as "gopher state bonds" to encourage individuals to save for higher education costs by investing in state general obligation bonds. The program consists of: (1) issuing a portion of the state general obligation bonds in zero coupon form and in denominations and maturities that will be attractive to individuals saving to pay for higher education costs; and (2) developing a program for marketing the bonds to investors who are saving to pay for higher education costs. The commissioner of management and budget may designate all or a portion of each state general obligation bond sale as "gopher state bonds."
 
 ### Subd. 2. Denominations; maturities.
 
@@ -2500,7 +2676,7 @@ The first $25,000 of gopher state bonds purchased for the benefit of a student m
 
 ### History:
 
-1997 c 183 art 2 s 1
+1997 c 183 art 2 s 1 ; 2009 c 101 art 2 s 109
 
 ## 16A.646 ZERO COUPON BONDS.
 
@@ -2539,6 +2715,36 @@ Except as otherwise provided in section 16A.645 , zero coupon bonds, or a series
 ### History:
 
 1997 c 183 art 2 s 2
+
+## 16A.647 TAX CREDIT AND INTEREST SUBSIDY BONDS.
+
+### Subdivision 1. Authority to issue.
+
+When authorized by law to issue state general obligation bonds, the commissioner may issue all or part of the bonds as tax credit bonds or as interest subsidy bonds or a combination of the two.
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given them.
+
+(b) "Tax credit bonds" means bonds, the interest on which is includable in the income of the owner of the bonds for federal income tax purposes, but for which the owner is entitled to a federal tax credit.
+
+(c) "Interest subsidy bonds" means bonds, the interest on which is includable in the income of the owner of the bonds for federal income tax purposes, but for which the issuer is entitled to federal interest subsidy payments based on a percentage of the interest payable on the interest subsidy bonds.
+
+### Subd. 3. Method of sale.
+
+Notwithstanding the provisions of section 16A.641 , subdivision 4, the commissioner may sell any series of tax credit bonds or interest subsidy bonds at negotiated sale upon the terms and conditions and the restrictions the commissioner prescribes, but the commissioner may contract for investment banking and banking services only after receiving competitive proposals for the services. The commissioner may enter into all contracts deemed necessary or desirable to accomplish the sale in a cost-effective manner.
+
+### Subd. 4. Sinking fund.
+
+The commissioner's order authorizing the issuance of interest subsidy bonds must establish a separate sinking fund account for the interest subsidy bonds in the state bond fund. There is annually appropriated, as received, to each interest subsidy bond account, in addition to amounts appropriated under section 16A.641 , the interest subsidy payments received from the federal government with respect to the issue of interest subsidy bonds in that year.
+
+### Subd. 5. Sale.
+
+Tax credit bonds and interest subsidy bonds must be sold at a price not less than 98 percent of their stated principal amount. No state trunk highway bond may be sold for a price of less than par and accrued interest.
+
+### History:
+
+2009 c 88 art 6 s 1
 
 ## 16A.65
 
@@ -2618,7 +2824,7 @@ The proceeds of the bonds must be deposited and spent as provided in this subdiv
 
 ### Subdivision 1. Infrastructure development fund.
 
-The infrastructure development fund is created as an account in the state treasury. The commissioner of finance shall credit to the fund income from the sources provided by law. The commissioner of finance shall from time to time certify to the State Board of Investment the assets of the fund not currently needed. The amount certified must be invested by the State Board of Investment subject to section 11A.24 . Investment income and investment losses attributable to investment of fund assets must be credited to or borne by the fund.
+The infrastructure development fund is created as an account in the state treasury. The commissioner of management and budget shall credit to the fund income from the sources provided by law. The commissioner of management and budget shall from time to time certify to the State Board of Investment the assets of the fund not currently needed. The amount certified must be invested by the State Board of Investment subject to section 11A.24 . Investment income and investment losses attributable to investment of fund assets must be credited to or borne by the fund.
 
 ### Subd. 2. Bonds authorized.
 
@@ -2634,9 +2840,9 @@ There is established within the state bond fund a separate and special account d
 
 ### Subd. 5. Assessment to higher education systems.
 
-(a) In order to reduce the amount otherwise required to be transferred to the state bond fund with respect to bonds heretofore or hereafter issued under Laws 1990, chapter 610, article 1, section 30, subdivision 2, the commissioner of finance shall assess each higher education system for one-third the amount that would otherwise need to be transferred with respect to those bonds sold to finance capital improvement projects at institutions under the control of the system; provided that, to the extent that the amount to be transferred is for payment of principal and interest on bonds sold to finance life safety improvements, the commissioner must not assess the higher education systems for the transfer.
+(a) In order to reduce the amount otherwise required to be transferred to the state bond fund with respect to bonds heretofore or hereafter issued under Laws 1990, chapter 610, article 1, section 30, subdivision 2, the commissioner of management and budget shall assess each higher education system for one-third the amount that would otherwise need to be transferred with respect to those bonds sold to finance capital improvement projects at institutions under the control of the system; provided that, to the extent that the amount to be transferred is for payment of principal and interest on bonds sold to finance life safety improvements, the commissioner must not assess the higher education systems for the transfer.
 
-(b) After each sale of the bonds, the commissioner of finance shall notify the Board of Trustees of the Minnesota State Colleges and Universities and the regents of the University of Minnesota of the amounts for which each system is responsible for each year for the life of the bonds. The amounts payable each year are reduced by one-third of the net income from investment of those bond proceeds that must be allocated among the systems in proportion to the amount of principal and interest otherwise required to be paid by each. Each higher education system shall pay its annual share of debt service payments to the commissioner of finance by December 1 each year. If a higher education system fails to make a payment when due, the commissioner of finance shall reduce allotments for appropriations from the general fund otherwise payable to the system to cover the amount of the missed debt service payment. The commissioner of finance shall credit the payments received from the higher education systems to the infrastructure development bond debt service account in the state bond fund each December 1 before the transfer is made under subdivision 4.
+(b) After each sale of the bonds, the commissioner of management and budget shall notify the Board of Trustees of the Minnesota State Colleges and Universities and the regents of the University of Minnesota of the amounts for which each system is responsible for each year for the life of the bonds. The amounts payable each year are reduced by one-third of the net income from investment of those bond proceeds that must be allocated among the systems in proportion to the amount of principal and interest otherwise required to be paid by each. Each higher education system shall pay its annual share of debt service payments to the commissioner of management and budget by December 1 each year. If a higher education system fails to make a payment when due, the commissioner of management and budget shall reduce allotments for appropriations from the general fund otherwise payable to the system to cover the amount of the missed debt service payment. The commissioner of management and budget shall credit the payments received from the higher education systems to the infrastructure development bond debt service account in the state bond fund each December 1 before the transfer is made under subdivision 4.
 
 ### Subd. 6. Appropriation from general fund.
 
@@ -2652,7 +2858,7 @@ The proceeds of the bonds must be deposited and spent as provided in this subdiv
 
 ### History:
 
-1990 c 610 art 1 s 37 ; 1991 c 233 s 39 -41; 1991 c 345 art 1 s 55 ; 1997 c 183 art 3 s 38
+1990 c 610 art 1 s 37 ; 1991 c 233 s 39 -41; 1991 c 345 art 1 s 55 ; 1997 c 183 art 3 s 38 ; 2009 c 101 art 2 s 109
 
 16A.67 MS 1980 [Repealed, 2Sp1981 c 1 s 7 ]
 
@@ -2886,7 +3092,7 @@ The commissioner shall place the money from two or more appropriations for the s
 
 ### Subd. 2. Transfer between accounts.
 
-Upon the awarding of final contracts for the completion of a project for construction or other permanent improvement, or upon the abandonment of the project, the agency to whom the appropriation was made may transfer the unencumbered balance in the project account to another project enumerated in the same section of that appropriation act, or may transfer unencumbered balances from agency operating funds. The transfer must be made only to cover bids for the other project that were higher than was estimated when the appropriation for the other project was made and not to cover an expansion of the other project. The money transferred under this section is appropriated for the purposes for which transferred. For transfers for technical colleges by the Board of Trustees of the Minnesota State Colleges and Universities, the total cost of both projects and the required local share for both projects are adjusted accordingly. The agency proposing a transfer shall obtain approval from the commissioner of finance and the chair of the senate Finance Committee and the chair of the house of representatives Ways and Means Committee before the transfer is made under this subdivision.
+Upon the awarding of final contracts for the completion of a project for construction or other permanent improvement, or upon the abandonment of the project, the agency to whom the appropriation was made may transfer the unencumbered balance in the project account to another project enumerated in the same section of that appropriation act, or may transfer unencumbered balances from agency operating funds. The transfer must be made only to cover bids for the other project that were higher than was estimated when the appropriation for the other project was made and not to cover an expansion of the other project. The money transferred under this section is appropriated for the purposes for which transferred. For transfers for technical colleges by the Board of Trustees of the Minnesota State Colleges and Universities, the total cost of both projects and the required local share for both projects are adjusted accordingly. The agency proposing a transfer shall obtain approval from the commissioner of management and budget and the chair of the senate Finance Committee and the chair of the house of representatives Ways and Means Committee before the transfer is made under this subdivision.
 
 ### Subd. 3. Capitol Area planning.
 
@@ -2894,7 +3100,7 @@ The department shall set aside from a state appropriation available for that pur
 
 ### History:
 
-1969 c 1155 s 11; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1989 c 300 art 1 s 24 ; 1990 c 375 s 3 ; 1990 c 610 art 1 s 40 ; 1991 c 345 art 1 s 57 ; 1993 c 4 s 10 ; 1993 c 192 s 68 ; 1997 c 183 art 3 s 1 ; 1999 c 240 art 1 s 15 ; 2003 c 17 s 2
+1969 c 1155 s 11; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1989 c 300 art 1 s 24 ; 1990 c 375 s 3 ; 1990 c 610 art 1 s 40 ; 1991 c 345 art 1 s 57 ; 1993 c 4 s 10 ; 1993 c 192 s 68 ; 1997 c 183 art 3 s 1 ; 1999 c 240 art 1 s 15 ; 2003 c 17 s 2 ; 2009 c 101 art 2 s 109
 
 ## 16A.695 PROPERTY PURCHASED WITH STATE BOND PROCEEDS.
 
@@ -3080,7 +3286,7 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 ### Subd. 2. Transfers.
 
-(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of finance shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in any fiscal biennium shall not exceed $96,000,000. The purpose of this transfer is to meet the rate increase required under Laws 2003, First Special Session chapter 14, article 13C, section 2, subdivision 6.
+(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in any fiscal biennium shall not exceed $96,000,000. The purpose of this transfer is to meet the rate increase required under Laws 2003, First Special Session chapter 14, article 13C, section 2, subdivision 6.
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
@@ -3094,7 +3300,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109
 
 ## 16A.725 HEALTH IMPACT FUND AND FUND REIMBURSEMENTS.
 
@@ -3104,17 +3310,17 @@ There is created in the state treasury a health impact fund to which must be cre
 
 ### Subd. 2. Certified tobacco expenditures.
 
-By April 30 of each year, the commissioner of human services shall certify to the commissioner of finance the state share, by fund, of tobacco use attributable costs for the previous fiscal year in Minnesota health care programs, including medical assistance, general assistance medical care, and MinnesotaCare, or other applicable expenditures.
+By April 30 of each year, the commissioner of human services shall certify to the commissioner of management and budget the state share, by fund, of tobacco use attributable costs for the previous fiscal year in Minnesota health care programs, including medical assistance, general assistance medical care, and MinnesotaCare, or other applicable expenditures.
 
 ### Subd. 3. Fund reimbursements.
 
-(a) Each fiscal year, the commissioner of finance shall first transfer from the health impact fund to the general fund an amount sufficient to offset the general fund cost of the certified expenditures under subdivision 2 or the balance of the fund, whichever is less.
+(a) Each fiscal year, the commissioner of management and budget shall first transfer from the health impact fund to the general fund an amount sufficient to offset the general fund cost of the certified expenditures under subdivision 2 or the balance of the fund, whichever is less.
 
-(b) If any balance remains in the health impact fund after the transfer in paragraph (a), the commissioner of finance shall transfer to the health care access fund the amount sufficient to offset the health care access fund cost of the certified expenditures in subdivision 2, or the balance of the fund, whichever is less.
+(b) If any balance remains in the health impact fund after the transfer in paragraph (a), the commissioner of management and budget shall transfer to the health care access fund the amount sufficient to offset the health care access fund cost of the certified expenditures in subdivision 2, or the balance of the fund, whichever is less.
 
 ### History:
 
-1Sp2005 c 4 art 4 s 1
+1Sp2005 c 4 art 4 s 1 ; 2009 c 101 art 2 s 109
 
 16A.73 [Repealed, 1984 c 654 art 2 s 155 ]
 
@@ -3140,17 +3346,93 @@ Specific appropriations that are made to match federal appropriations shall be c
 
 16A.80 [Repealed, 1993 c 192 s 110 ]
 
+## 16A.81 TECHNOLOGY DEVELOPMENT LEASE-PURCHASE FINANCING.
+
+### Subdivision 1. Definitions.
+
+The following definitions apply to this section.
+
+(a) "Technology system project" means the development, acquisition, installation, and implementation of a technology system that is essential to state operations and is expected to have a long useful life.
+
+(b) "Lease-purchase agreement" means an agreement for the lease and installment purchase of a technology system project, or a portion of the project, between the commissioner, on behalf of the state, and a vendor or a third-party financing source.
+
+(c) "Technology development lease-purchase guidelines" means policies, procedures, and requirements established by the commissioner for technology system projects that are financed pursuant to a lease-purchase agreement.
+
+### Subd. 2. Lease-purchase financing.
+
+The commissioner may enter into a lease-purchase agreement in an amount sufficient to fund a technology system project and authorize the public or private sale and issuance of certificates of participation, provided that:
+
+(1) the technology system project has been authorized by law to be funded pursuant to a lease-purchase agreement;
+
+(2) the term of the lease-purchase agreement and the related certificates of participation shall not exceed the lesser of the expected useful life of the technology system project financed by the lease-purchase agreement and the certificates or ten years from the date of issuance of the lease-purchase agreement and the certificates;
+
+(3) the principal amount of the lease-purchase agreement and the certificates is sufficient to provide for the costs of issuance, capitalized interest, credit enhancement, or reserves, if any, as required under the lease-purchase agreement;
+
+(4) funds sufficient for payment of lease obligations have been committed in the authorizing legislation for the technology system project for the fiscal year during which the lease-purchase agreement is entered into; provided that no lease-purchase agreement shall obligate the state to appropriate funds sufficient to make lease payments due under such agreement in any future fiscal year; and
+
+(5) planned expenditures for the technology system project are permitted within the technology development lease-purchase guidelines.
+
+### Subd. 3. Covenants.
+
+The commissioner may covenant in a lease-purchase agreement that the state will abide by the terms and provisions that are customary in lease-purchase financing transactions, including, but not limited to, covenants providing that the state:
+
+(1) will maintain insurance as required under the terms of the lease-purchase agreement;
+
+(2) is responsible to the lessor for any public liability or property damage claims or costs related to the selection, use, or maintenance of the technology system project, to the extent of insurance or self-insurance maintained by the state, and for costs and expenses incurred by the lessor as a result of any default by the state; or
+
+(3) authorizes the lessor to exercise the rights of a secured party with respect to the technology system project or any portion of the project in the event of default or nonappropriation of funds by the state, and for the present recovery of lease payments due during the current term of the lease-purchase agreement as liquidated damages in the event of default.
+
+### Subd. 4. Credit and appropriation of proceeds.
+
+Proceeds of the lease-purchase agreement and certificates of participation must be credited to a technology lease project fund in the state treasury. Net income from investment of the proceeds, as estimated by the commissioner, must be credited to the appropriate accounts in the technology lease project fund. Funds in the technology lease project fund are appropriated for the purposes described in the authorizing law for each technology development project and this section.
+
+### Subd. 5. Transfer of funds.
+
+Before the lease-purchase proceeds are received in the technology lease project fund, the commissioner may transfer to that fund from the general fund amounts not exceeding the expected proceeds from the lease-purchase agreement and certificates of participation. The commissioner shall return these amounts to the general fund by transferring proceeds when received. The amounts of these transfers are appropriated from the general fund and from the technology lease project fund.
+
+### Subd. 6. Administrative expenses.
+
+Actual and necessary travel and subsistence expenses of employees and all other nonsalary expenses incidental to the sale, printing, execution, and delivery of the lease-purchase agreement and certificates of participation may be paid from the lease-purchase proceeds. The lease-purchase proceeds are appropriated for this purpose.
+
+### Subd. 7. Treatment of technology lease project fund.
+
+Lease-purchase proceeds remaining in the technology lease project fund after the purposes for which the lease-purchase agreement was undertaken are accomplished or abandoned, as determined by the commissioner, must be transferred to the general fund.
+
+### Subd. 8. Lease-purchase not public debt.
+
+A lease-purchase agreement does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for payments or obligations under such agreement. Payments due under a lease-purchase agreement during a current lease term for which money has been appropriated is a current expense of the state.
+
+### Subd. 9. Tax treatment.
+
+Property purchased subject to a lease-purchase agreement under this section is not subject to personal property taxes. The purchaser of property for lease to the state under a valid lease-purchase agreement under this section is not subject to the sales tax on the purchase of the property or on the payments received under the agreement, but the state is subject to the tax under chapter 297A on property acquired under the agreement.
+
+### Subd. 10. Refunding certificates.
+
+The commissioner from time to time may enter into a new lease-purchase agreement and issue and sell certificates of participation for the purpose of refunding any lease-purchase agreement and related certificates of participation then outstanding, including the payment of any redemption premiums, any interest accrued or that is to accrue to the redemption date, and costs related to the issuance and sale of such refunding certificates. The proceeds of any refunding certificates may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the certificates to be refunded, to the redemption of outstanding lease-purchase agreements and certificates on any redemption date, or to pay interest on the refunding lease-purchase agreements and certificates and may, pending such application, be placed in escrow to be applied to such purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on any authorized investment may also be applied to the payment of the lease-purchase agreements and certificates to be refunded, interest or premiums on the refunded certificates, or to pay interest on the refunding lease-purchase agreements and certificates. After the terms of the escrow have been fully satisfied, any balance of proceeds and any investment income may be returned to the general fund, or if applicable, the technology lease project fund, for use in a lawful manner. All refunding lease-purchase agreements and certificates issued under the provisions of this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the lease-purchase agreements and certificates to be refunded.
+
+### History:
+
+2009 c 101 art 2 s 50
+
+## 16A.82 TECHNOLOGY LEASE-PURCHASE APPROPRIATION.
+
+$3,548,000 in fiscal year 2010; $3,546,000 in fiscal year 2011; and $10,054,000 in each fiscal year 2012 through 2019 are appropriated from the general fund to the commissioner to make payments under a lease-purchase agreement as defined in section 16A.81 for replacement of the state's accounting and procurement systems, provided that the state is not obligated to continue such appropriation of funds or to make lease payments in any future fiscal year. Any unexpended portions of this appropriation cancel to the general fund at the close of each biennium. This section expires June 30, 2020.
+
+### History:
+
+2009 c 101 art 2 s 51
+
 ## 16A.85 MASTER LEASE.
 
 ### Subdivision 1. Authorization.
 
-The commissioner of administration may determine, in conjunction with the commissioner of finance, the personal property needs of the various state departments, agencies, boards, commissions and the legislature that may be economically funded through a master lease program and request the commissioner of finance to execute a master lease.
+The commissioner of administration may determine, in conjunction with the commissioner of management and budget, the personal property needs of the various state departments, agencies, boards, commissions and the legislature that may be economically funded through a master lease program and request the commissioner of management and budget to execute a master lease.
 
-The commissioner of finance may authorize the sale and issuance of certificates of participation relative to a master lease in an amount sufficient to fund these personal property needs. The term of the certificates must be less than the expected useful life of the equipment whose purchase is financed by the certificates. The commissioner of administration may use the proceeds from the master lease or the sale of the certificates of participation to acquire the personal property through the appropriate procurement procedure in chapter 16C. Money appropriated for the lease or acquisition of this personal property is appropriated to the commissioner of finance to make master lease payments.
+The commissioner of management and budget may authorize the sale and issuance of certificates of participation relative to a master lease in an amount sufficient to fund these personal property needs. The term of the certificates must be less than the expected useful life of the equipment whose purchase is financed by the certificates. The commissioner of administration may use the proceeds from the master lease or the sale of the certificates of participation to acquire the personal property through the appropriate procurement procedure in chapter 16C. Money appropriated for the lease or acquisition of this personal property is appropriated to the commissioner of management and budget to make master lease payments.
 
 ### Subd. 2. Covenants.
 
-The commissioner of finance may covenant in a master lease that the state will abide by the terms and provisions that are customary in net lease or lease-purchase transactions including, but not limited to, covenants providing that the state:
+The commissioner of management and budget may covenant in a master lease that the state will abide by the terms and provisions that are customary in net lease or lease-purchase transactions including, but not limited to, covenants providing that the state:
 
 (1) will maintain insurance as required under the terms of the lease agreement;
 
@@ -3160,7 +3442,7 @@ The commissioner of finance may covenant in a master lease that the state will a
 
 ### Subd. 3. Master leases not debt.
 
-The commissioner of finance may not enter into a master lease unless the commissioner of finance has conducted a demand survey of the amount of projected rentals and determines that money has been appropriated and allotted for the payment of the maximum amount of rentals that are projected to be payable from state money and that are projected to be due or to become due during the appropriation period in which the lease contract is entered into. A master lease does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for the payment of rent coming due under the lease, and the state has no continuing obligation to appropriate money for the payment of rent or other obligations under the lease. Rent due under a master lease during a current lease term for which money has been appropriated is a current expense of the state.
+The commissioner of management and budget may not enter into a master lease unless the commissioner of management and budget has conducted a demand survey of the amount of projected rentals and determines that money has been appropriated and allotted for the payment of the maximum amount of rentals that are projected to be payable from state money and that are projected to be due or to become due during the appropriation period in which the lease contract is entered into. A master lease does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for the payment of rent coming due under the lease, and the state has no continuing obligation to appropriate money for the payment of rent or other obligations under the lease. Rent due under a master lease during a current lease term for which money has been appropriated is a current expense of the state.
 
 ### Subd. 4. Tax exemption.
 
@@ -3168,15 +3450,15 @@ Property subject to a master lease is not subject to personal property taxes. Pr
 
 ### Subd. 5. Investment income.
 
-The net income from investment of the proceeds of the certificates of participation, as estimated by the commissioner of finance, must be credited to the fund whose assets will be used to pay off the certificates of participation.
+The net income from investment of the proceeds of the certificates of participation, as estimated by the commissioner of management and budget, must be credited to the fund whose assets will be used to pay off the certificates of participation.
 
 ### Subd. 6. Budget offset.
 
-The commissioner of finance shall reduce the operating budgets of state agencies that use the master lease program. The amount of the reduction is the difference between the budgeted purchase price of the equipment and the actual master lease payments.
+The commissioner of management and budget shall reduce the operating budgets of state agencies that use the master lease program. The amount of the reduction is the difference between the budgeted purchase price of the equipment and the actual master lease payments.
 
 ### History:
 
-1Sp1985 c 13 s 116 ; 1987 c 404 s 78 ; 1989 c 271 s 7 ,8; 1990 c 506 art 2 s 8 ; 1994 c 643 s 38 ; 1998 c 386 art 2 s 13 ; 1999 c 250 art 1 s 52
+1Sp1985 c 13 s 116 ; 1987 c 404 s 78 ; 1989 c 271 s 7 ,8; 1990 c 506 art 2 s 8 ; 1994 c 643 s 38 ; 1998 c 386 art 2 s 13 ; 1999 c 250 art 1 s 52 ; 2009 c 101 art 2 s 109
 
 ## 16A.86 CAPITAL PROJECT GRANTS TO POLITICAL SUBDIVISIONS.
 
@@ -3186,31 +3468,29 @@ The capital improvement projects covered by this section are only those not cove
 
 ### Subd. 2. Budget request.
 
-A political subdivision that requests an appropriation of state money for a local capital improvement project is encouraged to submit the request to the commissioner of finance by July 15 of an odd-numbered year to ensure its full consideration. The requests must be submitted in the form and with the supporting documentation required by the commissioner of finance. All requests timely received by the commissioner must be forwarded to the legislature, along with agency requests, by the deadline established in section 16A.11, subdivision 1 .
+A political subdivision that requests an appropriation of state money for a local capital improvement project is encouraged to submit the request to the commissioner of management and budget by July 15 of an odd-numbered year to ensure its full consideration. The requests must be submitted in the form and with the supporting documentation required by the commissioner of management and budget. All requests timely received by the commissioner must be submitted to the legislature, along with the governor's recommendations, whether or not the governor recommends that a request be funded, by the deadline established in section 16A.11, subdivision 1 .
 
-### Subd. 3. Evaluation.
+### Subd. 3.
 
-(a) The commissioner shall evaluate all requests from political subdivisions for state assistance based on the following criteria:
+[Repealed, 2009 c 93 art 1 s 47 ]
 
-(1) the political subdivision has provided for local, private, and user financing for the project to the maximum extent possible;
+### Subd. 3a. Information provided.
 
-(2) the project helps fulfill an important state mission;
+All requests for state assistance under this section must include the following information:
 
-(3) the project is of regional or statewide significance;
+(1) the name of the political subdivision that will own the capital project for which state assistance is being requested;
 
-(4) the project will not require new or any additional state operating subsidies;
+(2) the public purpose of the project;
 
-(5) the project will not expand the state's role in a new policy area;
+(3) the extent to which the political subdivision has or expects to provide local, private, user financing, or other nonstate funding for the project;
 
-(6) state funding for the project will not create significant inequities among local jurisdictions;
+(4) a list of the bondable activities that the project encompasses; examples of bondable activities are public improvements of a capital nature for land acquisition, predesign, design, construction, and furnishing and equipping for occupancy;
 
-(7) the project will not compete with other facilities in such a manner that they lose a significant number of users to the new project;
+(5) whether the project will require new or additional state operating subsidies;
 
-(8) the governing bodies of those political subdivisions primarily benefiting from the project have passed resolutions in support of the project and have established priorities for all projects within their jurisdictions for which bonding appropriations are requested when submitting multiple requests; and
+(6) whether the governing body of the political subdivision requesting the project has passed a resolution in support of the project and has established priorities for all projects within its jurisdiction for which bonding appropriations are requested when submitting multiple requests; and
 
-(9) if a predesign that meets the requirements of section 16B.335 has been completed and is available at the time the project request is submitted to the commissioner of finance, the applicant has submitted the project predesign to the commissioner of administration.
-
-(b) The commissioner's evaluation of each request, including whether it meets each of the criteria in paragraph (a), must be submitted to the legislature along with the governor's recommendations under section 16A.11, subdivision 1 , whether or not the governor recommends that the request be funded.
+(7) if the project requires a predesign under section 16B.335 , whether the predesign has been completed at the time the capital project request is submitted, and whether the political subdivision has submitted the project predesign to the commissioner of administration for review and approval.
 
 ### Subd. 4. Funding.
 
@@ -3222,7 +3502,7 @@ A political subdivision that requests an appropriation of state money for a loca
 
 ### History:
 
-1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29
+1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109
 
 16A.87 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
