@@ -60,7 +60,7 @@ REGISTRATION AND LICENSING
 
 18C.415 | FERTILIZER LICENSES.
 
-18C.421 | DISTRIBUTOR'S TONNAGE REPORT.
+18C.421 | TONNAGE REPORT.
 
 18C.425 | APPLICATION AND INSPECTION FEES.
 
@@ -986,7 +986,7 @@ Application for license must include:
 
 ### Subd. 3. Effective period.
 
-Other licenses are for the period from January 1 to the following December 31 and must be renewed annually by the licensee before January 1. A license is not transferable from one person to another, from the ownership to whom issued to another ownership, or from one location to another location.
+Licenses are for the period from January 1 to the following December 31 and must be renewed annually by the licensee before January 1. A license is not transferable from one person to another, from the ownership to whom issued to another ownership, or from one location to another location.
 
 ### Subd. 4. Posting of license.
 
@@ -994,45 +994,43 @@ The license must be posted in a conspicuous place in each fixed location in this
 
 ### History:
 
-1989 c 326 art 6 s 23 ; 1996 c 330 s 18
+1989 c 326 art 6 s 23 ; 1996 c 330 s 18 ; 2009 c 94 art 1 s 62
 
-## 18C.421 DISTRIBUTOR'S TONNAGE REPORT.
+## 18C.421 TONNAGE REPORT.
 
-### Subdivision 1. Semiannual statement.
+### Subdivision 1. Annual tonnage report.
 
-(a) Each licensed distributor of fertilizer and each registrant of a specialty fertilizer, soil amendment, or plant amendment must file a semiannual statement for the periods ending December 31 and June 30 with the commissioner on forms furnished by the commissioner stating the number of net tons and grade of each raw fertilizer material distributed or the number of net tons of each brand or grade of fertilizer, soil amendment, or plant amendment distributed in this state during the reporting period.
+(a) Each registrant under section 18C.411 and licensee under section 18C.415 shall file an annual tonnage report for the previous year ending June 30 with the commissioner, on forms provided or approved by the commissioner, stating the number of net tons of each brand or grade of fertilizer, soil amendment, or plant amendment distributed in this state or the number of net tons and grade of each raw fertilizer material distributed in this state during the reporting period.
 
-(b) Tonnage reports are not required to be filed with the commissioner from licensees who distributed fertilizer solely by custom application.
+(b) A tonnage report is not required to be submitted and an inspection fee under section 18C.425, subdivision 6 , is not required to be paid to the commissioner by a licensee who distributes fertilizer solely by custom application.
 
-(c) A report from a licensee who sells to an ultimate consumer must be accompanied by records or invoice copies indicating the name of the distributor who paid the inspection fee, the net tons received, and the grade or brand name of the products received.
+(c) The annual tonnage report must be submitted to the commissioner on or before July 31 of each year.
 
-(d) The report is due on or before the last day of the month following the close of each reporting period of each calendar year.
-
-(e) The inspection fee at the rate stated in section 18C.425, subdivision 6 , must accompany the statement.
+(d) The inspection fee at the rate stated in section 18C.425, subdivision 6 , must accompany the statement.
 
 ### Subd. 2. Additional reports.
 
 The commissioner may by rule require additional reports for the purpose of gathering statistical data relating to fertilizer, soil amendments, and plant amendments distribution in the state.
 
-### Subd. 3. Late report and fee penalty.
+### Subd. 3. Late annual report and inspection fee penalty.
 
-(a) If a distributor does not file the semiannual statement or pay the inspection fees by 31 days after the end of the reporting period, the commissioner shall assess a penalty of the greater of $25 or ten percent of the amount due against the licensee or registrant.
+(a) If a registrant or licensee fails to submit an annual tonnage report or pay the inspection fee under section 18C.425, subdivision 6 , by July 31, the commissioner shall assess the registrant or licensee a penalty of the greater of $50 or ten percent of the amount due.
 
 (b) The fees due, plus the penalty, may be recovered in a civil action against the licensee or registrant.
 
-(c) The assessment of the penalty does not prevent the commissioner from taking other actions as provided in this chapter.
+(c) The assessment of the penalty does not prevent the commissioner from taking other actions as provided in this chapter and sections 18D.301 to 18D.331 .
 
-### Subd. 4. Responsibility for inspection fees.
+### Subd. 4.
 
-If more than one person is involved in the distribution of a fertilizer, soil amendment, or plant amendment, the distributor who imports, manufactures, or produces the fertilizer or who has the specialty fertilizer, soil amendment, or plant amendment registered is responsible for the inspection fee on products produced or brought into this state. The distributor must separately list the inspection fee on the invoice to the licensee. The last licensee must retain the invoices showing proof of inspection fees paid for three years and must pay the inspection fee on products brought into this state before July 1, 1989, unless the reporting and paying of fees have been made by a prior distributor of the fertilizer.
+[Repealed by amendment, 2009 c 94 art 1 s 63 ]
 
-### Subd. 5. Verification of statements.
+### Subd. 5. Verification of annual tonnage report.
 
-The commissioner may verify the records on which the statement of tonnage is based.
+The commissioner may verify the records on which the annual tonnage report is based.
 
 ### History:
 
-1989 c 326 art 6 s 24 ; 1997 c 216 s 28 ; 2000 c 477 s 19
+1989 c 326 art 6 s 24 ; 1997 c 216 s 28 ; 2000 c 477 s 19 ; 2009 c 94 art 1 s 63
 
 ## 18C.425 APPLICATION AND INSPECTION FEES.
 
@@ -1058,19 +1056,25 @@ An application for a genetically engineered fertilizer, genetically engineered s
 
 ### Subd. 4. Fee for late application.
 
-If an application for renewal of a fertilizer license or registration of a specialty fertilizer, soil amendment, or plant amendment is not filed before January 1 or July 1 of a year, as required, an additional application fee of one-half of the amount due must be paid before the renewal license or registration may be issued.
+If an application for renewal of a registration under section 18C.411 or a license under section 18C.415 is submitted to the commissioner after December 31, an additional late fee of one-half of the amount due must be paid in addition to the application fee before the renewal license or registration may be issued.
 
 ### Subd. 5.
 
 [Repealed, 2007 c 45 art 1 s 66 ]
 
-### Subd. 6. Inspection fees.
+### Subd. 6. Payment of inspection fee.
 
-The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 30 cents per ton of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
+(a) The person who registers and distributes in the state a specialty fertilizer, soil amendment, or plant amendment under section 18C.411 shall pay the inspection fee to the commissioner.
+
+(b) The person licensed under section 18C.415 who distributes a fertilizer to a person not required to be so licensed shall pay the inspection fee to the commissioner, except as exempted under section 18C.421, subdivision 1 , paragraph (b).
+
+(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 30 cents per ton, and until June 30, 2019, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
+
+(d) A registrant or licensee must retain invoices showing proof of fertilizer, plant amendment, or soil amendment distribution amounts and inspection fees paid for a period of three years.
 
 ### History:
 
-1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26
+1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65
 
 ## COMMERCIAL ANIMAL WASTE TECHNICIAN; MANURE APPLICATOR
 
