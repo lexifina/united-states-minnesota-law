@@ -56,7 +56,7 @@ The definitions in this section apply to this chapter.
 
 (3) the organization's unified business identification number, if any;
 
-(4) the organization's United States Information Agency number, if any;
+(4) the organization's Office of Exchange Coordination and Designation, United States Department of State number, if any;
 
 (5) evidence of Council on Standards for International Educational Travel listing, if any;
 
@@ -72,21 +72,21 @@ The definitions in this section apply to this chapter.
 
 (e) Organizations registering for the first time in Minnesota must pay an initial registration fee of $150.
 
-(f) Fees collected by the secretary of state under this section must be deposited in the state treasury and credited to the general fund and are added to the appropriation from which registration costs are paid.
+(f) Fees collected by the secretary of state under this section must be deposited in the state treasury and credited to the general fund.
 
 ### History:
 
-1993 c 238 s 3 ; 1997 c 137 s 5
+1993 c 238 s 3 ; 1997 c 137 s 5 ; 2009 c 101 art 2 s 15 ,108
 
 ## 5A.04 RULES.
 
-(a) The secretary of state shall adopt by rule standards for international student exchange visitor placement organizations. In adopting the rules, the secretary of state may adopt standards established by the United States Information Agency and the Council on Standards for International Educational Travel. The secretary of state may incorporate standards established by the United States Information Agency or the Council on Standards for International Educational Travel by reference and may accept an organization's designation by the United States Information Agency or acceptance for listing by the Council on Standards for International Educational Travel as evidence of compliance with the standards.
+(a) The secretary of state shall adopt by rule standards for international student exchange visitor placement organizations. In adopting the rules, the secretary of state may adopt standards established by the Office of Exchange Coordination and Designation, United States Department of State and the Council on Standards for International Educational Travel. The secretary of state may incorporate standards established by the Office of Exchange Coordination and Designation, United States Department of State or the Council on Standards for International Educational Travel by reference and may accept an organization's designation by the Office of Exchange Coordination and Designation, United States Department of State or acceptance for listing by the Council on Standards for International Educational Travel as evidence of compliance with the standards.
 
 (b) The secretary of state must require that an international student exchange visitor placement organization's application form for participation as a host family include a signed document complying with section 299C.62, subdivision 2 , that gives the organization permission to conduct a background check on members of the host family. Sections 299C.60 to 299C.64 apply to the background check, except that for purposes of this section the term "background check crime" includes any felony.
 
 ### History:
 
-1993 c 238 s 4 ; 1997 c 137 s 6
+1993 c 238 s 4 ; 1997 c 137 s 6 ; 2009 c 101 art 2 s 108
 
 ## 5A.05 INFORMATIONAL DOCUMENT.
 
@@ -96,19 +96,19 @@ International student exchange organizations that have agreed to provide service
 
 (2) a summary of this chapter prepared by the secretary of state; and
 
-(3) telephone numbers that the student, host family, and school district may call for assistance. The telephone numbers shall include, at a minimum, an in-state telephone number for the organization, and the telephone numbers of the organization's national headquarters, if any, the United States Information Agency, and the Office of the Secretary of State.
+(3) telephone numbers that the student, host family, and school district may call for assistance. The telephone numbers shall include, at a minimum, an in-state telephone number for the organization, and the telephone numbers of the organization's national headquarters, if any, the Office of Exchange Coordination and Designation, United States Department of State, and the Office of the Secretary of State.
 
 ### History:
 
-1993 c 238 s 5
+1993 c 238 s 5 ; 2009 c 101 art 2 s 108
 
 ## 5A.06 COMPLAINTS.
 
-The secretary of state may, upon receipt of a complaint regarding an international student exchange organization, report the matter to the organization involved, the United States Information Agency, or the Council on Standards for International Educational Travel, as the secretary of state considers appropriate.
+The secretary of state may, upon receipt of a complaint regarding an international student exchange organization, report the matter to the organization involved, the Office of Exchange Coordination and Designation, United States Department of State, or the Council on Standards for International Educational Travel, as the secretary of state considers appropriate. The secretary may also investigate complaints received under this section to determine if the complaint is limited to one high school or if there are systemic problems with placements made by a particular organization. The secretary of state may terminate an organization's registration if the secretary determines the organization has failed to remain in compliance with local, state, and federal statutes, rules, and regulations.
 
 ### History:
 
-1993 c 238 s 6
+1993 c 238 s 6 ; 2009 c 101 art 2 s 16
 
 ## 5A.07 VIOLATIONS; MISDEMEANOR.
 
