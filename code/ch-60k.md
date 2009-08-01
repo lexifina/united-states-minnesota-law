@@ -58,6 +58,8 @@ Section | Headnote
 
 60K.36 | EXAMINATIONS.
 
+60K.361 | INSURANCE EDUCATION.
+
 60K.365 | PRODUCER TRAINING REQUIREMENTS FOR LONG-TERM CARE INSURANCE PRODUCTS.
 
 60K.37 | APPLICATION FOR LICENSE.
@@ -218,6 +220,10 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 "Commissioner" means the commissioner of commerce.
 
+### Subd. 3a. Fingerprint.
+
+"Fingerprint" means an impression of the lines on the finger taken for purpose of identification.
+
 ### Subd. 4. Home state.
 
 "Home state" means the District of Columbia and any state or territory of the United States in which an insurance producer maintains the producer's principal place of residence or principal place of business and is licensed to act as an insurance producer.
@@ -280,7 +286,9 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 ### History:
 
-2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19
+2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25
+
+NOTE: Subdivision 3a, as added by Laws 2009, chapter 63, section 25, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 60K.32 LICENSE REQUIRED.
 
@@ -364,7 +372,23 @@ The commissioner may make arrangements, including contracting with an outside te
 
 ### Subd. 4. Course of study.
 
-The examination must be given only after the applicant has completed a program of classroom studies in a school, which must not include a school sponsored by, offered by, or affiliated with an insurance company or its producers; except that this limitation does not preclude a bona fide professional association of insurance producers, not acting on behalf of an insurer, from offering courses. The course of study must consist of 30 hours of classroom study devoted to the basic fundamentals of insurance for those seeking a Minnesota license for the first time and 7.5 hours devoted to the line in which the producer seeks to be licensed. The program of studies or study course must have been approved by the commissioner in order to qualify under this subdivision. If the applicant has been previously licensed for the particular line of insurance in the state of Minnesota, the requirement of a program of studies or a study course must be waived. A certification of compliance by the organization offering the course must accompany the applicant's license application. This program of studies in a school or a study course does not apply to limited lines farm property liability applicants or to variable life and variable annuity applicants.
+The examination must be given only after the applicant has completed a program of studies, through classroom study, verifiable self-study, or a combination of both, which must not include a course sponsored by, offered by, or affiliated with an insurance company or its producers; except that this limitation does not preclude a bona fide professional association of insurance producers, not acting on behalf of an insurer, from offering courses. The course of study must consist of 20 hours per major line of authority in which the producer seeks to be licensed. The program of studies or study course must have been approved by the commissioner in order to qualify under this subdivision. If the applicant has been previously licensed for the particular line of insurance in the state of Minnesota, the requirement of a program of studies or a study course must be waived. A certification of compliance by the organization offering the course must accompany the applicant's license application.
+
+### Subd. 4a. Exemptions.
+
+A prelicensing program of studies does not apply to:
+
+(1) an applicant for the limited lines farm property liability line of authority or the variable life and variable annuity line of authority;
+
+(2) an applicant who has received a two-year Minnesota vocational school degree in insurance;
+
+(3) an applicant who has received a four-year college degree in business with an insurance emphasis;
+
+(4) an applicant for the life line of authority who holds any of the following professional designations or successor designations: Certified Employee Benefit Specialist (CEBS), Chartered Financial Consultant (ChFC), Certified Insurance Counselor (CIC), Certified Financial Planner (CFP), Chartered Life Underwriter (CLU), Fellow of the Life Management Institute (FLMI), or Life Underwriter Training Council Fellow (LUTCF);
+
+(5) an applicant for the health line of authority who holds any of the following professional designations or successor designations: Registered Health Underwriter (RHU), Certified Employee Benefit Specialist (CEBS), Registered Employee Benefits Counselor (REBC), or Health Insurance Associate (HIA); or
+
+(6) an applicant for the Property, Casualty, or Personal Lines P & C lines of authority who provides satisfactory evidence of currently holding any of the following professional designations or successor designations: Accredited Advisor in Insurance (AAI), Associate in Risk Management (ARM), Certified Insurance Counselor (CIC), or Chartered Property and Casualty Underwriter (CPCU).
 
 ### Subd. 5. Failure to appear or pass.
 
@@ -376,7 +400,97 @@ Examination results are valid for three years from the date of the examination.
 
 ### History:
 
-2001 c 117 art 1 s 7 ; 2005 c 100 s 3
+2001 c 117 art 1 s 7 ; 2005 c 100 s 3 ; 2009 c 63 s 26 ,27
+
+NOTE: The amendment to subdivision 4, by Laws 2009, chapter 63, section 26, is effective July 1, 2010. Subdivision 4a, as added by Laws 2009, chapter 63, section 27, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+
+## 60K.361 INSURANCE EDUCATION.
+
+(a) Prelicense education must consist of 20 hours of education per line of authority.
+
+(b) The first ten hours must be an introduction to insurance and insurance-related concepts covering all of the major lines of authority except variable life and variable annuities. The course must consist of the following:
+
+(1) rules, regulations, and law;
+
+(2) basic fundamentals of insurance;
+
+(3) property:
+
+(i) types of policies;
+
+(ii) policy provisions;
+
+(iii) perils, exclusions, deductibles, and liability; and
+
+(iv) evaluating needs;
+
+(4) casualty:
+
+(i) types of policies;
+
+(ii) policy provisions;
+
+(iii) perils, exclusions, deductibles, and liability; and
+
+(iv) evaluating needs;
+
+(5) life:
+
+(i) types of policies;
+
+(ii) policy provisions; and
+
+(iii) group insurance; and
+
+(6) accident and health:
+
+(i) types of policies;
+
+(ii) policy provisions; and
+
+(iii) group insurance.
+
+(c) The second ten hours of insurance prelicense education must be composed of courses that cover a specific major line of authority and consist of the following:
+
+(1) life:
+
+(i) types of life insurance policies; and
+
+(ii) Minnesota laws, rules, and regulations pertinent to life insurance;
+
+(2) accident and health:
+
+(i) types of health insurance policies; and
+
+(ii) Minnesota laws, rules, and regulations pertinent to accident and health insurance;
+
+(3) property:
+
+(i) personal lines;
+
+(ii) commercial lines; and
+
+(iii) Minnesota laws, rules, and regulations pertinent to property insurance.
+
+(4) casualty:
+
+(i) personal lines;
+
+(ii) commercial lines; and
+
+(iii) Minnesota laws, rules, and regulations pertinent to casualty insurance; and
+
+(5) personal lines:
+
+(i) types of property/casualty personal lines insurance policies; and
+
+(ii) Minnesota laws, rules, and regulations pertinent to property/casualty personal lines insurance.
+
+### History:
+
+2009 c 63 s 28
+
+NOTE: This section, as added by Laws 2009, chapter 63, section 28, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 60K.365 PRODUCER TRAINING REQUIREMENTS FOR LONG-TERM CARE INSURANCE PRODUCTS.
 
@@ -428,6 +542,22 @@ A person applying for a resident insurance producer license shall make applicati
 
 (5) has successfully passed the examinations for the lines of authority for which the person has applied.
 
+### Subd. 2a. Criminal history record check; fingerprints.
+
+(a) An individual applying for a resident insurance producer license must:
+
+(1) consent to a criminal history record check;
+
+(2) submit a fingerprint card in a form acceptable to the commissioner; and
+
+(3) pay the fee required to perform criminal history record checks with the Minnesota Bureau of Criminal Apprehension and the Federal Bureau of Investigation.
+
+(b) The commissioner may contract for the collection and transmission of fingerprints required under this chapter and may order the fee for collecting and transmitting fingerprints to be payable directly to the contractor by the applicant. The commissioner may agree to a reasonable fingerprinting fee to be charged by the contractor.
+
+(c) The commissioner must treat and maintain an applicant's fingerprints and any criminal history record information obtained under this chapter as confidential and must apply security measures consistent with the standards specified by the Criminal Justice Information Services Division of the Federal Bureau of Investigation for the electronic storage of fingerprints and necessary identifying information. The commissioner must limit the use of records solely to the purposes authorized in this chapter. The fingerprints and any criminal history record information must not be subject to subpoena, other than one issued in a criminal action or investigation.
+
+(d) The commissioner may receive criminal history record information from another government agency in lieu of the Minnesota Bureau of Criminal Apprehension.
+
 ### Subd. 3. Businesses.
 
 (a) A business entity acting as an insurance producer is required to obtain an insurance producer license. Application must be made using the Uniform Business Entity Application. Before approving the application, the commissioner shall find that:
@@ -456,7 +586,9 @@ A resident individual applying for a variable life and variable annuity license 
 
 ### History:
 
-2001 c 117 art 1 s 8 ; 2005 c 100 s 4
+2001 c 117 art 1 s 8 ; 2005 c 100 s 4 ; 2009 c 63 s 29
+
+NOTE: Subdivision 2a, as added by Laws 2009, chapter 63, section 29, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 60K.38 LICENSE.
 
@@ -776,9 +908,13 @@ Except as otherwise provided by law, no insurance producer may disclose or cause
 
 An insurance producer having express authority to bind coverage, who orally agrees on behalf of an insurer to provide insurance coverage, or to alter an existing insurance agreement, shall execute and forward a memorandum or binder containing the terms of the oral agreement to the insured within five business days from the time the oral agreement is entered, unless the insurer forwards the information. The memorandum of coverage or binder may be forwarded by mail, facsimile, or electronically. The memorandum of coverage or binder must be forwarded by mail, unless the insured authorizes facsimile or electronic transmission of it. A memorandum of coverage or binder must be provided by the insurer to the policyholder upon request.
 
+### Subd. 8. Certificates of insurance.
+
+An insurance producer shall not issue a certificate of insurance, or other evidence of insurance coverage that either affirmatively or negatively amends, extends, or alters the coverage as provided by the policy, or provides notice of cancellation to a third party that exceeds the statutory notice requirement to a policyholder.
+
 ### History:
 
-2001 c 117 art 1 s 17 ; 2005 c 74 s 8
+2001 c 117 art 1 s 17 ; 2005 c 74 s 8 ; 2009 c 178 art 1 s 19
 
 ## 60K.47 LIABILITY FOR PLACING INSURANCE IN UNAUTHORIZED COMPANY.
 
@@ -964,7 +1100,7 @@ Each producer licensed under this chapter shall pay a renewal fee as prescribed 
 
 (6) $500 for an initial surplus lines license, and a fee of $500 for each renewal.
 
-(b) Initial licenses issued under this chapter are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Each renewal insurance producer license is valid for a period of 24 months. Licensees who submit renewal applications postmarked or delivered on or before October 15 of the renewal year may continue to transact business whether or not the renewal license has been received by November 1. Licensees who submit applications postmarked or delivered after October 15 of the renewal year must not transact business after the expiration date of the license until the renewal license has been received.
+(b) Initial licenses issued to a business entity under this chapter are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Initial licenses issued to an individual insurance producer under this chapter before August 1, 2010, are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Each individual license initially issued or renewed on or after August 1, 2010, expires on the last day of the birth month of the producer in the year that will result in the term of the license being at least 12 months, but no more than 24 months. Beginning with the first license expiration on the last day of the birth month of an individual producer as set forth in this paragraph, all such licenses must after this date expire biennially on the last day of the birth month of the individual producer that is two years subsequent to the preceding expiration date. Each renewal insurance producer license is valid for a period of 24 months.
 
 (c) All fees are nonreturnable, except that an overpayment of any fee may be refunded upon proper application.
 
@@ -972,7 +1108,9 @@ Each producer licensed under this chapter shall pay a renewal fee as prescribed 
 
 ### History:
 
-2001 c 117 art 1 s 26 ; 1Sp2005 c 1 art 4 s 5 ; 2007 c 57 art 3 s 33
+2001 c 117 art 1 s 26 ; 1Sp2005 c 1 art 4 s 5 ; 2007 c 57 art 3 s 33 ; 2009 c 63 s 30
+
+NOTE: The amendment to subdivision 2, by Laws 2009, chapter 63, section 30, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 60K.56 CONTINUING INSURANCE EDUCATION.
 
@@ -994,33 +1132,21 @@ This section does not apply to persons soliciting or selling solely on behalf of
 
 (b) The commissioner shall adopt procedures for reporting compliance with the minimum education requirement.
 
-(c) The commissioner shall adopt rules according to chapter 14 to carry out the purposes of this section.
+(c) The commissioner may adopt rules according to chapter 14 to carry out the purposes of this section.
 
 ### Subd. 5. Criteria for course accreditation.
 
-(a) The commissioner may accredit a course only to the extent it is designed to impart substantive and procedural knowledge of the insurance field. The burden of demonstrating that the course satisfies this requirement is on the individual or organization seeking accreditation. The commissioner shall approve any educational program approved by Minnesota Continuing Legal Education relating to the insurance field. The commissioner is authorized to establish a procedure for renewal of course accreditation.
+(a) The commissioner may accredit a course only to the extent it is designed to impart substantive and procedural knowledge of the insurance field. The burden of demonstrating that the course satisfies this requirement is on the individual or organization seeking accreditation. The commissioner is authorized to establish a procedure for renewal of course accreditation.
 
 (b) The commissioner shall approve or disapprove professional designation examinations that are recommended for approval by the advisory task force. In order for an insurance producer to receive full continuing education credit for a professional designation examination, the producer must pass the examination. A producer may not receive credit for classroom instruction preparing for the professional designation examination and also receive continuing education credit for passing the professional designation examination.
 
-(c) The commissioner may not accredit a course:
-
-(1) that is designed to prepare students for a license examination;
-
-(2) in sales promotion; or
-
-(3) in motivation, the art of selling, or psychology.
-
 ### Subd. 6. Minimum education requirement.
 
-Each person subject to this section shall complete a minimum of 30 credit hours of courses accredited by the commissioner during each 24-month licensing period. Any person whose initial licensing period extends more than six months shall complete 15 hours of courses accredited by the commissioner during the initial license period. Any person teaching or lecturing at an accredited course qualifies for three times the number of credit hours that would be granted to a person completing the accredited course. No more than one-half of the credit hours per licensing period required under this section may be credited to a person for attending any combination of courses either sponsored by, offered by, or affiliated with an insurance company or its agents; or offered using new delivery technology, including computer, interactive technology, and the Internet. A licensee may obtain up to five hours of the credit hours per licensing period from classes in the area of professional development including, but not limited to, best practices, ethics, privacy protection, customer/client, personal and safety awareness, software applications, agency management, claims settlement, business perpetuation, and disaster planning. Courses sponsored by, offered by, or affiliated with an insurance company or agent may restrict its students to agents of the company or agency.
+Each person subject to this section shall complete a minimum of 24 credit hours of courses accredited by the commissioner during each licensing period. No more than one-half of the credit hours per licensing period required under this section may be credited to a person for attending courses either sponsored by, offered by, or affiliated with an insurance company or its agents. For the purposes of this subdivision, a course provided by a bona fide insurance trade association is not considered to be sponsored by, offered by, or affiliated with an insurance company or its agents. A licensee must obtain three hours of the credit hours per licensing period from a class or classes in the area of ethics. Courses sponsored by, offered by, or affiliated with an insurance company or agent may restrict its students to agents of the company or agency.
 
 ### Subd. 7. Waiver of requirements.
 
-(a) The commissioner may grant a waiver or an extension of time up to 90 days to complete the minimum education requirement to an individual upon a showing of good cause. It is the licensed person's responsibility to request a waiver or extension on a form prescribed by the commissioner. As of the day the licensed person properly files a request for a waiver or extension, the license remains in effect until the commissioner notifies the licensed person of the commissioner's decision. The commissioner may approve a waiver or extension subject to any reasonable conditions. The person's license remains in effect during the compliance period determined by the commissioner. If the licensed person fails to comply with any reasonable conditions imposed by the commissioner, the commissioner shall terminate the license. If the request for a waiver or extension is denied by the commissioner, the licensed person shall have 30 days within which to satisfy the minimum education requirement involved in the request for a waiver or extension. If the minimum education requirement is not satisfied within the compliance period, the commissioner shall terminate the person's license.
-
-(b) Upon application on a form prescribed by the commissioner, the commissioner may grant a waiver of the minimum education requirement to a licensee who is no longer actively engaged in the solicitation and sale of insurance. A licensed person seeking a waiver from the requirements of this section may be required to submit information to the commissioner that substantiates the person's retirement or inactive status. A licensed person receiving a waiver from the commissioner may maintain and renew a license but may not solicit or sell new insurance business while this waiver is in effect. A licensee may, for a fee, continue to service an insurance policy for which the licensee is the producer of record, if the policy is in force at the time the waiver is granted. An insurer may not terminate a service contract or refuse to pay compensation because the waiver does not allow the licensee to solicit or sell new insurance.
-
-For the purposes of receiving renewal commissions and other benefits or compensation from insurers, an agent receiving a waiver under this paragraph is considered to be the holder of a valid insurance producer license in this state.
+The commissioner may grant a waiver or an extension of time up to 90 days to complete the minimum education requirement to an individual upon a showing of good cause. It is the licensed person's responsibility to request a waiver or extension on a form prescribed by the commissioner. As of the day the licensed person properly files a request for a waiver or extension, the license remains in effect until the commissioner notifies the licensed person of the commissioner's decision. The commissioner may approve a waiver or extension subject to any reasonable conditions. The person's license remains in effect during the compliance period determined by the commissioner. If the licensed person fails to comply with any reasonable conditions imposed by the commissioner, the commissioner shall terminate the license. If the request for a waiver or extension is denied by the commissioner, the licensed person shall have 30 days within which to satisfy the minimum education requirement involved in the request for a waiver or extension. If the minimum education requirement is not satisfied within the compliance period, the commissioner shall terminate the person's license.
 
 ### Subd. 8. Reporting.
 
@@ -1028,12 +1154,12 @@ For the purposes of receiving renewal commissions and other benefits or compensa
 
 (b) An institution offering an accredited course shall comply with the procedure for reporting compliance adopted by the commissioner.
 
-(c) If a person subject to this section completes a nonaccredited course, that person may submit an application of the commissioner for approval of the course accompanied by a fee of not more than $10 payable to the state of Minnesota for deposit in the general fund. Upon a determination that the course satisfies the criteria for course accreditation, the commissioner may approve the nonaccredited course and shall so inform the person.
-
 ### Subd. 9. Enforcement.
 
-If a person subject to this section fails to complete the minimum education or reporting requirement or to pay the prescribed fees for any licensing period, no license may be renewed or continued in force for that person for any class of insurance beginning November 1 of the year due and that person may not act as an insurance producer until the person has demonstrated to the satisfaction of the commissioner that all requirements of this section have been complied with or that a waiver or extension has been obtained.
+If a person subject to this section fails to complete the minimum education or reporting requirement or to pay the prescribed fees for any licensing period, no license may be renewed or continued in force for that person for any class of insurance beginning the day after the renewal was due and that person may not act as an insurance producer until the person has demonstrated to the satisfaction of the commissioner that all requirements of this section have been complied with or that a waiver or extension has been obtained.
 
 ### History:
 
-2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8
+2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8; 2009 c 63 s 31
+
+NOTE: The amendment to this section by Laws 2009, chapter 63, section 31, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
