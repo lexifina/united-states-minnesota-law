@@ -178,21 +178,21 @@ The benefits for which the association may become liable shall in no event excee
 
 (2) subject to the limitation in clause (5), with respect to any one life, regardless of the number of policies or contracts:
 
-(i) $300,000 in life insurance death benefits, but not more than $100,000 in net cash surrender and net cash withdrawal values for life insurance;
+(i) $500,000 in life insurance death benefits, but not more than $130,000 in net cash surrender and net cash withdrawal values for life insurance;
 
-(ii) $300,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values;
+(ii) $500,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values;
 
-(iii) $100,000 in annuity net cash surrender and net cash withdrawal values;
+(iii) $250,000 in annuity net cash surrender and net cash withdrawal values;
 
-(iv) $300,000 in present value of annuity benefits for structured settlement annuities or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid, on or before the date of impairment or insolvency; or
+(iv) $410,000 in present value of annuity benefits for structured settlement annuities or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid, on or before the date of impairment or insolvency; or
 
-(3) subject to the limitations in clauses (5) and (6), with respect to each individual resident participating in a retirement plan, except a defined benefit plan, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992, covered by an unallocated annuity contract, or the beneficiaries of each such individual if deceased, in the aggregate, $100,000 in net cash surrender and net cash withdrawal values;
+(3) subject to the limitations in clauses (5) and (6), with respect to each individual resident participating in a retirement plan, except a defined benefit plan, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992, covered by an unallocated annuity contract, or the beneficiaries of each such individual if deceased, in the aggregate, $250,000 in net cash surrender and net cash withdrawal values;
 
-(4) where no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $300,000 in present value;
+(4) where no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $500,000 in present value;
 
-(5) in no event shall the association be liable to expend more than $300,000 in the aggregate with respect to any one life under clause (2), items (i), (ii), (iii), (iv), and clause (4), and any one individual under clause (3);
+(5) in no event shall the association be liable to expend more than $500,000 in the aggregate with respect to any one life under clause (2), items (i), (ii), (iii), (iv), and clause (4), and any one individual under clause (3);
 
-(6) in no event shall the association be liable to expend more than $7,500,000 with respect to all unallocated annuities of a retirement plan, except a defined benefit plan, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992. If total claims from a plan exceed $7,500,000, the $7,500,000 shall be prorated among the claimants;
+(6) in no event shall the association be liable to expend more than $10,000,000 with respect to all unallocated annuities of a retirement plan, except a defined benefit plan, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992. If total claims from a plan exceed $10,000,000, the $10,000,000 shall be prorated among the claimants;
 
 (7) for purposes of applying clause (2)(ii) and clause (5), with respect only to health insurance benefits, the term "any one life" applies to each individual covered by a health insurance policy;
 
@@ -204,41 +204,41 @@ The benefits for which the association may become liable shall in no event excee
 
 CONTRACTUAL OBLIGATIONS OF:
 
- |  |  |  | $50,000 |  | 
+ |  | $ 50,000 |  | 
 
- |  |  | Estate |  | Guaranty Association
+ | Estate |  | Guaranty Association | 
 
-0% recovery from estate |  |  | $ 0 |  |  | $ 50,000
+0% recovery from estate | $ 0 |  | $ 50,000 | 
 
-25% recovery from estate |  |  | $ 12,500 |  |  | $ 37,500
+25% recovery from estate | $ 12,500 |  | $ 37,500 | 
 
-50% recovery from estate |  |  | $ 25,000 |  |  | $ 25,000
+50% recovery from estate | $ 25,000 |  | $ 25,000 | 
 
-75% recovery from estate |  |  | $ 37,500 |  |  | $ 12,500
+75% recovery from estate | $ 37,500 |  | $ 12,500 | 
 
- |  |  |  | $100,000 |  | 
+ |  | $ 100,000 |  | 
 
- |  |  | Estate |  | Guaranty Association
+ | Estate |  | Guaranty Association | 
 
-0% recovery from estate |  |  | $ 0 |  |  | $ 100,000
+0% recovery from estate | $ 0 |  | $ 100,000 | 
 
-25% recovery from estate |  |  | $ 25,000 |  |  | $ 75,000
+25% recovery from estate | $ 25,000 |  | $ 75,000 | 
 
-50% recovery from estate |  |  | $ 50,000 |  |  | $ 50,000
+50% recovery from estate | $ 50,000 |  | $ 50,000 | 
 
-75% recovery from estate |  |  | $ 75,000 |  |  | $ 25,000
+75% recovery from estate | $ 75,000 |  | $ 25,000 | 
 
- |  |  |  | $200,000 |  | 
+ |  | $ 200,000 |  | 
 
- |  |  | Estate |  | Guaranty Association
+ | Estate |  | Guaranty Association | 
 
-0% recovery from estate |  |  | $ 0 |  |  | $ 100,000
+0% recovery from estate | $ 0 |  | $ 100,000 | 
 
-25% recovery from estate |  |  | $ 50,000 |  |  | $ 75,000
+25% recovery from estate | $ 50,000 |  | $ 75,000 | 
 
-50% recovery from estate |  |  | $ 100,000 |  |  | $ 50,000
+50% recovery from estate | $ 100,000 |  | $ 50,000 | 
 
-75% recovery from estate |  |  | $ 150,000 |  |  | $ 25,000
+75% recovery from estate | $ 150,000 |  | $ 25,000 | 
 
 For purposes of this subdivision, the commissioner shall determine the discount rate to be used in determining the present value of annuity benefits.
 
@@ -246,9 +246,9 @@ For purposes of this subdivision, the commissioner shall determine the discount 
 
 The liability of the association is strictly limited by the express terms of the covered policies and contracts and by the provisions of sections 61B.18 to 61B.32 and is not affected by the contents of any brochures, illustrations, advertisements, or oral statements by agents, brokers, or others used or made in connection with their sale. This limitation on liability does not prevent an insured from proving liability that is greater than the express terms of the covered policy or contract. The insured must bring an action to claim the greater liability no later than one year after entry of an order of rehabilitation, conservation, or liquidation. The association is not liable for any extra-contractual claims, such as claims relating to bad faith in payment of claims and claims relating to marketing practices, exemplary, or punitive damages. The association is not liable for attorney fees or interest other than as provided for by the terms of the policies or contracts, subject to the other limits of sections 61B.18 to 61B.32 .
 
-### Subd. 6. Adjustment of liability limits.
+### Subd. 6.
 
-The dollar amounts stated in subdivision 4 shall be adjusted for inflation based upon the implicit price deflator for the gross domestic product compiled by the United States Department of Commerce and hereafter referred to as the index. The dollar amounts stated in subdivision 4 are based upon the value of the index for the fourth quarter of 1992, which is the reference base index for purposes of this subdivision. The dollar amounts in subdivision 4 shall change on October 1 of each year after 1993 based upon the percentage difference between the index for the fourth quarter of the preceding year and the reference base index, calculated to the nearest whole percentage point. The commissioner shall announce and publish, on or before April 30 of each year, the changes in the dollar amounts required by this subdivision to take effect on October 1 of that year. The commissioner shall use the most recent revision of the relevant gross domestic product implicit price deflators available as of April 1. If the United States Department of Commerce changes the base year for the gross domestic product implicit price deflator, the commissioner shall make the calculations necessary to convert from the old to the new base year. Changes must be in increments of $10,000. No adjustment may be made until the change in the index results in at least a $10,000 increase.
+[Repealed, 2009 c 37 art 3 s 25 ]
 
 ### Subd. 7. Construction.
 
@@ -258,7 +258,7 @@ The dollar amounts stated in subdivision 4 shall be adjusted for inflation based
 
 ### History:
 
-1993 c 319 s 4 ; 1994 c 426 s 11 ; 1999 c 177 s 36 ; 2001 c 142 s 1 -4
+1993 c 319 s 4 ; 1994 c 426 s 11 ; 1999 c 177 s 36 ; 2001 c 142 s 1 -4; 2009 c 37 art 3 s 15
 
 ## 61B.20 DEFINITIONS.
 
@@ -834,7 +834,7 @@ As a creditor of the impaired or insolvent insurer as established in subdivision
 
 ### Subd. 4. Prohibited sales practice.
 
-No person, including an insurer, agent, or affiliate of an insurer, shall make, publish, disseminate, circulate, or place before the public, or cause directly or indirectly, to be made, published, disseminated, circulated, or placed before the public, in any newspaper, magazine, or other publication, or in the form of a notice, circular, pamphlet, letter, or poster, or over any radio station or television station, or in any other way, an advertisement, announcement, or statement, written or oral, which uses the existence of the Minnesota Life and Health Insurance Guaranty Association for the purpose of sales, solicitation, or inducement to purchase any form of insurance covered by sections 61B.18 to 61B.32 . The notice required by subdivision 8 is not a violation of this subdivision. This subdivision does not apply to the Minnesota Life and Health Insurance Guaranty Association or an entity that does not sell or solicit insurance. A person violating this section is guilty of a misdemeanor.
+No person, including an insurer, agent, or affiliate of an insurer, shall make, publish, disseminate, circulate, or place before the public, or cause directly or indirectly, to be made, published, disseminated, circulated, or placed before the public, in any newspaper, magazine, or other publication, or in the form of a notice, circular, pamphlet, letter, or poster, or over any radio station or television station, or in any other way, an advertisement, announcement, or statement, written or oral, which uses the existence of the Minnesota Life and Health Insurance Guaranty Association for the purpose of sales, solicitation, or inducement to purchase any form of insurance covered by sections 61B.18 to 61B.32 . The notice required by subdivision 8 is not a violation of this subdivision nor is it a violation of this subdivision to explain verbally to an applicant or potential applicant the coverage provided by the Minnesota Life and Health Insurance Guaranty Association at any time during the application process or thereafter. This subdivision does not apply to the Minnesota Life and Health Insurance Guaranty Association or an entity that does not sell or solicit insurance.
 
 ### Subd. 5. Distribution to stockholders.
 
@@ -896,7 +896,7 @@ Minnesota Life and Health Insurance Guaranty Association
 
 address and telephone number)
 
-The maximum amount the guaranty association will pay for all policies issued on one life by the same insurer is limited to $300,000. Subject to this $300,000 limit, the guaranty association will pay up to $300,000 in life insurance death benefits, $100,000 in net cash surrender and net cash withdrawal values for life insurance, $300,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values, $100,000 in annuity net cash surrender and net cash withdrawal values, $300,000 in present value of annuity benefits for annuities which are part of a structured settlement or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid on or before the date of impairment or insolvency, or if no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $300,000 in present value. Unallocated annuity contracts issued to retirement plans, other than defined benefit plans, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992, are covered up to $100,000 in net cash surrender and net cash withdrawal values, for Minnesota residents covered by the plan provided, however, that the association shall not be responsible for more than $7,500,000 in claims from all Minnesota residents covered by the plan. If total claims exceed $7,500,000, the $7,500,000 shall be prorated among all claimants. These are the maximum claim amounts. Coverage by the guaranty association is also subject to other substantial limitations and exclusions and requires continued residency in Minnesota. If your claim exceeds the guaranty association's limits, you may still recover a part or all of that amount from the proceeds of the liquidation of the insolvent insurer, if any exist. Funds to pay claims may not be immediately available. The guaranty association assesses insurers licensed to sell life and health insurance in Minnesota after the insolvency occurs. Claims are paid from this assessment.
+The maximum amount the guaranty association will pay for all policies issued on one life by the same insurer is limited to $500,000. Subject to this $500,000 limit, the guaranty association will pay up to $500,000 in life insurance death benefits, $130,000 in net cash surrender and net cash withdrawal values for life insurance, $500,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values, $250,000 in annuity net cash surrender and net cash withdrawal values, $410,000 in present value of annuity benefits for annuities which are part of a structured settlement or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid on or before the date of impairment or insolvency, or if no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $500,000 in present value. Unallocated annuity contracts issued to retirement plans, other than defined benefit plans, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992, are covered up to $250,000 in net cash surrender and net cash withdrawal values, for Minnesota residents covered by the plan provided, however, that the association shall not be responsible for more than $10,000,000 in claims from all Minnesota residents covered by the plan. If total claims exceed $10,000,000, the $10,000,000 shall be prorated among all claimants. These are the maximum claim amounts. Coverage by the guaranty association is also subject to other substantial limitations and exclusions and requires continued residency in Minnesota. If your claim exceeds the guaranty association's limits, you may still recover a part or all of that amount from the proceeds of the liquidation of the insolvent insurer, if any exist. Funds to pay claims may not be immediately available. The guaranty association assesses insurers licensed to sell life and health insurance in Minnesota after the insolvency occurs. Claims are paid from this assessment.
 
 THE COVERAGE PROVIDED BY THE GUARANTY ASSOCIATION IS NOT A SUBSTITUTE FOR USING CARE IN SELECTING INSURANCE COMPANIES THAT ARE WELL MANAGED AND FINANCIALLY STABLE. IN SELECTING AN INSURANCE COMPANY OR POLICY, YOU SHOULD NOT RELY ON COVERAGE BY THE GUARANTY ASSOCIATION.
 
@@ -914,7 +914,7 @@ The distribution, delivery, contents, or interpretation of the notices described
 
 ### History:
 
-1993 c 319 s 13 ; 1995 c 258 s 19 ,20; 1996 c 446 art 1 s 21 ; 1999 c 227 s 22 ; 2001 c 142 s 32 -34
+1993 c 319 s 13 ; 1995 c 258 s 19 ,20; 1996 c 446 art 1 s 21 ; 1999 c 227 s 22 ; 2001 c 142 s 32 -34; 2009 c 37 art 3 s 16 ,17
 
 ## 61B.29 EXAMINATION; ANNUAL REPORT.
 
