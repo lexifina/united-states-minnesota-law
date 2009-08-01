@@ -142,7 +142,7 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 
 HEALTH INFORMATION TECHNOLOGY AND INFRASTRUCTURE ADVISORY COMMITTEE
 
-62J.495 | HEALTH INFORMATION TECHNOLOGY AND INFRASTRUCTURE.
+62J.495 | ELECTRONIC HEALTH RECORD TECHNOLOGY.
 
 ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -185,6 +185,8 @@ HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
 62J.61 | RULEMAKING; IMPLEMENTATION.
 
 62J.62 | ELECTRONIC BILLING ASSISTANCE.
+
+62J.63 | CENTER FOR HEALTH CARE PURCHASING IMPROVEMENT.
 
 62J.65 | [Repealed, 1995 c 234 art 8 s 57 ]
 
@@ -240,7 +242,7 @@ PATIENT PROTECTION ACT
 
 62J.823 | HOSPITAL PRICING TRANSPARENCY.
 
-62J.83 | [Repealed, 2008 c 344 s 56 ]
+62J.83 | REDUCED PAYMENT AMOUNTS PERMITTED.
 
 ## 62J.01 FINDINGS.
 
@@ -874,7 +876,7 @@ For purposes of this section, the following terms have the meanings given unless
 
 ### Subd. 2. Evaluation process and content.
 
-(a) The commissioner, in consultation with the commissioners of health and finance, must evaluate mandated health benefit proposals as provided under subdivision 3.
+(a) The commissioner, in consultation with the commissioners of health and management and budget, must evaluate mandated health benefit proposals as provided under subdivision 3.
 
 (b) The purpose of the evaluation is to provide the legislature with a complete and timely analysis of all ramifications of any mandated health benefit proposal. The evaluation must include, in addition to other relevant information, the following:
 
@@ -920,7 +922,7 @@ The commissioner must submit a written report on the evaluation to the legislatu
 
 ### History:
 
-1Sp2003 c 14 art 7 s 13 ; 2008 c 204 s 42
+1Sp2003 c 14 art 7 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 62J.29 [Repealed, 1993 c 345 art 6 s 26 ]
 
@@ -980,7 +982,7 @@ The information clearinghouse shall provide information on all health plan compa
 
 (3) serve as an advocate for consumers in disputes with health plan companies.
 
-(c) Nothing in this subdivision shall interfere with the ombudsman program established under section 256B.031, subdivision 6 , or other existing ombudsman programs.
+(c) Nothing in this subdivision shall interfere with the ombudsman program established under section 256B.69, subdivision 20 , or other existing ombudsman programs.
 
 ### Subd. 4. Coordination.
 
@@ -988,7 +990,7 @@ To the extent possible, the commissioner shall coordinate the activities of the 
 
 ### History:
 
-1995 c 234 art 5 s 5 ; 1997 c 225 art 2 s 62 ; 1999 c 245 art 2 s 7
+1995 c 234 art 5 s 5 ; 1997 c 225 art 2 s 62 ; 1999 c 245 art 2 s 7 ; 2009 c 173 art 3 s 1
 
 62J.30 [Repealed, 1995 c 234 art 5 s 24 ]
 
@@ -1382,41 +1384,119 @@ All financial data collected by the Emergency Medical Services Regulatory Board 
 
 ## HEALTH INFORMATION TECHNOLOGY AND INFRASTRUCTURE ADVISORY COMMITTEE
 
-## 62J.495 HEALTH INFORMATION TECHNOLOGY AND INFRASTRUCTURE.
+## 62J.495 ELECTRONIC HEALTH RECORD TECHNOLOGY.
 
 ### Subdivision 1. Implementation.
 
-By January 1, 2015, all hospitals and health care providers must have in place an interoperable electronic health records system within their hospital system or clinical practice setting. The commissioner of health, in consultation with the Health Information Technology and Infrastructure Advisory Committee, shall develop a statewide plan to meet this goal, including uniform standards to be used for the interoperable system for sharing and synchronizing patient data across systems. The standards must be compatible with federal efforts. The uniform standards must be developed by January 1, 2009, with a status report on the development of these standards submitted to the legislature by January 15, 2008.
+By January 1, 2015, all hospitals and health care providers must have in place an interoperable electronic health records system within their hospital system or clinical practice setting. The commissioner of health, in consultation with the e-Health Advisory Committee, shall develop a statewide plan to meet this goal, including uniform standards to be used for the interoperable system for sharing and synchronizing patient data across systems. The standards must be compatible with federal efforts. The uniform standards must be developed by January 1, 2009, and updated on an ongoing basis. The commissioner shall include an update on standards development as part of an annual report to the legislature.
 
-### Subd. 2. Health Information Technology and Infrastructure Advisory Committee.
+### Subd. 1a. Definitions.
 
-(a) The commissioner shall establish a Health Information Technology and Infrastructure Advisory Committee governed by section 15.059 to advise the commissioner on the following matters:
+(a) "Certified electronic health record technology" means an electronic health record that is certified pursuant to section 3001(c)(5) of the HITECH Act to meet the standards and implementation specifications adopted under section 3004 as applicable.
 
-(1) assessment of the use of health information technology by the state, licensed health care providers and facilities, and local public health agencies;
+(b) "Commissioner" means the commissioner of health.
 
-(2) recommendations for implementing a statewide interoperable health information infrastructure, to include estimates of necessary resources, and for determining standards for administrative data exchange, clinical support programs, patient privacy requirements, and maintenance of the security and confidentiality of individual patient data;
+(c) "Pharmaceutical electronic data intermediary" means any entity that provides the infrastructure to connect computer systems or other electronic devices utilized by prescribing practitioners with those used by pharmacies, health plans, third-party administrators, and pharmacy benefit managers in order to facilitate the secure transmission of electronic prescriptions, refill authorization requests, communications, and other prescription-related information between such entities.
+
+(d) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act in division A, title XIII and division B, title IV of the American Recovery and Reinvestment Act of 2009, including federal regulations adopted under that act.
+
+(e) "Interoperable electronic health record" means an electronic health record that securely exchanges health information with another electronic health record system that meets national requirements for certification under the HITECH Act.
+
+(f) "Qualified electronic health record" means an electronic record of health-related information on an individual that includes patient demographic and clinical health information and has the capacity to:
+
+(1) provide clinical decision support;
+
+(2) support physician order entry;
+
+(3) capture and query information relevant to health care quality; and
+
+(4) exchange electronic health information with, and integrate such information from, other sources.
+
+### Subd. 2. E-Health Advisory Committee.
+
+(a) The commissioner shall establish an e-Health Advisory Committee governed by section 15.059 to advise the commissioner on the following matters:
+
+(1) assessment of the adoption and effective use of health information technology by the state, licensed health care providers and facilities, and local public health agencies;
+
+(2) recommendations for implementing a statewide interoperable health information infrastructure, to include estimates of necessary resources, and for determining standards for clinical data exchange, clinical support programs, patient privacy requirements, and maintenance of the security and confidentiality of individual patient data;
 
 (3) recommendations for encouraging use of innovative health care applications using information technology and systems to improve patient care and reduce the cost of care, including applications relating to disease management and personal health management that enable remote monitoring of patients' conditions, especially those with chronic conditions; and
 
 (4) other related issues as requested by the commissioner.
 
-(b) The members of the Health Information Technology and Infrastructure Advisory Committee shall include the commissioners, or commissioners' designees, of health, human services, administration, and commerce and additional members to be appointed by the commissioner to include persons representing Minnesota's local public health agencies, licensed hospitals and other licensed facilities and providers, private purchasers, the medical and nursing professions, health insurers and health plans, the state quality improvement organization, academic and research institutions, consumer advisory organizations with an interest and expertise in health information technology, and other stakeholders as identified by the Health Information Technology and Infrastructure Advisory Committee.
+(b) The members of the e-Health Advisory Committee shall include the commissioners, or commissioners' designees, of health, human services, administration, and commerce and additional members to be appointed by the commissioner to include persons representing Minnesota's local public health agencies, licensed hospitals and other licensed facilities and providers, private purchasers, the medical and nursing professions, health insurers and health plans, the state quality improvement organization, academic and research institutions, consumer advisory organizations with an interest and expertise in health information technology, and other stakeholders as identified by the commissioner to fulfill the requirements of section 3013, paragraph (g), of the HITECH Act.
 
-(c) The commissioner shall prepare and issue an annual report not later than January 30 of each year outlining progress to date in implementing a statewide health information infrastructure and recommending future projects.
+(c) The commissioner shall prepare and issue an annual report not later than January 30 of each year outlining progress to date in implementing a statewide health information infrastructure and recommending action on policy and necessary resources to continue the promotion of adoption and effective use of health information technology.
 
 (d) Notwithstanding section 15.059 , this subdivision expires June 30, 2015.
 
 ### Subd. 3. Interoperable electronic health record requirements.
 
-(a) To meet the requirements of subdivision 1, hospitals and health care providers must meet the following criteria when implementing an interoperable electronic health records system within their hospital system or clinical practice setting.
+To meet the requirements of subdivision 1, hospitals and health care providers must meet the following criteria when implementing an interoperable electronic health records system within their hospital system or clinical practice setting.
 
-(b) The electronic health record must be certified by the Certification Commission for Healthcare Information Technology, or its successor. This criterion only applies to hospitals and health care providers whose practice setting is a practice setting covered by the Certification Commission for Healthcare Information Technology certifications. This criterion shall be considered met if a hospital or health care provider is using an electronic health records system that has been certified within the last three years, even if a more current version of the system has been certified within the three-year period.
+(a) The electronic health record must be a qualified electronic health record.
 
-(c) A health care provider who is a prescriber or dispenser of controlled substances must have an electronic health record system that meets the requirements of section 62J.497 .
+(b) The electronic health record must be certified by the Office of the National Coordinator pursuant to the HITECH Act. This criterion only applies to hospitals and health care providers only if a certified electronic health record product for the provider's particular practice setting is available. This criterion shall be considered met if a hospital or health care provider is using an electronic health records system that has been certified within the last three years, even if a more current version of the system has been certified within the three-year period.
+
+(c) The electronic health record must meet the standards established according to section 3004 of the HITECH Act as applicable.
+
+(d) The electronic health record must have the ability to generate information on clinical quality measures and other measures reported under sections 4101, 4102, and 4201 of the HITECH Act.
+
+(e) A health care provider who is a prescriber or dispenser of legend drugs must have an electronic health record system that meets the requirements of section 62J.497 .
+
+### Subd. 4. Coordination with national HIT activities.
+
+(a) The commissioner, in consultation with the e-Health Advisory Committee, shall update the statewide implementation plan required under subdivision 2 and released June 2008, to be consistent with the updated Federal HIT Strategic Plan released by the Office of the National Coordinator in accordance with section 3001 of the HITECH Act. The statewide plan shall meet the requirements for a plan required under section 3013 of the HITECH Act.
+
+(b) The commissioner, in consultation with the e-Health Advisory Committee, shall work to ensure coordination between state, regional, and national efforts to support and accelerate efforts to effectively use health information technology to improve the quality and coordination of health care and the continuity of patient care among health care providers, to reduce medical errors, to improve population health, to reduce health disparities, and to reduce chronic disease. The commissioner's coordination efforts shall include but not be limited to:
+
+(1) assisting in the development and support of health information technology regional extension centers established under section 3012(c) of the HITECH Act to provide technical assistance and disseminate best practices; and
+
+(2) providing supplemental information to the best practices gathered by regional centers to ensure that the information is relayed in a meaningful way to the Minnesota health care community.
+
+(c) The commissioner, in consultation with the e-Health Advisory Committee, shall monitor national activity related to health information technology and shall coordinate statewide input on policy development. The commissioner shall coordinate statewide responses to proposed federal health information technology regulations in order to ensure that the needs of the Minnesota health care community are adequately and efficiently addressed in the proposed regulations. The commissioner's responses may include, but are not limited to:
+
+(1) reviewing and evaluating any standard, implementation specification, or certification criteria proposed by the national HIT standards committee;
+
+(2) reviewing and evaluating policy proposed by the national HIT policy committee relating to the implementation of a nationwide health information technology infrastructure;
+
+(3) monitoring and responding to activity related to the development of quality measures and other measures as required by section 4101 of the HITECH Act. Any response related to quality measures shall consider and address the quality efforts required under chapter 62U; and
+
+(4) monitoring and responding to national activity related to privacy, security, and data stewardship of electronic health information and individually identifiable health information.
+
+(d) To the extent that the state is either required or allowed to apply, or designate an entity to apply for or carry out activities and programs under section 3013 of the HITECH Act, the commissioner of health, in consultation with the e-Health Advisory Committee and the commissioner of human services, shall be the lead applicant or sole designating authority. The commissioner shall make such designations consistent with the goals and objectives of sections 62J.495 to 62J.497 and 62J.50 to 62J.61 .
+
+(e) The commissioner of human services shall apply for funding necessary to administer the incentive payments to providers authorized under title IV of the American Recovery and Reinvestment Act.
+
+(f) The commissioner shall include in the report to the legislature information on the activities of this subdivision and provide recommendations on any relevant policy changes that should be considered in Minnesota.
+
+### Subd. 5. Collection of data for assessment and eligibility determination.
+
+(a) The commissioner of health, in consultation with the commissioner of human services, may require providers, dispensers, group purchasers, and pharmaceutical electronic data intermediaries to submit data in a form and manner specified by the commissioner to assess the status of adoption, effective use, and interoperability of electronic health records for the purpose of:
+
+(1) demonstrating Minnesota's progress on goals established by the Office of the National Coordinator to accelerate the adoption and effective use of health information technology established under the HITECH Act;
+
+(2) assisting the Center for Medicare and Medicaid Services and the Department of Human Services in determining eligibility of health care professionals and hospitals to receive federal incentives for the adoption and effective use of health information technology under the HITECH Act or other federal incentive programs;
+
+(3) assisting the Office of the National Coordinator in completing required assessments of the impact of the implementation and effective use of health information technology in achieving goals identified in the national strategic plan, and completing studies required by the HITECH Act;
+
+(4) providing the data necessary to assist the Office of the National Coordinator in conducting evaluations of regional extension centers as required by the HITECH Act; and
+
+(5) other purposes as necessary to support the implementation of the HITECH Act.
+
+(b) The commissioner shall coordinate with the commissioner of human services and other state agencies in the collection of data required under this section to:
+
+(1) avoid duplicative reporting requirements;
+
+(2) maximize efficiencies in the development of reports on state activities as required by HITECH; and
+
+(3) determine health professional and hospital eligibility for incentives available under the HITECH Act.
+
+(c) The commissioner must not collect data or publish analyses that identify, or could potentially identify, individual patients. The commissioner must not collect individual patient data in identified or de-identified form.
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -1424,23 +1504,63 @@ By January 1, 2015, all hospitals and health care providers must have in place a
 
 ### Subdivision 1. Account establishment.
 
-An account is established to provide loans to eligible borrowers to assist in financing the installation or support of an interoperable health record system. The system must provide for the interoperable exchange of health care information between the applicant and, at a minimum, a hospital system, pharmacy, and a health care clinic or other physician group.
+(a) An account is established to:
+
+(1) finance the purchase of certified electronic health records or qualified electronic health records as defined in section 62J.495, subdivision 1a ;
+
+(2) enhance the utilization of electronic health record technology, which may include costs associated with upgrading the technology to meet the criteria necessary to be a certified electronic health record or a qualified electronic health record;
+
+(3) train personnel in the use of electronic health record technology; and
+
+(4) improve the secure electronic exchange of health information.
+
+(b) Amounts deposited in the account, including any grant funds obtained through federal or other sources, loan repayments, and interest earned on the amounts shall be used only for awarding loans or loan guarantees, as a source of reserve and security for leveraged loans, or for the administration of the account.
+
+(c) The commissioner may accept contributions to the account from private sector entities subject to the following provisions:
+
+(1) the contributing entity may not specify the recipient or recipients of any loan issued under this subdivision;
+
+(2) the commissioner shall make public the identity of any private contributor to the loan fund, as well as the amount of the contribution provided;
+
+(3) the commissioner may issue letters of commendation or make other awards that have no financial value to any such entity; and
+
+(4) a contributing entity may not specify that the recipient or recipients of any loan use specific products or services, nor may the contributing entity imply that a contribution is an endorsement of any specific product or service.
+
+(d) The commissioner may use the loan funds to reimburse private sector entities for any contribution made to the loan fund. Reimbursement to private entities may not exceed the principle amount contributed to the loan fund.
+
+(e) The commissioner may use funds deposited in the account to guarantee, or purchase insurance for, a local obligation if the guarantee or purchase would improve credit market access or reduce the interest rate applicable to the obligation involved.
+
+(f) The commissioner may use funds deposited in the account as a source of revenue or security for the payment of principal and interest on revenue or general obligation bonds issued by the state if the proceeds of the sale of the bonds will be deposited into the loan fund.
 
 ### Subd. 2. Eligibility.
 
 (a) "Eligible borrower" means one of the following:
 
-(1) community clinics, as defined under section 145.9268 ;
+(1) federally qualified health centers;
 
-(2) hospitals eligible for rural hospital capital improvement grants, as defined in section 144.148 ;
+(2) community clinics, as defined under section 145.9268 ;
 
-(3) physician clinics located in a community with a population of less than 50,000 according to United States Census Bureau statistics and outside the seven-county metropolitan area;
+(3) nonprofit or local unit of government hospitals licensed under sections 144.50 to 144.56 ;
 
-(4) nursing facilities licensed under sections 144A.01 to 144A.27 ; and
+(4) individual or small group physician practices that are focused primarily on primary care;
 
-(5) other providers of health or health care services approved by the commissioner for which interoperable electronic health record capability would improve quality of care, patient safety, or community health.
+(5) nursing facilities licensed under sections 144A.01 to 144A.27 ;
 
-(b) To be eligible for a loan under this section, the applicant must submit a loan application to the commissioner of health on forms prescribed by the commissioner. The application must include, at a minimum:
+(6) local public health departments as defined in chapter 145A; and
+
+(7) other providers of health or health care services approved by the commissioner for which interoperable electronic health record capability would improve quality of care, patient safety, or community health.
+
+(b) The commissioner shall administer the loan fund to prioritize support and assistance to:
+
+(1) critical access hospitals;
+
+(2) federally qualified health centers;
+
+(3) entities that serve uninsured, underinsured, and medically underserved individuals, regardless of whether such area is urban or rural; and
+
+(4) individual or small group practices that are primarily focused on primary care.
+
+(c) An eligible applicant must submit a loan application to the commissioner of health on forms prescribed by the commissioner. The application must include, at a minimum:
 
 (1) the amount of the loan requested and a description of the purpose or project for which the loan proceeds will be used;
 
@@ -1450,17 +1570,33 @@ An account is established to provide loans to eligible borrowers to assist in fi
 
 (4) evidence of financial stability and a demonstrated ability to repay the loan; and
 
-(5) a description of how the system to be financed interconnects or plans in the future to interconnect with other health care entities and provider groups located in the same geographical area.
+(5) a description of how the system to be financed interoperates or plans in the future to interoperate with other health care entities and provider groups located in the same geographical area;
+
+(6) a plan on how the certified electronic health record technology will be maintained and supported over time; and
+
+(7) any other requirements for applications included or developed pursuant to section 3014 of the HITECH Act.
 
 ### Subd. 3. Loans.
 
-(a) The commissioner of health may make a no interest loan to a provider or provider group who is eligible under subdivision 2 on a first-come, first-served basis provided that the applicant is able to comply with this section. The total accumulative loan principal must not exceed $1,500,000 per loan. The commissioner of health has discretion over the size and number of loans made.
+(a) The commissioner of health may make a no-interest loan or low-interest loan to a provider or provider group who is eligible under subdivision 2 consistent with the priorities established in subdivision 2. The total accumulative loan principal must not exceed $3,000,000 per loan. The interest rate for each loan, if imposed, shall not exceed the current market interest rate. The commissioner of health has discretion over the size, interest rate, and number of loans made. Nothing in this section shall require the commissioner to make a loan to an eligible borrower under subdivision 2.
 
-(b) The commissioner of health may prescribe forms and establish an application process and, notwithstanding section 16A.1283 , may impose a reasonable nonrefundable application fee to cover the cost of administering the loan program. Any application fees imposed and collected under the electronic health records system revolving account and loan program in this section are appropriated to the commissioner of health for the duration of the loan program.
+(b) The commissioner of health may prescribe forms and establish an application process and, notwithstanding section 16A.1283 , may impose a reasonable nonrefundable application fee to cover the cost of administering the loan program. Any application fees imposed and collected under the electronic health records system revolving account and loan program in this section are appropriated to the commissioner of health for the duration of the loan program. The commissioner may apply for and use all federal funds available through the HITECH Act to administer the loan program.
 
-(c) The borrower must begin repaying the principal no later than two years from the date of the loan. Loans must be amortized no later than six years from the date of the loan.
+(c) For loans approved prior to July 1, 2009, the borrower must begin repaying the principal no later than two years from the date of the loan. Loans must be amortized no later than six years from the date of the loan.
 
-(d) Repayments must be credited to the account.
+(d) For loans granted on January 1, 2010, or thereafter, the borrower must begin repaying the principal no later than one year from the date of the loan. Loans must be amortized no later than six years after the date of the loan.
+
+(e) All repayments and interest paid on each loan must be credited to the account.
+
+(f) The loan agreement shall include the assurance that the borrower meets the requirements included or developed pursuant to section 3014 of the HITECH Act. The requirements shall include, but are not limited to:
+
+(1) submitting reports on quality measures in compliance with regulations adopted by the federal government;
+
+(2) demonstrating that any certified electronic health record technology purchased, improved, or otherwise financially supported by this loan program is used to exchange health information in a manner that, in accordance with law and standards applicable to the exchange of information, improves the quality of health care;
+
+(3) including a plan on how the borrower intends to maintain and support the certified electronic health record technology over time and the resources expected to be used to maintain and support the technology purchased with the loan; and
+
+(4) complying with other requirements the secretary may require to use loans funds under the HITECH Act.
 
 ### Subd. 4. Data classification.
 
@@ -1468,7 +1604,7 @@ Data collected by the commissioner of health on the application to determine eli
 
 ### History:
 
-2007 c 147 art 15 s 3
+2007 c 147 art 15 s 3 ; 2009 c 79 art 4 s 2 ; 2009 c 102 s 2
 
 ## ELECTRONIC PRESCRIPTION DRUG PROGRAM
 
@@ -1478,45 +1614,45 @@ Data collected by the commissioner of health on the application to determine eli
 
 For the purposes of this section, the following terms have the meanings given.
 
-(a) "Dispense" or "dispensing" has the meaning given in section 151.01, subdivision 30. Dispensing does not include the direct administering of a controlled substance to a patient by a licensed health care professional.
+(a) "Backward compatible" means that the newer version of a data transmission standard would retain, at a minimum, the full functionality of the versions previously adopted, and would permit the successful completion of the applicable transactions with entities that continue to use the older versions.
 
-(b) "Dispenser" means a person authorized by law to dispense a controlled substance, pursuant to a valid prescription.
+(b) "Dispense" or "dispensing" has the meaning given in section 151.01, subdivision 30. Dispensing does not include the direct administering of a controlled substance to a patient by a licensed health care professional.
 
-(c) "Electronic media" has the meaning given under Code of Federal Regulations, title 45, part 160.103 .
+(c) "Dispenser" means a person authorized by law to dispense a controlled substance, pursuant to a valid prescription.
 
-(d) "E-prescribing" means the transmission using electronic media of prescription or prescription-related information between a prescriber, dispenser, pharmacy benefit manager, or group purchaser, either directly or through an intermediary, including an e-prescribing network. E-prescribing includes, but is not limited to, two-way transmissions between the point of care and the dispenser.
+(d) "Electronic media" has the meaning given under Code of Federal Regulations, title 45, part 160.103 .
 
-(e) "Electronic prescription drug program" means a program that provides for e-prescribing.
+(e) "E-prescribing" means the transmission using electronic media of prescription or prescription-related information between a prescriber, dispenser, pharmacy benefit manager, or group purchaser, either directly or through an intermediary, including an e-prescribing network. E-prescribing includes, but is not limited to, two-way transmissions between the point of care and the dispenser and two-way transmissions related to eligibility, formulary, and medication history information.
 
-(f) "Group purchaser" has the meaning given in section 62J.03, subdivision 6 .
+(f) "Electronic prescription drug program" means a program that provides for e-prescribing.
 
-(g) "HL7 messages" means a standard approved by the standards development organization known as Health Level Seven.
+(g) "Group purchaser" has the meaning given in section 62J.03, subdivision 6 .
 
-(h) "National Provider Identifier" or "NPI" means the identifier described under Code of Federal Regulations, title 45, part 162.406 .
+(h) "HL7 messages" means a standard approved by the standards development organization known as Health Level Seven.
 
-(i) "NCPDP" means the National Council for Prescription Drug Programs, Inc.
+(i) "National Provider Identifier" or "NPI" means the identifier described under Code of Federal Regulations, title 45, part 162.406 .
 
-(j) "NCPDP Formulary and Benefits Standard" means the National Council for Prescription Drug Programs Formulary and Benefits Standard, Implementation Guide, Version 1, Release 0, October 2005.
+(j) "NCPDP" means the National Council for Prescription Drug Programs, Inc.
 
-(k) "NCPDP SCRIPT Standard" means the National Council for Prescription Drug Programs Prescriber/Pharmacist Interface SCRIPT Standard, Implementation Guide Version 8, Release 1 (Version 8.1), October 2005.
+(k) "NCPDP Formulary and Benefits Standard" means the National Council for Prescription Drug Programs Formulary and Benefits Standard, Implementation Guide, Version 1, Release 0, October 2005.
 
-(l) "Pharmacy" has the meaning given in section 151.01, subdivision 2 .
+(l) "NCPDP SCRIPT Standard" means the National Council for Prescription Drug Programs Prescriber/Pharmacist Interface SCRIPT Standard, Implementation Guide Version 8, Release 1 (Version 8.1), October 2005, or the most recent standard adopted by the Centers for Medicare and Medicaid Services for e-prescribing under Medicare Part D as required by section 1860D-4(e)(4)(D) of the Social Security Act, and regulations adopted under it. The standards shall be implemented according to the Centers for Medicare and Medicaid Services schedule for compliance. Subsequently released versions of the NCPDP SCRIPT Standard may be used, provided that the new version of the standard is backward compatible to the current version adopted by the Centers for Medicare and Medicaid Services.
 
-(m) "Prescriber" means a licensed health care professional who is authorized to prescribe a controlled substance under section 152.12, subdivision 1 .
+(m) "Pharmacy" has the meaning given in section 151.01, subdivision 2 .
 
-(n) "Prescription-related information" means information regarding eligibility for drug benefits, medication history, or related health or drug information.
+(n) "Prescriber" means a licensed health care practitioner, other than a veterinarian, as defined in section 151.01, subdivision 23 .
 
-(o) "Provider" or "health care provider" has the meaning given in section 62J.03 , subdivision 8.
+(o) "Prescription-related information" means information regarding eligibility for drug benefits, medication history, or related health or drug information.
+
+(p) "Provider" or "health care provider" has the meaning given in section 62J.03 , subdivision 8.
 
 ### Subd. 2. Requirements for electronic prescribing.
 
-(a) Effective January 1, 2011, all providers, group purchasers, prescribers, and dispensers must establish and maintain an electronic prescription drug program that complies with the applicable standards in this section for transmitting, directly or through an intermediary, prescriptions and prescription-related information using electronic media.
+(a) Effective January 1, 2011, all providers, group purchasers, prescribers, and dispensers must establish, maintain, and use an electronic prescription drug program. This program must comply with the applicable standards in this section for transmitting, directly or through an intermediary, prescriptions and prescription-related information using electronic media.
 
-(b) Nothing in this section requires providers, group purchasers, prescribers, or dispensers to conduct the transactions described in this section. If transactions described in this section are conducted, they must be done electronically using the standards described in this section. Nothing in this section requires providers, group purchasers, prescribers, or dispensers to electronically conduct transactions that are expressly prohibited by other sections or federal law.
+(b) If transactions described in this section are conducted, they must be done electronically using the standards described in this section. Nothing in this section requires providers, group purchasers, prescribers, or dispensers to electronically conduct transactions that are expressly prohibited by other sections or federal law.
 
 (c) Providers, group purchasers, prescribers, and dispensers must use either HL7 messages or the NCPDP SCRIPT Standard to transmit prescriptions or prescription-related information internally when the sender and the recipient are part of the same legal entity. If an entity sends prescriptions outside the entity, it must use the NCPDP SCRIPT Standard or other applicable standards required by this section. Any pharmacy within an entity must be able to receive electronic prescription transmittals from outside the entity using the adopted NCPDP SCRIPT Standard. This exemption does not supersede any Health Insurance Portability and Accountability Act (HIPAA) requirement that may require the use of a HIPAA transaction standard within an organization.
-
-(d) Entities transmitting prescriptions or prescription-related information where the prescriber is required by law to issue a prescription for a patient to a nonprescribing provider that in turn forwards the prescription to a dispenser are exempt from the requirement to use the NCPDP SCRIPT Standard when transmitting prescriptions or prescription-related information.
 
 ### Subd. 3. Standards for electronic prescribing.
 
@@ -1554,9 +1690,21 @@ For the purposes of this section, the following terms have the meanings given.
 
 (e) Providers, group purchasers, prescribers, and dispensers must communicate eligibility information and conduct health care eligibility benefit inquiry and response transactions according to the requirements of section 62J.536 .
 
+### Subd. 4. Development and use of uniform formulary exception form.
+
+(a) The commissioner of health, in consultation with the Minnesota Administrative Uniformity Committee, shall develop by July 1, 2009, a uniform formulary exception form that allows health care providers to request exceptions from group purchaser formularies using a uniform form. Upon development of the form, all health care providers must submit requests for formulary exceptions using the uniform form, and all group purchasers must accept this form from health care providers.
+
+(b) No later than January 1, 2011, the uniform formulary exception form must be accessible and submitted by health care providers, and accepted and processed by group purchasers, through secure electronic transmissions. Facsimile shall not be considered secure electronic transmissions.
+
+### Subd. 5. Electronic drug prior authorization standardization and transmission.
+
+(a) The commissioner of health, in consultation with the Minnesota e-Health Advisory Committee and the Minnesota Administrative Uniformity Committee, shall, by February 15, 2010, identify an outline on how best to standardize drug prior authorization request transactions between providers and group purchasers with the goal of maximizing administrative simplification and efficiency in preparation for electronic transmissions.
+
+(b) No later than January 1, 2011, drug prior authorization requests must be accessible and submitted by health care providers, and accepted by group purchasers, electronically through secure electronic transmissions. Facsimile shall not be considered electronic transmission.
+
 ### History:
 
-2008 c 358 art 4 s 3
+2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1
 
 ## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
 
@@ -2226,6 +2374,50 @@ The commissioner of human services shall, out of existing resources, encourage a
 
 2006 c 267 art 1 s 1
 
+## 62J.63 CENTER FOR HEALTH CARE PURCHASING IMPROVEMENT.
+
+### Subdivision 1. Establishment; administration.
+
+The commissioner of health shall establish and administer the Center for Health Care Purchasing Improvement as an administrative unit within the Department of Health. The Center for Health Care Purchasing Improvement shall support the state in its efforts to be a more prudent and efficient purchaser of quality health care services. The center shall aid the state in developing and using more common strategies and approaches for health care performance measurement and health care purchasing. The common strategies and approaches shall promote greater transparency of health care costs and quality, and greater accountability for health care results and improvement. The center shall also identify barriers to more efficient, effective, quality health care and options for overcoming the barriers.
+
+### Subd. 2. Staffing; duties; scope.
+
+(a) The commissioner of health may appoint a director, and up to three additional senior-level staff or codirectors, and other staff as needed who are under the direction of the commissioner. The staff of the center are in the unclassified service.
+
+(b) With the authorization of the commissioner of health, and in consultation or interagency agreement with the appropriate commissioners of state agencies, the director, or codirectors, may:
+
+(1) initiate projects to develop plan designs for state health care purchasing;
+
+(2) require reports or surveys to evaluate the performance of current health care purchasing strategies;
+
+(3) calculate fiscal impacts, including net savings and return on investment, of health care purchasing strategies and initiatives;
+
+(4) conduct policy audits of state programs to measure conformity to state statute or other purchasing initiatives or objectives;
+
+(5) support the Administrative Uniformity Committee under section 62J.50 and other relevant groups or activities to advance agreement on health care administrative process streamlining;
+
+(6) consult with the Health Economics Unit of the Department of Health regarding reports and assessments of the health care marketplace;
+
+(7) consult with the Department of Commerce regarding health care regulatory issues and legislative initiatives;
+
+(8) work with appropriate Department of Human Services staff and the Centers for Medicare and Medicaid Services to address federal requirements and conformity issues for health care purchasing;
+
+(9) assist the Minnesota Comprehensive Health Association in health care purchasing strategies;
+
+(10) convene medical directors of agencies engaged in health care purchasing for advice, collaboration, and exploring possible synergies;
+
+(11) contact and participate with other relevant health care task forces, study activities, and similar efforts with regard to health care performance measurement and performance-based purchasing; and
+
+(12) assist in seeking external funding through appropriate grants or other funding opportunities and may administer grants and externally funded projects.
+
+### Subd. 3. Report.
+
+The commissioner of health must report annually to the legislature and the governor on the operations, activities, and impacts of the center. The report must be posted on the Department of Health Web site and must be available to the public. The report must include a description of the state's efforts to develop and use more common strategies for health care performance measurement and health care purchasing. The report must also include an assessment of the impacts of these efforts, especially in promoting greater transparency of health care costs and quality, and greater accountability for health care results and improvement.
+
+### History:
+
+2006 c 282 art 14 s 10 ; 2007 c 148 art 2 s 83 ; 2009 c 157 art 1 s 17
+
 62J.65 [Repealed, 1995 c 234 art 8 s 57 ]
 
 62J.66 [Repealed, 1Sp2003 c 14 art 2 s 57 ]
@@ -2364,11 +2556,17 @@ The commissioner is authorized to distribute, in accordance with subdivision 4, 
 
 ### Subd. 7. Transfers from the commissioner of human services.
 
-(a) The amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clause (1), shall be distributed by the commissioner annually to clinical medical education programs that meet the qualifications of subdivision 3 based on the formula in subdivision 4, paragraph (a).
+Of the amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clauses (1) to (4), $21,714,000 shall be distributed as follows:
 
-(b) Fifty percent of the amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clause (2), shall be distributed by the commissioner to the University of Minnesota Board of Regents for the purposes described in sections 137.38 to 137.40 . Of the remaining amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clause (2), 24 percent of the amount shall be distributed by the commissioner to the Hennepin County Medical Center for clinical medical education. The remaining 26 percent of the amount transferred shall be distributed by the commissioner in accordance with subdivision 7a. If the federal approval is not obtained for the matching funds under section 256B.69, subdivision 5c , paragraph (a), clause (2), 100 percent of the amount transferred under this paragraph shall be distributed by the commissioner to the University of Minnesota Board of Regents for the purposes described in sections 137.38 to 137.40 .
+(1) $2,157,000 shall be distributed by the commissioner to the University of Minnesota Board of Regents for the purposes described in sections 137.38 to 137.40 ;
 
-(c) The amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clauses (3) and (4), shall be distributed by the commissioner upon receipt to the University of Minnesota Board of Regents for the purposes of clinical graduate medical education.
+(2) $1,035,360 shall be distributed by the commissioner to the Hennepin County Medical Center for clinical medical education;
+
+(3) $17,400,000 shall be distributed by the commissioner to the University of Minnesota Board of Regents for purposes of medical education;
+
+(4) $1,121,640 shall be distributed by the commissioner to clinical medical education dental innovation grants in accordance with subdivision 7a; and
+
+(5) the remainder of the amount transferred according to section 256B.69 , subdivision 5c, clauses (1) to (4), shall be distributed by the commissioner annually to clinical medical education programs that meet the qualifications of subdivision 3 based on the formula in subdivision 4, paragraph (a).
 
 ### Subd. 7a. Clinical medical education innovations grants.
 
@@ -2402,7 +2600,7 @@ The commissioner and the Medical Education and Research Costs Advisory Committee
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4
 
 ## 62J.693 MEDICAL RESEARCH.
 
@@ -2712,4 +2910,12 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 
 2006 c 255 s 25
 
-62J.83 [Repealed, 2008 c 344 s 56 ]
+## 62J.83 REDUCED PAYMENT AMOUNTS PERMITTED.
+
+(a) Notwithstanding any provision of chapter 148 or any other provision of law to the contrary, a health care provider may provide care to a patient at a discounted payment amount, including care provided for free.
+
+(b) This section does not apply in a situation in which the discounted payment amount is not permitted under federal law.
+
+### History:
+
+2006 c 255 s 26 ; 2008 c 344 s 56 ; 2009 c 86 art 1 s 88
