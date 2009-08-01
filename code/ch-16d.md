@@ -94,11 +94,11 @@ The definitions in this section apply to this chapter.
 
 ### Subdivision 1. Responsibility.
 
-The commissioner of finance shall supervise and report on state debt collection.
+The commissioner of management and budget shall supervise and report on state debt collection.
 
 ### Subd. 2. State agency reports.
 
-State agencies shall report quarterly to the commissioner of finance the debts owed to them. The commissioner of finance, in consultation with the commissioners of revenue and human services, and the attorney general, shall establish internal guidelines for the recognition, tracking, reporting, and collection of debts owed the state. The internal guidelines must include accounting standards, performance measurements, and uniform reporting requirements applicable to all state agencies. The commissioner of finance shall require a state agency to recognize, track, report, and attempt to collect debts according to the internal guidelines.
+State agencies shall report quarterly to the commissioner of management and budget the debts owed to them. The commissioner of management and budget, in consultation with the commissioners of revenue and human services, and the attorney general, shall establish internal guidelines for the recognition, tracking, reporting, and collection of debts owed the state. The internal guidelines must include accounting standards, performance measurements, and uniform reporting requirements applicable to all state agencies. The commissioner of management and budget shall require a state agency to recognize, track, report, and attempt to collect debts according to the internal guidelines.
 
 ### Subd. 3.
 
@@ -106,7 +106,7 @@ State agencies shall report quarterly to the commissioner of finance the debts o
 
 ### History:
 
-1994 c 632 art 3 s 37 ; 1996 c 390 s 16 ,17
+1994 c 632 art 3 s 37 ; 1996 c 390 s 16 ,17; 2009 c 101 art 2 s 109
 
 ## 16D.04 COLLECTION ACTIVITIES.
 
@@ -116,7 +116,7 @@ The commissioner shall provide services to the state and referring agencies to c
 
 ### Subd. 2. Agency participation.
 
-(a) A referring agency must refer, by electronic means, debts to the commissioner for collection. Decisions with regard to continuing collection and the uncollectibility of referred debts shall be made by the commissioner who shall then notify the commissioner of finance and the referring agency. A decision by the commissioner that a referred debt is uncollectible does not prevent the referring agency from taking additional collection action.
+(a) A referring agency must refer, by electronic means, debts to the commissioner for collection. Decisions with regard to continuing collection and the uncollectibility of referred debts shall be made by the commissioner who shall then notify the commissioner of management and budget and the referring agency. A decision by the commissioner that a referred debt is uncollectible does not prevent the referring agency from taking additional collection action.
 
 (b) Before a debt becomes 121 days past due, a referring agency may refer the debt to the commissioner for collection at any time after a debt becomes delinquent and uncontested and the debtor has no further administrative appeal of the amount of the debt. When a debt owed to a referring agency becomes 121 days past due, the referring agency must refer the debt to the commissioner for collection. This requirement does not apply if there is a dispute over the amount or validity of the debt, if the debt is the subject of legal action or administrative proceedings, or the agency determines that the debtor is adhering to acceptable payment arrangements. The commissioner may provide that certain types of debt need not be referred to the commissioner for collection under this paragraph. Methods and procedures for referral must follow internal guidelines prepared by the commissioner.
 
@@ -128,11 +128,11 @@ The commissioner shall provide collection services for a state agency, and may p
 
 ### Subd. 4. Authority to contract.
 
-The commissioners of revenue and finance may contract with credit bureaus, private collection agencies, and other entities as necessary for the collection of debts. A private collection agency acting under a contract with the commissioner of revenue or finance is subject to sections 332.31 to 332.45 , except that the private collection agency may indicate that it is acting under a contract with the state. The commissioner may not delegate the powers provided under section 16D.08 to any nongovernmental entity.
+The commissioners of revenue and management and budget may contract with credit bureaus, private collection agencies, and other entities as necessary for the collection of debts. A private collection agency acting under a contract with the commissioner of revenue or management and budget is subject to sections 332.31 to 332.45 , except that the private collection agency may indicate that it is acting under a contract with the state. The commissioner may not delegate the powers provided under section 16D.08 to any nongovernmental entity.
 
 ### History:
 
-1994 c 632 art 3 s 38 ; 1995 c 254 art 5 s 5 ,6; 1996 c 390 s 18 ,19; 1998 c 366 s 30 ,31; 1999 c 250 art 1 s 67 ; 2006 c 260 art 5 s 3 ; 2008 c 154 art 15 s 1 ,2; 2008 c 366 art 16 s 3
+1994 c 632 art 3 s 38 ; 1995 c 254 art 5 s 5 ,6; 1996 c 390 s 18 ,19; 1998 c 366 s 30 ,31; 1999 c 250 art 1 s 67 ; 2006 c 260 art 5 s 3 ; 2008 c 154 art 15 s 1 ,2; 2008 c 366 art 16 s 3 ; 2009 c 101 art 2 s 109
 
 ## 16D.045 STAFF.
 
@@ -220,7 +220,7 @@ The commissioner shall take all reasonable and cost-effective actions to collect
 
 ### Subdivision 1. Generally.
 
-When a debt is determined by a state agency to be uncollectible, the debt may be written off by the state agency from the state agency's financial accounting records and no longer recognized as an account receivable for financial reporting purposes. A debt is considered to be uncollectible when (1) all reasonable collection efforts have been exhausted, (2) the cost of further collection action will exceed the amount recoverable, (3) the debt is legally without merit or cannot be substantiated by evidence, (4) the debtor cannot be located, (5) the available assets or income, current or anticipated, that may be available for payment of the debt are insufficient, (6) the debt has been discharged in bankruptcy, (7) the applicable statute of limitations for collection of the debt has expired, or (8) it is not in the public interest to pursue collection of the debt. The determination of the uncollectibility of a debt must be reported by the state agency along with the basis for that decision as part of its quarterly reports to the commissioner of finance. Determining that the debt is uncollectible does not cancel the legal obligation of the debtor to pay the debt.
+When a debt is determined by a state agency to be uncollectible, the debt may be written off by the state agency from the state agency's financial accounting records and no longer recognized as an account receivable for financial reporting purposes. A debt is considered to be uncollectible when (1) all reasonable collection efforts have been exhausted, (2) the cost of further collection action will exceed the amount recoverable, (3) the debt is legally without merit or cannot be substantiated by evidence, (4) the debtor cannot be located, (5) the available assets or income, current or anticipated, that may be available for payment of the debt are insufficient, (6) the debt has been discharged in bankruptcy, (7) the applicable statute of limitations for collection of the debt has expired, or (8) it is not in the public interest to pursue collection of the debt. The determination of the uncollectibility of a debt must be reported by the state agency along with the basis for that decision as part of its quarterly reports to the commissioner of management and budget. Determining that the debt is uncollectible does not cancel the legal obligation of the debtor to pay the debt.
 
 ### Subd. 2.
 
@@ -228,7 +228,7 @@ When a debt is determined by a state agency to be uncollectible, the debt may be
 
 ### History:
 
-1994 c 632 art 3 s 43 ; 1996 c 390 s 22 ; 1999 c 243 art 2 s 1 ; 2000 c 490 art 13 s 3 ; 2003 c 112 art 1 s 14
+1994 c 632 art 3 s 43 ; 1996 c 390 s 22 ; 1999 c 243 art 2 s 1 ; 2000 c 490 art 13 s 3 ; 2003 c 112 art 1 s 14 ; 2009 c 101 art 2 s 109
 
 ## 16D.10 CASE REVIEWER.
 
@@ -252,7 +252,7 @@ All duties and authority of the case reviewer under subdivisions 1 and 2 are tra
 
 ### Subdivision 1. Imposition.
 
-As determined by the commissioner of finance, collection costs shall be added to the debts referred to the commissioner or private collection agency for collection. Collection costs are collectible by the commissioner or private agency from the debtor at the same time and in the same manner as the referred debt. The referring agency shall advise the debtor of collection costs under this section and the debtor's right to cancellation of collection costs under subdivision 3 at the time the agency sends notice to the debtor under section 16D.07 . If the commissioner or private agency collects an amount less than the total due, the payment is applied proportionally to collection costs and the underlying debt unless the commissioner of finance has waived this requirement for certain categories of debt pursuant to the department's internal guidelines. Collection costs collected by the commissioner under this subdivision or retained under subdivision 6 shall be deposited in the general fund as nondedicated receipts. Collection costs collected by private agencies are appropriated to the referring agency to pay the collection fees charged by the private agency. Collections of collection costs in excess of collection agency fees must be deposited in the general fund as nondedicated receipts.
+As determined by the commissioner of management and budget, collection costs shall be added to the debts referred to the commissioner or private collection agency for collection. Collection costs are collectible by the commissioner or private agency from the debtor at the same time and in the same manner as the referred debt. The referring agency shall advise the debtor of collection costs under this section and the debtor's right to cancellation of collection costs under subdivision 3 at the time the agency sends notice to the debtor under section 16D.07 . If the commissioner or private agency collects an amount less than the total due, the payment is applied proportionally to collection costs and the underlying debt unless the commissioner of management and budget has waived this requirement for certain categories of debt pursuant to the department's internal guidelines. Collection costs collected by the commissioner under this subdivision or retained under subdivision 6 shall be deposited in the general fund as nondedicated receipts. Collection costs collected by private agencies are appropriated to the referring agency to pay the collection fees charged by the private agency. Collections of collection costs in excess of collection agency fees must be deposited in the general fund as nondedicated receipts.
 
 ### Subd. 2. Computation.
 
@@ -290,7 +290,7 @@ By June 1 of each year, the commissioner shall determine the rate of collection 
 
 ### History:
 
-1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4
+1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109
 
 ## 16D.12 PAYMENT OF COLLECTION AGENCY FEES.
 
@@ -304,7 +304,7 @@ Unless otherwise expressly prohibited by law, a state agency may pay for the ser
 
 ### Subdivision 1. Authority.
 
-Unless otherwise provided by a contract out of which the debt arises, by state or federal law, or by a written justification from an agency and approved by the Department of Finance showing the costs of charging interest exceed the benefit, a state agency shall charge simple interest on debts owed to the state at the rate provided in subdivision 2 if notice has been given in accordance with this subdivision. Interest charged under this section begins to accrue on the 30th calendar day following the state agency's first written demand for payment that includes notification to the debtor that interest will begin to accrue on the debt in accordance with this section.
+Unless otherwise provided by a contract out of which the debt arises, by state or federal law, or by a written justification from an agency and approved by the Department of Management and Budget showing the costs of charging interest exceed the benefit, a state agency shall charge simple interest on debts owed to the state at the rate provided in subdivision 2 if notice has been given in accordance with this subdivision. Interest charged under this section begins to accrue on the 30th calendar day following the state agency's first written demand for payment that includes notification to the debtor that interest will begin to accrue on the debt in accordance with this section.
 
 ### Subd. 2. Computation.
 
@@ -316,7 +316,7 @@ A state agency may not charge interest under this section on overpayments of ass
 
 ### History:
 
-1995 c 254 art 5 s 11 ; 1999 c 159 s 4 ; 2003 c 112 art 1 s 15 ,16; 2005 c 151 art 2 s 17 ; 2007 c 147 art 2 s 2
+1995 c 254 art 5 s 11 ; 1999 c 159 s 4 ; 2003 c 112 art 1 s 15 ,16; 2005 c 151 art 2 s 17 ; 2007 c 147 art 2 s 2 ; 2009 c 101 art 2 s 109
 
 ## 16D.14 VENUE.
 
