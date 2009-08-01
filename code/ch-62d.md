@@ -48,6 +48,8 @@ Section | Headnote
 
 62D.106 | [Repealed, 1995 c 207 art 10 s 25 ]
 
+62D.107 | EQUAL ACCESS TO ACUPUNCTURE SERVICES.
+
 62D.108 | [Repealed, 2000 c 349 s 2 ]
 
 62D.109 | SERVICES ASSOCIATED WITH CLINICAL TRIALS.
@@ -256,7 +258,7 @@ The commissioner may by rule identify persons included in the term "principal of
 
 (4) each major participating entity and the persons listed in clause (c)(2) concerning any financial relationship with the health maintenance organization;
 
-(e) the name and address of each participating entity and the agreed upon duration of each contract or agreement;
+(e) the name and address of each participating entity and the agreed-upon duration of each contract or agreement;
 
 (f) a copy of the form of each contract binding the participating entities and the health maintenance organization. Contractual provisions shall be consistent with the purposes of sections 62D.01 to 62D.30 , in regard to the services to be performed under the contract, the manner in which payment for services is determined, the nature and extent of responsibilities to be retained by the health maintenance organization, the nature and extent of risk sharing permissible, and contractual termination provisions;
 
@@ -284,7 +286,7 @@ Within 120 days of the anniversary of the implementation of each contract, the h
 
 (p) a description of the mechanism by which enrollees will be afforded an opportunity to participate in matters of policy and operation under section 62D.06 ;
 
-(q) a copy of any agreement between the health maintenance organization and an insurer or nonprofit health service corporation regarding reinsurance, stop-loss coverage, insolvency coverage, or any other type of coverage for potential costs of health services, as authorized in sections 62D.04, subdivision 1 , clause (f), 62D.05, subdivision 3 , and 62D.13 ;
+(q) a copy of any agreement between the health maintenance organization and an insurer, including any nonprofit health service corporation or another health maintenance organization, regarding reinsurance, stop-loss coverage, insolvency coverage, or any other type of coverage for potential costs of health services, as authorized in sections 62D.04, subdivision 1 , clause (f), 62D.05, subdivision 3 , and 62D.13 ;
 
 (r) a copy of the conflict of interest policy which applies to all members of the board of directors and the principal officers of the health maintenance organization, as described in section 62D.04, subdivision 1 , paragraph (g). All currently licensed health maintenance organizations shall also file a conflict of interest policy with the commissioner within 60 days after August 1, 1990, or at a later date if approved by the commissioner;
 
@@ -294,7 +296,7 @@ Within 120 days of the anniversary of the implementation of each contract, the h
 
 ### History:
 
-1973 c 670 s 3 ; 1977 c 305 s 45 ; 1983 c 205 s 3 ,4; 1984 c 464 s 12 ; 1984 c 641 s 2 ; 1985 c 248 s 21 ,22; 1987 c 384 art 2 s 1 ; 1988 c 612 s 3 ; 1990 c 538 s 14 ; 1997 c 205 s 2 ,3; 2006 c 212 art 3 s 2
+1973 c 670 s 3 ; 1977 c 305 s 45 ; 1983 c 205 s 3 ,4; 1984 c 464 s 12 ; 1984 c 641 s 2 ; 1985 c 248 s 21 ,22; 1987 c 384 art 2 s 1 ; 1988 c 612 s 3 ; 1990 c 538 s 14 ; 1997 c 205 s 2 ,3; 2006 c 212 art 3 s 2 ; 2009 c 79 art 5 s 2
 
 ## 62D.04 ISSUANCE OF CERTIFICATE AUTHORITY.
 
@@ -562,7 +564,7 @@ A health maintenance organization may enter into health maintenance contracts in
 
 ### Subd. 3. Contracts; health services.
 
-A health maintenance organization may contract with providers of health care services to render the services the health maintenance organization has promised to provide under the terms of its health maintenance contracts, may, subject to section 62D.12, subdivision 11 , enter into separate prepaid dental contracts, or other separate health service contracts, may, subject to the limitations of section 62D.04, subdivision 1 , clause (f), contract with insurance companies and nonprofit health service plan corporations for insurance, indemnity or reimbursement of its cost of providing health care services for enrollees or against the risks incurred by the health maintenance organization, may contract with insurance companies and nonprofit health service plan corporations for insolvency insurance coverage, and may contract with insurance companies and nonprofit health service plan corporations to insure or cover the enrollees' costs and expenses in the health maintenance organization, including the customary prepayment amount and any co-payment obligations.
+A health maintenance organization may contract with providers of health care services to render the services the health maintenance organization has promised to provide under the terms of its health maintenance contracts, may, subject to section 62D.12, subdivision 11 , enter into separate prepaid dental contracts, or other separate health service contracts, may, subject to the limitations of section 62D.04, subdivision 1 , clause (f), contract with insurance companies, including nonprofit health service plan corporations or other health maintenance organizations, for insurance, indemnity or reimbursement of its cost of providing health care services for enrollees or against the risks incurred by the health maintenance organization, may contract with insurance companies and nonprofit health service plan corporations for insolvency insurance coverage, and may contract with insurance companies and nonprofit health service plan corporations to insure or cover the enrollees' costs and expenses in the health maintenance organization, including the customary prepayment amount and any co-payment obligations, and may contract to provide reinsurance or insolvency insurance coverage to health insurers or nonprofit health service plan corporations.
 
 ### Subd. 4. Contracts; administrative services.
 
@@ -588,7 +590,7 @@ Each health maintenance organization authorized to operate under sections 62D.01
 
 ### History:
 
-1973 c 670 s 5 ; 1983 c 205 s 5 ; 1984 c 464 s 15 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 64 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 17 ; 1989 c 282 art 2 s 6
+1973 c 670 s 5 ; 1983 c 205 s 5 ; 1984 c 464 s 15 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 64 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 17 ; 1989 c 282 art 2 s 6 ; 2009 c 79 art 5 s 3
 
 ## 62D.06 GOVERNING BODY.
 
@@ -1000,6 +1002,24 @@ If coverage is provided under a group policy, any required fees for the coverage
 
 62D.106 [Repealed, 1995 c 207 art 10 s 25 ]
 
+## 62D.107 EQUAL ACCESS TO ACUPUNCTURE SERVICES.
+
+### Subdivision 1. Coverage.
+
+All benefits provided by a health maintenance contract relating to expenses incurred for acupuncture services that are provided by a physician must also include acupuncture treatment and services of a licensed acupuncture practitioner to the extent that the acupuncture services and treatment are within the scope of acupuncture practitioner licensure. This subdivision ensures equal access to benefits for enrollees who choose to directly obtain treatment for illness and injury from a licensed acupuncture practitioner, as long as the treatment falls within the scope of practice of the licensed acupuncture practitioner.
+
+This subdivision is not intended to change or add to the benefits provided for in these policies or contracts.
+
+### Subd. 2. Denial of benefits.
+
+(a) In the payment of claims for enrollees in this state, no health maintenance organization may deny payment for acupuncture services covered by an enrollee's health maintenance contract if the services are lawfully performed by a licensed acupuncture practitioner.
+
+(b) When a health maintenance organization makes a denial of payment claim determination concerning the appropriateness, quality, or utilization of acupuncture services for enrollees in this state performed by a licensed acupuncture practitioner, the determination must be made by, under the direction of, or subject to the review of a licensed acupuncture practitioner.
+
+### History:
+
+2009 c 45 s 3
+
 62D.108 [Repealed, 2000 c 349 s 2 ]
 
 ## 62D.109 SERVICES ASSOCIATED WITH CLINICAL TRIALS.
@@ -1332,17 +1352,17 @@ The ability of a health maintenance organization to disclose personal informatio
 
 (5) to meet the requirements of contracts for prepaid medical services with the commissioner of human services authorized under chapter 256B, 256D, or 256L;
 
-(6) to meet the requirements of contracts for benefit plans with the commissioner of finance under chapter 43A; or
+(6) to meet the requirements of contracts for benefit plans with the commissioner of management and budget under chapter 43A; or
 
 (7) as otherwise authorized pursuant to statute.
 
-No provision in a contract for a benefit plan under chapter 43A shall authorize dissemination of individually identifiable health records, unless the dissemination of the health records is required to carry out the requirements of the contract and employees whose health records will be disseminated are fully informed of the dissemination by the Department of Finance at the time the employees are enrolling for or changing insurance coverage.
+No provision in a contract for a benefit plan under chapter 43A shall authorize dissemination of individually identifiable health records, unless the dissemination of the health records is required to carry out the requirements of the contract and employees whose health records will be disseminated are fully informed of the dissemination by the Department of Management and Budget at the time the employees are enrolling for or changing insurance coverage.
 
 (b) In any case involving a suspected violation of a law applicable to health maintenance organizations in which access to health data maintained by the health maintenance organization or participating entity is necessary, the commissioner and agents, while maintaining the privacy rights of individuals and families, shall be permitted to obtain data that identifies any particular patient or client by name. A health maintenance organization shall be entitled to claim any statutory privileges against such disclosure which the provider who furnished the information to the health maintenance organization is entitled to claim.
 
 ### History:
 
-2000 c 468 s 19 ; 2008 c 204 s 42
+2000 c 468 s 19 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 62D.15 SUSPENSION OR REVOCATION OF CERTIFICATE OF AUTHORITY.
 
