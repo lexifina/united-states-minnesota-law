@@ -86,7 +86,15 @@ The definitions in this section apply to this chapter.
 
 "Distribute" means offer for sale, sell, barter, ship, deliver for shipment, receive and deliver, offer to deliver, receive on consignment, contract for, solicit for sale on commission, or negotiate the consignment or purchase in this state.
 
-### Subd. 12a. Individual.
+### Subd. 12a. Dormant.
+
+"Dormant" means nursery stock without etiolated growth.
+
+### Subd. 12b. Etiolated growth.
+
+"Etiolated growth" means bleached and unnatural growth resulting from the exclusion of sunlight.
+
+### Subd. 12c. Individual.
 
 "Individual" means a human being.
 
@@ -158,6 +166,10 @@ The definitions in this section apply to this chapter.
 
 "Owner" includes, but is not limited to, the person with the legal right of possession, proprietorship of, or responsibility for the property or place where any of the articles regulated in this chapter are found, or the person who is in possession of, proprietorship of, or has responsibility for the regulated articles.
 
+### Subd. 24a. Packaged stock.
+
+"Packaged stock" means bare root nursery stock packed with the roots in moisture-retaining material encased in plastic film or other material designed to hold the moisture-retaining material in place.
+
 ### Subd. 25. Person.
 
 "Person" means an individual, firm, corporation, partnership, association, trust, joint stock company, unincorporated organization, the state, a state agency, or a political subdivision.
@@ -204,7 +216,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46
+2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72
 
 ## 18H.03 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -358,7 +370,7 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 (10) over 500 acres, $1,500 plus $2 for each additional acre.
 
-(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not received by January 1 of the year following expiration of a certificate.
+(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked by December 31 of the current year.
 
 ### Subd. 3. Nursery stock dealer certificate.
 
@@ -378,7 +390,7 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 (7) gross sales over $200,000, $800.
 
-(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not received by January 1 of the year following expiration of a certificate.
+(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked by December 31 of the current year.
 
 ### Subd. 4. Reinspection; additional or optional inspection fees.
 
@@ -390,7 +402,7 @@ If a reinspection is required or an additional inspection is needed or requested
 
 ### History:
 
-2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51
+2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51; 2009 c 94 art 1 s 73 ,74
 
 ## 18H.08 SMALL LOT INSPECTIONS; VIRUS DISEASE-FREE CERTIFICATION; OTHER SERVICES.
 
@@ -408,7 +420,7 @@ The commissioner may provide special services such as virus disease-free certifi
 
 ## 18H.09 NURSERY STOCK CERTIFICATION REQUIREMENTS.
 
-(a) All nursery stock growing at sites identified by nursery stock growers and submitted for inspection must be inspected by the commissioner within the previous 12 months prior to sale and found apparently free from quarantine and regulated nonquarantine pests as well as significantly dangerous or potentially damaging plant pests. The commissioner may waive a site inspection under the following conditions:
+(a) All nursery stock growing at sites identified by nursery stock dealers or nursery stock growers and submitted for inspection must be inspected by the commissioner within the previous 12 months prior to sale and found apparently free from quarantine and regulated nonquarantine pests as well as significantly dangerous or potentially damaging plant pests. The commissioner may waive a site inspection under the following conditions:
 
 (1) the nursery stock is not going to be sold within 12 months;
 
@@ -430,15 +442,15 @@ All nursery stock originating from out of state and offered for sale in Minnesot
 
 ### History:
 
-2003 c 128 art 5 s 8 ; 1Sp2005 c 1 art 1 s 52
+2003 c 128 art 5 s 8 ; 1Sp2005 c 1 art 1 s 52 ; 2009 c 94 art 1 s 75
 
 ## 18H.10 STORAGE OF NURSERY STOCK.
 
-All nursery stock must be kept and displayed under conditions of temperature, light, and moisture sufficient to maintain the viability and vigor of the nursery stock.
+All nursery stock must be kept and displayed under conditions of temperature, light, and moisture sufficient to maintain the viability and vigor of the nursery stock. Packaged dormant nursery stock must be stored under conditions that retard growth, prevent etiolated growth, and protect its viability.
 
 ### History:
 
-2003 c 128 art 5 s 9
+2003 c 128 art 5 s 9 ; 2009 c 94 art 1 s 76
 
 ## 18H.11 NURSERY STOCK STANDARDS.
 
