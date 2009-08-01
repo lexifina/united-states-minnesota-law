@@ -34,9 +34,29 @@ Section | Headnote
 
 60A.077 | [Renumbered 66A.40]
 
+60A.078 | SHORT TITLE.
+
+60A.0782 | DEFINITIONS.
+
+60A.0783 | INSURABLE INTEREST REQUIRED.
+
+60A.0784 | PROHIBITED PRACTICES.
+
+60A.0785 | PROHIBITION; ENTRY INTO SETTLEMENT CONTRACTS.
+
+60A.0786 | PRESUMPTION OF STOLI PRACTICES.
+
+60A.0787 | PROCESSING CHANGE OF OWNERSHIP OR BENEFICIARY REQUESTS.
+
+60A.0788 | FRAUDULENT ACTS.
+
+60A.0789 | REMEDIES.
+
 60A.08 | CONTRACTS OF INSURANCE.
 
 60A.081 | AIRCRAFT INSURANCE.
+
+60A.0811 | BREACH OF INSURANCE POLICY; RECOVERY OF INTEREST.
 
 GROUP POLICIES
 
@@ -96,7 +116,9 @@ FINANCIAL REGULATION
 
 60A.1285 | OTHER IMPAIRMENTS.
 
-60A.129 | LOSS RESERVE CERTIFICATION AND ANNUAL AUDIT.
+60A.129 | [Repealed, 2009 c 37 art 3 s 25 ]
+
+60A.1291 | ANNUAL AUDIT.
 
 60A.13 | ANNUAL STATEMENT, INQUIRIES, RENEWAL LICENSES.
 
@@ -139,6 +161,8 @@ AGENCY AGREEMENTS
 60A.174 | SEVERABILITY.
 
 60A.175 | AGENT COMMISSIONS.
+
+60A.1755 | AGENT ERRORS AND OMISSIONS INSURANCE; CHOICE OF SOURCE.
 
 60A.176 | DEFINITIONS.
 
@@ -257,6 +281,8 @@ CANCELLATION AND RENEWAL OF COMMERCIAL LIABILITY AND/OR PROPERTY POLICIES
 60A.37 | NONRENEWAL.
 
 60A.38 | INTERPRETATION AND PENALTIES.
+
+60A.39 | CERTIFICATES OF INSURANCE.
 
 60A.40 | [Repealed, 1996 c 446 art 1 s 72 ; 1998 c 339 s 12 ]
 
@@ -400,35 +426,57 @@ INSURANCE FRAUD
 
 60A.956 | OTHER LAW ENFORCEMENT AUTHORITY.
 
+60A.957 | DEFINITIONS.
+
+60A.9572 | LICENSE AND BOND REQUIREMENTS.
+
+60A.9573 | LICENSE REVOCATION AND DENIAL.
+
+60A.9574 | APPROVAL OF VIATICAL SETTLEMENT CONTRACTS AND DISCLOSURE STATEMENTS.
+
+60A.9575 | REPORTING REQUIREMENTS AND PRIVACY.
+
+60A.9577 | DISCLOSURE TO VIATOR.
+
+60A.9579 | GENERAL RULES.
+
+60A.9581 | PROHIBITED PRACTICES AND CONFLICTS OF INTEREST.
+
+60A.9582 | ADVERTISING FOR VIATICAL SETTLEMENTS AND VIATICAL SETTLEMENTS PURCHASE AGREEMENTS.
+
+60A.9583 | FRAUD PREVENTION AND CONTROL.
+
+60A.9585 | UNFAIR TRADE PRACTICE.
+
 VIATICAL SETTLEMENTS
 
-60A.961 | DEFINITIONS.
+60A.961 | [Repealed, 2009 c 62 s 14 ]
 
-60A.962 | LICENSE REQUIREMENTS.
+60A.962 | [Repealed, 2009 c 62 s 14 ]
 
-60A.963 | SERVICE OF PROCESS; NONRESIDENT LICENSING.
+60A.963 | [Repealed, 2009 c 62 s 14 ]
 
 60A.964 | FEES.
 
-60A.965 | LICENSE REVOCATION.
+60A.965 | [Repealed, 2009 c 62 s 14 ]
 
-60A.966 | APPROVAL OF VIATICAL SETTLEMENTS CONTRACT FORMS.
+60A.966 | [Repealed, 2009 c 62 s 14 ]
 
-60A.967 | REPORTING REQUIREMENTS.
+60A.967 | [Repealed, 2009 c 62 s 14 ]
 
-60A.968 | EXAMINATION.
+60A.968 | [Repealed, 2009 c 62 s 14 ]
 
-60A.969 | DISCLOSURE.
+60A.969 | [Repealed, 2009 c 62 s 14 ]
 
-60A.970 | GENERAL REQUIREMENTS.
+60A.970 | [Repealed, 2009 c 62 s 14 ]
 
-60A.971 | STANDARDS FOR EVALUATION OF REASONABLE PAYMENTS.
+60A.971 | [Repealed, 2009 c 62 s 14 ]
 
-60A.972 | VIATICAL SETTLEMENT BROKERS.
+60A.972 | [Repealed, 2009 c 62 s 14 ]
 
-60A.973 | ADVERTISING STANDARDS.
+60A.973 | [Repealed, 2009 c 62 s 14 ]
 
-60A.974 | UNFAIR TRADE PRACTICES.
+60A.974 | [Repealed, 2009 c 62 s 14 ]
 
 STRUCTURED SETTLEMENT ANNUITIES
 
@@ -1200,6 +1248,326 @@ Every company shall provide a fidelity bond for its officers and employees. The 
 
 60A.077 [Renumbered 66A.40]
 
+## 60A.078 SHORT TITLE.
+
+Sections 60A.078 to 60A.0789 may be cited as the "Insurable Interest Act."
+
+### History:
+
+2009 c 52 s 1
+
+## 60A.0782 DEFINITIONS.
+
+### Subdivision 1. Terms.
+
+For the purpose of sections 60A.078 to 60A.0789, unless the context clearly indicates otherwise, the terms in this section have the meanings given them.
+
+### Subd. 2. Act.
+
+"Act" means sections 60A.078 to 60A.0789 .
+
+### Subd. 3. Business entity.
+
+"Business entity" includes, but is not limited to, a joint venture, partnership, corporation, limited liability company, and business trust.
+
+### Subd. 4. Commissioner.
+
+"Commissioner" means the commissioner of commerce.
+
+### Subd. 5. Legitimate settlement contracts.
+
+"Legitimate settlement contracts" mean settlement contracts that comply with Minnesota law governing viatical settlement contracts and that are not prohibited by section 60A.0785 or otherwise part of or in furtherance of an act, practice, or arrangement that is prohibited by sections 60A.078 to 60A.0789.
+
+### Subd. 6. Life expectancy evaluation.
+
+"Life expectancy evaluation" means an evaluation conducted by any person other than the insurer or its authorized representatives for the purpose of projecting or estimating how long a particular individual is expected to live.
+
+### Subd. 7. Person.
+
+"Person" means any natural person or legal entity, including, but not limited to, a partnership, limited liability company, association, trust, or corporation.
+
+### Subd. 8. Policy.
+
+"Policy" means an individual or group policy, group certificate, contract, or arrangement of life insurance affecting the rights of a resident of this state or bearing a reasonable relation to this state, regardless of whether delivered or issued for delivery in this state.
+
+### Subd. 9. Policyowner.
+
+"Policyowner" means the owner of a policy.
+
+### Subd. 10. Prospective purchaser.
+
+"Prospective purchaser" means any person that may purchase or acquire the policy or a beneficial interest in the policy, but excluding individuals closely related to the insured by blood or law or who have a lawful and substantial interest in the continued life of the insured, or trusts established for the benefit of those individuals, provided those trusts meet the requirements of section 60A.0783 , subdivision 2, paragraph (d).
+
+### Subd. 11. Settlement contract.
+
+(a) "Settlement contract" means an agreement between a policyowner and another person establishing the terms under which compensation or anything of value will be paid or which compensation or value is less than the expected death benefit of the insurance policy, in return for the owner's assignment, transfer, sale, devise, or bequest of the death benefit or ownership of any portion of the policy. Settlement contract also includes:
+
+(1) the transfer for compensation or value of ownership or beneficial interest in a trust or other entity that owns such a policy if the trust or other entity was formed or availed of for the principal purpose of acquiring one or more policies, which policy insures the life of an individual who is a resident of this state; and
+
+(2) a premium finance loan made for a policy by a lender to a policyowner on, before, or after the date of issuance of the policy where:
+
+(i) the policyowner or the insured receives a guarantee of a future settlement value of the policy; or
+
+(ii) the policyowner or the insured agrees to sell the policy or any portion of its death benefit on any date following the issuance of the policy.
+
+(b) Settlement contract does not include:
+
+(1) a policy loan or accelerated death benefit made by the insurer under the policy's terms;
+
+(2) loan proceeds that are used solely to pay premiums for the policy and loan-related costs, including, without limitation, interest, arrangement fees, utilization fees and similar fees, closing costs, legal fees and expenses, trustee fees and expenses, and third-party collateral provider fees and expenses, including fees payable to letter of credit issuers;
+
+(3) a loan made by a bank or other licensed financial institution in which the lender takes an interest in a policy solely to secure repayment of a loan or, if there is a default on the loan and the policy is transferred, the transfer of such a policy by the lender, as long as the default itself is not pursuant to an agreement or understanding with any other person for the purpose of evading regulation under sections 60A.078 to 60A.0789;
+
+(4) an agreement in which all the parties are closely related to the insured by blood or law or have a lawful substantial economic interest in the continued life, health, and bodily safety of the person insured or are trusts established for the benefit of such parties;
+
+(5) any designation, consent, or agreement by an insured who is an employee or an employer in connection with the purchase by the employer, or by a trust established by the employer, of life insurance on the life of the employee;
+
+(6) a bona fide business succession planning arrangement:
+
+(i) between shareholders in a corporation or between a corporation and one or more of its shareholders or one or more trusts established by its shareholders;
+
+(ii) between partners in a partnership or between a partnership and one or more of its partners or one or more trusts established by its partner; or
+
+(iii) between members in a limited liability company or between a limited liability company and one or more of its members or one or more trusts established by its members; or
+
+(7) an agreement entered into by a service recipient, or a trust established by the service recipient, and a service provider, or a trust established by the service provider, who performs significant services for the service recipient's trade or business.
+
+### Subd. 12. Stranger-originated life insurance practices.
+
+"Stranger-originated life insurance practices" or "STOLI practices" means an act, practice, or arrangement to initiate a life insurance policy for the benefit of a third-party investor who, at the time of policy origination, has no insurable interest in the insured. STOLI practices include, but are not limited to, cases in which life insurance is purchased with resources or guarantees from or through a person or entity, who, at the time of policy inception, could not lawfully initiate the policy themselves, and where, at the time of inception, there is an arrangement or agreement, whether spoken or written, to directly or indirectly transfer the ownership of the policy and/or the policy benefits to a third party. Trusts that are created to give the appearance of insurable interest and are used to initiate policies for investors violate the insurable interest requirements and the prohibition against STOLI practices.
+
+### History:
+
+2009 c 52 s 2
+
+## 60A.0783 INSURABLE INTEREST REQUIRED.
+
+### Subdivision 1. Insurance on life of another.
+
+A person may not procure or cause to be procured or effected a policy upon the life of another individual unless the benefits under the policy are payable to the insured, the personal representatives of the insured's estate, or to a person having, at the time the policy is issued, an insurable interest in the individual insured.
+
+### Subd. 2. What constitutes an insurable interest.
+
+Insurable interest, with reference to insurance on the life of another, includes only the following interests.
+
+(a) An individual has an insurable interest in the life of another person to whom the individual is closely related by blood or by law and in whom the individual has a substantial interest engendered by love and affection.
+
+(b) An individual has an insurable interest in the life of another person if such individual has a lawful and substantial interest in the continued life of the individual insured, as distinguished from an interest that would arise only by or would be enhanced in value by the death of the individual insured.
+
+(c) An individual party to a contract for the purchase or sale of an interest in any business entity and, if applicable, a trust or the trustee of a trust of which the individual is a settlor, has an insurable interest in the life of each other individual party to the contract, but only for the purpose of carrying out the intent and purpose of the contract.
+
+(d) A trust, or the trustee of a trust, has an insurable interest in the life of an individual insured under a life insurance policy owned by the trust, or the trustee of the trust acting in a fiduciary capacity, if the insured is the settlor of the trust; an individual closely related by blood or law to the settlor; or an individual in whom the settlor otherwise has an insurable interest if, in each of the situations described in this paragraph, the life insurance proceeds are primarily for the benefit of trust beneficiaries having an insurable interest in the life of the insured and the trust is not used, directly or indirectly, as part of or in furtherance of an act, practice, or arrangement that is otherwise prohibited by sections 60A.078 to 60A.0789.
+
+(e) A guardian, trustee, or other fiduciary, acting in a fiduciary capacity, has an insurable interest in the life of any person for whose benefit the fiduciary holds property, and in the life of any other individual in whose life the person has an insurable interest so long as the life insurance proceeds are used primarily for the benefit of persons having an insurable interest in the life of the insured and the guardianship or fiduciary relationship is not used, directly or indirectly, as part of or in furtherance of an act, practice, or arrangement that is otherwise prohibited by sections 60A.078 to 60A.0789.
+
+(f) An organization in section 170(c) of the United States Internal Revenue Code of 1986, as amended through December 31, 2008, has an insurable interest in the life of any person who consents in writing to the organization's ownership or purchase of that insurance.
+
+(g) A trustee, sponsor, or custodian of assets held in any plan governed by the Employee Retirement Income Security Act of 1974, United States Code, title 29, section 1001, et seq., or in any other retirement or employee benefit plan, has an insurable interest in the life of any participant in the plan provided consent is obtained in writing from the participant before the insurance is purchased. An employer, trustee, sponsor, or custodian may not retaliate or take adverse action against any participant who does not consent to the issuance of insurance on the participant's life.
+
+(h) A business entity has an insurable interest in the life of any of the owners, directors, officers, partners, and managers of the business entity or any affiliate or subsidiary of the business entity, or key employees or key persons of the business entity or affiliate or subsidiary, provided consent is obtained in writing from key employees or persons before the insurance is purchased. The business entity or affiliate or subsidiary may not retaliate or take adverse action against any key employee or person who does not consent to the issuance of insurance on the key employee or key person's life. For purposes of this subdivision, a "key employee" or "key person" means an individual whose position or compensation is described in section 101(j)(2)(A)(ii) of the Internal Revenue Code of 1986, as amended through December 31, 2008.
+
+(i) A financial institution or other person to whom a debt is owed, whether for the purposes of premium financing or otherwise, has an insurable interest in the life of the borrower limited to the amount of debt owed plus reasonable interest and service charges.
+
+### Subd. 3. Insured's own life.
+
+An individual has an insurable interest in the individual's own life and an individual of competent legal capacity that procures or effects a policy on the individual's own life may designate any person as the beneficiary, provided the policy is not part of or in furtherance of an act, practice, or arrangement that is otherwise prohibited by sections 60A.078 to 60A.0789.
+
+### Subd. 4. Reliance on statements.
+
+An insurer is entitled to rely upon all reasonable statements, declarations, and representations made by an applicant for life insurance relative to the existence of an insurable interest; and no insurer shall incur legal liability, except as set forth in the policy, by virtue of untrue statements, declarations, or representations so relied upon in good faith by the insurer.
+
+### Subd. 5. Consent of insured.
+
+A policy upon the life of an individual, other than a policy of noncontributory group life insurance, may not be effectuated unless, on or before the time the policy is effectuated, the individual insured, having legal capacity to contract, applies for or consents in writing to the policy and its terms. Consent may be given by another in the following cases:
+
+(1) a parent or a person having legal custody of a minor may consent to the issuance of a policy on a dependent child;
+
+(2) a court-appointed guardian of a person may consent to the issuance of a policy on the person under guardianship;
+
+(3) a court-appointed conservator of a person's estate may consent to the issuance of a policy on the person whose estate is under conservatorship;
+
+(4) an attorney-in-fact may consent to the issuance of a policy on the person that appointed the attorney-in-fact for the limited purpose of replacing one or more policies with one or more new policies, provided the aggregate amount of life insurance on the person as the result of the replacement remains the same or decreases;
+
+(5) a trustee of a revocable trust may consent to the issuance of a policy on the life of a settlor of the trust; and
+
+(6) a court of general jurisdiction may give consent to the issuance of a policy upon a showing of facts the court considers sufficient to justify the issuance of the policy.
+
+### History:
+
+2009 c 52 s 3
+
+## 60A.0784 PROHIBITED PRACTICES.
+
+It is unlawful for any person to:
+
+(1) procure or cause to be procured or effected a policy in violation of section 60A.0783 ;
+
+(2) engage in STOLI practices or otherwise wager on life;
+
+(3) solicit, market, or otherwise promote the purchase of a policy for the purpose of or with an emphasis on the subsequent sale of the policy in the secondary market;
+
+(4) enter into a premium finance agreement with any person or agency, or any person affiliated with such person or agency, pursuant to which the lender or any person affiliated with the lender shall receive any proceeds, fees, or other consideration, directly or indirectly, from the policy or policyowner or any other person with respect to the premium finance agreement or any settlement contract or other transaction related to such policy that are in addition to the amounts required to pay the principal, interest, and service charges related to policy premiums pursuant to the premium finance agreement or subsequent sale of such agreement; provided, further, that any payments, charges, fees, or other amounts in addition to the amounts required to pay the principal, interest, and service charges related to policy premiums paid under the premium finance agreement shall be remitted to the insured or to the insured's estate if the insured is not living at the time of the determination of the overpayment; or
+
+(5) enter into or to offer to enter into a settlement contract prior to the issuance of a policy that is the subject of the settlement contract or proposed settlement contract.
+
+### History:
+
+2009 c 52 s 4
+
+## 60A.0785 PROHIBITION; ENTRY INTO SETTLEMENT CONTRACTS.
+
+### Subdivision 1. Prohibition.
+
+No prospective purchaser of the policy or beneficial interest in the policy shall, at any time prior to issuance of a policy, or during a four-year period commencing with the date of issuance of the policy, enter into a settlement contract or any other agreement the effect of which is to acquire the policy or a beneficial interest in the policy regardless of the date the compensation is to be provided and regardless of the date the assignment, transfer, sale, devise, bequest, or surrender of the policy or beneficial interest in the policy is to occur, unless and until the prospective purchaser has determined, based on reasonable inquiry, which includes but is not limited to questioning the insured and reviewing the broker's files, that none of the following circumstances are present:
+
+(1) there was an agreement or understanding, before issuance of the policy, between the insured, policyowner, or owner of a beneficial interest in the policy, and another person to guarantee any liability or to purchase, or stand ready to purchase, the policy or an interest therein, including through an assumption or forgiveness of a loan; or
+
+(2) both of the following are present:
+
+(i) all or a portion of the policy premiums were funded by means other than by the insured's personal assets or assets provided by a person who is closely related to the insured by blood or law or who has a lawful and substantial economic interest in the continued life of the insured. For purposes of this provision, funds from a premium finance loan are considered assets of the insured or such person only if the insured or such person is contractually obligated to repay the full amount of the loan and to pledge personal assets, other than the policy itself, for loan amounts exceeding the policy's cash value; and
+
+(ii) the insured underwent a life expectancy evaluation within the 18-month time period immediately prior to the issuance of the policy and, during the same time period, the results of the life expectancy evaluation were shared with or used by any person for the purpose of determining the actual or potential value of the policy in the secondary market. Nothing in this paragraph shall prevent such a life expectancy evaluation from being shared with or used by the insured or the insured's accountant, attorney, or insurance producer for estate planning purposes so long as the life expectancy evaluation is not used by such persons to determine the actual or potential value of the policy in the secondary market.
+
+### Subd. 2. Certification.
+
+As part of the prospective purchaser's responsibility to make reasonable inquiry, the prospective purchaser shall request, and the settlement broker shall provide, a certification in which the broker certifies that, to the best of the broker's knowledge, any life expectancy evaluation performed on the insured prior to the issuance of the policy was not used by or shared with any other person prior to the issuance of the policy for the purpose of determining the actual or potential value of the policy in the secondary market.
+
+### Subd. 3. Legitimate insurance transactions.
+
+Nothing in sections 60A.078 to 60A.0789 prevents:
+
+(1) any policyowner, whether or not the policyowner is also the subject of the insurance, from entering into a legitimate settlement contract;
+
+(2) any person from soliciting a person to enter into a legitimate settlement contract;
+
+(3) a person from enforcing the payment of proceeds from the interest obtained under a legitimate settlement contract; or
+
+(4) the assignment, sale, transfer, devise, or bequest with respect to the death benefit or ownership of any portion of a policy, provided the assignment, sale, transfer, devise, or bequest is connected to a legitimate settlement contract and not part of or in furtherance of STOLI practices.
+
+### History:
+
+2009 c 52 s 5
+
+## 60A.0786 PRESUMPTION OF STOLI PRACTICES.
+
+### Subdivision 1. Presumption of STOLI practices.
+
+A settlement contract, or any agreement the effect of which is to sell or acquire the policy or a beneficial interest in the policy, entered into within the four-year period commencing with the date the policy is issued creates a rebuttable presumption of STOLI practices if either of the following circumstances are present:
+
+(1) there was an agreement or understanding, before issuance of the policy, between the insured, policyowner, or owner of a beneficial interest in the policy, and another person to guarantee any liability or to purchase, or stand ready to purchase, the policy or an interest in the policy, including through an assumption or forgiveness of a loan; or
+
+(2) both of the following are present:
+
+(i) all or a portion of the policy premiums were funded by means other than by the insured's personal assets or assets provided by a person who is closely related to the insured by blood or law or who has a lawful and substantial economic interest in the continued life of the insured. For purposes of this provision, funds from a premium finance loan are considered assets of the insured or that person only if the insured or that person is contractually obligated to repay the full amount of the loan and to pledge personal assets, other than the policy itself, for loan amounts exceeding the policy's cash value; and
+
+(ii) the insured underwent a life expectancy evaluation within the 18-month time period immediately prior to the issuance of the policy and, during the same time period, the results of the life expectancy evaluation were shared with or used by any person for the purpose of determining the actual or potential value of the policy in the secondary market.
+
+### Subd. 2. Not applicable in criminal proceedings.
+
+The rebuttable presumption created in this section does not apply in any criminal proceeding.
+
+### History:
+
+2009 c 52 s 6
+
+## 60A.0787 PROCESSING CHANGE OF OWNERSHIP OR BENEFICIARY REQUESTS.
+
+### Subdivision 1. Obligation to process change of ownership or beneficiary requests.
+
+Upon receipt of a properly completed request for change of ownership or beneficiary of a policy and, if applicable, the completed questionnaire described in this section, the insurer shall respond in writing within 30 calendar days with written acknowledgment confirming that the change has been effected or specifying the reasons why the requested change cannot be processed. The insurer shall not unreasonably delay effecting change of ownership or beneficiary and shall not otherwise interfere with any permitted settlement contract entered into in this state.
+
+### Subd. 2. Written questionnaire.
+
+If the insurer receives a request for change of ownership or beneficiary within the four-year period commencing with the date the policy is issued, the insurer may require, as a condition of effecting the requested change, that the policyowner complete and return a written questionnaire designed to determine whether the change request relates to or is made in accordance with a settlement contract and if so, whether the circumstances described in section 60A.0785 are present. The questionnaire shall be in a form approved by the commissioner and shall include, but not be limited to, the following:
+
+(1) the definition of settlement contract;
+
+(2) an inquiry regarding whether the request for change of ownership or beneficiary relates to or is made in accordance with a settlement contract;
+
+(3) if the answer to clause (2) is "yes," then an inquiry regarding whether the circumstances described in section 60A.0785 are present;
+
+(4) a disclosure that presenting false material information, or concealing material information, in connection with the questionnaire is defined under the laws of this state as a fraudulent act; and
+
+(5) a signed certification by the policyowner that the answers and information provided in and pursuant to the questionnaire are true and complete to the best of the policyowner's knowledge and belief.
+
+### Subd. 3. Other inquiries.
+
+Nothing in this section should be interpreted to limit an insurer's ability to make other inquiries to detect STOLI practices.
+
+### Subd. 4. Fraternal benefit societies.
+
+Nothing in sections 60A.078 to 60A.0789 shall prohibit a fraternal benefit society regulated under chapter 64B from enforcing the terms of its bylaws or rules regarding permitted beneficiaries and owners.
+
+### History:
+
+2009 c 52 s 7
+
+## 60A.0788 FRAUDULENT ACTS.
+
+### Subdivision 1. Fraudulent acts.
+
+A person who commits a fraudulent act as defined in this section commits insurance fraud and may be sentenced under section 609.611 , subdivision 3.
+
+### Subd. 2. List of fraudulent acts.
+
+All of the following acts are fraudulent when committed by a person who, with intent to defraud and for the purpose of depriving another of property or for pecuniary gain, commits, or permits any of its employees or its agents to commit them:
+
+(1) failing to disclose to the insurer where the insurer has requested such disclosure that the prospective insured has undergone a life expectancy evaluation;
+
+(2) misrepresenting a person's state of residence or facilitating the change of the state in which a person resides for the express purpose of evading or avoiding the provisions of sections 60A.078 to 60A.0789;
+
+(3) presenting, causing to be presented, or preparing with knowledge or belief that it will be presented to an insurer any false material information, or concealing any material information, as part of, in support of, or concerning a fact material to one or more of the following:
+
+(i) a questionnaire as provided for under section 60A.0787 ; or
+
+(ii) any other documents or communications, whether written or verbal, which are intended to detect STOLI practices or demonstrate compliance with sections 60A.078 to 60A.0789;
+
+(4) encouraging the insured, policyowner, or owner of a beneficial interest in the policy to falsely state that the circumstances described in section 60A.0785 are not present or aiding in the preparation or execution of documents designed to create the false impression that those circumstances are not present; and
+
+(5) failing to request or to provide the broker certification required by section 60A.0785, subdivision 2 , or falsely certifying that the life expectancy evaluation in section 60A.0785, subdivision 2 , was not shared with any other person prior to the issuance of the policy for the purpose of determining the actual or potential value of the policy in the secondary market.
+
+### History:
+
+2009 c 52 s 8
+
+## 60A.0789 REMEDIES.
+
+### Subdivision 1. Actions to recover death benefits.
+
+(a) If the beneficiary, assignee, or other payee receives the death benefits under a life insurance policy initiated by STOLI practices or a policy procured or effected in violation of section 60A.0783 or section 60A.0785 , the personal representative of the insured's estate or other lawfully acting agent may maintain an action to recover such benefits from the person receiving them.
+
+(b) Where a person receives the death benefit as a result of a nonwillful violation of sections 60A.078 to 60A.0789, the court may limit the recovery to unjust enrichment, calculated as the benefits received plus interest from the date of receipt, less premiums paid under the policy by the recipient and any consideration paid by the recipient to the insured in connection with the policy.
+
+(c) Where a person receives the death benefits as the result of a willful violation of sections 60A.078 to 60A.0789, the court may, in addition to actual damages, order the defendant or defendants to pay exemplary damages in an amount up to two times the death benefits. A pattern of violations of sections 60A.078 to 60A.0789 and conduct involving one or more fraudulent acts are evidence of willfulness. The exemplary damages shall be paid to one or more governmental agencies charged with combating consumer fraud, including the Department of Commerce.
+
+(d) The court may award reasonable attorney fees, together with costs and disbursements, to any party that recovers damages in any action brought under this subdivision.
+
+(e) An action under this subdivision must be brought within two years after the death of the insured.
+
+### Subd. 2. Enforceability of contracts.
+
+Any contract, agreement, arrangement, or transaction prohibited under sections 60A.078 to 60A.0789 is voidable.
+
+### Subd. 3. Declaratory judgment action.
+
+If, prior to payment of death benefits, the insurer believes the policy was initiated by STOLI practices, the insurer may bring a declaratory judgment action seeking a court order declaring the policy void.
+
+### Subd. 4. Effect on other law.
+
+Sections 60A.078 to 60A.0789 shall not:
+
+(1) preempt or limit other civil remedies, including, but not limited to, declaratory judgments, injunctive relief, and interpleaders;
+
+(2) preempt the authority or relieve the duty of other law enforcement or regulatory agencies to investigate, examine, and prosecute suspected violations of law;
+
+(3) limit the powers granted elsewhere by the laws of this state to the commissioner or an insurance fraud unit or the attorney general to investigate and examine possible violations of law and to take appropriate actions against wrongdoers; or
+
+(4) limit the power of this state to punish a person for conduct that constitutes a crime under other laws of this state.
+
+### History:
+
+2009 c 52 s 9
+
 ## 60A.08 CONTRACTS OF INSURANCE.
 
 ### Subdivision 1. Policy to contain entire contract.
@@ -1288,9 +1656,21 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (d) An agreement made in violation of this section is void and unenforceable.
 
+### Subd. 15. Classification of insurance filings data.
+
+(a) All forms, rates, and related information filed with the commissioner under section 61A.02 shall be nonpublic data until the filing becomes effective.
+
+(b) All forms, rates, and related information filed with the commissioner under section 62A.02 shall be nonpublic data until the filing becomes effective.
+
+(c) All forms, rates, and related information filed with the commissioner under section 62C.14, subdivision 10 , shall be nonpublic data until the filing becomes effective.
+
+(d) All forms, rates, and related information filed with the commissioner under section 70A.06 shall be nonpublic data until the filing becomes effective.
+
+(e) All forms, rates, and related information filed with the commissioner under section 79.56 shall be nonpublic data until the filing becomes effective.
+
 ### History:
 
-1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2
+1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5
 
 ## 60A.081 AIRCRAFT INSURANCE.
 
@@ -1319,6 +1699,44 @@ The provisions of this section shall not apply as to any policy issued covering 
 ### History:
 
 1969 c 629 s 1 ; 1976 c 241 s 1 ; 1985 c 248 s 70 ; 2008 c 182 s 1
+
+## 60A.0811 BREACH OF INSURANCE POLICY; RECOVERY OF INTEREST.
+
+### Subdivision 1. Definitions.
+
+For purposes of this section:
+
+(1) "insurance policy" means a commercial or professional insurance policy or contract other than:
+
+(i) a workers' compensation insurance policy or contract;
+
+(ii) a health insurance policy or contract issued, executed, renewed, maintained, or delivered in this state by a health carrier as defined in section 62A.011, subdivision 2 ;
+
+(iii) a life insurance or disability insurance policy or contract; or
+
+(iv) a policy or contract issued by a township mutual fire insurance company or farmers mutual fire insurance company operating under chapter 65A or 67A;
+
+(2) "insured" means any named insured, additional insured, or insured under an insurance policy; and
+
+(3) "insurer" means an insurer:
+
+(i) incorporated or organized in this state; or
+
+(ii) admitted, authorized, or licensed to do business or doing business in this state but not incorporated or organized in this state. Insurer does not include the joint underwriting association operating under chapter 62F or 62I; or a township mutual fire insurance company or farmers mutual fire insurance company operating under chapter 65A or 67A.
+
+### Subd. 2. Interest.
+
+(a) An insured who prevails in any claim against an insurer based on the insurer's breach or repudiation of, or failure to fulfill, a duty to provide services or make payments is entitled to recover ten percent per annum interest on monetary amounts due under the insurance policy, calculated from the date the request for payment of those benefits was made to the insurer.
+
+(b) Punitive damages or damages for nonmonetary losses are not recoverable under this section.
+
+### Subd. 3. Application.
+
+This section applies to a court action or arbitration proceeding, including an action seeking declaratory judgment.
+
+### History:
+
+2009 c 148 s 1
 
 ## GROUP POLICIES
 
@@ -1484,7 +1902,7 @@ Credit for reinsurance shall be allowed a domestic ceding insurer as either an a
 
 ### Subd. 2. Licensed assuming insurer.
 
-Reinsurance is ceded to an assuming insurer if the assuming insurer is licensed to transact insurance or reinsurance in this state.
+Reinsurance is ceded to an assuming insurer if the assuming insurer is licensed to transact insurance or reinsurance in this state. For purposes of reinsuring any health risk, an insurer is defined under section 62A.63 .
 
 ### Subd. 3. Accredited assuming insurer.
 
@@ -1570,7 +1988,7 @@ Payments by the reinsurer must be made directly to the ceding insurer or its rec
 
 ### History:
 
-1991 c 325 art 1 s 12 ; 1992 c 540 art 2 s 3 ; 1994 c 426 s 1 ; 1999 c 177 s 8 ,9
+1991 c 325 art 1 s 12 ; 1992 c 540 art 2 s 3 ; 1994 c 426 s 1 ; 1999 c 177 s 8 ,9; 2009 c 79 art 5 s 1
 
 ## 60A.093 REDUCTION FROM LIABILITY FOR REINSURANCE CEDED BY A DOMESTIC INSURER; COLLATERAL REQUIREMENTS.
 
@@ -2424,11 +2842,11 @@ A performing mortgage loan must be carried at its amortized acquisition cost.
 
 ## 60A.124 INDEPENDENT AUDIT.
 
-The audit report of the independent certified public accountant that performs the audit of an insurer's annual statement as required under section 60A.129, subdivision 3 , paragraph (a), should contain a statement as to whether anything, in connection with their audit, came to their attention that caused them to believe that the insurer failed to adopt and consistently apply the valuation procedure as required by sections 60A.122 and 60A.123 .
+The audit report of the independent certified public accountant that performs the audit of an insurer's annual statement as required under section 60A.1291, subdivision 2 , should contain a statement as to whether anything, in connection with their audit, came to their attention that caused them to believe that the insurer failed to adopt and consistently apply the valuation procedure as required by sections 60A.122 and 60A.123 .
 
 ### History:
 
-1991 c 325 art 19 s 4 ; 1992 c 540 art 2 s 9 ; 1995 c 258 s 4
+1991 c 325 art 19 s 4 ; 1992 c 540 art 2 s 9 ; 1995 c 258 s 4 ; 2009 c 37 art 3 s 10
 
 ## 60A.125 APPRAISAL BY INDEPENDENT APPRAISER.
 
@@ -2512,129 +2930,305 @@ If distressed or delinquent mortgage loans being valued according to section 60A
 
 2000 c 350 s 7
 
-## 60A.129 LOSS RESERVE CERTIFICATION AND ANNUAL AUDIT.
+60A.129 [Repealed, 2009 c 37 art 3 s 25 ]
+
+## 60A.1291 ANNUAL AUDIT.
 
 ### Subdivision 1. Definitions.
 
 The definitions in this subdivision apply to this section.
 
-(a) "Qualified actuary," except as it relates to subdivision 2, paragraph (c), for companies authorized to provide life insurance coverage under section 60A.06, subdivision 1, clause (4) , is a person who is either:
+(a) "Accountant" and "independent public accountant" mean an independent certified public accountant or accounting firm in good standing with the American Institute of Certified Public Accountants and in all states in which the accountant or firm is licensed or is required to be licensed to practice. For Canadian and British companies, the term means a Canadian-chartered or British-chartered accountant.
 
-(1) a member in good standing of the Casualty Actuarial Society; or
+(b) "Audit committee" means a committee or equivalent body established by the board of directors of an entity for the purpose of overseeing the accounting and financial reporting processes of an insurer or group of insurers, and audits of financial statements of the insurer or group of insurers. The audit committee of any entity that controls a group of insurers may be deemed to be the audit committee for one or more of these controlled insurers solely for the purposes of this section at the election of the controlling person under subdivision 15, paragraph (e). If an audit committee is not designated by the insurer, the insurer's entire board of directors constitutes the audit committee.
 
-(2) a member in good standing of the American Academy of Actuaries who has been approved as qualified for signing casualty loss reserve opinions by the Casualty Practice Council of the American Academy of Actuaries; or
+(c) "Indemnification" means an agreement of indemnity or a release from liability where the intent or effect is to shift or limit in any manner the potential liability of the person or firm for failure to adhere to applicable auditing or professional standards, whether or not resulting in part from knowing of other misrepresentations made by the insurer or its representatives.
 
-(3) a person who otherwise has competency in loss reserve evaluation as demonstrated to the satisfaction of the insurance regulatory official of the domiciliary state. In such case, at least 90 days prior to the filing of its annual statement, the insurer must request approval that the person be deemed qualified and that request must be approved or denied. The request must include the National Association of Insurance Commissioners biographical form and a list of all loss reserve opinions issued in the last three years by this person.
+(d) "Independent board member" has the same meaning as described in subdivision 15, paragraph (c).
 
-(b) For purposes of subdivision 2, paragraph (c), a qualified actuary for companies authorized to write life insurance coverage under section 60A.06, subdivision 1, clause (4) , shall be:
+(e) "Internal control over financial reporting" means a process effected by an entity's board of directors, management, and other personnel designed to provide reasonable assurance regarding the reliability of the financial statements, for example, those items specified in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c), and includes those policies and procedures that:
 
-(1) a member in good standing of the American Academy of Actuaries;
+(1) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of assets;
 
-(2) qualified to sign statements of actuarial opinion for life and health insurance company annual statements in accordance with the American Academy of Actuaries qualification standards for actuaries signing these statements;
+(2) provide reasonable assurance that transactions are recorded as necessary to permit preparation of the financial statements, for example, those items specified in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c), and that receipts and expenditures are being made only in accordance with authorizations of management and directors; and
 
-(3) familiar with the valuation requirements applicable to life and health insurance companies.
+(3) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of assets that could have a material effect on the financial statements, for example, those items specified in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c).
 
-(c) A qualified actuary as defined by this subdivision is an individual who:
+(f) "SEC" means the United States Securities and Exchange Commission.
 
-(1) has not been found by the commissioner, or if so found has subsequently been reinstated as a qualified actuary, following appropriate notice and hearing to have:
+(g) "Section 404" means Section 404 of the Sarbanes-Oxley Act of 2002 and the SEC's rules and regulations promulgated under it.
 
-(i) violated any provision of, or any obligation imposed by, the state insurance law or other law in the course of the actuary's dealings as a qualified actuary;
+(h) "Section 404 report" means management's report on "internal control over financial reporting" as defined by the SEC and the related attestation report of the independent certified public accountant as described in paragraph (a).
 
-(ii) been found guilty of fraudulent or dishonest practices;
+(i) "SOX compliant entity" means an entity that either is required to be compliant with, or voluntarily is compliant with, all of the following provisions of the Sarbanes-Oxley Act of 2002: (i) the preapproval requirements of Section 201 (section 10A(i) of the Securities Exchange Act of 1934); (ii) the audit committee independence requirements of Section 301 (section 10A(m)(3) of the Securities Exchange Act of 1934); and (iii) the internal control over financial reporting requirements of Section 404 (Item 308 of SEC Regulation S-K).
 
-(iii) demonstrated incompetency, lack of cooperation, or untrustworthiness to act as a qualified actuary; or
+### Subd. 2. Filing requirements.
 
-(iv) submitted to the commissioner during the past five years, pursuant to this chapter, an actuarial opinion that the commissioner rejected because it did not meet the provisions of this chapter including standards set by the actuarial standards board;
-
-(2) has resigned or been removed as an actuary within the past five years as a result of acts or omissions indicated in any adverse report on examination or as a result of failure to adhere to generally acceptable actuarial standards of the American Academy of Actuaries; and
-
-(3) has not failed to notify the commissioner of any action taken by any commissioner of any other state similar to that under clause (1).
-
-(d) "Accountant" and "independent public accountant" mean an independent certified public accountant or accounting firm in good standing with the American Institute of Certified Public Accountants and in all states in which the accountant or firm is licensed to practice. For Canadian and British companies, the term means a Canadian-chartered or British-chartered accountant.
-
-### Subd. 2. Loss reserve certification.
-
-(a) Each domestic company engaged in providing the types of coverage described in section 60A.06, subdivision 1, clause (1), (2), (3), (5)(b), (6), (8), (9), (10), (11), (12), (13), or (14) , must have its loss reserves certified by a qualified actuary. The company must file the certification with the commissioner within 30 days of completion of the certification, but not later than June 1. The actuary providing the certification may be an employee of the company but the commissioner may still require an independent actuarial certification as described in subdivision 1. This subdivision does not apply to township mutual companies, or to other domestic insurers having less than $1,000,000 of premiums written in any year and fewer than 1,000 policyholders. The commissioner may allow an exception to the stand alone certification where it can be demonstrated that a company in a group has a pooling or 100 percent reinsurance agreement used in a group which substantially affects the solvency and integrity of the reserves of the company, or where it is only the parent company of a group which is licensed to do business in Minnesota. If these circumstances exist, the company may file a written request with the commissioner for an exception. Companies writing reinsurance alone are not exempt from this requirement. The certification must contain the following statement: "In my opinion, the reserves described in this certification are consistent with reserves computed in accordance with standards and principles established by the Actuarial Standards Board and are fairly stated."
-
-(b) Each foreign company engaged in providing the types of coverage described in section 60A.06, subdivision 1, clause (1), (2), (3), (5)(b), (6), (8), (9), (10), (11), (12), (13), or (14) , required by this section to file an annual audited financial report, whose total net earned premium for Schedule P, Part 1A to Part 1H plus Part 1R, (Schedule P, Part 1A to Part 1H plus Part 1R, Column 4, current year premiums earned, from the company's most currently filed annual statement) is equal to one-third or more of the company's total net earned premium (Underwriting and Investment Exhibit, Part 2, Column 4, total line, of the annual statement) must have a reserve certification by a qualified actuary at least every three years. In the year that the certification is due, the company must file the certification with the commissioner within 30 days of completion of the certification, but not later than June 1. The actuary providing the certification may be an employee of the company. Companies writing reinsurance alone are not exempt from this requirement. The certification must contain the following statement: "The loss reserves and loss expense reserves have been examined and found to be calculated in accordance with generally accepted actuarial principles and practices and are fairly stated."
-
-### Subd. 3. Annual audit.
-
-(a) Every insurance company doing business in this state, including fraternal benefit societies, reciprocal exchanges, service plan corporations licensed pursuant to chapter 62C, and legal service plans licensed pursuant to chapter 62G, unless exempted by the commissioner pursuant to subdivision 5, paragraph (a), or by subdivision 7, shall have an annual audit of the financial activities of the most recently completed calendar year performed by an independent certified public accountant, and shall file the report of this audit with the commissioner on or before June 1 for the immediately preceding year ending December 31. The commissioner may require an insurer to file an audited financial report earlier than June 1 with 90 days' advance notice to the insurer.
+Every insurance company doing business in this state, including fraternal benefit societies, reciprocal exchanges, service plan corporations licensed pursuant to chapter 62C, and legal service plans licensed pursuant to chapter 62G, unless exempted by the commissioner pursuant to subdivision 9, paragraph (a), or by subdivision 18, shall have an annual audit of the financial activities of the most recently completed calendar year performed by an independent certified public accountant, and shall file the report of this audit with the commissioner on or before June 1 for the immediately preceding year ending December 31. The commissioner may require an insurer to file an audited financial report earlier than June 1 with 90 days' advance notice to the insurer.
 
 Extensions of the June 1 filing date may be granted by the commissioner for 30-day periods upon a showing by the insurer and its independent certified public accountant of the reasons for requesting the extension and a determination by the commissioner of good cause for the extension.
 
 The request for extension must be submitted in writing not less than ten days before the due date in sufficient detail to permit the commissioner to make an informed decision with respect to the requested extension.
 
-(b) Foreign and alien insurers filing audited financial reports in another state under the other state's requirements of audited financial reports which have been found by the commissioner to be substantially similar to these requirements are exempt from this subdivision if a copy of the audited financial report, accountant's letter of qualifications, and report on significant deficiencies in internal controls, which are filed with the other state, are filed with the commissioner in accordance with the filing dates specified in paragraphs (a) and (l), (Canadian insurers may submit accountants' reports as filed with the Canadian Dominion Department of Insurance); and a copy of any notification of adverse financial condition report filed with the other state is filed with the commissioner within the time specified in paragraph (k). This paragraph does not prohibit or in any way limit the commissioner from ordering, conducting, and performing examinations of insurers under the authority of this chapter.
+If an extension is granted in accordance with this subdivision, a similar extension of 30 days is granted to the filing of management's report of internal control over financial reporting.
 
-(c)(i) The annual audited financial report shall report, in conformity with statutory accounting practices required or permitted by the commissioner of insurance of the state of domicile, the financial position of the insurer as of the end of the most recent calendar year and the results of its operations, cash flows, and changes in capital and surplus for the year ended. The annual audited financial report shall include a report of an independent certified public accountant; a balance sheet reporting admitted assets, liabilities, capital, and surplus; a statement of operations; a statement of cash flows; a statement of changes in capital and surplus; and notes to the financial statements.
+Every insurer required to file an annual audited financial report pursuant to this subdivision shall designate a group of individuals as constituting its audit committee. The audit committee of an entity that controls an insurer may be deemed to be the insurer's audit committee for purposes of this subdivision at the election of the controlling person.
 
-(ii) The notes required under item (i) shall be those required by the appropriate National Association of Insurance Commissioners annual statement instructions and National Association of Insurance Commissioners Accounting Practices and Procedures Manual and shall include reconciliation of differences, if any, between the audited statutory financial statements and the annual statement filed under section 60A.13, subdivision 1 , with a written description of the nature of these differences.
+### Subd. 3. Exemptions.
 
-(iii) The financial statements included in the audited financial report shall be prepared in a form and using language and groupings substantially the same as the relevant sections of the annual statement of the insurer filed with the commissioner. The financial statement shall be comparative, presenting the amounts as of December 31 of the current year and the amounts as of the immediately preceding December 31. In the first year in which an insurer is required to file an audited financial report, the comparative data may be omitted. The amounts may be rounded to the nearest $1,000, and all insignificant amounts may be combined.
+Foreign and alien insurers filing audited financial reports in another state under the other state's requirements of audited financial reports which have been found by the commissioner to be substantially similar to these requirements are exempt from this section if a copy of the audited financial report, communication of internal control related matters noted in an audit, accountant's letter of qualifications, and report on significant deficiencies in internal controls, which are filed with the other state, are filed with the commissioner in accordance with the filing dates specified in subdivision 2 (Canadian insurers may submit accountants' reports as filed with the Canadian Dominion Department of Insurance); and a copy of any notification of adverse financial condition report filed with the other state is filed with the commissioner within the time specified in subdivision 11. Foreign or alien insurers required to file management's report of internal control over financial reporting in another state are exempt from filing the report in this state provided the other state has substantially similar reporting requirements and the report is filed with the commissioner of the other state within the time specified. This subdivision does not prohibit or in any way limit the commissioner from ordering, conducting, and performing examinations of insurers under the authority of this chapter.
 
-(d) Each insurer required by this section to file an annual audited financial report must notify the commissioner in writing of the name and address of the independent certified public accountant or accounting firm retained to conduct the annual audit within 60 days after becoming subject to the annual audit requirement. The insurer shall obtain from the accountant a letter which states that the accountant is aware of the provisions that relate to accounting and financial matters in the insurance laws and the rules of the insurance regulatory authority of the state of domicile. The letter shall affirm that the accountant will express an opinion on the financial statements in terms of their conformity to the statutory accounting practices prescribed or otherwise permitted by that insurance regulatory authority, specifying the exceptions believed to be appropriate. A copy of the accountant's letter shall be filed with the commissioner.
+### Subd. 4. Contents of annual audit; financial report.
 
-(e) If an accountant who was the accountant for the immediately preceding filed audited financial report is dismissed or resigns, the insurer shall notify the commissioner of this event within five business days. Within ten business days of this notification, the insurer shall also furnish the commissioner with a separate letter stating whether in the 24 months preceding this event there were any disagreements with the former accountant on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which, if not resolved to the satisfaction of the former accountant, would have caused that person to make reference to the subject matter of the disagreement in connection with the opinion. The disagreements required to be reported in response to this paragraph include both those resolved to the former accountant's satisfaction and those not resolved to the former accountant's satisfaction. Disagreements contemplated by this section are those disagreements between personnel of the insurer responsible for presentation of its financial statements and personnel of the accounting firm responsible for rendering its report. The insurer shall also in writing request the former accountant to furnish a letter addressed to the insurer stating whether the accountant agrees with the statements contained in the insurer's letter and, if not, stating the reasons for any disagreement. The insurer shall furnish this responsive letter from the former accountant to the commissioner together with its own.
+(a) The annual audited financial report must report, in conformity with statutory accounting practices required or permitted by the commissioner of insurance of the state of domicile, the financial position of the insurer as of the end of the most recent calendar year and the results of its operations, cash flows, and changes in capital and surplus for the year ended. The annual audited financial report must include:
 
-(f) The commissioner shall not recognize any person or firm as a qualified independent certified public accountant that is not in good standing with the American Institute of Certified Public Accountants and in all states in which the accountant is licensed to practice, or for a Canadian or British company, that is not a chartered accountant. Except as otherwise provided, an independent certified public accountant shall be recognized as qualified as long as the person conforms to the standards of the person's profession, as contained in the Code of Professional Ethics of the American Institute of Certified Public Accountants and the rules of professional conduct of the Minnesota Board of Public Accountancy or similar code.
+(1) a report of an independent certified public accountant;
 
-(g) No partner or other person responsible for rendering a report for calendar year 1997 and thereafter may act in that capacity for more than seven consecutive years. Following any period of service, the person shall be disqualified from acting in that or a similar capacity for the same company or its insurance subsidiaries or affiliates for a period of two years. An insurer may make application to the commissioner for relief from the above rotation requirement on the basis of unusual circumstances. The commissioner may consider the number of partners, the expertise of the partners or the number of insurance clients in the currently registered firm, the premium volume of the insurer, or the number of jurisdictions in which the insurer transacts business in determining if the relief should be granted.
+(2) a balance sheet reporting admitted assets, liabilities, capital, and surplus;
 
-(h) The commissioner shall not recognize as a qualified independent certified public accountant, nor accept any audited financial report, prepared in whole or in part by any natural person who has been convicted of fraud, bribery, a violation of the Racketeer Influenced and Corrupt Organizations Act, United States Code, title 18, sections 1961 to 1968, or any dishonest conduct or practices under federal or state law, has been found to have violated the insurance laws of this state with respect to any previous reports submitted under this section, or has demonstrated a pattern or practice of failing to detect or disclose material information in previous reports filed under the provisions of this section.
+(3) a statement of operations;
 
-(i) The commissioner, after notice and hearing under chapter 14, may find that the accountant is not qualified for purposes of expressing an opinion on the financial statements in the annual audited financial report. The commissioner may require the insurer to replace the accountant with another whose relationship with the insurer is qualified within the meaning of this section.
+(4) a statement of cash flows;
 
-(j) Financial statements furnished under paragraph (a), shall be examined by an independent certified public accountant. The examination of the insurer's financial statements shall be conducted in accordance with generally accepted auditing standards and consideration should be given to other procedures illustrated in the Financial Condition Examiners Handbook, issued by the National Association of Insurance Commissioners, as the independent certified public accountant considers necessary.
+(5) a statement of changes in capital and surplus; and
 
-(k) The insurer required to furnish the annual audited financial report shall require the independent certified public accountant to provide written notice within five business days to the board of directors of the insurer or its audit committee of any determination by that independent certified public accountant that the insurer has materially misstated its financial condition as reported to the commissioner as of the balance sheet date currently under examination or that the insurer does not meet the minimum capital and surplus requirement of sections 60A.07 , 66A.32 , and 66A.33 as of that date. An insurer required to file an annual audited financial report who received a notification of adverse financial condition from the accountant shall file a copy of the notification with the commissioner within five business days of the receipt of the notification. The insurer shall provide the independent certified public accountant making the notification with evidence of the report being furnished to the commissioner. If the independent certified public accountant fails to receive the evidence within the required five-day period, the independent certified public accountant shall furnish to the commissioner a copy of the notification to the board of directors or its audit committee within the next five business days. No independent certified public accountant shall be liable in any manner to any person for any statement made in connection with this paragraph if the statement is made in good faith in compliance with this paragraph. If the accountant becomes aware of facts which might have affected the audited financial report after the date it was filed under this section, the accountant shall take the action prescribed by Professional Standards issued by the American Institute of Certified Public Accountants.
+(6) notes to the financial statements.
 
-(l) In addition to the annual audited financial statements, each insurer shall furnish the commissioner with a written report prepared by the accountant describing significant deficiencies in the insurer's internal control structure noted by the accountant during the audit. The accountant shall follow the professional standards issued by the American Institute of Certified Public Accountants, which require an accountant to communicate significant deficiencies, known as reportable conditions, noted during a financial statement audit, to the appropriate parties within an entity. No report shall be issued if the accountant does not identify significant deficiencies. Any such report by the accountant describing significant deficiencies in the insurer's internal control structure, shall be filed annually by the insurer with the commissioner within 60 days after the filing of the annual audited financial statements. This report on internal control shall be in the form prescribed by generally accepted auditing standards. The insurer shall provide the commissioner with a description of remedial actions taken or proposed to correct significant deficiencies, if those actions are not described in the accountant's report.
+(b) The notes required under paragraph (a) are those required by the appropriate National Association of Insurance Commissioners (NAIC) annual statement instructions and National Association of Insurance Commissioners Accounting Practices and Procedures Manual and include reconciliation of differences, if any, between the audited statutory financial statements and the annual statement filed under section 60A.13 , subdivision 1, with a written description of the nature of these differences.
 
-(m) The accountant shall furnish the insurer in connection with, and for inclusion in, the filing of the annual audited financial report, a letter stating that the accountant is independent with respect to the insurer and conforms to the standards of the accountant's profession as contained in the Code of Professional Ethics of the American Institute of Certified Public Accountants and the rules of professional conduct of the Minnesota Board of Accountancy or similar code; the background and experience in general, and the experience in audits of insurers of the staff assigned to the engagement and whether each is an independent certified public accountant; that the accountant understands that the annual audited financial report and the opinion thereon will be filed in compliance with this statute and that the commissioner will be relying on this information in the monitoring and regulation of the financial position of insurers; that the accountant consents to the requirements of paragraph (n) and that the accountant consents and agrees to make available for review by the commissioner, or the commissioner's designee or appointed agent, the workpapers, as defined in paragraph (n); a representation that the accountant is properly licensed by the appropriate state licensing authority and is a member in good standing in the American Institute of Certified Public Accountants; and, a representation that the accountant complies with paragraph (f). Nothing in this section shall be construed as prohibiting the accountant from utilizing staff the accountant deems appropriate where use is consistent with the standards prescribed by generally accepted auditing standards.
+(c) The financial statements included in the audited financial report must be prepared in a form and using language and groupings substantially the same as the relevant sections of the annual statement of the insurer filed with the commissioner. The financial statement must be comparative, presenting the amounts as of December 31 of the current year and the amounts as of the immediately preceding December 31. In the first year in which an insurer is required to file an audited financial report, the comparative data may be omitted. The amounts may be rounded to the nearest $1,000, and all immaterial amounts may be combined.
 
-(n) Workpapers are the records kept by the independent certified public accountant of the procedures followed, tests performed, information obtained, and conclusions reached pertinent to the independent certified public accountant's examination of the financial statements of an insurer. Workpapers may include audit planning documents, work programs, analyses, memoranda, letters of confirmation and representation, management letters, abstracts of company documents, and schedules or commentaries prepared or obtained by the independent certified public accountant in the course of the examination of the financial statements of an insurer and that support the accountant's opinion. Every insurer required to file an audited financial report shall require the accountant, through the insurer, to make available for review by the examiners the workpapers prepared in the conduct of the examination and any communications related to the audit between the accountant and the insurer. The workpapers shall be made available at the offices of the insurer, at the offices of the commissioner, or at any other reasonable place designated by the commissioner. The insurer shall require that the accountant retain the audit workpapers and communications until the commissioner has filed a report on examination covering the period of the audit but no longer than seven years after the period reported upon. In the conduct of the periodic review by the examiners, it shall be agreed that photocopies of pertinent audit workpapers may be made and retained by the commissioner. These copies shall be part of the commissioner's workpapers and shall be given the same confidentiality as other examination workpapers generated by the commissioner.
+### Subd. 5. Designation of independent certified public accountant.
 
-(o)(i) In the case of Canadian and British insurers, the annual audited financial report means the annual statement of total business on the form filed by these companies with their domiciliary supervision authority and duly audited by an independent chartered accountant.
+Each insurer required by this section to file an annual audited financial report must notify the commissioner in writing of the name and address of the independent certified public accountant or accounting firm retained to conduct the annual audit within 60 days after becoming subject to the annual audit requirement. The insurer shall obtain from the accountant a letter which states that the accountant is aware of the provisions that relate to accounting and financial matters in the insurance laws and the rules of the insurance regulatory authority of the state of domicile. The letter shall affirm that the accountant will express an opinion on the financial statements in terms of their conformity to the statutory accounting practices prescribed or otherwise permitted by that insurance regulatory authority, specifying the exceptions believed to be appropriate. A copy of the accountant's letter shall be filed with the commissioner.
 
-(ii) For these insurers, the letter required in paragraph (d), shall state that the accountant is aware of the requirements relating to the annual audited statement filed with the commissioner under paragraph (a), and shall affirm that the opinion expressed is in conformity with those requirements.
+### Subd. 6. Report of disagreements.
 
-(p) The audit report of the independent certified public accountant that performs the audit of an insurer's annual statement as required under paragraph (a), shall contain a statement as to whether anything, in connection with the audit, came to the accountant's attention that caused the accountant to believe that the insurer failed to adopt and consistently apply the valuation procedures as required by sections 60A.122 and 60A.123 .
+If an accountant who was the accountant for the immediately preceding filed audited financial report is dismissed or resigns, the insurer shall notify the commissioner of this event within five business days. Within ten business days of this notification, the insurer shall also furnish the commissioner with a separate letter stating whether in the 24 months preceding this event there were any disagreements with the former accountant on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which, if not resolved to the satisfaction of the former accountant, would have caused that person to make reference to the subject matter of the disagreement in connection with the opinion on the financial statements. The disagreements required to be reported in response to this subdivision include both those resolved to the former accountant's satisfaction and those not resolved to the former accountant's satisfaction. Disagreements contemplated by this subdivision are those disagreements between personnel of the insurer responsible for presentation of its financial statements and personnel of the accounting firm responsible for rendering its report. The insurer shall also in writing request the former accountant to furnish a letter addressed to the insurer stating whether the accountant agrees with the statements contained in the insurer's letter and, if not, stating the reasons for any disagreement. The insurer shall furnish this responsive letter from the former accountant to the commissioner together with its own.
 
-### Subd. 4. Examinations.
+### Subd. 7. Qualifications of independent certified public accountant.
 
-(a) The commissioner or a designated representative shall determine the nature, scope, and frequency of examinations under this section conducted by examiners under section 60A.031 . These examinations may cover all aspects of the insurer's assets, condition, affairs, and operations and may include and be supplemented by audit procedures performed by independent certified public accountants. Scheduling of examinations will take into account all relevant matters with respect to the insurer's condition, including results of the National Association of Insurance Commissioners, Insurance Regulatory Information Systems, changes in management, results of market conduct examinations, and audited financial reports. The type of examinations performed by examiners under this section shall be compliance examinations, targeted examinations, and comprehensive examinations.
+(a) The commissioner shall not recognize any person or firm as a qualified independent certified public accountant that is not in good standing with the American Institute of Certified Public Accountants and in all states in which the accountant is licensed or is required to be licensed to practice, or for a Canadian or British company, that is not a chartered accountant, or that has either directly or indirectly entered into an agreement of indemnity or release from liability (collectively referred to as an indemnification agreement) with respect to the audit of the insurer. Except as otherwise provided, an independent certified public accountant must be recognized as qualified as long as the person conforms to the standards of the person's profession, as contained in the Code of Professional Conduct of the American Institute of Certified Public Accountants and the Code of Professional Conduct of the Minnesota Board of Public Accountancy or similar code and the person is properly licensed in good standing with all required state boards of accountancy.
 
-(b) Compliance examinations will consist of a review of the accountant's workpapers defined under this section and a general review of the insurer's corporate affairs and insurance operations to determine compliance with the Minnesota insurance laws and the rules of the Department of Commerce. The examiners may perform alternative or additional examination procedures to supplement those performed by the accountant when the examiners determine that the procedures are necessary to verify the financial condition of the insurer.
+(b) The lead or coordinating audit partner, having primary responsibility for the audit, may not act in that capacity for more than five consecutive years. The person shall be disqualified from acting in that or a similar capacity for the same company or its insurance subsidiaries or affiliates for a period of five consecutive years. An insurer may make application to the commissioner for relief from this rotation requirement on the basis of unusual circumstances. This application must be made at least 30 days before the end of the calendar year. The commissioner may consider the following factors in determining if the relief should be granted:
+
+(1) number of partners, expertise of the partners, or number of insurance clients in the currently registered firm;
+
+(2) premium volume of the insurer; or
+
+(3) number of jurisdictions in which the insurer transacts business.
+
+The insurer shall file, with its annual statement filing, the approval for relief from this paragraph with the states that it is licensed in or doing business in and with the NAIC. If the nondomestic state accepts electronic filing with the NAIC, the insurer shall file the approval in an electronic format acceptable to the NAIC.
+
+(c) The commissioner shall not recognize as a qualified independent certified public accountant, nor accept an annual audited financial report, prepared in whole or in part by an accountant who provides to an insurer, contemporaneously with the audit, the following nonaudit services:
+
+(1) bookkeeping or other services related to the accounting records or financial statements of the insurer;
+
+(2) financial information systems design and implementation;
+
+(3) appraisal or valuation services, fairness opinions, or contribution in-kind reports;
+
+(4) actuarially oriented advisory services involving the determination of amounts recorded in the financial statements. The accountant may assist an insurer in understanding the methods, assumptions, and inputs used in the determination of amounts recorded in the financial statement only if it is reasonable to conclude that the services provided will not be subject to audit procedures during an audit of the insurer's financial statements. An accountant's actuary may also issue an actuarial opinion or certification on an insurer's reserves if the following conditions have been met:
+
+(i) neither the accountant nor the accountant's actuary has performed any management functions or made any management decisions;
+
+(ii) the insurer has competent personnel, or engages a third-party actuary, to estimate the loss reserves for which management takes responsibility; and
+
+(iii) the accountant's actuary tests the reasonableness of the reserves after the insurer's management has determined the amount of the loss reserves;
+
+(5) internal audit outsourcing services;
+
+(6) management functions or human resources;
+
+(7) broker or dealer, investment adviser, or investment banking services;
+
+(8) legal services or expert services unrelated to the audit; and
+
+(9) any other services that the commissioner determines, by rule, are impermissible.
+
+(d) The commissioner shall not recognize as a qualified independent certified public accountant, nor accept any audited financial report, prepared in whole or in part by any natural person who has been convicted of fraud, bribery, a violation of the Racketeer Influenced and Corrupt Organizations Act, United States Code, title 18, sections 1961 to 1968, or any dishonest conduct or practices under federal or state law, has been found to have violated the insurance laws of this state with respect to any previous reports submitted under this section, or has demonstrated a pattern or practice of failing to detect or disclose material information in previous reports filed under the provisions of this section.
+
+(e) The commissioner, after notice and hearing under chapter 14, may find that the accountant is not qualified for purposes of expressing an opinion on the financial statements in the annual audited financial report. The commissioner may require the insurer to replace the accountant with another whose relationship with the insurer is qualified within the meaning of this section.
+
+### Subd. 8. Exemptions to qualifications of certified public accountant.
+
+(a) Insurers having direct written and assumed premiums of less than $100,000,000 in any calendar year may request an exemption from subdivision 7, paragraph (c). The insurer shall file with the commissioner a written statement discussing the reasons why the insurer should be exempt from these provisions. If the commissioner finds, upon review of this statement, that compliance with this section would constitute a financial or organizational hardship upon the insurer, an exemption may be granted.
+
+(b) A qualified independent certified public accountant who performs the audit may engage in other nonaudit services, including tax services, that are not described in subdivision 7, paragraph (c), only if the activity is approved in advance by the audit committee, in accordance with paragraph (c).
+
+(c) All auditing services and nonaudit services provided to an insurer by the qualified independent certified public accountant of the insurer must be preapproved by the audit committee. The preapproval requirement is waived with respect to nonaudit services if the insurer is a SOX compliant entity or a direct or indirect wholly owned subsidiary of a SOX compliant entity or:
+
+(1) the aggregate amount of all such nonaudit services provided to the insurer constitutes not more than five percent of the total amount of fees paid by the insurer to its qualified independent certified public accountant during the fiscal year in which the nonaudit services are provided;
+
+(2) the services were not recognized by the insurer at the time of the engagement to be nonaudit services; and
+
+(3) the services are promptly brought to the attention of the audit committee and approved before the completion of the audit by the audit committee or by one or more members of the audit committee who are the members of the board of directors to whom authority to grant such approvals has been delegated by the audit committee.
+
+(d) The audit committee may delegate to one or more designated members of the audit committee the authority to grant the preapprovals required by paragraph (c). The decisions of any member to whom this authority is delegated must be presented to the full audit committee at each of its scheduled meetings.
+
+(e) The commissioner shall not recognize an independent certified public accountant as qualified for a particular insurer if a member of the board, president, chief executive officer, controller, chief financial officer, chief accounting officer, or any person serving in an equivalent position for that insurer was employed by the independent certified public accountant and participated in the audit of that insurer during the one-year period preceding the date that the most current statutory opinion is due. This paragraph applies only to partners and senior managers involved in the audit. An insurer may make application to the commissioner for relief from this paragraph on the basis of unusual circumstances.
+
+(f) The insurer shall file, with its annual statement filing, the approval for relief with the states that it is licensed in or doing business in and the NAIC. If the nondomestic state accepts electronic filing with the NAIC, the insurer shall file the approval in an electronic format acceptable to the NAIC.
+
+### Subd. 9. Consolidated or combined audits.
+
+(a) The commissioner may allow an insurer to file consolidated or combined audited financial statements required by subdivision 2, in lieu of separate annual audited financial statements, where it can be demonstrated that an insurer is part of a group of insurance companies that has a pooling or 100 percent reinsurance agreement which substantially affects the solvency and integrity of the reserves of the insurer and the insurer cedes all of its direct and assumed business to the pool. An affiliated insurance company not meeting these requirements may be included in the consolidated or combined audited financial statements, if the company's total admitted assets are less than five percent of the consolidated group's total admitted assets. If these circumstances exist, then the company may file a written application to file consolidated or combined audited financial statements. This application must be for a specified period.
+
+(b) Upon written application by a domestic insurer, the commissioner may authorize the domestic insurer to include additional affiliated insurance companies in the consolidated or combined audited financial statements. A foreign insurer must obtain the prior written authorization of the commissioner of its state of domicile in order to submit an application for authority to file consolidated or combined audited financial statements. This application must be for a specified period.
+
+(c) A consolidated annual audit filing must include a columnar consolidated or combining worksheet. Amounts shown on the audited consolidated or combined financial statement must be shown on the worksheet. Amounts for each insurer must be stated separately. Noninsurance operations may be shown on the worksheet on a combined or individual basis. Explanations of consolidating or eliminating entries must be shown on the worksheet. A reconciliation of any differences between the amounts shown in the individual insurer columns of the worksheet and comparable amounts shown on the annual statement of the insurers must be included on the worksheet.
+
+### Subd. 10. Scope of audit and report of independent certified public accountant.
+
+Financial statements furnished pursuant to subdivision 4 must be examined by an independent certified public accountant. The audit of the insurer's financial statements must be conducted in accordance with generally accepted auditing standards. In accordance with AICPA Statement on Auditing Standards (SAS) No. 109, Understanding the Entity and its Environment and Assessing the Risks of Material Misstatement, or its replacement, the independent certified public accountant should obtain an understanding of internal control sufficient to plan the audit. To the extent required by SAS No. 109, for those insurers required to file a management's report of internal control over financial reporting pursuant to subdivision 17, the independent certified public accountant should consider (as that term is defined in SAS No. 102, Defining Professional Requirements in Statements on Auditing Standards or its replacement) the most recently available report in planning and performing the audit of the statutory financial statements. Consideration should be given to other procedures illustrated in the Financial Condition Examiners Handbook promulgated by the National Association of Insurance Commissioners as the independent certified public accountant deems necessary.
+
+### Subd. 11. Notification of adverse financial condition.
+
+The insurer required to furnish the annual audited financial report shall require the independent certified public accountant to provide written notice within five business days to the board of directors of the insurer or its audit committee of any determination by that independent certified public accountant that the insurer has materially misstated its financial condition as reported to the commissioner as of the balance sheet date currently under audit or that the insurer does not meet the minimum capital and surplus requirement of sections 60A.07 , 66A.32 , and 66A.33 as of that date. An insurer required to file an annual audited financial report who received a notification of adverse financial condition from the accountant shall file a copy of the notification with the commissioner within five business days of the receipt of the notification. The insurer shall provide the independent certified public accountant making the notification with evidence of the report being furnished to the commissioner. If the independent certified public accountant fails to receive the evidence within the required five-day period, the independent certified public accountant shall furnish to the commissioner a copy of the notification to the board of directors or its audit committee within the next five business days. No independent certified public accountant is liable in any manner to any person for any statement made in connection with this subdivision if the statement is made in good faith in compliance with this subdivision. If the accountant becomes aware of facts which might have affected the audited financial report after the date it was filed, the accountant shall take the action prescribed by AU section 561, Subsequent Discovery of Facts Existing at the Date of the Auditor's Report of the Professional Standards issued by the American Institute of Certified Public Accountants, or its replacement.
+
+### Subd. 12. Communication of internal control related matters noted in an audit.
+
+In addition to the annual audited financial report, each insurer shall furnish the commissioner with a written communication as to any unremediated material weaknesses in its internal control over financial reporting noted during the audit. The communication must be prepared by the accountant within 60 days after the filing of the annual audited financial report, and must contain a description of any unremediated material weakness, as the term material weakness is defined by SAS No. 115, Communicating Internal Control Related Matters Identified in an Audit, or its replacement, as of the December 31 immediately preceding so as to coincide with the audited financial report discussed in subdivision 2 in the insurer's internal control over financial reporting noted by the accountant during the course of their audit of the financial statements. If no unremediated material weaknesses were noted, the communication should so state.
+
+The insurer is required to provide a description of remedial actions taken or proposed to correct unremediated material weaknesses, if the actions are not described in the accountant's communication.
+
+### Subd. 13. Accountant's letter of qualification.
+
+The accountant shall furnish the insurer in connection with, and for inclusion in, the filing of the annual audited financial report a letter stating that the accountant is independent with respect to the insurer and conforms to the standards of the accountant's profession as contained in the Code of Professional Conduct of the American Institute of Certified Public Accountants and the Code of Professional Conduct of the Minnesota Board of Accountancy or similar code; the background and experience in general, and the experience in audits of insurers of the staff assigned to the engagement and whether each is an independent certified public accountant; that the accountant understands that the annual audited financial report and the opinion on it will be filed in compliance with this statute and that the commissioner will be relying on this information in the monitoring and regulation of the financial position of insurers; that the accountant consents to the requirements of subdivision 14 and that the accountant consents and agrees to make available for review by the commissioner, or the commissioner's designee or appointed agent, the work papers, as defined in subdivision 14; a representation that the accountant is properly licensed in good standing by the appropriate state licensing authorities and is a member in good standing in the American Institute of Certified Public Accountants; and a representation that the accountant complies with subdivision 7. Nothing in this section prohibits the accountant from utilizing staff the accountant deems appropriate where use is consistent with the standards prescribed by generally accepted auditing standards.
+
+### Subd. 14. Availability and maintenance of independent certified public accountant's work papers.
+
+Work papers are the records kept by the independent certified public accountant of the procedures followed, tests performed, information obtained, and conclusions reached pertinent to the independent certified public accountant's audit of the financial statements of an insurer. Work papers may include audit planning documents, work programs, analyses, memoranda, letters of confirmation and representation, management letters, abstracts of company documents, and schedules or commentaries prepared or obtained by the independent certified public accountant in the course of the audit of the financial statements of an insurer and that support the accountant's opinion. Every insurer required to file an audited financial report shall require the accountant, through the insurer, to make available for review by the examiners the work papers prepared in the conduct of the audit and any communications related to the audit between the accountant and the insurer. The work papers must be made available at the offices of the insurer, at the offices of the commissioner, or at any other reasonable place designated by the commissioner. The insurer shall require that the accountant retain the audit work papers and communications until the commissioner has filed a report on examination covering the period of the audit but no longer than seven years after the period reported upon, provided retention of the working papers beyond the seven years is not required by other professional or regulatory requirements. In the conduct of the periodic review by the examiners, it must be agreed that photocopies of pertinent audit work papers may be made and retained by the commissioner. These copies shall be part of the commissioner's work papers and must be given the same confidentiality as other examination work papers generated by the commissioner.
+
+### Subd. 15. Requirements for audit committee.
+
+(a) The audit committee must be directly responsible for the appointment, compensation, and oversight of the work of any accountant including resolution of disagreements between management and the accountant regarding financial reporting for the purpose of preparing or issuing the audited financial report or related work pursuant to this section. Each accountant shall report directly to the audit committee.
+
+(b) Each member of the audit committee must be a member of the board of directors of the insurer or a member of the board of directors of an entity elected pursuant to paragraph (e) and subdivision 1, paragraph (b).
+
+(c) In order to be considered independent for purposes of this section, a member of the audit committee may not, other than in his or her capacity as a member of the audit committee, the board of directors, or any other board committee, accept any consulting, advisory, or other compensatory fee from the entity or be an affiliated person of the entity or any subsidiary of the entity. However, if law requires board participation by otherwise nonindependent members, that law shall prevail and such members may participate in the audit committee and be designated as independent for audit committee purposes, unless they are an officer or employee of the insurer or one of its affiliates.
+
+(d) If a member of the audit committee ceases to be independent for reasons outside the member's reasonable control, that person, with notice by the responsible entity to the state, may remain an audit committee member of the responsible entity until the earlier of the next annual meeting of the responsible entity or one year from the occurrence of the event that caused the member to be no longer independent.
+
+(e) To exercise the election of the controlling person to designate the audit committee for purposes of this section, the ultimate controlling person shall provide written notice to the commissioners of the affected insurers. Notification must be made timely before the issuance of the statutory audit report and include a description of the basis for the election. The election can be changed through notice to the commissioner by the insurer, which shall include a description of the basis for the change. The election remains in effect for perpetuity, until rescinded.
+
+(f) The audit committee shall require the accountant that performs for an insurer any audit required by this section to timely report to the audit committee in accordance with the requirements of SAS No. 114, The Auditor's Communication with Those Charged with Governance, or its replacement, including:
+
+(1) all significant accounting policies and material permitted practices;
+
+(2) all material alternative treatments of financial information within statutory accounting principles that have been discussed with management officials of the insurer, ramifications of the use of the alternative disclosures and treatments, and the treatment preferred by the accountant; and
+
+(3) other material written communications between the accountant and the management of the insurer, such as any management letter or schedule of unadjusted differences.
+
+(g) If an insurer is a member of an insurance holding company system, the reports required by paragraph (f) may be provided to the audit committee on an aggregate basis for insurers in the holding company system, provided that any substantial differences among insurers in the system are identified to the audit committee.
+
+(h) The proportion of independent audit committee members shall meet or exceed the following criteria:
+
+(1) for companies with prior calendar year direct written and assumed premiums $0 to $300,000,000, no minimum requirements;
+
+(2) for companies with prior calendar year direct written and assumed premiums over $300,000,000 to $500,000,000, majority of members must be independent; and
+
+(3) for companies with prior calendar year direct written and assumed premiums over $500,000,000, 75 percent or more must be independent.
+
+(i) An insurer with direct written and assumed premium, excluding premiums reinsured with the Federal Crop Insurance Corporation and Federal Flood Program, less than $500,000,000 may make application to the commissioner for a waiver from the requirements of this subdivision based upon hardship. The insurer shall file, with its annual statement filing, the approval for relief from this subdivision with the states that it is licensed in or doing business in and the NAIC. If the nondomestic state accepts electronic filing with the NAIC, the insurer shall file the approval in an electronic format acceptable to the NAIC.
+
+This subdivision does not apply to foreign or alien insurers licensed in this state or an insurer that is a SOX compliant entity or a direct or indirect wholly owned subsidiary of a SOX compliant entity.
+
+### Subd. 16. Conduct of insurer in connection with the preparation of required reports and documents.
+
+(a) No director or officer of an insurer shall, directly or indirectly:
+
+(1) make or cause to be made a materially false or misleading statement to an accountant in connection with any audit, review, or communication required under this section; or
+
+(2) omit to state, or cause another person to omit to state, any material fact necessary in order to make statements made, in light of the circumstances under which the statements were made, not misleading to an accountant in connection with any audit, review, or communication required under this section.
+
+(b) No officer or director of an insurer, or any other person acting under the direction thereof, shall directly or indirectly take any action to coerce, manipulate, mislead, or fraudulently influence any accountant engaged in the performance of an audit pursuant to this section if that person knew or should have known that the action, if successful, could result in rendering the insurer's financial statements materially misleading.
+
+(c) For purposes of paragraph (b), actions that, "if successful, could result in rendering the insurer's financial statements materially misleading" include, but are not limited to, actions taken at any time with respect to the professional engagement period to coerce, manipulate, mislead, or fraudulently influence an accountant:
+
+(1) to issue or reissue a report on an insurer's financial statements that is not warranted in the circumstances due to material violations of statutory accounting principles prescribed by the commissioner, generally accepted auditing standards, or other professional or regulatory standards;
+
+(2) not to perform audit, review, or other procedures required by generally accepted auditing standards or other professional standards;
+
+(3) not to withdraw an issued report; or
+
+(4) not to communicate matters to an insurer's audit committee.
+
+### Subd. 17. Management's report of internal control over financial reporting.
+
+(a) Every insurer required to file an audited financial report pursuant to this section that has annual direct written and assumed premiums, excluding premiums reinsured with the Federal Crop Insurance Corporation and Federal Flood Program, of $500,000,000 or more shall prepare a report of the insurer's or group of insurers' internal control over financial reporting, as these terms are defined in subdivision 1. The report must be filed with the commissioner along with the communication of internal control related matters noted in an audit described under subdivision 12. Management's report of internal control over financial reporting shall be as of the December 31 immediately preceding.
+
+(b) Notwithstanding the premium threshold in paragraph (a), the commissioner may require an insurer to file management's report of internal control over financial reporting if the insurer is in any RBC level event, or meets any one or more of the standards of an insurer deemed to be in hazardous financial condition pursuant to sections 60G.20 to 60G.22 .
+
+(c) An insurer or a group of insurers that is:
+
+(1) directly subject to Section 404;
+
+(2) part of a holding company system whose parent is directly subject to Section 404;
+
+(3) not directly subject to Section 404 but is a SOX compliant entity; or
+
+(4) a member of a holding company system whose parent is not directly subject to Section 404 but is a SOX compliant entity;
+
+may file its or its parent's Section 404 report and an addendum in satisfaction of this requirement provided that those internal controls of the insurer or group of insurers having a material impact on the preparation of the insurer's or group of insurer's audited statutory financial statements, consisting of those items included in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c), were included in the scope of the Section 404 report. The addendum shall be a positive statement by management that there are no material processes with respect to the preparation of the insurer's or group of insurer's audited statutory financial statements, consisting of those items included in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c), excluded from the Section 404 report. If there are internal controls of the insurer or group of insurers that have a material impact on the preparation of the insurer's or group of insurer's audited statutory financial statements and those internal controls were not included in the scope of the Section 404 report, the insurer or group of insurers may either file (i) a report under this subdivision, or (ii) the Section 404 report and a report under this subdivision for those internal controls that have a material impact on the preparation of the insurer's or group of insurer's audited statutory financial statements not covered by the Section 404 report.
+
+(d) Management's report of internal control over financial reporting shall include:
+
+(1) a statement that management is responsible for establishing and maintaining adequate internal control over financial reporting;
+
+(2) a statement that management has established internal control over financial reporting and an assertion, to the best of management's knowledge and belief, after diligent inquiry, as to whether its internal control over financial reporting is effective to provide reasonable assurance regarding the reliability of financial statements in accordance with statutory accounting principles;
+
+(3) a statement that briefly describes the approach or processes by which management evaluated the effectiveness of its internal control over financial reporting;
+
+(4) a statement that briefly describes the scope of work that is included and whether any internal controls were excluded;
+
+(5) disclosure of any unremediated material weaknesses in the internal control over financial reporting identified by management as of the December 31 immediately preceding. Management is not permitted to conclude that the internal control over financial reporting is effective to provide reasonable assurance regarding the reliability of financial statements in accordance with statutory accounting principles if there is one or more unremediated material weaknesses in its internal control over financial reporting;
+
+(6) a statement regarding the inherent limitations of internal control systems; and
+
+(7) signatures of the chief executive officer and the chief financial officer or equivalent position or title.
+
+(e) Management shall document and make available upon financial condition examination the basis upon which its assertions, required in paragraph (d), are made. Management may base its assertions, in part, upon its review, monitoring, and testing of internal controls undertaken in the normal course of its activities.
+
+(f) Management has discretion as to the nature of the internal control framework used, and the nature and extent of documentation, in order to make its assertion in a cost-effective manner and, as such, may include assembly of or reference to existing documentation.
+
+(g) Management's report on internal control over financial reporting, required by paragraph (a), and any documentation provided in support of the report during the course of a financial condition examination must be kept confidential by the Department of Commerce.
+
+### Subd. 18. Exemptions.
+
+(a) Upon written application of any insurer, the commissioner may grant an exemption from compliance with the provisions of this section. In order to receive an exemption, an insurer must demonstrate to the satisfaction of the commissioner that compliance would constitute a financial or organizational hardship upon the insurer. An exemption may be granted at any time and from time to time for specified periods. Within ten days from the denial of an insurer's written request for an exemption, the insurer may request in writing a hearing on its application for an exemption. This hearing must be held in accordance with chapter 14. Upon written application of any insurer, the commissioner may permit an insurer to file annual audited financial reports on some basis other than a calendar year basis for a specified period. An exemption may not be granted until the insurer presents an alternative method satisfying the purposes of this section. Within ten days from a denial of a written request for an exemption, the insurer may request in writing a hearing on its application. The hearing must be held in accordance with chapter 14.
+
+(b) This section applies to all insurers, unless otherwise indicated, required to file an annual audit by subdivision 2, except insurers having less than $1,000,000 of direct written premiums in this state in any calendar year and fewer than 1,000 policyholders or certificate holders of directly written policies nationwide at the end of the calendar year, are exempt from this section for that year, unless the commissioner makes a specific finding that compliance is necessary for the commissioner to carry out statutory responsibilities, except that insurers having assumed premiums from reinsurance contracts or treaties of $1,000,000 or more are not exempt.
+
+### Subd. 19. Canadian and British companies.
+
+(a) In the case of Canadian and British insurers, the annual audited financial report means the annual statement of total business on the form filed by these companies with their domiciliary supervision authority and duly audited by an independent chartered accountant.
+
+(b) For these insurers the letter required in subdivision 5 shall state that the accountant is aware of the requirements relating to the annual audited statement filed with the commissioner under subdivision 2, and shall affirm that the opinion expressed is in conformity with those requirements.
+
+### Subd. 20. Commercial mortgage loan valuation procedures.
+
+A report of the independent certified public accountant that performs the audit of an insurer's annual statement as required under subdivision 2 shall be filed and contain a statement as to whether anything in connection with the audit came to the accountant's attention that caused the accountant to believe that the insurer failed to adopt and consistently apply the valuation procedures as required by sections 60A.122 and 60A.123 .
+
+### Subd. 21. Examinations.
+
+(a) The commissioner or a designated representative shall determine the nature, scope, and frequency of examinations under this section conducted by examiners under section 60A.031 . These examinations may cover all aspects of the insurer's assets, condition, affairs, and operations and may include and be supplemented by audit procedures performed by independent certified public accountants. Scheduling of examinations will take into account all relevant matters with respect to the insurer's condition, including results of the National Association of Insurance Commissioners, Insurance Regulatory Information Systems, changes in management, results of market conduct examinations, and audited financial reports. The type of examinations performed by examiners under this section must be compliance examinations, targeted examinations, and comprehensive examinations.
+
+(b) Compliance examinations will consist of a review of the accountant's work papers defined under this section and a general review of the insurer's corporate affairs and insurance operations to determine compliance with the Minnesota insurance laws and the rules of the Department of Commerce. The examiners may perform alternative or additional examination procedures to supplement those performed by the accountant when the examiners determine that the procedures are necessary to verify the financial condition of the insurer.
 
 (c) Targeted examinations may cover limited areas of the insurer's operations as the commissioner may deem appropriate.
 
-(d) Comprehensive examinations will be performed when the report of the accountant as provided for in subdivision 3, paragraph (g), the notification required by subdivision 3, paragraph (h), the results of compliance or targeted examinations, or other circumstances indicate in the judgment of the commissioner or a designated representative that a complete examination of the condition and affairs of the insurer is necessary.
+(d) Comprehensive examinations will be performed when the report of the accountant as provided for in subdivision 7, paragraph (b), the notification required by subdivision 7, paragraph (c), the results of compliance or targeted examinations, or other circumstances indicate in the judgment of the commissioner or a designated representative that a complete examination of the condition and affairs of the insurer is necessary.
 
 (e) Upon completion of each targeted, compliance, or comprehensive examination, the examiner appointed by the commissioner shall make a full and true report on the results of the examination. Each report shall include a general description of the audit procedures performed by the examiners and the procedures of the accountant that the examiners may have utilized to supplement their examination procedures and the procedures that were performed by the registered independent certified public accountant if included as a supplement to the examination.
 
-### Subd. 5. Consolidated filing.
+### Subd. 22. Penalties.
 
-(a) The commissioner may allow an insurer to file a consolidated loss reserve certification required by subdivision 2, in lieu of separate loss certifications and may allow an insurer to file consolidated or combined audited financial statements required by subdivision 3, paragraph (a), in lieu of separate annual audited financial statements, where it can be demonstrated that an insurer is part of a group of insurance companies that has a pooling or 100 percent reinsurance agreement which substantially affects the solvency and integrity of the reserves of the insurer and the insurer cedes all of its direct and assumed business to the pool. An affiliated insurance company not meeting these requirements may be included in the consolidated or combined audited financial statements, if the company's total admitted assets are less than five percent of the consolidated group's total admitted assets. If these circumstances exist, then the company may file a written application to file a consolidated loss reserve certification and/or consolidated or combined audited financial statements. This application shall be for a specified period.
-
-(b) Upon written application by a domestic insurer, the commissioner may authorize the domestic insurer to include additional affiliated insurance companies in the consolidated or combined audited financial statements. Foreign insurers must obtain the prior written authorization of the commissioner of their state of domicile in order to submit an application for authority to file consolidated or combined audited financial statements. This application shall be for a specified period.
-
-(c) A consolidated annual audit filing shall include a columnar consolidated or combining worksheet. Amounts shown on the audited consolidated or combined financial statement shall be shown on the worksheet. Amounts for each insurer shall be stated separately. Noninsurance operations may be shown on the worksheet on a combined or individual basis. Explanations of consolidating or eliminating entries shall be shown on the worksheet. A reconciliation of any differences between the amounts shown in the individual insurer columns of the worksheet and comparable amounts shown on the annual statement of the insurers shall be included on the worksheet.
-
-### Subd. 6. Penalties.
-
-No annual statement, report, or document related to the business of insurance shall be filed with the commissioner or issued to the public if it is signed by anyone who is represented in the instrument as an "actuary" or "accountant," unless the person is qualified as defined by this section. A violation of this subdivision is a violation of section 72A.19 and punishable in accordance with section 72A.25 .
-
-### Subd. 7. Exemptions.
-
-(a) Upon written application of any insurer, the commissioner may grant an exemption from compliance with the provisions of this section. In order to receive an exemption, an insurer must demonstrate to the satisfaction of the commissioner that compliance would constitute a financial or organizational hardship upon the insurer. An exemption may be granted at any time and from time to time for specified periods. Within ten days from the denial of an insurer's written request for an exemption, the insurer may request in writing a hearing on its application for an exemption. This hearing shall be held in accordance with chapter 14. Upon written application of any insurer, the commissioner may permit an insurer to file annual audited financial reports on some basis other than a calendar year basis for a specified period. No exemption shall be granted until the insurer presents an alternative method satisfying the purposes of this section. Within ten days from a denial of a written request for an exemption, the insurer may request in writing a hearing on its application. The hearing shall be held in accordance with chapter 14.
-
-(b) This section applies to all insurers, unless otherwise indicated, required to file an annual audit by subdivision 3, paragraph (a), except insurers having less than $1,000,000 of direct written premiums in this state in any calendar year and fewer than 1,000 policyholders or certificate holders of directly written policies nationwide at the end of the calendar year, are exempt from this section for that year, unless the commissioner makes a specific finding that compliance is necessary for the commissioner to carry out statutory responsibilities, except that insurers having assumed premiums from reinsurance contracts or treaties of $1,000,000 or more are not exempt.
+An annual statement, report, or document related to the business of insurance must not be filed with the commissioner or issued to the public if it is signed by anyone who is represented in the instrument as an "accountant," unless the person is qualified as defined by this section. A violation of this subdivision is a violation of section 72A.19 and punishable in accordance with section 72A.25 .
 
 ### History:
 
-1993 c 299 s 3 ; 1994 c 426 s 4 -6; 2000 c 350 s 8 ; 2000 c 483 s 4 ; 2001 c 131 s 3 ; 2001 c 215 s 4 ; 2004 c 285 art 3 s 1 ; 2005 c 69 art 2 s 18
+2009 c 37 art 3 s 11
 
 ## 60A.13 ANNUAL STATEMENT, INQUIRIES, RENEWAL LICENSES.
 
@@ -2850,7 +3444,7 @@ In addition to the fees and charges provided for examinations, the following fee
 
 (6) for each appointment of an agent filed with the commissioner, $10;
 
-(7) for filing forms, rates, and compliance certifications under section 60A.315 , $90 per filing, or $75 per filing when submitted via electronic filing system. Filing fees may be paid on a quarterly basis in response to an invoice. Billing and payment may be made electronically;
+(7) for filing forms, rates, and compliance certifications under section 60A.315 , $140 per filing, or $125 per filing when submitted via electronic filing system. Filing fees may be paid on a quarterly basis in response to an invoice. Billing and payment may be made electronically;
 
 (8) for annual renewal of surplus lines insurer license, $300.
 
@@ -2862,7 +3456,7 @@ When, by the laws of any other state or nation, any fines, penalties, licenses, 
 
 ### History:
 
-1967 c 395 art 1 s 14 ; 1969 c 7 s 17 ; 1969 c 291 s 4 ; 1974 c 5 s 1 ; 1978 c 470 s 2 ; 1978 c 793 s 59 ; 1981 c 307 s 2 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 3 ; 1984 c 592 s 9 ; 1984 c 655 art 1 s 92 ; 1987 c 358 s 94 ; 1Sp1989 c 1 art 10 s 2 ; 1991 c 233 s 42 ; 1991 c 325 art 10 s 8 ; 1992 c 513 art 3 s 24 ; 1994 c 485 s 9 ; 1994 c 632 art 4 s 23 ; 1999 c 223 art 2 s 4 ; 2001 c 117 art 2 s 4 ; 2001 c 215 s 5 ; 2002 c 330 s 1 ; 2002 c 336 s 3 ; 2005 c 74 s 2 ; 2005 c 132 s 1 ; 1Sp2005 c 1 art 4 s 4
+1967 c 395 art 1 s 14 ; 1969 c 7 s 17 ; 1969 c 291 s 4 ; 1974 c 5 s 1 ; 1978 c 470 s 2 ; 1978 c 793 s 59 ; 1981 c 307 s 2 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 3 ; 1984 c 592 s 9 ; 1984 c 655 art 1 s 92 ; 1987 c 358 s 94 ; 1Sp1989 c 1 art 10 s 2 ; 1991 c 233 s 42 ; 1991 c 325 art 10 s 8 ; 1992 c 513 art 3 s 24 ; 1994 c 485 s 9 ; 1994 c 632 art 4 s 23 ; 1999 c 223 art 2 s 4 ; 2001 c 117 art 2 s 4 ; 2001 c 215 s 5 ; 2002 c 330 s 1 ; 2002 c 336 s 3 ; 2005 c 74 s 2 ; 2005 c 132 s 1 ; 1Sp2005 c 1 art 4 s 4 ; 2009 c 37 art 2 s 6
 
 60A.15 [Repealed, 2000 c 394 art 2 s 28 ]
 
@@ -3270,6 +3864,14 @@ If section 60A.173 is determined by a final, nonappealable order of any Minnesot
 
 1989 c 170 s 2 ; 1991 c 39 s 2
 
+## 60A.1755 AGENT ERRORS AND OMISSIONS INSURANCE; CHOICE OF SOURCE.
+
+An insurance company shall not require an insurance agent to maintain insurance coverage for the agent's errors and omissions from a specific insurance company. This section does not apply if the insurance producer is a captive producer or employee of the insurance company imposing the requirement, or if that insurance company or affiliated broker-dealer pays for or contributes to the premiums for the errors and omissions coverage. For purposes of this section, "captive producer" means a producer that writes 80 percent or more of the producer's gross annual insurance business for that insurance company or any or all of its subsidiaries. Nothing in this section shall prohibit an insurance company from requiring an insurance producer to maintain errors and omissions coverage or requiring that errors and omissions coverage meet certain criteria.
+
+### History:
+
+2009 c 178 art 1 s 6
+
 ## 60A.176 DEFINITIONS.
 
 ### Subdivision 1. Application.
@@ -3508,7 +4110,7 @@ Unless the context otherwise requires, the following terms have the meanings giv
 
 ### Subdivision 1. License required.
 
-A person, as defined in section 60A.02, subdivision 7 , shall not act in any other manner as an agent or broker in the transaction of surplus lines insurance unless licensed under sections 60A.195 to 60A.209 . A surplus lines license is not required for a licensed resident agent who assists in the procurement of surplus lines insurance with a surplus lines licensee pursuant to sections 60A.195 to 60A.209 .
+A person, as defined in section 60A.02, subdivision 7 , shall not act in any other manner as an agent or broker in the transaction of surplus lines insurance unless licensed under sections 60A.195 to 60A.209 . A surplus lines license is not required for a licensed agent who assists in the placement of surplus lines insurance with a surplus lines licensee pursuant to sections 60A.195 to 60A.209 .
 
 ### Subd. 2. Compliance with statutory provisions.
 
@@ -3522,9 +4124,13 @@ A person licensed as an agent in this state pursuant to other law may obtain a s
 
 (b) maintaining an agent's license in this state;
 
-(c) agreeing to file with the commissioner of revenue all returns required by chapter 297I and paying to the commissioner of revenue all amounts required under chapter 297I; and
+(c) registering with the association created pursuant to section 60A.2085 ;
 
-(d) paying a fee as prescribed by section 60K.55 .
+(d) agreeing to file with the commissioner of revenue all returns required by chapter 297I and paying to the commissioner of revenue all amounts required under chapter 297I;
+
+(e) agreeing to file all documents required pursuant to section 60A.2086 and to pay the stamping fee assessed pursuant to section 60A.2085, subdivision 7 ; and
+
+(f) paying a fee as prescribed by section 60K.55 .
 
 ### Subd. 4. Licensee's powers.
 
@@ -3546,7 +4152,7 @@ Before placement of insurance with an eligible surplus lines insurer, a surplus 
 
 ### History:
 
-1981 c 221 s 4 ; 1983 c 328 s 7 ; 1984 c 592 s 40 ; 1986 c 444 ; 1987 c 337 s 12 ; 1989 c 260 s 6 ; 1990 c 480 art 6 s 2 ; 1993 c 375 art 10 s 4 ; 1994 c 632 art 4 s 25 ; 2000 c 394 art 2 s 6 ; 2001 c 12 s 1 ; 2001 c 117 art 2 s 6
+1981 c 221 s 4 ; 1983 c 328 s 7 ; 1984 c 592 s 40 ; 1986 c 444 ; 1987 c 337 s 12 ; 1989 c 260 s 6 ; 1990 c 480 art 6 s 2 ; 1993 c 375 art 10 s 4 ; 1994 c 632 art 4 s 25 ; 2000 c 394 art 2 s 6 ; 2001 c 12 s 1 ; 2001 c 117 art 2 s 6 ; 2009 c 178 art 1 s 7 ,8
 
 ## 60A.199 EXAMINATIONS.
 
@@ -3628,19 +4234,17 @@ There shall be a rebuttable presumption that the following coverages are availab
 
 There shall be a rebuttable presumption that the following coverages are unavailable from a licensed insurer:
 
-(a) coverages on a list of unavailable coverages maintained by the commissioner pursuant to subdivision 4;
+(a) coverages where one portion of the risk is acceptable to licensed insurers but another portion of the same risk is not acceptable. The entire coverage may be placed with eligible surplus lines insurers if it can be shown that the eligible surplus lines insurer will accept the entire coverage but not the rejected portion alone; and
 
-(b) coverages where one portion of the risk is acceptable to licensed insurers but another portion of the same risk is not acceptable. The entire coverage may be placed with eligible surplus lines insurers if it can be shown that the eligible surplus lines insurer will accept the entire coverage but not the rejected portion alone; and
+(b) any coverage that the licensee is unable to procure after diligent search among licensed insurers.
 
-(c) any coverage that the licensee is unable to procure after diligent search among licensed insurers.
+### Subd. 4.
 
-### Subd. 4. Lists of unavailable lines of insurance; maintenance.
-
-The commissioner shall maintain on a current basis a list of those lines of insurance for which coverages are believed by the commissioner to be generally unavailable from licensed insurers. The commissioner shall republish a list and make it available to all licensees at least annually. Any person may request in writing that the commissioner add or remove coverage from the current list at the next publication of the list. The commissioner's determinations of coverages to be added to or removed from the list shall not be subject to the Administrative Procedure Act but prior to making determinations the commissioner shall provide opportunity for comment from interested parties.
+[Repealed, 2009 c 178 art 1 s 69 ]
 
 ### History:
 
-1981 c 221 s 6 ; 1992 c 564 art 1 s 21
+1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9
 
 ## 60A.202 EVIDENCE OF PLACEMENT OF INSURANCE BY LICENSEE.
 
@@ -3690,7 +4294,7 @@ Notwithstanding the provisions of subdivision 1, a licensee may add a commission
 
 ### Subdivision 1. Authorization.
 
-A surplus lines licensee may be compensated by an eligible surplus lines insurer and the licensee may compensate a licensed resident agent in this state for obtaining surplus lines insurance business. A licensed resident agent authorized by the licensee may collect a premium on behalf of the licensee, and as between the insured and the licensee, the licensee shall be considered to have received the premium if the premium payment has been made to the agent.
+A surplus lines licensee may be compensated by an eligible surplus lines insurer and the licensee may compensate a licensed agent in this state for obtaining surplus lines insurance business. A licensed agent authorized by the licensee may collect a premium on behalf of the licensee, and as between the insured and the licensee, the licensee shall be considered to have received the premium if the premium payment has been made to the agent.
 
 ### Subd. 2. Consequences of receipt.
 
@@ -3698,7 +4302,7 @@ If an eligible surplus lines insurer has assumed a risk, and if the premium for 
 
 ### History:
 
-1981 c 221 s 10
+1981 c 221 s 10 ; 2009 c 178 art 1 s 10
 
 ## 60A.206 QUALIFICATION AS ELIGIBLE SURPLUS LINES INSURER.
 
@@ -3820,7 +4424,7 @@ An association may submit reports and make recommendations to the commissioner r
 
 ### Subdivision 1. Association created; duties.
 
-There is hereby created a nonprofit association to be known as the Surplus Lines Association of Minnesota. All surplus lines licensees are members of this association. Section 60A.208, subdivision 5 , does not apply to the provisions of this section. The association shall perform its functions under the plan of operation established under subdivision 3 and must exercise its powers through a board of directors established under subdivision 2. The association shall be authorized and have the duty to:
+There is hereby created a nonprofit association to be known as the Surplus Lines Association of Minnesota. The association is not a state agency for purposes of chapter 16A, 16B, 16C, or 43A. All surplus lines licensees are members of this association. Section 60A.208 does not apply to the association created pursuant to the provisions of this section. The association shall perform its functions under the plan of operation established under subdivision 3 and must exercise its powers through a board of directors established under subdivision 2 as set forth in the plan of operation. The association shall be authorized and have the duty to:
 
 (1) receive, record, and stamp all surplus lines insurance documents that surplus lines licensees are required to file with the association;
 
@@ -3832,13 +4436,19 @@ There is hereby created a nonprofit association to be known as the Surplus Lines
 
 (5) employ and retain persons necessary to carry out the duties of the association;
 
-(6) borrow money necessary to effect the purposes of the association;
+(6) borrow money necessary to effect the purposes of the association and grant a security interest or mortgage in its assets, including the stamping fees charged pursuant to subdivision 7 in order to secure the repayment of any such borrowed money;
 
 (7) enter contracts necessary to effect the purposes of the association;
 
-(8) provide other services to its members that are incidental or related to the purposes of the association; and
+(8) provide other services to its members that are incidental or related to the purposes of the association;
 
-(9) take other actions reasonably required to implement the provisions of this section.
+(9) form and organize itself as a nonprofit corporation under chapter 317A, with the powers set forth in section 317A.161 that are not otherwise limited by this section or in its articles, bylaws, or plan of operation;
+
+(10) file such applications and take such other action as necessary to establish and maintain the association as tax exempt pursuant to the federal income tax code;
+
+(11) recommend to the commissioner of commerce revisions to Minnesota law relating to the regulation of surplus lines insurance in order to improve the efficiency and effectiveness of that regulation; and
+
+(12) take other actions reasonably required to implement the provisions of this section.
 
 ### Subd. 2. Board of directors.
 
@@ -3862,7 +4472,7 @@ Directors may serve until their successors are appointed or elected and their te
 
 ### Subd. 3. Plan of operation.
 
-(a) The plan of operation shall provide for the formation, operation, and governance of the association. The plan of operation must provide for the election of a board of directors by the members of the association. The board of directors shall elect officers as provided for in the plan of operation. The plan of operation shall establish the manner of voting and may weigh each member's vote to reflect the annual surplus lines insurance premium written by the member. Members employed by the same or affiliated employers may consolidate their premiums written and delegate an individual officer or partner to represent the member in the exercise of association affairs, including service on the board of directors.
+(a) The plan of operation shall provide for the formation, operation, and governance of the association as a nonprofit corporation under chapter 317A. The plan of operation must provide for the election of a board of directors by the members of the association. The board of directors shall elect officers as provided for in the plan of operation. The plan of operation shall establish the manner of voting and may weigh each member's vote to reflect the annual surplus lines insurance premium written by the member. Members employed by the same or affiliated employers may consolidate their premiums written and delegate an individual officer or partner to represent the member in the exercise of association affairs, including service on the board of directors.
 
 (b) The plan of operation shall provide for an independent audit once each year of all the books and records of the association and a report of such independent audit shall be made to the board of directors, the commissioner of revenue, and the commissioner of commerce, with a copy made available to each member to review at the association office.
 
@@ -3890,15 +4500,15 @@ There shall be no liability on the part of and no causes of action of any nature
 
 ### Subd. 7. Stamping fee.
 
-The services performed by the association shall be funded by a stamping fee assessed for each premium-bearing document submitted to the association. The stamping fee shall be established by the board of directors of the association from time to time. The stamping fee shall be paid by the insured to the surplus lines licensee and remitted electronically to the association by the surplus lines licensee.
+The services performed by the association shall be funded by a stamping fee assessed for each premium-bearing document submitted to the association. The stamping fee shall be established by the board of directors of the association from time to time. The stamping fee shall be paid by the insured to the surplus lines licensee and remitted to the association by the surplus lines licensee in the manner established by the association.
 
 ### Subd. 8. Data classification.
 
-Unless otherwise classified by statute, a temporary classification under section 13.06 , or federal law, information obtained by the commissioner from the association is public, except that any data identifying insureds is private data on individuals or nonpublic data as defined in section 13.02, subdivisions 9 and 12.
+Unless otherwise classified by statute, a temporary classification under section 13.06 , or federal law, information obtained by the commissioner from the association is public, except that any data identifying insureds or the Social Security number of a licensee or any information derived therefrom is private data on individuals or nonpublic data as defined in section 13.02, subdivisions 9 and 12.
 
 ### History:
 
-2008 c 366 art 17 s 2
+2008 c 366 art 17 s 2 ; 2009 c 178 art 1 s 11 -14
 
 ## 60A.2086 LICENSEE'S DUTY TO SUBMIT DOCUMENTS; PENALTY.
 
@@ -4128,7 +4738,7 @@ When a company establishes any agency in a place other than that of its principa
 
 (c) "Entity" means any association, corporation, partnership, sole proprietorship, trust, or other business entity engaged in or transacting business in this state.
 
-(d) "Self-insurance or insurance plan" means a plan providing life, medical or hospital care, accident, sickness or disability insurance for the benefit of employees or members of an association, or a plan providing liability coverage for any other risk or hazard, which is or is not directly insured or provided by a licensed insurer, service plan corporation, or health maintenance organization.
+(d) "Self-insurance or insurance plan" means a plan for the benefit of employees or members of an association providing life, medical or hospital care, accident, sickness or disability insurance, or pharmacy benefits, or a plan providing liability coverage for any other risk or hazard, which is or is not directly insured or provided by a licensed insurer, service plan corporation, or health maintenance organization.
 
 (e) "Vendor of risk management services" means an entity providing for compensation actuarial, financial management, accounting, legal or other services for the purpose of designing and establishing a self-insurance or insurance plan for an employer.
 
@@ -4150,7 +4760,7 @@ No contract entered into after July 1, 2001, between a licensed vendor of risk m
 
 ### History:
 
-1967 c 395 art 1 s 23 ; Ex1967 c 1 s 6 ; 1969 c 497 s 1 ; 1975 c 145 s 1 ; 1975 c 271 s 6 ; 1975 c 359 s 23 ; 1976 c 134 s 78 ; 1978 c 465 s 8 ; 1980 c 528 s 1 ; 1Sp1981 c 4 art 2 s 44 ,45; 1982 c 424 s 130 ; 1983 c 154 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 8 ; 1984 c 592 s 43 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 337 s 14 ; 1987 c 358 s 96 ; 1990 c 422 s 10 ; 1992 c 564 art 4 s 4 ; 1993 c 299 s 6 ; 1994 c 425 s 5 ; 1995 c 233 art 2 s 56 ; 1995 c 258 s 5 ; 1997 c 200 art 1 s 41 ; 1999 c 223 art 2 s 5 ; 2001 c 215 s 7 ; 2004 c 228 art 2 s 1 ; 2005 c 132 s 3
+1967 c 395 art 1 s 23 ; Ex1967 c 1 s 6 ; 1969 c 497 s 1 ; 1975 c 145 s 1 ; 1975 c 271 s 6 ; 1975 c 359 s 23 ; 1976 c 134 s 78 ; 1978 c 465 s 8 ; 1980 c 528 s 1 ; 1Sp1981 c 4 art 2 s 44 ,45; 1982 c 424 s 130 ; 1983 c 154 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 8 ; 1984 c 592 s 43 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 337 s 14 ; 1987 c 358 s 96 ; 1990 c 422 s 10 ; 1992 c 564 art 4 s 4 ; 1993 c 299 s 6 ; 1994 c 425 s 5 ; 1995 c 233 art 2 s 56 ; 1995 c 258 s 5 ; 1997 c 200 art 1 s 41 ; 1999 c 223 art 2 s 5 ; 2001 c 215 s 7 ; 2004 c 228 art 2 s 1 ; 2005 c 132 s 3 ; 2009 c 178 art 1 s 15
 
 ## STOP LOSS CONTRACTS
 
@@ -4164,11 +4774,11 @@ The purpose of this section is to establish a standard for the determination of 
 
 For purposes of this section, the terms defined in this subdivision have the meanings given.
 
-(a) "Attachment point" means the claims amount beyond which the insurance company or health carrier incurs a liability for payment.
+(a) "Attachment point" means the claims amount incurred by an insured group beyond which the insurance company or health carrier incurs a liability for payment.
 
 (b) "Direct coverage" means coverage under which an insurance company or health carrier assumes a direct obligation to an individual, under the policy or evidence of coverage, with respect to health care expenses incurred by the individual or a member of the individual's family.
 
-(c) "Expected claims" means the amount of claims that, in the absence of a stop loss policy or other insurance or evidence of coverage, are projected to be incurred under an employer-sponsored plan covering health care expenses.
+(c) "Expected claims" means the amount of claims that, in the absence of a stop loss policy or other insurance or evidence of coverage, are projected to be incurred by an employer-sponsored plan covering health care expenses.
 
 (d) "Expected plan claims" means the expected claims less the projected claims in excess of the specific attachment point, adjusted to be consistent with the employer's aggregate contract period.
 
@@ -4180,31 +4790,37 @@ For purposes of this section, the terms defined in this subdivision have the mea
 
 (a) An insurance company or health carrier issuing or renewing an insurance policy or other evidence of coverage, that provides coverage to an employer for health care expenses incurred under an employer-sponsored plan provided to the employer's employees, retired employees, or their dependents, shall issue the policy or evidence of coverage as a health plan if the policy or evidence of coverage:
 
-(1) has a specific attachment point for claims incurred per individual that is lower than $10,000; or
+(1) has a specific attachment point for claims incurred per individual that is lower than $20,000; or
 
-(2) has an aggregate attachment point that is lower than the sum of:
+(2) has an aggregate attachment point, for groups of 50 or fewer, that is lower than the greater of:
 
-(i) 140 percent of the first $50,000 of expected plan claims;
+(i) $4,000 times the number of group members;
 
-(ii) 120 percent of the next $450,000 of expected plan claims; and
+(ii) 120 percent of expected claims; or
 
-(iii) 110 percent of the remaining expected plan claims.
+(iii) $20,000; or
 
-(b) Where the insurance policy or evidence of coverage applies to a contract period of more than one year, the dollar amounts set forth in paragraph (a), clauses (1) and (2), must be multiplied by the length of the contract period expressed in years.
+(3) has an aggregate attachment point for groups of 51 or more that is lower than 110 percent of expected claims.
 
-(c) The commissioner may adjust the constant dollar amounts provided in paragraph (a), clauses (1) and (2), on January 1 of any year, based upon changes in the medical component of the Consumer Price Index (CPI). Adjustments must be in increments of $100 and must not be made unless at least that amount of adjustment is required. The commissioner shall publish any change in these dollar amounts at least three months before their effective date.
+(b) An insurer shall determine the number of persons in a group, for the purposes of this section, on a consistent basis, at least annually. Where the insurance policy or evidence of coverage applies to a contract period of more than one year, the dollar amounts set forth in paragraph (a), clauses (1) and (2), must be multiplied by the length of the contract period expressed in years.
+
+(c) The commissioner may adjust the constant dollar amounts provided in paragraph (a), clauses (1), (2), and (3), on January 1 of any year, based upon changes in the medical component of the Consumer Price Index (CPI). Adjustments must be in increments of $100 and must not be made unless at least that amount of adjustment is required. The commissioner shall publish any change in these dollar amounts at least six months before their effective date.
 
 (d) A policy or evidence of coverage issued by an insurance company or health carrier that provides direct coverage of health care expenses of an individual including a policy or evidence of coverage administered on a group basis is a health plan regardless of whether the policy or evidence of coverage is denominated as stop loss coverage.
+
+### Subd. 3a. Actuarial certification.
+
+An insurer shall file with the commissioner annually on or before March 15, an actuarial certification certifying that the insurer is in compliance with this section and section 60A.236 . The certification shall be in a form and manner, and shall contain information, specified by the commissioner. A copy of the certification shall be retained by the insurer at its principal place of business.
 
 ### Subd. 4. Compliance.
 
 (a) An insurance company or health carrier that is required to issue a policy or evidence of coverage as a health plan under this section shall, even if the policy or evidence of coverage is denominated as stop loss coverage, comply with all the laws of this state that apply to the health plan, including, but not limited to, chapters 62A, 62C, 62D, 62E, 62L, and 62Q.
 
-(b) With respect to an employer who had been issued a policy or evidence of coverage denominated as stop loss coverage before June 2, 1995, compliance with this section is required as of the first renewal date occurring on or after June 2, 1995.
+(b) With respect to an employer who had been issued a policy or evidence of coverage denominated as stop loss coverage before August 1, 2009, compliance with this section is required as of the first renewal date occurring on or after August 1, 2009, and applies to policies issued or renewed on or after that date.
 
 ### History:
 
-1995 c 258 s 6
+1995 c 258 s 6 ; 2009 c 178 art 1 s 16
 
 ## 60A.236 STOP LOSS REGULATION; SMALL EMPLOYER COVERAGE.
 
@@ -4448,11 +5064,21 @@ The commissioner is authorized to conduct audits and investigations under sectio
 
 ## 60A.32 RATE FILING FOR CROP HAIL INSURANCE.
 
-An insurer issuing policies of insurance against crop damage by hail in this state shall file its insurance rates with the commissioner. The insurance rates must be filed before February 1 of the year in which a policy is issued.
+### Subdivision 1. Authority.
+
+An insurer issuing policies of insurance against crop damage by hail in this state shall file its insurance rates with the commissioner using the expedited filing procedure under subdivision 2. The insurance rates must be filed before February 1 of the year in which a policy is issued.
+
+### Subd. 2. Compliance certifications.
+
+In addition to the proposed rates, an insurer shall file with the Department of Commerce on a form prescribed by the commissioner a written certification, signed by an officer of the insurer, that the rates comply with section 70A.04 . Rates filed under this procedure are effective upon the date of receipt or on a subsequent date requested by the insurer.
+
+### Subd. 3. Fee.
+
+In order to be effective, the filing must be accompanied by payment of the applicable filing fee.
 
 ### History:
 
-1988 c 688 art 9 s 1 ; 1995 c 24 s 1 ; 1999 c 177 s 17
+1988 c 688 art 9 s 1 ; 1995 c 24 s 1 ; 1999 c 177 s 17 ; 2009 c 178 art 1 s 17
 
 ## CANCELLATION AND RENEWAL OF COMMERCIAL LIABILITY AND/OR PROPERTY POLICIES
 
@@ -4567,6 +5193,36 @@ Unless otherwise specifically required, United States Postal Service proof of ma
 ### History:
 
 1987 c 337 s 26 ; 1990 c 475 s 1
+
+## 60A.39 CERTIFICATES OF INSURANCE.
+
+### Subdivision 1. Issuance.
+
+A licensed insurer or insurance producer may provide to a third party a certificate of insurance which documents insurance coverage. The purpose of a certificate of insurance is to provide evidence of insurance coverage and the amount of insurance issued.
+
+### Subd. 2. Approval.
+
+An insurer or licensed producer shall not issue a certificate of insurance or other document or instrument that either affirmatively or negatively amends, extends, or alters the coverage provided by an approved policy, form, or endorsement without the written approval of the commissioner.
+
+### Subd. 3. Required statement.
+
+A certificate or memorandum of property or casualty insurance when issued to any person other than the policyholder must contain the following or similar statement: "This certificate or memorandum of insurance does not affirmatively or negatively amend, extend, or alter the coverage afforded by the insurance policy."
+
+### Subd. 4. Cancellation notice.
+
+A certificate provided to a third party must not provide for notice of cancellation that exceeds the statutory notice of cancellation provided to the policyholder.
+
+### Subd. 5. Filing.
+
+An insurer not using the standard ACORD or ISO form "Certificate of Insurance" shall file with the commissioner, prior to its use, the form of certificate or memorandum of insurance coverage that will be used by the insurer. Filed forms may not be amended at the request of a third party.
+
+### Subd. 6. Opinion letters.
+
+A licensed insurance producer may not issue, in lieu of a certificate, an agent's opinion letter or other correspondence that is inconsistent with this section.
+
+### History:
+
+2009 c 178 art 1 s 18
 
 60A.40 [Repealed, 1996 c 446 art 1 s 72 ; 1998 c 339 s 12 ]
 
@@ -6666,145 +7322,361 @@ Nothing in sections 60A.951 to 60A.956 preempts the authority of or relieves the
 
 2002 c 331 s 14
 
-## VIATICAL SETTLEMENTS
+## 60A.957 DEFINITIONS.
 
-## 60A.961 DEFINITIONS.
+### Subdivision 1. Terms.
 
-### Subdivision 1. Application.
+For purposes of sections 60A.957 to 60A.9585 , the terms defined in this section have the meanings given them.
 
-For the purposes of sections 60A.961 to 60A.974 , the definitions in this section have the meanings given them.
+### Subd. 2. Advertising.
 
-### Subd. 2. Person.
+"Advertising" means any written, electronic, or printed communication or any communication by means of recorded telephone messages or transmitted on radio, television, the Internet, or similar communications media, including film strips, motion pictures, and videos, published, disseminated, circulated, or placed directly before the public in this state, for the purpose of creating an interest in or inducing a person to purchase or sell, assign, devise, bequeath, or transfer the death benefit or ownership of a life insurance policy pursuant to a viatical settlement contract.
 
-"Person" means a natural or artificial entity, including individuals, partnerships, associations, trusts, limited liability companies, or corporations.
+### Subd. 3. Business of viatical settlements.
 
-### Subd. 3. Viatical settlement broker.
+"Business of viatical settlements" means an activity involved in, but not limited to, the offering, soliciting, negotiating, procuring, effectuating, purchasing, investing, financing, monitoring, tracking, underwriting, selling, transferring, assigning, pledging, hypothecating, or in any other manner acquiring an interest in a life insurance policy by means of a viatical settlement contract.
 
-"Viatical settlement broker" means an individual, partnership, limited liability company, corporation, or other entity who or which for another and for a fee, commission, or other valuable consideration, offers or advertises the availability of viatical settlements, introduces viators to viatical settlement providers, or offers or attempts to negotiate viatical settlements between a viator and one or more viatical settlement providers. "Viatical settlement broker" does not include an attorney, accountant, or financial planner retained to represent the viator whose compensation is not paid by the viatical settlement provider.
+### Subd. 4. Chronically ill.
 
-### Subd. 4. Viatical settlement contract.
+"Chronically ill" means:
 
-"Viatical settlement contract" means a written agreement entered into between a viatical settlement provider and a person owning a life insurance policy or who owns or is covered under a group policy insuring the life of a person who has a catastrophic or life threatening illness or condition. The agreement must establish the terms under which the viatical settlement provider will pay compensation or anything of value, which compensation or value is less than the expected death benefit of the insurance policy or certificate, in return for the policy owner's assignment, transfer, sale, devise, or bequest of the death benefit or ownership of the insurance policy or certificate to the viatical settlement provider.
+(1) being unable to perform at least two activities of daily living (for example, eating, toileting, transferring, bathing, dressing, or continence);
 
-### Subd. 5. Viatical settlement provider.
+(2) requiring substantial supervision to protect the individual from threats to health and safety due to severe cognitive impairment; or
 
-"Viatical settlement provider" means an individual, partnership, limited liability company, corporation, or other entity that enters into an agreement with a person owning a life insurance policy or who owns or is covered under a group policy insuring the life of a person who has a catastrophic or life threatening illness or condition, under the terms of which the viatical settlement provider pays compensation or anything of value, which compensation or value is less than the expected death benefit of the insurance policy or certificate, in return for the policy owner's assignment, transfer, sale, devise, or bequest of the death benefit or ownership of the insurance policy or certificate to the viatical settlement provider. Viatical settlement provider does not include:
+(3) having a level of disability similar to that described in clause (1) as determined by the United States Secretary of Health and Human Services.
 
-(1) a bank, savings bank, savings association, credit union, or other licensed lending institution that takes an assignment of a life insurance policy as collateral for a loan;
+### Subd. 5. Commissioner.
 
-(2) the issuer of a life insurance policy providing accelerated benefits under section 61A.072 ; or
+"Commissioner" means the commissioner of commerce.
 
-(3) a natural person who enters into no more than one agreement in a calendar year for the transfer of life insurance policies for any value less than the expected death benefit.
+### Subd. 6. Financing entity.
 
-### Subd. 6. Viator.
+"Financing entity" means an underwriter, placement agent, lender, purchaser of securities, purchaser of a policy or certificate from a viatical settlement provider, credit enhancer, or any entity that has a direct ownership in a policy or certificate that is the subject of a viatical settlement contract, but:
 
-"Viator" means the owner or certificate holder of a life insurance policy insuring the life of a person with a catastrophic or life threatening illness or condition who enters into an agreement under which the viatical settlement provider will pay compensation or anything of value, which compensation or value is less than the expected death benefit of the insurance policy or certificate, in return for the viator's assignment, transfer, sale, devise, or bequest of the death benefit or ownership of the insurance policy or certificate to the viatical settlement provider.
+(1) whose principal activity related to the transaction is providing funds to effect the viatical settlement or purchase of one or more viaticated policies; and
+
+(2) who has an agreement in writing with one or more licensed viatical settlement providers to finance the acquisition of viatical settlement contracts.
+
+Financing entity does not include a nonaccredited investor or a viatical settlement purchaser.
+
+### Subd. 7. Fraudulent viatical settlement act.
+
+"Fraudulent viatical settlement act" includes:
+
+(a) acts or omissions committed by any person who, knowingly and with intent to defraud, for the purpose of depriving another of property or for pecuniary gain, commits, or permits its employees or its agents to engage in acts including:
+
+(1) presenting, causing to be presented or preparing with knowledge or belief that it will be presented to or by a viatical settlement provider, viatical settlement broker, viatical settlement purchaser, viatical settlement investment agent, financing entity, insurer, insurance producer, or any other person, false material information, or concealing material information, as part of, in support of, or concerning a fact material to one or more of the following:
+
+(i) an application for the issuance of a viatical settlement contract or insurance policy;
+
+(ii) the underwriting of a viatical settlement contract or insurance policy;
+
+(iii) a claim for payment or benefit pursuant to a viatical settlement contract or insurance policy;
+
+(iv) premiums paid on an insurance policy or as a result of a viatical settlement purchase agreement;
+
+(v) payments and changes in ownership or beneficiary made in accordance with the terms of a viatical settlement contract, viatical settlement purchase agreement, or insurance policy;
+
+(vi) the reinstatement or conversion of an insurance policy;
+
+(vii) the solicitation, offer, effectuation, or sale of a viatical settlement contract, insurance policy, or viatical settlement purchase agreement;
+
+(viii) the issuance of written evidence of viatical settlement contract, viatical settlement purchase agreement, or insurance; or
+
+(ix) a financing transaction; and
+
+(2) employing any plan, financial structure, device, scheme, or artifice to defraud related to viaticated policies;
+
+(b) acts or omissions in the furtherance of a fraud or to prevent the detection of a fraud committed by any person, its employees, or its agents, to:
+
+(1) remove, conceal, alter, destroy, or sequester from the commissioner the assets or records of a licensee or other person engaged in the business of viatical settlements;
+
+(2) misrepresent or conceal the financial condition of a licensee, financing entity, insurer, or other person;
+
+(3) transact the business of viatical settlements in violation of laws requiring a license, certificate of authority, or other legal authority for the transaction of the business of viatical settlements; or
+
+(4) file with the commissioner or the equivalent chief insurance regulatory official of another jurisdiction a document containing false information or otherwise conceal information about a material fact from the commissioner;
+
+(c) commit embezzlement, theft, misappropriation, or conversion of money, funds, premiums, credits, or other property of a viatical settlement provider, insurer, viator, insurance policyowner, or any other person engaged in the business of viatical settlements or insurance; or
+
+(d) attempt to commit, assist, aid, or abet in the commission of, or conspiracy to commit, the acts or omissions specified in this subdivision.
+
+### Subd. 8. Life insurance producer.
+
+"Life insurance producer" means any person licensed in this state as a resident or nonresident insurance producer who has received qualification or authority for life insurance pursuant to chapter 60K.
+
+### Subd. 9. Person.
+
+"Person" means a natural person or a legal entity, including, without limitation, an individual, partnership, limited liability company, association, trust, or corporation.
+
+### Subd. 10. Policy.
+
+"Policy" means an individual or group policy, group certificate, contract, or arrangement of life insurance owned by a resident of this state, regardless of whether delivered or issued for delivery in this state.
+
+### Subd. 11. Related provider trust.
+
+"Related provider trust" means a titling trust or other trust established by a licensed viatical settlement provider or a financing entity for the sole purpose of holding the ownership or beneficial interest in purchased policies in connection with a financing transaction. The trust shall have a written agreement with the licensed viatical settlement provider under which the licensed viatical settlement provider is responsible for ensuring compliance with all statutory and regulatory requirements and under which the trust agrees to make all records and files related to viatical settlement transactions available to the commissioner as if those records and files were maintained directly by the licensed viatical settlement provider.
+
+### Subd. 12. Special purpose entity.
+
+"Special purpose entity" means a corporation, partnership, trust, limited liability company, or other similar entity formed solely to provide either directly or indirectly access to institutional capital markets:
+
+(1) for a financing entity or licensed viatical settlement provider; or
+
+(2) in connection with a transaction in which:
+
+(i) the securities in the special purpose entity are acquired by the viator or by "qualified institutional buyers" as defined in Rule 144 promulgated under the Securities Act of 1933, as amended; or
+
+(ii) the securities pay a fixed rate of return commensurate with established asset-backed institutional capital markets.
+
+### Subd. 13. Terminally ill.
+
+"Terminally ill" means having an illness or sickness that can reasonably be expected to result in death in 24 months or less.
+
+### Subd. 14. Viatical settlement broker.
+
+"Viatical settlement broker" means a person, including a life insurance producer as provided in section 60A.9572 , who, working exclusively on behalf of a viator and for a fee, commission, or other valuable consideration, offers or attempts to negotiate viatical settlement contracts between a viator and one or more viatical settlement providers or one or more viatical settlement brokers. Notwithstanding the manner in which the viatical settlement broker is compensated, a viatical settlement broker is deemed to represent only the viator, and not the insurer or the viatical settlement provider, and owes a fiduciary duty to the viator to act according to the viator's instructions and in the best interests of the viator. Viatical settlement broker does not include an attorney, certified public accountant, or a financial planner accredited by a nationally recognized accreditation agency, who is retained to represent the viator and whose compensation is not paid directly or indirectly by the viatical settlement provider or purchaser.
+
+### Subd. 15. Viatical settlement contract.
+
+(a) "Viatical settlement contract" means a written agreement between a viator and a viatical settlement provider establishing the terms under which compensation or anything of value is or will be paid, which compensation or value is less than the expected death benefits of the policy, in return for the viator's present or future assignment, transfer, sale, devise, or bequest of the death benefit or ownership of any portion of the insurance policy or certificate of insurance. Viatical settlement contract also includes the transfer for compensation or value of ownership or beneficial interest in a trust or other entity that owns such a policy if the trust or other entity was formed or availed of for the principal purpose of acquiring one or more life insurance contracts, which life insurance contract insures the life of a person residing in this state.
+
+(b) Viatical settlement contract includes a premium finance loan made for a life insurance policy by a lender to a viator on, before, or after the date of issuance of the policy where:
+
+(1) the viator or the insured receives on the date of the premium finance loan a guarantee of a future viatical settlement value of the policy; or
+
+(2) the viator or the insured agrees on the date of the premium finance loan to sell the policy or any portion of its death benefit on any date following the issuance of the policy.
+
+(c) Viatical settlement contract does not include:
+
+(1) a policy loan or accelerated death benefit made by the insurer pursuant to the policy's terms;
+
+(2) loan proceeds that are used solely to pay:
+
+(i) premiums for the policy; and
+
+(ii) the costs of the loan, including, without limitation, interest, arrangement fees, utilization fees and similar fees, closing costs, legal fees and expenses, trustee fees and expenses, and third-party collateral provider fees and expenses, including fees payable to letter of credit issuers;
+
+(3) a loan made by a bank or other licensed financial institution in which the lender takes an interest in a life insurance policy solely to secure repayment of a loan or, if there is a default on the loan and the policy is transferred, the transfer of a policy by the lender, provided that neither the default itself nor the transfer of the policy in connection with the default is pursuant to an agreement or understanding with any other person for the purposes of evading regulation under sections 60A.957 to 60A.9585 ;
+
+(4) a loan made by a lender that does not violate chapter 59A, provided that the premium finance loan is not described in clause (3);
+
+(5) an agreement where all the parties (i) are closely related to the insured by blood or law or (ii) have a lawful substantial economic interest in the continued life, health, and bodily safety of the person insured, or are trusts established primarily for the benefit of the parties;
+
+(6) any designation, consent, or agreement by an insured who is an employee of an employer in connection with the purchase by the employer, or trust established by the employer, of life insurance on the life of the employee;
+
+(7) a bona fide business succession planning arrangement:
+
+(i) between one or more shareholders in a corporation or between a corporation and one or more of its shareholders or one or more trusts established by its shareholders;
+
+(ii) between one or more partners in a partnership or between a partnership and one or more of its partners or one or more trusts established by its partners; or
+
+(iii) between one or more members in a limited liability company or between a limited liability company and one or more of its members or one or more trusts established by its members;
+
+(8) an agreement entered into by a service recipient, or a trust established by the service recipient, and a service provider, or a trust established by the service provider, who performs significant services for the service recipient's trade or business; or
+
+(9) any other contract, transaction, or arrangement exempted from the definition of viatical settlement contract by the commissioner based on a determination that the contract, transaction, or arrangement is not of the type intended to be regulated by sections 60A.957 to 60A.9585 .
+
+### Subd. 16. Viatical settlement investment agent.
+
+(a) "Viatical settlement investment agent" means a person who is an appointed or contracted agent of a licensed viatical settlement provider who solicits or arranges the funding for the purchase of a viatical settlement by a viatical settlement purchaser and who is acting on behalf of a viatical settlement provider.
+
+(b) A viatical settlement investment agent shall not have any contact directly or indirectly with the viator or insured or have knowledge of the identity of the viator or insured.
+
+(c) A viatical settlement investment agent is deemed to represent the viatical settlement provider of whom the viatical settlement investment agent is an appointed or contracted agent.
+
+### Subd. 17. Viatical settlement provider.
+
+(a) "Viatical settlement provider" means a person, other than a viator, that enters into or effectuates a viatical settlement contract with a viator resident in this state.
+
+(b) Viatical settlement provider does not include:
+
+(1) a bank, savings bank, savings and loan association, credit union, or other licensed lending institution;
+
+(2) a premium finance company making premium finance loans and exempted by the commissioner from the licensing requirement under the premium finance laws that takes an assignment of a life insurance policy solely as collateral for a loan;
+
+(3) the issuer of the life insurance policy;
+
+(4) an authorized or eligible insurer that provides stop-loss coverage or financial guaranty insurance to a viatical settlement provider, purchaser, financing entity, special purpose entity, or related provider trust;
+
+(5) a natural person who enters into or effectuates no more than one agreement in a calendar year for the transfer of life insurance policies for any value less than the expected death benefit;
+
+(6) a financing entity;
+
+(7) a special purpose entity;
+
+(8) a related provider trust;
+
+(9) a viatical settlement purchaser; or
+
+(10) any other person that the commissioner determines is not the type of person intended to be covered by the definition of viatical settlement provider.
+
+### Subd. 18. Viatical settlement purchase agreement.
+
+"Viatical settlement purchase agreement" means a contract or agreement, entered into by a viatical settlement purchaser, to which the viator is not a party, to purchase a life insurance policy or an interest in a life insurance policy, that is entered into for the purpose of deriving an economic benefit.
+
+### Subd. 19. Viatical settlement purchaser.
+
+(a) "Viatical settlement purchaser" means a person who provides a sum of money as consideration for a life insurance policy or an interest in the death benefits of a life insurance policy, or a person who owns or acquires or is entitled to a beneficial interest in a trust that owns a viatical settlement contract or is the beneficiary of a life insurance policy that has been or will be the subject of a viatical settlement contract, for the purpose of deriving an economic benefit.
+
+(b) Viatical settlement purchaser does not include:
+
+(1) a licensee under sections 60A.957 to 60A.9585 ;
+
+(2) an accredited investor or qualified institutional buyer as defined, respectively, in Rule 501(a) or Rule 144A promulgated under the federal Securities Act of 1933, as amended;
+
+(3) a financing entity;
+
+(4) a special purpose entity; or
+
+(5) a related provider trust.
+
+### Subd. 20. Viaticated policy.
+
+"Viaticated policy" means a life insurance policy or certificate that has been acquired by a viatical settlement provider pursuant to a viatical settlement contract.
+
+### Subd. 21. Viator.
+
+(a) "Viator" means the owner of a life insurance policy or a certificate holder under a group policy that resides in this state and enters or seeks to enter into a viatical settlement contract. For purposes of sections 60A.957 to 60A.9585 , a viator shall not be limited to an owner of a life insurance policy or a certificate holder under a group policy insuring the life of an individual with a terminal or chronic illness or condition except where specifically addressed. If there is more than one viator on a single policy and the viators are residents of different states, the transaction is governed by the law of the state in which the viator having the largest percentage ownership resides or, if the viators hold equal ownership, the state of residence of one viator agreed upon in writing by all the viators.
+
+(b) Viator does not include:
+
+(1) a licensee under sections 60A.957 to 60A.9585 , including a life insurance producer acting as a viatical settlement broker pursuant to sections 60A.957 to 60A.9585 ;
+
+(2) a qualified institutional buyer as defined in Rule 144A promulgated under the federal Securities Act of 1933, as amended;
+
+(3) a financing entity;
+
+(4) a special purpose entity; or
+
+(5) a related provider trust.
 
 ### History:
 
-1995 c 151 s 2
+2009 c 62 s 2
 
-## 60A.962 LICENSE REQUIREMENTS.
+## 60A.9572 LICENSE AND BOND REQUIREMENTS.
 
-### Subdivision 1. License.
+### Subdivision 1. Provider or broker license required.
 
-No individual, partnership, limited liability company, corporation, or other entity may act as a viatical settlement provider or enter into or solicit a viatical settlement contract without first having obtained a license from the commissioner of commerce.
+A person shall not operate as a viatical settlement provider or viatical settlement broker in this state without first obtaining a license from the commissioner of the state of residence of the viator.
 
-### Subd. 2. Form.
+### Subd. 2. Agent license required.
 
-An applicant for a viatical settlement provider license shall submit an application to the commissioner of commerce on a form prescribed by the commissioner.
+A person shall not operate as a viatical settlement investment agent in this state without first obtaining a license from the commissioner of the state of residence of the viatical settlement purchaser. If there is more than one purchaser of a single policy and the purchasers are residents of different states, the viatical settlement purchase agreement shall be governed by the law of the state in which the purchaser having the largest percentage ownership resides or, if the purchasers hold equal ownership, the state of residence of one purchaser agreed upon in writing by all purchasers.
 
-### Subd. 3. Contents.
+### Subd. 3. Life insurance producer.
 
-The applicant shall provide information that the commissioner requires on forms prepared by the commissioner. The commissioner may, at any time, require the applicant to fully disclose the identity of all shareholders, members, partners, officers, and employees. The commissioner may, in the exercise of discretion, refuse to issue a license in the name of a firm, partnership, limited liability company, or corporation if not satisfied that an officer, employee, shareholder, member, or partner who may materially influence the applicant's conduct meets the requirements of sections 60A.961 to 60A.974 .
+(a) An insurance producer who is currently licensed with the life line of authority and has been licensed in good standing for at least one year is deemed to meet the licensing requirements of this section and is permitted to operate as a viatical settlement broker.
 
-### Subd. 4. Named persons.
+(b) Not later than 30 days from the first day of operating as a viatical settlement broker, the life insurance producer shall notify the commissioner that the life insurance producer is acting as a viatical settlement broker on a form prescribed by the commissioner, and shall pay any applicable fee to be determined by the commissioner. Notification includes an acknowledgment by the life insurance producer that the life insurance producer will operate as a viatical settlement broker in accordance with sections 60A.957 to 60A.9585 .
 
-A license issued to a partnership, limited liability company, corporation, or other entity authorizes all members, officers, partners, and designated employees to act as viatical settlement providers under the license, and all those persons must be named in the application and any supplements to the application.
+(c) The insurer that issued the policy being viaticated is not responsible for any act or omission of a viatical settlement broker or viatical settlement provider arising out of or in connection with the viatical settlement transaction, unless the insurer receives compensation for the placement of a viatical settlement contract from the viatical settlement provider or viatical settlement broker in connection with the viatical settlement contract.
 
-### Subd. 5. Investigation.
+(d) A person licensed as an attorney, certified public accountant, or financial planner accredited by a nationally recognized accreditation agency, who is retained to represent the viator, whose compensation is not paid directly or indirectly by the viatical settlement provider, may negotiate viatical settlement contracts on behalf of the viator without having to obtain a license as a viatical settlement broker.
 
-Upon the filing of an application and the payment of the license fee, the commissioner shall investigate each applicant and may issue a license if the commissioner finds that the applicant:
+### Subd. 4. Application.
 
-(1) has provided a detailed plan of operation;
+An application for a viatical settlement provider, viatical settlement broker, or viatical settlement investment agent license shall be made to the commissioner by the applicant on a form prescribed by the commissioner, and these applications shall be accompanied by the fees specified in section 60A.964 .
 
-(2) is competent and trustworthy and intends to act in good faith in the capacity involved in the license applied for;
+### Subd. 5. Renewals.
 
-(3) has a good business reputation and has had experience, training, or education so as to be qualified in the business for which the license is applied for; and
+A license may be renewed from year to year on the anniversary date upon payment of the annual renewal fees specified in section 60A.964 . Failure to pay the fees by the renewal date results in expiration of the license.
 
-(4) if a corporation is a corporation incorporated under the laws of this state or a foreign corporation authorized to transact business in this state.
+### Subd. 6. Disclosures.
 
-### History:
+The applicant shall provide information on forms required by the commissioner. The commissioner shall have authority, at any time, to require the applicant to fully disclose the identity of all stockholders who hold more than ten percent of the shares of the company, partners, officers, members, and employees, and the commissioner may, in the exercise of the commissioner's discretion, refuse to issue a license in the name of a legal entity if not satisfied that any officer, employee, stockholder, partner, or member may materially influence the applicant's conduct meets the standards of sections 60A.957 to 60A.9585 .
 
-1995 c 151 s 3
+### Subd. 7. Legal entity license.
 
-## 60A.963 SERVICE OF PROCESS; NONRESIDENT LICENSING.
+A license issued to a legal entity authorizes all partners, officers, members, and designated employees to act as viatical settlement providers, viatical settlement brokers, or viatical settlement investment agents, as applicable, under the license, and all those persons shall be named in the application and any supplements to the application.
 
-### Subdivision 1. License.
+### Subd. 8. Investigation.
 
-A nonresident of this state may be licensed as a viatical settlement provider upon compliance with all provisions of sections 60A.961 to 60A.974 .
+Upon the filing of an application and the payment of the license fee, the commissioner shall make an investigation of each applicant and issue a license if the commissioner finds that the applicant:
 
-### Subd. 2. Service of process.
+(1) if a viatical settlement provider, has provided a detailed plan of operation;
 
-Section 45.028 applies to service of process upon a viatical settlement provider.
+(2) is competent and trustworthy and intends to act in good faith in the capacity involved by the license applied for;
 
-### History:
+(3) has a good business reputation and has had experience, training, or education so as to be qualified in the business for which the license is applied for;
 
-1995 c 151 s 4
+(4) if a viatical settlement provider or a viatical settlement broker, has demonstrated evidence of financial responsibility in a format prescribed by the commissioner through either a surety bond executed and issued by an insurer authorized to issue surety bonds in this state or a deposit of cash, certificates of deposit, or securities or any combination thereof in an amount to be determined by the commissioner. The commissioner shall accept, as evidence of financial responsibility, proof that financial instruments in accordance with the requirements in this clause have been filed with one or more states where the applicant is licensed as a viatical settlement provider or a viatical settlement broker. The commissioner may ask for evidence of financial responsibility at any time the commissioner deems necessary. Any surety bond issued pursuant to this clause shall be in favor of this state and shall specifically authorize recovery by the commissioner on behalf of any person in this state who sustained damages as the result of erroneous acts, failure to act, conviction of fraud, or conviction of unfair practices by the viatical settlement provider or a viatical settlement broker;
 
-## 60A.964 FEES.
+(5) if a legal entity, provides a certificate of good standing from the state of its domicile; and
 
-### Subdivision 1. Amount.
+(6) if a viatical settlement provider or viatical settlement broker, has provided an antifraud plan that meets the requirements of section 60A.9583 .
 
-The licensing fee for a viatical settlement provider license is $750 for initial licensure and $250 for each annual renewal. The fees must be limited to the cost of license administration and enforcement and must be deposited in the state treasury, credited to a special account, and appropriated to the commissioner.
+### Subd. 9. Consent to service of process.
 
-### Subd. 2. Automatic revocation.
+The commissioner shall not issue a license to a nonresident applicant, unless a written designation of an agent for service of process is filed and maintained with the commissioner or the applicant has filed with the commissioner the applicant's written irrevocable consent that any action against the applicant may be commenced against the applicant by service of process on the commissioner.
 
-A license is automatically revoked for failure to pay the licensing fee within the terms prescribed by the commissioner.
+### Subd. 10. Duty to supplement information.
 
-### History:
+A viatical settlement provider, viatical settlement broker, or viatical settlement investment agent shall provide to the commissioner new or revised information about officers, ten percent or more stockholders, partners, directors, members, or designated employees within 30 days of the change.
 
-1995 c 151 s 5 ; 1999 c 250 art 3 s 6
+### Subd. 11. Training required.
 
-## 60A.965 LICENSE REVOCATION.
-
-### Subdivision 1. Revocation.
-
-The commissioner may suspend, revoke, or refuse to renew the license of a viatical settlement provider if the commissioner finds that:
-
-(1) there was any misrepresentation in the application for the license;
-
-(2) the holder of the license has been found guilty of fraudulent or dishonest practices, is subject to a final administrative action or is otherwise shown to be untrustworthy or incompetent to act as a viatical settlement provider;
-
-(3) the licensee demonstrates a pattern of unreasonable payments to policy owners;
-
-(4) the licensee has been convicted of a felony or a misdemeanor of which criminal fraud is an element; or
-
-(5) the licensee has violated any of the provisions of sections 60A.961 to 60A.974 .
-
-### Subd. 2. Administrative action.
-
-Section 45.027 applies to any action taken by the commissioner in connection with the administration of sections 60A.961 to 60A.974 .
+An individual licensed as a viatical settlement broker shall complete on an annual basis six hours of training related to viatical settlements and viatical settlement transactions, as required by the commissioner; provided, however, that a life insurance producer who is operating as a viatical settlement broker pursuant to subdivision 3 shall not be subject to the requirements of this subdivision. Any person failing to meet the requirements of this subdivision is subject to the penalties imposed by the commissioner.
 
 ### History:
 
-1995 c 151 s 6
+2009 c 62 s 3
 
-## 60A.966 APPROVAL OF VIATICAL SETTLEMENTS CONTRACT FORMS.
+## 60A.9573 LICENSE REVOCATION AND DENIAL.
 
-A viatical settlement provider or broker may not use a viatical settlement contract form in this state unless it has been filed with and approved by the commissioner. A viatical settlement contract form filed with the commissioner is considered to have been approved if it has not been disapproved within 60 days of the filing. The commissioner shall disapprove a viatical settlement contract form if, in the commissioner's opinion, the contract or contract provisions are unreasonable, contrary to the interests of the public, or otherwise misleading or unfair to the policy owner.
+### Subdivision 1. Grounds.
+
+The commissioner may suspend, revoke, or refuse to issue or renew the license of a viatical settlement provider, viatical settlement broker, or viatical settlement investment agent if the commissioner finds that:
+
+(1) there was any material misrepresentation in the application for the license;
+
+(2) the licensee or any officer, partner, member, or key management personnel has been convicted of fraudulent or dishonest practices, is subject to a final administrative action, or is otherwise shown to be untrustworthy or incompetent;
+
+(3) the viatical settlement provider demonstrates a pattern of unreasonable payments to viators;
+
+(4) the licensee or any officer, partner, member, or key management personnel has been found guilty of, or has pleaded guilty or nolo contendere to, any felony, or to a misdemeanor involving fraud or moral turpitude, regardless of whether a judgment of conviction has been entered by the court;
+
+(5) the viatical settlement provider has entered into any viatical settlement contract that has not been approved pursuant to sections 60A.957 to 60A.9585 ;
+
+(6) the viatical settlement provider has failed to honor contractual obligations set out in a viatical settlement contract or a viatical settlement purchase agreement;
+
+(7) the licensee no longer meets the requirements for initial licensure;
+
+(8) the viatical settlement provider has assigned, transferred, or pledged a viaticated policy to a person other than a viatical settlement provider licensed in this state, a viatical settlement purchaser, an accredited investor or qualified institutional buyer as defined respectively in Rule 501(a) or Rule 144A promulgated under the federal Securities Act of 1933, as amended, a financing entity, a special purpose entity, or a related provider trust; or
+
+(9) the licensee or any officer, partner, member, or key management personnel has violated any provision of sections 60A.957 to 60A.9585 .
+
+### Subd. 2. Bad faith by broker or producer.
+
+The commissioner may suspend, revoke, or refuse to renew the license of a viatical settlement broker or a life insurance producer operating as a viatical settlement broker pursuant to sections 60A.957 to 60A.9585 if the commissioner finds that the viatical settlement broker or life insurance producer has violated the provisions of sections 60A.957 to 60A.9585 or has otherwise engaged in bad faith conduct with one or more viators.
+
+### Subd. 3. License enforcement actions.
+
+Section 45.027 applies to any action taken by the commissioner to deny a license application or suspend, revoke, or refuse to renew the license of a viatical settlement provider, viatical settlement broker, or viatical settlement investment agent, or suspend, revoke, or refuse to renew a license of a life insurance producer operating as a viatical settlement broker pursuant to sections 60A.957 to 60A.9585 .
 
 ### History:
 
-1995 c 151 s 7 ; 2005 c 132 s 4
+2009 c 62 s 4
 
-## 60A.967 REPORTING REQUIREMENTS.
+## 60A.9574 APPROVAL OF VIATICAL SETTLEMENT CONTRACTS AND DISCLOSURE STATEMENTS.
 
-Each licensee shall file with the commissioner on or before March 1 of each year an annual statement containing the following information for the previous calendar year:
+A person shall not use a viatical settlement contract form or provide to a viator a disclosure statement form in this state unless first filed with and approved by the commissioner. The commissioner shall disapprove a viatical settlement contract form or disclosure statement form if, in the commissioner's opinion, the contract or provisions fail to meet the requirements of sections 60A.9577 , 60A.9579 , 60A.9582 , and 60A.9583 , subdivision 2, or are unreasonable, contrary to the interests of the public, or otherwise misleading or unfair to the viator. At the commissioner's discretion, the commissioner may require the submission of advertising material.
 
-(1) for each policy viaticated, the date that the viatical settlement was entered into; the life expectancy of the viator at the time of the contract; the face amount of the policy; the amount paid by the viatical settlement provider to viaticate the policy; and if the viator has died, the date of death and the total insurance premiums paid by the viatical settlement provider to maintain the policy in force;
+### History:
 
-(2) a breakdown of applications received, accepted, and rejected, by disease category;
+2009 c 62 s 5
+
+## 60A.9575 REPORTING REQUIREMENTS AND PRIVACY.
+
+### Subdivision 1. Annual statement.
+
+A viatical settlement provider shall file with the commissioner on or before March 1 of each year an annual statement containing the following information:
+
+(1) for each policy viaticated, the date that the viatical settlement contract was entered into; the life expectancy of the viator at the time of the contract; the face amount of the policy; the amount paid by the viatical settlement provider to viaticate the policy; and if the viator has died, the date of death and the total insurance premiums paid by the viatical settlement provider to maintain the policy in force;
+
+(2) a breakdown by disease category of applications received, accepted, and rejected;
 
 (3) a breakdown of policies viaticated by issuer and policy type;
 
@@ -6814,191 +7686,425 @@ Each licensee shall file with the commissioner on or before March 1 of each year
 
 (6) the amount of outside borrowings.
 
-### History:
+The information shall be limited to only those transactions where the viator is a resident of this state. Individual transaction data regarding the business of viatical settlements or data that could compromise the privacy of personal, financial, and health information of the viator or insured shall be filed with the commissioner on a confidential basis.
 
-1995 c 151 s 8
+### Subd. 2. Identity disclosure restrictions.
 
-## 60A.968 EXAMINATION.
+Except as otherwise allowed or required by law, a viatical settlement provider, viatical settlement broker, or viatical settlement investment agent, insurance company, insurance producer, information bureau, rating agency or company, or any other person with actual knowledge of an insured's identity, shall not disclose that identity as an insured, or the insured's financial or medical information to any other person unless the disclosure:
 
-### Subdivision 1. Authorization.
+(1) is necessary to effect a viatical settlement between the viator and a viatical settlement provider and the viator and insured have provided prior written consent to the disclosure;
 
-The commissioner may, when the commissioner considers it reasonably necessary to protect the interests of the public, examine the business and affairs of a licensee or applicant for a license. The commissioner may order a licensee or applicant to produce records, books, files, or other information reasonably necessary to determine whether or not the licensee or applicant is acting or has acted in violation of the law or otherwise contrary to the interests of the public. The licensee or applicant shall pay the expenses incurred in conducting an examination.
+(2) is necessary to effect a viatical settlement purchase agreement between the viatical settlement purchaser and a viatical settlement provider and the viator and insured have provided prior written consent to the disclosure;
 
-### Subd. 2. Private data.
+(3) is provided in response to an investigation or examination by the commissioner or any other governmental officer or agency or pursuant to section 45.027 ;
 
-Names and individual identification data for all viators is private and confidential information and must not be disclosed by the commissioner, unless required by law.
+(4) is a term of or condition to the transfer of a policy by one viatical settlement provider to another viatical settlement provider;
 
-### Subd. 3. Records.
+(5) is necessary to permit a financing entity, related provider trust, or special purpose entity to finance the purchase of policies by a viatical settlement provider and the viator and insured have provided prior written consent to the disclosure;
 
-The licensee shall maintain records of all transactions of viatical settlement contracts and shall make them available to the commissioner for inspection during reasonable business hours.
+(6) is necessary to allow a viatical settlement provider or viatical settlement broker or an authorized representative to make contacts for the purpose of determining health status; or
 
-### History:
-
-1995 c 151 s 9
-
-## 60A.969 DISCLOSURE.
-
-A viatical settlement provider or a broker shall disclose the following information to the viator no later than the date an application is given to the viator:
-
-(1) possible alternatives to viatical settlement contracts for persons with catastrophic or life threatening illnesses, including accelerated benefits offered by the issuer of the life insurance policy;
-
-(2) the fact that some or all of the proceeds of the viatical settlement may be taxable and that assistance should be sought from a personal tax advisor;
-
-(3) the fact that the viatical settlement may be subject to the claims of creditors;
-
-(4) the fact that receipt of a viatical settlement may adversely affect the recipients' eligibility for Medicaid or other government benefits or entitlements and that advice should be obtained from the appropriate agencies;
-
-(5) the policy owner's right to rescind a viatical settlement contract within 30 days of the date it is executed by all parties or 15 days of the receipt of the viatical settlement proceeds by the viator, whichever is less, as provided in section 60A.970, subdivision 3 ; and
-
-(6) the date by which the funds will be available to the viator and the source of the funds.
+(7) is required to purchase stop-loss coverage or financial guaranty insurance.
 
 ### History:
 
-1995 c 151 s 10 ; 2005 c 132 s 5
+2009 c 62 s 6
 
-## 60A.970 GENERAL REQUIREMENTS.
+## 60A.9577 DISCLOSURE TO VIATOR.
 
-### Subdivision 1. Required documents.
+### Subdivision 1. Application disclosures by provider and broker.
 
-A viatical settlement provider entering into a viatical settlement contract with a person with a catastrophic or life threatening illness or condition shall first obtain:
+With an application for a viatical settlement, a viatical settlement provider or viatical settlement broker shall provide the viator with at least the following disclosures no later than the time the application for the viatical settlement contract is signed by all parties. The disclosures shall be provided in a separate document that is signed by the viator and the viatical settlement provider or viatical settlement broker, and shall provide the following information:
 
-(1) a written statement from a licensed attending physician that the person is of sound mind and under no constraint or undue influence; and
+(1) that a viatical settlement broker represents exclusively the viator, and not the insurer or the viatical settlement provider, and owes a fiduciary duty to the viator, including a duty to act according to the viator's instructions and in the best interests of the viator;
 
-(2) a witnessed document in which the person consents to the viatical settlement contract, acknowledges the catastrophic or life threatening illness, represents that the person has a full and complete understanding of the viatical settlement contract, acknowledges that the person has a full and complete understanding of the benefits of the life insurance policy, releases the person's medical records, and acknowledges that the person has entered into the viatical settlement contract freely and voluntarily.
+(2) some or all of the proceeds of the viatical settlement may be taxable under federal income tax and state franchise and income taxes, and assistance should be sought from a professional tax advisor;
 
-### Subd. 2. Confidentiality of medical information.
+(3) proceeds of the viatical settlement could be subject to the claims of creditors;
 
-All medical information solicited or obtained by a licensee is subject to the applicable provisions of state law relating to confidentiality of medical information.
+(4) receipt of the proceeds of a viatical settlement may adversely affect the viator's eligibility for Medicaid or other government benefits or entitlements, and advice should be obtained from the appropriate government agencies;
 
-### Subd. 3. Unconditional refund provision.
+(5) the viator has the right to rescind a viatical settlement contract before the earlier of 30 calendar days after the date upon which the viatical settlement contract is executed by all parties or 15 calendar days after the viatical settlement proceeds have been paid to the viator, as provided in section 60A.9579, subdivision 3 . Rescission, if exercised by the viator, is effective only if both notice of the rescission is given, and the viator repays all proceeds and any premiums, loans, and loan interest paid on account of the viatical settlement within the rescission period. If the insured dies during the rescission period, the viatical settlement contract shall be deemed to have been rescinded, subject to repayment by the viator or the viator's estate of all viatical settlement proceeds and any premiums, loans, and loan interest to the viatical settlement within 60 days of the insured's death;
 
-All viatical settlement contracts entered into in this state must contain an unconditional refund provision of at least 30 days from the date that the viator signs an agreement to transfer an insurance policy or 15 days of the receipt of the viatical settlement proceeds, whichever is less.
+(6) funds will be sent to the viator within three business days after the viatical settlement provider has received the insurer or group administrator's written acknowledgment that ownership of the policy or interest in the certificate has been transferred and the beneficiary has been designated;
 
-### Subd. 4. Payment of proceeds.
+(7) entering into a viatical settlement contract may cause other rights or benefits, including conversion rights and waiver of premium benefits that may exist under the policy or certificate, to be forfeited by the viator. Assistance should be sought from a financial adviser;
 
-Immediately upon receipt from the viator of documents to effect the transfer of the insurance policy, the viatical settlement provider shall pay the proceeds of the settlement to an escrow or trust account managed by a trustee or escrow agent in a bank approved by the commissioner, pending acknowledgment of the transfer by the issuer of the policy. The trustee or escrow agent must transfer the proceeds due to the viator immediately upon receipt of acknowledgment of the transfer from the insurer. Payment of the proceeds must be made by means of wire transfer to the viator or by certified check or cashier's check.
+(8) the disclosure document shall contain the following language: "All medical, financial, or personal information solicited or obtained by a viatical settlement provider or viatical settlement broker about an insured, including the insured's identity or the identity of family members, a spouse, or a significant other may be disclosed as necessary to effect the viatical settlement between the viator and the viatical settlement provider. If you are asked to provide this information, you will be asked to consent to the disclosure. The information may be provided to someone who buys the policy or provides funds for the purchase. You may be asked to renew your permission to share information every two years."; and
 
-### Subd. 5. Lump sum payment.
+(9) following execution of a viatical contract, the insured may be contacted for the purpose of determining the insured's health status and to confirm the insured's residential or business street address and telephone number, or as otherwise provided in sections 60A.957 to 60A.9585 . This contact shall be limited to once every three months if the insured has a life expectancy of more than one year, and no more than once per month if the insured has a life expectancy of one year or less. Contacts shall be made only by a viatical settlement provider licensed in the state in which the viator resided at the time of the viatical settlement, or by the authorized representative of a duly licensed viatical settlement provider.
 
-Payment of the proceeds under a viatical settlement must be made in a lump sum. Retention of a portion of the proceeds by the viatical settlement provider or escrow agent is not permissible. Payment must not be made by installments unless the viatical settlement company has purchased an annuity or similar financial instrument issued by a licensed insurance company or bank.
+Disclosure to a viator under this subdivision includes distribution of a brochure describing the process of viatical settlements. The National Association of Insurance Commissioners form for the brochure shall be used unless another form is developed or approved by the commissioner.
 
-### Subd. 6. Additional payment.
+### Subd. 2. Contract disclosures by provider.
 
-With respect to policies containing a provision for double or other additional indemnity for accidental death, the additional payment must remain payable to the beneficiary last named by the viator before entering into the viatical settlement agreement, or to a beneficiary designated by the viator, other than the viatical settlement provider, or in the absence of a designation, to the estate of the viator.
+A viatical settlement provider shall provide the viator with at least the following disclosures no later than the date the viatical settlement contract is signed by all parties. The disclosures shall be conspicuously displayed in the viatical settlement contract or in a separate document signed by the viator and provide the following information:
 
-### Subd. 7. Prohibited payments.
+(1) the affiliation, if any, between the viatical settlement provider and the issuer of the insurance policy to be viaticated;
 
-A viatical settlement provider or broker must not pay or offer to pay a finder's fee, commission, or other compensation to a viator's physician, attorney, accountant, or other person providing medical, legal, or financial planning services to the viator, or to any other person acting as an agent of the viator with respect to the viatical settlement.
+(2) the document includes the name, business address, and telephone number of the viatical settlement provider;
 
-### Subd. 8. Discrimination prohibited.
+(3) any affiliations or contractual arrangements between the viatical settlement provider and the viatical settlement broker;
 
-A viatical settlement provider or broker must not discriminate in the making of viatical settlements on the basis of race, age, sex, national origin, creed, religion, occupation, marital or family status, or sexual orientation, or discriminate between viators with dependents and without.
+(4) if an insurance policy to be viaticated has been issued as a joint policy or involves family riders or any coverage of a life other than the insured under the policy to be viaticated, the viator shall be informed of the possible loss of coverage on the other lives under the policy and shall be advised to consult with the viator's insurance producer or the insurer issuing the policy for advice on the proposed viatical settlement;
 
-### Subd. 9. Health status contacts.
+(5) state the dollar amount of the current death benefit payable to the viatical settlement provider under the policy or certificate. If known, the viatical settlement provider shall also disclose the availability of any additional guaranteed insurance benefits, the dollar amount of any accidental death and dismemberment benefits under the policy or certificate, and the extent to which the viator's interest in those benefits will be transferred as a result of the viatical settlement contract; and
 
-Contacts for the purpose of determining the health status of the viator by the viatical settlement provider or broker after the viatical settlement has occurred must not exceed one every three months for viators with a life expectancy of more than one year and must not exceed one per month for viators with a life expectancy of one year or less. The provider or broker must explain the procedure for these contacts at the time the viatical settlement contract is entered into.
+(6) state whether the funds will be escrowed with an independent third party during the transfer process, and if so, provide the name, business address, and telephone number of the independent third-party escrow agent, and the fact that the viator or owner may inspect or receive copies of the relevant escrow or trust agreements or documents.
 
-### Subd. 10. Prohibited investor solicitation.
+### Subd. 3. Contract disclosures by broker.
 
-Viatical settlement providers and brokers shall not solicit investors who may influence the treatment of the illness of the viators whose coverage is the subject of the investment.
+A viatical settlement broker shall provide the viator with at least the following disclosures no later than the date the viatical settlement contract is signed by all parties. The disclosures shall be conspicuously displayed in the viatical settlement contract or in a separate document signed by the viator and provide the following information:
 
-### Subd. 11. Contract null and void.
+(1) the name, business address, and telephone number of the viatical settlement broker;
 
-Failure to tender the viatical settlement by the date disclosed to the viator renders the contract null and void.
+(2) a full, complete, and accurate description of all offers, counteroffers, acceptances, and rejections relating to the proposed viatical settlement contract;
+
+(3) a written disclosure of any affiliations or contractual arrangements between the viatical settlement broker and any person making an offer in connection with the proposed viatical settlement contracts;
+
+(4) the name of each broker who receives compensation and the amount of compensation received by that broker, which compensation includes anything of value paid or given to the broker in connection with the life settlement contract; and
+
+(5) where any portion of the viatical settlement broker's compensation, as defined in clause (4), is taken from a proposed viatical settlement offer, the broker shall also disclose the total amount of the viatical settlement offer and the percentage of the viatical settlement offer comprised by the viatical settlement broker's compensation.
+
+### Subd. 4. Ownership and beneficiary changes.
+
+If the viatical settlement provider transfers ownership or changes the beneficiary of the insurance policy, the provider shall communicate in writing the change in ownership or beneficiary to the insured within 20 days after the change.
+
+### Subd. 5. Contract disclosures by provider or agent.
+
+A viatical settlement provider or its viatical settlement investment agent shall provide the viatical settlement purchaser with at least the following disclosures prior to the date the viatical settlement purchase agreement is signed by all parties. The disclosures shall be conspicuously displayed in any viatical purchase contract or in a separate document signed by the viatical settlement purchaser and viatical settlement provider or viatical settlement investment agent, and shall make the following disclosures to the viatical settlement purchaser:
+
+(1) the purchaser will receive no returns, for example, dividends and interest, until the insured dies and a death claim payment is made;
+
+(2) the actual annual rate of return on a viatical settlement contract is dependent upon an accurate projection of the insured's life expectancy, and the actual date of the insured's death. An annual guaranteed rate of return is not determinable;
+
+(3) the viaticated life insurance contract should not be considered a liquid purchase since it is impossible to predict the exact timing of its maturity and the funds are probably not available until the death of the insured. There is no established secondary market for resale of these products by the purchaser;
+
+(4) the purchaser may lose all benefits or may receive substantially reduced benefits if the insurer goes out of business during the term of the viatical investment;
+
+(5) the purchaser is responsible for payment of the insurance premium or other costs related to the policy, if required by the terms of the viatical purchase agreement. These payments may reduce the purchaser's return. If a party other than the purchaser is responsible for the payment, the name and address of that party shall also be disclosed;
+
+(6) the purchaser is responsible for payment of the insurance premiums or other costs related to the policy if the insured returns to health. Disclose the amount of the premiums, if applicable;
+
+(7) the name, business address, and telephone number of the independent third party providing escrow services and the relationship to the broker;
+
+(8) the amount of any trust fees or other expenses to be charged to the viatical settlement purchaser shall be disclosed;
+
+(9) whether the purchaser is entitled to a refund of all or part of the purchaser's investment under the settlement contract if the policy is later determined to be null and void;
+
+(10) that group policies may contain limitations or caps in the conversion rights, additional premiums may have to be paid if the policy is converted, name the party responsible for the payment of the additional premiums and, if a group policy is terminated and replaced by another group policy, state that there may be no right to convert the original coverage;
+
+(11) the risks associated with policy contestability including, but not limited to, the risk that the purchaser will have no claim or only a partial claim to death benefits should the insurer rescind the policy within the contestability period;
+
+(12) whether the purchaser will be the owner of the policy in addition to being the beneficiary, and if the purchaser is the beneficiary only and not also the owner, the special risks associated with that status, including, but not limited to, the risk that the beneficiary may be changed or the premium may not be paid; and
+
+(13) the experience and qualifications of the person who determines the life expectancy of the insured, for example, in-house staff, independent physicians, and specialty firms that weigh medical and actuarial data; the information this projection is based on; and the relationship of the projection maker to the viatical settlement provider, if any.
+
+Disclosure to a viatical settlement purchaser under this subdivision includes the distribution of a brochure describing the process of investment in viatical settlements. The National Association of Insurance Commissioners form for the brochure shall be used unless one is developed by the commissioner.
+
+### Subd. 6. Transfer or sale disclosures by provider or agent.
+
+A viatical settlement provider or its viatical settlement investment agent shall provide the viatical settlement purchaser with at least the following disclosures no later than at the time of the assignment, transfer, or sale of all or a portion of an insurance policy. The disclosures shall be contained in a document signed by the viatical settlement purchaser and viatical settlement provider or viatical settlement investment agent, and shall make the following disclosures to the viatical settlement purchaser:
+
+(1) disclose all the life expectancy certifications obtained by the provider in the process of determining the price paid to the viator;
+
+(2) state whether premium payments or other costs related to the policy have been escrowed. If escrowed, state the date upon which the escrowed funds will be depleted and whether the purchaser will be responsible for payment of premiums thereafter and, if so, the amount of the premiums;
+
+(3) state whether premium payments or other costs related to the policy have been waived. If waived, disclose whether the investor will be responsible for payment of the premiums if the insurer that wrote the policy terminates the waiver after purchase and the amount of those premiums;
+
+(4) disclose the type of policy offered or sold, for example, whole life, term life, universal life, or a group policy certificate; any additional benefits contained in the policy; and the current status of the policy;
+
+(5) if the policy is term insurance, disclose the special risks associated with term insurance including, but not limited to, the purchaser's responsibility for additional premiums if the viator continues the term policy at the end of the current term;
+
+(6) state whether the policy is contestable;
+
+(7) state whether the insurer that wrote the policy has any additional rights that could negatively affect or extinguish the purchaser's rights under the viatical settlement contract, what these rights are, and under what conditions these rights are activated; and
+
+(8) state the name and address of the person responsible for monitoring the insured's condition. Describe how often the monitoring of the insured's condition is done, how the date of death is determined, and how and when this information will be transmitted to the purchaser.
+
+### Subd. 7. Agreement voidable.
+
+The viatical settlement purchase agreement is voidable by the purchaser at any time within three days after the disclosures mandated by subdivisions 4 and 5 are received by the purchaser.
 
 ### History:
 
-1995 c 151 s 11
+2009 c 62 s 7
 
-## 60A.971 STANDARDS FOR EVALUATION OF REASONABLE PAYMENTS.
+## 60A.9579 GENERAL RULES.
 
-In order to assure that viators receive a reasonable return for viaticating an insurance policy, the following are the minimum permitted discounts:
+### Subdivision 1. Provider requirements.
 
-Insured's Life Expectancy |  | Minimum Percentage of Face Value Less Outstanding Loans Received by Viator
+(a) A viatical settlement provider entering into a viatical settlement contract shall first obtain:
 
-Less than 6 months |  | 80%
+(1) if the viator is the insured, a written statement from a licensed attending physician that the viator is of sound mind and under no constraint or undue influence to enter into a viatical settlement contract; and
 
-At least 6 but less than 12 months |  | 70%
+(2) a document in which the insured consents to the release of the insured's medical records to a licensed viatical settlement provider, viatical settlement broker, and the insurance company that issued the life insurance policy covering the life of the insured.
 
-At least 12 but less than 18 months |  | 65%
+(b) Within 20 days after a viator executes documents necessary to transfer any rights under an insurance policy or within 20 days of entering any agreement, option, promise, or any other form of understanding, expressed or implied, to viaticate the policy, the viatical settlement provider shall give written notice to the insurer that issued that insurance policy that the policy has or will become a viaticated policy. The notice shall be accompanied by the documents required by paragraph (c).
 
-At least 18 but less than 24 months |  | 60%
+(c) The viatical provider shall deliver a copy of the medical release required under paragraph (a), clause (2), a copy of the viator's application for the viatical settlement contract, the notice required under paragraph (b), and a request for verification of coverage to the insurer that issued the life insurance policy that is the subject of the viatical transaction. The National Association of Insurance Commissioners form for verification of coverage shall be used unless another form is developed or approved by the commissioner.
 
-Twenty-four months or more |  | 50%
+(d) The insurer shall respond to a request for verification of coverage submitted on an approved form by a viatical settlement provider or viatical settlement broker within 30 calendar days of the date the request is received and shall indicate whether, based on the medical evidence and documents provided, the insurer intends to pursue an investigation at this time regarding the validity of the insurance contract or possible fraud. The insurer shall accept a request for verification of coverage made on a National Association of Insurance Commissioners form or any other form approved by the commissioner. The insurer shall accept an original or facsimile or electronic copy of a request and any accompanying authorization signed by the viator. Failure by the insurer to meet its obligations under this subdivision is a violation of sections 60A.9581, subdivision 3 , and 60A.9585 .
 
-The percentage may be reduced by five percent for viaticating a policy written by an insurer rated lower than the highest four categories by A.M. Best, or a comparable rating by another rating agency.
+(e) Prior to or at the time of execution of the viatical settlement contract, the viatical settlement provider shall obtain a witnessed document in which the viator consents to the viatical settlement contract, represents that the viator has a full and complete understanding of the viatical settlement contract, that the viator has a full and complete understanding of the benefits of the life insurance policy, acknowledges that the viator is entering into the viatical settlement contract freely and voluntarily and, for persons with a terminal or chronic illness or condition, acknowledges that the insured has a terminal or chronic illness and that the terminal or chronic illness or condition was diagnosed after the life insurance policy was issued.
 
-### History:
+(f) If a viatical settlement broker performs any of these activities required of the viatical settlement provider, the provider is deemed to have fulfilled the requirements of this section.
 
-1995 c 151 s 12
+### Subd. 2. Confidentiality of personal information.
 
-## 60A.972 VIATICAL SETTLEMENT BROKERS.
+All personal information solicited or obtained by any licensee shall be subject to sections 72A.49 to 72A.505 .
 
-### Subdivision 1. License.
+### Subd. 3. General right of rescission.
 
-A viatical settlement broker may not solicit a viatical settlement contract without first obtaining a license from the commissioner of commerce.
+A viatical settlement contract entered into in this state shall provide the viator with an absolute right to rescind the contract before the earlier of 30 calendar days after the date upon which the viatical settlement contract is executed by all parties or 15 calendar days after the viatical settlement proceeds have been sent to the viator as provided in subdivision 6. Rescission by the viator may be conditioned upon the viator both giving notice and repaying to the viatical settlement provider within the rescission period all proceeds of the settlement and any premiums, loans, and loan interest paid by or on behalf of the viatical settlement provider in connection with or as a consequence of the viatical settlement. If the insured dies during the rescission period, the viatical settlement contract is deemed to have been rescinded, subject to repayment to the viatical settlement provider or purchaser of all viatical settlement proceeds, and any premiums, loans, and loan interest that have been paid by the viatical settlement provider or purchaser, which shall be paid within 60 calendar days of the death of the insured. In the event of any rescission, if the viatical settlement provider has paid commissions or other compensation to a viatical settlement broker in connection with the rescinded transaction, the viatical settlement broker shall refund all commissions and compensation to the viatical settlement provider within five business days following receipt of written demand from the viatical settlement provider, which demand shall be accompanied by either the viator's notice of rescission if rescinded at the election of the viator, or notice of the death of the insured if rescinded by reason of the death of the insured within the applicable rescission period.
 
-### Subd. 2. Form.
+### Subd. 4. Right to rescind after mandated disclosures.
 
-An applicant for a viatical settlement broker license shall submit an application to the commissioner on a form prescribed by the commissioner.
+The purchaser shall have the right to rescind a viatical settlement contract within three days after the disclosures mandated by section 60A.9577, subdivisions 5 and 6 , are received by the purchaser.
 
-### Subd. 3. Fees.
+### Subd. 5. Payment of settlement proceeds.
 
-The licensing fee for a viatical settlement broker is $750 for initial licensure and $250 for each annual renewal. Failure to pay the renewal fee within the time required by the commissioner results in an automatic revocation of the license. The fees must be limited to the cost of license administration and enforcement and must be deposited in the state treasury, credited to a special account, and appropriated to the commissioner.
+The viatical settlement provider shall instruct the viator to send the executed documents required to effect the change in ownership, assignment, or change in beneficiary directly to the independent escrow agent. Within three business days after the date the escrow agent receives the document, or from the date the viatical settlement provider receives the documents, if the viator erroneously provides the documents directly to the provider, the provider shall pay or transfer the proceeds of the viatical settlement into an escrow or trust account maintained in a state- or federally chartered financial institution whose deposits are insured by the Federal Deposit Insurance Corporation (FDIC). Upon payment of the settlement proceeds into the escrow account, the escrow agent shall deliver the original change in ownership, assignment, or change in beneficiary forms to the viatical settlement provider or related provider trust or other designated representative of the viatical settlement provider. Upon the escrow agent's receipt of the acknowledgment of the properly completed transfer of ownership, assignment, or designation of beneficiary from the insurance company, the escrow agent shall pay the settlement proceeds to the viator.
 
-### Subd. 4. License limitation.
+### Subd. 6. Tendering consideration.
 
-The license is a limited license which allows solicitation only of viatical settlements.
+Failure to tender consideration to the viator for the viatical settlement contract within the time set forth in the disclosure pursuant to section 60A.9577, subdivision 1 , clause (6), renders the viatical settlement contract voidable by the viator for lack of consideration until the time consideration is tendered to and accepted by the viator. Funds shall be deemed sent by a viatical settlement provider to a viator as of the date that the escrow agent either releases funds for wire transfer to the viator or places a check for delivery to the viator by United States mail or other nationally recognized delivery service.
 
-### Subd. 5. License revocation.
+### Subd. 7. Health status contacts.
 
-The commissioner may suspend, revoke, or refuse to renew the license of a viatical settlement broker if the commissioner finds that:
-
-(1) there was any misrepresentation in the application for a license;
-
-(2) the broker has been found guilty of fraudulent or dishonest practices, has been found guilty of a felony or a misdemeanor of which criminal fraud is an element, or is otherwise shown to be untrustworthy or incompetent;
-
-(3) the licensee has placed or attempted to place a viatical settlement with a viatical settlement provider not licensed in this state; or
-
-(4) the licensee has violated any of the provisions of sections 60A.961 to 60A.974 .
-
-### Subd. 6. Agent.
-
-In the absence of a written agreement making the broker the viator's agent, viatical settlement brokers are presumed to be agents of viatical settlement providers.
-
-### Subd. 7. Compensation prohibited.
-
-A viatical settlement broker must not, without the written agreement of the viator obtained before performing any services in connection with a viatical settlement, seek or obtain any compensation from the viator.
+Contacts with the insured for the purpose of determining the health status of the insured by the viatical settlement provider or viatical settlement broker after the viatical settlement has occurred shall only be made by the viatical settlement provider or broker licensed in this state or its authorized representatives and shall be limited to once every three months for insureds with a life expectancy of more than one year, and to no more than once per month for insureds with a life expectancy of one year or less. The provider or broker shall explain the procedure for these contacts at the time the viatical settlement contract is entered into. The limitations in this subdivision shall not apply to any contacts with an insured for reasons other than determining the insured's health status. Viatical settlement providers and viatical settlement brokers shall be responsible for the actions of their authorized representatives.
 
 ### History:
 
-1995 c 151 s 13 ; 1999 c 250 art 3 s 7
+2009 c 62 s 8
 
-## 60A.973 ADVERTISING STANDARDS.
+## 60A.9581 PROHIBITED PRACTICES AND CONFLICTS OF INTEREST.
 
-### Subdivision 1. Generally.
+### Subdivision 1. Solicitations and sales to controlled person.
 
-Advertising by viatical settlement providers or brokers must be truthful and not misleading by fact or implication.
+With respect to any viatical settlement contract or insurance policy, no viatical settlement broker knowingly shall solicit an offer from, effectuate a viatical settlement with, or make a sale to any viatical settlement provider, viatical settlement purchaser, viatical settlement investment agent, financing entity, or related provider trust that is controlling, controlled by, or under common control with the viatical settlement broker unless this relationship is disclosed to the viator.
 
-### Subd. 2. Average time.
+### Subd. 2. Payment to controlled broker.
+
+With respect to any viatical settlement contract or insurance policy, no viatical settlement provider knowingly may enter into a viatical settlement contract with a viator, if, in connection with a viatical settlement contract, anything of value will be paid to a viatical settlement broker that is controlling, controlled by, or under common control with the viatical settlement provider or the viatical settlement purchaser, viatical settlement investment agent, financing entity, or related provider trust that is involved in a viatical settlement contract unless this relationship is disclosed to the viator.
+
+### Subd. 3. Fraudulent viatical settlement act.
+
+A violation of subdivisions 1 and 2 is deemed a fraudulent viatical settlement act.
+
+### Subd. 4. Advertising.
+
+(a) No viatical settlement provider shall enter into a viatical settlement contract unless the viatical settlement promotional, advertising, and marketing materials, as may be prescribed by rule, have been filed with the commissioner. In no event shall any marketing materials expressly reference that the insurance is "free" for any period of time. The inclusion of any reference in the marketing materials that would cause a viator to reasonably believe that the insurance is free for any period of time shall be considered a violation of sections 60A.957 to 60A.9585 .
+
+(b) No life insurance producer, insurance company, viatical settlement broker, viatical settlement provider, or viatical settlement investment agent shall make any statement or representation to the applicant or policyholder in connection with the sale or financing of a life insurance policy to the effect that the insurance is free or without cost to the policyholder for any period of time unless provided in the policy.
+
+### History:
+
+2009 c 62 s 9
+
+## 60A.9582 ADVERTISING FOR VIATICAL SETTLEMENTS AND VIATICAL SETTLEMENTS PURCHASE AGREEMENTS.
+
+### Subdivision 1. Application.
+
+This section applies to any advertising of viatical settlement contracts, viatical purchase agreements, or related products or services intended for dissemination in this state, including Internet advertising viewed by persons located in this state. Where disclosure requirements are established pursuant to federal regulation, this section shall be interpreted so as to minimize or eliminate conflict with federal regulation wherever possible.
+
+### Subd. 2. System of control.
+
+Every viatical settlement licensee shall establish and at all times maintain a system of control over the content, form, and method of dissemination of all advertisements of its contracts, products, and services. All advertisements, regardless of by whom written, created, designed, or presented, shall be the responsibility of the viatical settlement licensees, as well as the individual who created or presented the advertisement. A system of control shall include regular routine notification, at least once a year, to agents and others authorized by the viatical settlement licensee who disseminate advertisements of the requirements and procedures for approval prior to the use of any advertisements not furnished by the viatical settlement licensee.
+
+### Subd. 3. Form and content.
+
+Advertisements shall be truthful and not misleading in fact or by implication. The form and content of an advertisement of a viatical settlement contract or viatical settlement purchase agreement, product, or service shall be sufficiently complete and clear so as to avoid deception and it shall not have the capacity or tendency to mislead or deceive. Whether an advertisement has the capacity or tendency to mislead or deceive shall be determined by the commissioner from the overall impression that the advertisement may be reasonably expected to create upon a person of average education or intelligence within the segment of the public to which it is directed.
+
+### Subd. 4. False and misleading advertisements.
+
+Certain viatical settlement advertisements are deemed false and misleading on their face and are prohibited. False and misleading viatical settlement advertisements include, but are not limited to, the following representations:
+
+(1) "guaranteed," "fully secured," "100 percent secured," "fully insured," "secure," "safe," "backed by rated insurance companies," "backed by federal law," "backed by state law," "state guaranty funds," or similar representations;
+
+(2) "no risk," "minimal risk," "low risk," "no speculation," "no fluctuation," or similar representations;
+
+(3) "qualified or approved for individual retirement accounts (IRAs), Roth IRAs, 401(k) plans, simplified employee pensions (SEP), 403(b), Keogh plans, TSA, other retirement account rollovers," "tax deferred," or similar representations;
+
+(4) utilization of the word "guaranteed" to describe the fixed return, annual return, principal, earnings, profits, investment, or similar representations;
+
+(5) "no sales charges or fees" or similar representations;
+
+(6) "high yield," "superior return," "excellent return," "high return," "quick profit," or similar representations; and
+
+(7) purported favorable representations or testimonials about the benefits of viatical settlement contracts or viatical settlement purchase agreements as an investment, taken out of context from newspapers, trade papers, journals, radio and television programs, and all other forms of print and electronic media.
+
+### Subd. 5. Disclosures regulated.
+
+(a) The information required to be disclosed under this section shall not be minimized, rendered obscure, or presented in ambiguous fashion or intermingled with the text of the advertisement so as to be confusing or misleading.
+
+(b) An advertisement shall not omit material information or use words, phrases, statements, references, or illustrations if the omission or use has the capacity, tendency, or effect of misleading or deceiving viators, purchasers, or prospective purchasers as to the nature or extent of any benefit, loss covered, premium payable, or state or federal tax consequence. The fact that the viatical settlement contract or viatical settlement purchase agreement offered is made available for inspection prior to consummation of the sale, or an offer is made to refund the payment if the viator is not satisfied or that the viatical settlement contract or viatical settlement purchase agreement includes a "free look" period that satisfies or exceeds legal requirements, does not remedy misleading statements.
+
+(c) An advertisement shall not use the name or title of a life insurance company or a life insurance policy unless the advertisement has been approved by the insurer.
+
+(d) An advertisement shall not represent that premium payments will not be required to be paid on the life insurance policy that is the subject of a viatical settlement contract or viatical settlement purchase agreement in order to maintain that policy, unless that is the fact.
+
+(e) An advertisement shall not state or imply that interest charged on an accelerated death benefit or a policy loan is unfair, inequitable, or in any manner an incorrect or improper practice.
+
+(f) The words "free," "no cost," "without cost," "no additional cost," "at no extra cost," or words of similar import shall not be used with respect to any benefit or service unless true. An advertisement may specify the charge for a benefit or a service or may state that a charge is included in the payment or use other appropriate language.
+
+(g) Testimonials, appraisals, or analysis used in advertisements must be genuine; represent the current opinion of the author; be applicable to the viatical settlement contract or viatical settlement purchase agreement product or service advertised, if any; and be accurately reproduced with sufficient completeness to avoid misleading or deceiving prospective viators or purchasers as to the nature or scope of the testimonials, appraisal, analysis, or endorsement. In using testimonials, appraisals, or analysis, a licensee under sections 60A.957 to 60A.9585 makes as its own all the statements contained therein, and the statements are subject to all the provisions of this section.
+
+(h) If the individual making a testimonial, appraisal, analysis, or endorsement has a financial interest in the party making use of the testimonial, appraisal, analysis, or endorsement, either directly or through a related entity as a stockholder, director, officer, employee, or otherwise, or receives any benefit directly or indirectly other than required union-scale wages, that fact shall be prominently disclosed in the advertisement.
+
+(i) An advertisement shall not state or imply that a viatical settlement contract or viatical settlement purchase agreement, benefit, or service has been approved or endorsed by a group of individuals, society, association, or other organization unless that is the fact and unless any relationship between an organization and the viatical settlement licensee is disclosed. If the entity making the endorsement or testimonial is owned, controlled, or managed by the viatical settlement licensee, or receives any payment or other consideration from the viatical settlement licensee for making an endorsement or testimonial, that fact shall be disclosed in the advertisement.
+
+(j) When an endorsement refers to benefits received under a viatical settlement contract or viatical settlement purchase agreement, all pertinent information shall be retained for a period of five years after its use.
+
+### Subd. 6. Statistics.
+
+An advertisement shall not contain statistical information unless it accurately reflects recent and relevant facts. The source of all statistics used in an advertisement shall be identified.
+
+### Subd. 7. Disparaging advertisements.
+
+An advertisement shall not disparage insurers, viatical settlement providers, viatical settlement brokers, viatical settlement investment agents, insurance producers, policies, services, or methods of marketing.
+
+### Subd. 8. Licensee's name.
+
+The name of the viatical settlement licensee shall be clearly identified in all advertisements about the licensee or its viatical settlement contract or viatical settlement purchase agreements, products, or services, and if any specific viatical settlement contract or viatical settlement purchase agreement is advertised, the viatical settlement contract or viatical settlement purchase agreement shall be identified either by form number or some other appropriate description. If an application is part of the advertisement, the name of the viatical settlement provider shall be shown on the application.
+
+### Subd. 9. Licensee disclosure.
+
+An advertisement shall not use a trade name, group designation, name of the parent company of a viatical settlement licensee, name of a particular division of the viatical settlement licensee, service mark, slogan, symbol, or other device or reference without disclosing the name of the viatical settlement licensee, if the advertisement would have the capacity or tendency to mislead or deceive as to the true identity of the viatical settlement licensee, or to create the impression that a company other than the viatical settlement licensee would have any responsibility for the financial obligation under a viatical settlement contract or viatical settlement purchase agreement.
+
+### Subd. 10. Government sponsorship; misleading advertisements.
+
+An advertisement shall not use any combination of words, symbols, or physical materials that by their content, phraseology, shape, color, or other characteristics are so similar to a combination of words, symbols, or physical materials used by a government program or agency or otherwise appear to be of such a nature that they tend to mislead prospective viators or purchasers into believing that the solicitation is in some manner connected with a government program or agency.
+
+### Subd. 11. State licensure.
+
+An advertisement may state that a viatical settlement licensee is licensed in the state where the advertisement appears, provided it does not exaggerate that fact or suggest or imply that a competing viatical settlement licensee may not be so licensed. The advertisement may ask the audience to consult the licensee's Web site or contact the Department of Commerce to find out if the state requires licensing and, if so, whether the viatical settlement provider, viatical settlement broker, or viatical settlement investment agent is licensed.
+
+### Subd. 12. Government entity endorsement.
+
+An advertisement shall not create the impression that the viatical settlement provider, its financial condition or status, the payment of its claims, or the merits, desirability, or advisability of its viatical settlement contracts or viatical settlement purchase agreement forms are recommended or endorsed by any government entity.
+
+### Subd. 13. Name.
+
+The name of the actual licensee shall be stated in all of its advertisements. An advertisement shall not use a trade name, any group designation, name of any affiliate or controlling entity of the licensee, service mark, slogan, symbol, or other device in a manner that would have the capacity or tendency to mislead or deceive as to the true identity of the actual licensee or create the false impression that an affiliate or controlling entity would have any responsibility for the financial obligation of the licensee.
+
+### Subd. 14. Government approval.
+
+An advertisement shall not directly or indirectly create the impression that any division or agency of the state or of the United States government endorses, approves, or favors:
+
+(1) any viatical settlement licensee or its business practices or methods of operation;
+
+(2) the merits, desirability, or advisability of any viatical settlement contract or viatical settlement purchase agreement;
+
+(3) any viatical settlement contract or viatical settlement purchase agreement; or
+
+(4) any life insurance policy or life insurance company.
+
+### Subd. 15. Time frame disclosure.
 
 If the advertiser emphasizes the speed with which the viatication will occur, the advertising must disclose the average time frame from completed application to the date of offer and from acceptance of the offer to receipt of the funds by the viator.
 
-### Subd. 3. Average purchase price.
+### Subd. 16. Average purchase price.
 
-If the advertising emphasizes the dollar amounts available to viators, the advertising shall disclose the average purchase prices as a percent of face value obtained by viators contracting with the advertiser during the previous six months.
-
-### History:
-
-1995 c 151 s 14
-
-## 60A.974 UNFAIR TRADE PRACTICES.
-
-A violation of sections 60A.961 to 60A.974 is an unfair trade practice under chapter 72A.
+If the advertising emphasizes the dollar amounts available to viators, the advertising shall disclose the average purchase price as a percent of face value obtained by viators contracting with the licensee during the past six months.
 
 ### History:
 
-1995 c 151 s 15
+2009 c 62 s 10
+
+## 60A.9583 FRAUD PREVENTION AND CONTROL.
+
+### Subdivision 1. Fraudulent viatical settlement acts, interference, and participation of convicted felons prohibited.
+
+(a) A person who commits a fraudulent viatical settlement act commits insurance fraud and may be sentenced under section 609.611, subdivision 3 .
+
+(b) A person shall not knowingly or intentionally interfere with the enforcement of the provisions of sections 60A.957 to 60A.9585 or investigations of suspected or actual violations of sections 60A.957 to 60A.9585 .
+
+(c) A person in the business of viatical settlements shall not knowingly or intentionally permit any person convicted of a felony involving dishonesty or breach of trust to participate in the business of viatical settlements.
+
+### Subd. 2. Fraud warning required.
+
+(a) Viatical settlements contracts and purchase agreement forms and applications for viatical settlements, regardless of the form of transmission, shall contain the following statement or a substantially similar statement: "Any person who knowingly presents false information in an application for insurance or viatical settlement contract or a viatical settlement purchase agreement is guilty of a crime and may be subject to fines and confinement in prison."
+
+(b) The lack of a statement as required in paragraph (a) does not constitute a defense in any prosecution for a fraudulent viatical settlement act.
+
+### Subd. 3. Mandatory reporting of fraudulent viatical settlement acts.
+
+Any person engaged in the business of viatical settlements having knowledge or a reasonable suspicion that a fraudulent viatical settlement act is being, will be, or has been committed shall provide to the commissioner such information as required by, and in a manner prescribed by, the commissioner.
+
+### Subd. 4. Viatical settlement antifraud initiatives.
+
+(a) Viatical settlement providers and viatical settlement brokers shall have in place antifraud initiatives reasonably calculated to detect, prosecute, and prevent fraudulent viatical settlement acts. At the discretion of the commissioner, the commissioner may order, or a licensee may request and the commissioner may grant, such modifications of the following required initiatives as necessary to ensure an effective antifraud program. The modifications may be more or less restrictive than the required initiatives so long as the modifications may reasonably be expected to accomplish the purpose of this section.
+
+(b) Antifraud initiatives shall include:
+
+(1) fraud investigators, who may be viatical settlement provider or viatical settlement broker employees or independent contractors; and
+
+(2) an antifraud plan, which shall be submitted to the commissioner. The antifraud plan shall include, but not be limited to:
+
+(i) a description of the procedures for detecting and investigating possible fraudulent viatical settlement acts and procedures for resolving material inconsistencies between medical records and insurance applications;
+
+(ii) a description of the procedures for reporting possible fraudulent viatical settlement acts to the commissioner;
+
+(iii) a description of the plan for antifraud education and training of underwriters and other personnel; and
+
+(iv) a description or chart outlining the organizational arrangement of the antifraud personnel who are responsible for the investigation and reporting of possible fraudulent viatical settlement acts and investigating unresolved material inconsistencies between medical records and insurance applications.
+
+(c) Antifraud plans submitted to the commissioner shall be privileged and confidential and shall not be a public record and shall not be subject to discovery or subpoena in a civil or criminal action.
+
+### History:
+
+2009 c 62 s 11
+
+## 60A.9585 UNFAIR TRADE PRACTICE.
+
+A violation of sections 60A.957 to 60A.9585 , including the commission of a fraudulent viatical settlement act, shall be considered an unfair trade practice under section 72A.20 .
+
+### History:
+
+2009 c 62 s 12
+
+## VIATICAL SETTLEMENTS
+
+60A.961 [Repealed, 2009 c 62 s 14 ]
+
+60A.962 [Repealed, 2009 c 62 s 14 ]
+
+60A.963 [Repealed, 2009 c 62 s 14 ]
+
+## 60A.964 FEES.
+
+### Subdivision 1. Amount.
+
+The licensing fee for a viatical settlement provider, viatical settlement broker, or viatical settlement investment agent license is $750 for initial licensure and $250 for each annual renewal. The fees must be limited to the cost of license administration and enforcement and must be deposited in the state treasury, credited to a special account, and appropriated to the commissioner.
+
+### Subd. 2. Automatic revocation.
+
+A license is automatically revoked for failure to pay the licensing fee within the terms prescribed by the commissioner.
+
+### History:
+
+1995 c 151 s 5 ; 1999 c 250 art 3 s 6 ; 2009 c 62 s 13
+
+60A.965 [Repealed, 2009 c 62 s 14 ]
+
+60A.966 [Repealed, 2009 c 62 s 14 ]
+
+60A.967 [Repealed, 2009 c 62 s 14 ]
+
+60A.968 [Repealed, 2009 c 62 s 14 ]
+
+60A.969 [Repealed, 2009 c 62 s 14 ]
+
+60A.970 [Repealed, 2009 c 62 s 14 ]
+
+60A.971 [Repealed, 2009 c 62 s 14 ]
+
+60A.972 [Repealed, 2009 c 62 s 14 ]
+
+60A.973 [Repealed, 2009 c 62 s 14 ]
+
+60A.974 [Repealed, 2009 c 62 s 14 ]
 
 ## STRUCTURED SETTLEMENT ANNUITIES
 
