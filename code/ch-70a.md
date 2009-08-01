@@ -14,7 +14,7 @@ Section | Headnote
 
 70A.06 | FILING REQUIREMENTS.
 
-70A.07 | RATES AND FORMS OPEN TO INSPECTION.
+70A.07 | [Repealed, 2009 c 178 art 1 s 69 ]
 
 70A.08 | RATE MAKING AND RATE FILING AUTHORITY.
 
@@ -218,13 +218,7 @@ Subdivisions 1 and 2 shall not apply to policies or rates for inland marine risk
 
 1969 c 958 s 6 ; 1977 c 365 s 2 ; 1983 c 293 s 62 ; 1986 c 444 ; 1986 c 455 s 52 ,53; 1987 c 337 s 113
 
-## 70A.07 RATES AND FORMS OPEN TO INSPECTION.
-
-All rates, supplementary rate information, and forms furnished to the commissioner under this chapter shall, within ten days after their effective date, be open to public inspection at any reasonable time.
-
-### History:
-
-1969 c 958 s 7 ; 1996 c 446 art 1 s 60 ; 2001 c 215 s 35 ; 2006 c 255 s 58
+70A.07 [Repealed, 2009 c 178 art 1 s 69 ]
 
 ## 70A.08 RATE MAKING AND RATE FILING AUTHORITY.
 
