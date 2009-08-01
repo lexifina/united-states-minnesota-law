@@ -162,7 +162,7 @@ In deciding whether to approve a salary increase, the board shall consider the p
 
 ### Subd. 8. Expense allowance.
 
-Notwithstanding any law to the contrary, positions listed in section 15A.0815, subdivisions 2 and 3 , constitutional officers, the commissioner of Iron Range resources and rehabilitation, and the director of the State Lottery are authorized an annual expense allowance not to exceed $1,500 for necessary expenses in the normal performance of their duties for which no other reimbursement is provided. The expenditures under this subdivision are subject to any laws and rules relating to budgeting, allotment and encumbrance, preaudit and postaudit. The commissioner of finance may adopt rules to assure the proper expenditure of these funds and to provide for reimbursement.
+Notwithstanding any law to the contrary, positions listed in section 15A.0815, subdivisions 2 and 3 , constitutional officers, the commissioner of Iron Range resources and rehabilitation, and the director of the State Lottery are authorized an annual expense allowance not to exceed $1,500 for necessary expenses in the normal performance of their duties for which no other reimbursement is provided. The expenditures under this subdivision are subject to any laws and rules relating to budgeting, allotment and encumbrance, preaudit and postaudit. The commissioner of management and budget may adopt rules to assure the proper expenditure of these funds and to provide for reimbursement.
 
 ### Subd. 9. Transfer of vacation and sick leave; certain appointees.
 
@@ -176,11 +176,11 @@ Notwithstanding any law to the contrary, positions listed in section 15A.0815, s
 
 (2) an appointee moving to a position outside the executive branch from a position within the executive branch may be permitted to transfer accumulated unliquidated vacation leave and sick leave hours up to the maximum accumulations permitted by the personnel policies governing the new position.
 
-The governor shall notify the commissioner of finance of any transfers authorized under this paragraph.
+The governor shall notify the commissioner of management and budget of any transfers authorized under this paragraph.
 
 ### History:
 
-Ex1971 c 32 s 11 ; 1973 c 5 s 1 ; 1973 c 254 s 3 ; 1973 c 349 s 2 ; 1973 c 582 s 3 ; 1973 c 596 s 1 ; 1975 c 156 s 2 ; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1975 c 359 s 23 ; 1976 c 134 s 8 ,78; 1976 c 166 s 7 ; 1977 c 35 s 1 ,2,5,9; 1977 c 430 s 6 ; 1979 c 192 s 1 ; 1979 c 332 art 2 s 1 ; 1980 c 516 s 2 ; 1980 c 534 s 12 ; 1980 c 607 art 14 s 25 ; 1980 c 614 s 123 ; 1980 c 615 s 60 ; 1981 c 356 s 90 ; 1Sp1981 c 4 art 4 s 48 ; 1983 c 299 s 4 -7; 1984 c 619 s 12 ; 1984 c 640 s 32 ; 1984 c 654 art 2 s 40 ,41; art 3 s 15; art 5 s 58; 1985 c 11 s 2 ; 1Sp1985 c 10 s 40 ,41; 1Sp1985 c 11 s 9 ,10; 1Sp1985 c 13 s 91 ,92; 1Sp1985 c 14 art 9 s 2 ; art 10 s 1; 1Sp1985 c 16 art 2 s 40 subd 1; 1Sp1985 c 17 s 3 ,4,13; 1986 c 444 ; 1Sp1986 c 1 art 10 s 3 ; 1987 c 186 s 15 ; 1987 c 403 art 2 s 1 ; 1987 c 404 s 72 -74; 1988 c 667 s 1 ,2; 1989 c 334 art 6 s 3 ; 1989 c 335 art 1 s 58 ; 1990 c 375 s 3 ; 1990 c 506 art 2 s 7 ; 1990 c 571 s 1 ,2; 1991 c 233 s 38 ; 1991 c 345 art 2 s 9 ; 1991 c 356 art 9 s 1 ; 1993 c 146 art 3 s 6 ; 1994 c 483 s 1 ; 1994 c 560 art 2 s 4 -6; 1994 c 628 art 1 s 1 ; art 3 s 4,5; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 2 s 7 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 425 s 2 ; 2Sp1997 c 3 s 2 -4; 2000 c 453 s 1 ,2; 2004 c 233 s 1 ; 2008 c 204 s 42
+Ex1971 c 32 s 11 ; 1973 c 5 s 1 ; 1973 c 254 s 3 ; 1973 c 349 s 2 ; 1973 c 582 s 3 ; 1973 c 596 s 1 ; 1975 c 156 s 2 ; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1975 c 359 s 23 ; 1976 c 134 s 8 ,78; 1976 c 166 s 7 ; 1977 c 35 s 1 ,2,5,9; 1977 c 430 s 6 ; 1979 c 192 s 1 ; 1979 c 332 art 2 s 1 ; 1980 c 516 s 2 ; 1980 c 534 s 12 ; 1980 c 607 art 14 s 25 ; 1980 c 614 s 123 ; 1980 c 615 s 60 ; 1981 c 356 s 90 ; 1Sp1981 c 4 art 4 s 48 ; 1983 c 299 s 4 -7; 1984 c 619 s 12 ; 1984 c 640 s 32 ; 1984 c 654 art 2 s 40 ,41; art 3 s 15; art 5 s 58; 1985 c 11 s 2 ; 1Sp1985 c 10 s 40 ,41; 1Sp1985 c 11 s 9 ,10; 1Sp1985 c 13 s 91 ,92; 1Sp1985 c 14 art 9 s 2 ; art 10 s 1; 1Sp1985 c 16 art 2 s 40 subd 1; 1Sp1985 c 17 s 3 ,4,13; 1986 c 444 ; 1Sp1986 c 1 art 10 s 3 ; 1987 c 186 s 15 ; 1987 c 403 art 2 s 1 ; 1987 c 404 s 72 -74; 1988 c 667 s 1 ,2; 1989 c 334 art 6 s 3 ; 1989 c 335 art 1 s 58 ; 1990 c 375 s 3 ; 1990 c 506 art 2 s 7 ; 1990 c 571 s 1 ,2; 1991 c 233 s 38 ; 1991 c 345 art 2 s 9 ; 1991 c 356 art 9 s 1 ; 1993 c 146 art 3 s 6 ; 1994 c 483 s 1 ; 1994 c 560 art 2 s 4 -6; 1994 c 628 art 1 s 1 ; art 3 s 4,5; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 2 s 7 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 425 s 2 ; 2Sp1997 c 3 s 2 -4; 2000 c 453 s 1 ,2; 2004 c 233 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 15A.0815 SALARY LIMITS FOR CERTAIN EMPLOYEES.
 
@@ -202,8 +202,6 @@ Commissioner of commerce;
 
 Commissioner of corrections;
 
-Commissioner of finance;
-
 Commissioner of health;
 
 Executive director, Minnesota Office of Higher Education;
@@ -215,6 +213,8 @@ Commissioner of human rights;
 Commissioner of human services;
 
 Commissioner of labor and industry;
+
+Commissioner of management and budget;
 
 Commissioner of natural resources;
 
@@ -266,7 +266,7 @@ Chair, Metropolitan Airports Commission.
 
 (a) The governor, or other appropriate appointing authority, may submit to the Legislative Coordinating Commission recommendations for salaries within the salary limits for the positions listed in subdivisions 2 to 4. An appointing authority may also propose additions or deletions of positions from those listed.
 
-(b) Before submitting the recommendations, the appointing authority shall consult with the commissioner of finance concerning the recommendations.
+(b) Before submitting the recommendations, the appointing authority shall consult with the commissioner of management and budget concerning the recommendations.
 
 (c) In making recommendations, the appointing authority shall consider the criteria established in section 43A.18, subdivision 8 , and the performance of individual incumbents. The performance evaluation must include a review of an incumbent's progress toward attainment of affirmative action goals. The appointing authority shall establish an objective system for quantifying knowledge, abilities, duties, responsibilities, and accountabilities, and in determining recommendations, rate each position by this system.
 
@@ -278,7 +278,7 @@ Chair, Metropolitan Airports Commission.
 
 ### History:
 
-2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16
+2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109
 
 ## 15A.082 COMPENSATION COUNCIL.
 
@@ -390,11 +390,11 @@ Notwithstanding any law to the contrary, an employee of the state lottery or of 
 
 ## 15A.13 OTHER TERMS AND CONDITIONS OF EMPLOYMENT.
 
-The annual salaries prescribed by chapter 15A for positions in the unclassified service of the executive branch of the state government are in addition to other terms and conditions of their employment as now or hereafter prescribed by law or the commissioner of finance pursuant to section 43A.18, subdivision 3 .
+The annual salaries prescribed by chapter 15A for positions in the unclassified service of the executive branch of the state government are in addition to other terms and conditions of their employment as now or hereafter prescribed by law or the commissioner of management and budget pursuant to section 43A.18, subdivision 3 .
 
 ### History:
 
-1957 c 936 s 12 ; Ex1971 c 32 s 17 ; 1979 c 332 art 1 s 9 ; 1980 c 617 s 47 ; 1981 c 210 s 54 ; 2008 c 204 s 42
+1957 c 936 s 12 ; Ex1971 c 32 s 17 ; 1979 c 332 art 1 s 9 ; 1980 c 617 s 47 ; 1981 c 210 s 54 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 15A.14 [Repealed, 1973 c 507 s 47 ; 1974 c 511 s 16 ]
 
