@@ -12,6 +12,8 @@ Section | Headnote
 
 86A.05 | CLASSIFICATION AND PURPOSES.
 
+86A.055 | PROHIBITION ON SALES OF OUTDOOR RECREATION SYSTEM LANDS FOR CERTAIN PURPOSES.
+
 86A.06 | RULES.
 
 86A.07 | AUTHORIZATION AND ACQUISITION OF UNITS.
@@ -324,9 +326,31 @@ All other state parks which, though not meeting the resource and site qualificat
 
 (e) State-owned lands or waters, or any state-owned interests in lands or waters, acquired before August 1, 2000, that meet the criteria of this subdivision and that have been administered by the commissioner of natural resources as fish management areas or other areas of fishery interest are authorized as units of the outdoor recreation system upon designation by the commissioner of natural resources as aquatic management areas.
 
+### Subd. 15. State boater wayside.
+
+(a) Boater waysides may be established to provide for public use.
+
+(b) No unit shall be authorized as a state boater wayside unless its proposed location substantially satisfies the following criteria:
+
+(1) contains resources that are desirable for use by boaters;
+
+(2) is accessible by persons traveling by boat, canoe, or kayak; and
+
+(3) may be near, associated with, or located within a unit of the outdoor recreation system under this section.
+
+(c) State boater waysides shall be administered by the commissioner of natural resources in a manner that is consistent with the purpose of this subdivision. Facilities for sanitation, picnicking, overnight mooring, camping, fishing, and swimming may be provided when the commissioner determines that these activities are justifiable and compatible with the resources and the natural environment.
+
 ### History:
 
-1975 c 353 s 5 ; 1976 c 166 s 7 ; 1984 c 599 s 5 ; 1986 c 444 ; 1990 c 391 art 8 s 17 ; 1992 c 462 s 3 ; 1992 c 566 s 16 ; 1993 c 172 s 39 ,40; 1993 c 285 s 5 ; 2004 c 221 s 22 ; 2004 c 262 art 2 s 4
+1975 c 353 s 5 ; 1976 c 166 s 7 ; 1984 c 599 s 5 ; 1986 c 444 ; 1990 c 391 art 8 s 17 ; 1992 c 462 s 3 ; 1992 c 566 s 16 ; 1993 c 172 s 39 ,40; 1993 c 285 s 5 ; 2004 c 221 s 22 ; 2004 c 262 art 2 s 4 ; 2009 c 176 art 1 s 17
+
+## 86A.055 PROHIBITION ON SALES OF OUTDOOR RECREATION SYSTEM LANDS FOR CERTAIN PURPOSES.
+
+Notwithstanding Laws 2005, chapter 156, article 2, section 45, as amended by Laws 2007, chapter 148, article 2, section 73, or other law to the contrary, a state agency shall not sell land that, on or after May 8, 2009, is classified as a unit of the outdoor recreation system under section 86A.05 , for the purpose of anticipated savings to the general fund.
+
+### History:
+
+2009 c 37 art 1 s 25
 
 ## 86A.06 RULES.
 
@@ -358,23 +382,7 @@ In any instance where a managing agency, or the commissioner of administration o
 
 ### Subdivision 1. Secondary authorization; when permitted.
 
-A unit of the outdoor recreation system may be authorized wholly or partially within the boundaries of another unit only when the authorization is consistent with the purposes and objectives of the respective units and only in the instances permitted below:
-
-(a) The following units may be authorized wholly or partially within a state park: historic site, scientific and natural area, wilderness area, wild, scenic, and recreational river, trail, rest area, aquatic management area, and water access site.
-
-(b) The following units may be authorized wholly or partially within a state recreation area: historic site, scientific and natural area, wild, scenic, and recreational river, trail, rest area, aquatic management area, wildlife management area, and water access site.
-
-(c) The following units may be authorized wholly or partially within a state forest: state park, state recreation area, historic site, wildlife management area, scientific and natural area, wilderness area, wild, scenic, and recreational river, trail, rest area, aquatic management area, and water access site.
-
-(d) The following units may be authorized wholly or partially within a state historic site: wild, scenic, and recreational river, trail, rest area, aquatic management area, and water access site.
-
-(e) The following units may be authorized wholly or partially within a state wildlife management area: state water access site and aquatic management area.
-
-(f) The following units may be authorized wholly or partially within a state wild, scenic, or recreational river: state park, historic site, scientific and natural area, wilderness area, trail, rest area, aquatic management area, and water access site.
-
-(g) The following units may be authorized wholly or partially within a state rest area: historic site, trail, wild, scenic, and recreational river, aquatic management area, and water access site.
-
-(h) The following units may be authorized wholly or partially within an aquatic management area: historic site, scientific and natural area, wild, scenic, and recreational river, and water access site.
+A unit of the outdoor recreation system may be authorized wholly or partially within the boundaries of another unit only when the authorization is consistent with the purposes and objectives of the respective units.
 
 ### Subd. 2. Administration of secondary units.
 
@@ -382,13 +390,13 @@ A unit shall be administered by the managing agency to which it is assigned by s
 
 ### History:
 
-1975 c 353 s 8 ; 1993 c 172 s 41 ; 2008 c 368 art 1 s 10
+1975 c 353 s 8 ; 1993 c 172 s 41 ; 2008 c 368 art 1 s 10 ; 2009 c 176 art 1 s 18
 
 ## 86A.09 DEVELOPMENT AND ESTABLISHMENT OF UNITS.
 
 ### Subdivision 1. Master plan required.
 
-No construction of new facilities or other development of an authorized unit, other than repairs and maintenance, shall commence until the managing agency has prepared and submitted to the commissioner of natural resources and the commissioner has reviewed, pursuant to this section, a master plan for administration of the unit in conformity with this section. No master plan is required for wildlife management areas that do not have resident managers, for water access sites, for aquatic management areas, or for rest areas.
+No construction of new facilities or other development of an authorized unit, other than repairs and maintenance, shall commence until the managing agency has prepared and submitted to the commissioner of natural resources and the commissioner has reviewed, pursuant to this section, a master plan for administration of the unit in conformity with this section. No master plan is required for wildlife management areas that do not have resident managers, for water access sites, for aquatic management areas, for rest areas, or for boater waysides.
 
 ### Subd. 2. Master plan; preparation and content.
 
@@ -408,7 +416,7 @@ When, in the opinion of the managing agency, acquisition and development of the 
 
 ### History:
 
-1975 c 353 s 9 ; 1981 c 356 s 106 -109; 1983 c 289 s 115 subd 1; 1986 c 444 ; 1987 c 312 art 1 s 26 subd 2; 1992 c 566 s 17 ; 1993 c 163 art 1 s 5 -8
+1975 c 353 s 9 ; 1981 c 356 s 106 -109; 1983 c 289 s 115 subd 1; 1986 c 444 ; 1987 c 312 art 1 s 26 subd 2; 1992 c 566 s 17 ; 1993 c 163 art 1 s 5 -8; 2009 c 176 art 1 s 19
 
 ## 86A.10
 
@@ -480,11 +488,11 @@ Article XI, section 5, clause (a), of the Constitution provides that state gener
 
 ### Subd. 5. Report.
 
-By January 15 of each year, the commissioner of natural resources shall submit to the commissioner of finance, the chairs of the legislative committees or divisions that currently oversee the appropriations to the Department of Natural Resources, and to the chairs of the senate and the house of representatives Capital Investment Committees, a list of the projects that have been funded with money under this program during the preceding calendar year, as well as a list of those priority projects for which state bond proceeds fund appropriations will be sought under this program during that year's legislative session.
+By January 15 of each year, the commissioner of natural resources shall submit to the commissioner of management and budget, the chairs of the legislative committees or divisions that currently oversee the appropriations to the Department of Natural Resources, and to the chairs of the senate and the house of representatives Capital Investment Committees, a list of the projects that have been funded with money under this program during the preceding calendar year, as well as a list of those priority projects for which state bond proceeds fund appropriations will be sought under this program during that year's legislative session.
 
 ### History:
 
-2006 c 258 s 33
+2006 c 258 s 33 ; 2009 c 101 art 2 s 109
 
 ## LAKE SUPERIOR SAFE HARBORS PROGRAM
 
