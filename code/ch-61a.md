@@ -30,9 +30,9 @@ CONTRACTS
 
 61A.072 | ACCELERATED BENEFITS.
 
-61A.073 | LIFE INSURANCE FOR THE BENEFIT OF CHARITY.
+61A.073 | [Repealed, 2009 c 52 s 10 ]
 
-61A.074 | INSURABLE INTERESTS.
+61A.074 | [Repealed, 2009 c 52 s 10 ]
 
 61A.08 | EXCEPTIONS.
 
@@ -89,6 +89,8 @@ STANDARD VALUATION LAW
 61A.255 | SMOKER AND NONSMOKER MORTALITY TABLES.
 
 61A.257 | PREFERRED MORTALITY TABLES FOR USE IN DETERMINING MINIMUM RESERVE LIABILITIES.
+
+61A.258 | PRENEED INSURANCE PRODUCTS; MINIMUM MORTALITY STANDARDS FOR RESERVES AND NONFORFEITURE VALUES.
 
 61A.26 | [Renumbered 66A.34 ]
 
@@ -660,37 +662,9 @@ The filing and prior approval of forms containing an accelerated benefit is requ
 
 1989 c 125 s 3 ; 1990 c 507 s 1 ,2; 1996 c 446 art 1 s 11 ; 1997 c 71 art 2 s 1 ,2; 2001 c 215 s 8 ; 1Sp2003 c 14 art 2 s 1 ; 2007 c 104 s 2
 
-## 61A.073 LIFE INSURANCE FOR THE BENEFIT OF CHARITY.
+61A.073 [Repealed, 2009 c 52 s 10 ]
 
-### Subdivision 1. Charitable beneficiary or owner permitted.
-
-Subject to the terms of the policy, an organization described in section 170(c) of the Internal Revenue Code of 1986, as amended through December 31, 1991, shall have an insurable interest in the life of an individual insured under a life insurance policy, if the organization:
-
-(1) has become the beneficiary or owner of a previously issued policy insuring the life of the individual; or
-
-(2) is the original beneficiary or original owner of a newly issued policy insuring the life of the individual, if the individual signs the application or consents in writing to the issuance of the policy.
-
-### Subd. 2. Applicability.
-
-This section applies to life insurance policies issued by life companies and fraternal benefit societies.
-
-### History:
-
-1992 c 483 s 1
-
-## 61A.074 INSURABLE INTERESTS.
-
-### Subdivision 1. Corporation or trustee.
-
-A corporation or the trustee of a trust providing life, annuity, health, disability, retirement, or similar benefits to employees of one or more corporations, and acting in a fiduciary capacity with respect to the employees, retired employees, or their dependents or beneficiaries, has an insurable interest in the lives of employees for whom the benefits are to be provided. The written consent of the insured is required if the insurance purchased under this subdivision is payable to the corporation or to the trustee.
-
-### Subd. 2. Other insurable interests.
-
-Subdivision 1 does not limit the right of a corporation or trustee to insure the life of an individual that is otherwise insurable under common law or any statute. This section shall not be interpreted as in any way modifying the common law doctrine of insurable interest, except as expressly provided in subdivision 1.
-
-### History:
-
-1992 c 483 s 2 ; 1994 c 485 s 19
+61A.074 [Repealed, 2009 c 52 s 10 ]
 
 ## 61A.08 EXCEPTIONS.
 
@@ -1575,6 +1549,38 @@ At the election of the insurer, for each calendar year of issue, for any one or 
 ### History:
 
 2007 c 104 s 5 ; 2008 c 344 s 7
+
+## 61A.258 PRENEED INSURANCE PRODUCTS; MINIMUM MORTALITY STANDARDS FOR RESERVES AND NONFORFEITURE VALUES.
+
+### Subdivision 1. Definitions.
+
+For the purposes of this section, the following terms have the meanings given them:
+
+(1) "2001 CSO Mortality Table (2001 CSO)" means that mortality table, consisting of separate rates of mortality for male and female lives, developed by the American Academy of Actuaries CSO Task Force from the Valuation Basic Mortality Table developed by the Society of Actuaries Individual Life Insurance Valuation Mortality Task Force, and adopted by the National Association of Insurance Commissioners (NAIC) in December 2002. The 2001 CSO Mortality Table (2001 CSO) is included in the Proceedings of the NAIC (2nd Quarter 2002). Unless the context indicates otherwise, the "2001 CSO Mortality Table (2001 CSO)" includes both the ultimate form of that table and the select and ultimate form of that table and includes both the smoker and nonsmoker mortality tables and the composite mortality tables. It also includes both the age-nearest-birthday and age-last-birthday bases of the mortality tables;
+
+(2) "Ultimate 1980 CSO" means the Commissioners' 1980 Standard Ordinary Life Valuation Mortality Tables (1980 CSO) without ten-year selection factors, incorporated into the 1980 amendments to the NAIC Standard Valuation Law approved in December 1983; and
+
+(3) "preneed insurance" is any life insurance policy or certificate that is issued in combination with, in support of, with an assignment to, or as a guarantee for a prearrangement agreement for goods and services to be provided at the time of and immediately following the death of the insured. Goods and services may include but are not limited to embalming, cremation, body preparation, viewing or visitation, coffin or urn, memorial stone, and transportation of the deceased. The status of the policy or contract as preneed insurance is determined at the time of issue in accordance with the policy form filing.
+
+### Subd. 2. Minimum valuation mortality standards.
+
+For preneed insurance contracts, the minimum mortality standard for determining reserve liabilities and nonforfeiture values for both male and female insureds shall be the Ultimate 1980 CSO.
+
+### Subd. 3. Minimum valuation interest rate standards.
+
+(a) The interest rates used in determining the minimum standard for valuation of preneed insurance shall be the calendar year statutory valuation interest rates as defined in section 61A.25 .
+
+(b) The interest rates used in determining the minimum standard for nonforfeiture values for preneed insurance shall be the calendar year statutory nonforfeiture interest rates as defined in section 61A.24 .
+
+### Subd. 4. Minimum valuation method standards.
+
+(a) The method used in determining the standard for the minimum valuation of reserves of preneed insurance shall be the method defined in section 61A.25 .
+
+(b) The method used in determining the standard for the minimum nonforfeiture values for preneed insurance shall be the method defined in section 61A.24 .
+
+### History:
+
+2009 c 37 art 3 s 14
 
 61A.26 [Renumbered 66A.34 ]
 
