@@ -548,15 +548,15 @@ For the purposes of this section, the terms defined in this section have the mea
 
 ### Subd. 2. Disclosure to applicants.
 
-Before accepting the initial premium payment, an insurer or its agent shall provide a surcharge disclosure statement to any person who applies for a policy which is effective on or after January 1, 1983.
+Before accepting the initial premium payment, an insurer or its agent shall provide a surcharge disclosure statement to any person who applies for a policy which is effective on or after January 1, 1983. If the insurer provides the surcharge disclosure statement on the insurer's Web site, the insurer or agent may notify the applicant orally or in writing of its availability for review on the insurer's Web site prior to accepting the initial payment, in lieu of providing a disclosure statement to the applicant in writing, if the insurer so notifies the applicant of the availability of a written version of this statement upon the applicant's request. The insurer shall provide the surcharge disclosure statement in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
 
 ### Subd. 3. Disclosure to policyholders.
 
-An insurer or its agent shall mail or deliver a surcharge disclosure statement to the named insured either before or with the first notice to renew a policy on or after January 1, 1983. If a surcharge disclosure statement has been provided pursuant to subdivision 2, no surcharge disclosure statement is required to be mailed or delivered to the same named insured pursuant to subdivision 3.
+An insurer or its agent shall mail or deliver a surcharge disclosure statement or written notice of the statement's availability on the insurer's Web site to the named insured either before or with the first notice to renew a policy on or after January 1, 1983. If a surcharge disclosure statement or written Web site notice has been provided pursuant to subdivision 2, no surcharge disclosure statement is required to be mailed or delivered to the same named insured pursuant to subdivision 3.
 
 ### Subd. 4. Notification of change.
 
-No insurer may change its surcharge plan unless a surcharge disclosure statement is mailed or delivered to the named insured before the change is made. A surcharge disclosure statement disclosing a change applicable on the renewal of a policy, may be mailed with an offer to renew the policy. Surcharges cannot be applied to accidents or traffic violations that occurred prior to a change in a surcharge plan except to the extent provided under the prior plan.
+No insurer may change its surcharge plan unless a surcharge disclosure statement or written Web site notice is mailed or delivered to the named insured before the change is made. A surcharge disclosure statement disclosing a change applicable on the renewal of a policy, may be mailed with an offer to renew the policy. Surcharges cannot be applied to accidents or traffic violations that occurred prior to a change in a surcharge plan except to the extent provided under the prior plan.
 
 ### Subd. 5. Limitation on chargeable traffic violations.
 
@@ -576,7 +576,7 @@ The commissioner may promulgate rules reasonably necessary to carry out and make
 
 ### History:
 
-1982 c 541 s 1 ; 1983 c 261 s 2 ; 1992 c 564 art 1 s 45 ; 1997 c 64 s 1 ; 2000 c 478 art 2 s 7
+1982 c 541 s 1 ; 1983 c 261 s 2 ; 1992 c 564 art 1 s 45 ; 1997 c 64 s 1 ; 2000 c 478 art 2 s 7 ; 2009 c 178 art 1 s 35 -37
 
 ## 65B.134 COMPREHENSIVE COVERAGE; GLASS BREAKAGE.
 
@@ -1502,7 +1502,7 @@ Notwithstanding any law to the contrary, in any action brought for the recovery 
 
 ### Subdivision 1. Payment of basic economic loss benefits.
 
-Basic economic loss benefits are payable monthly as loss accrues. Loss accrues not when injury occurs, but as income loss, replacement services loss, survivor's economic loss, survivor's replacement services loss, or medical or funeral expense is incurred. Benefits are overdue if not paid within 30 days after the reparation obligor receives reasonable proof of the fact and amount of loss realized, unless the reparation obligor elects to accumulate claims for periods not exceeding 31 days and pays them within 15 days after the period of accumulation. If reasonable proof is supplied as to only part of a claim, and the part totals $100 or more, the part is overdue if not paid within the time provided by this section. Medical or funeral expense benefits may be paid by the reparation obligor directly to persons supplying products, services, or accommodations to the claimant.
+Basic economic loss benefits are payable monthly as loss accrues. Loss accrues not when injury occurs, but as income loss, replacement services loss, survivor's economic loss, survivor's replacement services loss, or medical or funeral expense is incurred. Benefits are overdue if not paid within 30 days after the reparation obligor receives reasonable proof of the fact and amount of loss realized, unless the reparation obligor elects to accumulate claims for periods not exceeding 31 days and pays them within 15 days after the period of accumulation. If reasonable proof is supplied as to only part of a claim, and the part totals $100 or more, the part is overdue if not paid within the time provided by this section. Medical or funeral expense benefits may be paid by the reparation obligor directly to persons supplying products, services, or accommodations to the claimant. Claims by a health provider defined in section 62J.03, subdivision 8 , for medical expense benefits covered by this chapter shall be submitted to the reparation obligor pursuant to the uniform electronic transaction standards required by section 62J.536 and the rules promulgated under that section. Payment of benefits for such claims for medical expense benefits are not due if the claim is not received by the reparation obligor pursuant to those electronic transaction standards and rules. Notwithstanding any such submission, a reparation obligor may require additional reasonable proof regarding the fact and the amount of loss realized regarding such a claim. A health care provider cannot directly bill an insured for the amount of any such claim not remitted pursuant to the transaction standards required by section 62J.536 if the reparation obligor is acting in compliance with these standards in receiving or paying such a claim.
 
 ### Subd. 2. Interest on overdue payments.
 
@@ -1556,7 +1556,7 @@ A reparation obligor who rejects a claim for benefits shall give to the claimant
 
 ### History:
 
-1974 c 408 s 14 ; 1979 c 190 s 3 ; 1986 c 444 ; 2008 c 214 s 1
+1974 c 408 s 14 ; 1979 c 190 s 3 ; 1986 c 444 ; 2008 c 214 s 1 ; 2009 c 178 art 1 s 38
 
 ## 65B.55 APPLICATION FOR BENEFITS UNDER PLAN OF SECURITY.
 
