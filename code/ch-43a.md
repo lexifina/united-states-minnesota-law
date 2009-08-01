@@ -64,6 +64,8 @@ Section | Headnote
 
 43A.183 | PAYMENT OF SALARY DIFFERENTIAL TO RESERVE FORCES WHO REPORT FOR ACTIVE SERVICE.
 
+43A.184 | SICK LEAVE FOR VETERANS WITH SERVICE-RELATED DISABILITIES.
+
 43A.185 | DISASTER VOLUNTEER LEAVE.
 
 43A.187 | BLOOD DONATION LEAVE.
@@ -102,7 +104,7 @@ Section | Headnote
 
 43A.311 | DRUG PURCHASING PROGRAM.
 
-43A.312 | CENTER FOR HEALTH CARE PURCHASING IMPROVEMENT.
+43A.312 | MS 2008 [Renumbered 62J.63 ]
 
 43A.316 | PUBLIC EMPLOYEES INSURANCE PROGRAM.
 
@@ -115,6 +117,8 @@ Section | Headnote
 43A.32 | POLITICAL ACTIVITIES.
 
 43A.321 | VOLUNTEER FIREFIGHTER AND RESCUE WORKERS; AGREEMENTS.
+
+43A.325 | BEST PRACTICES FOR INVESTIGATIONS.
 
 43A.33 | GRIEVANCES.
 
@@ -161,6 +165,8 @@ Section | Headnote
 43A.49 | VOLUNTARY UNPAID LEAVE OF ABSENCE.
 
 43A.50 | STATE EMPLOYEE COMBINED CHARITIES CAMPAIGN REGISTRATION.
+
+43A.55 | MANAGEMENT ANALYSIS REVOLVING FUND.
 
 43A.001 MS 2006 [Renumbered 15.001 ]
 
@@ -244,7 +250,7 @@ Unless the language or context indicates that a different meaning is intended, t
 
 ### Subd. 13. Commissioner.
 
-"Commissioner" means the commissioner of finance.
+"Commissioner" means the commissioner of management and budget.
 
 ### Subd. 14. Commissioner's plan.
 
@@ -268,7 +274,7 @@ Unless the language or context indicates that a different meaning is intended, t
 
 ### Subd. 18. Department.
 
-"Department" means the Department of Finance.
+"Department" means the Department of Management and Budget.
 
 ### Subd. 19.
 
@@ -376,7 +382,7 @@ For affirmative action purposes, "protected groups" means females, persons with 
 
 ### History:
 
-1981 c 210 s 2 ; 1982 c 560 s 8 ; 1982 c 634 s 2 -5; 1983 c 247 s 19 ; 1989 c 335 art 3 s 2 ; 1990 c 594 art 2 s 1 ; 1993 c 146 art 2 s 9 ; 1997 c 79 s 2 -6; 1999 c 182 s 2 ,3; 1999 c 216 art 7 s 1 ; 2004 c 207 s 1 -8; 2004 c 287 s 1 ; 2008 c 204 s 42
+1981 c 210 s 2 ; 1982 c 560 s 8 ; 1982 c 634 s 2 -5; 1983 c 247 s 19 ; 1989 c 335 art 3 s 2 ; 1990 c 594 art 2 s 1 ; 1993 c 146 art 2 s 9 ; 1997 c 79 s 2 -6; 1999 c 182 s 2 ,3; 1999 c 216 art 7 s 1 ; 2004 c 207 s 1 -8; 2004 c 287 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 43A.03 [Repealed, 2008 c 204 s 43 ]
 
@@ -494,7 +500,7 @@ The Office of Administrative Hearings, the attorney general, agencies involved i
 
 ### Subd. 12. Total compensation reporting.
 
-(a) The commissioner, in consultation with the commissioner of finance, shall report to the governor and the legislature by January 15 each year on executive branch employee salary and benefits. The purpose of the report is to assist in effective long-range planning and to provide data necessary to compute annual and biennial costs related to the state workforce. The report must use data available in the biennial budget system and other necessary sources. The report also must be made available to the public in an electronic format.
+(a) The commissioner, in consultation with the commissioner of management and budget, shall report to the governor and the legislature by January 15 each year on executive branch employee salary and benefits. The purpose of the report is to assist in effective long-range planning and to provide data necessary to compute annual and biennial costs related to the state workforce. The report must use data available in the biennial budget system and other necessary sources. The report also must be made available to the public in an electronic format.
 
 (b) The report must be organized by agency. The report must list the salary or hourly rate of pay for each agency employee. The report may list the employee by name or by an identification number.
 
@@ -510,7 +516,7 @@ The Office of Administrative Hearings, the attorney general, agencies involved i
 
 ### History:
 
-1981 c 210 s 4 ; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1982 c 560 s 9 -11; 1983 c 293 s 61 ; 1984 c 462 s 27 ; 1984 c 654 art 3 s 48 ; 1985 c 11 s 3 ; 1Sp1985 c 13 s 164 ; 1986 c 444 ; 1988 c 667 s 4 ; 1990 c 571 s 6 -8; 1991 c 128 s 2 ; 1995 c 233 art 2 s 37 ; 1995 c 248 art 2 s 7 ; art 10 s 2; art 11 s 4; 1997 c 79 s 7 -10; 1997 c 97 s 4 ; 1998 c 286 s 1 ; 1998 c 366 s 48 ; 1999 c 182 s 4 ; 2001 c 70 s 2 ; 1Sp2001 c 10 art 2 s 49 ,50; 2004 c 207 s 9 ,10; 2006 c 277 art 5 s 1 ; 2007 c 101 s 2 ; 2008 c 204 s 7 -9
+1981 c 210 s 4 ; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1982 c 560 s 9 -11; 1983 c 293 s 61 ; 1984 c 462 s 27 ; 1984 c 654 art 3 s 48 ; 1985 c 11 s 3 ; 1Sp1985 c 13 s 164 ; 1986 c 444 ; 1988 c 667 s 4 ; 1990 c 571 s 6 -8; 1991 c 128 s 2 ; 1995 c 233 art 2 s 37 ; 1995 c 248 art 2 s 7 ; art 10 s 2; art 11 s 4; 1997 c 79 s 7 -10; 1997 c 97 s 4 ; 1998 c 286 s 1 ; 1998 c 366 s 48 ; 1999 c 182 s 4 ; 2001 c 70 s 2 ; 1Sp2001 c 10 art 2 s 49 ,50; 2004 c 207 s 9 ,10; 2006 c 277 art 5 s 1 ; 2007 c 101 s 2 ; 2008 c 204 s 7 -9; 2009 c 101 art 2 s 109
 
 43A.044 MS 2006 [Renumbered 16B.495 ]
 
@@ -702,7 +708,7 @@ Unclassified positions are held by employees who are:
 
 (13) members of the State Patrol; provided that selection and appointment of State Patrol troopers must be made in accordance with applicable laws governing the classified service;
 
-(14) examination monitors and intermittent training instructors employed by the Departments of Finance and Commerce and by professional examining boards and intermittent staff employed by the technical colleges for the administration of practical skills tests and for the staging of instructional demonstrations;
+(14) examination monitors and intermittent training instructors employed by the Departments of Management and Budget and Commerce and by professional examining boards and intermittent staff employed by the technical colleges for the administration of practical skills tests and for the staging of instructional demonstrations;
 
 (15) student workers;
 
@@ -718,7 +724,7 @@ Unclassified positions are held by employees who are:
 
 ### Subd. 1a. Additional unclassified positions.
 
-Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Finance; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
+Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
 
 A position designated by an appointing authority according to this subdivision must meet the following standards and criteria:
 
@@ -762,7 +768,7 @@ A person may not be employed as a student worker in the unclassified service und
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42
+1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109
 
 ## 43A.081
 
@@ -896,7 +902,9 @@ A preference available pursuant to this section may be used by the surviving spo
 
 ### Subd. 7. Ranking of veterans.
 
-Applicants who meet the minimum qualifications for a vacant position and claim disabled veteran's preference shall be listed in the applicant pool ahead of all other applicants. Applicants who meet the minimum qualifications for a vacant position and claim nondisabled veteran's preference shall be listed in the applicant pool after those claiming disabled veteran's preference and ahead of nonveterans.
+Applicants who meet the minimum qualifications for a vacant position and claim disabled veteran's preference shall be listed in the applicant pool ahead of all other applicants. Applicants who meet the minimum qualifications for a vacant position and claim nondisabled veteran's preference shall be listed in the applicant pool after those claiming disabled veteran's preference and ahead of nonveterans. Each recently separated veteran who meets minimum qualifications for a vacant position and has claimed a veterans or disabled veterans preference must be considered for the position. The top five recently separated veterans must be granted an interview for the position by the hiring authority.
+
+The term "recently separated veteran" means a veteran, as defined in section 197.447 , who has served in active military service, at any time on or after September 11, 2001, and who has been honorably discharged from active service, as shown by the person's form DD-214.
 
 ### Subd. 8. Notification.
 
@@ -908,7 +916,7 @@ If the appointing authority rejects a member of the finalist pool who has claime
 
 ### History:
 
-1981 c 210 s 11 ; 1982 c 560 s 17 -20; 1984 c 468 s 1 ; 1984 c 609 s 1 ; 1985 c 248 s 85 ; 1Sp1985 c 16 art 2 s 8 ; 1986 c 444 ; 2004 c 207 s 13 -16
+1981 c 210 s 11 ; 1982 c 560 s 17 -20; 1984 c 468 s 1 ; 1984 c 609 s 1 ; 1985 c 248 s 85 ; 1Sp1985 c 16 art 2 s 8 ; 1986 c 444 ; 2004 c 207 s 13 -16; 2009 c 94 art 3 s 6
 
 43A.12 [Repealed, 2004 c 207 s 31 ]
 
@@ -1180,11 +1188,11 @@ Except as provided in section 43A.01 , the compensation, terms and conditions of
 
 ### Subd. 3a. Board of Trustees of the Minnesota State Colleges and Universities plan.
 
-Total compensation for unclassified managerial positions under section 43A.08, subdivision 1 , clause (9), in the Board of Trustees of the Minnesota State Colleges and Universities not covered by a collective bargaining agreement must be determined by the Board of Trustees of the Minnesota State Colleges and Universities. Before submitting a compensation plan to the legislature and the Legislative Commission on Employee Relations, the Board of Trustees of the Minnesota State Colleges and Universities must submit the plan to the commissioner of finance for review and comment. The commissioner must complete the review within 14 days of its receipt. Compensation plans established under this subdivision must be approved by the legislature and the Legislative Commission on Employee Relations under section 3.855 , before becoming effective.
+Total compensation for unclassified managerial positions under section 43A.08, subdivision 1 , clause (9), in the Board of Trustees of the Minnesota State Colleges and Universities not covered by a collective bargaining agreement must be determined by the Board of Trustees of the Minnesota State Colleges and Universities. Before submitting a compensation plan to the legislature and the Legislative Commission on Employee Relations, the Board of Trustees of the Minnesota State Colleges and Universities must submit the plan to the commissioner of management and budget for review and comment. The commissioner must complete the review within 14 days of its receipt. Compensation plans established under this subdivision must be approved by the legislature and the Legislative Commission on Employee Relations under section 3.855 , before becoming effective.
 
 ### Subd. 3b. State Board of Investment plan.
 
-Total compensation for unclassified positions not covered by a collective bargaining agreement under section 11A.04 in the State Board of Investment must be determined by the State Board of Investment. Before submitting a compensation plan to the legislature and the Legislative Coordinating Commission, the State Board of Investment must submit the plan to the commissioner of finance for review and comment. The commissioner must complete the review within 14 days of its receipt. Compensation plans established under this subdivision must be approved by the legislature and the Legislative Coordinating Commission under section 3.855 , before becoming effective.
+Total compensation for unclassified positions not covered by a collective bargaining agreement under section 11A.04 in the State Board of Investment must be determined by the State Board of Investment. Before submitting a compensation plan to the legislature and the Legislative Coordinating Commission, the State Board of Investment must submit the plan to the commissioner of management and budget for review and comment. The commissioner must complete the review within 14 days of its receipt. Compensation plans established under this subdivision must be approved by the legislature and the Legislative Coordinating Commission under section 3.855 , before becoming effective.
 
 ### Subd. 4. Plans not established but approved by commissioner.
 
@@ -1226,7 +1234,7 @@ In preparing management negotiating positions for compensation which is establis
 
 ### History:
 
-1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2
+1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109
 
 ## 43A.181 UNREIMBURSED MEDICAL COSTS VACATION DONATION PROGRAM.
 
@@ -1236,7 +1244,7 @@ A state employee may donate up to 12 hours of accrued vacation time in any fisca
 
 ### Subd. 2. Benefit account.
 
-The vacation benefit account, consisting of money transferred under subdivision 1, is administered by the commissioner of finance. Money in the account is appropriated to the commissioner for purposes of this section.
+The vacation benefit account, consisting of money transferred under subdivision 1, is administered by the commissioner of management and budget. Money in the account is appropriated to the commissioner for purposes of this section.
 
 ### Subd. 3. Use of account assets.
 
@@ -1244,15 +1252,21 @@ Expenditures from the account established by subdivision 2 may be made to pay un
 
 ### History:
 
-1990 c 571 s 25 ; 1991 c 9 s 1 ; 1994 c 516 s 1 ; 2008 c 204 s 42
+1990 c 571 s 25 ; 1991 c 9 s 1 ; 1994 c 516 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 43A.1815 VACATION DONATION TO SICK LEAVE ACCOUNT.
 
-In addition to donations under section 43A.181 , a state employee may donate a total of up to 12 hours of accrued vacation leave each fiscal year to the sick leave account of one or more state employees. A state employee may not be paid for more than 80 hours in a payroll period during which the employee uses sick leave credited to the employee's account as a result of a transfer from another state employee's vacation account. The commissioner shall establish procedures under section 43A.04, subdivision 4 , for eligibility, duration of need based on individual cases, monitoring and evaluation of individual eligibility status, and other topics related to administration of this program.
+(a) In addition to donations under section 43A.181 , a state employee may donate a total of up to 40 hours of accrued vacation leave each fiscal year to the sick leave account of one or more state employees. A state employee may not be paid for more than 80 hours in a payroll period during which the employee uses sick leave credited to the employee's account as a result of a transfer from another state employee's vacation account.
+
+(b) The recipient employee must receive donations, as available, for a life-threatening condition of the employee or spouse or dependent child that prevents the employee from working. A recipient may use program donations retroactively to when all forms of paid leave are exhausted if the employee has sufficient donations to cover the period of retroactivity.
+
+(c) An applicant for benefits under this section who receives an unfavorable determination may select a designee to consult with the commissioner or commissioner's designee on the reasons for the determination.
+
+(d) The commissioner shall establish procedures under section 43A.04, subdivision 4 , for eligibility, duration of need based on individual cases, monitoring and evaluation of individual eligibility status, and other topics related to administration of this program.
 
 ### History:
 
-1996 c 425 s 6
+1996 c 425 s 6 ; 2009 c 101 art 2 s 61
 
 43A.182 [Repealed, 1997 c 97 s 20 ]
 
@@ -1294,17 +1308,17 @@ This payment may be made only to a person for whom the amount in subdivision 2, 
 
 ### Subd. 3. Health and dental coverage.
 
-The agency head must continue the employee's enrollment in health and dental coverage, and the employer contribution toward that coverage, until the employee reports for active service. If the employee had elected dependent coverage for health or dental coverage as of the time that the employee reported for active service, the agency head must offer the employee the option to continue the dependent coverage at the employee's own expense. The agency head must permit the employee to continue participating in any pretax account in which the employee participated when the employee reported for active service, to the extent of employee pay available for that purpose. An employee who has opted to continue a permitted benefit may cancel that continuation at any time during the person's authorized leave from state employment by written notification from the employee, or from the employee's designated attorney-in-fact under a power of attorney, to the agency head or the commissioner of finance.
+The agency head must continue the employee's enrollment in health and dental coverage, and the employer contribution toward that coverage, until the employee reports for active service. If the employee had elected dependent coverage for health or dental coverage as of the time that the employee reported for active service, the agency head must offer the employee the option to continue the dependent coverage at the employee's own expense. The agency head must permit the employee to continue participating in any pretax account in which the employee participated when the employee reported for active service, to the extent of employee pay available for that purpose. An employee who has opted to continue a permitted benefit may cancel that continuation at any time during the person's authorized leave from state employment by written notification from the employee, or from the employee's designated attorney-in-fact under a power of attorney, to the agency head or the commissioner of management and budget.
 
 ### Subd. 4. Notice.
 
 The agency head must periodically inform in writing all agency personnel who are or may be members of the reserve component of the United States armed forces or any other nonmilitary reserve component of the uniformed services of the United States of the benefits provided under this section and of the procedures relevant to securing those benefits, including, but not limited to, any procedures regarding the continuation and discontinuation of any optional deductions. It will suffice to meet this requirement if the agency head posts the information on the agency Web site in a highly recognizable manner that can be easily found and understood by the employees to whom it might apply.
 
-Upon being ordered to active service, the employee must notify the agency head of that order in a timely manner and must provide to the agency head the name of and contact information for the employee's designated attorney-in-fact under a power of attorney. Prior to the commencement of the employee's authorized leave from state employment, the agency head must ensure the agency's receipt of that information and immediately convey that information to the commissioner of finance, including any subsequent change in that designation by the employee. When communicating with the employee during the person's leave, the agency head and the commissioner of finance must immediately provide a copy of the communication to the employee's designated attorney-in-fact. Those officials must also honor requests for information or other appropriate directives from that designee on behalf of the employee during the employee's leave.
+Upon being ordered to active service, the employee must notify the agency head of that order in a timely manner and must provide to the agency head the name of and contact information for the employee's designated attorney-in-fact under a power of attorney. Prior to the commencement of the employee's authorized leave from state employment, the agency head must ensure the agency's receipt of that information and immediately convey that information to the commissioner of management and budget, including any subsequent change in that designation by the employee. When communicating with the employee during the person's leave, the agency head and the commissioner of management and budget must immediately provide a copy of the communication to the employee's designated attorney-in-fact. Those officials must also honor requests for information or other appropriate directives from that designee on behalf of the employee during the employee's leave.
 
 ### Subd. 5. Procedures.
 
-The commissioner of finance shall adopt procedures required to implement this section. The procedures are exempt from chapter 14.
+The commissioner of management and budget shall adopt procedures required to implement this section. The procedures are exempt from chapter 14.
 
 ### Subd. 6. Exclusion.
 
@@ -1312,9 +1326,17 @@ This section does not apply to a judge, legislator, or constitutional officer of
 
 ### History:
 
-2003 c 123 s 1 ; 2005 c 35 s 1 ; 2006 c 273 s 1 ; 2008 c 204 s 17 -19
+2003 c 123 s 1 ; 2005 c 35 s 1 ; 2006 c 273 s 1 ; 2008 c 204 s 17 -19; 2009 c 101 art 2 s 109
 
 NOTE: This section applies to state employees serving in active military service on or after May 29, 2003. Laws 2005, chapter 35, section 1.
+
+## 43A.184 SICK LEAVE FOR VETERANS WITH SERVICE-RELATED DISABILITIES.
+
+On a form prescribed by the commissioner, a state employee who is a veteran with a service-related disability may apply to the employee's appointing authority for additional sick leave to receive treatment for the disability, as provided in this section. The employee must qualify as a veteran under section 197.447 , and have a sick leave balance that is insufficient to receive treatment for the disability. If the appointing authority approves the request, the appointing authority shall authorize up to 40 hours of sick leave for the employee in the current fiscal year. The appointing authority may approve sick leave for an employee under this section one time in each fiscal year.
+
+### History:
+
+2009 c 101 art 2 s 62
 
 ## 43A.185 DISASTER VOLUNTEER LEAVE.
 
@@ -1366,7 +1388,7 @@ A state employee must be granted leave from work with 100 percent of pay to dona
 
 (3) the expected number of available positions to be filled.
 
-(d) The commissioner shall designate a state director of diversity and equal employment opportunity who may be delegated the preparation, revision, implementation, and administration of the program. The commissioner of finance may place the director's position in the unclassified service if the position meets the criteria established in section 43A.08, subdivision 1a .
+(d) The commissioner shall designate a state director of diversity and equal employment opportunity who may be delegated the preparation, revision, implementation, and administration of the program. The commissioner of management and budget may place the director's position in the unclassified service if the position meets the criteria established in section 43A.08, subdivision 1a .
 
 ### Subd. 2.
 
@@ -1378,7 +1400,7 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 ### History:
 
-1981 c 210 s 19 ; 1982 c 560 s 29 ; 1Sp1985 c 13 s 171 ; 1988 c 667 s 10 ; 1995 c 248 art 10 s 7 ; 1999 c 182 s 13 ; 2004 c 287 s 2 ; 2008 c 204 s 42
+1981 c 210 s 19 ; 1982 c 560 s 29 ; 1Sp1985 c 13 s 171 ; 1988 c 667 s 10 ; 1995 c 248 art 10 s 7 ; 1999 c 182 s 13 ; 2004 c 287 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 43A.191 AGENCY AFFIRMATIVE ACTION PROGRAMS.
 
@@ -1414,7 +1436,7 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (b) By March 1 of each odd-numbered year, the commissioner shall submit a report on affirmative action progress of each agency and the state as a whole to the governor and to the Finance Committee of the senate, the Ways and Means Committee of the house of representatives, the Governmental Operations Committees of both houses of the legislature, and the Legislative Coordinating Commission. The report must include noncompetitive appointments made under section 43A.08, subdivision 2a , or 43A.15, subdivisions 3 to 7 , 10, and 12, and cover each agency's rate of compliance with affirmative action requirements.
 
-(c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive and noncompetitive appointments according to criteria issued by the Department of Finance. "Missed opportunity" includes failure to justify a nonaffirmative action hire. An agency must have 25 percent or less missed opportunities in competitive appointments and 25 percent or less missed opportunities in appointments made under sections 43A.08, subdivisions 1, clauses (9) , (11), and (16); and 2a; and 43A.15, subdivisions 3 , 10, 12, and 13. In addition, an agency shall:
+(c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive and noncompetitive appointments according to criteria issued by the Department of Management and Budget. "Missed opportunity" includes failure to justify a nonaffirmative action hire. An agency must have 25 percent or less missed opportunities in competitive appointments and 25 percent or less missed opportunities in appointments made under sections 43A.08, subdivisions 1, clauses (9) , (11), and (16); and 2a; and 43A.15, subdivisions 3 , 10, 12, and 13. In addition, an agency shall:
 
 (1) demonstrate a good faith effort to recruit protected group members by following an active recruitment plan;
 
@@ -1432,7 +1454,7 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 ### History:
 
-1Sp1985 c 13 s 172 ; 1987 c 186 s 7 ; 1987 c 354 s 8 ; 1988 c 667 s 11 ; 1990 c 571 s 26 ,27; 1992 c 513 art 9 s 2 ; 1995 c 248 art 10 s 8 -10; 1996 c 305 art 1 s 11 ; 2004 c 207 s 26 ; 2007 c 35 s 1 ; 2008 c 204 s 42
+1Sp1985 c 13 s 172 ; 1987 c 186 s 7 ; 1987 c 354 s 8 ; 1988 c 667 s 11 ; 1990 c 571 s 26 ,27; 1992 c 513 art 9 s 2 ; 1995 c 248 art 10 s 8 -10; 1996 c 305 art 1 s 11 ; 2004 c 207 s 26 ; 2007 c 35 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 43A.192 [Repealed, 1990 c 426 art 1 s 12 ]
 
@@ -1490,7 +1512,15 @@ For purposes of training and development, the commissioner is authorized to appl
 
 (b) All self-insured hospital and medical service products must comply with coverage mandates, data reporting, and consumer protection requirements applicable to the licensed carrier administering the product, had the product been insured, including chapters 62J, 62M, and 62Q. Any self-insured products that limit coverage to a network of providers or provide different levels of coverage between network and nonnetwork providers shall comply with section 62D.123 and geographic access standards for health maintenance organizations adopted by the commissioner of health in rule under chapter 62D.
 
-(c) Notwithstanding paragraph (b), a self-insured hospital and medical product offered under sections 43A.22 to 43A.30 is not required to extend dependent coverage to an eligible employee's unmarried child under the age of 25 to the full extent required under chapters 62A and 62L. Dependent coverage must, at a minimum, extend to an eligible employee's unmarried child who is under the age of 19 or an unmarried child under the age of 25 who is a full-time student. The definition of "full-time student" for purposes of this paragraph includes any student who by reason of illness, injury, or physical or mental disability as documented by a physician is unable to carry what the educational institution considers a full-time course load so long as the student's course load is at least 60 percent of what otherwise is considered by the institution to be a full-time course load. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this definition of "full-time student."
+(c) Notwithstanding paragraph (b), a self-insured hospital and medical product offered under sections 43A.22 to 43A.30 is not required to extend dependent coverage to an eligible employee's unmarried child under the age of 25 to the full extent required under chapters 62A and 62L. Dependent coverage must, at a minimum, extend to an eligible employee's unmarried child who is under the age of 19 or an unmarried child under the age of 25 who is a full-time student. A person who is at least 19 years of age but who is under the age of 25 and who is not a full-time student must be permitted to be enrolled as a dependent of an eligible employee until age 25 if the person:
+
+(1) was a full-time student immediately prior to being ordered into active military service, as defined in section 190.05, subdivision 5b or 5c;
+
+(2) has been separated or discharged from active military service; and
+
+(3) would be eligible to enroll as a dependent of an eligible employee, except that the person is not a full-time student.
+
+The definition of "full-time student" for purposes of this paragraph includes any student who by reason of illness, injury, or physical or mental disability as documented by a physician is unable to carry what the educational institution considers a full-time course load so long as the student's course load is at least 60 percent of what otherwise is considered by the institution to be a full-time course load. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this definition of "full-time student."
 
 (d) Beginning January 1, 2010, the health insurance benefit plans offered in the commissioner's plan under section 43A.18, subdivision 2 , and the managerial plan under section 43A.18, subdivision 3 , must include an option for a health plan that is compatible with the definition of a high-deductible health plan in section 223 of the United States Internal Revenue Code.
 
@@ -1502,11 +1532,11 @@ For purposes of training and development, the commissioner is authorized to appl
 
 ### Subd. 3. Contract with insurance carriers.
 
-The commissioner of finance may contract with carriers authorized to provide coverage under the state employees group insurance plan to extend coverage to eligible employees who incur medical expenses due to a personal injury which results from their state employment which is compensable under chapter 176.
+The commissioner of management and budget may contract with carriers authorized to provide coverage under the state employees group insurance plan to extend coverage to eligible employees who incur medical expenses due to a personal injury which results from their state employment which is compensable under chapter 176.
 
 ### History:
 
-1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1
+1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109
 
 ## 43A.24 ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
@@ -1536,7 +1566,7 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 (i) an employee of an agency of the state of Minnesota identified through the process provided in this paragraph who is eligible to retire prior to age 65. The commissioner and the exclusive representative of state employees shall enter into agreements under section 179A.22 to identify employees whose positions are in programs that are being permanently eliminated or reduced due to federal or state policies or practices. Failure to reach agreement identifying these employees is not subject to impasse procedures provided in chapter 179A. The commissioner must prepare a plan identifying eligible employees not covered by a collective bargaining agreement in accordance with the process outlined in section 43A.18, subdivisions 2 and 3 . For purposes of this paragraph, a person retires when the person terminates active employment in state service and applies for a retirement annuity. Eligibility ends as provided in the agreement or plan, but must cease at the end of the month in which the retired employee chooses not to receive an annuity, or the employee is eligible for employer-paid health insurance from a new employer. The retired employees shall be eligible for coverages to which they were entitled at the time of retirement, subject to any changes in coverage through collective bargaining or plans established under section 43A.18 for employees in positions equivalent to that from which they retired, provided that the retired employees shall not be eligible for state-paid life insurance;
 
-(j) employees of the state Board of Public Defense, with eligibility determined by the state Board of Public Defense in consultation with the commissioner of finance; and
+(j) employees of the state Board of Public Defense, with eligibility determined by the state Board of Public Defense in consultation with the commissioner of management and budget; and
 
 (k) employees of supporting organizations of Enterprise Minnesota, Inc., established after July 1, 2003, under section 116O.05, subdivision 4 , as paid for by the supporting organization.
 
@@ -1546,7 +1576,7 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2
+1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109
 
 43A.25 [Repealed, 1989 c 81 s 4 ]
 
@@ -1572,7 +1602,7 @@ The following persons, if not otherwise covered by section 43A.24 , may elect co
 
 (b) an employee of the Board of Regents of the University of Minnesota, including persons on layoff, as provided in collective bargaining agreements or by the Board of Regents;
 
-(c) an officer or employee of the State Agricultural Society, State Horticultural Society, Sibley House Association, Minnesota Humanities Commission, Minnesota Area Industry Labor Management Councils, Minnesota International Center, Minnesota Academy of Science, Science Museum of Minnesota, Minnesota Safety Council, state Office of Disabled American Veterans, state Office of the American Legion and its auxiliary, state Office of Veterans of Foreign Wars and its auxiliary, or state Office of the Military Order of the Purple Heart;
+(c) an officer or employee of the State Agricultural Society, State Horticultural Society, Sibley House Association, Minnesota Humanities Center, Minnesota Area Industry Labor Management Councils, Minnesota International Center, Minnesota Academy of Science, Science Museum of Minnesota, Minnesota Safety Council, state Office of Disabled American Veterans, state Office of the American Legion and its auxiliary, state Office of Veterans of Foreign Wars and its auxiliary, or state Office of the Military Order of the Purple Heart;
 
 (d) a civilian employee of the adjutant general who is paid from federal funds and who is not eligible for benefits from any federal civilian employee group life insurance or health benefits program; and
 
@@ -1616,7 +1646,7 @@ Upon request of an exclusive representative of state employees listed in section
 
 ### History:
 
-1981 c 210 s 27 ; 1982 c 424 s 5 ; 1982 c 560 s 30 ; 1983 c 247 s 21 ; 1984 c 654 art 2 s 69 ; 1985 c 32 s 1 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 394 s 2 ; 1988 c 667 s 14 ,15; 1989 c 282 art 2 s 2 ; 1990 c 571 s 29 ; 1992 c 488 s 1 ; 1995 c 248 art 10 s 12 ; 1995 c 254 art 1 s 65 ,66; 1997 c 79 s 16 ; 1997 c 97 s 7 ,20; 1999 c 222 art 19 s 1
+1981 c 210 s 27 ; 1982 c 424 s 5 ; 1982 c 560 s 30 ; 1983 c 247 s 21 ; 1984 c 654 art 2 s 69 ; 1985 c 32 s 1 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 394 s 2 ; 1988 c 667 s 14 ,15; 1989 c 282 art 2 s 2 ; 1990 c 571 s 29 ; 1992 c 488 s 1 ; 1995 c 248 art 10 s 12 ; 1995 c 254 art 1 s 65 ,66; 1997 c 79 s 16 ; 1997 c 97 s 7 ,20; 1999 c 222 art 19 s 1 ; 2009 c 78 art 9 s 8
 
 ## 43A.28 ENROLLMENT.
 
@@ -1640,11 +1670,11 @@ The total contribution by the state for eligible state employees and for depende
 
 Each agency shall pay the amounts due for state paid life insurance and hospital, medical and dental benefits coverage authorized for eligible employees pursuant to this chapter.
 
-Each agency shall pay the amounts from accounts and funds from which the agency receives its revenues, including appropriations from the general fund and from any other fund, now or hereafter existing for the payment of salaries and in the same proportion as it pays therefrom the amounts of salaries. In order to enable the commissioner of finance to maintain proper records covering the appropriations pursuant to this section, the commissioner of finance may require certifications in connection with payments as the commissioner of finance deems necessary from the Minnesota Historical Society, the University of Minnesota, or any agency whose employees receive benefits pursuant to this chapter. The accounts and funds from which agencies receive appropriations under the terms of this section are a source of revenue for the purposes of any other law or statutory enactment.
+Each agency shall pay the amounts from accounts and funds from which the agency receives its revenues, including appropriations from the general fund and from any other fund, now or hereafter existing for the payment of salaries and in the same proportion as it pays therefrom the amounts of salaries. In order to enable the commissioner of management and budget to maintain proper records covering the appropriations pursuant to this section, the commissioner of management and budget may require certifications in connection with payments as the commissioner of management and budget deems necessary from the Minnesota Historical Society, the University of Minnesota, or any agency whose employees receive benefits pursuant to this chapter. The accounts and funds from which agencies receive appropriations under the terms of this section are a source of revenue for the purposes of any other law or statutory enactment.
 
 ### Subd. 2. Payroll deduction.
 
-If an eligible person who is on any payroll of the state or an eligible person's dependents is enrolled for any of the optional coverages made available by the commissioner pursuant to section 43A.26 the commissioner of finance, upon the person's written order, shall deduct from the salary or wages of the person those amounts required from time to time to maintain the optional coverages in force, and issue a warrant therefor to the appropriate carrier.
+If an eligible person who is on any payroll of the state or an eligible person's dependents is enrolled for any of the optional coverages made available by the commissioner pursuant to section 43A.26 the commissioner of management and budget, upon the person's written order, shall deduct from the salary or wages of the person those amounts required from time to time to maintain the optional coverages in force, and issue a warrant therefor to the appropriate carrier.
 
 ### Subd. 3.
 
@@ -1664,13 +1694,13 @@ The commissioner shall maintain a contingency reserve within the employee insura
 
 ### History:
 
-1981 c 210 s 30 ; 1984 c 654 art 2 s 68 ; 1Sp1985 c 13 s 174 ,175; 1986 c 444 ; 1987 c 186 s 9 ; 1997 c 79 s 17 ; 1997 c 97 s 8 ,9; 1998 c 366 s 50 ; 1999 c 250 art 1 s 75 ,114; 2004 c 143 s 1 ; 2008 c 204 s 21 ,22
+1981 c 210 s 30 ; 1984 c 654 art 2 s 68 ; 1Sp1985 c 13 s 174 ,175; 1986 c 444 ; 1987 c 186 s 9 ; 1997 c 79 s 17 ; 1997 c 97 s 8 ,9; 1998 c 366 s 50 ; 1999 c 250 art 1 s 75 ,114; 2004 c 143 s 1 ; 2008 c 204 s 21 ,22; 2009 c 101 art 2 s 109
 
 ## 43A.31 ADMINISTRATION.
 
 ### Subdivision 1. General.
 
-The commissioner shall maintain records, prepare reports, and perform all functions necessary to carry out the intent of sections 43A.22 to 43A.30 . Upon request of the commissioner, the commissioner of finance shall perform necessary accounting and disbursement functions.
+The commissioner shall maintain records, prepare reports, and perform all functions necessary to carry out the intent of sections 43A.22 to 43A.30 . Upon request of the commissioner, the commissioner of management and budget shall perform necessary accounting and disbursement functions.
 
 ### Subd. 2. Commissioner reports.
 
@@ -1700,7 +1730,7 @@ The commissioner may electronically transmit to active employees all information
 
 ### History:
 
-1981 c 210 s 31 ; 1983 c 260 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1999 c 250 art 1 s 76 ,77; 2005 c 144 s 3
+1981 c 210 s 31 ; 1983 c 260 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1999 c 250 art 1 s 76 ,77; 2005 c 144 s 3 ; 2009 c 101 art 2 s 109
 
 ## 43A.311 DRUG PURCHASING PROGRAM.
 
@@ -1710,49 +1740,7 @@ The commissioner, in conjunction with the commissioner of human services and oth
 
 1Sp2003 c 1 art 2 s 61 ; 2008 c 204 s 23
 
-## 43A.312 CENTER FOR HEALTH CARE PURCHASING IMPROVEMENT.
-
-### Subdivision 1. Establishment; administration.
-
-The commissioner of health shall establish and administer the Center for Health Care Purchasing Improvement as an administrative unit within the Department of Health. The Center for Health Care Purchasing Improvement shall support the state in its efforts to be a more prudent and efficient purchaser of quality health care services. The center shall aid the state in developing and using more common strategies and approaches for health care performance measurement and health care purchasing. The common strategies and approaches shall promote greater transparency of health care costs and quality, and greater accountability for health care results and improvement. The center shall also identify barriers to more efficient, effective, quality health care and options for overcoming the barriers.
-
-### Subd. 2. Staffing; duties; scope.
-
-(a) The commissioner of health may appoint a director, and up to three additional senior-level staff or codirectors, and other staff as needed who are under the direction of the commissioner. The staff of the center are in the unclassified service.
-
-(b) With the authorization of the commissioner of health, and in consultation or interagency agreement with the appropriate commissioners of state agencies, the director, or codirectors, may:
-
-(1) initiate projects to develop plan designs for state health care purchasing;
-
-(2) require reports or surveys to evaluate the performance of current health care purchasing strategies;
-
-(3) calculate fiscal impacts, including net savings and return on investment, of health care purchasing strategies and initiatives;
-
-(4) conduct policy audits of state programs to measure conformity to state statute or other purchasing initiatives or objectives;
-
-(5) support the Administrative Uniformity Committee under section 62J.50 and other relevant groups or activities to advance agreement on health care administrative process streamlining;
-
-(6) consult with the Health Economics Unit of the Department of Health regarding reports and assessments of the health care marketplace;
-
-(7) consult with the Department of Commerce regarding health care regulatory issues and legislative initiatives;
-
-(8) work with appropriate Department of Human Services staff and the Centers for Medicare and Medicaid Services to address federal requirements and conformity issues for health care purchasing;
-
-(9) assist the Minnesota Comprehensive Health Association in health care purchasing strategies;
-
-(10) convene medical directors of agencies engaged in health care purchasing for advice, collaboration, and exploring possible synergies;
-
-(11) contact and participate with other relevant health care task forces, study activities, and similar efforts with regard to health care performance measurement and performance-based purchasing; and
-
-(12) assist in seeking external funding through appropriate grants or other funding opportunities and may administer grants and externally funded projects.
-
-### Subd. 3. Report.
-
-The commissioner of health must report annually to the legislature and the governor on the operations, activities, and impacts of the center. The report must be posted on the Department of Health Web site and must be available to the public. The report must include a description of the state's efforts to develop and use more common strategies for health care performance measurement and health care purchasing. The report must also include an assessment of the impacts of these efforts, especially in promoting greater transparency of health care costs and quality, and greater accountability for health care results and improvement.
-
-### History:
-
-2006 c 282 art 14 s 10 ; 2006 c 282 art 14 s 10 ; 2007 c 148 art 2 s 83
+43A.312 MS 2008 [Renumbered 62J.63 ]
 
 ## 43A.316 PUBLIC EMPLOYEES INSURANCE PROGRAM.
 
@@ -1764,7 +1752,7 @@ The legislature finds that the creation of a statewide program to provide public
 
 For the purpose of this section, the terms defined in this subdivision have the meaning given them.
 
-(a) Commissioner. "Commissioner" means the commissioner of finance.
+(a) Commissioner. "Commissioner" means the commissioner of management and budget.
 
 (b) Employee. "Employee" means:
 
@@ -1854,7 +1842,7 @@ The public employee insurance program and, where applicable, the employers parti
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
@@ -1866,7 +1854,7 @@ The legislature finds that the creation of a statewide program to provide employ
 
 (a) Scope. For the purposes of this section, the terms defined have the meaning given them.
 
-(b) Commissioner. "Commissioner" means the commissioner of finance.
+(b) Commissioner. "Commissioner" means the commissioner of management and budget.
 
 (c) Eligible employee. "Eligible employee" means an employee eligible to participate in the program under the terms described in subdivision 6.
 
@@ -1978,7 +1966,7 @@ Notwithstanding sections 60K.49 and 72A.07 , the program may use, and pay referr
 
 ### History:
 
-1992 c 549 art 3 s 1 ; 1993 c 13 art 1 s 15 ; 1993 c 247 art 3 s 1 -3; 1993 c 345 art 8 s 1 ; 1994 c 625 art 10 s 1 ,50; 1995 c 234 art 5 s 23 ; 1995 c 248 art 10 s 14 ; 1997 c 225 art 2 s 62 ; 1998 c 366 s 51 ; 1999 c 182 s 15 ,16; 2000 c 394 art 2 s 3 ; 2001 c 117 art 2 s 2 ; 2008 c 204 s 42
+1992 c 549 art 3 s 1 ; 1993 c 13 art 1 s 15 ; 1993 c 247 art 3 s 1 -3; 1993 c 345 art 8 s 1 ; 1994 c 625 art 10 s 1 ,50; 1995 c 234 art 5 s 23 ; 1995 c 248 art 10 s 14 ; 1997 c 225 art 2 s 62 ; 1998 c 366 s 51 ; 1999 c 182 s 15 ,16; 2000 c 394 art 2 s 3 ; 2001 c 117 art 2 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 43A.318 PUBLIC EMPLOYEES GROUP LONG-TERM CARE INSURANCE PROGRAM.
 
@@ -2094,6 +2082,14 @@ No executive branch officer or employee in the unclassified service who is cover
 
 1993 c 136 s 1
 
+## 43A.325 BEST PRACTICES FOR INVESTIGATIONS.
+
+The commissioner of management and budget must develop and make available to appointing authorities in the executive branch a best practices policy for conducting investigations in which the appointing authority compels its employees to answer questions about allegedly inappropriate activity. The best practices policy must be designed to facilitate effective investigations, without compromising the ability to prosecute criminal cases when appropriate. Each appointing authority must follow the best practices policy or, in consultation with the attorney general, must develop its own policy for conducting these investigations.
+
+### History:
+
+2009 c 101 art 2 s 63 ,109
+
 ## 43A.33 GRIEVANCES.
 
 ### Subdivision 1. Discharge, suspension, demotion for cause, salary decrease.
@@ -2150,11 +2146,11 @@ Any employee of the state of Minnesota in a covered classification as defined in
 
 ### Subd. 4. Officers exempted.
 
-Notwithstanding any provision to the contrary, (a) conservation officers and crime bureau officers who were first employed on or after July 1, 1973, and who are members of the State Patrol retirement fund by reason of their employment, and members of the Minnesota State Patrol Division and Alcohol and Gambling Enforcement Division of the Department of Public Safety who are members of the State Patrol Retirement Association by reason of their employment, shall not continue employment after attaining the age of 60 years, except for a fractional portion of one year that will enable the employee to complete the employee's next full year of allowable service as defined pursuant to section 352B.01, subdivision 3 ; and (b) conservation officers and crime bureau officers who were first employed and are members of the State Patrol retirement fund by reason of their employment before July 1, 1973, shall not continue employment after attaining the age of 70 years.
+Notwithstanding any provision to the contrary, (a) conservation officers and crime bureau officers who were first employed on or after July 1, 1973, and who are members of the State Patrol retirement fund by reason of their employment, and members of the Minnesota State Patrol Division and Alcohol and Gambling Enforcement Division of the Department of Public Safety who are members of the State Patrol Retirement Association by reason of their employment, may not continue employment after attaining the age of 60 years, except for a fractional portion of one year that will enable the employee to complete the employee's next full year of allowable service as defined pursuant to section 352B.011, subdivision 3 ; and (b) conservation officers and crime bureau officers who were first employed and are members of the State Patrol retirement fund by reason of their employment before July 1, 1973, may not continue employment after attaining the age of 70 years.
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 34 ; 1982 c 578 art 3 s 1 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1987 c 186 s 12 ,13; 1987 c 284 art 2 s 1 ,2; 1990 c 570 art 1 s 1 ; 1997 c 129 art 2 s 2 ; 2005 c 114 s 2
+1981 c 37 s 2 ; 1981 c 210 s 34 ; 1982 c 578 art 3 s 1 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1987 c 186 s 12 ,13; 1987 c 284 art 2 s 1 ,2; 1990 c 570 art 1 s 1 ; 1997 c 129 art 2 s 2 ; 2005 c 114 s 2 ; 2009 c 169 art 2 s 1
 
 ## 43A.345 EARLY RETIREMENT INCENTIVE.
 
@@ -2208,7 +2204,7 @@ For purposes of this section, "terminated state employee" means a person who occ
 
 (b) For purposes of this section, an unreduced retirement annuity includes a retirement annuity computed under a provision of law which permits retirement, without application of an earlier retirement reduction factor, whenever age plus years of allowable service total at least 90.
 
-(c) For purposes of this section, as it applies to staff of the Public Employees Retirement Association who are at least age 62, the length of separation requirement and termination of service requirement prohibiting return to work agreements under section 353.01, subdivisions 11a and 28, are not applicable.
+(c) For purposes of this section, as it applies to state employees who are members of the Public Employees Retirement Association who are at least age 62, the length of separation requirement and termination of service requirement prohibiting return to work agreements under section 353.01, subdivisions 11a and 28, are not applicable.
 
 ### Subd. 3. Unclassified service.
 
@@ -2220,11 +2216,11 @@ Notwithstanding any law to the contrary, the provisions of section 352.115, subd
 
 ### Subd. 5. Appointing authority discretion.
 
-The appointing authority has sole discretion to determine if and the extent to which a postretirement option position under this section is available to a terminated state employee. Any offer of such a position must be made in writing to the person by the appointing authority on a form prescribed by the Department of Finance and the Minnesota State Retirement System or the Public Employees Retirement Association. If the person is under age 62, an offer of a postretirement option position and any related verbal offer or agreement must not be made until at least 30 days after the person terminated employment. The appointing authority may not require a person to waive any rights under a collective bargaining agreement or unrepresented employee compensation plan as a condition of participation.
+The appointing authority has sole discretion to determine if and the extent to which a postretirement option position under this section is available to a terminated state employee. Any offer of such a position must be made in writing to the person by the appointing authority on a form prescribed by the Department of Management and Budget and the Minnesota State Retirement System or the Public Employees Retirement Association. If the person is under age 62, an offer of a postretirement option position and any related verbal offer or agreement must not be made until at least 30 days after the person terminated employment. The appointing authority may not require a person to waive any rights under a collective bargaining agreement or unrepresented employee compensation plan as a condition of participation.
 
 ### Subd. 6. Duration.
 
-Postretirement option employment shall be for an initial period not to exceed one year. During that period, the appointing authority may not modify the conditions specified in the written offer without the person's consent, except as required by law or by the collective bargaining agreement or compensation plan applicable to the person. At the end of the initial period, the appointing authority has sole discretion to determine if the offer of a postretirement option position will be renewed, renewed with modifications, or terminated. If the person is under age 62, an offer of renewal and any related verbal offer or agreement must not be made until at least 30 days after termination of the person's previous postretirement option employment. Postretirement option employment may be renewed for periods of up to one year, not to exceed a total duration of five years. No person shall be employed in one or a combination of postretirement option positions under this section for a total of more than five years.
+Postretirement option employment is for an initial period not to exceed one year. During that period, the appointing authority may not modify the conditions specified in the written offer without the person's consent, except as required by law or by the collective bargaining agreement or compensation plan applicable to the person. At the end of the initial period, the appointing authority has sole discretion to determine if the offer of a postretirement option position will be renewed, renewed with modifications, or terminated. Postretirement option employment may be renewed for periods of up to one year, not to exceed a total duration of five years. No person may be employed in one or a combination of postretirement option positions under this section for a total of more than five years.
 
 ### Subd. 7. Copy to fund.
 
@@ -2244,7 +2240,7 @@ If a person has been in a postretirement option position and accepts any other p
 
 ### History:
 
-2005 c 156 art 3 s 2 ; 2007 c 134 art 11 s 4 ,5; 2007 c 148 art 2 s 45 ; 2008 c 204 s 42 ; 2008 c 349 art 3 s 1 -6
+2005 c 156 art 3 s 2 ; 2007 c 134 art 11 s 4 ,5; 2007 c 148 art 2 s 45 ; 2008 c 204 s 42 ; 2008 c 349 art 3 s 1 -6; 2009 c 101 art 2 s 109 ; 2009 c 169 art 4 s 1 ,2
 
 ## 43A.35 DEATH BENEFIT FOR RETIRED EMPLOYEES.
 
@@ -2344,7 +2340,7 @@ An employee in the executive branch shall not use confidential information to fu
 
 (b) An employee may use state time, property, or equipment to communicate electronically with other persons including, but not limited to, elected officials, the employer, or an exclusive bargaining representative under chapter 179A, provided this use, including the value of the time spent, results in no incremental cost to the state or results in an incremental cost that is so small as to make accounting for it unreasonable or administratively impracticable.
 
-(c) The commissioners of administration and finance shall issue a statewide policy on the use of electronic mail and other forms of electronic communications by executive branch state employees. The policy is not subject to the provisions of chapter 14 or 179A. Appointing authorities in the legislative and judicial branches shall issue policies on these issues for their employees. The policies shall permit state employees to make reasonable use of state time, property, and equipment for personal communications and shall address issues of privacy, content of communications, and the definition of reasonable use as well as other issues the commissioners and appointing authorities identify as necessary and relevant.
+(c) The commissioners of administration and management and budget shall issue a statewide policy on the use of electronic mail and other forms of electronic communications by executive branch state employees. The policy is not subject to the provisions of chapter 14 or 179A. Appointing authorities in the legislative and judicial branches shall issue policies on these issues for their employees. The policies shall permit state employees to make reasonable use of state time, property, and equipment for personal communications and shall address issues of privacy, content of communications, and the definition of reasonable use as well as other issues the commissioners and appointing authorities identify as necessary and relevant.
 
 ### Subd. 5. Conflicts of interest.
 
@@ -2384,7 +2380,7 @@ This section shall not be interpreted to apply to any activity which is protecte
 
 ### History:
 
-1981 c 210 s 38 ; 1982 c 560 s 35 ; 1984 c 462 s 27 ; 1Sp1985 c 17 s 9 ; 1987 c 128 s 1 ; 1997 c 202 art 2 s 34 ; 2008 c 204 s 42
+1981 c 210 s 38 ; 1982 c 560 s 35 ; 1984 c 462 s 27 ; 1Sp1985 c 17 s 9 ; 1987 c 128 s 1 ; 1997 c 202 art 2 s 34 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 43A.39 COMPLIANCE WITH LAW.
 
@@ -2458,13 +2454,13 @@ The commissioner may use FICA savings generated from the dependent care and medi
 
 ## 43A.49 VOLUNTARY UNPAID LEAVE OF ABSENCE.
 
-(a) Appointing authorities in state government may allow each employee to take unpaid leaves of absence for up to 1,040 hours between June 1, 2007, and June 30, 2009. The 1,040 hour limit replaces, and is not in addition to, limits set in prior laws. Each appointing authority approving such a leave shall allow the employee to continue accruing vacation and sick leave, be eligible for paid holidays and insurance benefits, accrue seniority, and accrue service credit and credited salary in the state retirement plans as if the employee had actually been employed during the time of leave. An employee covered by the unclassified plan may voluntarily make the employee contributions to the unclassified plan during the leave of absence. If the employee makes these contributions, the appointing authority must make the employer contribution. If the leave of absence is for one full pay period or longer, any holiday pay shall be included in the first payroll warrant after return from the leave of absence. The appointing authority shall attempt to grant requests for the unpaid leaves of absence consistent with the need to continue efficient operation of the agency. However, each appointing authority shall retain discretion to grant or refuse to grant requests for leaves of absence and to schedule and cancel leaves, subject to the applicable provisions of collective bargaining agreements and compensation plans.
+(a) Appointing authorities in state government may allow each employee to take unpaid leaves of absence for up to 1,040 hours in each two-year period beginning July 1 of each odd-numbered year. Each appointing authority approving such a leave shall allow the employee to continue accruing vacation and sick leave, be eligible for paid holidays and insurance benefits, accrue seniority, and accrue service credit and credited salary in retirement plans as if the employee had actually been employed during the time of leave. An employee covered by the unclassified plan may voluntarily make the employee contributions to the unclassified plan during the leave of absence. If the employee makes these contributions, the appointing authority must make the employer contribution. If the leave of absence is for one full pay period or longer, any holiday pay shall be included in the first payroll warrant after return from the leave of absence. The appointing authority shall attempt to grant requests for the unpaid leaves of absence consistent with the need to continue efficient operation of the agency. However, each appointing authority shall retain discretion to grant or refuse to grant requests for leaves of absence and to schedule and cancel leaves, subject to the applicable provisions of collective bargaining agreements and compensation plans.
 
-(b) To receive eligible service credit and credited salary in a defined benefit plan, the member shall pay an amount equal to the applicable employee contribution rates. If an employee pays the employee contribution for the period of the leave under this section, the appointing authority must pay the employer contribution. The appointing authority may, at its discretion, pay the employee contributions. Contributions must be made in a time and manner prescribed by the executive director of the Minnesota State Retirement Association.
+(b) To receive eligible service credit and credited salary in a defined benefit plan, the member shall pay an amount equal to the applicable employee contribution rates. If an employee pays the employee contribution for the period of the leave under this section, the appointing authority must pay the employer contribution. The appointing authority may, at its discretion, pay the employee contributions. Contributions must be made in a time and manner prescribed by the executive director of the applicable retirement system.
 
 ### History:
 
-1Sp2003 c 1 art 2 s 130 ; 2007 c 35 s 3
+1Sp2003 c 1 art 2 s 130 ; 2007 c 35 s 3 ; 2009 c 101 art 2 s 64
 
 ## 43A.50 STATE EMPLOYEE COMBINED CHARITIES CAMPAIGN REGISTRATION.
 
@@ -2541,3 +2537,29 @@ A registered combined charitable organization may offer the option of designatin
 ### History:
 
 2007 c 101 s 3 ; 2008 c 204 s 25 ,26
+
+## 43A.55 MANAGEMENT ANALYSIS REVOLVING FUND.
+
+### Subdivision 1. Creation.
+
+The management analysis revolving fund is created in the state treasury.
+
+### Subd. 2. Appropriation and use of funds.
+
+Money in the management analysis revolving fund is appropriated annually to the commissioner to provide analytical, statistical, and organizational development services to state agencies, local units of government, metropolitan and regional agencies, school districts, and other public entities in the state.
+
+### Subd. 3. Reimbursements.
+
+Except as specifically provided otherwise, each agency shall reimburse the management analysis revolving fund for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, that the commissioner is authorized and directed to furnish an agency. The commissioner shall report the rates to be charged for the revolving fund no later than July 1 of each year to the chair of the committee or division of the senate or the house of representatives with primary jurisdiction over the budget of the Department of Management and Budget.
+
+### Subd. 4. Cash flow.
+
+The commissioner may make appropriate transfers to the revolving fund according to section 16A.126 . The commissioner may make allotment and encumbrances in anticipation of these transfers. In addition, the commissioner may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the commissioner under this section must be deposited in the management analysis revolving fund.
+
+### Subd. 5. Liquidation.
+
+If the management analysis revolving fund is abolished or liquidated, the total net profit from the operation of the fund must be distributed to the various funds from which purchases were made. For a given period of time, the amount of total net profit to be distributed to each fund shall reflect the same ratio of total purchases attributable to each fund divided by the total purchases from all funds.
+
+### History:
+
+2009 c 101 art 2 s 65 ,109
