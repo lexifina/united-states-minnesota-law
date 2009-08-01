@@ -88,11 +88,11 @@ A commissioner who provides non-FEMA Public Assistance Program grants or other a
 
 ### Subd. 5. Transfers.
 
-Unused general fund money appropriated for a project or program in this chapter may be transferred, for assistance in the disaster area, to another program or project funded in this chapter. Appropriation transfers must be used to cover unmet needs in a program or project under this chapter. The commissioner of finance must approve all transfers under this section and must report each transfer to the chairs of the senate Finance Committee and house of representatives Ways and Means Committee.
+Unused general fund money appropriated for a project or program in this chapter may be transferred, for assistance in the disaster area, to another program or project funded in this chapter. Appropriation transfers must be used to cover unmet needs in a program or project under this chapter. The commissioner of management and budget must approve all transfers under this section and must report each transfer to the chairs of the senate Finance Committee and house of representatives Ways and Means Committee.
 
 ### History:
 
-2008 c 247 s 3
+2008 c 247 s 3 ; 2009 c 101 art 2 s 109
 
 ## 12A.04 AGRICULTURE.
 
@@ -218,11 +218,21 @@ For assistance under subdivision 2, the requirements of section 462A.33, subdivi
 
 ## 12A.10 HUMAN SERVICES.
 
-The commissioner may pay parties under contract, provider agreement, or other arrangement with the commissioner as of the date of the disaster for the costs of evacuation, transportation, or medical or remedial services provided to vulnerable residents. Costs eligible for payment under this section are those necessary to ensure the health and safety of medical assistance recipients during and up to 60 days following the disaster. To the extent allowed under the state's Medicaid state plan, the commissioner shall pay these costs from the medical assistance account.
+### Subdivision 1. Costs eligible for payment.
+
+Notwithstanding the limitations of section 12A.01 and the requirement in section 12A.03 that all appropriations must be used to assist with recovery, the commissioner may pay parties under contract, provider agreement, or other arrangement with the commissioner as of the date of a natural disaster, or the date when action was taken in anticipation of a possible natural disaster or other event that threatens the health and safety of individuals served by a program that receives funding from medical assistance for the costs of evacuation, transportation, medical, remedial, or personal care services provided to vulnerable residents. Costs eligible for payment under this section are those necessary to ensure the health and safety of medical assistance recipients during and up to 60 days following the disaster. Only costs that are not already paid for by another source are eligible. The commissioner may make payments for documented incremental costs incurred by a party, may determine an estimate of the costs at the sole discretion of the commissioner, or may use a combination of these two methods. If after receiving payment from the commissioner for a documented cost, the provider is able to acquire payment from another source for that cost, the provider shall reimburse the commissioner in the amount paid.
+
+### Subd. 2. Payment in residential program.
+
+In a residential program, the commissioner shall make payment under this section based on an allocation of costs as determined under subdivision 1 between medical assistance recipients and all other residents. The allocation must not be done in a nursing facility. In a nursing facility the commissioner shall pay all of the costs determined under subdivision 1.
+
+### Subd. 3. Source of payment.
+
+The commissioner shall pay costs under this section using money appropriated for medical assistance and shall seek federal cost sharing to the extent permitted under the Medicaid state plan or under waivers granted by the federal Centers for Medicare and Medicaid Services.
 
 ### History:
 
-2008 c 247 s 10
+2008 c 247 s 10 ; 2009 c 93 art 2 s 14
 
 ## 12A.11 MINNESOTA HISTORICAL SOCIETY.
 
@@ -288,9 +298,13 @@ State appropriations may be used for payment of the state match for federal disa
 
 Within the limits of general fund appropriations in law, the commissioner may make grants to counties for costs related to the burial and removal of debris resulting from the disaster from residences and farms. The commissioner may require documentation of costs. Grants are available for debris removal and burial costs not covered by private insurance or federal reimbursement.
 
+### Subd. 3. Waiver of contract approval procedures.
+
+State and federal disaster assistance distributed by the commissioner of public safety is not subject to the contract approval procedures of chapter 16A, 16B, or 16C, or any other law. The commissioner of public safety may adopt internal procedures to administer and monitor these aids and grants.
+
 ### History:
 
-2008 c 247 s 15
+2008 c 247 s 15 ; 2009 c 93 art 2 s 15
 
 ## 12A.16 TRANSPORTATION.
 
