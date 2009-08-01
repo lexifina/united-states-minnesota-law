@@ -4,6 +4,8 @@ Section | Headnote
 
 82B.02 | DEFINITIONS.
 
+82B.021 | DEFINITIONS.
+
 82B.03 | PROHIBITIONS.
 
 82B.035 | EXEMPTION.
@@ -16,9 +18,15 @@ Section | Headnote
 
 82B.07 | POWERS OF THE COMMISSIONER.
 
+82B.071 | RECORDS.
+
 82B.08 | LICENSING REQUIREMENTS.
 
 82B.09 | FEES.
+
+82B.093 | TRAINEE REAL PROPERTY APPRAISER.
+
+82B.094 | SUPERVISION OF TRAINEE REAL PROPERTY APPRAISERS.
 
 82B.095 | APPRAISER QUALIFICATION COMPONENTS.
 
@@ -29,6 +37,8 @@ Section | Headnote
 82B.12 | EXAMINATION REQUIREMENT.
 
 82B.13 | EDUCATION PREREQUISITES.
+
+82B.135 | COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
 
 82B.14 | EXPERIENCE REQUIREMENT.
 
@@ -41,6 +51,8 @@ Section | Headnote
 82B.18 | USE OF TERM.
 
 82B.19 | CONTINUING EDUCATION.
+
+82B.195 | STANDARDS OF CONDUCT.
 
 82B.20 | PROHIBITED PRACTICES.
 
@@ -134,6 +146,140 @@ For the purposes of this chapter, the terms in this section have the meanings gi
 
 1989 c 341 art 1 s 1 ; 1991 c 97 s 1 ,2; 1993 c 309 s 22 ; 1994 c 461 s 3 ; 2005 c 100 s 8
 
+## 82B.021 DEFINITIONS.
+
+### Subdivision 1. Scope.
+
+For the purposes of this chapter, the terms defined in this section have the meanings given them.
+
+### Subd. 2. Analysis.
+
+"Analysis" means a study of real estate or real property other than estimating value.
+
+### Subd. 3. Applicant.
+
+"Applicant" means an individual who has applied to the commissioner of commerce pursuant to this chapter for a license as a real estate appraiser.
+
+### Subd. 4. Appraisal assignment.
+
+"Appraisal assignment" means an engagement for which an appraiser is employed or retained to act, or would be perceived by third parties or the public as acting, as a disinterested third party in giving an unbiased analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate.
+
+### Subd. 5. Appraisal Foundation or foundation.
+
+"Appraisal Foundation" or "foundation" means the Appraisal Foundation established on November 30, 1987, as a nonprofit corporation under the laws of Illinois.
+
+### Subd. 6. Appraisal or real estate appraisal.
+
+"Appraisal" or "real estate appraisal" means an analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate for purposes of preparing an appraisal report. An appraisal may be classified by subject matter into either a valuation or an analysis.
+
+### Subd. 7. Appraisal report.
+
+"Appraisal report" means an oral or written communication of an appraisal for compensation that is not a contingent fee as defined in section 82B.22 given or signed by a licensed real estate appraiser.
+
+### Subd. 8. Appraisal Standards Board.
+
+"Appraisal Standards Board" means the independent board of the Appraisal Foundation responsible for promulgation of minimum appraisal standards for federally related transactions.
+
+### Subd. 9. Appraiser Qualifications Board.
+
+"Appraiser Qualifications Board" means the independent board of the Appraisal Foundation responsible for promulgation of qualification criteria for licensure of real estate appraisers authorized to conduct appraisals on federally related transactions, and for issuing or endorsing a uniform state real estate appraiser qualification examination.
+
+### Subd. 10. Board.
+
+"Board" means the Real Estate Appraisal Advisory Board established under section 82B.05 .
+
+### Subd. 11. Certified general real property appraiser.
+
+"Certified general real property appraiser" means an individual licensed under this chapter to perform appraisals on all types of real property.
+
+### Subd. 12. Certified residential real property appraiser.
+
+"Certified residential real property appraiser" means an individual licensed under this chapter to perform appraisals on one-family to four-family residential units or agricultural property regardless of transaction value or complexity.
+
+### Subd. 13. Commissioner.
+
+"Commissioner" means the commissioner of commerce.
+
+### Subd. 14. Federal Appraisal Subcommittee.
+
+"Federal Appraisal Subcommittee" means the appraisal subcommittee of the Federal Financial Institutions Examinations Council under United States Code, title 12, section 3301 et seq.
+
+### Subd. 15. Federal financial institutions regulatory agency.
+
+"Federal financial institutions regulatory agency" means the Board of Governors of the Federal Reserve System, the Federal Deposit Insurance Corporation, the Office of the Comptroller of the Currency, the Office of Thrift Supervision, or the National Credit Union Administration.
+
+### Subd. 16. Federally related transaction.
+
+"Federally related transaction" means any real estate related financial transaction that a federal financial institutions regulatory agency or the federal Resolution Trust Corporation engages in, contracts for, or regulates; and that requires the services of a licensed or certified real estate appraiser.
+
+### Subd. 17. Foundation appraisal organization.
+
+"Foundation appraisal organization" means a member private appraisal trade organization of the Appraisal Foundation including, but not limited to, the following: American Institute of Real Estate Appraisers, American Society of Appraisers, American Society of Farm Managers and Rural Appraisers, International Association of Assessing Officers, International Right of Way Association, National Association of Independent Fee Appraisers, National Society of Real Estate Appraisers, or Society of Real Estate Appraisers.
+
+### Subd. 18. Licensed real property appraiser.
+
+"Licensed real property appraiser" means an individual licensed under this chapter to perform appraisals on noncomplex one-family to four-family residential units or agricultural property having a transactional value of less than $1,000,000 and complex one-family to four-family residential units or agricultural property having a transactional value of less than $250,000.
+
+### Subd. 19. Market analysis.
+
+"Market analysis" means a price opinion prepared by a licensed real estate salesperson or broker for marketing purposes.
+
+### Subd. 20. Person.
+
+"Person" means a natural person, firm, institution, partnership, corporation, or association.
+
+### Subd. 21. Real estate.
+
+"Real estate" means an identified parcel or tract of land, including improvements, if any.
+
+### Subd. 22. Real estate appraiser or real property appraiser.
+
+"Real estate appraiser" or "real property appraiser" means a person who develops and communicates appraisals on real property and holds a current, valid license issued under this chapter.
+
+### Subd. 23. Real estate related financial transaction.
+
+"Real estate related financial transaction" means any transaction involving the sale, lease, purchase, investment in, or exchange of real property, including interests in property, or the financing thereof; the refinancing of real property or interests in real property; and the use of real property or interests in property as security for a loan or investments, including mortgage-backed securities.
+
+### Subd. 24. Real property.
+
+"Real property" means one or more defined interests, benefits, and rights inherent in the ownership of real estate.
+
+### Subd. 25. Residential real property or residential real estate.
+
+"Residential real property" or "residential real estate" means property occupied by, or intended to be occupied by, one to four families as their residence.
+
+### Subd. 26. Standards of professional practice.
+
+"Standards of professional practice" means the uniform standards of professional appraisal practice of the Appraisers Standards Board of the Appraisal Foundation in effect as of January 1, 1991, or other version of these standards the commissioner may by order designate.
+
+### Subd. 27. Trainee real property appraiser.
+
+"Trainee real property appraiser" means an individual licensed under this chapter to perform appraisals on residential real property or agricultural acreage which does not require a net income capitalization analysis under the uniform standards of professional appraisal practice.
+
+### Subd. 28. Transaction value.
+
+"Transaction value" means:
+
+(1) for loans or other extensions of credit, the amount of the loan or extension of credit;
+
+(2) for sales, leases, purchases, and investments in or exchanges of real property, the market value of the real property interest involved; and
+
+(3) for the pooling of loans or interests in real property for resale or purchase, the amount of the loan or market value of the real property calculated with respect to each such loan or interest in real property.
+
+### Subd. 29. USPAP.
+
+"USPAP" means the Uniform Standards of Professional Appraisal Practice established by the Appraisal Foundation.
+
+### Subd. 30. Valuation.
+
+"Valuation" means an estimate of value of real estate or real property.
+
+### History:
+
+2009 c 63 s 61
+
+NOTE: This section as added by Laws 2009, chapter 63, section 61, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+
 ## 82B.03 PROHIBITIONS.
 
 ### Subdivision 1. License required.
@@ -190,7 +336,7 @@ A real estate appraiser is responsible for the acts of persons acting on the app
 
 ### Subdivision 1. Members.
 
-The Real Estate Appraiser Advisory Board consists of 15 members appointed by the commissioner of commerce. Three of the members must be public members, four must be consumers of appraisal services, and eight must be real estate appraisers of whom not less than two members shall be registered real property appraisers, licensed real property appraisers, or certified residential real property appraisers, not less than two members shall be certified general real property appraisers, and not less than one member shall be certified by the Appraisal Qualification Board of the Appraisal Foundation to teach the Uniform Standards of Professional Appraisal Practice. The board is governed by section 15.0575 .
+The Real Estate Appraiser Advisory Board consists of 15 members appointed by the commissioner of commerce. Three of the members must be public members, four must be consumers of appraisal services, and eight must be real estate appraisers of whom not less than two members must be trainee real property appraisers, licensed real property appraisers, or certified residential real property appraisers, not less than two members must be certified general real property appraisers, and not less than one member must be certified by the Appraisal Qualification Board of the Appraisal Foundation to teach the Uniform Standards of Professional Appraisal Practice. The board is governed by section 15.0575 .
 
 ### Subd. 2.
 
@@ -222,7 +368,9 @@ Each member of the board is entitled to a per diem allowance of $35 for each mee
 
 ### History:
 
-1989 c 341 art 1 s 5 ; 1991 c 97 s 3 ; 1992 c 363 art 1 s 2 ; 1993 c 309 s 24 ,31; 2001 c 161 s 16 ; 1Sp2005 c 1 art 4 s 7 ,8
+1989 c 341 art 1 s 5 ; 1991 c 97 s 3 ; 1992 c 363 art 1 s 2 ; 1993 c 309 s 24 ,31; 2001 c 161 s 16 ; 1Sp2005 c 1 art 4 s 7 ,8; 2009 c 63 s 62
+
+NOTE: The amendment to subdivision 1 by Laws 2009, chapter 63, section 62, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.06 POWERS OF THE BOARD.
 
@@ -266,6 +414,20 @@ The commissioner shall:
 
 1989 c 341 art 1 s 7
 
+## 82B.071 RECORDS.
+
+### Subdivision 1. Examination of records.
+
+The commissioner may make examinations within or without this state of each real estate appraiser's records at such reasonable time and in such scope as is necessary to enforce the provisions of this chapter.
+
+### Subd. 2. Retention.
+
+Licensees shall keep a separate work file for each appraisal assignment, which is to include copies of all contracts engaging his or her services for the real estate appraisal, appraisal reports, and all data, information, and documentation assembled and formulated by the appraiser to support the appraiser's opinions and conclusions and to show compliance with USPAP, for a period of five years after preparation, or at least two years after final disposition of any judicial proceedings in which the appraiser provided testimony or was the subject of litigation related to the assignment, whichever period expires last. Appropriate work file access and retrieval arrangements must be made between any trainee and supervising appraiser if only one party maintains custody of the work file.
+
+### History:
+
+2009 c 178 art 1 s 51
+
 ## 82B.08 LICENSING REQUIREMENTS.
 
 ### Subdivision 1. Generally.
@@ -290,6 +452,12 @@ An applicant must be at least 18 years of age when making application.
 
 (f) The application for original licensing, renewal licensing, and examination must specify the classification of licensing being applied for and previously granted.
 
+### Subd. 3a. Initial application.
+
+The initial application for licensing of a trainee real property appraiser must identify the name and address of the supervisory appraiser or appraisers. Trainee real property appraisers licensed prior to the effective date of this provision must identify the name and address of their supervisory appraiser or appraisers at the time of license renewal. A trainee must notify the commissioner in writing within ten days of terminating or changing the trainee's relationship with any supervisory appraiser.
+
+The initial application for licensing of a certified residential real property appraiser and certified general real property appraiser who intends to act in the capacity of a supervisory appraiser must identify the name and address of the trainee real property appraiser or appraisers the supervisory appraiser intends to supervise. A certified residential real property appraiser and certified general real property appraiser licensed and acting in the capacity of a supervisory appraiser prior to the effective date of this provision must, at the time of license renewal, identify the name and address of any trainee real property appraiser or appraisers under supervision.
+
 ### Subd. 4. Effective date of license.
 
 Initial licenses issued under this chapter are valid for a period not to exceed two years. The commissioner shall assign an expiration date to each initial license so that approximately one-half of all licenses expire each year. Each initial license must expire on August 31 of the expiration year assigned by the commissioner.
@@ -308,9 +476,27 @@ Notice in writing must be given to the commissioner by each licensee of any chan
 
 A nonresident of Minnesota may be licensed as a real estate appraiser upon compliance with all provisions of this chapter.
 
+### Subd. 8. Cancellation of license.
+
+A real estate appraiser's license must be canceled by the commissioner for failure of a licensee to complete continuing education requirements. In this case, the license must be returned to the commissioner within ten days of receipt of notice of cancellation.
+
+### Subd. 9. Reinstatement of license.
+
+Within two years of a license cancellation, a person who was previously licensed may reinstate the license without examination by completing the required application, paying the required fee for a new license application, and reporting successful completion of all outstanding continuing education requirements for the period during which the license was canceled. The license must be reinstated without reexamination by completing the required instruction, filing an application, and paying the fee for the license within two years of the cancellation date.
+
+### Subd. 10. Withdrawal of license or application.
+
+A licensee or license applicant may at any time file with the commissioner a request to withdraw from the status of licensee or to withdraw a pending license application. Withdrawal from the status of licensee or withdrawal of the license application becomes effective upon receipt by the commissioner unless a revocation, suspension, or denial proceeding is pending when the request to withdraw is filed or a proceeding to revoke, suspend, deny, or impose condition upon the withdrawal is instituted within 30 days after the request to withdraw is filed. If a proceeding is pending or instituted, withdrawal becomes effective at the time and upon the conditions the commissioner by order determines. If no proceeding is pending or instituted and withdrawal automatically becomes effective, the commissioner must institute a revocation or suspension proceeding within one year after withdrawal became effective and enter a revocation or suspension order as of the last date on which the license was in effect.
+
+### Subd. 11. Failure to renew license.
+
+If a license lapses or becomes ineffective due to the licensee's failure to timely file a renewal application and the licensee continues to conduct business for which a license is required, the commissioner must institute a revocation or suspension proceeding within two years after the license was last effective and enter a revocation or suspension order as of the last date on which the license was in effect.
+
 ### History:
 
-1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40
+1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52
+
+NOTE: Subdivisions 8, 9, 10, and 11 as added by Laws 2009, chapter 63, sections 63 to 66, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.09 FEES.
 
@@ -328,9 +514,65 @@ A nonresident of Minnesota may be licensed as a real estate appraiser upon compl
 
 All fees must be kept by the commissioner and are nonreturnable, except that an overpayment of a fee shall be refunded upon proper application.
 
+### Subd. 3. Fees to Federal Appraisal Subcommittee.
+
+In addition to the fees required for licensure under this section, the commissioner must collect and remit such other fees as are required by the Federal Appraisal Subcommittee.
+
 ### History:
 
-1989 c 341 art 1 s 9 ; 1992 c 513 art 3 s 29 ; 1994 c 632 art 4 s 41 ; 1997 c 200 art 1 s 49 ; 1Sp2005 c 1 art 4 s 9 ; 2007 c 57 art 3 s 38
+1989 c 341 art 1 s 9 ; 1992 c 513 art 3 s 29 ; 1994 c 632 art 4 s 41 ; 1997 c 200 art 1 s 49 ; 1Sp2005 c 1 art 4 s 9 ; 2007 c 57 art 3 s 38 ; 2009 c 63 s 67
+
+NOTE: Subdivision 3 as added by Laws 2009, chapter 63, section 67, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+
+## 82B.093 TRAINEE REAL PROPERTY APPRAISER.
+
+(a) A trainee real property appraiser shall be subject to direct supervision by a certified residential real property appraiser or certified general real property appraiser in good standing.
+
+(b) A trainee real property appraiser is permitted to have more than one supervising appraiser.
+
+(c) The scope of practice for the trainee real property appraiser classification is the appraisal of those properties which the supervising appraiser is permitted by his or her current credential and that the supervising appraiser is qualified and competent to appraise.
+
+(d) A trainee real property appraiser must have a supervisor signature on each appraisal that he or she signs, or must be named in the appraisal as providing significant real property appraisal assistance to receive credit for experience hours on his or her experience log.
+
+(e) The trainee real property appraiser must maintain copies of appraisal reports he or she signed or copies of appraisal reports where he or she was named as providing significant real property appraisal assistance.
+
+(f) The trainee real property appraiser must maintain copies of work files relating to appraisal reports he or she signed.
+
+(g) Separate appraisal logs must be maintained for each supervising appraiser.
+
+### History:
+
+2009 c 178 art 1 s 53
+
+## 82B.094 SUPERVISION OF TRAINEE REAL PROPERTY APPRAISERS.
+
+(a) A certified residential real property appraiser or a certified general real property appraiser, in good standing, may engage a trainee real property appraiser to assist in the performance of real estate appraisals, provided that the certified residential real property appraiser or a certified general real property appraiser:
+
+(1) has not been the subject of any license or certificate suspension or revocation or has not been prohibited from supervising activities in this state or any other state within the previous two years;
+
+(2) has no more than three trainee real property appraisers working under supervision at any one time;
+
+(3) actively and personally supervises the trainee real property appraiser, which includes ensuring that research of general and specific data has been adequately conducted and properly reported, application of appraisal principles and methodologies has been properly applied, that the analysis is sound and adequately reported, and that any analyses, opinions, or conclusions are adequately developed and reported so that the appraisal report is not misleading;
+
+(4) discusses with the trainee real property appraiser any necessary and appropriate changes that are made to a report, involving any trainee appraiser, before it is transmitted to the client. Changes not discussed with the trainee real property appraiser that are made by the supervising appraiser must be provided in writing to the trainee real property appraiser upon completion of the appraisal report;
+
+(5) accompanies the trainee real property appraiser on the inspections of the subject properties and drive-by inspections of the comparable sales on all appraisal assignments for which the trainee will perform work until the trainee appraiser is determined to be competent, in accordance with the competency rule of USPAP for the property type;
+
+(6) accepts full responsibility for the appraisal report by signing and certifying that the report complies with USPAP; and
+
+(7) reviews and signs the trainee real property appraiser's appraisal report or reports or if the trainee appraiser is not signing the report, states in the appraisal the name of the trainee and scope of the trainee's significant contribution to the report.
+
+(b) The supervising appraiser must review and sign the applicable experience log required to be kept by the trainee real property appraiser.
+
+(c) The supervising appraiser must notify the commissioner within ten days when the supervision of a trainee real property appraiser has terminated or when the trainee appraiser is no longer under the supervision of the supervising appraiser.
+
+(d) The supervising appraiser must maintain a separate work file for each appraisal assignment.
+
+(e) The supervising appraiser must verify that any trainee real property appraiser that is subject to supervision is properly licensed and in good standing with the commissioner.
+
+### History:
+
+2009 c 178 art 1 s 54
 
 ## 82B.095 APPRAISER QUALIFICATION COMPONENTS.
 
@@ -352,7 +594,17 @@ The three components required for a real property appraiser license are educatio
 
 ### Subdivision 1. Generally.
 
-An applicant for a license must pass an examination conducted by the commissioner. The examinations must be of sufficient scope to establish the competency of the applicant to act as a real estate appraiser.
+(a) An applicant for a license must pass an examination conducted by the commissioner. The examinations must be of sufficient scope to establish the competency of the applicant to act as a real estate appraiser and must conform with the current National Uniform Exam Content Outlines published by the Appraiser Qualifications Board.
+
+(b) A passing grade for a real estate appraiser licensing examination must be the cut score defined by the Appraiser Qualifications Board criteria.
+
+(c) To qualify for a license as a trainee real property appraiser, an applicant must pass a current trainee real property appraiser examination. The examination must test the applicant's knowledge of appraisal terms, principles, theories, and ethics as provided in this chapter.
+
+(d) To qualify for a license as a licensed real property appraiser, an applicant must pass a current uniform licensed real property appraiser examination approved by the Appraiser Qualifications Board. The examination must test the applicant's knowledge of appraisal terms, principles, theories, and ethics as provided in this chapter.
+
+(e) To qualify for a license as a certified residential real property appraiser, an applicant must pass a current uniform certified residential real property appraiser examination approved by the Appraiser Qualifications Board. The examination must test the applicant's knowledge of appraisal terms, principles, theories, and ethics as provided in this chapter.
+
+(f) To qualify for a license as a certified general real property appraiser, an applicant must pass a current uniform certified general real property appraiser examination approved by the Appraiser Qualifications Board. The examination must test the applicant's knowledge of appraisal terms, principles, theories, and ethics as provided in this chapter.
 
 ### Subd. 2. Reexaminations.
 
@@ -360,7 +612,7 @@ An examination must be required before renewal of a license that has been suspen
 
 ### Subd. 3. Examination frequency.
 
-The commissioner shall hold examinations at times and places the commissioner determines.
+The commissioner must hold examinations at times and places the commissioner determines.
 
 ### Subd. 4. Period for application.
 
@@ -382,9 +634,15 @@ This section may be waived by the commissioner for individuals of other jurisdic
 
 The commissioner may assess an examination fee sufficient to recover the actual direct costs of holding the examination.
 
+### Subd. 9. Cheating.
+
+The commissioner must not accept the scores of a person who has cheated on an examination. Cheating on a real estate appraiser examination must be grounds for denying an application for an appraiser's license.
+
 ### History:
 
-1989 c 341 art 1 s 10 ; 2005 c 100 s 10
+1989 c 341 art 1 s 10 ; 2005 c 100 s 10 ; 2009 c 63 s 68
+
+NOTE: The amendment to this section by Laws 2009, chapter 63, section 68, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.11 CLASSES OF LICENSE.
 
@@ -478,7 +736,7 @@ After January 1, 2008, a certified residential real property appraiser applicant
 
 (1) 200 hours of prelicense courses approved by the commissioner; and
 
-(2) an associate degree from an accredited college or university. In lieu of the required degree the applicant may present satisfactory documentation of completion of 21 semester credit hours from an accredited college or university covering the following subject matter courses: English composition; principles of economics (micro or macro); finance; algebra, geometry, or higher mathematics; statistics; introduction to computer word processing/spreadsheets; and business or real estate law. If an applicant has completed education requirements before January 1, 2008, no college degree is required.
+(2) an associate degree from an accredited college or university. In lieu of the required degree the applicant may present satisfactory documentation of completion of 21 semester credit hours from an accredited college or university covering the following subject matter courses: English composition; principles of economics (micro or macro); finance; algebra, geometry, or higher mathematics; statistics; computer science; and business or real estate law. If an applicant has completed education requirements before January 1, 2008, no college degree is required.
 
 ### Subd. 5. Certified general real property appraiser.
 
@@ -488,11 +746,11 @@ After January 1, 2008, a certified general real property appraiser applicant mus
 
 (1) 300 hours of prelicense courses approved by the commissioner; and
 
-(2) a bachelor's degree from an accredited college or university. In lieu of the required degree the applicant may present satisfactory documentation of completion of 30 semester credit hours from an accredited college or university covering the following subject matters courses: English composition; micro economics; macro economics; finance; algebra, geometry, or higher mathematics; statistics; introduction to computer word processing/spreadsheets; business or real estate law; and two elective courses in accounting, geography, ag-economics, business management, or real estate. If an applicant has complete education requirements before January 1, 2008, no college degree is required.
+(2) a bachelor's degree from an accredited college or university. In lieu of the required degree the applicant may present satisfactory documentation of completion of 30 semester credit hours from an accredited college or university covering the following subject matters courses: English composition; micro economics; macro economics; finance; algebra, geometry, or higher mathematics; statistics; computer science; business or real estate law; and two elective courses in accounting, geography, ag-economics, business management, or real estate. If an applicant has complete education requirements before January 1, 2008, no college degree is required.
 
 ### Subd. 6. All appraiser license levels.
 
-The required course hours for all appraiser license levels include completion of the 15-hour national USPAP course and specific core curriculum courses and hours in accordance with the real property appraiser qualification criteria as defined by the Appraisal Qualifications Board:
+To receive approval from the commissioner, an appraiser prelicense education course must be at least 15 hours long. The required course hours for all appraiser license levels include completion of the 15-hour national USPAP course and specific core curriculum courses and hours in accordance with the real property appraiser qualification criteria as defined by the Appraisal Qualifications Board:
 
 Trainee | 
 
@@ -580,7 +838,29 @@ It is the responsibility of students to record the qualifying education they hav
 
 ### History:
 
-1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8
+1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71
+
+NOTE: The amendments to subdivisions 4, 5, and 6 by Laws 2009, chapter 63, sections 69 to 71, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
+
+## 82B.135 COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
+
+### Subdivision 1. Submitting to commissioner.
+
+An applicant for a real estate appraiser license must submit to the commissioner, along with an application for licensure, a copy of the course completion certificate for all required prelicensing education coursework applicable to the class of license sought.
+
+### Subd. 2. Forms.
+
+The real estate appraiser prelicensing education course completion certificate must be on forms provided by the commissioner.
+
+### Subd. 3. Copies to be maintained.
+
+Students are responsible for maintaining copies of course completion certificates.
+
+### History:
+
+2009 c 63 s 72
+
+NOTE: This section as added by Laws 2009, chapter 63, section 72, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.14 EXPERIENCE REQUIREMENT.
 
@@ -652,9 +932,13 @@ No license may be issued under this chapter to a corporation, partnership, firm,
 
 ### Subdivision 1. License renewals.
 
-A licensed real estate appraiser shall present evidence satisfactory to the commissioner of having met the continuing education requirements of this chapter before the commissioner renews a license.
+(a) A licensed real estate appraiser must present evidence satisfactory to the commissioner of having met the continuing education requirements of this chapter before the commissioner renews a license.
 
-The basic continuing education requirement for renewal of a license is the completion by the applicant either as a student or as an instructor, during the immediately preceding term of licensing, of at least 30 classroom hours of instruction in courses or seminars that have received the approval of the commissioner. Classroom hour credit must not be accepted for courses of less than two hours. As part of the continuing education requirements of this section, the commissioner shall require that all real estate appraisers successfully complete the seven-hour national USPAP update course every two years. If the applicant's immediately preceding term of licensing consisted of 12 or more months, but fewer than 24 months, the applicant must provide evidence of completion of 15 hours of instruction during the license period. The credit hours required under this section may be credited to a person for distance education courses that meet Appraiser Qualifications Board criteria.
+The basic continuing education requirement for renewal of a license is the completion by the applicant either as a student or as an instructor, during the immediately preceding term of licensing, of at least 30 classroom hours of instruction in courses or seminars that have received the approval of the commissioner. Classroom hour credit must not be accepted for courses of less than two hours. As part of the continuing education requirements of this section, the commissioner must require that all real estate appraisers successfully complete the seven-hour national USPAP update course every two years. If the applicant's immediately preceding term of licensing consisted of six or more months, but fewer than 24 months, the applicant must provide evidence of completion of 15 hours of instruction during the license period. The credit hours required under this section may be credited to a person for distance education courses that meet Appraiser Qualifications Board criteria. An approved prelicense education course may be taken for continuing education credit.
+
+(b) The 15-hour USPAP course cannot be used to satisfy the requirement to complete the seven-hour national USPAP update course every two years.
+
+(c) Notwithstanding section 326.56, subdivision 2 , a licensed real estate appraiser returning from active military duty may be placed in active status for a period of up to 90 days pending completion of all continuing education requirements.
 
 ### Subd. 2. Rules.
 
@@ -662,7 +946,7 @@ The basic continuing education requirement for renewal of a license is the compl
 
 (b) To the extent the commissioner considers it appropriate, courses or parts of courses may be considered to satisfy both continuing education requirements under this section and continuing real estate education requirements.
 
-(c) As a prerequisite for course approval, sponsors shall submit proposed monitoring methods, and systems for recording attendance sufficient to ensure that participants receive course credit only for portions actually attended.
+(c) As a prerequisite for course approval, education providers must submit proposed monitoring methods, and systems for recording attendance sufficient to ensure that participants receive course credit only for portions actually attended.
 
 ### Subd. 3. Reinstatements.
 
@@ -674,7 +958,89 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 ### History:
 
-1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17
+1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74
+
+NOTE: The amendments to subdivisions 1 and 2 by Laws 2009, chapter 63, sections 73 and 74, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
+
+## 82B.195 STANDARDS OF CONDUCT.
+
+### Subdivision 1. Compliance with uniform standards of professional appraisal practice.
+
+In addition to an act compelled or prohibited by this chapter, an appraiser must act according to the standards of professional appraisal practice defined in section 82B.021 , subdivision 31.
+
+### Subd. 2. Disclosure requirements.
+
+In addition to the requirements of the standards of professional appraisal practice as defined by section 82B.021 , subdivision 31, an appraiser must, prior to performing any appraisal service which requires licensing pursuant to this chapter, disclose in writing to the person contracting for the appraisal service the information identified in clause (4). In addition, an appraiser must prepare a written disclosure providing the information identified in clauses (1) to (13). The written disclosure must be included as part of the final written appraisal report. As specified in this subdivision, an appraiser must:
+
+(1) disclose who has employed the appraiser;
+
+(2) disclose who the appraisal is rendered for, if not the person who employed the appraiser;
+
+(3) disclose the purpose of the appraisal, including an explanation of the difference between the appraisal being given and an appraisal of fee simple market valuation;
+
+(4) disclose any conflict of interest or situation which might reasonably be perceived to be a conflict of interest which must include, but not be limited to, the following situations:
+
+(i) whether the appraiser has any ownership interest in the subject property or contiguous properties;
+
+(ii) whether there is an ownership interest by a spouse, parent, or child of the appraiser in the property or contiguous properties; and
+
+(iii) whether the appraiser has a continuing business relationship with one of the parties, for example, any part-time or full-time employment of the appraiser, spouse, children living at home, or dependent children.
+
+Failure to promptly give notification of a conflict must be considered a violation of the standards of professional appraisal practice;
+
+(5) disclose that the appraisal is a reevaluation and identify the areas of difference between the two appraisals and the justification for the changes;
+
+(6) disclose any facts concerning the valuation needed for loan purposes or similar information that was provided to the appraiser before or during the appraisal;
+
+(7) disclose that the appraiser has not performed appraisals of the type requested or for the type of property to be appraised as a regular part of the appraiser's business in the preceding five-year period, provided that if the appraiser asserts qualification by training or related experience to perform the appraisal, the appraiser must set forth the training or experience and how it is applicable to the appraisal;
+
+(8) disclose the license classification of the appraiser and the types of appraisals that the appraiser is authorized to conduct under the licensure;
+
+(9) disclose any lack of experience or training that would affect the ability of the appraiser to perform the appraisal or could cause rejection of the appraisal by the party requiring the appraisal;
+
+(10) disclose any appraisal on the same property made by the appraiser in the last three years;
+
+(11) disclose all pertinent assumptions upon which a valuation based upon income from the property is derived such as expected occupancy rates, rental rates, construction of future improvements, roads, or highways;
+
+(12) prior to performing the appraisal, disclose whether the appraiser has previously been to the property; and
+
+(13) disclose any other fact or circumstance that could bring the reliability of the appraisal or the impartiality of the appraiser into question.
+
+### Subd. 3. Additional requirements.
+
+In addition to the requirements of subdivisions 1 and 2, an appraiser must:
+
+(1) not knowingly make any of the following unacceptable appraisal practices:
+
+(i) include inaccurate or misleading factual data about the subject neighborhood, site, improvements, or comparable sales;
+
+(ii) fail to comment on negative factors with respect to the subject neighborhood, subject property, or proximity of the subject property to adverse influences;
+
+(iii) unless otherwise disclosed in the appraisal report, use comparables in the valuation process that the appraiser has not at least personally inspected from the exterior by driving by them;
+
+(iv) select and use inappropriate comparable sales or fail to use comparables that are physically and by location the most similar to the subject property;
+
+(v) use data, particularly comparable sales data, that was provided by parties who have a financial interest in the sale or financing of the subject property without the appraiser's verification of the information from a disinterested source. For example, it would be inappropriate for an appraiser to use comparable sales provided by the builder of the subject property or a real estate broker who is handling the sale of the subject property, unless the appraiser verifies the accuracy of the data provided through another source. If a signed HUD Settlement Statement is used for this verification, the appraiser must also verify the sale data with the buyer or county records. The appraiser must also make an independent investigation to determine that the comparable sales provided were the best ones available;
+
+(vi) use adjustments to the comparable sales that do not reflect the market's reaction to the differences between the subject property and the comparables, or fail to make adjustments when they are clearly indicated;
+
+(vii) develop a valuation conclusion that is based either partially or completely on factors identified in chapter 363A, including race, color, creed, religion, sex, marital status, status with regard to public assistance, disability, sexual orientation, familial status of the owner or occupants of nearby property, or national origin of either the prospective owners or occupants of the properties in the vicinity of the subject property; or
+
+(viii) develop a valuation conclusion that is not supported by available market data;
+
+(2) provide a resume, current within six months of the date it is provided, to anyone who employs the appraiser, indicating all professional degrees and licenses held by the appraiser; and
+
+(3) reject any request by the person who has employed the appraiser that is in conflict with the requirements of Minnesota law or this chapter and withdraw from the appraisal assignment if the employing party persists in the request.
+
+### Subd. 4. Enforcement.
+
+Failure to comply with the provisions of this section is a prohibited practice under section 82B.20 , subdivision 2, clause (17).
+
+### History:
+
+2009 c 63 s 75
+
+NOTE: This section as added by Laws 2009, chapter 63, section 75, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.20 PROHIBITED PRACTICES.
 
@@ -720,9 +1086,17 @@ No person may:
 
 (17) engage in other acts the commissioner by rule prohibits.
 
+No person, including a mortgage originator, appraisal management company, real estate broker or salesperson, appraiser, or other licensee, registrant, or certificate holder regulated by the commissioner may improperly influence or attempt to improperly influence the development, reporting, result, or review of a real estate appraisal. Prohibited acts include blacklisting, boycotting, intimidation, coercion, and any other means that impairs or may impair the independent judgment of the appraiser, including but not limited to the withholding or threatened withholding of payment for an appraisal fee, or the conditioning of the payment of any appraisal fee upon the opinion, conclusion, or valuation to be reached, or a request that the appraiser report a predetermined opinion, conclusion, or valuation, or the desired valuation of any person, or withholding or threatening to withhold future work in order to obtain a desired value on a current or proposed appraisal assignment.
+
+### Subd. 3. Revocations.
+
+If the commissioner finds that any licensee or applicant is no longer in existence or has ceased to do business as a real estate appraiser or is subject to an adjudication of mental incompetence or to the control of a committee, conservator, or guardian, or cannot be located after reasonable search, the commissioner may by order revoke the license or deny the application of that person.
+
 ### History:
 
-1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10
+1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10 ; 2009 c 63 s 76 ; 2009 c 178 art 1 s 55
+
+NOTE: Subdivision 3 as added by Laws 2009, chapter 63, section 76, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.201 CRIMINAL PENALTY.
 
