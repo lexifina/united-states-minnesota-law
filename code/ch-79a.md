@@ -254,7 +254,7 @@ The financial requirements set forth in subdivisions 3, 4, 5, and 7 must be met 
 
 ### Subdivision 1. Annual securing of liability.
 
-Each year every private self-insuring employer shall secure incurred liabilities for the payment of compensation and the performance of its obligations and the obligations of all self-insuring employers imposed under chapter 176 by renewing the prior year's security deposit or by making a new deposit of security. If a new deposit is made, it must be posted within 60 days of the filing of the self-insured employer's annual report with the commissioner, but in no event later than July 1.
+Each year every private self-insuring employer shall secure incurred liabilities for the payment of compensation and the performance of its obligations and the obligations of all self-insuring employers imposed under chapter 176 by renewing the prior year's security deposit or by making a new deposit of security. If a new deposit is made, it must be posted in the following manner: within 60 days of the filing of the annual report, the security posting for all prior years plus one-third of the posting for the current year; by July 31, one-third of the posting for the current year; by October 31, the final one-third of the posting for the current year.
 
 ### Subd. 2. Minimum deposit.
 
@@ -267,6 +267,10 @@ In addition, the Minnesota self-insurers' security fund may, at its sole discret
 Estimated future liability is determined by first taking the total amount of the self-insured's future liability of workers' compensation claims and then deducting the total amount which is estimated to be returned to the self-insurer from any specific excess insurance coverage, aggregate excess insurance coverage, and any supplementary benefits or second injury benefits which are estimated to be reimbursed by the special compensation fund. However, in the determination of estimated future liability, the actuary for the self-insurer shall not take a credit for any excess insurance or reinsurance which is provided by a captive insurance company which is wholly owned by the self-insurer. Supplementary benefits or second injury benefits will not be reimbursed by the special compensation fund unless the special compensation fund assessment pursuant to section 176.129 is paid and the reports required thereunder are filed with the special compensation fund. In the case of surety bonds, bonds shall secure administrative and legal costs in addition to the liability for payment of compensation reflected on the face of the bond. In no event shall the security be less than the last retention limit selected by the self-insurer with the Workers' Compensation Reinsurance Association, provided that the commissioner may allow former members to post less than the Workers' Compensation Reinsurance Association retention level if that amount is adequate to secure payment of the self-insurers' estimated future liability, as defined in this subdivision, including payment of claims, administrative and legal costs, and unpaid assessments required by section 79A.12, subdivision 2 . The posting or depositing of security pursuant to this section shall release all previously posted or deposited security from any obligations under the posting or depositing and any surety bond so released shall be returned to the surety. Any other security shall be returned to the depositor or the person posting the bond.
 
 As a condition for the granting or renewing of a certificate to self-insure, the commissioner may require a private self-insurer to furnish any additional security the commissioner considers sufficient to insure payment of all claims under chapter 176.
+
+### Subd. 2a. Exceptions.
+
+Notwithstanding the requirements of subdivisions 1 and 2, the commissioner may, until the next annual securing of liability, adjust this required security deposit for the portion attributable to the current year only, if, in the commissioner's judgment, the self-insurer will be able to meet its obligations under this chapter until the next annual securing of liability.
 
 ### Subd. 3. Type of acceptable security.
 
@@ -304,17 +308,17 @@ The following are acceptable securities and surety bonds for the purpose of fund
 
 Surety bonds, irrevocable letters of credit, and documents showing issuance of any irrevocable letter of credit shall be deposited with, and, except where specified by statute, in a form approved by the commissioner.
 
-### Subd. 5. Deposit with commissioner of finance.
+### Subd. 5. Deposit with commissioner of management and budget.
 
-Securities shall be deposited on behalf of the commissioner by the self-insured employer with the commissioner of finance or a financial institution approved by the commissioner. Securities shall be accepted by the commissioner of finance for deposit and shall be withdrawn only upon written order of the commissioner.
+Securities shall be deposited on behalf of the commissioner by the self-insured employer with the commissioner of management and budget or a financial institution approved by the commissioner. Securities shall be accepted by the commissioner of management and budget for deposit and shall be withdrawn only upon written order of the commissioner.
 
 ### Subd. 6. Cash deposits.
 
-Cash shall be deposited in a financial institution approved by the commissioner and in the account assigned to the commissioner of finance. Cash shall be withdrawn only upon written order of the commissioner.
+Cash shall be deposited in a financial institution approved by the commissioner and in the account assigned to the commissioner of management and budget. Cash shall be withdrawn only upon written order of the commissioner.
 
 ### Subd. 7. Perfection of security.
 
-Upon the commissioner sending a request to renew, request to post, or request to increase a security deposit, a perfected security interest is created in the private self-insured's assets in favor of the commissioner to the extent of any then unsecured portion of the self-insured's incurred liabilities. That perfected security interest is transferred to any cash or securities thereafter posted by the private self-insured with the commissioner of finance and is released only upon either of the following:
+Upon the commissioner sending a request to renew, request to post, or request to increase a security deposit, a perfected security interest is created in the private self-insured's assets in favor of the commissioner to the extent of any then unsecured portion of the self-insured's incurred liabilities. That perfected security interest is transferred to any cash or securities thereafter posted by the private self-insured with the commissioner of management and budget and is released only upon either of the following:
 
 (1) the acceptance by the commissioner of a surety bond or irrevocable letter of credit for the full amount of the incurred liabilities for the payment of compensation; or
 
@@ -342,7 +346,7 @@ The commissioner of labor and industry shall notify the commissioner and the sec
 
 ### Subd. 10. Notice; obligation of fund.
 
-In the event of bankruptcy, insolvency, or certificate of default, the commissioner shall immediately notify by certified mail the commissioner of finance, the surety, the issuer of an irrevocable letter of credit, and any custodian of the security required in this chapter. At the time of notification, the commissioner shall also call the security and transfer and assign it to the self-insurers' security fund. The commissioner shall also immediately notify by certified mail the self-insurers' security fund, and order the security fund to assume the insolvent self-insurers' obligations for which it is liable under chapter 176. The security fund shall commence payment of these obligations within 14 days of receipt of this notification and order. Payments shall be made to claimants whose entitlement to benefits can be ascertained by the security fund, with or without proceedings before the Department of Labor and Industry, the Office of Administrative Hearings, the Workers' Compensation Court of Appeals, or the Minnesota Supreme Court. Upon the assumption of obligations by the security fund pursuant to the commissioner's notification and order, the security fund has the right to immediate possession of any posted or deposited security and the custodian, surety, or issuer of any irrevocable letter of credit or the commissioner, if in possession of it, shall turn over the security, proceeds of the surety bond, or letter of credit to the security fund together with the interest that has accrued since the date of the self-insured employer's insolvency. The security fund has the right to the immediate possession of all relevant workers' compensation claim files and data of the self-insurer, and the possessor of the files and data must turn the files and data, or complete copies of them, over to the security fund within five days of the notification provided under this subdivision. If the possessor of the files and data fails to timely turn over the files and data to the security fund, it is liable to the security fund for a penalty of $500 per day for each day after the five-day period has expired. The security fund is entitled to recover its reasonable attorney fees and costs in any action brought to obtain possession of the workers' compensation claim files and data of the self-insurer, and for any action to recover the penalties provided by this subdivision. The self-insurers' security fund may administer payment of benefits or it may retain a third-party administrator to do so.
+In the event of bankruptcy, insolvency, or certificate of default, the commissioner shall immediately notify by certified mail the commissioner of management and budget, the surety, the issuer of an irrevocable letter of credit, and any custodian of the security required in this chapter. At the time of notification, the commissioner shall also call the security and transfer and assign it to the self-insurers' security fund. The commissioner shall also immediately notify by certified mail the self-insurers' security fund, and order the security fund to assume the insolvent self-insurers' obligations for which it is liable under chapter 176. The security fund shall commence payment of these obligations within 14 days of receipt of this notification and order. Payments shall be made to claimants whose entitlement to benefits can be ascertained by the security fund, with or without proceedings before the Department of Labor and Industry, the Office of Administrative Hearings, the Workers' Compensation Court of Appeals, or the Minnesota Supreme Court. Upon the assumption of obligations by the security fund pursuant to the commissioner's notification and order, the security fund has the right to immediate possession of any posted or deposited security and the custodian, surety, or issuer of any irrevocable letter of credit or the commissioner, if in possession of it, shall turn over the security, proceeds of the surety bond, or letter of credit to the security fund together with the interest that has accrued since the date of the self-insured employer's insolvency. The security fund has the right to the immediate possession of all relevant workers' compensation claim files and data of the self-insurer, and the possessor of the files and data must turn the files and data, or complete copies of them, over to the security fund within five days of the notification provided under this subdivision. If the possessor of the files and data fails to timely turn over the files and data to the security fund, it is liable to the security fund for a penalty of $500 per day for each day after the five-day period has expired. The security fund is entitled to recover its reasonable attorney fees and costs in any action brought to obtain possession of the workers' compensation claim files and data of the self-insurer, and for any action to recover the penalties provided by this subdivision. The self-insurers' security fund may administer payment of benefits or it may retain a third-party administrator to do so.
 
 ### Subd. 11. Priority.
 
@@ -370,7 +374,7 @@ If, following a private self-insurer's bankruptcy, insolvency, or certificate of
 
 ### History:
 
-1953 c 755 s 22 ; 1959 c 265 s 1 ; 1971 c 863 s 3 ; 1973 c 388 s 48 ,49; 1973 c 492 s 14 ; 1978 c 797 s 4 ; Ex1979 c 3 s 50 ,51; 1981 c 346 s 91 -93; 1982 c 424 s 130 ; 1983 c 289 s 114 subd 1 ; 1983 c 290 s 113 ; 1984 c 592 s 80 ,81; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 332 s 46 ; 1987 c 384 art 2 s 1 ; 1988 c 674 s 4 ,18; 1990 c 422 s 10 ; 1992 c 510 art 3 s 17,18; art 5 s 7 ; 1992 c 545 art 2 s 1 ,2; 1993 c 210 s 1 ; 1994 c 483 s 1 ; 1994 c 485 s 60 ; 1995 c 231 art 2 s 24 ,25,69,70; 1995 c 233 art 2 s 56 ; 1995 c 258 s 62 ; 1997 c 200 art 1 s 64 ; 1999 c 223 art 2 s 33 ; 2000 c 483 s 24 -27; 2001 c 215 s 38 ; 2002 c 262 s 16 ; 2002 c 330 s 31 ; 2003 c 112 art 2 s 25 ,50; 2004 c 206 s 52 ; 2005 c 132 s 30 ,31; 2006 c 255 s 69 ; 2008 c 250 s 17
+1953 c 755 s 22 ; 1959 c 265 s 1 ; 1971 c 863 s 3 ; 1973 c 388 s 48 ,49; 1973 c 492 s 14 ; 1978 c 797 s 4 ; Ex1979 c 3 s 50 ,51; 1981 c 346 s 91 -93; 1982 c 424 s 130 ; 1983 c 289 s 114 subd 1 ; 1983 c 290 s 113 ; 1984 c 592 s 80 ,81; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 332 s 46 ; 1987 c 384 art 2 s 1 ; 1988 c 674 s 4 ,18; 1990 c 422 s 10 ; 1992 c 510 art 3 s 17,18; art 5 s 7 ; 1992 c 545 art 2 s 1 ,2; 1993 c 210 s 1 ; 1994 c 483 s 1 ; 1994 c 485 s 60 ; 1995 c 231 art 2 s 24 ,25,69,70; 1995 c 233 art 2 s 56 ; 1995 c 258 s 62 ; 1997 c 200 art 1 s 64 ; 1999 c 223 art 2 s 33 ; 2000 c 483 s 24 -27; 2001 c 215 s 38 ; 2002 c 262 s 16 ; 2002 c 330 s 31 ; 2003 c 112 art 2 s 25 ,50; 2004 c 206 s 52 ; 2005 c 132 s 30 ,31; 2006 c 255 s 69 ; 2008 c 250 s 17 ; 2009 c 101 art 2 s 109 ; 2009 c 178 art 1 s 44 ,45
 
 ## 79A.05 REVOCATION OF CERTIFICATE TO SELF-INSURE.
 
@@ -436,9 +440,13 @@ Any current or past member of the self-insurers' security fund is subject to ser
 
 Private employers who are currently self-insurers may also purchase a policy described in subdivision 5, paragraph (a), clause (2), with the same effect as specified in that clause for the period covered by the policy.
 
+### Subd. 7. Insolvency of a self-insurance group insurer.
+
+In the event of the insolvency of the insurer of a self-insurance group issued a policy under subdivision 5, including a policy covering only a portion of the period of self-insurance, eligibility for chapter 60C coverage under the policy shall be determined by applying the requirements of section 60C.09, subdivision 2 , clause (3), to each self-insurance group member, rather than to the net worth of the self-insurance group entity or the aggregate net worth of all members of the self-insurance group entity.
+
 ### History:
 
-1988 c 674 s 6 ; 1992 c 510 art 5 s 8 ; 1995 c 128 art 1 s 3 ; 1998 c 339 s 2 ; 1999 c 86 art 1 s 17 ; 1999 c 177 s 82 ,83; 2005 c 132 s 32 ; 2008 c 344 s 49
+1988 c 674 s 6 ; 1992 c 510 art 5 s 8 ; 1995 c 128 art 1 s 3 ; 1998 c 339 s 2 ; 1999 c 86 art 1 s 17 ; 1999 c 177 s 82 ,83; 2005 c 132 s 32 ; 2008 c 344 s 49 ; 2009 c 178 art 1 s 46
 
 ## 79A.07 PREFERRED SUBROGATION RIGHTS OF SELF-INSURERS' SECURITY FUND OR SURETY.
 
@@ -452,27 +460,27 @@ The self-insurers' security fund by making payment of compensation under this ch
 
 ### Subdivision 1. Deposit.
 
-All securities shall be deposited with the commissioner of finance or in a custodial account with a depository institution acceptable to the commissioner of finance. Surety bonds shall be filed with the commissioner. The commissioner and the commissioner of finance may sell or collect, in the case of default of the employer or fund, the amount that yields sufficient funds to pay compensation due under the Workers' Compensation Act.
+All securities shall be deposited with the commissioner of management and budget or in a custodial account with a depository institution acceptable to the commissioner of management and budget. Surety bonds shall be filed with the commissioner. The commissioner and the commissioner of management and budget may sell or collect, in the case of default of the employer or fund, the amount that yields sufficient funds to pay compensation due under the Workers' Compensation Act.
 
 ### Subd. 2. Assignment.
 
-Securities in physical form deposited with the commissioner of finance must bear the following assignment, which shall be signed by an officer, partner, or owner: "Assigned to the state of Minnesota for the benefit of injured employees of the self-insured employer under the Minnesota Workers' Compensation Act." Any securities held in a custodial account, whether in physical form, book entry, or other form, need not bear the assignment language. The instrument or contract creating and governing any custodial account must contain the following assignment language: "This account is assigned to the commissioner of finance by the Company to pay compensation and perform the obligations of employers imposed under Minnesota Statutes, chapter 176. A depositor or other party has no right, title, or interest in the security deposited in the account until released by the state."
+Securities in physical form deposited with the commissioner of management and budget must bear the following assignment, which shall be signed by an officer, partner, or owner: "Assigned to the state of Minnesota for the benefit of injured employees of the self-insured employer under the Minnesota Workers' Compensation Act." Any securities held in a custodial account, whether in physical form, book entry, or other form, need not bear the assignment language. The instrument or contract creating and governing any custodial account must contain the following assignment language: "This account is assigned to the commissioner of management and budget by the Company to pay compensation and perform the obligations of employers imposed under Minnesota Statutes, chapter 176. A depositor or other party has no right, title, or interest in the security deposited in the account until released by the state."
 
 ### Subd. 3. Custody.
 
-All securities in physical form on deposit with the commissioner of finance and surety bonds on deposit shall remain in the custody of the commissioner of finance or the commissioner for a period of time dictated by the applicable statute of limitations provided in the Workers' Compensation Act. All original instruments and contracts creating and governing custodial accounts shall remain with the commissioner of finance or the commissioner for a period of time dictated by the applicable statute of limitations provided in the Workers' Compensation Act.
+All securities in physical form on deposit with the commissioner of management and budget and surety bonds on deposit shall remain in the custody of the commissioner of management and budget or the commissioner for a period of time dictated by the applicable statute of limitations provided in the Workers' Compensation Act. All original instruments and contracts creating and governing custodial accounts shall remain with the commissioner of management and budget or the commissioner for a period of time dictated by the applicable statute of limitations provided in the Workers' Compensation Act.
 
 ### Subd. 4. Release.
 
-No securities in physical form on deposit with the commissioner of finance or custodial accounts assigned to the state shall be released without an order from the commissioner.
+No securities in physical form on deposit with the commissioner of management and budget or custodial accounts assigned to the state shall be released without an order from the commissioner.
 
 ### Subd. 5. Exchanging or replacing.
 
-Any securities deposited with the commissioner of finance or with a custodial account assigned to the commissioner of finance or surety bonds held by the commissioner may be exchanged or replaced by the depositor with other acceptable securities or surety bonds of like amount so long as the market value of the securities or amount of the surety bond equals or exceeds the amount of deposit required. If securities are replaced by a surety bond, the self-insurer must maintain securities on deposit in an amount sufficient to meet all outstanding workers' compensation liability arising during the period covered by the deposit of the replaced securities, subject to the limitations on maximum security deposits established in Minnesota Rules.
+Any securities deposited with the commissioner of management and budget or with a custodial account assigned to the commissioner of management and budget or surety bonds held by the commissioner may be exchanged or replaced by the depositor with other acceptable securities or surety bonds of like amount so long as the market value of the securities or amount of the surety bond equals or exceeds the amount of deposit required. If securities are replaced by a surety bond, the self-insurer must maintain securities on deposit in an amount sufficient to meet all outstanding workers' compensation liability arising during the period covered by the deposit of the replaced securities, subject to the limitations on maximum security deposits established in Minnesota Rules.
 
 ### History:
 
-1992 c 510 art 5 s 9 ; 2003 c 112 art 2 s 50
+1992 c 510 art 5 s 9 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 79A.08 LEGISLATIVE INTENT.
 
@@ -674,7 +682,7 @@ FURTHERMORE, it is understood and agreed that:
 
 (b) This bond shall also terminate upon the revocation of the certificate to self-insure, save and except as to all past, present, existing, and potential liability of the principal incurred, including obligations resulting from claims which are incurred but not yet reported, as a self-insurer prior to effective date of termination. The principal and the surety, herein named, shall be immediately notified in writing by said commissioner, in the event of such revocation.
 
-6. Where the principal posts with the commissioner of commerce, state of Minnesota, or the commissioner of finance, state of Minnesota, a replacement security deposit, in the form of a surety bond, irrevocable letter of credit, cash, securities, or any combination thereof, in the full amount as may be required by the commissioner of commerce, state of Minnesota, to secure all incurred liabilities for the payment of compensation of said principal under Minnesota Statutes, chapter 176, the surety is released from obligations under the surety bond upon the date of acceptance by the commissioner of commerce, state of Minnesota, of said replacement security deposit.
+6. Where the principal posts with the commissioner of commerce, state of Minnesota, or the commissioner of management and budget, state of Minnesota, a replacement security deposit, in the form of a surety bond, irrevocable letter of credit, cash, securities, or any combination thereof, in the full amount as may be required by the commissioner of commerce, state of Minnesota, to secure all incurred liabilities for the payment of compensation of said principal under Minnesota Statutes, chapter 176, the surety is released from obligations under the surety bond upon the date of acceptance by the commissioner of commerce, state of Minnesota, of said replacement security deposit.
 
 7. If the said principal shall suspend payment of workers' compensation benefits or shall become insolvent or a receiver shall be appointed for its business, or the commissioner of commerce, state of Minnesota, issues a certificate of default, the undersigned surety will become liable for the workers' compensation obligations of the principal on the date benefits are suspended. The surety shall begin payments within 14 days under paragraph 8, or 30 days under paragraph 10, after receipt of written notification by certified mail from the commissioner of commerce, state of Minnesota, to begin payments under the terms of this bond.
 
@@ -754,7 +762,7 @@ A copy of the transcript or record of the unrevoked appointment, power of attorn
 
 ### History:
 
-1988 c 674 s 15 ; 1995 c 231 art 2 s 27 ; 2001 c 215 s 39 ; 2003 c 112 art 2 s 50
+1988 c 674 s 15 ; 1995 c 231 art 2 s 27 ; 2001 c 215 s 39 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 79A.16 OPEN MEETING; ADMINISTRATIVE PROCEDURE ACT.
 
@@ -1082,11 +1090,15 @@ Each commercial self-insurance group will annually file a unit statistical repor
 
 ### Subdivision 1. Annual securing of liability.
 
-Each year every commercial self-insurance group shall secure its estimated future liability for the payment of compensation and the performance of the obligations of its membership imposed under chapter 176. A new deposit must be posted within 30 days of the filing of the commercial self-insurance group's annual actuarial report with the commissioner.
+Each year every commercial self-insurance group shall secure its estimated future liability for the payment of compensation and the performance of the obligations of its membership imposed under chapter 176. A new deposit must be posted in the following manner: within 30 days of the filing of the annual report, the security posting for all prior years plus one-third of the posting for the current year; by July 31, one-third of the posting for the current year; by October 31, the final one-third of the posting for the current year.
 
 ### Subd. 2. Minimum deposit.
 
 The minimum deposit is 125 percent of the commercial self-insurance group's estimated future liability for the payment of compensation as determined by an actuary. If the group has been in existence for three years, this minimum deposit shall be 110 percent of the commercial self-insurance group's estimated future liability for the payment of workers' compensation as determined by an actuary. Each actuarial study shall include a projection of future losses during a one-year period until the next scheduled actuarial study, less payments anticipated to be made during that time. Deduction should be made for the total amount which is estimated to be returned to the commercial self-insurance group from any specific excess insurance coverage, aggregate excess insurance coverage, and any supplementary benefits which are estimated to be reimbursed by the special compensation fund. Supplementary benefits will not be reimbursed by the special compensation fund unless the special compensation fund assessment pursuant to section 176.129 is paid and the required reports are filed with the special compensation fund. In the case of surety bonds, bonds shall secure administrative and legal costs in addition to the liability for payment of compensation reflected on the face of the bond. In no event shall the security be less than the group's selected retention limit of the Workers' Compensation Reinsurance Association. The posting or depositing of security under this section shall release all previously posted or deposited security from any obligations under the posting or depositing and any surety bond so released shall be returned to the surety. Any other security shall be returned to the depositor or the person posting the bond.
+
+### Subd. 2a. Exceptions.
+
+Notwithstanding the requirements of subdivisions 1 and 2, the commissioner may, until the next annual securing of liability, adjust this required security deposit for the portion attributable to the current year only, if, in the commissioner's judgment, the self-insurer will be able to meet its obligations under this chapter until the next annual securing of liability.
 
 ### Subd. 3. Type of acceptable security.
 
@@ -1096,19 +1108,19 @@ The commissioner may only accept as security, and the commercial self-insurance 
 
 (a) All surety bonds, irrevocable letters of credit, and documents showing issuance of any irrevocable letter of credit shall be deposited in accordance with the provisions of section 79A.071 .
 
-(b) Upon the commissioner sending a request to renew, request to post, or request to increase a security deposit, a perfected security interest is created in the commercial self-insurance group's and member's assets in favor of the commissioner to the extent of any then unsecured portion of the commercial self-insurance group's incurred liabilities. The perfected security interest is transferred to any cash or securities thereafter posted by the commercial self-insurance group with the commissioner of finance and is released only upon either of the following:
+(b) Upon the commissioner sending a request to renew, request to post, or request to increase a security deposit, a perfected security interest is created in the commercial self-insurance group's and member's assets in favor of the commissioner to the extent of any then unsecured portion of the commercial self-insurance group's incurred liabilities. The perfected security interest is transferred to any cash or securities thereafter posted by the commercial self-insurance group with the commissioner of management and budget and is released only upon either of the following:
 
 (1) the acceptance by the commissioner of a surety bond or irrevocable letter of credit for the full amount of the incurred liabilities for the payment of compensation; or
 
 (2) the return of cash or securities by the commissioner. The commercial self-insurance group loses all right, title, and interest in and any right to control all assets or obligations posted or left on deposit as security. In the event of a declaration of bankruptcy or insolvency by a court of competent jurisdiction, or in the event of the issuance of a certificate of default by the commissioner, the commissioner shall liquidate the deposit as provided in this chapter, and transfer it to the commercial self-insurance group security fund for application to the commercial self-insurance group's incurred liability.
 
-(c) No securities in physical form on deposit with the commissioner of finance or the commissioner or custodial accounts assigned to the state shall be released or exchanged without an order from the commissioner. No security can be exchanged more than once every 90 days.
+(c) No securities in physical form on deposit with the commissioner of management and budget or the commissioner or custodial accounts assigned to the state shall be released or exchanged without an order from the commissioner. No security can be exchanged more than once every 90 days.
 
-(d) Any securities deposited with the commissioner of finance or with a custodial account assigned to the commissioner of finance or letters of credit or surety bonds held by the commissioner may be exchanged or replaced by the depositor with any other acceptable securities or letters of credit or surety bond of like amount so long as the market value of the securities or amount of the surety bonds or letter of credit equals or exceeds the amount of the deposit required. If securities are replaced by surety bond, the commercial self-insurance group must maintain securities on deposit in an amount sufficient to meet all outstanding workers' compensation liability arising during the period covered by the deposit of the replaced securities.
+(d) Any securities deposited with the commissioner of management and budget or with a custodial account assigned to the commissioner of management and budget or letters of credit or surety bonds held by the commissioner may be exchanged or replaced by the depositor with any other acceptable securities or letters of credit or surety bond of like amount so long as the market value of the securities or amount of the surety bonds or letter of credit equals or exceeds the amount of the deposit required. If securities are replaced by surety bond, the commercial self-insurance group must maintain securities on deposit in an amount sufficient to meet all outstanding workers' compensation liability arising during the period covered by the deposit of the replaced securities.
 
 ### History:
 
-1995 c 231 art 2 s 33 ; 1998 c 339 s 7 -9; 1999 c 168 s 5 ; 2000 c 483 s 36 ; 2003 c 112 art 2 s 50 ; 2008 c 250 s 17
+1995 c 231 art 2 s 33 ; 1998 c 339 s 7 -9; 1999 c 168 s 5 ; 2000 c 483 s 36 ; 2003 c 112 art 2 s 50 ; 2008 c 250 s 17 ; 2009 c 101 art 2 s 109 ; 2009 c 178 art 1 s 47 ,48
 
 ## 79A.25 DEFAULT OF A COMMERCIAL SELF-INSURANCE GROUP.
 
@@ -1134,11 +1146,11 @@ The commissioner of labor and industry shall notify the commissioner and the com
 
 ### Subd. 3. Notice by commissioner.
 
-In the event of bankruptcy, insolvency, or certificate of default, the commissioner shall immediately notify by certified mail the commissioner of finance, the surety, the issuer of an irrevocable letter of credit, and any custodian of the security. At the time of notification, the commissioner shall also call the security and transfer and assign it to the commercial self-insurance group security fund. The commissioner shall also notify by certified mail the commercial self-insurance group's security fund and order the commercial security fund to assume the insolvent commercial self-insurance group's obligations for which it is liable under chapter 176.
+In the event of bankruptcy, insolvency, or certificate of default, the commissioner shall immediately notify by certified mail the commissioner of management and budget, the surety, the issuer of an irrevocable letter of credit, and any custodian of the security. At the time of notification, the commissioner shall also call the security and transfer and assign it to the commercial self-insurance group security fund. The commissioner shall also notify by certified mail the commercial self-insurance group's security fund and order the commercial security fund to assume the insolvent commercial self-insurance group's obligations for which it is liable under chapter 176.
 
 ### History:
 
-1995 c 231 art 2 s 34 ; 2003 c 112 art 2 s 50
+1995 c 231 art 2 s 34 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 79A.26 COMMERCIAL SELF-INSURANCE GROUP SECURITY FUND.
 
