@@ -80,7 +80,7 @@ The attorney general shall have power to employ such assistance, whether lay, le
 
 The attorney general shall:
 
-(1) keep a record of official correspondence and of all matters presented by the governor, auditor, commissioner of finance, secretary of state, or any officer or board in charge of the business of the state upon which any official action is necessary;
+(1) keep a record of official correspondence and of all matters presented by the governor, auditor, commissioner of management and budget, secretary of state, or any officer or board in charge of the business of the state upon which any official action is necessary;
 
 (2) keep a record of all legal proceedings that the attorney general's office institutes or appears in and the several steps taken therein; and
 
@@ -88,7 +88,7 @@ The attorney general shall:
 
 ### History:
 
-( 110 ) 1905 c 227 s 2 ; 1911 c 56 s 1 ; 1917 c 61 s 1 ; 1919 c 272 s 1 ; 1931 c 211 s 1 ; 1973 c 492 s 14 ; 1973 c 720 s 68 ; 1975 c 156 s 1 ; 1977 c 172 s 1 ; 1986 c 444 ; 1987 c 335 s 1 ; 2003 c 112 art 2 s 50
+( 110 ) 1905 c 227 s 2 ; 1911 c 56 s 1 ; 1917 c 61 s 1 ; 1919 c 272 s 1 ; 1931 c 211 s 1 ; 1973 c 492 s 14 ; 1973 c 720 s 68 ; 1975 c 156 s 1 ; 1977 c 172 s 1 ; 1986 c 444 ; 1987 c 335 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 8.023 [Repealed, 1977 c 172 s 3 ]
 
@@ -172,11 +172,11 @@ The attorney general is hereby empowered, authorized, and directed to retain att
 
 ## 8.10 COMPENSATION OF ATTORNEYS.
 
-The compensation of these attorneys for this service shall be 25 percent of the sums and amounts collected and received by the state, such compensation to be contingent upon collection and payment thereof to the state, with no further liability on the part of the state, and the amount of such compensation is hereby appropriated, payable upon the certificate of the attorney general filed with the commissioner of finance.
+The compensation of these attorneys for this service shall be 25 percent of the sums and amounts collected and received by the state, such compensation to be contingent upon collection and payment thereof to the state, with no further liability on the part of the state, and the amount of such compensation is hereby appropriated, payable upon the certificate of the attorney general filed with the commissioner of management and budget.
 
 ### History:
 
-( 116-2 ) 1927 c 315 s 2 ; 1973 c 492 s 14
+( 116-2 ) 1927 c 315 s 2 ; 1973 c 492 s 14 ; 2009 c 101 art 2 s 109
 
 ## 8.11 BRINGING ACTION TO RECOVER ON BONDS.
 
@@ -214,15 +214,15 @@ In any action in which the state of Minnesota or any of its officers is a party 
 
 ### Subdivision 1. Fee schedules.
 
-The attorney general in consultation with the commissioner of finance shall develop a fee schedule to be used by the attorney general in developing the agreements authorized in subdivision 3. The attorney general must submit a billing rate for the next biennium to the commissioner of finance by August 1 of each even-numbered year.
+The attorney general in consultation with the commissioner of management and budget shall develop a fee schedule to be used by the attorney general in developing the agreements authorized in subdivision 3. The attorney general must submit a billing rate for the next biennium to the commissioner of management and budget by August 1 of each even-numbered year.
 
 The attorney general may not assess a county any fee for legal services rendered in connection with a commitment proceeding under section 253B.185 for which the attorney general assumes responsibility under section 8.01 .
 
 ### Subd. 2. Biennial budget request.
 
-(a) The attorney general in consultation with the commissioner of finance shall designate which agencies will have their legal service requests included in the budget request of the attorney general.
+(a) The attorney general in consultation with the commissioner of management and budget shall designate which agencies will have their legal service requests included in the budget request of the attorney general.
 
-(b) All other agencies, in consultation with the attorney general and the commissioner of finance, shall include a request for legal services in their biennial budget requests.
+(b) All other agencies, in consultation with the attorney general and the commissioner of management and budget, shall include a request for legal services in their biennial budget requests.
 
 (c) The budget request of the attorney general must include a consolidated listing that shows on one page all the appropriations that will be used to support the Office of the Attorney General and the Finance Division from which they will be requested.
 
@@ -252,11 +252,11 @@ The report shall be submitted to the chairs of the senate Finance Committee and 
 
 ### Subd. 5. Reimbursements.
 
-State agencies receiving legal services from the attorney general for nongeneral funded activities shall reimburse the full cost of those services to the general fund based on periodic billings prepared by the attorney general. Payment must be made to the attorney general for deposit to the general fund as a nondedicated receipt. The attorney general, in consultation with the commissioner of finance, shall develop reimbursement policies and procedures related to legal services.
+State agencies receiving legal services from the attorney general for nongeneral funded activities shall reimburse the full cost of those services to the general fund based on periodic billings prepared by the attorney general. Payment must be made to the attorney general for deposit to the general fund as a nondedicated receipt. The attorney general, in consultation with the commissioner of management and budget, shall develop reimbursement policies and procedures related to legal services.
 
 ### History:
 
-1Sp1985 c 13 s 75 ; 1987 c 404 s 69 ; 1988 c 686 art 1 s 39 ; 1989 c 335 art 1 s 56 ; 1991 c 345 art 1 s 43 ; 1992 c 571 art 3 s 2 ; 1993 c 192 s 36 ; 1994 c 636 art 10 s 2 ; 1Sp1994 c 1 art 2 s 2 ; 1996 c 390 s 9 ; 1999 c 250 art 1 s 38 -40
+1Sp1985 c 13 s 75 ; 1987 c 404 s 69 ; 1988 c 686 art 1 s 39 ; 1989 c 335 art 1 s 56 ; 1991 c 345 art 1 s 43 ; 1992 c 571 art 3 s 2 ; 1993 c 192 s 36 ; 1994 c 636 art 10 s 2 ; 1Sp1994 c 1 art 2 s 2 ; 1996 c 390 s 9 ; 1999 c 250 art 1 s 38 -40; 2009 c 101 art 2 s 109
 
 ## 8.16 ATTORNEY GENERAL; ADMINISTRATIVE SUBPOENAS.
 
