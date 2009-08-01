@@ -308,7 +308,7 @@ The council shall facilitate the establishment of a process to accept comments f
 
 ### Subdivision 1. Establishment.
 
-The council shall appoint a Forest Resources Research Advisory Committee. The committee must consist of representatives of:
+The council shall appoint a Forest Resources Research Advisory Committee. Notwithstanding section 15.059 , the council does not expire. The committee must consist of representatives of:
 
 (1) the College of Natural Resources, University of Minnesota;
 
@@ -358,7 +358,7 @@ The advisory committee shall report to the council its accomplishments in fulfil
 
 ### History:
 
-1995 c 220 s 85 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108
+1995 c 220 s 85 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2009 c 78 art 6 s 6
 
 ## 89A.09 INTERAGENCY INFORMATION COOPERATIVE.
 
@@ -372,7 +372,7 @@ The dean of the University of Minnesota, College of Natural Resources, shall be 
 
 (3) the department;
 
-(4) the Land Management Information Center;
+(4) the Minnesota Geospatial Information Office;
 
 (5) the Minnesota Association of County Land Commissioners;
 
@@ -406,7 +406,7 @@ The information cooperative shall report to the council its accomplishments in f
 
 ### History:
 
-1995 c 220 s 86 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2004 c 241 s 4
+1995 c 220 s 86 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2004 c 241 s 4 ; 2009 c 101 art 2 s 107
 
 ## 89A.10 CONTINUING EDUCATION; CERTIFICATION.
 
