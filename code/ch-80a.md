@@ -186,6 +186,8 @@ TRANSITION
 
 80A.90 | SECTION 703; APPLICATION OF ACT TO EXISTING PROCEEDING AND EXISTING RIGHTS AND DUTIES.
 
+80A.91 | AGENT ERRORS AND OMISSIONS INSURANCE; CHOICE OF SOURCE.
+
 80A.01 [Repealed, 2006 c 196 art 1 s 51 ,52]
 
 80A.02 [Repealed, 2006 c 196 art 1 s 51 ,52]
@@ -1376,11 +1378,11 @@ When the administrator deems it necessary to incur any expense in connection wit
 
 ### Subd. 9. Generally.
 
-No filing for which a fee is required shall be deemed to be filed or given any effect until the proper fee is paid. All fees and charges collected by the administrator shall be covered into the state treasury. When any person is entitled to a refund under this section, the administrator shall certify to the commissioner of finance the amount of the fee to be refunded to the applicant, and the commissioner of finance shall issue a warrant in payment thereof out of the fund to which such fee was credited in the manner provided by law. There is hereby appropriated to the person entitled to such refunds from the fund in the state treasury to which such fees were credited an amount to make such refunds and payments.
+No filing for which a fee is required shall be deemed to be filed or given any effect until the proper fee is paid. All fees and charges collected by the administrator shall be covered into the state treasury. When any person is entitled to a refund under this section, the administrator shall certify to the commissioner of management and budget the amount of the fee to be refunded to the applicant, and the commissioner of management and budget shall issue a warrant in payment thereof out of the fund to which such fee was credited in the manner provided by law. There is hereby appropriated to the person entitled to such refunds from the fund in the state treasury to which such fees were credited an amount to make such refunds and payments.
 
 ### History:
 
-2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5
+2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109
 
 ## 80A.66 SECTION 411; POSTREGISTRATION REQUIREMENTS.
 
@@ -1973,3 +1975,11 @@ If any provision of this chapter or its application to any person or circumstanc
 ### History:
 
 2006 c 196 art 1 s 50 ,52
+
+## 80A.91 AGENT ERRORS AND OMISSIONS INSURANCE; CHOICE OF SOURCE.
+
+A broker-dealer shall not require an agent to maintain insurance coverage for the agent's errors and omissions from a specific insurance company. This section does not apply if the agent is an employee of that broker-dealer, or if the broker-dealer or affiliated insurance company contributes to the premiums for the errors and omissions coverage. Nothing in this section shall prohibit a broker-dealer from requiring an agent to maintain errors and omissions coverage or requiring that the errors and omissions coverage meet certain criteria.
+
+### History:
+
+2009 c 178 art 1 s 49
