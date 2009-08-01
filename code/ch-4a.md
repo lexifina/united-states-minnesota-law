@@ -2,7 +2,7 @@
 
 Section | Headnote
 
-4A.01 | OFFICE OF STRATEGIC AND LONG-RANGE PLANNING.
+4A.01 | STRATEGIC AND LONG-RANGE PLANNING.
 
 4A.02 | STATE DEMOGRAPHER.
 
@@ -10,7 +10,7 @@ Section | Headnote
 
 4A.04 | COOPERATIVE CONTRACTS.
 
-4A.05 | LAND MANAGEMENT INFORMATION CENTER.
+4A.05 | [Repealed, 2009 c 101 art 2 s 110 ]
 
 4A.055 | [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
@@ -24,21 +24,31 @@ Section | Headnote
 
 4A.10 | [Repealed, 1999 c 250 art 1 s 115 para (g)]
 
-## 4A.01 OFFICE OF STRATEGIC AND LONG-RANGE PLANNING.
+4A.11 | MILESTONES REPORT.
 
-The Office of Strategic and Long-Range Planning is created, with a director appointed by the governor.
+## 4A.01 STRATEGIC AND LONG-RANGE PLANNING.
 
-The Office of Strategic and Long-Range Planning must develop an integrated long-range plan for the state. The office must coordinate activities among all levels of government and must stimulate public interest and participation in the future of the state.
+### Subdivision 1. Duties.
 
-The office must act in coordination with the commissioner of finance, affected state agencies, and the legislature in the planning and financing of major public programs.
+The commissioner of administration is the state planning officer and is responsible for the coordination, development, assessment, and communication of information, performance measures, planning, and policy concerning the state's future. The commissioner may contract with another agency for the provision of administrative services.
+
+### Subd. 2. Long-range plan.
+
+By September 15, 2010, and every five years thereafter, the commissioner must develop an integrated long-range plan for the state based upon the plans and strategies of state agencies, public advice about the future, and other information developed under this chapter. The commissioner must coordinate activities among all levels of government and must stimulate public interest and participation in the future of the state.
+
+The commissioner must act in coordination with the commissioner of management and budget, affected state agencies, and the legislature in the planning and financing of major public programs.
+
+### Subd. 3. Report.
+
+The commissioner must submit a report to the governor and chairs and ranking minority members of the senate and house of representatives committees with jurisdiction on state government finance by January 15 of each year that provides economic, social, and environmental demographic information to assist public and elected officials with long-term management decisions. The report must identify and assess the information important to understanding the state's two-, ten-, and 50-year outlook, including the budget implications for those time periods. The report must include the demographic forecast required by section 4A.02 , paragraph (e), and information to assist with the preparation of the milestones report required by section 4A.11 , and may include policy recommendations based upon the information and assessment provided.
 
 ### History:
 
-1991 c 345 art 2 s 2
+1991 c 345 art 2 s 2 ; 2009 c 101 art 2 s 6,109
 
 ## 4A.02 STATE DEMOGRAPHER.
 
-(a) The director shall appoint a state demographer. The demographer must be professionally competent in demography and must possess demonstrated ability based upon past performance.
+(a) The commissioner shall appoint a state demographer. The demographer must be professionally competent in demography and must possess demonstrated ability based upon past performance.
 
 (b) The demographer shall:
 
@@ -70,9 +80,15 @@ The office must act in coordination with the commissioner of finance, affected s
 
 (d) The state demographer shall certify the estimates of population and household size to the commissioner of revenue by July 15 each year, including any estimates still under objection.
 
+(e) The state demographer shall release a demographic forecast in conjunction with the commissioner of management and budget and the November state economic forecast.
+
+(f) The state demographer may contract for the development of data and research required under this chapter, including, but not limited to, population estimates and projections, the preparation of maps, and other estimates.
+
 ### History:
 
-1991 c 345 art 2 s 3 ; 1992 c 511 art 5 s 1 ; 1997 c 87 s 1 ; 2003 c 2 art 5 s 1 ; 1Sp2003 c 21 art 5 s 1 ; 2005 c 151 art 4 s 1 ; 2008 c 196 art 2 s 1
+1991 c 345 art 2 s 3 ; 1992 c 511 art 5 s 1 ; 1997 c 87 s 1 ; 2003 c 2 art 5 s 1 ; 1Sp2003 c 21 art 5 s 1 ; 2005 c 151 art 4 s 1 ; 2008 c 196 art 2 s 1 ; 2009 c 101 art 2 s 7 ,109
+
+NOTE: Paragraph (e), as added by Laws 2009, chapter 101, article 2, section 7, is effective November 1, 2010. Laws 2009, chapter 101, article 2, section 7, the effective date.
 
 ## 4A.03 POPULATION ESTIMATES AND PROJECTIONS; STATE AGENCIES.
 
@@ -100,23 +116,7 @@ Each state agency shall submit to the director for comment all population estima
 
 1992 c 513 art 4 s 27 ; 1998 c 386 art 2 s 6
 
-## 4A.05 LAND MANAGEMENT INFORMATION CENTER.
-
-### Subdivision 1. Purpose.
-
-The purpose of the Land Management Information Center is to foster integration of environmental information and provide services in computer mapping and graphics, environmental analysis, and small systems development. The director, through the center, shall periodically study land use and natural resources on the basis of county, regional, and other political subdivisions.
-
-### Subd. 1a. Statewide nitrate database.
-
-The director, through the center, shall maintain a statewide nitrate database containing the data described in section 103A.403 .
-
-### Subd. 2. Fees.
-
-The director shall set fees under section 16A.1285 reflecting the actual costs of providing the center's information products and services to clients. Fees collected must be deposited in the state treasury and credited to the Land Management Information Center revolving account. Money in the account is appropriated to the director for operation of the land management information system, including the cost of services, supplies, materials, labor, and equipment, as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the land management information system. The director may require a state agency to make an advance payment to the revolving fund sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving fund is abolished or liquidated, the total net profit from operations must be distributed to the funds from which purchases were made. The amount to be distributed to each fund must bear to the net profit the same ratio as the total purchases from each fund bear to the total purchases from all the funds during a period of time that fairly reflects the amount of net profit each fund is entitled to receive under this distribution.
-
-### History:
-
-1993 c 192 s 73 ,74; 1995 c 233 art 2 s 4
+4A.05 [Repealed, 2009 c 101 art 2 s 110 ]
 
 4A.055 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
@@ -161,3 +161,11 @@ At least once every five years, the planning office must review the model ordina
 4A.09 [Repealed, 1999 c 250 art 1 s 115 para (g)]
 
 4A.10 [Repealed, 1999 c 250 art 1 s 115 para (g)]
+
+## 4A.11 MILESTONES REPORT.
+
+The commissioner must review the statewide system of economic, social, and environmental performance measures in use under section 16A.10, subdivision 1c , and known as Minnesota milestones. The commissioner must provide the economic, social, and environmental information necessary to assist public and elected officials with understanding and evaluating Minnesota milestones. The commissioner must report on the trends and their implications for Minnesota milestones each year and provide the commissioner of management and budget with recommendations for the use of Minnesota milestones in budget documents. The commissioner may contract for the development of information and measures.
+
+### History:
+
+2009 c 101 art 2 s 8 ,109
