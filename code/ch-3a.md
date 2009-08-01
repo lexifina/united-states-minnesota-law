@@ -30,7 +30,7 @@ Section | Headnote
 
 3A.11 | [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
-3A.115 | RETIREMENT ALLOWANCE APPROPRIATION; ADJUSTMENT.
+3A.115 | RETIREMENT ALLOWANCE APPROPRIATION; POSTRETIREMENT ADJUSTMENT.
 
 3A.12 | COVERAGE BY MORE THAN ONE RETIREMENT SYSTEM OR ASSOCIATION.
 
@@ -164,7 +164,7 @@ The executive director and the board of directors of the Minnesota State Retirem
 
 ### Subd. 3. Appropriation.
 
-The amounts required for payment of retirement allowances provided by this section are appropriated annually to the director from the participation of the legislators retirement plan in the Minnesota postretirement investment fund. The retirement allowance must be paid monthly to the recipients entitled to those retirement allowances.
+The amounts required for payment of retirement allowances provided by this section are appropriated annually to the director from the legislators retirement fund or from the general fund as provided in section 3A.115 . The retirement allowance is payable monthly to the recipients entitled to those retirement allowances.
 
 ### Subd. 4. Deferred annuities augmentation.
 
@@ -188,9 +188,13 @@ The amounts required for payment of retirement allowances provided by this secti
 
 (d) The surviving spouse of a deceased former legislator may elect an optional joint and survivor annuity under paragraph (a) in lieu of surviving spouse benefits under section 3A.04, subdivision 1 , on or after the date the former legislator would have reached age 55.
 
+### Subd. 6. Postretirement adjustment eligibility.
+
+A retirement allowance under this section is eligible for postretirement adjustments under section 356.415 .
+
 ### History:
 
-1965 c 896 s 2 ; 1967 c 877 s 1 ,2; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1; 1971 c 928 s 1 ,2; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 ,4; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1; 2007 c 134 art 2 s 1 ; art 11 s 2
+1965 c 896 s 2 ; 1967 c 877 s 1 ,2; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1; 1971 c 928 s 1 ,2; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 ,4; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1; 2007 c 134 art 2 s 1 ; art 11 s 2; 2009 c 169 art 1 s 1 ,2
 
 ## 3A.021 OPTIONAL DIVISION OF RETIREMENT ALLOWANCE.
 
@@ -232,9 +236,15 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 (e) No person may be required to apply for or to accept a refund.
 
+### Subd. 3. Legislators retirement fund.
+
+(a) The legislators retirement fund, a special retirement fund, is created within the state treasury and must be credited with assets equal to the participation of the legislators retirement plan in the Minnesota postretirement investment fund as of June 30, 2009, and any investment proceeds on those assets.
+
+(b) The payment of annuities under section 3A.115 , paragraph (b), is appropriated from the legislators retirement fund.
+
 ### History:
 
-1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19
+1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3
 
 3A.031 [Repealed, 1989 c 319 art 16 s 8 ]
 
@@ -270,6 +280,10 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 (d) The payments for dependent children must be made to the surviving spouse or to the guardian of the estate of the dependent children, if there is one.
 
+### Subd. 2a. Postretirement adjustment eligibility.
+
+A survivor benefit under this section is eligible for postretirement adjustments under section 356.415 .
+
 ### Subd. 3. Payment.
 
 The surviving spouse and dependent child or children survivor benefits payable under this section are payable by the director monthly in the same manner as retirement allowances are authorized to be paid by this chapter.
@@ -286,7 +300,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 ### History:
 
-1965 c 896 s 4 ; 1967 c 877 s 3 ,4; 1969 c 399 s 1 ; 1969 c 1115 s 2,3; 1971 c 928 s 4 -6; 1973 c 653 s 5 ,6; 1974 c 445 s 7 ,8; 1975 c 368 s 7 ,8; 1977 c 429 s 1 -3; 1978 c 796 s 8 ,9; 1980 c 614 s 38 ,39; 1981 c 224 s 5 -8,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; 1991 c 269 art 2 s 1 ; 1996 c 438 art 1 s 1 ; 2006 c 271 art 10 s 20 -24; art 12 s 2
+1965 c 896 s 4 ; 1967 c 877 s 3 ,4; 1969 c 399 s 1 ; 1969 c 1115 s 2,3; 1971 c 928 s 4 -6; 1973 c 653 s 5 ,6; 1974 c 445 s 7 ,8; 1975 c 368 s 7 ,8; 1977 c 429 s 1 -3; 1978 c 796 s 8 ,9; 1980 c 614 s 38 ,39; 1981 c 224 s 5 -8,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; 1991 c 269 art 2 s 1 ; 1996 c 438 art 1 s 1 ; 2006 c 271 art 10 s 20 -24; art 12 s 2; 2009 c 169 art 1 s 4
 
 ## 3A.05 APPLICATION FOR SURVIVOR BENEFIT.
 
@@ -336,13 +350,17 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 3A.11 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
-## 3A.115 RETIREMENT ALLOWANCE APPROPRIATION; ADJUSTMENT.
+## 3A.115 RETIREMENT ALLOWANCE APPROPRIATION; POSTRETIREMENT ADJUSTMENT.
 
-The amount necessary to fund the retirement allowance granted under this chapter to a former legislator upon retirement is appropriated from the general fund to the director to pay pension obligations due to the retiree. Retirement allowances payable to retired legislators and their survivors under this chapter must be adjusted in the same manner, at the same times, and in the same amounts as are benefits payable from the Minnesota postretirement investment fund to retirees of a participating public pension fund.
+(a) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring after June 30, 2003, is appropriated from the general fund to the director to pay pension obligations due to the retiree.
+
+(b) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring before July 1, 2003, must be paid from the legislators retirement fund created under section 3A.03, subdivision 3 , until the assets of the fund are exhausted and at that time, the amount necessary to fund the retirement allowances under this paragraph is appropriated from the general fund to the director to pay pension obligations to the retiree.
+
+(c) Retirement allowances payable to retired legislators and their survivors under this chapter must be adjusted as provided in sections 3A.02, subdivision 6, and 356.415 .
 
 ### History:
 
-1Sp2003 c 1 art 2 s 3
+1Sp2003 c 1 art 2 s 3 ; 2009 c 169 art 1 s 5
 
 ## 3A.12 COVERAGE BY MORE THAN ONE RETIREMENT SYSTEM OR ASSOCIATION.
 
