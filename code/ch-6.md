@@ -504,19 +504,19 @@ On July 1 of each year, the state auditor shall certify all uncollected claims f
 
 ## 6.58 GENERAL FUND.
 
-The general fund shall be used to provide personnel, pay other expenses, and for the acquisition of equipment used in connection with reimbursable examinations and other duties pursuant to law. When full-time personnel are not available, the state auditor may contract with private persons, firms, or corporations for accounting and other technical services. Notwithstanding any law to the contrary, the acquisition of equipment may include duplicating equipment to be used in producing the reports issued by the department. All receipts from such reimbursable examinations shall be deposited in the general fund. The state auditor is directed to adjust the schedule of charges for such examinations to provide that such charges shall be sufficient to cover all costs of such examinations and that the aggregate charges collected shall be sufficient to pay all salaries and other expenses including charges for the use of the equipment used in connection with such reimbursable examinations and including the cost of contracting for accounting and other technical services. The schedule of charges shall be based upon an estimate of the cost of performing reimbursable examinations including, but not limited to, salaries, office overhead, equipment, authorized contracts, and other expenses. The state auditor may allocate a proportionate part of the total costs to an hourly or daily charge for each person or class of persons engaged in the performance of an examination. The schedule of charges shall reflect an equitable charge for the expenses incurred in the performance of any given examination. The state auditor shall review and adjust the schedule of charges for such examinations at least annually and have all schedules of charges approved by the commissioner of finance before they are adopted so as to ensure that the amount collected shall be sufficient to pay all the costs connected with such examinations during the fiscal year.
+The general fund shall be used to provide personnel, pay other expenses, and for the acquisition of equipment used in connection with reimbursable examinations and other duties pursuant to law. When full-time personnel are not available, the state auditor may contract with private persons, firms, or corporations for accounting and other technical services. Notwithstanding any law to the contrary, the acquisition of equipment may include duplicating equipment to be used in producing the reports issued by the department. All receipts from such reimbursable examinations shall be deposited in the general fund. The state auditor is directed to adjust the schedule of charges for such examinations to provide that such charges shall be sufficient to cover all costs of such examinations and that the aggregate charges collected shall be sufficient to pay all salaries and other expenses including charges for the use of the equipment used in connection with such reimbursable examinations and including the cost of contracting for accounting and other technical services. The schedule of charges shall be based upon an estimate of the cost of performing reimbursable examinations including, but not limited to, salaries, office overhead, equipment, authorized contracts, and other expenses. The state auditor may allocate a proportionate part of the total costs to an hourly or daily charge for each person or class of persons engaged in the performance of an examination. The schedule of charges shall reflect an equitable charge for the expenses incurred in the performance of any given examination. The state auditor shall review and adjust the schedule of charges for such examinations at least annually and have all schedules of charges approved by the commissioner of management and budget before they are adopted so as to ensure that the amount collected shall be sufficient to pay all the costs connected with such examinations during the fiscal year.
 
 ### History:
 
-1947 c 634 s 24 ; 1959 c 518 s 4 ; 1969 c 399 s 49 ; 1974 c 149 s 1 ; 1978 c 674 s 1 ; 1980 c 431 s 1 ; 1986 c 444 ; 1989 c 335 art 4 s 4
+1947 c 634 s 24 ; 1959 c 518 s 4 ; 1969 c 399 s 49 ; 1974 c 149 s 1 ; 1978 c 674 s 1 ; 1980 c 431 s 1 ; 1986 c 444 ; 1989 c 335 art 4 s 4 ; 2009 c 101 art 2 s 109
 
 ## 6.582 PERSONNEL PLAN.
 
-Notwithstanding any law to the contrary, the state auditor shall develop and implement for nonclerical positions in the Office of the State Auditor a personnel recruitment and hiring plan. The plan shall be approved by the commissioner of finance before becoming effective.
+Notwithstanding any law to the contrary, the state auditor shall develop and implement for nonclerical positions in the Office of the State Auditor a personnel recruitment and hiring plan. The plan shall be approved by the commissioner of management and budget before becoming effective.
 
 ### History:
 
-1980 c 431 s 2 ; 1982 c 560 s 2 ; 2008 c 204 s 42
+1980 c 431 s 2 ; 1982 c 560 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 6.59 CLAIM OF STATE FOR COST OF EXAMINATION, CONTEST.
 
@@ -528,11 +528,11 @@ On or before September 1 of each year, following service of the notice, any poli
 
 ## 6.60 STATE AUDITOR, CERTIFICATION OF AMOUNTS DUE.
 
-On October 1 of each year, the state auditor shall certify the respective amounts due the state from the various political subdivisions, including interest computed to July first, following, to the county auditor of the county having such examination, or to the county auditor of the county in which any political subdivision is, in whole or in part, situated. The county auditor, upon receiving a certificate from the state auditor, or a certificate from the court administrator, as provided in section 6.59 , shall include the amount of the state's claim, with 25 percent added, in the tax levy for general revenue purposes of the political subdivision liable therefor, and such additional levy shall not be within any limitation imposed by law upon the amount of taxes which may be levied for revenue purposes. Upon completion of the June tax settlement following such levy the county treasurer shall deduct from the amount apportioned to the political subdivision for general revenue purposes, the amount due the state, including interest, and remit the same to the commissioner of finance.
+On October 1 of each year, the state auditor shall certify the respective amounts due the state from the various political subdivisions, including interest computed to July first, following, to the county auditor of the county having such examination, or to the county auditor of the county in which any political subdivision is, in whole or in part, situated. The county auditor, upon receiving a certificate from the state auditor, or a certificate from the court administrator, as provided in section 6.59 , shall include the amount of the state's claim, with 25 percent added, in the tax levy for general revenue purposes of the political subdivision liable therefor, and such additional levy shall not be within any limitation imposed by law upon the amount of taxes which may be levied for revenue purposes. Upon completion of the June tax settlement following such levy the county treasurer shall deduct from the amount apportioned to the political subdivision for general revenue purposes, the amount due the state, including interest, and remit the same to the commissioner of management and budget.
 
 ### History:
 
-( 3286-6 ) 1929 c 259 s 6 ; 1955 c 870 s 1 ; 1969 c 359 s 4 ; 1973 c 123 art 5 s 7 ; 1974 c 406 s 43 ; 1Sp1986 c 3 art 1 s 82 ; 2003 c 112 art 2 s 50 ; 2008 c 200 s 9
+( 3286-6 ) 1929 c 259 s 6 ; 1955 c 870 s 1 ; 1969 c 359 s 4 ; 1973 c 123 art 5 s 7 ; 1974 c 406 s 43 ; 1Sp1986 c 3 art 1 s 82 ; 2003 c 112 art 2 s 50 ; 2008 c 200 s 9 ; 2009 c 101 art 2 s 109
 
 ## 6.61 SUBJECT TO PRIOR ENACTMENT OF LAWS.
 
@@ -594,17 +594,11 @@ Any public accountant may engage in the practice of auditing the books, records,
 
 ## 6.67 PUBLIC ACCOUNTANTS; REPORT OF POSSIBLE MISCONDUCT.
 
-Whenever a public accountant in the course of auditing the books and affairs of a county, city, town, school district, other public corporation, or local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A, 422A, 423B, 423C, or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
+Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A, 422A, 423B, 423C, or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
 
 ### History:
 
-1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1
-
-NOTE: This section was also amended by Laws 2008, chapter 200, section 15, to read as follows:
-
-## "6.67 PUBLIC ACCOUNTANTS; REPORT OF POSSIBLE MISCONDUCT.
-
-Whenever a public accountant in the course of auditing the books and affairs of a political subdivision shall discover evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the political subdivision is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor."
+1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3
 
 ## 6.68 STATE AUDITOR MAY ASSIST PUBLIC ACCOUNTANT IN AUDIT.
 
@@ -684,7 +678,7 @@ If, before releasing a report, the state auditor provides a person with data rel
 
 (a) Annually, the state auditor shall report to the legislature on the general financial condition of the various volunteer firefighters' relief associations in the state as of December 31 of the year preceding the filing of the report.
 
-(b) Two copies of the report shall be filed with the executive director of the Legislative Commission on Pensions and Retirement and ten copies of the report shall be filed with the director of the Legislative Reference Library.
+(b) Two copies of the report shall be filed with the executive director of the Legislative Commission on Pensions and Retirement and the report shall be filed with the director of the Legislative Reference Library as provided by section 3.195 .
 
 ### Subd. 2. Contents of report.
 
@@ -738,15 +732,15 @@ The report required by this section must be organized in a manner that the state
 
 ### History:
 
-1979 c 201 s 20 ; 1986 c 359 s 3 ,26; 2006 c 271 art 13 s 1
+1979 c 201 s 20 ; 1986 c 359 s 3 ,26; 2006 c 271 art 13 s 1 ; 2009 c 32 s 4
 
 ## 6.74 INFORMATION COLLECTED FROM LOCAL GOVERNMENTS.
 
-The state auditor, or a designated agent, shall collect annually from all city, county, and other local units of government, information as to the assessment of property, collection of taxes, receipts from licenses and other sources, the expenditure of public funds for all purposes, borrowing, debts, principal and interest payments on debts, and such other information as may be needful. The data shall be supplied upon forms prescribed by the state auditor, and all public officials so called upon shall fill out properly and return promptly all forms so transmitted. The state auditor or assistants, may examine local records in order to complete or verify the information.
+The state auditor, or a designated agent, shall collect annually from all city, county, and other local units of government, information as to the assessment of property, collection of taxes, receipts from licenses and other sources including administrative fines assessed and collected pursuant to section 169.999 , the expenditure of public funds for all purposes, borrowing, debts, principal and interest payments on debts, and such other information as may be needful. The data shall be supplied upon forms prescribed by the state auditor, and all public officials so called upon shall fill out properly and return promptly all forms so transmitted. The state auditor or assistants, may examine local records in order to complete or verify the information.
 
 ### History:
 
-( 3286-12 ) 1939 c 431 art 4 s 5 ; 1943 c 435 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 31 ; 1986 c 444 ; 1999 c 99 s 5 ; 1Sp2003 c 1 art 2 s 15
+( 3286-12 ) 1939 c 431 art 4 s 5 ; 1943 c 435 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 31 ; 1986 c 444 ; 1999 c 99 s 5 ; 1Sp2003 c 1 art 2 s 15 ; 2009 c 158 s 1
 
 ## 6.745 SUMMARY BUDGET DATA TO STATE AUDITOR.
 
