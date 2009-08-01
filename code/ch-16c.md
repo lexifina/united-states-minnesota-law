@@ -52,9 +52,11 @@ Section | Headnote
 
 16C.137 | MINIMIZING ENERGY USE; RENEWABLE FUELS.
 
+16C.138 | STATE PURCHASING OF ELECTRIC AND PLUG-IN HYBRID ELECTRIC VEHICLES.
+
 16C.14 | ENERGY EFFICIENCY INSTALLMENT PURCHASES.
 
-16C.141 | EMPLOYEE SUGGESTIONS; ENERGY-SAVINGS INCENTIVE PROGRAM.
+16C.141 | MS 2008 [Repealed, 2007 c 57 art 2 s 6 ]
 
 16C.143 | ENERGY FORWARD PRICING MECHANISMS.
 
@@ -119,6 +121,10 @@ Section | Headnote
 ### Subdivision 1. Applicability.
 
 For purposes of this chapter, the following terms have the meanings given them, unless the context clearly indicates otherwise.
+
+### Subd. 1a. Accessibility and accessible.
+
+"Accessibility" and "accessible" are defined by the accessibility standards developed and required under section 16E.03, subdivision 9 .
 
 ### Subd. 2. Agency.
 
@@ -246,7 +252,7 @@ For purposes of construction, building, alteration, improvement, or repair servi
 
 ### History:
 
-1998 c 386 art 1 s 3 ; 1Sp2001 c 10 art 2 s 33 ; 1Sp2003 c 1 art 2 s 45 ; 2007 c 148 art 2 s 24 -29; art 3 s 1,2
+1998 c 386 art 1 s 3 ; 1Sp2001 c 10 art 2 s 33 ; 1Sp2003 c 1 art 2 s 45 ; 2007 c 148 art 2 s 24 -29; art 3 s 1,2; 2009 c 131 s 1
 
 ## 16C.03 COMMISSIONER'S AUTHORITY; POWERS AND DUTIES.
 
@@ -282,7 +288,7 @@ For all building and construction contracts, the commissioner shall award contra
 
 ### Subd. 4. Contracting authority.
 
-The commissioner shall conduct all contracting by, for, and between agencies and perform all contract management and review functions for contracts, except those functions specifically delegated to be performed by the contracting agency, the attorney general, or otherwise provided for by law. The commissioner may require that agency staff participate in the development of enterprise procurements including the development of product standards, specifications and other requirements.
+The commissioner shall conduct all contracting by, for, and between agencies and perform all contract management and review functions for contracts, except those functions specifically delegated to be performed by the contracting agency, the attorney general, or otherwise provided for by law. The commissioner may require that agency staff participate in the development of enterprise procurements including the development of product standards, the application of accessibility standards, specifications, and other requirements.
 
 ### Subd. 4a. Commissioner approval.
 
@@ -338,7 +344,7 @@ The commissioner may delegate duties imposed by this chapter to the head of an a
 
 ### Subd. 17. Contract extension.
 
-The term of a contract may be extended for a time longer than the time specified in this chapter, up to a total term of ten years, if the commissioner, in consultation with the commissioner of finance, determines that the contractor will incur upfront costs under the contract that cannot be recovered within a two-year period and that will provide cost savings to the state and that these costs will be amortized over the life of the contract.
+The term of a contract may be extended for a time longer than the time specified in this chapter, up to a total term of ten years, if the commissioner, in consultation with the commissioner of management and budget, determines that the contractor will incur upfront costs under the contract that cannot be recovered within a two-year period and that will provide cost savings to the state and that these costs will be amortized over the life of the contract.
 
 ### Subd. 18. Contracts with foreign vendors.
 
@@ -356,7 +362,7 @@ Any personnel administering procurement procedures for a user of best value proc
 
 ### History:
 
-1998 c 386 art 1 s 4 ; 2000 c 420 s 1 ; 1Sp2001 c 10 art 2 s 34 ,35; 1Sp2003 c 1 art 2 s 46 ; 1Sp2005 c 3 art 5 s 1 ; 2007 c 67 s 1 ; 2007 c 83 s 1 ; 2007 c 139 s 1 ; 2007 c 148 art 2 s 30 -33; art 3 s 3-5; 2008 c 277 art 1 s 2
+1998 c 386 art 1 s 4 ; 2000 c 420 s 1 ; 1Sp2001 c 10 art 2 s 34 ,35; 1Sp2003 c 1 art 2 s 46 ; 1Sp2005 c 3 art 5 s 1 ; 2007 c 67 s 1 ; 2007 c 83 s 1 ; 2007 c 139 s 1 ; 2007 c 148 art 2 s 30 -33; art 3 s 3-5; 2008 c 277 art 1 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 2
 
 ## 16C.04 ETHICAL PRACTICES AND CONFLICT OF INTEREST.
 
@@ -438,7 +444,7 @@ Agencies shall fully cooperate with the commissioner in the management and revie
 
 (2) it has been approved by the commissioner; and
 
-(3) the accounting system shows an encumbrance for the amount of the contract liability, except as allowed by policy approved by the commissioner and commissioner of finance for routine, low-dollar procurements.
+(3) the accounting system shows an encumbrance for the amount of the contract liability, except as allowed by policy approved by the commissioner and commissioner of management and budget for routine, low-dollar procurements.
 
 (b) The combined contract and amendments must not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless otherwise provided for by law. The term of the original contract must not exceed two years unless the commissioner determines that a longer duration is in the best interest of the state.
 
@@ -476,7 +482,7 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### History:
 
-1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36
+1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109
 
 ## 16C.055 BARTER ARRANGEMENTS LIMITED.
 
@@ -570,7 +576,7 @@ Notwithstanding section 15.061 or any other law, the commissioner shall, to the 
 
 (2) a description of the agency's plan to notify firms or individuals who may be available to perform the services called for in the solicitation;
 
-(3) a description of the performance measures or other tools that will be used to monitor and evaluate contract performance; and
+(3) a description of the performance measures or other tools, including accessibility measures if applicable, that will be used to monitor and evaluate contract performance; and
 
 (4) an explanation detailing, if applicable, why this procurement is being pursued unilaterally by the agency and not as an enterprise procurement.
 
@@ -666,7 +672,7 @@ This section does not apply to contracts with individuals or organizations for a
 
 ### History:
 
-1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40
+1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40; 2009 c 131 s 3
 
 ## 16C.081 EXCEPTION FOR FEDERAL CONTRACTS.
 
@@ -800,9 +806,11 @@ The solicitation process described in this chapter is not required for acquisiti
 
 (5) goods and services for use by a community-based facility operated by the commissioner of human services;
 
-(6) goods purchased at auction or when submitting a sealed bid at auction provided that before authorizing such an action, the commissioner consult with the requesting agency to determine a fair and reasonable value for the goods considering factors including, but not limited to, costs associated with submitting a bid, travel, transportation, and storage. This fair and reasonable value must represent the limit of the state's bid; and
+(6) goods purchased at auction or when submitting a sealed bid at auction provided that before authorizing such an action, the commissioner consult with the requesting agency to determine a fair and reasonable value for the goods considering factors including, but not limited to, costs associated with submitting a bid, travel, transportation, and storage. This fair and reasonable value must represent the limit of the state's bid;
 
-(7) utility services where no competition exists or where rates are fixed by law or ordinance.
+(7) utility services where no competition exists or where rates are fixed by law or ordinance; and
+
+(8) goods and services from Minnesota sex offender program facilities.
 
 ### Subd. 6. Expenditures under specified amounts.
 
@@ -820,7 +828,7 @@ The solicitation process described in this chapter is not required for:
 
 ### History:
 
-1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42
+1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2
 
 ## 16C.11 COOPERATIVE PURCHASING VENTURE; REVOLVING FUND.
 
@@ -886,9 +894,11 @@ When purchasing a motor vehicle for the central motor pool or for use by an agen
 
 (1) ensure that all new on-road vehicles purchased, excluding emergency and law enforcement vehicles:
 
-(i) use "cleaner fuels" as that term is defined in section 16C.135, subdivision 1 , clauses (1), (3), and (4); or
+(i) use "cleaner fuels" as that term is defined in section 16C.135, subdivision 1 , clauses (1), (3), and (4);
 
-(ii) have fuel efficiency ratings that exceed 30 miles per gallon for city usage or 35 miles per gallon for highway usage, including but not limited to hybrid electric cars and hydrogen-powered vehicles;
+(ii) have fuel efficiency ratings that exceed 30 miles per gallon for city usage or 35 miles per gallon for highway usage, including but not limited to hybrid electric cars and hydrogen-powered vehicles; or
+
+(iii) are powered solely by electricity;
 
 (2) increase its use of renewable transportation fuels, including ethanol, biodiesel, and hydrogen from agricultural products; and
 
@@ -908,7 +918,25 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### History:
 
-1Sp2005 c 1 art 1 s 6
+1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1
+
+## 16C.138 STATE PURCHASING OF ELECTRIC AND PLUG-IN HYBRID ELECTRIC VEHICLES.
+
+### Subdivision 1. Definition.
+
+(a) As used in this section, "plug-in hybrid electric vehicle (PHEV)" means a vehicle containing an internal combustion engine that also allows power to be delivered to the drive wheels by a battery-powered electric motor and that meets applicable federal motor vehicle safety standards. When connected to the electrical grid via an electrical outlet, the vehicle must be able to recharge its battery. The vehicle must have the ability to travel at least 20 miles, powered substantially by electricity.
+
+(b) As used in this section, "neighborhood electric vehicle" means an electrically powered motor vehicle that has four wheels and has a speed attainable in one mile of at least 20 miles per hour but not more than 25 miles per hour on a paved level surface.
+
+(c) As used in this section, "electric vehicle" has the meaning given in section 169.011, subdivision 26a .
+
+### Subd. 2. Notice of state procurement policy in bid documents.
+
+All solicitation documents for the purchase of a passenger automobile, as defined in section 168.011, subdivision 7 ; pickup truck, as defined in section 168.011, subdivision 29 ; or van, as defined in section 168.011, subdivision 28 , issued under the jurisdiction of the Department of Administration after June 30, 2006, must contain the following language: "It is the intention of the state of Minnesota to begin purchasing electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles as soon as they become commercially available, meet the state's performance specifications, and are priced no more than ten percent above the price for comparable gasoline-powered vehicles. It is the intention of the state to purchase electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles whenever practicable after these conditions have been met and as fleet needs dictate for at least five years after these conditions have been met."
+
+### History:
+
+2006 c 245 s 1 ; 2009 c 134 s 7 ,9
 
 ## 16C.14 ENERGY EFFICIENCY INSTALLMENT PURCHASES.
 
@@ -946,31 +974,7 @@ Notwithstanding any other law to the contrary, fuel cost savings resulting from 
 
 1998 c 386 art 1 s 15 ; 1999 c 250 art 1 s 66 ; 2002 c 260 s 1
 
-## 16C.141 EMPLOYEE SUGGESTIONS; ENERGY-SAVINGS INCENTIVE PROGRAM.
-
-### Subdivision 1. Creation of program.
-
-The commissioner of administration must implement a program using best practices and develop policies under which state employees may receive cash awards for making suggestions that result in documented cost savings to state agencies from reduced energy usage in state-owned buildings. The program must be structured to provide state employees an opportunity to receive a cash award for suggestions that are implemented and result in documented cost savings to state agencies from reduced energy use in state-owned buildings. The program must also include methods to document submissions of suggestions and energy and cost savings resulting from the implementation of employee suggestions.
-
-### Subd. 2. Funding.
-
-To the extent necessary to fund the program under this section, the commissioner of administration, with approval of the commissioner of finance, may transfer a portion of the documented cost savings resulting from a suggestion under this section from the general services revolving fund to an energy-savings reward account. Money in the energy-savings reward account is appropriated to the commissioner for purposes of making cash rewards and paying the commissioner's incentive program developments costs and administrative expenses under this section.
-
-### Subd. 3. Report to legislature.
-
-The commissioner of administration shall report to the chairs of the senate and house of representatives committees with jurisdiction over energy policy by January 1, 2008, on the development of the incentive program, and by January 15 each year thereafter on the implementation of this section, including the ideas submitted and energy savings realized.
-
-### Subd. 4. Minnesota State Colleges and Universities.
-
-This section does not apply to the Minnesota State Colleges and Universities, except to the extent the Board of Trustees of the Minnesota State Colleges and Universities provides that the section does apply.
-
-### Subd. 5. Repeal.
-
-This section is repealed July 1, 2009.
-
-### History:
-
-2007 c 57 art 2 s 6
+16C.141 MS 2008 [Repealed, 2007 c 57 art 2 s 6 ]
 
 ## 16C.143 ENERGY FORWARD PRICING MECHANISMS.
 
@@ -1066,7 +1070,7 @@ The commissioner may enter into a guaranteed energy-savings agreement with a qua
 
 ### Subd. 3. Lease purchase agreement.
 
-The commissioner may enter into a lease purchase agreement with any party for the implementation of utility cost-savings measures in accordance with the guaranteed energy-savings agreement. The implementation costs of the utility cost-savings measures recommended in the engineering report shall not exceed the amount to be saved in utility and operation and maintenance costs over the term of the lease purchase agreement. The term of the lease purchase agreement shall not exceed 15 years from the date of final installation. The lease is assignable in accordance with terms approved by the commissioner of finance.
+The commissioner may enter into a lease purchase agreement with any party for the implementation of utility cost-savings measures in accordance with the guaranteed energy-savings agreement. The implementation costs of the utility cost-savings measures recommended in the engineering report shall not exceed the amount to be saved in utility and operation and maintenance costs over the term of the lease purchase agreement. The term of the lease purchase agreement shall not exceed 15 years from the date of final installation. The lease is assignable in accordance with terms approved by the commissioner of management and budget.
 
 ### Subd. 4. Use of capital cost avoidance.
 
@@ -1074,7 +1078,7 @@ The affected state agency may contribute funds for capital cost avoidance for gu
 
 ### Subd. 5. Report.
 
-By January 15, 2007, the commissioner of administration shall submit to the commissioner of finance and the chairs of the senate and house of representatives capital investment committees a list of projects in the agency that have been funded using guaranteed energy savings, as outlined in this section, during the preceding biennium. For each guaranteed energy-savings agreement entered into, the commissioner of administration shall contract with an independent third party to evaluate the cost-effectiveness of each utility cost-savings measure implemented to ensure that such measures were the least-cost measures available. For the purposes of this section, "independent third party" means an entity not affiliated with the qualified provider, that is not involved in creating or providing conservation project services to that provider, and that has expertise (or access to expertise) in energy-savings practices.
+By January 15, 2007, the commissioner of administration shall submit to the commissioner of management and budget and the chairs of the senate and house of representatives capital investment committees a list of projects in the agency that have been funded using guaranteed energy savings, as outlined in this section, during the preceding biennium. For each guaranteed energy-savings agreement entered into, the commissioner of administration shall contract with an independent third party to evaluate the cost-effectiveness of each utility cost-savings measure implemented to ensure that such measures were the least-cost measures available. For the purposes of this section, "independent third party" means an entity not affiliated with the qualified provider, that is not involved in creating or providing conservation project services to that provider, and that has expertise (or access to expertise) in energy-savings practices.
 
 ### Subd. 6.
 
@@ -1082,7 +1086,7 @@ By January 15, 2007, the commissioner of administration shall submit to the comm
 
 ### History:
 
-1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24
+1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109
 
 ## 16C.145 NONVISUAL TECHNOLOGY ACCESS STANDARDS.
 
@@ -1166,6 +1170,18 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (c) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to small businesses or small targeted group businesses. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses or small targeted group businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of small business or small targeted group business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are small businesses or small targeted group businesses.
 
+### Subd. 6a. Veteran-owned small businesses.
+
+(a) The commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated either:
+
+(1) by recently separated veterans, who are veterans as defined in section 197.447 , who have served in active military service, at any time on or after September 11, 2001, and who have been discharged under honorable conditions from active service, as indicated by the person's United States Department of Defense form DD-214 or by the commissioner of veterans affairs; or
+
+(2) by veterans who are veterans as defined in section 197.447 , with service-connected disabilities, as determined at any time by the United States Department of Veterans Affairs.
+
+(b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
+
+(c) For purposes of this section and section 16C.19 , "service-connected disability" has the meaning given in United States Code, title 38, section 101(16), as determined by the United States Department of Veterans Affairs.
+
 ### Subd. 7. Economically disadvantaged areas.
 
 (a) Except as otherwise provided in paragraph (b), the commissioner may award up to a six percent preference in the amount bid on state procurement to small businesses located in an economically disadvantaged area.
@@ -1206,7 +1222,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -1252,17 +1268,23 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 (c) The commissioner may make rules that set time limits and other eligibility limits on business participation in programs under sections 16C.16 to 16C.21 .
 
+(d) Notwithstanding paragraph (c), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business or service-disabled veteran-owned small business, the principal place of business of which is in Minnesota, is certified if:
+
+(1) it has been verified by the United States Department of Veterans Affairs as being a veteran-owned small business in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74, and a majority of the owners of the business are recently separated veterans as provided in section 16C.16, subdivision 6a ; or
+
+(2) it has been verified by the United States Department of Veterans Affairs as being a service-disabled veteran-owned small business in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74.
+
 ### History:
 
-1998 c 386 art 1 s 20
+1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110
 
 ## 16C.20 CERTIFICATION.
 
-A business that is certified by the commissioner of administration as a small business, small targeted group business or a small business located in an economically disadvantaged area is eligible to participate under the requirements of sections 137.31 and 161.321 and, if certified as a small business or small targeted group business, under section 473.142 without further certification by the contracting agency.
+A business that is certified by the commissioner of administration as a small business, small targeted group business, a small business located in an economically disadvantaged area, or a veteran-owned small business is eligible to participate under the requirements of sections 137.31 and 161.321 and, if certified as a small business, small targeted group business, or veteran-owned small business, under section 473.142 without further certification by the contracting agency.
 
 ### History:
 
-1998 c 386 art 1 s 21
+1998 c 386 art 1 s 21 ; 2009 c 94 art 3 s 5 ; 2009 c 101 art 2 s 58 ,110
 
 ## 16C.21 CRIMINAL PENALTY.
 
@@ -1306,7 +1328,7 @@ The surplus services revolving fund is a separate fund in the state treasury. Al
 
 ### Subd. 5. Transfer or sale.
 
-(a) When the state or an agency operating under a legislative appropriation obtains surplus property from the commissioner, the commissioner of finance must, at the commissioner's request, transfer the cost of the surplus property, including any expenses of acquiring, accepting, warehousing, and distributing the surplus property, from the appropriation of the agency receiving the surplus property to the surplus services revolving fund. The determination of the commissioner is final as to the cost of the surplus property to the agency receiving the property.
+(a) When the state or an agency operating under a legislative appropriation obtains surplus property from the commissioner, the commissioner of management and budget must, at the commissioner's request, transfer the cost of the surplus property, including any expenses of acquiring, accepting, warehousing, and distributing the surplus property, from the appropriation of the agency receiving the surplus property to the surplus services revolving fund. The determination of the commissioner is final as to the cost of the surplus property to the agency receiving the property.
 
 (b) When any governmental unit or nonprofit organization other than an agency receives surplus property from the commissioner, the governmental unit or nonprofit organization must reimburse the surplus services revolving fund for the cost of the property, including the expenses of acquiring, accepting, warehousing, and distributing it, in an amount the commissioner sets. The commissioner may, however, require the governmental unit or nonprofit organization to deposit in advance in the surplus services revolving fund the cost of the surplus property upon mutually agreeable terms and conditions.
 
@@ -1334,7 +1356,7 @@ The commissioner is authorized to solicit and accept donated money and fixed and
 
 ### History:
 
-1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3
+1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109
 
 ## 16C.231 SURPLUS PROPERTY.
 
@@ -1482,9 +1504,19 @@ A record must be kept of all bids or proposals, including names of bidders, amou
 
 The preferences under sections 16B.121 , 16C.06, subdivision 7 , and 16C.16 apply, but are not cumulative. The total percentage of preference granted on a contract may not exceed the highest percentage of preference allowed for that contract under any one of those sections.
 
+### Subd. 6. Contract awards.
+
+When prevailing wage laws apply, an agency shall not be liable for costs under section 177.43, subdivision 3 , if it has included language in its contracts which requires vendors and contractors to comply with prevailing wage laws and the contract also contains the following elements:
+
+(1) a description of the prevailing wage laws and a citation to relevant statutes;
+
+(2) contact details for further information from the Department of Labor and Industry; and
+
+(3) a statement of contractor and subcontractor liability for failure to adhere to prevailing wage laws.
+
 ### History:
 
-2002 c 254 s 4 ; 2005 c 78 s 5 ; 2005 c 156 art 2 s 29 ; 2007 c 148 art 3 s 8
+2002 c 254 s 4 ; 2005 c 78 s 5 ; 2005 c 156 art 2 s 29 ; 2007 c 148 art 3 s 8 ; 2009 c 78 art 5 s 1
 
 ## 16C.29 CONTRACT MANAGEMENT AND REVIEW.
 
