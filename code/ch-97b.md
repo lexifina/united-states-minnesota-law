@@ -170,6 +170,8 @@ SMALL GAME
 
 97B.655 | TAKING ANIMALS CAUSING DAMAGE.
 
+97B.657 | TAKING WILD ANIMALS TO PROTECT PUBLIC SAFETY.
+
 97B.661 | REMOVAL OF BEAVER FROM STATE LANDS.
 
 97B.665 | IMPAIRMENT OF DRAINAGE BY BEAVER DAMS.
@@ -600,7 +602,7 @@ A bow used to take big game or turkey must have a pull that meets or exceeds 30 
 
 ### Subd. 2. Possession of crossbows.
 
-A person may not possess a crossbow outdoors or in a motor vehicle during the open season for any game, unless the crossbow is unstrung, and in a case or in a closed trunk of a motor vehicle.
+A person may not possess a crossbow in a motor vehicle during the open season for any game, unless the crossbow is not armed with a bolt or arrow.
 
 ### Subd. 3. Poisoned and explosive arrows.
 
@@ -612,7 +614,7 @@ The commissioner may not impose restrictions on the possession, transportation, 
 
 ### History:
 
-1986 c 386 art 2 s 8 ; 1987 c 170 s 1 ; 1989 c 209 art 2 s 1 ; 1994 c 623 art 1 s 28 ; 2007 c 131 art 1 s 37 ; 2008 c 368 art 2 s 40
+1986 c 386 art 2 s 8 ; 1987 c 170 s 1 ; 1989 c 209 art 2 s 1 ; 1994 c 623 art 1 s 28 ; 2007 c 131 art 1 s 37 ; 2008 c 368 art 2 s 40 ; 2009 c 176 art 2 s 38
 
 ## 97B.036 CROSSBOW HUNTING DURING FIREARMS SEASON.
 
@@ -660,29 +662,43 @@ A person may not transport a firearm in a motor vehicle unless the firearm is:
 
 The restrictions in subdivision 1 do not apply to a disabled person if:
 
-(1) the person possesses a permit under section 97B.055, subdivision 3 ;
+(1) the person possesses a permit under section 97B.055, subdivision 3 ; and
 
-(2) the person is participating in a hunt sponsored by a nonprofit organization under a permit from the commissioner or is hunting on property owned or leased by the person; and
+(2) the firearm is not loaded in the chamber until the vehicle is stationary, or is a hinge action firearm with the action open until the vehicle is stationary.
 
-(3) the firearm is not loaded in the chamber until the vehicle is stationary, or is a hinge action firearm with the action open until the vehicle is stationary.
+### Subd. 3. Exceptions; hunting and shooting ranges.
+
+(a) Notwithstanding provisions to the contrary under this chapter, a person may transport an unloaded, uncased firearm, excluding a pistol as defined in paragraph (b), in a motor vehicle while at a shooting range, as defined under section 87A.01, subdivision 3 , where the person has received permission from the lawful owner or possessor to discharge firearms; lawfully hunting on private or public land; or travelling to or from a site the person intends to hunt lawfully that day or has hunted lawfully that day, unless:
+
+(1) within Anoka, Hennepin, or Ramsey County;
+
+(2) within an area where the discharge of a firearm has been prohibited under section 471.633 ;
+
+(3) within the boundaries of a home rule charter or statutory city with a population of 2,500 or more;
+
+(4) on school grounds; or
+
+(5) otherwise restricted under section 97A.091 , 97B.081 , or 97B.086 .
+
+(b) For the purposes of this section, a "pistol" includes a weapon designed to be fired by the use of a single hand and with an overall length less than 26 inches, or having a barrel or barrels of a length less than 18 inches in the case of a shotgun or having a barrel of a length less than 16 inches in the case of a rifle:
+
+(1) from which may be fired or ejected one or more solid projectiles by means of a cartridge or shell or by the action of an explosive or the igniting of flammable or explosive substances; or
+
+(2) for which the propelling force is a spring, elastic band, carbon dioxide, air or other gas, or vapor.
+
+Pistol does not include a device firing or ejecting a shot measuring .18 of an inch, or less, in diameter and commonly known as a "BB gun," a scuba gun, a stud gun or nail gun used in the construction industry, or children's pop guns or toys.
 
 ### History:
 
-1986 c 386 art 2 s 10 ; 1993 c 269 s 12
+1986 c 386 art 2 s 10 ; 1993 c 269 s 12 ; 2009 c 176 art 2 s 39 ,40
 
 ## 97B.051 TRANSPORTATION OF ARCHERY BOWS.
 
-Except as specified under section 97B.055, subdivision 2 , a person may not transport an archery bow in a motor vehicle unless the bow is:
-
-(1) unstrung;
-
-(2) completely contained in a case; or
-
-(3) in the closed trunk or rear-most enclosed portion of a motor vehicle that is not accessible from the passenger compartment.
+Except as specified under section 97B.055, subdivision 2 , a person may not transport an archery bow in a motor vehicle unless the bow is not armed with a bolt or arrow.
 
 ### History:
 
-1986 c 386 art 2 s 11 ; 2000 c 428 s 1 ; 2000 c 473 s 8
+1986 c 386 art 2 s 11 ; 2000 c 428 s 1 ; 2000 c 473 s 8 ; 2009 c 176 art 2 s 41
 
 ## 97B.055 DISCHARGING FIREARMS AND BOWS AND ARROWS.
 
@@ -714,13 +730,15 @@ A person may not take a wild animal with a firearm or by archery from a motor ve
 
 (f) A person who knowingly makes a false application or assists another in making a false application for a permit under this section is guilty of a misdemeanor. A physician or chiropractor who fraudulently certifies to the commissioner that a person is permanently disabled as described in this section is guilty of a misdemeanor.
 
+(g) Notwithstanding paragraph (d), the commissioner may issue a permit valid for the entire life of the applicant if the commissioner determines that there is no chance that an applicant will become ineligible for a permit under this section and the applicant requests a lifetime permit.
+
 ### Subd. 4. Taking bounty animals from airplanes and snowmobiles.
 
 The commissioner may issue a special permit, without fee, to take animals that the state pays a bounty for, from an airplane or a snowmobile.
 
 ### History:
 
-1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30
+1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42
 
 ## 97B.061 REPORTS AND RECORDS.
 
@@ -908,65 +926,53 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 ## 97B.081 USING ARTIFICIAL LIGHTS TO LOCATE ANIMALS.
 
-### Subdivision 1. With firearms and bows.
+### Subdivision 1. With implements to take wild animals.
 
-(a) A person may not cast the rays of a spotlight, headlight, or other artificial light on a highway, or in a field, woodland, or forest, to spot, locate, or take a wild animal, except while taking raccoons in accordance with section 97B.621, subdivision 3 , or tending traps in accordance with section 97B.931 , while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to kill big game.
+Except as provided in subdivision 3, a person may not cast the rays of a spotlight, headlight, or other artificial light on a highway, or in a field, woodland, or forest, to spot, locate, or take a wild animal while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to take big game, small game, or unprotected wild animals.
 
-(b) This subdivision does not apply to a firearm that is:
+### Subd. 2. Without implements to take wild animals.
 
-(1) unloaded;
+(a) Except as provided in subdivision 3, from two hours after sunset until sunrise, a person may not cast the rays of a spotlight, headlight, or other artificial light on a highway, or in a field, woodland, or forest to spot or locate a wild animal.
 
-(2) in a gun case expressly made to contain a firearm that fully encloses the firearm by being zipped, snapped, buckled, tied, or otherwise fastened without any portion of the firearm exposed; and
+(b) Except as provided in subdivision 3, a person may not cast the rays of a spotlight, headlight, or other artificial light on fenced, agricultural land.
 
-(3) in the closed trunk of a motor vehicle.
+(c) Except as provided in subdivision 3, a person may not cast an artificial light onto residential property or building sites from a motor vehicle.
 
-(c) This subdivision does not apply to a bow that is:
+(d) Except as provided in subdivision 3, a person may not at any time cast the rays of a spotlight, headlight, or other artificial light onto property posted with signs prohibiting the shining of lights onto the property. When signs are posted, the signs shall display letters that are at least two inches in height and state "no shining" or similar terms and shall be placed at intervals of 500 feet or less along the boundary of the property.
 
-(1) completely encased or unstrung; and
+### Subd. 3. Exceptions.
 
-(2) in the closed trunk of a motor vehicle.
+(a) It is not a violation of this section for a person to:
 
-(d) If the motor vehicle under paragraph (b) or (c) does not have a trunk, the firearm or bow must be placed in the rearmost location of the vehicle.
+(1) cast the rays of a spotlight, headlight, or other artificial light to take raccoons according to section 97B.621, subdivision 3 , or tend traps according to section 97B.931 ;
 
-(e) This subdivision does not apply to persons taking raccoons under section 97B.621, subdivision 3 .
+(2) hunt fox or coyote from January 1 to March 15 while using a handheld artificial light, provided that the person is:
 
-(f) This subdivision does not apply to a person hunting fox or coyote from January 1 to March 15 while using a handheld artificial light, provided that the person:
+(i) on foot;
 
-(1) is on foot;
+(ii) using a shotgun;
 
-(2) is using a shotgun;
+(iii) not within a public road right-of-way;
 
-(3) is not within a public road right-of-way;
+(iv) using a handheld or electronic calling device; and
 
-(4) is using a handheld or electronic calling device; and
+(v) not within 200 feet of a motor vehicle; or
 
-(5) is not within 200 feet of a motor vehicle.
+(3) cast the rays of a handheld artificial light to retrieve wounded or dead big game animals, provided that the person is:
 
-### Subd. 2. Without firearms.
+(i) on foot; and
 
-(a) Between the hours of 10:00 p.m. and 6:00 a.m. from September 1 to December 31, a person may not cast the rays of a spotlight, headlight, or other artificial light in a field, woodland, or forest to spot, locate, or take a wild animal except to take raccoons under section 97B.621, subdivision 3 , or to tend traps under section 97B.931 .
+(ii) not in possession of a firearm or bow.
 
-(b) Between one-half hour after sunset until sunrise, a person may not cast the rays of a spotlight, headlight, or other artificial light to spot, locate, or take a wild animal on fenced, agricultural land containing livestock, as defined in section 17A.03, subdivision 5 , or poultry that is marked with signs prohibiting the shining of lights. The signs must:
+(b) It is not a violation of subdivision 2 for a person to cast the rays of a spotlight, headlight, or other artificial light to:
 
-(1) display reflectorized letters that are at least two inches in height and state "no shining" or similar terms; and
+(1) carry out any agricultural, safety, emergency response, normal vehicle operation, or occupation-related activities that do not involve taking wild animals; or
 
-(2) be placed at intervals of 1,000 feet or less along the boundary of the area.
-
-(c) It is not a violation of paragraph (a) or (b) for a person to carry out any agricultural, occupational, or recreational practice, including snowmobiling that is not related to spotting, locating, or taking a wild animal.
-
-(d) Between the hours of 6:00 p.m. and 6:00 a.m., a person may not project a spotlight or handheld light onto residential property or building sites from a moving motor vehicle being operated on land, except for the following purposes:
-
-(1) safety;
-
-(2) emergency response;
-
-(3) normal vehicle operations; or
-
-(4) performing an occupational duty.
+(2) carry out outdoor recreation as defined in section 97B.001 that is not related to spotting, locating, or taking a wild animal.
 
 ### History:
 
-1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36
+1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43
 
 ## 97B.085 USE OF RADIOS TO TAKE ANIMALS.
 
@@ -992,7 +998,7 @@ This section does not prohibit the use of:
 
 ## 97B.086 POSSESSION OF NIGHT VISION EQUIPMENT.
 
-(a) A person may not possess night vision goggle equipment while taking wild animals or while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to take wild animals.
+(a) A person may not possess night vision equipment while taking wild animals or while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to take wild animals.
 
 (b) This section does not apply to a firearm that is:
 
@@ -1010,11 +1016,11 @@ This section does not prohibit the use of:
 
 (d) If the motor vehicle under paragraph (b) or (c) does not have a trunk, the firearm or bow must be placed in the rearmost location of the vehicle.
 
-(e) This section does not apply to night vision goggle equipment possessed by peace officers or military personnel while exercising their duties.
+(e) This section does not apply to night vision equipment possessed by peace officers or military personnel while exercising their duties.
 
 ### History:
 
-2007 c 131 art 1 s 41
+2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44
 
 ## 97B.091 USE OF MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
@@ -1110,7 +1116,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ### Subdivision 1. Establishment; requirements.
 
-The commissioner may establish criteria, special seasons, and limits for persons who have a physical disability to take big game and small game with firearms and by archery in designated areas. A person hunting under this section who has a physical disability must have a verified statement of the disability by a licensed physician and must be participating in a program for physically disabled hunters sponsored by a nonprofit organization that is permitted under subdivision 2. A license is not required for a person to assist a physically disabled person hunting during a special season under this section.
+The commissioner may establish criteria, special seasons, and limits for persons who have a physical disability to take big game and small game with firearms and by archery in designated areas. A person hunting under this section who has a physical disability must have a verified statement of the disability by a licensed physician and must be participating in a program for physically disabled hunters sponsored by a nonprofit organization that is permitted under subdivision 2. Notwithstanding section 97B.055, subdivision 3 , the commissioner may authorize hunt participants to shoot from a stationary motor vehicle. A license is not required for a person to assist a physically disabled person hunting during a special season under this section.
 
 ### Subd. 2. Permit for organization; laser sights.
 
@@ -1126,7 +1132,7 @@ The commissioner may establish criteria, special seasons, and limits for persons
 
 ### History:
 
-1991 c 72 s 1 ; 1993 c 269 s 14 ; 2005 c 146 s 30
+1991 c 72 s 1 ; 1993 c 269 s 14 ; 2005 c 146 s 30 ; 2009 c 176 art 2 s 45
 
 ## 97B.112 SPECIAL HUNTS FOR YOUTH.
 
@@ -1224,17 +1230,13 @@ The commissioner may, by rule, allow a person to take more than one deer. The co
 
 A resident or nonresident under the age of 18 may take a deer of either sex except in those antlerless permit areas and seasons where no antlerless permits are offered. In antlerless permit areas where no antlerless permits are offered, the commissioner may provide a limited number of youth either sex permits to residents or nonresidents under age 18, under the procedures provided in section 97B.305 , and may give preference to residents or nonresidents under the age of 18 that have not previously been selected. This subdivision does not authorize the taking of an antlerless deer by another member of a party under subdivision 3.
 
-### Subd. 7. All season deer license.
+### Subd. 7.
 
-(a) A resident may obtain an all season deer license that authorizes the resident to hunt during the archery, regular firearms, and muzzleloader seasons. The all season license is valid for taking three deer, no more than one of which may be a legal buck.
+[Repealed, 2009 c 176 art 2 s 71 ]
 
-(b) The all season deer license is valid for taking antlerless deer as prescribed by the commissioner.
+### Subd. 8.
 
-(c) The commissioner shall issue three tags when issuing a license under this subdivision.
-
-### Subd. 8. Sale of multiple zone or multiple season licenses.
-
-If the commissioner adopts rules on deer zones, or seasons that eliminate the need for purchasing an all season deer or multizone license, then the commissioner is not required to offer all season deer or multizone licenses for sale.
+[Repealed, 2009 c 176 art 2 s 71 ]
 
 ### History:
 
@@ -1338,7 +1340,7 @@ An area is considered baited for ten days after the complete removal of all bait
 
 ### Subd. 3. Definition.
 
-For purposes of this section, "bait or feed" includes grains, fruits, vegetables, nuts, hay, or other food that is capable of attracting or enticing deer and that has been placed by a person. Liquid scents, salt, minerals, and bird feeders containing grains or nuts that are at least six feet above the ground are not bait or feed. Food resulting from normal or accepted farming, forest management, wildlife food plantings, orchard management, or other similar land management activities is not bait or feed.
+For purposes of this section, "bait or feed" includes grains, fruits, vegetables, nuts, hay, or other food that is capable of attracting or enticing deer and that has been placed by a person. Liquid scents, salt, and minerals are not bait or feed. Food that has not been placed by a person and resulting from normal or accepted farming, forest management, wildlife food plantings, orchard management, or other similar land management activities is not bait or feed.
 
 ### Subd. 4. Exception for bait or feed on adjacent land.
 
@@ -1346,7 +1348,7 @@ A person otherwise in compliance with this section who is hunting on private or 
 
 ### History:
 
-2007 c 131 art 1 s 45 ; 2008 c 368 art 2 s 51
+2007 c 131 art 1 s 45 ; 2008 c 368 art 2 s 51 ; 2009 c 176 art 2 s 46
 
 ## BEAR
 
@@ -1728,11 +1730,17 @@ The commissioner, in consultation with the commissioner of agriculture, shall ad
 
 ## 97B.651 UNPROTECTED MAMMALS AND BIRDS.
 
-Mammals that are unprotected wild animals and unprotected birds may be taken at any time and in any manner, except with artificial lights, or by using a motor vehicle in violation of section 97B.091 . Poison may not be used to take unprotected mammals or unprotected birds unless the safety of humans and domestic livestock is ensured. Unprotected mammals and unprotected birds may be possessed, bought, sold, or transported in any quantity.
+### Subdivision 1. Taking unprotected mammals and birds.
+
+Mammals that are unprotected wild animals and unprotected birds may be taken at any time and in any manner, except with artificial lights, or by using a motor vehicle in violation of section 97B.091 . Poison may not be used to take unprotected mammals or unprotected birds unless the safety of humans and domestic livestock is ensured. Unprotected mammals and unprotected birds may be possessed, bought, sold, or transported in any quantity, except importation or exportation is restricted as provided in subdivision 2.
+
+### Subd. 2. Importing and exporting live coyotes.
+
+A person may not export a live coyote out of the state or import a live coyote into the state unless authorized under a permit from the commissioner.
 
 ### History:
 
-1986 c 386 art 2 s 52 ; 2002 c 323 s 11
+1986 c 386 art 2 s 52 ; 2002 c 323 s 11 ; 2009 c 176 art 2 s 47
 
 ## 97B.655 TAKING ANIMALS CAUSING DAMAGE.
 
@@ -1747,6 +1755,14 @@ The commissioner may issue special permits under section 97A.401, subdivision 5 
 ### History:
 
 1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113
+
+## 97B.657 TAKING WILD ANIMALS TO PROTECT PUBLIC SAFETY.
+
+A licensed peace officer may, at any time, take any protected wild animal that is posing an immediate threat to public safety. A peace officer who destroys a protected wild animal under this section must protect all evidence and report the taking to a conservation officer as soon as practicable, but no later than 48 hours after the animal is destroyed.
+
+### History:
+
+2009 c 176 art 1 s 22
 
 ## 97B.661 REMOVAL OF BEAVER FROM STATE LANDS.
 
@@ -2084,11 +2100,11 @@ A person may not erect a blind or place decoys in public waters or on public lan
 
 ### Subd. 2. Hours for placing decoys.
 
-Except as provided in subdivisions 3 and 4, a person may not place decoys in public waters or on public lands more than one hour before lawful shooting hours for waterfowl.
+Except as provided in subdivisions 3 and 4, a person may not place decoys in public waters or on public lands more than two hours before lawful shooting hours for waterfowl.
 
 ### Subd. 3. Restrictions on leaving decoys unattended.
 
-During the open season for waterfowl, a person may not leave decoys in public waters between sunset and one hour before lawful shooting hours or leave decoys unattended during other times for more than four consecutive hours unless:
+During the open season for waterfowl, a person may not leave decoys in public waters between sunset and two hours before lawful shooting hours or leave decoys unattended during other times for more than three consecutive hours unless:
 
 (1) the decoys are in waters adjacent to private land under the control of the hunter; and
 
@@ -2108,7 +2124,7 @@ The commissioner may adopt rules for the use of blinds on public lands and publi
 
 ### History:
 
-1986 c 386 art 2 s 66 ; 1988 c 587 s 2 ; 1988 c 677 s 2 ; 1993 c 231 s 44 ; 2002 c 351 s 20 ; 2005 c 146 s 41 ,42
+1986 c 386 art 2 s 66 ; 1988 c 587 s 2 ; 1988 c 677 s 2 ; 1993 c 231 s 44 ; 2002 c 351 s 20 ; 2005 c 146 s 41 ,42; 2009 c 176 art 2 s 48 ,49
 
 ## FUR-BEARING ANIMALS, TRAPPING
 
@@ -2220,7 +2236,7 @@ A person who violates subdivision 1, paragraph (a), is guilty of a petty misdeme
 
 ### Subdivision 1. Restrictions.
 
-A person may not tend a trap set for wild animals between 10:00 p.m. and 5:00 a.m. Between 5:00 a.m. and 10:00 p.m. a person on foot may use a portable artificial light to tend traps. While using a light in the field, the person may not possess or use a firearm other than a handgun of .22 caliber.
+A person may not tend a trap set for wild animals between 10:00 p.m. and 5:00 a.m. Between 5:00 a.m. and 10:00 p.m. a person on foot may use a portable artificial light to tend traps. While using a light in the field, the person may not possess or use a firearm other than a handgun or rifle capable of firing only rimfire cartridges of .17 or .22 caliber including .22 magnum.
 
 ### Subd. 2. Body-gripping traps.
 
@@ -2228,7 +2244,7 @@ A body-gripping, conibear-type trap need not be tended more frequently than once
 
 ### History:
 
-1986 c 386 art 2 s 73 ; 1987 c 131 s 3 ; 1994 c 623 art 1 s 38 ; 1Sp1995 c 1 s 31
+1986 c 386 art 2 s 73 ; 1987 c 131 s 3 ; 1994 c 623 art 1 s 38 ; 1Sp1995 c 1 s 31 ; 2009 c 176 art 2 s 50
 
 97B.935 [Repealed, 2005 c 146 s 52 ]
 
