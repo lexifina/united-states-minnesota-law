@@ -20,6 +20,8 @@ Section | Headnote
 
 5B.09 | REPORT TO LEGISLATURE.
 
+5B.10 | DISPLAY AND RELEASE OF NAME PROHIBITED.
+
 ## 5B.01 FINDINGS; PURPOSE.
 
 The legislature finds that individuals attempting to escape from actual or threatened domestic violence, sexual assault, or stalking frequently establish new addresses in order to prevent their assailants or probable assailants from finding them. The purpose of this chapter is to enable state and local agencies to respond to requests for data without disclosing the location of a victim of domestic violence, sexual assault, or stalking; to enable interagency cooperation with the secretary of state in providing address confidentiality for victims of domestic violence, sexual assault, or stalking; and to enable program participants to use an address designated by the secretary of state as a substitute mailing address for all purposes.
@@ -38,7 +40,7 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 (d) "Domestic violence" means an act as defined in section 518B.01, subdivision 2, paragraph (a), and includes a threat of such acts committed against an individual in a domestic situation, regardless of whether these acts or threats have been reported to law enforcement officers.
 
-(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (i) that the eligible person is a victim of domestic violence, sexual assault, or stalking, or (ii) that the eligible person fears for his or her safety or the safety of persons on whose behalf the application is made.
+(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (i) that the eligible person is a victim of domestic violence, sexual assault, or stalking, or (ii) that the eligible person fears for the person's safety or the safety of persons on whose behalf the application is made. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
 
 (f) "Mail" means first class letters and flats delivered via the United States Postal Service, including priority, express, and certified mail, and excluding packages, parcels, periodicals, and catalogues, unless they are clearly identifiable as pharmaceuticals or clearly indicate that they are sent by a government agency.
 
@@ -48,7 +50,7 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 ### History:
 
-2006 c 242 s 2 ; 2008 c 227 s 1
+2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1
 
 ## 5B.03 ADDRESS CONFIDENTIALITY PROGRAM.
 
@@ -136,7 +138,9 @@ A program participant who is otherwise eligible to vote may register with the se
 
 ### Subdivision 1. Classification of data.
 
-Data related to applicants, eligible persons, and program participants are private data on individuals as defined by section 13.02, subdivision 12. A consent for release of the address from an applicant, eligible person, or program participant is not effective.
+(a) Data related to applicants, eligible persons, and program participants are private data on individuals as defined by section 13.02, subdivision 12. A consent for release of the address from an applicant, eligible person, or program participant is not effective.
+
+(b) A program participant's name and address maintained by a local government entity in connection with an active investigation or inspection of an alleged health code, building code, fire code, or city ordinance violation allegedly committed by the program participant are private data on individuals as defined in section 13.02 .
 
 ### Subd. 2. Release of data.
 
@@ -146,7 +150,7 @@ Data related to applicants, eligible persons, and program participants are priva
 
 ### History:
 
-2006 c 242 s 7 ; 2008 c 227 s 3
+2006 c 242 s 7 ; 2008 c 227 s 3 ; 2009 c 105 s 2
 
 ## 5B.08 ADOPTION OF RULES.
 
@@ -163,3 +167,17 @@ The secretary of state shall annually report to the chairs of the legislative co
 ### History:
 
 2008 c 227 s 4
+
+## 5B.10 DISPLAY AND RELEASE OF NAME PROHIBITED.
+
+### Subdivision 1. Display by landlord.
+
+If a program participant has notified the program participant's landlord in writing that the individual is a program participant and of the requirements of this section, a local ordinance or the landlord must not require the display of the program participant's name at an address otherwise protected under this chapter.
+
+### Subd. 2. Release to local government entity.
+
+A landlord may provide a program participant's name to a local government entity only in response to a specific request made in connection with an active investigation or inspection of an alleged health, building, or fire code violation, or a violation of a city ordinance allegedly committed by the program participant.
+
+### History:
+
+2009 c 105 s 3
