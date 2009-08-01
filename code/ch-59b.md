@@ -48,9 +48,11 @@ Section | Headnote
 
 (d) Service contracts issued by motor vehicle manufacturers covering private passenger automobiles are only subject to sections 59B.03, subdivision 5 , 59B.05 , and 59B.07 .
 
+(e) All warranty service contracts are deemed to be made in Minnesota for the purpose of arbitration.
+
 ### History:
 
-1Sp2005 c 1 art 5 s 1 ; 2008 c 344 s 2
+1Sp2005 c 1 art 5 s 1 ; 2008 c 344 s 2 ; 2009 c 178 art 1 s 4
 
 ## 59B.02 DEFINITIONS.
 
