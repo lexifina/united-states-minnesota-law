@@ -208,7 +208,7 @@ For mutual life insurance holding companies, the notice of the annual meeting ma
 
 ### Subd. 4. Membership interest.
 
-A domestic mutual insurance company must keep a list of members as part of its books and records. Membership interest in a domestic mutual insurance company must be uncertificated. A membership interest in a domestic mutual insurance company does not constitute a security as defined in section 80A.14, subdivision 18 . No member of a mutual insurance company may transfer or pledge membership in the mutual insurance company or any right arising from the membership except as attendant to the valid transfer or assignment of the member's policy issued by the mutual insurance company. A member of a mutual insurance company is not, as a member, personally liable for the acts, debts, liabilities, or obligations of the company. No assessments of any kind may be imposed upon the members of a mutual insurance company by the directors or members, or because of any liability of any company owned or controlled by the mutual insurance company or because of any act, debt, or liability of the mutual insurance company, except as may otherwise be provided in the company's articles or bylaws. A member's interest in the mutual insurance company shall automatically terminate upon cancellation, nonrenewal, expiration, or termination of the member's policy with the insurance company that gave rise to the member's membership interest.
+A domestic mutual insurance company must keep a list of members as part of its books and records. Membership interest in a domestic mutual insurance company must be uncertificated. A membership interest in a domestic mutual insurance company does not constitute a security as defined in section 80A.41 (30). No member of a mutual insurance company may transfer or pledge membership in the mutual insurance company or any right arising from the membership except as attendant to the valid transfer or assignment of the member's policy issued by the mutual insurance company. A member of a mutual insurance company is not, as a member, personally liable for the acts, debts, liabilities, or obligations of the company. No assessments of any kind may be imposed upon the members of a mutual insurance company by the directors or members, or because of any liability of any company owned or controlled by the mutual insurance company or because of any act, debt, or liability of the mutual insurance company, except as may otherwise be provided in the company's articles or bylaws. A member's interest in the mutual insurance company shall automatically terminate upon cancellation, nonrenewal, expiration, or termination of the member's policy with the insurance company that gave rise to the member's membership interest.
 
 ### Subd. 5. Quorum.
 
@@ -216,7 +216,7 @@ The number of members present in person or by proxy at a member meeting are a qu
 
 ### History:
 
-1967 c 395 art 7 s 7 ; 1986 c 444 ; 2005 c 69 art 2 s 15 ,18; 2006 c 204 s 12 ; 2008 c 344 s 43 ,44
+1967 c 395 art 7 s 7 ; 1986 c 444 ; 2005 c 69 art 2 s 15 ,18; 2006 c 204 s 12 ; 2008 c 344 s 43 ,44; 2009 c 86 art 1 s 12
 
 66A.075 [Repealed, 2005 c 69 art 2 s 19 ]
 
