@@ -90,6 +90,8 @@ FISHING METHODS
 
 97C.345 | RESTRICTIONS ON USE AND POSSESSION OF NETS AND SPEARS.
 
+97C.346 | PROHIBITION ON RETURNING CERTAIN NETTED ROUGH FISH TO WATERS.
+
 97C.347 | [Repealed, 1988 c 588 s 17 ]
 
 97C.351 | FISH NETS MUST HAVE TAG ATTACHED.
@@ -102,7 +104,9 @@ FISHING METHODS
 
 97C.371 | SPEARING FISH.
 
-97C.375 | TAKING ROUGH FISH BY SPEARING OR ARCHERY.
+97C.375 | TAKING ROUGH FISH BY SPEARING.
+
+97C.376 | BOW FISHING.
 
 97C.381 | HARPOONING ROUGH FISH.
 
@@ -120,7 +124,7 @@ FISHING METHODS
 
 97C.403 | [Repealed, 2005 c 146 s 52 ]
 
-97C.405 | MUSKELLUNGE SIZE LIMITS.
+97C.405 | [Repealed, 2009 c 176 art 2 s 71 ]
 
 97C.411 | STURGEON AND PADDLEFISH.
 
@@ -488,7 +492,7 @@ A person may conduct a fishing contest without a permit from the commissioner pr
 
 (1) the following criteria are met:
 
-(i) there are 30 participants or less for open water contests and 150 participants or less for ice fishing contests;
+(i) there are 25 boats or less for open water contests and 150 participants or less for ice fishing contests;
 
 (ii) the entry fee is $25 per person or less;
 
@@ -500,13 +504,17 @@ A person may conduct a fishing contest without a permit from the commissioner pr
 
 (i) the contest is not limited to specifically named waters; and
 
-(ii) the contest is not limited to trout species only; or
+(ii) the contest is not limited to trout species only;
 
-(3) all the contest participants are age 18 years or under.
+(3) all the contest participants are age 18 years or under;
+
+(4) the contest is limited to rough fish; or
+
+(5) the total prize value is $500 or less.
 
 ### Subd. 3. Contests requiring a permit.
 
-(a) A person must have a permit from the commissioner to conduct a fishing contest that does not meet the criteria in subdivision 2. The commissioner shall charge a fee for the permit that recovers the costs of issuing the permit and of monitoring the activities allowed by the permit. The commissioner may waive the fee under this subdivision for a charitable organization. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish contest permit fees. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) A person must have a permit from the commissioner to conduct a fishing contest that does not meet the criteria in subdivision 2. The commissioner shall charge a fee for the permit that recovers the costs of issuing the permit and of monitoring the activities allowed by the permit. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish contest permit fees. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
 
 (b) If entry fees are over $25 per person, or total prizes are valued at more than $25,000, and if the applicant has either:
 
@@ -516,19 +524,21 @@ A person may conduct a fishing contest without a permit from the commissioner pr
 
 (c) The permit fee for any individual contest may not exceed the following amounts:
 
-(1) $120 for an open water contest not exceeding 100 participants and without off-site weigh-in;
+(1) $60 for an open water contest not exceeding 50 boats and without off-site weigh-in;
 
-(2) $400 for an open water contest with more than 100 participants and without off-site weigh-in;
+(2) $200 for an open water contest with more than 50 boats and without off-site weigh-in;
 
-(3) $500 for an open water contest not exceeding 100 participants with off-site weigh-in;
+(3) $250 for an open water contest not exceeding 50 boats with off-site weigh-in;
 
-(4) $1,000 for an open water contest with more than 100 participants with off-site weigh-in; or
+(4) $500 for an open water contest with more than 50 boats with off-site weigh-in; or
 
 (5) $120 for an ice fishing contest with more than 150 participants.
 
 ### Subd. 4. Restrictions.
 
-The commissioner may by rule establish restrictions on fishing contests to protect fish and fish habitat, to restrict activities during high use periods, to restrict activities that affect research or management work, to restrict the number of boats, and for the safety of contest participants.
+(a) The commissioner may by rule establish restrictions on fishing contests to protect fish and fish habitat, to restrict activities during high use periods, to restrict activities that affect research or management work, to restrict the number of boats, and for the safety of contest participants.
+
+(b) By March 1, 2011, the commissioner shall develop a best practices certification program for fishing contest organizers to ensure the proper handling and release of fish.
 
 ### Subd. 5. Ice fishing contest in conjunction with raffle.
 
@@ -543,6 +553,8 @@ An organization that is permitted under this section and licensed by the lawful 
 (c) After the applicants have been given at least seven days to change their applications, the commissioner shall conduct a drawing for all locations and time periods for which applications exceed limits. First preference in the drawings shall be given to applicants for established or traditional fishing contests, and second preference to applicants for contests that are not established as traditional fishing contests based on the number of times they have been unsuccessful in previous drawings. Except for applicants of established or traditional fishing contests, an applicant who is successful in a drawing loses all accumulated preference. "Established or traditional fishing contest" means a fishing contest that was issued permits in 1999 and 2000 or was issued permits four out of five years from 1996 to 2000 for the same lake and time period. Beginning with 2001, established or traditional fishing contests must continue to be conducted at least four out of five years for the same lake and time period to remain established or traditional.
 
 (d) The commissioner has until November 7 to approve or deny permit applications that are submitted by 4:30 p.m. on the last Friday in September. The commissioner may approve a permit application that is received after 4:30 p.m. on the last Friday in September if approving the application would not result in exceeding the limits in subdivisions 7 and 8.
+
+(e) The commissioner shall develop an online Web-based fishing contest permit application process.
 
 ### Subd. 7. Weekend limitations.
 
@@ -610,7 +622,7 @@ Notwithstanding the limits in subdivision 8, the commissioner may allow up to fi
 
 (c) The commissioner may require permit restrictions on the number of parking spaces that may be used on a state-owned public water access site. The commissioner may require proof from permittees that parking restrictions on the permit are communicated to fishing contest participants and enforced.
 
-(d) To prevent undue mortality of released fish, the commissioner may require restrictions for off-site weigh-ins and live releases on a fishing contest permit or may deny permits requesting an off-site weigh-in or live release.
+(d) To prevent undue mortality of released fish, the commissioner may require restrictions for off-site weigh-ins and live releases on a fishing contest permit or may deny permits requesting an off-site weigh-in or live release. The commissioner may allow for live release weigh-ins at public accesses.
 
 (e) A person may not transfer a fishing contest permit to another person.
 
@@ -634,7 +646,7 @@ For purposes of this section, the following terms have the meanings given:
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -990,17 +1002,19 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 ## 97C.335 USE OF ARTIFICIAL LIGHTS TO TAKE FISH PROHIBITED.
 
-A person may not use artificial lights to lure or attract fish or to see fish in the water while spearing, except that while angling or spearing, a person may:
+(a) A person may not use artificial lights to lure or attract fish or to see fish in the water while spearing, except that while angling or spearing, a person may:
 
 (1) affix a lighted artificial bait with hooks attached to the end of a fishing line; or
 
 (2) use a lighted decoy for spearing.
 
-Any battery that is used in lighted fishing lures cannot contain any intentionally introduced mercury.
+(b) A battery that is used in lighted fishing lures must not contain mercury.
+
+(c) The restrictions in paragraph (a) do not apply to bow fishing.
 
 ### History:
 
-1986 c 386 art 3 s 29 ; 2000 c 308 s 1 ; 2000 c 463 s 19 ; 2000 c 473 s 20 ; 2007 c 131 art 1 s 48
+1986 c 386 art 3 s 29 ; 2000 c 308 s 1 ; 2000 c 463 s 19 ; 2000 c 473 s 20 ; 2007 c 131 art 1 s 48 ; 2009 c 176 art 2 s 56
 
 ## 97C.341 CERTAIN AQUATIC LIFE PROHIBITED FOR BAIT.
 
@@ -1022,7 +1036,7 @@ Except as specifically authorized, a person may not take fish from the third Mon
 
 (a) Except as specifically authorized, a person may not possess a spear, fish trap, net, dip net, seine, or other device capable of taking fish on or near any waters. Possession includes personal possession and in a vehicle.
 
-(b) A person may possess spears, dip nets, bows and arrows, and spear guns allowed under section 97C.381 on or near waters between sunrise and sunset from May 1 to the last Sunday in February, or as otherwise prescribed by the commissioner.
+(b) A person may possess spears, dip nets, and spear guns allowed under section 97C.381 on or near waters between sunrise and sunset from May 1 to the last Sunday in February, or as otherwise prescribed by the commissioner.
 
 ### Subd. 3. Dip nets.
 
@@ -1048,7 +1062,15 @@ The commissioner may adopt rules to regulate the use of nets to take fish.
 
 ### History:
 
-1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45
+1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57
+
+## 97C.346 PROHIBITION ON RETURNING CERTAIN NETTED ROUGH FISH TO WATERS.
+
+A person may not release carp or buffalo taken by netting back into the water.
+
+### History:
+
+2009 c 176 art 2 s 58
 
 97C.347 [Repealed, 1988 c 588 s 17 ]
 
@@ -1068,7 +1090,13 @@ All shelters on the ice of state waters, including dark houses and fish houses, 
 
 ### Subd. 2. License required.
 
-A person may not leave a dark house or fish house unattended on the ice at any time between midnight and one hour before sunrise unless the house is licensed and has a license tag attached to the exterior in a readily visible location, except as provided in this subdivision. The commissioner must issue a tag with a dark house or fish house license, marked with a number to correspond with the license and the year of issue. A dark house or fish house license is not required of a resident on boundary waters where the adjacent state does not charge a fee for the same activity.
+(a) A person may not leave a dark house, fish house, or shelter unattended on the ice at any time between midnight and one hour before sunrise unless:
+
+(1) the house or shelter is licensed; and
+
+(2) has the license tag attached to the exterior in a readily visible location, except as provided in this subdivision.
+
+(b) The commissioner must issue a tag with a dark house, fish house, or shelter license, marked with a number to correspond with the license and the year of issue. A dark house, fish house, or shelter license is not required of a resident on boundary waters where the adjacent state does not charge a fee for the same activity.
 
 ### Subd. 3. Door must open from outside.
 
@@ -1112,7 +1140,7 @@ A fish house, dark house, or shelter left on the ice overnight must be marked wi
 
 ### History:
 
-1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65
+1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59
 
 ## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN THE BOUNDARY WATERS CANOE AREA.
 
@@ -1142,17 +1170,47 @@ A person may not take fish by angling or the use of tip-ups while spearing fish 
 
 The open season for spearing through the ice is November 15 to the last Sunday in February.
 
-### History:
+### Subd. 5. Nonresidents.
 
-1986 c 386 art 3 s 36 ; 1Sp1995 c 1 s 41 ; 2006 c 281 art 2 s 50 ,51; 2008 c 368 art 2 s 66
-
-## 97C.375 TAKING ROUGH FISH BY SPEARING OR ARCHERY.
-
-A resident or nonresident may take rough fish by spearing or archery during the times, in waters, and in the manner prescribed by the commissioner.
+Nonresidents may spear from a fish house or dark house.
 
 ### History:
 
-1986 c 386 art 3 s 37 ; 1993 c 269 s 26
+1986 c 386 art 3 s 36 ; 1Sp1995 c 1 s 41 ; 2006 c 281 art 2 s 50 ,51; 2008 c 368 art 2 s 66 ; 2009 c 176 art 2 s 60
+
+## 97C.375 TAKING ROUGH FISH BY SPEARING.
+
+A resident or nonresident may take rough fish by spearing during the times, in waters, and in the manner prescribed by the commissioner.
+
+### History:
+
+1986 c 386 art 3 s 37 ; 1993 c 269 s 26 ; 2009 c 176 art 2 s 61
+
+## 97C.376 BOW FISHING.
+
+### Subdivision 1. Season.
+
+The bow fishing season for residents and nonresidents is from May 1 to the last Sunday in February at any time of the day.
+
+### Subd. 2. Possession of bows and arrows.
+
+A person may possess bows and arrows for the purposes of bow fishing on or within 100 feet of waters at any time from May 1 to the last Sunday in February, subject to local ordinances. A person must take reasonable measures to retrieve arrows and wounded fish.
+
+### Subd. 3. Nighttime restrictions on motors.
+
+From sunset to sunrise, a person bow fishing with the assistance of a gasoline-powered motor must use a four-stroke engine powered generator. The noise limits for total noise while bow fishing from sunset to sunrise shall not exceed a noise level of 65 decibels on the A scale measured at a distance of 50 feet from the motorboat or equivalent noise levels at other distances as specified by the commissioner in a pass-by test or 67 decibels on the A scale measured at idle in a stationary test at least four feet above the water and at least four feet behind the transom of the motorboat being tested. The noise levels under section 86B.321 apply to persons traveling to and from bow fishing sites from sunset to sunrise.
+
+### Subd. 4. Nighttime structure and campground setback requirements.
+
+A person shall not discharge an arrow while bow fishing within 150 feet of an occupied structure or within 300 feet of a campsite from sunset to sunrise.
+
+### Subd. 5. Prohibition on returning rough fish to waters.
+
+Rough fish taken by bow fishing shall not be returned to the water and rough fish may not be left on the banks of any water of the state.
+
+### History:
+
+2009 c 176 art 2 s 62
 
 ## 97C.381 HARPOONING ROUGH FISH.
 
@@ -1222,13 +1280,15 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 (2) for lake trout, from January 1 to October 31;
 
-(3) for the winter season for lake trout on all lakes, from January 15 to March 31;
+(3) for the winter season for lake trout on all lakes located outside or partially within the Boundary Waters Canoe Area, from January 15 to March 31;
 
-(4) for brown trout, brook trout, rainbow trout, and splake, between January 1 to October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ;
+(4) for the winter season for lake trout on all lakes located entirely within the Boundary Waters Canoe Area, from January 1 to March 31;
 
-(5) for the winter season for brown trout, brook trout, rainbow trout, and splake on all lakes, from January 15 to March 31; and
+(5) for brown trout, brook trout, rainbow trout, and splake, between January 1 to October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ;
 
-(6) for salmon, as prescribed by the commissioner by rule.
+(6) for the winter season for brown trout, brook trout, rainbow trout, and splake on all lakes, from January 15 to March 31; and
+
+(7) for salmon, as prescribed by the commissioner by rule.
 
 (b) The commissioner shall close the season in areas of the state where fish are spawning and closing the season will protect the resource.
 
@@ -1238,7 +1298,7 @@ For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, whi
 
 ### History:
 
-1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67
+1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63
 
 ## 97C.401 LIMITS.
 
@@ -1262,15 +1322,7 @@ NOTE: The amendment to subdivision 2 by Laws 2008, chapter 368, article 2, secti
 
 97C.403 [Repealed, 2005 c 146 s 52 ]
 
-## 97C.405 MUSKELLUNGE SIZE LIMITS.
-
-(a) Except as allowed under paragraph (b), if a person catches a muskellunge less than 40 inches long, the person must immediately release the fish into the waters.
-
-(b) The commissioner may designate lakes north of Trunk Highway No. 210 where muskellunge less than 40 inches, but not less than 30 inches long, may be retained.
-
-### History:
-
-1986 c 386 art 3 s 43 ; 1993 c 231 s 60
+97C.405 [Repealed, 2009 c 176 art 2 s 71 ]
 
 ## 97C.411 STURGEON AND PADDLEFISH.
 
