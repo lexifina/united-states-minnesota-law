@@ -50,7 +50,7 @@ Except as authorized by this chapter, no government authority may have access to
 
 (2) the financial records are disclosed in response to a search warrant;
 
-(3) the financial records are disclosed in response to a judicial or administrative subpoena; or
+(3) the financial records are disclosed to law enforcement, a lead agency as defined in section 626.5572, subdivision 13 , or prosecuting authority that is investigating financial exploitation of a vulnerable adult in response to a judicial subpoena or administrative subpoena under section 388.23 ; or
 
 (4) the financial records are disclosed pursuant to section 609.535 or other statute or rule.
 
@@ -58,7 +58,7 @@ Except as authorized by this chapter, no government authority may have access to
 
 No financial institution, or officer, employee, or agent of a financial institution, may provide to any government authority access to, or copies of, or the information contained in, the financial records of any customer except in accordance with the provisions of this chapter.
 
-Nothing in this chapter shall require a financial institution to inquire or determine that those seeking disclosure have duly complied with the requirements of this chapter, provided only that the customer authorization, search warrant, subpoena, or written certification pursuant to section 609.535, subdivision 6 , or other statute or rule, served on or delivered to a financial institution shows compliance on its face.
+Nothing in this chapter shall require a financial institution to inquire or determine that those seeking disclosure have duly complied with the requirements of this chapter, provided only that the customer authorization, search warrant, subpoena, or written certification pursuant to section 609.535, subdivision 6 ; 626.557 ; or other statute or rule, served on or delivered to a financial institution shows compliance on its face.
 
 ### Subd. 3. Notice to customer.
 
@@ -80,7 +80,7 @@ All financial records obtained by a government authority pursuant to this sectio
 
 ### History:
 
-1983 c 225 s 2 ; 1999 c 227 s 22
+1983 c 225 s 2 ; 1999 c 227 s 22 ; 2009 c 119 s 1 ,2
 
 ## 13A.03 DELAYED NOTICE.
 
@@ -112,9 +112,9 @@ Upon expiration of the period of delay of notification under this section, the c
 
 ## 13A.04 EXCEPTIONS.
 
-### Subdivision 1. Statutory violations.
+### Subdivision 1. Statutory violations; financial exploitation.
 
-Nothing in this chapter precludes any financial institution, or any officer, employee, or agent of a financial institution, from notifying a government authority that the institution, or officer, employee, or agent has information which may be relevant to a possible violation of any statute or rule and providing access to financial records relevant to the possible violation.
+Nothing in this chapter precludes any financial institution, or any officer, employee, or agent of a financial institution, from notifying a government authority that the institution, or officer, employee, or agent has information which may be relevant to a possible violation of any statute or rule or the financial exploitation of a vulnerable adult and providing access to financial records relevant to the possible violation or financial exploitation.
 
 ### Subd. 2. Release incident to another proceeding.
 
@@ -148,4 +148,4 @@ Nothing in this chapter:
 
 ### History:
 
-1983 c 225 s 4 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444
+1983 c 225 s 4 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444; 2009 c 119 s 3
