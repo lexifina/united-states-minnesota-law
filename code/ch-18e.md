@@ -88,7 +88,7 @@ The agricultural chemical response and reimbursement account is established as a
 
 (3) to reimburse and pay corrective action costs under section 18E.04 ; and
 
-(4) by the board to reimburse the commissioner for board staff and other administrative costs up to $225,000 per fiscal year.
+(4) to reimburse the commissioner for board staff and other administrative costs and the commissioner's incident response program costs related to eligible incident sites, up to $450,000 per fiscal year.
 
 (b) Money in the agricultural chemical response and reimbursement account is appropriated to the commissioner to make payments as provided in this subdivision.
 
@@ -110,13 +110,13 @@ The agricultural chemical response and reimbursement account is established as a
 
 (a) The response and reimbursement fee consists of the surcharges and any adjustments made by the commissioner in this subdivision and shall be collected by the commissioner. The amount of the response and reimbursement fee shall be determined and imposed annually by the commissioner as required to satisfy the requirements in subdivision 3. The commissioner shall adjust the amount of the surcharges imposed in proportion to the amount of the surcharges listed in this subdivision. License application categories under paragraph (d) must be charged in proportion to the amount of surcharges imposed up to a maximum of 50 percent of the license fees set under chapters 18B and 18C.
 
-(b) The commissioner shall impose a surcharge on pesticides registered under chapter 18B to be collected as a surcharge on the registration application fee under section 18B.26, subdivision 3 , that is equal to 0.1 percent of sales of the pesticide in the state and sales of pesticides for use in the state during the previous calendar year, except the surcharge may not be imposed on pesticides that are sanitizers or disinfectants as determined by the commissioner. No surcharge is required if the surcharge amount based on percent of annual gross sales is less than $10. The registrant shall determine when and which pesticides are sold or used in this state. The registrant shall secure sufficient sales information of pesticides distributed into this state from distributors and dealers, regardless of distributor location, to make a determination. Sales of pesticides in this state and sales of pesticides for use in this state by out-of-state distributors are not exempt and must be included in the registrant's annual report, as required under section 18B.26, subdivision 3 , paragraph (c), and fees shall be paid by the registrant based upon those reported sales. Sales of pesticides in the state for use outside of the state are exempt from the surcharge in this paragraph if the registrant properly documents the sale location and the distributors.
+(b) The commissioner shall impose a surcharge on pesticides registered under chapter 18B to be collected as a surcharge on the gross sales under section 18B.26, subdivision 3 , that is equal to 0.1 percent of sales of the pesticide in the state and sales of pesticides for use in the state during the previous calendar year, except the surcharge may not be imposed on pesticides that are sanitizers or disinfectants as determined by the commissioner. No surcharge is required if the surcharge amount based on percent of annual gross sales is less than $10. Sales of pesticides in the state for use outside of the state are exempt from the surcharge in this paragraph if the registrant, agricultural pesticide dealer, or pesticide dealer properly documents the sale location and the distributors.
 
 (c) The commissioner shall impose a ten cents per ton surcharge on the inspection fee under section 18C.425, subdivision 6 , for fertilizers, soil amendments, and plant amendments.
 
 (d) The commissioner shall impose a surcharge on the license application of persons licensed under chapters 18B and 18C consisting of:
 
-(1) a $75 surcharge for each site where pesticides are stored or distributed, to be imposed as a surcharge on pesticide dealer application fees under section 18B.31, subdivision 5 ;
+(1) a $75 surcharge for each site where pesticides are stored or distributed, to be imposed as a surcharge on pesticide dealer application fees under section 18B.31, subdivision 5 , and the agricultural pesticide dealer application fee under section 18B.316, subdivision 10 ;
 
 (2) a $75 surcharge for each site where a fertilizer, plant amendment, or soil amendment is distributed, to be imposed on persons licensed under sections 18C.415 and 18C.425 ;
 
@@ -156,7 +156,7 @@ The amount of the response and reimbursement fee imposed under subdivisions 3 an
 
 ### History:
 
-1989 c 326 art 8 s 3 ; 1990 c 597 s 10 -13; 1991 c 355 s 1 ,2; 1993 c 367 s 19 -23; 1995 c 233 art 2 s 36 ; 1996 c 330 s 22 ; 1997 c 7 art 1 s 9 ; 1999 c 231 s 42 ; 2002 c 373 s 12 ; 1Sp2005 c 1 art 1 s 27 ; 2007 c 45 art 1 s 34
+1989 c 326 art 8 s 3 ; 1990 c 597 s 10 -13; 1991 c 355 s 1 ,2; 1993 c 367 s 19 -23; 1995 c 233 art 2 s 36 ; 1996 c 330 s 22 ; 1997 c 7 art 1 s 9 ; 1999 c 231 s 42 ; 2002 c 373 s 12 ; 1Sp2005 c 1 art 1 s 27 ; 2007 c 45 art 1 s 34 ; 2009 c 94 art 1 s 66 ,67
 
 ## 18E.035 FINANCIAL SECURITY; MUNICIPAL AIRPORTS.
 
@@ -286,8 +286,8 @@ The board must receive a completed application at least 30 days before a board m
 
 ## 18E.06 REPORT.
 
-By December 1 of each year, the Agricultural Chemical Response Compensation Board and the commissioner shall submit to the house of representatives Committee on Ways and Means, the senate Committee on Finance, the house of representatives and senate committees with jurisdiction over the environment, natural resources, and agriculture, and the Environmental Quality Board a report detailing the activities and reimbursements for which money from the account has been spent during the previous year.
+By December 1 of each year, the Agricultural Chemical Response Compensation Board and the commissioner shall submit to the house of representatives Committee on Ways and Means, the senate Committee on Finance, the house of representatives and senate committees with jurisdiction over the environment, natural resources, and agriculture, and the Environmental Quality Board a report detailing the board's activities and reimbursements and the expenditures and activities associated with the commissioner's incident response program for which money from the account has been spent during the previous year.
 
 ### History:
 
-1989 c 326 art 8 s 6 ; 1993 c 4 s 13 ; 1994 c 557 s 10 ; 1999 c 86 art 3 s 6 ; 2002 c 373 s 16
+1989 c 326 art 8 s 6 ; 1993 c 4 s 13 ; 1994 c 557 s 10 ; 1999 c 86 art 3 s 6 ; 2002 c 373 s 16 ; 2009 c 94 art 1 s 68
