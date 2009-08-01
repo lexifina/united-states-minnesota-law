@@ -132,6 +132,8 @@ Section | Headnote
 
 62Q.675 | HEARING AIDS; PERSONS 18 OR YOUNGER.
 
+62Q.676 | MEDICATION THERAPY MANAGEMENT.
+
 COMPLAINT RESOLUTION
 
 62Q.68 | DEFINITIONS.
@@ -1020,7 +1022,7 @@ For purposes of this section, the following terms have the meanings given them.
 
 (a) The commissioner may conduct routine audits and investigations as prescribed under the commissioner's respective state authorizing statutes. If a nationally recognized independent organization has conducted an audit of the health plan company using audit procedures that are comparable to or more stringent than the commissioner's audit procedures:
 
-(1) the commissioner may accept the independent audit and require no further audit if the results of the independent audit show that the performance standard being audited meets or exceeds state standards;
+(1) the commissioner shall accept the independent audit, including standards and audit practices, and require no further audit if the results of the independent audit show that the performance standard being audited meets or exceeds state standards;
 
 (2) the commissioner may accept the independent audit and limit further auditing if the results of the independent audit show that the performance standard being audited partially meets state standards;
 
@@ -1058,7 +1060,7 @@ Any documents provided to the commissioner related to the audit report that may 
 
 ### History:
 
-2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4
+2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1
 
 62Q.41 [Repealed, 1997 c 225 art 2 s 63 ]
 
@@ -1212,11 +1214,7 @@ This section applies to all health plans, including the coverages described in s
 
 (c) "Off-label use of drugs" means when drugs are prescribed for treatments other than those stated in the labeling approved by the federal Food and Drug Administration.
 
-(d) "Standard reference compendia" means:
-
-(1) the United States Pharmacopeia Drug Information; or
-
-(2) the American Hospital Formulary Service Drug Information.
+(d) "Standard reference compendia" means any authoritative compendia as identified by the Medicare program for use in the determination of a medically accepted indication of drugs and biologicals used off-label.
 
 ### Subd. 3. Required coverage.
 
@@ -1244,7 +1242,7 @@ This section must not be construed to:
 
 ### History:
 
-1998 c 301 s 1
+1998 c 301 s 1 ; 2009 c 159 s 3
 
 ## 62Q.527 NONFORMULARY ANTIPSYCHOTIC DRUGS; REQUIRED COVERAGE.
 
@@ -1619,6 +1617,22 @@ A health plan must cover hearing aids for individuals 18 years of age or younger
 ### History:
 
 1Sp2003 c 14 art 7 s 24 ; 2007 c 60 s 1
+
+## 62Q.676 MEDICATION THERAPY MANAGEMENT.
+
+A pharmacy benefit manager that provides prescription drug services must make available medication therapy management services for enrollees taking four or more prescriptions to treat or prevent two or more chronic medical conditions. For purposes of this section, "medication therapy management" means the provision of the following pharmaceutical care services by, or under the supervision of, a licensed pharmacist to optimize the therapeutic outcomes of the patient's medications:
+
+(1) performing a comprehensive medication review to identify, resolve, and prevent medication-related problems, including adverse drug events;
+
+(2) communicating essential information to the patient's other primary care providers; and
+
+(3) providing verbal education and training designed to enhance patient understanding and appropriate use of the patient's medications.
+
+Nothing in this section shall be construed to expand or modify the scope of practice of the pharmacist as defined in section 151.01, subdivision 27 .
+
+### History:
+
+2009 c 79 art 4 s 7
 
 ## COMPLAINT RESOLUTION
 
