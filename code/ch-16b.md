@@ -110,6 +110,10 @@ MANAGEMENT OF STATE PROPERTY
 
 16B.241 | COORDINATED FACILITY PLANNING.
 
+16B.242 | ENTERPRISE REAL PROPERTY ACCOUNT.
+
+16B.2421 | BIRD-SAFE BUILDINGS.
+
 16B.245 | INVENTORY OF STATE-OWNED LAND.
 
 16B.25 | LOST PROPERTY ON STATE LANDS.
@@ -352,6 +356,8 @@ NONGOVERNMENTAL PHARMACEUTICAL CONTRACTING ALLIANCE
 
 16B.98 | GRANTS MANAGEMENT PROCESS.
 
+16B.99 | GEOSPATIAL INFORMATION OFFICE.
+
 16B.001 MS 2006 [Renumbered 15.001 ]
 
 ## ORGANIZATION
@@ -468,19 +474,19 @@ The commissioner may delegate duties imposed by this chapter to the head of an a
 
 ### Subd. 2. Facsimile or digital signatures and electronic approvals.
 
-When authorized by the commissioner, facsimile signatures, electronic approvals, or digital signatures may be used in accordance with the commissioner's delegated authority and instructions. Copies of the delegated authority and instructions must be filed with the commissioner of finance and the secretary of state. A facsimile signature, electronic approval, or digital signature, when used in accordance with the commissioner's delegated authority and instructions, is as effective as an original signature.
+When authorized by the commissioner, facsimile signatures, electronic approvals, or digital signatures may be used in accordance with the commissioner's delegated authority and instructions. Copies of the delegated authority and instructions must be filed with the commissioner of management and budget and the secretary of state. A facsimile signature, electronic approval, or digital signature, when used in accordance with the commissioner's delegated authority and instructions, is as effective as an original signature.
 
 ### History:
 
-1984 c 544 s 10 ; 1986 c 444 ; 1994 c 632 art 3 s 29 ; 1997 c 202 art 3 s 1 ; 2003 c 112 art 2 s 50
+1984 c 544 s 10 ; 1986 c 444 ; 1994 c 632 art 3 s 29 ; 1997 c 202 art 3 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16B.052 AUTHORITY TO TRANSFER FUNDS.
 
-The commissioner may, with the approval of the commissioner of finance, transfer from an internal service or enterprise fund account to another internal service or enterprise fund account, any contributed capital appropriated by the legislature. The transfer may be made only to provide working capital or positive cash flow in the account to which the money is transferred. The commissioner shall report the amount and purpose of the transfer to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The transfer must be repaid within 18 months.
+The commissioner may, with the approval of the commissioner of management and budget, transfer from an internal service or enterprise fund account to another internal service or enterprise fund account, any contributed capital appropriated by the legislature. The transfer may be made only to provide working capital or positive cash flow in the account to which the money is transferred. The commissioner shall report the amount and purpose of the transfer to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The transfer must be repaid within 18 months.
 
 ### History:
 
-1988 c 613 s 3 ; 2000 c 488 art 12 s 14
+1988 c 613 s 3 ; 2000 c 488 art 12 s 14 ; 2009 c 101 art 2 s 109
 
 ## 16B.053 GRANTS.
 
@@ -760,6 +766,10 @@ The commissioner shall provide for the periodic inspection and appraisal of all 
 
 (7) as space becomes available and as the commissioner of administration considers desirable, other state departments and agencies.
 
+### Subd. 5b. Employee fitness and wellness facilities.
+
+An entity in the executive, legislative, or judicial branch may use space under its control to offer fitness, wellness, or similar classes or activities to its employees, and may allow persons conducting these classes or activities to charge employees a fee to participate. Revenue received by a public entity under this section is appropriated to the entity. This authorization applies to all state space, including property in the Capitol area, and other designated property as defined in rules adopted by the commissioner of public safety. Persons conducting these classes or activities, and participating employees, waive any and all claims of liability against the state for any damage or injury arising from the use of state space for employee fitness and wellness classes or similar classes or activities. Persons conducting these classes or activities agree to indemnify, save, and hold the state, its agents, and employees harmless from any claims or causes of action, including attorney fees incurred by the state that arise from these classes or activities.
+
 ### Subd. 6. Property leases.
 
 (a) Leases. The commissioner shall lease land and other premises when necessary for state purposes. Notwithstanding subdivision 6a, paragraph (a), the commissioner may lease land or premises for up to ten years, subject to cancellation upon 30 days' written notice by the state for any reason except lease of other non-state-owned land or premises for the same use. The commissioner may not lease non-state-owned land and buildings or substantial portions of land or buildings within the Capitol Area as defined in section 15B.02 unless the commissioner first consults with the Capitol Area Architectural and Planning Board. If the commissioner enters into a lease-purchase agreement for buildings or substantial portions of buildings within the Capitol Area, the commissioner shall require that any new construction of non-state-owned buildings conform to design guidelines of the Capitol Area Architectural and Planning Board. Lands needed by the Department of Transportation for storage of vehicles or road materials may be leased for five years or less, such leases for terms over two years being subject to cancellation upon 30 days' written notice by the state for any reason except lease of other non-state-owned land or premises for the same use. An agency or department head must consult with the chairs of the house of representatives appropriations and senate finance committees before entering into any agreement that would cause an agency's rental costs to increase by ten percent or more per square foot or would increase the number of square feet of office space rented by the agency by 25 percent or more in any fiscal year.
@@ -772,7 +782,7 @@ The commissioner shall provide for the periodic inspection and appraisal of all 
 
 ### Subd. 6a. Lease-purchase agreement; cancellation.
 
-(a) With the approval of the commissioner of finance and the recommendation of the Legislative Advisory Commission, the commissioner of administration may enter into lease-purchase agreements. A lease-purchase agreement must provide the state with a unilateral right to purchase the leased premises at specified times for specified amounts. Under these lease agreements, the lease rental rates shall not be more than market rental rates. Notwithstanding subdivision 6, the term of the lease may be for more than ten years, but must not exceed 20 years. Prior to exercising the state's right to purchase the premises, the purchase must be approved by an act of the legislature.
+(a) With the approval of the commissioner of management and budget and the recommendation of the Legislative Advisory Commission, the commissioner of administration may enter into lease-purchase agreements. A lease-purchase agreement must provide the state with a unilateral right to purchase the leased premises at specified times for specified amounts. Under these lease agreements, the lease rental rates shall not be more than market rental rates. Notwithstanding subdivision 6, the term of the lease may be for more than ten years, but must not exceed 20 years. Prior to exercising the state's right to purchase the premises, the purchase must be approved by an act of the legislature.
 
 (b) A lease-purchase agreement entered into under paragraph (a) must be subject to cancellation by the state for any reason except lease of other non-state-owned land or premises for the same use.
 
@@ -802,7 +812,7 @@ When a fluorescent lamp containing mercury is removed from service in a building
 
 ### History:
 
-1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20
+1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109
 
 ## 16B.241 COORDINATED FACILITY PLANNING.
 
@@ -811,6 +821,22 @@ The commissioner of administration shall develop a coordinated facility planning
 ### History:
 
 1994 c 643 s 40
+
+## 16B.242 ENTERPRISE REAL PROPERTY ACCOUNT.
+
+The enterprise real property technology system and services account is created in the special revenue fund. Receipts credited to the account are appropriated to the commissioner of administration for the purpose of funding the personnel and technology to maintain the enterprise real property system and services.
+
+### History:
+
+2009 c 101 art 2 s 53
+
+## 16B.2421 BIRD-SAFE BUILDINGS.
+
+Between March 15 and May 31 and between August 15 and October 31 each year, occupants of state-owned or state-leased buildings must attempt to reduce dangers posed to migrating birds by turning off building lights between midnight and dawn, to the extent turning off lights is consistent with the normal use of the buildings. The commissioner of administration may adopt policies to implement this requirement.
+
+### History:
+
+2009 c 101 art 2 s 54
 
 ## 16B.245 INVENTORY OF STATE-OWNED LAND.
 
@@ -996,11 +1022,11 @@ The purchaser must pay at the time of sale ten percent of the total amount bid a
 
 ## 16B.284 QUITCLAIM DEED.
 
-The commissioner of administration shall sign and cause to be issued a quitclaim deed on behalf of the state. The quitclaim deed shall be in a form prescribed by the attorney general and shall vest in the purchaser all of the state's interest in the subject property except as provided in section 16B.285 or 16B.286 .
+The commissioner of administration shall sign and cause to be issued a quitclaim deed on behalf of the state. The quitclaim deed shall be in a form prescribed by the attorney general and shall vest in the purchaser all of the state's interest in the subject property except as provided in section 16B.286 .
 
 ### History:
 
-2004 c 262 art 1 s 5 ; 2008 c 318 art 1 s 6 ; 2008 c 368 art 1 s 4
+2004 c 262 art 1 s 5 ; 2008 c 318 art 1 s 6 ; 2008 c 368 art 1 s 4 ; 2009 c 86 art 1 s 6
 
 16B.285 [Repealed, 2008 c 318 art 1 s 16 ; 2008 c 368 art 1 s 72 ]
 
@@ -1072,7 +1098,7 @@ The commissioner shall discuss various architectural and cost standards with exp
 
 ### Subd. 2. Review of requests.
 
-The commissioner shall review agency requests for state buildings and help agencies prepare adequate plans for use in presenting their capital budget requests to the commissioner of finance, the governor, and the legislature. The commissioner shall provide information on how a building project is consistent with the department's long-range strategic plan for locating state agencies in the commissioner's recommendations on a request.
+The commissioner shall review agency requests for state buildings and help agencies prepare adequate plans for use in presenting their capital budget requests to the commissioner of management and budget, the governor, and the legislature. The commissioner shall provide information on how a building project is consistent with the department's long-range strategic plan for locating state agencies in the commissioner's recommendations on a request.
 
 ### Subd. 3. Consultation required.
 
@@ -1080,7 +1106,7 @@ State agencies and other public bodies considering capitol area projects shall c
 
 ### History:
 
-1991 c 342 s 6 ; 1994 c 643 s 41
+1991 c 342 s 6 ; 1994 c 643 s 41 ; 2009 c 101 art 2 s 109
 
 ## 16B.307 ASSET PRESERVATION APPROPRIATIONS.
 
@@ -1090,7 +1116,7 @@ Article XI, section 5, clause (a), of the Constitution requires that state gener
 
 (a) An appropriation for asset preservation may not be used to acquire new land nor to acquire or construct new buildings, additions to buildings, or major new improvements.
 
-(b) An appropriation for asset preservation may be used only for a capital expenditure on a capital asset previously owned by the state, within the meaning of generally accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of finance to the extent necessary to ensure this and will furnish the commissioner of finance a list of projects to be financed from the account in order of their priority. The legislature assumes that many projects for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the Constitution and capital expenditures under generally accepted accounting principles, and will be financed more efficiently and economically under this section than by direct appropriations for specific projects.
+(b) An appropriation for asset preservation may be used only for a capital expenditure on a capital asset previously owned by the state, within the meaning of generally accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The legislature assumes that many projects for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the Constitution and capital expenditures under generally accepted accounting principles, and will be financed more efficiently and economically under this section than by direct appropriations for specific projects.
 
 (c) Categories of projects considered likely to be most needed and appropriate for asset preservation appropriations are the following:
 
@@ -1106,11 +1132,11 @@ Article XI, section 5, clause (a), of the Constitution requires that state gener
 
 ### Subd. 2. Report.
 
-By January 15 of each year, the commissioner of an agency that has received an appropriation for asset preservation shall submit to the commissioner of finance, the chairs of the legislative committees or divisions that currently oversee the appropriations to the agency, and to the chairs of the senate and house of representatives Capital Investment Committees, a list of the projects that have been funded with money under this program during the preceding calendar year, as well as a list of those priority asset preservation projects for which state bond proceeds fund appropriations will be sought during that year's legislative session.
+By January 15 of each year, the commissioner of an agency that has received an appropriation for asset preservation shall submit to the commissioner of management and budget, the chairs of the legislative committees or divisions that currently oversee the appropriations to the agency, and to the chairs of the senate and house of representatives Capital Investment Committees, a list of the projects that have been funded with money under this program during the preceding calendar year, as well as a list of those priority asset preservation projects for which state bond proceeds fund appropriations will be sought during that year's legislative session.
 
 ### History:
 
-2006 c 258 s 30
+2006 c 258 s 30 ; 2009 c 101 art 2 s 109
 
 ## 16B.31 COMMISSIONER MUST APPROVE PLANS.
 
@@ -1160,7 +1186,7 @@ If money has been appropriated to the commissioner to acquire lands or sites for
 
 ### Subd. 6. State buildings.
 
-(a) The commissioner of administration, in cooperation with the commissioner of finance shall:
+(a) The commissioner of administration, in cooperation with the commissioner of management and budget shall:
 
 (1) establish a state building classification system for state-owned buildings, with each class representing a different quality of building construction, to be incorporated into the capital budget format and instructions; and
 
@@ -1182,7 +1208,7 @@ Notwithstanding any law to the contrary, the Department of Administration may ke
 
 ### History:
 
-1984 c 544 s 36 ; 1986 c 444 ; 1989 c 300 art 1 s 25 ,26; 1990 c 610 art 1 s 41 ; 1992 c 514 s 7 ; 1992 c 558 s 35 ; 1996 c 395 s 18 ; 1996 c 457 s 6 ; 1999 c 250 art 1 s 56 ; 2002 c 393 s 37 ; 2003 c 17 s 2 ; 2004 c 284 art 2 s 8 ; 2005 c 10 art 1 s 11 ; 2005 c 78 s 1
+1984 c 544 s 36 ; 1986 c 444 ; 1989 c 300 art 1 s 25 ,26; 1990 c 610 art 1 s 41 ; 1992 c 514 s 7 ; 1992 c 558 s 35 ; 1996 c 395 s 18 ; 1996 c 457 s 6 ; 1999 c 250 art 1 s 56 ; 2002 c 393 s 37 ; 2003 c 17 s 2 ; 2004 c 284 art 2 s 8 ; 2005 c 10 art 1 s 11 ; 2005 c 78 s 1 ; 2009 c 101 art 2 s 109
 
 ## 16B.32 ENERGY USE.
 
@@ -1264,6 +1290,24 @@ The commissioner may require full or partial reimbursement of costs for technica
 
 The commissioner shall solicit proposals from private financial institutions and may enter into a financing agreement with one or more financial institutions. The term of the financing agreement shall not exceed 15 years from the date of final completion of the energy improvement project. The financing agreement is assignable to the state agency operating or managing the state building or facility improved by the energy improvement project. The proceeds from the financing agreement are appropriated to the commissioner and may be used for the purposes of this section and are available until spent.
 
+### Subd. 4a. Financing agreement.
+
+The commissioner of administration may, in connection with a financing agreement, covenant in a master lease-purchase agreement that the state will abide by the terms and provisions that are customary in net lease or lease-purchase transactions including, but not limited to, covenants providing that the state:
+
+(1) will maintain insurance as required under the terms of the lease agreement;
+
+(2) is responsible to the lessor for any public liability or property damage claims or costs related to the selection, use, or maintenance of the leased equipment, to the extent of insurance or self-insurance maintained by the lessee, and for costs and expenses incurred by the lessor as a result of any default by the lessee;
+
+(3) authorizes the lessor to exercise the rights of a secured party with respect to the equipment subject to the lease in the event of default by the lessee and, in addition, for the present recovery of lease rentals due during the current term of the lease as liquidated damages.
+
+### Subd. 4b. Master lease-purchase agreements not debt.
+
+A tax-exempt lease-purchase agreement related to a financing agreement does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for the payment of rent coming due under the lease, and the state has no continuing obligation to appropriate money for the payment of rent or other obligations under the lease. Rent due under a master lease-purchase agreement during a current lease term for which money has been appropriated is a current expense of the state.
+
+### Subd. 4c. Budget offset.
+
+The commissioner of management and budget shall reduce the operating budgets of state agencies that use the master lease-purchase program under a financial agreement. The amount of the reduction is the amount sufficient to make the actual master lease payments.
+
 ### Subd. 5. Qualifying energy improvement projects.
 
 The commissioner may approve an energy improvement project and enter into a financing agreement if the commissioner determines that:
@@ -1306,7 +1350,7 @@ Beginning January 15, 2009, and each year thereafter, the commissioner of admini
 
 ### History:
 
-2008 c 356 s 2
+2008 c 356 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 138 art 2 s 9 -11
 
 ## 16B.325 SUSTAINABLE BUILDING GUIDELINES.
 
@@ -1610,11 +1654,11 @@ A transfer made pursuant to subdivision 1 must be in the form of a reorganizatio
 
 ### Subd. 3. Appropriation.
 
-The commissioner of finance shall determine the fractional part of the appropriation to the transferor agency that is represented by the transferred personnel, power, or duty, and that part of the appropriation is reappropriated to the transferee agency.
+The commissioner of management and budget shall determine the fractional part of the appropriation to the transferor agency that is represented by the transferred personnel, power, or duty, and that part of the appropriation is reappropriated to the transferee agency.
 
 ### Subd. 4. Work of department for another.
 
-To avoid duplication and improve efficiency, the commissioner may direct an agency to do work for another agency or may direct a division or section of an agency to do work for another division or section within the same agency and shall require reimbursement for the work. Reimbursements received by an agency are reappropriated to the account making the original expenditure in accordance with the transfer warrant procedure established by the commissioner of finance.
+To avoid duplication and improve efficiency, the commissioner may direct an agency to do work for another agency or may direct a division or section of an agency to do work for another division or section within the same agency and shall require reimbursement for the work. Reimbursements received by an agency are reappropriated to the account making the original expenditure in accordance with the transfer warrant procedure established by the commissioner of management and budget.
 
 ### Subd. 5. Employees assigned.
 
@@ -1622,7 +1666,7 @@ With the approval of the governor and by agreement of the heads of the departmen
 
 ### History:
 
-1984 c 544 s 42 ; 1986 c 444 ; 1991 c 262 s 1 ; 1996 c 398 s 13
+1984 c 544 s 42 ; 1986 c 444 ; 1991 c 262 s 1 ; 1996 c 398 s 13 ; 2009 c 101 art 2 s 109
 
 ## 16B.38 DISSOLVED OR SUSPENDED AGENCIES.
 
@@ -1760,7 +1804,7 @@ Money in the state treasury credited to the general services revolving fund and 
 
 ### Subd. 4. Reimbursements.
 
-Except as specifically provided otherwise by law, each agency shall reimburse the general services revolving funds for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, which the commissioner is authorized and directed to furnish an agency. The cost of all publications or other materials produced by the commissioner and financed from the general services revolving fund must include reasonable overhead costs. The commissioner of administration shall report the rates to be charged for the general services revolving funds no later than July 1 each year to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The commissioner of finance shall make appropriate transfers to the revolving funds described in this section when requested by the commissioner of administration. The commissioner of administration may make allotments, encumbrances, and, with the approval of the commissioner of finance, disbursements in anticipation of such transfers. In addition, the commissioner of administration, with the approval of the commissioner of finance, may require an agency to make advance payments to the revolving funds in this section sufficient to cover the agency's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the commissioner of administration under this section must be deposited in the appropriate revolving fund. Any earnings remaining in the fund established to account for the documents service prescribed by section 16B.51 at the end of each fiscal year not otherwise needed for present or future operations, as determined by the commissioners of administration and finance, must be transferred to the general fund.
+Except as specifically provided otherwise by law, each agency shall reimburse the general services revolving funds for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, which the commissioner is authorized and directed to furnish an agency. The cost of all publications or other materials produced by the commissioner and financed from the general services revolving fund must include reasonable overhead costs. The commissioner of administration shall report the rates to be charged for the general services revolving funds no later than July 1 each year to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The commissioner of management and budget shall make appropriate transfers to the revolving funds described in this section when requested by the commissioner of administration. The commissioner of administration may make allotments, encumbrances, and, with the approval of the commissioner of management and budget, disbursements in anticipation of such transfers. In addition, the commissioner of administration, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving funds in this section sufficient to cover the agency's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the commissioner of administration under this section must be deposited in the appropriate revolving fund. Any earnings remaining in the fund established to account for the documents service prescribed by section 16B.51 at the end of each fiscal year not otherwise needed for present or future operations, as determined by the commissioners of administration and management and budget, must be transferred to the general fund.
 
 ### Subd. 5. Liquidation.
 
@@ -1768,7 +1812,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 ### History:
 
-1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5
+1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109
 
 ## 16B.481 FEES FOR TRAINING AND MAINTENANCE.
 
@@ -1808,11 +1852,11 @@ Before executing a contract or license agreement involving intellectual property
 
 ## 16B.485 INTERFUND LOANS.
 
-The commissioner may, with the approval of the commissioner of finance, make loans from an internal service or enterprise fund to another internal service or enterprise fund, and the amount necessary is appropriated from the fund that makes the loan. The commissioner shall report the amount and purpose of the loan to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The term of a loan made under this section must be not more than 24 months.
+The commissioner may, with the approval of the commissioner of management and budget, make loans from an internal service or enterprise fund to another internal service or enterprise fund, and the amount necessary is appropriated from the fund that makes the loan. The commissioner shall report the amount and purpose of the loan to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Department of Administration. The term of a loan made under this section must be not more than 24 months.
 
 ### History:
 
-1995 c 254 art 1 s 59 ; 2000 c 488 art 12 s 16
+1995 c 254 art 1 s 59 ; 2000 c 488 art 12 s 16 ; 2009 c 101 art 2 s 109
 
 ## 16B.49 CENTRAL MAILING SYSTEM.
 
@@ -1844,7 +1888,7 @@ The commissioner shall supervise and control the making and distribution of all 
 
 ### Subd. 2. Prescribe fees.
 
-The commissioner may prescribe fees to be charged for services rendered by the state or an agency in furnishing to those who request them certified copies of records or other documents, certifying that records or documents do not exist and furnishing other reports, publications, data, or related material which is requested. The fees, unless otherwise prescribed by law, may be fixed at the market rate. The commissioner of finance is authorized to approve the prescribed rates for the purpose of assuring that they, in total, will result in receipts greater than costs in the fund. Fees prescribed under this subdivision are deposited in the state treasury by the collecting agency and credited to the general services revolving fund. Nothing in this subdivision permits the commissioner of administration to furnish any service which is now prohibited or unauthorized by law.
+The commissioner may prescribe fees to be charged for services rendered by the state or an agency in furnishing to those who request them certified copies of records or other documents, certifying that records or documents do not exist and furnishing other reports, publications, data, or related material which is requested. The fees, unless otherwise prescribed by law, may be fixed at the market rate. The commissioner of management and budget is authorized to approve the prescribed rates for the purpose of assuring that they, in total, will result in receipts greater than costs in the fund. Fees prescribed under this subdivision are deposited in the state treasury by the collecting agency and credited to the general services revolving fund. Nothing in this subdivision permits the commissioner of administration to furnish any service which is now prohibited or unauthorized by law.
 
 ### Subd. 3. Sale of publications.
 
@@ -1860,7 +1904,7 @@ The commissioner may not adopt rules to prescribe the fees permitted by subdivis
 
 ### History:
 
-1984 c 544 s 56 ; 1984 c 654 art 2 s 45 ,46; 1984 c 655 art 2 s 13 subd 1; 1987 c 365 s 14 ; 1987 c 394 s 1 ; 1994 c 634 art 1 s 14 ,15; 1998 c 254 art 1 s 6
+1984 c 544 s 56 ; 1984 c 654 art 2 s 45 ,46; 1984 c 655 art 2 s 13 subd 1; 1987 c 365 s 14 ; 1987 c 394 s 1 ; 1994 c 634 art 1 s 14 ,15; 1998 c 254 art 1 s 6 ; 2009 c 101 art 2 s 109
 
 16B.52 [Repealed, 2005 c 156 art 2 s 52 ]
 
@@ -1914,7 +1958,7 @@ The commissioner shall manage a central motor pool of passenger motor vehicles a
 
 (3) the Division of Criminal Apprehension, the Division of Alcohol and Gambling Enforcement, and arson investigators of the Division of Fire Marshal in the Department of Public Safety;
 
-(4) the Financial Institutions Division of the Department of Commerce;
+(4) the Financial Institutions Division and investigative staff of the Department of Commerce;
 
 (5) the Division of Disease Prevention and Control of the Department of Health;
 
@@ -1924,11 +1968,9 @@ The commissioner shall manage a central motor pool of passenger motor vehicles a
 
 (8) state-owned community service facilities in the Department of Human Services;
 
-(9) the investigative staff of the Department of Employment and Economic Development;
+(9) the Office of the Attorney General; and
 
-(10) the Office of the Attorney General; and
-
-(11) the investigative staff of the Gambling Control Board.
+(10) the investigative staff of the Gambling Control Board.
 
 ### Subd. 3. Responsible person; personnel.
 
@@ -1960,7 +2002,7 @@ This section does not apply to motor vehicles of the State Patrol or the Univers
 
 ### History:
 
-1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52
+1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2
 
 ## 16B.55 USE OF STATE VEHICLES; COMPENSATION FOR USE OF PERSONAL VEHICLES.
 
@@ -1988,7 +2030,7 @@ Use of a state vehicle under this subdivision requires the prior approval of the
 
 ### Subd. 4. Personal vehicles.
 
-No state employee shall be compensated by the state for use of a personal vehicle for travel between the employee's residence and the state work station to which the employee is permanently assigned, except pursuant to a collective bargaining agreement negotiated under chapter 179A or a compensation plan adopted by the commissioner of finance under section 43A.05 . A collective bargaining agreement or compensation plan may only provide for this compensation in cases in which an employee is called back to work during hours when the employee is not normally working.
+No state employee shall be compensated by the state for use of a personal vehicle for travel between the employee's residence and the state work station to which the employee is permanently assigned, except pursuant to a collective bargaining agreement negotiated under chapter 179A or a compensation plan adopted by the commissioner of management and budget under section 43A.05 . A collective bargaining agreement or compensation plan may only provide for this compensation in cases in which an employee is called back to work during hours when the employee is not normally working.
 
 ### Subd. 5. Exclusions.
 
@@ -2000,7 +2042,7 @@ The commissioner shall set operating procedures for use of state vehicles. These
 
 ### History:
 
-1984 c 544 s 60 ; 1986 c 444 ; 1988 c 613 s 14 ,15; 2001 c 7 s 9 ; 2008 c 204 s 42
+1984 c 544 s 60 ; 1986 c 444 ; 1988 c 613 s 14 ,15; 2001 c 7 s 9 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
 
 ## 16B.56 COMMUTER VANS; USE BY STATE EMPLOYEES AND SPOUSES AND OTHERS.
 
@@ -2226,7 +2268,7 @@ MS 2006 [Renumbered 326B.103 , subd 2]
 
 ### Subdivision 1. Alternatives to conventional insurance.
 
-The commissioner may implement programs of insurance or alternatives to the purchase of conventional insurance. This authority does not extend to areas of risk subject to: (1) collective bargaining agreements, (2) plans established under section 43A.18 , or (3) programs established under sections 176.5401 to 176.611 , except for the Department of Administration. The mechanism for implementing possible alternatives to conventional insurance is the risk management fund created in subdivision 2.
+The commissioner may implement programs of insurance or alternatives to the purchase of conventional insurance. This authority does not extend to areas of risk subject to: (1) collective bargaining agreements, (2) plans established under section 43A.18 , or (3) programs established under sections 176.541 to 176.611 , except for the Department of Administration. The mechanism for implementing possible alternatives to conventional insurance is the risk management fund created in subdivision 2.
 
 ### Subd. 2. Risk management fund.
 
@@ -2238,7 +2280,7 @@ The commissioner may implement programs of insurance or alternatives to the purc
 
 (d) Interest earned from the investment of money in the fund shall be credited to the fund and be available to the commissioner for the expenditures authorized in this subdivision.
 
-(e) The fund is exempt from the provisions of section 16A.152, subdivision 4 . In the event that proceeds in the fund are insufficient to pay outstanding claims and associated administrative costs, the commissioner, in consultation with the commissioner of finance, may assess entities participating in the fund amounts sufficient to pay the costs. The commissioner shall determine the proportionate share of the assessment of each entity.
+(e) The fund is exempt from the provisions of section 16A.152, subdivision 4 . In the event that proceeds in the fund are insufficient to pay outstanding claims and associated administrative costs, the commissioner, in consultation with the commissioner of management and budget, may assess entities participating in the fund amounts sufficient to pay the costs. The commissioner shall determine the proportionate share of the assessment of each entity.
 
 ### Subd. 3. Responsibilities.
 
@@ -2264,7 +2306,7 @@ A state agency, including an entity defined as a part of the state in section 3.
 
 ### History:
 
-1986 c 455 s 3 ; 1988 c 613 s 18 ; 1992 c 513 art 4 s 32 ; 1993 c 192 s 111 ; 1994 c 634 art 1 s 17 ; 1996 c 398 s 21 ; 2001 c 162 s 7 ,8; 2006 c 212 art 1 s 2
+1986 c 455 s 3 ; 1988 c 613 s 18 ; 1992 c 513 art 4 s 32 ; 1993 c 192 s 111 ; 1994 c 634 art 1 s 17 ; 1996 c 398 s 21 ; 2001 c 162 s 7 ,8; 2006 c 212 art 1 s 2 ; 2009 c 86 art 1 s 7 ; 2009 c 101 art 2 s 109
 
 ## 16B.86 PRODUCTIVITY LOAN ACCOUNT.
 
@@ -2278,7 +2320,7 @@ The productivity loan account is a special account in the state treasury. Money 
 
 ### Subdivision 1. Committee.
 
-The Productivity Loan Committee consists of the commissioners of administration, finance, and revenue. The commissioner of administration serves as chair of the committee. The members serve without compensation or reimbursement for expenses.
+The Productivity Loan Committee consists of the commissioners of administration, management and budget, and revenue. The commissioner of administration serves as chair of the committee. The members serve without compensation or reimbursement for expenses.
 
 ### Subd. 2. Award and terms of loans.
 
@@ -2294,7 +2336,7 @@ An agency receiving a loan under this section shall repay the loan according to 
 
 ### History:
 
-1987 c 365 s 17 ; 2008 c 204 s 6
+1987 c 365 s 17 ; 2008 c 204 s 6 ; 2009 c 101 art 2 s 109
 
 ## 16B.875 REVIEW BY COMMISSIONER OF ADMINISTRATION.
 
@@ -2549,3 +2591,97 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 ### History:
 
 2007 c 148 art 2 s 23
+
+## 16B.99 GEOSPATIAL INFORMATION OFFICE.
+
+### Subdivision 1. Creation.
+
+The Minnesota Geospatial Information Office is created under the supervision of the commissioner of administration.
+
+### Subd. 2. Responsibilities; authority.
+
+The office has authority to provide coordination, guidance, and leadership, and to plan the implementation of Minnesota's geospatial information technology. The office must identify, coordinate, and guide strategic investments in geospatial information technology systems, data, and services to ensure effective implementation and use of Geospatial Information Systems (GIS) by state agencies to maximize benefits for state government as an enterprise.
+
+### Subd. 3. Duties.
+
+The office must:
+
+(1) coordinate and guide the efficient and effective use of available federal, state, local, and public-private resources to develop statewide geospatial information technology, data, and services;
+
+(2) provide leadership and outreach, and ensure cooperation and coordination for all Geospatial Information Systems (GIS) functions in state and local government, including coordination between state agencies, intergovernment coordination between state and local units of government, and extragovernment coordination, which includes coordination with academic and other private and nonprofit sector GIS stakeholders;
+
+(3) review state agency and intergovernment geospatial technology, data, and services development efforts involving state or intergovernment funding, including federal funding;
+
+(4) provide information to the legislature regarding projects reviewed, and recommend projects for inclusion in the governor's budget under section 16A.11 ;
+
+(5) coordinate management of geospatial technology, data, and services between state and local governments;
+
+(6) provide coordination, leadership, and consultation to integrate government technology services with GIS infrastructure and GIS programs;
+
+(7) work to avoid or eliminate unnecessary duplication of existing GIS technology services and systems, including services provided by other public and private organizations while building on existing governmental infrastructures;
+
+(8) promote and coordinate consolidated geospatial technology, data, and services and shared geospatial Web services for state and local governments; and
+
+(9) promote and coordinate geospatial technology training, technical guidance, and project support for state and local governments.
+
+### Subd. 4. Duties of chief geospatial information officer.
+
+(a) In consultation with the state geospatial advisory council, the commissioner of administration, the commissioner of management and budget, and the Minnesota chief information officer, the chief geospatial information officer must identify when it is cost-effective for agencies to develop and use shared information and geospatial technology systems, data, and services. The chief geospatial information officer may require agencies to use shared information and geospatial technology systems, data, and services.
+
+(b) The chief geospatial information officer, in consultation with the state geospatial advisory council, must establish reimbursement rates in cooperation with the commissioner of management and budget to bill agencies and other governmental entities sufficient to cover the actual development, operation, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
+
+### Subd. 5. Fees.
+
+(a) The chief geospatial information officer must set fees under section 16A.1285 that reflect the actual cost of providing information products and services to clients. Fees collected must be deposited in the state treasury and credited to the Minnesota Geospatial Information Office revolving account. Money in the account is appropriated to the chief geospatial information officer for providing Geospatial Information Systems (GIS) consulting services, software, data, Web services, and map products on a cost-recovery basis, including the cost of services, supplies, material, labor, and equipment as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the delivery of these products and services. Money in the account must not be used for the general operation of the Minnesota Geospatial Information Office.
+
+(b) The chief geospatial information officer may require a state agency to make an advance payment to the revolving account sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving account is abolished or liquidated, the total net profit from the operation of the account must be distributed to the various funds from which purchases were made. For a given period of time, the amount of total net profit to be distributed to each fund must reflect the same ratio of total purchases attributable to each fund divided by the total purchases from all funds.
+
+### Subd. 6. Accountability.
+
+The chief geospatial information officer is appointed by the commissioner of administration and must work closely with the Minnesota chief information officer who shall advise on technology projects, standards, and services.
+
+### Subd. 7. Discretionary powers.
+
+The office may:
+
+(1) enter into contracts for goods or services with public or private organizations and charge fees for services it provides;
+
+(2) apply for, receive, and expend money from public agencies;
+
+(3) apply for, accept, and disburse grants and other aids from the federal government and other public or private sources;
+
+(4) enter into contracts with agencies of the federal government, local government units, the University of Minnesota and other educational institutions, and private persons and other nongovernment organizations as necessary to perform its statutory duties;
+
+(5) appoint committees and task forces to assist the office in carrying out its duties;
+
+(6) sponsor and conduct conferences and studies, collect and disseminate information, and issue reports relating to geospatial information and technology issues;
+
+(7) participate in the activities and conferences related to geospatial information and communications technology issues;
+
+(8) review the Geospatial Information Systems (GIS) technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of GIS information and technology infrastructure development potential;
+
+(9) sponsor, support, and facilitate innovative and collaborative geospatial systems technology, data, and services projects; and
+
+(10) review and recommend alternative sourcing strategies for state geospatial information systems technology, data, and services.
+
+### Subd. 8. Geospatial advisory councils created.
+
+The chief geospatial information officer must establish a governance structure that includes advisory councils to provide recommendations for improving the operations and management of geospatial technology within state government and also on issues of importance to users of geospatial technology throughout the state.
+
+(a) A statewide geospatial advisory council must advise the Minnesota Geospatial Information Office regarding the improvement of services statewide through the coordinated, affordable, reliable, and effective use of geospatial technology. The commissioner of administration must appoint the members of the council. The members must represent a cross-section of organizations including counties, cities, universities, business, nonprofit organizations, federal agencies, and state agencies. No more than 20 percent of the members may be employees of a state agency. In addition, the chief geospatial information officer must be a nonvoting member.
+
+(b) A state government geospatial advisory council must advise the Minnesota Geospatial Information Office on issues concerning improving state government services through the coordinated, affordable, reliable, and effective use of geospatial technology. The commissioner of administration must appoint the members of the council. The members must represent up to 15 state government agencies and constitutional offices, including the Office of Enterprise Technology and the Minnesota Geospatial Information Office. The council must be chaired by the chief geographic information officer. A representative of the statewide geospatial advisory council must serve as a nonvoting member.
+
+(c) Members of both the statewide geospatial advisory council and the state government advisory council must be recommended by a process that ensures that each member is designated to represent a clearly identified agency or interested party category and that complies with the state's open appointment process. Members shall serve a term of two years.
+
+(d) The Minnesota Geospatial Information Office must provide administrative support for both geospatial advisory councils.
+
+(e) This subdivision expires June 30, 2011.
+
+### Subd. 9. Report to legislature.
+
+By January 15, 2010, the chief geospatial information officer must provide a report to the chairs and ranking minority members of the legislative committees with jurisdiction over the policy and budget for the office. The report must address all statutes that refer to the Minnesota Geospatial Information Office or land management information system and provide any necessary draft legislation to implement any recommendations.
+
+### History:
+
+2009 c 101 art 2 s 55 ,107,109
