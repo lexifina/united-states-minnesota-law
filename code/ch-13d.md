@@ -4,6 +4,8 @@ Section | Headnote
 
 13D.01 | MEETINGS MUST BE OPEN TO THE PUBLIC; EXCEPTIONS.
 
+13D.015 | MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
+
 13D.02 | MEETINGS CONDUCTED BY INTERACTIVE TV; CONDITIONS.
 
 13D.021 | MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS; CONDITIONS.
@@ -111,6 +113,44 @@ shall be available in the meeting room for inspection by the public while the go
 ### History:
 
 1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1
+
+## 13D.015 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
+
+### Subdivision 1. Application.
+
+This section applies to:
+
+(1) a state agency, board, commission, or department, and a statewide public pension plan defined in section 356A.01, subdivision 24 ; and
+
+(2) a committee, subcommittee, board, department, or commission of an entity listed in clause (1).
+
+### Subd. 2. Conditions.
+
+An entity listed in subdivision 1 may conduct a meeting governed by this section and section 13D.01, subdivisions 1 , 2, 4, and 5, by telephone or other electronic means so long as the following conditions are met:
+
+(1) all members of the entity participating in the meeting, wherever their physical location, can hear one another and can hear all discussion and testimony;
+
+(2) members of the public present at the regular meeting location of the entity can hear all discussion and all votes of members of the entity and participate in testimony;
+
+(3) at least one member of the entity is physically present at the regular meeting location; and
+
+(4) all votes are conducted by roll call, so each member's vote on each issue can be identified and recorded.
+
+### Subd. 3. Quorum; participation.
+
+Each member of the entity participating in a meeting by telephone or other electronic means is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
+
+### Subd. 4. Monitoring from remote site; costs.
+
+If telephone or another electronic means is used to conduct a meeting, the entity, to the extent practical, shall allow a person to monitor the meeting electronically from a remote location. The entity may require the person making a connection to pay for documented marginal costs that the entity incurs as a result of the additional connection.
+
+### Subd. 5. Notice.
+
+If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by electronic means, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its Web site at least ten days before the meeting.
+
+### History:
+
+2009 c 80 s 1
 
 ## 13D.02 MEETINGS CONDUCTED BY INTERACTIVE TV; CONDITIONS.
 
