@@ -654,9 +654,13 @@ A person may not operate a watercraft within a water area that has been marked o
 
 A person may not ride or sit and a person may not operate a motorboat while a person is riding or sitting on (i) the starboard or port gunwales; (ii) the decking over the bow, sides, or stern; or (iii) the transom, of a motorboat while underway unless the motorboat is provided with adequate guards or railing to prevent passengers from falling overboard.
 
+### Subd. 6. Law enforcement watercraft displaying emergency lights.
+
+When approaching and passing a law enforcement watercraft with its emergency lights activated, the operator of a watercraft must safely move the watercraft away from the law enforcement watercraft and maintain a slow-no wake speed while within 150 feet of the law enforcement watercraft.
+
 ### History:
 
-1990 c 391 art 9 s 14 ; 2002 c 323 s 1
+1990 c 391 art 9 s 14 ; 2002 c 323 s 1 ; 2009 c 176 art 1 s 20
 
 ## 86B.313 PERSONAL WATERCRAFT REGULATIONS.
 
@@ -1102,9 +1106,9 @@ The commissioner of natural resources, in agreement with the commissioner of pub
 
 ### Subd. 11. Refunds.
 
-The commissioner may issue a refund on a license or title, not including any issuing fees paid under subdivision 8 or section 84.027, subdivision 15 , paragraph (a), clause (3), or 86B.870, subdivision 1 , paragraph (b), if the refund request is received within 12 months of the original license or title and:
+The commissioner may issue a refund on a license or title, not including any issuing fees paid under subdivision 8 or section 84.027, subdivision 15 , paragraph (a), clause (3), or 86B.870, subdivision 1 , paragraph (b), if the refund request is received within 60 days of the original license or title, the license or title is not used or transferred, and:
 
-(1) the watercraft was licensed or titled incorrectly by the commissioner or the deputy registrar;
+(1) the watercraft was licensed or titled incorrectly;
 
 (2) the customer was incorrectly charged a title fee; or
 
@@ -1112,7 +1116,7 @@ The commissioner may issue a refund on a license or title, not including any iss
 
 ### History:
 
-1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64
+1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9
 
 ## 86B.421 LICENSING BY POLITICAL SUBDIVISIONS.
 
@@ -1372,13 +1376,13 @@ A person may not scuba or skin dive while in possession of a spear from sunset t
 
 ### Subd. 2. Fines and bail money.
 
-(a) All fines, installment payments, and forfeited bail money collected from persons convicted of violations of this chapter or rules adopted thereunder, or of a violation of section 169A.20 involving a motorboat, shall be paid to the county treasurer of the county where the violation occurred by the court administrator or other person collecting the money within 15 days after the last day of the month the money was collected.
+(a) All fines, installment payments, and forfeited bail money collected from persons convicted of violations of this chapter or rules adopted thereunder, or of a violation of section 169A.20 involving a motorboat, shall be deposited in the state treasury.
 
-(b) One-half of the receipts shall be credited to the general revenue fund of the county. The other one-half of the receipts shall be transmitted by the county treasurer to the commissioner of natural resources to be deposited in the state treasury and credited to the water recreation account for the purpose of boat and water safety.
+(b) One-half of the receipts shall be credited to the general revenue fund. The other one-half of the receipts shall be transmitted to the commissioner of natural resources and credited to the water recreation account for the purpose of boat and water safety.
 
 ### History:
 
-1990 c 391 art 9 s 36 ; 1Sp1997 c 2 s 6 ; 2000 c 478 art 2 s 7 ; 2001 c 185 s 19
+1990 c 391 art 9 s 36 ; 1Sp1997 c 2 s 6 ; 2000 c 478 art 2 s 7 ; 2001 c 185 s 19 ; 2009 c 83 art 2 s 5
 
 ## 86B.706 WATER RECREATION ACCOUNT; RECEIPTS AND PURPOSE.
 
