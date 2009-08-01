@@ -38,11 +38,13 @@ TOWNSHIP MUTUAL FIRE INSURANCE COMPANIES
 
 67A.161 | APPRAISAL OF DISPUTED LOSSES.
 
-67A.17 | ASSESSMENTS.
+67A.17 | [Repealed, 2009 c 37 art 3 s 25 ]
+
+67A.175 | SURPLUS REQUIREMENTS.
 
 67A.18 | TERMINATION.
 
-67A.19 | JOINT OR PARTIAL RISKS.
+67A.19 | [Repealed, 2009 c 37 art 3 s 25 ]
 
 67A.191 | COMBINATION POLICIES.
 
@@ -110,13 +112,49 @@ DEFINITIONS
 
 ## 67A.01 NUMBER OF MEMBERS REQUIRED, PROPERTY AND TERRITORY.
 
-(a) It shall be lawful for any number of persons, not less than 25, residing in adjoining townships in this state, who shall collectively own property worth at least $50,000, to form themselves into a corporation for mutual insurance against loss or damage by the perils listed in section 67A.13 .
+### Subdivision 1. Number of members.
 
-(b) Except as otherwise provided in this section, the company shall operate in no more than 150 adjoining townships in the aggregate at the same time. The company may, if approval has been granted by the commissioner, operate in more than 150 adjoining townships in the aggregate at the same time, subject to a maximum of 300 townships. If the company confines its operations to one county it may transact business in that county by so providing in its certificate of incorporation. In case of merger of two or more companies having contiguous territories, the surviving company in the merger may transact business in the entire territory of the merged companies, but the territory of the surviving company in the merger must not be larger than 300 townships.
+It shall be lawful for any number of persons, not less than 25, residing in adjoining counties in this state, who shall collectively own property worth at least $50,000, to form themselves into a corporation for mutual insurance against loss or damage by the perils listed in section 67A.13 .
+
+### Subd. 2. Authorized territory.
+
+(a) A township mutual fire insurance company may be authorized to write business in up to nine adjoining counties in the aggregate at the same time. If policyholder surplus is at least $500,000 as reported in the company's last annual financial statement filed with the commissioner, the company may, if approval has been granted by the commissioner, be authorized to write business in ten or more counties in the aggregate at the same time, subject to a maximum of 20 adjoining counties, in accordance with the following schedule:
+
+ | Number of Counties |  | Surplus Requirement | 
+
+ | 10 |  | $500,000 | 
+
+ | 11 |  | 600,000 | 
+
+ | 12 |  | 700,000 | 
+
+ | 13 |  | 800,000 | 
+
+ | 14 |  | 900,000 | 
+
+ | 15 |  | 1,000,000 | 
+
+ | 16 |  | 1,100,000 | 
+
+ | 17 |  | 1,200,000 | 
+
+ | 18 |  | 1,300,000 | 
+
+ | 19 |  | 1,400,000 | 
+
+ | 20 |  | 1,500,000 | 
+
+(b) In the case of a merger of two or more companies having contiguous territories, the surviving company in the merger may transact business in the entire territory of the merged companies; however, the territory of the surviving company in the merger may not be larger than 20 counties.
+
+(c) A township mutual fire insurance company may write new and renewal insurance on property in cities within the company's authorized territory having a population less than 25,000. A township mutual fire insurance company may continue to write new and renewal insurance once the population increases to 25,000 or greater provided that amended and restated articles are filed with the commissioner along with a certification that such city's population has increased to 25,000 or greater.
+
+(d) A township mutual fire insurance company may write new and renewal insurance on property in cities within the company's authorized territory with a population of 25,000 or greater, but less than 150,000, if approval has been granted by the commissioner. No township mutual fire insurance company shall insure any property in cities with a population of 150,000 or greater.
+
+(e) If a township mutual fire insurance company provides evidence to the commissioner that the company had insurance in force on December 31, 2007, in a city within the company's authorized territory with a population of 25,000 or greater, but less than 150,000, the company may write new and renewal insurance on property in that city provided that the company files amended and restated articles by July 31, 2010, naming that city.
 
 ### History:
 
-1967 c 395 art 8 s 1 ; 1971 c 135 s 1 ; 1975 c 15 s 1 ; 1999 c 53 s 1
+1967 c 395 art 8 s 1 ; 1971 c 135 s 1 ; 1975 c 15 s 1 ; 1999 c 53 s 1 ; 2009 c 37 art 3 s 18
 
 ## 67A.02 CERTIFICATE OF INCORPORATION.
 
@@ -200,21 +238,31 @@ Every corporation formed under the provisions of sections 67A.01 to 67A.26 , sha
 
 (6) to make and amend consistently with law bylaws providing for the management of its property and the regulation and government of its affairs;
 
-(7) to wind up and liquidate its business in the manner provided by chapter 60B; and
+(7) to wind up and liquidate its business in the manner provided by chapter 60B;
 
-(8) to indemnify certain persons against expenses and liabilities as provided in section 302A.521 . In applying section 302A.521 for this purpose, the term "members" shall be substituted for the terms "shareholders" and "stockholders."
+(8) to indemnify certain persons against expenses and liabilities as provided in section 302A.521 . In applying section 302A.521 for this purpose, the term "members" shall be substituted for the terms "shareholders" and "stockholders "; and
+
+(9) to eliminate or limit a director's personal liability to the company or its members for monetary damages for breach of fiduciary duty as a director. A company shall not eliminate or limit the liability of a director:
+
+(i) for breach of loyalty to the company or its members;
+
+(ii) for acts or omissions made in bad faith or with intentional misconduct or knowing violation of law;
+
+(iii) for transactions from which the director derived an improper personal benefit; or
+
+(iv) for acts or omissions occurring before the date that the provisions in the articles eliminating or limiting liability become effective.
 
 ### History:
 
-1967 c 395 art 8 s 6 ; 1969 c 708 s 63 ; 1975 c 15 s 3 ; 1979 c 152 s 1 ; 1987 c 337 s 111 ; 1987 c 384 art 2 s 1 ; 1989 c 209 art 2 s 1 ; 2005 c 69 art 3 s 14
+1967 c 395 art 8 s 6 ; 1969 c 708 s 63 ; 1975 c 15 s 3 ; 1979 c 152 s 1 ; 1987 c 337 s 111 ; 1987 c 384 art 2 s 1 ; 1989 c 209 art 2 s 1 ; 2005 c 69 art 3 s 14 ; 2009 c 37 art 3 s 19
 
 ## 67A.07 PRINCIPAL OFFICE.
 
-The principal office of a township mutual fire insurance company shall be located in a township or in a city in a township in which the company is authorized to do business.
+The principal office of a township mutual fire insurance company shall be located in a county in which the company is authorized to do business.
 
 ### History:
 
-1967 c 395 art 8 s 7 ; 1973 c 123 art 5 s 7 ; 1975 c 15 s 4
+1967 c 395 art 8 s 7 ; 1973 c 123 art 5 s 7 ; 1975 c 15 s 4 ; 2009 c 37 art 3 s 20
 
 ## 67A.08 BOARD OF DIRECTORS.
 
@@ -312,11 +360,15 @@ A township mutual fire insurance company shall insure only against loss or damag
 
 ## 67A.14 INSURABLE PROPERTY.
 
-### Subdivision 1. Kinds of property.
+### Subdivision 1. Kinds of property; property outside authorized territory.
 
 (a) Township mutual fire insurance companies may insure qualified property. Qualified property means dwellings, household goods, appurtenant structures, farm buildings, farm personal property, churches, church personal property, county fair buildings, community and township meeting halls and their usual contents.
 
 (b) Township mutual fire insurance companies may extend coverage to include an insured's secondary property if the township mutual fire insurance company covers qualified property belonging to the insured. Secondary property means any real or personal property that is not considered qualified property for a township mutual fire insurance company to cover under this chapter. The maximum amount of coverage that a township mutual fire insurance company may write for secondary property is 25 percent of the total limit of liability of the policy issued to an insured covering the qualified property.
+
+(c) A township mutual fire insurance company may insure any real or personal property, including qualified or secondary property, subject to the limitations in subdivision 1, paragraph (b), located outside the limits of the territory in which the company is authorized by its certificate or articles of incorporation to transact business, if the company is already covering qualified property belonging to the insured, inside the limits of the company's territory.
+
+(d) A township mutual fire insurance company may insure property temporarily outside of the authorized territory of the township mutual fire insurance company.
 
 ### Subd. 2.
 
@@ -330,17 +382,9 @@ A township mutual fire insurance company shall insure only against loss or damag
 
 [Repealed, 1975 c 15 s 22 ]
 
-### Subd. 5. What may not be insured; property outside designated territory; exceptions.
+### Subd. 5.
 
-(a) No township mutual insurance company shall insure any property in cities of the first or second class.
-
-(b) If by annexation or other growth in population a city, town, township or unorganized territory or any portion thereof is reclassified into a city of the second class, a township mutual insurance company may do business in that portion of the city in which it was authorized to do business prior to the reclassification.
-
-(c) A township mutual insurance company may insure any real or personal property, including qualified or secondary property, subject to the limitations in subdivision 1, paragraph (b), located outside of the limits of the territory in which the company is authorized by its certificate or articles of incorporation to transact business, if the company is already covering qualified property belonging to the insured, inside the limits of the company's territory.
-
-(d) A township mutual fire insurance company may insure property temporarily outside of the authorized territory of the township mutual insurance company.
-
-(e) Except as otherwise provided in paragraph (b) or elsewhere in this chapter, a company may operate in adjoining cities of the second class if approval has been granted by the commissioner.
+[Repealed, 2009 c 37 art 3 s 25 ]
 
 ### Subd. 6.
 
@@ -348,11 +392,11 @@ A township mutual fire insurance company shall insure only against loss or damag
 
 ### Subd. 7. Amount of insurable risk.
 
-No township mutual insurance company shall insure or reinsure a single risk or hazard in a larger sum than the greater of $3,000, or one tenth of its net assets plus two tenths of a mill of its insurance in force; provided that no portion of any such risk or hazard which shall have been reinsured, as authorized by the laws of this state, shall be included in determining the limitation of risk prescribed by this subdivision.
+No township mutual fire insurance company shall insure or reinsure a single risk or hazard in a larger sum than the greater of $3,000, or one tenth of its net assets plus two tenths of a mill of its insurance in force; provided that no portion of any such risk or hazard which shall have been reinsured, as authorized by the laws of this state, shall be included in determining the limitation of risk prescribed by this subdivision.
 
 ### History:
 
-1967 c 395 art 8 s 14 ; 1971 c 133 s 1 ; 1971 c 187 s 1 ; 1973 c 123 art 5 s 7 ; 1975 c 15 s 11 ,12; 1977 c 244 s 2 ,3; 1981 c 136 s 1 ; 1989 c 130 s 3 ,4; 2006 c 204 s 13
+1967 c 395 art 8 s 14 ; 1971 c 133 s 1 ; 1971 c 187 s 1 ; 1973 c 123 art 5 s 7 ; 1975 c 15 s 11 ,12; 1977 c 244 s 2 ,3; 1981 c 136 s 1 ; 1989 c 130 s 3 ,4; 2006 c 204 s 13 ; 2009 c 37 art 3 s 21 ,22
 
 ## 67A.15 CLASSIFICATION OF PROPERTY.
 
@@ -372,43 +416,31 @@ If a township mutual fire insurance company and an insured fail to agree on the 
 
 1975 c 15 s 13 ; 1986 c 444
 
-## 67A.17 ASSESSMENTS.
+67A.17 [Repealed, 2009 c 37 art 3 s 25 ]
 
-### Subdivision 1. Determination.
+## 67A.175 SURPLUS REQUIREMENTS.
 
-When any loss shall be ascertained which exceeds in amount the cash funds of the company, the secretary, or, in the secretary's absence, the president, shall convene the directors, who shall levy an assessment upon each policyholder for the proportionate amount to be paid to cover this excess; or the company may borrow not to exceed two mills on each dollar of insurance written by it and then in force, and from this fund pay these losses, and afterwards levy assessments to pay the loans.
+### Subdivision 1. Minimum.
 
-If the fund for the payment of expenses is insufficient, the amount of the deficiency may be added to any assessment.
+Township mutual fire insurance companies shall maintain a minimum policyholders' surplus of $300,000 at all times.
 
-### Subd. 1a. Advance premiums or assessments.
+### Subd. 2. Corrective action plan; filing.
 
-The directors of a company may collect an advance premium or an assessment for the purpose of maintaining surplus funds in its treasury to be used in payment of losses or expenses.
+A township mutual fire insurance company that falls below the $300,000 minimum surplus requirement must file a corrective action plan with the commissioner. The plan shall state how the company will correct its surplus deficiency. The plan must be submitted within 45 days of the company falling below the minimum surplus level.
 
-### Subd. 2. Secretary's duties.
+### Subd. 3. Corrective action plan; commissioner's notification.
 
-It shall be the duty of the secretary or chosen manager, after the assessment is completed, to immediately notify every person composing the company, by letter sent to the person's usual post office address, of the amount of the loss, and the sum due as the person's share thereof, and of the time when and to whom the payment is to be made, but this time shall not be less than 60, nor more than 90, days from the date of the notice, and every person designated to receive this money may demand and receive two percent in addition to the amount due on the assessment, as aforesaid, for fees in receiving and paying over the same.
-
-### Subd. 3. Member subject to suit and directors' liability.
-
-Suits at law may be brought against any member of the company who refuses or neglects to pay any assessment. The articles may eliminate or limit a director's personal liability to the company or its members for monetary damages for breach of fiduciary duty as a director. The articles shall not eliminate or limit the liability of a director:
-
-(1) for breach of loyalty to the company or its members;
-
-(2) for acts or omissions made in bad faith or with intentional misconduct or knowing violation of law;
-
-(3) for transactions from which the director derived an improper personal benefit; or
-
-(4) for acts or omissions occurring before the date that the provisions in the articles eliminating or limiting liability become effective.
+Within 30 days after the submission by a township mutual fire insurance company of a corrective action plan, the commissioner shall notify the insurer whether the plan may be implemented or is, in the judgment of the commissioner, unsatisfactory. If the commissioner determines the plan is unsatisfactory, the notification to the company must set forth the reasons for the determination, and may set forth proposed revisions that will render the plan satisfactory in the judgment of the commissioner. Upon notification from the commissioner, the insurer shall prepare a revised corrective action plan that may incorporate by reference any revisions proposed by the commissioner, and shall submit the revised plan to the commissioner within 45 days.
 
 ### History:
 
-1967 c 395 art 8 s 17 ; 1975 c 15 s 14 ; 1986 c 444 ; 1989 c 130 s 5 ,6
+2009 c 37 art 3 s 23
 
 ## 67A.18 TERMINATION.
 
 ### Subdivision 1. By member.
 
-Any member may terminate membership in the company by giving written notice or returning the member's policy to the secretary and paying the withdrawing member's share of all existing claims.
+Any member may terminate membership in the company by giving written notice or returning the member's policy to the secretary.
 
 ### Subd. 2. By company.
 
@@ -420,15 +452,9 @@ The company may annul and cancel any policy after giving not less than ten days'
 
 ### History:
 
-1967 c 395 art 8 s 18 ; 1975 c 15 s 15 ,16; 1986 c 444
+1967 c 395 art 8 s 18 ; 1975 c 15 s 15 ,16; 1986 c 444; 2009 c 37 art 3 s 24
 
-## 67A.19 JOINT OR PARTIAL RISKS.
-
-Township mutual fire insurance companies may issue joint or partial risk policies in conjunction with adjoining companies of the same class and, in this case, they are not confined to the townships in which they are otherwise authorized to do business; but no such insurance of a joint or partial risk shall be valid or binding upon the company insuring the same until approved by all the companies holding prior policies on the property so insured, and the total amount of the joint insurance on any one piece of property shall in no case exceed the total percentage of its value for which the property is insurable by the company.
-
-### History:
-
-1967 c 395 art 8 s 19 ; 1975 c 15 s 17
+67A.19 [Repealed, 2009 c 37 art 3 s 25 ]
 
 ## 67A.191 COMBINATION POLICIES.
 
@@ -438,11 +464,11 @@ A township mutual fire insurance company may issue an insurance policy for quali
 
 ### Subd. 2. Homeowner's risks.
 
-A township mutual fire insurance company may issue policies known as "homeowner's insurance" as defined in section 65A.27, subdivision 4 , only in combination with a policy issued by an insurer authorized to sell property and casualty insurance in this state. All portions of the combination policy providing homeowner's insurance, including those issued by a township mutual insurance company, shall be subject to the provisions of chapter 65A.
+A township mutual fire insurance company may issue policies known as "homeowner's insurance" as defined in section 65A.27, subdivision 4 , only in combination with a policy issued by an insurer authorized to sell property and casualty insurance in this state. All portions of the combination policy providing homeowner's insurance, including those issued by a township mutual insurance company, are subject to the provisions of chapter 65A and sections 72A.20 and 72A.201 .
 
 ### History:
 
-1994 c 564 s 1 ; 1998 c 297 s 1 ; 2004 c 202 s 2
+1994 c 564 s 1 ; 1998 c 297 s 1 ; 2004 c 202 s 2 ; 2009 c 178 art 1 s 39
 
 ## 67A.20 REINSURANCE.
 
