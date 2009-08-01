@@ -248,7 +248,7 @@ For the purposes of sections 60B.01 to 60B.61 , the following terms have the mea
 
 "Insolvency" means:
 
-(a) For an insurer organized under sections 67A.01 to 67A.26 , the inability to pay any uncontested debt as it becomes due or any other loss within 30 days after the due date specified in the first assessment notice issued pursuant to section 67A.17 .
+(a) For an insurer organized under sections 67A.01 to 67A.26 , the inability to pay any uncontested debt as it becomes due.
 
 (b) For any other insurer, that it is unable to pay its debts or meet its obligations as they mature or that its assets do not exceed its liabilities plus the greater of (1) any capital and surplus required by law to be constantly maintained, or (2) its authorized and issued capital stock. For purposes of this subdivision, "assets" includes one-half of the maximum total assessment liability of the policyholders of the insurer, and "liabilities" includes reserves required by law. For policies issued on the basis of unlimited assessment liability, the maximum total liability, for purposes of determining solvency only, shall be deemed to be that amount that could be obtained if there were 100 percent collection of an assessment at the rate of ten mills per dollar of insurance written by it and in force.
 
@@ -278,7 +278,7 @@ An "affiliate" of, or a person "affiliated" with, a specific person is a person 
 
 ### History:
 
-1969 c 708 s 3 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1990 c 538 s 1 ; 1992 c 564 art 1 s 24 ; 1995 c 234 art 1 s 2 ; 1997 c 225 art 2 s 62 ; 2001 c 7 s 13
+1969 c 708 s 3 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1990 c 538 s 1 ; 1992 c 564 art 1 s 24 ; 1995 c 234 art 1 s 2 ; 1997 c 225 art 2 s 62 ; 2001 c 7 s 13 ; 2009 c 37 art 3 s 12
 
 ## 60B.04 JURISDICTION AND VENUE.
 
@@ -1492,15 +1492,15 @@ Notice of the application shall be given to the guaranty associations in, and to
 
 ### Subdivision 1. Unclaimed funds.
 
-All unclaimed funds subject to distribution remaining in the liquidator's hands when the liquidator is ready to apply to the court for discharge, including the amount distributable to any creditor, shareholder, member, or other person who is unknown or cannot be found or who is under disability with no person legally competent to receive that person's distributive share, shall be deposited with the commissioner of finance to the credit of the general fund, and shall be paid over without interest except in accordance with section 60B.44 to the person entitled thereto or a legal representative upon proof satisfactory to the commissioner of finance of a right thereto. Any amount on deposit not claimed within six years from the discharge of the liquidator is deemed abandoned and shall become the property of the state. The commissioner of finance shall at the end of each fiscal year transfer these amounts to the general fund.
+All unclaimed funds subject to distribution remaining in the liquidator's hands when the liquidator is ready to apply to the court for discharge, including the amount distributable to any creditor, shareholder, member, or other person who is unknown or cannot be found or who is under disability with no person legally competent to receive that person's distributive share, shall be deposited with the commissioner of management and budget to the credit of the general fund, and shall be paid over without interest except in accordance with section 60B.44 to the person entitled thereto or a legal representative upon proof satisfactory to the commissioner of management and budget of a right thereto. Any amount on deposit not claimed within six years from the discharge of the liquidator is deemed abandoned and shall become the property of the state. The commissioner of management and budget shall at the end of each fiscal year transfer these amounts to the general fund.
 
 ### Subd. 2. Withheld funds.
 
-All funds withheld under section 60B.40 and not distributed shall upon discharge of the liquidator be deposited with the commissioner of finance and paid in accordance with section 60B.40 . Any sums remaining which under section 60B.40 would revert to the undistributed assets of the insurer shall be transferred to the commissioner of finance and become the property of the state under subdivision 1, unless the commissioner petitions the court to reopen the liquidation under section 60B.49 .
+All funds withheld under section 60B.40 and not distributed shall upon discharge of the liquidator be deposited with the commissioner of management and budget and paid in accordance with section 60B.40 . Any sums remaining which under section 60B.40 would revert to the undistributed assets of the insurer shall be transferred to the commissioner of management and budget and become the property of the state under subdivision 1, unless the commissioner petitions the court to reopen the liquidation under section 60B.49 .
 
 ### History:
 
-1969 c 399 s 1 ; 1969 c 708 s 47 ; 1986 c 444 ; 2003 c 112 art 2 s 50
+1969 c 399 s 1 ; 1969 c 708 s 47 ; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 60B.48 TERMINATION OF PROCEEDINGS.
 
