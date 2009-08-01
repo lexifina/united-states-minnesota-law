@@ -68,6 +68,8 @@ Section | Headnote
 
 1.1498 | STATE PHOTOGRAPH.
 
+1.1499 | STATE SPORT.
+
 1.15 | BOUNDARY COMPACT; MICHIGAN, WISCONSIN, MINNESOTA.
 
 1.16 | MAPS ON FILE.
@@ -555,6 +557,14 @@ A copy of the photograph "Grace" must be displayed in the Office of the Secretar
 ### History:
 
 2002 c 255 s 1
+
+## 1.1499 STATE SPORT.
+
+Ice hockey is adopted as the official sport of the state of Minnesota.
+
+### History:
+
+2009 c 78 art 6 s 1
 
 ## 1.15 BOUNDARY COMPACT; MICHIGAN, WISCONSIN, MINNESOTA.
 
