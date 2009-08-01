@@ -66,7 +66,7 @@ REFORESTATION AREAS AND PROJECTS, 1933
 
 84A.36 | LANDS TO BE HELD BY STATE.
 
-84A.37 | COMMISSIONER OF FINANCE TO CERTIFY LIST TO DEPARTMENT.
+84A.37 | COMMISSIONER OF MANAGEMENT AND BUDGET TO CERTIFY LIST TO DEPARTMENT.
 
 84A.38 | DEPARTMENT TO ACCEPT GIFTS.
 
@@ -166,7 +166,7 @@ On or before June 15 of each year after the report, the county auditor shall cer
 
 ### Subd. 3. Reports of land redemptions.
 
-When redemption is made of any parcel of land within the preserve that has been bid in for the state at any tax sale for taxes levied before April 19, 1929, or when the tax liens on the land are assigned to an actual purchaser, the county auditor shall report the fact to the commissioner of natural resources, and the county treasurer shall send the proceeds of redemption to the commissioner of finance.
+When redemption is made of any parcel of land within the preserve that has been bid in for the state at any tax sale for taxes levied before April 19, 1929, or when the tax liens on the land are assigned to an actual purchaser, the county auditor shall report the fact to the commissioner of natural resources, and the county treasurer shall send the proceeds of redemption to the commissioner of management and budget.
 
 ### Subd. 4. Drainage ditch bonds; reports.
 
@@ -178,17 +178,17 @@ When redemption is made of any parcel of land within the preserve that has been 
 
 (3) the amount of the deficit in the ditch fund of the county chargeable to the ditches.
 
-(b) On approving this certificate, the commissioner of natural resources shall draw a warrant or warrants on the commissioner of finance, payable out of the Red Lake Game Preserve fund, for the amount of the deficit in favor of the county.
+(b) On approving this certificate, the commissioner of natural resources shall draw a warrant or warrants on the commissioner of management and budget, payable out of the Red Lake Game Preserve fund, for the amount of the deficit in favor of the county.
 
 (c) As to public drainage ditches wholly within the preserve, the amount paid to or for the benefit of the county under paragraph (b) must never exceed the principal and interest of the bonds issued to finance and refinance the ditches outstanding after April 19, 1929, less money on hand in the county ditch fund to the credit of the ditches. The liability shall be reduced, from time to time, by the amount of all payments of assessments extended after April 19, 1929, made by the owners of lands assessed before that date for benefits on account of the ditches.
 
 (d) As to public drainage ditches partly within and partly outside the preserve, the amount paid to or for the benefit of the county must never exceed a certain percentage of bonds issued to finance and refinance the ditches so outstanding, less money on hand in the county ditch fund to the credit of the ditches after April 19, 1929. This percentage must bear the same proportion to the whole amount of the bonds as the original benefits assessed against lands within the preserve bear to the original total benefits assessed to the entire system of ditches. The liability shall be reduced, from time to time, by the payments of all assessments extended after April 19, 1929, made by the owners of lands in the preserve, of assessments for benefits assessed before April 19, 1929, on account of the ditch.
 
-(e) The commissioner of natural resources may provide and prescribe the forms for reports required by sections 84A.01 to 84A.11 and require any additional information from county officials that the commissioner of finance finds necessary for the proper administration of sections 84A.01 to 84A.11 .
+(e) The commissioner of natural resources may provide and prescribe the forms for reports required by sections 84A.01 to 84A.11 and require any additional information from county officials that the commissioner of management and budget finds necessary for the proper administration of sections 84A.01 to 84A.11 .
 
 ### History:
 
-( 5620-4 ) 1929 c 258 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1976 c 231 s 21 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 50
+( 5620-4 ) 1929 c 258 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1976 c 231 s 21 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 84A.05 [Repealed, 1949 c 498 s 8 ]
 
@@ -238,17 +238,17 @@ Any person who, within the limits of the preserve, willfully violates a rule of 
 
 A county containing a portion of the preserve may voluntarily assume, in the manner specified in this section, the obligation to pay a portion of the principal and interest of the bonds issued before April 19, 1929, and remaining unpaid at maturity, of any school district or town in the county and wholly or partly within the preserve. The portion must bear the same proportion to the whole of the unpaid principal and interest as the 1928 assessed valuation of lands then acquired by the state under sections 84A.01 to 84A.11 in that school district or town bears to the total 1928 assessed valuation of the school district or town.
 
-This assumption must be evidenced by a resolution of the county board. A copy of the resolution must be certified to the commissioner of finance within one year after the passage of sections 84A.01 to 84A.11 .
+This assumption must be evidenced by a resolution of the county board. A copy of the resolution must be certified to the commissioner of management and budget within one year after the passage of sections 84A.01 to 84A.11 .
 
 After that time, if any bonds remain unpaid at maturity, the county board shall, upon demand of the governing body of the school district or town or of a bondholder, provide for the payment of the portion assumed. The county board shall levy general taxes on all the taxable property of the county for that purpose, or shall issue its bonds to raise the sum needed conforming to law respecting the issuance of county refunding bonds. The proceeds of these taxes or bonds must be paid by the county treasurer to the treasurers of the respective school districts or towns.
 
-If a county fails to adopt and certify this resolution, the commissioner of finance shall withhold from the payments to be made to the county, under section 84A.04 , a sum equal to that portion of the principal and interest of these outstanding bonds that bears the same proportion to the whole principal and interest as the 1928 assessed valuation of lands acquired by the state within the preserve bears to the total 1928 assessed valuation of the school district or town. The money withheld must be set aside in the state treasury and not paid to the county until the full principal and interest of these school district and town bonds is paid.
+If a county fails to adopt and certify this resolution, the commissioner of management and budget shall withhold from the payments to be made to the county, under section 84A.04 , a sum equal to that portion of the principal and interest of these outstanding bonds that bears the same proportion to the whole principal and interest as the 1928 assessed valuation of lands acquired by the state within the preserve bears to the total 1928 assessed valuation of the school district or town. The money withheld must be set aside in the state treasury and not paid to the county until the full principal and interest of these school district and town bonds is paid.
 
-If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of finance shall issue to the treasurer of the school district or town a warrant for that portion of the past due principal and interest computed as in the case of the county liability authorized to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of these past due bonds and interest.
+If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of management and budget shall issue to the treasurer of the school district or town a warrant for that portion of the past due principal and interest computed as in the case of the county liability authorized to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of these past due bonds and interest.
 
 ### History:
 
-( 5620-11 , 5620-12 ) 1929 c 258 s 11 ,12; 1969 c 1129 art 10 s 2; 1973 c 492 s 14 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 9
+( 5620-11 , 5620-12 ) 1929 c 258 s 11 ,12; 1969 c 1129 art 10 s 2; 1973 c 492 s 14 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 9 ; 2009 c 101 art 2 s 109
 
 ## REFORESTATION AREAS AND PROJECTS, 1931
 
@@ -318,7 +318,7 @@ Under sections 84A.20 to 84A.30 , the aggregate of all certificates of indebtedn
 
 ### Subdivision 1. First report.
 
-As soon as practicable after the approval and acceptance of a project, the auditor of each county where the project is situated shall certify to the commissioner of finance a list of lands within the project, except lands within the boundaries of a city, that have been bid in for the state at the delinquent tax sale held in 1928 for the nonpayment of taxes or special drainage assessments and not redeemed or assigned to an actual purchaser. The certificate must contain:
+As soon as practicable after the approval and acceptance of a project, the auditor of each county where the project is situated shall certify to the commissioner of management and budget a list of lands within the project, except lands within the boundaries of a city, that have been bid in for the state at the delinquent tax sale held in 1928 for the nonpayment of taxes or special drainage assessments and not redeemed or assigned to an actual purchaser. The certificate must contain:
 
 (1) the legal description of each parcel of the lands;
 
@@ -328,15 +328,15 @@ As soon as practicable after the approval and acceptance of a project, the audit
 
 ### Subd. 2. Supplemental reports.
 
-On or before June 15 of each year after the report, the county auditor shall certify to the commissioner of finance a supplemental report giving the information contained in the original report covering the lands within each project bid in for the state at the annual tax sale of that year and not included in the previous reports.
+On or before June 15 of each year after the report, the county auditor shall certify to the commissioner of management and budget a supplemental report giving the information contained in the original report covering the lands within each project bid in for the state at the annual tax sale of that year and not included in the previous reports.
 
 ### Subd. 3. Redemption or lien assignment; proceeds.
 
-When redemption is made of any parcel of the land within a project that has been bid in for the state at a tax sale for taxes levied before April 25, 1931, or when tax liens on these lands are assigned to an actual purchaser, the county auditor shall report the fact to the commissioner of finance, and the county treasurer shall send the proceeds of the redemption or assignment to the commissioner of finance.
+When redemption is made of any parcel of the land within a project that has been bid in for the state at a tax sale for taxes levied before April 25, 1931, or when tax liens on these lands are assigned to an actual purchaser, the county auditor shall report the fact to the commissioner of management and budget, and the county treasurer shall send the proceeds of the redemption or assignment to the commissioner of management and budget.
 
 ### Subd. 4. Drainage ditch bonds; reports.
 
-(a) Immediately after a project is approved and accepted and then after each distribution of the tax collections on the June and November tax settlements, the county auditor shall certify to the commissioner of finance the following information relating to bonds issued to finance or refinance public drainage ditches wholly or partly within the projects, and the collection of assessments levied on account of the ditches:
+(a) Immediately after a project is approved and accepted and then after each distribution of the tax collections on the June and November tax settlements, the county auditor shall certify to the commissioner of management and budget the following information relating to bonds issued to finance or refinance public drainage ditches wholly or partly within the projects, and the collection of assessments levied on account of the ditches:
 
 (1) the amount of principal and interest to become due on the bonds before the next tax settlement and distribution;
 
@@ -344,17 +344,17 @@ When redemption is made of any parcel of the land within a project that has been
 
 (3) the amount of the deficit in the ditch fund of the county chargeable to the ditches.
 
-(b) On approving the certificate, the commissioner of finance shall draw a warrant, payable out of the fund pertaining to the project, for the amount of the deficit in favor of the county.
+(b) On approving the certificate, the commissioner of management and budget shall draw a warrant, payable out of the fund pertaining to the project, for the amount of the deficit in favor of the county.
 
 (c) As to public drainage ditches wholly within a project, the amount of money paid to or for the benefit of the county under paragraph (b) must never exceed the principal and interest of the bonds issued to finance or refinance the ditches outstanding at the time of the passage and approval of sections 84A.20 to 84A.30 , less money on hand in the county ditch fund to the credit of the ditches. The liabilities must be reduced from time to time by the amount of all payments of assessments after April 25, 1931, made by the owners of lands assessed before that date for benefits on account of the ditches.
 
 (d) As to public drainage ditches partly within and partly outside a project, the amount paid from the fund pertaining to the project to or for the benefit of the county must never exceed a certain percentage of bonds issued to finance and refinance the ditches so outstanding, less money on hand in the county ditch fund to the credit of the ditches on April 25, 1931. The percentage must bear the same proportion to the whole amount of these bonds as the original benefits assessed against lands within the project bear to the original total benefits assessed to the entire system of the ditches. This liability shall be reduced from time to time by the payments of all assessments extended after April 25, 1931, made by the owners of lands within the project of assessments for benefits assessed before that date on account of a ditch.
 
-(e) The commissioner of finance may provide and prescribe forms for reports required by sections 84A.20 to 84A.30 and require any additional information from county officials that the commissioner of finance considers necessary for the proper administration of sections 84A.20 to 84A.30 .
+(e) The commissioner of management and budget may provide and prescribe forms for reports required by sections 84A.20 to 84A.30 and require any additional information from county officials that the commissioner of management and budget considers necessary for the proper administration of sections 84A.20 to 84A.30 .
 
 ### History:
 
-( 6452-4 ) 1931 c 407 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 10 ,50
+( 6452-4 ) 1931 c 407 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 10 ,50; 2009 c 101 art 2 s 109
 
 84A.24 [Repealed, 1949 c 498 s 8 ]
 
@@ -370,11 +370,11 @@ The title to parcels of land within a project, except lands within the boundarie
 
 ## 84A.27 PROJECT LANDS CLASSIFIED.
 
-On receiving the reports of the county auditor specified in section 84A.23 , the commissioner of finance shall certify a copy of the report to the department. The department shall classify the lands as to their suitability for agriculture or for afforestation, reforestation, or for the purpose of impounding, controlling, and regulating the waters of meandered lakes and the flow of natural streams, or for other state purposes. After the state acquires title to the lands as provided in sections 84A.20 to 84A.30 , they may be reclassified. Lands that become the absolute property of the state under sections 84A.20 to 84A.30 and have been classified as suitable for agriculture, and timber from any lands so acquired, may be sold by the state.
+On receiving the reports of the county auditor specified in section 84A.23 , the commissioner of management and budget shall certify a copy of the report to the department. The department shall classify the lands as to their suitability for agriculture or for afforestation, reforestation, or for the purpose of impounding, controlling, and regulating the waters of meandered lakes and the flow of natural streams, or for other state purposes. After the state acquires title to the lands as provided in sections 84A.20 to 84A.30 , they may be reclassified. Lands that become the absolute property of the state under sections 84A.20 to 84A.30 and have been classified as suitable for agriculture, and timber from any lands so acquired, may be sold by the state.
 
 ### History:
 
-( 6452-8 ) 1931 c 407 s 8 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1
+( 6452-8 ) 1931 c 407 s 8 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## 84A.28 DEPARTMENT TO ACCEPT GIFTS.
 
@@ -386,11 +386,11 @@ The department may receive for the state and acknowledge any gift, bequest, devi
 
 ## 84A.29 EMINENT DOMAIN.
 
-The department has the power of eminent domain in chapter 117. The department may acquire by eminent domain or by purchase, lands or interests in lands in any project that the department considers necessary for state ownership, use, or development for the purposes of sections 84A.20 to 84A.30 . No money shall be used to acquire land or interest in it until the department and the commissioner of finance determine that the money will not be required to meet the requisitions of the counties authorized under section 84A.23 or to pay certificates of indebtedness and their interest provided for in section 84A.23 .
+The department has the power of eminent domain in chapter 117. The department may acquire by eminent domain or by purchase, lands or interests in lands in any project that the department considers necessary for state ownership, use, or development for the purposes of sections 84A.20 to 84A.30 . No money shall be used to acquire land or interest in it until the department and the commissioner of management and budget determine that the money will not be required to meet the requisitions of the counties authorized under section 84A.23 or to pay certificates of indebtedness and their interest provided for in section 84A.23 .
 
 ### History:
 
-( 6452-10 ) 1931 c 407 s 10 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2006 c 214 s 20
+( 6452-10 ) 1931 c 407 s 10 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2006 c 214 s 20 ; 2009 c 101 art 2 s 109
 
 ## 84A.30 RULES VIOLATION A MISDEMEANOR.
 
@@ -480,7 +480,7 @@ Under sections 84A.31 to 84A.42 , the total of all certificates of indebtedness 
 
 ### Subdivision 1. First report.
 
-As soon as practicable after the approval and acceptance of a project, the auditor of each county where the project is situated shall certify to the commissioner of finance a list of lands within the project, except lands within the boundaries of an incorporated city, upon which taxes are delinquent for three years or more, which have been bid in for the state at any delinquent tax sale, and not redeemed or assigned to any actual purchaser. The certificates must contain:
+As soon as practicable after the approval and acceptance of a project, the auditor of each county where the project is situated shall certify to the commissioner of management and budget a list of lands within the project, except lands within the boundaries of an incorporated city, upon which taxes are delinquent for three years or more, which have been bid in for the state at any delinquent tax sale, and not redeemed or assigned to any actual purchaser. The certificates must contain:
 
 (1) the legal description of each parcel of the land; and
 
@@ -488,7 +488,7 @@ As soon as practicable after the approval and acceptance of a project, the audit
 
 ### Subd. 2. Further annual reports.
 
-On or before June 15 in each year after the report, the county auditor shall certify to the commissioner of finance a list of lands within the boundaries of a project, except lands within the boundaries of a city, and except lands described in any previous certificate, and upon which taxes are delinquent for three years or more and which have been bid in for the state at any delinquent tax sale and not redeemed or assigned to an actual purchaser. The certificate must contain:
+On or before June 15 in each year after the report, the county auditor shall certify to the commissioner of management and budget a list of lands within the boundaries of a project, except lands within the boundaries of a city, and except lands described in any previous certificate, and upon which taxes are delinquent for three years or more and which have been bid in for the state at any delinquent tax sale and not redeemed or assigned to an actual purchaser. The certificate must contain:
 
 (1) The legal description of each parcel of the land, contained in an earlier certificate upon which all taxes have been redeemed.
 
@@ -498,19 +498,19 @@ On or before June 15 in each year after the report, the county auditor shall cer
 
 ### Subd. 3. Drainage assessments; report when paid or assigned.
 
-When the delinquent drainage assessment installment on any parcel of land included in a certificate of the county auditor is redeemed, paid, or assigned to any person, the county auditor shall report the fact to the commissioner of finance. The county treasurer shall pay the commissioner of finance the amount paid in the county treasury on account of the delinquent drainage assessment installments.
+When the delinquent drainage assessment installment on any parcel of land included in a certificate of the county auditor is redeemed, paid, or assigned to any person, the county auditor shall report the fact to the commissioner of management and budget. The county treasurer shall pay the commissioner of management and budget the amount paid in the county treasury on account of the delinquent drainage assessment installments.
 
 ### Subd. 4. Ditch bonds; funds; payments to counties.
 
-(a) Upon the approval and acceptance of a project and after each distribution of the tax collections for the June and November tax settlements, the county auditor shall certify to the commissioner of finance the following information about bonds issued to finance or refinance public drainage ditches wholly or partly within the projects, and the collection of assessments levied for the ditches:
+(a) Upon the approval and acceptance of a project and after each distribution of the tax collections for the June and November tax settlements, the county auditor shall certify to the commissioner of management and budget the following information about bonds issued to finance or refinance public drainage ditches wholly or partly within the projects, and the collection of assessments levied for the ditches:
 
 (1) the amount of principal and interest to become due on the bonds before the next tax settlement and distribution;
 
-(2) the amount of money collected from the drainage assessments and credited to the funds of the ditches, not already sent to the commissioner of finance as provided in sections 84A.31 to 84A.42 ; and
+(2) the amount of money collected from the drainage assessments and credited to the funds of the ditches, not already sent to the commissioner of management and budget as provided in sections 84A.31 to 84A.42 ; and
 
 (3) the amount of the deficit in the ditch fund of the county chargeable to the ditches.
 
-(b) On approving this certificate of the county auditor, the commissioner of finance shall draw a warrant, payable out of the fund provided for in sections 84A.31 to 84A.42 , and send it to the county treasurer of the county. These funds must be credited to the proper ditch of the county and placed in the ditch bond fund of the county, which is created, and used only to pay the ditch bonded indebtedness of the county assumed by the state under sections 84A.31 to 84A.42 . The total amount of warrants drawn must not exceed in any one year the total amount of the deficit provided for under this section.
+(b) On approving this certificate of the county auditor, the commissioner of management and budget shall draw a warrant, payable out of the fund provided for in sections 84A.31 to 84A.42 , and send it to the county treasurer of the county. These funds must be credited to the proper ditch of the county and placed in the ditch bond fund of the county, which is created, and used only to pay the ditch bonded indebtedness of the county assumed by the state under sections 84A.31 to 84A.42 . The total amount of warrants drawn must not exceed in any one year the total amount of the deficit provided for under this section.
 
 (c) The state is subrogated to all title, right, interest, or lien of the county in or on the lands so certified within these projects.
 
@@ -520,11 +520,11 @@ As to public drainage ditches partly within and partly outside a project the amo
 
 ### Subd. 5. Forms and information.
 
-The commissioner of finance may provide and prescribe forms for required reports and require any further information from county officials which the commissioner of finance finds necessary for the administration of sections 84A.31 to 84A.42 .
+The commissioner of management and budget may provide and prescribe forms for required reports and require any further information from county officials which the commissioner of management and budget finds necessary for the administration of sections 84A.31 to 84A.42 .
 
 ### History:
 
-( 4031-79 ) 1933 c 402 s 5 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 11 ,50
+( 4031-79 ) 1933 c 402 s 5 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 11 ,50; 2009 c 101 art 2 s 109
 
 84A.34 [Repealed, 1949 c 498 s 8 ]
 
@@ -538,13 +538,13 @@ The title to parcels of land within a project, except lands within the boundarie
 
 ( 4031-82 ) 1933 c 402 s 8 ; 1973 c 123 art 5 s 7 ; 1976 c 2 s 47 ; 1987 c 229 art 1 s 1
 
-## 84A.37 COMMISSIONER OF FINANCE TO CERTIFY LIST TO DEPARTMENT.
+## 84A.37 COMMISSIONER OF MANAGEMENT AND BUDGET TO CERTIFY LIST TO DEPARTMENT.
 
-On receiving the reports of the county auditor specified in section 84A.33 , the commissioner of finance shall certify a copy of the report to the department. The department shall classify the lands as to their suitability for agriculture or for afforestation, reforestation, or for the purpose of impounding, controlling, and regulating the waters of meandered lakes and flow of natural streams, or for other state purposes. After the state acquires title to the land as provided in sections 84A.31 to 84A.42 , the lands may be reclassified. Lands that become the absolute property of the state under sections 84A.31 to 84A.42 and have been classified as suitable for agriculture, and timber from any lands so acquired, may be sold or rented by the state.
+On receiving the reports of the county auditor specified in section 84A.33 , the commissioner of management and budget shall certify a copy of the report to the department. The department shall classify the lands as to their suitability for agriculture or for afforestation, reforestation, or for the purpose of impounding, controlling, and regulating the waters of meandered lakes and flow of natural streams, or for other state purposes. After the state acquires title to the land as provided in sections 84A.31 to 84A.42 , the lands may be reclassified. Lands that become the absolute property of the state under sections 84A.31 to 84A.42 and have been classified as suitable for agriculture, and timber from any lands so acquired, may be sold or rented by the state.
 
 ### History:
 
-( 4031-83 ) 1933 c 402 s 9 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1
+( 4031-83 ) 1933 c 402 s 9 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## 84A.38 DEPARTMENT TO ACCEPT GIFTS.
 
@@ -556,25 +556,25 @@ The department may receive for the state and acknowledge any gift, bequest, devi
 
 ## 84A.39 EMINENT DOMAIN.
 
-The department has the power of eminent domain in chapter 117. The department may acquire by eminent domain or by purchase any privately owned lands or interests in lands within a project that it considers necessary for state ownership, use, or development for the purposes of sections 84A.31 to 84A.42 . No money shall be used to acquire land or interest in it until the department and the commissioner of finance determine that the money will not be required to meet the requisitions of the counties authorized under section 84A.33 or to pay certificates of indebtedness and their interest.
+The department has the power of eminent domain in chapter 117. The department may acquire by eminent domain or by purchase any privately owned lands or interests in lands within a project that it considers necessary for state ownership, use, or development for the purposes of sections 84A.31 to 84A.42 . No money shall be used to acquire land or interest in it until the department and the commissioner of management and budget determine that the money will not be required to meet the requisitions of the counties authorized under section 84A.33 or to pay certificates of indebtedness and their interest.
 
 ### History:
 
-( 4031-85 ) 1933 c 402 s 11 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2006 c 214 s 20
+( 4031-85 ) 1933 c 402 s 11 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2006 c 214 s 20 ; 2009 c 101 art 2 s 109
 
 ## 84A.40 COUNTY MAY ASSUME BONDS.
 
-Any county where a project or portion of it is located may voluntarily assume, in the manner specified in this section, the obligation to pay a portion of the principal and interest of the bonds issued before the approval and acceptance of the project and remaining unpaid at maturity, of any school district or town in the county and wholly or partly within the project. The portion must bear the same proportion to the whole of the unpaid principal and interest as the last net tax capacity, before the acceptance of the project, of lands then acquired by the state under sections 84A.31 to 84A.42 in the school districts or towns bears to the total net tax capacity for the same year of the school district or town. This assumption must be evidenced by a resolution of the county board of the county. A copy of the resolution must be certified to the commissioner of finance within one year after the acceptance of the project.
+Any county where a project or portion of it is located may voluntarily assume, in the manner specified in this section, the obligation to pay a portion of the principal and interest of the bonds issued before the approval and acceptance of the project and remaining unpaid at maturity, of any school district or town in the county and wholly or partly within the project. The portion must bear the same proportion to the whole of the unpaid principal and interest as the last net tax capacity, before the acceptance of the project, of lands then acquired by the state under sections 84A.31 to 84A.42 in the school districts or towns bears to the total net tax capacity for the same year of the school district or town. This assumption must be evidenced by a resolution of the county board of the county. A copy of the resolution must be certified to the commissioner of management and budget within one year after the acceptance of the project.
 
 Later, if any of the bonds remains unpaid at maturity, the county board shall, upon demand of the governing body of the school district or town or of a bondholder, provide for the payment of the portion assumed. The county shall levy general taxes on all the taxable property of the county for that purpose, or issue its bonds to raise the sum needed, conforming to law respecting the issuance of county refunding bonds. The proceeds of taxes or bonds must be paid by the county treasurer to the treasurer of the school district or town. No payments shall be made by the county to the school district or town until the money in the treasury of the school district or town, together with the money to be paid by the county, is sufficient to pay in full each of the bonds as it becomes due.
 
-If a county fails to adopt and certify the resolution, the commissioner of finance shall withhold from the payments to be made to the county under section 84A.32 a sum equal to that portion of the principal and interest of the outstanding bonds that bears the same proportion to the whole of the bonds as the above determined net tax capacity of lands acquired by the state within the project bears to the total net tax capacity for the same year of the school district or town. Money withheld from the county must be set aside in the state treasury and not paid to the county until the full principal and interest of the school district and town bonds have been paid.
+If a county fails to adopt and certify the resolution, the commissioner of management and budget shall withhold from the payments to be made to the county under section 84A.32 a sum equal to that portion of the principal and interest of the outstanding bonds that bears the same proportion to the whole of the bonds as the above determined net tax capacity of lands acquired by the state within the project bears to the total net tax capacity for the same year of the school district or town. Money withheld from the county must be set aside in the state treasury and not paid to the county until the full principal and interest of the school district and town bonds have been paid.
 
-If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of finance shall issue to the treasurer of the school district or town a warrant for that portion of the past due principal and interest computed as in the case of the county's liability authorized in this section to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of past-due bonds and interest.
+If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of management and budget shall issue to the treasurer of the school district or town a warrant for that portion of the past due principal and interest computed as in the case of the county's liability authorized in this section to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of past-due bonds and interest.
 
 ### History:
 
-( 4031-86 ) 1933 c 402 s 12 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 1988 c 719 art 5 s 84 ; 1989 c 329 art 13 s 20 ; 2003 c 112 art 2 s 12
+( 4031-86 ) 1933 c 402 s 12 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 1988 c 719 art 5 s 84 ; 1989 c 329 art 13 s 20 ; 2003 c 112 art 2 s 12 ; 2009 c 101 art 2 s 109
 
 ## 84A.41 DEFINITIONS.
 
@@ -602,11 +602,11 @@ A person who within the limits of any project established in accordance with sec
 
 ## 84A.50 CERTAIN CERTIFICATES ACCEPTED AND VALIDATED.
 
-Certificates relating to bonds issued to finance or refinance public drainage ditches, the principal and interest of the bonds, the amount of money collected from drainage assessments and credited to ditches, and the amount of the deficit in the ditch fund made by a county auditor under section 84A.04 , 84A.23 , or 84A.33 to the commissioner of finance on which payment has been made by the state are accepted as correct and are validated.
+Certificates relating to bonds issued to finance or refinance public drainage ditches, the principal and interest of the bonds, the amount of money collected from drainage assessments and credited to ditches, and the amount of the deficit in the ditch fund made by a county auditor under section 84A.04 , 84A.23 , or 84A.33 to the commissioner of management and budget on which payment has been made by the state are accepted as correct and are validated.
 
 ### History:
 
-1949 c 498 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1
+1949 c 498 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## 84A.51 CONSOLIDATED CONSERVATION AREAS ACCOUNT.
 
@@ -620,7 +620,7 @@ Money in any fund established under section 84A.03 , 84A.22 , or 84A.32, subdivi
 
 ### Subd. 3. Payments to county.
 
-Within 30 days after the end of each fiscal year the commissioner of finance shall pay one-half of the income received in the consolidated account in that fiscal year to the county containing the land from which the income is derived. That amount is so appropriated.
+Within 30 days after the end of each fiscal year the commissioner of management and budget shall pay one-half of the income received in the consolidated account in that fiscal year to the county containing the land from which the income is derived. That amount is so appropriated.
 
 ### Subd. 4. County's use of funds.
 
@@ -642,23 +642,23 @@ If the proceeds are derived from an unorganized township with no levy for road a
 
 ### History:
 
-1949 c 498 s 2 ; 1957 c 675 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 20 ,106; 1Sp2003 c 9 art 5 s 2 ; 2004 c 241 s 1
+1949 c 498 s 2 ; 1957 c 675 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 20 ,106; 1Sp2003 c 9 art 5 s 2 ; 2004 c 241 s 1 ; 2009 c 101 art 2 s 109
 
 ## 84A.52 ACCOUNTS; EXAMINATION, APPROPRIATION, PAYMENT.
 
-As a part of the examination provided for by section 6.48 , of the accounts of the several counties within a game preserve, area, or project established under section 84A.01 , 84A.20 , or 84A.31 , the state auditor shall segregate the audit of the accounts reflecting the receipt and disbursement of money collected or disbursed under this chapter or from the sale of tax-forfeited lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . The auditor shall also include in the reports required by section 6.48 summary statements as of December 31 before the examination that set forth the proportionate amount of principal and interest due from the state to the individual county and any money due the state from the county remaining unpaid under this chapter, or from the sale of any tax-forfeited lands referred to in this section, and other information required by the commissioner of finance. On receiving a report, the commissioner of finance shall determine the net amount due to the county for the period covered by the report and shall draw a warrant upon the state treasury payable out of the consolidated fund for that amount. It must be paid to and received by the county as payment in full of all amounts due for the period stated on the warrants from the state under any provision of this chapter.
+As a part of the examination provided for by section 6.48 , of the accounts of the several counties within a game preserve, area, or project established under section 84A.01 , 84A.20 , or 84A.31 , the state auditor shall segregate the audit of the accounts reflecting the receipt and disbursement of money collected or disbursed under this chapter or from the sale of tax-forfeited lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . The auditor shall also include in the reports required by section 6.48 summary statements as of December 31 before the examination that set forth the proportionate amount of principal and interest due from the state to the individual county and any money due the state from the county remaining unpaid under this chapter, or from the sale of any tax-forfeited lands referred to in this section, and other information required by the commissioner of management and budget. On receiving a report, the commissioner of management and budget shall determine the net amount due to the county for the period covered by the report and shall draw a warrant upon the state treasury payable out of the consolidated fund for that amount. It must be paid to and received by the county as payment in full of all amounts due for the period stated on the warrants from the state under any provision of this chapter.
 
 Money to pay the warrants is appropriated to the counties entitled to payment from the consolidated fund in the state treasury.
 
 ### History:
 
-1949 c 498 s 3 ; 1959 c 158 s 7 ; 1973 c 492 s 7 ,14; 1Sp1981 c 4 art 1 s 64 ; 1987 c 229 art 1 s 1
+1949 c 498 s 3 ; 1959 c 158 s 7 ; 1973 c 492 s 7 ,14; 1Sp1981 c 4 art 1 s 64 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109
 
 ## 84A.53 RECEIPTS NOT CREDITED TO CONSOLIDATED ACCOUNT.
 
 ### Subdivision 1. Tax levies.
 
-Money collected from tax levies made before April 19, 1949, under this chapter, must be deposited in the state treasury to the credit of the general fund. Upon completion of the payment provided for in section 84A.52 , the commissioner of finance shall make the appropriate entries. Money referred to in this section must not be used for the payments under section 84A.52 until all other money in the consolidated account has been spent.
+Money collected from tax levies made before April 19, 1949, under this chapter, must be deposited in the state treasury to the credit of the general fund. Upon completion of the payment provided for in section 84A.52 , the commissioner of management and budget shall make the appropriate entries. Money referred to in this section must not be used for the payments under section 84A.52 until all other money in the consolidated account has been spent.
 
 ### Subd. 2. Land sales.
 
@@ -666,7 +666,7 @@ The portion of the money received from the sale of tax-forfeited lands that are 
 
 ### History:
 
-1949 c 498 s 4 ; 1969 c 399 s 1 ; 1973 c 492 s 14 ; 1984 c 654 art 2 s 80 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 106
+1949 c 498 s 4 ; 1969 c 399 s 1 ; 1973 c 492 s 14 ; 1984 c 654 art 2 s 80 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 106 ; 2009 c 101 art 2 s 109
 
 ## 84A.54 COLLECTIONS DEPOSITED IN CONSOLIDATED ACCOUNT.
 
