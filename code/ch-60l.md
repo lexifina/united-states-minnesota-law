@@ -150,7 +150,7 @@ In order to be eligible to be governed by sections 60L.01 to 60L.15 , an insurer
 
 (d) The board of directors of the insurer must annually adopt a resolution finding that the insurer or an affiliate, as defined in section 60D.15, subdivision 2 , of the insurer has employed a professional investment manager for the insurer's investments with sufficient expertise and has sufficient other resources to implement and monitor the insurer's investment policies and strategies.
 
-(e) In the report required under section 60A.129, subdivision 3 , paragraph (l), the insurer's independent auditor shall not have identified any significant deficiencies in the insurer's internal control structure related to investments during any of the five years immediately preceding the date on which sections 60L.01 to 60L.15 begin to apply to the insurer, and as long as sections 60L.01 to 60L.15 apply to the insurer.
+(e) In the report required under section 60A.1291, subdivision 12 , the insurer's independent auditor shall not have identified any significant deficiencies in the insurer's internal control structure related to investments during any of the five years immediately preceding the date on which sections 60L.01 to 60L.15 begin to apply to the insurer, and as long as sections 60L.01 to 60L.15 apply to the insurer.
 
 ### Subd. 4. Resolutions.
 
@@ -206,7 +206,7 @@ Sections 60L.01 to 60L.15 prevail over any other law, except section 60D.16 , th
 
 ### History:
 
-1998 c 319 s 2 ; 1998 c 408 s 4 ,5
+1998 c 319 s 2 ; 1998 c 408 s 4 ,5; 2009 c 37 art 3 s 13
 
 ## 60L.03 MINIMUM FINANCIAL SECURITY BENCHMARK.
 
