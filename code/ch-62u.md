@@ -16,7 +16,7 @@ Section | Headnote
 
 62U.07 | SECTION 125 PLANS.
 
-62U.071 | HEALTH INSURANCE CREDIT.
+62U.071 | [Repealed, 2009 c 3 s 2 ]
 
 62U.08 | ESSENTIAL BENEFIT SET.
 
@@ -56,7 +56,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### Subd. 8. Health plan company.
 
-"Health plan company" has the meaning provided in section 62Q.01, subdivision 4 .
+"Health plan company" has the meaning provided in section 62Q.01, subdivision 4 . For the purposes of this chapter, health plan company shall include county-based purchasing arrangements authorized under section 256B.692 .
 
 ### Subd. 9. Participating provider.
 
@@ -80,7 +80,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### History:
 
-2008 c 358 art 4 s 4
+2008 c 358 art 4 s 4 ; 2009 c 159 s 4
 
 ## 62U.02 PAYMENT RESTRUCTURING; QUALITY INCENTIVE PAYMENTS.
 
@@ -120,21 +120,21 @@ The commissioner may contract with a private entity or consortium of private ent
 
 (a) By January 1, 2010, health plan companies shall use the standardized quality measures established under this section and shall not require providers to use and report health plan company-specific quality and outcome measures.
 
-(b) By July 1, 2010, the commissioner of finance shall implement this incentive payment system for all participants in the state employee group insurance program.
+(b) By July 1, 2010, the commissioner of management and budget shall implement this incentive payment system for all participants in the state employee group insurance program.
 
 ### History:
 
-2008 c 358 art 4 s 5
+2008 c 358 art 4 s 5 ; 2009 c 101 art 2 s 109
 
 ## 62U.03 PAYMENT RESTRUCTURING; CARE COORDINATION PAYMENTS.
 
 (a) By January 1, 2010, health plan companies shall include health care homes in their provider networks and by July 1, 2010, shall pay a care coordination fee for their members who choose to enroll in health care homes certified by the commissioners of health and human services under section 256B.0751 . Health plan companies shall develop payment conditions and terms for the care coordination fee for health care homes participating in their network in a manner that is consistent with the system developed under section 256B.0753 . Nothing in this section shall restrict the ability of health plan companies to selectively contract with health care providers, including health care homes. Health plan companies may reduce or reallocate payments to other providers to ensure that implementation of care coordination payments is cost neutral.
 
-(b) By July 1, 2010, the commissioner of finance shall implement the care coordination payments for participants in the state employee group insurance program. The commissioner of finance may reallocate payments within the health care system in order to ensure that the implementation of this section is cost neutral.
+(b) By July 1, 2010, the commissioner of management and budget shall implement the care coordination payments for participants in the state employee group insurance program. The commissioner of management and budget may reallocate payments within the health care system in order to ensure that the implementation of this section is cost neutral.
 
 ### History:
 
-2008 c 358 art 4 s 6
+2008 c 358 art 4 s 6 ; 2009 c 101 art 2 s 109
 
 ## 62U.04 PAYMENT REFORM; HEALTH CARE COSTS; QUALITY OUTCOMES.
 
@@ -216,7 +216,7 @@ The commissioner of health shall convene a work group to develop strategies for 
 
 (a) By January 1, 2011:
 
-(1) the commissioner of finance shall use the information and methods developed under subdivision 3 to strengthen incentives for members of the state employee group insurance program to use high-quality, low-cost providers;
+(1) the commissioner of management and budget shall use the information and methods developed under subdivision 3 to strengthen incentives for members of the state employee group insurance program to use high-quality, low-cost providers;
 
 (2) all political subdivisions, as defined in section 13.02, subdivision 11 , that offer health benefits to their employees must offer plans that differentiate providers on their cost and quality performance and create incentives for members to use better-performing providers;
 
@@ -228,7 +228,7 @@ The commissioner of health shall convene a work group to develop strategies for 
 
 ### History:
 
-2008 c 358 art 4 s 7
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -332,81 +332,7 @@ For purposes of this section, the following terms have the meanings given them.
 
 2008 c 358 art 4 s 10
 
-## 62U.071 HEALTH INSURANCE CREDIT.
-
-### Subdivision 1. Definitions.
-
-(a) For purposes of this section, the following terms have the meanings given them.
-
-(b) "Commissioner" means the commissioner of commerce.
-
-(c) "Employee" means an employee currently on an employer's payroll other than a retiree or disabled former employee.
-
-(d) "Employer" means a person, firm, corporation, partnership, association, business trust, or other entity employing one or more persons, including a political subdivision of the state, filing payroll tax information on such employed person or persons.
-
-(e) "Section 125 Plan" means a cafeteria or premium-only plan under section 125 of the Internal Revenue Code that allows employees to pay for health insurance premiums with pretax dollars.
-
-(f) "Small employer" means an employer with two to 50 employees.
-
-### Subd. 2. Tax credits allowed; generally.
-
-(a) Upon application, the commissioner shall allow tax credits to eligible small employers as incentives for the employers to provide Section 125 Plans or to encourage their employees to participate in existing Section 125 Plans. The applications for the credits must be made in the form and manner and at the times prescribed by the commissioner.
-
-(b) The credits allowed under this section must not exceed the liability for tax paid by the employer. The liability for tax includes tax paid by the employer under chapter 290, ad valorem property tax on property used in the conduct of their trade or business, and the insurance premiums tax under chapter 297I. The commissioner must verify that the amount of the credit paid under this section does not exceed the employer's liability for tax paid in the previous calendar year.
-
-### Subd. 3. Establishment credit.
-
-(a) The commissioner shall pay a tax credit to eligible small employers that establish Section 125 Plans to the extent that credit authority is available under subdivision 5 for the fiscal year. An eligible small employer is eligible for a credit under this subdivision only once.
-
-(b) To be eligible for a credit, a small employer must:
-
-(1) not have offered health insurance to employees through a group health insurance plan, as defined in section 62A.10 , or through a self-insured plan, as defined in section 62E.02 , in the 12 months before applying for a tax credit under this subdivision;
-
-(2) have established a Section 125 Plan within 90 days before applying for a tax credit under this subdivision, and must not have offered a Section 125 Plan to employees for at least a nine-month period before the establishment of the Section 125 Plan under this subdivision; and
-
-(3) certify to the commissioner that the employer has established a Section 125 Plan and meets the requirements of section 62U.07, subdivisions 2 and 3.
-
-(c) The amount of the credit under this subdivision equals the lesser of:
-
-(1) the employer's actual cost to establish the Section 125 Plan; or
-
-(2) $350.
-
-### Subd. 4. Participation credit.
-
-(a) The commissioner shall pay a tax credit to eligible small employers with Section 125 Plans. The amount of the credit equals the least of the following amounts:
-
-(1) 50 percent of the amount the employer spends during the calendar year for incentives to encourage participation by the employer's nonparticipating employees in the employer's Section 125 Plan;
-
-(2) $200 for each nonparticipating employee who begins participating in the employer's Section 125 Plan; or
-
-(3) the amount of credit certificates the employer received for the calendar year.
-
-(b) An eligible employer is a small employer that:
-
-(1) offers a Section 125 Plan to its employees;
-
-(2) has five percent or more of its employees not participating in the Section 125 Plan during the quarter prior to the application for the tax credit; and
-
-(3) pays average compensation to its nonparticipating employees of no more than the maximum annual income of an individual who is eligible to participate in the MinnesotaCare program under chapter 256L.
-
-(c) For purposes of this subdivision, "incentives to encourage participation" includes paying an increased employer share of the premium or other costs of the insurance, contributing to the employee's health savings account, or taking other measures that the commissioner considers likely to foster higher rates of participation; and "nonparticipating employee" means an employee who is not participating in the Section 125 Plan, and who is not otherwise covered by health insurance other than MinnesotaCare.
-
-### Subd. 5. Credits and credit certificates.
-
-(a) The commissioner may transfer all or part of the appropriation provided in section 62U.07, subdivision 4, to provide tax credits under subdivision 3. The commissioner shall allow tax credits under subdivision 3 to applicants on a first-come first-served basis and the maximum amount of credits allowed for each fiscal year is limited to the amount transferred from the appropriation provided in section 62U.07, subdivision 4. If applications for credits exceed the allowance for the fiscal year, the commissioner shall hold the applications and award the credits from the amount appropriated for that purpose in the next fiscal year. If the commissioner does not transfer any of the appropriation provided in section 62U.07, subdivision 4, no tax credits are allowed under subdivision 3.
-
-(b) Upon application, the commissioner shall award credit certificates to eligible employers for credits under subdivision 4. The maximum amount of credit certificates is limited to $730,000 per fiscal year. The commissioner shall award the certificates to eligible employers on a first-come first-served basis, and certificates will apply to the calendar year in which the employer intends to provide incentives for nonparticipating employees to begin participating in the employer's Section 125 Plan. No employer may be awarded more than $5,000 in credit certificates. Following the close of the calendar year, employers who have been awarded certificates must report to the commissioner on the amount spent for incentives to encourage participation by nonparticipating employees, and the number of nonparticipating employees who became participating employees, and the commissioner must allow the appropriate credit amount as provided in subdivision 4, paragraph (a).
-
-(c) The commissioner may transfer credit authority between the authorizations in paragraphs (a) and (b) based on the applications for the credits under subdivisions 3 and 4 or on other factors so that in the commissioner's opinion the allocation between the two credits will provide a more effective incentive to expand health care coverage.
-
-### Subd. 6. Appropriation.
-
-The amount necessary to award credits under subdivision 5, paragraph (b), is appropriated from the general fund to the commissioner of commerce in fiscal year 2009.
-
-### History:
-
-2008 c 366 art 17 s 4
+62U.071 [Repealed, 2009 c 3 s 2 ]
 
 ## 62U.08 ESSENTIAL BENEFIT SET.
 
@@ -434,7 +360,7 @@ The Health Care Reform Review Council is established for the purpose of periodic
 
 ### Subd. 2. Members.
 
-(a) The Health Care Reform Review Council shall consist of 14 members who are appointed as follows:
+(a) The Health Care Reform Review Council shall consist of 16 members who are appointed as follows:
 
 (1) two members appointed by the Minnesota Medical Association, at least one of whom must represent rural physicians;
 
@@ -456,9 +382,13 @@ The Health Care Reform Review Council is established for the purpose of periodic
 
 (10) one member appointed by the Smart Buy Alliance;
 
-(11) one member appointed by the Minnesota Medical Group Management Association; and
+(11) one member appointed by the Minnesota Medical Group Management Association;
 
-(12) one consumer member appointed by AARP Minnesota.
+(12) one consumer member appointed by AARP Minnesota;
+
+(13) one member appointed by the Minnesota Psychological Association; and
+
+(14) one member appointed by the Minnesota Chiropractic Association.
 
 (b) If a member is no longer able or eligible to participate, a new member shall be appointed by the entity that appointed the outgoing member.
 
@@ -470,13 +400,13 @@ The Health Care Reform Review Council is established for the purpose of periodic
 
 ### History:
 
-2008 c 358 art 4 s 12
+2008 c 358 art 4 s 12 ; 2009 c 159 s 5
 
 ## 62U.10 HEALTH CARE TRANSFER, SAVINGS, AND REPAYMENT.
 
 ### Subdivision 1. Health care access fund transfer.
 
-On June 30, 2009, the commissioner of finance shall transfer $50,000,000 from the health care access fund to the general fund.
+On June 30, 2009, the commissioner of management and budget shall transfer $50,000,000 from the health care access fund to the general fund.
 
 ### Subd. 2. Projected spending baseline.
 
@@ -494,7 +424,7 @@ By June 1, 2010, and each June 1 thereafter until June 1, 2020, the commissioner
 
 ### Subd. 4. Repayment of transfer.
 
-When accumulated savings accruing to state-administered health care programs, as calculated under subdivision 3, meet or exceed $50,000,000, the commissioner of health shall certify that event to the commissioner of finance. In the next fiscal year following the certification, the commissioner of finance shall transfer $50,000,000 from the general fund to the health care access fund. The amount necessary to make the transfer is appropriated from the general fund to the commissioner of finance.
+When accumulated savings accruing to state-administered health care programs, as calculated under subdivision 3, meet or exceed $50,000,000, the commissioner of health shall certify that event to the commissioner of management and budget. In the next fiscal year following the certification, the commissioner of management and budget shall transfer $50,000,000 from the general fund to the health care access fund. The amount necessary to make the transfer is appropriated from the general fund to the commissioner of management and budget.
 
 ### Subd. 5. Definitions.
 
@@ -506,4 +436,4 @@ When accumulated savings accruing to state-administered health care programs, as
 
 ### History:
 
-2008 c 363 art 17 s 1
+2008 c 363 art 17 s 1 ; 2009 c 101 art 2 s 109
