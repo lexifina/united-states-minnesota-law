@@ -354,9 +354,9 @@ A utilization review organization must have written procedures for providing not
 
 (a) Notwithstanding subdivision 3b, an initial determination on all requests for utilization review must be communicated to the provider and enrollee in accordance with this subdivision within ten business days of the request, provided that all information reasonably necessary to make a determination on the request has been made available to the utilization review organization.
 
-(b) When an initial determination is made to certify, notification must be provided promptly by telephone to the provider. The utilization review organization shall send written notification to the provider or shall maintain an audit trail of the determination and telephone notification. For purposes of this subdivision, "audit trail" includes documentation of the telephone notification, including the date; the name of the person spoken to; the enrollee; the service, procedure, or admission certified; and the date of the service, procedure, or admission. If the utilization review organization indicates certification by use of a number, the number must be called the "certification number."
+(b) When an initial determination is made to certify, notification must be provided promptly by telephone to the provider. The utilization review organization shall send written notification to the provider or shall maintain an audit trail of the determination and telephone notification. For purposes of this subdivision, "audit trail" includes documentation of the telephone notification, including the date; the name of the person spoken to; the enrollee; the service, procedure, or admission certified; and the date of the service, procedure, or admission. If the utilization review organization indicates certification by use of a number, the number must be called the "certification number." For purposes of this subdivision, notification may also be made by facsimile to a verified number or by electronic mail to a secure electronic mailbox. These electronic forms of notification satisfy the "audit trail" requirement of this paragraph.
 
-(c) When an initial determination is made not to certify, notification must be provided by telephone within one working day after making the determination to the attending health care professional and hospital and a written notification must be sent to the hospital, attending health care professional, and enrollee. The written notification must include the principal reason or reasons for the determination and the process for initiating an appeal of the determination. Upon request, the utilization review organization shall provide the provider or enrollee with the criteria used to determine the necessity, appropriateness, and efficacy of the health care service and identify the database, professional treatment parameter, or other basis for the criteria. Reasons for a determination not to certify may include, among other things, the lack of adequate information to certify after a reasonable attempt has been made to contact the provider or enrollee.
+(c) When an initial determination is made not to certify, notification must be provided by telephone, by facsimile to a verified number, or by electronic mail to a secure electronic mailbox within one working day after making the determination to the attending health care professional and hospital as applicable. Written notification must also be sent to the hospital as applicable and attending health care professional if notification occurred by telephone. For purposes of this subdivision, notification may be made by facsimile to a verified number or by electronic mail to a secure electronic mailbox. Written notification must be sent to the enrollee and may be sent by United States mail, facsimile to a verified number, or by electronic mail to a secure mailbox. The written notification must include the principal reason or reasons for the determination and the process for initiating an appeal of the determination. Upon request, the utilization review organization shall provide the provider or enrollee with the criteria used to determine the necessity, appropriateness, and efficacy of the health care service and identify the database, professional treatment parameter, or other basis for the criteria. Reasons for a determination not to certify may include, among other things, the lack of adequate information to certify after a reasonable attempt has been made to contact the provider or enrollee.
 
 (d) When an initial determination is made not to certify, the written notification must inform the enrollee and the attending health care professional of the right to submit an appeal to the internal appeal process described in section 62M.06 and the procedure for initiating the internal appeal.
 
@@ -376,7 +376,7 @@ If the utilization review organization and the claims administrator are separate
 
 ### History:
 
-1992 c 574 s 5 ; 1994 c 485 s 65 ; 1994 c 625 art 2 s 12 ; 1999 c 239 s 23 ; 2001 c 215 s 25
+1992 c 574 s 5 ; 1994 c 485 s 65 ; 1994 c 625 art 2 s 12 ; 1999 c 239 s 23 ; 2001 c 215 s 25 ; 2009 c 178 art 1 s 32
 
 ## 62M.06 APPEALS OF DETERMINATIONS NOT TO CERTIFY.
 
@@ -496,7 +496,11 @@ Nurses, physicians, and other licensed health professionals conducting reviews o
 
 ### Subd. 3a. Mental health and substance abuse reviews.
 
-A peer of the treating mental health or substance abuse provider or a physician must review requests for outpatient services in which the utilization review organization has concluded that a determination not to certify a mental health or substance abuse service for clinical reasons is appropriate, provided that any final determination not to certify treatment is made by a psychiatrist certified by the American Board of Psychiatry and Neurology and appropriately licensed in this state. Notwithstanding the notification requirements of section 62M.05 , a utilization review organization that has made an initial decision to certify in accordance with the requirements of section 62M.05 may elect to provide notification of a determination to continue coverage through facsimile or mail. This subdivision does not apply to determinations made in connection with policies issued by a health plan company that is assessed less than three percent of the total amount assessed by the Minnesota Comprehensive Health Association.
+(a) A peer of the treating mental health or substance abuse provider or a physician must review requests for outpatient services in which the utilization review organization has concluded that a determination not to certify a mental health or substance abuse service for clinical reasons is appropriate, provided that any final determination not to certify treatment is made by a psychiatrist certified by the American Board of Psychiatry and Neurology and appropriately licensed in this state or by a doctoral-level psychologist licensed in this state if the treating provider is a psychologist.
+
+(b) Notwithstanding the notification requirements of section 62M.05 , a utilization review organization that has made an initial decision to certify in accordance with the requirements of section 62M.05 may elect to provide notification of a determination to continue coverage through facsimile or mail.
+
+(c) This subdivision does not apply to determinations made in connection with policies issued by a health plan company that is assessed less than three percent of the total amount assessed by the Minnesota Comprehensive Health Association.
 
 ### Subd. 4. Dentist plan reviews.
 
@@ -534,7 +538,7 @@ A utilization review organization that is not a licensed health carrier must sub
 
 ### History:
 
-1992 c 574 s 9 ; 1993 c 99 s 1 ; 1995 c 234 art 8 s 13 ; 1996 c 305 art 1 s 24 ; 1997 c 140 s 1 ,2; 1999 c 239 s 26 ; 2001 c 137 s 2 -5; 2006 c 255 s 33
+1992 c 574 s 9 ; 1993 c 99 s 1 ; 1995 c 234 art 8 s 13 ; 1996 c 305 art 1 s 24 ; 1997 c 140 s 1 ,2; 1999 c 239 s 26 ; 2001 c 137 s 2 -5; 2006 c 255 s 33 ; 2009 c 159 s 2
 
 ## 62M.10 ACCESSIBILITY AND ON-SITE REVIEW PROCEDURES.
 
