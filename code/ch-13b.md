@@ -269,5 +269,3 @@ A financial institution that provides or reasonably attempts to provide informat
 ### History:
 
 2008 c 363 art 13 s 14
-
-NOTE: Subdivision 8, as added by Laws 2008, chapter 363, article 13, section 14, subdivision 8, is effective July 1, 2009. Laws 2008, chapter 363, article 13, section 14, the effective date.
