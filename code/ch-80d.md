@@ -58,7 +58,7 @@ As used in sections 80D.01 to 80D.16 , the terms defined in this section have th
 
 ### Subd. 2. Continuing care.
 
-"Continuing care" means the furnishing to an individual, other than an individual related by blood or marriage to the person furnishing the care, of board, lodging, and nursing service, medical service or other health related service, regardless of whether or not the lodging and service are provided at the same location, pursuant to a written agreement effective for the life of the individual or for a period in excess of one year, which is conditioned upon the payment of an entrance fee in excess of $100 and the payment of regular periodic charges for the care provided.
+"Continuing care" means the furnishing to an individual, other than an individual related by blood or marriage to the person furnishing the care, of board, lodging, and nursing service, medical service or other health-related service, regardless of whether or not the lodging and service are provided at the same location, pursuant to a written agreement effective for the life of the individual or for a period in excess of one year, which is conditioned upon the payment of an entrance fee in excess of $100 and the payment of regular periodic charges for the care provided.
 
 ### Subd. 2a. Life care.
 
@@ -212,7 +212,7 @@ The cover page of the disclosure statement shall state, in a prominent location 
 
 A copy of the standard form or forms of contract for continuing care used by the provider shall be attached as an exhibit to each disclosure statement. Each contract shall provide that:
 
-(a) the party contracting with the provider may for any reason rescind the contract within ten days following the later of the execution of the contract or the receipt of the disclosure statement, in which event any money or property transferred to the provider shall be returned in full. The resident to whom the contract pertains is not required to move into the facility before the expiration of the ten day period; and
+(a) the party contracting with the provider may for any reason rescind the contract within ten days following the later of the execution of the contract or the receipt of the disclosure statement, in which event any money or property transferred to the provider shall be returned in full. The resident to whom the contract pertains is not required to move into the facility before the expiration of the ten-day period; and
 
 (b) if a resident dies before occupying a living unit in the facility, or if on account of illness, injury or incapacity would be precluded from occupying a living unit in the facility under the terms of the contract for continuing care, the contract is automatically canceled and the resident or legal representative of the resident shall receive a refund of all money or property transferred to the provider, less (a) those costs specifically incurred by the provider or facility at the request of the resident and described in the contract or an addendum thereto signed by the resident; and (b) a reasonable service charge, if set out in the contract, not to exceed the greater of $350 or two percent of the entrance fee.
 
