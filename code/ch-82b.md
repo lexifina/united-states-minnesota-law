@@ -2,7 +2,7 @@
 
 Section | Headnote
 
-82B.02 | DEFINITIONS.
+82B.02 | [Repealed, 2009 c 63 s 77]
 
 82B.021 | DEFINITIONS.
 
@@ -70,81 +70,7 @@ Section | Headnote
 
 82B.24 | PRIVATE RIGHT OF ACTION.
 
-## 82B.02 DEFINITIONS.
-
-### Subdivision 1. Scope.
-
-For the purposes of this chapter, the terms in this section have the meanings given them.
-
-### Subd. 2. Analysis.
-
-"Analysis" means a study of real estate or real property other than estimating value.
-
-### Subd. 3. Appraisal or real estate appraisal.
-
-"Appraisal" or "real estate appraisal" means an analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate for purposes of preparing an appraisal report. An appraisal may be classified by subject matter into either a valuation or an analysis.
-
-### Subd. 4. Appraisal assignment.
-
-"Appraisal assignment" means an engagement for which an appraiser is employed or retained to act, or would be perceived by third parties or the public as acting, as a disinterested third party in giving an unbiased analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate.
-
-### Subd. 5. Appraisal report.
-
-"Appraisal report" means an oral or written communication of an appraisal for compensation that is not a contingent fee as defined in section 82B.22 given or signed by a licensed real estate appraiser.
-
-### Subd. 6. Board.
-
-"Board" means the Real Estate Appraisal Advisory Board established under section 82B.05 .
-
-### Subd. 7. Commissioner.
-
-"Commissioner" means the commissioner of commerce.
-
-### Subd. 8. Real estate appraiser.
-
-"Real estate appraiser" means a person who develops and communicates real estate appraisals and who holds a current, valid license issued under this chapter.
-
-### Subd. 9. Market analysis.
-
-"Market analysis" means a price opinion prepared by a licensed real estate salesperson or broker for marketing purposes.
-
-### Subd. 10. Real estate.
-
-"Real estate" means an identified parcel or tract of land, including improvements, if any.
-
-### Subd. 11. Real property.
-
-"Real property" means one or more defined interests, benefits, and rights inherent in the ownership of real estate.
-
-### Subd. 12. Standards of professional practice.
-
-"Standards of professional practice" means the uniform standards of professional appraisal practice of the Appraisers Standards Board of the Appraisal Foundation in effect as of January 1, 1991, or other version of these standards the commissioner may by order designate.
-
-### Subd. 13. Valuation.
-
-"Valuation" means an estimate of value of real estate or real property.
-
-### Subd. 14. Transaction value.
-
-"Transaction value" means:
-
-(1) for loans or other extensions of credit, the amount of the loan or extension of credit;
-
-(2) for sales, leases, purchases, and investments in or exchanges of real property, the market value of the real property interest involved; and
-
-(3) for the pooling of loans or interests in real property for resale or purchase, the amount of the loan or market value of the real property calculated with respect to each such loan or interest in real property.
-
-### Subd. 15. Residential real property or residential real estate.
-
-"Residential real property" or "residential real estate" means property occupied by, or intended to be occupied by, one to four families as their residence.
-
-### Subd. 16. USPAP.
-
-"USPAP" means the Uniform Standards of Professional Appraisal Practice established by the Appraisal Foundation.
-
-### History:
-
-1989 c 341 art 1 s 1 ; 1991 c 97 s 1 ,2; 1993 c 309 s 22 ; 1994 c 461 s 3 ; 2005 c 100 s 8
+82B.02 [Repealed, 2009 c 63 s 77]
 
 ## 82B.021 DEFINITIONS.
 
@@ -278,8 +204,6 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 2009 c 63 s 61
 
-NOTE: This section as added by Laws 2009, chapter 63, section 61, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
 ## 82B.03 PROHIBITIONS.
 
 ### Subdivision 1. License required.
@@ -310,7 +234,7 @@ This chapter does not apply to a licensed real estate salesperson or broker who,
 
 ### Subd. 2. Assessors.
 
-Nothing in this chapter shall be construed as requiring the licensing of persons employed and acting in their capacity as assessors for political subdivisions of the state.
+Nothing in this chapter shall be construed as requiring the licensing of persons employed and acting in their capacity as assessors for political subdivisions of the state and performing duties enumerated in section 273.061, subdivision 7 or 8.
 
 ### Subd. 3. Geologists or engineers.
 
@@ -322,7 +246,7 @@ This chapter does not require persons employed by, or under contract to, the Dep
 
 ### History:
 
-1989 c 341 art 1 s 3 ; 1993 c 309 s 23 ; 1993 c 375 art 3 s 1 ; 2008 c 337 s 64
+1989 c 341 art 1 s 3 ; 1993 c 309 s 23 ; 1993 c 375 art 3 s 1 ; 2008 c 337 s 64 ; 2010 c 354 s 1
 
 ## 82B.04 RESPONSIBILITY FOR AGENTS.
 
@@ -336,7 +260,7 @@ A real estate appraiser is responsible for the acts of persons acting on the app
 
 ### Subdivision 1. Members.
 
-The Real Estate Appraiser Advisory Board consists of 15 members appointed by the commissioner of commerce. Three of the members must be public members, four must be consumers of appraisal services, and eight must be real estate appraisers of whom not less than two members must be trainee real property appraisers, licensed real property appraisers, or certified residential real property appraisers, not less than two members must be certified general real property appraisers, and not less than one member must be certified by the Appraisal Qualification Board of the Appraisal Foundation to teach the Uniform Standards of Professional Appraisal Practice. The board is governed by section 15.0575 .
+The Real Estate Appraiser Advisory Board consists of nine members appointed by the commissioner of commerce. Three of the members must be consumers of appraisal services, of whom one member must be employed in the financial lending industry, and six must be real estate appraisers who are currently licensed in good standing, of whom three members must be certified residential real property appraisers and three members must be certified general real property appraisers. At least one member of the board must be certified by the Appraisal Qualification Board of the Appraisal Foundation to teach the Uniform Standards of Professional Appraisal Practice. Each of the three categories of members must include at least one member who lives or works outside of the seven-county metropolitan area. The board is governed by section 15.0575 .
 
 ### Subd. 2.
 
@@ -348,33 +272,35 @@ The term of office for members is three years.
 
 Upon expiration of their terms, members of the board shall continue to hold office until the appointment and qualification of their successors. No person may serve as a member of the board for more than two consecutive terms. The commissioner may remove a member for cause.
 
-### Subd. 4. Practice of public members prohibited.
+### Subd. 4.
 
-The public members of the board may not be engaged in the practice of real estate appraising.
+[Repealed by amendment, 2010 c 384 s 80 ]
 
 ### Subd. 5. Conduct of meetings.
 
 Places of regular board meetings must be decided by the vote of members. Written notice must be given to each member of the time and place of each meeting of the board at least ten days before the scheduled date of regular board meetings. The board shall establish procedures for emergency board meetings and other operational procedures, subject to the approval of the commissioner.
 
-The members of the board shall elect a chair from among the members to preside at board meetings.
+The members of the board shall elect a chair to preside at board meetings, a vice-chair, and a secretary from among the members.
 
-A quorum of the board is eight members.
+A quorum of the board is five members.
 
-The board shall meet at least once every six months as determined by a majority vote of the members or a call of the commissioner.
+The board shall meet at least once every three months as determined by a majority vote of the members or a call of the commissioner.
 
 ### Subd. 6. Compensation.
 
 Each member of the board is entitled to a per diem allowance of $35 for each meeting of the board at which the member is present and for each day or substantial part of a day actually spent in the conduct of the business of the board, plus all appropriate expenses unless a greater amount is authorized by section 15.0575 .
 
+### Subd. 7. Enforcement data.
+
+The commissioner shall, on a regular basis, provide the board with the commissioner's public enforcement data.
+
 ### History:
 
-1989 c 341 art 1 s 5 ; 1991 c 97 s 3 ; 1992 c 363 art 1 s 2 ; 1993 c 309 s 24 ,31; 2001 c 161 s 16 ; 1Sp2005 c 1 art 4 s 7 ,8; 2009 c 63 s 62
-
-NOTE: The amendment to subdivision 1 by Laws 2009, chapter 63, section 62, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+1989 c 341 art 1 s 5 ; 1991 c 97 s 3 ; 1992 c 363 art 1 s 2 ; 1993 c 309 s 24 ,31; 2001 c 161 s 16 ; 1Sp2005 c 1 art 4 s 7 ,8; 2009 c 63 s 62 ; 2010 c 347 art 6 s 5 -7; 2010 c 384 s 80
 
 ## 82B.06 POWERS OF THE BOARD.
 
-The board shall make recommendations to the commissioner as the commissioner requests on:
+The board shall make recommendations to the commissioner as the commissioner requests or at the board's own initiative on:
 
 (1) rules with respect to each category of licensed real estate appraiser, the type of educational experience, appraisal experience, and equivalent experience that will meet the requirements of this chapter;
 
@@ -388,7 +314,7 @@ The board shall make recommendations to the commissioner as the commissioner req
 
 ### History:
 
-1989 c 341 art 1 s 6
+1989 c 341 art 1 s 6 ; 2010 c 347 art 6 s 8 ; 2010 c 384 s 81
 
 ## 82B.07 POWERS OF THE COMMISSIONER.
 
@@ -496,8 +422,6 @@ If a license lapses or becomes ineffective due to the licensee's failure to time
 
 1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52
 
-NOTE: Subdivisions 8, 9, 10, and 11 as added by Laws 2009, chapter 63, sections 63 to 66, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
 ## 82B.09 FEES.
 
 ### Subdivision 1. Amounts.
@@ -521,8 +445,6 @@ In addition to the fees required for licensure under this section, the commissio
 ### History:
 
 1989 c 341 art 1 s 9 ; 1992 c 513 art 3 s 29 ; 1994 c 632 art 4 s 41 ; 1997 c 200 art 1 s 49 ; 1Sp2005 c 1 art 4 s 9 ; 2007 c 57 art 3 s 38 ; 2009 c 63 s 67
-
-NOTE: Subdivision 3 as added by Laws 2009, chapter 63, section 67, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.093 TRAINEE REAL PROPERTY APPRAISER.
 
@@ -641,8 +563,6 @@ The commissioner must not accept the scores of a person who has cheated on an ex
 ### History:
 
 1989 c 341 art 1 s 10 ; 2005 c 100 s 10 ; 2009 c 63 s 68
-
-NOTE: The amendment to this section by Laws 2009, chapter 63, section 68, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.11 CLASSES OF LICENSE.
 
@@ -840,8 +760,6 @@ It is the responsibility of students to record the qualifying education they hav
 
 1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71
 
-NOTE: The amendments to subdivisions 4, 5, and 6 by Laws 2009, chapter 63, sections 69 to 71, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
 ## 82B.135 COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
 
 ### Subdivision 1. Submitting to commissioner.
@@ -860,8 +778,6 @@ Students are responsible for maintaining copies of course completion certificate
 
 2009 c 63 s 72
 
-NOTE: This section as added by Laws 2009, chapter 63, section 72, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
 ## 82B.14 EXPERIENCE REQUIREMENT.
 
 (a) As a prerequisite for licensing as a licensed real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has obtained 2,000 hours of experience in real property appraisal obtained in no fewer than 12 months.
@@ -872,13 +788,21 @@ As a prerequisite for licensing as a certified general real property appraiser, 
 
 (b) Each applicant for license under section 82B.11, subdivision 3 , 4, or 5, shall give under oath a detailed listing of the real estate appraisal reports or file memoranda for which experience is claimed by the applicant. Upon request, the applicant shall make available to the commissioner for examination, a sample of appraisal reports that the applicant has prepared in the course of appraisal practice.
 
-(c) Applicants may not receive credit for experience accumulated while unlicensed, if the experience is based on activities which required a license under this section.
+(c) Notwithstanding section 45.22 , a college or university real estate course may be approved retroactively by the commissioner for appraiser prelicense education credit if:
 
-(d) Experience for all classifications must be obtained after January 30, 1989, and must be USPAP compliant.
+(1) the course was offered by a college or university physically located in Minnesota;
+
+(2) the college or university was an approved education provider at the time the course was offered;
+
+(3) the commissioner's approval is made to the same extent in terms of courses and hours and with the same time limits as those specified by the Appraiser Qualifications Board.
+
+(d) Applicants may not receive credit for experience accumulated while unlicensed, if the experience is based on activities which required a license under this section.
+
+(e) Experience for all classifications must be obtained after January 30, 1989, and must be USPAP compliant.
 
 ### History:
 
-1989 c 341 art 1 s 14 ; 1991 c 97 s 8 ; 1992 c 587 art 4 s 4 ; 1993 c 309 s 26 ; 1997 c 222 s 40 ; 2000 c 483 s 47 ; 2001 c 208 s 19 ; 2005 c 100 s 16 ; 2006 c 235 s 9
+1989 c 341 art 1 s 14 ; 1991 c 97 s 8 ; 1992 c 587 art 4 s 4 ; 1993 c 309 s 26 ; 1997 c 222 s 40 ; 2000 c 483 s 47 ; 2001 c 208 s 19 ; 2005 c 100 s 16 ; 2006 c 235 s 9 ; 2010 c 384 s 82
 
 ## 82B.15 NONRESIDENT SERVICE OF PROCESS.
 
@@ -960,8 +884,6 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74
 
-NOTE: The amendments to subdivisions 1 and 2 by Laws 2009, chapter 63, sections 73 and 74, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
 ## 82B.195 STANDARDS OF CONDUCT.
 
 ### Subdivision 1. Compliance with uniform standards of professional appraisal practice.
@@ -1040,8 +962,6 @@ Failure to comply with the provisions of this section is a prohibited practice u
 
 2009 c 63 s 75
 
-NOTE: This section as added by Laws 2009, chapter 63, section 75, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
 ## 82B.20 PROHIBITED PRACTICES.
 
 ### Subdivision 1. Enforcement.
@@ -1095,8 +1015,6 @@ If the commissioner finds that any licensee or applicant is no longer in existen
 ### History:
 
 1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10 ; 2009 c 63 s 76 ; 2009 c 178 art 1 s 55
-
-NOTE: Subdivision 3 as added by Laws 2009, chapter 63, section 76, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
 
 ## 82B.201 CRIMINAL PENALTY.
 
