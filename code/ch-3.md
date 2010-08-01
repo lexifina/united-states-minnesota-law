@@ -90,6 +90,8 @@ LEGISLATURE
 
 3.191 | ALTERING ENGROSSED BILL.
 
+3.192 | REQUIREMENTS FOR NEW OR RENEWED TAX EXPENDITURES.
+
 3.195 | REPORTS TO THE LEGISLATURE.
 
 3.196 | AUDITS.
@@ -104,7 +106,7 @@ AMENDMENTS TO CONSTITUTION
 
 3.21 | NOTICE.
 
-3.22 | PAYMENT.
+3.22 | [Repealed, 2010 c 201 s 82 ]
 
 SCIENCE AND TECHNOLOGY POLICY
 
@@ -142,7 +144,7 @@ FEDERAL MONEY; REVIEW OF EXPENDITURES
 
 3.3005 | FEDERAL MONEY; EXPENDITURE REVIEW.
 
-3.3006 | APPLICATION.
+3.3006 | [Repealed, 2010 c 361 art 1 s 11 ]
 
 LEGISLATIVE REFERENCE LIBRARY
 
@@ -488,6 +490,10 @@ COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
 3.9279 | Subdivisions renumbered, repealed, or no longer in effect
 
+COMMISSION ON SERVICE INNOVATION
+
+3.9280 | COMMISSION ON SERVICE INNOVATION.
+
 CONTINUITY OF THE LEGISLATURE
 
 3.93 | DEFINITIONS.
@@ -790,7 +796,7 @@ The house of representatives and senate shall by rule require detailed quarterly
 
 ## 3.099 MEMBERS; COMPENSATION AND EXPENSES, FLEXIBLE SESSIONS.
 
-### Subdivision 1. Pay days; mileage; per diem.
+### Subdivision 1. Paydays; mileage; per diem.
 
 The compensation of each member of the legislature is due on the first day of the regular legislative session of the term and payable in equal parts on January 15, in the first month of each term and on the first day of each following month during the term for which the member was elected. The compensation of each member of the legislature elected at a special election is due on the day the member takes the oath of office and payable within ten days of taking the oath for the remaining part of the month in which the oath was taken, and then in equal parts on the first day of each following month during the term for which the member was elected.
 
@@ -960,6 +966,14 @@ A person who fraudulently alters the engrossed copy or enrollment of a bill whic
 
 ( 10002 ) RL s 4817 ; 1988 c 469 art 1 s 1
 
+## 3.192 REQUIREMENTS FOR NEW OR RENEWED TAX EXPENDITURES.
+
+Any bill that creates, renews, or continues a tax expenditure must include a statement of intent that clearly provides the purpose of the tax expenditure and a standard or goal against which its effectiveness may be measured. For purposes of this section, "tax expenditure" has the meaning given in section 270C.11, subdivision 6 .
+
+### History:
+
+2010 c 389 art 10 s 1
+
 ## 3.195 REPORTS TO THE LEGISLATURE.
 
 ### Subdivision 1. Distribution of reports.
@@ -1026,13 +1040,7 @@ At least four months before the election, the attorney general shall furnish to 
 
 ( 46 ) RL s 25 ; 1907 c 152 ; 1913 c 299 s 1 ; 1941 c 136 s 1 ; 1951 c 699 s 1 ; 1974 c 38 s 1 ; 1974 c 184 s 1 ; 1978 c 725 s 1 ; 1979 c 252 s 2 ; 1984 c 543 s 1 ; 1Sp1985 c 13 s 60 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 3 s 17
 
-## 3.22 PAYMENT.
-
-The publisher of each newspaper publishing the proposed amendments shall, before receiving fees for the publication and before the first day of January following an election year, file with the secretary of state an affidavit showing the qualification and legality of the newspaper and stating that the amendments have been published as required by law.
-
-### History:
-
-1913 c 299 s 2 ; 1977 c 42 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1
+3.22 [Repealed, 2010 c 201 s 82 ]
 
 ## SCIENCE AND TECHNOLOGY POLICY
 
@@ -1290,13 +1298,7 @@ If federal money becomes available to the state for expenditure after the deadli
 
 Ex1979 c 1 s 14 ; 1980 c 614 s 35 ; 1981 c 356 s 250 ; 1984 c 654 art 2 s 31 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 395 s 18 ; 1998 c 366 s 14 ,15; 1999 c 250 art 1 s 35 ; 1Sp2001 c 10 art 2 s 1 -7; 2009 c 101 art 2 s 109
 
-## 3.3006 APPLICATION.
-
-The definitions of "enhance," "protect," and "restore" in section 84.02 apply to all funds appropriated and purposes authorized under the clean water fund, parks and trails fund, and outdoor heritage fund.
-
-### History:
-
-2009 c 172 art 5 s 1
+3.3006 [Repealed, 2010 c 361 art 1 s 11 ]
 
 ## LEGISLATIVE REFERENCE LIBRARY
 
@@ -1750,7 +1752,7 @@ The limitations in clauses (a) and (b) shall not affect the obligation of the is
 
 ### Subd. 5. Notice required.
 
-Except as provided in subdivision 6, every person, whether plaintiff, defendant or third party plaintiff or defendant, who claims compensation from the state or a state employee acting within the scope of employment for or on account of any loss or injury shall present to the attorney general or, in the case of a claim against the University of Minnesota, to the person designated by the regents of the university as the university attorney, and any state employee from whom the claimant will seek compensation, within 180 days after the alleged loss or injury is discovered, a notice stating its time, place and circumstances, the names of any state employees known to be involved, and the amount of compensation or other relief demanded. Actual notice of sufficient facts to reasonably put the state or its insurer on notice of a possible claim complies with the notice requirements of this section. Failure to state the amount of compensation or other relief demanded does not invalidate the notice, but the claimant shall furnish full information available regarding the nature and extent of the injuries and damages within 15 days after demand by the state. The time for giving the notice does not include the time during which the person injured is incapacitated by the injury from giving the notice.
+Except as provided in subdivision 6, every person, whether plaintiff, defendant or third-party plaintiff or defendant, who claims compensation from the state or a state employee acting within the scope of employment for or on account of any loss or injury shall present to the attorney general or, in the case of a claim against the University of Minnesota, to the person designated by the regents of the university as the university attorney, and any state employee from whom the claimant will seek compensation, within 180 days after the alleged loss or injury is discovered, a notice stating its time, place and circumstances, the names of any state employees known to be involved, and the amount of compensation or other relief demanded. Actual notice of sufficient facts to reasonably put the state or its insurer on notice of a possible claim complies with the notice requirements of this section. Failure to state the amount of compensation or other relief demanded does not invalidate the notice, but the claimant shall furnish full information available regarding the nature and extent of the injuries and damages within 15 days after demand by the state. The time for giving the notice does not include the time during which the person injured is incapacitated by the injury from giving the notice.
 
 ### Subd. 6. Claims for wrongful death; notice.
 
@@ -1808,9 +1810,9 @@ If reimbursement is requested by the officer or employee, a state department or 
 
 ### Subdivision 1. Compensation required.
 
-(a) Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a livestock owner shall be compensated by the commissioner of agriculture for livestock that is destroyed by a gray wolf or is so crippled by a gray wolf that it must be destroyed. Except as provided in this section, the owner is entitled to the fair market value of the destroyed livestock as determined by the commissioner, upon recommendation of a university extension agent or a conservation officer. In any fiscal year, a livestock owner may not be compensated for a destroyed animal claim that is less than $100 in value and may be compensated up to $20,000, as determined under this section. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
+(a) Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a livestock owner shall be compensated by the commissioner of agriculture for livestock that is destroyed by a gray wolf or is so crippled by a gray wolf that it must be destroyed. Except as provided in this section, the owner is entitled to the fair market value of the destroyed livestock as determined by the commissioner, upon recommendation of the fair market value by a university extension agent. In any fiscal year, a livestock owner may not be compensated for a destroyed animal claim that is less than $100 in value and may be compensated up to $20,000, as determined under this section. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
-(b) Either the agent or the conservation officer must make a personal inspection of the site. The agent or the conservation officer must take into account factors in addition to a visual identification of a carcass when making a recommendation to the commissioner. The commissioner, upon recommendation of the agent or conservation officer, shall determine whether the livestock was destroyed by a gray wolf and any deficiencies in the owner's adoption of the best management practices developed in subdivision 5. The commissioner may authorize payment of claims only if the agent or the conservation officer has recommended payment. The owner shall file a claim on forms provided by the commissioner and available at the university extension agent's office.
+(b) A university extension agent, a conservation officer, an official from the Animal and Plant Health Inspection Service of the United States Department of Agriculture, a peace officer from the county sheriff's office, or a licensed veterinarian must make a personal inspection of the site and submit a report to the commissioner, including photographs, detailing the results of the investigation. The investigator must take into account factors in addition to a visual identification of a carcass when making a recommendation to the commissioner. The commissioner, upon recommendation of the investigator, shall determine whether the livestock was destroyed by a gray wolf. The owner shall file a claim on forms provided by the commissioner and available at the university extension agent's office.
 
 ### Subd. 2. Deduction from payment.
 
@@ -1824,11 +1826,9 @@ The commissioner shall adopt and may amend rules to carry out this section which
 
 (a) If the commissioner finds that the livestock owner has shown that the loss of the livestock was likely caused by a gray wolf, the commissioner shall pay compensation as provided in this section and in the rules of the department.
 
-(b) For a gray wolf depredation claim submitted by a livestock owner after September 1, 1999, the commissioner shall, based on the report from the university extension agent and conservation officer, evaluate the claim for conformance with the best management practices developed by the commissioner in subdivision 5. The commissioner must provide to the livestock owner an itemized list of any deficiencies in the livestock owner's adoption of best management practices that were noted in the university extension agent's or conservation officer's report.
+(b) If the commissioner denies compensation claimed by an owner under this section, the commissioner shall issue a written decision based upon the available evidence. It shall include specification of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision shall be mailed to the owner.
 
-(c) If the commissioner denies compensation claimed by an owner under this section, the commissioner shall issue a written decision based upon the available evidence. It shall include specification of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision shall be mailed to the owner.
-
-(d) A decision to deny compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but may be reviewed upon a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days of the filing.
+(c) A decision to deny compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but may be reviewed upon a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days of the filing.
 
 ### Subd. 5. Gray wolf best management practices.
 
@@ -1836,7 +1836,7 @@ By September 1, 1999, the commissioner must develop best management practices to
 
 ### History:
 
-1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6
+1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1 ,2
 
 ## 3.7371 COMPENSATION FOR CROP DAMAGE CAUSED BY ELK.
 
@@ -2070,7 +2070,7 @@ The panel shall determine the total damages incurred by a survivor. The amount o
 
 (a) For purposes of this subdivision, "uncompensated medical expenses" means:
 
-(1) medical expenses less payments made to a survivor from collateral sources referred to in section 548.36, subdivision 1 , that provide payments for medical expenses; and
+(1) medical expenses less payments made to a survivor from collateral sources referred to in section 548.251, subdivision 1 , that provide payments for medical expenses; and
 
 (2) the present value of premiums, deductibles, and coinsurance payments for high-risk health plan coverage offered by the Minnesota Comprehensive Health Association or by another similar health plan.
 
@@ -2100,7 +2100,7 @@ The panel shall promptly forward to the commissioner of management and budget do
 
 ### History:
 
-2008 c 288 s 4 ; 2009 c 4 s 1 -3; 2009 c 86 art 1 s 2 ; 2009 c 101 art 2 s 109
+2008 c 288 s 4 ; 2009 c 4 s 1 -3; 2009 c 86 art 1 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 382 s 1
 
 ## 3.7394 EFFECT OF SPECIAL COMPENSATION PROCESS; RELATIONSHIP TO OTHER LAW.
 
@@ -2720,19 +2720,21 @@ A state agency shall reply promptly to a request for data from the commission, s
 
 (a) Upon request by the cochairs of the commission, the commissioner of commerce shall assess the amount requested for the operation of the commission, not to exceed $250,000 in a fiscal year, from the following sources:
 
-(1) all public utilities, municipal utilities, electric cooperative associations, generation and transmission cooperative electric associations, and municipal power agencies providing electric or natural gas services in Minnesota; and
+(1) 50 percent of the assessment must come from all public utilities, municipal utilities, electric cooperative associations, generation and transmission cooperative electric associations, and municipal power agencies providing electric or natural gas services in Minnesota; and
 
-(2) all bulk terminals located in this state from which petroleum products and liquid petroleum gas are dispensed for sale in this state.
+(2) 50 percent of the assessment must come from all bulk terminals located in this state from which petroleum products and liquid petroleum gas are dispensed.
 
-(b) The commissioner of commerce shall apportion the assessment amount requested among the entities in paragraph (a), clauses (1) and (2), in proportion to their respective gross operating revenues from energy sold within the state during the most recent calendar year, while ensuring that wholesale and retail sales are not double counted.
+(b) The commissioner of commerce shall apportion the assessment amount requested among the entities in paragraph (a), clause (1), in proportion to their respective gross operating revenues from energy sold within the state during the most recent calendar year.
 
-(c) The entities in paragraph (a), clauses (1) and (2), must provide information to the commissioner of commerce to allow for calculation of the assessment.
+(c) The commissioner of commerce shall apportion the assessment amount requested equally among the referenced entities in paragraph (a), clause (2).
 
-(d) The assessments under this subdivision are in addition to assessments made under section 216B.62 . The amount assessed under this section is appropriated to the director of the Legislative Coordinating Commission for the purposes of this section, and is available until expended. Utilities selling gas and electric service at retail must be assessed and billed in accordance with the procedures provided in section 216B.62 , to the extent that these procedures do not conflict with this subdivision.
+(d) The entities in paragraph (a), clause (1), must provide information to the commissioner of commerce to allow for calculation of the assessment.
+
+(e) The assessments under this subdivision are in addition to assessments made under section 216B.62 . The amount assessed under this section must be deposited in the Legislative Energy Commission account in the special revenue fund. Funds in the Legislative Energy Commission account are appropriated to the director of the Legislative Coordinating Commission for the purposes of this section, and are available until expended. Utilities selling gas and electric service at retail must be assessed and billed in accordance with the procedures provided in section 216B.62 , to the extent that these procedures do not conflict with this subdivision.
 
 ### History:
 
-1994 c 641 art 5 s 1 ; 1995 c 4 s 1 ; 1995 c 248 art 2 s 5 ; 1996 c 266 s 1 ; 1997 c 191 art 1 s 6 ,7; 1998 c 380 s 1 ; 1999 c 19 s 1 ; 2000 c 436 s 1 ; 2001 c 212 art 8 s 8 ,9; 1Sp2001 c 4 art 6 s 50 ; 1Sp2003 c 11 art 3 s 6 -9; 2007 c 57 art 2 s 24 -26; 2007 c 136 art 3 s 2 ; 2008 c 296 art 1 s 14,34
+1994 c 641 art 5 s 1 ; 1995 c 4 s 1 ; 1995 c 248 art 2 s 5 ; 1996 c 266 s 1 ; 1997 c 191 art 1 s 6 ,7; 1998 c 380 s 1 ; 1999 c 19 s 1 ; 2000 c 436 s 1 ; 2001 c 212 art 8 s 8 ,9; 1Sp2001 c 4 art 6 s 50 ; 1Sp2003 c 11 art 3 s 6 -9; 2007 c 57 art 2 s 24 -26; 2007 c 136 art 3 s 2 ; 2008 c 296 art 1 s 14,34 ; 2010 c 361 art 5 s 1
 
 3.887 [Repealed, 1989 c 326 art 2 s 1 ]
 
@@ -3036,9 +3038,11 @@ All applications by a state department or agency for the receipt of federal fund
 
 ### Subd. 5. Powers.
 
-The council may contract in its own name, but no money shall be accepted or received as a loan nor indebtedness incurred except as otherwise provided by law. Contracts shall be approved by a majority of the members of the council and executed by the chair and the executive director. The council may apply for, receive, and expend in its own name grants and gifts of money consistent with the power and duties specified in subdivisions 1 to 7.
+(a) The council may contract in its own name, but no money shall be accepted or received as a loan nor indebtedness incurred except as otherwise provided by law. Contracts shall be approved by a majority of the members of the council and executed by the chair and the executive director. The council may apply for, receive, and expend in its own name grants and gifts of money consistent with the power and duties specified in subdivisions 1 to 7.
 
-The council shall appoint an executive director who is experienced in administrative activities and familiar with the problems and needs of Black people. The council may delegate to the executive director powers and duties under subdivisions 1 to 7 which do not require council approval. The executive director serves in the unclassified service and may be removed at any time by the council. The executive director shall recommend to the council, and the council may appoint the appropriate staff necessary to carry out its duties. Staff members serve in the unclassified service. The commissioner of administration shall provide the council with necessary administrative services.
+(b) The council may solicit and accept payments for advertising, use of exhibition space, or commemorative videos or other items in connection with publications, events, media productions, and informational programs that are sponsored by the council. These revenues must be deposited in an account in the special revenue fund and are appropriated to the council to defray costs of publications, events, media productions, or informational programs consistent with the powers and duties specified in subdivisions 1 to 7. The council may not publish advertising or provide exhibition space for any elected official or candidate for elective office. The council must report by January 15 each year to the chairs and ranking minority members of the house of representatives and senate funding divisions with jurisdiction over the council on the amount and source of each payment received under this paragraph in the prior fiscal year.
+
+(c) The council shall appoint an executive director who is experienced in administrative activities and familiar with the problems and needs of Black people. The council may delegate to the executive director powers and duties under subdivisions 1 to 7 which do not require council approval. The executive director serves in the unclassified service and may be removed at any time by the council. The executive director shall recommend to the council, and the council may appoint the appropriate staff necessary to carry out its duties. Staff members serve in the unclassified service. The commissioner of administration shall provide the council with necessary administrative services.
 
 ### Subd. 6. State agency assistance.
 
@@ -3050,7 +3054,7 @@ The council shall prepare and distribute a report to the governor and legislatur
 
 ### History:
 
-1980 c 614 s 187 ; 1981 c 20 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 4 ; 1988 c 686 art 1 s 34 ; 1988 c 689 art 2 s 3 ; 1991 c 292 art 3 s 4 ; 1992 c 408 s 1 ; 1996 c 420 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 39 s 1 ,2
+1980 c 614 s 187 ; 1981 c 20 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 4 ; 1988 c 686 art 1 s 34 ; 1988 c 689 art 2 s 3 ; 1991 c 292 art 3 s 4 ; 1992 c 408 s 1 ; 1996 c 420 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 39 s 1 ,2; 2010 c 392 art 1 s 1
 
 ## COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
@@ -3207,6 +3211,102 @@ The council shall prepare and distribute a report to the governor and legislatur
 ### Subd. 13.
 
 [Repealed, 1981 c 358 art 6 s 45 ]
+
+## COMMISSION ON SERVICE INNOVATION
+
+## 3.9280 COMMISSION ON SERVICE INNOVATION.
+
+### Subdivision 1. Establishment.
+
+The Commission on Service Innovation is established to provide the legislature with a strategic plan to reengineer the delivery of state and local government services, including the realignment of service delivery by region and proximity, the use of new technologies, shared facilities, centralized information technologies, and other means of improving efficiency.
+
+### Subd. 2. Membership.
+
+(a) The commission consists of 19 members, appointed as follows:
+
+(1) one representative of the Minnesota Chamber of Commerce;
+
+(2) one representative of the Minnesota Business Partnership;
+
+(3) one representative of the McKnight Foundation;
+
+(4) one representative of the Wilder Foundation;
+
+(5) one representative of the Bush Foundation;
+
+(6) one representative of the Minnesota Council of Nonprofits;
+
+(7) one representative of the Citizens League;
+
+(8) one representative of the Minnesota Association of Townships;
+
+(9) one representative of the Association of Minnesota Counties;
+
+(10) one representative of the League of Minnesota Cities;
+
+(11) one representative of the University of Minnesota;
+
+(12) one representative of the Minnesota State Colleges and Universities;
+
+(13) one representative of the Minnesota Association of School Administrators;
+
+(14) two representatives of the American Federation of State, County, and Municipal Employees, including one from council 5 and one from council 65;
+
+(15) one representative of the Minnesota Association of Professional Employees;
+
+(16) one representative of the Service Employees International Union;
+
+(17) one representative of the Minnesota High Tech Association; and
+
+(18) the state chief information officer.
+
+(b) The appointments required by this section must be completed by June 30, 2010. Appointing authorities shall notify the state chief information officer when making their appointments. The members of the commission shall serve at the pleasure of the appointing authorities.
+
+### Subd. 3. Organization.
+
+(a) Within two weeks after completion of the appointments under subdivision 2, the state chief information officer shall convene the first meeting of the commission. The state chief information officer shall provide meeting space for the commission. The commission shall select co-chairpersons from its appointed membership at the first meeting. Members of the legislature may attend the meetings of the commission and participate as nonvoting members of the commission.
+
+(b) The commission shall provide notice of its meetings to the public and to interested members of the legislature. Meetings of the commission shall be open to the public. The commission shall post all reports required under this section on the Legislative Coordinating Commission Web site.
+
+(c) The commission may solicit and receive private contributions. The commission must designate one of its members to serve as a fiscal agent for the commission. No public money may be used to provide payment of per diems or expenses for members of the commission. The commission may hire staff to assist the commission in its work. Staff hired by the commission are not state employees.
+
+(d) The commission shall solicit and coordinate public input. The commission must use its best efforts to maximize public involvement in the work of the commission, including the use of best practices in social media. The commission may retain an expert in the use of social media to assist in public outreach and involvement.
+
+### Subd. 4. Reporting.
+
+(a) Beginning August 1, 2010, the commission shall publish electronic monthly reports on its progress, including a description of upcoming agenda items.
+
+(b) By January 15 of each year, beginning in 2011, the commission shall report to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over state government policy and finance regarding its work under this section, with a strategic plan containing findings and recommendations to improve state and local government delivery of public services. The strategic plan must address:
+
+(1) how to enhance the public involvement and input as the public uses state and local government services and public schools;
+
+(2) how technology can be leveraged to reduce costs and enhance quality;
+
+(3) how service innovation will conserve substantial financial resources;
+
+(4) a transition plan and governance structure that will facilitate high-quality innovation and change in the future;
+
+(5) how to improve public sector employee productivity;
+
+(6) the security of individual data and government programs;
+
+(7) data transparency and accountability;
+
+(8) centralized and shared services; and
+
+(9) data interoperability across jurisdictions.
+
+The strategic plan shall also provide a process to review and modify recommendations at regular intervals in the future based on specific results measured at regular intervals.
+
+The strategic plan shall also include any proposed legislation necessary to implement the commission's recommendations.
+
+### Subd. 5. Expiration.
+
+This section expires June 30, 2012.
+
+### History:
+
+2010 c 392 art 2 s 1
 
 ## CONTINUITY OF THE LEGISLATURE
 
@@ -3396,7 +3496,7 @@ The legislative auditor shall conduct program evaluations to determine the degre
 
 ### Subdivision 1. Public accountant.
 
-For the purposes of this section, "public accountant" means a certified public accountant or certified public accounting firm licensed by the board of accountancy under chapter 326A.
+For the purposes of this section, "public accountant" means a certified public accountant or certified public accounting firm licensed in accordance with chapter 326A.
 
 ### Subd. 2. Audits of state and semistate agencies.
 
@@ -3426,7 +3526,7 @@ Notwithstanding any other law, a state department, board, commission, or other s
 
 ### History:
 
-( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1
+( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1
 
 3.973 [Repealed, 1999 c 99 s 24 ]
 
@@ -3446,11 +3546,15 @@ Upon the audit of the financial accounts and affairs of a commission under secti
 
 ### Subd. 2. Postsecondary Education Board.
 
-The legislative auditor may enter into an interagency agreement with the Board of Trustees of the Minnesota State Colleges and Universities to conduct financial audits, in addition to audits conducted under section 3.972, subdivision 2 . All payments received for audits requested by the board shall be added to the appropriation for the legislative auditor.
+The legislative auditor may enter into an interagency agreement with the Board of Trustees of the Minnesota State Colleges and Universities to conduct financial audits, in addition to audits conducted under section 3.972, subdivision 2 . All payments received for audits requested by the board shall be deposited in the special revenue fund and appropriated to the legislative auditor to pay audit expenses.
+
+### Subd. 3. Legacy funds.
+
+The outdoor heritage fund, the clean water fund, the parks and trails fund, and the arts and cultural heritage fund must each reimburse the general fund, in the manner prescribed in section 16A.127 , for costs incurred by the legislative auditor in examining financial activities relating to each fund.
 
 ### History:
 
-1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37
+1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1
 
 ## 3.975 DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
@@ -3636,7 +3740,7 @@ A "political subdivision" is a school district, county, or home rule charter or 
 
 ### Subdivision 1. Local impact notes.
 
-The commissioner of management and budget shall coordinate the development of a local impact note for any proposed legislation introduced after June 30, 1997, upon request of the chair or the ranking minority member of either legislative Tax Committee. Upon receipt of a request to prepare a local impact note, the commissioner must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The commissioner shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The commissioner of management and budget may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the commissioner of management and budget with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the commissioner must provide a copy to the authors of the proposed legislation.
+The commissioner of management and budget shall coordinate the development of a local impact note for any proposed legislation introduced after June 30, 1997, upon request of the chair or the ranking minority member of either legislative Tax, Finance, or Ways and Means Committee. Upon receipt of a request to prepare a local impact note, the commissioner must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The commissioner shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The commissioner of management and budget may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the commissioner of management and budget with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the commissioner must provide a copy to the authors of the proposed legislation and to the chair and ranking minority member of each committee to which the proposed legislation is referred.
 
 ### Subd. 2. Mandate explanations.
 
@@ -3666,7 +3770,7 @@ Except as specifically provided by this article, nothing in this article restric
 
 ### History:
 
-1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109
+1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109 ; 2010 c 306 s 1
 
 ## 3.988 EXCEPTIONS TO LOCAL IMPACT NOTES.
 
@@ -3674,7 +3778,7 @@ Except as specifically provided by this article, nothing in this article restric
 
 A local impact note need not be prepared for increases in the cost of providing an existing service if the increases result directly from inflation. "Resulting directly from inflation" means attributable to maintaining an existing level of service rather than increasing the level of service. A cost-of-living increase in welfare benefits is an example of a cost resulting directly from inflation.
 
-### Subd. 2. Costs not the result of a new program or increased service.
+### Subd. 2. Costs not result of new program or increased service.
 
 A local impact note need not be prepared for increased local costs that do not result from a new program or an increased level of service.
 
