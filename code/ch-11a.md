@@ -8,7 +8,7 @@ Section | Headnote
 
 11A.03 | STATE BOARD; MEMBERSHIP; ORGANIZATION.
 
-11A.04 | DUTIES AND POWERS.
+11A.04 | DUTIES AND POWERS; APPROPRIATION.
 
 11A.041 | [Repealed, 2009 c 169 art 1 s 77 ]
 
@@ -110,7 +110,7 @@ Pursuant to article XI, section 8, of the Constitution of the state of Minnesota
 
 1980 c 607 art 14 s 3 ; 1986 c 444 ; 1998 c 387 art 2 s 3
 
-## 11A.04 DUTIES AND POWERS.
+## 11A.04 DUTIES AND POWERS; APPROPRIATION.
 
 The state board shall:
 
@@ -142,11 +142,13 @@ The state board shall:
 
 (14) Adopt a compensation plan setting the terms and conditions of employment for unclassified board employees who are not covered by a collective bargaining agreement.
 
+(15) Contract, as necessary, with the board of trustees of the Minnesota State Universities and Colleges System for the provision of investment review and selection services under section 354B.25, subdivision 3 , and arrange for the receipt of payment for those services.
+
 There is annually appropriated to the state board, from the assets of the funds for which the state board provides investment services, sums sufficient to pay the costs of all necessary expenses for the administration of the board. These sums will be deposited in the State Board of Investment operating account, which must be established by the commissioner of management and budget.
 
 ### History:
 
-1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109
+1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 8 s 1
 
 11A.041 [Repealed, 2009 c 169 art 1 s 77 ]
 
@@ -598,7 +600,7 @@ The state board shall transmit sufficient copies of the prospectus to each publi
 
 ## 11A.20 INVESTMENT OF STATE TREASURY FUNDS NOT CURRENTLY NEEDED.
 
-### Subdivision 1. Certification of state treasury funds not currently needed.
+### Subdivision 1. Certification.
 
 When there are funds in the state treasury over and above the amount that the commissioner of management and budget has determined are currently needed, the commissioner shall certify to the state board the amount thereof.
 
@@ -616,7 +618,7 @@ Notwithstanding provisions of section 11A.12 , all investment income and all inv
 
 ## 11A.21 INVESTMENT OF HIGHWAY FUNDS.
 
-### Subdivision 1. Certification of highway funds.
+### Subdivision 1. Certification.
 
 The commissioner of transportation shall certify to the state board those portions of the highway user tax distribution fund established pursuant to article XIV, section 5 of the Constitution of the state of Minnesota; the trunk highway fund established pursuant to article XIV, section 6 of the Constitution of the state of Minnesota; the county state-aid highway fund established pursuant to article XIV, section 7 of the Constitution of the state of Minnesota; and the municipal state-aid street fund established pursuant to article XIV, section 8 of the Constitution of the state of Minnesota, which in the judgment of the commissioner are not required for immediate use.
 
@@ -646,7 +648,7 @@ When an executive director administering a retirement fund or plan enumerated in
 
 ### Subd. 4. Covered retirement funds and plans.
 
-The provisions of this section shall apply to the following retirement funds and plans:
+The provisions of this section apply to the following retirement funds and plans:
 
 (1) Board of Trustees of the Minnesota State Colleges and Universities supplemental retirement plan established under chapter 354C;
 
@@ -658,7 +660,7 @@ The provisions of this section shall apply to the following retirement funds and
 
 (5) unclassified employees retirement plan established pursuant to chapter 352D;
 
-(6) public employees retirement fund established pursuant to chapter 353;
+(6) general employees retirement fund established pursuant to chapter 353;
 
 (7) public employees police and fire fund established pursuant to chapter 353;
 
@@ -670,7 +672,7 @@ The provisions of this section shall apply to the following retirement funds and
 
 ### History:
 
-1980 c 607 art 14 s 21 ; 1981 c 37 s 2 ; 1981 c 208 s 10 ; 1981 c 224 s 15 ; 1992 c 464 art 1 s 2 ; art 2 s 1; 1993 c 13 art 1 s 8 ; 1995 c 141 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 2009 c 169 art 1 s 7 ,8
+1980 c 607 art 14 s 21 ; 1981 c 37 s 2 ; 1981 c 208 s 10 ; 1981 c 224 s 15 ; 1992 c 464 art 1 s 2 ; art 2 s 1; 1993 c 13 art 1 s 8 ; 1995 c 141 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 2009 c 169 art 1 s 7 ,8; 2010 c 359 art 12 s 2
 
 ## 11A.235 ACCOUNT FOR INVESTMENT OF CERTAIN DULUTH FUNDS OR ASSETS.
 
