@@ -36,6 +36,8 @@ Section | Headnote
 
 10A.12 | POLITICAL FUNDS.
 
+10A.121 | INDEPENDENT EXPENDITURE POLITICAL COMMITTEES AND INDEPENDENT EXPENDITURE POLITICAL FUNDS.
+
 10A.13 | ACCOUNTS THAT MUST BE KEPT.
 
 10A.14 | REGISTRATION.
@@ -198,9 +200,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (1) noncampaign disbursements as defined in subdivision 26;
 
-(2) services provided without compensation by an individual volunteering personal time on behalf of a candidate, ballot question, political committee, political fund, principal campaign committee, or party unit; or
+(2) services provided without compensation by an individual volunteering personal time on behalf of a candidate, ballot question, political committee, political fund, principal campaign committee, or party unit;
 
-(3) the publishing or broadcasting of news items or editorial comments by the news media.
+(3) the publishing or broadcasting of news items or editorial comments by the news media; or
+
+(4) an individual's unreimbursed personal use of an automobile owned by the individual and used by the individual while volunteering personal time.
 
 ### Subd. 9a.
 
@@ -228,7 +232,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (b) "Contribution" includes a loan or advance of credit to a political committee, political fund, principal campaign committee, or party unit, if the loan or advance of credit is: (1) forgiven; or (2) repaid by an individual or an association other than the political committee, political fund, principal campaign committee, or party unit to which the loan or advance of credit was made. If an advance of credit or a loan is forgiven or repaid as provided in this paragraph, it is a contribution in the year in which the loan or advance of credit was made.
 
-(c) "Contribution" does not include services provided without compensation by an individual volunteering personal time on behalf of a candidate, ballot question, political committee, political fund, principal campaign committee, or party unit, or the publishing or broadcasting of news items or editorial comments by the news media.
+(c) "Contribution" does not include services provided without compensation by an individual volunteering personal time on behalf of a candidate, ballot question, political committee, political fund, principal campaign committee, or party unit; the publishing or broadcasting of news items or editorial comments by the news media; or an individual's unreimbursed personal use of an automobile owned by the individual while volunteering personal time.
 
 ### Subd. 12. Depository.
 
@@ -264,7 +268,15 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 18. Independent expenditure.
 
-"Independent expenditure" means an expenditure expressly advocating the election or defeat of a clearly identified candidate, if the expenditure is made without the express or implied consent, authorization, or cooperation of, and not in concert with or at the request or suggestion of, any candidate or any candidate's principal campaign committee or agent. An independent expenditure is not a contribution to that candidate. An expenditure by a political party or political party unit in a race where the political party has a candidate on the ballot is not an independent expenditure.
+"Independent expenditure" means an expenditure expressly advocating the election or defeat of a clearly identified candidate, if the expenditure is made without the express or implied consent, authorization, or cooperation of, and not in concert with or at the request or suggestion of, any candidate or any candidate's principal campaign committee or agent. An independent expenditure is not a contribution to that candidate. An independent expenditure does not include the act of announcing a formal public endorsement of a candidate for public office, unless the act is simultaneously accompanied by an expenditure that would otherwise qualify as an independent expenditure under this subdivision.
+
+### Subd. 18a. Independent expenditure political committee.
+
+"Independent expenditure political committee" means a political committee that makes only independent expenditures and disbursements permitted under section 10A.121, subdivision 1 .
+
+### Subd. 18b. Independent expenditure political fund.
+
+"Independent expenditure political fund" means a political fund that makes only independent expenditures and disbursements permitted under section 10A.121, subdivision 1 .
 
 ### Subd. 19.
 
@@ -334,7 +346,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (4) return of a public subsidy;
 
-(5) payment for food, beverages, entertainment, and facility rental for a fund-raising event;
+(5) payment for food, beverages, and necessary utensils and supplies, entertainment, and facility rental for a fund-raising event;
 
 (6) services for a constituent by a member of the legislature or a constitutional officer in the executive branch, including the costs of preparing and distributing a suggestion or idea solicitation to constituents, performed from the beginning of the term of office to adjournment sine die of the legislature in the election year for the office held, and half the cost of services for a constituent by a member of the legislature or a constitutional officer in the executive branch performed from adjournment sine die to 60 days after adjournment sine die;
 
@@ -366,9 +378,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (20) the cost of a magnet less than six inches in diameter containing legislator contact information and distributed to constituents;
 
-(21) costs associated with a candidate attending a political party state or national convention in this state; and
+(21) costs associated with a candidate attending a political party state or national convention in this state;
 
-(22) other purchases or payments specified in board rules or advisory opinions as being for any purpose other than to influence the nomination or election of a candidate or to promote or defeat a ballot question.
+(22) other purchases or payments specified in board rules or advisory opinions as being for any purpose other than to influence the nomination or election of a candidate or to promote or defeat a ballot question; and
+
+(23) costs paid to a third party for processing contributions made by a credit card, debit card, or electronic check.
 
 The board must determine whether an activity involves a noncampaign disbursement within the meaning of this subdivision.
 
@@ -466,9 +480,7 @@ A noncampaign disbursement is considered to be made in the year in which the can
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8
-
-NOTE: The amendment to subdivision 35 by Laws 2008, chapter 368, article 2, section 1, is effective November 15, 2008, if the constitutional amendment proposed in Laws 2008, chapter 151, section 1, is approved in the 2008 general election. Laws 2008, chapter 368, article 2, section 1, the effective date.
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -628,13 +640,15 @@ A lobbyist must file a registration form with the board within five days after b
 
 The board must prescribe a registration form, which must include:
 
-(1) the name and address of the lobbyist;
+(1) the name, address, and e-mail address of the lobbyist;
 
 (2) the principal place of business of the lobbyist;
 
-(3) the name and address of each individual, association, political subdivision, or public higher education system, if any, by whom the lobbyist is retained or employed or on whose behalf the lobbyist appears; and
+(3) the name and address of each individual, association, political subdivision, or public higher education system, if any, by whom the lobbyist is retained or employed or on whose behalf the lobbyist appears;
 
-(4) a general description of the subject or subjects on which the lobbyist expects to lobby.
+(4) the Web site address of each association, political subdivision, or public higher education system identified under clause (3), if the entity maintains a Web site; and
+
+(5) a general description of the subject or subjects on which the lobbyist expects to lobby.
 
 If the lobbyist lobbies on behalf of an association, the registration form must include the name and address of the officers and directors of the association.
 
@@ -642,9 +656,17 @@ If the lobbyist lobbies on behalf of an association, the registration form must 
 
 The board must send a notice by certified mail to any lobbyist who fails to file a registration form within five days after becoming a lobbyist. If a lobbyist fails to file a form within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day, not to exceed $100, starting on the 11th day after the notice was sent. The board must send an additional notice by certified mail to a lobbyist who fails to file a form within 14 days after the first notice was sent by the board that the lobbyist may be subject to a civil penalty for failure to file the form. A lobbyist who fails to file a form within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
 
+### Subd. 4. Publication.
+
+The restrictions of section 10.60 notwithstanding, the board may publish the information required in subdivision 2 on its Web site.
+
+### Subd. 5. Exemptions.
+
+For good cause shown, the board must grant exemptions to the requirement that e-mail addresses be provided.
+
 ### History:
 
-1974 c 470 s 3 ; 1975 c 271 s 6 ; 1978 c 463 s 28 ,29; 1986 c 444 ; 1999 c 220 s 4 ,50; 2002 c 363 s 5 ; 1Sp2003 c 1 art 2 s 21
+1974 c 470 s 3 ; 1975 c 271 s 6 ; 1978 c 463 s 28 ,29; 1986 c 444 ; 1999 c 220 s 4 ,50; 2002 c 363 s 5 ; 1Sp2003 c 1 art 2 s 21 ; 2010 c 327 s 5
 
 ## 10A.04 LOBBYIST REPORTS.
 
@@ -686,7 +708,7 @@ An employer or employee about whose activities a lobbyist is required to report 
 
 ### Subd. 5. Late filing.
 
-The board must send a notice by certified mail to any lobbyist or principal who fails after seven days after a filing date imposed by this section to file a report or statement or to pay a fee required by this section. If a lobbyist or principal fails to file a report or pay a fee within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing with the 11th day after the notice was sent. The board must send an additional notice by certified mail to any lobbyist or principal who fails to file a report or pay a fee within 14 days after the first notice was sent by the board that the lobbyist or principal may be subject to a civil penalty for failure to file the report or pay the fee. A lobbyist or principal who fails to file a report or statement or pay a fee within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+If a lobbyist or principal fails to file a report required by this section within ten business days after the report was due, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing with the 11th day after the report was due. The board must send notice by certified mail to any lobbyist or principal who fails to file a report within ten business days after the report was due that the lobbyist or principal may be subject to a civil penalty for failure to file the report or pay the fee. A lobbyist or principal who fails to file a report or statement or pay a fee within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
 
 ### Subd. 6. Principal reports.
 
@@ -712,7 +734,7 @@ The board may randomly audit the financial records of lobbyists and principals r
 
 ### History:
 
-1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2
+1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6
 
 ## 10A.05 LOBBYIST REPORT.
 
@@ -790,7 +812,7 @@ This section does not apply to a local official with respect to a matter governe
 
 (b) "Gift" means money, real or personal property, a service, a loan, a forbearance or forgiveness of indebtedness, or a promise of future employment, that is given and received without the giver receiving consideration of equal or greater value in return.
 
-(c) "Official" means a public official, an employee of the legislature, or a local official of a metropolitan governmental unit.
+(c) "Official" means a public official, an employee of the legislature, a judge, or a local official of a metropolitan governmental unit.
 
 ### Subd. 2. Prohibition.
 
@@ -810,7 +832,7 @@ A lobbyist or principal may not give a gift or request another to give a gift to
 
 (5) a trinket or memento costing $5 or less;
 
-(6) informational material of unexceptional value; or
+(6) informational material with a resale value of $5 or less; or
 
 (7) food or a beverage given at a reception, meal, or meeting away from the recipient's place of work by an organization before whom the recipient appears to make a speech or answer questions as part of a program.
 
@@ -822,15 +844,15 @@ A lobbyist or principal may not give a gift or request another to give a gift to
 
 ### History:
 
-1994 c 377 s 5 ; 1999 c 220 s 50 ; 2005 c 156 art 6 s 4 ; 2008 c 295 s 3
+1994 c 377 s 5 ; 1999 c 220 s 50 ; 2005 c 156 art 6 s 4 ; 2008 c 295 s 3 ; 2010 c 327 s 7 ,8
 
 ## 10A.08 REPRESENTATION DISCLOSURE.
 
-A public official who represents a client for a fee before an individual, board, commission, or agency that has rulemaking authority in a hearing conducted under chapter 14, must disclose the official's participation in the action to the board within 14 days after the appearance. The board must send a notice by certified mail to any public official who fails to disclose the participation within 14 days after the appearance. If the public official fails to disclose the participation within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day, not to exceed $100, starting on the 11th day after the notice was sent. The board must send an additional notice by certified mail to a public official who fails to disclose the participation within 14 days after the first notice was sent by the board that the public official may be subject to a civil penalty for failure to disclose the participation. A public official who fails to disclose the participation within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+A public official who represents a client for a fee before an individual, board, commission, or agency that has rulemaking authority in a hearing conducted under chapter 14, must disclose the official's participation in the action to the board within 14 days after the appearance. If the public official fails to disclose the participation within ten business days after the disclosure required by this section was due, the board may impose a late filing fee of $5 per day, not to exceed $100, starting on the 11th day after the disclosure was due. The board must send notice by certified mail to a public official who fails to disclose the participation within ten business days after the disclosure was due that the public official may be subject to a civil penalty for failure to disclose the participation. A public official who fails to disclose the participation within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
 
 ### History:
 
-1974 c 470 s 8 ; 1975 c 271 s 6 ; 1978 c 463 s 34 ; 1982 c 424 s 130 ; 1986 c 444 ; 1999 c 220 s 11 ,50; 2002 c 363 s 9 ; 2005 c 156 art 6 s 5
+1974 c 470 s 8 ; 1975 c 271 s 6 ; 1978 c 463 s 34 ; 1982 c 424 s 130 ; 1986 c 444 ; 1999 c 220 s 11 ,50; 2002 c 363 s 9 ; 2005 c 156 art 6 s 5 ; 2010 c 327 s 9
 
 ## 10A.09 STATEMENTS OF ECONOMIC INTEREST.
 
@@ -870,7 +892,7 @@ A statement of economic interest required by this section must be on a form pres
 
 (4) a listing of all real property within the state in which a partnership of which the individual is a member holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the individual's share of the partnership interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of $50,000 or more. A listing under clause (3) or (4) must indicate the street address and the municipality or the section, township, range and approximate acreage, whichever applies, and the county in which the property is located; and
 
-(5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a race horse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest.
+(5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest.
 
 ### Subd. 6. Supplementary statement.
 
@@ -882,7 +904,7 @@ A local official required to file a statement under this section must file it wi
 
 ### Subd. 7. Late filing.
 
-The board must send a notice by certified mail to any individual who fails within the prescribed time to file a statement of economic interest required by this section. If an individual fails to file a statement within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing on the 11th day after the notice was sent. The board must send an additional notice by certified mail to any individual who fails to file a statement within 14 days after the first notice was sent by the board that the individual may be subject to a civil penalty for failure to file a statement. An individual who fails to file a statement within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board up to $1,000.
+If an individual fails to file a statement of economic interest required by this section within ten business days after the statement was due, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing on the 11th day after the statement was due. The board must send notice by certified mail to any individual who fails to file a statement within ten business days after the statement was due that the individual may be subject to a civil penalty for failure to file a statement. An individual who fails to file a statement within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board up to $1,000.
 
 ### Subd. 8. Failure to file; suspension.
 
@@ -890,7 +912,7 @@ A public official, except a member of the legislature or a constitutional office
 
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10
 
 10A.10 [Renumbered 10A.025, subd 2 ]
 
@@ -948,6 +970,14 @@ A person who knowingly violates this section is subject to a civil penalty impos
 
 An association other than a political committee or party unit may not contribute more than $100 in aggregate in any one year to candidates, political committees, or party units or make any approved or independent expenditure or expenditure to promote or defeat a ballot question unless the contribution or expenditure is made from a political fund.
 
+### Subd. 1a. When required for independent expenditures.
+
+An association other than a political committee that makes only independent expenditures and disbursements permitted under section 10A.121, subdivision 1 , must do so by forming and registering an independent expenditure political fund if the expenditure is in excess of $100 or by contributing to an existing independent expenditure political committee or political fund.
+
+### Subd. 1b. Penalty for noncompliant independent expenditure.
+
+An association that makes an independent expenditure without complying with subdivision 1a is subject to a civil penalty of up to four times the amount of the independent expenditure, but not to exceed $25,000, except when the violation was intentional.
+
 ### Subd. 2. Commingling prohibited.
 
 The contents of a political fund may not be commingled with other funds or with the personal funds of an officer or member of the fund.
@@ -970,7 +1000,33 @@ A person who knowingly violates this section is subject to a civil penalty impos
 
 ### History:
 
-1974 c 470 s 12 ; 1978 c 463 s 40 -42; 1980 c 587 art 2 s 8 ; 1980 c 607 art 17 s 9 ; 1987 c 214 s 2 ; 1999 c 220 s 15 ,50; 2002 c 363 s 12
+1974 c 470 s 12 ; 1978 c 463 s 40 -42; 1980 c 587 art 2 s 8 ; 1980 c 607 art 17 s 9 ; 1987 c 214 s 2 ; 1999 c 220 s 15 ,50; 2002 c 363 s 12 ; 2010 c 397 s 4 ,5
+
+## 10A.121 INDEPENDENT EXPENDITURE POLITICAL COMMITTEES AND INDEPENDENT EXPENDITURE POLITICAL FUNDS.
+
+### Subdivision 1. Permitted disbursements.
+
+An independent expenditure political committee or an independent expenditure political fund, in addition to making independent expenditures, may:
+
+(1) pay costs associated with its fund-raising and general operations;
+
+(2) pay for communications that do not constitute contributions or approved expenditures; and
+
+(3) make contributions to other independent expenditure political committees or independent expenditure political funds.
+
+### Subd. 2. Penalty.
+
+(a) An independent expenditure political committee or independent expenditure political fund is subject to a civil penalty of up to four times the amount of the contribution or approved expenditure if it does the following:
+
+(1) makes a contribution to a candidate, party unit, political committee, or political fund other than an independent expenditure political committee or an independent expenditure political fund; or
+
+(2) makes an approved expenditure.
+
+(b) No other penalty provided in law may be imposed for conduct that is subject to a civil penalty under this section.
+
+### History:
+
+2010 c 397 s 6
 
 ## 10A.13 ACCOUNTS THAT MUST BE KEPT.
 
@@ -1008,17 +1064,19 @@ The treasurer of a political committee, political fund, principal campaign commi
 
 The statement of organization must include:
 
-(1) the name and address of the committee, fund, or party unit;
+(1) the name, address, and Web site address if the registrant maintains a Web site, of the committee, fund, or party unit;
 
-(2) the name and address of the chair of a political committee, principal campaign committee, or party unit;
+(2) the name, address, and e-mail address of the chair of a political committee, principal campaign committee, or party unit;
 
 (3) the name and address of any supporting association of a political fund;
 
-(4) the name and address of the treasurer and any deputy treasurers;
+(4) the name, address, and e-mail address of the treasurer and any deputy treasurers;
 
-(5) a listing of all depositories or safety deposit boxes used; and
+(5) the name, address, and e-mail address of the candidate of a principal campaign committee;
 
-(6) for the state committee of a political party only, a list of its party units.
+(6) a listing of all depositories or safety deposit boxes used; and
+
+(7) for the state committee of a political party only, a list of its party units.
 
 ### Subd. 3.
 
@@ -1026,13 +1084,17 @@ The statement of organization must include:
 
 ### Subd. 4. Failure to file; penalty.
 
-The board must send a notice by certified mail to any individual who fails to file a statement required by this section. If the individual fails to file a statement within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing with the 11th day after the notice was sent.
+If an individual fails to file a statement required by this section within ten business days after the statement was due, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing with the 11th day after the statement was due.
 
-The board must send an additional notice by certified mail to any individual who fails to file a statement within 14 days after the first notice was sent by the board that the individual may be subject to a civil penalty for failure to file the report. An individual who fails to file the statement within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+The board must send notice by certified mail to any individual who fails to file a statement within ten business days after the statement was due that the individual may be subject to a civil penalty for failure to file the statement. An individual who fails to file the statement within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+
+### Subd. 5. Exemptions.
+
+For good cause shown, the board must grant exemptions to the requirement that e-mail addresses be provided.
 
 ### History:
 
-1974 c 470 s 14 ; 1975 c 271 s 6 ; 1976 c 307 s 12 ; 1978 c 463 s 44 -46; 1979 c 59 s 4 ; 1986 c 444 ; 1993 c 318 art 2 s 8 ; 1999 c 220 s 17 ,50; 2002 c 363 s 14 ; 2008 c 295 s 4
+1974 c 470 s 14 ; 1975 c 271 s 6 ; 1976 c 307 s 12 ; 1978 c 463 s 44 -46; 1979 c 59 s 4 ; 1986 c 444 ; 1993 c 318 art 2 s 8 ; 1999 c 220 s 17 ,50; 2002 c 363 s 14 ; 2008 c 295 s 4 ; 2010 c 327 s 11 -13
 
 ## 10A.15 CONTRIBUTIONS.
 
@@ -1124,19 +1186,47 @@ A person who has a bill, charge, or claim against a political committee, politic
 
 ### Subdivision 1. First filing; duration.
 
-The treasurer of a political committee, political fund, principal campaign committee, or party unit must begin to file the reports required by this section in the first year it receives contributions or makes expenditures in excess of $100 and must continue to file until the committee, fund, or party unit is terminated.
+The treasurer of a political committee, political fund, principal campaign committee, or party unit must begin to file the reports required by this section in the first year it receives contributions or makes expenditures in excess of $100 and must continue to file until the committee, fund, or party unit is terminated. The reports must be filed electronically in a standards-based open format specified by the board. For good cause shown, the board must grant exemptions to the requirement that reports be filed electronically.
+
+[See Note.]
 
 ### Subd. 1a. If treasurer position is vacant.
 
 If the position of treasurer of a principal campaign committee, political committee, political fund, or party unit is vacant, the candidate, chair of a political committee or party unit, or association officer of a political fund is responsible for filing reports required by this section.
 
+### Subd. 1b. Release of reports.
+
+Except as provided in subdivision 1c, a report filed under this section is nonpublic data until 8:00 a.m. on the day following the day the report was due.
+
+### Subd. 1c. Reports of certain political party units.
+
+(a) This subdivision applies to the following party units:
+
+(1) the two state party units of major political parties that received the highest level of contributions in the last election year;
+
+(2) the two party units established by members of a major party in the house of representatives that received the highest level of contributions in the last election year; and
+
+(3) the two party units established by members of a major party in the senate that received the highest level of contributions in the last election year.
+
+(b) A report filed under this section by a member of one of the party units listed in paragraph (a) is nonpublic data until the reports of each of the party units in that group have been filed.
+
+(c) A report filed electronically under this section by a member of one of the party units listed in paragraph (a) is nonpublic data unless the reports of each of the party units in that group are filed electronically or until the board has created electronic data from the nonelectronic report so that data from each report are available in the same electronic form. The board may produce a viewable image of an electronic report after the requirements of paragraph (b) have been met.
+
+(d) A party unit may waive the restrictions on publication of data established in this section through a written statement signed by the treasurer.
+
+(e) Nothing in this subdivision prevents the board from publicly disclosing that an entity subject to this section has filed a report and the date the report was filed.
+
+(f) Each group listed in paragraph (a) is exempt from the electronic filing requirement unless both members of the group have approved the filing format specified by the board.
+
 ### Subd. 2. Time for filing.
 
-(a) The reports must be filed with the board on or before January 31 of each year and additional reports must be filed as required and in accordance with paragraphs (b) and (c).
+(a) The reports must be filed with the board on or before January 31 of each year and additional reports must be filed as required and in accordance with paragraphs (b) to (d).
 
 (b) In each year in which the name of the candidate is on the ballot, the report of the principal campaign committee must be filed 15 days before a primary and ten days before a general election, seven days before a special primary and a special election, and ten days after a special election cycle.
 
-(c) In each general election year, a political committee, political fund, or party unit must file reports 15 days before a primary and ten days before a general election.
+(c) In each general election year, a political committee or political fund must file reports 28 and 15 days before a primary and 42 and ten days before a general election. Beginning in 2012, reports required under this paragraph must also be filed 56 days before a primary.
+
+(d) In each general election year, a party unit must file reports 15 days before a primary and ten days before a general election.
 
 ### Subd. 3. Contents of report.
 
@@ -1174,7 +1264,7 @@ If the position of treasurer of a principal campaign committee, political commit
 
 ### Subd. 4. Period of report.
 
-A report must cover the period from the last day covered by the previous report to seven days before the filing date, except that the report due on January 31 must cover the period from the last day covered by the previous report to December 31.
+A report must cover the period from January 1 of the reporting year to seven days before the filing date, except that the report due on January 31 must cover the period from the last day covered by the previous report to December 31.
 
 ### Subd. 5. Preelection reports.
 
@@ -1198,11 +1288,9 @@ A candidate who does not designate and cause to be formed a principal campaign c
 
 An individual, political committee, political fund, or party unit filing a report or statement disclosing an independent expenditure under subdivision 3 or 6 must file with the report a sworn statement that the disclosed expenditures were not made with the authorization or expressed or implied consent of, or in cooperation or in concert with, or at the request or suggestion of any candidate or any candidate's principal campaign committee or agent.
 
-### Subd. 6b. Independent expenditures; notice.
+### Subd. 6b.
 
-(a) Within 24 hours after an individual, political committee, or political fund makes or becomes obligated by oral or written agreement to make an independent expenditure in excess of $100, other than an expenditure by an association targeted to inform solely its own dues-paying members of the association's position on a candidate, the individual, political committee, or political fund must file with the board an affidavit notifying the board of the intent to make the independent expenditure and serve a copy of the affidavit on each candidate in the affected race and on the treasurer of the candidate's principal campaign committee. The affidavit must contain the information with respect to the expenditure that is required to be reported under subdivision 3, paragraph (g); except that if an expenditure is reported before it is made, the notice must include a reasonable estimate of the anticipated amount. Each new expenditure requires a new notice.
-
-(b) An individual or the treasurer of a political committee or political fund who fails to give notice as required by this subdivision, or who files a false affidavit of notice, is guilty of a gross misdemeanor and is subject to a civil fine of up to four times the amount of the independent expenditure stated in the notice or of which notice was required, whichever is greater.
+[Repealed, 2010 c 327 s 29 ]
 
 ### Subd. 7. Statement of inactivity.
 
@@ -1228,15 +1316,15 @@ An individual or association seeking an exemption under subdivision 8 must submi
 
 ### Subd. 12. Failure to file; penalty.
 
-The board must send a notice by certified mail to any individual who fails to file a statement required by this section. If an individual fails to file a statement due January 31 within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing with the 11th day after the notice was sent.
+If an individual fails to file a report required by this section that is due January 31 within ten business days after the report was due, the board may impose a late filing fee of $25 per day, not to exceed $1,000, commencing the day after the report was due.
 
-If an individual fails to file a statement due before a primary or election within three days after the date due, regardless of whether the individual has received any notice, the board may impose a late filing fee of $50 per day, not to exceed $500, commencing on the fourth day after the date the statement was due.
+If an individual fails to file a report required by this section that is due before a primary or election within three days after the date due, regardless of whether the individual has received any notice, the board may impose a late filing fee of $50 per day, not to exceed $1,000, commencing on the day after the date the statement was due.
 
-The board must send an additional notice by certified mail to an individual who fails to file a statement within 14 days after the first notice was sent by the board that the individual may be subject to a civil penalty for failure to file a statement. An individual who fails to file the statement within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+The board must send notice by certified mail to an individual who fails to file a report within ten business days after the report was due that the individual may be subject to a civil penalty for failure to file the report. An individual who fails to file the report within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
 
 ### Subd. 13. Third-party reimbursement.
 
-An individual or association filing a report disclosing an expenditure or noncampaign disbursement that must be reported and itemized under subdivision 3, paragraph (g) or (l), that is a reimbursement to a third party must report the purpose of each expenditure or disbursement for which the third party is being reimbursed. An expenditure or disbursement is a reimbursement to a third party if it is for goods or services that were not directly provided by the individual or association to whom the expenditure or disbursement is made. Third-party reimbursements include payments to credit card companies and reimbursement of individuals for expenses they have incurred.
+An individual or association filing a report disclosing an expenditure or noncampaign disbursement that must be reported and itemized under subdivision 3, paragraph (g) or (l), that is a reimbursement to a third party must report the purpose of each expenditure or disbursement for which the third party is being reimbursed. In the alternative, the reporting individual or association may report individually each of the underlying expenditures being reimbursed. An expenditure or disbursement is a reimbursement to a third party if it is for goods or services that were not directly provided by the individual or association to whom the expenditure or disbursement is made. Third-party reimbursements include payments to credit card companies and reimbursement of individuals for expenses they have incurred.
 
 ### Subd. 14. Reports by solicitors.
 
@@ -1248,7 +1336,9 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9
+
+NOTE: The amendment to subdivision 1 by Laws 2010, chapter 327, section 14, is effective January 1, 2012, and applies to reports for election years on or after that date. Laws 2010, chapter 327, section 14, the effective date.
 
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -1344,15 +1434,15 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (a) In a year in which an election is held for an office sought by a candidate, the principal campaign committee of the candidate must not make campaign expenditures nor permit approved expenditures to be made on behalf of the candidate that result in aggregate expenditures in excess of the following:
 
-(1) for governor and lieutenant governor, running together, $2,393,800;
+(1) for governor and lieutenant governor, running together, $2,577,200;
 
-(2) for attorney general, $399,000;
+(2) for attorney general, $429,600;
 
-(3) for secretary of state and state auditor, separately, $199,500;
+(3) for secretary of state and state auditor, separately, $214,800;
 
-(4) for state senator, $59,900;
+(4) for state senator, $64,500;
 
-(5) for state representative, $31,400.
+(5) for state representative, $32,500.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -1474,13 +1564,13 @@ Postage that is purchased but not used during an election cycle and credit balan
 
 (1) to candidates for governor and lieutenant governor running together, $2,000 in an election year for the office sought and $500 in other years;
 
-(2) to a candidate for attorney general, $1,000 in an election year for the office sought and $200 in other years;
+(2) to a candidate for attorney general, secretary of state, or state auditor, $1,000 in an election year for the office sought and $200 in other years;
 
-(3) to a candidate for the office of secretary of state or state auditor, $500 in an election year for the office sought and $100 in other years;
+(3) to a candidate for state senator, $500 in an election year for the office sought and $100 in other years;
 
-(4) to a candidate for state senator, $500 in an election year for the office sought and $100 in other years; and
+(4) to a candidate for state representative, $500 in an election year for the office sought and $100 in the other year; and
 
-(5) to a candidate for state representative, $500 in an election year for the office sought and $100 in the other year.
+(5) to a candidate for judicial office, $2,000 in an election year for the office sought and $500 in other years.
 
 (b) The following deliveries are not subject to the bundling limitation in this subdivision:
 
@@ -1552,9 +1642,43 @@ A candidate must not permit the candidate's principal campaign committee to acce
 
 (c) The treasurer of a political committee, political fund, principal campaign committee, or party unit who accepts a contribution in excess of $100 from an unregistered association without the required written disclosure statement is subject to a civil penalty up to four times the amount in excess of $100.
 
+### Subd. 14. Contributions of business revenue.
+
+An association may, if not prohibited by other law, contribute revenue from the operation of a business to an independent expenditure political committee or an independent expenditure political fund without complying with subdivision 13.
+
+### Subd. 15. Contributions of dues or contribution revenue.
+
+(a) An association may, if not prohibited by other law, contribute revenue from membership dues or fees, or from contributions received by the association to an independent expenditure political committee or an independent expenditure political fund without complying with subdivision 13. Before the day when the recipient committee or fund's next report must be filed with the board under section 10A.20, subdivision 2 or 5, an association that has contributed $5,000 or more in aggregate to independent expenditure political committees or funds during the calendar year must provide in writing to the recipient's treasurer a statement that includes the name, address, and amount attributable to each individual or association that paid the association dues or fees, or made contributions to the association that, in total, aggregate $1,000 or more of the contribution from the association to the independent expenditure political committee or fund. The statement must also include the total amount of the contribution from individuals or associations not subject to itemization under this section. The statement must be certified as true and correct by an officer of the donor association.
+
+(b) To determine the membership dues or fees, or contributions made by an individual or association that exceed $1,000 of the contribution made by the donor association to the independent expenditure political committee or fund, the donor association must:
+
+(1) apply a pro rata calculation to all unrestricted dues, fees, and contributions received by the donor association in the calendar year; or
+
+(2) as provided in paragraph (c), identify the specific individuals or associations whose dues, fees, or contributions are included in the contribution to the independent expenditure political committee or fund.
+
+(c) Dues, fees, or contributions from an individual or association must be identified in a contribution to an independent expenditure political committee or fund under paragraph (b), clause (2), if:
+
+(1) the individual or association has specifically authorized the donor association to use the individual's or association's dues, fees, or contributions for this purpose; or
+
+(2) the individual's or association's dues, fees, or contributions to the donor association are unrestricted and the donor association designates them as the source of the subject contribution to the independent expenditure political committee or fund. After a portion of an individual's or association's dues, fees, or contributions to the donor association have been designated as the source of a contribution to an independent expenditure political committee or fund, that portion of the individual's or association's dues, fees, or contributions to the donor association may not be designated as the source of any other contribution to an independent expenditure political committee or fund.
+
+(d) For the purposes of this section, "donor association" means the association contributing to an independent expenditure political committee or fund that is required to provide a statement under paragraph (a).
+
+### Subd. 16. Treasurer to submit disclosure statements.
+
+The treasurer of a political committee or political fund receiving a statement required under subdivision 15 must file a copy of the statement before the deadline for the committee or fund's next report filed with the board under section 10A.20, subdivision 2 or 5, after receiving the statement.
+
+### Subd. 17. Penalty.
+
+(a) An association that makes a contribution under subdivision 15 and fails to provide the required statement within the time specified is subject to a civil penalty of up to four times the amount of the contribution, but not to exceed $25,000, except when the violation was intentional.
+
+(b) An independent expenditure political committee or an independent expenditure political fund that files a report without including the statement required under subdivision 15 is subject to a civil penalty of up to four times the amount of the contribution for which disclosure was not filed, but not to exceed $25,000, except when the violation was intentional.
+
+(c) No other penalty provided in law may be imposed for conduct that is subject to a civil penalty under this section.
+
 ### History:
 
-1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7
+1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13
 
 ## 10A.273 CONTRIBUTIONS AND SOLICITATIONS DURING LEGISLATIVE SESSION.
 
@@ -1750,7 +1874,7 @@ If in a district there was no candidate of a party for the state senate or state
 
 ### Subd. 6. Distribution of party accounts.
 
-As soon as the board has obtained from the secretary of state the results of the primary election, but no later than one week after certification by the State Canvassing Board of the results of the primary, the board must distribute the available money in each party account, as certified by the commissioner of revenue on September 1, to the candidates of that party who have signed a spending limit agreement under section 10A.322 and filed the affidavit of contributions required by section 10A.323 , who were opposed in either the primary election or the general election, and whose names are to appear on the ballot in the general election, according to the allocations set forth in subdivisions 5 and 5a. The public subsidy from the party account may not be paid in an amount greater than the expenditure limit of the candidate or the expenditure limit that would have applied to the candidate if the candidate had not been freed from expenditure limits under section 10A.25, subdivision 10 . If a candidate files the affidavit required by section 10A.323 after September 1 of the general election year, the board must pay the candidate's allocation to the candidate at the next regular payment date for public subsidies for that election cycle that occurs at least 15 days after the candidate files the affidavit.
+As soon as the board has obtained from the secretary of state the results of the primary election, but no later than one week after certification by the State Canvassing Board of the results of the primary, the board must distribute the available money in each party account, as certified by the commissioner of revenue one week before the state primary, to the candidates of that party who have signed a spending limit agreement under section 10A.322 and filed the affidavit of contributions required by section 10A.323 , who were opposed in either the primary election or the general election, and whose names are to appear on the ballot in the general election, according to the allocations set forth in subdivisions 5 and 5a. The public subsidy from the party account may not be paid in an amount greater than the expenditure limit of the candidate or the expenditure limit that would have applied to the candidate if the candidate had not been freed from expenditure limits under section 10A.25, subdivision 10 .
 
 ### Subd. 6a. Party account money not distributed.
 
@@ -1771,6 +1895,10 @@ Money from a party account not distributed to candidates for state senator or re
 (c) A candidate must expend or become obligated to expend at least an amount equal to 50 percent of the money distributed by the board under this subdivision no later than the end of the final reporting period preceding the general election. Otherwise, the candidate must repay to the board the difference between the amount the candidate spent or became obligated to spend by the deadline and the amount distributed to the candidate under this subdivision. The candidate must make the repayment no later than six months following the general election. The candidate must reimburse the board for all reasonable costs, including litigation costs, incurred in collecting any amount due.
 
 If the board determines that a candidate has failed to repay money as required by this paragraph, the board may not distribute any additional money to the candidate until the entirety of the repayment has been made.
+
+### Subd. 7a. Withholding of public subsidy.
+
+If a candidate who is eligible for payment of public subsidy under this section has not filed the report of receipts and expenditures required under section 10A.20 before a primary election, any public subsidy for which that candidate is eligible must be withheld by the board until the candidate complies with the filing requirements of section 10A.20 and the board has sufficient time to review or audit the report. If a candidate who is eligible for public subsidy does not file the report due before the primary election under section 10A.20 by the date that the report of receipts and expenditures filed before the general election is due, that candidate shall not be paid public subsidy for that election.
 
 ### Subd. 8.
 
@@ -1802,7 +1930,7 @@ For the purposes of this section, a write-in candidate is a candidate only upon 
 
 ### History:
 
-1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18
+1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18 ; 2010 c 184 s 1 ; 2010 c 327 s 20
 
 ## 10A.315 SPECIAL ELECTION SUBSIDY.
 
@@ -1852,15 +1980,15 @@ For the purposes of this section, a write-in candidate is a candidate only upon 
 
 ### Subdivision 1. Calculation and certification of estimates.
 
-The commissioner of revenue must calculate and certify to the board before July 1 in each election year an estimate of the total amount in the state general account of the state elections campaign fund and the amount of money each candidate who qualifies, as provided in section 10A.31, subdivisions 6 and 7 , may receive from the candidate's party account in the state elections campaign fund. This estimate must be based upon the allocations and formulas in section 10A.31, subdivisions 5 and 5a , any necessary vote totals provided by the secretary of state to apply the formulas in section 10A.31, subdivisions 5 and 5a , and the amount of money expected to be available after 100 percent of the tax returns have been processed.
+The commissioner of revenue must calculate and certify to the board one week before the first day for filing for office in each election year an estimate of the total amount in the state general account of the state elections campaign fund and the amount of money each candidate who qualifies, as provided in section 10A.31, subdivisions 6 and 7 , may receive from the candidate's party account in the state elections campaign fund. This estimate must be based upon the allocations and formulas in section 10A.31, subdivisions 5 and 5a , any necessary vote totals provided by the secretary of state to apply the formulas in section 10A.31, subdivisions 5 and 5a , and the amount of money expected to be available after 100 percent of the tax returns have been processed.
 
 ### Subd. 2. Publication, certification, and notification procedures.
 
-Before the first day of filing for office, the board must publish and forward to all filing officers the estimates calculated and certified under subdivision 1 along with a copy of section 10A.25, subdivision 10 . Within seven days after the last day for filing for office, the secretary of state must certify to the board the name, address, office sought, and party affiliation of each candidate who has filed with that office an affidavit of candidacy or petition to appear on the ballot. The auditor of each county must certify to the board the same information for each candidate who has filed with that county an affidavit of candidacy or petition to appear on the ballot. By August 15, the board must notify all candidates of their estimated minimum amount. The board must include with the notice a form for the agreement provided in section 10A.322 along with a copy of section 10A.25, subdivision 10 .
+Before the first day of filing for office, the board must publish and forward to all filing officers the estimates calculated and certified under subdivision 1 along with a copy of section 10A.25, subdivision 10 . Within one week after the last day for filing for office, the secretary of state must certify to the board the name, address, office sought, and party affiliation of each candidate who has filed with that office an affidavit of candidacy or petition to appear on the ballot. The auditor of each county must certify to the board the same information for each candidate who has filed with that county an affidavit of candidacy or petition to appear on the ballot. Within two weeks after the last day for filing for office, the board must notify all candidates of their estimated minimum amount. The board must include with the notice a form for the agreement provided in section 10A.322 along with a copy of section 10A.25, subdivision 10 .
 
 ### History:
 
-1990 c 608 art 3 s 23 ; 1999 c 220 s 41 ,50
+1990 c 608 art 3 s 23 ; 1999 c 220 s 41 ,50; 2010 c 184 s 2
 
 ## 10A.322 SPENDING LIMIT AGREEMENTS.
 
@@ -1868,11 +1996,11 @@ Before the first day of filing for office, the board must publish and forward to
 
 (a) As a condition of receiving a public subsidy, a candidate must sign and file with the board a written agreement in which the candidate agrees that the candidate will comply with sections 10A.25 ; 10A.27, subdivision 10 ; 10A.31, subdivision 7 , paragraph (c); 10A.324 ; and 10A.38 .
 
-(b) Before the first day of filing for office, the board must forward agreement forms to all filing officers. The board must also provide agreement forms to candidates on request at any time. The candidate must file the agreement with the board by September 1 preceding the candidate's general election or a special election held at the general election. An agreement may not be filed after that date. An agreement once filed may not be rescinded.
+(b) Before the first day of filing for office, the board must forward agreement forms to all filing officers. The board must also provide agreement forms to candidates on request at any time. The candidate must file the agreement with the board at least three weeks before the candidate's state primary. An agreement may not be filed after that date. An agreement once filed may not be rescinded.
 
 (c) The board must notify the commissioner of revenue of any agreement signed under this subdivision.
 
-(d) Notwithstanding paragraph (b), if a vacancy occurs that will be filled by means of a special election and the filing period does not coincide with the filing period for the general election, a candidate may sign and submit a spending limit agreement not later than the day after the candidate files the affidavit of candidacy or nominating petition for the office.
+(d) Notwithstanding paragraph (b), if a vacancy occurs that will be filled by means of a special election and the filing period does not coincide with the filing period for the general election, a candidate may sign and submit a spending limit agreement not later than the day after the close of the filing period for the special election for which the candidate filed.
 
 ### Subd. 2. How long agreement is effective.
 
@@ -1888,11 +2016,11 @@ The board must make available to a political party on request and to any candida
 
 ### History:
 
-1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6
+1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21
 
 ## 10A.323 AFFIDAVIT OF CONTRIBUTIONS.
 
-In addition to the requirements of section 10A.322 , to be eligible to receive a public subsidy under section 10A.31 a candidate or the candidate's treasurer must file an affidavit with the board stating that during that calendar year the candidate has accumulated contributions from persons eligible to vote in this state in at least the amount indicated for the office sought, counting only the first $50 received from each contributor:
+In addition to the requirements of section 10A.322 , to be eligible to receive a public subsidy under section 10A.31 a candidate or the candidate's treasurer must file an affidavit with the board stating that between January 1 of the previous year and the cutoff date for transactions included in the report of receipts and expenditures due before the primary election the candidate has accumulated contributions from persons eligible to vote in this state in at least the amount indicated for the office sought, counting only the first $50 received from each contributor:
 
 (1) candidates for governor and lieutenant governor running together, $35,000;
 
@@ -1906,13 +2034,13 @@ In addition to the requirements of section 10A.322 , to be eligible to receive a
 
 The affidavit must state the total amount of contributions that have been received from persons eligible to vote in this state, disregarding the portion of any contribution in excess of $50.
 
-The candidate or the candidate's treasurer must submit the affidavit required by this section to the board in writing by the cutoff date for reporting of receipts and expenditures before a primary under section 10A.20 , subdivision 4.
+The candidate or the candidate's treasurer must submit the affidavit required by this section to the board in writing by the deadline for reporting of receipts and expenditures before a primary under section 10A.20 , subdivision 4.
 
-A candidate for a vacancy to be filled at a special election for which the filing period does not coincide with the filing period for the general election must submit the affidavit required by this section to the board within five days after filing the affidavit of candidacy.
+A candidate for a vacancy to be filled at a special election for which the filing period does not coincide with the filing period for the general election must submit the affidavit required by this section to the board within five days after the close of the filing period for the special election for which the candidate filed.
 
 ### History:
 
-1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7
+1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14
 
 ## 10A.324 RETURN OF PUBLIC SUBSIDY.
 
@@ -1972,11 +2100,11 @@ Unless otherwise provided, a violation of this chapter is not a crime.
 
 ## 10A.35 COMMERCIAL USE OF INFORMATION PROHIBITED.
 
-Information copied from reports and statements filed with the board may not be sold or used by an individual or association for a commercial purpose. Purposes related to elections, political activities, or law enforcement are not commercial purposes. An individual or association who violates this section is subject to a civil penalty of up to $1,000. An individual who knowingly violates this section is guilty of a misdemeanor.
+Information copied from reports and statements filed with the board, other than reports and statements filed by lobbyists and lobbyist principals, may not be sold or used by an individual or association for a commercial purpose. Purposes related to elections, political activities, or law enforcement are not commercial purposes. An individual or association who violates this section is subject to a civil penalty of up to $1,000. An individual who knowingly violates this section is guilty of a misdemeanor.
 
 ### History:
 
-1999 c 220 s 47
+1999 c 220 s 47 ; 2010 c 327 s 23
 
 ## 10A.36 REPRISALS PROHIBITED; PENALTY.
 
