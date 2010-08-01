@@ -20,7 +20,7 @@ Section | Headnote
 
 84D.09 | AQUATIC MACROPHYTES.
 
-84D.10 | PROHIBITED ACT; WATERCRAFT.
+84D.10 | WATERCRAFT REQUIREMENTS AND PROHIBITIONS.
 
 84D.11 | PERMITS.
 
@@ -414,7 +414,7 @@ Unless otherwise prohibited by law, a person may transport aquatic macrophytes:
 
 1996 c 385 art 1 s 9 ; 1999 c 92 s 6 ; 2004 c 243 s 26
 
-## 84D.10 PROHIBITED ACT; WATERCRAFT.
+## 84D.10 WATERCRAFT REQUIREMENTS AND PROHIBITIONS.
 
 ### Subdivision 1. Launching prohibited.
 
@@ -442,9 +442,15 @@ A conservation officer or other licensed peace officer may order:
 
 (3) removal of a watercraft from waters of the state to remove prohibited invasive species if the water has not been designated by the commissioner as being infested with that species.
 
+### Subd. 4. Persons leaving public waters; report.
+
+(a) A person leaving waters of the state must drain boating-related equipment holding water and live wells and bilges by removing the drain plug before transporting the watercraft and associated equipment on public roads. Drain plugs, bailers, valves, or other devices used to control the draining of water from ballast tanks, bilges, and live wells must be removed or opened while transporting watercraft on a public road. Marine sanitary systems and portable bait containers are excluded from this requirement. A person must not dispose of bait in waters of the state.
+
+(b) The commissioner shall report, by January 15 of each odd-numbered year, to the chairs and ranking minority members of the house of representatives and senate committees and divisions having jurisdiction over water resources policy and finance. The report shall advise the legislature on additional measures to protect state water resources from human transport of invasive species.
+
 ### History:
 
-1996 c 385 art 1 s 10 ; 1999 c 92 s 7 ; 2004 c 243 s 27 ,28; 2008 c 368 art 2 s 5
+1996 c 385 art 1 s 10 ; 1999 c 92 s 7 ; 2004 c 243 s 27 ,28; 2008 c 368 art 2 s 5 ; 2010 c 361 art 4 s 25
 
 ## 84D.11 PERMITS.
 
@@ -542,7 +548,7 @@ After appropriate training, conservation officers, other licensed peace officers
 
 A civil citation issued under this section must impose the following penalty amounts:
 
-(1) for transporting aquatic macrophytes on a forest road as defined by section 89.001, subdivision 14 , road or highway as defined by section 160.02, subdivision 26 , or any other public road, $50;
+(1) for transporting aquatic macrophytes on a forest road as defined by section 89.001 , subdivision 14, road or highway as defined by section 160.02 , subdivision 26, or any other public road, $50;
 
 (2) for placing or attempting to place into waters of the state a watercraft, a trailer, or aquatic plant harvesting equipment that has aquatic macrophytes attached, $100;
 
@@ -552,7 +558,7 @@ A civil citation issued under this section must impose the following penalty amo
 
 (5) for intentionally damaging, moving, removing, or sinking a buoy marking, as prescribed by rule, Eurasian water milfoil, $100;
 
-(6) for failing to drain water, as required by rule, from watercraft and equipment before leaving designated zebra mussel, spiny water flea, or other invasive plankton infested waters, $50; and
+(6) for failing to drain water, as required by rule, for infested waters and from watercraft and equipment, other than marine sanitary systems and portable bait containers, before leaving waters of the state, $50; and
 
 (7) for transporting infested water off riparian property without a permit as required by rule, $200.
 
@@ -570,7 +576,7 @@ A civil citation and penalty may be appealed under the procedures in section 116
 
 ### History:
 
-1996 c 385 art 1 s 13 ; 2004 c 221 s 15 ; 2004 c 243 s 33 -35; 2007 c 57 art 1 s 36 ; 2008 c 368 art 2 s 6
+1996 c 385 art 1 s 13 ; 2004 c 221 s 15 ; 2004 c 243 s 33 -35; 2007 c 57 art 1 s 36 ; 2008 c 368 art 2 s 6 ; 2010 c 361 art 4 s 26
 
 ## 84D.14 EXEMPTIONS.
 
