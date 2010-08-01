@@ -1126,11 +1126,11 @@ A pesticide dealer license:
 
 (a) An application for a pesticide dealer license must be accompanied by a nonrefundable application fee of $150.
 
-(b) If an application for renewal of a pesticide dealer license is not filed before January 1 of the year for which the license is to be issued, an additional fee of $20 must be paid by the applicant before the license is issued.
+(b) If an application for renewal of a pesticide dealer license is not filed before the license expires, an additional fee of 50 percent of the application fee must be paid by the applicant before the commissioner may issue the license.
 
 ### History:
 
-1987 c 358 s 73 ; 1989 c 326 art 5 s 35 -37; 1993 c 367 s 8 ; 1995 c 95 s 2 ; 1Sp2005 c 1 art 1 s 18 ; 2009 c 94 art 1 s 57 ,58
+1987 c 358 s 73 ; 1989 c 326 art 5 s 35 -37; 1993 c 367 s 8 ; 1995 c 95 s 2 ; 1Sp2005 c 1 art 1 s 18 ; 2009 c 94 art 1 s 57 ,58; 2010 c 333 art 1 s 6
 
 18B.315 [Repealed, 2007 c 45 art 1 s 66 ]
 
@@ -1206,11 +1206,11 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 (a) An application for an agricultural pesticide dealer license, or a renewal of an agricultural pesticide dealer license, must be accompanied by a nonrefundable fee of $150.
 
-(b) If an application for renewal of an agricultural pesticide dealer license is not filed before January of the year for which the license is to be issued, an additional fee of 50 percent of the application fee must be paid by the applicant before the commissioner may issue the license.
+(b) If an application for renewal of an agricultural pesticide dealer license is not filed before the license expires, an additional fee of 50 percent of the application fee must be paid by the applicant before the commissioner may issue the license.
 
 ### History:
 
-2009 c 94 art 1 s 59
+2009 c 94 art 1 s 59 ; 2010 c 333 art 1 s 7
 
 ## 18B.32 STRUCTURAL PEST CONTROL LICENSE.
 
@@ -1390,7 +1390,7 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### Subd. 5. Fees.
 
-(a) A person initially applying for or renewing a noncommercial applicator license must pay a nonrefundable application fee of $50, except an applicant who is a government or Minnesota Conservation Corps employee who uses pesticides in the course of performing official duties must pay a nonrefundable application fee of $10.
+(a) A person initially applying for or renewing a noncommercial applicator license must pay a nonrefundable application fee of $50, except an applicant who is a government or Conservation Corps Minnesota employee who uses pesticides in the course of performing official duties must pay a nonrefundable application fee of $10.
 
 (b) A license renewal application received after March 1 in the year for which the license is to be issued is subject to a penalty fee of 50 percent of the application fee. The penalty fee must be paid before the renewal license may be issued.
 
@@ -1398,7 +1398,7 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### History:
 
-1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26
+1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82
 
 ## 18B.345 PESTICIDE APPLICATION ON GOLF COURSES.
 
@@ -1468,7 +1468,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (3) when the private applicator is one of two or fewer employees and the owner or operator is a certified private applicator or is licensed as a noncommercial applicator.
 
-(b) A private applicator may not purchase a restricted use pesticide without presenting a certified private applicator card or the card number.
+(b) A person may not purchase a restricted use pesticide without presenting a license card, certified private applicator card, or the card number.
 
 ### Subd. 2. Certification.
 
@@ -1486,7 +1486,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 ### History:
 
-1987 c 358 s 78 ; 1989 c 326 art 5 s 45 ,46; 1993 c 367 s 9 ; 1995 c 95 s 3 ; 1997 c 131 s 3 ; 2001 c 7 s 12 ; 2002 c 373 s 8
+1987 c 358 s 78 ; 1989 c 326 art 5 s 45 ,46; 1993 c 367 s 9 ; 1995 c 95 s 3 ; 1997 c 131 s 3 ; 2001 c 7 s 12 ; 2002 c 373 s 8 ; 2010 c 333 art 1 s 8
 
 ## 18B.37 RECORDS; PLANS; INSPECTIONS.
 
@@ -1554,9 +1554,9 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (d) A copy of the record must be given to a person who ordered the application that is present at the site where the structural pest control application is conducted, placed in a conspicuous location at the site where the structural pest control application is conducted immediately after the application of the pesticides, or delivered to the person who ordered an application or the owner of the site. The commissioner must make sample forms available that meet the requirements of this subdivision.
 
-### Subd. 4. Storage, handling, and disposal plan.
+### Subd. 4. Storage, handling, incident response, and disposal plan.
 
-A commercial, noncommercial, or structural pest control applicator or the business that the applicator is employed by must develop and maintain a plan that describes its pesticide storage, handling, and disposal practices. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request on forms provided by the commissioner. The plan must be available for inspection by the commissioner.
+A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control applicator or the business that the applicator is employed by must develop and maintain a plan that describes its pesticide storage, handling, incident response, and disposal practices. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request on forms provided by the commissioner. The plan must be available for inspection by the commissioner.
 
 ### Subd. 5. Inspection of records.
 
@@ -1574,7 +1574,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### History:
 
-1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61
+1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9
 
 ## 18B.38 PROTECTION OF TRADE SECRETS.
 
