@@ -8,7 +8,7 @@ Section | Headnote
 
 72B.03 | LICENSES.
 
-72B.04 | LICENSE PROCEDURE AND REQUIREMENTS; EXAMINATIONS; FEES.
+72B.04 | [Repealed, 2009 c 63 s 77,78; 2010 c 384 s 104 ]
 
 72B.041 | RESIDENT ADJUSTER LICENSE PROCEDURE AND REQUIREMENTS; EXAMINATIONS; FEES.
 
@@ -50,23 +50,11 @@ Section | Headnote
 
 ## 72B.01 PURPOSE AND SCOPE.
 
-It is the purpose of sections 72B.01 to 72B.14 to provide high quality service to insureds and insurance claimants in the state of Minnesota by providing for well trained adjusters and persons engaged in soliciting business for adjusters, who are qualified to deal with the public in the interest of a fair resolution of insurance claims. Sections 72B.01 to 72B.14 shall apply to all adjusters, and adjusters' solicitors, except as specifically stated to the contrary; but nothing in sections 72B.01 to 72B.14 shall apply to:
-
-(a) An attorney at law who is licensed or otherwise allowed to practice law in this state and who does not hold out to be an adjuster, or adjuster's solicitor.
-
-(b) A licensed agent of an authorized insurer who adjusts losses for such insurer solely under policies issued by the agent or the agent's agency or on which the agent is the agent of record, provided the agent receives no extra compensation for such services.
-
-(c) Personnel of township mutual companies.
-
-(d) Adjusters for crop hail and farm windstorm damage claims who are on the staff of companies covering such risks.
-
-(e) Persons who process life insurance annuity contract or accident and health insurance claims.
-
-(f) Persons processing or adjusting wet marine or inland transportation claims or losses.
+It is the purpose of sections 72B.01 to 72B.14 to provide high quality service to insureds and insurance claimants in the state of Minnesota by providing for well trained adjusters and persons engaged in soliciting business for adjusters, who are qualified to deal with the public in the interest of a fair resolution of insurance claims.
 
 ### History:
 
-1971 c 704 s 1 ; 1979 c 141 s 1 ; 1986 c 444
+1971 c 704 s 1 ; 1979 c 141 s 1 ; 1986 c 444; 2010 c 384 s 36
 
 ## 72B.02 DEFINITIONS.
 
@@ -122,13 +110,13 @@ For the purposes of sections 72B.01 to 72B.14 the terms defined in this section 
 
 [Repealed, 1979 c 141 s 9 ]
 
-### Subd. 11. Catastrophe.
+### Subd. 11.
 
-"Catastrophe" means an event that results in large numbers of deaths or injuries; causes extensive damage or destruction of facilities that provide and sustain human needs; produces an overwhelming demand on state and local response resources and mechanisms; causes a severe long-term effect on general economic activity; or severely affects state, local, and private sector capabilities to begin and sustain response activities. A catastrophe must be declared by the governor of the state, district, or territory in which the catastrophe occurred.
+[Repealed, 2010 c 384 s 104 ]
 
-### Subd. 12. Single loss.
+### Subd. 12.
 
-"Single loss" means a loss to a single insured, and does not necessarily include all losses resulting from a common cause.
+[Repealed, 2009 c 63 s 77 ]
 
 ### Subd. 13. Appraiser identification.
 
@@ -172,9 +160,7 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 ### History:
 
-1971 c 704 s 2 ; 1980 c 456 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1992 c 564 art 1 s 48 ; 2007 c 104 s 20 ; 2009 c 63 s 32 -43
-
-NOTE: The amendments to subdivisions 2, 5, 6, and 11, by Laws 2009, chapter 63, sections 32 to 35; and subdivisions 15 to 22, as added by Laws 2009, chapter 63, sections 36 to 43, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
+1971 c 704 s 2 ; 1980 c 456 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1992 c 564 art 1 s 48 ; 2007 c 104 s 20 ; 2009 c 63 s 32 -43,78
 
 ## 72B.03 LICENSES.
 
@@ -212,7 +198,7 @@ NOTE: The amendments to subdivisions 2, 5, 6, and 11, by Laws 2009, chapter 63, 
 
 ### Subd. 2. Classes of licenses.
 
-(a) Unless denied licensure pursuant to section 72B.08 , persons who have met the requirements of section 72B.04 must be issued an adjuster license. There shall be four classes of licenses, as follows:
+(a) Unless denied licensure pursuant to section 72B.08 , persons who have met the requirements of section 72B.041 must be issued an adjuster license. There shall be four classes of licenses, as follows:
 
 (1) independent adjuster's license;
 
@@ -232,7 +218,7 @@ NOTE: The amendments to subdivisions 2, 5, 6, and 11, by Laws 2009, chapter 63, 
 
 (c) Any person holding a license pursuant to this section is not required to hold any other independent adjuster, public adjuster, insurance, or self-insurance administrator license in this state pursuant to section 60A.23, subdivision 8 , or any other provision, provided that the person does not act as an adjuster with respect to life, health, or annuity insurance, other than disability insurance.
 
-(d) An adjuster license remains in effect unless probated, suspended, revoked, or refused as long as the fee set forth in section 72B.04, subdivision 10 , is paid and all other requirements for license renewal are met by the due date, otherwise, the license expires.
+(d) An adjuster license remains in effect unless probated, suspended, revoked, or refused as long as the fee set forth in section 72B.041, subdivision 9, is paid and all other requirements for license renewal are met by the due date, otherwise, the license expires.
 
 (e) An adjuster whose license expires may, within 12 months of the renewal date, be reissued an adjuster license upon receipt of the renewal request, as prescribed by the commissioner; however, a penalty in the amount of double the unpaid renewal fee is required to reissue the expired license.
 
@@ -252,73 +238,9 @@ No insurer, agent, or other representative of an insurer nor any adjuster shall 
 
 ### History:
 
-1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44
+1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37
 
-NOTE: The amendment to this section by Laws 2009, chapter 63, section 44, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
-
-## 72B.04 LICENSE PROCEDURE AND REQUIREMENTS; EXAMINATIONS; FEES.
-
-### Subdivision 1. Application.
-
-A license to act as an adjuster, or public adjuster solicitor shall only be granted by the commissioner to a qualified person upon request.
-
-### Subd. 2. Qualifications.
-
-An applicant for licensing as an adjuster under sections 72B.01 to 72B.14 shall be at least 18 years of age. The applicant shall be competent and trustworthy and shall not have been engaged in any practice which would be grounds for suspension or revocation of a license under sections 72B.01 to 72B.14 within the three years next preceding the date of the application.
-
-An applicant for licensing as a public adjuster solicitor under sections 72B.01 to 72B.14 shall be at least 18 years of age, shall be competent and trustworthy, and shall not have been engaged in any practice which would be grounds for suspension or revocation of a license under sections 72B.01 to 72B.14 within the three years next preceding the date of the application.
-
-In the case of any applicant who has been convicted of a felony within the ten years next preceding the date of the application, and who in the judgment of the commissioner, meets the other qualifications, the commissioner may impose the additional requirement of the filing of a bond in accordance with the requirements of section 72B.08, subdivision 8 .
-
-### Subd. 3. Application.
-
-The application for any initial or renewal license under sections 72B.01 to 72B.14 or for a temporary permit shall be signed and sworn to by the applicant and accompanied by the appropriate fee. An application for an initial license or temporary permit shall state the applicant's name, age, residence address, business name and address, educational background, previous experience in the field and class in which a license or permit is sought, the class of license applied for, and, in the case of an applicant for an adjuster's license the field in which the license is being sought, and such other information as the commissioner deems appropriate to determine the applicant's trustworthiness and competency. The application for an initial license or permit shall also state whether or not the application is being made on the basis of an examination. If the application is not made on the successful completion of an examination, it shall state the reasons why no examination is required. Renewal of a license or permit shall be made on the basis of an application for renewal. All applicants for a license as a public adjuster must attach to their application evidence that the bonding requirement has been satisfied.
-
-### Subd. 4. Bonding.
-
-No initial or renewal public adjuster's license shall be issued to any applicant unless there is on file with the commissioner a good and sufficient surety bond, issued by an insurer authorized to do business in this state. The bond shall be in the amount of $10,000 with the state of Minnesota as obligee, conditioned for the prompt payment to any person entitled thereto, other than a partner or associate of the applicant, of any amounts received by the applicant or to protect any person other than a partner or associate of the applicant from loss resulting from fraud, dishonesty, forgery or theft in connection with the applicant's duties under sections 72B.01 to 72B.14 ; provided, however, that the aggregate liability of the surety to all persons for all losses shall, in no event, exceed the amount of such bond. The bond shall remain in effect during the term of the license, or until the surety is released from liability by the commissioner, or until canceled by the surety. The surety may cancel a bond, without prejudice to any liability which occurred prior to the cancellation, by giving at least 30 days' written notice to the commissioner. In the event that the required bond is terminated, the public adjuster's license shall automatically be suspended until a new bond is filed with the commissioner.
-
-### Subd. 5. Examinations.
-
-A person applying for a license under sections 72B.01 to 72B.14 must successfully complete an examination prescribed by the commissioner, which examination shall be at least in part a written examination. Examinations shall be given at such time and place as designated by the commissioner and there shall be different examinations for adjusters, public adjuster solicitors, and applicants for temporary permits. Adjusters' examinations shall be given in at least each of three fields: fire and allied lines, inland marine lines and including all perils under homeowners policies; all lines written as casualty insurance under section 60A.06 , and including workers' compensation; and a combination of the two foregoing fields. Each examination shall be, in the judgment of the commissioner with the advice of the advisory committee, sufficient to require for a satisfactory score such knowledge of insurance, adjusting practices and appraisal techniques, to the extent that such knowledge is necessary for the class of license applied for and the field in which the applicant is being examined, that the people of Minnesota will receive insurance claim service from persons who are sufficiently trained to make fair and well informed judgments in the evaluation or settlement of insured losses. The examination for an applicant for a temporary permit may be oriented to the specified fields, but shall be less exacting than the examination for a license.
-
-The commissioner may by rule determine the period of time between failure of an examination and reexamination.
-
-A person shall not be eligible to take an examination if that person's license as an adjuster or public adjuster solicitor has been revoked in this or any other state within the three years next preceding the date of the application.
-
-No examination shall be required for the timely renewal of a license, unless the license has been revoked.
-
-### Subd. 6. Exceptions.
-
-A person who on January 1, 1972, meets all of the qualifications specified in subdivision 2 with regard to the class of license applied for and, if experience is one of the requisites, has gained the experience within the three years next preceding January 1, 1972, shall be eligible for the issuance of a license without taking an examination.
-
-A person who has held a license of any given class or in any field or fields within three years prior to the application shall be entitled to a renewal of the license in the same class or in the same fields without taking an examination.
-
-A person applying for a license as a crop hail adjuster shall not be required to comply with the requirements of subdivision 5.
-
-The commissioner may issue a license under sections 72B.01 to 72B.14 without an examination, if the applicant presents sufficient and satisfactory evidence of having passed a similar examination in another state and if the commissioner, with the advice of the advisory board, has determined that the standards of such other state are equivalent to those in Minnesota for the class of license applied for. Any applicant who presents sufficient and satisfactory evidence of having successfully completed all six parts of the Insurance Institute of America program in adjusting or other programs approved by the commissioner shall be entitled to an adjuster's license without taking the examination prescribed in subdivision 5.
-
-### Subd. 7. License term.
-
-(a) Initial licenses issued under this section are valid for a period not to exceed two years. Each initial license must expire on October 31 of the expiration year assigned by the commissioner.
-
-(b) Licenses issued under this section may be renewed upon the timely filing of an application for renewal. Every renewal license is valid for a period of 24 months.
-
-### Subd. 8. Renewal.
-
-An application for renewal of a license issued under sections 72B.01 to 72B.14 shall be on a form prescribed by the commissioner and shall be filed with the commissioner with payment of the renewal fee prior to the expiration date of the license.
-
-### Subd. 9. Notice of changes.
-
-Each licensee or holder of a temporary permit shall give written notice to the commissioner of any change in name, or residence address not later than ten days after such change. The commissioner may, upon receipt of such notice, issue an amendment to the license incorporating such changes.
-
-### Subd. 10. Fees.
-
-A fee of $50 is imposed for each initial license or temporary permit and $50 for each renewal thereof or amendment thereto. A fee of $20 is imposed for the registration of each nonlicensed adjuster who is required to register under section 72B.06 . All fees shall be transmitted to the commissioner and shall be payable to the Department of Commerce.
-
-### History:
-
-1971 c 704 s 4 ; 1973 c 725 s 2 ; 1975 c 359 s 23 ; 1979 c 141 s 3 -6; 1984 c 592 s 75 ,76; 1986 c 444 ; 1991 c 233 s 44 ; 1992 c 513 art 3 s 26 ; 1992 c 564 art 1 s 50 ; 1994 c 485 s 59 ; 1997 c 200 art 1 s 45 ; 1999 c 177 s 71 ; 1999 c 223 art 2 s 10 ; 2001 c 208 s 6 ,7; 1Sp2005 c 1 art 4 s 6
+72B.04 [Repealed, 2009 c 63 s 77,78; 2010 c 384 s 104 ]
 
 ## 72B.041 RESIDENT ADJUSTER LICENSE PROCEDURE AND REQUIREMENTS; EXAMINATIONS; FEES.
 
@@ -420,15 +342,13 @@ A fee of $50 is imposed for each initial license or temporary permit and $50 for
 
 ### History:
 
-2009 c 63 s 45
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 45, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 45 ,78
 
 ## 72B.045 CONTINUING EDUCATION.
 
 ### Subdivision 1. Requirement.
 
-An individual who holds an adjuster license and who is not exempt under this section must satisfactorily complete a minimum of 24 hours of continuing education courses, of which three hours must be in ethics, reported to the commissioner on a biennial basis in conjunction with the individual's license renewal cycle.
+An individual who holds an independent or public adjuster license and who is not exempt under this section must satisfactorily complete a minimum of 24 hours of continuing education courses, of which three hours must be in ethics, reported to the commissioner on a biennial basis in conjunction with the individual's license renewal cycle.
 
 ### Subd. 2. Exceptions.
 
@@ -440,9 +360,7 @@ This section does not apply to:
 
 ### History:
 
-2009 c 63 s 46
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 46, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 46,78 ; 2010 c 384 s 38
 
 ## 72B.05 NONRESIDENTS.
 
@@ -462,15 +380,13 @@ NOTE: This section, as added by Laws 2009, chapter 63, section 46, is effective 
 
 ### History:
 
-1971 c 704 s 5 ; 1986 c 444 ; 1995 c 258 s 54 ; 2009 c 63 s 47
-
-NOTE: The amendment to this section by Laws 2009, chapter 63, section 47, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+1971 c 704 s 5 ; 1986 c 444 ; 1995 c 258 s 54 ; 2009 c 63 s 47,78
 
 ## 72B.06 CATASTROPHE OR EMERGENCY SITUATIONS.
 
-(a) In the event of a declared catastrophe or the occurrence of an emergency situation, an insurer must notify the commissioner via an application for registration of each individual not already licensed in the state where the catastrophe has been declared or an emergency situation has occurred, that will act as an emergency independent adjuster on behalf of the insurer.
+(a) For purposes of this chapter, a catastrophe exists when, due to a specific, infrequent, and sudden natural or man-made disaster or phenomenon, there have arisen losses to property in Minnesota that are covered by insurance, and the losses are so numerous and severe that resolution of claims related to such covered property losses will not occur expeditiously without the licensing of emergency independent adjusters due to the magnitude of the catastrophic damage. A failure of claims to be resolved expeditiously shall exist upon an insurer's filing with the department a written statement that one of the following conditions exists: (1) the insurer expects to incur at least 500 claims as a result of the event; or (2) the magnitude of the event is expected to generate twice the mean number of claims for one month for the affected area. Such written statement may be sent electronically to the commissioner. An insurer must notify the commissioner via registration of each independent adjuster not already licensed in Minnesota, that will act as an emergency independent adjuster on behalf of the insurer pursuant to paragraph (b).
 
-(b) A person who is otherwise qualified to adjust claims, but not already licensed in the state where the catastrophe has been declared or an emergency situation has occurred, may act as an emergency independent adjuster and adjust claims, if, within five days of deployment to adjust claims arising from the declared catastrophe or the occurrence of an emergency situation, the insurer notifies the commissioner by providing the following information in a format prescribed by the commissioner:
+(b) A person who is otherwise qualified to adjust claims, but not already licensed in Minnesota, may act as an emergency independent adjuster and adjust claims, if, within five days of deployment to adjust claims arising from the catastrophe, the insurer or the independent adjuster's employer, in the notification required by paragraph (a), notifies the commissioner by providing the following information in a format prescribed by the commissioner:
 
 (1) the name of the individual;
 
@@ -478,23 +394,21 @@ NOTE: The amendment to this section by Laws 2009, chapter 63, section 47, is eff
 
 (3) the name of the insurer the independent adjuster will represent;
 
-(4) the effective date of the contract between the insurer and independent adjuster;
+(4) the effective date of the contract between the insurer and independent adjuster or the independent adjuster's employer;
 
-(5) the catastrophe, emergency situation, or loss control number;
+(5) the catastrophe loss control number;
 
-(6) the catastrophe or emergency situation event name; and
+(6) the catastrophe name; and
 
 (7) other information the commissioner deems necessary.
 
-(c) An emergency independent adjuster's license or registration remains in force for the period of time established by the commissioner.
+(c) An emergency independent adjuster's license or registration remains in force for 180 days; such license or registration shall be effective for all catastrophes described in paragraph (a), clauses (1) and (2). Such license or registration may be extended for 180 days.
 
-The commissioner may summarily suspend or revoke the right of any person adjusting in this state under the authority of this section to continue to adjust in this state, if the commissioner finds that that person has engaged in any of the practices forbidden to a licensed adjuster under sections 72B.01 to 72B.14 . Notice of such suspension or revocation may be given personally or by mail sent to the temporary address stated in the registration.
+The commissioner may summarily suspend or revoke the right of any person adjusting in this state under the authority of this section to continue to adjust in this state, if the commissioner finds that that person has engaged in any of the practices forbidden to a licensed adjuster under sections 72B.01 to 72B.14 . Notice of such suspension or revocation may be given personally or by mail sent to the temporary address stated in the registration and to the insurer or independent adjusting company who submitted the independent adjuster information.
 
 ### History:
 
-1971 c 704 s 6 ; 1986 c 444; 2009 c 63 s 48
-
-NOTE: The amendment to this section by Laws 2009, chapter 63, section 48, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+1971 c 704 s 6 ; 1986 c 444; 2009 c 63 s 48,78 ; 2010 c 384 s 39
 
 72B.07 [Repealed, 1994 c 485 s 66 ]
 
@@ -576,7 +490,7 @@ The commissioner may request a voluntary revocation or suspension of a license o
 
 ### Subd. 8. Bond.
 
-In the case of any licensee or permit holder who has had a license or permit suspended or revoked or whose license renewal has been prohibited by a lawful order of the commissioner, the commissioner may condition the issuance of a new license on the filing of a surety bond in an amount not to exceed $10,000, made and conditioned in accordance with the requirements of section 72B.04, subdivision 4 , relating to public adjusters' bonds. Nothing in this subdivision shall reduce or alter the bonding requirements for a public adjuster.
+In the case of any licensee or permit holder who has had a license or permit suspended or revoked or whose license renewal has been prohibited by a lawful order of the commissioner, the commissioner may condition the issuance of a new license on the filing of a surety bond in an amount not to exceed $10,000, made and conditioned in accordance with the requirements of section 72B.041, subdivision 3, relating to public adjusters' bonds. Nothing in this subdivision shall reduce or alter the bonding requirements for a public adjuster.
 
 ### Subd. 9. Civil and criminal liability.
 
@@ -584,9 +498,7 @@ This section shall not relieve a person from civil liability or from criminal pr
 
 ### History:
 
-1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444; 2009 c 63 s 49 -51
-
-NOTE: The amendments to subdivisions 1, 2, and 4, by Laws 2009, chapter 63, sections 49, 50, and 51, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
+1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444; 2009 c 63 s 49 -51,78; 2010 c 384 s 40
 
 72B.09 [Repealed, 1976 c 149 s 63 ]
 
@@ -672,9 +584,7 @@ An independent adjuster must maintain a copy of each contract between the indepe
 
 ### History:
 
-2009 c 63 s 52
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 52, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 52,78
 
 ## 72B.106 STANDARDS OF CONDUCT OF INDEPENDENT ADJUSTERS.
 
@@ -692,9 +602,7 @@ NOTE: This section, as added by Laws 2009, chapter 63, section 52, is effective 
 
 ### History:
 
-2009 c 63 s 53
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 53, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 53,78
 
 ## 72B.107 REPORTING OF ACTIONS OF ADJUSTER.
 
@@ -704,9 +612,7 @@ NOTE: This section, as added by Laws 2009, chapter 63, section 53, is effective 
 
 ### History:
 
-2009 c 63 s 54
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 54, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 54 ,78
 
 ## 72B.11 PRODUCTION OF RECORDS.
 
@@ -810,9 +716,7 @@ No public adjuster shall:
 
 ### History:
 
-1988 c 663 s 1 ; 1990 c 514 s 1 -3; 2009 c 63 s 55 -57
-
-NOTE: The amendments to subdivisions 1, 2, and 3, by Laws 2009, chapter 63, sections 55 to 57, are effective July 1, 2010. Laws 2009, chapter 63, section 78.
+1988 c 663 s 1 ; 1990 c 514 s 1 -3; 2009 c 63 s 55 -57,78
 
 ## 72B.136 ESCROW OR TRUST ACCOUNTS.
 
@@ -820,9 +724,7 @@ A public adjuster who receives, accepts, or holds any funds on behalf of an insu
 
 ### History:
 
-2009 c 63 s 58
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 58, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 58 ,78
 
 ## 72B.14 VIOLATIONS.
 
