@@ -510,7 +510,7 @@ The benefits of the co-payment-type small employer plan offered by a health carr
 
 The medical services and supplies listed in this subdivision are the benefits that must be covered by the small employer plans described in subdivisions 2 and 3. Benefits under this subdivision may be provided through the managed care procedures practiced by health carriers:
 
-(1) inpatient and outpatient hospital services, excluding services provided for the diagnosis, care, or treatment of chemical dependency or a mental illness or condition, other than those conditions specified in clauses (10), (11), and (12). The health care services required to be covered under this clause must also be covered if rendered in a nonhospital environment, on the same basis as coverage provided for those same treatments or services if rendered in a hospital, provided, however, that this sentence must not be interpreted as expanding the types or extent of services covered;
+(1) inpatient and outpatient hospital services, excluding services provided for the diagnosis, care, or treatment of chemical dependency or a mental illness or condition, other than those conditions specified in clauses (10) and (11). The health care services required to be covered under this clause must also be covered if rendered in a nonhospital environment, on the same basis as coverage provided for those same treatments or services if rendered in a hospital, provided, however, that this sentence must not be interpreted as expanding the types or extent of services covered;
 
 (2) physician, chiropractor, and nurse practitioner services for the diagnosis or treatment of illnesses, injuries, or conditions;
 
@@ -528,13 +528,9 @@ The medical services and supplies listed in this subdivision are the benefits th
 
 (9) maternity and prenatal care services, as defined in sections 62A.041 and 62A.047 ;
 
-(10) inpatient hospital and outpatient services for the diagnosis and treatment of certain mental illnesses or conditions, as defined by the International Classification of Diseases-Clinical Modification (ICD-9-CM), seventh edition (1990) and as classified as ICD-9 codes 295 to 299;
+(10) inpatient hospital and outpatient services for the diagnosis and treatment of certain mental illnesses or conditions, as defined by the International Classification of Diseases-Clinical Modification (ICD-9-CM), seventh edition (1990) and as classified as ICD-9 codes 295 to 299; and
 
-(11) ten hours per year of outpatient mental health diagnosis or treatment for illnesses or conditions not described in clause (10);
-
-(12) 60 hours per year of outpatient treatment of chemical dependency; and
-
-(13) 50 percent of eligible charges for prescription drugs, up to a separate annual maximum out-of-pocket expense of $1,000 per individual for prescription drugs, and 100 percent of eligible charges thereafter.
+(11) 50 percent of eligible charges for prescription drugs, up to a separate annual maximum out-of-pocket expense of $1,000 per individual for prescription drugs, and 100 percent of eligible charges thereafter.
 
 ### Subd. 4a. Alternative benefit plan.
 
@@ -588,7 +584,7 @@ Each health carrier in the small employer market must provide information to sma
 
 ### History:
 
-1992 c 549 art 2 s 5 ; 1993 c 247 art 2 s 8 ; 1993 c 345 art 7 s 7 -10; 1994 c 625 art 10 s 35 -37; 1999 c 177 s 54 ; 1999 c 181 s 2 ,3; 2001 c 215 s 21 ,22; 1Sp2003 c 14 art 7 s 21 ; 2005 c 56 s 1 ; 2008 c 231 s 1
+1992 c 549 art 2 s 5 ; 1993 c 247 art 2 s 8 ; 1993 c 345 art 7 s 7 -10; 1994 c 625 art 10 s 35 -37; 1999 c 177 s 54 ; 1999 c 181 s 2 ,3; 2001 c 215 s 21 ,22; 1Sp2003 c 14 art 7 s 21 ; 2005 c 56 s 1 ; 2008 c 231 s 1 ; 2010 c 384 s 23
 
 62L.055 MS 2002 [Expired, 1999 c 181 s 4 ]
 
@@ -615,6 +611,8 @@ Each health carrier in the small employer market must provide information to sma
 ### History:
 
 2005 c 132 s 15
+
+NOTE: This section is repealed by Laws 2010, chapter 384, section 104, effective January 1, 2012.
 
 ## 62L.06 DISCLOSURE OF UNDERWRITING RATING PRACTICES.
 
