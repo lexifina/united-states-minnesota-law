@@ -738,13 +738,13 @@ Any nonrenewal of a homeowner's insurance policy must, at a minimum, comply with
 
 ### Subd. 13. Notice of possible cancellation.
 
-(a) A written notice must be provided to all applicants for homeowners' insurance, at the time the application is submitted, containing the following language in bold print: "THE INSURER MAY ELECT TO CANCEL COVERAGE AT ANY TIME DURING THE FIRST 60 DAYS FOLLOWING ISSUANCE OF THE COVERAGE FOR ANY REASON WHICH IS NOT SPECIFICALLY PROHIBITED BY STATUTE."
+(a) A written notice must be provided to all applicants for homeowners' insurance, at the time the application is submitted, containing the following language in bold print: "THE INSURER MAY ELECT TO CANCEL COVERAGE AT ANY TIME DURING THE FIRST 59 DAYS FOLLOWING ISSUANCE OF THE COVERAGE FOR ANY REASON WHICH IS NOT SPECIFICALLY PROHIBITED BY STATUTE."
 
 (b) If the insurer provides the notice on the insurer's Web site, the insurer or agent may advise the applicant orally or in writing of its availability for review on the insurer's Web site in lieu of providing a written notice, if the insurer advises the applicant of the availability of a written notice upon the applicant's request. The insurer shall provide the notice in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
 
 ### History:
 
-1979 c 207 s 4 ; 1983 c 94 s 1 ; 1984 c 602 s 2 -4; 1986 c 444 ; 1987 c 337 s 92 ; 1989 c 260 s 9 -11; 1992 c 564 art 4 s 13 ; 1994 c 485 s 52 ; 1996 c 337 s 1 ; 1999 c 177 s 65 ; 2001 c 215 s 28 ; 2003 c 40 s 4 ; 2005 c 132 s 18 ; 2009 c 178 art 1 s 34
+1979 c 207 s 4 ; 1983 c 94 s 1 ; 1984 c 602 s 2 -4; 1986 c 444 ; 1987 c 337 s 92 ; 1989 c 260 s 9 -11; 1992 c 564 art 4 s 13 ; 1994 c 485 s 52 ; 1996 c 337 s 1 ; 1999 c 177 s 65 ; 2001 c 215 s 28 ; 2003 c 40 s 4 ; 2005 c 132 s 18 ; 2009 c 178 art 1 s 34 ; 2010 c 384 s 28
 
 ## 65A.295 HOMEOWNER'S INSURANCE COVERAGE.
 
