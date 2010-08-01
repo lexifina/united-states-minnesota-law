@@ -194,9 +194,9 @@ Notice given in this manner is deemed to comply with the requirements of section
 
 (b) Every member of a mutual life insurance company must be notified of its annual meetings by a written notice mailed to the member's address, or by an imprint on the front or back of the policy, premium notice, receipt, or certificate of renewal, substantially as follows:
 
-"The policyowner is hereby notified that by virtue of his or her ownership of this policy, the policyowner is a member of the .......... Insurance Company, and that the annual meetings of said company are held at its home office on the .... day of .... in each year, at .... o'clock."
+"The policy owner is hereby notified that by virtue of his or her ownership of this policy, the policy owner is a member of the .......... Insurance Company, and that the annual meetings of said company are held at its home office on the .... day of .... in each year, at .... o'clock."
 
-For mutual life insurance holding companies, the notice of the annual meeting may be modified to reflect that the policyowner, by virtue of his or her ownership of a policy issued by a subsidiary insurance company reorganized under section 66A.40 , is a member of the mutual insurance holding company. Notice given in this manner is deemed to comply with the requirements of section 302A.435 .
+For mutual life insurance holding companies, the notice of the annual meeting may be modified to reflect that the policy owner, by virtue of his or her ownership of a policy issued by a subsidiary insurance company reorganized under section 66A.40 , is a member of the mutual insurance holding company. Notice given in this manner is deemed to comply with the requirements of section 302A.435 .
 
 ### Subd. 3. Proxies.
 
@@ -862,7 +862,7 @@ A membership interest in a domestic mutual insurance holding company does not co
 
 ### Subd. 11. Sale of stock and payment of dividends.
 
-(a) A reorganized insurance company and an intermediate stock holding company may issue subscription rights and may issue or grant any other securities, rights, options, and similar items to the same extent as any business corporation organized under chapter 302A. However, except as provided in paragraphs (b) to (d), no sale of securities of the reorganized insurance company, or of an intermediate stock holding company that directly or indirectly controls a majority of voting shares of the reorganized insurance company, may be made without the commissioner's prior written approval.
+(a) A reorganized insurance company and an intermediate stock holding company may issue subscription rights and may issue or grant any other securities, rights, options, and similar items to the same extent as any business corporation organized under chapter 302A. However, except as provided in paragraphs (b) to (d), no sale of common or preferred stock of the reorganized insurance company, or of an intermediate stock holding company that directly or indirectly controls a majority of voting shares of the reorganized insurance company, may be made without the commissioner's prior written approval.
 
 (b) A registration statement covering securities that has been approved by the commissioner and filed with and declared effective by the Securities and Exchange Commission under the Securities Act of 1933 pursuant to any provision of that statute or rule that allows registration of securities to be sold on a delayed or continuous basis may be sold without further approval.
 
@@ -996,7 +996,7 @@ The commissioner's order approving or disapproving a plan of conversion is a fin
 
 ### History:
 
-1996 c 446 art 2 s 4 ; 1997 c 231 art 15 s 4 -14; 2005 c 69 art 2 s 8 , 18; 2006 c 196 art 2 s 1 ; 2006 c 204 s 2 -4
+1996 c 446 art 2 s 4 ; 1997 c 231 art 15 s 4 -14; 2005 c 69 art 2 s 8 , 18; 2006 c 196 art 2 s 1 ; 2006 c 204 s 2 -4; 2010 c 275 art 1 s 13
 
 ## 66A.41 MUTUAL COMPANY CONVERSION TO STOCK COMPANY.
 
@@ -1230,7 +1230,7 @@ Prior to and for a period of three years following the date when the distributio
 
 ## 66A.42 DOMESTIC INSURANCE CORPORATIONS MAY BECOME MUTUAL CORPORATIONS.
 
-Any domestic insurance corporation heretofore or hereafter incorporated for the transaction of the kinds of business authorized and permitted by section 60A.06, subdivision 1 , clause (4), and having capital stock may become a mutual corporation and to that end may formulate and carry out a plan for the acquisition by it of its outstanding capital stock, and for the mutualization of such corporation, as follows:
+Any domestic insurance corporation heretofore or hereafter incorporated for the transaction of the kinds of business authorized and permitted by section 60A.06, subdivision 1 , and having capital stock may become a mutual corporation and to that end may formulate and carry out a plan for the acquisition by it of its outstanding capital stock, and for the mutualization of such corporation, as follows:
 
 (a) Such plan shall have been adopted by vote of a majority of the directors of such company.
 
@@ -1238,13 +1238,13 @@ Any domestic insurance corporation heretofore or hereafter incorporated for the 
 
 (c) Such plan shall have been approved by a vote of stockholders representing a majority of the outstanding capital stock at a meeting of stockholders called for that purpose. Stockholders may vote in person or by proxy filed with the company at least five days before the meeting at which it is to be used. Notice of such meeting shall be given by mailing such notice from the home office of such company at least 30 days prior to such meeting in a sealed envelope, postage prepaid, directed to each stockholder at the address shown on the stock records of the company.
 
-(d) Such plan shall have been approved by a majority of the votes cast by policyholders (whether or not members) who vote at a meeting called for that purpose. Eligibility of policyholders, whether or not members of the company, and the number of votes to which each is entitled, shall be determined by the laws of Minnesota relating to the rights of members of domestic mutual life insurance companies to vote at company meetings. Policyholders may vote in person or by proxy filed with the company at least five days before the meeting at which it is to be used. Notice of such meeting shall be given by mailing such notice from the home office of such company at least 30 days prior to such meeting in a sealed envelope, postage prepaid, directed to each policyholder at the address shown on the policy records of the company. Such meeting shall be conducted in such manner as may be provided for in such plan, with the approval of the commissioner. The commissioner shall supervise and direct the methods and procedure of said meeting and appoint an adequate number of inspectors to conduct the voting at said meeting, who shall have power to determine all questions concerning the verification of the ballots, the ascertaining of the validity thereof, the qualifications of the voters and the canvass of the vote. Such inspectors, or any one thereof designated by the commissioner, shall certify to the commissioner and to such company the result of such vote, and with respect thereto shall act under such rules as shall be prescribed by the commissioner. All necessary expenses incurred by the commissioner, or incurred with the commissioner's approval by the inspectors appointed, shall be paid by such company upon the certificate of the commissioner.
+(d) Such plan shall have been approved by a majority of the votes cast by policyholders (whether or not members) who vote at a meeting called for that purpose. Eligibility of policyholders, whether or not members of the company, and the number of votes to which each is entitled, shall be determined by the laws of Minnesota relating to the rights of members of domestic mutual insurance companies to vote at company meetings. Policyholders may vote in person or by proxy filed with the company at least five days before the meeting at which it is to be used. Notice of such meeting shall be given by mailing such notice from the home office of such company at least 30 days prior to such meeting in a sealed envelope, postage prepaid, directed to each policyholder at the address shown on the policy records of the company. Such meeting shall be conducted in such manner as may be provided for in such plan, with the approval of the commissioner. The commissioner shall supervise and direct the methods and procedure of said meeting and appoint an adequate number of inspectors to conduct the voting at said meeting, who shall have power to determine all questions concerning the verification of the ballots, the ascertaining of the validity thereof, the qualifications of the voters and the canvass of the vote. Such inspectors, or any one thereof designated by the commissioner, shall certify to the commissioner and to such company the result of such vote, and with respect thereto shall act under such rules as shall be prescribed by the commissioner. All necessary expenses incurred by the commissioner, or incurred with the commissioner's approval by the inspectors appointed, shall be paid by such company upon the certificate of the commissioner.
 
 (e) Approval of the plan by stockholders and policyholders as above provided may be given at a joint meeting thereof.
 
 (f) Such plan may specify the purchase price to be paid by such company for shares of its capital stock, and in such case the price so specified shall be adhered to. If such plan does not specify the price to be paid for such shares, such company shall first obtain the approval of the commissioner for every payment made for the acquisition of any shares of its capital stock.
 
-(g) Such plan may authorize the board of directors of the company to provide for participation in the surplus of the company by holders of policies which do not by their terms provide for such participation or which provide for a limited participation only, and may include appropriate proceedings to confer upon policyholders the right to vote at meetings of the company. Policyholders upon whom the right to vote is so conferred shall have the same voting rights and shall be entitled to the same notice of annual meeting as members of domestic mutual life insurance companies.
+(g) Such plan may authorize the board of directors of the company to provide for participation in the surplus of the company by holders of policies which do not by their terms provide for such participation or which provide for a limited participation only, and may include appropriate proceedings to confer upon policyholders the right to vote at meetings of the company. Policyholders upon whom the right to vote is so conferred shall have the same voting rights and shall be entitled to the same notice of annual meeting as members of domestic mutual insurance companies.
 
 (h) Before approving any such plan or any such payment, the commissioner shall be satisfied, by making investigation or such evidence as the commissioner may require, that such company, after deducting the aggregate sum appropriated by such plan for the acquisition of any part or all of its capital stock, and in the case of any payment not fixed by such plan and subject to approval as aforesaid, after deducting also the amount of such payment, will be possessed of admitted assets in an amount equal to the sum of (1) and (2) as follows:
 
@@ -1256,7 +1256,7 @@ Such plan may be amended by vote of stockholders representing a majority of the 
 
 ### History:
 
-1967 c 395 art 2 s 37 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 2005 c 69 art 2 s 18
+1967 c 395 art 2 s 37 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 2005 c 69 art 2 s 18 ; 2010 c 275 art 1 s 14
 
 ## 66A.43 MAY ACQUIRE CAPITAL STOCK.
 
