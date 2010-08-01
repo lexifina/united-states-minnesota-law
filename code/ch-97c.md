@@ -838,8 +838,6 @@ The fee for a conservation angling license issued under this section is two-thir
 
 2008 c 368 art 2 s 60
 
-NOTE: This section, as added by Laws 2008, chapter 368, article 2, section 60, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 60, the effective date.
-
 ## 97C.305 TROUT AND SALMON STAMP VALIDATION.
 
 ### Subdivision 1. Requirement.
@@ -990,7 +988,7 @@ A person may not:
 
 (1) intentionally take fish by snagging; or
 
-(2) use a snagline, snagpole, snaghook, or cluster of fish hooks, designed to be placed in or drawn through the water to hook the body of a fish.
+(2) use a snag line, snag pole, snag hook, or cluster of fish hooks, designed to be placed in or drawn through the water to hook the body of a fish.
 
 ### Subd. 2. Prohibition on Lake Superior tributaries.
 
@@ -1315,8 +1313,6 @@ Unless otherwise provided in this chapter, the commissioner shall, by rule, pres
 ### History:
 
 1986 c 386 art 3 s 42 ; 1991 c 259 s 23 ; 1993 c 185 s 2 ; 1994 c 523 s 1 ; 2005 c 146 s 47 ; 2008 c 368 art 2 s 68
-
-NOTE: The amendment to subdivision 2 by Laws 2008, chapter 368, article 2, section 68, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 68, the effective date.
 
 97C.402 [Repealed, 1988 c 588 s 17 ]
 
