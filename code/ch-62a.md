@@ -148,6 +148,8 @@ POLICIES, RATES, AND COVERAGES
 
 62A.307 | PRESCRIPTION DRUGS; EQUAL TREATMENT OF PRESCRIBERS.
 
+62A.3075 | CANCER CHEMOTHERAPY TREATMENT COVERAGE.
+
 62A.308 | HOSPITALIZATION AND ANESTHESIA FOR DENTAL PROCEDURES.
 
 62A.309 | [Repealed, 2004 c 288 art 7 s 8 ]
@@ -854,7 +856,7 @@ Except for policies which only provide coverage for specified diseases, no polic
 
 ## 62A.044 PAYMENTS TO GOVERNMENTAL INSTITUTIONS.
 
-No group or individual policy of accident and sickness insurance issued or renewed after May 22, 1973, pursuant to this chapter, no group or individual service plan or subscriber contract issued or renewed after May 22, 1973, pursuant to chapter 62C, and no group or individual health maintenance contract issued or renewed after August 1, 1984, pursuant to chapter 62D, shall contain any provision excluding, denying, or prohibiting payments for covered and authorized services rendered or paid by a hospital or medical institution owned or operated by the federal, state, or local government, including correctional facilities, or practitioners therein in any instance wherein charges for such services are imposed against the policy holder, subscriber, or enrollee. The unit of government operating the institution may maintain an action for recovery of such charges.
+No group or individual policy of accident and sickness insurance issued or renewed after May 22, 1973, pursuant to this chapter, no group or individual service plan or subscriber contract issued or renewed after May 22, 1973, pursuant to chapter 62C, and no group or individual health maintenance contract issued or renewed after August 1, 1984, pursuant to chapter 62D, shall contain any provision excluding, denying, or prohibiting payments for covered and authorized services rendered or paid by a hospital or medical institution owned or operated by the federal, state, or local government, including correctional facilities, or practitioners therein in any instance wherein charges for such services are imposed against the policyholder, subscriber, or enrollee. The unit of government operating the institution may maintain an action for recovery of such charges.
 
 ### History:
 
@@ -862,23 +864,21 @@ No group or individual policy of accident and sickness insurance issued or renew
 
 ## 62A.045 PAYMENTS ON BEHALF OF ENROLLEES IN GOVERNMENT HEALTH PROGRAMS.
 
-(a) As a condition of doing business in Minnesota, each health insurer shall comply with the requirements of the federal Deficit Reduction Act of 2005, Public Law 109-171, including any federal regulations adopted under that act, to the extent that it imposes a requirement that applies in this state and that is not also required by the laws of this state. This section does not require compliance with any provision of the federal act prior to the effective date provided for that provision in the federal act. The commissioner shall enforce this section.
+(a) As a condition of doing business in Minnesota or providing coverage to residents of Minnesota covered by this section, each health insurer shall comply with the requirements of the federal Deficit Reduction Act of 2005, Public Law 109-171, including any federal regulations adopted under that act, to the extent that it imposes a requirement that applies in this state and that is not also required by the laws of this state. This section does not require compliance with any provision of the federal act prior to the effective date provided for that provision in the federal act. The commissioner shall enforce this section.
 
-For the purpose of this section, "health insurer" includes self-insured plans, group health plans (as defined in section 607(1) of the Employee Retirement Income Security Act of 1974), service benefit plans, managed care organizations, pharmacy benefit managers, or other parties that are by contract legally responsible to pay a claim for a healthcare item or service for an individual receiving benefits under paragraph (b).
+For the purpose of this section, "health insurer" includes self-insured plans, group health plans (as defined in section 607(1) of the Employee Retirement Income Security Act of 1974), service benefit plans, managed care organizations, pharmacy benefit managers, or other parties that are by contract legally responsible to pay a claim for a health-care item or service for an individual receiving benefits under paragraph (b).
 
-(b) No health plan issued or renewed to provide coverage to a Minnesota resident shall contain any provision denying or reducing benefits because services are rendered to a person who is eligible for or receiving medical benefits pursuant to title XIX of the Social Security Act (Medicaid) in this or any other state; chapter 256; 256B; or 256D or services pursuant to section 252.27 ; 256L.01 to 256L.10 ; 260B.331, subdivision 2 ; 260C.331, subdivision 2 ; or 393.07, subdivision 1 or 2. No health carrier providing benefits under plans covered by this section shall use eligibility for medical programs named in this section as an underwriting guideline or reason for nonacceptance of the risk.
+(b) No plan offered by a health insurer issued or renewed to provide coverage to a Minnesota resident shall contain any provision denying or reducing benefits because services are rendered to a person who is eligible for or receiving medical benefits pursuant to title XIX of the Social Security Act (Medicaid) in this or any other state; chapter 256; 256B; or 256D or services pursuant to section 252.27 ; 256L.01 to 256L.10 ; 260B.331, subdivision 2 ; 260C.331, subdivision 2 ; or 393.07, subdivision 1 or 2. No health insurer providing benefits under plans covered by this section shall use eligibility for medical programs named in this section as an underwriting guideline or reason for nonacceptance of the risk.
 
 (c) If payment for covered expenses has been made under state medical programs for health care items or services provided to an individual, and a third party has a legal liability to make payments, the rights of payment and appeal of an adverse coverage decision for the individual, or in the case of a child their responsible relative or caretaker, will be subrogated to the state agency. The state agency may assert its rights under this section within three years of the date the service was rendered. For purposes of this section, "state agency" includes prepaid health plans under contract with the commissioner according to sections 256B.69 , 256D.03, subdivision 4 , paragraph (c), and 256L.12 ; children's mental health collaboratives under section 245.493 ; demonstration projects for persons with disabilities under section 256B.77 ; nursing homes under the alternative payment demonstration project under section 256B.434 ; and county-based purchasing entities under section 256B.692 .
 
-(d) Notwithstanding any law to the contrary, when a person covered by a health plan receives medical benefits according to any statute listed in this section, payment for covered services or notice of denial for services billed by the provider must be issued directly to the provider. If a person was receiving medical benefits through the Department of Human Services at the time a service was provided, the provider must indicate this benefit coverage on any claim forms submitted by the provider to the health carrier for those services. If the commissioner of human services notifies the health carrier that the commissioner has made payments to the provider, payment for benefits or notices of denials issued by the health carrier must be issued directly to the commissioner. Submission by the department to the health carrier of the claim on a Department of Human Services claim form is proper notice and shall be considered proof of payment of the claim to the provider and supersedes any contract requirements of the health carrier relating to the form of submission. Liability to the insured for coverage is satisfied to the extent that payments for those benefits are made by the health carrier to the provider or the commissioner as required by this section.
+(d) Notwithstanding any law to the contrary, when a person covered by a plan offered by a health insurer receives medical benefits according to any statute listed in this section, payment for covered services or notice of denial for services billed by the provider must be issued directly to the provider. If a person was receiving medical benefits through the Department of Human Services at the time a service was provided, the provider must indicate this benefit coverage on any claim forms submitted by the provider to the health insurer for those services. If the commissioner of human services notifies the health insurer that the commissioner has made payments to the provider, payment for benefits or notices of denials issued by the health insurer must be issued directly to the commissioner. Submission by the department to the health insurer of the claim on a Department of Human Services claim form is proper notice and shall be considered proof of payment of the claim to the provider and supersedes any contract requirements of the health insurer relating to the form of submission. Liability to the insured for coverage is satisfied to the extent that payments for those benefits are made by the health insurer to the provider or the commissioner as required by this section.
 
-(e) When a state agency has acquired the rights of an individual eligible for medical programs named in this section and has health benefits coverage through a health carrier, the health carrier shall not impose requirements that are different from requirements applicable to an agent or assignee of any other individual covered.
-
-(f) For the purpose of this section, health plan includes coverage offered by community integrated service networks, any plan governed under the federal Employee Retirement Income Security Act of 1974 (ERISA), United States Code, title 29, sections 1001 to 1461, and coverage offered under the exclusions listed in section 62A.011, subdivision 3 , clauses (2), (6), (9), (10), and (12).
+(e) When a state agency has acquired the rights of an individual eligible for medical programs named in this section and has health benefits coverage through a health insurer, the health insurer shall not impose requirements that are different from requirements applicable to an agent or assignee of any other individual covered.
 
 ### History:
 
-1975 c 247 s 1 ; 1979 c 174 s 1 ; 1989 c 282 art 3 s 1 ; 1990 c 426 art 2 s 2 ; 1992 c 549 art 4 s 19 ; 1Sp1993 c 1 art 5 s 1 ; 1995 c 207 art 10 s 1 ; 1997 c 225 art 2 s 62 ; 1999 c 139 art 4 s 2 ; 1999 c 245 art 4 s 1 ; 2004 c 228 art 1 s 75 ; 2006 c 282 art 17 s 1
+1975 c 247 s 1 ; 1979 c 174 s 1 ; 1989 c 282 art 3 s 1 ; 1990 c 426 art 2 s 2 ; 1992 c 549 art 4 s 19 ; 1Sp1993 c 1 art 5 s 1 ; 1995 c 207 art 10 s 1 ; 1997 c 225 art 2 s 62 ; 1999 c 139 art 4 s 2 ; 1999 c 245 art 4 s 1 ; 2004 c 228 art 1 s 75 ; 2006 c 282 art 17 s 1 ; 2010 c 310 art 13 s 1
 
 ## 62A.046 COORDINATION OF BENEFITS.
 
@@ -904,11 +904,15 @@ The commissioner of human services shall recover payments made by the MinnesotaC
 
 ### Subd. 6. Coordination of benefits.
 
-Insurers, vendors of risk management services, nonprofit health service plan corporations, fraternals, and health maintenance organizations may coordinate benefits to prohibit greater than 100 percent coverage when an insured, subscriber, or enrollee is covered by both an individual and a group contract providing coverage for hospital and medical treatment or expenses. Benefits coordinated under this paragraph must provide for 100 percent coverage of an insured, subscriber, or enrollee. To the extent appropriate, all coordination of benefits provisions currently applicable by law or rule to insurers, vendors of risk management services, nonprofit health service plan corporations, fraternals, and health maintenance organizations, shall apply to coordination of benefits between individual and group contracts, except that the group contract shall always be the primary plan. This paragraph does not apply to specified accident, hospital indemnity, specified disease, or other limited benefit insurance policies.
+Insurers, vendors of risk management services, nonprofit health service plan corporations, fraternals, and health maintenance organizations may coordinate benefits to prohibit greater than 100 percent coverage when an insured, subscriber, or enrollee is covered by both an individual and a group contract providing coverage for hospital and medical treatment or expenses. Benefits coordinated under this paragraph must provide for 100 percent coverage of an insured, subscriber, or enrollee. To the extent appropriate, all coordination of benefits provisions currently applicable by law or rule to insurers, vendors of risk management services, nonprofit health service plan corporations, fraternals, and health maintenance organizations, shall apply to coordination of benefits between individual and group contracts. Notwithstanding the definition of "plan" in Minnesota Rules, parts 2742.0200 , subpart 2, and 4685.0910 , subpart 7, an individual contract must coordinate benefits with a group contract under this subdivision consistent with applicable coordination of benefit rules. When a covered person's other coverage is Medicare or TRICARE, a health plan company must determine primacy and coordinate benefits in accordance with the Medicare Secondary Payor or TRICARE provisions of federal law. This subdivision does not apply to specified accident, hospital indemnity, specified disease, or other limited benefit insurance policies.
+
+### Subd. 7. High-deductible health plans.
+
+If a health carrier is advised by a covered person that all health plans covering the person are high-deductible health plans and the person intends to contribute to a health savings account established in accordance with section 223 of the Internal Revenue Code of 1986, the primary high-deductible health plan's deductible is not an allowable expense, except for any health care expense incurred that may not be subject to the deductible as described in section 223(c)(2)(C) of the Internal Revenue Code of 1986.
 
 ### History:
 
-1984 c 538 s 2 ; 1984 c 655 art 2 s 6 subd 1; 1987 c 370 art 2 s 1 ; 1989 c 282 art 3 s 2 ; 1990 c 404 s 1 ; 1992 c 549 art 4 s 19 ; 1995 c 207 art 10 s 2 ; 1995 c 234 art 8 s 56 ; 2005 c 164 s 29 ; 1Sp2005 c 7 s 28 ; 2006 c 280 s 46
+1984 c 538 s 2 ; 1984 c 655 art 2 s 6 subd 1; 1987 c 370 art 2 s 1 ; 1989 c 282 art 3 s 2 ; 1990 c 404 s 1 ; 1992 c 549 art 4 s 19 ; 1995 c 207 art 10 s 2 ; 1995 c 234 art 8 s 56 ; 2005 c 164 s 29 ; 1Sp2005 c 7 s 28 ; 2006 c 280 s 46 ; 2010 c 384 s 15 ,16
 
 ## 62A.047 CHILDREN'S HEALTH SUPERVISION SERVICES AND PRENATAL CARE SERVICES.
 
@@ -926,7 +930,7 @@ A policy of individual or group health and accident insurance regulated under th
 
 (a) A health plan that covers a Minnesota resident must, if it provides dependent coverage, allow dependent children who do not reside with the participant to be covered on the same basis as if they reside with the participant. Every health plan must provide coverage in accordance with section 518A.41 to dependents covered by a qualified court or administrative order meeting the requirements of section 518A.41 , and enrollment of a child cannot be denied on the basis that the child was born out of wedlock, the child is not claimed as a dependent on a parent's federal income tax return, or the child does not reside with the parent or in the health carrier's service area.
 
-(b) For the purpose of this section, health plan includes coverage offered by community integrated service networks coverage designed solely to provide dental or vision care, and any plan governed under the federal Employee Retirement Income Security Act of 1974 (ERISA), United States Code, title 29, sections 1001 to 1461.
+(b) For the purpose of this section, health plan includes coverage offered by community integrated service networks, coverage designed solely to provide dental or vision care, and any plan governed under the federal Employee Retirement Income Security Act of 1974 (ERISA), United States Code, title 29, sections 1001 to 1461.
 
 ### History:
 
@@ -1476,17 +1480,17 @@ If the employer or trust fails to notify a covered employee, the employer or tru
 
 ### Subd. 5. Notice of options.
 
-Upon the termination of or lay off from employment of an eligible employee, the employer shall inform the employee within ten days after termination or lay off of:
+Upon the termination of or lay off from employment of an eligible employee, the employer shall inform the employee within 14 days after termination or lay off of:
 
-(a) the right to elect to continue the coverage;
+(1) the right to elect to continue the coverage;
 
-(b) the amount the employee must pay monthly to the employer to retain the coverage;
+(2) the amount the employee must pay monthly to the employer to retain the coverage;
 
-(c) the manner in which and the office of the employer to which the payment to the employer must be made; and
+(3) the manner in which and the office of the employer to which the payment to the employer must be made; and
 
-(d) the time by which the payments to the employer must be made to retain coverage.
+(4) the time by which the payments to the employer must be made to retain coverage.
 
-If the policy, contract, or health care plan is administered by a trust, the employer is relieved of the obligation imposed by clauses (a) to (d). The trust shall inform the employee of the information required by clauses (a) to (d).
+If the policy, contract, or health care plan is administered by a trust, the employer is relieved of the obligation imposed by clauses (1) to (4). The trust shall inform the employee of the information required by clauses (1) to (4).
 
 The employee shall have 60 days within which to elect coverage. The 60-day period shall begin to run on the date plan coverage would otherwise terminate or on the date upon which notice of the right to coverage is received, whichever is later.
 
@@ -1494,21 +1498,9 @@ Notice must be in writing and sent by first class mail to the employee's last kn
 
 A notice in substantially the following form shall be sufficient: "As a terminated or laid off employee, the law authorizes you to maintain your group medical insurance for a period of up to 18 months. To do so you must notify your former employer within 60 days of your receipt of this notice that you intend to retain this coverage and must make a monthly payment of $.......... to ........... at .......... by the ............... of each month."
 
-### Subd. 5a. Limited extension of continuation election period.
+### Subd. 5a.
 
-(a) An individual who did not have an election of continuation coverage under subdivision 1 in effect on February 17, 2009, but who would be an assistance eligible individual as defined in section 3001(a)(3) of the American Recovery and Reinvestment Act of 2009, if such an election were in effect, may elect the continuation coverage during the period beginning February 17, 2009, and ending 60 days after the date on which a notification which meets the notice requirements of the American Recovery and Reinvestment Act is provided to the individual.
-
-(b) Any continuation coverage elected during the extended election period in paragraph (a) shall:
-
-(1) commence with the first period of coverage beginning on or after February 17, 2009; and
-
-(2) not extend beyond 18 months from the earliest date continuation could have been effective if the coverage had been elected when the individual was initially eligible for continuation coverage under this section.
-
-(c) With respect to an assistance eligible individual who elects continuation coverage under paragraph (a), the period:
-
-(1) beginning on the date of the qualifying event; and
-
-(2) ending with the beginning of the period described in paragraph (b), clause (1), shall be disregarded for purposes of determining the 63-day periods referred to in section 701(c)(2) of the Employee Retirement Income Security Act of 1974, section 9801(c)(2) of the Internal Revenue Code of 1986, and section 2701(c)(2) of the Public Health Service Act.
+MS 2008 [Expired, 2009 c 33 s 1]
 
 ### Subd. 5b. Notices required by the American Recovery and Reinvestment Act of 2009 (ARRA).
 
@@ -1528,9 +1520,7 @@ The individual policy or contract shall be renewable at the option of the indivi
 
 ### History:
 
-1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22
-
-NOTE: Subdivision 5a, as added by Laws 2009, chapter 33, section 1, expires June 30, 2010. Laws 2009, chapter 33, section 1, the effective date.
+1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22 ; 2010 c 384 s 17
 
 ## 62A.18 PROHIBITION AGAINST DISABILITY OFFSETS.
 
@@ -1850,7 +1840,7 @@ For purposes of subdivision 2:
 
 (1) having a family history:
 
-(i) with one or more first or second degree relatives with ovarian cancer;
+(i) with one or more first- or second-degree relatives with ovarian cancer;
 
 (ii) of clusters of women relatives with breast cancer; or
 
@@ -1961,6 +1951,22 @@ Coverage described in subdivision 1 that covers prescription drugs must provide 
 ### History:
 
 1995 c 69 s 1 ; 1996 c 305 art 1 s 17 ; 1997 c 225 art 2 s 62
+
+## 62A.3075 CANCER CHEMOTHERAPY TREATMENT COVERAGE.
+
+(a) A health plan company that provides coverage under a health plan for cancer chemotherapy treatment shall not require a higher co-payment, deductible, or coinsurance amount for a prescribed, orally administered anticancer medication that is used to kill or slow the growth of cancerous cells than what the health plan requires for an intravenously administered or injected cancer medication that is provided, regardless of formulation or benefit category determination by the health plan company.
+
+(b) A health plan company must not achieve compliance with this section by imposing an increase in co-payment, deductible, or coinsurance amount for an intravenously administered or injected cancer chemotherapy agent covered under the health plan.
+
+(c) Nothing in this section shall be interpreted to prohibit a health plan company from requiring prior authorization or imposing other appropriate utilization controls in approving coverage for any chemotherapy.
+
+(d) A plan offered by the commissioner of management and budget under section 43A.23 is deemed to be at parity and in compliance with this section.
+
+(e) A health plan company is in compliance with this section if it does not include orally administered anticancer medication in the fourth tier of its pharmacy benefit.
+
+### History:
+
+2010 c 326 s 1
 
 ## 62A.308 HOSPITALIZATION AND ANESTHESIA FOR DENTAL PROCEDURES.
 
@@ -2134,11 +2140,11 @@ The definitions provided in this section apply to sections 62A.3099 to 62A.44.
 
 ### Subd. 17. Medicare-related coverage.
 
-"Medicare-related coverage" means a policy, contract, or certificate issued as a supplement to Medicare, regulated under sections 62A.3099 to 62A.44 , including Medicare select coverage; policies, contracts, or certificates that supplement Medicare issued by health maintenance organizations; or policies, contracts, or certificates governed by section 1833 (known as "cost" or "HCPP" contracts) or 1876 (known as "TEFRA" or "risk" contracts) of the federal Social Security Act, United States Code, title 42, section 1395, et seq., as amended; or Section 4001 of the Balanced Budget Act of 1997 (BBA)(Public Law 105-33), Sections 1851 to 1859 of the Social Security Act establishing Part C of the Medicare program, known as the "Medicare Advantage program."
+"Medicare-related coverage" means a policy, contract, or certificate issued as a supplement to Medicare, regulated under sections 62A.3099 to 62A.44 , including Medicare select coverage; policies, contracts, or certificates that supplement Medicare issued by health maintenance organizations; or policies, contracts, or certificates governed by section 1833 (known as "HCPP" contracts) or 1876 (known as "Cost" contracts) of the federal Social Security Act, United States Code, title 42, section 1395, et seq., as amended; or Section 4001 of the Balanced Budget Act of 1997 (BBA)(Public Law 105-33), Sections 1851 to 1859 of the Social Security Act establishing Part C of the Medicare program, known as the "Medicare Advantage program."
 
 ### Subd. 18. Medicare supplement policy or certificate.
 
-"Medicare supplement policy or certificate" means a group or individual policy of accident and sickness insurance or a subscriber contract of hospital and medical service associations or health maintenance organizations, other than those policies or certificates covered by section 1833 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., or an issued policy under a demonstration project specified under amendments to the federal Social Security Act, which is advertised, marketed, or designed primarily as a supplement to reimbursements under Medicare for the hospital, medical, or surgical expenses of persons eligible for Medicare or as a supplement to Medicare Advantage plans established under Medicare Part C. "Medicare supplement policy" does not include Medicare Advantage plans established under Medicare Part C, outpatient prescription drug plans established under Medicare Part D, or any health care prepayment plan that provides benefits under an agreement under section 1833(a)(1)(A) of the Social Security Act.
+"Medicare supplement policy or certificate" means a group or individual policy of accident and sickness insurance or a subscriber contract of hospital and medical service associations or health maintenance organizations, other than those policies or certificates covered by section 1876 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., or an issued policy under a demonstration project specified under amendments to the federal Social Security Act, which is advertised, marketed, or designed primarily as a supplement to reimbursements under Medicare for the hospital, medical, or surgical expenses of persons eligible for Medicare or as a supplement to Medicare Advantage plans established under Medicare Part C. "Medicare supplement policy" does not include Medicare Advantage plans established under Medicare Part C, outpatient prescription drug plans established under Medicare Part D, any health care prepayment plan that provides benefits under an agreement under section 1833(a)(1)(A) of the Social Security Act, or any policy issued to an employer or employers or to the trustee of a fund established by an employer where only employees or retirees, and dependents of employees or retirees, are eligible for coverage, or any policy issued to a labor union or similar employee organization.
 
 ### Subd. 19. Outpatient prescription drug.
 
@@ -2166,7 +2172,7 @@ The definition may be further modified to exclude sicknesses or diseases for whi
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23 ; 2010 c 384 s 18 ,19
 
 ## 62A.31 MEDICARE SUPPLEMENT BENEFITS; MINIMUM STANDARDS.
 
@@ -2570,9 +2576,7 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 ### History:
 
-1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26
-
-NOTE: The amendment to this section by Laws 2009, chapter 178, article 1, section 26, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26 ,70
 
 ## 62A.316 BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -2614,9 +2618,7 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 ### History:
 
-1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27
-
-NOTE: The amendment to this section by Laws 2009, chapter 178, article 1, section 27, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27 ,70
 
 ## 62A.3161 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT COVERAGE.
 
@@ -2690,9 +2692,7 @@ The Medicare supplement plan with 50 percent Medicare Part A deductible coverage
 
 ### History:
 
-2009 c 178 art 1 s 28
-
-NOTE: This section, as added by Laws 2009, article 1, section 28, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+2009 c 178 art 1 s 28 ,70
 
 ## 62A.3164 MEDICARE SUPPLEMENT PLAN WITH $20 AND $50 CO-PAYMENT MEDICARE PART B COVERAGE.
 
@@ -2718,9 +2718,7 @@ The Medicare supplement plan with $20 and $50 co-payment Medicare Part B coverag
 
 ### History:
 
-2009 c 178 art 1 s 29
-
-NOTE: This section, as added by Laws 2009, article 1, section 29, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+2009 c 178 art 1 s 29 ,70
 
 ## 62A.3165 MEDICARE SUPPLEMENT PLAN WITH HIGH DEDUCTIBLE COVERAGE.
 
@@ -2748,9 +2746,7 @@ The Medicare supplement plan will pay 100 percent coverage upon payment of the a
 
 ### History:
 
-2009 c 178 art 1 s 30
-
-NOTE: This section, as added by Laws 2009, article 1, section 30, applies to plans and certificates with an effective date for coverage on or after June 1, 2010. Laws 2009, chapter 178, article 1, section 70.
+2009 c 178 art 1 s 30 ,70
 
 ## 62A.317 STANDARDS FOR CLAIMS PAYMENT.
 
@@ -4120,7 +4116,7 @@ No health carrier, as defined in section 62A.011 , shall offer, sell, issue, or 
 
 ### Subd. 2. Guaranteed renewal.
 
-No individual health plan may be offered, sold, issued, or renewed to a Minnesota resident unless the health plan provides that the plan is guaranteed renewable at a premium rate that does not take into account the claims experience or any change in the health status of any covered person that occurred after the initial issuance of the health plan to the person. The premium rate upon renewal must also otherwise comply with this section. A health carrier must not refuse to renew an individual health plan prior to enrollment in Medicare Parts A and B, except for nonpayment of premiums, fraud, or misrepresentation.
+No individual health plan may be offered, sold, issued, or renewed to a Minnesota resident unless the health plan provides that the plan is guaranteed renewable at a premium rate that does not take into account the claims experience or any change in the health status of any covered person that occurred after the initial issuance of the health plan to the person. The premium rate upon renewal must also otherwise comply with this section. A health carrier must not refuse to renew an individual health plan, except for nonpayment of premiums, fraud, or misrepresentation.
 
 ### Subd. 3. Premium rate restrictions.
 
@@ -4200,7 +4196,7 @@ Notwithstanding the provisions of subdivisions 1 to 7, a health carrier may elec
 
 ### History:
 
-1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1
+1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20
 
 62A.651 [Repealed, 2000 c 483 s 55 ]
 
