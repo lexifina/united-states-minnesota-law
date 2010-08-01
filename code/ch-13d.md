@@ -70,7 +70,7 @@ of a public body; and
 
 (1) a statewide public pension plan defined in section 356A.01, subdivision 24 ; or
 
-(2) a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A, 422A, or 423B.
+(2) a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A or 423B.
 
 ### Subd. 2. Exceptions.
 
@@ -112,7 +112,7 @@ shall be available in the meeting room for inspection by the public while the go
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3
 
 ## 13D.015 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
 
@@ -342,7 +342,7 @@ If a person receives actual notice of a meeting of a public body at least 24 hou
 
 (1) to determine the asking price for real or personal property to be sold by the government entity;
 
-(2) to review confidential or nonpublic appraisal data under section 13.44, subdivision 3 ; and
+(2) to review confidential or protected nonpublic appraisal data under section 13.44, subdivision 3 ; and
 
 (3) to develop or consider offers or counteroffers for the purchase or sale of real or personal property.
 
@@ -354,7 +354,7 @@ An agreement reached that is based on an offer considered at a closed meeting is
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1999 c 227 s 22 ; 2002 c 379 art 1 s 5 ; 2004 c 276 s 1 ; 2004 c 290 s 18 ; 2007 c 110 s 2 ; 2007 c 147 art 10 s 15 ; 2008 c 335 s 1
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1999 c 227 s 22 ; 2002 c 379 art 1 s 5 ; 2004 c 276 s 1 ; 2004 c 290 s 18 ; 2007 c 110 s 2 ; 2007 c 147 art 10 s 15 ; 2008 c 335 s 1 ; 2010 c 365 art 1 s 8
 
 ## 13D.06 CIVIL FINES; FORFEITURE OF OFFICE; OTHER REMEDIES.
 
