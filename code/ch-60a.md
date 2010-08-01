@@ -22,7 +22,7 @@ Section | Headnote
 
 60A.052 | CERTIFICATES OF AUTHORITY; ENFORCEMENT ACTIONS.
 
-60A.053 | HOLOCAUST VICTIMS INSURANCE RELIEF.
+60A.053 | MS 2008 [Expired, 2000 c 367 s 1 ]
 
 60A.06 | KINDS OF INSURANCE PERMITTED.
 
@@ -33,6 +33,8 @@ Section | Headnote
 60A.076 | [Repealed, 1991 c 325 art 4 s 10 ]
 
 60A.077 | [Renumbered 66A.40]
+
+INSURABLE INTEREST
 
 60A.078 | SHORT TITLE.
 
@@ -51,6 +53,8 @@ Section | Headnote
 60A.0788 | FRAUDULENT ACTS.
 
 60A.0789 | REMEDIES.
+
+BREACH OF INSURANCE POLICY
 
 60A.08 | CONTRACTS OF INSURANCE.
 
@@ -202,7 +206,7 @@ SURPLUS LINES INSURANCE
 
 60A.203 | RETENTION OF RECORDS.
 
-60A.204 | ADDITIONAL CHARGES AND FEES.
+60A.204 | FEES AND COMMISSIONS.
 
 60A.205 | COMPENSATION.
 
@@ -281,6 +285,8 @@ CANCELLATION AND RENEWAL OF COMMERCIAL LIABILITY AND/OR PROPERTY POLICIES
 60A.37 | NONRENEWAL.
 
 60A.38 | INTERPRETATION AND PENALTIES.
+
+CERTIFICATES OF INSURANCE
 
 60A.39 | CERTIFICATES OF INSURANCE.
 
@@ -426,6 +432,8 @@ INSURANCE FRAUD
 
 60A.956 | OTHER LAW ENFORCEMENT AUTHORITY.
 
+VIATICAL SETTLEMENTS
+
 60A.957 | DEFINITIONS.
 
 60A.9572 | LICENSE AND BOND REQUIREMENTS.
@@ -447,8 +455,6 @@ INSURANCE FRAUD
 60A.9583 | FRAUD PREVENTION AND CONTROL.
 
 60A.9585 | UNFAIR TRADE PRACTICE.
-
-VIATICAL SETTLEMENTS
 
 60A.961 | [Repealed, 2009 c 62 s 14 ]
 
@@ -710,7 +716,7 @@ When any visitation, examination, or appraisal is made by order of the commissio
 
 ### Subd. 9. Confidentiality of information.
 
-The commissioner may not be required to divulge any information obtained in the course of the supervision of insurance companies, or the examination of insurance companies, including examination related correspondence and workpapers, until the examination report is finally accepted and issued by the commissioner, and then only in the form of the final public report of examinations. Nothing contained in this subdivision prevents or shall be construed as prohibiting the commissioner from disclosing the content of this information to the insurance department of another state, the National Association of Insurance Commissioners, the National Association of Securities Dealers, or any national securities association registered under the Securities Exchange Act of 1934, if the recipient of the information agrees in writing to hold it as nonpublic data as defined in section 13.02 , in a manner consistent with this subdivision. This subdivision does not apply to the extent the commissioner is required or permitted by law, or ordered by a court of law to testify or produce evidence in a civil or criminal proceeding. For purposes of this subdivision, a subpoena is not an order of a court of law.
+The commissioner may not be required to divulge any information obtained in the course of the supervision of insurance companies, or the examination of insurance companies, including examination related correspondence and work papers, until the examination report is finally accepted and issued by the commissioner, and then only in the form of the final public report of examinations. Nothing contained in this subdivision prevents or shall be construed as prohibiting the commissioner from disclosing the content of this information to the insurance department of another state, the National Association of Insurance Commissioners, the National Association of Securities Dealers, or any national securities association registered under the Securities Exchange Act of 1934, if the recipient of the information agrees in writing to hold it as nonpublic data as defined in section 13.02 , in a manner consistent with this subdivision. This subdivision does not apply to the extent the commissioner is required or permitted by law, or ordered by a court of law to testify or produce evidence in a civil or criminal proceeding. For purposes of this subdivision, a subpoena is not an order of a court of law.
 
 ### History:
 
@@ -766,7 +772,7 @@ The refusal of a company, by its officers, directors, employees, or agents, to s
 
 (d) This section does not limit the commissioner's authority to terminate or suspend any examination in order to pursue other legal or regulatory action pursuant to the insurance laws of this state. Findings of fact and conclusions made pursuant to an examination are prima facie evidence in a legal or regulatory action.
 
-(e) Nothing contained in this section shall be construed to limit the commissioner's authority to use as evidence a final or preliminary examination report, examiner or company workpapers or other documents, or other information discovered or developed during the course of an examination in the furtherance of a legal or administrative action which the commissioner may, in the commissioner's sole discretion, consider appropriate.
+(e) Nothing contained in this section shall be construed to limit the commissioner's authority to use as evidence a final or preliminary examination report, examiner or company work papers or other documents, or other information discovered or developed during the course of an examination in the furtherance of a legal or administrative action which the commissioner may, in the commissioner's sole discretion, consider appropriate.
 
 ### Subd. 4. Examination report; foreign and domestic companies.
 
@@ -774,7 +780,7 @@ The refusal of a company, by its officers, directors, employees, or agents, to s
 
 (b) No later than 60 days following completion of the examination, the examiner in charge shall file with the department a verified written report of examination under oath. Upon receipt of the verified report, the department shall transmit the report to the company examined, together with a notice which provides the company examined with a reasonable opportunity of not more than 30 days to make a written submission or rebuttal with respect to matters contained in the examination report.
 
-(c) Within 30 days of the end of the period allowed for the receipt of written submissions or rebuttals, the commissioner shall fully consider and review the report, together with the written submissions or rebuttals and the relevant portions of the examiner's workpapers and enter an order:
+(c) Within 30 days of the end of the period allowed for the receipt of written submissions or rebuttals, the commissioner shall fully consider and review the report, together with the written submissions or rebuttals and the relevant portions of the examiner's work papers and enter an order:
 
 (1) adopting the examination report as filed or with modification or corrections. If the examination report reveals that the company is operating in violation of any law, rule, or prior order of the commissioner, the commissioner may order the company to take any action the commissioner considers necessary and appropriate to cure the violation;
 
@@ -782,11 +788,11 @@ The refusal of a company, by its officers, directors, employees, or agents, to s
 
 (3) calling for an investigatory hearing with no less than 20 days' notice to the company for purposes of obtaining additional documentation, data, information, and testimony.
 
-(d)(1) All orders entered under paragraph (c), clause (1), must be accompanied by findings and conclusions resulting from the commissioner's consideration and review of the examination report, relevant examiner workpapers, and any written submissions or rebuttals. The order is a final administrative decision and may be appealed as provided under chapter 14. The order must be served upon the company by certified mail, together with a copy of the adopted examination report. Within 30 days of the issuance of the adopted report, the company shall file affidavits executed by each of its directors stating under oath that they have received a copy of the adopted report and related orders.
+(d)(1) All orders entered under paragraph (c), clause (1), must be accompanied by findings and conclusions resulting from the commissioner's consideration and review of the examination report, relevant examiner work papers, and any written submissions or rebuttals. The order is a final administrative decision and may be appealed as provided under chapter 14. The order must be served upon the company by certified mail, together with a copy of the adopted examination report. Within 30 days of the issuance of the adopted report, the company shall file affidavits executed by each of its directors stating under oath that they have received a copy of the adopted report and related orders.
 
-(2) A hearing conducted under paragraph (c), clause (3), by the commissioner or authorized representative, must be conducted as a nonadversarial confidential investigatory proceeding as necessary for the resolution of inconsistencies, discrepancies, or disputed issues apparent upon the face of the filed examination report or raised by or as a result of the commissioner's review of relevant workpapers or by the written submission or rebuttal of the company. Within 20 days of the conclusion of the hearing, the commissioner shall enter an order as required under paragraph (c), clause (1).
+(2) A hearing conducted under paragraph (c), clause (3), by the commissioner or authorized representative, must be conducted as a nonadversarial confidential investigatory proceeding as necessary for the resolution of inconsistencies, discrepancies, or disputed issues apparent upon the face of the filed examination report or raised by or as a result of the commissioner's review of relevant work papers or by the written submission or rebuttal of the company. Within 20 days of the conclusion of the hearing, the commissioner shall enter an order as required under paragraph (c), clause (1).
 
-(3) The commissioner shall not appoint an examiner as an authorized representative to conduct the hearing. The hearing must proceed expeditiously. Discovery by the company is limited to the examiner's workpapers which tend to substantiate assertions in a written submission or rebuttal. The commissioner or the commissioner's representative may issue subpoenas for the attendance of witnesses or the production of documents considered relevant to the investigation whether under the control of the department, the company, or other persons. The documents produced must be included in the record. Testimony taken by the commissioner or the commissioner's representative must be under oath and preserved for the record.
+(3) The commissioner shall not appoint an examiner as an authorized representative to conduct the hearing. The hearing must proceed expeditiously. Discovery by the company is limited to the examiner's work papers which tend to substantiate assertions in a written submission or rebuttal. The commissioner or the commissioner's representative may issue subpoenas for the attendance of witnesses or the production of documents considered relevant to the investigation whether under the control of the department, the company, or other persons. The documents produced must be included in the record. Testimony taken by the commissioner or the commissioner's representative must be under oath and preserved for the record.
 
 This section does not require the department to disclose information or records which would indicate or show the existence or content of an investigation or activity of a criminal justice agency.
 
@@ -798,7 +804,7 @@ This section does not require the department to disclose information or records 
 
 (3) If the commissioner determines that regulatory action is appropriate as a result of an examination, the commissioner may initiate proceedings or actions as provided by law.
 
-(f) All working papers, recorded information, documents and copies thereof produced by, obtained by, or disclosed to the commissioner or any other person in the course of an examination made under this subdivision must be given confidential treatment and are not subject to subpoena and may not be made public by the commissioner or any other person, except to the extent provided in paragraph (e). Access may also be granted to the National Association of Insurance Commissioners, the National Association of Securities Dealers, and any national securities association registered under the Securities Exchange Act of 1934. The parties must agree in writing prior to receiving the information to provide to it the same confidential treatment as required by this section, unless the prior written consent of the company to which it pertains has been obtained.
+(f) All working papers, recorded information, documents and copies thereof produced by, obtained by, or disclosed to the commissioner or any other person in the course of an examination made under this subdivision, or in the course of market analysis, must be given confidential treatment and are not subject to subpoena and may not be made public by the commissioner or any other person, except to the extent provided in paragraph (e). Access may also be granted to the National Association of Insurance Commissioners (NAIC), the Financial Industry Regulatory Authority, and any national securities association registered under the Securities Exchange Act of 1934. The parties must agree in writing prior to receiving the information to provide to it the same confidential treatment as required by this section, unless the prior written consent of the company to which it pertains has been obtained. For purposes of this section, "market analysis" means a process whereby market conduct surveillance personnel collect and analyze information from filed schedules, surveys, required reports, such as the NAIC Market Conduct Annual Statement, or other sources in order to develop a baseline profile of an insurer, to review the operation or activity of an insurer, or to identify patterns or practices of insurers licensed to do business in this state that deviate significantly from the norm or that may pose a potential risk to the insurance consumer.
 
 ### Subd. 5. Order; foreign and domestic companies.
 
@@ -820,7 +826,7 @@ In lieu of an examination under this section of a foreign or an alien insurer li
 
 (1) the insurance department is accredited under the National Association of Insurance Commissioners Financial Regulation Standards and Accreditation Program at the time of the examination; or
 
-(2) the examination is performed under the supervision of an accredited insurance department or with the participation of one or more examiners who are employed by an accredited state insurance department and who, after a review of the examination workpapers and report, state under oath that the examination was performed in a manner consistent with the standards and procedures required by their insurance department.
+(2) the examination is performed under the supervision of an accredited insurance department or with the participation of one or more examiners who are employed by an accredited state insurance department and who, after a review of the examination work papers and report, state under oath that the examination was performed in a manner consistent with the standards and procedures required by their insurance department.
 
 ### Subd. 7a. Conflict of interest.
 
@@ -852,7 +858,7 @@ The commissioner may promulgate any rules which may be necessary to the administ
 
 ### History:
 
-1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22
+1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4
 
 ## 60A.032 COMMISSIONER'S ORDERS, REPORT.
 
@@ -928,95 +934,7 @@ No insurer shall withdraw from this state until its direct liability to its poli
 
 1992 c 564 art 3 s 2 ; 1994 c 425 s 1 ; 1994 c 485 s 6 ; 1999 c 177 s 3 ,4; 2000 c 483 s 2 ,3
 
-## 60A.053 HOLOCAUST VICTIMS INSURANCE RELIEF.
-
-### Subdivision 1. Definitions.
-
-For purposes of this section, the following terms have the meanings given them in this subdivision unless the context clearly requires otherwise:
-
-(a) "Holocaust survivor" or "Holocaust victim" means any person who was persecuted, imprisoned or liable to imprisonment, or had property taken or confiscated during the period of 1933 to 1945, inclusive, by Nazi Germany, its allies, or sympathizers based on that person's race, religion, ethnicity, physical or mental disability, sexual orientation, or similar class or group-based animus;
-
-(b) "related company" means an affiliate, as defined in section 60D.15, subdivision 2 ; a successor in interest; or a managing general agent, of another company or insurer;
-
-(c) "insurer" means an entity holding a certificate of authority or license to conduct the business of insurance in this state, or whose contacts with this state satisfy the constitutional requirements for jurisdiction, that sold Holocaust-related insurance policies, whether directly or through or as result of sales by a related company, or is itself a related company to any person, entity, or insurance company that sold such policies, whether the sale of the insurance occurred before or after becoming related;
-
-(d) "proceeds" means the face or other payout value of policies and annuities plus reasonable interest to date of payments, without diminution for wartime or immediate postwar currency devaluation, legally due under any insurance policy issued by an insurer or any related company;
-
-(e) "international commission" means the International Commission on Holocaust Era Insurance Claims, referenced in and established under a memorandum of understanding originally dated April 8, 1998, between and among various state insurance regulators, various alien insurance companies, and worldwide Jewish groups, which commission held its first meeting in the state of New York on October 21, 1998, and any successor; and
-
-(f) "Holocaust-related insurance policies" means life, property, liability, health, annuities, dowry, educational, casualty, or any other type of insurance policies sold to persons in Europe, that were in effect at any time between 1933 and 1945, regardless of when the policy was initially purchased or written.
-
-### Subd. 2. Assistance to Holocaust victims.
-
-(a) The commissioner shall assist residents of this state who are Holocaust victims or heirs or beneficiaries of Holocaust victims to settle and resolve claims and to recover proceeds from insurance policies that were improperly denied or processed.
-
-(b) The commissioner may cooperate and exchange information with other states working on the Holocaust survivor insurance claims issue and with the international commission, and may enter into agreements whereby a single processing office may be established on behalf of, and to provide services to the residents of, several states.
-
-### Subd. 3. Holocaust Insurance Company Registry.
-
-(a) To facilitate the work of the commissioner under this section, the commissioner may establish and maintain a central registry to be known as the Holocaust Insurance Company Registry, containing records and information relating to Holocaust-related insurance policies, provided by insurers as required in subdivision 4. The commissioner shall establish standards and procedures to make the information in the registry available to the public to the extent necessary and appropriate to determine the existence of insurance policies and to identify beneficiaries, successors in interest, or other persons entitled to the proceeds of the policies, and to enable persons to claim proceeds to which they may be entitled, while protecting the privacy of policyholders, their survivors, and their family members. All information received by the Holocaust insurance company registry from any insurer, related company, or foreign government or regulator is considered to be working papers or documents obtained in the course of an examination that may be treated as confidential under section 60A.031, subdivision 4 , paragraph (f). To the extent necessary and appropriate to secure access to documents and information located in or subject to the jurisdiction of other states and countries, the commissioner may enter into agreements or provide assurances that any or all documents and information received from an entity regulated by or subject to the laws of such other state or country, or received from any agency of the government of any state or country, will be treated as confidential by the commissioner and will not be disclosed to any person except with the approval of the appropriate authority of the state or country or except as permitted or authorized by the laws of the state or country. Any such agreement is binding and enforceable. To the extent necessary and appropriate to secure access to documents and information from or in the possession of the international commission as to which the international commission has given assurances of confidentiality or privacy, the commissioner may enter into agreements or to provide assurances that the documents and information will be treated as confidential or protected as nonpublic by the commissioner and will not be disclosed to any person except with the approval of the international commission or as permitted by any agreement or assurances given by the international commission, and any such agreement or assurance is binding and enforceable.
-
-(b) The commissioner may cooperate and exchange information with other states establishing similar registries and with the international commission, and may enter into agreements whereby a single registry may be established on behalf of, and to provide services to the citizens and residents of, several states.
-
-### Subd. 4. Operations of Holocaust Insurance Company Registry.
-
-(a) Any insurer that sold Holocaust-related insurance policies shall within 180 days following April 14, 2000, or a later date the commissioner may establish, file or cause to be filed the following information with the commissioner for entry into the Holocaust Insurance Company Registry:
-
-(1) a list of the insurance policies and, for each policy, the names of the insureds and beneficiaries and the face amount of the policy;
-
-(2) for each policy, whichever of the following that applies:
-
-(i) that the proceeds of the policy have been paid to the designated beneficiaries or their heirs where that person or persons, after diligent search, could be located and identified;
-
-(ii) that the proceeds of the policies where the beneficiaries or heirs could not, after diligent search, be located or identified, have been distributed to Holocaust survivors or to qualified charitable nonprofit organizations for the purpose of assisting Holocaust survivors;
-
-(iii) that a court of law has approved in a legal proceeding resolving the rights of unpaid policyholders, their heirs, and beneficiaries, a plan for the distribution of the proceeds; and
-
-(iv) that the proceeds have not been distributed and the amount of those proceeds.
-
-(b) An insurer currently doing business in this state that did not sell any Holocaust-related insurance policies except through or as a result of sales by a related company is not subject to this subdivision if a related company, whether or not authorized and currently doing business in this state, has made a filing with the commissioner under this subdivision.
-
-(c) The commissioner may fund the costs of operating the Holocaust Insurance Company Registry by assessments upon those insurers providing information to the registry. The commissioner shall allocate the assessments based upon the number of policies reported.
-
-(d) The commissioner may conduct investigations and examinations of insurers for the purpose of determining compliance with this section, verifying the accuracy and completeness of any and all information furnished to the Holocaust Insurance Company Registry, and developing and securing additional information as may be necessary or appropriate to determine those entitled to payment under any policy and the proceeds to which the person may be entitled, if any. An investigation under this paragraph is considered to be an examination under section 60A.031 . The costs of the examination must be borne by the insurer investigated, or the insurer to whom the related company is related, pursuant to section 60A.031, subdivision 3 . Examinations may be conducted in this state, or in the state or country of residence of the insurer or related company, or at the place or country where the records to be examined may be located.
-
-(e) Notwithstanding the restrictions of section 60A.03, subdivision 9 , or 60A.031, subdivision 4 , the commissioner may cooperate with and exchange information with other states with similar Holocaust insurance company registries, with the National Association of Insurance Commissioners, with foreign countries, and with the international commission. The commissioner may enter into agreements to handle the processing of claims and registry functions of other states, and to have other states handle all or part of the registry and claims processing functions for this state, as the commissioner may determine to be appropriate. The commissioner may enter into agreements with other states and the international commission to treat and consider information submitted to them as submitted to this state for the purpose of complying with this section. As part of any such agreement, the commissioner may agree to reimburse any other state for expenses or costs incurred and to accept reimbursement from any other state for services with regard to residents of the other state.
-
-(f) A finding by the commissioner that a claim subject to the provisions of this section should be paid must be regarded by any court as highly persuasive evidence that the claim should be paid.
-
-### Subd. 5. Suspension of certificate of authority for failure to comply with this section.
-
-The commissioner may, in accordance with section 60A.052 , suspend the certificate of authority to conduct insurance business in the state of Minnesota of any insurer that has violated this section, until the time that the insurer complies with this section. The suspension does not affect or relieve the insurer from its obligations to service its existing insureds, and does not permit the insurer to terminate its existing insureds, except pursuant to the terms of the insurance contract, but does prohibit the insurer from writing new business in this state until the suspension is lifted by the commissioner.
-
-### Subd. 6. Cooperation with international commission.
-
-The commissioner may suspend the application of this section to any insurer if the commissioner has determined, in consultation with the international commission, that:
-
-(1) the international commission has, by December 31, 2000, established and maintained a mechanism to accomplish identification, adjudication, and payment of insurance policy claims of Holocaust survivors or victims and their heirs or beneficiaries, within a reasonable period of time; and
-
-(2) the international commission's mechanism is functioning effectively; and
-
-(3) the insurer is participating in the international commission in good faith and is working through the international commission to resolve outstanding claims with offers of fair settlements in a reasonable time frame.
-
-### Subd. 7. Private rights of action preserved; venue.
-
-Any Holocaust survivor, or heir or beneficiary of a Holocaust survivor or victim, who resides in this state and has a claim against an insurer arising out of Holocaust-related insurance policies, may bring a legal action against that insurer to recover on that claim in the district court of the county in which a plaintiff resides.
-
-### Subd. 8. Extension of statute of limitations.
-
-An action brought by a Holocaust survivor or the heir or beneficiary of a Holocaust survivor or victim, seeking proceeds of Holocaust-related insurance policies, must not be dismissed for failure to comply with the applicable statute of limitations, provided the action is commenced on or before December 31, 2010.
-
-### Subd. 9. Title of act.
-
-This section may be known as the "Holocaust Victims Insurance Relief Act of 2000."
-
-### Subd. 10. Expiration.
-
-This section expires December 31, 2010.
-
-### History:
-
-2000 c 367 s 1
+60A.053 MS 2008 [Expired, 2000 c 367 s 1 ]
 
 ## 60A.06 KINDS OF INSURANCE PERMITTED.
 
@@ -1247,6 +1165,8 @@ Every company shall provide a fidelity bond for its officers and employees. The 
 60A.076 [Repealed, 1991 c 325 art 4 s 10 ]
 
 60A.077 [Renumbered 66A.40]
+
+## INSURABLE INTEREST
 
 ## 60A.078 SHORT TITLE.
 
@@ -1568,6 +1488,8 @@ Sections 60A.078 to 60A.0789 shall not:
 
 2009 c 52 s 9
 
+## BREACH OF INSURANCE POLICY
+
 ## 60A.08 CONTRACTS OF INSURANCE.
 
 ### Subdivision 1. Policy to contain entire contract.
@@ -1754,11 +1676,11 @@ The commissioner shall promulgate rules to carry out this section. Nothing in th
 
 ## 60A.084 NOTIFICATION ON GROUP POLICIES.
 
-An employer providing life or health benefits may not change benefits, limit coverage, or otherwise restrict participation until the certificate holder or enrollee has been notified of any changes, limitations, or restrictions. Notice in a format which meets the requirements of the Employee Retirement Income Security Act, United States Code Annotated, title 29, sections 1001 to 1461, is satisfactory for compliance with this section.
+An employer providing life or health benefits may not change benefits, limit coverage, or otherwise restrict participation until the certificate holder or enrollee has been notified of any changes, limitations, or restrictions. Notice in a format which meets the requirements of the United States Department of Labor is satisfactory for compliance with this section.
 
 ### History:
 
-1987 c 337 s 3
+1987 c 337 s 3 ; 2010 c 384 s 5
 
 ## 60A.085 CANCELLATION OF GROUP COVERAGE; NOTIFICATION TO COVERED PERSONS.
 
@@ -2392,7 +2314,7 @@ The following terms have the meanings assigned in this subdivision for purposes 
 
 (s) "Replication transaction" means a derivative transaction that is intended to replicate the performance of one or more assets that an insurer is authorized to acquire under this section. A derivative transaction that either is authorized by subdivision 18, clause (5), or by subdivision 24, or is entered into as a hedging transaction shall not be considered a replication transaction;
 
-(t) "Required liabilities" means the sum of (1) total liabilities as required to be reported in the company's most recent annual report to the commissioner of commerce of this state, (2) for companies operating under the stock plan, the minimum paid-up capital and surplus required to be maintained pursuant to section 60A.07, subdivision 5a , (3) for companies operating under the mutual or reciprocal plan, the minimum amount of surplus required to be maintained pursuant to section 60A.07, subdivision 5b , and (4) the amount, if any, by which the company's loss and loss adjustment expense reserves exceed 350 percent of its surplus as it pertains to policyholders as of the same date. The commissioner may waive the requirement in clause (4) unless the company's written premiums exceed 300 percent of its surplus as it pertains to policyholders as of the same date. In addition to the required amounts pursuant to clauses (1) to (4), the commissioner may require that the amount of any apparent reserve deficiency that may be revealed by one to five year loss and loss adjustment expense development analysis for the five years reported in the company's most recent annual statement to the commissioner be added to required liabilities;
+(t) "Required liabilities" means the sum of (1) total liabilities as required to be reported in the company's most recent annual report to the commissioner of commerce of this state, (2) for companies operating under the stock plan, the minimum paid-up capital and surplus required to be maintained pursuant to section 60A.07, subdivision 5a , (3) for companies operating under the mutual or reciprocal plan, the minimum amount of surplus required to be maintained pursuant to section 60A.07, subdivision 5b , and (4) the amount, if any, by which the company's loss and loss adjustment expense reserves exceed 350 percent of its surplus as it pertains to policyholders as of the same date. The commissioner may waive the requirement in clause (4) unless the company's written premiums exceed 300 percent of its surplus as it pertains to policyholders as of the same date. In addition to the required amounts pursuant to clauses (1) to (4), the commissioner may require that the amount of any apparent reserve deficiency that may be revealed by one-to-five-year loss and loss adjustment expense development analysis for the five years reported in the company's most recent annual statement to the commissioner be added to required liabilities;
 
 (u) "Revenue obligations" means obligations for the payment of money by a governmental issuer where the obligations are payable from revenues, earnings, or special assessments on properties benefited by local improvements of the issuer which are specifically pledged therefor;
 
@@ -2488,7 +2410,7 @@ Obligations issued, assumed or guaranteed by a corporation or business trust org
 
 (e) A company may invest in federal farm loan bonds and may invest up to 20 percent of its total admitted assets in the obligations of farm mortgage debenture companies; and
 
-(f) A company may not invest more than five percent of its admitted assets in the obligations of any one corporation or business trust; provided, however, that a company may invest in the obligations of a corporation without regard to this paragraph or the subdivision 12, paragraph (b), diversification requirement if: (1) the company is wholly owned by the issuer and affiliates of the issuer of the obligations; (2) the company insures solely the issuer of the obligations and its affiliates; (3) the issuer has a net worth, determined on a consolidated basis, which equals or exceeds $100,000,000; and (4) the issuer and its affiliates forego any and all claims they may have against the Minnesota Insurance Guaranty Association pursuant to chapter 60C in the event of the insolvency of the company. This does not affect the rights of any unaffiliated third-party claimant under section 60C.09, subdivision 1 .
+(f) A company may not invest more than five percent of its admitted assets in the obligations of any one corporation or business trust; provided, however, that a company may invest in the obligations of a corporation without regard to this paragraph or the subdivision 12, paragraph (b), diversification requirement if: (1) the company is wholly owned by the issuer and affiliates of the issuer of the obligations; (2) the company insures solely the issuer of the obligations and its affiliates; (3) the issuer has a net worth, determined on a consolidated basis, which equals or exceeds $100,000,000; and (4) the issuer and its affiliates forgo any and all claims they may have against the Minnesota Insurance Guaranty Association pursuant to chapter 60C in the event of the insolvency of the company. This does not affect the rights of any unaffiliated third-party claimant under section 60C.09, subdivision 1 .
 
 ### Subd. 18. Stocks and limited partnerships.
 
@@ -2500,7 +2422,7 @@ Obligations issued, assumed or guaranteed by a corporation or business trust org
 
 (3) A company may not invest in more than two percent of its total admitted assets in common stocks, common stock equivalents, or securities convertible into common stock or common stock equivalents of any corporation or business trust which are traded on a national securities exchange or designated or approved for designation upon notice of issuance on the NASDAQ/National Market System, and may also invest in other common stocks, stock equivalents, and convertible issues subject to the limitations specified in clause (1);
 
-(4) A company may organize or acquire and hold voting control of a corporation or business trust through its ownership of common stock, common stock equivalents, or other securities, provided the corporation or business trust is: (a) a corporation providing investment advisory, banking, management or sale services to an investment company or to an insurance company, (b) a data processing or computer service company, (c) a mortgage loan corporation engaged in the business of making, originating, purchasing or otherwise acquiring or investing in, and servicing or selling or otherwise disposing of loans secured by mortgages on real property, (d) a corporation if its business is owning and managing or leasing personal property, (e) a corporation providing securities underwriting services or acting as a securities broker or dealer, (f) a real property holding, developing, managing, brokerage or leasing corporation, (g) any domestic or foreign insurance company, (h) any alien insurance company, if the organization or acquisition and the holding of the company is subject to the prior approval of the commissioner of commerce, which approval must be given upon good cause shown and is deemed to have been given if the commissioner does not disapprove of the organization or acquisition within 30 days after notification by the company, (i) an investment subsidiary to acquire and hold investments which the company could acquire and hold directly, if the investments of the subsidiary are considered direct investments for purposes of this chapter and are subject to the same percentage limitations, requirements and restrictions as are contained herein, or (j) any corporation whose business has been approved by the commissioner as complementary or supplementary to the business of the company. A company may invest up to an aggregate of ten percent of its total admitted assets under subclauses (a) to (e) of this clause. The diversification requirement of subdivision 12, paragraph (b), does not apply to this clause;
+(4) A company may organize or acquire and hold voting control of a corporation or business trust through its ownership of common stock, common stock equivalents, or other securities, provided the corporation or business trust is: (i) a corporation providing investment advisory, banking, management or sale services to an investment company or to an insurance company, (ii) a data processing or computer service company, (iii) a mortgage loan corporation engaged in the business of making, originating, purchasing or otherwise acquiring or investing in, and servicing or selling or otherwise disposing of loans secured by mortgages on real property, (iv) a corporation if its business is owning and managing or leasing personal property, (v) a corporation providing securities underwriting services or acting as a securities broker or dealer, (vi) a real property holding, developing, managing, brokerage or leasing corporation, (vii) any domestic or foreign insurance company, (viii) any alien insurance company, if the organization or acquisition and the holding of the company is subject to the prior approval of the commissioner of commerce, which approval must be given upon good cause shown and is deemed to have been given if the commissioner does not disapprove of the organization or acquisition within 30 days after notification by the company, (ix) an investment subsidiary to acquire and hold investments which the company could acquire and hold directly, if the investments of the subsidiary are considered direct investments for purposes of this chapter and are subject to the same percentage limitations, requirements and restrictions as are contained herein, or (x) any corporation whose business has been approved by the commissioner as complementary or supplementary to the business of the company. A company may invest up to an aggregate of ten percent of its total admitted assets under items (i) to (v) of this clause. The diversification requirement of subdivision 12, paragraph (b), does not apply to this clause;
 
 (5) A company may invest in warrants and rights granted by an issuer to purchase securities of the issuer if that security of the issuer, at the time of the acquisition of the warrant or right to purchase, would qualify as an investment under paragraph (a), clause (2) or (3), whichever is applicable, provided that security meets the standards prescribed in the clause at the time of acquisition of the securities; and
 
@@ -4224,7 +4146,7 @@ There shall be a rebuttable presumption that the following coverages are availab
 
 (b) private passenger automobile physical damage coverage;
 
-(c) homeowners and property insurance on owner occupied dwellings whose value is less than $500,000. This figure shall be changed annually by the commissioner by the same percentage as the Consumer Price Index for the Minneapolis-St. Paul Metropolitan Area is changed;
+(c) homeowners and property insurance on owner-occupied dwellings whose value is less than $500,000. This figure shall be changed annually by the commissioner by the same percentage as the Consumer Price Index for the Minneapolis-St. Paul Metropolitan Area is changed;
 
 (d) any coverage readily available from three or more licensed insurers unless the licensed insurers quote a premium and terms not competitive with a premium and terms quoted by an eligible surplus lines insurer; and
 
@@ -4272,23 +4194,23 @@ Each surplus lines licensee shall keep a separate account of each transaction en
 
 1981 c 221 s 8 ; 1992 c 564 art 1 s 22
 
-## 60A.204 ADDITIONAL CHARGES AND FEES.
+## 60A.204 FEES AND COMMISSIONS.
 
-### Subdivision 1. Placement fees.
+### Subdivision 1.
 
-A surplus lines licensee may charge, in addition to the premium charged by an eligible or ineligible surplus lines insurer, a fee to cover the cost incurred in the placement of the policy which exceeds $25, but only to the extent that the actual additional cost incurred for services performed by persons or entities unrelated to the licensee exceeds that amount.
+[Repealed by amendment, 2010 c 384 s 6]
 
-### Subd. 2. Regulation of fees.
+### Subd. 2. Regulation of fees and commissions.
 
-A fee charged pursuant to subdivision 1 shall not be excessive or discriminatory. The licensee shall maintain complete documentation of all fees charged. Those fees shall not be included as part of the premium for purposes of the computation of the premium taxes.
+A surplus lines licensee may charge a fee and commission, in addition to the premium, that is not excessive or discriminatory. The licensee shall maintain complete documentation of all fees and commissions charged.
 
-### Subd. 3. Commission charges.
+### Subd. 3.
 
-Notwithstanding the provisions of subdivision 1, a licensee may add a commission charge if the insurer quotes a rate net of commission and the commission is not excessive or discriminatory.
+[Repealed by amendment, 2010 c 384 s 6]
 
 ### History:
 
-1981 c 221 s 9
+1981 c 221 s 9 ; 2010 c 384 s 6
 
 ## 60A.205 COMPENSATION.
 
@@ -4556,7 +4478,7 @@ A resident of this state may obtain insurance from an ineligible surplus lines i
 
 (a) Have printed, typed, or stamped in red ink upon the face of the policy in not less than 10-point type the following notice: "THIS INSURANCE IS ISSUED PURSUANT TO THE MINNESOTA SURPLUS LINES INSURANCE ACT. THIS INSURANCE IS PLACED WITH AN INSURER THAT IS NOT LICENSED BY THE STATE NOR RECOGNIZED BY THE COMMISSIONER OF COMMERCE AS AN ELIGIBLE SURPLUS LINES INSURER. IN CASE OF ANY DISPUTE RELATIVE TO THE TERMS OR CONDITIONS OF THE POLICY OR THE PRACTICES OF THE INSURER, THE COMMISSIONER OF COMMERCE WILL NOT BE ABLE TO ASSIST IN THE DISPUTE. IN CASE OF INSOLVENCY, PAYMENT OF CLAIMS IS NOT GUARANTEED." The notice may not be covered or concealed in any manner; and
 
-(b) Collect from the insured appropriate premium taxes and report the transaction to the commissioner of revenue on a form prescribed by the commissioner. If the insured fails to pay the taxes when due, the insured shall be subject to a civil fine of not more than $3,000, plus accrued interest from the inception of the insurance.
+(b) Collect from the insured appropriate premium taxes, as provided under chapter 297I, and report the transaction to the commissioner of revenue on a form prescribed by the commissioner. If the insured fails to pay the taxes when due, the insured shall be subject to a civil fine of not more than $3,000, plus accrued interest from the inception of the insurance.
 
 ### Subd. 2. Penalty.
 
@@ -4580,7 +4502,7 @@ Except with respect to placement pursuant to section 60A.198, subdivision 4 , if
 
 ### History:
 
-1981 c 221 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1987 c 268 art 2 s 11 ,12; 2000 c 394 art 2 s 8
+1981 c 221 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1987 c 268 art 2 s 11 ,12; 2000 c 394 art 2 s 8 ; 2010 c 389 art 6 s 1
 
 ## 60A.2095 CONSTRUCTION.
 
@@ -5136,6 +5058,14 @@ Cancellation under subdivision 1, clauses (2) to (8), shall not be effective bef
 
 A policy shall not be canceled for nonpayment of premium pursuant to subdivision 1, clause (1), unless the insurer, at least ten days before the effective cancellation date, has given notice to the policyholder of the amount of premium due and the due date. The notice shall state the effect of nonpayment by the due date. No cancellation for nonpayment of premium shall be effective if payment of the amount due is made before the effective date in the notice.
 
+### Subd. 2a. Third-party notices.
+
+An insurer shall provide notice to a third party if:
+
+(1) the policyholder has, separately from the certificate, notified the insurer of the identity of the third party; and
+
+(2) the third party is a licensing authority authorized by statute to receive the notice or a state, city, or county governmental unit on whose behalf the insured is providing services.
+
 ### Subd. 3. New policies.
 
 Subdivisions 1 and 2 do not apply to any insurance policy that has not been previously renewed if the policy has been in effect less than 90 days at the time the notice of cancellation is mailed or delivered. No cancellation under this subdivision is effective until at least ten days after the written notice to the policyholder.
@@ -5156,7 +5086,7 @@ A policy may be issued for a term longer than one year or for an indefinite term
 
 ### History:
 
-1987 c 337 s 24 ; 1994 c 485 s 13 ; 1996 c 446 art 1 s 7
+1987 c 337 s 24 ; 1994 c 485 s 13 ; 1996 c 446 art 1 s 7 ; 2010 c 384 s 7
 
 ## 60A.37 NONRENEWAL.
 
@@ -5194,11 +5124,13 @@ Unless otherwise specifically required, United States Postal Service proof of ma
 
 1987 c 337 s 26 ; 1990 c 475 s 1
 
+## CERTIFICATES OF INSURANCE
+
 ## 60A.39 CERTIFICATES OF INSURANCE.
 
 ### Subdivision 1. Issuance.
 
-A licensed insurer or insurance producer may provide to a third party a certificate of insurance which documents insurance coverage. The purpose of a certificate of insurance is to provide evidence of insurance coverage and the amount of insurance issued.
+A licensed insurer or insurance producer may provide to a third party a certificate of insurance which documents insurance coverage. For the purposes of this chapter, a certificate of insurance is a document that provides evidence of property or liability insurance coverage and the amount of insurance issued, and does not convey any contractual rights to the certificate holder.
 
 ### Subd. 2. Approval.
 
@@ -5210,11 +5142,11 @@ A certificate or memorandum of property or casualty insurance when issued to any
 
 ### Subd. 4. Cancellation notice.
 
-A certificate provided to a third party must not provide for notice of cancellation that exceeds the statutory notice of cancellation provided to the policyholder.
+A certificate provided to a third party must not provide for notice of cancellation that exceeds the statutory notice of cancellation provided to the policyholder or a period of notice specified in the policy.
 
 ### Subd. 5. Filing.
 
-An insurer not using the standard ACORD or ISO form "Certificate of Insurance" shall file with the commissioner, prior to its use, the form of certificate or memorandum of insurance coverage that will be used by the insurer. Filed forms may not be amended at the request of a third party.
+An insurer not using the standard ACORD or ISO form "Certificate of Insurance" shall file with the commissioner, prior to its use, a similar alternative "Certificate of Insurance" covering the same information for use by the insurer. Filed forms may not be amended at the request of a third party.
 
 ### Subd. 6. Opinion letters.
 
@@ -5222,7 +5154,7 @@ A licensed insurance producer may not issue, in lieu of a certificate, an agent'
 
 ### History:
 
-2009 c 178 art 1 s 18
+2009 c 178 art 1 s 18 ; 2010 c 384 s 8 -10
 
 60A.40 [Repealed, 1996 c 446 art 1 s 72 ; 1998 c 339 s 12 ]
 
@@ -5510,7 +5442,7 @@ In the event of an authorized control level event with respect to a health organ
 
 (a) In the event of a mandatory control level event, the commissioner shall take such actions as are necessary to place the health organization under regulatory control under section 60B.13 . In that event, the mandatory control level event is considered sufficient grounds for the commissioner to take action under section 60B.13 , and the commissioner shall have the rights, powers, and duties with respect to the health organization as are set forth in section 60B.13 . If the commissioner takes actions pursuant to an adjusted RBC report, the health organization is entitled to the protections of sections 60B.11 and 60B.13 pertaining to summary proceedings.
 
-(b) Notwithstanding paragraph (a), the commissioner may forego action for up to 90 days after the mandatory control level event if the commissioner finds there is a reasonable expectation that the mandatory control level event may be eliminated within the 90-day period.
+(b) Notwithstanding paragraph (a), the commissioner may forgo action for up to 90 days after the mandatory control level event if the commissioner finds there is a reasonable expectation that the mandatory control level event may be eliminated within the 90-day period.
 
 ### History:
 
@@ -5906,9 +5838,9 @@ In the event of an authorized control level event with respect to an insurer, th
 
 In the event of a mandatory control level event:
 
-(1) with respect to a life and/or health insurer, the commissioner shall take the actions necessary to place the insurer under regulatory control under chapter 60B. In that event, the mandatory control level event is considered sufficient grounds for the commissioner to take action under chapter 60B, and the commissioner has the rights, powers, and duties with respect to the insurer set forth in chapter 60B. If the commissioner takes actions pursuant to an adjusted risk-based capital report, the insurer is entitled to the protections of section 60B.11 pertaining to summary proceedings. However, the commissioner may forego action for up to 90 days after the mandatory control level event if the commissioner finds there is a reasonable expectation that the mandatory control level event may be eliminated within the 90-day period; and
+(1) with respect to a life and/or health insurer, the commissioner shall take the actions necessary to place the insurer under regulatory control under chapter 60B. In that event, the mandatory control level event is considered sufficient grounds for the commissioner to take action under chapter 60B, and the commissioner has the rights, powers, and duties with respect to the insurer set forth in chapter 60B. If the commissioner takes actions pursuant to an adjusted risk-based capital report, the insurer is entitled to the protections of section 60B.11 pertaining to summary proceedings. However, the commissioner may forgo action for up to 90 days after the mandatory control level event if the commissioner finds there is a reasonable expectation that the mandatory control level event may be eliminated within the 90-day period; and
 
-(2) with respect to a property and casualty insurer, the commissioner shall take the actions necessary to place the insurer under regulatory control under chapter 60B, or, in the case of an insurer that is writing no business and that is running off its existing business, may allow the insurer to continue its run-off under the supervision of the commissioner. In either event, the mandatory control level event is sufficient grounds for the commissioner to take action under chapter 60B, and the commissioner has the rights, powers, and duties with respect to the insurer set forth in chapter 60B. If the commissioner takes actions pursuant to an adjusted risk-based capital report, the insurer is entitled to the protections of section 60B.11 pertaining to summary proceedings. However, the commissioner may forego action for up to 90 days after the mandatory control level event if the commissioner finds there is a reasonable expectation that the mandatory control level event may be eliminated within the 90-day period.
+(2) with respect to a property and casualty insurer, the commissioner shall take the actions necessary to place the insurer under regulatory control under chapter 60B, or, in the case of an insurer that is writing no business and that is running off its existing business, may allow the insurer to continue its run-off under the supervision of the commissioner. In either event, the mandatory control level event is sufficient grounds for the commissioner to take action under chapter 60B, and the commissioner has the rights, powers, and duties with respect to the insurer set forth in chapter 60B. If the commissioner takes actions pursuant to an adjusted risk-based capital report, the insurer is entitled to the protections of section 60B.11 pertaining to summary proceedings. However, the commissioner may forgo action for up to 90 days after the mandatory control level event if the commissioner finds there is a reasonable expectation that the mandatory control level event may be eliminated within the 90-day period.
 
 ### History:
 
@@ -7064,9 +6996,9 @@ Universal Life Fixed Premium |  | 0 | + | + | + | + | +
 
 Universal Life Fixed Premium (dump-in premiums allowed) |  | 0 | + | + | + | + | +
 
-*LTC = Long Term Care Insurance
+*LTC = Long-Term Care Insurance
 
-LTD = Long Term Disability Insurance
+LTD = Long-Term Disability Insurance
 
 (g)(1) The credit quality, reinvestment, or disintermediation risk is significant for the business reinsured and the ceding company does not, other than for the classes of business excepted in clause (2), either transfer the underlying assets to the reinsurer or legally segregate such assets in a trust or escrow account or otherwise establish a mechanism satisfactory to the commissioner that legally segregates, by contract or contract provision, the underlying assets.
 
@@ -7321,6 +7253,8 @@ Nothing in sections 60A.951 to 60A.956 preempts the authority of or relieves the
 ### History:
 
 2002 c 331 s 14
+
+## VIATICAL SETTLEMENTS
 
 ## 60A.957 DEFINITIONS.
 
@@ -7586,7 +7520,7 @@ A license may be renewed from year to year on the anniversary date upon payment 
 
 ### Subd. 6. Disclosures.
 
-The applicant shall provide information on forms required by the commissioner. The commissioner shall have authority, at any time, to require the applicant to fully disclose the identity of all stockholders who hold more than ten percent of the shares of the company, partners, officers, members, and employees, and the commissioner may, in the exercise of the commissioner's discretion, refuse to issue a license in the name of a legal entity if not satisfied that any officer, employee, stockholder, partner, or member may materially influence the applicant's conduct meets the standards of sections 60A.957 to 60A.9585 .
+The applicant shall provide information on forms required by the commissioner. The commissioner shall have authority, at any time, to require the applicant to fully disclose the identity of all stockholders who hold more than ten percent of the shares of the company, partners, officers, members, and employees, and the commissioner may, in the exercise of the commissioner's discretion, refuse to issue a license in the name of a legal entity if not satisfied that any officer, employee, stockholder, partner, or member of the legal entity who may materially influence the applicant's conduct meets the standards of sections 60A.957 to 60A.9585 .
 
 ### Subd. 7. Legal entity license.
 
@@ -7622,7 +7556,7 @@ An individual licensed as a viatical settlement broker shall complete on an annu
 
 ### History:
 
-2009 c 62 s 3
+2009 c 62 s 3 ; 2010 c 384 s 11
 
 ## 60A.9573 LICENSE REVOCATION AND DENIAL.
 
@@ -8063,8 +7997,6 @@ A violation of sections 60A.957 to 60A.9585 , including the commission of a frau
 ### History:
 
 2009 c 62 s 12
-
-## VIATICAL SETTLEMENTS
 
 60A.961 [Repealed, 2009 c 62 s 14 ]
 
