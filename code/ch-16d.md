@@ -286,11 +286,11 @@ If collection costs are canceled under subdivision 3, an amount equal to the cos
 
 ### Subd. 7. Adjustment of rate.
 
-By June 1 of each year, the commissioner shall determine the rate of collection costs for debts referred to the enterprise during the next fiscal year. The rate is a percentage of the debts in an amount that most nearly equals the costs of the enterprise necessary to process and collect referred debts under this chapter. In no event shall the rate of the collection costs exceed 25 percent of the debt. Determination of the rate of collection costs under this section is not subject to the fee setting requirements of section 16A.1285 .
+By June 1 of each year, the commissioner shall determine the rate of collection costs for debts referred to the enterprise during the next fiscal year. The rate is a percentage of the debts in an amount that most nearly equals the costs of the enterprise necessary to process and collect referred debts under this chapter. In no event shall the rate of the collection costs exceed 25 percent of the debt. Determination of the rate of collection costs under this section is not subject to the fee setting requirements of section 16A.1283 .
 
 ### History:
 
-1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109
+1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109 ; 2010 c 382 s 9
 
 ## 16D.12 PAYMENT OF COLLECTION AGENCY FEES.
 
