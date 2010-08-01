@@ -174,7 +174,7 @@ As used in sections 80C.01 to 80C.22 , the terms defined in this section have th
 
 ### Subd. 17. Predecessor.
 
-"Predecessor" means any person or persons from whom the franchisor acquired, either directly or indirectly, assets constituting 30 percent or more of the franchisor's total assets immediately following the acquisition, during the five year period preceding the date of the offering circular.
+"Predecessor" means any person or persons from whom the franchisor acquired, either directly or indirectly, assets constituting 30 percent or more of the franchisor's total assets immediately following the acquisition, during the five-year period preceding the date of the offering circular.
 
 ### Subd. 18. Fractional franchise.
 
@@ -256,7 +256,7 @@ An application for registration of a franchise shall be made by filing with the 
 
 (e) a statement whether the franchisor or any person identified in the public offering statement:
 
-(1) has during the ten year period immediately preceding the date of the public offering statement been convicted of a felony, pleaded nolo contendere to a felony charge, or been held liable in a civil action by final judgment if such felony or civil action involved fraud, embezzlement, fraudulent conversion, restraint of trade, unfair or deceptive practices or misappropriation of property;
+(1) has during the ten-year period immediately preceding the date of the public offering statement been convicted of a felony, pleaded nolo contendere to a felony charge, or been held liable in a civil action by final judgment if such felony or civil action involved fraud, embezzlement, fraudulent conversion, restraint of trade, unfair or deceptive practices or misappropriation of property;
 
 (2) is subject to any currently effective order of the United States Securities and Exchange Commission or the securities administrator of any state denying registration to or revoking or suspending the license or registration of such person as a securities broker, dealer, agent, or investment adviser, or is subject to any currently effective order of any national securities association or national securities exchange, as defined in the Securities Exchange Act of 1934, suspending or expelling such person from membership in such association or exchange;
 
@@ -590,9 +590,11 @@ As used in this section, the terms defined in this subdivision have the meanings
 
 (b) The commissioner shall require inclusion of the provision specified in paragraph (a) in the franchise agreement as a condition of registration of the agreement. An agreement subject to this subdivision that does not contain the provision is deemed to contain the provision. The provision may not be waived or modified except in a writing signed by the franchisee that is executed at least 30 days after the execution of the franchise agreement, is separate and independent from the franchise agreement, and is based upon adequate consideration. Adequate consideration may include, without limitation, an agreement to purchase the entire business operated by the franchisee or an agreement to provide equivalent repair facilities for use by the franchisee.
 
-(c) If the franchisor and the franchisee are unable to agree on the amount of compensation, and either the franchisor or the franchisee demands arbitration, the matter must be submitted to binding arbitration in accordance with sections 572.08 to 572.30 and the rules of the American Arbitration Association. Within 30 days after the demand for arbitration, the franchisor and the franchisee shall each select an arbitrator. The two arbitrators shall select a third arbitrator within 45 days after the demand for arbitration. The franchisor and the franchisee shall pay the fees and expenses of the arbitrator each selects, and the franchisor and franchisee shall share equally the fees and expenses of the third arbitrator.
+(c) If the franchisor and the franchisee are unable to agree on the amount of compensation, and either the franchisor or the franchisee demands arbitration, the matter must be submitted to binding arbitration in accordance with sections 572B.01 to 572B.31 and the rules of the American Arbitration Association. Within 30 days after the demand for arbitration, the franchisor and the franchisee shall each select an arbitrator. The two arbitrators shall select a third arbitrator within 45 days after the demand for arbitration. The franchisor and the franchisee shall pay the fees and expenses of the arbitrator each selects, and the franchisor and franchisee shall share equally the fees and expenses of the third arbitrator.
 
 (d) Nothing in this subdivision prohibits a motor fuel franchisor from altering, modifying, or remodeling a full-service station, without payment to the franchisee, following the expiration of the franchise relationship based upon termination or nonrenewal of the franchise relationship in accordance with United States Code, title 15, section 2802(b)(3)(D).
+
+[See Note.]
 
 ### Subd. 3. Enforcement.
 
@@ -600,7 +602,9 @@ The attorney general or any aggrieved party may institute a civil action in the 
 
 ### History:
 
-1984 c 444 s 1 -3; 1988 c 663 s 2 ,3
+1984 c 444 s 1 -3; 1988 c 663 s 2 ,3; 2010 c 264 art 2 s 1
+
+NOTE: The amendment to subdivision 2 by Laws 2010, chapter 264, article 2, section 1, is effective August 1, 2011. Laws 2010, chapter 264, article 2, section 9.
 
 ## 80C.147 CHANGE IN OWNERSHIP.
 
