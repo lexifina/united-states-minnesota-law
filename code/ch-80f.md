@@ -86,7 +86,7 @@ The disclosures required by this section must be made in writing by the supplier
 
 The supplier or its affiliate must disclose the following information to the extent it is known to the supplier or affiliate:
 
-(1) the prior three year motor vehicle fuel gallonage history of the premises, unless previously operated by the same dealer;
+(1) the prior three-year motor vehicle fuel gallonage history of the premises, unless previously operated by the same dealer;
 
 (2) the interest, by ownership, lease, or other means of control, of the supplier, an affiliate of the supplier, or any other person, in the facility;
 
