@@ -66,6 +66,8 @@ Section | Headnote
 
 60K.38 | LICENSE.
 
+60K.381 | SALE OF PORTABLE ELECTRONICS INSURANCE.
+
 60K.39 | NONRESIDENT LICENSING.
 
 60K.40 | INDIVIDUALS LICENSED IN ANOTHER STATE; EXEMPTION FROM EXAMINATION.
@@ -250,7 +252,7 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 ### Subd. 10. Limited lines insurance.
 
-"Limited lines insurance" means those lines of insurance defined in section 60K.38, subdivision 1 , paragraph (c), or any other line of insurance that the commissioner considers necessary to recognize for the purposes of complying with section 60K.39, subdivision 5 .
+"Limited lines insurance" means those lines of insurance defined in section 60K.38, subdivision 1 , paragraph (c), or any other line of insurance that the commissioner considers necessary to recognize for the purposes of complying with section 60K.39, subdivision 6 .
 
 ### Subd. 11. Limited lines producer.
 
@@ -286,9 +288,7 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 ### History:
 
-2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25
-
-NOTE: Subdivision 3a, as added by Laws 2009, chapter 63, section 25, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25 ,78; 2010 c 384 s 12
 
 ## 60K.32 LICENSE REQUIRED.
 
@@ -364,7 +364,7 @@ A resident individual applying for an insurance producer license shall pass a wr
 
 ### Subd. 2. Examination not required.
 
-A resident individual applying for a limited lines credit insurance, title insurance, travel baggage insurance, mobile telephone insurance, or bail bonds license is not required to take a written examination.
+A resident individual applying for a limited lines credit insurance, title insurance, travel baggage insurance, or bail bonds license is not required to take a written examination.
 
 ### Subd. 3. Administration.
 
@@ -400,15 +400,13 @@ Examination results are valid for three years from the date of the examination.
 
 ### History:
 
-2001 c 117 art 1 s 7 ; 2005 c 100 s 3 ; 2009 c 63 s 26 ,27
-
-NOTE: The amendment to subdivision 4, by Laws 2009, chapter 63, section 26, is effective July 1, 2010. Subdivision 4a, as added by Laws 2009, chapter 63, section 27, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2001 c 117 art 1 s 7 ; 2005 c 100 s 3 ; 2009 c 63 s 26 ,27,78; 2010 c 347 art 6 s 1
 
 ## 60K.361 INSURANCE EDUCATION.
 
 (a) Prelicense education must consist of 20 hours of education per line of authority.
 
-(b) The first ten hours must be an introduction to insurance and insurance-related concepts covering all of the major lines of authority except variable life and variable annuities. The course must consist of the following:
+(b) The course must include an introduction to insurance and insurance-related concepts covering all of the major lines of authority except variable life and variable annuities. The course must consist of the following:
 
 (1) rules, regulations, and law;
 
@@ -450,7 +448,7 @@ NOTE: The amendment to subdivision 4, by Laws 2009, chapter 63, section 26, is e
 
 (iii) group insurance.
 
-(c) The second ten hours of insurance prelicense education must be composed of courses that cover a specific major line of authority and consist of the following:
+(c) Courses that cover a specific major line of authority must include the following:
 
 (1) life:
 
@@ -488,9 +486,7 @@ NOTE: The amendment to subdivision 4, by Laws 2009, chapter 63, section 26, is e
 
 ### History:
 
-2009 c 63 s 28
-
-NOTE: This section, as added by Laws 2009, chapter 63, section 28, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2009 c 63 s 28,78 ; 2010 c 384 s 13
 
 ## 60K.365 PRODUCER TRAINING REQUIREMENTS FOR LONG-TERM CARE INSURANCE PRODUCTS.
 
@@ -586,9 +582,7 @@ A resident individual applying for a variable life and variable annuity license 
 
 ### History:
 
-2001 c 117 art 1 s 8 ; 2005 c 100 s 4 ; 2009 c 63 s 29
-
-NOTE: Subdivision 2a, as added by Laws 2009, chapter 63, section 29, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2001 c 117 art 1 s 8 ; 2005 c 100 s 4 ; 2009 c 63 s 29 ,78
 
 ## 60K.38 LICENSE.
 
@@ -618,11 +612,9 @@ NOTE: Subdivision 2a, as added by Laws 2009, chapter 63, section 29, is effectiv
 
 (3) title insurance;
 
-(4) travel baggage insurance;
+(4) travel baggage insurance; and
 
-(5) mobile telephone insurance; and
-
-(6) bail bonds.
+(5) bail bonds.
 
 ### Subd. 2. Period of effectiveness.
 
@@ -650,7 +642,105 @@ In order to assist in the performance of the commissioner's duties, the commissi
 
 ### History:
 
-2001 c 117 art 1 s 9 ; 2005 c 100 s 5
+2001 c 117 art 1 s 9 ; 2005 c 100 s 5 ; 2010 c 347 art 6 s 2
+
+## 60K.381 SALE OF PORTABLE ELECTRONICS INSURANCE.
+
+### Subdivision 1. Definitions.
+
+For purposes of this section, the following terms have the following meanings:
+
+(a) "Customer" means a person who purchases portable electronics or services.
+
+(b) "Covered customer" means a customer who elects coverage under a portable electronics insurance policy issued to a vendor of portable electronics.
+
+(c) "Portable electronics" means electronic devices that are portable in nature, their accessories, and services related to the use of the device.
+
+(d)(1) "Portable electronics insurance" means insurance providing coverage for the repair or replacement of portable electronics, which may cover portable electronics against any one or more of the following causes of loss: loss, theft, mechanical failure, malfunction, damage, or other applicable perils.
+
+(2) "Portable electronics insurance" does not include:
+
+(i) a service contract governed by chapter 59B;
+
+(ii) a policy of insurance covering a seller's or a manufacturer's obligations under a warranty; or
+
+(iii) a homeowner's, renter's, private passenger automobile, commercial multiperil, or similar policy that covers loss or theft of portable electronics.
+
+(e) "Portable electronics transaction" means:
+
+(1) the sale or lease of portable electronics by a vendor to a customer; or
+
+(2) the sale of a service related to the use of portable electronics by a vendor to a customer.
+
+(f) "Supervising agency" means a business entity that is a licensed insurance producer.
+
+(g) "Vendor" means a business entity in the business of engaging in portable electronics transactions, directly or indirectly.
+
+### Subd. 2. Licensure of vendors.
+
+(a) A vendor is required to hold a limited lines license issued under this section to sell or offer coverage under a policy of portable electronics insurance in connection with, and incidental to, a portable electronics transaction with a customer.
+
+(b) A limited lines license issued under this section shall authorize any employee or authorized representative of the vendor to sell or offer coverage under a policy of portable electronics insurance to a customer in connection with, and incidental to, a portable electronics transaction at each location at which the vendor engages in portable electronics transactions. The application for such a limited lines license shall set forth each location at which the vendor offers coverage under a policy of portable electronics insurance. The vendor shall notify the commissioner within 30 days of adding or eliminating such a location.
+
+(c) Notwithstanding any other provision of law, a license issued pursuant to this section shall authorize the licensee and its employees or authorized representatives to engage only in those activities that are expressly permitted in this section.
+
+### Subd. 3. Requirements for sale of portable electronics insurance.
+
+(a) At every location where portable electronics insurance is offered to customers, brochures or other written materials must be made available to a prospective customer which:
+
+(1) disclose that portable electronics insurance may provide a duplication of coverage already provided by a customer's homeowner's insurance policy, renter's insurance policy, or other source of coverage;
+
+(2) state that the enrollment by the customer in a portable electronics insurance program is not required in order to purchase or lease portable electronics or services;
+
+(3) summarize the material terms of the insurance coverage, including:
+
+(i) the identity of the insurer;
+
+(ii) the identity of the supervising agency;
+
+(iii) the amount of any applicable deductible and how it is to be paid;
+
+(iv) benefits of the coverage;
+
+(v) the terms for terminating or modifying coverage as set forth in the policy of portable electronics insurance; and
+
+(vi) any material exclusions, conditions, or other limitations of coverage including whether portable electronics may be repaired or replaced with similar make and model reconditioned or nonoriginal manufacturer parts or equipment;
+
+(4) describe the process for filing a claim, including a description of any requirements:
+
+(i) to return portable electronics and the maximum fee applicable in the event the customer fails to comply with any equipment return requirements; and
+
+(ii) any proof of loss requirements; and
+
+(5) state that the customer may cancel enrollment for coverage under a portable electronics insurance policy at any time and any unearned premium will be refunded on a pro rata basis.
+
+(b) Portable electronics insurance may be offered on a month-to-month or other periodic basis as a group or master commercial inland marine policy issued to a vendor of portable electronics under which individual customers may elect to enroll for coverage.
+
+(c) Notwithstanding any other provision of Minnesota law regarding the termination or modification of coverage under a policy of insurance, the terms for the termination or modification of coverage under a policy of portable electronics insurance issued in compliance with this chapter shall be as set forth in the policy.
+
+(d) Eligibility and underwriting standards for customers electing to enroll in coverage shall be established for each portable electronics insurance program.
+
+### Subd. 4. Authority of vendors of portable electronics.
+
+(a) The employees and authorized representatives of vendors may sell or offer portable electronics insurance to customers and shall not be subject to licensure as an insurance producer under this chapter provided that:
+
+(1) the vendor obtains a limited lines license to authorize its employees or authorized representatives to sell or offer portable electronics insurance pursuant to this section;
+
+(2) the insurer issuing the portable electronics insurance appoints a supervising agency to supervise the administration of the program including development of a training program for employees and authorized representatives of the vendors. The training required by this subdivision shall comply with the following:
+
+(i) the training shall be delivered to all employees and authorized representatives of the vendors who sell or offer portable electronics insurance;
+
+(ii) the training may be provided in electronic form. However, if conducted in an electronic form, the supervising agency shall implement a program of in-person training conducted by licensed employees of the supervising agency to supplement the electronic training; and
+
+(iii) each employee and authorized representative shall receive basic instruction about the portable electronics insurance offered to customers and the disclosures required under subdivision 3; and
+
+(3) no employee or authorized representative of a vendor of portable electronics shall advertise, represent, or otherwise hold himself or herself out as a nonlimited lines licensed insurance producer.
+
+(b) The charges for insurance coverage may be billed and collected by the vendor of portable electronics. If billed and collected by the vendor, the charges shall be separately itemized from the charges for the purchase or lease of portable electronics or services. Vendors billing and collecting such charges shall not be required to maintain such funds in a segregated account provided that the vendor is authorized by the insurer to hold such funds in an alternative manner and remits such amounts to the supervising agency within 60 days of receipt. All funds received by a vendor from a customer for the sale of portable electronics insurance shall be considered funds held by the vendor in a fiduciary capacity for the benefit of the insurer. Vendors may receive compensation for billing and collection services.
+
+### History:
+
+2010 c 347 art 6 s 3
 
 ## 60K.39 NONRESIDENT LICENSING.
 
@@ -1096,11 +1186,15 @@ Each producer licensed under this chapter shall pay a renewal fee as prescribed 
 
 (4) $50 for an initial limited lines license issued to an individual insurance producer, and a fee of $50 for each renewal;
 
-(5) $200 for an initial license issued to a business entity, and a fee of $200 for each renewal; and
+(5) $200 for an initial license issued to a business entity, and a fee of $200 for each renewal;
 
-(6) $500 for an initial surplus lines license, and a fee of $500 for each renewal.
+(6) $500 for an initial surplus lines license, and a fee of $500 for each renewal;
 
-(b) Initial licenses issued to a business entity under this chapter are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Initial licenses issued to an individual insurance producer under this chapter before August 1, 2010, are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Each individual license initially issued or renewed on or after August 1, 2010, expires on the last day of the birth month of the producer in the year that will result in the term of the license being at least 12 months, but no more than 24 months. Beginning with the first license expiration on the last day of the birth month of an individual producer as set forth in this paragraph, all such licenses must after this date expire biennially on the last day of the birth month of the individual producer that is two years subsequent to the preceding expiration date. Each renewal insurance producer license is valid for a period of 24 months.
+(7) $100 per location for the initial and renewal of a portable electronics insurance limited lines license issued to a vendor, as defined in section 60K.381, subdivision 1 , paragraph (g), engaged in portable electronics transactions at ten or fewer locations in this state as set forth in its application and any subsequent notice under section 60K.381 , subdivision 2, paragraph (b); and
+
+(8) $6,500 for the initial and renewal of a portable electronics insurance limited lines license issued to a vendor, as defined in section 60K.381, subdivision 1 , paragraph (g), engaged in portable electronics transactions at more than ten locations in this state as set forth in its application and any subsequent notice under section 60K.381, subdivision 2 , paragraph (b).
+
+(b) Initial licenses issued to a business entity under this chapter and section 60K.381 are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Initial licenses issued to an individual insurance producer under this chapter before August 1, 2010, are valid for a period not to exceed 24 months and expire on October 31 of the renewal year assigned by the commissioner. Each individual license initially issued or renewed on or after August 1, 2010, expires on the last day of the birth month of the producer in the year that will result in the term of the license being at least 12 months, but no more than 24 months. Beginning with the first license expiration on the last day of the birth month of an individual producer as set forth in this paragraph, all such licenses must after this date expire biennially on the last day of the birth month of the individual producer that is two years subsequent to the preceding expiration date. Each renewal insurance producer license is valid for a period of 24 months.
 
 (c) All fees are nonreturnable, except that an overpayment of any fee may be refunded upon proper application.
 
@@ -1108,9 +1202,7 @@ Each producer licensed under this chapter shall pay a renewal fee as prescribed 
 
 ### History:
 
-2001 c 117 art 1 s 26 ; 1Sp2005 c 1 art 4 s 5 ; 2007 c 57 art 3 s 33 ; 2009 c 63 s 30
-
-NOTE: The amendment to subdivision 2, by Laws 2009, chapter 63, section 30, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2001 c 117 art 1 s 26 ; 1Sp2005 c 1 art 4 s 5 ; 2007 c 57 art 3 s 33 ; 2009 c 63 s 30 ,78; 2010 c 347 art 6 s 4
 
 ## 60K.56 CONTINUING INSURANCE EDUCATION.
 
@@ -1142,7 +1234,7 @@ This section does not apply to persons soliciting or selling solely on behalf of
 
 ### Subd. 6. Minimum education requirement.
 
-Each person subject to this section shall complete a minimum of 24 credit hours of courses accredited by the commissioner during each licensing period. No more than one-half of the credit hours per licensing period required under this section may be credited to a person for attending courses either sponsored by, offered by, or affiliated with an insurance company or its agents. For the purposes of this subdivision, a course provided by a bona fide insurance trade association is not considered to be sponsored by, offered by, or affiliated with an insurance company or its agents. A licensee must obtain three hours of the credit hours per licensing period from a class or classes in the area of ethics. Courses sponsored by, offered by, or affiliated with an insurance company or agent may restrict its students to agents of the company or agency.
+Each person subject to this section shall complete a minimum of 24 credit hours of courses accredited by the commissioner during each licensing period. No more than one-half of the credit hours per licensing period required under this section may be credited to a person for attending courses either sponsored by, offered by, or affiliated with an insurance company or its agents. For the purposes of this subdivision, a course provided by a bona fide insurance trade association is not considered to be sponsored by, offered by, or affiliated with an insurance company or its agents regardless of the location of the course offering. A licensee must obtain three hours of the credit hours per licensing period from a class or classes in the area of ethics. Courses sponsored by, offered by, or affiliated with an insurance company or agent may restrict its students to agents of the company or agency.
 
 ### Subd. 7. Waiver of requirements.
 
@@ -1160,6 +1252,4 @@ If a person subject to this section fails to complete the minimum education or r
 
 ### History:
 
-2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8; 2009 c 63 s 31
-
-NOTE: The amendment to this section by Laws 2009, chapter 63, section 31, is effective July 1, 2010. Laws 2009, chapter 63, section 78.
+2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8; 2009 c 63 s 31,78 ; 2010 c 275 art 1 s 5
