@@ -26,7 +26,7 @@ Section | Headnote
 
 3A.09 | [Repealed, 2006 c 271 art 10 s 33 ]
 
-3A.10 | ONE TERM OF SERVICE BEING A CERTAIN TIME.
+3A.10 | SERVICE CREDIT.
 
 3A.11 | [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
@@ -174,9 +174,11 @@ The amounts required for payment of retirement allowances provided by this secti
 
 (1) five percent until January 1, 1981;
 
-(2) three percent from January 1, 1981, or from the first day of the month following the termination of active service, whichever is later, until January 1 of the year in which the former legislator attains age 55; and
+(2) three percent from January 1, 1981, or from the first day of the month following the termination of active service, whichever is later, until January 1 of the year in which the former legislator attains age 55 or until January 1, 2012, whichever is earlier;
 
-(3) five percent from the period end date under clause (2) to the effective date of retirement.
+(3) five percent from the period end date under clause (2) until the effective date of retirement or until January 1, 2012, whichever is earlier; and
+
+(4) two percent after December 31, 2011.
 
 ### Subd. 5. Optional annuities.
 
@@ -194,7 +196,7 @@ A retirement allowance under this section is eligible for postretirement adjustm
 
 ### History:
 
-1965 c 896 s 2 ; 1967 c 877 s 1 ,2; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1; 1971 c 928 s 1 ,2; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 ,4; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1; 2007 c 134 art 2 s 1 ; art 11 s 2; 2009 c 169 art 1 s 1 ,2
+1965 c 896 s 2 ; 1967 c 877 s 1 ,2; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1; 1971 c 928 s 1 ,2; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 ,4; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1; 2007 c 134 art 2 s 1 ; art 11 s 2; 2009 c 169 art 1 s 1 ,2; 2010 c 359 art 1 s 1
 
 ## 3A.021 OPTIONAL DIVISION OF RETIREMENT ALLOWANCE.
 
@@ -202,7 +204,7 @@ A retirement allowance under this section is eligible for postretirement adjustm
 
 Notwithstanding section 518.58, subdivision 4 , paragraph (a), clause (5), a former legislator or the former spouse of a former legislator, if a portion of the former legislator's retirement allowance is awarded to the former spouse under a marriage dissolution property division decree by a court of competent jurisdiction, may elect to have payment of the portion of the legislator's retirement allowance designated in the decree as payable to the former spouse beginning as of the first day of the month following the date on which the former legislator attains the age of 62, even if the former legislator has not applied for the receipt of retirement allowance as of that date. In all other respects, the optional retirement allowance division is governed by section 518.58, subdivision 4 .
 
-### Subd. 2. Calculation of subsequent portion of the retirement allowance.
+### Subd. 2. Subsequent retirement allowance calculation.
 
 Upon the eventual application for a retirement allowance under this chapter by a former legislator who elected or was affected by the election of a benefit under subdivision 1, the subsequent retirement allowance must be adjusted to be the actuarial equivalent of the balance of the present value of the retirement allowance of the former legislator upon the effective date of the application remaining after a reduction equal to the present value of the partial benefit previously paid and subsequently payable to the former spouse, as calculated by the actuary retained under section 356.214 or as calculated under a procedure specified by the actuary. The retirement allowance present value calculations must include the effect of section 356.30 .
 
@@ -330,7 +332,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 3A.09 [Repealed, 2006 c 271 art 10 s 33 ]
 
-## 3A.10 ONE TERM OF SERVICE BEING A CERTAIN TIME.
+## 3A.10 SERVICE CREDIT.
 
 ### Subdivision 1. Service credit for legislative term.
 
