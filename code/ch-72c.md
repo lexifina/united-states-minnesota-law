@@ -76,7 +76,7 @@ For purposes of sections 72C.01 to 72C.13 , the following terms shall have the m
 
 ### Subd. 6. Legible type.
 
-"Legible type" means a type face at least as large as ten point modern type, one point leaded.
+"Legible type" means a type face at least as large as ten-point modern type, one point leaded.
 
 ### Subd. 7. Person.
 
@@ -112,7 +112,7 @@ The cover sheet or sheets shall be printed in legible type and readable language
 
 (5) provisions governing the procedure for filing a claim under the policy;
 
-(6) provisions governing cancellation, renewal, or amendment of the policy by either the insurer or the policyowner;
+(6) provisions governing cancellation, renewal, or amendment of the policy by either the insurer or the policy owner;
 
 (7) any options under the policy; and
 
@@ -124,7 +124,7 @@ The cover sheet may include, either as part of the index or as a separate sectio
 
 ### Subd. 4. Filing and approval.
 
-No cover sheet shall be used unless it has been filed with and approved by the commissioner. The cover sheet shall be deemed approved 30 days after filing unless disapproved by the commissioner within the 30 day period, subject to a reasonable extension of time as the commissioner may require by notice given within the 30-day period. The commissioner shall disapprove any cover sheet which does not meet the requirements of this section. Any disapproval shall be delivered to the insurer in writing, stating the grounds therefor.
+No cover sheet shall be used unless it has been filed with and approved by the commissioner. The cover sheet shall be deemed approved 30 days after filing unless disapproved by the commissioner within the 30-day period, subject to a reasonable extension of time as the commissioner may require by notice given within the 30-day period. The commissioner shall disapprove any cover sheet which does not meet the requirements of this section. Any disapproval shall be delivered to the insurer in writing, stating the grounds therefor.
 
 ### Subd. 5. Alternative compliance.
 
@@ -190,7 +190,7 @@ In determining whether a policy or contract is legible the commissioner shall co
 
 All insurance policies and contracts covered by section 72C.11 shall be written in a logical, clear, and understandable order and form and shall contain at least the following items:
 
-(a) on the cover or first or an insert page of the policy a statement that the policy is a legal contract between the policyowner and the company and the statement, printed in larger or other contrasting type or color, "Read your policy carefully";
+(a) on the cover or first or an insert page of the policy a statement that the policy is a legal contract between the policy owner and the company and the statement, printed in larger or other contrasting type or color, "Read your policy carefully";
 
 (b) an index of the major provisions of the policy or contract, which may include the following items:
 
@@ -204,7 +204,7 @@ All insurance policies and contracts covered by section 72C.11 shall be written 
 
 (5) provisions governing the procedure for filing a claim under the policy;
 
-(6) provisions governing cancellation, renewal, or amendment of the policy by either the insurer or the policyowner;
+(6) provisions governing cancellation, renewal, or amendment of the policy by either the insurer or the policy owner;
 
 (7) any options under the policy; and
 
@@ -216,7 +216,7 @@ In determining whether a policy or contract is written in a logical, clear, and 
 
 (a) the extent to which each provision for coverage is stated separately in a self-contained section, including the conditions relating to or limiting that section's effect;
 
-(b) the extent to which sections or provisions are setoff and clearly identified by titles, headings, or margin notations;
+(b) the extent to which sections or provisions are set off and clearly identified by titles, headings, or margin notations;
 
 (c) the use of a more easily understandable format such as narrative or outline forms; and
 
