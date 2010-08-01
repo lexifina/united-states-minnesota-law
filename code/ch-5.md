@@ -70,6 +70,10 @@ Section | Headnote
 
 5.35 | AUTOMATIC NAME RESERVATION.
 
+5.36 | REGISTERED AGENT FOR SERVICE OF PROCESS.
+
+5.37 | NAMES INCLUDING WORDS: BANK, TRUST, INSURANCE.
+
 ## 5.001 DEFINITIONS.
 
 ### Subdivision 1. Applicability.
@@ -204,6 +208,8 @@ The secretary of state may prepare, compile, edit, and distribute a brief editio
 
 The secretary of state shall charge a fee of $5 for each certificate or certification of a copy or electronically transmitted image of any document filed in the Office of the Secretary of State. The secretary of state shall charge a fee of $3 for a copy or electronically transmitted image of an original business entity filing. The secretary of state shall charge a fee of $3 for a copy or electronically transmitted image of each subsequent business entity filing. The secretary of state shall charge a fee of $3 for a copy or electronically transmitted image of any other document filed with the secretary of state. At the time of filing, the secretary of state may provide at the public counter, without charge, a copy of a filing, ten or fewer pages in length, to the person making the filing.
 
+[See Note.]
+
 ### Subd. 2. Certificate of good standing.
 
 Upon payment of the proper fee, the secretary of state shall issue a certificate of good standing to a person when a business entity is in good standing as defined in section 5.26 .
@@ -238,9 +244,11 @@ The secretary of state may impose a surcharge of $20 on each transaction involvi
 
 (b) Any document submitted to the Office of the Secretary of State online may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the application that the person is acting as the agent of the person whose signature would be required and that the person has been authorized to sign on behalf of the applicant. The name of the person signing, entered on the online application, constitutes a valid signature by such an agent.
 
+(c) Any document relating to a filing by a business entity or assumed name, or the filing of a document under chapter 270, 272, 336, or 336A, submitted to the Office of the Secretary of State on paper may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the document that it is acting as the agent of the person whose signature would be required and that it has been authorized to sign on behalf of that person.
+
 ### History:
 
-1988 c 682 s 2 ; 2009 c 98 s 1
+1988 c 682 s 2 ; 2009 c 98 s 1 ; 2010 c 250 art 2 s 1
 
 NOTE: The amendment to this section by Laws 2009, chapter 98, section 1, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement the amendment to this section. Laws 2009, chapter 98, section 1, the effective date.
 
@@ -248,7 +256,7 @@ NOTE: The amendment to this section by Laws 2009, chapter 98, section 1, is effe
 
 ### Subdivision 1. Procedure to correct inaccurate or defective instruments.
 
-Whenever an instrument authorized to be filed with the secretary of state has been filed and is an inaccurate record of the action referred to in the instrument, contains an inaccurate or erroneous statement, or was defectively or erroneously executed, sealed, acknowledged, or verified, the instrument may be corrected by articles of correction. Articles of correction must be signed by the person who executed the original instrument or by a person authorized to sign on behalf of that person. In the case of an entity other than a natural person, the articles of correction must be signed by an authorized person.
+Whenever an instrument authorized to be filed with the secretary of state has been filed and is an inaccurate record of the action referred to in the instrument, contains an inaccurate or erroneous statement, or was defectively or erroneously executed, sealed, acknowledged, or verified, the instrument may be corrected by articles of correction. Whenever a filing party has erroneously filed an instrument on the record of a business entity, the filing party may file articles of correction that redirect the filing to be recorded on the appropriate business entity within 60 days of the erroneous filing. Articles of correction must be signed by the person who executed the original instrument or by a person authorized to sign on behalf of that person. In the case of an entity other than a natural person, the articles of correction must be signed by an authorized person.
 
 ### Subd. 2. Articles of correction.
 
@@ -280,7 +288,7 @@ The secretary of state shall collect a fee of $35 for filing articles of correct
 
 ### History:
 
-1988 c 682 s 3 ; 1991 c 205 s 2
+1988 c 682 s 3 ; 1991 c 205 s 2 ; 2010 c 250 art 2 s 2
 
 ## 5.17 SUBSTANTIAL COMPLIANCE.
 
@@ -313,6 +321,8 @@ Whenever the secretary of state is required to return a document filed with or s
 ### Subdivision 1. Failure to pay filing fee.
 
 If a person files an instrument authorized to be filed with the secretary of state with a payment order or item that is rejected or dishonored, the secretary of state is authorized to refuse the filing of further instruments submitted by that person or on behalf of the business entity or notary on whose behalf the prior instrument was filed or relating to the same assumed name or trademark filing. The secretary may also pursue collection of the rejected or dishonored payment order or item and recover the face amount of the payment order or item, any service fee, and any additional collection costs incurred to collect the amount. If the payment order or item is honored, or the delinquent amount is paid, the secretary of state must resume filing instruments submitted by that person or on behalf of that business entity or notary or relating to the same assumed name or trademark filing as of the date the payment order or item is honored and an instrument is presented for filing. The secretary may impose restrictions on the manner of payment that will be accepted for any future filings. This subdivision does not apply to financing statements filed under chapter 336 or to an effective financing statement or lien notice filed under chapter 336A.
+
+[See Note.]
 
 ### Subd. 2. Failure to pay fee.
 
@@ -401,6 +411,8 @@ Nothing in this section limits the right of a person to serve any process, notic
 ### Subdivision 1. Definition.
 
 "Good standing" means that a business entity or other filer of an assumed name or trademark filing has complied with all of the filing and registration requirements with the Office of the Secretary of State described in the entity's governing chapter. A business entity or other filer of an assumed name or trademark filing that has submitted, or on whose behalf has been submitted, a payment order or item that is rejected or dishonored, is not in good standing until the payment or item is honored or the delinquent amount is paid. The secretary of state shall note on the record of the business entity whether it is in good standing.
+
+[See Note.]
 
 ### Subd. 2. Effect of status.
 
@@ -494,7 +506,7 @@ If any Minnesota business or nonprofit corporation, limited liability company, c
 
 ## 5.34 ANNUAL RENEWAL FILINGS.
 
-Any business registered with the secretary of state required to file an annual renewal in order to maintain its active status, good standing, or existence under Minnesota Statutes shall file that renewal, whether online or otherwise, in a format that states:
+(a) Any business registered with the secretary of state required to file an annual renewal in order to maintain its active status, good standing, or existence under Minnesota Statutes shall file that renewal, whether online or otherwise, in a format that states:
 
 (1) the name in Minnesota of the organization for which the renewal is filed;
 
@@ -518,16 +530,66 @@ Any business registered with the secretary of state required to file an annual r
 
 (11) the e-mail address of the organization to which notices from the secretary of state will be directed, if the organization has an e-mail address.
 
+(b) Any business entity filed with the secretary of state whose articles were first filed with the commissioner of commerce need not file an annual renewal with the secretary of state.
+
+(c) If a cooperative formed under chapter 308A makes a change in the principal place of business on the annual renewal, the secretary of state shall update the records of that cooperative to reflect the new principal place of business without requiring an amendment to the articles of incorporation of the cooperative.
+
 ### History:
 
-2009 c 101 art 2 s 14
+2009 c 101 art 2 s 14 ; 2010 c 250 art 2 s 3
 
 ## 5.35 AUTOMATIC NAME RESERVATION.
 
-Upon the dissolution or termination of the filing of any business entity for failure to file the annual renewal, the secretary of state shall automatically file a name reservation to hold that name on behalf of the dissolved or terminated entity for a period of one year from the date of the dissolution or termination.
+Upon the dissolution or termination of the filing of any business entity or assumed name for failure to file the annual renewal, the secretary of state shall automatically file a name reservation to hold that name on behalf of the dissolved or terminated entity for a period of one year from the date of the dissolution or termination.
 
 ### History:
 
-2009 c 98 s 5
+2009 c 98 s 5 ; 2010 c 250 art 2 s 4
 
-NOTE: This section, as added by Laws 2009, chapter 98, section 5, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement this section. Laws 2009, chapter 98, section 5, the effective date.
+NOTE: This section, as added by Laws 2009, chapter 98, section 5, and amended by Laws 2010, chapter 250, article 2, section 4, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement this section. Laws 2009, chapter 98, section 5, Laws 2010, chapter 250, article 2, section 4, the effective dates.
+
+## 5.36 REGISTERED AGENT FOR SERVICE OF PROCESS.
+
+### Subdivision 1. Registered office.
+
+A business entity shall continuously maintain a registered office in this state. A registered office need not be the same as the principal place of business in this state or the principal executive office of the corporation. If the current registered office address listed in the records of the secretary of state is not an actual office location, or is solely a post office box, the business entity must provide a new registered office address that includes an actual office location and that may also include a mailing address or post office box. A fee may not be charged if the registered office address is being changed only to bring the address into compliance. The new registered office address must have been approved by the governing body of the business entity.
+
+### Subd. 2. Registered agent.
+
+A business entity formed under the laws of Minnesota may designate a registered agent in its formation document. A business entity formed under the laws of another jurisdiction must designate a registered agent when registering to do business in Minnesota. The registered agent may be a natural person residing in this state, a domestic corporation, or limited liability company, or a foreign corporation or foreign limited liability company authorized to transact business in this state. The registered agent must maintain a business office that is identical with the registered office.
+
+### Subd. 3. Change of agent or office.
+
+A business entity may change its registered office, designate or change its registered agent, or state a change in the name of its registered agent, by filing with the secretary of state a statement containing:
+
+(a) the name of the business entity;
+
+(b) if the address of its registered office is to be changed, the new address of its registered office;
+
+(c) if its registered agent is to be designated or changed, the name of its new registered agent;
+
+(d) if the name of its registered agent is to be changed, the name of its registered agent as changed;
+
+(e) a statement that the address of its registered office and the address of the business office of its registered agent, as changed, will be identical; and
+
+(f) a statement that the change of registered office or registered agent was authorized by resolution approved by the affirmative vote of a majority of the governing body of the business entity present.
+
+### Subd. 4. Resignation of agent.
+
+A registered agent of a business entity may resign by filing with the secretary of state a signed written notice of resignation, including a statement that a signed copy of the notice has been given to the business entity at its principal executive office or to a legal representative of the business entity. The appointment of the agent terminates 30 days after the notice is filed with the secretary of state.
+
+### Subd. 5. Change of business address or name of agent.
+
+If the business address or name of a registered agent changes, the agent shall change the address of the registered office or the name of the registered agent, as the case may be, of each business entity represented by that agent by filing with the secretary of state a statement as required in subdivision 1, except that it need be signed only by the registered agent, need not be responsive to subdivision 3, clause (f), and must state that a copy of the statement has been mailed to each of those business entities or to the legal representative of each of those business entities.
+
+### History:
+
+2010 c 250 art 2 s 5
+
+## 5.37 NAMES INCLUDING WORDS: BANK, TRUST, INSURANCE.
+
+Any business entity document filed through the online filing system of the secretary of state that includes the words "bank," "trust," or "insurance" in the name of the business entity may be voided, and the use of the name is at the risk of the filing party and the business entity, even though it is accepted for filing through that system, if the name implies the business of banking or insurance underwriting in this state and the entity is not authorized to carry on this business.
+
+### History:
+
+2010 c 250 art 2 s 6
