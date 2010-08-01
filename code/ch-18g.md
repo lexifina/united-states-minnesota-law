@@ -14,7 +14,7 @@ Section | Headnote
 
 18G.06 | ESTABLISHMENT OF QUARANTINE RESTRICTIONS.
 
-18G.07 | TREE CARE AND TREE TRIMMING COMPANY REGISTRY.
+18G.07 | TREE CARE AND TREE TRIMMING COMPANY REGISTRATION.
 
 18G.09 | SHIPMENT OF PLANT PESTS AND BIOLOGICAL CONTROL AGENTS.
 
@@ -296,25 +296,33 @@ A quarantine may be repealed when its purpose has been accomplished. If a quaran
 
 2003 c 128 art 4 s 6
 
-## 18G.07 TREE CARE AND TREE TRIMMING COMPANY REGISTRY.
+## 18G.07 TREE CARE AND TREE TRIMMING COMPANY REGISTRATION.
 
 ### Subdivision 1. Creation of registry.
 
-The commissioner shall maintain a list of all persons and companies that provide tree care or tree trimming services in Minnesota. All tree care providers, tree trimmers, and persons who remove trees, limbs, branches, brush, or shrubs for hire must provide the following information to the commissioner:
+(a) The commissioner shall maintain a list of all persons and companies that provide tree care or tree trimming services in Minnesota. All tree care providers, tree trimmers, and persons who remove trees, limbs, branches, brush, or shrubs for hire must be registered by the commissioner.
+
+(b) Persons or companies who are required to be registered under paragraph (a) must register annually by providing the following to the commissioner:
 
 (1) accurate and up-to-date business name, address, and telephone number;
 
 (2) a complete list of all Minnesota counties in which they work; and
 
-(3) a complete list of persons in the business who are certified by the International Society of Arborists.
+(3) a nonrefundable fee of $25 for initial application or renewing the registration.
+
+(c) All persons and companies required to be registered under paragraph (a) must register before conducting the activities specified in paragraph (a). Annual registration expires December 31, must be renewed annually, and the renewal fee remitted by January 7 of the year for which it is issued. In addition, a penalty of ten percent of the renewal fee due must be charged for each month, or portion of a month, that the fee is delinquent up to a maximum of 30 percent for any application for renewal postmarked after December 31.
 
 ### Subd. 2. Information dissemination.
 
 The commissioner shall provide registered tree care companies with information and data regarding any existing or potential regulated forest pest infestations within the state.
 
+### Subd. 3. Violation.
+
+It is unlawful for a person to advertise tree care or tree trimming services in Minnesota without being registered with the commissioner.
+
 ### History:
 
-2003 c 128 art 4 s 7
+2003 c 128 art 4 s 7 ; 2010 c 333 art 1 s 10
 
 ## 18G.09 SHIPMENT OF PLANT PESTS AND BIOLOGICAL CONTROL AGENTS.
 
@@ -570,7 +578,7 @@ The commissioner of natural resources must approve mosquito abatement plans or o
 
 ### Subd. 15. Cooperation between governmental units.
 
-If two or more adjacent governmental units have authorized mosquito abatement and appointed the members of the mosquito abatement board, the governing bodies may, by written contract, arrange for pooling mosquito abatement funds, apportioning all costs, cooperating in the use of equipment and personnel, and engaging jointly in mosquito abatement upon terms and conditions and subject to mutually agreed upon rules. The immediate control and management of the joint project may, by the terms of the written contract, be entrusted to a joint committee composed of the chair of each of the boards or other board members.
+If two or more adjacent governmental units have authorized mosquito abatement and appointed the members of the mosquito abatement board, the governing bodies may, by written contract, arrange for pooling mosquito abatement funds, apportioning all costs, cooperating in the use of equipment and personnel, and engaging jointly in mosquito abatement upon terms and conditions and subject to mutually agreed-upon rules. The immediate control and management of the joint project may, by the terms of the written contract, be entrusted to a joint committee composed of the chair of each of the boards or other board members.
 
 ### Subd. 16. Unorganized towns; powers of county board.
 
