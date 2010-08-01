@@ -582,7 +582,7 @@ A watercraft license is not required for:
 
 (2) a watercraft from a country other than the United States that has not been within this state for more than 90 consecutive days, which does not include days that a watercraft is laid up at dock over winter or for repairs at a Lake Superior port or another port in the state;
 
-(3) a watercraft owned by the United States, a state, or a political subdivision of a state, except watercraft used for recreational purposes;
+(3) a watercraft owned by the United States, an Indian tribal government, a state, or a political subdivision of a state, except watercraft used for recreational purposes;
 
 (4) a ship's lifeboat;
 
@@ -596,13 +596,17 @@ A watercraft license is not required for:
 
 (9) a nonmotorized watercraft nine feet in length or less.
 
+[See Note.]
+
 ### Subd. 3. Temporary certificate.
 
 A person may operate a watercraft and allow another person to operate a watercraft for which a temporary license certificate has been issued during the period the certificate is valid.
 
 ### History:
 
-1990 c 391 art 9 s 12
+1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38
+
+NOTE: The amendment to subdivision 2 by Laws 2010, chapter 361, article 4, section 38, is effective the day following a notice published in the State Register by the commissioner of natural resources that the change in clause (3) has been approved by the United States Coast Guard pursuant to Code of Federal Regulations, title 33, section 174.7. Laws 2010, chapter 361, article 4, section 38, the effective date.
 
 ## 86B.305 YOUTH OPERATORS.
 
@@ -1158,9 +1162,13 @@ The owner of a business that rents, leases, or hires out watercraft must provide
 
 (d) Any violation other than a violation addressed in paragraph (c) is to be considered a petty misdemeanor.
 
+### Subd. 4. Rowing team members; personal flotation devices.
+
+Notwithstanding subdivision 1, a member of a rowing team that is sanctioned by an academic or nonprofit entity is not required to wear or possess, and no local ordinance or rule may require a member of a rowing team to wear or possess, a personal flotation device in a racing shell if a chase boat carrying the devices prescribed under subdivision 1 accompanies the racing shell. The requirement for a chase boat does not apply on waters where it is preempted by federal regulations.
+
 ### History:
 
-1990 c 391 art 9 s 26 ; 2005 c 31 s 1
+1990 c 391 art 9 s 26 ; 2005 c 31 s 1 ; 2010 c 361 art 4 s 39
 
 ## 86B.505 WATERCRAFT CAPACITY PLATES.
 
