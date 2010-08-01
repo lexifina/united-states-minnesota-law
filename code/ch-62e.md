@@ -50,6 +50,8 @@ Section | Headnote
 
 62E.19 | PAYMENTS FOR PREEXISTING CONDITIONS.
 
+62E.20 | RELATIONSHIP TO TEMPORARY FEDERAL HIGH-RISK POOL.
+
 62E.51 | [Repealed, 1994 c 625 art 10 s 49 ]
 
 62E.52 | [Repealed, 1994 c 625 art 10 s 49 ]
@@ -140,7 +142,7 @@ For purposes of eligibility under section 62E.14, subdivision 4c , paragraph (b)
 
 ### Subd. 15. Medicare.
 
-"Medicare" means part A and part B of the United States Social Security Act, title XVIII, as amended, United States Code, title 42, sections 1394, et seq.
+"Medicare" means the Health Insurance for the Aged Act, title XVIII of the Social Security Amendments of 1965, United States Code, title 42, sections 1395 to 1395hhh, as amended, or title I, part I, of Public Law 89-97, as amended.
 
 ### Subd. 16. Medicare supplement plan.
 
@@ -176,7 +178,7 @@ For purposes of eligibility under section 62E.14, subdivision 4c , paragraph (b)
 
 ### History:
 
-1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2
+1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21
 
 ## 62E.03
 
@@ -472,7 +474,7 @@ There is established a Comprehensive Health Association to promote the public he
 
 ### Subd. 2. Board of directors; organization.
 
-The board of directors of the association shall be made up of eleven members as follows: six directors selected by contributing members, subject to approval by the commissioner, one of which must be a health actuary; five public directors selected by the commissioner, at least two of whom must be plan enrollees, two of whom are covered under an individual plan subject to assessment under section 62E.11 or group plan offered by an employer subject to assessment under section 62E.11 , and one of whom must be a licensed insurance agent. At least two of the public directors must reside outside of the seven county metropolitan area. In determining voting rights at members' meetings, each member shall be entitled to vote in person or proxy. The vote shall be a weighted vote based upon the member's cost of self-insurance, accident and health insurance premium, subscriber contract charges, health maintenance contract payment, or community integrated service network payment derived from or on behalf of Minnesota residents in the previous calendar year, as determined by the commissioner. In approving directors of the board, the commissioner shall consider, among other things, whether all types of members are fairly represented. Directors selected by contributing members may be reimbursed from the money of the association for expenses incurred by them as directors, but shall not otherwise be compensated by the association for their services. The costs of conducting meetings of the association and its board of directors shall be borne by members of the association.
+The board of directors of the association shall be made up of eleven members as follows: six directors selected by contributing members, subject to approval by the commissioner, one of which must be a health actuary; five public directors selected by the commissioner, at least two of whom must be plan enrollees, two of whom are covered under an individual plan subject to assessment under section 62E.11 or group plan offered by an employer subject to assessment under section 62E.11 , and one of whom must be a licensed insurance agent. At least two of the public directors must reside outside of the seven-county metropolitan area. In determining voting rights at members' meetings, each member shall be entitled to vote in person or proxy. The vote shall be a weighted vote based upon the member's cost of self-insurance, accident and health insurance premium, subscriber contract charges, health maintenance contract payment, or community integrated service network payment derived from or on behalf of Minnesota residents in the previous calendar year, as determined by the commissioner. In approving directors of the board, the commissioner shall consider, among other things, whether all types of members are fairly represented. Directors selected by contributing members may be reimbursed from the money of the association for expenses incurred by them as directors, but shall not otherwise be compensated by the association for their services. The costs of conducting meetings of the association and its board of directors shall be borne by members of the association.
 
 ### Subd. 2a. Appeals.
 
@@ -608,7 +610,7 @@ Any contributing members who have terminated individual health plans and do not 
 
 ### Subd. 11. Rate increase or benefit change.
 
-The association must hold a public meeting to hear public comment at least two weeks before filing a rate increase or benefit change with the commissioner. Notice of the public meeting to hear public comment must be mailed at least two weeks before the meeting to all plan enrollees.
+The association must provide notice and solicit public comment at least two weeks before filing a rate increase or benefit change with the commissioner. This requirement may be satisfied by written notice, public meeting, or electronic means. If the association holds a public meeting, notice of the public meeting to hear public comment must be mailed at least two weeks before the meeting to all plan enrollees.
 
 ### Subd. 12.
 
@@ -620,7 +622,7 @@ In approving the premium rates as required in sections 62A.65, subdivision 3 ; a
 
 ### History:
 
-1976 c 296 art 1 s 11 ; 1977 c 409 s 17 ; 1979 c 272 s 8 ; 1982 c 426 s 1 ; 1984 c 514 art 2 s 2 ; 1986 c 444 ; 1988 c 434 s 17 ,18; 1991 c 54 s 1 ; 1991 c 264 s 2 ; 1992 c 549 art 3 s 15 ,16; 1992 c 564 art 1 s 36 ; 1993 c 345 art 8 s 5 ; 1997 c 225 art 2 s 8 ; 1999 c 245 art 10 s 1 ; 2002 c 330 s 13
+1976 c 296 art 1 s 11 ; 1977 c 409 s 17 ; 1979 c 272 s 8 ; 1982 c 426 s 1 ; 1984 c 514 art 2 s 2 ; 1986 c 444 ; 1988 c 434 s 17 ,18; 1991 c 54 s 1 ; 1991 c 264 s 2 ; 1992 c 549 art 3 s 15 ,16; 1992 c 564 art 1 s 36 ; 1993 c 345 art 8 s 5 ; 1997 c 225 art 2 s 8 ; 1999 c 245 art 10 s 1 ; 2002 c 330 s 13 ; 2010 c 363 s 1
 
 ## 62E.12 MINIMUM BENEFITS OF COMPREHENSIVE HEALTH INSURANCE PLAN.
 
@@ -630,11 +632,11 @@ In approving the premium rates as required in sections 62A.65, subdivision 3 ; a
 
 (c) The association shall offer health maintenance organization contracts in those areas of the state where a health maintenance organization has agreed to make the coverage available and has been selected as a writing carrier.
 
-(d) Notwithstanding the provisions of section 62E.06 and unless those charges are billed by a provider that is part of the association's preferred provider network, the state plan shall exclude coverage of services of a private duty nurse other than on an inpatient basis and any charges for treatment in a hospital located outside of the state of Minnesota in which the covered person is receiving treatment for a mental or nervous disorder, unless similar treatment for the mental or nervous disorder is medically necessary, unavailable in Minnesota and provided upon referral by a licensed Minnesota medical practitioner.
+(d) Notwithstanding the provisions of section 62E.06 and unless those charges are billed by a provider that is part of the association's preferred provider network, the state plan shall exclude coverage of services of a private duty nurse other than on an inpatient basis and any charges for treatment in a hospital or other inpatient facility located outside of the state of Minnesota in which the covered person is receiving treatment for a mental or nervous disorder, unless similar treatment for the mental or nervous disorder is medically necessary, unavailable in Minnesota and provided upon referral by a licensed Minnesota medical practitioner.
 
 ### History:
 
-1976 c 296 art 1 s 12 ; 1980 c 565 s 1 ; 1Sp1985 c 10 s 64 ; 1991 c 165 s 6 ; 1992 c 554 art 1 s 16 ; 1992 c 564 art 4 s 12 ; 1995 c 96 s 1 ; 1995 c 258 s 41 ; 1998 c 293 s 2 ; 1999 c 130 s 1 ; 2000 c 398 s 5 ; 2003 c 109 s 4 ; 2004 c 268 s 4 ; 2005 c 17 art 1 s 14 ; 2005 c 132 s 13 ; 2007 c 104 s 16
+1976 c 296 art 1 s 12 ; 1980 c 565 s 1 ; 1Sp1985 c 10 s 64 ; 1991 c 165 s 6 ; 1992 c 554 art 1 s 16 ; 1992 c 564 art 4 s 12 ; 1995 c 96 s 1 ; 1995 c 258 s 41 ; 1998 c 293 s 2 ; 1999 c 130 s 1 ; 2000 c 398 s 5 ; 2003 c 109 s 4 ; 2004 c 268 s 4 ; 2005 c 17 art 1 s 14 ; 2005 c 132 s 13 ; 2007 c 104 s 16 ; 2010 c 363 s 2
 
 ## 62E.13 ADMINISTRATION OF PLAN.
 
@@ -774,9 +776,9 @@ Coverage in the comprehensive health plan is effective on the date of terminatio
 
 This section does not apply to prior coverage provided under policies designed primarily to provide coverage payable on a per diem, fixed indemnity, or nonexpense incurred basis, or policies providing only accident coverage.
 
-(b) An eligible individual, as defined under United States Code, chapter 42, section 300gg-41(b) may enroll in the comprehensive health insurance plan with a waiver of the preexisting condition limitation described in subdivision 3 and a waiver of the evidence of rejection or similar events described in subdivision 1, clause (c). The eligible individual must apply for enrollment under this paragraph by submitting a substantially complete application that is received by the writing carrier no later than 63 days after termination of prior coverage, and coverage under the comprehensive health insurance plan is effective as of the date of receipt of the complete application. The six-month durational residency requirement provided in section 62E.02, subdivision 13 , does not apply with respect to eligibility for enrollment under this paragraph, but the applicant must be a Minnesota resident as of the date that the application was received by the writing carrier. A person's eligibility to enroll under this paragraph does not affect the person's eligibility to enroll under any other provision.
+(b) An eligible individual, as defined under the Health Insurance Portability and Accountability Act (HIPAA), United States Code, chapter 42, section 300gg-41(b), may enroll in the comprehensive health insurance plan with a waiver of the preexisting condition limitation described in subdivision 3 and a waiver of the evidence of rejection or similar events described in subdivision 1, clause (c). The eligible individual must apply for enrollment under this paragraph by submitting a substantially complete application that is received by the writing carrier no later than 63 days after termination of prior coverage, and coverage under the comprehensive health insurance plan is effective as of the date of receipt of the complete application. The six-month durational residency requirement provided in section 62E.02, subdivision 13 , does not apply with respect to eligibility for enrollment under this paragraph, but the applicant must be a Minnesota resident as of the date that the application was received by the writing carrier. A person's eligibility to enroll under this paragraph does not affect the person's eligibility to enroll under any other provision.
 
-(c) A qualifying individual, as defined in the Internal Revenue Code of 1986, section 35(e)(2)(B), who is eligible under the Federal Trade Act of 2002 for the credit for health insurance costs under the Internal Revenue Code of 1986, section 35, may enroll in the comprehensive health insurance plan with a waiver of the preexisting condition limitation described in subdivision 3, and without presenting evidence of rejection or similar requirements described in subdivision 1, paragraph (c). The six-month durational residency requirement provided in section 62E.02, subdivision 13 , does not apply with respect to eligibility for enrollment under this paragraph, but the applicant must be a Minnesota resident as of the date of application. A person's eligibility to enroll under this paragraph does not affect the person's eligibility to enroll under any other provision. This paragraph is intended solely to meet the minimum requirements necessary to qualify the comprehensive health insurance plan as qualified health coverage under the Internal Revenue Code of 1986, section 35(e)(2).
+(c) A qualifying individual, as defined in the Internal Revenue Code of 1986, section 35(e)(2)(B), who is eligible under the federal Trade Act of 2002 for the Health Coverage Tax Credit (HCTC) for health insurance costs under the Internal Revenue Code of 1986, section 35, may enroll in the comprehensive health insurance plan with a waiver of the preexisting condition limitation described in subdivision 3, and without presenting evidence of rejection or similar requirements described in subdivision 1, paragraph (c). The six-month durational residency requirement provided in section 62E.02, subdivision 13 , does not apply with respect to eligibility for enrollment under this paragraph, but the applicant must be a Minnesota resident as of the date of application. A person's eligibility to enroll under this paragraph does not affect the person's eligibility to enroll under any other provision. This paragraph is intended solely to meet the minimum requirements necessary to qualify the comprehensive health insurance plan as qualified health coverage under the Internal Revenue Code of 1986, section 35(e)(2).
 
 ### Subd. 4d. Insurer insolvency; waiver of preexisting conditions.
 
@@ -818,15 +820,15 @@ The application must include evidence of termination of the existing policy or c
 
 ### History:
 
-1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20
+1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22
 
 ## 62E.141 INCLUSION IN EMPLOYER-SPONSORED PLAN.
 
-No employee of an employer that offers a health plan, under which the employee is eligible for coverage, is eligible to enroll, or continue to be enrolled, in the comprehensive health association, except for enrollment or continued enrollment necessary to cover conditions that are subject to an unexpired preexisting condition limitation, preexisting condition exclusion, or exclusionary rider under the employer's health plan. This section does not apply to persons enrolled in the Comprehensive Health Association as of June 30, 1993. With respect to persons eligible to enroll in the health plan of an employer that has more than 29 current employees, as defined in section 62L.02 , this section does not apply to persons enrolled in the Comprehensive Health Association as of December 31, 1994.
+No employee of an employer that offers a health plan, under which the employee is eligible for coverage, is eligible to enroll, or continue to be enrolled, in the Comprehensive Health Association, except for enrollment or continued enrollment necessary to cover a condition that is subject to an unexpired preexisting condition limitation, preexisting condition exclusion, or exclusionary rider under the employer's health plan. This section does not apply to persons enrolled in the Comprehensive Health Association as of June 30, 1993. With respect to persons eligible to enroll in the health plan of an employer that has more than 29 current employees, as defined in section 62L.02 , this section does not apply to persons enrolled in the Comprehensive Health Association as of December 31, 1994.
 
 ### History:
 
-1992 c 549 art 3 s 17 ; 1994 c 625 art 10 s 14 ; 1995 c 234 art 7 s 9
+1992 c 549 art 3 s 17 ; 1994 c 625 art 10 s 14 ; 1995 c 234 art 7 s 9 ; 2010 c 363 s 3
 
 ## 62E.15 SOLICITATION OF ELIGIBLE PERSONS.
 
@@ -919,6 +921,38 @@ Subdivision 1 does not apply to a termination of or failure to implement an empl
 ### History:
 
 1990 c 523 s 7 ; 1991 c 199 art 1 s 11 ; 1994 c 485 s 35 ; 2004 c 206 s 52
+
+## 62E.20 RELATIONSHIP TO TEMPORARY FEDERAL HIGH-RISK POOL.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given.
+
+(b) "Association" means the Minnesota Comprehensive Health Association.
+
+(c) "Federal law" means Title I, subtitle B, section 1101, of the federal Patient Protection and Affordable Care Act, Public Law 111-148, including any federal regulations adopted under it.
+
+(d) "Federal qualified high-risk pool" means an arrangement established by the federal secretary of health and human services that meets the requirements of the federal law.
+
+### Subd. 2. Timing of this section.
+
+This section applies beginning the date the temporary federal qualified high-risk health pool created under the federal law begins to provide coverage in this state.
+
+### Subd. 3. Maintenance of effort.
+
+The assessments made by the comprehensive health association on its member insurers must comply with the maintenance of effort requirement contained in paragraph (b), clause (3), of the federal law, to the extent that the requirement applies to assessments made by the association.
+
+### Subd. 4. Coordination with state health care programs.
+
+The commissioner of commerce and the Minnesota Comprehensive Health Association shall ensure that applicants for coverage through the federal qualified high-risk pool, or through the Minnesota Comprehensive Health Association, are referred to the medical assistance or MinnesotaCare programs if they are determined to be potentially eligible for coverage through those programs. The commissioner of human services shall ensure that applicants for coverage under medical assistance or MinnesotaCare who are determined not to be eligible for those programs are provided information about coverage through the federal qualified high-risk pool and the Minnesota Comprehensive Health Association.
+
+### Subd. 5. Federal funding.
+
+Minnesota shall coordinate its efforts with the United States Department of Health and Human Services (HHS) to obtain the federal funds to implement in Minnesota the federal qualified high-risk pool.
+
+### History:
+
+1Sp2010 c 1 art 22 s 1
 
 62E.51 [Repealed, 1994 c 625 art 10 s 49 ]
 
