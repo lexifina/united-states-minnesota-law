@@ -84,6 +84,8 @@ Section | Headnote
 
 62S.31 | REQUIREMENT TO DELIVER SHOPPER'S GUIDE.
 
+62S.312 | CONSUMER PROTECTION STANDARDS FOR LONG-TERM CARE PARTNERSHIP POLICIES.
+
 62S.315 | PRODUCER TRAINING.
 
 62S.32 | APPLICATION.
@@ -1234,15 +1236,15 @@ Life insurance policies that accelerate benefits for long-term care shall comply
 
 ### Subd. 8. Exchange for long-term care partnership policy; addition of policy rider.
 
-(a) If authorized by federal law or a federal waiver is granted with respect to the long-term care partnership program referenced in section 256B.0571 , issuers of long-term care policies may voluntarily exchange a current long-term care insurance policy for a long-term care partnership policy that meets the requirements of Public Law 109-171, section 6021, after the effective date of the state plan amendment implementing the partnership program in this state.
+(a) With respect to the long-term care partnership program referenced in section 256B.0571 , issuers of long-term care policies may voluntarily exchange a current long-term care insurance policy for a long-term care partnership policy that meets the requirements of Public Law 109-171, section 6021, after the effective date of the state plan amendment implementing the partnership program in this state. The exchange may be in the form of: (1) an amendment or rider; or (2) a disclosure statement indicating that the coverage is now partnership qualified.
 
-(b) If authorized by federal law or a federal waiver is granted with respect to the long-term care partnership program referenced in section 256B.0571 , allowing an existing long-term care insurance policy to qualify as a partnership policy by addition of a policy rider, the issuer of the policy is authorized to add the rider to the policy after the effective date of the state plan amendment implementing the partnership program in this state.
+(b) With respect to the long-term care partnership program referenced in section 256B.0571 , to allow an existing long-term care insurance policy to qualify as a partnership policy by addition of: (1) a policy rider or amendment; or (2) a disclosure statement, the issuer of the policy is authorized to add the rider, amendment, or disclosure statement to the policy after the effective date of the state plan amendment implementing the partnership program in this state.
 
 (c) The commissioner, in cooperation with the commissioner of human services, shall pursue any federal law changes or waivers necessary to allow the implementation of paragraphs (a) and (b).
 
 ### History:
 
-1997 c 71 art 1 s 24 ; 2006 c 255 s 44 -49; 2006 c 282 art 17 s 10 -15
+1997 c 71 art 1 s 24 ; 2006 c 255 s 44 -49; 2006 c 282 art 17 s 10 -15; 2010 c 310 art 4 s 1 ; 2010 c 384 s 25
 
 ## 62S.25 REPORTING REQUIREMENTS.
 
@@ -1592,7 +1594,7 @@ This section does not apply to life insurance policies or riders containing acce
 
 (2) the offer must be in writing if the nonforfeiture benefit is not otherwise described in the outline of coverage or other materials given to the prospective policyholder.
 
-(b) When a group long-term care insurance policy is issued, the offer required in paragraph (a) shall be made to the group policy holder. However, if the policy is issued as group long-term care insurance as defined in section 62S.01 , subdivision 15, clause (4), other than to a continuing care retirement community or other similar entity, the offering shall be made to each proposed certificate holder.
+(b) When a group long-term care insurance policy is issued, the offer required in paragraph (a) shall be made to the group policyholder. However, if the policy is issued as group long-term care insurance as defined in section 62S.01 , subdivision 15, clause (4), other than to a continuing care retirement community or other similar entity, the offering shall be made to each proposed certificate holder.
 
 ### Subd. 3. Effect of rejection of offer.
 
@@ -1686,7 +1688,7 @@ Triggers for a Substantial Premium Increase
 
  | 90 and over |  | 10 | 
 
-(d) A contingent benefit on lapse must also be triggered for policies with a fixed or limited premium paying period every time an insurer increases the premium rates to a level that results in a cumulative increase of the annual premium equal to or exceeding the percentage of the insured's initial annual premium set forth below based on the insured's issue age, the policy or certificate lapses within 120 days of the due date of the premium so increased, and the ratio in paragraph (e), clause (2), is 40 percent or more. Unless otherwise required, policyholders shall be notified at least 30 days prior to the due date of the premium reflecting the rate increase.
+(d) A contingent benefit on lapse must also be triggered for policies with a fixed or limited premium paying period every time an insurer increases the premium rates to a level that results in a cumulative increase of the annual premium equal to or exceeding the percentage of the insured's initial annual premium set forth below based on the insured's issue age, the policy or certificate lapses within 120 days of the due date of the premium so increased, and the ratio in paragraph (f), clause (2), is 40 percent or more. Unless otherwise required, policyholders shall be notified at least 30 days prior to the due date of the premium reflecting the rate increase.
 
 Triggers for a Substantial Premium Increase
 
@@ -1780,7 +1782,7 @@ A nonforfeiture benefit for qualified long-term care insurance contracts that ar
 
 ### History:
 
-1Sp2001 c 9 art 8 s 12 ; 2002 c 379 art 1 s 113 ; 2006 c 255 s 53 ; 2006 c 282 art 17 s 19 ; 2008 c 344 s 32 ,33
+1Sp2001 c 9 art 8 s 12 ; 2002 c 379 art 1 s 113 ; 2006 c 255 s 53 ; 2006 c 282 art 17 s 19 ; 2008 c 344 s 32 ,33; 2010 c 384 s 26
 
 ## 62S.267 STANDARDS FOR BENEFIT TRIGGERS.
 
@@ -1892,7 +1894,7 @@ An insurer or other entity marketing long-term care insurance coverage in this s
 
 (6) establish auditable procedures for verifying compliance with this subdivision;
 
-(7) if applicable, provide written notice to the prospective policyholder and certificate holder, at solicitation, that a senior insurance counseling program approved by the commissioner is available and the name, address, and telephone number of the program;
+(7) if applicable, provide written notice to the prospective policyholder and certificate holder, at solicitation, that a senior insurance counseling program approved by the commissioner, the Senior LinkAge Line, is available and the name, address, and telephone number of the program;
 
 (8) use the terms "noncancelable" or "level premium" only when the policy or certificate conforms to section 62S.14 ; and
 
@@ -1958,7 +1960,7 @@ Failure to comply with the filing and certification requirements of this section
 
 ### History:
 
-1997 c 71 art 1 s 29 ; 2006 c 255 s 54 ; 2006 c 282 art 17 s 20 ; 2008 c 344 s 36 -38
+1997 c 71 art 1 s 29 ; 2006 c 255 s 54 ; 2006 c 282 art 17 s 20 ; 2008 c 344 s 36 -38; 2010 c 384 s 27
 
 ## 62S.291 AVAILABILITY OF NEW SERVICES OR PROVIDERS.
 
@@ -2100,19 +2102,21 @@ Subdivision 1 does not apply to life insurance policies or riders containing acc
 
 1997 c 71 art 1 s 31
 
+## 62S.312 CONSUMER PROTECTION STANDARDS FOR LONG-TERM CARE PARTNERSHIP POLICIES.
+
+To qualify as a long-term care partnership policy under this chapter, long-term care insurance policies must meet the requirements for being tax qualified as defined in section 7702B(b) of the Internal Revenue Code and meet certain consumer protection requirements in Section 6021(a)(1)(B)(5)(A) of the Deficit Reduction Act of 2005, Public Law 109-171, which are taken from the National Association of Insurance Commissioners (NAIC) Model Act and Regulation of 2000. Insurance carriers must certify for each policy form to be included in the long-term care partnership that the form complies with the requirements of the NAIC Model Act and Regulation of 2000 as implemented in sections 62S.05 to 62S.11 ; 62S.13 to 62S.18 ; 62S.19 ; 62S.20, subdivisions 1 to 5; 62S.21 ; 62S.22 ; 62S.24 ; 62S.25 ; 62S.266 ; 62S.28 ; 62S.29 ; 62S.30 ; and 62S.31 .
+
+### History:
+
+2010 c 310 art 4 s 2
+
 ## 62S.315 PRODUCER TRAINING.
 
 The commissioner shall approve producer training requirements in accordance with the NAIC Long-Term Care Insurance Model Act provisions. The commissioner of the Department of Human Services shall provide technical assistance and information to the commissioner in accordance with Public Law 109-171, section 6021.
 
 ### History:
 
-2006 c 282 art 17 s 22
-
-NOTE: This section was also added by Laws 2006, chapter 255, section 56, to read as follows:
-
-## "62S.315 PRODUCER TRAINING.
-
-The commissioner shall approve insurer and producer training requirements according to the NAIC Long-Term Care Insurance Model Act provisions. The commissioner of human services shall provide technical assistance and information to the commissioner according to Public Law 109-171, section 6021."
+2006 c 255 s 56; 2006 c 282 art 17 s 22; 2009 c 86 art 1 s 88
 
 ## 62S.32 APPLICATION.
 
