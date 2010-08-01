@@ -548,7 +548,7 @@ In this chapter, unless the context otherwise requires:
 
 (25) "Principal place of business" of a broker-dealer or an investment adviser means the executive office of the broker-dealer or investment adviser from which the officers, partners, or managers of the broker-dealer or investment adviser direct, control, and coordinate the activities of the broker-dealer or investment adviser.
 
-(26) "Purchaser" does not include:
+(26) Only for purposes of calculating the number of purchasers under section 80A.46, clauses (1) and (14), "purchaser" does not include:
 
 (A) any relative, spouse, or relative of the spouse of a purchaser who has the same principal residence as the purchaser;
 
@@ -600,7 +600,7 @@ A noncontributory employee benefit plan within the meaning of Title I of the Emp
 
 ### History:
 
-2006 c 196 art 1 s 2 ,52; 2008 c 256 s 2
+2006 c 196 art 1 s 2 ,52; 2008 c 256 s 2 ; 2010 c 384 s 44
 
 ## 80A.42 SECTION 103; REFERENCES TO FEDERAL STATUTES.
 
@@ -664,7 +664,7 @@ The following securities are exempt from the requirements of sections 80A.49 thr
 
 ## 80A.46 SECTION 202; EXEMPT TRANSACTIONS.
 
-The following transactions are exempt from the requirements of sections 80A.49 through 80A.54 and 80A.71:
+The following transactions are exempt from the requirements of sections 80A.49 through 80A.54, except 80A.50 , paragraph (a), clause (3), and 80A.71:
 
 (1) isolated nonissuer transactions, consisting of sale to not more than ten purchasers in Minnesota during any period of 12 consecutive months, whether effected by or through a broker-dealer or not;
 
@@ -770,7 +770,7 @@ Any issuer selling to purchasers in this state in reliance on this clause (14) e
 
 (18) a transaction involving the distribution of the securities of an issuer to the security holders of another person in connection with a merger, consolidation, exchange of securities, sale of assets, or other reorganization to which the issuer, or its parent or subsidiary and the other person, or its parent or subsidiary, are parties. The person distributing the issuer's securities must provide to the administrator notice of the transaction by filing a written description of the transaction along with a consent to service of process complying with section 80A.88 . Notice must be filed at least ten days in advance of any transaction or such shorter period as permitted by the administrator;
 
-(19) a rescission offer, sale, or purchase under section 80A.77;
+(19) a rescission offer, sale, or purchase under section 80A.77. The person making the rescission offer must provide to the administrator notice of the transaction by filing a written description of the transaction and a copy of the record that must be delivered to the offeree under section 80A.77 . Notice must be filed at least ten days in advance of any rescission offer under section 80A.77 or a shorter period as permitted by the administrator;
 
 (20) an offer or sale of a security to a person not a resident of this state and not present in this state if the offer or sale does not constitute a violation of the laws of the state or foreign jurisdiction in which the offeree or purchaser is present and is not part of an unlawful plan or scheme to evade this chapter;
 
@@ -810,7 +810,7 @@ A person establishing an employee benefit plan under the exemption in this claus
 
 ### History:
 
-2006 c 196 art 1 s 7 ,52; 2008 c 256 s 3
+2006 c 196 art 1 s 7 ,52; 2008 c 256 s 3 ; 2010 c 215 art 4 s 9 ; 2010 c 384 s 45
 
 ## 80A.47 SECTION 203; ADDITIONAL EXEMPTIONS AND WAIVERS.
 
@@ -1310,7 +1310,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (2) temporarily effective as of the date of the completed filing, if the agent's Central Registration Depository record or successor record contains a new or amended disciplinary disclosure within the preceding 12 months.
 
-(c) Withdrawal of temporary registration. The administrator may withdraw a temporary registration if there are or were grounds for discipline as specified in section 80A.67 and the administrator does so within 30 days after the filing of the application. If the administrator does not withdraw the temporary registration within the 30 day period, registration becomes automatically effective on the 31st day after filing.
+(c) Withdrawal of temporary registration. The administrator may withdraw a temporary registration if there are or were grounds for discipline as specified in section 80A.67 and the administrator does so within 30 days after the filing of the application. If the administrator does not withdraw the temporary registration within the 30-day period, registration becomes automatically effective on the 31st day after filing.
 
 (d) Power to prevent registration. The administrator may prevent the effectiveness of a transfer of an agent under subsection (b)(1) or (2) based on the public interest and the protection of investors.
 
@@ -1360,7 +1360,7 @@ The filing of any exemption for which notice is required to be given the adminis
 
 ### Subd. 6. Rescission offer filing fee.
 
-The filing of a rescission offer under section 80A.77 shall be accompanied by the fees as calculated in subdivision 1.
+The filing of a rescission offer under section 80A.46 (19), shall be accompanied by the fees as calculated in subdivision 1.
 
 ### Subd. 7. Written opinion request fee.
 
@@ -1382,7 +1382,7 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 ### History:
 
-2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109
+2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46
 
 ## 80A.66 SECTION 411; POSTREGISTRATION REQUIREMENTS.
 
