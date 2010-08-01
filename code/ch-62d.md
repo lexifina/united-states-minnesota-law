@@ -750,9 +750,19 @@ Any cancellation or discontinuance of any contract or agreement listed in sectio
 
 A health maintenance organization shall submit to the commissioner unaudited financial statements of the organization for the first three quarters of the year on forms prescribed by the commissioner. The statements are due 30 days after the end of the quarter and shall be maintained as nonpublic data, as defined by section 13.02, subdivision 9 . Unaudited financial statements for the fourth quarter shall be submitted at the request of the commissioner.
 
+### Subd. 7. Consistent administrative expenses and investment income reporting.
+
+(a) Every health maintenance organization must directly allocate administrative expenses to specific lines of business or products when such information is available. Remaining expenses that cannot be directly allocated must be allocated based on other methods, as recommended by the Advisory Group on Administrative Expenses. Health maintenance organizations must submit this information, including administrative expenses for dental services, using the reporting template provided by the commissioner of health.
+
+(b) Every health maintenance organization must allocate investment income based on cumulative net income over time by business line or product and must submit this information, including investment income for dental services, using the reporting template provided by the commissioner of health.
+
+[See Note.]
+
 ### History:
 
-1973 c 670 s 8 ; 1974 c 284 s 2 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 20 -23; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 130 s 2 ; 1987 c 329 s 21 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 4 ,5; 1988 c 612 s 18 ; 1990 c 538 s 19 -21; 2001 c 170 s 1
+1973 c 670 s 8 ; 1974 c 284 s 2 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 20 -23; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 130 s 2 ; 1987 c 329 s 21 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 4 ,5; 1988 c 612 s 18 ; 1990 c 538 s 19 -21; 2001 c 170 s 1 ; 1Sp2010 c 1 art 20 s 2
+
+NOTE: Subdivision 7, as added by Laws 2010, First Special Session chapter 1, article 20, section 2, is effective January 1, 2013. Laws 2010, First Special Session chapter 1, article 20, section 2, the effective date.
 
 ## 62D.09 INFORMATION TO ENROLLEES.
 
