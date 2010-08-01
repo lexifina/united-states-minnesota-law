@@ -62,6 +62,8 @@ Section | Headnote
 
 62Q.185 | GUARANTEED RENEWABILITY; LARGE EMPLOYER GROUP.
 
+62Q.188 | FLEXIBLE BENEFITS PLANS.
+
 62Q.19 | ESSENTIAL COMMUNITY PROVIDERS.
 
 62Q.21 | [Repealed, 1995 c 234 art 2 s 36 ]
@@ -113,6 +115,8 @@ Section | Headnote
 62Q.535 | COVERAGE FOR COURT-ORDERED MENTAL HEALTH SERVICES.
 
 62Q.54 | REFERRALS FOR RESIDENTS OF HEALTH CARE FACILITIES.
+
+62Q.545 | COVERAGE OF PRIVATE DUTY NURSING SERVICES.
 
 62Q.55 | EMERGENCY SERVICES.
 
@@ -173,6 +177,8 @@ MINNESOTA HEALTH PLAN CONTRACTING ACT
 62Q.746 | ACCESS TO CERTAIN INFORMATION REGARDING PROVIDERS.
 
 62Q.75 | PROMPT PAYMENT REQUIRED.
+
+62Q.751 | COLLECTING DEDUCTIBLES AND COINSURANCE.
 
 DENTAL PLANS
 
@@ -736,6 +742,36 @@ A health plan company shall provide the written certifications of coverage requi
 
 1997 c 175 art 3 s 3 ; 1999 c 177 s 57
 
+## 62Q.188 FLEXIBLE BENEFITS PLANS.
+
+### Subdivision 1. Definitions.
+
+For the purposes of this section, the terms used in this section have the meanings defined in section 62Q.01 , except that "health plan" includes individual coverage and group coverage for employer plans with up to 100 employees.
+
+### Subd. 2. Flexible benefits plan.
+
+Notwithstanding any provision of this chapter, chapter 363A, or any other law to the contrary, a health plan company may offer, sell, issue, and renew a health plan that is a flexible benefits plan under this section if the following requirements are satisfied:
+
+(1) the health plan must be offered in compliance with the laws of this state, except as otherwise permitted in this section;
+
+(2) the health plan must be designed to enable covered persons to better manage costs and coverage options through the use of co-pays, deductibles, and other cost-sharing arrangements;
+
+(3) the health plan may modify or exclude any or all coverages of benefits that would otherwise be required by law, except for maternity benefits and other benefits required under federal law;
+
+(4) each health plan and plan's premiums must be approved by the commissioner of health or commerce, whichever is appropriate under section 62Q.01, subdivision 2 , but neither commissioner may disapprove a plan on the grounds of a modification or exclusion permitted under clause (3); and
+
+(5) prior to the sale of the health plan, the purchaser must be given a written list of the coverages otherwise required by law that are modified or excluded in the health plan. The list must include a description of each coverage in the list and indicate whether the coverage is modified or excluded. If coverage is modified, the list must describe the modification. The list may, but is not required to, also list any or all coverages otherwise required by law that are included in the health plan and indicate that they are included. The health plan company must require that a copy of this written list be provided, prior to the effective date of the health plan, to each enrollee or employee who is eligible for health coverage under the plan.
+
+### Subd. 3. Employer health plan.
+
+An employer may provide a health plan permitted under this section to its employees, the employees' dependents, and other persons eligible for coverage under the employer's plan, notwithstanding chapter 363A or any other law to the contrary.
+
+### History:
+
+2010 c 384 s 24
+
+NOTE: This section, as added by Laws 2010, chapter 384, section 24, is effective January 1, 2012. Laws 2010, chapter 384, section 24, the effective date.
+
 ## 62Q.19 ESSENTIAL COMMUNITY PROVIDERS.
 
 ### Subdivision 1. Designation.
@@ -748,7 +784,7 @@ A health plan company shall provide the written certifications of coverage requi
 
 (i) has nonprofit status in accordance with chapter 317A;
 
-(ii) has tax exempt status in accordance with the Internal Revenue Service Code, section 501(c)(3);
+(ii) has tax-exempt status in accordance with the Internal Revenue Service Code, section 501(c)(3);
 
 (iii) charges for services on a sliding fee schedule based on current poverty income guidelines; and
 
@@ -756,7 +792,7 @@ A health plan company shall provide the written certifications of coverage requi
 
 (3) status as a local government unit as defined in section 62D.02, subdivision 11 , a hospital district created or reorganized under sections 447.31 to 447.37 , an Indian tribal government, an Indian health service unit, or a community health board as defined in chapter 145A;
 
-(4) a former state hospital that specializes in the treatment of cerebral palsy, spina bifida, epilepsy, closed head injuries, specialized orthopedic problems, and other disabling conditions; or
+(4) a former state hospital that specializes in the treatment of cerebral palsy, spina bifida, epilepsy, closed head injuries, specialized orthopedic problems, and other disabling conditions;
 
 (5) a sole community hospital. For these rural hospitals, the essential community provider designation applies to all health services provided, including both inpatient and outpatient services. For purposes of this section, "sole community hospital" means a rural hospital that:
 
@@ -764,7 +800,9 @@ A health plan company shall provide the written certifications of coverage requi
 
 (ii) has experienced net operating income losses in two of the previous three most recent consecutive hospital fiscal years for which audited financial information is available; and
 
-(iii) consists of 40 or fewer licensed beds.
+(iii) consists of 40 or fewer licensed beds; or
+
+(6) a birth center licensed under section 144.615 .
 
 (b) Prior to designation, the commissioner shall publish the names of all applicants in the State Register. The public shall have 30 days from the date of publication to submit written comments to the commissioner on the application. No designation shall be made by the commissioner until the 30-day period has expired.
 
@@ -814,7 +852,7 @@ By January 1, 1996, the commissioner shall adopt rules for establishing essentia
 
 ### History:
 
-1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2
+1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4
 
 62Q.21 [Repealed, 1995 c 234 art 2 s 36 ]
 
@@ -1353,6 +1391,16 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 ### History:
 
 1997 c 225 art 2 s 45
+
+## 62Q.545 COVERAGE OF PRIVATE DUTY NURSING SERVICES.
+
+(a) Private duty nursing services, as provided under section 256B.0625, subdivision 7, with the exception of section 256B.0654, subdivision 4 , shall be covered under a health plan for persons who are concurrently covered by both the health plan and enrolled in medical assistance under chapter 256B.
+
+(b) For purposes of this section, a period of private duty nursing services may be subject to the co-payment, coinsurance, deductible, or other enrollee cost-sharing requirements that apply under the health plan. Cost-sharing requirements for private duty nursing services must not place a greater financial burden on the insured or enrollee than those requirements applied by the health plan to other similar services or benefits. Nothing in this section is intended to prevent a health plan company from requiring prior authorization by the health plan company for such services as required by section 256B.0625, subdivision 7 , or use of contracted providers under the applicable provisions of the health plan.
+
+### History:
+
+1Sp2010 c 1 art 19 s 1
 
 ## 62Q.55 EMERGENCY SERVICES.
 
@@ -1944,9 +1992,25 @@ Sections 62Q.735 to 62Q.739 and 62Q.74 do not apply to health plan companies who
 
 (c) For purposes of this subdivision, "network organization" means a preferred provider organization, as defined in section 145.61, subdivision 4c ; a managed care organization, as defined in section 62Q.01, subdivision 5 ; or other entity that uses or consists of a network of health care providers.
 
+### Subd. 4. Contract amendment and renewal provisions.
+
+(a) A health plan company shall not require a provider to provide notice of intention to terminate its contract before communicating with the provider regarding contract renewals. A health plan company shall not communicate with enrollees about the possible termination until final termination notice is received from the provider.
+
+(b) A health plan company shall not preclude a nonnetwork provider from subsequent network participation solely as a result of the provider having terminated its participation in accordance with the terms of its contract.
+
+### Subd. 5. Fee schedules.
+
+(a) A health plan company shall provide, upon request, any additional fees or fee schedules relevant to the particular provider's practice beyond those provided with the renewal documents for the next contract year to all participating providers, excluding claims paid under the pharmacy benefit. Health plan companies may fulfill the requirements of this section by making the full fee schedules available through a secure Web portal for contracted providers.
+
+(b) A dental organization may satisfy paragraph (a) by complying with section 62Q.735, subdivision 1 , paragraph (c).
+
+### Subd. 6. Reimbursement tiering methodologies.
+
+Where health plan company reimbursement is related to tiering of providers, the health plan company shall provide to any tiered providers upon request an explanation of the methodology used to calculate tier ranking, including information on cost and quality. This explanation need not allow any provider access to proprietary or trade secret information. When a tiered product is used by a health plan, the health plan company shall provide notification to the provider of the tier in which the provider is included prior to the effective date of the tiered product.
+
 ### History:
 
-2004 c 246 s 5
+2004 c 246 s 5 ; 2010 c 331 s 1 -3
 
 ## 62Q.736 PAYMENT RATES.
 
@@ -2094,11 +2158,25 @@ All health plan companies and third-party administrators must pay or deny claims
 
 ### Subd. 3. Claims filing.
 
-Unless otherwise provided by contract, by section 16A.124, subdivision 4a , or by federal law, the health care providers and facilities specified in subdivision 2 must submit their charges to a health plan company or third-party administrator within six months from the date of service or the date the health care provider knew or was informed of the correct name and address of the responsible health plan company or third-party administrator, whichever is later. A health care provider or facility that does not make an initial submission of charges within the six-month period shall not be reimbursed for the charge and may not collect the charge from the recipient of the service or any other payer. The six-month submission requirement may be extended to 12 months in cases where a health care provider or facility specified in subdivision 2 has determined and can substantiate that it has experienced a significant disruption to normal operations that materially affects the ability to conduct business in a normal manner and to submit claims on a timely basis. This subdivision also applies to all health care providers and facilities that submit charges to workers' compensation payers for treatment of a workers' compensation injury compensable under chapter 176, or to reparation obligors for treatment of an injury compensable under chapter 65B.
+Unless otherwise provided by contract, by section 16A.124, subdivision 4a , or by federal law, the health care providers and facilities specified in subdivision 2 must submit their charges to a health plan company or third-party administrator within six months from the date of service or the date the health care provider knew or was informed of the correct name and address of the responsible health plan company or third-party administrator, whichever is later. A health care provider or facility that does not make an initial submission of charges within the six-month period shall not be reimbursed for the charge and may not collect the charge from the recipient of the service or any other payer. The six-month submission requirement may be extended to 12 months in cases where a health care provider or facility specified in subdivision 2 has determined and can substantiate that it has experienced a significant disruption to normal operations that materially affects the ability to conduct business in a normal manner and to submit claims on a timely basis. Any request by a health care provider or facility specified in subdivision 2 for an exception to a contractually defined claims submission timeline must be reviewed and acted upon by the health plan company within the same time frame as the contractually agreed upon claims filing timeline. This subdivision also applies to all health care providers and facilities that submit charges to workers' compensation payers for treatment of a workers' compensation injury compensable under chapter 176, or to reparation obligors for treatment of an injury compensable under chapter 65B.
+
+### Subd. 4. Claims adjustment timeline.
+
+(a) Once a clean claim, as defined in section 62Q.75, subdivision 1 , has been paid, the contract must provide a 12-month deadline on all adjustments to and recoupments of the payment with the exception of payments related to coordination of benefits, subrogation, duplicate claims, retroactive terminations, and cases of fraud and abuse.
+
+(b) Paragraph (a) shall not apply to pharmacy contracts entered into between or on behalf of health plan companies.
 
 ### History:
 
-2000 c 349 s 1 ; 2004 c 246 s 10 ; 2005 c 77 s 4
+2000 c 349 s 1 ; 2004 c 246 s 10 ; 2005 c 77 s 4 ; 2010 c 331 s 4 ,5
+
+## 62Q.751 COLLECTING DEDUCTIBLES AND COINSURANCE.
+
+A health plan company shall not prohibit providers from collecting deductibles and coinsurance from patients at or prior to the time of service. Providers may not withhold a service to a health plan company enrollee based on a patient's failure to pay a deductible or coinsurance at or prior to the time of service. Overpayments by patients to providers must be returned to the patient by the provider by check or electronic payment within 30 days of the date in which the claim adjudication is received by the provider.
+
+### History:
+
+2010 c 331 s 6
 
 ## DENTAL PLANS
 
@@ -2130,7 +2208,7 @@ For purposes of sections 62Q.76 to 62Q.79 , the terms defined in this section ha
 
 ### Subd. 7. Dental organization.
 
-"Dental organization" means a health insurer licensed under chapter 60A; a health service plan corporation licensed under chapter 62C; a health maintenance organization licensed under chapter 62D; a community integrated service network licensed under chapter 62N; or a third party administrator that:
+"Dental organization" means a health insurer licensed under chapter 60A; a health service plan corporation licensed under chapter 62C; a health maintenance organization licensed under chapter 62D; a community integrated service network licensed under chapter 62N; or a third-party administrator that:
 
 (i) provides, either directly or through contracts with providers or other persons, dental care services;
 
@@ -2204,9 +2282,9 @@ No contractual provision between a dental organization and a dentist shall in an
 
 ### Subdivision 1. Scope.
 
-(a) A community-based health care initiative may develop and operate a community-based health care coverage program that offers to eligible individuals and their dependents the option of purchasing through their employer health care coverage on a fixed prepaid basis without meeting the requirements of chapter 60A, 62A, 62C, 62D, 62Q, or 62T, or any other law or rule that applies to entities licensed under these chapters.
+(a) Any community-based health care initiative may develop and operate community-based health care coverage programs that offer to eligible individuals and their dependents the option of purchasing through their employer health care coverage on a fixed prepaid basis without meeting the requirements of chapter 60A, 62A, 62C, 62D, 62M, 62N, 62Q, 62T, or 62U, or any other law or rule that applies to entities licensed under these chapters.
 
-(b) The initiative shall establish health outcomes to be achieved through the program and performance measurements in order to determine whether these outcomes have been met. The outcomes must include, but are not limited to:
+(b) Each initiative shall establish health outcomes to be achieved through the programs and performance measurements in order to determine whether these outcomes have been met. The outcomes must include, but are not limited to:
 
 (1) a reduction in uncompensated care provided by providers participating in the community-based health network;
 
@@ -2220,17 +2298,17 @@ In establishing performance measurements, the initiative shall use measures that
 
 ### Subd. 1a. Demonstration project.
 
-The commissioner of health shall award a demonstration project grant to a community-based health care initiative to develop and operate a community-based health care coverage program to operate within Carlton, Cook, Lake, and St. Louis Counties. The demonstration project shall extend for five years and must comply with the requirements of this section.
+The commissioner of health and the commissioner of human services shall award demonstration project grants to community-based health care initiatives to develop and operate community-based health care coverage programs in Minnesota. The demonstration projects shall extend for five years and must comply with the requirements of this section.
 
 ### Subd. 2. Definitions.
 
 For purposes of this section, the following definitions apply:
 
-(a) "Community-based" means located in or primarily relating to the community of geographically contiguous political subdivisions, as determined by the board of a community-based health initiative that is served by the community-based health care coverage program.
+(a) "Community-based" means located in or primarily relating to the community, as determined by the board of a community-based health initiative that is served by the community-based health care coverage program.
 
 (b) "Community-based health care coverage program" or "program" means a program administered by a community-based health initiative that provides health care services through provider members of a community-based health network or combination of networks to eligible individuals and their dependents who are enrolled in the program.
 
-(c) "Community-based health initiative" means a nonprofit corporation that is governed by a board that has at least 80 percent of its members residing in the community and includes representatives of the participating network providers and employers.
+(c) "Community-based health initiative" or "initiative" means a nonprofit corporation that is governed by a board that has at least 80 percent of its members residing in the community and includes representatives of the participating network providers and employers, or a county-based purchasing organization as defined in section 256B.692 .
 
 (d) "Community-based health network" means a contract-based network of health care providers organized by the community-based health initiative to provide or support the delivery of health care services to enrollees of the community-based health care coverage program on a risk-sharing or nonrisk-sharing basis.
 
@@ -2238,7 +2316,7 @@ For purposes of this section, the following definitions apply:
 
 ### Subd. 3. Approval.
 
-(a) Prior to the operation of a community-based health care coverage program, a community-based health initiative shall submit to the commissioner of health for approval the community-based health care coverage program developed by the initiative. The commissioner shall ensure that the program meets the federal grant requirements and any requirements described in this section and is actuarially sound based on a review of appropriate records and methods utilized by the community-based health initiative in establishing premium rates for the community-based health care coverage program.
+(a) Prior to the operation of a community-based health care coverage program, a community-based health initiative, defined in subdivision 2, paragraph (c), and receiving funds from the Department of Health, shall submit to the commissioner of health for approval the community-based health care coverage program developed by the initiative. Each community-based health initiative as defined in subdivision 2, paragraph (c), and receiving State Health Access Program (SHAP) grant funding shall submit to the commissioner of human services for approval prior to its operation the community-based health care coverage programs developed by the initiatives. The commissioners shall ensure that each program meets the federal grant requirements and any requirements described in this section and is actuarially sound based on a review of appropriate records and methods utilized by the community-based health initiative in establishing premium rates for the community-based health care coverage programs.
 
 (b) Prior to approval, the commissioner shall also ensure that:
 
@@ -2252,7 +2330,7 @@ For purposes of this section, the following definitions apply:
 
 ### Subd. 4. Establishment.
 
-The initiative shall establish and operate upon approval by the commissioner of health a community-based health care coverage program. The operational structure established by the initiative shall include, but is not limited to:
+The initiative shall establish and operate upon approval by the commissioners of health and human services community-based health care coverage programs. The operational structure established by the initiative shall include, but is not limited to:
 
 (1) establishing a process for enrolling eligible individuals and their dependents;
 
@@ -2272,11 +2350,11 @@ To be eligible for the community-based health care coverage program, an individu
 
 (1) reside in or work within the designated community-based geographic area served by the program;
 
-(2) be employed by a qualifying employer or be an employee's dependent;
+(2) be employed by a qualifying employer, be an employee's dependent, or be self-employed on a full-time basis;
 
-(3) not be enrolled in or have currently available health coverage; and
+(3) not be enrolled in or have currently available health coverage, except for catastrophic health care coverage; and
 
-(4) not be enrolled in medical assistance, general assistance medical care, MinnesotaCare, or Medicare.
+(4) not be eligible for or enrolled in medical assistance or general assistance medical care, and not be enrolled in MinnesotaCare or Medicare.
 
 ### Subd. 6. Qualifying employers.
 
@@ -2284,7 +2362,7 @@ To be eligible for the community-based health care coverage program, an individu
 
 (1) employ at least one but no more than 50 employees at the time of initial enrollment in the program;
 
-(2) pay its employees a median wage of $12.50 per hour or less; and
+(2) pay its employees a median wage that equals 350 percent of the federal poverty guidelines or less for an individual; and
 
 (3) not have offered employer-subsidized health coverage to its employees for at least 12 months prior to the initial enrollment in the program. For purposes of this section, "employer-subsidized health coverage" means health care coverage for which the employer pays at least 50 percent of the cost of coverage for the employee.
 
@@ -2300,11 +2378,11 @@ To be eligible for the community-based health care coverage program, an individu
 
 ### Subd. 7. Participating providers.
 
-Any health care provider participating in the community-based health network must accept as payment in full the payment rate established by the initiative and may not charge to or collect from an enrollee any amount in access of this amount for any service covered under the program.
+Any health care provider participating in the community-based health network must accept as payment in full the payment rate established by the initiatives and may not charge to or collect from an enrollee any amount in access of this amount for any service covered under the program.
 
 ### Subd. 8. Coverage.
 
-(a) The initiative shall establish the health care benefits offered through the community-based health care coverage program. The benefits established shall include, at a minimum:
+(a) The initiatives shall establish the health care benefits offered through the community-based health care coverage programs. The benefits established shall include, at a minimum:
 
 (1) child health supervision services up to age 18, as defined under section 62A.047 ; and
 
@@ -2318,19 +2396,19 @@ Any health care provider participating in the community-based health network mus
 
 (iv) early disease detection.
 
-(b) Coverage of health care services offered by the program may be limited to participating health care providers or health networks. All services covered under the program must be services that are offered within the scope of practice of the participating health care providers.
+(b) Coverage of health care services offered by the program may be limited to participating health care providers or health networks. All services covered under the programs must be services that are offered within the scope of practice of the participating health care providers.
 
-(c) The initiative may establish cost-sharing requirements. Any co-payment or deductible provisions established may not discriminate on the basis of age, sex, race, disability, economic status, or length of enrollment in the program.
+(c) The initiatives may establish cost-sharing requirements. Any co-payment or deductible provisions established may not discriminate on the basis of age, sex, race, disability, economic status, or length of enrollment in the programs.
 
-(d) If the initiative amends or alters the benefits offered through the program from the initial offering, the initiative must notify the commissioner of health and all enrollees of the benefit change.
+(d) If any of the initiatives amends or alters the benefits offered through the program from the initial offering, that initiative must notify the commissioners of health and human services and all enrollees of the benefit change.
 
 ### Subd. 9. Enrollee information.
 
-(a) The initiative must provide an individual or family who enrolls in the program a clear and concise written statement that includes the following information:
+(a) The initiatives must provide an individual or family who enrolls in the program a clear and concise written statement that includes the following information:
 
-(1) health care services that are provided under the program;
+(1) health care services that are covered under the program;
 
-(2) any exclusions or limitations on the health care services offered, including any cost-sharing arrangements or prior authorization requirements;
+(2) any exclusions or limitations on the health care services covered, including any cost-sharing arrangements or prior authorization requirements;
 
 (3) a list of where the health care services can be obtained and that all health care services must be provided by or through a participating health care provider or community-based health network;
 
@@ -2340,31 +2418,31 @@ Any health care provider participating in the community-based health network mus
 
 (6) a precise statement specifying that this program is not an insurance product and, as such, is exempt from state regulation of insurance products.
 
-(b) The commissioner of health must approve a copy of the written statement prior to the operation of the program.
+(b) The commissioners of health and human services must approve a copy of the written statement prior to the operation of the program.
 
 ### Subd. 10. Complaint resolution process.
 
-(a) The initiative must establish a complaint resolution process. The process must make reasonable efforts to resolve complaints and to inform complainants in writing of the initiative's decision within 60 days of receiving the complaint. Any decision that is adverse to the enrollee shall include a description of the right to an external review as provided in paragraph (c) and how to exercise this right.
+(a) The initiatives must establish a complaint resolution process. The process must make reasonable efforts to resolve complaints and to inform complainants in writing of the initiative's decision within 60 days of receiving the complaint. Any decision that is adverse to the enrollee shall include a description of the right to an external review as provided in paragraph (c) and how to exercise this right.
 
-(b) The initiative must report any complaint that is not resolved within 60 days to the commissioner of health.
+(b) The initiatives must report any complaint that is not resolved within 60 days to the commissioner of health.
 
-(c) The initiative must include in the complaint resolution process the ability of an enrollee to pursue the external review process provided under section 62Q.73 with any decision rendered under this external review process binding on the initiative.
+(c) The initiatives must include in the complaint resolution process the ability of an enrollee to pursue the external review process provided under section 62Q.73 with any decision rendered under this external review process binding on the initiatives.
 
 ### Subd. 11. Data privacy.
 
-The initiative shall establish data privacy policies and procedures for the program that comply with state and federal data privacy laws.
+The initiatives shall establish data privacy policies and procedures for the program that comply with state and federal data privacy laws.
 
 ### Subd. 12. Limitations on enrollment.
 
-(a) The initiative may limit enrollment in the program. If enrollment is limited, a waiting list must be established.
+(a) The initiatives may limit enrollment in the program. If enrollment is limited, a waiting list must be established.
 
-(b) The initiative shall not restrict or deny enrollment in the program except for nonpayment of premiums, fraud or misrepresentation, or as otherwise permitted under this section.
+(b) The initiatives shall not restrict or deny enrollment in the program except for nonpayment of premiums, fraud or misrepresentation, or as otherwise permitted under this section.
 
-(c) The initiative may require a certain percentage of participation from eligible employees of a qualifying employer before coverage can be offered through the program.
+(c) The initiatives may require a certain percentage of participation from eligible employees of a qualifying employer before coverage can be offered through the program.
 
 ### Subd. 13. Report.
 
-(a) The initiative shall submit quarterly status reports to the commissioner of health on January 15, April 15, July 15, and October 15 of each year, with the first report due January 15, 2008. The status report shall include:
+Each initiative shall submit quarterly status reports to the commissioner of health on January 15, April 15, July 15, and October 15 of each year, with the first report due January 15, 2008. Each initiative receiving funding from the Department of Human Services shall submit status reports to the commissioner of human services as defined in the terms of the contract with the Department of Human Services. Each status report shall include:
 
 (1) the financial status of the program, including the premium rates, cost per member per month, claims paid out, premiums received, and administrative expenses;
 
@@ -2374,36 +2452,12 @@ The initiative shall establish data privacy policies and procedures for the prog
 
 (4) a description of the health outcomes to be achieved by the program and a status report on the performance measurements to be used and collected; and
 
-(5) any other information requested by the commissioner of health or commerce or the legislature.
-
-(b) The initiative shall contract with an independent entity to conduct an evaluation of the program to be submitted to the commissioners of health and commerce and the legislature by January 15, 2010. The evaluation shall include:
-
-(1) an analysis of the health outcomes established by the initiative and the performance measurements to determine whether the outcomes are being achieved;
-
-(2) an analysis of the financial status of the program, including the claims to premiums loss ratio and utilization and cost experience;
-
-(3) the demographics of the enrollees, including their age, gender, family income, and the number of dependents;
-
-(4) the number of employers and employees who have been denied access to the program and the basis for the denial;
-
-(5) specific analysis on enrollees who have aggregate medical claims totaling over $5,000 per year, including data on the enrollee's main diagnosis and whether all the medical claims were covered by the program;
-
-(6) number of enrollees referred to state public assistance programs;
-
-(7) a comparison of employer-subsidized health coverage provided in a comparable geographic area to the designated community-based geographic area served by the program, including, to the extent available:
-
-(i) the difference in the number of employers with 50 or fewer employees offering employer-subsidized health coverage;
-
-(ii) the difference in uncompensated care being provided in each area; and
-
-(iii) a comparison of health care outcomes and measurements established by the initiative; and
-
-(8) any other information requested by the commissioner of health or commerce.
+(5) any other information requested by the commissioners of health, human services, or commerce or the legislature.
 
 ### Subd. 14. Sunset.
 
-This section expires December 31, 2012.
+This section expires August 31, 2014.
 
 ### History:
 
-2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1
+2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1
