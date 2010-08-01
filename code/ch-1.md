@@ -218,7 +218,7 @@ The jurisdiction ceded to the state under subdivision 1 shall be exercised by th
 
 ## 1.044 UPPER MISSISSIPPI RIVER WILD LIFE AND FISH REFUGE.
 
-Consent of the State of Minnesota is given to the acquisition by the United States by purchase, gift, or lease of the areas of land or water, or both, in this state as the United States deems necessary for the establishment of the Upper Mississippi River Wild Life and Fish Refuge in accordance with and for the purposes of the act of Congress approved June 7, 1924, entitled "An act to establish the Upper Mississippi River Wild Life and Fish Refuge," reserving to the state full and complete jurisdiction and authority over the areas compatible with their maintenance and control by the United States for the purposes and under the terms of that act of Congress.
+Consent of the State of Minnesota is given to the acquisition by the United States by purchase, gift, or lease of the areas of land or water, or both, in this state as the United States deems necessary for the establishment of the Upper Mississippi River Wild Life and Fish Refuge in accordance with and for the purposes of the Act of Congress approved June 7, 1924, entitled "An act to establish the Upper Mississippi River Wild Life and Fish Refuge," reserving to the state full and complete jurisdiction and authority over the areas compatible with their maintenance and control by the United States for the purposes and under the terms of that Act of Congress.
 
 ### History:
 
@@ -388,7 +388,7 @@ State agencies and departments using the seal, its impression, the scene within 
 
 ### Subdivision 1. Adoption.
 
-The design of the state flag proposed by the Legislative Interim Commission acting under Laws 1955, Chapter 632, is adopted as the official state flag.
+The design of the state flag proposed by the Legislative Interim Commission acting under Laws 1955, chapter 632, is adopted as the official state flag.
 
 ### Subd. 2. Photograph.
 
@@ -408,9 +408,17 @@ The flag described above is the official flag of the state of Minnesota.
 
 The official state flag shall be flown on the State Capitol grounds at all times between sunrise and sunset.
 
+### Subd. 6. Folding of the state flag for presentation or display.
+
+The following procedures constitute the proper way to fold the Minnesota State Flag for presentation or display. Fold the flag four times lengthwise so that one section displays the three stars of the state crest and the text "L'Etoile du Nord." Fold each side behind the displayed section at a 90-degree angle so that the display section forms a triangle. Take the section ending with the hoist and fold it at a 90-degree angle across the bottom of the display section and then fold the hoist back over so it is aligned with the middle of the display section. Fold the other protruding section directly upwards so that its edge is flush with the display section and then fold it upwards along a 45-degree angle so that a mirror of the display section triangle is formed. Fold the mirror section in half from the point upwards, then fold the remaining portion upwards, tucking it between the display section and the remainder of the flag.
+
+### Subd. 7. Folding of the state flag for storage.
+
+When folding the Minnesota State Flag for storage, the proper procedure is to fold and store the flag in the same manner as the national colors.
+
 ### History:
 
-1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444
+1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444; 2010 c 333 art 2 s 1 ,2
 
 ## 1.142 STATE FLOWER.
 
@@ -464,7 +472,7 @@ The walleye, Stizostedion v. vitreum, is the official fish of the state of Minne
 
 ### Subd. 2. Photograph.
 
-A photograph of the walleye shall be preserved in the office of the secretary of state.
+A photograph of the walleye shall be preserved in the Office of the Secretary of State.
 
 ### History:
 
