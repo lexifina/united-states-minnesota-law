@@ -84,8 +84,6 @@ No proof of specific intent to defraud is required, but in no case is a person w
 
 2009 c 101 art 2 s 24
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 24, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 24, the effective date.
-
 ## 15C.02 LIABILITY FOR CERTAIN ACTS.
 
 (a) A person who commits any act described in clauses (1) to (7) is liable to the state or the political subdivision for a civil penalty of not less than $5,500 and not more than $11,000 per false or fraudulent claim, plus three times the amount of damages that the state or the political subdivision sustains because of the act of that person, except as otherwise provided in paragraph (b):
@@ -128,8 +126,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 24, i
 
 2009 c 101 art 2 s 25
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 25, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 25, the effective date.
-
 ## 15C.03 EXCLUSION.
 
 This chapter does not apply to claims, records, or statements made under portions of Minnesota Statutes relating to taxation.
@@ -137,8 +133,6 @@ This chapter does not apply to claims, records, or statements made under portion
 ### History:
 
 2009 c 101 art 2 s 26
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 26, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 26, the effective date.
 
 ## 15C.04 RESPONSIBILITIES OF PROSECUTING ATTORNEY.
 
@@ -153,8 +147,6 @@ In connection with an investigation under this section, the attorney general has
 ### History:
 
 2009 c 101 art 2 s 27
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 27, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 27, the effective date.
 
 ## 15C.05 PRIVATE REMEDIES; COMPLAINT UNDER SEAL; COPY OF COMPLAINT AND WRITTEN DISCLOSURE OF EVIDENCE TO BE SENT TO PROSECUTING ATTORNEY.
 
@@ -178,8 +170,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 27, i
 
 2009 c 101 art 2 s 28
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 28, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 28, the effective date.
-
 ## 15C.06 PROSECUTING ATTORNEY INTERVENTION; MOTION TO EXTEND TIME; UNSEALING OF COMPLAINT.
 
 (a) Within 60 days after receiving a complaint and disclosure under section 15C.05 , the prosecuting attorney shall intervene or decline intervention or, for good cause shown, move the court to extend the time for doing so. The motion may be supported by affidavits or other submissions in chambers.
@@ -192,8 +182,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 28, i
 
 2009 c 101 art 2 s 29
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 29, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 29, the effective date.
-
 ## 15C.07 SERVICE OF UNSEALED COMPLAINT AND RESPONSE BY DEFENDANT.
 
 When unsealed, the complaint must be served on the defendant pursuant to Rule 3 of the Minnesota Rules of Civil Procedure. The defendant must respond to the complaint within 20 days after it is served on the defendant.
@@ -201,8 +189,6 @@ When unsealed, the complaint must be served on the defendant pursuant to Rule 3 
 ### History:
 
 2009 c 101 art 2 s 30
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 30, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 30, the effective date.
 
 ## 15C.08 PROSECUTING ATTORNEY AND PRIVATE PARTY ROLES.
 
@@ -218,8 +204,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 30, i
 
 2009 c 101 art 2 s 31
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 31, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 31, the effective date.
-
 ## 15C.09 STAY OF DISCOVERY; EXTENSION.
 
 (a) The court may stay discovery by a person who brought an action under section 15C.05 for not more than 60 days if the prosecuting attorney shows that the proposed discovery would interfere with the investigation or prosecution of a civil or criminal matter arising out of the same facts, whether or not the prosecuting attorney participates in the action.
@@ -232,8 +216,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 31, i
 
 2009 c 101 art 2 s 32
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 32, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 32, the effective date.
-
 ## 15C.10 COURT-IMPOSED LIMITATION UPON PARTICIPATION OF PRIVATE PLAINTIFF IN ACTION.
 
 Upon a showing by the prosecuting attorney in an action in which the prosecuting attorney has intervened that unrestricted participation by a person under this chapter would interfere with or unduly delay the conduct of the action, or would be repetitious, irrelevant, or solely for harassment, the court may limit the person's participation by limiting the number of witnesses, the length of the testimony of the witnesses, the cross-examination of witnesses by the person, or by other measures.
@@ -241,8 +223,6 @@ Upon a showing by the prosecuting attorney in an action in which the prosecuting
 ### History:
 
 2009 c 101 art 2 s 33
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 33, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 33, the effective date.
 
 ## 15C.11 LIMITATION OF ACTIONS; REMEDIES.
 
@@ -256,8 +236,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 33, i
 
 2009 c 101 art 2 s 34
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 34, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 34, the effective date.
-
 ## 15C.12 AWARD OF EXPENSES AND ATTORNEY FEES.
 
 If the prosecuting attorney or a person who brought an action under section 15C.05 prevails in or settles an action under this chapter, the court may authorize the prosecuting attorney or person to recover reasonable costs, reasonable attorney fees, and the reasonable fees of expert consultants and expert witnesses. These expenses must be awarded against the defendant and are not allowed against the state or a political subdivision. If the prosecuting attorney does not intervene in the action and the person bringing the action conducts the action and the defendant prevails in the action, the court shall award to the defendant reasonable expenses and attorney fees against the person bringing the action if it finds that the action was clearly frivolous or vexatious or brought in substantial part for harassment. The state or a political subdivision is not liable for expenses, attorney fees, or other costs incurred by a person in bringing or defending an action under this chapter.
@@ -266,17 +244,13 @@ If the prosecuting attorney or a person who brought an action under section 15C.
 
 2009 c 101 art 2 s 35
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 35, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 35, the effective date.
-
 ## 15C.13 DISTRIBUTION TO PRIVATE PLAINTIFF IN CERTAIN ACTIONS.
 
-If the prosecuting attorney intervenes at the outset in an action brought by a person under section 15C.05 , the person is entitled to receive not less than 15 percent or more than 25 percent of any recovery in proportion to the person's contribution to the conduct of the action. If the prosecuting attorney does not intervene in the action at any time, the person is entitled to receive not less than 25 percent or more than 30 percent of any recovery of the civil penalty and damages, or settlement, as the court determines is reasonable. If the prosecuting attorney does not intervene in the action at the outset but subsequently intervenes, the person is entitled to receive not less than 15 percent or more than 30 percent of any recovery, as the court determines is reasonable based on the person's participation in the action before the prosecuting attorney intervened.
+If the prosecuting attorney intervenes at the outset in an action brought by a person under section 15C.05 , the person is entitled to receive not less than 15 percent or more than 25 percent of any recovery in proportion to the person's contribution to the conduct of the action. If the prosecuting attorney does not intervene in the action at any time, the person is entitled to receive not less than 25 percent or more than 30 percent of any recovery of the civil penalty and damages, or settlement, as the court determines is reasonable. If the prosecuting attorney does not intervene in the action at the outset but subsequently intervenes, the person is entitled to receive not less than 15 percent or more than 30 percent of any recovery, as the court determines is reasonable based on the person's participation in the action before the prosecuting attorney intervened. For recoveries whose distribution is governed by federal code or rule, the basis for calculating the portion of the recovery the person is entitled to receive shall not include amounts reserved for distribution to the federal government or designated in their use by federal code or rule.
 
 ### History:
 
-2009 c 101 art 2 s 36
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 36, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 36, the effective date.
+2009 c 101 art 2 s 36 ; 2010 c 310 art 14 s 1
 
 ## 15C.14 EMPLOYER RESTRICTIONS; LIABILITY.
 
@@ -289,8 +263,6 @@ NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 36, i
 ### History:
 
 2009 c 101 art 2 s 37
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 37, is effective July 1, 2010. Laws 2009, chapter 101, article 2, section 37, the effective date.
 
 ## 15C.15 DEPOSIT OF STATE FUNDS; FALSE CLAIMS ACCOUNT.
 
