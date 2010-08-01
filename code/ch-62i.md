@@ -314,7 +314,7 @@ The board of directors may, upon their own motion or upon application of any app
 
 ### Subd. 5. Surcharge.
 
-In addition to determining the basic rate for coverages to be offered by the Joint Underwriting Association, the association shall also develop a surcharge plan or similar method for adjusting the rate to be charged to those persons who have had claims made against them. The surcharge plan shall take into effect the risk posed to the association by the applicant or the insured. The surcharge plan shall be sufficient to provide for the sound financial operation of the plan based upon commonly agreed upon actuarial principles.
+In addition to determining the basic rate for coverages to be offered by the Joint Underwriting Association, the association shall also develop a surcharge plan or similar method for adjusting the rate to be charged to those persons who have had claims made against them. The surcharge plan shall take into effect the risk posed to the association by the applicant or the insured. The surcharge plan shall be sufficient to provide for the sound financial operation of the plan based upon commonly agreed-upon actuarial principles.
 
 ### History:
 
