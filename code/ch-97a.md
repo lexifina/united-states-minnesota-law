@@ -758,7 +758,7 @@ The commissioner may regulate the taking, possession, and transportation of wild
 
 (2) restrictions on the limits of fish that may be taken, possessed, or transported from international boundary waters by a person possessing both a Minnesota angling license and an angling license from an adjacent Canadian province.
 
-### Subd. 5. Power to prescribe the form of permits and licenses.
+### Subd. 5. Power to prescribe form of permits and licenses.
 
 The commissioner may prescribe the form of permits, licenses, and tags issued under the game and fish laws.
 
@@ -1058,8 +1058,6 @@ The commissioner may pay a pelting fee to a person who recovers, treats, preserv
 
 1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109
 
-NOTE: The amendments to subdivisions 4 and 4b by Laws 2008, chapter 368, article 2, sections 12 and 13, are effective March 1, 2009. Laws 2008, chapter 368, article 2, sections 12 and 13, the effective dates.
-
 ## 97A.056 OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
 
 ### Subdivision 1. Outdoor heritage fund.
@@ -1110,7 +1108,7 @@ An outdoor heritage fund, under article XI, section 15, of the Minnesota Constit
 
 ### Subd. 3. Council recommendations.
 
-(a) The council shall make recommendations to the legislature on appropriations of money from the outdoor heritage fund that are consistent with the Constitution and state law and that will achieve the outcomes of existing natural resource plans, including, but not limited to, the Minnesota Statewide Conservation and Preservation Plan, that directly relate to the restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, and that prevent forest fragmentation, encourage forest consolidation, and expand restored native prairie. The council shall submit its initial recommendations to the legislature no later than April 1, 2009. Subsequent recommendations shall be submitted no later than January 15 each year. The council shall present its recommendations to the senate and house of representatives committees with jurisdiction over the environment and natural resources budget by February 15 in odd-numbered years, and within the first four weeks of the legislative session in even-numbered years. The council's budget recommendations to the legislature shall be separate from the Department of Natural Resource's budget recommendations.
+(a) The council shall make recommendations to the legislature on appropriations of money from the outdoor heritage fund that are consistent with the Constitution and state law and that will achieve the outcomes of existing natural resource plans, including, but not limited to, the Minnesota Statewide Conservation and Preservation Plan, that directly relate to the restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, and that prevent forest fragmentation, encourage forest consolidation, and expand restored native prairie. In making recommendations, the council shall consider a range of options that would best restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife, and shall not adopt definitions of "restore", "protect", or "enhance" that would limit the council from considering options that are consistent with the Constitution. The council shall submit its initial recommendations to the legislature no later than April 1, 2009. Subsequent recommendations shall be submitted no later than January 15 each year. The council shall present its recommendations to the senate and house of representatives committees with jurisdiction over the environment and natural resources budget by February 15 in odd-numbered years, and within the first four weeks of the legislative session in even-numbered years. The council's budget recommendations to the legislature shall be separate from the Department of Natural Resource's budget recommendations.
 
 (b) To encourage and support local conservation efforts, the council shall establish a conservation partners program. Local, regional, state, or national organizations may apply for matching grants for restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, prevention of forest fragmentation, encouragement of forest consolidation, and expansion of restored native prairie.
 
@@ -1138,7 +1136,9 @@ An outdoor heritage fund, under article XI, section 15, of the Minnesota Constit
 
 (a) Meetings of the council and other groups the council may establish are subject to chapter 13D. Except where prohibited by law, the council shall establish additional processes to broaden public involvement in all aspects of its deliberations, including recording meetings, video conferencing, and publishing minutes. For the purposes of this subdivision, a meeting occurs when a quorum is present and the members receive information or take action on any matter relating to the duties of the council. The quorum requirement for the council shall be seven members.
 
-(b) For legislative members of the council, enforcement of this subdivision is governed by section 3.055, subdivision 2 . For nonlegislative members of the council, enforcement of this subdivision is governed by section 13D.06, subdivisions 1 and 2.
+(b) Travel to and from scheduled and publicly noticed site visits by council members for the purposes of receiving information is not a violation of paragraph (a). Any decision or agreement to make a decision during the travel is a violation of paragraph (a).
+
+(c) For legislative members of the council, enforcement of this subdivision is governed by section 3.055 , subdivision 2. For nonlegislative members of the council, enforcement of this subdivision is governed by section 13D.06 , subdivisions 1 and 2.
 
 ### Subd. 6. Audit.
 
@@ -1148,11 +1148,27 @@ The legislative auditor shall audit the outdoor heritage fund expenditures, incl
 
 The senate and house of representatives chairs of the committees with jurisdiction over the environment and natural resources budget shall convene a joint hearing to review the activities and evaluate the effectiveness of the council and to receive reports on the council from the legislative auditor no later than June 30, 2014.
 
+### Subd. 8. Revenues.
+
+When a parcel of land that was previously purchased with outdoor heritage funds is transferred to the state, the owner of the land shall disclose to the council and commissioner of natural resources:
+
+(1) all revenues generated from activities on the land from the time the land was purchased with outdoor heritage funds until the land was transferred to the state;
+
+(2) all holding costs associated with managing the land between the time of purchase with outdoor heritage funds and the time the land was transferred to the state; and
+
+(3) the total net revenues as determined by subtracting the costs described in clause (2) from the revenues described in clause (1).
+
+### Subd. 9. Lands in public domain.
+
+Money appropriated from the outdoor heritage fund shall not be used to purchase any land in fee title or a permanent conservation easement if the land in question is fully or partially owned by the state of Minnesota or a political subdivision of the state, unless: (1) the purchase creates additional direct benefit to protect, restore, or enhance the state's wetlands, prairies, forests, or habitat for fish, game, and wildlife; and (2) the purchase is approved by an affirmative vote of at least nine members of the council. At least 15 business days prior to a decision under this subdivision, the council shall submit the planned decision item to the Legislative Coordinating Commission. The planned decision item takes effect 15 business days after it is submitted by the council.
+
+### Subd. 10. Restoration evaluations.
+
+Beginning July 1, 2011, the commissioner of natural resources and the Board of Water and Soil Resources shall convene a technical evaluation panel comprised of five members, including one technical representative from the Board of Water and Soil Resources, one technical representative from the Department of Natural Resources, one technical expert from the University of Minnesota or the Minnesota State Colleges and Universities, and two representatives with expertise in the project being evaluated. The board and the commissioner may add a technical representative from a unit of federal or local government. The members of the technical evaluation panel may not be associated with the restoration, may vary depending upon the projects being reviewed, and shall avoid any potential conflicts of interest. Each year, the board and the commissioner shall assign a coordinator to identify a sample of up to ten habitat restoration projects completed with outdoor heritage funding. The coordinator shall secure the restoration plans for the projects specified and direct the technical evaluation panel to evaluate the restorations relative to the law, current science, and the stated goals and standards in the restoration plan and, when applicable, to the Board of Water and Soil Resources' native vegetation establishment and enhancement guidelines. The coordinator shall summarize the findings of the panel and provide a report to the chair of the Lessard-Sams Outdoor Heritage Council and the chairs of the respective house of representatives and senate policy and finance committees with jurisdiction over natural resources and spending from the outdoor heritage fund. The report shall determine if the restorations are meeting planned goals, any problems with the implementation of restorations, and, if necessary, recommendations on improving restorations. The report shall be focused on improving future restorations. Up to one-tenth of one percent of forecasted receipts from the outdoor heritage fund may be used for restoration evaluations under this section.
+
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8
-
-NOTE: This section as added by Laws 2008, chapter 368, article 2, section 14, is effective November 15, 2008, only if the constitutional amendment in Laws 2008, chapter 151, is adopted by the voters. Laws 2008, chapter 368, article 2, section 14, the effective date.
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -1385,10 +1401,6 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 ### History:
 
 1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13
-
-NOTE: The amendment to subdivision 5 by Laws 2008, chapter 368, article 2, section 17, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 17, the effective date.
-
-NOTE: Subdivision 6, as added by Laws 2008, chapter 368, article 2, section 18, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 18, the effective date.
 
 ## 97A.081 POSTING LAND.
 
@@ -2658,9 +2670,13 @@ Confiscated property may be disposed of or retained for use by the commissioner,
 
 (2) the commissioner shall reimburse the person for any seized or confiscated property that is sold, lost, or damaged.
 
+### Subd. 5. Reporting.
+
+The appropriate agency and prosecuting authority shall report on forfeitures of firearms, bows, and motor vehicles occurring under this section as described in section 609.5315 , subdivision 6.
+
 ### History:
 
-1986 c 386 art 1 s 37 ; 1987 c 149 art 1 s 19 ; 1Sp1995 c 1 s 20 ; 1996 c 385 art 2 s 6 ; 2006 c 281 art 2 s 22 ,23
+1986 c 386 art 1 s 37 ; 1987 c 149 art 1 s 19 ; 1Sp1995 c 1 s 20 ; 1996 c 385 art 2 s 6 ; 2006 c 281 art 2 s 22 ,23; 2010 c 391 s 2
 
 ## 97A.223 SEIZURE AND ADMINISTRATIVE FORFEITURE OF CERTAIN FIREARMS AND ABANDONED PROPERTY.
 
@@ -2690,9 +2706,13 @@ The authority to forfeit firearms and other property under this section is in ad
 
 Forfeited property under this section may be disposed of as contraband according to section 97A.221, subdivision 4 .
 
+### Subd. 6. Reporting.
+
+The appropriate agency and prosecuting authority shall report on forfeitures of firearms, bows, and motor vehicles occurring under this section as described in section 609.5315 , subdivision 6.
+
 ### History:
 
-2000 c 466 s 1
+2000 c 466 s 1 ; 2010 c 391 s 3
 
 ## 97A.225 SEIZURE AND CONFISCATION OF MOTOR VEHICLES AND BOATS.
 
@@ -2756,9 +2776,13 @@ After determining the expense of seizing, keeping, and selling the property, the
 
 A sale under this section cancels all liens on and security interests in the property sold.
 
+### Subd. 10. Reporting.
+
+The appropriate agency and prosecuting authority shall report on forfeitures occurring under this section as described in section 609.5315 , subdivision 6.
+
 ### History:
 
-1986 c 386 art 1 s 38 ; 1Sp1986 c 3 art 1 s 82 ; 1991 c 259 s 23 ; 2002 c 270 s 2 ; 2006 c 281 art 2 s 24 ,25
+1986 c 386 art 1 s 38 ; 1Sp1986 c 3 art 1 s 82 ; 1991 c 259 s 23 ; 2002 c 270 s 2 ; 2006 c 281 art 2 s 24 ,25; 2010 c 391 s 4
 
 ## 97A.231 SEARCH WARRANTS.
 
@@ -3183,8 +3207,6 @@ To obtain a resident license, a resident 21 years of age or older must:
 ### History:
 
 1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18
-
-NOTE: The amendment to subdivision 2 by Laws 2008, chapter 368, article 2, section 20, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 20, the effective date.
 
 ## 97A.411 VALIDITY OF LICENSES.
 
@@ -3726,9 +3748,7 @@ A resident age 90 or older may take fish without a license.
 
 ### History:
 
-1986 c 386 art 1 s 63 ; 1987 c 149 art 1 s 30 ,31; 1989 c 168 s 1 ; 1Sp1995 c 1 s 22 ; 1996 c 410 s 26 ,27; 2002 c 323 s 5 ; 2005 c 146 s 15 ,16; 2007 c 57 art 1 s 86 ; 2007 c 131 art 1 s 28 ; 2008 c 368 art 2 s 25 ,26; 2009 c 176 art 2 s 23 ,24
-
-NOTE: The amendment to subdivision 3, paragraph (a), by Laws 2008, chapter 368, article 2, section 25, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 25, the effective date.
+1986 c 386 art 1 s 63 ; 1987 c 149 art 1 s 30 ,31; 1989 c 168 s 1 ; 1Sp1995 c 1 s 22 ; 1996 c 410 s 26 ,27; 2002 c 323 s 5 ; 2005 c 146 s 15 ,16; 2007 c 57 art 1 s 86 ; 2007 c 131 art 1 s 28 ; 2008 c 368 art 2 s 25 ,26; 2009 c 176 art 2 s 23 ,24,64
 
 ## 97A.455 NONRESIDENT STUDENTS; FISHING, SMALL GAME, AND BIG GAME.
 
@@ -4387,10 +4407,6 @@ The application fee for the Camp Ripley archery deer hunt is $8.
 ### History:
 
 1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36
-
-NOTE: The amendments to subdivision 2, clauses (3) and (4); subdivision 3, paragraph (a), clauses (6) and (7); and subdivision 5, by Laws 2008, chapter 368, article 2, sections 30, 31, and 33, are effective March 1, 2009. Laws 2008, chapter 368, article 2, sections 30, 31, and 33, the effective dates.
-
-NOTE: Subdivision 10a, as added by Laws 2008, chapter 368, article 2, section 34, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 34, the effective date.
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
