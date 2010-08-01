@@ -210,7 +210,7 @@ No authority to self-insure will be granted unless, over the term of the policy 
 
 ### Subd. 8. Processing application.
 
-The commissioner shall grant or deny the group's application to self-insure within 60 days after a complete application has been filed, provided that the time may be extended for an additional 30 days upon 15 days' prior notice to the applicant. The commissioner shall grant approval for self-insurance upon a determination that the financial ability of the self-insurer's group is sufficient to fulfill all joint and several obligations of the member companies that may arise under chapter 176 or this chapter; the gross annual premium of the group members is at least $300,000; the group has established a fund pursuant to Minnesota Rules, parts 2780.4100 to 2780.5000 ; the group has contracted with a licensed workers' compensation service company to administer its program; and the required securities or surety bond shall be on deposit prior to the effective date of coverage for any member. Approval shall be effective until revoked by order of the commissioner or until the employer members of the group become insured.
+The commissioner shall grant or deny the group's application to self-insure within 60 days after a complete application has been filed, provided that the time may be extended for an additional 30 days upon 15 days' prior notice to the applicant. The commissioner shall grant approval for self-insurance upon a determination that the financial ability of the self-insurer's group is sufficient to fulfill all joint and several obligations of the member companies that may arise under chapter 176 or this chapter; the gross annual premium of the group members is at least 150 percent of the WCRA minimum retention in effect at the time of the application; the group has established a fund pursuant to Minnesota Rules, parts 2780.4100 to 2780.5000 ; the group has contracted with a licensed workers' compensation service company to administer its program; and the required securities or surety bond shall be on deposit prior to the effective date of coverage for any member. Approval shall be effective until revoked by order of the commissioner or until the employer members of the group become insured.
 
 ### Subd. 9. Filing reports.
 
@@ -248,7 +248,7 @@ The financial requirements set forth in subdivisions 3, 4, 5, and 7 must be met 
 
 ### History:
 
-1988 c 674 s 3 ; 1992 c 510 art 5 s 3 -6; 1995 c 231 art 2 s 23 ; 1995 c 258 s 61 ; 1999 c 177 s 77 -81; 2001 c 215 s 37 ; 2005 c 132 s 29
+1988 c 674 s 3 ; 1992 c 510 art 5 s 3 -6; 1995 c 231 art 2 s 23 ; 1995 c 258 s 61 ; 1999 c 177 s 77 -81; 2001 c 215 s 37 ; 2005 c 132 s 29 ; 2010 c 384 s 41
 
 ## 79A.04 PRIVATE SELF-INSURING EMPLOYER; ANNUAL RENEWAL OR DEPOSIT OF NEW SECURITY FOR PAYMENT OF COMPENSATION.
 
@@ -354,7 +354,7 @@ Notwithstanding anything in this chapter to the contrary, any cash, securities, 
 
 ### Subd. 12. Duty to inform.
 
-The commissioner shall be provided with any relevant information by the employer, any excess insurer, any third party administrator, or any issuer of any irrevocable letter of credit, issuer of any surety bond, or custodian of any security necessary for the commissioner to carry out the commissioner's obligations under this chapter. The commissioner shall provide this information to the self-insurers' security fund if necessary for the security fund to carry out its obligations under this chapter.
+The commissioner shall be provided with any relevant information by the employer, any excess insurer, any third-party administrator, or any issuer of any irrevocable letter of credit, issuer of any surety bond, or custodian of any security necessary for the commissioner to carry out the commissioner's obligations under this chapter. The commissioner shall provide this information to the self-insurers' security fund if necessary for the security fund to carry out its obligations under this chapter.
 
 ### Subd. 13. Discharge and release.
 
@@ -416,7 +416,7 @@ Failure to submit reports to the commissioner as required by this chapter may re
 
 (ii) discharge any obligation which the self-insurers' security fund has or may have for payment of all claims for compensation arising out of injuries occurring during the period the employer was self-insured, whether or not reported during that period; and
 
-(iii) discharge the obligations of the employer to pay any future assessments to the self-insurers' security fund.
+(iii) discharge the obligations of the employer to pay any future assessments to the self-insurers' security fund; provided, however, that a member that terminates its self-insurance authority on or after August 1, 2010, shall be liable for an assessment under paragraph (b). The actuarial opinion shall not take into consideration any transfer of the member's liabilities to an insurance policy if the member obtains a replacement policy as described in this subdivision within one year of the date of terminating its self-insurance.
 
 A private employer who has ceased to be a private self-insurer may instead buy an insurance policy described above, except that it covers only a portion of the period of time during which the private employer was self-insured; purchase of such a policy discharges any obligation that the self-insurers' security fund has or may have for payment of all claims for compensation arising out of injuries occurring during the period for which the policy provides coverage, whether or not reported during that period.
 
@@ -424,7 +424,7 @@ A policy described in this clause may not be issued by an insurer unless it has 
 
 (3) Paying within 30 days all assessments of which notice is sent by the security fund, for a period of seven years from the last day its certificate of self-insurance was in effect. Thereafter, the private employer who has ceased to be a private self-insurer may either: (i) continue to pay within 30 days all assessments of which notice is sent by the security fund until it has no incurred liabilities for the payment of compensation arising out of injuries during the period of self-insurance; or (ii) pay the security fund a cash payment equal to four percent of the net present value of all remaining incurred liabilities for the payment of compensation under sections 176.101 and 176.111 as certified by a member of the casualty actuarial society. Assessments shall be based on the benefits paid by the employer during the calendar year immediately preceding the calendar year in which the employer's right to self-insure is terminated or withdrawn.
 
-(b) With respect to a self-insurer who terminates its self-insurance authority after April 1, 1998, that member shall obtain and file with the commissioner an actuarial opinion of its outstanding liabilities as determined by an associate or fellow of the Casualty Actuarial Society within 120 days of the date of its termination. If the actuarial opinion is not timely filed, the self-insurers' security fund may, at its discretion, engage the services of an actuary for this purpose. The expense of this actuarial opinion must be assessed against and be the obligation of the self-insurer. The commissioner may issue a certificate of default against the self-insurer for failure to pay this assessment to the self-insurers' security fund as provided by section 79A.04, subdivision 9 . The opinion must separate liability for indemnity benefits from liability from medical benefits, and must discount each up to four percent per annum to net present value. Within 30 days after notification of approval of the actuarial opinion by the commissioner, the member shall pay to the security fund an amount equal to 120 percent of that discounted outstanding indemnity liability, multiplied by the greater of the average annualized assessment rate since inception of the security fund or the annual rate at the time of the most recent assessment before termination. If the payment is not made within 30 days of the notification, interest on it at the rate prescribed by section 549.09 must be paid by the former member to the security fund until the principal amount is paid in full.
+(b) With respect to a self-insurer who terminates its self-insurance authority after April 1, 1998, that member shall obtain and file with the commissioner an actuarial opinion of its outstanding liabilities as determined by an associate or fellow of the Casualty Actuarial Society within 120 days of the date of its termination. If the actuarial opinion is not timely filed, the self-insurers' security fund may, at its discretion, engage the services of an actuary for this purpose. The expense of this actuarial opinion must be assessed against and be the obligation of the self-insurer. The commissioner may issue a certificate of default against the self-insurer for failure to pay this assessment to the self-insurers' security fund as provided by section 79A.04, subdivision 9 . The opinion may discount liabilities up to four percent per annum to net present value. Within 60 days after notification of approval of the actuarial opinion by the commissioner, the exiting member shall pay to the security fund an amount determined as follows: a percentage will be determined by dividing the security fund's members' deficit as determined by the most recent audited financial statement of the security fund by the total actuarial liability of all members of the security fund as calculated by the commissioner within 30 days of the exit date of the member. This quotient will then be multiplied by that exiting member's total future liability as contained in the exiting member's actuarial opinion. If the payment is not made within 30 days of the notification, interest on it at the rate prescribed by section 549.09 must be paid by the former member to the security fund until the principal amount is paid in full.
 
 (c) A former member who terminated its self-insurance authority before April 1, 1998, who has paid assessments to the self-insurers' security fund for seven years, and whose annualized assessment is $15,000 or less, may buy out of its outstanding liabilities to the self-insurers' security fund by an amount calculated as follows: 1.35 multiplied by the indemnity case reserves at the time of the calculation, multiplied by the then current self-insurers' security fund annualized assessment rate.
 
@@ -446,7 +446,7 @@ In the event of the insolvency of the insurer of a self-insurance group issued a
 
 ### History:
 
-1988 c 674 s 6 ; 1992 c 510 art 5 s 8 ; 1995 c 128 art 1 s 3 ; 1998 c 339 s 2 ; 1999 c 86 art 1 s 17 ; 1999 c 177 s 82 ,83; 2005 c 132 s 32 ; 2008 c 344 s 49 ; 2009 c 178 art 1 s 46
+1988 c 674 s 6 ; 1992 c 510 art 5 s 8 ; 1995 c 128 art 1 s 3 ; 1998 c 339 s 2 ; 1999 c 86 art 1 s 17 ; 1999 c 177 s 82 ,83; 2005 c 132 s 32 ; 2008 c 344 s 49 ; 2009 c 178 art 1 s 46 ; 2010 c 384 s 42
 
 ## 79A.07 PREFERRED SUBROGATION RIGHTS OF SELF-INSURERS' SECURITY FUND OR SURETY.
 
@@ -886,7 +886,7 @@ All first-year applications must be accompanied by the following:
 
 (g) Each initial member of the commercial self-insurance group shall submit to the commercial self-insurance group accountant its most recent annual financial statement. Financial statements for a period ending more than six months prior to the date of the application must be accompanied by an affidavit, signed by a company officer under oath, stating that there has been no material lessening of the net worth nor other adverse changes in its financial condition since the end of the period. Individual group members constituting at least 50 percent of the group's annual premium shall submit reviewed or audited financial statements. The remaining members must submit compilation level statements. Statements for a period ending more than 12 months prior to the date of application cannot be accepted.
 
-(h) A compiled combined financial statement of all group members prepared by the commercial self-insurance group's accountant and a list of members included in such statements. An "Agreed Upon Procedures" report, as determined by the commissioner, indicating combined net worth, total assets, cash flow, and net income of the group members may be filed in lieu of the compiled combined financial statement.
+(h) A compiled combined financial statement of all group members prepared by the commercial self-insurance group's accountant and a list of members included in such statements. An "Agreed-Upon Procedures" report, as determined by the commissioner, indicating combined net worth, total assets, cash flow, and net income of the group members may be filed in lieu of the compiled combined financial statement.
 
 (i) A copy of each member's accountant's report letter from the reports used in compiling the combined financial statements.
 
@@ -900,7 +900,7 @@ The commissioner shall approve an application for self-insurance upon a determin
 
 (2) the financial ability of the commercial self-insurance group is sufficient to fulfill all obligations that may arise under this chapter or chapter 176;
 
-(3) the annual premium of the commercial self-insurance group to be charged to initial members is at least $400,000;
+(3) the annual premium of the commercial self-insurance group to be charged to initial members is at least 150 percent of the WCRA minimum retention in effect at the time of the application;
 
 (4) the commercial self-insurance group has contracted with a service company to administer its program; and
 
@@ -908,7 +908,7 @@ The commissioner shall approve an application for self-insurance upon a determin
 
 ### History:
 
-1995 c 231 art 2 s 30 ; 1999 c 168 s 1 ,2; 1999 c 177 s 84
+1995 c 231 art 2 s 30 ; 1999 c 168 s 1 ,2; 1999 c 177 s 84 ; 2010 c 384 s 43
 
 ## 79A.22 COMMERCIAL SELF-INSURANCE GROUP OPERATING REQUIREMENTS.
 
@@ -1056,7 +1056,7 @@ If any discrepancy is found, the commissioner shall require changes in the comme
 
 (h) Each commercial self-insurance group shall submit by October 15 the following documents prepared by the group's certified public accountant:
 
-(1) a compiled combined financial statement of group members and a list of members included in this statement. An "Agreed Upon Procedures" report, as determined by the commissioner, indicating combined net worth, total assets, and net income of the group members may be filed in lieu of the compiled combined financial statement; and
+(1) a compiled combined financial statement of group members and a list of members included in this statement. An "Agreed-Upon Procedures" report, as determined by the commissioner, indicating combined net worth, total assets, and net income of the group members may be filed in lieu of the compiled combined financial statement; and
 
 (2) a report that the statements which were combined have met the requirements of subdivision 2.
 
