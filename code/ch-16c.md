@@ -428,7 +428,9 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 ### History:
 
-2007 c 148 art 2 s 34
+2007 c 148 art 2 s 34; 2009 c 101 art 2 s 110
+
+NOTE: The repeal of this section by Laws 2009, chapter 101, article 2, section 110, is effective the day following certification by the commissioner of management and budget that a new statewide accounting and procurement system has been implemented. Laws 2009, chapter 101, article 2, section 110.
 
 ## 16C.05 CONTRACT MANAGEMENT; VALIDITY AND REVIEW.
 
@@ -492,11 +494,11 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### Subd. 2. Restriction.
 
-After July 1, 2002, an agency may not contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery.
+After July 1, 2002, an agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery.
 
 ### History:
 
-1Sp2001 c 10 art 2 s 38
+1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5
 
 ## 16C.06 ACQUISITIONS.
 
@@ -616,7 +618,7 @@ Before approving a proposed contract for professional or technical services, the
 
 ### Subd. 4. Reports.
 
-(a) The commissioner shall submit to the governor, the chairs of the house of representatives Ways and Means and senate Finance Committees, and the Legislative Reference Library a yearly listing of all contracts for professional or technical services executed. The report must identify the contractor, contract amount, duration, and services to be provided. The commissioner shall also issue yearly reports summarizing the contract review activities of the department by fiscal year.
+(a) The commissioner shall submit to the governor, the chairs and ranking minority members of the house of representatives Ways and Means and senate Finance Committees, and the Legislative Reference Library a yearly listing of all contracts for professional or technical services executed. The report must identify the contractor, contract amount, duration, and services to be provided. The commissioner shall also issue yearly reports summarizing the contract review activities of the department by fiscal year.
 
 (b) The fiscal year report must be submitted by September 1 of each year and must:
 
@@ -632,7 +634,7 @@ Before approving a proposed contract for professional or technical services, the
 
 (6) identify which contracts were awarded without following the solicitation process in this chapter because it was determined that there was only a single source for the services.
 
-(c) Within 30 days of final completion of a contract over $50,000 covered by this subdivision, the head of the agency entering into the contract must submit a one-page report to the commissioner who must submit a copy to the Legislative Reference Library. The report must:
+(c) Within 30 days of final completion of a contract over $25,000 covered by this subdivision, the head of the agency entering into the contract must submit a report to the commissioner who must make the report publicly available online and submit a copy to the Legislative Reference Library. The report must:
 
 (1) summarize the purpose of the contract, including why it was necessary to enter into a contract;
 
@@ -641,6 +643,8 @@ Before approving a proposed contract for professional or technical services, the
 (3) if the contract was awarded without following the solicitation process in this chapter because it was determined that there was only a single source for the services, explain why the agency determined there was only a single source for the services; and
 
 (4) include a written performance evaluation of the work done under the contract. The evaluation must include an appraisal of the contractor's timeliness, quality, cost, and overall performance in meeting the terms and objectives of the contract. Contractors may request copies of evaluations prepared under this subdivision and may respond in writing. Contractor responses must be maintained with the contract file.
+
+[See Note.]
 
 ### Subd. 4a.
 
@@ -672,7 +676,9 @@ This section does not apply to contracts with individuals or organizations for a
 
 ### History:
 
-1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40; 2009 c 131 s 3
+1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40; 2009 c 131 s 3 ; 2010 c 302 s 1
+
+NOTE: The amendment to subdivision 4 by Laws 2010, chapter 302, section 1, is effective July 1, 2011, and applies to contracts completed on or after that date. Laws 2010, chapter 302, section 1, the effective date.
 
 ## 16C.081 EXCEPTION FOR FEDERAL CONTRACTS.
 
@@ -932,11 +938,11 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### Subd. 2. Notice of state procurement policy in bid documents.
 
-All solicitation documents for the purchase of a passenger automobile, as defined in section 168.011, subdivision 7 ; pickup truck, as defined in section 168.011, subdivision 29 ; or van, as defined in section 168.011, subdivision 28 , issued under the jurisdiction of the Department of Administration after June 30, 2006, must contain the following language: "It is the intention of the state of Minnesota to begin purchasing electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles as soon as they become commercially available, meet the state's performance specifications, and are priced no more than ten percent above the price for comparable gasoline-powered vehicles. It is the intention of the state to purchase electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles whenever practicable after these conditions have been met and as fleet needs dictate for at least five years after these conditions have been met."
+All solicitation documents for the purchase of a passenger automobile, as defined in section 168.002, subdivision 24 ; pickup truck, as defined in section 168.002, subdivision 26 ; or van, as defined in section 168.002, subdivision 40 , issued under the jurisdiction of the Department of Administration after June 30, 2006, must contain the following language: "It is the intention of the state of Minnesota to begin purchasing electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles as soon as they become commercially available, meet the state's performance specifications, and are priced no more than ten percent above the price for comparable gasoline-powered vehicles. It is the intention of the state to purchase electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles whenever practicable after these conditions have been met and as fleet needs dictate for at least five years after these conditions have been met."
 
 ### History:
 
-2006 c 245 s 1 ; 2009 c 134 s 7 ,9
+2006 c 245 s 1 ; 2009 c 134 s 7 ,9; 2010 c 382 s 8
 
 ## 16C.14 ENERGY EFFICIENCY INSTALLMENT PURCHASES.
 
@@ -1126,11 +1132,45 @@ The commissioner, in consultation with the commissioner of employment and econom
 
 ## 16C.155 JANITORIAL CONTRACTS; REHABILITATION PROGRAMS AND EXTENDED EMPLOYMENT PROVIDERS.
 
-The commissioner of administration shall ensure that a portion of all janitorial services contracts be awarded by the state to rehabilitation programs and extended employment providers listed under section 16C.15 . The total value of the contracts under this section must exceed 19 percent of the total value of janitorial services contracts entered into in the previous fiscal year. The amount of each contract awarded under this section may exceed the estimated fair market price for the same goods and services by up to five percent.
+### Subdivision 1. Service contracts.
+
+The commissioner of administration shall ensure that a portion of all contracts for janitorial services; document imaging; document shredding; and mailing, collating, and sorting services be awarded by the state to rehabilitation programs and extended employment providers that are certified by the commissioner of employment and economic development, and day training and habilitation services licensed under sections 245B.01 to 245B.08 . The amount of each contract awarded under this section may exceed the estimated fair market price as determined by the commissioner for the same goods and services by up to six percent. The aggregate value of the contracts awarded to eligible providers under this section in any given year must exceed 19 percent of the total value of all contracts for janitorial services; document imaging; document shredding; and mailing, collating, and sorting services entered into in the same year. For the 19 percent requirement to be applicable in any given year, the contract amounts proposed by eligible providers must be within six percent of the estimated fair market price for at least 19 percent of the contracts awarded for the corresponding service area.
+
+### Subd. 2. Agency notification.
+
+(a) On an annual basis, eligible service providers shall provide the following information to the commissioner in a format prescribed by the commissioner:
+
+(1) the address for all locations where the service provider operates;
+
+(2) the name, telephone number, and e-mail address for a contact person at each location;
+
+(3) the capacity of the organization, by location, to provide the services identified in subdivision 1; and
+
+(4) the state of Minnesota vendor number for the provider.
+
+(b) The commissioner shall annually provide notice of the contracting requirements under subdivision 1 to all state authority for local purchasing buyers, as determined by the commissioner. The list shall include the names and principal addresses of the eligible service providers and the information provided to the commissioner by eligible service providers under paragraph (a). The commissioner shall inform each authority for local purchasing buyers of:
+
+(1) the requirements of subdivision 1;
+
+(2) the policy adopted by the commissioner to implement subdivision 1;
+
+(3) the applicable commodity codes for each service identified in subdivision 1;
+
+(4) the need for each authority for local purchasing buyers to record the applicable commodity code for each contract entered under subdivision 1 and for each contract covering one of the service areas identified in subdivision 1; and
+
+(5) the authority granted to the authority for local purchasing buyers to contract directly with the eligible providers as provided in section 16C.10 .
+
+### Subd. 3. Contract tracking and annual report.
+
+The commissioner shall track, by the commodity code for each service area identified in subdivision 1, each contract entered into pursuant to this section. By February 15 of each year, the commissioner shall submit the following information for the previous fiscal year to the chairs and ranking members of the legislative committees with jurisdiction over workforce development:
+
+(1) the value of the contracts awarded to eligible service providers for each of the applicable commodity codes; and
+
+(2) the total value for all contracts awarded in each of the service areas identified in subdivision 1.
 
 ### History:
 
-2007 c 147 art 8 s 1
+2007 c 147 art 8 s 1 ; 2010 c 266 s 1
 
 ## 16C.16 DESIGNATION OF PROCUREMENTS FROM SMALL BUSINESSES.
 
@@ -1172,15 +1212,17 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 ### Subd. 6a. Veteran-owned small businesses.
 
-(a) The commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated either:
+(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by:
 
-(1) by recently separated veterans, who are veterans as defined in section 197.447 , who have served in active military service, at any time on or after September 11, 2001, and who have been discharged under honorable conditions from active service, as indicated by the person's United States Department of Defense form DD-214 or by the commissioner of veterans affairs; or
+(1) recently separated veterans who have served in active military service, at any time on or after September 11, 2001, and who have been discharged under honorable conditions from active service, as indicated by the person's United States Department of Defense form DD-214 or by the commissioner of veterans affairs;
 
-(2) by veterans who are veterans as defined in section 197.447 , with service-connected disabilities, as determined at any time by the United States Department of Veterans Affairs.
+(2) veterans with service-connected disabilities, as determined at any time by the United States Department of Veterans Affairs; or
+
+(3) any other veteran-owned small businesses certified under section 16C.19 , paragraph (d).
 
 (b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
 
-(c) For purposes of this section and section 16C.19 , "service-connected disability" has the meaning given in United States Code, title 38, section 101(16), as determined by the United States Department of Veterans Affairs.
+[See Note.]
 
 ### Subd. 7. Economically disadvantaged areas.
 
@@ -1222,7 +1264,21 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6
+
+NOTE: Subdivision 6a was also amended by Laws 2010, chapter 392, article 1, section 6, as follows:
+
+### "Subd. 6a. Veteran-owned small businesses.
+
+(a) The commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section except when mandated by the federal government as a condition of receiving federal funds, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by:
+
+(1) recently separated veterans who have served in active military service, at any time on or after September 11, 2001, and who have been discharged under honorable conditions from active service, as indicated by the person's United States Department of Defense form DD-214 or by the commissioner of veterans affairs;
+
+(2) veterans with service-connected disabilities, as determined at any time by the United States Department of Veterans Affairs; or
+
+(3) any other veteran-owned small businesses certified under section 16C.19 , paragraph (d).
+
+(b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota."
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -1268,15 +1324,11 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 (c) The commissioner may make rules that set time limits and other eligibility limits on business participation in programs under sections 16C.16 to 16C.21 .
 
-(d) Notwithstanding paragraph (c), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business or service-disabled veteran-owned small business, the principal place of business of which is in Minnesota, is certified if:
-
-(1) it has been verified by the United States Department of Veterans Affairs as being a veteran-owned small business in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74, and a majority of the owners of the business are recently separated veterans as provided in section 16C.16, subdivision 6a ; or
-
-(2) it has been verified by the United States Department of Veterans Affairs as being a service-disabled veteran-owned small business in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74.
+(d) Notwithstanding paragraph (c), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business, the principal place of business of which is in Minnesota, is certified if it has been verified by the United States Department of Veterans Affairs as being either a veteran-owned small business or a service-disabled veteran-owned small business, in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74.
 
 ### History:
 
-1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110
+1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4
 
 ## 16C.20 CERTIFICATION.
 
@@ -1344,7 +1396,7 @@ The commissioner may do any of the following to dispose of state surplus propert
 
 (3) sell it and charge a fee to cover expenses incurred by the commissioner in the disposal of the surplus property.
 
-The proceeds of the sale less the fee are appropriated to the agency for whose account the sale was made, to be used and expended by that agency to purchase similar state property.
+The proceeds of the sale less the fee must be deposited in an account in a fund other than the general fund and are appropriated to the agency for whose account the sale was made, to be used and expended by that agency to purchase similar state property.
 
 ### Subd. 6a. Computers for schools.
 
@@ -1356,7 +1408,7 @@ The commissioner is authorized to solicit and accept donated money and fixed and
 
 ### History:
 
-1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109
+1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 4
 
 ## 16C.231 SURPLUS PROPERTY.
 
