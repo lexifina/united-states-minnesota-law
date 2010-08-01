@@ -1506,7 +1506,7 @@ The commissioner, in consultation with the University of Minnesota Extension Ser
 
 ### Subd. 4. Research evaluation; report.
 
-The commissioner, in cooperation with the University of Minnesota and the University of Minnesota Extension Service, and, after consultation with representatives of the fertilizer industry, lakes groups, and other interested or affected parties, shall evaluate research needs and encourage targeted research opportunities to investigate the effects of phosphorous fertilization of turf on urban stormwater quality. The commissioner must evaluate the effectiveness of the restrictions on phosphorous fertilizers under this section and report to the legislature by January 15, 2007.
+The commissioner, in cooperation with the University of Minnesota and the University of Minnesota Extension Service, and, after consultation with representatives of the fertilizer industry, lakes groups, and other interested or affected parties, shall evaluate research needs and encourage targeted research opportunities to investigate the effects of phosphorous fertilization of turf on urban storm water quality. The commissioner must evaluate the effectiveness of the restrictions on phosphorous fertilizers under this section and report to the legislature by January 15, 2007.
 
 ### History:
 
