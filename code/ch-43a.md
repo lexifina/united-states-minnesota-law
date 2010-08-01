@@ -1128,11 +1128,11 @@ This section does not prohibit the commissioner from negotiating a collective ba
 
 ### Subd. 9. Political subdivision compensation limit.
 
-(a) The salary and the value of all other forms of compensation of a person employed by a political subdivision of this state, excluding a school district, or employed under section 422A.03 may not exceed 110 percent of the salary of the governor as set under section 15A.082 , except as provided in this subdivision. For purposes of this subdivision, "political subdivision of this state" includes a statutory or home rule charter city, county, town, metropolitan or regional agency, or other political subdivision, but does not include a hospital, clinic, or health maintenance organization owned by such a governmental unit.
+(a) The salary and the value of all other forms of compensation of a person employed by a political subdivision of this state, excluding a school district, may not exceed 110 percent of the salary of the governor as set under section 15A.082 , except as provided in this subdivision. For purposes of this subdivision, "political subdivision of this state" includes a statutory or home rule charter city, county, town, metropolitan or regional agency, or other political subdivision, but does not include a hospital, clinic, or health maintenance organization owned by such a governmental unit.
 
-(b) Beginning in 2006, the limit in paragraph (a) shall be adjusted annually in January. The limit shall equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
+(b) Beginning in 2006, the limit in paragraph (a) must be adjusted annually in January. The limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
 
-(c) Deferred compensation and payroll allocations to purchase an individual annuity contract for an employee are included in determining the employee's salary. Other forms of compensation which shall be included to determine an employee's total compensation are all other direct and indirect items of compensation which are not specifically excluded by this subdivision. Other forms of compensation which shall not be included in a determination of an employee's total compensation for the purposes of this subdivision are:
+(c) Deferred compensation and payroll allocations to purchase an individual annuity contract for an employee are included in determining the employee's salary. Other forms of compensation which must be included to determine an employee's total compensation are all other direct and indirect items of compensation which are not specifically excluded by this subdivision. Other forms of compensation which must not be included in a determination of an employee's total compensation for the purposes of this subdivision are:
 
 (1) employee benefits that are also provided for the majority of all other full-time employees of the political subdivision, vacation and sick leave allowances, health and dental insurance, disability insurance, term life insurance, and pension benefits or like benefits the cost of which is borne by the employee or which is not subject to tax as income under the Internal Revenue Code of 1986;
 
@@ -1140,11 +1140,11 @@ This section does not prohibit the commissioner from negotiating a collective ba
 
 (3) reimbursement for actual expenses incurred by the employee which the governing body determines to be directly related to the performance of job responsibilities, including any relocation expenses paid during the initial year of employment.
 
-The value of other forms of compensation shall be the annual cost to the political subdivision for the provision of the compensation.
+The value of other forms of compensation is the annual cost to the political subdivision for the provision of the compensation.
 
 (d) The salary of a medical doctor or doctor of osteopathy occupying a position that the governing body of the political subdivision has determined requires an M.D. or D.O. degree is excluded from the limitation in this subdivision.
 
-(e) The commissioner may increase the limitation in this subdivision for a position that the commissioner has determined requires special expertise necessitating a higher salary to attract or retain a qualified person. The commissioner shall review each proposed increase giving due consideration to salary rates paid to other persons with similar responsibilities in the state and nation. The commissioner may not increase the limitation until the commissioner has presented the proposed increase to the Legislative Coordinating Commission and received the commission's recommendation on it. The recommendation is advisory only. If the commission does not give its recommendation on a proposed increase within 30 days from its receipt of the proposal, the commission is deemed to have made no recommendation. If the commissioner grants or granted an increase under this paragraph, the new limitation shall be adjusted beginning in August 2005 and in each subsequent calendar year in January by the percentage increase equal to the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
+(e) The commissioner may increase the limitation in this subdivision for a position that the commissioner has determined requires special expertise necessitating a higher salary to attract or retain a qualified person. The commissioner shall review each proposed increase giving due consideration to salary rates paid to other persons with similar responsibilities in the state and nation. The commissioner may not increase the limitation until the commissioner has presented the proposed increase to the Legislative Coordinating Commission and received the commission's recommendation on it. The recommendation is advisory only. If the commission does not give its recommendation on a proposed increase within 30 days from its receipt of the proposal, the commission is deemed to have made no recommendation. If the commissioner grants or granted an increase under this paragraph, the new limitation must be adjusted beginning in August 2005 and in each subsequent calendar year in January by the percentage increase equal to the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
 
 ### Subd. 10. Local elected officials; certain compensation prohibited.
 
@@ -1164,7 +1164,7 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 ### History:
 
-1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16
+1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4
 
 ## 43A.18 TOTAL COMPENSATION; COLLECTIVE BARGAINING AGREEMENTS; PLANS.
 
@@ -1232,9 +1232,13 @@ In preparing management negotiating positions for compensation which is establis
 
 (e) Compensations bear reasonable relationships to one another within the meaning of this subdivision if compensation for positions which require comparable skill, effort, responsibility, and working conditions is comparable and if compensation for positions which require differing skill, effort, responsibility, and working conditions is proportional to the skill, effort, responsibility, and working conditions required.
 
+### Subd. 9. Summary information on Web site.
+
+Before the commissioner submits a proposed collective bargaining agreement, arbitration award, or compensation plan to the Legislative Coordinating Commission for review under section 3.855 , the commissioner must post on a state Web site a summary of the proposed agreement, award, or plan. The summary must include the amount of and nature of proposed changes in employee compensation, the estimated cost to the state of proposed changes in employee compensation, and a description of proposed significant changes in policy. After approval of an agreement, award, or plan by the Legislative Coordinating Commission, the commissioner must provide a link from the commissioner's summary to the full text of the agreement, award, or plan. The summary must remain on the Web site at least until the full legislature has approved the agreement, award, or plan. This section also applies to agreements, awards, and plans covering employees of the Minnesota State Colleges and Universities and to compensation plans that must be submitted to the Legislative Coordinating Commission by other executive appointing authorities. The Minnesota State Colleges and Universities and other executive appointing authorities must submit information to the commissioner, at a time and in a manner specified by the commissioner, so the commissioner can post information relating to these appointing authorities on the Web as required by this section.
+
 ### History:
 
-1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109
+1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2
 
 ## 43A.181 UNREIMBURSED MEDICAL COSTS VACATION DONATION PROGRAM.
 
@@ -1820,7 +1824,7 @@ The proportion of premium paid by the employer and employee is subject to collec
 
 ### Subd. 8. Continuation of coverage.
 
-(a) A former employee of an employer participating in the program who is receiving a public pension disability benefit or an annuity or has met the age and service requirements necessary to receive an annuity under chapter 353, 353C, 354, 354A, 356, 422A, 423, 423A, or 424, and the former employee's dependents, are eligible to participate in the program. This participation is at the person's expense unless a collective bargaining agreement or personnel policy provides otherwise. Premiums for these participants must be established by the commissioner.
+(a) A former employee of an employer participating in the program who is receiving a public pension disability benefit or an annuity or has met the age and service requirements necessary to receive an annuity under chapter 353, 353C, 354, 354A, 356, 423, 423A, 424, or Minnesota Statutes 2008, chapter 422A, and the former employee's dependents, are eligible to participate in the program. This participation is at the person's expense unless a collective bargaining agreement or personnel policy provides otherwise. Premiums for these participants must be established by the commissioner.
 
 The commissioner may provide policy exclusions for preexisting conditions only when there is a break in coverage between a participant's coverage under the employment-based group insurance program and the participant's coverage under this section. An employer shall notify an employee of the option to participate under this paragraph no later than the effective date of retirement. The retired employee or the employer of a participating group on behalf of a current or retired employee shall notify the commissioner within 30 days of the effective date of retirement of intent to participate in the program according to the rules established by the commissioner.
 
@@ -1842,7 +1846,7 @@ The public employee insurance program and, where applicable, the employers parti
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
@@ -1886,7 +1890,7 @@ After the commissioner consults as required in subdivision 3 and then determines
 
 (d) Employee participation; aggregation of groups. An employer is not eligible for coverage through the program unless its application includes all eligible employees who work primarily in Minnesota, except employees who waive coverage as permitted by subdivision 6. Private entities that are eligible to file a combined tax return for purposes of state tax laws are considered a single employer, except as otherwise approved by the commissioner.
 
-(e) Private employer. A private employer is not eligible for coverage unless it has two or more eligible employees in the state of Minnesota. If an employer has only two eligible employees and one is the spouse, child, sibling, parent, or grandparent of the other, the employer must be a Minnesota domiciled employer and have paid Social Security or self-employment tax on behalf of both eligible employees.
+(e) Private employer. A private employer is not eligible for coverage unless it has two or more eligible employees in the state of Minnesota. If an employer has only two eligible employees and one is the spouse, child, sibling, parent, or grandparent of the other, the employer must be a Minnesota-domiciled employer and have paid Social Security or self-employment tax on behalf of both eligible employees.
 
 (f) Minimum participation. The commissioner must require as a condition of employer eligibility that at least 75 percent of its eligible employees who have not waived coverage participate in the program. The participation level of eligible employees must be determined at the initial offering of coverage and at the renewal date of coverage. For purposes of this section, waiver of coverage includes only waivers due to coverage under another group health benefit plan.
 
@@ -2132,7 +2136,7 @@ The hearing shall be conducted pursuant to the rules of the Bureau of Mediation 
 
 ## 43A.34 RETIREMENT.
 
-### Subd. 1.
+### Subdivision 1.
 
 [Repealed, 2006 c 271 art 3 s 46 ]
 
@@ -2488,7 +2492,7 @@ Registered combined charitable organization includes a charitable organization o
 
 (c) "Affiliated agency" means a charitable agency that is represented by a federation and has an ongoing relationship with that federation which involves a review and monitoring process to ensure financial, managerial, and programmatic responsibility.
 
-(d) "Charitable agency" means a governmental agency or an organization (1) which is tax exempt under section 501(c)3 of the Internal Revenue Code; (2) to which contributions are deductible under section 170 of the Internal Revenue Code; and (3) which is in compliance with the provisions of this chapter.
+(d) "Charitable agency" means a governmental agency or an organization (1) which is tax-exempt under section 501(c)3 of the Internal Revenue Code; (2) to which contributions are deductible under section 170 of the Internal Revenue Code; and (3) which is in compliance with the provisions of this chapter.
 
 (e) "State employee combined charities campaign" means the annual state campaign that allows a state employee to authorize payroll deduction for the employee's contribution to a registered combined charitable organization, pursuant to section 16A.134 .
 
@@ -2504,7 +2508,7 @@ Registered combined charitable organization includes a charitable organization o
 
 (b) A federated funding organization must apply in the form prescribed by the commissioner and shall provide the following:
 
-(1) assurance of tax exempt status for the federated funding organization and each of the charitable agencies identified by the federated funding organization as an affiliated agency;
+(1) assurance of tax-exempt status for the federated funding organization and each of the charitable agencies identified by the federated funding organization as an affiliated agency;
 
 (2) assurance of proper registration with the attorney general of Minnesota to solicit contributions in the state of Minnesota for the federated funding organization and each of the charitable agencies identified by the federated funding organization as an affiliated agency. A copy of the registration letter in effect at the time of application for the state employee combined charities campaign must be available upon request;
 
@@ -2518,7 +2522,7 @@ Registered combined charitable organization includes a charitable organization o
 
 (7) the total contributions received in the organization's accounting year last reported and, from those contributions, the amounts expended by the federated funding organization for management and general costs and for fund-raising costs and the amount distributed to the affiliated agencies, programs, and designated agencies it supports; and
 
-(8) a fee of $100, or ten percent of the funds raised from state employees in the previous campaign, whichever is less. The fee for an organization which did not participate in the previous year's state employee campaign is $100.
+(8) a fee of $100, or ten percent of the funds raised from state employees in the previous campaign, whichever is less. The fee for an organization which did not participate in the previous year's state employee campaign is $100. These fees must be credited to an account in the special revenue fund and are appropriated to the commissioner to be expended with the approval of the Combined Charities Board in section 43A.04 for costs associated with administering the annual campaign.
 
 The commissioner may require submission of additional information needed to determine compliance with the provisions of this chapter.
 
@@ -2536,7 +2540,7 @@ A registered combined charitable organization may offer the option of designatin
 
 ### History:
 
-2007 c 101 s 3 ; 2008 c 204 s 25 ,26
+2007 c 101 s 3 ; 2008 c 204 s 25 ,26; 2010 c 392 art 1 s 10
 
 ## 43A.55 MANAGEMENT ANALYSIS REVOLVING FUND.
 
