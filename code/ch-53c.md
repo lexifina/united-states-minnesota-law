@@ -84,7 +84,7 @@ Words in the singular include the plural and vice versa.
 
 ### Subd. 12a. Service contract.
 
-"Service contract" means a motor vehicle service contract as defined in section 65B.29 .
+"Service contract" has the meaning given it in section 59B.02 , subdivision 11.
 
 ### Subd. 12b. Surface protection product.
 
@@ -124,7 +124,7 @@ Words in the singular include the plural and vice versa.
 
 ### History:
 
-1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1
+1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13
 
 ## 53C.02 SALES FINANCE COMPANY; LICENSE, FEES, REFUND.
 
