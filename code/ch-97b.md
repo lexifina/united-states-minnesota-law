@@ -174,7 +174,7 @@ SMALL GAME
 
 97B.661 | REMOVAL OF BEAVER FROM STATE LANDS.
 
-97B.665 | IMPAIRMENT OF DRAINAGE BY BEAVER DAMS.
+97B.665 | BEAVER DAMS; THREATS TO SAFETY OR PROPERTY.
 
 97B.667 | REMOVAL OF BEAVER DAMS AND LODGES BY ROAD AUTHORITIES.
 
@@ -1772,29 +1772,19 @@ The commissioner may remove beaver at state expense from state land if the count
 
 1986 c 386 art 2 s 54
 
-## 97B.665 IMPAIRMENT OF DRAINAGE BY BEAVER DAMS.
+## 97B.665 BEAVER DAMS; THREATS TO SAFETY OR PROPERTY.
 
-### Subdivision 1. Agreement by county board, landowner, and commissioner.
+### Subdivision 1.
 
-(a) When a drainage watercourse is impaired by a beaver dam, the commissioner shall take action to remove the impairment, if:
-
-(1) the county board unanimously consents;
-
-(2) the landowner approves;
-
-(3) the commissioner agrees; and
-
-(4) the action is financially feasible.
-
-(b) In a county with unanimous consent of the county board of commissioners and approval of the landowner, the department shall take action agreed to by unanimous consent of the county board, the commissioner, and the landowner. The action may include destruction or alteration of beaver dams and removal of beaver. This subdivision does not apply to state parks, state game refuges, and federal game refuges.
+[Repealed, 2010 c 361 art 4 s 83 ]
 
 ### Subd. 2. Petition to district court.
 
-If a beaver dam causes a threat to personal safety or a serious threat to damage property, and a person cannot obtain consent under subdivision 1, a person may petition the district court for relief. The court may order the commissioner to take action to reduce the threat.
+If a beaver dam causes a threat to personal safety or a serious threat to damage property, a person may petition the district court for relief. The court may order the owners of private property where beaver dams are located to take action to reduce the threat. A permit is not required for an action ordered by the court. The action may include destruction or alteration of beaver dams and removal of beaver. This subdivision does not apply to state parks, state game refuges, and federal game refuges.
 
 ### History:
 
-1986 c 386 art 2 s 55
+1986 c 386 art 2 s 55 ; 2010 c 361 art 4 s 47
 
 ## 97B.667 REMOVAL OF BEAVER DAMS AND LODGES BY ROAD AUTHORITIES.
 
@@ -1993,8 +1983,6 @@ The commissioner may establish a method, including a drawing, to impartially sel
 ### History:
 
 1986 c 386 art 2 s 61 ; 1991 c 254 art 2 s 35 ; 1993 c 231 s 43 ; 1996 c 364 s 6 ; 1997 c 216 s 86 ; 1Sp2001 c 2 s 118 ; 2004 c 215 s 26 ; 2004 c 255 s 38 ; 2008 c 368 art 2 s 58
-
-NOTE: The amendment to this section by Laws 2008, chapter 368, article 2, section 58, is effective March 1, 2009. Laws 2008, chapter 368, article 2, section 58, the effective date.
 
 ## 97B.723 COMMISSIONER MAY LIMIT NUMBER OF TURKEY HUNTERS.
 
