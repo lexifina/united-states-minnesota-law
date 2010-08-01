@@ -118,13 +118,11 @@ The board may use an appropriation, as provided in law, to implement the program
 
 ### Subd. 3. Waivers authorized.
 
-(a) The board may waive the provisions of Minnesota Rules, chapter 8400, in the disaster area on land damaged by the disaster. The waiver applies to all existing and future contracts to address critical conservation problems resulting from the disaster that are funded in whole or in part with state money, to the extent that combined federal and state funding does not exceed 100 percent. All existing state cost-share grant agreements in the disaster area are extended, as provided in law.
-
-(b) The payment maximums for improvements to the land under section 103F.515 , subdivision 6, paragraph (a), clause (1), are waived for easements acquired in the disaster area on land damaged by the disaster.
+The board may waive the provisions of Minnesota Rules, chapter 8400, in the disaster area on land damaged by the disaster. The waiver applies to all existing and future contracts to address critical conservation problems resulting from the disaster that are funded in whole or in part with state money, to the extent that combined federal and state funding does not exceed 100 percent. All existing state cost-share grant agreements in the disaster area are extended, as provided in law.
 
 ### History:
 
-2008 c 247 s 5
+2008 c 247 s 5 ; 2010 c 382 s 2
 
 ## 12A.06 EDUCATION.
 
