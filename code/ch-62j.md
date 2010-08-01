@@ -152,6 +152,14 @@ ELECTRONIC PRESCRIPTION DRUG PROGRAM
 
 62J.497 | ELECTRONIC PRESCRIPTION DRUG PROGRAM.
 
+HEALTH CARE INFORMATION EXCHANGE
+
+62J.498 | HEALTH INFORMATION EXCHANGE.
+
+62J.4981 | CERTIFICATE OF AUTHORITY TO PROVIDE HEALTH INFORMATION EXCHANGE SERVICES.
+
+62J.4982 | ENFORCEMENT AUTHORITY; COMPLIANCE.
+
 HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
 
 62J.50 | CITATION AND PURPOSE.
@@ -248,7 +256,7 @@ PATIENT PROTECTION ACT
 
 The legislature finds that substantial numbers of Minnesotans have no health care coverage and that most of these residents are wage earners or their dependents. One-third of these individuals are children.
 
-The legislature further finds that when these individuals enter the health care system they have often foregone preventive care and are in need of more expensive treatment that often exceeds their financial resources. Much of the cost for these uncompensated services to the uninsured are already in the health care system in the form of increased insurance and provider rates and property and income taxes.
+The legislature further finds that when these individuals enter the health care system they have often forgone preventive care and are in need of more expensive treatment that often exceeds their financial resources. Much of the cost for these uncompensated services to the uninsured are already in the health care system in the form of increased insurance and provider rates and property and income taxes.
 
 The legislature further finds that these costs, spread among the already insured, represent a woefully inefficient method for providing basic preventive and acute care for the uninsured and represent an added cost to employers now providing health insurance to their employees.
 
@@ -1400,7 +1408,7 @@ By January 1, 2015, all hospitals and health care providers must have in place a
 
 (d) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act in division A, title XIII and division B, title IV of the American Recovery and Reinvestment Act of 2009, including federal regulations adopted under that act.
 
-(e) "Interoperable electronic health record" means an electronic health record that securely exchanges health information with another electronic health record system that meets national requirements for certification under the HITECH Act.
+(e) "Interoperable electronic health record" means an electronic health record that securely exchanges health information with another electronic health record system that meets requirements specified in subdivision 3, and national requirements for certification under the HITECH Act.
 
 (f) "Qualified electronic health record" means an electronic record of health-related information on an individual that includes patient demographic and clinical health information and has the capacity to:
 
@@ -1436,13 +1444,15 @@ To meet the requirements of subdivision 1, hospitals and health care providers m
 
 (a) The electronic health record must be a qualified electronic health record.
 
-(b) The electronic health record must be certified by the Office of the National Coordinator pursuant to the HITECH Act. This criterion only applies to hospitals and health care providers only if a certified electronic health record product for the provider's particular practice setting is available. This criterion shall be considered met if a hospital or health care provider is using an electronic health records system that has been certified within the last three years, even if a more current version of the system has been certified within the three-year period.
+(b) The electronic health record must be certified by the Office of the National Coordinator pursuant to the HITECH Act. This criterion only applies to hospitals and health care providers if a certified electronic health record product for the provider's particular practice setting is available. This criterion shall be considered met if a hospital or health care provider is using an electronic health records system that has been certified within the last three years, even if a more current version of the system has been certified within the three-year period.
 
 (c) The electronic health record must meet the standards established according to section 3004 of the HITECH Act as applicable.
 
 (d) The electronic health record must have the ability to generate information on clinical quality measures and other measures reported under sections 4101, 4102, and 4201 of the HITECH Act.
 
-(e) A health care provider who is a prescriber or dispenser of legend drugs must have an electronic health record system that meets the requirements of section 62J.497 .
+(e) The electronic health record system must be connected to a state-certified health information organization either directly or through a connection facilitated by a state-certified health data intermediary as defined in section 62J.498 .
+
+(f) A health care provider who is a prescriber or dispenser of legend drugs must have an electronic health record system that meets the requirements of section 62J.497 .
 
 ### Subd. 4. Coordination with national HIT activities.
 
@@ -1494,9 +1504,19 @@ To meet the requirements of subdivision 1, hospitals and health care providers m
 
 (c) The commissioner must not collect data or publish analyses that identify, or could potentially identify, individual patients. The commissioner must not collect individual patient data in identified or de-identified form.
 
+### Subd. 6. State agency information system.
+
+Development of state agency information systems necessary to implement this section is subject to the authority of the Office of Enterprise Technology in chapter 16E, including, but not limited to:
+
+(1) evaluation and approval of the system as specified in section 16E.03, subdivisions 3 and 4;
+
+(2) review of the system to ensure compliance with security policies, guidelines, and standards as specified in section 16E.03, subdivision 7 ; and
+
+(3) assurance that the system complies with accessibility standards developed under section 16E.03, subdivision 9 .
+
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -1694,17 +1714,389 @@ For the purposes of this section, the following terms have the meanings given.
 
 (a) The commissioner of health, in consultation with the Minnesota Administrative Uniformity Committee, shall develop by July 1, 2009, a uniform formulary exception form that allows health care providers to request exceptions from group purchaser formularies using a uniform form. Upon development of the form, all health care providers must submit requests for formulary exceptions using the uniform form, and all group purchasers must accept this form from health care providers.
 
-(b) No later than January 1, 2011, the uniform formulary exception form must be accessible and submitted by health care providers, and accepted and processed by group purchasers, through secure electronic transmissions. Facsimile shall not be considered secure electronic transmissions.
+(b) No later than January 1, 2011, the uniform formulary exception form must be accessible and submitted by health care providers, and accepted and processed by group purchasers, through secure electronic transmissions.
 
 ### Subd. 5. Electronic drug prior authorization standardization and transmission.
 
 (a) The commissioner of health, in consultation with the Minnesota e-Health Advisory Committee and the Minnesota Administrative Uniformity Committee, shall, by February 15, 2010, identify an outline on how best to standardize drug prior authorization request transactions between providers and group purchasers with the goal of maximizing administrative simplification and efficiency in preparation for electronic transmissions.
 
-(b) No later than January 1, 2011, drug prior authorization requests must be accessible and submitted by health care providers, and accepted by group purchasers, electronically through secure electronic transmissions. Facsimile shall not be considered electronic transmission.
+(b) By January 1, 2014, the Minnesota Administrative Uniformity Committee shall develop the standard companion guide by which providers and group purchasers will exchange standard drug authorization requests using electronic data interchange standards, if available, with the goal of alignment with standards that are or will potentially be used nationally.
+
+(c) No later than January 1, 2015, drug prior authorization requests must be accessible and submitted by health care providers, and accepted by group purchasers, electronically through secure electronic transmissions. Facsimile shall not be considered electronic transmission.
 
 ### History:
 
-2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1
+2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5
+
+## HEALTH CARE INFORMATION EXCHANGE
+
+## 62J.498 HEALTH INFORMATION EXCHANGE.
+
+### Subdivision 1. Definitions.
+
+The following definitions apply to sections 62J.498 to 62J.4982 :
+
+(a) "Clinical transaction" means any meaningful use transaction that is not covered by section 62J.536 .
+
+(b) "Commissioner" means the commissioner of health.
+
+(c) "Direct health information exchange" means the electronic transmission of health-related information through a direct connection between the electronic health record systems of health care providers without the use of a health data intermediary.
+
+(d) "Health care provider" or "provider" means a health care provider or provider as defined in section 62J.03, subdivision 8 .
+
+(e) "Health data intermediary" means an entity that provides the infrastructure to connect computer systems or other electronic devices used by health care providers, laboratories, pharmacies, health plans, third-party administrators, or pharmacy benefit managers to facilitate the secure transmission of health information, including pharmaceutical electronic data intermediaries as defined in section 62J.495 . This does not include health care providers engaged in direct health information exchange.
+
+(f) "Health information exchange" means the electronic transmission of health-related information between organizations according to nationally recognized standards.
+
+(g) "Health information exchange service provider" means a health data intermediary or health information organization that has been issued a certificate of authority by the commissioner under section 62J.4981 .
+
+(h) "Health information organization" means an organization that oversees, governs, and facilitates the exchange of health-related information among organizations according to nationally recognized standards.
+
+(i) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act as defined in section 62J.495 .
+
+(j) "Major participating entity" means:
+
+(1) a participating entity that receives compensation for services that is greater than 30 percent of the health information organization's gross annual revenues from the health information exchange service provider;
+
+(2) a participating entity providing administrative, financial, or management services to the health information organization, if the total payment for all services provided by the participating entity exceeds three percent of the gross revenue of the health information organization; and
+
+(3) a participating entity that nominates or appoints 30 percent or more of the board of directors of the health information organization.
+
+(k) "Meaningful use" means use of certified electronic health record technology that includes e-prescribing, and is connected in a manner that provides for the electronic exchange of health information and used for the submission of clinical quality measures as established by the Center for Medicare and Medicaid Services and the Minnesota Department of Human Services pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+
+(l) "Meaningful use transaction" means an electronic transaction that a health care provider must exchange to receive Medicare or Medicaid incentives or avoid Medicare penalties pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+
+(m) "Participating entity" means any of the following persons, health care providers, companies, or other organizations with which a health information organization or health data intermediary has contracts or other agreements for the provision of health information exchange service providers:
+
+(1) a health care facility licensed under sections 144.50 to 144.56 , a nursing home licensed under sections 144A.02 to 144A.10 , and any other health care facility otherwise licensed under the laws of this state or registered with the commissioner;
+
+(2) a health care provider, and any other health care professional otherwise licensed under the laws of this state or registered with the commissioner;
+
+(3) a group, professional corporation, or other organization that provides the services of individuals or entities identified in clause (2), including but not limited to a medical clinic, a medical group, a home health care agency, an urgent care center, and an emergent care center;
+
+(4) a health plan as defined in section 62A.011, subdivision 3 ; and
+
+(5) a state agency as defined in section 13.02, subdivision 17 .
+
+(n) "Reciprocal agreement" means an arrangement in which two or more health information exchange service providers agree to share in-kind services and resources to allow for the pass-through of meaningful use transactions.
+
+(o) "State-certified health data intermediary" means a health data intermediary that:
+
+(1) provides a subset of the meaningful use transaction capabilities necessary for hospitals and providers to achieve meaningful use of electronic health records;
+
+(2) is not exclusively engaged in the exchange of meaningful use transactions covered by section 62J.536 ; and
+
+(3) has been issued a certificate of authority to operate in Minnesota.
+
+(p) "State-certified health information organization" means a nonprofit health information organization that provides transaction capabilities necessary to fully support clinical transactions required for meaningful use of electronic health records that has been issued a certificate of authority to operate in Minnesota.
+
+### Subd. 2. Health information exchange oversight.
+
+(a) The commissioner shall protect the public interest on matters pertaining to health information exchange. The commissioner shall:
+
+(1) review and act on applications from health data intermediaries and health information organizations for certificates of authority to operate in Minnesota;
+
+(2) provide ongoing monitoring to ensure compliance with criteria established under sections 62J.498 to 62J.4982 ;
+
+(3) respond to public complaints related to health information exchange services;
+
+(4) take enforcement actions as necessary, including the imposition of fines, suspension, or revocation of certificates of authority as outlined in section 62J.4982 ;
+
+(5) provide a biennial report on the status of health information exchange services that includes but is not limited to:
+
+(i) recommendations on actions necessary to ensure that health information exchange services are adequate to meet the needs of Minnesota citizens and providers statewide;
+
+(ii) recommendations on enforcement actions to ensure that health information exchange service providers act in the public interest without causing disruption in health information exchange services;
+
+(iii) recommendations on updates to criteria for obtaining certificates of authority under this section; and
+
+(iv) recommendations on standard operating procedures for health information exchange, including but not limited to the management of consumer preferences; and
+
+(6) other duties necessary to protect the public interest.
+
+(b) As part of the application review process for certification under paragraph (a), prior to issuing a certificate of authority, the commissioner shall:
+
+(1) hold public hearings that provide an adequate opportunity for participating entities and consumers to provide feedback and recommendations on the application under consideration. The commissioner shall make all portions of the application classified as public data available to the public at least ten days in advance of the hearing. The applicant shall participate in the hearing by presenting an overview of their application and responding to questions from interested parties;
+
+(2) make available all feedback and recommendations gathered at the hearing available to the public prior to issuing a certificate of authority; and
+
+(3) consult with hospitals, physicians, and other professionals eligible to receive meaningful use incentive payments or subject to penalties as established in the HITECH Act, and their respective statewide associations, prior to issuing a certificate of authority.
+
+(c) When the commissioner is actively considering a suspension or revocation of a certificate of authority as described in section 62J.4982, subdivision 3 , all investigatory data that are collected, created, or maintained related to the suspension or revocation are classified as confidential data on individuals and as protected nonpublic data in the case of data not on individuals.
+
+(d) The commissioner may disclose data classified as protected nonpublic or confidential under paragraph (c) if disclosing the data will protect the health or safety of patients.
+
+(e) After the commissioner makes a final determination regarding a suspension or revocation of a certificate of authority, all minutes, orders for hearing, findings of fact, conclusions of law, and the specification of the final disciplinary action, are classified as public data.
+
+### History:
+
+2010 c 336 s 6
+
+## 62J.4981 CERTIFICATE OF AUTHORITY TO PROVIDE HEALTH INFORMATION EXCHANGE SERVICES.
+
+### Subdivision 1. Authority to require organizations to apply.
+
+The commissioner shall require an entity providing health information exchange services to apply for a certificate of authority under this section. An applicant may continue to operate until the commissioner acts on the application. If the application is denied, the applicant is considered a health information organization whose certificate of authority has been revoked under section 62J.4982, subdivision 2 , paragraph (d).
+
+### Subd. 2. Certificate of authority for health data intermediaries.
+
+(a) A health data intermediary that provides health information exchange services for the transmission of one or more clinical transactions necessary for hospitals, providers, or eligible professionals to achieve meaningful use must be registered with the state and comply with requirements established in this section.
+
+(b) Notwithstanding any law to the contrary, any corporation organized to do so may apply to the commissioner for a certificate of authority to establish and operate as a health data intermediary in compliance with this section. No person shall establish or operate a health data intermediary in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health data intermediary contract unless the organization has a certificate of authority or has an application under active consideration under this section.
+
+(c) In issuing the certificate of authority, the commissioner shall determine whether the applicant for the certificate of authority has demonstrated that the applicant meets the following minimum criteria:
+
+(1) interoperate with at least one state-certified health information organization;
+
+(2) provide an option for Minnesota entities to connect to their services through at least one state-certified health information organization;
+
+(3) have a record locator service as defined in section 144.291, subdivision 2 , paragraph (i), that is compliant with the requirements of section 144.293, subdivision 8 , when conducting meaningful use transactions; and
+
+(4) hold reciprocal agreements with at least one state-certified health information organization to enable access to record locator services to find patient data, and for the transmission and receipt of meaningful use transactions consistent with the format and content required by national standards established by Centers for Medicare and Medicaid Services. Reciprocal agreements must meet the requirements established in subdivision 5.
+
+### Subd. 3. Certificate of authority for health information organizations.
+
+(a) A health information organization that provides all electronic capabilities for the transmission of clinical transactions necessary for meaningful use of electronic health records must obtain a certificate of authority from the commissioner and demonstrate compliance with the criteria in paragraph (c).
+
+(b) Notwithstanding any law to the contrary, a nonprofit corporation organized to do so may apply for a certificate of authority to establish and operate a health information organization under this section. No person shall establish or operate a health information organization in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health information organization or health information contract unless the organization has a certificate of authority under this section.
+
+(c) In issuing the certificate of authority, the commissioner shall determine whether the applicant for the certificate of authority has demonstrated that the applicant meets the following minimum criteria:
+
+(1) the entity is a legally established, nonprofit organization;
+
+(2) appropriate insurance, including liability insurance, for the operation of the health information organization is in place and sufficient to protect the interest of the public and participating entities;
+
+(3) strategic and operational plans clearly address how the organization will expand technical capacity of the health information organization to support providers in achieving meaningful use of electronic health records over time;
+
+(4) the entity addresses the parameters to be used with participating entities and other health information organizations for meaningful use transactions, compliance with Minnesota law, and interstate health information exchange in trust agreements;
+
+(5) the entity's board of directors is composed of members that broadly represent the health information organization's participating entities and consumers;
+
+(6) the entity maintains a professional staff responsible to the board of directors with the capacity to ensure accountability to the organization's mission;
+
+(7) the organization is compliant with criteria established under the Health Information Exchange Accreditation Program of the Electronic Healthcare Network Accreditation Commission (EHNAC) or equivalent criteria established by the commissioner;
+
+(8) the entity maintains a record locator service as defined in section 144.291 , subdivision 2, paragraph (i), that is compliant with the requirements of section 144.293 , subdivision 8, when conducting meaningful use transactions;
+
+(9) the organization demonstrates interoperability with all other state-certified health information organizations using nationally recognized standards;
+
+(10) the organization demonstrates compliance with all privacy and security requirements required by state and federal law; and
+
+(11) the organization uses financial policies and procedures consistent with generally accepted accounting principles and has an independent audit of the organization's financials on an annual basis.
+
+(d) Health information organizations that have obtained a certificate of authority must:
+
+(1) meet the requirements established for connecting to the Nationwide Health Information Network (NHIN) within the federally mandated timeline or within a time frame established by the commissioner and published in the State Register. If the state timeline for implementation varies from the federal timeline, the State Register notice shall include an explanation for the variation;
+
+(2) annually submit strategic and operational plans for review by the commissioner that address:
+
+(i) increasing adoption rates to include a sufficient number of participating entities to achieve financial sustainability; and
+
+(ii) progress in achieving objectives included in previously submitted strategic and operational plans across the following domains: business and technical operations, technical infrastructure, legal and policy issues, finance, and organizational governance;
+
+(3) develop and maintain a business plan that addresses:
+
+(i) plans for ensuring the necessary capacity to support meaningful use transactions;
+
+(ii) approach for attaining financial sustainability, including public and private financing strategies, and rate structures;
+
+(iii) rates of adoption, utilization, and transaction volume, and mechanisms to support health information exchange; and
+
+(iv) an explanation of methods employed to address the needs of community clinics, critical access hospitals, and free clinics in accessing health information exchange services;
+
+(4) annually submit a rate plan to the commissioner outlining fee structures for health information exchange services for approval by the commissioner. The commissioner shall approve the rate plan if it:
+
+(i) distributes costs equitably among users of health information services;
+
+(ii) provides predictable costs for participating entities;
+
+(iii) covers all costs associated with conducting the full range of meaningful use clinical transactions, including access to health information retrieved through other state-certified health information exchange service providers; and
+
+(iv) provides for a predictable revenue stream for the health information organization and generates sufficient resources to maintain operating costs and develop technical infrastructure necessary to serve the public interest;
+
+(5) enter into reciprocal agreements with all other state-certified health information organizations to enable access to record locator services to find patient data, and transmission and receipt of meaningful use transactions consistent with the format and content required by national standards established by Centers for Medicare and Medicaid Services. Reciprocal agreements must meet the requirements in subdivision 5; and
+
+(6) comply with additional requirements for the certification or recertification of health information organizations that may be established by the commissioner.
+
+### Subd. 4. Application for certificate of authority for health information exchange service providers.
+
+(a) Each application for a certificate of authority shall be in a form prescribed by the commissioner and verified by an officer or authorized representative of the applicant. Each application shall include the following:
+
+(1) a copy of the basic organizational document, if any, of the applicant and of each major participating entity, such as the articles of incorporation, or other applicable documents, and all amendments to it;
+
+(2) a list of the names, addresses, and official positions of the following:
+
+(i) all members of the board of directors, and the principal officers and, if applicable, shareholders of the applicant organization; and
+
+(ii) all members of the board of directors, and the principal officers of each major participating entity and, if applicable, each shareholder beneficially owning more than ten percent of any voting stock of the major participating entity;
+
+(3) the name and address of each participating entity and the agreed-upon duration of each contract or agreement if applicable;
+
+(4) a copy of each standard agreement or contract intended to bind the participating entities and the health information organization. Contractual provisions shall be consistent with the purposes of this section, in regard to the services to be performed under the standard agreement or contract, the manner in which payment for services is determined, the nature and extent of responsibilities to be retained by the health information organization, and contractual termination provisions;
+
+(5) a copy of each contract intended to bind major participating entities and the health information organization. Contract information filed with the commissioner under this section shall be nonpublic as defined in section 13.02, subdivision 9 ;
+
+(6) a statement generally describing the health information organization, its health information exchange contracts, facilities, and personnel, including a statement describing the manner in which the applicant proposes to provide participants with comprehensive health information exchange services;
+
+(7) financial statements showing the applicant's assets, liabilities, and sources of financial support, including a copy of the applicant's most recent certified financial statement;
+
+(8) strategic and operational plans that specifically address how the organization will expand technical capacity of the health information organization to support providers in achieving meaningful use of electronic health records over time, a description of the proposed method of marketing the services, a schedule of proposed charges, and a financial plan that includes a three-year projection of the expenses and income and other sources of future capital;
+
+(9) a statement reasonably describing the geographic area or areas to be served and the type or types of participants to be served;
+
+(10) a description of the complaint procedures to be used as required under this section;
+
+(11) a description of the mechanism by which participating entities will have an opportunity to participate in matters of policy and operation;
+
+(12) a copy of any pertinent agreements between the health information organization and insurers, including liability insurers, demonstrating coverage is in place;
+
+(13) a copy of the conflict of interest policy that applies to all members of the board of directors and the principal officers of the health information organization; and
+
+(14) other information as the commissioner may reasonably require to be provided.
+
+(b) Within 30 days after the receipt of the application for a certificate of authority, the commissioner shall determine whether or not the application submitted meets the requirements for completion in paragraph (a), and notify the applicant of any further information required for the application to be processed.
+
+(c) Within 90 days after the receipt of a complete application for a certificate of authority, the commissioner shall issue a certificate of authority to the applicant if the commissioner determines that the applicant meets the minimum criteria requirements of subdivision 2 for health data intermediaries or subdivision 3 for health information organizations. If the commissioner determines that the applicant is not qualified, the commissioner shall notify the applicant and specify the reasons for disqualification.
+
+(d) Upon being granted a certificate of authority to operate as a health information organization, the organization must operate in compliance with the provisions of this section. Noncompliance may result in the imposition of a fine or the suspension or revocation of the certificate of authority according to section 62J.4982 .
+
+### Subd. 5. Reciprocal agreements between health information exchange entities.
+
+(a) Reciprocal agreements between two health information organizations or between a health information organization and a health data intermediary must include a fair and equitable model for charges between the entities that:
+
+(1) does not impede the secure transmission of transactions necessary to achieve meaningful use;
+
+(2) does not charge a fee for the exchange of meaningful use transactions transmitted according to nationally recognized standards where no additional value-added service is rendered to the sending or receiving health information organization or health data intermediary either directly or on behalf of the client;
+
+(3) is consistent with fair market value and proportionately reflects the value-added services accessed as a result of the agreement; and
+
+(4) prevents health care stakeholders from being charged multiple times for the same service.
+
+(b) Reciprocal agreements must include comparable quality of service standards that ensure equitable levels of services.
+
+(c) Reciprocal agreements are subject to review and approval by the commissioner.
+
+(d) Nothing in this section precludes a state-certified health information organization or state-certified health data intermediary from entering into contractual agreements for the provision of value-added services beyond meaningful use.
+
+(e) The commissioner of human services or health, when providing access to data or services through a certified health information organization, must offer the same data or services directly through any certified health information organization at the same pricing, if the health information organization pays for all connection costs to the state data or service. For all external connectivity to the respective agencies through existing or future information exchange implementations, the respective agency shall establish the required connectivity methods as well as protocol standards to be utilized.
+
+### Subd. 6. State participation in health information exchange.
+
+A state agency that connects to a health information exchange service provider for the purpose of exchanging meaningful use transactions must ensure that the contracted health information exchange service provider has reciprocal agreements in place as required by this section. The reciprocal agreements must provide equal access to information supplied by the agency as necessary for meaningful use by the participating entities of the other health information service providers.
+
+### History:
+
+2010 c 336 s 7
+
+## 62J.4982 ENFORCEMENT AUTHORITY; COMPLIANCE.
+
+### Subdivision 1. Penalties and enforcement.
+
+(a) The commissioner may, for any violation of statute or rule applicable to a health information exchange service provider, levy an administrative penalty in an amount up to $25,000 for each violation. In determining the level of an administrative penalty, the commissioner shall consider the following factors:
+
+(1) the number of participating entities affected by the violation;
+
+(2) the effect of the violation on participating entities' access to health information exchange services;
+
+(3) if only one participating entity is affected, the effect of the violation on the patients of that entity;
+
+(4) whether the violation is an isolated incident or part of a pattern of violations;
+
+(5) the economic benefits derived by the health information organization or a health data intermediary by virtue of the violation;
+
+(6) whether the violation hindered or facilitated an individual's ability to obtain health care;
+
+(7) whether the violation was intentional;
+
+(8) whether the violation was beyond the direct control of the health information exchange service provider;
+
+(9) any history of prior compliance with the provisions of this section, including violations;
+
+(10) whether and to what extent the health information exchange service provider attempted to correct previous violations;
+
+(11) how the health information exchange service provider responded to technical assistance from the commissioner provided in the context of a compliance effort; and
+
+(12) the financial condition of the health information exchange service provider including, but not limited to, whether the health information exchange service provider had financial difficulties that affected its ability to comply or whether the imposition of an administrative monetary penalty would jeopardize the ability of the health information exchange service provider to continue to deliver health information exchange services.
+
+The commissioner shall give reasonable notice in writing to the health information exchange service provider of the intent to levy the penalty and the reasons for it. A health information exchange service provider may have 15 days within which to contest whether the facts found constitute a violation of sections 62J.4981 and 62J.4982 , according to the contested case and judicial review provisions of sections 14.57 to 14.69 .
+
+(b) If the commissioner has reason to believe that a violation of section 62J.4981 or 62J.4982 has occurred or is likely, the commissioner may confer with the persons involved before commencing action under subdivision 2. The commissioner may notify the health information exchange service provider and the representatives, or other persons who appear to be involved in the suspected violation, to arrange a voluntary conference with the alleged violators or their authorized representatives. The purpose of the conference is to attempt to learn the facts about the suspected violation and, if it appears that a violation has occurred or is threatened, to find a way to correct or prevent it. The conference is not governed by any formal procedural requirements, and may be conducted as the commissioner considers appropriate.
+
+(c) The commissioner may issue an order directing a health information exchange service provider or a representative of a health information exchange service provider to cease and desist from engaging in any act or practice in violation of sections 62J.4981 and 62J.4982 .
+
+(d) Within 20 days after service of the order to cease and desist, a health information exchange service provider may contest whether the facts found constitute a violation of sections 62J.4981 and 62J.4982 according to the contested case and judicial review provisions of sections 14.57 to 14.69 .
+
+(e) In the event of noncompliance with a cease and desist order issued under this subdivision, the commissioner may institute a proceeding to obtain injunctive relief or other appropriate relief in Ramsey County District Court.
+
+### Subd. 2. Suspension or revocation of certificates of authority.
+
+(a) The commissioner may suspend or revoke a certificate of authority issued to a health data intermediary or health information organization under section 62J.4981 if the commissioner finds that:
+
+(1) the health information exchange service provider is operating significantly in contravention of its basic organizational document, or in a manner contrary to that described in and reasonably inferred from any other information submitted under section 62J.4981 , unless amendments to the submissions have been filed with and approved by the commissioner;
+
+(2) the health information exchange service provider is unable to fulfill its obligations to furnish comprehensive health information exchange services as required under its health information exchange contract;
+
+(3) the health information exchange service provider is no longer financially solvent or may not reasonably be expected to meet its obligations to participating entities;
+
+(4) the health information exchange service provider has failed to implement the complaint system in a manner designed to reasonably resolve valid complaints;
+
+(5) the health information exchange service provider, or any person acting with its sanction, has advertised or merchandised its services in an untrue, misleading, deceptive, or unfair manner;
+
+(6) the continued operation of the health information exchange service provider would be hazardous to its participating entities or the patients served by the participating entities; or
+
+(7) the health information exchange service provider has otherwise failed to substantially comply with section 62J.4981 or with any other statute or administrative rule applicable to health information exchange service providers, or has submitted false information in any report required under sections 62J.498 to 62J.4982 .
+
+(b) A certificate of authority shall be suspended or revoked only after meeting the requirements of subdivision 3.
+
+(c) If the certificate of authority of a health information exchange service provider is suspended, the health information exchange service provider shall not, during the period of suspension, enroll any additional participating entities, and shall not engage in any advertising or solicitation.
+
+(d) If the certificate of authority of a health information exchange service provider is revoked, the organization shall proceed, immediately following the effective date of the order of revocation, to wind up its affairs, and shall conduct no further business except as necessary to the orderly conclusion of the affairs of the organization. The organization shall engage in no further advertising or solicitation. The commissioner may, by written order, permit further operation of the organization as the commissioner finds to be in the best interest of participating entities, to the end that participating entities will be given the greatest practical opportunity to access continuing health information exchange services.
+
+### Subd. 3. Denial, suspension, and revocation; administrative procedures.
+
+(a) When the commissioner has cause to believe that grounds for the denial, suspension, or revocation of a certificate of authority exist, the commissioner shall notify the health information exchange service provider in writing stating the grounds for denial, suspension, or revocation and setting a time within 20 days for a hearing on the matter.
+
+(b) After a hearing before the commissioner at which the health information exchange service provider may respond to the grounds for denial, suspension, or revocation, or upon the failure of the health information exchange service provider to appear at the hearing, the commissioner shall take action as deemed necessary and shall issue written findings and mail them to the health information exchange service provider.
+
+(c) If suspension, revocation, or administrative penalty is proposed according to this section, the commissioner must deliver, or send by certified mail with return receipt requested, to the health information exchange service provider written notice of the commissioner's intent to impose a penalty. This notice of proposed determination must include:
+
+(1) a reference to the statutory basis for the penalty;
+
+(2) a description of the findings of fact regarding the violations with respect to which the penalty is proposed;
+
+(3) the nature and amount of the proposed penalty;
+
+(4) any circumstances described in subdivision 1, paragraph (a), that were considered in determining the amount of the proposed penalty;
+
+(5) instructions for responding to the notice, including a statement of the health information exchange service provider's right to a contested case proceeding and a statement that failure to request a contested case proceeding within 30 calendar days permits the imposition of the proposed penalty; and
+
+(6) the address to which the contested case proceeding request must be sent.
+
+### Subd. 4. Coordination.
+
+(a) The commissioner shall, to the extent possible, seek the advice of the Minnesota e-Health Advisory Committee, in the review and update of criteria for the certification and recertification of health information exchange service providers when implementing sections 62J.498 to 62J.4982 .
+
+(b) By January 1, 2011, the commissioner shall report to the governor and the chairs of the senate and house of representatives committees having jurisdiction over health information policy issues on the status of health information exchange in Minnesota, and provide recommendations on further action necessary to facilitate the secure electronic movement of health information among health providers that will enable Minnesota providers and hospitals to meet meaningful use exchange requirements.
+
+### Subd. 5. Fees and monetary penalties.
+
+(a) The commissioner shall assess fees on every health information exchange service provider subject to sections 62J.4981 and 62J.4982 as follows:
+
+(1) filing an application for certificate of authority to operate as a health information organization, $10,500;
+
+(2) filing an application for certificate of authority to operate as a health data intermediary, $7,000;
+
+(3) annual health information organization certificate fee, $14,000;
+
+(4) annual health data intermediary certificate fee, $7,000; and
+
+(5) fees for other filings, as specified by rule.
+
+(b) Administrative monetary penalties imposed under this subdivision shall be credited to an account in the special revenue fund and are appropriated to the commissioner for the purposes of sections 62J.498 to 62J.4982 .
+
+### History:
+
+2010 c 336 s 8
 
 ## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
 
@@ -1716,7 +2108,7 @@ Sections 62J.50 to 62J.61 may be cited as the Minnesota Health Care Administrati
 
 ### Subd. 2. Purpose.
 
-The legislature finds that significant savings throughout the health care industry can be accomplished by implementing a set of administrative standards and simplified procedures and by setting forward a plan toward the use of electronic methods of data interchange. The legislature finds that initial steps have been taken at the national level by the federal Health Care Financing Administration in its implementation of nationally accepted electronic transaction sets for its Medicare program. The legislature further recognizes the work done by the workgroup for electronic data interchange and the American National Standards Institute and its accredited standards committee X12, at the national level, and the Minnesota administrative uniformity committee, a statewide, voluntary, public-private group representing payers, hospitals, state programs, physicians, and other health care providers in their work toward administrative simplification in the health care industry.
+The legislature finds that significant savings throughout the health care industry can be accomplished by implementing a set of administrative standards and simplified procedures and by setting forward a plan toward the use of electronic methods of data interchange. The legislature finds that initial steps have been taken at the national level by the federal Health Care Financing Administration in its implementation of nationally accepted electronic transaction sets for its Medicare program. The legislature further recognizes the work done by the Workgroup for Electronic Data Interchange and the American National Standards Institute and its accredited standards committee X12, at the national level, and the Minnesota Administrative Uniformity Committee, a statewide, voluntary, public-private group representing payers, hospitals, state programs, physicians, and other health care providers in their work toward administrative simplification in the health care industry.
 
 ### History:
 
@@ -1784,6 +2176,22 @@ For purposes of sections 62J.50 to 62J.61 , the following definitions apply.
 
 "Group purchaser" has the meaning given in section 62J.03, subdivision 6 .
 
+### Subd. 11a. Health care clearinghouse.
+
+"Health care clearinghouse" means a public or private entity, including a billing service, repricing company, community health management information system or community health information system, and "value-added" networks and switches that does any of the following functions:
+
+(1) processes or facilitates the processing of health information received from another entity in a nonstandard format or containing nonstandard data content into standard data elements or a standard transaction;
+
+(2) receives a standard transaction from another entity and processes or facilitates the processing of health information into nonstandard format or nonstandard data content for the receiving entity;
+
+(3) acts on behalf of a group purchaser in sending and receiving standard transactions to assist the group purchaser in fulfilling its responsibilities under section 62J.536 ;
+
+(4) acts on behalf of a health care provider in sending and receiving standard transactions to assist the health care provider in fulfilling its responsibilities under section 62J.536 ; and
+
+(5) other activities including but not limited to training, testing, editing, formatting, or consolidation transactions.
+
+A health care clearinghouse acts as an agent of a health care provider or group purchaser only if it enters into an explicit, mutually agreed upon arrangement or contract with the provider or group purchaser to perform specific clearinghouse functions.
+
 ### Subd. 12. ISO.
 
 "ISO" means the International Standardization Organization.
@@ -1803,6 +2211,10 @@ For purposes of sections 62J.50 to 62J.61 , the following definitions apply.
 ### Subd. 16. Provider.
 
 "Provider" or "health care provider" has the meaning given in section 62J.03, subdivision 8 .
+
+### Subd. 16a. Standard transaction.
+
+"Standard transaction" means a transaction that is defined in Code of Federal Regulations, title 45, part 162.103 , and that meets the requirements of the single, uniform companion guides described in section 62J.536 .
 
 ### Subd. 17. Uniform billing form CMS 1450.
 
@@ -1830,11 +2242,11 @@ For purposes of sections 62J.50 to 62J.61 , the following definitions apply.
 
 ### Subd. 21. WEDI.
 
-"WEDI" means the National Workgroup for Electronic Data Interchange report issued in October 1993.
+"WEDI" means the national Workgroup for Electronic Data Interchange report issued in October 1993.
 
 ### History:
 
-1994 c 625 art 9 s 2 ; 1996 c 440 art 1 s 22 -25; 2000 c 460 s 2 ,3; 2002 c 307 art 2 s 3 ; 2002 c 330 s 19 ; 2005 c 106 s 1 ,2; 2008 c 305 s 1 ,2
+1994 c 625 art 9 s 2 ; 1996 c 440 art 1 s 22 -25; 2000 c 460 s 2 ,3; 2002 c 307 art 2 s 3 ; 2002 c 330 s 19 ; 2005 c 106 s 1 ,2; 2008 c 305 s 1 ,2; 2010 c 243 s 1 ,2
 
 ## 62J.52 ESTABLISHMENT OF UNIFORM BILLING FORMS.
 
@@ -1922,11 +2334,23 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 (d) Beginning January 15, 2009, all health care providers must accept from group purchasers the eligibility for a health plan transaction described under Code of Federal Regulations, title 45, part 162, subpart L. Beginning December 15, 2009, all health care providers must accept from group purchasers the health care payment and remittance advice transaction described under Code of Federal Regulations, title 45, part 162, subpart P.
 
-(e) Each of the transactions described in paragraphs (a) to (d) shall require the use of a single, uniform companion guide to the implementation guides described under Code of Federal Regulations, title 45, part 162. The companion guides will be developed pursuant to subdivision 2.
+(e) Beginning January 1, 2012, all health care providers, health care clearinghouses, and group purchasers must provide an appropriate, standard, electronic acknowledgment when receiving the health care claims or equivalent encounter information transaction or the health care payment and remittance advice transaction. The acknowledgment provided must be based on one or more of the following American National Standards Institute, Accredited Standards Committee X12 standard transactions:
 
-(f) Notwithstanding any other provisions in sections 62J.50 to 62J.61 , all group purchasers and health care providers must exchange claims and eligibility information electronically using the transactions, companion guides, implementation guides, and timelines required under this subdivision. Group purchasers may not impose any fee on providers for the use of the transactions prescribed in this subdivision.
+(1) TA1;
 
-(g) Nothing in this subdivision shall prohibit group purchasers and health care providers from using a direct data entry, Web-based methodology for complying with the requirements of this subdivision. Any direct data entry method for conducting the transactions specified in this subdivision must be consistent with the data content component of the single, uniform companion guides required in paragraph (e) and the implementation guides described under Code of Federal Regulations, title 45, part 162.
+(2) 997;
+
+(3) 999; or
+
+(4) 277CA.
+
+Health care providers, health care clearinghouses, and group purchasers may send and receive more than one type of standard acknowledgment as mutually agreed upon. The mutually agreed upon acknowledgments must be exchanged electronically. Electronic exchanges of acknowledgments do not include e-mail or facsimile.
+
+(f) Each of the transactions described in paragraphs (a) to (e) shall require the use of a single, uniform companion guide to the implementation guides described under Code of Federal Regulations, title 45, part 162. The companion guides will be developed pursuant to subdivision 2.
+
+(g) Notwithstanding any other provisions in sections 62J.50 to 62J.61 , all group purchasers and health care providers must exchange claims and eligibility information electronically using the transactions, companion guides, implementation guides, and timelines required under this subdivision. Group purchasers may not impose any fee on providers or providers' clearinghouses for the use of the transactions prescribed in this subdivision. Health care providers may not impose a fee on group purchasers or group purchasers' clearinghouses for the use of the transactions prescribed in this subdivision. A clearinghouse may not charge a fee solely to receive a standard transaction from a health care provider, a health care provider's clearinghouse, a group purchaser, or a group purchaser's clearinghouse when it is not an agent of the sending entity. A clearinghouse may not charge a fee solely to send a standard transaction to a health care provider, a health care provider's clearinghouse, a group purchaser, or a group purchaser's clearinghouse when it is not an agent of the receiving entity.
+
+(h) Nothing in this subdivision shall prohibit group purchasers and health care providers from using a direct data entry, Web-based methodology for complying with the requirements of this subdivision. Any direct data entry method for conducting the transactions specified in this subdivision must be consistent with the data content component of the single, uniform companion guides required in paragraph (f) and the implementation guides described under Code of Federal Regulations, title 45, part 162.
 
 ### Subd. 2. Establishing uniform, standard companion guides.
 
@@ -1958,9 +2382,9 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 ### Subd. 2b. Compliance and investigations.
 
-(a) The commissioner of health shall, to the extent practicable, seek the cooperation of health care providers and group purchasers in obtaining compliance with this section and may provide technical assistance to health care providers and group purchasers.
+(a) The commissioner of health shall, to the extent practicable, seek the cooperation of health care providers, health care clearinghouses, and group purchasers in obtaining compliance with this section and may provide technical assistance to health care providers, health care clearinghouses, and group purchasers.
 
-(b) A person who believes a health care provider or group purchaser is not complying with the requirements of this section may file a complaint with the commissioner of health. Complaints filed under this section must meet the following requirements:
+(b) A person who believes a health care provider, health care clearinghouse, or group purchaser is not complying with the requirements of this section may file a complaint with the commissioner of health. Complaints filed under this section must meet the following requirements:
 
 (1) A complaint must be filed in writing, either on paper or electronically.
 
@@ -1970,25 +2394,25 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 (4) The commissioner may prescribe additional procedures for the filing of complaints as required to satisfy the requirements of this section.
 
-(c) The commissioner of health may investigate complaints filed under this section. The investigation may include a review of the pertinent policies, procedures, or practices of the health care provider or group purchaser and of the circumstances regarding any alleged violation. At the time of initial written communication with the health care provider or group purchaser about the complaint, the commissioner of health shall describe the acts or omissions that are the basis of the complaint. The commissioner may conduct compliance reviews to determine whether health care providers and group purchasers are complying with this section.
+(c) The commissioner of health may investigate complaints filed under this section. The investigation may include a review of the pertinent policies, procedures, or practices of the health care provider, health care clearinghouse, or group purchaser and of the circumstances regarding any alleged violation. At the time of initial written communication with the health care provider, health care clearinghouse, or group purchaser about the complaint, the commissioner of health shall describe the acts or omissions that are the basis of the complaint. The commissioner may conduct compliance reviews to determine whether health care providers, health care clearinghouses, and group purchasers are complying with this section.
 
-(d) Health care providers and group purchasers must cooperate with the commissioner of health if the commissioner undertakes an investigation or compliance review of the policies, procedures, or practices of the health care provider or group purchaser to determine compliance with this section. This cooperation includes, but is not limited to:
+(d) Health care providers, health care clearinghouses, and group purchasers must cooperate with the commissioner of health if the commissioner undertakes an investigation or compliance review of the policies, procedures, or practices of the health care provider, health care clearinghouse, or group purchaser to determine compliance with this section. This cooperation includes, but is not limited to:
 
-(1) A health care provider or group purchaser must permit access by the commissioner of health during normal business hours to its facilities, books, records, accounts, and other sources of information that are pertinent to ascertaining compliance with this section.
+(1) A health care provider, health care clearinghouse, or group purchaser must permit access by the commissioner of health during normal business hours to its facilities, books, records, accounts, and other sources of information that are pertinent to ascertaining compliance with this section.
 
-(2) If any information required of a health care provider or group purchaser under this section is in the exclusive possession of any other agency, institution, or person and the other agency, institution, or person fails or refuses to furnish the information, the health care provider or group purchaser must so certify and set forth what efforts it has made to obtain the information.
+(2) If any information required of a health care provider, health care clearinghouse, or group purchaser under this section is in the exclusive possession of any other agency, institution, or person and the other agency, institution, or person fails or refuses to furnish the information, the health care provider, health care clearinghouse, or group purchaser must so certify and set forth what efforts it has made to obtain the information.
 
 (3) Any individually identifiable health information obtained by the commissioner of health in connection with an investigation or compliance review under this section may not be used or disclosed by the commissioner of health, except as necessary for ascertaining or enforcing compliance with this section.
 
-(e) If an investigation of a complaint indicates noncompliance, the commissioner of health shall attempt to reach a resolution of the matter by informal means. Informal means may include demonstrated compliance or a completed corrective action plan or other agreement. If the matter is resolved by informal means, the commissioner of health shall so inform the health care provider or group purchaser and, if the matter arose from a complaint, the complainant, in writing. If the matter is not resolved by informal means, the commissioner of health shall:
+(e) If an investigation of a complaint indicates noncompliance, the commissioner of health shall attempt to reach a resolution of the matter by informal means. Informal means may include demonstrated compliance or a completed corrective action plan or other agreement. If the matter is resolved by informal means, the commissioner of health shall so inform the health care provider, health care clearinghouse, or group purchaser and, if the matter arose from a complaint, the complainant, in writing. If the matter is not resolved by informal means, the commissioner of health shall:
 
-(1) inform the health care provider or group purchaser and provide an opportunity for the health care provider or group purchaser to submit written evidence of any mitigating factors or other considerations. The health care provider or group purchaser must submit any such evidence to the commissioner of health within 30 calendar days of receipt of the notification; and
+(1) inform the health care provider, health care clearinghouse, or group purchaser and provide an opportunity for the health care provider, health care clearinghouse, or group purchaser to submit written evidence of any mitigating factors or other considerations. The health care provider, health care clearinghouse, or group purchaser must submit any such evidence to the commissioner of health within 30 calendar days of receipt of the notification; and
 
-(2) inform the health care provider or group purchaser, through a notice of proposed determination according to paragraph (i), that the commissioner of health finds that a civil money penalty should be imposed.
+(2) inform the health care provider, health care clearinghouse, or group purchaser, through a notice of proposed determination according to paragraph (i), that the commissioner of health finds that a civil money penalty should be imposed.
 
-(f) If, after an investigation or a compliance review, the commissioner of health determines that further action is not warranted, the commissioner of health shall so inform the health care provider or group purchaser and, if the matter arose from a complaint, the complainant, in writing.
+(f) If, after an investigation or a compliance review, the commissioner of health determines that further action is not warranted, the commissioner of health shall so inform the health care provider, health care clearinghouse, or group purchaser and, if the matter arose from a complaint, the complainant, in writing.
 
-(g) A health care provider or group purchaser may not threaten, intimidate, coerce, harass, discriminate against, or take any other retaliatory action against any individual or other person for:
+(g) A health care provider, health care clearinghouse, or group purchaser may not threaten, intimidate, coerce, harass, discriminate against, or take any other retaliatory action against any individual or other person for:
 
 (1) filing of a complaint under this section;
 
@@ -1996,11 +2420,11 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 (3) opposing any act or practice made unlawful by this section, provided the individual or person has a good faith belief that the practice opposed is unlawful, and the manner of opposition is reasonable and does not involve an unauthorized disclosure of a patient's health information.
 
-(h) The commissioner of health may impose a civil money penalty on a health care provider or group purchaser if the commissioner of health determines that the health care provider or group purchaser has violated this section. If the commissioner of health determines that more than one health care provider or group purchaser was responsible for a violation, the commissioner of health may impose a civil money penalty against each health care provider or group purchaser. The amount of a civil money penalty shall be determined as follows:
+(h) The commissioner of health may impose a civil money penalty on a health care provider, health care clearinghouse, or group purchaser if the commissioner of health determines that the health care provider, health care clearinghouse, or group purchaser has violated this section. If the commissioner of health determines that more than one health care provider, health care clearinghouse, or group purchaser was responsible for a violation, the commissioner of health may impose a civil money penalty against each health care provider, health care clearinghouse, or group purchaser. The amount of a civil money penalty shall be determined as follows:
 
 (1) The amount of a civil money penalty shall be up to $100 for each violation, but not exceed $25,000 for identical violations during a calendar year.
 
-(2) In the case of continuing violation of this section, a separate violation occurs each business day that the health care provider or group purchaser is in violation of this section.
+(2) In the case of continuing violation of this section, a separate violation occurs each business day that the health care provider, health care clearinghouse, or group purchaser is in violation of this section.
 
 (3) In determining the amount of any civil money penalty, the commissioner of health may consider as aggravating or mitigating factors, as appropriate, any of the following:
 
@@ -2014,15 +2438,15 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 (v) whether the violation was intentional;
 
-(vi) whether the violation was beyond the direct control of the health care provider or group purchaser;
+(vi) whether the violation was beyond the direct control of the health care provider, health care clearinghouse, or group purchaser;
 
 (vii) any history of prior compliance with the provisions of this section, including violations;
 
-(viii) whether and to what extent the provider or group purchaser has attempted to correct previous violations;
+(viii) whether and to what extent the provider, health care clearinghouse, or group purchaser has attempted to correct previous violations;
 
-(ix) how the health care provider or group purchaser has responded to technical assistance from the commissioner of health provided in the context of a compliance effort; or
+(ix) how the health care provider, health care clearinghouse, or group purchaser has responded to technical assistance from the commissioner of health provided in the context of a compliance effort; or
 
-(x) the financial condition of the health care provider or group purchaser including, but not limited to, whether the health care provider or group purchaser had financial difficulties that affected its ability to comply or whether the imposition of a civil money penalty would jeopardize the ability of the health care provider or group purchaser to continue to provide, or to pay for, health care.
+(x) the financial condition of the health care provider, health care clearinghouse, or group purchaser including, but not limited to, whether the health care provider, health care clearinghouse, or group purchaser had financial difficulties that affected its ability to comply or whether the imposition of a civil money penalty would jeopardize the ability of the health care provider, health care clearinghouse, or group purchaser to continue to provide, or to pay for, health care.
 
 (i) If a penalty is proposed according to this section, the commissioner of health must deliver, or send by certified mail with return receipt requested, to the respondent written notice of the commissioner of health's intent to impose a penalty. This notice of proposed determination must include:
 
@@ -2038,7 +2462,7 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 (6) the address to which the contested case proceeding request must be sent.
 
-(j) A health care provider or group purchaser may contest whether the finding of facts constitute a violation of this section, according to a contested case proceeding as set forth in sections 14.57 to 14.62 , subject to appeal according to sections 14.63 to 14.68 .
+(j) A health care provider, health care clearinghouse, or group purchaser may contest whether the finding of facts constitute a violation of this section, according to a contested case proceeding as set forth in sections 14.57 to 14.62 , subject to appeal according to sections 14.63 to 14.68 .
 
 (k) Any data collected by the commissioner of health as part of an active investigation or active compliance review under this section are classified as protected nonpublic data pursuant to section 13.02, subdivision 13 , in the case of data not on individuals and confidential pursuant to section 13.02, subdivision 3 , in the case of data on individuals. Data describing the final disposition of an investigation or compliance review are classified as public.
 
@@ -2048,9 +2472,29 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 Notwithstanding section 62J.03, subdivision 8 , for purposes of this section, "health care provider" includes licensed nursing homes, licensed boarding care homes, and licensed home care providers.
 
+### Subd. 4. Health care clearinghouses.
+
+(a) Beginning January 1, 2012, health care clearinghouses must use and make available suitable tracking mechanisms to allow health care providers and group purchasers to determine in a timely fashion that health care claims or equivalent encounter information transactions and health care payment and remittance advice transactions were delivered to their intended final destination. Clearinghouses must provide clear, understandable, accurate information and instructions for tracking claims and remittance advice transactions to all clients, potential clients, or interested parties. Clearinghouses must provide clear, accurate information and instructions for receiving and responding to questions or concerns from health care providers or group purchasers regarding tracking of health care claims and remittance advice transactions. This information must include any designated points of contact and contact information, hours of operation, and other information to assist providers and group purchasers with questions or concerns.
+
+(b) Health care clearinghouses must make or provide electronic connections with other clearinghouses or trading partners requesting such a connection to meet the requirements of this section. A health care clearinghouse must connect electronically in a timely manner with any entity willing and capable of meeting the standard business terms and conditions of the clearinghouse, as well as any applicable laws and regulations. Any connectivity sought or established under this subdivision must be consistent with this section and with other applicable laws and rules. Health care providers and group purchasers may determine which clearinghouses they choose to work with and with which to enter into agent relationships.
+
+(c) Acceptance of a compliant standard transaction may not be contingent on purchase of additional services. A health care clearinghouse may not condition acceptance of a compliant standard transaction from a provider, provider's agent, group purchaser, or group purchaser's agent on the provider's or group purchaser's agreement to pay for an additional service such as transmitting attachments electronically.
+
+(d) The commissioner may:
+
+(1) require information and data from health care clearinghouses, including information regarding clearinghouse operations and performance, to ensure that requirements of this section and related rules are fulfilled;
+
+(2) require that clearinghouses with Web sites post, maintain, and regularly update on their Web sites point-of-contact information and other information needed by clients, potential clients, and others to obtain answers to questions or to conduct business;
+
+(3) require that all clearinghouses provide timely, clear, accurate, reliable information to their clients, potential clients, or any interested parties regarding their products or services, pricing, and other business and service information; and
+
+(4) post information from clearinghouses on a Department of Health Web site and make the information broadly available through other means.
+
+The commissioner shall determine the manner, content, timing, frequency, and other specifications for information to be posted or submitted by health care clearinghouses.
+
 ### History:
 
-2007 c 147 art 15 s 4 ; 2008 c 305 s 6 -8
+2007 c 147 art 15 s 4 ; 2008 c 305 s 6 -8; 2010 c 243 s 3 -5
 
 ## 62J.54 IDENTIFICATION AND IMPLEMENTATION OF UNIQUE IDENTIFIERS.
 
@@ -2284,15 +2728,15 @@ A new Minnesota uniform health care identification card must be issued to indivi
 
 (2) complete electronic transaction routing information including, at a minimum, the international identification number. The standardized label of this data element is "RxBIN." Processor control numbers and group numbers are required if needed to electronically process a prescription drug claim. The standardized label for the process control numbers data element is "RxPCN" and the standardized label for the group numbers data element is "RxGrp," except that if the group number data element is a universal element to be used by all health care providers, the standardized label may be "Grp." To conserve vertical space on the card, the international identification number and the processor control number may be printed on the same line;
 
-(3) cardholder (insured) identification number, which is the unique identification number of the individual card holder established and defined under this section. The standardized label for the data element is "ID";
+(3) cardholder (insured) identification number, which is the unique identification number of the individual cardholder established and defined under this section. The standardized label for the data element is "ID";
 
-(4) cardholder (insured) identification name, which is the name of the individual card holder. The identification name must be formatted as follows: first name, space, optional middle initial, space, last name, optional space and name suffix. The standardized label for this data element is "Name";
+(4) cardholder (insured) identification name, which is the name of the individual cardholder. The identification name must be formatted as follows: first name, space, optional middle initial, space, last name, optional space and name suffix. The standardized label for this data element is "Name";
 
 (5) care type, which is the description of the group purchaser's plan product under which the beneficiary is covered. The description shall include the health plan company name and the plan or product name. The standardized label for this data element is "Care Type";
 
 (6) service type, which is the description of coverage provided such as hospital, dental, vision, prescription, or mental health. The standard label for this data element is "Svc Type"; and
 
-(7) provider/clinic name, which is the name of the primary care clinic the card holder is assigned to by the health plan company. The standard label for this field is "PCP." This information is mandatory only if the health plan company assigns a specific primary care provider to the card holder.
+(7) provider/clinic name, which is the name of the primary care clinic the cardholder is assigned to by the health plan company. The standard label for this field is "PCP." This information is mandatory only if the health plan company assigns a specific primary care provider to the cardholder.
 
 (b) The following human readable data elements shall be present on the back side of the Minnesota uniform health care identification card. These elements must be left justified, and no optional data elements may be interspersed between them:
 
@@ -2512,7 +2956,7 @@ Public program revenue for the distribution formula includes revenue from medica
 
 (2) $2,075,000 to the University of Minnesota School of Dentistry; and
 
-(3) $1,800,000 to the Academic Health Center.
+(3) $1,800,000 to the Academic Health Center. $150,000 of the funds distributed to the Academic Health Center under this paragraph shall be used for a program to assist internationally trained physicians who are legal residents and who commit to serving underserved Minnesota communities in a health professional shortage area to successfully compete for family medicine residency programs at the University of Minnesota.
 
 (c) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
 
@@ -2600,7 +3044,7 @@ The commissioner and the Medical Education and Research Costs Advisory Committee
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1
 
 ## 62J.693 MEDICAL RESEARCH.
 
