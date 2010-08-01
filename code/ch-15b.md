@@ -562,7 +562,7 @@ No advertising devices may be erected within the boundaries of the Capitol Area 
 
 (2) all lighting and other attachments used in connection with the advertising device.
 
-### Subd. 3. Advertising a business on the premises.
+### Subd. 3. Advertising a business on premises.
 
 Advertising devices to advertise a business conducted on the premises where the advertising is located may be permitted and erected according to rules adopted by the board.
 
