@@ -80,6 +80,24 @@ Section | Headnote
 
 64B.39 | BENEFICIARY ASSOCIATIONS.
 
+64B.40 | DEFINITIONS.
+
+64B.41 | RISK-BASED CAPITAL REPORTS.
+
+64B.42 | FRATERNAL ACTION LEVEL EVENT.
+
+64B.43 | FRATERNAL AUTHORIZED CONTROL LEVEL EVENT.
+
+64B.44 | HEARINGS.
+
+64B.45 | PROHIBITION ON ANNOUNCEMENTS.
+
+64B.46 | SUPPLEMENTAL PROVISIONS.
+
+64B.47 | IMMUNITY.
+
+64B.48 | NOTICES.
+
 ## 64B.01 FRATERNAL BENEFIT SOCIETIES.
 
 Any incorporated society, order, or supreme lodge, without capital stock, including one exempted under section 64B.38, subdivision 1 , clause (2), whether incorporated or not, conducted solely for the benefit of its members and their beneficiaries and not for profit, operated on a lodge system with ritualistic form of work or branch system that confines its membership to any one religious denomination, having a representative form of government, and which provides benefits in accordance with this chapter, is hereby declared to be a fraternal benefit society.
@@ -468,6 +486,10 @@ A person upon whose life a benefit contract is issued prior to attaining the age
 
 A society shall provide in its laws that if its reserves as to all or any class of certificates become impaired, its board of directors or corresponding body may require that there shall be paid by the owner to the society the amount of the owner's equitable proportion of such deficiency as ascertained by its board, and that if the payment is not made either (1) it shall stand as an indebtedness against the certificate and draw interest not to exceed the rate specified for certificate loans under the certificates; or (2) in lieu of or in combination with (1), the owner may accept a proportionate reduction in benefits under the certificate. The society may specify the manner of the election and which alternative is to be presumed if no election is made.
 
+### Subd. 4a. Notice of extra assessments.
+
+In the event that a society intends to make extra assessments, as provided in subdivision 4, it shall provide notice of the assessments it plans to make to the commissioner, and to the commissioner of its state of domicile if it is a foreign society, at least 90 days before the effective date of the assessments.
+
 ### Subd. 5. Certified copy as evidence.
 
 Copies of any of the documents mentioned in this section, certified by the secretary or corresponding officer of the society, shall be received in evidence of the terms and conditions thereof.
@@ -494,7 +516,7 @@ No certificate, contract, or other evidence of coverage entered into, issued, am
 
 ### History:
 
-1985 c 49 s 19 ; 1999 c 139 art 4 s 2
+1985 c 49 s 19 ; 1999 c 139 art 4 s 2 ; 2010 c 275 art 2 s 1
 
 ## 64B.20 NONFORFEITURE BENEFITS, CASH SURRENDER VALUES, CERTIFICATE LOANS, AND OTHER OPTIONS.
 
@@ -821,3 +843,247 @@ The beneficiary society or association shall be governed by the provisions of th
 ### History:
 
 1985 c 49 s 39 ; 1986 c 444 ; 1992 c 564 art 1 s 54
+
+## 64B.40 DEFINITIONS.
+
+### Subdivision 1. Scope.
+
+For the purposes of sections 64B.40 to 64B.48 , the terms defined in this section have the meanings given them.
+
+### Subd. 2. Adjusted risk-based capital report.
+
+"Adjusted risk-based capital report" means a risk-based capital report that has been adjusted by the commissioner according to section 64B.41, subdivision 3 .
+
+### Subd. 3. Corrective order.
+
+"Corrective order" means an order issued by the commissioner specifying corrective actions that the commissioner has determined are required.
+
+### Subd. 4. NAIC.
+
+"NAIC" means the National Association of Insurance Commissioners.
+
+### Subd. 5. Negative trend.
+
+"Negative trend" means, with respect to a society, negative trend over a period of time, as determined according to the "trend test calculation" included in the risk-based capital instructions.
+
+### Subd. 6. Risk-based capital instructions.
+
+"Risk-based capital instructions" means the risk-based capital report including risk-based capital instructions adopted by the NAIC, as those risk-based instructions may be amended by the NAIC from time to time according to the procedures adopted by the NAIC.
+
+### Subd. 7. Risk-based capital level.
+
+"Risk-based capital level" means a fraternal action level risk-based capital or fraternal authorized control level risk-based capital where:
+
+(1) "fraternal action level risk-based capital" means the product of 2.0 and its authorized control level risk-based capital; and
+
+(2) "fraternal authorized control level risk-based capital" means the number determined under the risk-based capital formula according to the risk-based capital instructions.
+
+### Subd. 8. Risk-based capital plan.
+
+"Risk-based capital plan" means a comprehensive financial plan containing the elements specified in section 64B.42 . If the commissioner rejects the risk-based capital plan, and it is revised by the society, with or without the commissioner's recommendation, the plan must be called the "revised risk-based capital plan."
+
+### Subd. 9. Risk-based capital report.
+
+"Risk-based capital report" means the report required in section 64B.41 .
+
+### Subd. 10. Society.
+
+"Society" means a fraternal benefit society that is admitted to do business in this state under this chapter.
+
+### Subd. 11. Total adjusted capital.
+
+"Total adjusted capital" means the sum of:
+
+(1) a society's statutory capital and surplus as determined in accordance with statutory accounting applicable to the annual statement required to be filed under section 60A.13 ; and
+
+(2) other items, if any, as the risk-based capital instructions may provide.
+
+### History:
+
+2010 c 275 art 2 s 2
+
+## 64B.41 RISK-BASED CAPITAL REPORTS.
+
+### Subdivision 1. General requirements.
+
+Every society shall, on or before each March 1, prepare and submit to the commissioner a report of its risk-based capital levels as of the end of the calendar year just ended, in a form and containing the information required by the risk-based capital instructions. In addition, every society shall file its risk-based capital report with the NAIC according to the risk-based capital instructions.
+
+### Subd. 2. Specific requirements.
+
+A society's risk-based capital must be determined according to the formula set forth in the risk-based capital instructions. The formula must take into account, and may adjust for the covariance between:
+
+(1) the risk with respect to the society's assets;
+
+(2) the risk of adverse insurance experience with respect to the society's liabilities and obligations;
+
+(3) the interest rate risk with respect to the society's business; and
+
+(4) all other business risks and other relevant risks set forth in the risk-based capital instructions;
+
+determined in each case by applying the factors in the manner set forth in the risk-based capital instructions.
+
+### Subd. 3. Adjusted risk-based capital report.
+
+If a society files a risk-based capital report that in the judgment of the commissioner is inaccurate, then the commissioner shall adjust the risk-based capital report to correct the inaccuracy and shall notify the society of the adjustment. The notice must contain a statement of the reason for the adjustment. A risk-based capital report as so adjusted is referred to as an "adjusted risk-based capital report."
+
+### History:
+
+2010 c 275 art 2 s 3
+
+## 64B.42 FRATERNAL ACTION LEVEL EVENT.
+
+### Subdivision 1. Definition.
+
+"Fraternal action level event" means, with respect to a society, any of the following events:
+
+(1) the filing of a risk-based capital report by the society that indicates that:
+
+(i) the society's total adjusted capital is greater than or equal to its fraternal authorized control level risk-based capital but less than its fraternal action level risk-based capital; or
+
+(ii) the society's total adjusted capital is greater than or equal to its fraternal action level risk-based capital but less than the product of its fraternal authorized control level risk-based capital and 2.5 and has a negative trend;
+
+(2) the notification by the commissioner to a society of an adjusted risk-based capital report that indicates an event in clause (1), provided the society does not challenge the adjusted risk-based capital report under section 64B.44 ;
+
+(3) if, pursuant to section 64B.44 , the society challenges an adjusted risk-based capital report that indicates an event in clause (1), the notification by the commissioner to the society that the commissioner has, after a hearing, rejected the society's challenge; or
+
+(4) the failure of the society to file a risk-based capital report by March 1, unless the society has provided an explanation for the failure that is satisfactory to the commissioner and has cured the failure within ten days after March 1.
+
+### Subd. 2. Commissioner's duties.
+
+In the event of a fraternal action level event, the commissioner shall:
+
+(1) require the society to prepare and submit a risk-based capital plan, or, if applicable, a revised risk-based capital plan that:
+
+(i) identifies the conditions that contribute to the fraternal action level event;
+
+(ii) contains proposals of corrective actions that the society intends to take and would be expected to result in the elimination of the fraternal action level event;
+
+(iii) provides projections of the society's financial results in the current year and at least the four succeeding years, both in the absence of proposed corrective actions and giving effect to the proposed corrective actions, including projected statutory balance sheets, income statements, and cash flow statements. The projections for both new and renewal business might include separate projections for each major line of business and separately identify each significant income, expense, and benefit component;
+
+(iv) identifies the key assumptions impacting the society's projections and the sensitivity of the projections to the assumptions; and
+
+(v) identifies the quality of, and problems associated with, the society's business, including, but not limited to, its assets, anticipated business growth and associated surplus strain, extraordinary exposure to risk, mix of business, and use of reinsurance, if any, in each case;
+
+(2) examine or analyze as the commissioner considers necessary the assets, liabilities, and operations of the society including reviewing its risk-based capital plan or revised risk-based capital plan; and
+
+(3) subsequent to the examination or analysis, issue a corrective order specifying the corrective actions the commissioner determines are required.
+
+### Subd. 3. Corrective action.
+
+In determining corrective actions, the commissioner may take into account factors considered relevant with respect to the society based upon the commissioner's examination or analysis of the assets, liabilities, and operations of the society, including, but not limited to, the results of any sensitivity tests undertaken pursuant to the risk-based capital instructions. The risk-based capital plan or revised risk-based capital plan must be submitted:
+
+(1) within 45 days after the occurrence of the fraternal action level event;
+
+(2) if the society challenges an adjusted risk-based capital report pursuant to section 64B.44 and the challenge is not frivolous in the judgment of the commissioner, within 45 days after the notification to the society that the commissioner has, after a hearing, rejected the society's challenge; or
+
+(3) if the society challenges a revised risk-based capital plan pursuant to section 64B.44 and the challenge is not frivolous in the judgment of the commissioner, within 45 days after the notification to the society that the commissioner has, after a hearing, rejected the society's challenge.
+
+### Subd. 4. Examination and review.
+
+The commissioner may retain actuaries and investment experts and other consultants as may be necessary in the judgment of the commissioner to review the society's risk-based capital plan or revised risk-based capital plan; examine or analyze the assets, liabilities, and operations of the society; and formulate the corrective order with respect to the society. The fees, costs, and expenses relating to consultants must be borne by the affected society or other party as directed by the commissioner.
+
+### History:
+
+2010 c 275 art 2 s 4
+
+## 64B.43 FRATERNAL AUTHORIZED CONTROL LEVEL EVENT.
+
+### Subdivision 1. Definition.
+
+"Fraternal authorized control level event" means any of the following events:
+
+(1) the filing of a risk-based capital report by the society that indicates that the society's total adjusted capital is less than its fraternal authorized control level risk-based capital;
+
+(2) the notification by the commissioner to the society of an adjusted risk-based capital report that indicates the event in clause (1), provided the society does not challenge the adjusted risk-based capital report under section 64B.44 ;
+
+(3) if, pursuant to section 64B.44 , the society challenges an adjusted risk-based capital report that indicates the event in clause (1), notification by the commissioner to the society that the commissioner has, after a hearing, rejected the society's challenge;
+
+(4) the failure of the society to respond, in a manner satisfactory to the commissioner, to a corrective order, provided the society has not challenged the corrective order under section 64B.44 ;
+
+(5) if the society has challenged a corrective order under section 64B.44 and the commissioner has, after a hearing, rejected the challenge or modified the corrective order, the failure of the society to respond, in a manner satisfactory to the commissioner, to the corrective order subsequent to rejection or modification by the commissioner;
+
+(6) the failure of the society to submit a risk-based capital plan to the commissioner within the time period in section 64B.42 ;
+
+(7) notification by the commissioner to the society that:
+
+(i) the risk-based capital plan or revised risk-based capital plan submitted by the society is, in the judgment of the commissioner, unsatisfactory; and
+
+(ii) the society has not challenged the determination under section 64B.44 ;
+
+(8) if, pursuant to section 64B.44 , the society challenges a determination by the commissioner under the notification by the commissioner to the society that the commissioner has, after a hearing, rejected the challenge;
+
+(9) notification by the commissioner to the society that the society has failed to adhere to its risk-based capital plan or revised risk-based capital plan, but only if the failure has a substantial adverse effect on the ability of the society to eliminate the fraternal action level event according to its risk-based capital plan or revised risk-based capital plan and the commissioner has so stated in the notification, provided the society has not challenged the determination under section 64B.44 ; or
+
+(10) if, pursuant to section 64B.44 , the society challenges a determination by the commissioner under clause (9), the notification by the commissioner to the society that the commissioner has, after a hearing, rejected the challenge.
+
+### Subd. 2. Commissioner's duties.
+
+In the event of a fraternal authorized control level event with respect to a society, the commissioner shall:
+
+(1) take the actions required under section 64B.42 regarding a society with respect to which a fraternal action level event has occurred; or
+
+(2) if the commissioner considers it to be in the best interests of the certificate holders of the society, require the society to take one or more of the following actions:
+
+(i) merge or otherwise consolidate with another willing authorized society;
+
+(ii) cede any individual risk or risks, in whole or in part, to a willing society or life insurer;
+
+(iii) suspend the issuance of new business; and
+
+(iv) discontinue its insurance operations; or
+
+(3) take the actions necessary to cause the society to be placed under regulatory control under chapter 60B. In the event the commissioner takes these actions, the fraternal authorized control level event is considered sufficient grounds for the commissioner to take action under chapter 60B, and the commissioner has the rights, powers, and duties with respect to the society set forth in chapter 60B. In the event the commissioner takes actions under this clause pursuant to an adjusted risk-based capital report, the society is entitled to the protections afforded to societies under section 60B.11 pertaining to summary proceedings.
+
+### History:
+
+2010 c 275 art 2 s 5
+
+## 64B.44 HEARINGS.
+
+Upon notification to a society by the commissioner:
+
+(1) that the risk-based capital report is being adjusted by the commissioner;
+
+(2) that the society's risk-based capital plan or revised risk-based capital plan is unsatisfactory, and that the notification constitutes a fraternal action level event or fraternal authorized control level event with respect to the society;
+
+(3) that the society has failed to adhere to its risk-based capital plan or revised risk-based capital plan and that the failure has substantial adverse effect on the ability of the society to eliminate the fraternal action level event with respect to the society according to its risk-based capital plan or revised risk-based capital plan; or
+
+(4) that a corrective order will be issued with respect to the society;
+
+the society has the right to a contested case hearing conducted in accordance with chapter 14, on a record, at which the society may challenge a determination or action by the commissioner. The society shall notify the commissioner of its request for a hearing within five days after the notification by the commissioner under clause (1), (2), (3), or (4). Upon receipt of the society's request for a hearing, the commissioner shall set a date for the hearing no less than ten nor more than 30 days after the date of the society's request.
+
+### History:
+
+2010 c 275 art 2 s 6
+
+## 64B.45 PROHIBITION ON ANNOUNCEMENTS.
+
+Except as otherwise required under sections 64B.40 to 64B.48 , the making, publishing, dissemination, circulating, or placing before the public, or causing, directly or indirectly to be made, published, disseminated, circulated, or placed before the public, in a newspaper, magazine, or other publication, or in any other way, an advertisement, announcement, or statement containing an assertion, representation, or statement with regard to the risk-based capital levels of a society, or of any component derived in the calculation, by a society, agent, broker, or other person engaged in any manner in the insurance business would be misleading and is prohibited.
+
+### History:
+
+2010 c 275 art 2 s 7
+
+## 64B.46 SUPPLEMENTAL PROVISIONS.
+
+Sections 64B.40 to 64B.48 are supplemental to other laws of this state and do not preclude or limit other powers or duties of the commissioner under those laws, including, but not limited to, chapters 60B and 60G.
+
+### History:
+
+2010 c 275 art 2 s 8
+
+## 64B.47 IMMUNITY.
+
+There is no liability on the part of, and no cause of action arises against, the commissioner or the Department of Commerce or its employees or agents for an action taken by them in the performance of their powers and duties under sections 64B.40 to 64B.48 .
+
+### History:
+
+2010 c 275 art 2 s 9
+
+## 64B.48 NOTICES.
+
+All notices by the commissioner to a society that may result in regulatory action under sections 64B.40 to 64B.48 are effective upon dispatch if transmitted by registered or certified mail, or, in the case of other transmission, are effective upon the society's receipt of the notice.
+
+### History:
+
+2010 c 275 art 2 s 10
