@@ -274,7 +274,7 @@ Counties, cities, towns, municipalities, and other political subdivisions are au
 
 (d) "Appropriate use" as a purpose of the corporation created by Laws 1971, chapter 605, means that the corporation will own, control, manage, and use the courts building if the courts building is transferred to it:
 
-(1) to provide space therein by lease or other arrangement to tax supported and other nonprofit educational institutions for school, classroom, or other educational use, or use in protection of public health; or
+(1) to provide space therein by lease or other arrangement to tax-supported and other nonprofit educational institutions for school, classroom, or other educational use, or use in protection of public health; or
 
 (2) as an historic monument; and
 
@@ -472,11 +472,23 @@ The governor shall report to the legislature by February 1 of each odd-numbered 
 
 ## 4.51 EXPENSES OF GOVERNOR-ELECT.
 
-This section applies after a state general election in which a person who is not the current governor is elected to take office as the next governor. The commissioner of administration must request a transfer from the general fund contingent account of an amount equal to 1.5 percent of the amount appropriated for operation of the Office of the Governor and Lieutenant Governor for the current fiscal year. This request is subject to the review and advice of the Legislative Advisory Commission pursuant to section 3.30 . If the transfer is approved, the commissioner of administration must make this amount available to the governor-elect before he or she takes office. The commissioner must provide office space for the governor-elect and for any employees the governor-elect hires.
+### Subdivision 1. Definitions.
+
+(a) "Governor-elect" means the person who is not currently governor and is the apparent successful candidate for the office of governor following a general election.
+
+(b) "Commissioner" means the commissioner of the Department of Management and Budget.
+
+### Subd. 2. Transition expenses.
+
+In the fiscal year of a gubernatorial election and subject to availability of funds, the commissioner shall transfer up to $162,000 from the general contingent account in the general fund to the Department of Management and Budget. This transfer is subject to the review and advice of the Legislative Advisory Commission pursuant to section 3.30 . In consultation with the governor-elect, the commissioner shall use the transferred funds to pay expenses of the governor-elect associated with preparing for the assumption of official duties as governor. The commissioner may use the transferred funds for expenses necessary and prudent for establishment of a transition office prior to the election and for dissolution of the office if the incumbent governor is reelected or after the inauguration of a new governor. Expenses of the governor-elect may include suitable office space and equipment, communications and technology support, consulting services, compensation and travel costs, and other reasonable expenses. Compensation rates for temporary employees hired to support the governor-elect and rates paid for consulting services for the governor-elect shall be determined by the governor-elect.
+
+### Subd. 3. Unused funds.
+
+No new obligations shall be incurred for expenses of the governor-elect after the date of the inauguration. By March 31 of the year of the inauguration, the commissioner shall return to the general contingent account any funds transferred under this section that the commissioner determines are not needed to pay expenses of the governor-elect.
 
 ### History:
 
-2006 c 282 art 14 s 8
+2006 c 282 art 14 s 8 ; 2010 c 215 art 12 s 23
 
 ## 4.60 POET LAUREATE.
 
