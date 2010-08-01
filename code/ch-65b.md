@@ -46,6 +46,8 @@ PROVISIONS AFFECTING COVERAGE
 
 65B.135 | LIMOUSINE INSURANCE.
 
+65B.136 | MINORS.
+
 CANCELLATIONS, NONRENEWALS, AND REDUCTIONS IN COVERAGE
 
 65B.14 | DEFINITIONS.
@@ -550,9 +552,9 @@ For the purposes of this section, the terms defined in this section have the mea
 
 Before accepting the initial premium payment, an insurer or its agent shall provide a surcharge disclosure statement to any person who applies for a policy which is effective on or after January 1, 1983. If the insurer provides the surcharge disclosure statement on the insurer's Web site, the insurer or agent may notify the applicant orally or in writing of its availability for review on the insurer's Web site prior to accepting the initial payment, in lieu of providing a disclosure statement to the applicant in writing, if the insurer so notifies the applicant of the availability of a written version of this statement upon the applicant's request. The insurer shall provide the surcharge disclosure statement in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
 
-### Subd. 3. Disclosure to policyholders.
+### Subd. 3.
 
-An insurer or its agent shall mail or deliver a surcharge disclosure statement or written notice of the statement's availability on the insurer's Web site to the named insured either before or with the first notice to renew a policy on or after January 1, 1983. If a surcharge disclosure statement or written Web site notice has been provided pursuant to subdivision 2, no surcharge disclosure statement is required to be mailed or delivered to the same named insured pursuant to subdivision 3.
+[Repealed, 2010 c 384 s 104 ]
 
 ### Subd. 4. Notification of change.
 
@@ -593,6 +595,14 @@ An insurer who provides insurance for limousines, defined in section 168.002, su
 ### History:
 
 1989 c 318 s 3
+
+## 65B.136 MINORS.
+
+A minor authorized under section 168.101, subdivision 1 , to own a private passenger vehicle, as defined in section 65B.001, subdivision 3 , may contract to buy a plan of reparation security, as defined in section 65B.43, subdivision 15 , on that vehicle, as a contract that is fully binding on the minor on the same basis as if the minor were an adult. This section does not require an insurer to issue coverage to a minor or limit an insurer's underwriting discretion in regard to any aspect of the coverage.
+
+### History:
+
+2010 c 278 s 1
 
 ## CANCELLATIONS, NONRENEWALS, AND REDUCTIONS IN COVERAGE
 
@@ -1356,6 +1366,8 @@ No collision damage waiver or other insurance offered as part of or in conjuncti
 
 (j) The plan of reparation security covering the owner of a rented motor vehicle is excess of any residual liability coverage insuring an operator of a rented motor vehicle.
 
+[See Note.]
+
 ### Subd. 6.
 
 [Repealed, 1980 c 539 s 7 ]
@@ -1375,6 +1387,8 @@ No plan of reparation security shall exclude coverage for a vehicle when used to
 ### History:
 
 1974 c 408 s 9 ; 1977 c 266 s 2 ,3; 1977 c 276 s 3 ; 1978 c 674 s 57 ; 1985 c 168 s 10 -12; 1985 c 309 s 5 ,6; 1Sp1985 c 10 s 68 ,123 subd 5; 1Sp1985 c 13 s 191 ; 1986 c 444 ; 1987 c 337 s 106 ; 1988 c 611 s 2 ; 1989 c 213 s 1 ,2; 1989 c 260 s 15 ; 1989 c 356 s 20 ,41; 1990 c 394 s 1 ; 1990 c 496 s 3 ; 1990 c 504 s 1 ; 1991 c 207 s 6 ; 1994 c 465 art 3 s 6 ; 1994 c 485 s 53 ; 1995 c 140 s 1 ; 1995 c 225 s 1 ; 1996 c 446 art 1 s 72 ; 2000 c 309 s 1 ; 2002 c 234 s 1 ; 2005 c 163 s 88 ; 2006 c 212 art 1 s 23 ; 2007 c 72 s 1
+
+NOTE: Subdivision 5a, paragraph (i)(2), was preempted by federal law in Meyer v. Nwokedi, 777 N.W.2d 218 (Minn. 2010).
 
 65B.491 [Renumbered 65B.44, subd 3a ]
 
