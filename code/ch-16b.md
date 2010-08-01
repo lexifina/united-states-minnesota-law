@@ -168,6 +168,8 @@ CAPITAL IMPROVEMENTS
 
 16B.326 | HEATING AND COOLING SYSTEMS; STATE-FUNDED BUILDINGS.
 
+16B.327 | RECYCLING CONSTRUCTION AND DEMOLITION WASTE FROM STATE BUILDINGS; REQUIREMENT.
+
 16B.328 | OUTDOOR LIGHTING FIXTURES MODEL ORDINANCE.
 
 16B.33 | DESIGNER SELECTION BOARD.
@@ -177,6 +179,8 @@ CAPITAL IMPROVEMENTS
 16B.34 | INMATE LABOR.
 
 16B.35 | ART IN STATE BUILDINGS.
+
+16B.355 | COOPERATIVE LOCAL FACILITIES GRANTS.
 
 SERVICES TO STATE AGENCIES
 
@@ -436,9 +440,11 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (9) manage and operate parking facilities for state employees and a central motor pool for travel on state business;
 
-(10) provide rental space within the capitol complex for a private day care center for children of state employees. The commissioner shall contract for services as provided in this chapter; and
+(10) provide rental space within the capitol complex for a private day care center for children of state employees. The commissioner shall contract for services as provided in this chapter;
 
-(11) settle state employee workers' compensation claims.
+(11) settle state employee workers' compensation claims; and
+
+(12) operate a state recycling center.
 
 ### Subd. 3. Delegation from governor.
 
@@ -464,7 +470,7 @@ It is part of the department's mission that within the department's resources th
 
 ### History:
 
-1984 c 485 s 1 ; 1984 c 544 s 9 ; 1984 c 655 art 2 s 13 subd 1; 1995 c 248 art 11 s 2 ; 1998 c 359 s 2 ; 1998 c 366 s 26 ; 2005 c 156 art 5 s 3 ; 2007 c 140 art 4 s 1 ; 2008 c 204 s 5
+1984 c 485 s 1 ; 1984 c 544 s 9 ; 1984 c 655 art 2 s 13 subd 1; 1995 c 248 art 11 s 2 ; 1998 c 359 s 2 ; 1998 c 366 s 26 ; 2005 c 156 art 5 s 3 ; 2007 c 140 art 4 s 1 ; 2008 c 204 s 5 ; 2010 c 215 art 12 s 25
 
 ## 16B.05 DELEGATION BY COMMISSIONER.
 
@@ -724,7 +730,11 @@ All repairs to the public and ceremonial areas and the exterior of the State Cap
 
 ### Subd. 3. Disposal of old buildings.
 
-The commissioner, upon request of the head of an agency which has control of a state-owned building which is no longer used or which is a fire or safety hazard, shall, after obtaining approval of the chairs of the senate Finance Committee and house of representatives Ways and Means Committee, sell, wreck, or otherwise dispose of the building. In the event a sale is made the proceeds shall be deposited in the proper account or in the general fund.
+(a) Upon request from the head of an agency with control of a state-owned building with an estimated market value of less than $50,000, as determined by the commissioner, the commissioner may sell, demolish, or otherwise dispose of the building if the commissioner determines that the building is no longer used or is a fire or safety hazard.
+
+(b) Upon request of the head of an agency with control of a state-owned building with an estimated market value of $50,000 or more, as determined by the commissioner, the commissioner may sell, demolish, or otherwise dispose of the building after determining that the building is no longer used or is a fire or safety hazard and obtaining approval of the chairs of the senate Finance Committee and house of representatives Ways and Means Committee.
+
+(c) In the event a sale is made under this subdivision, the proceeds shall be deposited in the account provided by law. If there is no requirement in law specifying how proceeds must be deposited other than section 16A.72 , the proceeds must be deposited in the account from which the appropriation to acquire or construct the building was made. If the account from which the appropriation was made cannot be identified or has been terminated, the proceeds shall be deposited in the general fund.
 
 ### Subd. 3a. Sale of real property.
 
@@ -738,7 +748,7 @@ The commissioner shall provide for the periodic inspection and appraisal of all 
 
 (a) Authority. The commissioner may rent out state property, real or personal, that is not needed for public use, if the rental is not otherwise provided for or prohibited by law. The property may not be rented out for more than five years at a time without the approval of the State Executive Council and may never be rented out for more than 25 years. A rental agreement may provide that the state will reimburse a tenant for a portion of capital improvements that the tenant makes to state real property if the state does not permit the tenant to renew the lease at the end of the rental agreement.
 
-(b) Restrictions. Paragraph (a) does not apply to state trust fund lands, other state lands under the jurisdiction of the Department of Natural Resources, lands forfeited for delinquent taxes, lands acquired under section 298.22 , or lands acquired under section 41.56 which are under the jurisdiction of the Department of Agriculture.
+(b) Restrictions. Paragraph (a) does not apply to state trust fund lands, other state lands under the jurisdiction of the Department of Natural Resources, lands forfeited for delinquent taxes, or lands acquired under section 298.22 .
 
 (c) Rental of living accommodations. The commissioner shall establish rental rates for all living accommodations provided by the state for its employees. Money collected as rent by state agencies pursuant to this paragraph must be deposited in the state treasury and credited to the general fund.
 
@@ -792,7 +802,7 @@ The commissioner shall inspect all state power, heating, and lighting plants, ma
 
 ### Subd. 8. Regional service center.
 
-The commissioner may establish a regional service center on a demonstration basis. The commissioner shall select agencies to participate in the demonstration service center and determine equitable methods of sharing space, personnel and equipment. The commissioner may enter into a lease for a base term of five years with a five year leasehold renewal option to acquire suitable space for the service center.
+The commissioner may establish a regional service center on a demonstration basis. The commissioner shall select agencies to participate in the demonstration service center and determine equitable methods of sharing space, personnel and equipment. The commissioner may enter into a lease for a base term of five years with a five-year leasehold renewal option to acquire suitable space for the service center.
 
 ### Subd. 9. Smoking in state buildings.
 
@@ -812,7 +822,7 @@ When a fluorescent lamp containing mercury is removed from service in a building
 
 ### History:
 
-1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109
+1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109; 2010 c 369 s 1 ; 2010 c 382 s 7
 
 ## 16B.241 COORDINATED FACILITY PLANNING.
 
@@ -888,9 +898,9 @@ All lost or abandoned money found under a permit granted pursuant to this sectio
 
 ### Subdivision 1. Easements.
 
-(a) Authority. Except where the authority conferred by this section has been imposed on some other state or county office, the commissioner may grant an easement or permit over, under, or across any land owned by the state for the purpose of constructing roads, streets, telephone, telegraph, and electric power lines, cables or conduits, underground or otherwise, or mains or pipe lines for gas, liquids, or solids in suspension. This authority does not apply to land under the jurisdiction of the commissioner of natural resources or land obtained for trunk highway purposes.
+(a) Authority. Except where the authority conferred by this section has been imposed on some other state or county office, the commissioner may grant an easement or permit over, under, or across any land owned by the state for public purposes, including but not limited to, access, road, street, mass transit, telecommunication, flood protection, or utility purposes. This authority does not apply to land under the jurisdiction of the commissioner of natural resources or land obtained for trunk highway purposes.
 
-(b) Notice of revocation. An easement or permit is revocable by written notice given by the commissioner if at any time its continuance will conflict with a public use of the land over, under, or upon which it is granted, or for any other reason. The notice must be in writing and is effective 90 days after the notice is sent by certified mail to the last known address of the record holder of the easement. If the address of the holder of the easement or permit is not known, it expires 90 days after the notice is recorded in the office of the county recorder of the county in which the land is located. Upon revocation of an easement, the commissioner may allow a reasonable time to vacate the premises affected.
+(b) Notice of revocation. An easement or permit is revocable by written notice given by the commissioner if at any time its continuance will conflict with a public use of the land over, under, or upon which it is granted, or for any other reason. The notice must be in writing and is effective 90 days after the notice is sent by certified mail to the last known address of the record holder of the easement. If the address of the holder of the easement or permit is not known, it expires 90 days after the notice is recorded in the office of the county recorder of the county in which the land is located. Upon revocation of an easement, the commissioner may allow a reasonable time for the easement holder to vacate the premises affected. Notwithstanding the foregoing, the commissioner may grant to a state agency or political subdivision a permanent easement for the construction, operation, and maintenance of publicly owned infrastructure as described in paragraph (a), to have and to hold for as long as the easement area is used in accordance with the terms and conditions of the easement. If a permanent easement ceases to be used for the purposes stated in the easement or in accordance with its terms and conditions, the easement may be revoked by a written notice given by the commissioner in accordance with this paragraph.
 
 (c) Easement runs with land. State land subject to an easement or permit granted by the commissioner remains subject to sale or lease, and the sale or lease does not revoke the permit or easement granted.
 
@@ -900,7 +910,7 @@ If the easement or permit involves land under the jurisdiction of an agency othe
 
 ### Subd. 3. Application.
 
-An application for easement or permit under this section must be in quadruplicate and must include: a legal description of the land affected; a map showing the area affected by the easement or permit; and a detailed design of any structures to be placed on the land. The commissioner may require that the application be in another form and include other descriptions, maps, or designs. The commissioner may at any time order changes or modifications respecting construction or maintenance of structures or other conditions of the easement which the commissioner finds necessary to protect the public health and safety.
+An application for easement or permit under this section must include: a legal description of the land affected; a map showing the area affected by the easement or permit; and a detailed design of any structures to be placed on the land. The commissioner may require that the application be in another form and include other descriptions, maps, or designs. The commissioner may at any time order changes or modifications respecting construction or maintenance of structures or other conditions of the easement which the commissioner finds necessary to protect the public health and safety.
 
 ### Subd. 4. Form; duration.
 
@@ -912,7 +922,7 @@ The commissioner may prescribe consideration and conditions for granting an ease
 
 ### History:
 
-1984 c 544 s 31
+1984 c 544 s 31 ; 2010 c 189 s 32
 
 ## 16B.27 GOVERNOR'S RESIDENCE.
 
@@ -1288,11 +1298,11 @@ The commissioner may require full or partial reimbursement of costs for technica
 
 ### Subd. 4. Financing agreement.
 
-The commissioner shall solicit proposals from private financial institutions and may enter into a financing agreement with one or more financial institutions. The term of the financing agreement shall not exceed 15 years from the date of final completion of the energy improvement project. The financing agreement is assignable to the state agency operating or managing the state building or facility improved by the energy improvement project. The proceeds from the financing agreement are appropriated to the commissioner and may be used for the purposes of this section and are available until spent.
+The commissioner shall solicit proposals from private financial institutions on an individual project or line of credit basis and may enter into a financing agreement with one or more financial institutions. If a financing agreement is for an individual project, the term of the financing agreement shall not exceed 15 years from the date of final completion of the energy improvement project and a financing agreement is assignable to the state agency operating or managing the state building or facility improved by the energy improvement project. The term of a financing agreement on an individual project basis must be less than the average expected useful life of the energy saving measures implemented under the project. The proceeds from the financing agreement are appropriated to the commissioner and may be used for the purposes of this section and are available until spent.
 
-### Subd. 4a. Financing agreement.
+### Subd. 4a. Follow customary terms.
 
-The commissioner of administration may, in connection with a financing agreement, covenant in a master lease-purchase agreement that the state will abide by the terms and provisions that are customary in net lease or lease-purchase transactions including, but not limited to, covenants providing that the state:
+The commissioner of administration may, in connection with a financing agreement, covenant that the state will abide by the terms and provisions that are customary in net lease or lease-purchase transactions including, but not limited to, covenants providing that the state:
 
 (1) will maintain insurance as required under the terms of the lease agreement;
 
@@ -1302,17 +1312,17 @@ The commissioner of administration may, in connection with a financing agreement
 
 ### Subd. 4b. Master lease-purchase agreements not debt.
 
-A tax-exempt lease-purchase agreement related to a financing agreement does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for the payment of rent coming due under the lease, and the state has no continuing obligation to appropriate money for the payment of rent or other obligations under the lease. Rent due under a master lease-purchase agreement during a current lease term for which money has been appropriated is a current expense of the state.
+A financing agreement under this section does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for the payment of rent coming due under the lease, and the state has no continuing obligation to appropriate money for the payment of rent or other obligations under the agreement. Rent due under a financing agreement under this section during a current term for which money has been appropriated is a current expense of the state.
 
 ### Subd. 4c. Budget offset.
 
-The commissioner of management and budget shall reduce the operating budgets of state agencies that use the master lease-purchase program under a financial agreement. The amount of the reduction is the amount sufficient to make the actual master lease payments.
+The commissioner shall require a state agency that uses the state energy improvement program to certify that the agency will budget, allocate, and commit agency funds sufficient to make rent payments under a financing agreement until all rent obligations are paid in full. In the event a participating agency fails to make a rent payment, the commissioner of management and budget shall reduce the operating budget of the state agency. The amount of the reduction is the amount sufficient to make the actual payments.
 
 ### Subd. 5. Qualifying energy improvement projects.
 
-The commissioner may approve an energy improvement project and enter into a financing agreement if the commissioner determines that:
+The commissioner may approve an energy improvement project for a financing agreement if the commissioner determines that:
 
-(1) the project and financing agreement have been approved by the governing body or head of the state agency that operates or manages the state building or facility to be improved;
+(1) the project and project financing agreement have been approved by the governing body or head of the state agency that operates or manages the state building or facility to be improved;
 
 (2) the project is technically and economically feasible;
 
@@ -1350,7 +1360,7 @@ Beginning January 15, 2009, and each year thereafter, the commissioner of admini
 
 ### History:
 
-2008 c 356 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 138 art 2 s 9 -11
+2008 c 356 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 138 art 2 s 9 -11; 2010 c 369 s 2 -6
 
 ## 16B.325 SUSTAINABLE BUILDING GUIDELINES.
 
@@ -1383,6 +1393,20 @@ For the purposes of this section, "solar thermal" means a flat plate or evacuate
 ### History:
 
 2007 c 77 s 1 ; 2008 c 277 art 1 s 1
+
+## 16B.327 RECYCLING CONSTRUCTION AND DEMOLITION WASTE FROM STATE BUILDINGS; REQUIREMENT.
+
+The commissioner shall require in contracts for the construction, renovation, or demolition of a state building that the contractor and any subcontractor must divert from deposit in a landfill and must recycle at least 50 percent of the nonhazardous construction and demolition waste, measured by tonnage or volume, produced by the project or demonstrate that the waste was delivered to construction and demolition waste recycling facilities that maintain a 50 percent annual recycling rate. This requirement applies to a project to construct, renovate, or demolish a state building that receives funding from the bond proceeds fund after January 1, 2011, provided that:
+
+(1) the project is located within 40 miles of a construction and demolition waste recycling facility that meets the requirements of this section and can process the applicable building materials; and
+
+(2) for construction and renovation projects, funding from the bond proceeds fund is $5,000,000 or more.
+
+For the purposes of this section, "state building" means a building wholly owned or leased by a state agency, the Minnesota State Colleges and Universities, or the University of Minnesota.
+
+### History:
+
+2010 c 189 s 33
 
 ## 16B.328 OUTDOOR LIGHTING FIXTURES MODEL ORDINANCE.
 
@@ -1550,7 +1574,7 @@ As used in this section, the following terms have the meanings given them:
 
 (a) The commissioner, or any other recipient to whom an appropriation is made to acquire or better public lands or buildings or other public improvements of a capital nature, must not prepare final plans and specifications for any construction, major remodeling, or land acquisition in anticipation of which the appropriation was made until the agency that will use the project has presented the program plan and cost estimates for all elements necessary to complete the project to the chair of the senate Finance Committee and the chair of the house of representatives Ways and Means Committee and the chairs have made their recommendations, and the chair of the house of representatives Capital Investment Committee is notified. "Construction or major remodeling" means construction of a new building, a substantial addition to an existing building, or a substantial change to the interior configuration of an existing building. The presentation must note any significant changes in the work that will be done, or in its cost, since the appropriation for the project was enacted or from the predesign submittal. The program plans and estimates must be presented for review at least two weeks before a recommendation is needed. The recommendations are advisory only. Failure or refusal to make a recommendation is considered a negative recommendation. The chairs of the senate Finance Committee and the house of representatives Capital Investment and Ways and Means Committees must also be notified whenever there is a substantial change in a construction or major remodeling project, or in its cost.
 
-(b) Capital projects exempt from the requirements of this subdivision include demolition or decommissioning of state assets, hazardous material projects, utility infrastructure projects, environmental testing, parking lots, exterior lighting, fencing, highway rest areas, truck stations, storage facilities not consisting primarily of offices or heated work areas, roads, bridges, trails, pathways, campgrounds, athletic fields, dams, floodwater retention systems, water access sites, harbors, sewer separation projects, water and wastewater facilities, port development projects for which the commissioner of transportation has entered into an assistance agreement under section 457A.04 , ice centers, a local government project with a construction cost of less than $1,500,000, or any other capital project with a construction cost of less than $750,000.
+(b) Capital projects exempt from the requirements of this subdivision include demolition or decommissioning of state assets, hazardous material projects, utility infrastructure projects, environmental testing, parking lots, parking structures, park and ride facilities, bus rapid transit stations, light rail lines, exterior lighting, fencing, highway rest areas, truck stations, storage facilities not consisting primarily of offices or heated work areas, roads, bridges, trails, pathways, campgrounds, athletic fields, dams, floodwater retention systems, water access sites, harbors, sewer separation projects, water and wastewater facilities, port development projects for which the commissioner of transportation has entered into an assistance agreement under section 457A.04 , ice centers, a local government project with a construction cost of less than $1,500,000, or any other capital project with a construction cost of less than $750,000.
 
 ### Subd. 2. Other projects.
 
@@ -1582,7 +1606,7 @@ No state agency or department shall propose and the legislature shall not consid
 
 ### History:
 
-1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2
+1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34
 
 ## 16B.34 INMATE LABOR.
 
@@ -1625,6 +1649,64 @@ Sections 574.26 to 574.32 do not apply to this section.
 ### History:
 
 1984 c 544 s 40 ; 1996 c 398 s 11 ; 1997 c 202 art 2 s 25 ; 1999 c 126 s 2 ; 1999 c 216 art 4 s 1 ; 1Sp2003 c 1 art 2 s 40 ; 2007 c 148 art 2 s 21
+
+## 16B.355 COOPERATIVE LOCAL FACILITIES GRANTS.
+
+### Subdivision 1. Grants authorized.
+
+Within the limits of available appropriations, the commissioner shall make grants to counties, cities, towns, and school districts to acquire, construct, or renovate public land and buildings and other public improvements of a capital nature for cooperative facilities to be owned and operated by the grantees.
+
+### Subd. 2. Match.
+
+A grant under this section may not be made until the commissioner has determined that at least 30 percent of the total project cost has been committed to the project from nonstate sources.
+
+### Subd. 3. Amount.
+
+No more than one-third of the amount appropriated by any one appropriation act may be granted to any one project.
+
+### Subd. 4. Application.
+
+(a) To be eligible to receive a grant, the grant application must be made to the commissioner on behalf of any combination of at least three counties, cities, towns, or school districts. The grant applicants must have entered into a joint powers agreement and formed a joint powers board under section 471.59 to govern the facilities. The joint powers board must approve the application by resolution.
+
+(b) The grant application must demonstrate that acquisition, construction, or renovation of the cooperative facilities will improve the delivery of services by the grant applicants and will generate savings to the applicants in operating their buildings and programs.
+
+(c) The commissioner shall prescribe and provide the application form. The application must include at least the following information:
+
+(1) identification of the facilities;
+
+(2) a plan for the facilities;
+
+(3) a description of how the facilities will improve the delivery of governmental services by the applicants;
+
+(4) a detailed estimate, along with necessary supporting evidence, of the total costs for the facilities;
+
+(5) an estimate of the dates when the facilities for which the grant is requested will be contracted for and completed;
+
+(6) a detailed estimate, along with necessary supporting evidence, of the savings in operating costs of buildings and programs that the project will generate;
+
+(7) the manner in which the applicants will meet the local match requirement; and
+
+(8) any additional information or material the commissioner prescribes.
+
+### Subd. 5. Priority.
+
+The commissioner, in consultation with the commissioner of management and budget and the commissioners of other state departments, as appropriate, shall give priority to projects that demonstrate a significant increase in cooperation as measured by one or more of the following criteria:
+
+(1) improved quality, access, transparency, or level of service to citizens;
+
+(2) fundamental change in the organization of service delivery;
+
+(3) substantial savings in operating costs; or
+
+(4) positive return on investment over the life of the facility.
+
+### Subd. 6. Geographic distribution.
+
+At least one-half the money provided as grants each fiscal biennium must be for projects located outside the seven-county metropolitan area, as defined in section 473.121, subdivision 2 .
+
+### History:
+
+2010 c 189 s 35 ; 2010 c 392 art 1 s 4
 
 ## SERVICES TO STATE AGENCIES
 
@@ -1794,9 +1876,11 @@ Money in the state treasury credited to the general services revolving fund and 
 
 (6) to provide analytical, statistical, and organizational development services to state agencies, local units of government, metropolitan and regional agencies, and school districts;
 
-(7) to operate a records center and provide micrographics products and services; and
+(7) to operate a records center and provide micrographics products and services;
 
-(8) to perform services for any other agency. Money may be expended for this purpose only when directed by the governor. The agency receiving the services shall reimburse the fund for their cost, and the commissioner shall make the appropriate transfers when requested. The term "services" as used in this clause means compensation paid officers and employees of the state government; supplies, materials, equipment, and other articles and things used by or furnished to an agency; and utility services and other services for the maintenance, operation, and upkeep of buildings and offices of the state government.
+(8) to perform services for any other agency. Money may be expended for this purpose only when directed by the governor. The agency receiving the services shall reimburse the fund for their cost, and the commissioner shall make the appropriate transfers when requested. The term "services" as used in this clause means compensation paid officers and employees of the state government; supplies, materials, equipment, and other articles and things used by or furnished to an agency; and utility services and other services for the maintenance, operation, and upkeep of buildings and offices of the state government; and
+
+(9) to operate a state recycling center.
 
 ### Subd. 3.
 
@@ -1812,7 +1896,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 ### History:
 
-1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109
+1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26
 
 ## 16B.481 FEES FOR TRAINING AND MAINTENANCE.
 
@@ -2024,7 +2108,7 @@ A state vehicle may be used by a state employee to travel to or from the employe
 
 (3) if the employee has been assigned the use of a state vehicle for authorized state business away from the work station to which the employee is permanently assigned, and the number of miles traveled, or the time needed to conduct the business, will be minimized if the employee uses a state vehicle to travel to the employee's residence before or after traveling to the place of state business; or
 
-(4) if the employee is authorized to participate in a ridesharing program established by the commissioner pursuant to section 174.257 .
+(4) if the employee is authorized to participate in a ride-sharing program established by the commissioner pursuant to section 174.257 .
 
 Use of a state vehicle under this subdivision requires the prior approval of the agency head or the designee of the agency head.
 
@@ -2034,7 +2118,7 @@ No state employee shall be compensated by the state for use of a personal vehicl
 
 ### Subd. 5. Exclusions.
 
-Subdivisions 2 to 4 do not apply to the van pooling program established in section 16B.56 , to a ridesharing program established by the Department of Transportation, to a trooper employed by the State Patrol, or to use of a state vehicle by the governor or lieutenant governor.
+Subdivisions 2 to 4 do not apply to the van pooling program established in section 16B.56 , to a ride-sharing program established by the Department of Transportation, to a trooper employed by the State Patrol, or to use of a state vehicle by the governor or lieutenant governor.
 
 ### Subd. 6. Vehicle operating procedures.
 
@@ -2054,7 +2138,7 @@ The commissioner shall set operating procedures for use of state vehicles. These
 
 ### Subd. 2. Eligible participants.
 
-State employees and their spouses and other people are eligible for the employee transportation program established by this section, if the driver and substitute driver of every van pool are state employees and if state employees constitute a majority of the members of every van pool. Available space in van pools must, whenever possible, be filled by state employees.
+State employees and their spouses and other people are eligible for the employee transportation program established by this section, if the driver and substitute driver of every vanpool are state employees and if state employees constitute a majority of the members of every vanpool. Available space in vanpools must, whenever possible, be filled by state employees.
 
 ### Subd. 3. Areas of use.
 
@@ -2512,9 +2596,13 @@ The commissioner has the authority to:
 
 (b) The commissioner may determine that it is cost-effective for agencies to develop and use shared grants management technology systems. This system would be governed under section 16E.01, subdivision 3 , paragraph (b).
 
+### Subd. 5. Data classification.
+
+Data maintained by the commissioner that identify a person providing comments to the commissioner under subdivision 4, paragraph (a), clauses (6) and (7), are private and nonpublic data but may be shared with the executive agency that is the subject of the comments.
+
 ### History:
 
-2007 c 148 art 2 s 22
+2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9
 
 ## 16B.98 GRANTS MANAGEMENT PROCESS.
 
