@@ -164,6 +164,8 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 (b) The chief information officer may appoint other employees of the office. The staff of the office must include individuals knowledgeable in information and telecommunications technology systems and services and individuals with specialized training in information security and accessibility.
 
+(c) The chief information officer may appoint a Webmaster responsible for the supervision and development of state Web sites under the control of the office. The Webmaster, if appointed, shall ensure that these Web sites are maintained in an easily accessible format that is consistent throughout state government and are consistent with the accessibility standards developed under section 16E.03, subdivision 9 . The Webmaster, if appointed, shall provide assistance and guidance consistent with the requirements of this paragraph to other state agencies for the maintenance of other Web sites not under the direct control of the office.
+
 ### Subd. 1a. Accountability.
 
 The chief information officer reports to the governor. The chief information officer must consult regularly with the commissioners of administration, management and budget, human services, revenue, and other commissioners as designated by the governor, on technology projects, standards, and services as well as management of resources and staff utilization.
@@ -178,7 +180,7 @@ The commissioner of administration must provide office space and administrative 
 
 ### History:
 
-1997 c 202 art 3 s 8 ; 1999 c 250 art 1 s 69 ; 2000 c 260 s 8 ; 2005 c 156 art 5 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 7
+1997 c 202 art 3 s 8 ; 1999 c 250 art 1 s 69 ; 2000 c 260 s 8 ; 2005 c 156 art 5 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 7 ; 2010 c 392 art 1 s 7
 
 ## 16E.03 STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
 
@@ -272,7 +274,13 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 (a) In addition to other activities prescribed by law, the office shall carry out the duties set out in this subdivision.
 
-(b) The office shall develop and establish a state information architecture to ensure that state agency development and purchase of information and communications systems, equipment, and services is designed to ensure that individual agency information systems complement and do not needlessly duplicate or conflict with the systems of other agencies. When state agencies have need for the same or similar public data, the chief information officer, in coordination with the affected agencies, shall manage the most efficient and cost-effective method of producing and storing data for or sharing data between those agencies. The development of this information architecture must include the establishment of standards and guidelines to be followed by state agencies. The office shall ensure compliance with the architecture.
+(b) The office shall develop and establish a state information architecture to ensure:
+
+(1) that state agency development and purchase of information and communications systems, equipment, and services is designed to ensure that individual agency information systems complement and do not needlessly duplicate or conflict with the systems of other agencies; and
+
+(2) enhanced public access to data can be provided consistent with standards developed under section 16E.05, subdivision 4 .
+
+When state agencies have need for the same or similar public data, the chief information officer, in coordination with the affected agencies, shall manage the most efficient and cost-effective method of producing and storing data for or sharing data between those agencies. The development of this information architecture must include the establishment of standards and guidelines to be followed by state agencies. The office shall ensure compliance with the architecture.
 
 (c) The office shall assist state agencies in the planning and management of information systems so that an individual information system reflects and supports the state agency's mission and the state's requirements and functions. The office shall review and approve agency technology plans to ensure consistency with enterprise information and telecommunications technology strategy. By January 15 of each year, the chief information officer must report to the chairs and the ranking minority members of the legislative committees and divisions with jurisdiction over the office regarding the assistance provided under this paragraph. The report must include a listing of agencies that have developed or are developing plans under this paragraph.
 
@@ -298,7 +306,7 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 ### History:
 
-1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109
+1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8
 
 ## 16E.0465 TECHNOLOGY APPROVAL.
 
@@ -356,9 +364,19 @@ No state agency may propose or implement a capital investment plan for a state o
 
 (2) the plan or statement has been reviewed by the office.
 
+### Subd. 4. Standards for transparency.
+
+The chief information officer, in consultation with the Information Policy Analysis Division of the Department of Administration, shall develop standards to enhance public access to electronic data maintained by state government, consistent with the requirements of chapter 13. The standards must ensure that:
+
+(1) the state information architecture facilitates public access to agency data;
+
+(2) publicly available data is managed using an approved state metadata model; and
+
+(3) all geospatial data conform to an approved state geocode model.
+
 ### History:
 
-1997 c 202 art 3 s 11
+1997 c 202 art 3 s 11 ; 2010 c 392 art 1 s 9
 
 ## 16E.055 ELECTRONIC GOVERNMENT SERVICES.
 
