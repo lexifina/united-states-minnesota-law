@@ -1,4 +1,4 @@
-### CHAPTER 4A. OFFICE OF STRATEGIC AND LONG-RANGE PLANNING
+### CHAPTER 4A. STRATEGIC AND LONG-RANGE PLANNING
 
 Section | Headnote
 
@@ -87,8 +87,6 @@ The commissioner must submit a report to the governor and chairs and ranking min
 ### History:
 
 1991 c 345 art 2 s 3 ; 1992 c 511 art 5 s 1 ; 1997 c 87 s 1 ; 2003 c 2 art 5 s 1 ; 1Sp2003 c 21 art 5 s 1 ; 2005 c 151 art 4 s 1 ; 2008 c 196 art 2 s 1 ; 2009 c 101 art 2 s 7 ,109
-
-NOTE: Paragraph (e), as added by Laws 2009, chapter 101, article 2, section 7, is effective November 1, 2010. Laws 2009, chapter 101, article 2, section 7, the effective date.
 
 ## 4A.03 POPULATION ESTIMATES AND PROJECTIONS; STATE AGENCIES.
 
