@@ -28,6 +28,8 @@ Section | Headnote
 
 16A.056 | WEB SITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
 
+16A.0561 | MAPPED DATA ON EXPENDITURES.
+
 16A.057 | INTERNAL CONTROLS AND INTERNAL AUDITING.
 
 16A.06 | ADDITIONAL COMMISSIONER DUTIES AND POWERS.
@@ -696,6 +698,18 @@ The commissioner of management and budget must consult with the chairs of the ho
 
 NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 43, is effective the day following certification by the commissioner of management and budget that a new statewide accounting and procurement system has been implemented. Laws 2009, chapter 101, article 2, section 43, the effective date.
 
+## 16A.0561 MAPPED DATA ON EXPENDITURES.
+
+(a) Data on expenditure of money from the funds as specified under sections 3.303, subdivision 10 , and 116P.08 may, if practicable, be made available on the Web in a manner that allows the public to obtain information about a project receiving an appropriation by clicking on a map. To the extent feasible, the map should include or link to information about each project, including, but not limited to, the location, the name of the entity receiving the appropriation, the source of the appropriation, the amount of money received, and a general statement of the purpose of the appropriation.
+
+(b) If requested, the Legislative Coordinating Commission may, to the extent practicable, provide relevant executive branch agencies with public geospatial data that it receives for its Web site required under section 3.303, subdivision 10 . The commissioner may make this information available to the public in a similar manner as information provided under paragraph (a).
+
+(c) In creating plans for public expenditures from all geographically locatable or project based appropriations, prospective budget and project planning should consider geographic and data reporting that would facilitate the goals of this section.
+
+### History:
+
+2010 c 392 art 1 s 2
+
 ## 16A.057 INTERNAL CONTROLS AND INTERNAL AUDITING.
 
 ### Subdivision 1. Establishment of system.
@@ -1224,7 +1238,7 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### Subdivision 1. Set rates.
 
-The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 4A.05 ; 14.46 ; 14.53 ; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16C.03, subdivision 11 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
+The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 14.46 ; 14.53 ; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16C.03, subdivision 11 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
 
 ### Subd. 2. Immediate needs.
 
@@ -1236,7 +1250,7 @@ The commissioner shall make schedules for repayment to the general fund of the t
 
 ### History:
 
-1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109
+1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109; 2010 c 382 s 6
 
 ## 16A.127 INDIRECT COSTS.
 
@@ -1288,7 +1302,7 @@ The legislative auditor may recommend waiver, and the Legislative Audit Commissi
 
 (a) The Department of Natural Resources is exempt from recovering agency indirect costs except where federal funds are involved.
 
-(b) The commissioner of natural resources need not bill the federal government, other states, or Canadian provinces for the indirect costs of providing emergency fire fighting services, and need not reimburse the general fund for those indirect costs if the waiver is reciprocated.
+(b) The commissioner of natural resources need not bill the federal government, other states, or Canadian provinces for the indirect costs of providing emergency firefighting services, and need not reimburse the general fund for those indirect costs if the waiver is reciprocated.
 
 ### History:
 
@@ -1492,8 +1506,6 @@ When there has been an appropriation for any purpose it shall be unlawful for an
 
 ( 125-14 ) 1937 c 457 s 36 ; 1979 c 333 s 60 ; 1986 c 444; 2009 c 101 art 2 s 47
 
-NOTE: The amendments to this section by Laws 2009, chapter 101, article 2, section 47, are effective August 1, 2009, and apply to crimes committed on or after that date. Laws 2009, chapter 101, article 2, section 47, the effective date.
-
 ## 16A.14 ALLOTMENT AND ENCUMBRANCE SYSTEM.
 
 ### Subdivision 1. Less than fiscal year.
@@ -1656,9 +1668,11 @@ On July 1, 2003, the commissioner of management and budget shall transfer $300,0
 
 (3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , paragraph (b), and Laws 2003, First Special Session chapter 9, article 5, section 34, as amended by Laws 2003, First Special Session chapter 23, section 20, by the same amount; and
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , paragraph (a), and Laws 2003, First Special Session chapter 9, article 5, section 34, as amended by Laws 2003, First Special Session chapter 23, section 20, by the same amount;
 
-(5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5.
+(5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5; and
+
+(6) to the fire safety account in the special revenue fund, the amount necessary to restore transfers from the account to the general fund made in Laws 2010.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
@@ -1718,7 +1732,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -1910,19 +1924,19 @@ RL s 55 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 ## 16A.275 AGENCY RECEIPTS; DEPOSIT, REPORT, CREDIT.
 
-### Subdivision 1. If $250, daily.
+### Subdivision 1. Deposit receipts.
 
-Except as otherwise provided by law, an agency shall deposit receipts totaling $250 or more in the state treasury daily. The depositing agency shall send a report to the commissioner on the disposition of receipts since the last report. The commissioner shall credit the deposits received during a month to the proper funds not later than the first day of the next month.
+Except as otherwise provided by law, an agency shall deposit receipts totaling $1,000 or more in the state treasury daily. The depositing agency shall send a report to the commissioner on the disposition of receipts since the last report. The commissioner shall credit the deposits received during a month to the proper funds not later than the first day of the next month.
 
 Notwithstanding the general rule stated above, the commissioner of revenue is not required to make daily deposits if (1) the volume of tax receipts cannot be processed daily with available resources, or (2) receipts cannot be immediately identified for posting to accounts.
 
 ### Subd. 2. Exception.
 
-The commissioner may authorize an agency to deposit receipts totaling $250 or more less frequently than daily for those locations where the agency furnishes documentation to the commissioner that the cost of making daily deposits exceeds the lost interest earnings and the risk of loss or theft of the receipts.
+The commissioner may authorize an agency to deposit receipts totaling $1,000 or more less frequently than daily for those locations where the agency furnishes documentation to the commissioner that the cost of making daily deposits exceeds the lost interest earnings and the risk of loss or theft of the receipts.
 
 ### History:
 
-1976 c 231 s 18 ; 2Sp1981 c 1 s 4 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 103 ; 1987 c 268 art 18 s 4 ; 1987 c 275 s 5
+1976 c 231 s 18 ; 2Sp1981 c 1 s 4 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 103 ; 1987 c 268 art 18 s 4 ; 1987 c 275 s 5 ; 2010 c 392 art 1 s 3
 
 ## 16A.276 CASH OVERAGE AND SHORTAGE ACCOUNT.
 
@@ -2198,11 +2212,13 @@ By December 31 of each year, the commissioner shall report to the legislature on
 
 ## 16A.501 REPORT ON EXPENDITURE OF BOND PROCEEDS.
 
-The commissioner of management and budget must report annually to the legislature on the degree to which entities receiving appropriations for capital projects in previous omnibus capital improvement acts have encumbered or expended that money. The report must be submitted to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee by January 1 of each year.
+(a) The commissioner of management and budget must report annually to the legislature on the degree to which entities receiving appropriations for capital projects in previous omnibus capital improvement acts have encumbered or expended that money. The report must be submitted to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee by January 1 of each year.
+
+(b) The commissioner of management and budget must report by January 15 of each year to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over capital investment, finance, and ways and means on the amount and percentage of each agency's capital appropriation that is used to pay for the costs of staff directly attributable to capital programs or projects funded with state general obligation bond proceeds. The report must also include information on agencies' compliance with the commissioner's policies governing the use of general obligation bond proceeds to pay staff costs and any changes to the commissioner's policies.
 
 ### History:
 
-1994 c 643 s 33 ; 1998 c 404 s 31 ; 2002 c 393 s 33 ; 2003 c 112 art 1 s 12 ; 1Sp2003 c 1 art 2 s 37 ; 2009 c 101 art 2 s 109
+1994 c 643 s 33 ; 1998 c 404 s 31 ; 2002 c 393 s 33 ; 2003 c 112 art 1 s 12 ; 1Sp2003 c 1 art 2 s 37 ; 2009 c 101 art 2 s 109 ; 2010 c 189 s 28
 
 ## 16A.502 NONSTATE COMMITMENTS TO CAPITAL PROJECTS.
 
@@ -2518,6 +2534,8 @@ State bonds must be sold and issued upon competitive bids in the manner and on t
 
 Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2011, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
 
+[See Note.]
+
 ### Subd. 5. Planning maturities.
 
 In issuing each series of state bonds the commissioner shall try to establish the maturities and other terms so that transfers to the state bond fund required in each year of the then current biennium under subdivision 10 may be made with the least practical effect on orderly spending plans for other appropriations from the general fund.
@@ -2720,7 +2738,7 @@ Except as otherwise provided in section 16A.645 , zero coupon bonds, or a series
 
 ### Subdivision 1. Authority to issue.
 
-When authorized by law to issue state general obligation bonds, the commissioner may issue all or part of the bonds as tax credit bonds or as interest subsidy bonds or a combination of the two.
+When authorized by law to issue state general obligation bonds or state 911 revenue bonds under section 403.275 , the commissioner may issue all or part of the bonds as tax credit bonds or as interest subsidy bonds or a combination of the two.
 
 ### Subd. 2. Definitions.
 
@@ -2738,13 +2756,13 @@ Notwithstanding the provisions of section 16A.641 , subdivision 4, the commissio
 
 The commissioner's order authorizing the issuance of interest subsidy bonds must establish a separate sinking fund account for the interest subsidy bonds in the state bond fund. There is annually appropriated, as received, to each interest subsidy bond account, in addition to amounts appropriated under section 16A.641 , the interest subsidy payments received from the federal government with respect to the issue of interest subsidy bonds in that year.
 
-### Subd. 5. Sale.
+### Subd. 5. Sale; certain costs of issuance.
 
-Tax credit bonds and interest subsidy bonds must be sold at a price not less than 98 percent of their stated principal amount. No state trunk highway bond may be sold for a price of less than par and accrued interest.
+Tax credit bonds and interest subsidy bonds must be sold at a price not less than 98 percent of their stated principal amount. No state trunk highway bond may be sold for a price of less than par and accrued interest. When the commissioner determines to issue tax credit bonds or interest subsidy bonds to achieve a net present value debt service savings over tax-exempt bonds, the commissioner may issue an additional principal amount of bonds, not to exceed two percent of the principal amount of bonds otherwise authorized by law to be issued, to pay the costs of investment banking and banking services related to the sale or placement of the bonds, provided the additional issuance will not cause an increase in the general fund debt service transfer for the biennium during which the bonds are sold, as estimated by the commissioner. The proceeds are appropriated for this purpose.
 
 ### History:
 
-2009 c 88 art 6 s 1
+2009 c 88 art 6 s 1 ; 2010 c 189 s 29 ,30
 
 ## 16A.65
 
@@ -2774,7 +2792,7 @@ The commissioner may, with the approval by resolution of the Executive Council, 
 
 ### Subd. 2. Special provisions for sale and issuance.
 
-Refunding bonds may be sold publicly, or directly to the State Board of Investment without bids, or may be exchanged for bonds refunded by agreement with their holders. The refunding bonds must be prepared, executed, delivered, and secured in the same way as the refunded bonds. The proceeds of refunding bonds may be deposited, invested, and applied to accomplish the refunding as provided in section 475.67, subdivisions 5 to 10 . The interest rate on refunding bonds may exceed that on the refunded bonds if the purpose of refunding is to extend the maturities and to reduce the amount needed annually to pay and to secure the debt.
+Refunding bonds may be sold publicly, or directly to the State Board of Investment without bids, or may be exchanged for bonds refunded by agreement with their holders. The refunding bonds must be prepared, executed, delivered, and secured in the same way as the refunded bonds. The proceeds of refunding bonds may be deposited, invested, and applied to accomplish the refunding as provided in section 475.67, subdivisions 5 to 10 and 13. Bids for the securities to be purchased for the escrow account may be secured, at the commissioner's election, either through the State Board of Investment or a suitable financial institution. The interest rate on refunding bonds may exceed that on the refunded bonds if the purpose of refunding is to extend the maturities and to reduce the amount needed annually to pay and to secure the debt.
 
 ### Subd. 3. Appropriation.
 
@@ -2782,7 +2800,7 @@ The money needed to carry out this section is appropriated annually.
 
 ### History:
 
-1969 c 1047 s 2; 1973 c 35 s 1 ; 1973 c 492 s 14 ; 1976 c 2 s 172 ; 1Sp1981 c 1 art 10 s 1 ; 1983 c 301 s 96 -98; 1984 c 597 s 36 ; 1984 c 628 art 2 s 1 ; art 6 s 1
+1969 c 1047 s 2; 1973 c 35 s 1 ; 1973 c 492 s 14 ; 1976 c 2 s 172 ; 1Sp1981 c 1 art 10 s 1 ; 1983 c 301 s 96 -98; 1984 c 597 s 36 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 2010 c 189 s 31
 
 ## 16A.661 GENERAL OBLIGATION SPECIAL TAX BONDS.
 
@@ -3416,11 +3434,33 @@ The commissioner from time to time may enter into a new lease-purchase agreement
 
 ## 16A.82 TECHNOLOGY LEASE-PURCHASE APPROPRIATION.
 
-$3,548,000 in fiscal year 2010; $3,546,000 in fiscal year 2011; and $10,054,000 in each fiscal year 2012 through 2019 are appropriated from the general fund to the commissioner to make payments under a lease-purchase agreement as defined in section 16A.81 for replacement of the state's accounting and procurement systems, provided that the state is not obligated to continue such appropriation of funds or to make lease payments in any future fiscal year. Any unexpended portions of this appropriation cancel to the general fund at the close of each biennium. This section expires June 30, 2020.
+The following amounts are appropriated from the general fund to the commissioner to make payments under a lease-purchase agreement as defined in section 16A.81 for replacement of the state's accounting and procurement systems, provided that the state is not obligated to continue such appropriation of funds or to make lease payments in any future fiscal year.
+
+ | Fiscal year 2010 | $2,828,038
+
+ | Fiscal year 2011 | $3,063,950
+
+ | Fiscal year 2012 | $8,967,850
+
+ | Fiscal year 2013 | $8,968,950
+
+ | Fiscal year 2014 | $8,970,850
+
+ | Fiscal year 2015 | $8,971,150
+
+ | Fiscal year 2016 | $8,966,450
+
+ | Fiscal year 2017 | $8,967,500
+
+ | Fiscal year 2018 | $8,970,750
+
+ | Fiscal year 2019 | $8,968,500
+
+Of these appropriations, up to $2,000 per year may be used to pay the annual trustee fees for the lease-purchase agreements authorized in this section and section 270C.145 . Any unexpended portions of this appropriation cancel to the general fund at the close of each biennium. This section expires June 30, 2019.
 
 ### History:
 
-2009 c 101 art 2 s 51
+2009 c 101 art 2 s 51 ; 2010 c 215 art 12 s 24
 
 ## 16A.85 MASTER LEASE.
 
