@@ -314,11 +314,13 @@ Any company, association, or individual violating any provisions of this section
 
 ### Subd. 4. Exceptions.
 
-The provisions of this section shall not apply to any policy procured by officers, agents, subagents, employees, intermediaries, or representatives wholly and solely upon property of which they are, respectively, the owner at the time of procuring the policy, where the officers, agents, subagents, employees, intermediaries, or representatives are, and have been for more than six months prior to the issuing of the policy, regularly employed by, or connected with, the company or association issuing the policy; and any life insurance company doing business in this state may issue industrial policies of life or endowment insurance, with or without annuities, with special rates of premiums less than the usual rates of premiums for these policies, to members of labor organizations, credit unions, lodges, beneficial societies, or similar organizations, or employees of one employer, who, through their secretary or employer, may take out insurance in an aggregate of not less than 50 members and pay their premiums through the secretary or employer.
+(a) The provisions of this section shall not apply to any policy procured by officers, agents, subagents, employees, intermediaries, or representatives wholly and solely upon property of which they are, respectively, the owner at the time of procuring the policy, where the officers, agents, subagents, employees, intermediaries, or representatives are, and have been for more than six months prior to the issuing of the policy, regularly employed by, or connected with, the company or association issuing the policy; and any life insurance company doing business in this state may issue industrial policies of life or endowment insurance, with or without annuities, with special rates of premiums less than the usual rates of premiums for these policies, to members of labor organizations, credit unions, lodges, beneficial societies, or similar organizations, or employees of one employer, who, through their secretary or employer, may take out insurance in an aggregate of not less than 50 members and pay their premiums through the secretary or employer.
+
+(b) A promotional advertising item of $25 or less or a gift of $25 or less per year is not a rebate if the receipt of the item or gift is not conditioned upon purchase of an insurance policy or product.
 
 ### History:
 
-1967 c 395 art 12 s 8 ; 1986 c 444 ; 1998 c 375 s 1 -3; 2002 c 330 s 30 ,34; 2002 c 331 s 18 ; 2002 c 342 s 11 ; 2002 c 357 s 2
+1967 c 395 art 12 s 8 ; 1986 c 444 ; 1998 c 375 s 1 -3; 2002 c 330 s 30 ,34; 2002 c 331 s 18 ; 2002 c 342 s 11 ; 2002 c 357 s 2 ; 2010 c 384 s 29
 
 ## 72A.09 VIOLATIONS WHERE OFFENSE IS NOT SPECIFICALLY DESIGNATED.
 
@@ -362,17 +364,19 @@ No life insurance company or agent, all other conditions being equal, shall make
 
 ### Subd. 4. Discrimination; rebates.
 
-No life insurance company doing business in this state shall make or permit any distinction or discrimination in favor of individuals between insurants of the same class and equal expectation of life in the amount or payment of premiums or rates charged for policies of life or endowment insurance, or in the dividends or other benefits payable thereon, or in any other of the terms and conditions of the contracts it makes; nor shall any such company or agent thereof make any contract of insurance or agreement as to such contract other than as plainly expressed in the policy issued thereon; nor shall any such company or any officer, agent, solicitor, or representative thereof pay, allow or give, or offer to pay, allow or give, directly or indirectly, as inducement to insurance, any rebate of premium payable on the policy, or any special favor or advantage in the dividends or other benefits to accrue thereon or any paid employment or contract for services of any kind, or any valuable consideration or inducement whatever not specified in the policy contract of insurance.
+(a) No life insurance company doing business in this state shall make or permit any distinction or discrimination in favor of individuals between insurants of the same class and equal expectation of life in the amount or payment of premiums or rates charged for policies of life or endowment insurance, or in the dividends or other benefits payable thereon, or in any other of the terms and conditions of the contracts it makes; nor shall any such company or agent thereof make any contract of insurance or agreement as to such contract other than as plainly expressed in the policy issued thereon; nor shall any such company or any officer, agent, solicitor, or representative thereof pay, allow or give, or offer to pay, allow or give, directly or indirectly, as inducement to insurance, any rebate of premium payable on the policy, or any special favor or advantage in the dividends or other benefits to accrue thereon or any paid employment or contract for services of any kind, or any valuable consideration or inducement whatever not specified in the policy contract of insurance.
 
 Any violation of the provisions of this subdivision shall be a misdemeanor and punishable as such.
 
-### Subd. 5. Political contributions prohibited.
+(b) A promotional advertising item of $25 or less or a gift of $25 or less per year is not a rebate if the receipt of the item or gift is not conditioned upon purchase of an insurance policy or product.
 
-No insurance company or association, including fraternal benefit societies, doing business in this state, shall, directly or indirectly, pay or use, or offer, consent or agree to pay or use, any money or property for or in aid of any political party, committee or organization, or for or in aid of any corporation, joint stock or other association organized or maintained for political purposes, or for or in aid of any candidate for political office, or for nomination for the office, or for any other political purpose, or for reimbursement or indemnification of any person for money or property used for political purposes. Any officer, director, stockholder, attorney or agent of any corporation or association which violates any of the provisions of this section, who participates in, aids, abets, or advises or consents to any violation, and any person who solicits or knowingly receives any money or property in violation of this section, is guilty of a gross misdemeanor. Any officer aiding or abetting in any contribution made in violation of this section is liable to the company or association for the amount contributed. No person shall be excused from attending and testifying, or producing any books, papers or other documents before any court, upon any investigation, proceeding or trial, for a violation of any of the provisions of this section, upon the ground, or for the reason, that the testimony or evidence, documentary or otherwise, required may tend to incriminate or degrade the person. No person shall be prosecuted or subjected to any penalty or forfeiture for or on account of any transaction, matter or thing concerning which the person may testify or produce evidence, documentary or otherwise, and no testimony given or produced shall be used against that person upon any criminal investigation or proceeding.
+### Subd. 5.
+
+[Repealed, 2010 c 397 s 20 ]
 
 ### History:
 
-1967 c 395 art 12 s 12 ; 1983 c 359 s 1 ; 1986 c 444 ; 1992 c 564 art 1 s 54
+1967 c 395 art 12 s 12 ; 1983 c 359 s 1 ; 1986 c 444 ; 1992 c 564 art 1 s 54 ; 2010 c 384 s 30
 
 ## 72A.125 RENTAL VEHICLE PERSONAL ACCIDENT INSURANCE; SPECIAL REQUIREMENTS.
 
@@ -406,7 +410,7 @@ The commissioner may, after a hearing, revoke an auto rental company's right to 
 
 ### Subd. 3. Collision damage waiver.
 
-A "collision damage waiver" is a discharge of the responsibility of the renter or leasee to return the motor vehicle in the same condition as when it was first rented. The waiver is a full and complete discharge of the responsibility to return the vehicle in the same condition as when it was first rented. The waiver may not contain any exclusions except those approved by the commissioner.
+A "collision damage waiver" is a discharge of the responsibility of the renter or lessee to return the motor vehicle in the same condition as when it was first rented. The waiver is a full and complete discharge of the responsibility to return the vehicle in the same condition as when it was first rented. The waiver may not contain any exclusions except those approved by the commissioner.
 
 ### History:
 
@@ -640,7 +644,9 @@ Making or permitting any unfair discrimination between individuals of the same c
 
 ### Subd. 10. Rebates.
 
-Except as otherwise expressly provided by law, knowingly permitting or offering to make or making any contract of life insurance, annuity, or accident and health insurance, or agreement as to such contract, other than as plainly expressed in the contract issued thereon, or paying or allowing or giving, or offering to pay, allow, or give, directly or indirectly, as inducement to such insurance or annuity, any rebate of premiums payable on the contract, or any special favor or advantage in the dividends or other benefits thereon, or any valuable consideration or inducement whatever not specified in the contract; or giving or selling or purchasing, or offering to give, sell, or purchase, as inducement to such insurance or annuity, or in connection therewith, any stocks, bonds, or other securities of any insurance company or other corporation, association, or partnership, or any dividends or profits accrued thereon, or anything of value whatsoever not specified in the contract, shall constitute an unfair method of competition and an unfair and deceptive act or practice.
+(a) Except as otherwise expressly provided by law, knowingly permitting or offering to make or making any contract of life insurance, annuity, or accident and health insurance, or agreement as to such contract, other than as plainly expressed in the contract issued thereon, or paying or allowing or giving, or offering to pay, allow, or give, directly or indirectly, as inducement to such insurance or annuity, any rebate of premiums payable on the contract, or any special favor or advantage in the dividends or other benefits thereon, or any valuable consideration or inducement whatever not specified in the contract; or giving or selling or purchasing, or offering to give, sell, or purchase, as inducement to such insurance or annuity, or in connection therewith, any stocks, bonds, or other securities of any insurance company or other corporation, association, or partnership, or any dividends or profits accrued thereon, or anything of value whatsoever not specified in the contract, shall constitute an unfair method of competition and an unfair and deceptive act or practice.
+
+(b) A promotional advertising item of $25 or less or a gift of $25 or less per year is not a rebate if the receipt of the item or gift is not conditioned upon purchase of an insurance policy or product.
 
 ### Subd. 11. Application to certain sections.
 
@@ -914,27 +920,29 @@ Any health plan that includes a specific policy limit within its insurance polic
 
 (2) information that supports the insurer's use of a credit score or insurance score as an underwriting criterion.
 
-(i) Insurers described in paragraph (g) shall file the required information with the commissioner within 120 days of August 1, 2002, or prior to implementation of a credit scoring or insurance scoring system by the insurer, if that date is later.
+(i) Insurers described in paragraph (h) shall file the required information with the commissioner within 120 days of August 1, 2002, or prior to implementation of a credit scoring or insurance scoring system by the insurer, if that date is later.
 
 (j) Information provided by, or on behalf of, an insurer to the commissioner under this subdivision is trade secret information under section 13.37 .
 
 ### Subd. 37. Electronic transmission of required information.
 
-A health carrier, as defined in section 62A.011, subdivision 2 , is not in violation of this chapter for electronically transmitting or electronically making available information otherwise required to be delivered in writing under chapters 62A to 62Q and 72A to an enrollee as defined in section 62Q.01, subdivision 2a , and with the requirements of those chapters if the following conditions are met:
+(a) A health carrier, as defined in section 62A.011, subdivision 2 , is not in violation of this chapter for electronically transmitting or electronically making available information otherwise required to be delivered in writing under chapters 62A to 62Q and 72A to an enrollee as defined in section 62Q.01, subdivision 2a , or to a health plan as defined in paragraph (b), and with the requirements of those chapters if the following conditions are met:
 
-(1) the health carrier informs the enrollee that electronic transmission or access is available and, at the discretion of the health carrier, the enrollee is given one of the following options:
+(1) the health carrier informs the group policyholder or the enrollee or both that electronic transmission or access is available and, at the discretion of the health carrier, the enrollee is given one of the following options:
 
-(i) electronic transmission or access will occur only if the enrollee affirmatively requests to the health carrier that the required information be electronically transmitted or available and a record of that request is retained by the health carrier; or
+(i) electronic transmission or access will occur only if the group policyholder or the enrollee or both affirmatively requests to the health carrier that the required information be electronically transmitted or available and a record of that request is retained by the health carrier; or
 
-(ii) electronic transmission or access will automatically occur if the enrollee has not opted out of that manner of transmission by request to the health carrier and requested that the information be provided in writing. If the enrollee opts out of electronic transmission, a record of that request must be retained by the health carrier;
+(ii) electronic transmission or access will automatically occur if the group policyholder or the enrollee or both has not opted out of that manner of transmission by request to the health carrier and requested that the information be provided in writing. If the group policyholder or the enrollee or both opts out of electronic transmission, a record of that request must be retained by the health carrier;
 
-(2) the enrollee is allowed to withdraw the request at any time;
+(2) the group policyholder or the enrollee or both is allowed to withdraw the request at any time;
 
 (3) if the information transmitted electronically contains individually identifiable data, it must be transmitted to a secured mailbox. If the information made available electronically contains individually identifiable data, it must be made available at a password-protected secured Web site;
 
-(4) the enrollee is provided a customer service number on the enrollee's member card that may be called to request a written copy of the document; and
+(4) the group policyholder or the enrollee or both is provided a customer service number on the enrollee's member card that may be called to request a written copy of the document; and
 
 (5) the electronic transmission or electronic availability meets all other requirements of this chapter including, but not limited to, size of the typeface and any required time frames for distribution.
+
+(b) For the purpose of this section, "health plan" means a health plan as defined in section 62A.011 or a policy of accident and sickness insurance as defined in section 62A.01 .
 
 ### Subd. 38. Unfair claims service; service contracts.
 
@@ -972,9 +980,7 @@ For purposes of this subdivision, "health care provider" and "provider" have the
 
 ### History:
 
-1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41
-
-NOTE: The amendment to subdivision 26, by Laws 2009, chapter 178, article 1, section 41, is effective for policy renewal proposals delivered on or after August 1, 2010. Laws 2009, chapter 178, article 1, section 41, the effective date.
+1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
@@ -1144,7 +1150,7 @@ After an insured has indicated that the insured has selected a repair shop, the 
 
 (12) if an insurer chooses to have an insured examined as permitted by section 65B.56, subdivision 1 , failing to notify the insured of all of the insured's rights and obligations under that statute, including the right to request, in writing, and to receive a copy of the report of the examination;
 
-(13) failing to provide, to an insured who has submitted a claim for benefits described in section 65B.44 , a complete copy of the insurer's claim file on the insured, excluding internal company memoranda, all materials that relate to any insurance fraud investigation, materials that constitute attorney work-product or that qualify for the attorney-client privilege, and medical reviews that are subject to section 145.64 , within ten business days of receiving a written request from the insured. The insurer may charge the insured a reasonable copying fee. This clause supersedes any inconsistent provisions of sections 72A.49 to 72A.505 ;
+(13) failing to provide, to an insured who has submitted a claim for benefits described in section 65B.44 , a complete copy of the insurer's claim file on the insured, excluding internal company memoranda, all materials that relate to any insurance fraud investigation, materials that constitute attorney work product or that qualify for the attorney-client privilege, and medical reviews that are subject to section 145.64 , within ten business days of receiving a written request from the insured. The insurer may charge the insured a reasonable copying fee. This clause supersedes any inconsistent provisions of sections 72A.49 to 72A.505 ;
 
 (14) if an automobile policy provides for the adjustment or settlement of an automobile loss due to damaged window glass, failing to provide payment to the insured's chosen vendor based on a competitive price that is fair and reasonable within the local industry at large.
 
@@ -1882,7 +1888,7 @@ For the purposes of sections 72A.49 to 72A.505 , the following terms have the me
 
 ### Subd. 18. Policyholder.
 
-"Policyholder" means any individual who is a present named insured, a present policyowner, or a present group certificate holder.
+"Policyholder" means any individual who is a present named insured, a present policy owner, or a present group certificate holder.
 
 ### Subd. 19. Privileged information.
 
@@ -1922,11 +1928,7 @@ The obligations imposed by sections 72A.49 to 72A.505 apply to insurers, insuran
 
 ### Subd. 2. Covered persons.
 
-The rights granted by sections 72A.49 to 72A.505 extend to:
-
-(1) a person who is a resident of this state and is the subject of information collected, received, or maintained in connection with an insurance transaction; and
-
-(2) a person who is a resident of this state and engages in or seeks to engage in an insurance transaction.
+The rights granted by sections 72A.49 to 72A.505 extend to a person who is the subject of information collected, received, or maintained in connection with an insurance transaction and who is a resident of this state.
 
 ### Subd. 3. Exceptions.
 
@@ -1938,7 +1940,7 @@ The rights granted by sections 72A.49 to 72A.505 extend to:
 
 ### History:
 
-1989 c 316 s 4
+1989 c 316 s 4 ; 2010 c 384 s 34
 
 ## 72A.493 OBTAINING INFORMATION BY IMPROPER MEANS.
 
@@ -2348,7 +2350,7 @@ For the purposes of this section and section 72A.52 "date of purchase" means the
 
 ### Subd. 2. Return of policy or contract; notice.
 
-Any individual person may cancel an individual policy of insurance against loss or damage by reason of the sickness of the assured or the assured's dependents, a nonprofit health service plan contract providing benefits for hospital, surgical and medical care, a health maintenance organization subscriber contract, or a policy of insurance authorized by section 60A.06, subdivision 1 , clause (4), by returning the policy or contract and by giving written notice of cancellation any time before midnight of the tenth day following the date of purchase. Notice of cancellation may be given personally or by mail. The policy or contract may be returned personally or by mail. If by mail, the notice or return of the policy or contract is effective upon being postmarked, properly addressed and postage prepaid.
+Any individual person may cancel an individual policy of insurance against loss or damage by reason of the sickness of the assured or the assured's dependents, a nonprofit health service plan contract providing benefits for hospital, surgical and medical care, a health maintenance organization subscriber contract, or a policy of insurance authorized by section 60A.06, subdivision 1 , clause (4), except Medicare-related coverage as defined in section 62A.3099, subdivision 17, and long-term care insurance as defined in section 62S.01, subdivision 18 , by returning the policy or contract and by giving written notice of cancellation any time before midnight of the tenth day following the date of purchase. Notice of cancellation may be given personally or by mail. The policy or contract may be returned personally or by mail. If by mail, the notice or return of the policy or contract is effective upon being postmarked, properly addressed and postage prepaid.
 
 ### Subd. 3. Refund of consideration.
 
@@ -2360,7 +2362,7 @@ A person may not waive or surrender a right to cancel an insurance policy or con
 
 ### History:
 
-1977 c 178 s 1 ; 1980 c 354 s 1 ; 1986 c 444 ; 2008 c 344 s 47
+1977 c 178 s 1 ; 1980 c 354 s 1 ; 1986 c 444 ; 2008 c 344 s 47 ; 2010 c 384 s 35
 
 ## 72A.52 NOTICE REQUIREMENTS.
 
