@@ -98,6 +98,8 @@ Section | Headnote
 
 60B.43 | SECURED CREDITORS' CLAIMS.
 
+60B.435 | QUALIFIED FINANCIAL CONTRACTS.
+
 60B.44 | ORDER OF DISTRIBUTION.
 
 60B.45 | LIQUIDATOR'S RECOMMENDATIONS TO THE COURT.
@@ -276,9 +278,37 @@ For the purposes of sections 60B.01 to 60B.61 , the following terms have the mea
 
 An "affiliate" of, or a person "affiliated" with, a specific person is a person that directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control with, the person specified.
 
+### Subd. 21. Netting agreement.
+
+"Netting agreement" means:
+
+(1) a contract or agreement, including terms and conditions incorporated by reference in it, including a master agreement, which master agreement, together with all schedules, confirmations, definitions, and addenda to it and transactions under any of them, shall be treated as one netting agreement, that documents one or more transactions between the parties to the agreement for or involving one or more qualified financial contracts and that provides for the netting, liquidation, setoff, termination, acceleration, or close-out, under or in connection with one or more qualified financial contracts or present or future payment or delivery obligations or payment or delivery entitlements under it, including liquidation or close-out values relating to those obligations or entitlements, among the parties to the netting agreement;
+
+(2) any master agreement or bridge agreement for one or more master agreements described in clause (1); or
+
+(3) any security agreement or arrangement or other credit enhancement or guarantee or reimbursement obligation related to any contract or agreement described in clause (1) or (2); provided that any contract or agreement described in clause (1) or (2) relating to agreements or transactions that are not qualified financial contracts shall be deemed to be a netting agreement only with respect to those agreements or transactions that are qualified financial contracts.
+
+### Subd. 22. Qualified financial contract.
+
+(a) "Qualified financial contract" means any commodity contract, forward contract, repurchase agreement, securities contract, swap agreement, and any similar agreement that the commissioner determines to be a qualified financial contract for the purposes of this chapter.
+
+(b) "Commodity contract" means:
+
+(1) a contract for the purchase or sale of a commodity for future delivery on, or subject to the rules of, a board of trade or contract market under the Commodity Exchange Act, United States Code, title 7, section 1, et seq., or a board of trade outside the United States;
+
+(2) an agreement that is subject to regulation under Section 19 of the Commodity Exchange Act, United States Code, title 7, section 1, et seq., and that is commonly known to the commodities trade as a margin account, margin contract, leverage account, or leverage contract;
+
+(3) an agreement or transaction that is subject to regulation under Section 4c(b) of the Commodity Exchange Act, United States Code, title 7, section 1, et seq., and that is commonly known to the commodities trade as a commodity option;
+
+(4) any combination of the agreements or transactions referred to in this paragraph; or
+
+(5) any option to enter into an agreement or transaction referred to in this paragraph.
+
+(c) "Forward contract," "repurchase agreement," "securities contract," and "swap agreement" shall have the meanings set forth in the Federal Deposit Insurance Act, United States Code, chapter 12, section 1821(e)(8)(D), as amended from time to time.
+
 ### History:
 
-1969 c 708 s 3 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1990 c 538 s 1 ; 1992 c 564 art 1 s 24 ; 1995 c 234 art 1 s 2 ; 1997 c 225 art 2 s 62 ; 2001 c 7 s 13 ; 2009 c 37 art 3 s 12
+1969 c 708 s 3 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1990 c 538 s 1 ; 1992 c 564 art 1 s 24 ; 1995 c 234 art 1 s 2 ; 1997 c 225 art 2 s 62 ; 2001 c 7 s 13 ; 2009 c 37 art 3 s 12 ; 2010 c 275 art 1 s 2 ,3
 
 ## 60B.04 JURISDICTION AND VENUE.
 
@@ -560,7 +590,7 @@ The commissioner may apply by verified petition to the District Court for Ramsey
 
 (14) that two-thirds of the board of directors, or the holders of a majority of the shares entitled to vote, or a majority of members or policyholders of an insurer subject to control by its members or policyholders, consent to rehabilitation under sections 60B.01 to 60B.61 ;
 
-(15) that the insurer is engaging in a systematic practice of reaching settlements with and obtaining releases from policyholders or third-party claimants and then unreasonably delaying payment of or failing to pay the agreed upon settlements;
+(15) that the insurer is engaging in a systematic practice of reaching settlements with and obtaining releases from policyholders or third-party claimants and then unreasonably delaying payment of or failing to pay the agreed-upon settlements;
 
 (16) that the insurer is in such condition that the further transaction of business would be hazardous, financially or otherwise, to its policyholders, its creditors, or the public;
 
@@ -1064,7 +1094,7 @@ Nothing in sections 60B.01 to 60B.61 shall impair the negotiability of currency 
 
 (b) A lien obtainable by legal or equitable proceedings could become superior to the rights of a transferee, or a purchaser could obtain rights superior to the rights of a transferee within the meaning of subdivision 2, if such consequences would follow only from the lien or purchase itself, or from the lien or purchase followed by any step wholly within the control of the respective lienholder or purchaser, with or without the aid of ministerial action by public officials. Such a lien could not, however, become superior and such a purchase could not create superior rights for the purpose of subdivision 2 through any acts subsequent to the obtaining of such a lien or subsequent to such a purchase which require the agreement or concurrence of any third party or which require any further judicial action, or ruling.
 
-### Subd. 4. Twenty-one day rule.
+### Subd. 4. Twenty-one days rule.
 
 A transfer of property for or on account of a new and contemporaneous consideration which is deemed under subdivision 2 to be made or suffered after the transfer because of delay in perfecting it does not thereby become a transfer for or on account of an antecedent debt if any acts required by the applicable law to be performed in order to perfect the transfer as against liens or bona fide purchasers' rights are performed within 21 days or any period expressly allowed by the law, whichever is less. A transfer to secure a future loan, if such a loan is actually made, or a transfer which becomes security for a future loan shall have the same effect as a transfer for or on account of a new and contemporaneous consideration.
 
@@ -1356,6 +1386,74 @@ The determination shall be under the supervision and control of the court. The a
 
 1969 c 708 s 43 ; 1986 c 444
 
+## 60B.435 QUALIFIED FINANCIAL CONTRACTS.
+
+### Subdivision 1. Exercise of contractual rights.
+
+Notwithstanding any other provision of this chapter, including any other provision of this chapter permitting the modification of contracts, or other law of a state, no person shall be stayed or prohibited from exercising:
+
+(1) a contractual right to cause the termination, liquidation, acceleration, or close-out of obligations under or in connection with any netting agreement or qualified financial contract with an insurer because of:
+
+(i) the insolvency, financial condition, or default of the insurer at any time, provided that the right is enforceable under applicable law other than this chapter; or
+
+(ii) the commencement of a formal delinquency proceeding under this chapter;
+
+(2) any right under a pledge, security, collateral, reimbursement or guarantee agreement or arrangement or any other similar security arrangement, or arrangement or other credit enhancement relating to one or more netting agreements or qualified financial contracts;
+
+(3) subject to any provision of section 60B.34 , any right to set off or net out any termination value, payment amount, or other transfer obligation arising under or in connection with one or more qualified financial contracts where the counterparty or its guarantor is organized under the laws of the United States or a state or a foreign jurisdiction approved by the Securities Valuation Office (SVO) of the National Association of Insurance Commissioners as eligible for netting; or
+
+(4) if a counterparty to a master netting agreement or a qualified financial contract with an insurer subject to a proceeding under this chapter terminates, liquidates, closes out, or accelerates the agreement or contract, damages shall be measured as of the date or dates of termination, liquidation, close-out, or acceleration. The amount of a claim for damages shall be actual direct compensatory damages calculated in accordance with subdivision 6.
+
+### Subd. 2. Termination of agreement; transfer to insurer's receiver.
+
+Upon termination of a netting agreement or qualified financial contract, the net or settlement amount, if any, owed by a nondefaulting party to an insurer against which an application or petition has been filed under this chapter shall be transferred to or on the order of the receiver for the insurer, even if the insurer is the defaulting party, notwithstanding any walkaway clause in the netting agreement or qualified financial contract. For purposes of this subdivision, the term "walkaway clause" means a provision in a netting agreement or a qualified financial contract that, after calculation of a value of a party's position or an amount due to or from one of the parties in accordance with its terms upon termination, liquidation, or acceleration of the netting agreement or qualified financial contract, either does not create a payment obligation of a party or extinguishes a payment obligation of a party in whole or in part solely because of the party's status as a nondefaulting party. Any limited two-way payment or first method provision in a netting agreement or qualified financial contract with an insurer that has defaulted shall be deemed to be a full two-way payment or second method provision as against the defaulting insurer. Any such property or amount shall, except to the extent it is subject to one or more secondary liens or encumbrances, or rights of netting or setoff, be a general asset of the insurer.
+
+### Subd. 3. Transfer by receiver.
+
+In making any transfer of a netting agreement or qualified financial contract of an insurer subject to a proceeding under this chapter, the receiver shall either:
+
+(1) transfer to one party, other than an insurer subject to a proceeding under this chapter, all netting agreements and qualified financial contracts between a counterparty or any affiliate of the counterparty and the insurer that is the subject of the proceeding, including:
+
+(i) all rights and obligations of each party under each netting agreement and qualified financial contract; and
+
+(ii) all property, including any guarantees or other credit enhancement, securing any claims of each party under each netting agreement and qualified financial contract; or
+
+(2) transfer none of the netting agreements, qualified financial contracts, rights, obligations, or property referred to in clause (1), with respect to the counterparty and any affiliate of the counterparty.
+
+### Subd. 4. Transfer by receiver; obligation to notify certain parties.
+
+If a receiver for an insurer makes a transfer of one or more netting agreements or qualified financial contracts, then the receiver shall use its best efforts to notify any person who is party to the netting agreements or qualified financial contracts of the transfer by 12:00 noon, the receiver's local time, on the business day following the transfer. For purposes of this subdivision, "business day" means a day other than a Saturday, Sunday, or any day on which either the New York Stock Exchange or the Federal Reserve Bank of New York is closed.
+
+### Subd. 5. Avoidance of transfer by receiver.
+
+Notwithstanding any other provision of this chapter, a receiver may not avoid a transfer of money or other property arising under or in connection with a netting agreement or qualified financial contract, or any pledge, security, collateral, or guarantee agreement or any other similar security arrangement or credit support document relating to a netting agreement or qualified financial contract, that is made before the commencement of a formal delinquency proceeding under this chapter. However, a transfer may be avoided under section 60B.32 if the transfer was made with actual intent to hinder, delay, or defraud the insurer, a receiver appointed for the insurer, or existing or future creditors.
+
+### Subd. 6. Disaffirmance or repudiation by receiver; damages.
+
+(a) In exercising the receiver's rights of disaffirmance or repudiation with respect to any netting agreement or qualified financial contract to which an insurer is a party, the receiver for the insurer shall either:
+
+(1) disaffirm or repudiate all netting agreements and qualified financial contracts between a counterparty or any affiliate of the counterparty and the insurer that is the subject of the proceeding; or
+
+(2) disaffirm or repudiate none of the netting agreements and qualified financial contracts referred to in clause (1), with respect to the person or any affiliate of the person.
+
+(b) Notwithstanding any other provision of this chapter, any claim of a counterparty against the estate arising from the receiver's disaffirmance or repudiation of a netting agreement or qualified financial contract that has not been previously affirmed in the liquidation or immediately preceding conservation or rehabilitation case shall be determined and shall be allowed or disallowed as if the claim had arisen before the date of the filing of the petition for liquidation or, if a conservation or rehabilitation proceeding is converted to a liquidation proceeding, as if the claim had arisen before the date of the filing of the petition for conservation or rehabilitation. The amount of the claim shall be the actual direct compensatory damages determined as of the date of the disaffirmance or repudiation of the netting agreement or qualified financial contract. The term "actual direct compensatory damages" does not include punitive or exemplary damages, damages for lost profit or lost opportunity, or damages for pain and suffering, but does include normal and reasonable costs of cover or other reasonable measures of damages utilized in the derivatives, securities, or other market for the contract and agreement claims.
+
+### Subd. 7. Sources of contractual right.
+
+The term "contractual right" as used in this section includes any right set forth in a rule or bylaw of a derivatives clearing organization as defined in the Commodity Exchange Act, a multilateral clearing organization as defined in the Federal Deposit Insurance Corporation Improvement Act of 1991, a national securities exchange, a national securities association, a securities clearing agency, a contract market designated under the Commodity Exchange Act, a derivatives transaction execution facility registered under the Commodities Exchange Act, or a board of trade as defined in the Commodity Exchange Act, or in a resolution of the governing board thereof and any right, whether or not evidenced in writing, arising under statutory or common law, or under law merchant, or by reason of normal business practice.
+
+### Subd. 8. Affiliates of insurer; nonapplication.
+
+The provisions of this section shall not apply to persons who are affiliates of the insurer that is the subject of the proceeding.
+
+### Subd. 9. Allocating among accounts.
+
+All rights of counterparties under this chapter shall apply to netting agreements and qualified financial contracts entered into on behalf of the general account or separate accounts if the assets of each separate account are available only to counterparties to netting agreements and qualified financial contracts and entered into on behalf of that separate account.
+
+### History:
+
+2010 c 275 art 1 s 4
+
 ## 60B.44 ORDER OF DISTRIBUTION.
 
 ### Subdivision 1. Deductible provision.
@@ -1448,7 +1546,7 @@ The court may approve, disapprove, or modify any report on claims by the liquida
 
 ### Subdivision 1. Payments to creditors.
 
-Under the direction of the court, the liquidator shall pay dividends in a manner that will assure the proper recognition of priorities and reasonable balance between the expeditious completion of the liquidation and the protection of unliquidated and undetermined claims, including third-party claims. Distribution of assets in kind may be made at valuations set by agreement between the liquidator and the creditor and approved by the court. The court may take into consideration the contributions of the respective parties, including guaranty associations, shareholders, and policyowners, and any other party with a bona fide interest, in making an equitable distribution of the ownership rights of the insurer. No distribution to stockholders of the insurer shall be permitted by the court unless the total amount of assessments levied by guaranty associations with respect to the insurer have been repaid.
+Under the direction of the court, the liquidator shall pay dividends in a manner that will assure the proper recognition of priorities and reasonable balance between the expeditious completion of the liquidation and the protection of unliquidated and undetermined claims, including third-party claims. Distribution of assets in kind may be made at valuations set by agreement between the liquidator and the creditor and approved by the court. The court may take into consideration the contributions of the respective parties, including guaranty associations, shareholders, and policy owners, and any other party with a bona fide interest, in making an equitable distribution of the ownership rights of the insurer. No distribution to stockholders of the insurer shall be permitted by the court unless the total amount of assessments levied by guaranty associations with respect to the insurer have been repaid.
 
 ### Subd. 2. Excess assets.
 
