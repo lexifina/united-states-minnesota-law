@@ -154,7 +154,7 @@ In addition to the license requirements set forth in subdivision 1, every custom
 
 All persons required to have a license under section 28A.04 shall be classified into one of the following classes of food handlers, according to their principal mode of business.
 
-(a) Retail food handlers are persons who sell or process and sell food directly to the ultimate consumer or who custom process meat or poultry. The term includes a person who sells food directly to the ultimate consumer through the use of vending machines, and a person who sells food for consumption on-site or off-site if the sale is conducted on the premises that are part of a grocery or convenience store operation.
+(a) Retail food handlers are persons who sell or process and sell food directly to the ultimate consumer or who custom process meat or poultry. The term includes a person who sells food directly to the ultimate consumer through the use of vending machines, and a person who sells food for consumption on site or off site if the sale is conducted on the premises that are part of a grocery or convenience store operation.
 
 (b) Wholesale food handlers are persons who sell to others for resale. A person who handles food in job lots (jobbers) is included in this classification.
 
@@ -390,7 +390,7 @@ The fees for review of food handler facility floor plans under the Minnesota Foo
 
  | 25,000 plus . | $ | 425.00 | 
 
-The applicant must submit the required fee, review application, plans, equipment specifications, materials lists, and other required information on forms supplied by the department at least 30 days prior to commencement of construction, remodeling, or conversion.
+The applicant must submit the required fee, review application, plans, equipment specifications, materials lists, and other required information on forms supplied by the department at least 30 days prior to commencement of construction, remodeling, or conversion. The commissioner may waive this fee after determining that the facility's principal mode of business is not the sale of food and that the facility sells only prepackaged foods.
 
 ### Subd. 2. Food handler plan review account; appropriation.
 
@@ -402,7 +402,7 @@ If the governor declares a disaster in an area of the state, the commissioner of
 
 ### History:
 
-1Sp2001 c 2 s 46 ; 2007 c 45 art 1 s 38 ; 2008 c 297 art 1 s 13
+1Sp2001 c 2 s 46 ; 2007 c 45 art 1 s 38 ; 2008 c 297 art 1 s 13 ; 2010 c 333 art 1 s 11
 
 ## 28A.085 REINSPECTION FEES.
 
