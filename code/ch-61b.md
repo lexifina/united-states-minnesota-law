@@ -166,9 +166,11 @@ Sections 61B.18 to 61B.32 do not provide coverage for:
 
 (ii) on and after the date on which the member insurer becomes an impaired or insolvent insurer under this chapter, whichever is earlier, exceeds the rate of interest determined by subtracting three percentage points from Moody's Corporate Bond Yield Average as most recently available;
 
-(13) a portion of a policy or contract to the extent it provides for interest or other changes in value to be determined by the use of an index or other external reference stated in the policy or contract, but which have not been credited to the policy or contract, or as to which the policy or contract owner's rights are subject to forfeiture, as of the date the member insurer becomes an impaired or insolvent insurer under sections 61B.18 to 61B.32 , whichever is earlier. If a policy's or contract's interest or changes in value are credited less frequently than annually, then for purposes of determining the values that have been credited and not subject to forfeiture under this clause, the interest or changes in value determined by using the procedures defined in the policy or contract will be credited as if the contractual date of crediting interest or changing values was the date of impairment or insolvency, whichever is earlier, and will not be subject to forfeiture; and
+(13) a portion of a policy or contract to the extent it provides for interest or other changes in value to be determined by the use of an index or other external reference stated in the policy or contract, but which have not been credited to the policy or contract, or as to which the policy or contract owner's rights are subject to forfeiture, as of the date the member insurer becomes an impaired or insolvent insurer under sections 61B.18 to 61B.32 , whichever is earlier. If a policy's or contract's interest or changes in value are credited less frequently than annually, then for purposes of determining the values that have been credited and not subject to forfeiture under this clause, the interest or changes in value determined by using the procedures defined in the policy or contract will be credited as if the contractual date of crediting interest or changing values was the date of impairment or insolvency, whichever is earlier, and will not be subject to forfeiture;
 
-(14) a portion of a policy or contract to the extent that the assessments required by section 61B.24 with respect to the policy or contract are preempted by federal or state law.
+(14) a portion of a policy or contract to the extent that the assessments required by section 61B.24 with respect to the policy or contract are preempted by federal or state law; and
+
+(15) a policy or contract providing any hospital, medical, prescription drug, or other health care benefits pursuant to United States Code, title 42, chapter 7, subchapter XVIII, Part C or Part D, commonly known as Medicare Part C & D, or any regulations issued under those provisions.
 
 ### Subd. 4. Limitation of benefits.
 
@@ -182,7 +184,7 @@ The benefits for which the association may become liable shall in no event excee
 
 (ii) $500,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values;
 
-(iii) $250,000 in annuity net cash surrender and net cash withdrawal values;
+(iii) $250,000 in the present value of annuity benefits, including net cash surrender and net cash withdrawal values;
 
 (iv) $410,000 in present value of annuity benefits for structured settlement annuities or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid, on or before the date of impairment or insolvency; or
 
@@ -204,43 +206,41 @@ The benefits for which the association may become liable shall in no event excee
 
 CONTRACTUAL OBLIGATIONS OF:
 
- |  | $ 50,000 |  | 
+ |  | $100,000 |  | 
 
  | Estate |  | Guaranty Association | 
 
-0% recovery from estate | $ 0 |  | $ 50,000 | 
+0% recovery from estate | $ 0 |  | $100,000 | 
 
-25% recovery from estate | $ 12,500 |  | $ 37,500 | 
+25% recovery from estate | $25,000 |  | $75,000 | 
 
-50% recovery from estate | $ 25,000 |  | $ 25,000 | 
+50% recovery from estate | $50,000 |  | $50,000 | 
 
-75% recovery from estate | $ 37,500 |  | $ 12,500 | 
+75% recovery from estate | $75,000 |  | $25,000 | 
 
- |  | $ 100,000 |  | 
-
- | Estate |  | Guaranty Association | 
-
-0% recovery from estate | $ 0 |  | $ 100,000 | 
-
-25% recovery from estate | $ 25,000 |  | $ 75,000 | 
-
-50% recovery from estate | $ 50,000 |  | $ 50,000 | 
-
-75% recovery from estate | $ 75,000 |  | $ 25,000 | 
-
- |  | $ 200,000 |  | 
+ |  | $250,000 |  | 
 
  | Estate |  | Guaranty Association | 
 
-0% recovery from estate | $ 0 |  | $ 100,000 | 
+0% recovery from estate | $ 0 |  | $250,000 | 
 
-25% recovery from estate | $ 50,000 |  | $ 75,000 | 
+25% recovery from estate | $62,500 |  | $187,500 | 
 
-50% recovery from estate | $ 100,000 |  | $ 50,000 | 
+50% recovery from estate | $125,000 |  | $125,000 | 
 
-75% recovery from estate | $ 150,000 |  | $ 25,000 | 
+75% recovery from estate | $187,500 |  | $62,500 | 
 
-For purposes of this subdivision, the commissioner shall determine the discount rate to be used in determining the present value of annuity benefits.
+ |  | $300,000 |  | 
+
+ | Estate |  | Guaranty Association | 
+
+0% recovery from estate | $ 0 |  | $250,000 | 
+
+25% recovery from estate | $75,000 |  | $187,500 | 
+
+50% recovery from estate | $150,000 |  | $125,000 | 
+
+75% recovery from estate | $225,000 |  | $62,500 | 
 
 ### Subd. 5. Limited liability.
 
@@ -258,7 +258,7 @@ The liability of the association is strictly limited by the express terms of the
 
 ### History:
 
-1993 c 319 s 4 ; 1994 c 426 s 11 ; 1999 c 177 s 36 ; 2001 c 142 s 1 -4; 2009 c 37 art 3 s 15
+1993 c 319 s 4 ; 1994 c 426 s 11 ; 1999 c 177 s 36 ; 2001 c 142 s 1 -4; 2009 c 37 art 3 s 15 ; 2010 c 275 art 1 s 10 ,11
 
 ## 61B.20 DEFINITIONS.
 
@@ -480,7 +480,7 @@ When proceeding under subdivision 2, paragraph (a), clause (2), or subdivision 3
 
 (2) with respect to individual policies, not later than the earlier of the next renewal date, if any, under those policies or one year, but in no event less than 30 days, from the date on which the association becomes obligated with respect to those policies.
 
-(b) Make diligent efforts to provide all known insureds or annuitants for individual policies or group policyowners with respect to group policies 30 days' notice of the termination pursuant to paragraph (a) of the benefits provided.
+(b) Make diligent efforts to provide all known insureds or annuitants for individual policies or group policy owners with respect to group policies 30 days' notice of the termination pursuant to paragraph (a) of the benefits provided.
 
 (c) With respect to individual policies, make available to each known insured or annuitant, or owner if other than the insured or annuitant, and with respect to an individual formerly insured or formerly an annuitant under a group policy who is not eligible for replacement group coverage, make available substitute coverage on an individual basis in accordance with paragraph (d), if the insureds or annuitants had a right under law or the terminated policy or annuity to convert coverage to individual coverage or to continue an individual policy or annuity in force until a specified age or for a specified time, during which the insurer had no right unilaterally to make changes in any provision of the policy or annuity or had a right only to make changes in premium by class.
 
@@ -624,7 +624,7 @@ The association may:
 
 (c) The provisions of this subdivision shall supersede the provisions of any law of this state or of any affected reinsurance agreement that provides for or requires any payment of reinsurance proceeds, on account of losses or events that occur in periods after the coverage date, to the receiver, liquidator, or rehabilitator of the insolvent member insurer. The receiver, rehabilitator, or liquidator shall remain entitled to any amounts payable by the reinsurer under the reinsurance agreement with respect to losses or events that occur in periods prior to the coverage date subject to applicable setoff provisions.
 
-(d) Except as otherwise expressly provided in this subdivision, nothing in this subdivision alters or modifies the terms and conditions of the indemnity reinsurance agreements of the insolvent member insurer. Nothing in this subdivision abrogates or limits any rights of any reinsurer to claim that it is entitled to rescind a reinsurance agreement. Nothing in this subdivision gives a policyowner or beneficiary an independent cause of action against an indemnity reinsurer that is not otherwise set forth in the indemnity reinsurance agreement.
+(d) Except as otherwise expressly provided in this subdivision, nothing in this subdivision alters or modifies the terms and conditions of the indemnity reinsurance agreements of the insolvent member insurer. Nothing in this subdivision abrogates or limits any rights of any reinsurer to claim that it is entitled to rescind a reinsurance agreement. Nothing in this subdivision gives a policy owner or beneficiary an independent cause of action against an indemnity reinsurer that is not otherwise set forth in the indemnity reinsurance agreement.
 
 ### Subd. 15. Venue; appeal bond.
 
@@ -678,7 +678,7 @@ The board may, by an equitable method as established in the plan of operation, r
 
 ### Subd. 7. Premium rates and dividends.
 
-A member insurer may, in determining its premium rates and policyowner dividends as to any kind of insurance within the scope of sections 61B.18 to 61B.32 , consider the amount reasonably necessary to meet its assessment obligations under sections 61B.18 to 61B.32 .
+A member insurer may, in determining its premium rates and policy owner dividends as to any kind of insurance within the scope of sections 61B.18 to 61B.32 , consider the amount reasonably necessary to meet its assessment obligations under sections 61B.18 to 61B.32 .
 
 ### Subd. 8. Certificate of contribution.
 
@@ -846,7 +846,7 @@ No insurer may be reinstated to do business in this state until all payments of 
 
 ### Subd. 7. Notice concerning limitations and exclusions.
 
-(a) No person, including an insurer, agent, or affiliate of an insurer or agent, shall offer for sale in this state a covered life insurance, annuity, or health insurance policy or contract without delivering at the time of application for that policy or contract a notice in the form specified in subdivision 8, or in a form approved by the commissioner under paragraph (b), relating to coverage provided by the Minnesota Life and Health Insurance Guaranty Association. The notice may be part of the application. A copy of the notice must be given to the applicant. The notice must be delivered to the applicant at the time of application for the policy or contract, except that if the application is not taken from the applicant in person, the notice must be sent to the applicant within 72 hours after the application is taken. The person offering the policy or contract shall document the fact that the notice was given at the time of application or was sent within the specified time. This does not require that the receipt of the notice be acknowledged by the applicant.
+(a) No person, including an insurer, agent, or affiliate of an insurer or agent, shall offer for sale in this state a covered life insurance, annuity, or health insurance policy or contract without delivering, either at the time of application for that policy or contract or at the time of delivery of the policy or contract, a notice in the form specified in subdivision 8, or in a form approved by the commissioner under paragraph (b), relating to coverage provided by the Minnesota Life and Health Insurance Guaranty Association. The notice may be part of the application. A copy of the notice must be given to the applicant or the policyholder. The person offering the policy or contract shall document the fact that the notice was given at the time of application or the fact that the notice was delivered at the time the policy or contract was delivered. This does not require that the receipt of the notice be acknowledged by the applicant.
 
 (b) The association may prepare, and file with the commissioner for approval, a form of notice as an alternative to the form of notice specified in subdivision 8 describing the general purposes and limitations of this chapter. The form of notice shall:
 
@@ -914,7 +914,7 @@ The distribution, delivery, contents, or interpretation of the notices described
 
 ### History:
 
-1993 c 319 s 13 ; 1995 c 258 s 19 ,20; 1996 c 446 art 1 s 21 ; 1999 c 227 s 22 ; 2001 c 142 s 32 -34; 2009 c 37 art 3 s 16 ,17
+1993 c 319 s 13 ; 1995 c 258 s 19 ,20; 1996 c 446 art 1 s 21 ; 1999 c 227 s 22 ; 2001 c 142 s 32 -34; 2009 c 37 art 3 s 16 ,17; 2010 c 275 art 1 s 12
 
 ## 61B.29 EXAMINATION; ANNUAL REPORT.
 
