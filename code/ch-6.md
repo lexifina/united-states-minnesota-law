@@ -190,6 +190,12 @@ Section | Headnote
 
 6.80 | RULE AND LAW WAIVER REQUESTS.
 
+6.81 | COLLABORATIVE GOVERNANCE COUNCIL.
+
+6.90 | COUNCIL ON LOCAL RESULTS AND INNOVATION.
+
+6.91 | LOCAL PERFORMANCE MEASUREMENT AND REPORTING.
+
 ## 6.01 DUTIES, SEAL.
 
 The state auditor shall superintend and manage the fiscal concerns of the state as required by law. The state auditor may execute in behalf of the state assignments and satisfactions of judgments rendered in its favor. The state auditor shall have a seal bearing the words "Seal of the Auditor of Minnesota" and affix it to all official certificates and conveyances executed by the state auditor.
@@ -586,19 +592,19 @@ The state auditor shall prescribe minimum procedures and the audit scope for aud
 
 ## 6.66 CERTAIN PRACTICES OF PUBLIC ACCOUNTANTS AUTHORIZED.
 
-Any public accountant may engage in the practice of auditing the books, records, accounts, and affairs of political subdivisions that are not otherwise required by law to be audited exclusively by the state auditor.
+Any certified public accountant may engage in the practice of auditing the books, records, accounts, and affairs of political subdivisions that are not otherwise required by law to be audited exclusively by the state auditor.
 
 ### History:
 
-1957 c 631 s 3 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1Sp2003 c 1 art 2 s 10 ; 2008 c 200 s 14
+1957 c 631 s 3 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1Sp2003 c 1 art 2 s 10 ; 2008 c 200 s 14 ; 2010 c 191 s 2
 
 ## 6.67 PUBLIC ACCOUNTANTS; REPORT OF POSSIBLE MISCONDUCT.
 
-Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A, 422A, 423B, 423C, or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
+Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A, 423B, 423C, or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
 
 ### History:
 
-1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3
+1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1
 
 ## 6.68 STATE AUDITOR MAY ASSIST PUBLIC ACCOUNTANT IN AUDIT.
 
@@ -909,3 +915,149 @@ If a local government unit, through a cooperative program under this section, ga
 ### History:
 
 2005 c 156 art 2 s 4
+
+## 6.81 COLLABORATIVE GOVERNANCE COUNCIL.
+
+### Subdivision 1. Establishment; purpose; membership.
+
+(a) A collaborative governance council is established and shall include major statewide governmental entities and nongovernmental statewide organizations as provided in this subdivision. The council has nine members, including the state auditor and one member appointed by and serving at the pleasure of each of the following:
+
+(1) League of Minnesota Cities;
+
+(2) Minnesota Association of Townships;
+
+(3) Association of Minnesota Counties;
+
+(4) Minnesota School Board Association;
+
+(5) American Federation of State, County, and Municipal Employees Council 5;
+
+(6) Education Minnesota;
+
+(7) Service Employees International Union; and
+
+(8) the Minnesota Chamber of Commerce.
+
+The appointing authorities under this section shall complete their initial appointments no later than July 1, 2010.
+
+(b) The council shall seek input from nonmember organizations whose expertise can help inform the council's work.
+
+(c) In conjunction with the state auditor's duties to recommend best practices for delivery of local government services, the state auditor shall serve as chair of the council and shall convene the first meeting by July 31, 2010. The council must meet at least quarterly and must provide notice of its meetings to the public and to the members of the legislative committees and divisions with jurisdiction over state and local government, education policy and finance, and early childhood through grade 12 education policy and finance. Meetings of the council shall be open to the public.
+
+(d) Members do not receive compensation or reimbursement of expenses from the council for service on the council.
+
+### Subd. 2. Powers and duties; report.
+
+(a) The council shall develop recommendations to the governor and the legislature designed to increase collaboration in government. These recommendations may include, but are not limited to, strategies, policies, or other actions focused on the following:
+
+(1) the review of statutes, laws, and rules that slow or prevent collaboration efforts;
+
+(2) the use of collaboration to improve the delivery of governmental services;
+
+(3) the use of technology to connect entities and share information, including broadband access;
+
+(4) the modernization of financial transactions and their oversight by facilitating credit and debit card transactions, electronic funds, transfers, and electronic data interchange; and
+
+(5) the creation of model forms for joint power agreements.
+
+(b) By February 1 of each year, the council shall submit its recommendations, including any draft legislation necessary to implement its recommendations, to the governor and to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over state and local government policy and finance and early childhood through grade 12 education policy and finance.
+
+### Subd. 3. Expiration.
+
+This section expires June 30, 2015.
+
+### History:
+
+2010 c 319 s 1
+
+## 6.90 COUNCIL ON LOCAL RESULTS AND INNOVATION.
+
+### Subdivision 1. Creation.
+
+The Council on Local Results and Innovation consists of 11 members, as follows:
+
+(1) the state auditor;
+
+(2) two persons appointed by the chair of the Property and Local Sales Tax Division of the house of representatives Taxes Committee;
+
+(3) two persons appointed by the designated lead member of the largest minority party of the Property and Local Sales Tax Division of the house of representatives Taxes Committee;
+
+(4) four persons appointed by the Subcommittee on Committees of the Senate Rules and Administration Committee;
+
+(5) one person appointed by the Association of Minnesota Counties; and
+
+(6) one person appointed by the League of Minnesota Cities.
+
+Each appointment under clauses (2) to (4) must include one person with expertise or interest in county government and one person with expertise or interest in city government. No members appointed under clauses (2) to (4) may be members of the legislature. The appointing authorities must use their best efforts to ensure that a majority of council members have experience with local performance measurement systems. The membership of the council must include geographically balanced representation as well as representation balanced between large and small jurisdictions. The appointments under clauses (2) to (6) must be made within two months of the date of enactment.
+
+Appointees to the council under clauses (2) to (4) serve terms of four years, except that one of each of the initial appointments under clauses (2) to (4) shall serve a term of two years; each appointing agent must designate which appointee is serving the two-year term. Subsequent appointments for members appointed under clauses (2) to (4) must be made by the council, including appointments to replace any appointees who might resign from the council prior to completion of their term. Appointees under clauses (2) to (4) are not eligible to vote on appointing their successor, nor on the successors of other appointees whose terms are expiring contemporaneously. In making appointments, the council shall make all possible efforts to reflect the geographical distribution and meet the qualifications of appointees required of the initial appointees. Subsequent appointments for members appointed under clauses (5) and (6) must be made by the original appointing authority. Appointees to the council under clauses (2) to (6) may serve no more than two consecutive terms.
+
+### Subd. 2. Duties.
+
+(a) By February 15, 2011, the council shall develop a standard set of approximately ten performance measures for counties and ten performance measures for cities that will aid residents, taxpayers, and state and local elected officials in determining the efficacy of counties and cities in providing services, and measure residents' opinions of those services. In developing its measures, the council must solicit input from private citizens. Counties and cities that elect to participate in the standard measures system shall report their results to the state auditor under section 6.91 , who shall compile the results and make them available to all interested parties by publishing them on the auditor's Web site and report them to the legislative tax committees. Each year after the initial designation of performance measures, the council shall evaluate the usefulness of the standard set of performance measures and may revise the set by adding or removing measures as it deems appropriate.
+
+(b) By February 15, 2012, the council shall develop minimum standards for comprehensive performance measurement systems, which may vary by size and type of governing jurisdiction.
+
+(c) In addition to its specific duties under paragraphs (a) and (b), the council shall generally promote the use of performance measurement for governmental entities across the state and shall serve as a resource for all governmental entities seeking to implement a system of local performance measurement. The council may highlight and promote systems that are innovative, or are ones that it deems to be best practices of local performance measurement systems across the state and nation. The council should give preference in its recommendations to systems that are results-oriented. The council may, with the cooperation of the state auditor, establish and foster a collaborative network of practitioners of local performance measurement systems. The council may support the Association of Minnesota Counties and the League of Minnesota Cities to seek and receive private funding to provide expert technical assistance to local governments for the purposes of replicating best practices.
+
+### Subd. 3. Reports.
+
+(a) The council shall report its initial set of standard performance measures to the Property and Local Sales Tax Division of the house of representatives Taxes Committee and the Taxes Division on Property Taxes of the senate Taxes Committee by February 28, 2011.
+
+(b) By February 1 of each subsequent year, the council shall report to the committees with jurisdiction over taxes in the house of representatives and the senate on participation in and results of the performance measurement system, along with any revisions in the standard set of performance measures for the upcoming year. These reports may be made by the state auditor in lieu of the council if agreed to by the auditor and the council.
+
+### Subd. 4. Operation of council.
+
+(a) The state auditor shall convene the initial meeting of the council.
+
+(b) The chair of the council shall be elected by the members. Once elected, a chair shall serve a term of two years.
+
+(c) Members of the council serve without compensation.
+
+(d) Council members shall share and rotate responsibilities for administrative support of the council.
+
+(e) Chapter 13D does not apply to meetings of the council. Meetings of the council must be open to the public and the council must provide notice of a meeting on the state auditor's Web site at least seven days before the meeting. A meeting of the council occurs when a quorum is present.
+
+(f) The council must meet at least two times prior to the initial release of the standard set of measurements. After the initial set has been developed, the council must meet a minimum of once per year.
+
+### Subd. 5. Expiration.
+
+The council expires on January 1, 2020.
+
+### History:
+
+2010 c 389 art 2 s 1
+
+## 6.91 LOCAL PERFORMANCE MEASUREMENT AND REPORTING.
+
+### Subdivision 1. Reports of local performance measures.
+
+(a) A county or city that elects to participate in the standard measures program must report its results to its citizens annually through publication, direct mailing, posting on the jurisdiction's Web site, or through a public hearing at which the budget and levy will be discussed and public input allowed.
+
+(b) Each year, jurisdictions participating in the local performance measurement and improvement program must file a report with the state auditor by July 1, in a form prescribed by the auditor. All reports must include a declaration that the jurisdiction has complied with, or will have complied with by the end of the year, the requirement in paragraph (a). For jurisdictions participating in the standard measures program, the report shall consist of the jurisdiction's results for the standard set of performance measures under section 6.90, subdivision 2 , paragraph (a). In 2012, jurisdictions participating in the comprehensive performance measurement program must submit a resolution approved by its local governing body indicating that it either has implemented or is in the process of implementing a local performance measurement system that meets the minimum standards specified by the council under section 6.90, subdivision 2 , paragraph (b). In 2013 and thereafter, jurisdictions participating in the comprehensive performance measurement program must submit a statement approved by its local governing body affirming that it has implemented a local performance measurement system that meets the minimum standards specified by the council under section 6.90, subdivision 2 , paragraph (b).
+
+### Subd. 2. Benefits of participation.
+
+(a) A county or city that elects to participate in the standard measures program for 2011 is: (1) eligible for per capita reimbursement of $0.14 per capita, but not to exceed $25,000 for any government entity; and (2) exempt from levy limits under sections 275.70 to 275.74 for taxes payable in 2012, if levy limits are in effect.
+
+(b) Any county or city that elects to participate in the standard measures program for 2012 is eligible for per capita reimbursement of $0.14 per capita, but not to exceed $25,000 for any government entity. Any jurisdiction participating in the comprehensive performance measurement program is exempt from levy limits under sections 275.70 to 275.74 for taxes payable in 2013 if levy limits are in effect.
+
+(c) Any county or city that elects to participate in the standard measures program for 2013 or any year thereafter is eligible for per capita reimbursement of $0.14 per capita, but not to exceed $25,000 for any government entity. Any jurisdiction participating in the comprehensive performance measurement program for 2013 or any year thereafter is exempt from levy limits under sections 275.70 to 275.74 for taxes payable in the following year, if levy limits are in effect.
+
+### Subd. 3. Certification of participation.
+
+(a) The state auditor shall certify to the commissioner of revenue by August 1 of each year the counties and cities that are participating in the standard measures program and the comprehensive performance measurement program.
+
+(b) The commissioner of revenue shall make per capita aid payments under this section on the second payment date specified in section 477A.015 , in the same year that the measurements were reported.
+
+(c) The commissioner of revenue shall notify each county and city that is entitled to exemption from levy limits by August 10 of each levy year.
+
+### Subd. 4. Appropriation.
+
+(a) The amount necessary to fund obligations under subdivision 2 is annually appropriated from the general fund to the commissioner of revenue.
+
+(b) The sum of $6,000 in fiscal year 2011 and $2,000 in each fiscal year thereafter is annually appropriated from the general fund to the state auditor to carry out the auditor's responsibilities under sections 6.90 to 6.91 .
+
+### History:
+
+2010 c 389 art 2 s 2
