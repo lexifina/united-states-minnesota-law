@@ -236,7 +236,7 @@ The attorney general may not assess a county any fee for legal services rendered
 
 (b) When entering into an agreement for legal services, the attorney general must notify the committees responsible for funding the Office of the Attorney General. When the attorney general enters into an agreement with a state agency, the attorney general must also notify the committees responsible for funding that agency.
 
-Funds received under this subdivision must be deposited in the general fund and are appropriated to the attorney general for the purposes set forth in this subdivision.
+Funds received under this subdivision must be deposited in an account in the special revenue fund and are appropriated to the attorney general for the purposes set forth in this subdivision.
 
 ### Subd. 4. Reports.
 
@@ -256,7 +256,7 @@ State agencies receiving legal services from the attorney general for nongeneral
 
 ### History:
 
-1Sp1985 c 13 s 75 ; 1987 c 404 s 69 ; 1988 c 686 art 1 s 39 ; 1989 c 335 art 1 s 56 ; 1991 c 345 art 1 s 43 ; 1992 c 571 art 3 s 2 ; 1993 c 192 s 36 ; 1994 c 636 art 10 s 2 ; 1Sp1994 c 1 art 2 s 2 ; 1996 c 390 s 9 ; 1999 c 250 art 1 s 38 -40; 2009 c 101 art 2 s 109
+1Sp1985 c 13 s 75 ; 1987 c 404 s 69 ; 1988 c 686 art 1 s 39 ; 1989 c 335 art 1 s 56 ; 1991 c 345 art 1 s 43 ; 1992 c 571 art 3 s 2 ; 1993 c 192 s 36 ; 1994 c 636 art 10 s 2 ; 1Sp1994 c 1 art 2 s 2 ; 1996 c 390 s 9 ; 1999 c 250 art 1 s 38 -40; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 2
 
 ## 8.16 ATTORNEY GENERAL; ADMINISTRATIVE SUBPOENAS.
 
@@ -314,7 +314,7 @@ Notwithstanding any other provisions of law to the contrary, the attorney genera
 
 ## 8.31 ADDITIONAL DUTIES OF ATTORNEY GENERAL.
 
-### Subdivision 1. Investigate offenses against the provisions of certain designated sections; assist in enforcement.
+### Subdivision 1. Investigate offenses against provisions of certain designated sections; assist in enforcement.
 
 The attorney general shall investigate violations of the law of this state respecting unfair, discriminatory, and other unlawful practices in business, commerce, or trade, and specifically, but not exclusively, the Nonprofit Corporation Act (sections 317A.001 to 317A.909), the Act Against Unfair Discrimination and Competition (sections 325D.01 to 325D.07), the Unlawful Trade Practices Act (sections 325D.09 to 325D.16), the Antitrust Act (sections 325D.49 to 325D.66), section 325F.67 and other laws against false or fraudulent advertising, the antidiscrimination acts contained in section 325D.67 , the act against monopolization of food products (section 325D.68), the act regulating telephone advertising services (section 325E.39), the Prevention of Consumer Fraud Act (sections 325F.68 to 325F.70), and chapter 53A regulating currency exchanges and assist in the enforcement of those laws as in this section provided.
 
