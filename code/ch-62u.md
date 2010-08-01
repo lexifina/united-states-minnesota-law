@@ -168,11 +168,41 @@ The commissioner of health shall develop a uniform method of calculating provide
 
 (a) The commissioner shall develop a peer grouping system for providers based on a combined measure that incorporates both provider risk-adjusted cost of care and quality of care, and for specific conditions as determined by the commissioner. In developing this system, the commissioner shall consult and coordinate with health care providers, health plan companies, state agencies, and organizations that work to improve health care quality in Minnesota. For purposes of the final establishment of the peer grouping system, the commissioner shall not contract with any private entity, organization, or consortium of entities that has or will have a direct financial interest in the outcome of the system.
 
-(b) Beginning June 1, 2010, the commissioner shall disseminate information to providers on their cost of care, resource use, quality of care, and the results of the grouping developed under this subdivision in comparison to an appropriate peer group. Any analyses or reports that identify providers may only be published after the provider has been provided the opportunity by the commissioner to review the underlying data and submit comments. The provider shall have 21 days to review the data for accuracy.
+(b) By no later than October 15, 2010, the commissioner shall disseminate information to providers on their total cost of care, total resource use, total quality of care, and the total care results of the grouping developed under this subdivision in comparison to an appropriate peer group. Any analyses or reports that identify providers may only be published after the provider has been provided the opportunity by the commissioner to review the underlying data and submit comments. Providers may be given any data for which they are the subject of the data. The provider shall have 30 days to review the data for accuracy and initiate an appeal as specified in paragraph (d).
 
-(c) The commissioner shall establish an appeals process to resolve disputes from providers regarding the accuracy of the data used to develop analyses or reports.
+(c) By no later than January 1, 2011, the commissioner shall disseminate information to providers on their condition-specific cost of care, condition-specific resource use, condition-specific quality of care, and the condition-specific results of the grouping developed under this subdivision in comparison to an appropriate peer group. Any analyses or reports that identify providers may only be published after the provider has been provided the opportunity by the commissioner to review the underlying data and submit comments. Providers may be given any data for which they are the subject of the data. The provider shall have 30 days to review the data for accuracy and initiate an appeal as specified in paragraph (d).
 
-(d) Beginning September 1, 2010, the commissioner shall, no less than annually, publish information on providers' cost, quality, and the results of the peer grouping process. The results that are published must be on a risk-adjusted basis.
+(d) The commissioner shall establish an appeals process to resolve disputes from providers regarding the accuracy of the data used to develop analyses or reports. When a provider appeals the accuracy of the data used to calculate the peer grouping system results, the provider shall:
+
+(1) clearly indicate the reason they believe the data used to calculate the peer group system results are not accurate;
+
+(2) provide evidence and documentation to support the reason that data was not accurate; and
+
+(3) cooperate with the commissioner, including allowing the commissioner access to data necessary and relevant to resolving the dispute.
+
+If a provider does not meet the requirements of this paragraph, a provider's appeal shall be considered withdrawn. The commissioner shall not publish results for a specific provider under paragraph (e) or (f) while that provider has an unresolved appeal.
+
+(e) Beginning January 1, 2011, the commissioner shall, no less than annually, publish information on providers' total cost, total resource use, total quality, and the results of the total care portion of the peer grouping process. The results that are published must be on a risk-adjusted basis.
+
+(f) Beginning March 30, 2011, the commissioner shall no less than annually publish information on providers' condition-specific cost, condition-specific resource use, and condition-specific quality, and the results of the condition-specific portion of the peer grouping process. The results that are published must be on a risk-adjusted basis.
+
+(g) Prior to disseminating data to providers under paragraph (b) or (c) or publishing information under paragraph (e) or (f), the commissioner shall ensure the scientific validity and reliability of the results according to the standards described in paragraph (h). If additional time is needed to establish the scientific validity and reliability of the results, the commissioner may delay the dissemination of data to providers under paragraph (b) or (c), or the publication of information under paragraph (e) or (f). If the delay is more than 60 days, the commissioner shall report in writing to the Legislative Commission on Health Care Access the following information:
+
+(1) the reason for the delay;
+
+(2) the actions being taken to resolve the delay and establish the scientific validity and reliability of the results; and
+
+(3) the new dates by which the results shall be disseminated.
+
+If there is a delay under this paragraph, the commissioner must disseminate the information to providers under paragraph (b) or (c) at least 90 days before publishing results under paragraph (e) or (f).
+
+(h) The commissioner's assurance of valid and reliable clinic and hospital peer grouping performance results shall include, at a minimum, the following:
+
+(1) use of the best available evidence, research, and methodologies; and
+
+(2) establishment of an explicit minimum reliability threshold developed in collaboration with the subjects of the data and the users of the data, at a level not below nationally accepted standards where such standards exist.
+
+In achieving these thresholds, the commissioner shall not aggregate clinics that are not part of the same system or practice group. The commissioner shall consult with and solicit feedback from representatives of physician clinics and hospitals during the peer grouping data analysis process to obtain input on the methodological options prior to final analysis and on the design, development, and testing of provider reports.
 
 ### Subd. 4. Encounter data.
 
@@ -214,7 +244,7 @@ The commissioner of health shall convene a work group to develop strategies for 
 
 ### Subd. 9. Uses of information.
 
-(a) By January 1, 2011:
+(a) By no later than 12 months after the commissioner publishes the information in subdivision 3, paragraph (e):
 
 (1) the commissioner of management and budget shall use the information and methods developed under subdivision 3 to strengthen incentives for members of the state employee group insurance program to use high-quality, low-cost providers;
 
@@ -228,7 +258,7 @@ The commissioner of health shall convene a work group to develop strategies for 
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
