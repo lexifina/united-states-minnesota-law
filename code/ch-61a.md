@@ -224,7 +224,7 @@ Every corporation or association, domestic or foreign, operating upon any plan i
 
 ### Subdivision 1. General requirement.
 
-Notwithstanding any other provision of law, when any insurer, including a fraternal benefit society, admitted to transact life insurance in this state pays the proceeds of or payments under any policy of life insurance, individual or group, such insurer shall pay interest at a rate not less than the then current rate of interest on death proceeds left on deposit with the insurer, computed from the insured's death until the date of payment, on any such proceeds or payments payable to a beneficiary residing in this state, or to a beneficiary under a policy issued in this state, or to a beneficiary under a policy insuring a person resident in this state at the time of death. If the insurer has no established current rate of interest for death proceeds left on deposit with the insurer, then the rate of interest to be paid under this subdivision shall be the rate of interest charged by the insurer to policy holders for loans under the insurer's policies.
+Notwithstanding any other provision of law, when any insurer, including a fraternal benefit society, admitted to transact life insurance in this state pays the proceeds of or payments under any policy of life insurance, individual or group, such insurer shall pay interest at a rate not less than the then current rate of interest on death proceeds left on deposit with the insurer, computed from the insured's death until the date of payment, on any such proceeds or payments payable to a beneficiary residing in this state, or to a beneficiary under a policy issued in this state, or to a beneficiary under a policy insuring a person resident in this state at the time of death. If the insurer has no established current rate of interest for death proceeds left on deposit with the insurer, then the rate of interest to be paid under this subdivision shall be the rate of interest charged by the insurer to policyholders for loans under the insurer's policies.
 
 ### Subd. 2. Requirement for certain insurers.
 
@@ -236,7 +236,7 @@ In any case in which interest on the proceeds of, or payments under, any policy 
 
 ### Subd. 4. Payment not required.
 
-This section shall not require the payment of interest in any case in which: (a) the beneficiary or policy owner elects in writing delivered to the insurer to receive the proceeds of, or payments under, the policy by any means other than a lump sum payment thereof, provided that the effective date of the policy settlement option shall not be later than 60 days after the date of the insured's death; (b) the terms of the policy insure an indebtedness owed by the insured and the proceeds include postdeath interest on the indebtedness; or (c) the beneficiary resides in a jurisdiction which has a law requiring the payment of interest to beneficiaries residing in that jurisdiction.
+This section shall not require the payment of interest in any case in which: (a) the beneficiary or policy owner elects in writing delivered to the insurer to receive the proceeds of, or payments under, the policy by any means other than a lump-sum payment thereof, provided that the effective date of the policy settlement option shall not be later than 60 days after the date of the insured's death; (b) the terms of the policy insure an indebtedness owed by the insured and the proceeds include postdeath interest on the indebtedness; or (c) the beneficiary resides in a jurisdiction which has a law requiring the payment of interest to beneficiaries residing in that jurisdiction.
 
 Nothing in this subdivision shall be construed to preclude the payment of interest required under subdivisions 1 or 2 on any proceeds remaining after extinguishment of the insured's indebtedness.
 
@@ -600,7 +600,7 @@ Before paying the accelerated benefit, the insurer is required to obtain from an
 
 (4) The insurer shall disclose to the policy owner any administrative expense charge. The insurer shall make a reasonable effort to assure that the certificate holder is aware of any administrative expense charge if the certificate holder is required to pay the charge.
 
-(d) When a policy owner or certificate holder requests an acceleration, the insurer shall send a statement to the policy owner or certificate holder and irrevocable beneficiary showing any effect that the payment of the accelerated benefit will have on the policy's cash value, accumulation account, death benefit, premium, policy loans, and policy liens. The statement shall disclose that receipt of accelerated benefit payments may adversely affect the recipient's eligibility for Medicaid or other government benefits or entitlements. In addition, receipt of an accelerated benefit payment may be taxable and assistance should be sought from a personal tax advisor. When a previous disclosure statement becomes invalid as a result of an acceleration of the death benefit, the insurer shall send a revised disclosure statement to the policy owner or certificate holder and irrevocable beneficiary. When the insurer agrees to accelerate death benefits, the insurer shall issue an amended schedule page to the policy holder or notify the certificate holder under a group policy to reflect any new reduced in-force face amount of the contract.
+(d) When a policy owner or certificate holder requests an acceleration, the insurer shall send a statement to the policy owner or certificate holder and irrevocable beneficiary showing any effect that the payment of the accelerated benefit will have on the policy's cash value, accumulation account, death benefit, premium, policy loans, and policy liens. The statement shall disclose that receipt of accelerated benefit payments may adversely affect the recipient's eligibility for Medicaid or other government benefits or entitlements. In addition, receipt of an accelerated benefit payment may be taxable and assistance should be sought from a personal tax advisor. When a previous disclosure statement becomes invalid as a result of an acceleration of the death benefit, the insurer shall send a revised disclosure statement to the policy owner or certificate holder and irrevocable beneficiary. When the insurer agrees to accelerate death benefits, the insurer shall issue an amended schedule page to the policyholder or notify the certificate holder under a group policy to reflect any new reduced in-force face amount of the contract.
 
 ### Subd. 6. Effective date of accelerated benefits.
 
@@ -692,7 +692,7 @@ No group life insurance policy or group annuity shall be issued for delivery in 
 
 (f) beneficiary and method required to change such beneficiary;
 
-(g) a statement that alternative methods for the payment of group life policy proceeds of $15,000 or more must be offered to beneficiaries in lieu of a lump sum distribution, at their request. Alternative payment methods which must be offered at the request of the beneficiaries must include, but are not limited to, a life income option, an income option for fixed amounts or fixed time periods, and the option to select an interest-bearing account with the company with the right to select another option at a later date;
+(g) a statement that alternative methods for the payment of group life policy proceeds of $15,000 or more must be offered to beneficiaries in lieu of a lump-sum distribution, at their request. Alternative payment methods which must be offered at the request of the beneficiaries must include, but are not limited to, a life income option, an income option for fixed amounts or fixed time periods, and the option to select an interest-bearing account with the company with the right to select another option at a later date;
 
 (h) in the case of a group term insurance policy if the policy provides that insurance of the certificate holder will terminate, in case of a policy issued to an employer, by reason of termination of the certificate holder's employment, or in case of a policy issued to an organization of which the certificate holder is a member, by reason of termination of membership, a provision to the effect that in case of termination of employment or membership, or in case of termination of the group policy, the certificate holder shall be entitled to have issued by the insurer, without evidence of insurability, upon application made to the insurer within 31 days after the termination, and upon payment of the premium applicable to the class of risk to which that person belongs and to the form and amount of the policy at that person's then attained age, a policy of life insurance only, in any one of the forms customarily issued by the insurer except term insurance, in an amount equal to the amount of the life insurance protection under such group insurance policy at the time of such termination; and shall contain a further provision to the effect that upon the death of the certificate holder during such 31-day period and before any such individual policy has become effective, the amount of insurance for which the certificate holder was entitled to make application shall be payable as a death benefit by the insurer.
 
@@ -720,9 +720,27 @@ This subdivision declares and codifies without modifying the existing right of a
 
 (3) the group policy is in the best interests of insured debtors.
 
+### Subd. 4. Limits of group life insurance.
+
+Group life insurance offered to a resident of this state under a group life insurance policy issued to a group other than one described in section 60A.02, subdivision 28 , shall be subject to the following requirements:
+
+(1) no such group life insurance policy shall be delivered in this state unless the commissioner finds that:
+
+(i) the issuance of the group policy is not contrary to the best interest of the public;
+
+(ii) the issuance of the group policy would result in economies of acquisition or administration; and
+
+(iii) the benefits are reasonable in relation to the premiums charged;
+
+(2) no such group life insurance coverage may be offered in this state by an insurer under a policy issued in another state unless this state or another state having requirements substantially similar to those contained in clause (1) has made a determination that the requirements have been met;
+
+(3) the premium for the policy must be paid either from the policyholder's funds or from funds contributed by the covered persons, or from both; and
+
+(4) an insurer may exclude or limit the coverage on any person as to whom evidence of individual insurability is not satisfactory to the insurer.
+
 ### History:
 
-1967 c 395 art 2 s 9 ; 1973 c 439 s 1 ; 1986 c 444 ; 1989 c 330 s 5 ; 1994 c 485 s 21 ; 1995 c 116 s 1 ; 1995 c 171 s 65 ; 1996 c 446 art 1 s 12 ; 1997 c 222 s 6
+1967 c 395 art 2 s 9 ; 1973 c 439 s 1 ; 1986 c 444 ; 1989 c 330 s 5 ; 1994 c 485 s 21 ; 1995 c 116 s 1 ; 1995 c 171 s 65 ; 1996 c 446 art 1 s 12 ; 1997 c 222 s 6 ; 2010 c 275 art 1 s 6
 
 ## 61A.091 EMPLOYEE GROUP LIFE INSURANCE PLANS.
 
@@ -752,7 +770,7 @@ Every covered employee electing to continue coverage shall pay the employee's fo
 
 ### Subd. 3. Notice of options.
 
-Upon termination of or layoff from employment of a covered employee, the employer shall inform the employee of:
+Upon termination of or layoff from employment of a covered employee, the employer shall inform the employee within 14 days after termination or layoff of:
 
 (1) the employee's right to elect to continue the coverage;
 
@@ -786,7 +804,7 @@ This section applies to a policy, certificate of insurance, or similar evidence 
 
 ### History:
 
-1987 c 337 s 42 ; 1989 c 330 s 6 ; 1994 c 485 s 22 ; 1995 c 258 s 17 ,18; 2000 c 483 s 10 ; 2002 c 307 art 2 s 1 ; 2002 c 330 s 7 ; 2006 c 255 s 6 ; 2007 c 104 s 3
+1987 c 337 s 42 ; 1989 c 330 s 6 ; 1994 c 485 s 22 ; 1995 c 258 s 17 ,18; 2000 c 483 s 10 ; 2002 c 307 art 2 s 1 ; 2002 c 330 s 7 ; 2006 c 255 s 6 ; 2007 c 104 s 3 ; 2010 c 384 s 14
 
 ## 61A.093 CERTIFICATE OF INSURANCE.
 
@@ -1192,13 +1210,15 @@ This section shall not apply to any reinsurance, group annuity purchased under a
 
 (1) that upon cessation of payment of considerations under a contract, or upon the written request of the contract owner, the company shall grant a paid-up annuity benefit on a plan stipulated in the contract of the value specified in subdivisions 5, 6, 7, 8 and 10;
 
-(2) if a contract provides for a lump sum settlement at maturity, or at any other time, that upon surrender of the contract at or prior to the commencement of any annuity payments, the company shall pay in lieu of any paid-up annuity benefit a cash surrender benefit of the amount specified in subdivisions 5, 6, 8 and 10. The company may reserve the right to defer the payment of the cash surrender benefit for a period not to exceed six months after demand therefor with surrender of the contract after making a written request and receiving written approval of the commissioner. The request must address the necessity and equitability to all contract holders of the deferral;
+(2) if a contract provides for a lump-sum settlement at maturity, or at any other time, that upon surrender of the contract at or prior to the commencement of any annuity payments, the company shall pay in lieu of any paid-up annuity benefit a cash surrender benefit of the amount specified in subdivisions 5, 6, 8 and 10. The company may reserve the right to defer the payment of the cash surrender benefit for a period not to exceed six months after demand therefor with surrender of the contract after making a written request and receiving written approval of the commissioner. The request must address the necessity and equitability to all contract holders of the deferral;
 
 (3) a statement of the mortality table, if any, and interest rates used in calculating any minimum paid-up annuity, cash surrender or death benefits that are guaranteed under the contract, together with sufficient information to determine the amounts of the benefits; and
 
 (4) a statement that any paid-up annuity, cash surrender or death benefits that may be available under the contract are not less than the minimum benefits required by any statute of the state in which the contract is delivered and an explanation of the manner in which the benefits are altered by the existence of any additional amounts credited by the company to the contract, any indebtedness to the company on the contract or any prior withdrawals from or partial surrenders of the contract.
 
 (b) Notwithstanding the requirements of this subdivision, any deferred annuity contract may provide that if no considerations have been received under a contract for a period of two full years and the portion of the paid-up annuity benefit at maturity on the plan stipulated in the contract arising from considerations paid prior to that period would be less than $20 monthly, the company may at its option terminate the contract by payment in cash of the then present value of the portion of the paid-up annuity benefit, calculated on the basis of the mortality table, if any, and interest rate specified in the contract for determining the paid-up annuity benefit, and by the payment shall be relieved of any further obligation under the contract.
+
+(c) If a death benefit becomes payable as specified in the contract, the contract may not treat the payment of the death benefit as a surrender of the annuity contract or otherwise impose a surrender penalty.
 
 ### Subd. 4. Minimum values.
 
@@ -1262,7 +1282,7 @@ After August 1, 2003, a company may elect to apply its provisions to annuity con
 
 ### History:
 
-1978 c 662 s 6 ; 1979 c 50 s 8 -10; 2003 c 51 s 10 -14
+1978 c 662 s 6 ; 1979 c 50 s 8 -10; 2003 c 51 s 10 -14; 2010 c 275 art 1 s 7
 
 ## STANDARD VALUATION LAW
 
@@ -1528,7 +1548,7 @@ For the purposes of sections 61A.24 and 61A.25 , insurers may utilize the 1958 C
 
 ### Subd. 2. 2001 CSO Preferred Class Structure Mortality Table.
 
-At the election of the insurer, for each calendar year of issue, for any one or more specified plans of insurance and subject to satisfying the conditions stated in this section, the 2001 CSO Preferred Class Structure Mortality Table may be substituted in place of the 2001 CSO Smoker or Nonsmoker Mortality Table as the minimum valuation standard under section 61A.25 for policies issued on or after January 1, 2007. No such election must be made until the insurer demonstrates at least 20 percent of the business to be valued on this table is in one or more of the preferred classes. A table from the 2001 CSO Preferred Class Structure Mortality Table used in place of a 2001 CSO Mortality Table, pursuant to the requirements of this section, will be treated as part of the 2001 CSO Mortality Table only for purposes of reserve valuation pursuant to section 61A.25 and Minnesota Rules, chapter 2748.
+At the election of the insurer, for each calendar year of issue, for any one or more specified plans of insurance and subject to satisfying the conditions stated in this section, the 2001 CSO Preferred Class Structure Mortality Table may be substituted in place of the 2001 CSO Smoker or Nonsmoker Mortality Table as the minimum valuation standard under section 61A.25 for policies issued on or after January 1, 2007. For policies issued on or after January 1, 2004, and prior to January 1, 2007, these tables may be substituted with the written consent of the commissioner and subject to the conditions in subdivision 3. In determining such consent, the commissioner may rely on the consent of the commissioner of the company's state of domicile. No such election must be made until the insurer demonstrates at least 20 percent of the business to be valued on this table is in one or more of the preferred classes. A table from the 2001 CSO Preferred Class Structure Mortality Table used in place of a 2001 CSO Mortality Table, pursuant to the requirements of this section, will be treated as part of the 2001 CSO Mortality Table only for purposes of reserve valuation pursuant to section 61A.25 and Minnesota Rules, chapter 2748.
 
 ### Subd. 3. Conditions.
 
@@ -1544,11 +1564,19 @@ At the election of the insurer, for each calendar year of issue, for any one or 
 
 (2) the present value of death benefits over the future life of the contracts, using anticipated mortality experience without recognition of mortality improvement beyond the valuation date for each class, is less than the present value of death benefits using the preferred smoker valuation basic table corresponding to the valuation table being used for that class.
 
-(c) Unless exempted by the commissioner, every authorized insurer using the 2001 CSO Preferred Class Structure Table shall annually file with the commissioner, the NAIC, or a statistical agent designated by the NAIC and acceptable to the commissioner, statistical reports showing mortality and such other information as the commissioner may deem necessary or expedient for the administration of the provisions of this section. The form of the reports shall be established by the commissioner or the commissioner may require the use of a form established by the NAIC or by a statistical agent designated by the NAIC and acceptable to the commissioner.
+(c) Unless exempted by the commissioner, every authorized insurer using the 2001 CSO Preferred Class Structure Mortality Table shall annually file with the commissioner, the NAIC, or a statistical agent designated by the NAIC and acceptable to the commissioner, statistical reports showing mortality and such other information as the commissioner may deem necessary or expedient for the administration of the provisions of this section. The form of the reports shall be established by the commissioner or the commissioner may require the use of a form established by the NAIC or by a statistical agent designated by the NAIC and acceptable to the commissioner.
+
+(d) The use of the 2001 CSO Preferred Class Structure Mortality Table for the valuation of policies issued prior to January 1, 2007, shall not be permitted in any statutory financial statement in which a company reports, with respect to any policy or portion of a policy coinsured, either of the following:
+
+(1) in cases where the mode of payment of the reinsurance premium is less frequent than the mode of payment of the policy premium, a reserve credit that exceeds, by more than the amount specified in this paragraph as Y, the gross reserve calculated before reinsurance. Y is the amount of the gross reinsurance premium that (i) provides coverage for the period from the next policy premium due date to the earlier of the end of the policy year and the next reinsurance premium due date, and (ii) would be refunded to the ceding entity upon the termination of the policy; or
+
+(2) in cases where the mode of payment of the reinsurance premium is more frequent than the mode of payment of the policy premium, a reserve credit that is less than the gross reserve, calculated before reinsurance, by an amount that is less than the amount specified in this paragraph as Z. Z is the amount of the gross reinsurance premium that the ceding entity would need to pay the assuming company to provide reinsurance coverage from the period of the next reinsurance premium due date to the next policy premium due date minus any liability established for the proportionate amount not remitted to the reinsurer.
+
+(e) For purposes of paragraph (d), the reserve (1) for the mean reserve method shall be defined as the mean reserve minus the deferred premium asset, and (2) for the midterminal reserve method shall include the unearned premium reserve. A company may estimate and adjust its accounting on an aggregate basis in order to meet the conditions to use the 2001 CSO Preferred Class Structure Mortality Table.
 
 ### History:
 
-2007 c 104 s 5 ; 2008 c 344 s 7
+2007 c 104 s 5 ; 2008 c 344 s 7 ; 2010 c 275 art 1 s 8 ,9
 
 ## 61A.258 PRENEED INSURANCE PRODUCTS; MINIMUM MORTALITY STANDARDS FOR RESERVES AND NONFORFEITURE VALUES.
 
@@ -1714,7 +1742,7 @@ The vendor's equity in a contract for deed qualifies as a loan secured by mortga
 
 (2) rated in one of the four highest rating categories by at least one nationally recognized statistical rating organization, or are rated in one of the two highest categories established by the Securities Valuation Office of the National Association of Insurance Commissioners.
 
-(f) Noninvestment grade obligations: A company may acquire noninvestment grade obligations as defined in subclause (i) (hereinafter noninvestment grade obligations) which meet the earnings test set forth in subclause (ii). A company may not acquire a noninvestment grade obligation if the acquisition will cause the company to exceed the limitations set forth in subclause (iii).
+(f) Noninvestment grade obligations: A company may acquire noninvestment grade obligations as defined in item (i) (hereinafter noninvestment grade obligations) which meet the earnings test set forth in item (ii). A company may not acquire a noninvestment grade obligation if the acquisition will cause the company to exceed the limitations set forth in item (iii).
 
 (i) A noninvestment grade obligation is an obligation of a business entity, organized under the laws of the United States or any state thereof, or the Dominion of Canada or any province thereof, that is not rated in one of the four highest rating categories by at least one nationally recognized statistical rating organization, or is not rated in one of the two highest categories established by the Securities Valuation Office of the National Association of Insurance Commissioners.
 
