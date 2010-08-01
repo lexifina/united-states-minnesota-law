@@ -102,13 +102,17 @@ As used in sections 80E.01 to 80E.17 , unless the context otherwise requires, th
 
 "Line-make" means motor vehicles that are offered for sale, lease, or distribution under a common name, trademark, service mark, or brand name of the manufacturer, distributor, or factory branch.
 
+### Subd. 10b. Area of sales effectiveness.
+
+"Area of sales effectiveness" means a geographic area designated in a franchise agreement or related document where a new motor vehicle dealer is responsible for effectively selling, servicing, and otherwise representing the products of the manufacturer, distributor, or factory branch.
+
 ### Subd. 11.
 
 [Repealed, 1985 c 34 s 6 ]
 
 ### History:
 
-1981 c 59 s 4 ; 1982 c 452 s 1 ; 2009 c 34 s 1
+1981 c 59 s 4 ; 1982 c 452 s 1 ; 2009 c 34 s 1 ; 2010 c 339 s 1
 
 ## 80E.04 WARRANTY OBLIGATIONS TO DEALERS.
 
@@ -320,15 +324,17 @@ It shall be unlawful for any manufacturer, distributor, or factory branch to req
 
 (g) prevent or attempt to prevent, by contract or otherwise, any motor vehicle dealer from changing the executive management control of the new motor vehicle dealer unless the franchisor proves that the change of executive management will result in executive management control by a person who is not of good moral character or who does not meet the franchisor's existing reasonable capital standards and, with consideration given to the volume of sales and services of the new motor vehicle dealer, uniformly applied minimum business experience standards in the market area; provided, that where the manufacturer, distributor, or factory branch rejects a proposed change in executive management control, the manufacturer, distributor, or factory branch shall give written notice of its reasons to the dealer;
 
-(h) refrain from participation in the management of, investment in, or the acquisition of, any other line of new motor vehicle or related products or establishment of another make or line of new motor vehicles in the same dealership facilities as those of the manufacturer; provided, however, that this clause does not apply unless the new motor vehicle dealer maintains a reasonable line of credit for each make or line of new motor vehicle, and that the new motor vehicle dealer remains in substantial compliance with the terms and conditions of the franchise and with any reasonable facilities requirements of the manufacturer and that the acquisition or addition is not unreasonable in light of all existing circumstances; provided further that if a manufacturer determines to deny a dealer's request for a change described in this paragraph, such denial must be in writing, must offer an analysis of the grounds for the denial addressing the criteria contained in this paragraph, and must be delivered to the new motor vehicle dealer within 60 days after the manufacturer receives the completed application or documents customarily used by the manufacturer for dealer actions described in this paragraph. If a denial that meets the requirements of this paragraph is not sent within this period, the manufacturer shall be deemed to have given its consent to the proposed change;
+(h) refrain from participation in the management of, investment in, or the acquisition of, any other line of new motor vehicle or related products or establishment of another make or line of new motor vehicles in the same dealership facilities as those of the manufacturer; provided, however, that this clause does not apply unless the new motor vehicle dealer maintains a reasonable line of credit for each make or line of new motor vehicle, and that the new motor vehicle dealer remains in substantial compliance with the terms and conditions of the franchise and with any reasonable facilities requirements of the manufacturer and that the acquisition or addition is not unreasonable in light of all existing circumstances; provided further that if a manufacturer determines to deny a dealer's request for a change described in this paragraph, such denial must be in writing, must offer an analysis of the grounds for the denial addressing the criteria contained in this paragraph, and must be delivered to the new motor vehicle dealer within 60 days after the manufacturer receives the completed application or documents customarily used by the manufacturer for dealer actions described in this paragraph. If a denial that meets the requirements of this paragraph is not sent within this period, the manufacturer shall be deemed to have given its consent to the proposed change.
 
-(i) during the course of the agreement, change the location of the new motor vehicle dealership or make any substantial alterations to the dealership premises during the course of the agreement, when to do so would be unreasonable; or
+For purposes of this section and sections 80E.07, subdivision 1 , paragraph (c), and 80E.14 , subdivision 4, reasonable facilities requirements shall not include a requirement that a dealer establish or maintain exclusive facilities for the manufacturer of a line make unless determined to be reasonable in light of all existing circumstances or the dealer and the manufacturer voluntarily agree to such a requirement and separate and adequate consideration was offered and accepted;
+
+(i) during the course of the agreement, change the location of the new motor vehicle dealership or make any substantial alterations to the dealership premises during the course of the agreement, when to do so would be unreasonable or if the manufacturer fails to provide the dealer 180 days' prior written notice of a required change in location or substantial premises alteration; or
 
 (j) prospectively assent to a release, assignment, novation, waiver, or estoppel whereby a dealer relinquishes any rights under sections 80E.01 to 80E.17 , or which would relieve any person from liability imposed by sections 80E.01 to 80E.17 or to require any controversy between a new motor vehicle dealer and a manufacturer, distributor, or factory branch to be referred to any person or tribunal other than the duly constituted courts of this state or the United States, if the referral would be binding upon the new motor vehicle dealer.
 
 ### History:
 
-1981 c 59 s 13 ; 1985 c 34 s 4 ; 1991 c 69 s 5 ; 2009 c 34 s 4
+1981 c 59 s 13 ; 1985 c 34 s 4 ; 1991 c 69 s 5 ; 2009 c 34 s 4 ; 2010 c 339 s 2
 
 ## 80E.13 UNFAIR PRACTICES BY MANUFACTURERS, DISTRIBUTORS, FACTORY BRANCHES.
 
@@ -342,7 +348,7 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 (d) increase prices of new motor vehicles which the new motor vehicle dealer had ordered for private retail consumers prior to the dealer's receiving the written official price increase notification. A sales contract signed by a private retail consumer shall constitute evidence of each order if the vehicle is in fact delivered to that customer. In the event of manufacturer price reductions, the amount of any reduction received by a dealer shall be passed on to the private retail consumer by the dealer if the retail price was negotiated on the basis of the previous higher price to the dealer;
 
-(e) offer any refunds or other types of inducements to any new motor vehicle dealer for the purchase of new motor vehicles of a certain line make without making the same offer to all other new motor vehicle dealers in the same line make within the relevant market area;
+(e) offer any refunds or other types of inducements to any new motor vehicle dealer for the purchase of new motor vehicles of a certain line make without making the same offer to all other new motor vehicle dealers in the same line make within geographic areas reasonably determined by the manufacturer;
 
 (f) release to any outside party, except under subpoena or in an administrative or judicial proceeding involving the manufacturer or dealer, any business, financial, or personal information which may be provided by the dealer to the manufacturer, without the express written consent of the dealer or unless pertinent to judicial or governmental administrative proceedings or to arbitration proceedings of any kind;
 
@@ -350,11 +356,7 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 (h) unfairly discriminate among its new motor vehicle dealers with respect to warranty reimbursement or authority granted its new vehicle dealers to make warranty adjustments with retail customers;
 
-(i) compete with a new motor vehicle dealer in the same line make operating under an agreement or franchise from the same manufacturer, distributor, or factory branch. A manufacturer, distributor, or factory branch is considered to be competing when it has an ownership interest, other than a passive interest held for investment purposes, in a dealership of its line make located within the state. A manufacturer, distributor, or factory branch shall not, however, be deemed to be competing:
-
-(1) when operating a dealership, either temporarily or for a reasonable period, which is for sale to any qualified independent person at a fair and reasonable price, or when involved in a bona fide relationship in which an independent person has made a significant investment subject to loss in the dealership and can reasonably expect to acquire full ownership and full management and operational control of the dealership within a reasonable time on reasonable terms and conditions; or
-
-(2) if it has an existing direct or indirect ownership interest in a new motor vehicle dealer in this state as of January 1, 2000, and has no more than four franchised dealers in this state. A manufacturer, distributor, or factory branch described in this clause that has unaffiliated dealers of the same line make in this state may acquire an interest in existing dealers of that line make but it may not establish any new dealership in which it would own an interest or approve an additional location for the sale of new motor vehicles by an affiliated dealership. A manufacturer, distributor, or factory branch described in this clause is permitted to alter its ownership interest in a new motor vehicle dealer;
+(i) compete with a new motor vehicle dealer in the same line make operating under an agreement or franchise from the same manufacturer, distributor, or factory branch. A manufacturer, distributor, or factory branch is considered to be competing when it has an ownership interest, other than a passive interest held for investment purposes, in a dealership of its line make located within the state. A manufacturer, distributor, or factory branch shall not, however, be deemed to be competing when operating a dealership, either temporarily or for a reasonable period, which is for sale to any qualified independent person at a fair and reasonable price, or when involved in a bona fide relationship in which an independent person has made a significant investment subject to loss in the dealership and can reasonably expect to acquire full ownership and full management and operational control of the dealership within a reasonable time on reasonable terms and conditions;
 
 (j) prevent a new motor vehicle dealer from transferring or assigning a new motor vehicle dealership to a qualified transferee. There shall be no transfer, assignment of the franchise, or major change in the executive management of the dealership, except as is otherwise provided in sections 80E.01 to 80E.17 , without consent of the manufacturer, which shall not be withheld without good cause. In determining whether good cause exists for withholding consent to a transfer or assignment, the manufacturer, distributor, factory branch, or importer has the burden of proving that the transferee is a person who is not of good moral character or does not meet the franchisor's existing and reasonable capital standards and, considering the volume of sales and service of the new motor vehicle dealer, reasonable business experience standards in the market area. Denial of the request must be in writing and delivered to the new motor vehicle dealer within 60 days after the manufacturer receives the completed application customarily used by the manufacturer, distributor, factory branch, or importer for dealer appointments. If a denial is not sent within this period, the manufacturer shall be deemed to have given its consent to the proposed transfer or change. In the event of a proposed sale or transfer of a franchise, the manufacturer, distributor, factory branch, or importer shall be permitted to exercise a right of first refusal to acquire the franchisee's assets or ownership if:
 
@@ -376,31 +378,49 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 (m) fail or refuse to offer to its same line make franchised dealers all models manufactured for that line make, other than alternative fuel vehicles as defined in section 216C.01, subdivision 1b . Failure to offer a model is not a violation of this section if the failure is not arbitrary and is due to a lack of manufacturing capacity, a strike, labor difficulty, or other cause over which the manufacturer, distributor, or factory branch has no control;
 
-(n) require a dealer to pay an extra fee, or remodel, renovate, or recondition the dealer's existing facilities, or purchase unreasonable advertising displays, training, tools, or other materials, or to require the dealer to establish exclusive facilities or dedicated personnel as a prerequisite to receiving a model or a series of vehicles.
+(n) require a dealer to pay an extra fee, or remodel, renovate, or recondition the dealer's existing facilities, or purchase unreasonable advertising displays, training, tools, or other materials, or to require the dealer to establish exclusive facilities or dedicated personnel as a prerequisite to receiving a model or a series of vehicles;
+
+(o) require a dealer to adhere to performance standards that are not applied uniformly to other similarly situated dealers.
+
+A performance standard, sales objective, or program for measuring dealership performance that may have a material effect on a dealer, including the dealer's right to payment under any incentive or reimbursement program, and the application of the standard or program by a manufacturer, distributor, or factory branch must be fair, reasonable, equitable, and based on accurate information.
+
+A manufacturer, distributor, or factory branch has the burden of proving that the performance standard, sales objective, or program for measuring dealership performance is fair and reasonable under this subdivision; or
+
+(p) unreasonably reduce a dealer's area of sales effectiveness without giving at least 90 days' notice of the proposed reduction. The change may not take effect if the dealer commences a civil action to determine whether there is good cause for the change within the 90 days' notice period. The burden of proof in such an action shall be on the manufacturer or distributor.
 
 ### History:
 
-1981 c 59 s 14 ; 1988 c 611 s 8 ; 1991 c 69 s 6 ; 2000 c 409 s 1 ; 2001 c 62 s 1
+1981 c 59 s 14 ; 1988 c 611 s 8 ; 1991 c 69 s 6 ; 2000 c 409 s 1 ; 2001 c 62 s 1 ; 2010 c 339 s 3
 
 ## 80E.135 WAIVERS AND MODIFICATIONS PROHIBITED.
 
 ### Subdivision 1. Prohibition.
 
-No manufacturer, distributor, or factory branch shall, before entering into a franchise with a new motor vehicle dealer or during the franchise term, use any written instrument, agreement, or waiver, to attempt to nullify or modify any provision of this chapter, restrict a dealer from participation in the management of, investment in, or the acquisition or establishment of any other line of new motor vehicle or related product as provided in section 80E.12 , paragraph (h), or prevent a new motor vehicle dealer from bringing an action in a particular forum otherwise available under law. These instruments, agreements, and waivers are null and void.
+No manufacturer, distributor, or factory branch shall, before entering into a franchise with a new motor vehicle dealer or during the franchise term, use any written instrument, agreement, or waiver, to attempt to nullify or modify any provision of this chapter or prevent a new motor vehicle dealer from bringing an action in a particular forum otherwise available under law. These instruments, agreements, and waivers are null and void.
+
+### Subd. 1a. Site control agreements.
+
+No manufacturer, distributor, or factory branch shall directly or indirectly condition the awarding of a franchise to a prospective new motor vehicle dealer, the addition of a line make or franchise to an existing dealer, the renewal of a franchise of an existing dealer, the approval of the relocation of an existing dealer's facility, or the approval of the sale or transfer of the ownership of a franchise on the willingness of a dealer, proposed new dealer, or owner of an interest in the dealership facility to enter into a site control agreement or exclusive use agreement. For purposes of this section, the terms "site control agreement" and "exclusive use agreement" include any agreement that has the effect of either:
+
+(1) requiring that the dealer establish or maintain exclusive dealership facilities; or
+
+(2) restricting the ability of the dealer, or the ability of the dealer's lessor in the event the dealership facility is being leased, to transfer, sell, lease, or change the use of the dealership premises, whether by sublease, lease, collateral pledge of lease, right of first refusal to purchase or lease the dealership facilities, option to purchase the dealership facilities, option to lease the dealership facilities, or other similar agreement, regardless of the parties to the agreement.
+
+Any provision contained in any agreement that is inconsistent with the provisions of this subdivision is voidable at the election of the affected dealer or owner of an interest in the dealership facility. This subdivision does not limit the right of a manufacturer, distributor, factory branch, or importer to exercise a right of first refusal under section 80E.13 , paragraph (j), to acquire a franchisee's assets or ownership in the event of a proposed sale or transfer of a franchise.
 
 ### Subd. 2. Applicability.
 
-This section does not apply to an agreement between a dealer and a manufacturer, distributor, or factory branch that restricts or prohibits a dealer from participation in the management of, investment in, or the acquisition or establishment of any other line of new motor vehicle or related product if the agreement:
+Subdivision 1a does not apply to a site control agreement or an exclusive use agreement if the agreement:
 
-(1) is voluntarily entered into by the dealer and its execution is not a condition of approval of the transaction by a manufacturer, distributor, or factory branch;
+(1) is voluntarily entered into by the dealer or the dealer's lessor as described in subdivision 1a and its execution is not a condition of approval of a transaction by a manufacturer, distributor, or factory branch;
 
 (2) clearly and conspicuously discloses that the agreement is voluntary; and
 
-(3) provides for a separate consideration to the dealer.
+(3) provides for a separate consideration to the dealer or dealer's lessor.
 
 ### History:
 
-1988 c 611 s 9 ; 2009 c 34 s 5
+1988 c 611 s 9 ; 2009 c 34 s 5 ; 2010 c 339 s 4
 
 ## 80E.14 LIMITATIONS ON ESTABLISHING OR RELOCATING DEALERSHIPS.
 
@@ -438,11 +458,35 @@ In determining whether good cause has been established for entering into or relo
 
 ### Subd. 3. Successor manufacturers.
 
-If an entity other than the original manufacturer or distributor of a line-make becomes the manufacturer or distributor for the line-make and intends to distribute motor vehicles of that line-make in this state, the entity shall offer those dealers a new franchise agreement for the line-make on substantially similar terms and conditions.
+(a) If an entity other than the original manufacturer or distributor of a line-make becomes the manufacturer or distributor for the line-make and intends to distribute motor vehicles of that line-make in this state, the entity shall offer those dealers a new franchise agreement for the line-make on substantially similar terms and conditions.
+
+(b) For purposes of this subdivision, the following definitions apply:
+
+(1) "successor manufacturer" means a motor vehicle manufacturer, distributor, or factory branch that, on or after January 1, 2009, acquires, succeeds to, or assumes any part of the business of another manufacturer, referred to as the "predecessor manufacturer," as the result of a court-approved sale;
+
+(2) "relevant market area" is the area within a ten-mile radius around the site of the previous franchisee's dealership facility; and
+
+(3) "former franchisee" is a new motor vehicle dealer that was party to a franchise agreement with a predecessor manufacturer and that has either:
+
+(i) entered into a termination agreement or deferred termination agreement with a predecessor or successor manufacturer related to the franchise; or
+
+(ii) has had the franchise canceled, terminated, nonrenewed, noncontinued, rejected, nonassumed, or otherwise ended by a predecessor or successor manufacturer.
+
+(c) For a period of three years from the date that a former franchisee was terminated, it shall be unlawful for the successor manufacturer to enter into a same line make franchise with any person or to permit the relocation of any existing same line make franchise, for a line make of the predecessor manufacturer that would be located or relocated within the relevant market area without first offering the additional or relocated franchise to the former franchisee, or the designated successor of such former franchisee in the event the former franchisee is deceased or disabled, at no cost and without any requirements or restrictions other than those imposed generally on the manufacturer's other franchisees at that time, unless one of the following applies:
+
+(1) as a result of the former franchisee's cancellation, termination, noncontinuance, or nonrenewal of the franchise, the predecessor manufacturer had consolidated the line make with another of its line makes for which the predecessor manufacturer had a franchisee with a then existing dealership facility located within that relevant market area;
+
+(2) the successor manufacturer has paid the former franchisee, or the designated successor of such former franchisee in the event the former franchisee is deceased or disabled, all amounts provided in section 80E.09 ; or
+
+(3) the successor manufacturer proves that the former franchisee, or the designated successor of such former franchisee in the event the former franchisee is deceased or disabled, by reason of lack of training, lack of prior experience, poor past performance, lack of financial ability, or poor character, is unfit to own or manage the dealership pursuant to the successor manufacturer's reasonable requirements for appointment as a dealer. A successor manufacturer who seeks to assert that a former franchisee is unfit to own or manage the dealership shall have the burden of proving lack of fitness in any action to enforce the provisions of this subdivision.
+
+### Subd. 4. Consolidations.
+
+A manufacturer shall not unreasonably deny the request of two or more new motor vehicle dealers who hold franchises representing different line makes of the same manufacturer to consolidate the dealers' ownership and facilities, provided that the resulting new motor vehicle dealer remains in substantial compliance with reasonable capital, credit, and facilities' requirements of the manufacturer, and provided further that the existing location of the dealership holding the franchise or franchises to be relocated is the nearest of that line make to the resulting consolidated facility, and that the resulting facility is not within a radius of ten miles of another dealer of any of the same line makes.
 
 ### History:
 
-1981 c 59 s 15 ; 1Sp1981 c 4 art 4 s 3 ; 1982 c 452 s 8 ; 1985 c 34 s 5 ; 1987 c 150 s 1 ,2; 1995 c 107 s 1 ; 2000 c 409 s 2 ; 2009 c 34 s 6
+1981 c 59 s 15 ; 1Sp1981 c 4 art 4 s 3 ; 1982 c 452 s 8 ; 1985 c 34 s 5 ; 1987 c 150 s 1 ,2; 1995 c 107 s 1 ; 2000 c 409 s 2 ; 2009 c 34 s 6 ; 2010 c 339 s 5 ,6
 
 ## 80E.15 MANUFACTURERS, DISTRIBUTORS, FACTORY BRANCHES ACTING AS LESSORS.
 
