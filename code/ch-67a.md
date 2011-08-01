@@ -68,31 +68,31 @@ TOWNSHIP MUTUAL FIRE INSURANCE COMPANIES
 
 FARMERS MUTUAL FIRE INSURANCE COMPANIES
 
-67A.27 | SCOPE.
+67A.27 | [Repealed, 2011 c 61 s 9 ]
 
-67A.28 | NUMBER OF MEMBERS AND PROPERTY REQUIRED, TERRITORY AND TYPES OF INSURANCE.
+67A.28 | [Repealed, 2011 c 61 s 9 ]
 
-67A.29 | GOVERNMENT.
+67A.29 | [Repealed, 2011 c 61 s 9 ]
 
-67A.30 | APPLICATIONS AND FEES.
+67A.30 | Subdivisions renumbered, repealed, or no longer in effect
 
-67A.31 | INSURABLE PROPERTY.
+67A.31 | [Repealed, 2011 c 61 s 9 ]
 
-67A.32 | POLICY TERM.
+67A.32 | [Repealed, 2011 c 61 s 9 ]
 
 67A.33 | [Repealed, 1975 c 15 s 22 ]
 
-67A.34 | CLASSIFICATION OF PROPERTY.
+67A.34 | [Repealed, 2011 c 61 s 9 ]
 
-67A.35 | NONRESIDENT MEMBERS.
+67A.35 | [Repealed, 2011 c 61 s 9 ]
 
-67A.36 | LOSSES.
+67A.36 | [Repealed, 2011 c 61 s 9 ]
 
-67A.37 | TERMINATION OF MEMBERSHIP.
+67A.37 | [Repealed, 2011 c 61 s 9 ]
 
-67A.38 | ANNUAL MEETING.
+67A.38 | [Repealed, 2011 c 61 s 9 ]
 
-67A.39 | EMERGENCY FUND.
+67A.39 | [Repealed, 2011 c 61 s 9 ]
 
 MUTUAL REINSURANCE OR GUARANTY ASSOCIATIONS
 
@@ -606,165 +606,43 @@ Any officer of any such company, or employee thereof, who shall neglect or refus
 
 ## FARMERS MUTUAL FIRE INSURANCE COMPANIES
 
-## 67A.27 SCOPE.
+67A.27 [Repealed, 2011 c 61 s 9 ]
 
-Sections 67A.27 to 67A.39 are limited to such companies as are now in existence. No such companies shall hereafter be formed.
+67A.28 [Repealed, 2011 c 61 s 9 ]
 
-### History:
+67A.29 [Repealed, 2011 c 61 s 9 ]
 
-1967 c 395 art 8 s 27
+## 67A.30
 
-## 67A.28 NUMBER OF MEMBERS AND PROPERTY REQUIRED, TERRITORY AND TYPES OF INSURANCE.
+### Subdivision 1.
 
-The incorporators of a farmers mutual fire insurance company shall not be less than 25 in number and owning in the aggregate movable farm property worth at least $50,000, located anywhere in this state. Such company may insure like property anywhere in this state against the perils of fire, lightning, explosion, earthquake, theft, vandalism, collapse of bridges, upset, overturn, collision, riot, riot attending a strike, civil commotion, aircraft, vehicles, smoke, breakage of glass, weight of ice, snow or sleet, freezing, leakage of water or other substance, electrical power interruption or electrical breakdown from any cause, and as to livestock against loss or damage by electrocution by electrical currents artificially generated, attack by dogs or wild animals, drowning, accidental shooting, loading or unloading, collapse of buildings or straw or hay stacks, or collision or overturn of conveyances, and consequential losses as a result of damage from any of the perils listed except public liability.
-
-### History:
-
-1967 c 395 art 8 s 28 ; 1971 c 522 s 1
-
-## 67A.29 GOVERNMENT.
-
-### Subdivision 1. Board of directors and officers.
-
-Every company so formed shall choose of their number not less than five, nor more than nine, directors to manage the affairs of the company, who shall hold their office for such period as may be fixed by the bylaws of the company not exceeding three years and until their successors are elected and have qualified; and these directors shall choose one of their number president, one vice-president, and one secretary; they shall choose a treasurer, who may or may not be a member of the board, but shall be a member of the company. The articles of incorporation of the company may provide that the president, the vice-president, the secretary, and the treasurer may be chosen by the direct vote of the members at the annual meeting. In this case, the election of these persons as president, vice-president, and secretary shall constitute them members of the board of directors and the remaining members of the board shall be elected as provided in subdivision 1.
-
-### Subd. 2. Officers, bond.
-
-The officers and employees of the company shall give bond to the company in such sum as the directors shall determine.
-
-### Subd. 3. Investments.
-
-The directors may authorize the treasurer to loan on first real estate securities such sums of money on hand as they may determine, or to deposit any or all sums of money on hand in such banks as they may designate.
-
-### History:
-
-1967 c 395 art 8 s 29 ; 1975 c 15 s 20 ; 1986 c 444
-
-## 67A.30 APPLICATIONS AND FEES.
-
-### Subdivision 1. Acceptance.
-
-The president and the secretary of the company may accept all applications and sign and issue policies agreeing, in the name of the company, to pay all losses and damages, not exceeding the sums named in the policies, sustained to property authorized to be insured in section 67A.31 for the term therein specified, and every application for insurance made to any authorized officer or agent, until refused by the proper officer, shall be of the same force and effect as a regularly issued policy and contract of insurance and, from the time of its receipt by an officer or agent, the property specified in the application shall be deemed insured in the same manner and to the same extent as if covered by a regular policy issued according to law and the regulations of the company.
+[Repealed, 2011 c 61 s 9 ]
 
 ### Subd. 2.
 
 [Repealed, 1975 c 15 s 22 ]
 
-### Subd. 3. Cash premium and agreement to assessment.
+### Subd. 3.
 
-Before the delivery of any policy the company shall collect the regular cash premium and policy fee and take the written agreement of the insured, of even date therewith, which shall be embodied in the application, to pay a pro rata share of losses or damages sustained by any member. The same shall be kept on file with the secretary.
+[Repealed, 2011 c 61 s 9 ]
 
-### History:
+67A.31 [Repealed, 2011 c 61 s 9 ]
 
-1967 c 395 art 8 s 30 ; 1986 c 444
-
-## 67A.31 INSURABLE PROPERTY.
-
-### Subdivision 1. Insurable property in rural areas.
-
-Farmers mutual fire insurance companies may insure dwellings and their contents, farm buildings and their contents, livestock, farm machinery, automobiles, country store buildings and the household goods therein, threshing machines, farm produce anywhere on the premises, churches and their contents, school houses and their contents, society and town halls and their contents, country blacksmith shops and country garages and their contents, country locker plants and their contents, parsonages and their contents and the barns and contents used in connection therewith, creameries, cheese factories and their equipment and contents and respective operators' dwelling houses and contents and barns and contents used in connection therewith.
-
-### Subd. 2. Insurable property in cities.
-
-They may also insure churches and dwellings, together with the usual outbuildings and the usual contents of those dwellings and churches and outbuildings, in any city except a city of the first class, or a city of the second class only with approval granted by the commissioner.
-
-### Subd. 3. County poor farm.
-
-They may also insure any county poor farm together with contents and such personal property as is used in connection therewith, and which real property, contents and personal property are situated in the county wherein these farmers mutual fire insurance companies are operating; provided, when at a duly called special or annual meeting of the policyholders it shall be duly decided by them by a majority vote to do so.
-
-### Subd. 4. County fair buildings.
-
-Any such company is hereby authorized to insure county fair buildings whether the same are situated either within or without the limits of a duly incorporated city.
-
-### Subd. 5. What may not be insured; property outside designated territory.
-
-No farmers mutual fire insurance company shall insure any property except that specifically authorized under this section nor any such property outside of the state of Minnesota, except personal property temporarily outside of the authorized territory.
-
-### Subd. 6. What may not be insured; exceptions.
-
-Otherwise than as herein provided, no such company shall insure any property within the limits of any city except that located upon lands actually used for farming or gardening purposes.
-
-### History:
-
-1967 c 395 art 8 s 31 ; 1973 c 123 art 5 s 7 ; 1975 c 15 s 21 ; 2008 c 344 s 46
-
-## 67A.32 POLICY TERM.
-
-The term of policies issued by farmers mutual fire insurance companies shall not exceed five years.
-
-### History:
-
-1967 c 395 art 8 s 32
+67A.32 [Repealed, 2011 c 61 s 9 ]
 
 67A.33 [Repealed, 1975 c 15 s 22 ]
 
-## 67A.34 CLASSIFICATION OF PROPERTY.
+67A.34 [Repealed, 2011 c 61 s 9 ]
 
-Every such company may classify property insured under different rates, corresponding as nearly as possible to the greater or less risk from fire by reason of location or construction, and issue its policies in accordance with such differences.
+67A.35 [Repealed, 2011 c 61 s 9 ]
 
-### History:
+67A.36 [Repealed, 2011 c 61 s 9 ]
 
-1967 c 395 art 8 s 34
+67A.37 [Repealed, 2011 c 61 s 9 ]
 
-## 67A.35 NONRESIDENT MEMBERS.
+67A.38 [Repealed, 2011 c 61 s 9 ]
 
-Nonresidents owning property in the state of Minnesota may become members, with all rights except eligibility to office.
-
-### History:
-
-1967 c 395 art 8 s 35
-
-## 67A.36 LOSSES.
-
-### Subdivision 1. Procedure in case of loss.
-
-Every member sustaining loss or damage by named perils shall immediately notify the secretary, who, if the claim exceeds $300, may forthwith convene the directors. The directors shall appoint a committee of three members, of which the secretary shall be one, to ascertain the amount of the loss, with authority to examine witnesses, to whom the secretary is hereby authorized to administer oaths. When the bylaws so provide, the secretary may act in place of, and with all the authority of, the committee; and when the claim does not exceed $300, the loss may be ascertained by the president and secretary, or either, with like authority.
-
-### Subd. 2. Arbitration.
-
-If the parties cannot agree upon the damages, the insured may apply to a judge of the district court of the county, who may appoint three disinterested persons, who shall make an award which shall be final, and deliver the same to the company.
-
-### Subd. 3. Assessments.
-
-When any loss shall be ascertained which exceeds in amount the cash funds of the company, the secretary, or, in the secretary's absence, the president, shall convene the directors, who shall levy an assessment upon each policyholder for the proportionate amount to be paid to cover this excess; or the company may borrow not to exceed two mills on each dollar of insurance written by it and then in force, and from that fund pay these losses, and afterwards levy assessments to pay the loans. If the fund for the payment of expenses is insufficient, the amount of the deficiency may be added to any assessment.
-
-### History:
-
-1967 c 395 art 8 s 36 ; 1986 c 444
-
-## 67A.37 TERMINATION OF MEMBERSHIP.
-
-### Subdivision 1. By member.
-
-Membership may be terminated at any time by giving written notice to the secretary and paying the withdrawing members' share of all existing claims.
-
-### Subd. 2. By company.
-
-Membership may also be terminated by the annulment of any policy by a majority of the directors and written notice thereof to the holder.
-
-### Subd. 3. Record.
-
-In either case the secretary shall record the same in a separate book.
-
-### History:
-
-1967 c 395 art 8 s 37
-
-## 67A.38 ANNUAL MEETING.
-
-The annual meeting shall be held before July first each year and the annual report shall then be read in full and within 30 days thereafter filed with the commissioner.
-
-### History:
-
-1967 c 395 art 8 s 38
-
-## 67A.39 EMERGENCY FUND.
-
-The directors of any such company may collect, by advance assessment and maintain in its treasury an emergency fund, not exceeding two mills on a dollar of the total amount of insurance in force, to be used in payment of losses and for other purposes for which assessments may be used.
-
-### History:
-
-1967 c 395 art 8 s 39
+67A.39 [Repealed, 2011 c 61 s 9 ]
 
 ## MUTUAL REINSURANCE OR GUARANTY ASSOCIATIONS
 
