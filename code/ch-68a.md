@@ -80,7 +80,7 @@ A title insurer shall establish and maintain a known claim reserve in an amount 
 
 (i) the amount of the statutory or unearned premium or reinsurance reserve legally held on January 1, 2004, which balance must be released according to the law in effect at the time the sums were added to the reserve, all as set forth in section 68A.02 ; and
 
-(ii) after January 1, 2004, a sum equal to a minimum of eight percent of the following items:
+(ii) after January 1, 2004, and until December 31, 2009, a sum equal to a minimum of eight percent of the total of subitems (A) and (B). After January 1, 2010, a sum equal to a minimum of 6.5 percent of the total of subitems (A) and (B):
 
 (A) direct risk premiums written; and
 
@@ -114,7 +114,7 @@ Year of addition | Release |
 
 ### History:
 
-2000 c 350 s 14 ; 2004 c 227 s 2
+2000 c 350 s 14 ; 2004 c 227 s 2 ; 2011 c 61 s 6
 
 ## 68A.04 DEFINITIONS.
 
