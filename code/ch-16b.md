@@ -108,6 +108,8 @@ MANAGEMENT OF STATE PROPERTY
 
 16B.24 | GENERAL AUTHORITY.
 
+16B.2405 | CAPITOL BUILDING POWERS AND DUTIES.
+
 16B.241 | COORDINATED FACILITY PLANNING.
 
 16B.242 | ENTERPRISE REAL PROPERTY ACCOUNT.
@@ -823,6 +825,26 @@ When a fluorescent lamp containing mercury is removed from service in a building
 ### History:
 
 1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109; 2010 c 369 s 1 ; 2010 c 382 s 7
+
+## 16B.2405 CAPITOL BUILDING POWERS AND DUTIES.
+
+The commissioner, upon receipt of funding for these purposes, shall:
+
+(1) maintain and operate the Capitol building and grounds according to section 16B.24 and other applicable law;
+
+(2) designate a project manager to oversee and manage predesign, design, and construction contracts and funding for all modifications to the Capitol building;
+
+(3) manage design and construction projects and funding for the Capitol building according to section 16B.31 and other applicable law;
+
+(4) lease space in the Capitol building, as provided in section 16B.24 , to state agencies, constitutional officers, and the court administrator on behalf of the judicial branch and allocate space in the Capitol building to the legislative branch as determined by the commission;
+
+(5) provide information about the Capitol building to the commission, legislative bodies, and others as needed regarding maintenance, operation, leasing, condition assessments, design, and construction projects; and
+
+(6) assist the State Capitol Preservation Commission with performance of its duties as needed.
+
+### History:
+
+1Sp2011 c 6 art 4 s 5
 
 ## 16B.241 COORDINATED FACILITY PLANNING.
 
@@ -2684,7 +2706,7 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### Subdivision 1. Creation.
 
-The Minnesota Geospatial Information Office is created under the supervision of the commissioner of administration.
+The Minnesota Geospatial Information Office is created under the supervision of the chief geospatial information officer, who is appointed by the chief information officer.
 
 ### Subd. 2. Responsibilities; authority.
 
@@ -2712,21 +2734,21 @@ The office must:
 
 (9) promote and coordinate geospatial technology training, technical guidance, and project support for state and local governments.
 
-### Subd. 4. Duties of chief geospatial information officer.
+### Subd. 4. Duties of chief information officer.
 
-(a) In consultation with the state geospatial advisory council, the commissioner of administration, the commissioner of management and budget, and the Minnesota chief information officer, the chief geospatial information officer must identify when it is cost-effective for agencies to develop and use shared information and geospatial technology systems, data, and services. The chief geospatial information officer may require agencies to use shared information and geospatial technology systems, data, and services.
+(a) In consultation with the state geospatial advisory council, the commissioner of administration, the commissioner of management and budget, and the chief geospatial information officer, the chief information officer must identify when it is cost-effective for agencies to develop and use shared information and geospatial technology systems, data, and services. The chief information officer may require agencies to use shared information and geospatial technology systems, data, and services.
 
-(b) The chief geospatial information officer, in consultation with the state geospatial advisory council, must establish reimbursement rates in cooperation with the commissioner of management and budget to bill agencies and other governmental entities sufficient to cover the actual development, operation, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
+(b) The chief information officer, in consultation with the state geospatial advisory council, must establish reimbursement rates in cooperation with the commissioner of management and budget to bill agencies and other governmental entities sufficient to cover the actual development, operation, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
 
 ### Subd. 5. Fees.
 
-(a) The chief geospatial information officer must set fees under section 16A.1285 that reflect the actual cost of providing information products and services to clients. Fees collected must be deposited in the state treasury and credited to the Minnesota Geospatial Information Office revolving account. Money in the account is appropriated to the chief geospatial information officer for providing Geospatial Information Systems (GIS) consulting services, software, data, Web services, and map products on a cost-recovery basis, including the cost of services, supplies, material, labor, and equipment as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the delivery of these products and services. Money in the account must not be used for the general operation of the Minnesota Geospatial Information Office.
+(a) The chief information officer must set fees under section 16A.1285 that reflect the actual cost of providing information products and services to clients. Fees collected must be deposited in the state treasury and credited to the Minnesota Geospatial Information Office revolving account. Money in the account is appropriated to the chief information officer for providing Geospatial Information Systems (GIS) consulting services, software, data, Web services, and map products on a cost-recovery basis, including the cost of services, supplies, material, labor, and equipment as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the delivery of these products and services. Money in the account must not be used for the general operation of the Minnesota Geospatial Information Office.
 
-(b) The chief geospatial information officer may require a state agency to make an advance payment to the revolving account sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving account is abolished or liquidated, the total net profit from the operation of the account must be distributed to the various funds from which purchases were made. For a given period of time, the amount of total net profit to be distributed to each fund must reflect the same ratio of total purchases attributable to each fund divided by the total purchases from all funds.
+(b) The chief information officer may require a state agency to make an advance payment to the revolving account sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving account is abolished or liquidated, the total net profit from the operation of the account must be distributed to the various funds from which purchases were made. For a given period of time, the amount of total net profit to be distributed to each fund must reflect the same ratio of total purchases attributable to each fund divided by the total purchases from all funds.
 
 ### Subd. 6. Accountability.
 
-The chief geospatial information officer is appointed by the commissioner of administration and must work closely with the Minnesota chief information officer who shall advise on technology projects, standards, and services.
+The chief geospatial information officer is appointed by the Minnesota chief information officer who shall advise on technology projects, standards, and services.
 
 ### Subd. 7. Discretionary powers.
 
@@ -2754,22 +2776,24 @@ The office may:
 
 ### Subd. 8. Geospatial advisory councils created.
 
-The chief geospatial information officer must establish a governance structure that includes advisory councils to provide recommendations for improving the operations and management of geospatial technology within state government and also on issues of importance to users of geospatial technology throughout the state.
+The chief information officer must establish a governance structure that includes advisory councils to provide recommendations for improving the operations and management of geospatial technology within state government and also on issues of importance to users of geospatial technology throughout the state.
 
-(a) A statewide geospatial advisory council must advise the Minnesota Geospatial Information Office regarding the improvement of services statewide through the coordinated, affordable, reliable, and effective use of geospatial technology. The commissioner of administration must appoint the members of the council. The members must represent a cross-section of organizations including counties, cities, universities, business, nonprofit organizations, federal agencies, and state agencies. No more than 20 percent of the members may be employees of a state agency. In addition, the chief geospatial information officer must be a nonvoting member.
+(a) A statewide geospatial advisory council must advise the Minnesota Geospatial Information Office regarding the improvement of services statewide through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must appoint the members of the council. The members must represent a cross-section of organizations including counties, cities, universities, business, nonprofit organizations, federal agencies, tribal governments, and state agencies. No more than 20 percent of the members may be employees of a state agency. In addition, the chief geospatial information officer must be a nonvoting member.
 
-(b) A state government geospatial advisory council must advise the Minnesota Geospatial Information Office on issues concerning improving state government services through the coordinated, affordable, reliable, and effective use of geospatial technology. The commissioner of administration must appoint the members of the council. The members must represent up to 15 state government agencies and constitutional offices, including the Office of Enterprise Technology and the Minnesota Geospatial Information Office. The council must be chaired by the chief geographic information officer. A representative of the statewide geospatial advisory council must serve as a nonvoting member.
+(b) A state government geospatial advisory council must advise the Minnesota Geospatial Information Office on issues concerning improving state government services through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must designate up to 15 state government agencies and constitutional offices, including the Office of Enterprise Technology and the Minnesota Geospatial Information Office, to be represented on the council. The council must be chaired by the chief geographic information officer. A representative of the statewide geospatial advisory council must serve as a nonvoting member.
 
-(c) Members of both the statewide geospatial advisory council and the state government advisory council must be recommended by a process that ensures that each member is designated to represent a clearly identified agency or interested party category and that complies with the state's open appointment process. Members shall serve a term of two years.
+(c) Members of both the statewide geospatial advisory council and the state government advisory council must be recommended by a process that ensures that each member is designated to represent a clearly identified agency or interested party category. Members of the statewide geospatial advisory council must be selected in compliance with the state's open appointment process. Members of the state government geospatial advisory council must be appointed by the heads of their respective agencies or constitutional offices. One member of the state government geospatial advisory council must be appointed by the Legislative Coordinating Commission. Members shall serve a term of two years.
 
 (d) The Minnesota Geospatial Information Office must provide administrative support for both geospatial advisory councils.
 
-(e) This subdivision expires June 30, 2011.
+(e) This subdivision expires June 30, 2015.
 
-### Subd. 9. Report to legislature.
+### Subd. 9.
 
-By January 15, 2010, the chief geospatial information officer must provide a report to the chairs and ranking minority members of the legislative committees with jurisdiction over the policy and budget for the office. The report must address all statutes that refer to the Minnesota Geospatial Information Office or land management information system and provide any necessary draft legislation to implement any recommendations.
+[Repealed, 2011 c 68 s 2 ]
 
 ### History:
 
-2009 c 101 art 2 s 55 ,107,109
+2009 c 101 art 2 s 55 ,107,109; 2011 c 68 s 1 ; 1Sp2011 c 10 art 4 s 1,8
+
+NOTE: This section will be recodified as section 16E.30 when the conditions in Laws 2011, First Special Session chapter 10, article 4, section 6, paragraph (d), are met. Laws 2011, First Special Session chapter 10, article 4, section 8.
