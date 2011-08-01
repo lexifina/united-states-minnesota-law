@@ -122,7 +122,7 @@ For the purposes of this chapter, the following terms have the meanings given in
 
 ### Subd. 6. Member insurer.
 
-"Member insurer" means any person, including reciprocals or interinsurance exchanges operating under chapter 71A, township mutual fire insurance companies operating under sections 67A.01 to 67A.26 , and farmers mutual fire insurance companies operating under sections 67A.27 to 67A.39 , who (a) writes any kind of insurance not excepted from the scope of this chapter by section 60C.02 , and (b) is licensed to transact insurance business in this state, except any nonprofit service plan incorporated or operating under sections 62C.01 to 62C.23 and any health plan incorporated under chapter 317A, and includes an insurer whose license or certificate of authority in this state may have been suspended, revoked, not renewed, or voluntarily withdrawn.
+"Member insurer" means any person, including reciprocals or interinsurance exchanges operating under chapter 71A and township mutual fire insurance companies operating under sections 67A.01 to 67A.26 , who (1) writes any kind of insurance not excepted from the scope of this chapter by section 60C.02 , and (2) is licensed to transact insurance business in this state, except any nonprofit service plan incorporated or operating under sections 62C.01 to 62C.23 and any health plan incorporated under chapter 317A, and includes an insurer whose license or certificate of authority in this state may have been suspended, revoked, not renewed, or voluntarily withdrawn.
 
 An insurer ceases to be a member insurer the day following the termination or expiration of its license to transact the kinds of insurance to which this chapter applies. The insurer remains liable as a member insurer for any and all obligations, including obligations for assessments levied before the termination or expiration with respect to an insurer that became an insolvent insurer before the termination or expiration of the insurer's license.
 
@@ -160,7 +160,7 @@ An insurer ceases to be a member insurer the day following the termination or ex
 
 ### History:
 
-1971 c 145 s 3 ; 1973 c 35 s 20 ; 1976 c 185 s 3 ; 1981 c 260 s 1 ; 1982 c 555 s 1 ; 1982 c 589 s 1 ; 1986 c 444 ; 1988 c 541 s 2 -4; 1989 c 304 s 137 ; 1991 c 325 art 6 s 3 ,4; art 21 s 2; 1993 c 299 s 8 ; 1997 c 52 s 2 -4; 2003 c 74 s 2 ,3
+1971 c 145 s 3 ; 1973 c 35 s 20 ; 1976 c 185 s 3 ; 1981 c 260 s 1 ; 1982 c 555 s 1 ; 1982 c 589 s 1 ; 1986 c 444 ; 1988 c 541 s 2 -4; 1989 c 304 s 137 ; 1991 c 325 art 6 s 3 ,4; art 21 s 2; 1993 c 299 s 8 ; 1997 c 52 s 2 -4; 2003 c 74 s 2 ,3; 2011 c 61 s 3
 
 ## 60C.04 CREATION.
 
@@ -540,7 +540,7 @@ It is an unfair trade practice, subject to regulation under sections 72A.17 thro
 
 ### Subdivision 1. Notice required.
 
-No person, including an insurer, agent, or affiliate of an insurer or agent shall sell, or offer for sale, a covered property and casualty insurance policy, unless the notice, in the form specified in subdivision 2, is delivered with or as a part of the application for that policy. A copy of the notice must be given to the applicant. If the application is not taken from the applicant in person, the notice must be sent to the applicant within 72 hours after the application is taken. The person offering the policy or contract shall document the fact that the notice was given at the time of application or was sent within the specified time and shall include a copy of the notice with the policy or contract when delivered to the applicant. This section does not apply to renewals, unless the renewal increases the dollar amount of a coverage by more than 100 percent.
+No person, including an insurer, agent, or affiliate of an insurer or agent shall sell, or offer for sale, a covered property and casualty insurance policy, unless the notice, in the form specified in subdivision 2, is given or obtained with or as a part of the application for that policy. This section does not apply to renewals, unless the renewal increases the dollar amount of a coverage by more than 100 percent. The notice must be given or obtained in writing or in the same medium as the application for insurance.
 
 ### Subd. 2. Form.
 
@@ -578,7 +578,7 @@ This section does not apply to fraternal benefit societies regulated under chapt
 
 ### History:
 
-1992 c 540 art 2 s 10 ; 1997 c 52 s 14
+1992 c 540 art 2 s 10 ; 1997 c 52 s 14 ; 2011 c 52 s 1
 
 ## 60C.22 NOTICE FOR POLICY OR CONTRACT NOT COVERED.
 
