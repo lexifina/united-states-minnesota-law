@@ -332,6 +332,20 @@ Section | Headnote
 
 16A.88 | TRANSIT ASSISTANCE FUND.
 
+16A.90 | EMPLOYEE GAINSHARING SYSTEM.
+
+16A.93 | MINNESOTA PAY-FOR-PERFORMANCE ACT.
+
+16A.94 | PAY-FOR-PERFORMANCE PROGRAM.
+
+16A.96 | MINNESOTA PAY-FOR-PERFORMANCE PROGRAM; APPROPRIATION BONDS.
+
+16A.97 | TOBACCO BONDS.
+
+16A.98 | TOBACCO SECURITIZATION BONDS.
+
+16A.99 | TOBACCO APPROPRIATION BONDS.
+
 ## 16A.01 DEPARTMENT OF MANAGEMENT AND BUDGET; COMMISSIONER; EMPLOYEES.
 
 ### Subdivision 1. Commissioner.
@@ -1016,7 +1030,7 @@ Part one of the budget, the governor's message, shall include the governor's rec
 
 ### Subd. 3a. Part three: detailed capital budget.
 
-The detailed capital budget must include recommendations for capital projects to be funded during the next six fiscal years. It must be submitted with projects recommended by the governor and in order of importance among that agency's requests as determined by the agency originating the request.
+The detailed capital budget must include recommendations for capital projects to be funded during the next six fiscal years and, if applicable, must meet the requirements under section 174.93, subdivision 1a . It must be submitted with projects recommended by the governor and in order of importance among that agency's requests as determined by the agency originating the request.
 
 ### Subd. 3b.
 
@@ -1044,7 +1058,7 @@ The detailed operating budget for each executive branch agency must include prop
 
 ### History:
 
-( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109
+( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1
 
 ## 16A.115 RELOCATION REQUESTS.
 
@@ -1378,7 +1392,9 @@ The statewide systems account is a separate account in the special revenue fund.
 
 ### Subd. 2. Billing procedures.
 
-The commissioner may bill up to $7,520,000 in each fiscal year for statewide systems services provided to state agencies, judicial branch agencies, the University of Minnesota, the Minnesota State Colleges and Universities, and other entities. Each agency shall transfer from agency operating appropriations to the statewide systems account the amount billed by the commissioner. Billing policies and procedures related to statewide systems services must be developed by the commissioner in consultation with the commissioners of management and budget and administration, the University of Minnesota, and the Minnesota State Colleges and Universities.
+The commissioner may bill up to $10,000,000 in each fiscal year for statewide systems services provided to state agencies, judicial branch agencies, the University of Minnesota, the Minnesota State Colleges and Universities, and other entities. Each agency shall transfer from agency operating appropriations to the statewide systems account the amount billed by the commissioner. Billing policies and procedures related to statewide systems services must be developed by the commissioner in consultation with the commissioners of management and budget and administration, the University of Minnesota, and the Minnesota State Colleges and Universities.
+
+[See Note.]
 
 ### Subd. 3. Appropriation.
 
@@ -1394,7 +1410,9 @@ Money transferred into the account is appropriated to the commissioner to pay fo
 
 ### History:
 
-1Sp2001 c 10 art 2 s 22 ; 2005 c 156 art 2 s 14 ; 2007 c 148 art 2 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1Sp2001 c 10 art 2 s 22 ; 2005 c 156 art 2 s 14 ; 2007 c 148 art 2 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 10 art 3 s 24
+
+NOTE: The amendment to subdivision 2, by Laws 2011, First Special Session chapter 10, article 3, section 24, is effective July 1, 2013. Laws 2011, First Special Session chapter 10, article 3, section 24, the effective date.
 
 ## 16A.129 OTHER COMMISSIONER POWERS.
 
@@ -1622,6 +1640,8 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (d) State agencies may accept funds as directed by a federal court for any restitution or monetary penalty under United States Code, title 18, section 3663(a)(3) or United States Code, title 18, section 3663A(a)(3). Funds received must be deposited in a special revenue account and are appropriated to the commissioner of the agency for the purpose as directed by the federal court.
 
+(e) Tobacco settlement revenues as defined in section 16A.98, subdivision 1 , paragraph (t), may be deposited as provided in section 16A.98, subdivision 12 .
+
 ### Subd. 3. Definitions.
 
 For purposes of this section:
@@ -1642,7 +1662,7 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -1668,7 +1688,7 @@ On July 1, 2003, the commissioner of management and budget shall transfer $300,0
 
 (3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , paragraph (a), and Laws 2003, First Special Session chapter 9, article 5, section 34, as amended by Laws 2003, First Special Session chapter 23, section 20, by the same amount;
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount;
 
 (5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5; and
 
@@ -1686,7 +1706,7 @@ The use of the budget reserve should be governed by principles based on the full
 
 (a) If the commissioner determines that probable receipts for the general fund will be less than anticipated, and that the amount available for the remainder of the biennium will be less than needed, the commissioner shall, with the approval of the governor, and after consulting the Legislative Advisory Commission, reduce the amount in the budget reserve account as needed to balance expenditures with revenue.
 
-(b) An additional deficit shall, with the approval of the governor, and after consulting the legislative advisory commission, be made up by reducing unexpended allotments of any prior appropriation or transfer. Notwithstanding any other law to the contrary, the commissioner is empowered to defer or suspend prior statutorily created obligations which would prevent effecting such reductions.
+(b) An additional deficit shall, with the approval of the governor, and after consulting the Legislative Advisory Commission, be made up by reducing unexpended allotments of any prior appropriation or transfer. Notwithstanding any other law to the contrary, the commissioner is empowered to defer or suspend prior statutorily created obligations which would prevent effecting such reductions.
 
 (c) If the commissioner determines that probable receipts for any other fund, appropriation, or item will be less than anticipated, and that the amount available for the remainder of the term of the appropriation or for any allotment period will be less than needed, the commissioner shall notify the agency concerned and then reduce the amount allotted or to be allotted so as to prevent a deficit.
 
@@ -1732,7 +1752,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -1958,7 +1978,9 @@ No money shall be carried forward without the approval of the commissioner of ma
 
 ### Subd. 3. Lapse.
 
-Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
+Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Except as provided in section 15.76 , any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
+
+[See Note.]
 
 ### Subd. 4. Reinstatement; final lapse.
 
@@ -1982,7 +2004,9 @@ Except as provided by law, an appropriation made to the Minnesota Historical Soc
 
 ### History:
 
-( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109
+( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2
+
+NOTE: The amendment to subdivision 3, by Laws 2011, chapter 24, section 2, is effective June 30, 2013. Laws 2011, chapter 24, section 2, the effective date.
 
 ## 16A.281 APPROPRIATIONS TO LEGISLATURE.
 
@@ -2532,7 +2556,7 @@ State bonds must be sold and issued upon competitive bids in the manner and on t
 
 ### Subd. 4a. Negotiated sales; temporary authority.
 
-Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2011, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
+Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2013, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
 
 [See Note.]
 
@@ -2550,7 +2574,7 @@ The bonds may be issued with or without regard to whether the interest to be pai
 
 (a) Proceeds of bonds issued under each law must be credited by the commissioner to a special fund, as provided in this subdivision.
 
-(b) Accrued interest and any premium received on sale of the bonds must be credited to the state bond fund created by the Constitution, article XI, section 7.
+(b) Accrued interest received on sale of the bonds must be credited to the state bond fund created by the Constitution, article XI, section 7. Any premium received on the sale of the bonds on or prior to December 1, 2012, must be credited to the state bond fund. Any premium received on the sale of the bonds after December 1, 2012, must be credited to either the bond proceeds fund where it is used to reduce the par amount of the bonds issued or the state bond fund.
 
 (c) Except as otherwise provided by law, proceeds of state bonds issued under the Constitution, article XI, section 5, clause (a), must be credited to the bond proceeds fund established by section 16A.631 .
 
@@ -2612,9 +2636,9 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### History:
 
-1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22
+1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38
 
-NOTE: Subdivision 4a, as added by Laws 2009, chapter 93, article 1, section 22, expires July 1, 2011. Laws 2009, chapter 93, article 1, section 22, the effective date.
+NOTE: Subdivision 4a, as added by Laws 2009, chapter 93, article 1, section 22, expires July 1, 2013. Laws 2009, chapter 93, article 1, section 22, the effective date, as amended by Laws 2011, First Special Session chapter 12, section 38.
 
 ## 16A.642 STATE BONDS: REPORTS; CANCELLATIONS.
 
@@ -2630,7 +2654,11 @@ NOTE: Subdivision 4a, as added by Laws 2009, chapter 93, article 1, section 22, 
 
 ### Subd. 2. Cancellation.
 
-If the commissioner determines that the purposes for which general obligation bonds of the state have been issued or for which general fund monies were appropriated are accomplished or abandoned, after consultation with the affected agencies, and there is a remaining authorization or appropriation for a specific project of $500 or less, the commissioner may cancel the remaining authorization or appropriation for that project. The commissioner must notify the chairs of the senate Finance Committee and the house of representatives Capital Investment Committee of any bond authorizations or general fund appropriations canceled under this subdivision.
+(a) If the commissioner determines that the purposes for which general obligation bonds of the state have been issued or for which general fund monies were appropriated are accomplished or abandoned, after consultation with the affected agencies, and there is a remaining authorization or appropriation for a specific project of $500 or less, the commissioner may cancel the remaining authorization or appropriation for that project.
+
+(b) If a premium received on the sale of bonds is credited to the bond proceeds fund, pursuant to section 16A.641, subdivision 7 , paragraph (b), the corresponding bond authorization to which the premium is attributable must be reduced accordingly by the commissioner.
+
+(c) The commissioner must notify the chairs of the senate Finance Committee and the house of representatives Capital Investment Committee of any bond authorizations or general fund appropriations canceled under this subdivision.
 
 ### Subd. 3. Application of unused bond proceeds.
 
@@ -2642,7 +2670,7 @@ All canceled general fund appropriations for capital improvement projects under 
 
 ### History:
 
-1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109
+1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27
 
 ## 16A.643 ASSESSMENTS IF AGENCY MUST PAY DEBT SERVICE.
 
@@ -3528,9 +3556,11 @@ All requests for state assistance under this section must include the following 
 
 (5) whether the project will require new or additional state operating subsidies;
 
-(6) whether the governing body of the political subdivision requesting the project has passed a resolution in support of the project and has established priorities for all projects within its jurisdiction for which bonding appropriations are requested when submitting multiple requests; and
+(6) whether the governing body of the political subdivision requesting the project has passed a resolution in support of the project and has established priorities for all projects within its jurisdiction for which bonding appropriations are requested when submitting multiple requests;
 
-(7) if the project requires a predesign under section 16B.335 , whether the predesign has been completed at the time the capital project request is submitted, and whether the political subdivision has submitted the project predesign to the commissioner of administration for review and approval.
+(7) if the project requires a predesign under section 16B.335 , whether the predesign has been completed at the time the capital project request is submitted, and whether the political subdivision has submitted the project predesign to the commissioner of administration for review and approval; and
+
+(8) if applicable, the information required under section 174.93, subdivision 1a .
 
 ### Subd. 4. Funding.
 
@@ -3542,7 +3572,7 @@ All requests for state assistance under this section must include the following 
 
 ### History:
 
-1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109
+1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 2
 
 16A.87 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
@@ -3567,3 +3597,445 @@ The metropolitan area transit account is established within the transit assistan
 ### History:
 
 1Sp2001 c 5 art 3 s 2 ; 2002 c 220 art 7 s 7 ; 1Sp2003 c 19 art 2 s 2 ; 2007 c 143 art 2 s 1
+
+## 16A.90 EMPLOYEE GAINSHARING SYSTEM.
+
+The commissioner shall establish a program to provide onetime bonus compensation to state employees for efforts made to reduce the costs of operating state government or for ways of providing better or more efficient state services. The commissioner may authorize an executive branch appointing authority to make a onetime award to an employee or group of employees whose suggestion or involvement in a project is determined by the commissioner to have resulted in documented cost-savings to the state. Before authorizing awards under this section, the commissioner shall establish guidelines for the program including but not limited to:
+
+(1) the maximum award is ten percent of the documented savings in the first fiscal year in which the savings are realized up to $1,000 per individual or $2,500 per group of employees;
+
+(2) the award must be paid from the appropriation to which the savings accrued; and
+
+(3) employees whose primary job responsibility is to identify cost savings or ways of providing better or more efficient state services are generally not eligible for bonus compensation under this section except in extraordinary circumstances as defined by the commissioner.
+
+### History:
+
+1Sp2011 c 10 art 3 s 25
+
+## 16A.93 MINNESOTA PAY-FOR-PERFORMANCE ACT.
+
+Sections 16A.93 to 16A.96 may be cited as the "Minnesota Pay-for-Performance Act of 2011."
+
+### History:
+
+1Sp2011 c 10 art 3 s 26
+
+## 16A.94 PAY-FOR-PERFORMANCE PROGRAM.
+
+### Subdivision 1. Pilot program established.
+
+The commissioner shall implement a pilot program to demonstrate the feasibility and desirability of using state appropriation bonds to pay for certain services based on performance and outcomes for the people served.
+
+### Subd. 2. Oversight committee.
+
+(a) The commissioner shall appoint an oversight committee to:
+
+(1) identify criteria to select one or more services to be included in the pilot program;
+
+(2) identify the conditions of performance and desired outcomes for the people served by each service selected;
+
+(3) identify criteria to evaluate whether a service has met the performance conditions; and
+
+(4) provide any other advice or assistance requested by the commissioner.
+
+(b) The oversight committee must include the commissioners of the Departments of Human Services, Employment and Economic Development, and Administration, or their designees; a representative of a nonprofit organization with experience in performance contracting; and any other person or organization that the commissioner determines would be of assistance in developing and implementing the pilot program.
+
+### Subd. 3. Contracts.
+
+The commissioner and the commissioner of the agency with a service to be provided through the pilot program may enter into a pay-for-performance contract with a provider that meets the criteria identified by the oversight committee. The contract must specify the service to be provided, the time frame in which it is to be provided, the outcome required for payment, and any other terms deemed necessary or convenient for implementation of the pilot program. The commissioner shall pay a provider that has met the terms and conditions of a contract with money appropriated to the commissioner from the special appropriation bond proceeds account established in section 16A.96 . At a minimum, before the commissioner pays a provider, the commissioner must determine that the provider has met the return on investment criteria in subdivision 4.
+
+### Subd. 4. Return on investment calculation.
+
+The commissioner, in consultation with the oversight committee, must establish the method and data required for calculating the state's return on investment. The data at a minimum must include:
+
+(1) state income taxes and any other revenues collected in the year after the service was provided that would not have been collected without the service; and
+
+(2) costs avoided by the state by providing the service.
+
+Prior to entering into a contract under subdivision 3, the commissioner in consultation with the oversight committee must determine that the services provided under the contract will yield a positive return on investment for the state that will cover the estimated state costs in financing and administering the pilot program through documented increased state tax revenue or cost avoidance.
+
+### Subd. 5. Report to governor and legislature.
+
+The commissioner must report to the governor and legislative committees with jurisdiction over capital investment, finance, and ways and means, and the services included in the pilot program, by January 15 of each year following a year in which the pilot program is operating. The report must describe and discuss the criteria for selection and evaluation of services to be provided through the program, the net benefits to the state of the program, the state's return on investment, the cost of the services provided by other means in the most recent past, the time frame for payment for the services, and the timing and costs for sale and issuance of the bonds authorized in section 16A.96 .
+
+### History:
+
+1Sp2011 c 10 art 3 s 27
+
+## 16A.96 MINNESOTA PAY-FOR-PERFORMANCE PROGRAM; APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (b);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (b);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
+
+### Subd. 2. Authority.
+
+(a) Subject to the limitations of this subdivision, the commissioner of management and budget may sell and issue appropriation bonds of the state under this section for the purposes of the Minnesota pay-for-performance program established in sections 16A.93 to 16A.96 . Proceeds of the bonds must be credited to a special appropriation bond proceeds account in the state treasury. Net income from investment of the proceeds, as estimated by the commissioner, must be credited to the special appropriation bond proceeds account.
+
+(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds for achieving the purposes authorized as provided under paragraph (a), and pay debt service, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that bonds issued and unpaid shall not exceed $10,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4. During the biennium ending June 30, 2013, the commissioner may sell and issue bonds only in an amount that the commissioner determines will result in principal and interest payments less than the amount of savings to be generated through pay-for-performance contracts under section 16A.94 . For programs achieving savings under a pay-for-performance contract, the commissioner must reduce general fund appropriations by at least the amount of principal and interest payments on bonds issued under this section.
+
+(c) Appropriation bonds may be issued in one or more series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of bonds may not exceed 20 years.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds may bear interest at a fixed or variable rate.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner from time to time may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the bonds to be refunded or interest or premiums on the refunded bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the appropriation bond proceeds account for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate funds sufficient to make debt service payments with respect to the bonds in any fiscal year.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds and interest credited to the special appropriation bond proceeds account are appropriated to the commissioner for payment of contract obligations under the pay-for-performance program, as permitted by state and federal law, reasonable administrative costs of the program that are directly attributable to the program, issuance costs, and nonsalary expenses incurred in conjunction with the sale of the appropriation bonds.
+
+### Subd. 8. Appropriation for debt service.
+
+The amount needed to pay principal and interest on appropriation bonds issued under this section is appropriated each year to the commissioner from the general fund subject to the repeal, unallotment under section 16A.152 , or cancellation otherwise pursuant to subdivision 6.
+
+### Subd. 9. Administrative costs.
+
+The commissioner may accept donations from private sources to defray administrative costs under this section. Amounts received are appropriated to the commissioner.
+
+### History:
+
+1Sp2011 c 10 art 3 s 28
+
+## 16A.97 TOBACCO BONDS.
+
+The commissioner may sell and issue debt under either or both of sections 16A.98 and 16A.99 , but the net proceeds of bonds issued and sold under those sections together must not exceed $640,000,000 during fiscal years 2012 and 2013.
+
+### History:
+
+1Sp2011 c 7 art 11 s 2
+
+## 16A.98 TOBACCO SECURITIZATION BONDS.
+
+### Subdivision 1. Definitions.
+
+The definitions in this subdivision apply to this section.
+
+(a) "Authority" means the Tobacco Securitization Authority created and established under subdivision 3.
+
+(b) "Authorized officer" means any of the members of the authority identified and described in subdivision 3.
+
+(c) "Bond" means any instrument evidencing the obligation to pay money authorized or issued by the authority as provided by this section, including without limitation, bonds, notes, or certificates.
+
+(d) "Bondholder" means, in the case of a bond issued in registered form, the registered owner of the bond and otherwise, the owner of the bond.
+
+(e) "Commissioner" means the commissioner of management and budget.
+
+(f) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended, or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its attorney general, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
+
+(g) "General tobacco subaccount" means the account established by the authority within the tobacco settlement recovery account established under subdivision 12 for the net proceeds of bonds.
+
+(h) "Settlement agreement" means the settlement agreement and stipulation for entry of consent judgment, dated May 8, 1998, between the State of Minnesota, By Hubert Humphrey, III, Its attorney general, and Blue Cross and Blue Shield of Minnesota, on the one hand, and Philip Morris Incorporated, et al., on the other hand, and the subject of the consent judgment.
+
+(i) "Net proceeds of bonds" means the gross proceeds of the sale of bonds issued under subdivision 5, less any amounts applied or to be applied to pay transaction and administrative expenses, including underwriting discount, to pay capitalized interest and to fund any reserves deemed necessary or appropriate by the authority, but does not include any investment earnings realized thereon.
+
+(j) "Participating manufacturer" means a tobacco product manufacturer that is or becomes a signatory to the settlement agreement.
+
+(k) "Pledged tobacco revenues" means the state's tobacco settlement revenues sold to the authority under the sale agreement and pledged by the authority for the payment of bonds and any related bond facility.
+
+(l) "Related bond facility" means any interest rate exchange or similar agreement or any bond insurance policy, letter of credit or other credit enhancement facility, liquidity facility, guaranteed investment or reinvestment agreement, or other similar agreement, arrangement, or contract.
+
+(m) "Residual amount in tobacco settlement revenues" means any tobacco settlement revenues determined as moneys received but not required for the identified period in which revenues are received, to pay principal or interest on bonds or administrative or transaction expenses of the authority, or to fund reserves or other requirements relating to bonds issued or related bond facilities made under this section.
+
+(n) "Sale agreement" means any agreement authorized as provided in this section in which the state provides for the sale of all or a portion of the tobacco settlement revenues to the authority.
+
+(o) "State" means the state of Minnesota.
+
+(p) "Tobacco settlement bond proceeds fund" is established within the state treasury and consists of the net proceeds from any sale, conveyance, or transfer of the state's tobacco settlement revenues from the authority.
+
+(q) "Tobacco settlement recovery account" is the account established by the authority outside of the state's treasury.
+
+(r) "Tobacco settlement revenues subaccount" means the account established by the authority within the tobacco settlement recovery account established under subdivision 12 for receipt of tobacco settlement revenues and for payment of debt service of bonds authorized under this section.
+
+(s) "Tobacco settlement residual subaccount" means the account established by the authority within the tobacco settlement recovery account established under subdivision 12 for receipt of the residual amount in the tobacco settlement revenues subaccount.
+
+(t) "Tobacco settlement revenues" means all tobacco settlement payments received by the state on and after July 21, 2011, and required to be made under the terms of the settlement agreement by participating manufacturers, and the state's rights to receive the tobacco settlement payments on and after July 21, 2011, exclusive of any payments made with respect to liability to make those payments for calendar years completed before July 21, 2011.
+
+### Subd. 2. Ownership, transfer, and sale of state's right to tobacco settlement revenues.
+
+All tobacco settlement revenues received and to be received by the state are the property of the state, to be used as provided by law, including a sale, assignment, or transfer of the right to receive the tobacco settlement revenues under this subdivision. During fiscal years 2012 and 2013, the commissioner may sell, convey, or otherwise transfer to the authority, and may take any action necessary to facilitate and complete the sale, conveyance, or transfer to the authority, the tobacco settlement revenues in exchange for the net proceeds of bonds and a right to the residual amount in the tobacco settlement revenues subaccount. Unless otherwise directed by statute, the net proceeds of any such sale, conveyance, or transfer shall be deposited in the general tobacco subaccount. The authority's purchased interest in tobacco settlement revenues received by the state from time to time shall be deposited in the tobacco settlement revenues subaccount, and the residual amount in tobacco settlement revenues received by the state from time to time shall be deposited in the tobacco settlement residual subaccount, in each case to be applied for the purposes and in the manner described in this section.
+
+Any sale, conveyance, or other transfer authorized by this subdivision shall be evidenced by an instrument or agreement in writing signed on behalf of the state by the commissioner. A certified copy of the instrument or agreement shall be filed with the commissioner and the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee promptly upon execution and delivery thereof. The instrument or agreement shall require, as a condition of the sale, conveyance, or other transfer, that the authority notify the commissioner promptly upon the issuance, sale, and delivery thereof if any bonds are issued that are secured by any of the tobacco settlement revenues and provide the commissioner with all information on the distribution of the bond proceeds. The commissioner shall submit a report to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee that includes all of the information provided to the commissioner by the authority under this subdivision. The instrument or agreement may include an irrevocable direction to pay all or a specified portion of the tobacco settlement revenues directly to or upon the order of the authority, or to any escrow agent or any trustee under an indenture or other agreement securing any bonds issued or related bond facilities made under this section. Upon execution and delivery of the sale agreement as provided in this section, the sale, conveyance, or other transfer of the right to receive the tobacco settlement revenues, shall, for all purposes, be a true sale and absolute conveyance of all right, title, and interest therein and not as a pledge or other security interest for any borrowing, valid, binding, and enforceable in accordance with the terms thereof and such instrument or agreements and any related instrument, agreement, or other arrangement, including any pledge, grant of security interest, or other encumbrance made by authority to secure any bonds issued by the authority, and shall not be subject to disavowal, disaffirmance, cancellation, or avoidance by reason of insolvency of any party, lack of consideration, or any other fact, occurrence, or rule of law. On and after the effective date of the sale of any portion, including all of the tobacco settlement revenues, the state shall have no right, title, or interest in or to the portion of the tobacco settlement revenues sold, and the portion of the tobacco settlement revenues sold shall be the property of the authority, and shall be received, held, and disbursed by the authority in a trust fund outside the state treasury. Any portions of the tobacco settlement revenues sold to the authority and held in trust may be invested in investments and deposit accounts or certificates, and with security, agreed upon with the bondholders or a trustee for the bondholders.
+
+The procedures and requirements set forth in this subdivision shall be the sole procedures and requirements applicable to the sale of the tobacco settlement revenues.
+
+### Subd. 3. Establishment and powers of authority.
+
+(a) The authority is hereby established as a body corporate and politic and a public instrumentality of, but having a legal existence independent and separate from the state and, accordingly, the assets, liabilities, and funds of the authority shall be neither consolidated nor commingled with those of the state treasury, provided that the assets, liabilities, and funds of the authority shall be held by a duly designated agent or fiduciary of the authority. If the authority does not designate a fiduciary or an agent for the purposes of this subdivision, the assets and funds of the authority shall be held in the state treasury. The authority and its corporate existence shall continue until 12 months after all its liabilities have been met or otherwise discharged. Upon the termination of the existence of the authority, all of its rights and property shall pass to and be vested in the state. The authority shall be established for the express limited public purposes set forth in this section, and no part of the net earnings of the authority shall inure to any private individual.
+
+(b) The authority shall be governed by a three-member board consisting of the commissioner, the commissioner of revenue, and the commissioner of health. The commissioner shall serve as the chair and chief executive officer of the authority, who shall sign instruments or agreements authorized by this section on behalf of the authority; provided that the authority may by resolution authorize a member other than the commissioner to sign authorized instruments or agreements. The authority may elect other officers as necessary from its members. The authority may also appoint a nonremunerated chief financial officer who may or may not be a member of the authority in order to provide financial analysis and advice regarding any transaction of the authority. The powers of the authority shall be subject to the terms, conditions, and limitations contained within this section, and any applicable covenants or agreements of the authority in any indenture or other agreement relating to any then outstanding bonds or related bond facilities. The authority may enter into contracts regarding any matter connected with any corporate purpose within the objects and purposes of this section. The members of the authority shall receive no salary or other compensation, either direct or indirect, for serving as members of the authority, other than reimbursement for actual and necessary expenses incurred in the performance of such person's duties. Notwithstanding the foregoing, the authority shall not be authorized to make any covenant, pledge, promise, or agreement purporting to bind the state with respect to tobacco settlement revenues, except as otherwise specifically authorized by this section.
+
+(c) A majority of the authority, excluding vacancies, constitutes a quorum to conduct its business, to exercise its powers, and for all other purposes.
+
+(d) The authority may conduct its business as provided under section 13D.015 , including teleconference calls or interactive video, that allows for an interaction between members. If a meeting is conducted under this paragraph, a specific location must be available for the public to attend the meeting and at least one member must be present at that location.
+
+(e) The authority may not file a voluntary petition under or be or become a debtor or bankrupt under the federal bankruptcy code or any other federal or state bankruptcy, insolvency, or moratorium law or statute as may, from time to time, be in effect, and neither any public officer nor any organization, entity, or other person shall authorize the authority to be or become a debtor or bankrupt under the federal bankruptcy code or any other federal or state bankruptcy, insolvency, or moratorium law or statute, as may, from time to time be in effect.
+
+(f) The authority may not guarantee the debts of another.
+
+(g) The commissioner shall provide administrative services to the authority.
+
+(h) The authority may accept appropriations, gifts, grants, bequests, and devises, and use or dispose of them for its purposes. All gifts, grants, bequests, and revenues from those sources are appropriated to the authority.
+
+(i) Proceeds of the authority's bonds, notes, and other obligations; amounts granted or appropriated to the authority for bond debt service reserves; income from investment; money in the funds; and all revenues from fees and charges of the authority including rentals, royalties, dividends, or other proceeds are annually appropriated to the authority for the accomplishment of its corporate purposes and must be spent, administered, and accounted for in accordance with the applicable provisions of all bond and note resolutions, indentures, and other instruments, contracts, and agreements of the authority. Notwithstanding section 16A.28 , these appropriations are available until expended.
+
+### Subd. 4. Certain powers of the authority.
+
+The authority shall have the power to:
+
+(1) sue and be sued;
+
+(2) have a seal and alter the same at pleasure;
+
+(3) make and alter bylaws for its organization and internal management;
+
+(4) make and execute contracts and all other instruments necessary or convenient for the exercise of its powers and functions under this subdivision, including without limitation the purchase from the state of all or a portion of the right to receive tobacco settlement revenues, and request the attorney general to commence any action to protect or enforce any right conferred upon it by any law, contract, or other agreement;
+
+(5) retain or contract for the services of underwriters, financial advisors, accountants or other consultants or agents;
+
+(6) pay its operating expenses and its financing costs, including its reasonable costs of issuance and sale of bonds and those of the attorney general, if any;
+
+(7) borrow money in its name, issue negotiable bonds as named by the authority, and provide for the rights of the holders thereof as otherwise provided in this section;
+
+(8) procure insurance against any loss in connection with its activities, properties, and assets in such amount and from such insurers as it deems desirable;
+
+(9) invest any funds or other moneys under its custody and control in investment securities or under any related bond facility;
+
+(10) as security for the payment of the principal of and interest on any bonds issued by it under this section and any agreement made in connection therewith and for its obligations under any related bond facility, pledge all or any part of the tobacco settlement revenues;
+
+(11) establish and create debt service reserve funds and capitalized interest accounts and deposit therein proceeds of bonds in such amount or amounts as shall be provided by the resolutions or trust indentures for the bonds; and
+
+(12) do any and all things necessary and proper to carry out its purposes and exercise the powers expressly given and granted in this section.
+
+### Subd. 5. Bonds of the authority.
+
+(a) The authority shall have power and is hereby authorized to issue bonds from time to time in one or more series, in an aggregate principal amount no greater than $900,000,000, excluding refunding bonds sold and issued under this section, to provide funds not to exceed $640,000,000 and subject to the limitation in section 16A.97 , for the purchase of all or a portion of the tobacco settlement revenues pursuant to subdivision 2, and also to provide sufficient funds for the establishment of a debt service reserve fund, and the payment or provision for capitalized interest and financing costs, including, without limitation, the cost of any related credit facility.
+
+The issuance of bonds shall be authorized by a resolution of the authority, adopted by a majority of the members of the authority without further authorization or approval. The issue of the bonds of the authority shall be special limited revenue obligations payable from and secured by a pledge of the pledged tobacco revenues, those proceeds of bonds deposited in a debt service reserve fund for the benefit of bondholders, and earnings on funds of the authority, upon terms and conditions as specified by the authority in the resolution under which the bonds are issued or in a related trust indenture.
+
+The authority shall have the power and is hereby authorized from time to time to issue bonds, whenever it deems refunding expedient, to refund any outstanding bonds by the issuance of new bonds, provided that the refunding bonds mature not more than 30 years after the date of issuance as may be determined by the authority. The refunding bonds may be exchanged for the bonds to be refunded or sold and the proceeds applied to the purchase, redemption, or payment of the bonds to be refunded.
+
+(b) The bonds of each issue shall be dated, shall bear interest, which may be includable in or excludable from the gross income of the owners for federal income tax purposes, at fixed or variable rates, payable at or prior to maturity, and shall mature at such time or times, not more than 30 years after the date of issuance, as may be determined by the authority, and may be made redeemable before maturity, at the option of the authority, at such price or prices and under such terms and conditions as may be fixed by the authority. The principal and interest of the bonds may be made payable in any lawful medium. The resolution of the authority approving the issuance of the bonds shall determine the form of the bonds and the manner of execution of the bonds and shall fix the denomination or denominations of the bonds and the place or places of payment of principal and interest thereof, which may be at any bank or trust company within or outside the state. If any officer whose signature or a facsimile thereof appears on any bonds shall cease to be an officer before the delivery of the bonds, the signature or facsimile shall nevertheless be valid and sufficient for all purposes the same as if the officer had remained in office until such delivery.
+
+(c) The authority may sell such bonds at either public or private sale upon terms as the commissioner shall determine are not inconsistent with this section and the bonds may be sold at any price or percentage of par value. Any bid received may be rejected by the authority. The proceeds of the bonds shall be disbursed for the purposes for which the bonds were issued under the restrictions as the sale agreement and the resolution authorizing the issuance of the bonds or the related trust indenture may provide. The bonds shall be issued upon approval of the authority and without any other approvals, filings, proceedings, or the happening of any other conditions or things other than the approvals, findings, proceedings, conditions, and things that are specified and required by this section.
+
+(d) Any pledge made by the authority shall be valid and binding at the time the pledge is made. The assets, property, revenues, reserves, or earnings so pledged shall immediately be subject to the lien of the pledge without any physical delivery thereof or further act, and the lien of any pledge shall be valid and binding as against all parties having claims of any kind in tort, contract, or otherwise against the authority, irrespective of whether such parties have notice thereof. Notwithstanding any other provision of law to the contrary, neither the resolution nor any indenture or other instrument by which a pledge is created or by which the authority's interest in pledged assets, property, revenues, reserves, or earnings is assigned need be filed, perfected, or recorded in any public records in order to protect the pledge or perfect the lien as against third parties, except that a copy shall be filed in the records of the authority.
+
+(e) Whether or not the bonds of the authority are of such form and character as to be negotiable instruments under the terms of the Uniform Commercial Code, the bonds are hereby made negotiable instruments for all purposes, subject only to the provisions of the bonds for registration.
+
+(f) At the sole discretion of the authority, any bonds issued by the authority and any related bond facility made under the provisions of this section shall be secured by a resolution or trust indenture by and between the authority and the indenture trustee, which may be any trust company or bank having the powers of a trust company, whether located within or outside the state. The trust indenture or resolution providing for the issuance of the bonds shall, without limitation: (1) provide for the creation and maintenance of reserves as the authority shall determine to be proper; (2) include covenants setting forth the duties of the authority in relation to the bonds, the income of the authority, the related sale agreement, and the related tobacco settlement revenues; (3) contain provisions relating to the transfer of the residual interest upon receipt of the tobacco settlement revenues; (4) contain provisions respecting the custody, safeguarding, and application of all moneys and securities; (5) contain provisions for protecting and enforcing against the authority or the state the rights and remedies pursuant thereto and to the sale agreement of the owners of the bonds and any provider of a related bond facility as may be reasonable and proper and not in violation of law; and (6) contain other provisions as the authority may deem reasonable and proper for priorities and subordination among the owners of the bonds and providers of related bond facilities. Any reference in this section to a resolution of the authority shall include any trust indenture authorized thereby.
+
+(g) The net proceeds of any sale, conveyance, or transfer by the state of tobacco settlement revenues shall be deposited into the authority's general tobacco subaccount. The authority shall transfer all moneys in the general tobacco subaccount to the commissioner for deposit in the tobacco settlement bond proceeds fund. Any residual amount in tobacco settlement revenues shall be deposited in the tobacco settlement residual subaccount. The balance in the tobacco residual subaccount shall be transferred to the commissioner for deposit in the general fund, as provided in subdivision 12, paragraph (b).
+
+(h) The authority may enter into, amend, or terminate, as it determines to be necessary or appropriate, any related bond facility (1) to facilitate the issuance, sale, resale, purchase, repurchase, or payment of bonds, interest rate savings or market diversification, or the making or performance of swap contracts, including without limitation bond insurance, letters of credit and liquidity facilities, or (2) to attempt to manage or hedge risk or achieve a desirable effective interest rate or cash flow. Such facility shall be made upon the terms and conditions established by the authority, including without limitation provisions as to security, default, termination, payment, remedy, jurisdiction, and consent to service of process.
+
+(i) The authority may enter into, amend, or terminate, as it deems to be necessary or appropriate, any related bond facility to place the obligations or investments of the authority, as represented by the bonds or the investment of reserves securing the bonds or related bond facilities or other tobacco settlement revenues or its other assets, in whole or in part, on the interest rate, cash flow, or other basis approved by the authority, which facility may include without limitation contracts commonly known as interest rate swap agreements, forward purchase contracts, or guaranteed investment contracts and futures or contracts providing for payments based on levels of, or changes in, interest rates. These contracts or arrangements may be entered into by the authority in connection with, or incidental to, entering into, or maintaining any (1) agreement that secures bonds of the authority or (2) investment or contract providing for investment of reserves or similar facility guaranteeing an investment rate for a period of years not to exceed the underlying term of the bonds. The determination by the authority that a related bond facility or the amendment or termination thereof is necessary or appropriate as aforesaid shall be conclusive. Any related bond facility may contain such provisions as to security, default, termination, payment, remedy, jurisdiction, and consent to service of process, and other terms and conditions as determined by the authority, after giving due consideration to the creditworthiness of the counterparty or other obligated party, including any rating by any nationally recognized rating agency, and any other criteria as may be appropriate.
+
+(j) Bonds or any related bond facility may contain a recital that they are issued or executed, respectively, pursuant to this section, which recital shall be conclusive evidence of their validity, respectively, and the regularity of the proceedings relating thereto.
+
+(k) No member or officer of the authority or any person executing the bonds is liable personally on the bonds or is subject to any personal liability or accountability by reason of their issuance, or is liable for any other debt or obligation of the authority.
+
+(l) Information in any register of ownership of bonds or certificates is nonpublic data under section 13.02, subdivision 9 , or private data on individuals under section 13.02 , subdivision 12. The information is open only to the subject of it, except as disclosure:
+
+(1) is necessary for the registrar, the commissioner, or the legislative auditor to perform a duty;
+
+(2) is requested by an authorized representative of the commissioner of revenue, the attorney general, or the United States commissioner of internal revenue to determine the application of a tax; or
+
+(3) is required under section 13.03, subdivision 4 .
+
+(m) The bonds of the authority are not subject to chapter 16C.
+
+(n) The commissioner and any other member of the authority charged with the responsibility of issuing bonds for or on behalf of the authority, may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with, or facilitate the issuance of bonds in accordance with, federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations, in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of bonds set forth in the order or resolution authorizing the issuance of the bonds, or a separate document authorized by the order or resolution.
+
+### Subd. 6. State not liable on bonds or related bond facilities.
+
+The state is not liable on bonds of the authority, and no bond or related bond facility shall constitute an indebtedness or an obligation of the state or any subdivision thereof, within the meaning of any constitutional or statutory limitation or provision or a charge against the general credit or taxing powers, if any, of any of them but shall be payable solely from pledged tobacco revenues. No owner of any bond or provider of any related bond facility shall have the right to compel the exercise of the taxing power of the state to pay any principal installment of, redemption premium, if any, or interest on the bonds or to make any payment due under any related bond facility. The bonds must contain on their face a statement to the effect of this subdivision.
+
+### Subd. 7. Agreement with the state.
+
+(a) The state pledges and agrees with the authority, and the owners of the bonds of the authority in which the authority has included such pledge and agreement, that the state shall: (1) irrevocably direct the transfer of all pledged tobacco revenues received by the state under and in accordance with the settlement agreement directly to the authority or its assignee; (2) diligently enforce its right to collect all moneys due from the participating manufacturers under the settlement agreement, in each case in the manner and to the extent deemed necessary in the judgment of and consistent with the discretion of the attorney general of the state, provided, however, that the sale agreement shall provide (i) that the remedies available to the authority and the bondholders for any breach of the pledges and agreements of the state set forth in this clause shall be limited to injunctive relief, and (ii) that the state shall be deemed to have diligently enforced this subdivision so long as there has been no judicial determination by a court of competent jurisdiction in this state, in an action commenced by a participating tobacco manufacturer, that the state has failed to diligently enforce this subdivision; (3) in any materially adverse way, neither amend the settlement agreement or take any other action that would (i) impair the authority's right to receive pledged tobacco revenues, or (ii) limit or alter the rights hereby vested in the authority to fulfill the terms of its agreements with the bondholders, or (iii) impair the rights and remedies of the bondholders or the security for such bonds until such bonds, together with the interest thereon and all costs and expenses in connection with any action or proceedings by or on behalf of the bondholders, are fully paid and discharged, provided, that nothing herein shall be construed to preclude the state's regulation of smoking, smoking cessation activities and laws, and taxation and regulation of the sale of cigarettes or the like or to restrict the right of the state to amend, modify, repeal, or otherwise alter statutes imposing or relating to the taxes; and (4) not amend, supersede, or repeal the settlement agreement or this section in any way that would materially adversely affect the amount of any payment to, or the rights to such payments of, the authority or the bondholders. This pledge and agreement may be included in the sale agreement and the authority may include this pledge and agreement in any contract with the bondholders of the authority.
+
+(b) The provisions of this section, the bonds issued pursuant to this section, and the pledges and agreements by the state and the authority to the bondholders shall not be interpreted or construed to limit or impair the authority or discretion of the attorney general to administer and enforce provisions of the settlement agreement or to direct, control, and settle any litigation or arbitration proceeding arising from or relating to the settlement agreement.
+
+### Subd. 8. Enforcement of contract.
+
+The provisions of this section and of any resolution or proceeding authorizing the issuance of bonds or a related bond facility shall constitute a contract with the holders of the bonds or the related bond facility, and the provisions thereof shall be enforceable either by mandamus or other proceeding in any Minnesota court of competent jurisdiction in Ramsey County to enforce and compel the performance of all duties required by this section and by any resolution authorizing the issuance of bonds a related bond facility adopted in response hereto.
+
+### Subd. 9. Bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any bonds issued under this section: (1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies; (2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and (3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 10. Exemption from taxation.
+
+It is hereby determined that the creation of the authority and the carrying out of its corporate purposes are in all respects for the benefit of the people of the state and are public purposes. Accordingly, the property of the authority, its income, and its operations shall be exempt from taxation. The authority shall not be required to pay any fees, taxes, or assessments of any kind, whether state or local, including, but not limited to, fees, taxes, ad valorem taxes on real property, sales taxes or other taxes, upon or with respect to any property owned by it or under its jurisdiction, control, or supervision, or upon the uses thereof, or upon or with respect to its activities or operations in furtherance of the powers conferred upon it by this section.
+
+### Subd. 11. Report; audit.
+
+The authority shall report to the legislature and the governor by the January 15 following the end of each fiscal year. The report must include a complete operating and financial statement covering the authority's operations during the fiscal year, including amounts of income from all sources. Books and records of the authority are subject to audit by the legislative auditor in the manner prescribed for state agencies.
+
+### Subd. 12. Tobacco settlement recovery account.
+
+(a) The authority shall establish the tobacco settlement recovery account, which shall consist of three subaccounts: (1) the general tobacco subaccount, (2) the tobacco settlement revenues subaccount, and (3) the tobacco settlement residual subaccount. The authority shall deposit all moneys paid pursuant to the settlement agreement, and any other moneys as provided by law into the several subaccounts of the tobacco settlement recovery account. Money shall be deposited into the tobacco settlement revenues subaccount and the tobacco settlement residual subaccount as provided by the terms of this section, including any agreement between the state and the authority implementing the same. All other moneys available to be deposited into the tobacco settlement recovery account shall be deposited into the general tobacco subaccount. An investment made from moneys credited to a specific subaccount constitutes part of that subaccount and such subaccount shall be credited with all income from the investment of such moneys. The commissioner may invest the moneys in the several subaccounts of the tobacco settlement recovery account in the same manner, in the same types of investments, and subject to the same limitations provided in section 11A.24 . Notwithstanding the foregoing, to the extent necessary to preserve the tax-exempt status of any bonds issued pursuant to this section, the interest on which is intended to be excludable from the gross income of the owners for federal income tax purposes, moneys on deposit in the tobacco settlement revenues subaccount and the tobacco settlement residual subaccount, may be invested in obligations the interest upon which is tax exempt under the provisions of Section 103 of the Internal Revenue Code of 1986, as now or hereafter amended, or any successor code or provision.
+
+(b) Moneys on deposit in the tobacco settlement residual subaccount shall be transferred to the commissioner for deposit in the general fund.
+
+(c) The amounts deposited into the tobacco settlement bond proceeds fund from the general tobacco subaccount and interest thereon are appropriated to the commissioner for payment of working capital, debt service on outstanding obligations of the general fund, the funding of debt service reserves for the bonds, each as permitted by state and federal law, nonsalary expenses incurred in conjunction with the sale of the bonds and to supplement the tobacco settlement residual subaccount to pay for appropriated obligations of the tobacco settlement recovery account for state fiscal years 2012 and 2013. The commissioner may transfer the amounts available to reduce debt service on outstanding obligations of the general fund to the state bond fund under section 16A.641 .
+
+### Subd. 13. Supplemental nature of section; construction and purpose.
+
+The powers conferred by this section shall be in addition to and supplemental to the powers conferred by any other law, general or special, and may be exercised notwithstanding the provisions of any other such law. Insofar as the provisions of this section are inconsistent with the provisions of any other law, general or special, the provisions of this section shall be controlling.
+
+### Subd. 14. Severability.
+
+If any provision of this section is held invalid, such provision shall be deemed to be excised and the invalidity thereof shall not affect any of the other provisions of this section. If the application of any provision of this section to any person or circumstance is held invalid, it shall not affect the application of such provision to such persons or circumstances other than those as to which it is held invalid.
+
+### History:
+
+1Sp2011 c 7 art 11 s 3
+
+## 16A.99 TOBACCO APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" means a bond, note, or other similar instrument of the state payable during a biennium in whole or in part from tobacco settlement revenues and from one or more of the following sources:
+
+(1) money appropriated by law in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (b);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (b);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Consent Judgment" means the Consent Judgment, as the same has been and may be corrected, amended or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
+
+(d) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
+
+(e) "Settlement agreement" means the settlement agreement and Stipulation for Entry of Consent Judgment, dated May 8, 1998, between the State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota, on the one hand, and Philip Morris Incorporated, et al., on the other hand, and the subject of the Consent Judgment.
+
+(f) "Tobacco settlement revenues" means all tobacco settlement payments received by the state on and after July 21, 2011, and required to be made, pursuant to the terms of the settlement agreement, by participating manufacturers and the state's rights to receive the tobacco settlement payments on and after July 21, 2011, exclusive of any payments made with respect to liability to make those payments for calendar years completed before July 21, 2011.
+
+### Subd. 2. Authority.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law. Proceeds of the bonds must be credited to a special appropriation bond proceeds fund in the state treasury. Net income from investment of the proceeds, as estimated by the commissioner, must be credited to the special appropriation bond proceeds fund.
+
+(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds, not to exceed $640,000,000 and subject to the limitation in section 16A.97 , for achieving the purposes authorized as provided under paragraph (a), and pay debt service, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that bonds issued and unpaid shall not exceed $800,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4.
+
+(c) Appropriation bonds may be issued from time to time in one or more series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of bonds may not exceed 30 years. The bonds of each issue shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with, or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(f) The appropriation bonds are not subject to chapter 16C.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds may bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued pursuant to this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner from time to time may issue appropriation bonds for the purpose of refunding any appropriation bonds or tobacco securitization bonds authorized under section 16A.98 then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the bonds to be refunded or interest or premiums on the refunded bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the appropriation bond proceeds account for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate funds sufficient to make debt service payments with respect to the bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds and interest credited to the special appropriation bond proceeds fund are appropriated to the commissioner for payment of working capital, capital expenses, debt service on outstanding indebtedness of the state and the funding of debt service reserves for the appropriation bonds, each as permitted by state and federal law, and nonsalary expenses incurred in conjunction with the sale of the appropriation bonds.
+
+### Subd. 8. Appropriation for debt service.
+
+The amount needed to pay principal and interest on appropriation bonds issued under this section is appropriated each year to the commissioner from the general fund subject to the repeal, unallotment under section 16A.152 , or cancellation otherwise pursuant to subdivision 6.
+
+### Subd. 9. Validation.
+
+(a) Appropriation bonds issued pursuant to this section may be validated in the manner provided by this subdivision. Nothing in this subdivision shall be construed to prevent sale or delivery of any appropriation bonds or notes after entry of a judgment of validation by the Minnesota Supreme Court.
+
+(b) Any appropriation bonds issued pursuant to this section that are validated shall be validated in the manner provided by this subdivision.
+
+(c) The Minnesota Supreme Court shall have original jurisdiction to determine the validation of appropriation bonds and all matters connected therewith.
+
+(d) The commissioner may determine the commissioner's authority to issue appropriation bonds and the legality of all proceedings in connection therewith. For this purpose a complaint shall be filed by the commissioner in the Minnesota Supreme Court against the state and the taxpayers and citizens thereof.
+
+(e) As a condition precedent to filing of a complaint for the validation of appropriation bonds, the commissioner shall take action providing for the issuance of such appropriation bonds in accordance with law.
+
+(f) The complaint shall set out the state's authority to issue appropriation bonds, the action or proceeding authorizing the issue and its adoption, all other essential proceedings had or taken in connection therewith, the amount of the bonds to be issued and the maximum interest they are to bear, and all other pertinent matters.
+
+(g) The Minnesota Supreme Court shall issue an order directed against the state and taxpayers, citizens and others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected thereby, allowing all persons, in general terms and without naming them, and the state through its attorney general to appear before the Minnesota Supreme Court at a designated time and place and show why the complaint should not be granted and the proceedings and bonds validated. A copy of the complaint and order shall be served on the attorney general at least 20 days before the time fixed for hearing. The attorney general shall examine the complaint, and, if it appears or there is reason to believe that it is defective, insufficient, or untrue, or if in the opinion of the attorney general the issuance of the bonds in question has not been duly authorized, defense shall be made by the attorney general as the attorney general deems appropriate.
+
+(h) Before the date set for hearing, as directed by the Minnesota Supreme Court, either the clerk of the Minnesota Appellate Courts or the commissioner shall publish a copy of the order in a legal newspaper of general circulation in Ramsey County and the state, at least once each week for two consecutive weeks, commencing with the first publication, which shall not be less than 20 days before the date set for hearing. By this publication, all taxpayers, citizens, and others having or claiming any right, title, or interest in the state, are made parties defendant to the action and the Minnesota Supreme Court has jurisdiction of them to the same extent as if named as defendants in the complaint and personally served with process.
+
+(i) Any taxpayer, citizen, or person interested may become a party to the action by moving against or pleading to the complaint at or before the time set for hearing. The Minnesota Supreme Court shall determine all questions of law and fact and make such orders as will enable it to properly try and determine the action and render a final judgment within 30 days of the hearing with the least possible delay.
+
+(j) If the judgment validates such appropriation bonds, such judgment is forever conclusive as to all matters adjudicated and as against all parties affected and all others having or claiming any right, title, or interest affected by the issuance of said bonds, or to be affected in any way thereby, and the validity of said bonds or of any revenues pledged for the payment thereof, or of the proceedings authorizing the issuance thereof, including any remedies provided for their collection, shall never be called in question in any court by any person or party.
+
+(k)(1) Bonds, when validated under this section, shall have stamped or written thereon, by the proper officers of the state issuing them, a statement in substantially the following form: "This bond is one of a series of bonds which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ....., (year) ......"
+
+(2) A certified copy of the judgment or decree shall be received as evidence in any court in this state.
+
+(l) The costs shall be paid by the state, except when a taxpayer, citizen, or other person contests the action or intervenes, the court may tax the whole or any part of the costs against the person that is equitable.
+
+(m) A justice of the Minnesota Supreme Court is not disqualified in any validation action because the justice is a landowner or taxpayer of the state.
+
+### History:
+
+1Sp2011 c 7 art 11 s 4
