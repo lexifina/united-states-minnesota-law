@@ -70,7 +70,9 @@ of a public body; and
 
 (1) a statewide public pension plan defined in section 356A.01, subdivision 24 ; or
 
-(2) a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A or 423B.
+(2) a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A.
+
+[See Note.]
 
 ### Subd. 2. Exceptions.
 
@@ -112,7 +114,9 @@ shall be available in the meeting room for inspection by the public while the go
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2
+
+NOTE: The amendment to subdivision 1 by Laws 2011, First Special Session chapter 8, article 8, section 2, is effective contingent on the approvals in Laws 2011, First Special Session chapter 8, articles 6, section 19, and 7, section 19. Laws 2011, First Special Session chapter 8, article 8, section 14.
 
 ## 13D.015 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
 
@@ -178,9 +182,13 @@ If interactive television is used to conduct a meeting, to the extent practical,
 
 If interactive television is used to conduct a regular, special, or emergency meeting, the public body shall provide notice of the regular meeting location and notice of any site where a member of the public body will be participating in the meeting by interactive television. The timing and method of providing notice must be as described in section 13D.04 .
 
+### Subd. 5. School boards; interactive technology with an audio and visual link.
+
+A school board conducting a meeting under this section may use interactive technology with an audio and visual link to conduct the meeting if the school board complies with all other requirements under this section.
+
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1
 
 ## 13D.021 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS; CONDITIONS.
 
