@@ -10,6 +10,8 @@ FISHING HABITAT
 
 97C.005 | SPECIAL MANAGEMENT WATERS.
 
+97C.007 | NORTHERN PIKE EXPERIMENTAL AND SPECIAL MANAGEMENT WATERS.
+
 97C.011 | MUSKELLUNGE LAKES.
 
 97C.015 | [Repealed, 2005 c 146 s 52 ]
@@ -87,6 +89,8 @@ FISHING METHODS
 97C.335 | USE OF ARTIFICIAL LIGHTS TO TAKE FISH PROHIBITED.
 
 97C.341 | CERTAIN AQUATIC LIFE PROHIBITED FOR BAIT.
+
+97C.342 | CERTIFICATION THAT FROZEN OR DEAD FISH BAIT ARE DISEASE FREE.
 
 97C.345 | RESTRICTIONS ON USE AND POSSESSION OF NETS AND SPEARS.
 
@@ -268,11 +272,19 @@ The commissioner may, in accordance with the procedures in subdivision 2 or by r
 
 ### Subd. 3. Seasons, limits, and other rules.
 
-The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters.
+The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota, 119 S. Ct. 1187 (1999). The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
 
 ### History:
 
-1986 c 386 art 3 s 2 ; 1992 c 462 s 16
+1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54
+
+## 97C.007 NORTHERN PIKE EXPERIMENTAL AND SPECIAL MANAGEMENT WATERS.
+
+The combined number of lakes designated for northern pike under sections 97C.001 and 97C.005 may not exceed 100 at one time. Until November 1, 2021, the designated lakes must be selected from the lakes identified in rules adopted under sections 97C.001 and 97C.005 with northern pike slot limits effective on January 1, 2011. A designation under this section must continue for at least ten years, at which time the commissioner shall determine, based on scientific studies, whether the designation should be discontinued.
+
+### History:
+
+1Sp2011 c 2 art 5 s 55
 
 ## 97C.011 MUSKELLUNGE LAKES.
 
@@ -486,43 +498,29 @@ If a lake is located in more than one county, the county boards of the affected 
 
 A person may not conduct a fishing contest on waters except as provided in this section.
 
-### Subd. 2. Contests without a permit.
+### Subd. 2.
 
-A person may conduct a fishing contest without a permit from the commissioner provided:
-
-(1) the following criteria are met:
-
-(i) there are 25 boats or less for open water contests and 150 participants or less for ice fishing contests;
-
-(ii) the entry fee is $25 per person or less;
-
-(iii) the total prize value is $25,000 or less; and
-
-(iv) the contest is not limited to trout species only;
-
-(2) the following criteria are met:
-
-(i) the contest is not limited to specifically named waters; and
-
-(ii) the contest is not limited to trout species only;
-
-(3) all the contest participants are age 18 years or under;
-
-(4) the contest is limited to rough fish; or
-
-(5) the total prize value is $500 or less.
+[Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
 ### Subd. 3. Contests requiring a permit.
 
-(a) A person must have a permit from the commissioner to conduct a fishing contest that does not meet the criteria in subdivision 2. The commissioner shall charge a fee for the permit that recovers the costs of issuing the permit and of monitoring the activities allowed by the permit. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish contest permit fees. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) Unless subdivision 3a applies, a person must have a permit from the commissioner to conduct a fishing contest if:
 
-(b) If entry fees are over $25 per person, or total prizes are valued at more than $25,000, and if the applicant has either:
+(1) there are more than 25 boats for open water contests, more than 150 participants for ice fishing contests, or more than 100 participants for shore fishing contests;
+
+(2) entry fees are more than $25 per person; or
+
+(3) the contest is limited to trout species.
+
+(b) The commissioner shall charge a fee for the permit that recovers the costs of issuing the permit and of monitoring the activities allowed by the permit. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish contest permit fees. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+
+(c) The commissioner may require the applicant to furnish evidence of financial responsibility in the form of a surety bond or bank letter of credit in the amount of $25,000 if entry fees are over $25 per person, or total prizes are valued at more than $25,000, and if the applicant has either:
 
 (1) not previously conducted a fishing contest requiring a permit under this subdivision; or
 
-(2) ever failed to make required prize awards in a fishing contest conducted by the applicant, the commissioner may require the applicant to furnish the commissioner evidence of financial responsibility in the form of a surety bond or bank letter of credit in the amount of $25,000.
+(2) ever failed to make required prize awards in a fishing contest conducted by the applicant.
 
-(c) The permit fee for any individual contest may not exceed the following amounts:
+(d) The permit fee for any individual contest may not exceed the following amounts:
 
 (1) $60 for an open water contest not exceeding 50 boats and without off-site weigh-in;
 
@@ -534,9 +532,21 @@ A person may conduct a fishing contest without a permit from the commissioner pr
 
 (5) $120 for an ice fishing contest with more than 150 participants.
 
+### Subd. 3a. Contests without a permit.
+
+A person may conduct a fishing contest without a permit from the commissioner if:
+
+(1) the contest is not limited to specifically named waters;
+
+(2) all the contest participants are age 18 years or under;
+
+(3) the contest is limited to rough fish; or
+
+(4) the total prize value is $500 or less.
+
 ### Subd. 4. Restrictions.
 
-(a) The commissioner may by rule establish restrictions on fishing contests to protect fish and fish habitat, to restrict activities during high use periods, to restrict activities that affect research or management work, to restrict the number of boats, and for the safety of contest participants.
+(a) The commissioner may by rule establish restrictions on fishing contests to protect fish and fish habitat, to restrict activities during high use periods, to restrict activities that affect research or management work, to restrict the number of boats, and for the safety of contest participants. The commissioner may require mandatory decontamination of boats participating in fishing contests on infested waters.
 
 (b) By March 1, 2011, the commissioner shall develop a best practices certification program for fishing contest organizers to ensure the proper handling and release of fish.
 
@@ -646,7 +656,7 @@ For purposes of this section, the following terms have the meanings given:
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -664,11 +674,11 @@ If the commissioner determines it is necessary to require that a species of fish
 
 ### Subd. 2. Application for tag.
 
-Application for special fish management tags must be accompanied by a $5, nonrefundable application fee for each tag. A person may not make more than one tag application each year. If a person makes more than one application, the person is ineligible for a special fish management tag for that season after determination by the commissioner, without a hearing.
+Application for special fish management tags must be accompanied by a $5, nonrefundable application fee for each tag. A person may not make more than one tag application each calendar year. If a person makes more than one application, the person is ineligible for a special fish management tag for that calendar year after determination by the commissioner, without a hearing.
 
 ### History:
 
-1Sp2005 c 1 art 2 s 115
+1Sp2005 c 1 art 2 s 115 ; 1Sp2011 c 2 art 5 s 58
 
 ## PROPAGATION
 
@@ -736,11 +746,11 @@ The commissioner and state agencies may only stock fish in waters where there is
 
 (3) prescribe methods for stocking the fish in public waters that give priority to the needs of the community where the fish are reared and the desires of the organization operating the rearing pond.
 
-(e) A person age 16 or under may, for purposes of display in a home aquarium, transport largemouth bass, smallmouth bass, yellow perch, rock bass, black crappie, white crappie, bluegill pumpkinseed, green sunfish, orange spotted sunfish, and black, yellow, and brown bullheads taken by angling. No more than four of each species may be transported at any one time, and any individual fish can be no longer than ten inches in total length.
+(e) A person age 16 or under may, for purposes of display in a home aquarium, transport largemouth bass, smallmouth bass, yellow perch, rock bass, black crappie, white crappie, bluegill pumpkinseed, green sunfish, orange spotted sunfish, and black, yellow, and brown bullheads taken by angling, except as otherwise ordered by the commissioner upon documentation of an emergency fish disease in Minnesota waters, as defined in section 17.4982, subdivision 9 . No more than four of each species may be transported at any one time, and any individual fish can be no longer than ten inches in total length. The commissioner may, by written order published in the State Register, prohibit transportation of live fish under this paragraph to help prevent spread of an emergency fish disease documented to occur in Minnesota waters. The order is exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
 
 ### History:
 
-1986 c 386 art 3 s 19 ; 1993 c 231 s 53 ; 1996 c 410 s 43 ; 2006 c 281 art 2 s 47 ; 2008 c 307 s 13 ; 2008 c 368 art 2 s 59
+1986 c 386 art 3 s 19 ; 1993 c 231 s 53 ; 1996 c 410 s 43 ; 2006 c 281 art 2 s 47 ; 2008 c 307 s 13 ; 2008 c 368 art 2 s 59 ; 1Sp2011 c 2 art 5 s 59
 
 97C.209 [Repealed, 1992 c 566 s 23 ]
 
@@ -772,9 +782,9 @@ A person may take fish by angling without a fishing license at a licensed privat
 
 A person may not take sucker eggs from public waters for a private fish hatchery without a license to do so.
 
-### Subd. 5. Price of walleye fry.
+### Subd. 5. Price of game fish fry and eggs.
 
-The commissioner may not sell walleye fry for less than fair market value, defined as the average price charged by private walleye fry wholesalers located in Minnesota.
+The commissioner may sell or barter game fish fry or eggs for not less than the cost associated with the production of eggs or fry.
 
 ### Subd. 6. Nonpublic records.
 
@@ -782,7 +792,7 @@ Information on production, harvest, and sales of aquatic life by a private fish 
 
 ### History:
 
-1986 c 386 art 3 s 20 ; 1987 c 318 s 5 -7; 1987 c 404 s 134 ; 1988 c 588 s 11 ,12; 1997 c 226 s 37 ,38
+1986 c 386 art 3 s 20 ; 1987 c 318 s 5 -7; 1987 c 404 s 134 ; 1988 c 588 s 11 ,12; 1997 c 226 s 37 ,38; 1Sp2011 c 2 art 5 s 60
 
 ## 97C.215 SPECIAL PERMITS FOR UNITED STATES AGENTS.
 
@@ -1016,13 +1026,93 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 ## 97C.341 CERTAIN AQUATIC LIFE PROHIBITED FOR BAIT.
 
-(a) A person may not use live minnows imported from outside of the state, game fish, goldfish, or carp for bait.
+(a) A person may not use live minnows imported from outside of the state, game fish, goldfish, or carp for bait. The commissioner may, by written order published in the State Register, authorize use of game fish eggs as bait and prescribe restrictions on their use. The order is exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
 
-(b) A person may not import or possess live, frozen, or processed bait from known waters where viral hemorrhagic septicemia has been identified as being present. For purposes of this paragraph, "bait" includes fish, aquatic worms, amphibians, invertebrates, and insects used for angling.
+(b) A person may not import or possess live, frozen, or processed bait from known waters where viral hemorrhagic septicemia has been identified as being present, except as provided in paragraph (c). For purposes of this paragraph, "bait" includes fish, aquatic worms, amphibians, invertebrates, and insects used for taking wild animals in waters of the state.
+
+(c) Cisco and rainbow smelt taken under rules adopted by the commissioner may be used as:
+
+(1) fresh or frozen bait only on Lake Superior; or
+
+(2) bait that has been processed to inactivate viral hemorrhagic septicemia in a manner prescribed by rules adopted by the commissioner.
+
+(d) To ensure that frozen or dead fish being brought into the state are not in violation of paragraph (b), the following paperwork must accompany the shipment. Documents must be open for inspection by the commissioner at any reasonable time. All documents must be available to purchasers of these bait items. Each container or package of frozen or dead fish must have the following information:
+
+(1) water body source;
+
+(2) lot number;
+
+(3) company contact including name, phone, and address;
+
+(4) date of packaging and labeling; and
+
+(5) valid negative fish health certification from the source water body.
 
 ### History:
 
-1986 c 386 art 3 s 30 ; 2008 c 307 s 14
+1986 c 386 art 3 s 30 ; 2008 c 307 s 14 ; 1Sp2011 c 2 art 5 s 61
+
+## 97C.342 CERTIFICATION THAT FROZEN OR DEAD FISH BAIT ARE DISEASE FREE.
+
+### Subdivision 1. Definitions.
+
+For purposes of this section, the following terms have the meanings given:
+
+(1) "Water body" means waters identified by a unique Department of Natural Resources public water identification number; a body of water that has defined boundaries and that has no Department of Natural Resources public water identification number; or a section of stream designated by a Kittle number, lock and dam numbering system, or to the upstream and downstream barrier.
+
+(2) "Commercial license" means a license issued under section 97A.475, subdivision 26, 27, 29, or 30.
+
+### Subd. 2. Bait restrictions.
+
+Frozen or dead fish on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services; cisco (all Coregonus, including lake herring and tullibee); and smelt (all Osmerus, Spirincus, Hypomesus, and Allosmerus) being used as bait in waters of the state must originate from water bodies certified disease free. Certification for these water bodies is valid for one year from the date of test results.
+
+### Subd. 3. Testing requests.
+
+As a part of commercial licensing procedures, a list of water bodies requiring a fish health certification for commercial bait harvest must be provided to the commissioner no later than March 1 of each year, except in 2011 the list must be provided by August 1.
+
+### Subd. 4. Certification fees.
+
+Notwithstanding section 16A.1283 , the commissioner may by written order published in the State Register, establish fees for the services and testing required to issue health certifications for a water body. The fees must be set in an amount that does not recover significantly more or less than the costs of providing services to health-certify a water body. The fees are not subject to the rulemaking provisions of chapter 14 and sections 14.125 and 14.386 do not apply. The services covered under this subdivision include:
+
+(1) cost of collecting the species for testing;
+
+(2) fish health inspection and certification, including initial tissue sample collection, basic fish health assessment, and fish disease testing; and
+
+(3) administrative overhead for tracking and documentation of testing.
+
+### Subd. 5. Transportation permit requirements.
+
+A commercial licensee harvesting from a certified disease-free water body must obtain a live fish importation, transportation, and stocking permit to move fish from that source. A live fish importation, transportation, and stocking permit may be used for multiple shipments within a 30-day term period if the source and destination remain the same. The commercial licensee must contact the department within 24 hours of exercising the permit. Permits may be issued through the department's regional offices or St. Paul office and must be obtained prior to moving fish as approved for movement from these certified disease-free water bodies.
+
+### Subd. 6. Reporting requirements.
+
+A commercial licensee harvesting bait under this section must maintain records on forms provided by the commissioner for each lot of frozen or dead fish for sale as bait. The records must include the lot number for each batch of frozen or dead fish, water body health certification documentation, transportation permit number, and other information as specified on the reporting form. The commercial licensee must enter required records onto forms within 24 hours of packaging and labeling each lot of fish. The commercial licensee must retain records for three years following the year of creation. All records required to be retained must be open to inspection by the commissioner at any reasonable time.
+
+### Subd. 7. Labeling requirements.
+
+Frozen or dead fish from certified disease-free water bodies that are being sold as bait must be labeled. The seller of the product is responsible for making sure the items are labeled according to this section. Each container or package of frozen or dead fish bait must have the following information:
+
+(1) Department of Natural Resources certified water body number;
+
+(2) Department of Natural Resources transportation permit number;
+
+(3) lot number;
+
+(4) date of harvest from water body;
+
+(5) date of packaging and labeling;
+
+(6) bait store or vendor name where purchased; and
+
+(7) disease-free certification date.
+
+### Subd. 8. Persons using frozen or dead fish bait.
+
+A person on, or taking wild animals in, waters of the state with frozen or dead fish bait must possess all labeling as prescribed under subdivision 7. The person must retain the labeling until the bait is used and no longer in the person's possession.
+
+### History:
+
+1Sp2011 c 2 art 5 s 62
 
 ## 97C.345 RESTRICTIONS ON USE AND POSSESSION OF NETS AND SPEARS.
 
