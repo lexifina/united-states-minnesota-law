@@ -420,7 +420,7 @@ Failure to submit reports to the commissioner as required by this chapter may re
 
 A private employer who has ceased to be a private self-insurer may instead buy an insurance policy described above, except that it covers only a portion of the period of time during which the private employer was self-insured; purchase of such a policy discharges any obligation that the self-insurers' security fund has or may have for payment of all claims for compensation arising out of injuries occurring during the period for which the policy provides coverage, whether or not reported during that period.
 
-A policy described in this clause may not be issued by an insurer unless it has previously been approved as to form and substance by the commissioner; and
+A policy described in this clause may not be issued by an insurer unless it has previously been approved as to the insurer, form, and substance by the commissioner; and
 
 (3) Paying within 30 days all assessments of which notice is sent by the security fund, for a period of seven years from the last day its certificate of self-insurance was in effect. Thereafter, the private employer who has ceased to be a private self-insurer may either: (i) continue to pay within 30 days all assessments of which notice is sent by the security fund until it has no incurred liabilities for the payment of compensation arising out of injuries during the period of self-insurance; or (ii) pay the security fund a cash payment equal to four percent of the net present value of all remaining incurred liabilities for the payment of compensation under sections 176.101 and 176.111 as certified by a member of the casualty actuarial society. Assessments shall be based on the benefits paid by the employer during the calendar year immediately preceding the calendar year in which the employer's right to self-insure is terminated or withdrawn.
 
@@ -446,7 +446,7 @@ In the event of the insolvency of the insurer of a self-insurance group issued a
 
 ### History:
 
-1988 c 674 s 6 ; 1992 c 510 art 5 s 8 ; 1995 c 128 art 1 s 3 ; 1998 c 339 s 2 ; 1999 c 86 art 1 s 17 ; 1999 c 177 s 82 ,83; 2005 c 132 s 32 ; 2008 c 344 s 49 ; 2009 c 178 art 1 s 46 ; 2010 c 384 s 42
+1988 c 674 s 6 ; 1992 c 510 art 5 s 8 ; 1995 c 128 art 1 s 3 ; 1998 c 339 s 2 ; 1999 c 86 art 1 s 17 ; 1999 c 177 s 82 ,83; 2005 c 132 s 32 ; 2008 c 344 s 49 ; 2009 c 178 art 1 s 46 ; 2010 c 384 s 42 ; 2011 c 108 s 41
 
 ## 79A.07 PREFERRED SUBROGATION RIGHTS OF SELF-INSURERS' SECURITY FUND OR SURETY.
 
@@ -1118,9 +1118,17 @@ The commissioner may only accept as security, and the commercial self-insurance 
 
 (d) Any securities deposited with the commissioner of management and budget or with a custodial account assigned to the commissioner of management and budget or letters of credit or surety bonds held by the commissioner may be exchanged or replaced by the depositor with any other acceptable securities or letters of credit or surety bond of like amount so long as the market value of the securities or amount of the surety bonds or letter of credit equals or exceeds the amount of the deposit required. If securities are replaced by surety bond, the commercial self-insurance group must maintain securities on deposit in an amount sufficient to meet all outstanding workers' compensation liability arising during the period covered by the deposit of the replaced securities.
 
+### Subd. 5. Purchase of insurance policy from an authorized insurer.
+
+A commercial self-insurance group may purchase an insurance policy from an insurer authorized to transact workers' compensation insurance in this state which provides coverage of all claims for compensation arising out of injuries occurring during the entire period or during a portion of the period of time in which the commercial self-insurance group has been in existence. While the insurance policy remains in effect, it discharges the obligation of the commercial self-insurance group to maintain a security deposit for the claims covered under the policy. A policy described in this subdivision may not be issued by an insurer unless it has previously been approved as to the insurer, form, and substance by the commissioner.
+
+### Subd. 6. Insolvency of a commercial self-insurance group insurer.
+
+In the event of the insolvency of the insurer that issued a policy under subdivision 5 to a commercial self-insurance group, eligibility for chapter 60C coverage under the policy is determined by applying the requirements of section 60C.09, subdivision 2 , clause (3), to each commercial self-insurance group member separately, rather than to the net worth of the commercial self-insurance group entity or aggregate net worth of all members of the commercial self-insurance group.
+
 ### History:
 
-1995 c 231 art 2 s 33 ; 1998 c 339 s 7 -9; 1999 c 168 s 5 ; 2000 c 483 s 36 ; 2003 c 112 art 2 s 50 ; 2008 c 250 s 17 ; 2009 c 101 art 2 s 109 ; 2009 c 178 art 1 s 47 ,48
+1995 c 231 art 2 s 33 ; 1998 c 339 s 7 -9; 1999 c 168 s 5 ; 2000 c 483 s 36 ; 2003 c 112 art 2 s 50 ; 2008 c 250 s 17 ; 2009 c 101 art 2 s 109 ; 2009 c 178 art 1 s 47 ,48; 2011 c 108 s 42 ,43
 
 ## 79A.25 DEFAULT OF A COMMERCIAL SELF-INSURANCE GROUP.
 
