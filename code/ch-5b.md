@@ -22,6 +22,8 @@ Section | Headnote
 
 5B.10 | DISPLAY AND RELEASE OF NAME PROHIBITED.
 
+5B.11 | LEGAL PROCEEDINGS; PROTECTIVE ORDER.
+
 ## 5B.01 FINDINGS; PURPOSE.
 
 The legislature finds that individuals attempting to escape from actual or threatened domestic violence, sexual assault, or stalking frequently establish new addresses in order to prevent their assailants or probable assailants from finding them. The purpose of this chapter is to enable state and local agencies to respond to requests for data without disclosing the location of a victim of domestic violence, sexual assault, or stalking; to enable interagency cooperation with the secretary of state in providing address confidentiality for victims of domestic violence, sexual assault, or stalking; and to enable program participants to use an address designated by the secretary of state as a substitute mailing address for all purposes.
@@ -181,3 +183,11 @@ A landlord may provide a program participant's name to a local government entity
 ### History:
 
 2009 c 105 s 3
+
+## 5B.11 LEGAL PROCEEDINGS; PROTECTIVE ORDER.
+
+If a program participant is involved in a legal proceeding as a party or witness, the court or other tribunal may issue a protective order to prevent disclosure of information that could reasonably lead to the discovery of the program participant's location.
+
+### History:
+
+2011 c 116 art 1 s 1
