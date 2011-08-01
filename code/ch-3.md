@@ -122,7 +122,7 @@ PROFESSIONAL AND TECHNICAL SERVICES CONTRACTS
 
 3.24 | [Repealed, 2004 c 284 art 2 s 20 ]
 
-3.25 | [Renumbered 16A.575 ]
+3.25 | MS 1986 [Renumbered 16A.575 ]
 
 UNIFORM LEGISLATION
 
@@ -284,7 +284,7 @@ SETTLEMENT OF CLAIMS
 
 3.737 | LIVESTOCK OWNERS; COMPENSATION FOR DESTROYED OR CRIPPLED ANIMALS.
 
-3.7371 | COMPENSATION FOR CROP DAMAGE CAUSED BY ELK.
+3.7371 | COMPENSATION FOR CROP OR FENCE DAMAGE CAUSED BY ELK.
 
 3.738 | INJURY OR DEATH OF PATIENT OR INMATE.
 
@@ -338,13 +338,13 @@ SETTLEMENT OF CLAIMS
 
 3.761 | [Renumbered 15.471 ]
 
-3.762 | [Renumbered 15.472 ]
+3.762 | MS 1992 [Renumbered 15.472 ]
 
 3.763 | [Renumbered 15.473 ]
 
-3.764 | [Renumbered 15.474 ]
+3.764 | MS 1992 [Renumbered 15.474 ]
 
-3.765 | [Renumbered 15.475 ]
+3.765 | MS 1992 [Renumbered 15.475 ]
 
 3.77 | [Repealed, 1976 c 331 s 42 ]
 
@@ -522,7 +522,7 @@ LEGISLATIVE AUDITS
 
 3.975 | DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
-3.976 | [Renumbered 6.74 ]
+3.976 | MS 1978 [Renumbered 6.74 ]
 
 3.977 | [Renumbered 6.75 ]
 
@@ -1172,7 +1172,7 @@ The renewal of a professional or technical service contract must comply with all
 
 3.24 [Repealed, 2004 c 284 art 2 s 20 ]
 
-3.25 [Renumbered 16A.575 ]
+3.25 MS 1986 [Renumbered 16A.575 ]
 
 ## UNIFORM LEGISLATION
 
@@ -1396,13 +1396,13 @@ The commission shall study and report to the legislature on all matters relating
 
 The commission shall also study the adequacy of programs and services relating to families in Minnesota. The commission shall communicate its findings and make recommendations to the legislature on an ongoing basis.
 
-### Subd. 8. Ethnic heritage and new Americans.
+### Subd. 8.
 
-The commission shall undertake activities it determines are necessary to assist state government to foster an understanding and appreciation of ethnic and cultural diversity in Minnesota, to identify underutilized resources within the immigrant community, and to facilitate the full participation of immigrants in social, cultural, and political life in this state. The commission may appoint a working group under section 3.305, subdivision 6 , to assist the commission in these duties. A working group under this subdivision may include legislators and public members. The commission may provide compensation for public members as provided in section 15.0575 . In performing duties under this subdivision, the commission shall collaborate with the councils established in sections 3.9223 , 3.9225 , and 3.9226 . This subdivision expires June 30, 2011.
+MS 2010 [Expired, 2007 c 148 art 2 s 1; 2009 c 101 art 2 s 1]
 
-### Subd. 9. Preparedness for terrorism and disasters.
+### Subd. 9.
 
-The commission shall undertake activities it determines are necessary to advise the legislature and oversee executive activities on issues related to homeland security, emergency management, man-made and natural disasters, terrorism, bioterrorism, public health emergencies, and vulnerabilities in public and private infrastructures. The commission may appoint a working group under section 3.305, subdivision 6 , to assist the commission in these duties. A working group under this subdivision may include legislators and public members. The commission may provide compensation for public members as provided in section 15.0575 . This subdivision expires June 30, 2011.
+MS 2010 [Expired, 2007 c 148 art 2 s 2]
 
 ### Subd. 10. Constitutionally dedicated funding accountability.
 
@@ -1410,9 +1410,29 @@ The commission shall undertake activities it determines are necessary to advise 
 
 (1) information on all project proposals received by the Outdoor Heritage Council and the Legislative-Citizen Commission on Minnesota Resources;
 
-(2) information on all projects receiving funding, including proposed measurable outcomes and the plan for measuring and evaluating the results;
+(2) information on all projects receiving funding, including:
 
-(3) measured outcomes and evaluation of projects as required under sections 85.53 , subdivision 2; 114D.50, subdivision 2 ; and 129D.17, subdivision 2;
+(i) the name of the project and a project description;
+
+(ii) the name, telephone number, members of the board or equivalent governing body, and e-mail address of the funding recipient and, when applicable, the Web site address where the public can directly access detailed information on the recipient's receipt and use of money for the project;
+
+(iii) the amount and source of funding, including the fiscal year of the appropriation;
+
+(iv) the amount and source of any additional funding or leverage;
+
+(v) the duration of the project;
+
+(vi) the number of full-time equivalents funded under the project. For the purposes of this item, "full-time equivalent" means a position directly attributed to the receipt of money from one or more of the funds covered under this section, calculated as the total number of hours planned for the position divided by 2,088;
+
+(vii) the direct expenses and administration costs of the project;
+
+(viii) proposed measurable outcomes and the plan for measuring and evaluating the results;
+
+(ix) for pass-through, noncompetitive grants, the entity acting as the fiscal agent or administering agency and a point of contact for additional information; and
+
+(x) for competitive grants, the name and a brief description of the qualifications of all board members or members of an equivalent governing body ultimately responsible for awarding the grants, as well as any grant-making advisory group. In addition, an entity that awards competitive grants, including but not limited to a state agency or any statewide, regional, or local organization, must report whether an employee, decision maker, advisory group member, or other person involved in the grant process disclosed a conflict of interest or potential conflict of interest. If the entity reports that a conflict of interest or potential conflict of interest was disclosed, the entity must provide the Legislative Coordinating Commission with a contact person for additional information and the Legislative Coordinating Commission must post this information on the Web site. An entity that awards competitive grants must obtain and apply the conflict of interest policies developed by the commissioner of administration under section 16B.98, subdivision 3 , unless the entity maintains and applies its own documented conflict of interest policies which are substantially similar to the commissioner of administration's policies;
+
+(3) actual measured outcomes and evaluation of projects as required under sections 85.53 , subdivision 2; 114D.50, subdivision 4; and 129D.17, subdivision 2;
 
 (4) education about the areas and issues the projects address, including, when feasible, maps of where projects have been undertaken;
 
@@ -1420,13 +1440,13 @@ The commission shall undertake activities it determines are necessary to advise 
 
 (6) methods by which members of the public may apply for project funds under any of the constitutionally dedicated funds.
 
-(b) All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the Web site as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
+(b) As soon as practicable or by January 15 of the applicable fiscal year, whichever comes first, a state agency or other recipient of a direct appropriation from a fund covered under this section shall submit the information required under paragraph (a) and, when applicable, compile and submit the same information for any grant recipient or other subrecipient of funding. All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the Web site as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
 
 (c) The Legislative Coordinating Commission shall be responsible for receiving all ten-year plans and 25-year frameworks for each of the constitutionally dedicated funds. To the extent practicable, staff for the commission shall provide assistance and oversight to these planning efforts and shall coordinate public access to hearings and public meetings for all planning efforts.
 
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1
 
 ## 3.304 OFFICE OF LEGISLATIVE RESEARCH.
 
@@ -1838,49 +1858,51 @@ By September 1, 1999, the commissioner must develop best management practices to
 
 1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1 ,2
 
-## 3.7371 COMPENSATION FOR CROP DAMAGE CAUSED BY ELK.
+## 3.7371 COMPENSATION FOR CROP OR FENCE DAMAGE CAUSED BY ELK.
 
 ### Subdivision 1. Authorization.
 
-Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a person who owns an agricultural crop shall be compensated by the commissioner of agriculture for an agricultural crop that is damaged or destroyed by elk as provided in this section.
+Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a person who owns an agricultural crop or pasture shall be compensated by the commissioner of agriculture for an agricultural crop, or fence surrounding the crop or pasture, that is damaged or destroyed by elk as provided in this section.
 
 ### Subd. 2. Claim form.
 
-The crop owner must prepare a claim on forms provided by the commissioner and available at the county extension agent's office. The claim form must be filed with the commissioner. A claim form may not be filed for crop damage or destruction that occurs before June 3, 1987.
+The crop or pasture owner must prepare a claim on forms provided by the commissioner and available at the county extension agent's office. The claim form must be filed with the commissioner.
 
 ### Subd. 3. Compensation.
 
-The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the county extension agent for the owner's county. The commissioner, upon recommendation of the agent, shall determine whether the crop damage or destruction is caused by elk and, if so, the amount of the crop that is damaged or destroyed. In any fiscal year, a crop owner may not be compensated for a damaged or destroyed crop that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
+The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the county extension agent for the owner's county. Verification of fence damage or destruction by elk may be provided by submitting photographs or other evidence and documentation together with a statement from an independent witness using forms prescribed by the commissioner. The commissioner, upon recommendation of the agent, shall determine whether the crop damage or destruction or damage to or destruction of a fence surrounding a crop or pasture is caused by elk and, if so, the amount of the crop or fence that is damaged or destroyed. In any fiscal year, an owner may not be compensated for a damaged or destroyed crop or fence surrounding a crop or pasture that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
 ### Subd. 4. Insurance deduction.
 
-Payments authorized by this section must be reduced by amounts received by the owner as proceeds from an insurance policy covering crop losses, or from any other source for the same purpose including, but not limited to, a federal program.
+Payments authorized by this section must be reduced by amounts received by the owner as proceeds from an insurance policy covering crop losses or damage to or destruction of a fence surrounding a crop or pasture, or from any other source for the same purpose including, but not limited to, a federal program.
 
 ### Subd. 5. Decision on claims; opening land to hunting.
 
-If the commissioner finds that the crop owner has shown that the damage or destruction of the owner's crop was caused more probably than not by elk, the commissioner shall pay compensation as provided in this section and the rules of the commissioner. Total compensation to all claimants shall not exceed the amount of funds appropriated for Laws 1987, chapter 373. A crop owner who receives compensation under this section may, by written permission, permit hunting on the land at the landowner's discretion.
+If the commissioner finds that the crop or pasture owner has shown that the damage or destruction of the owner's crop or damage to or destruction of a fence surrounding a crop or pasture was caused more probably than not by elk, the commissioner shall pay compensation as provided in this section and the rules of the commissioner. A crop owner who receives compensation under this section may, by written permission, permit hunting on the land at the landowner's discretion.
 
 ### Subd. 6. Denial of claim; appeal.
 
-(a) If the commissioner denies compensation claimed by a crop owner under this section, the commissioner shall issue a written decision based upon the available evidence including a statement of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision must be mailed to the crop owner.
+(a) If the commissioner denies compensation claimed by a crop or pasture owner under this section, the commissioner shall issue a written decision based upon the available evidence including a statement of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision must be mailed to the crop or pasture owner.
 
-(b) A decision denying compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but a crop owner may have the claim reviewed in a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days after the filing.
+(b) A decision denying compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but a crop or pasture owner may have the claim reviewed in a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days after the filing.
 
 ### Subd. 7. Rules.
 
-The commissioner shall adopt rules and may adopt emergency rules and amend rules to carry out this section. The rules must include:
+The commissioner shall adopt rules and may amend rules to carry out this section. The commissioner may use the expedited rulemaking process in section 14.389 to adopt and amend rules authorized in this section. The rules must include:
 
 (1) methods of valuation of crops damaged or destroyed;
 
 (2) criteria for determination of the cause of the crop damage or destruction;
 
-(3) notice requirements by the owner of the damaged or destroyed crop; and
+(3) notice requirements by the owner of the damaged or destroyed crop;
 
-(4) any other matters determined necessary by the commissioner to carry out this section.
+(4) compensation rates for fence damage or destruction that shall include a minimum claim of $75.00 per incident and a maximum of $1,800 per claimant per fiscal year; and
+
+(5) any other matters determined necessary by the commissioner to carry out this section.
 
 ### History:
 
-1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7
+1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1
 
 ## 3.738 INJURY OR DEATH OF PATIENT OR INMATE.
 
@@ -2268,13 +2290,13 @@ A person who knowingly and willfully presents, or attempts to present, a false o
 
 3.761 [Renumbered 15.471 ]
 
-3.762 [Renumbered 15.472 ]
+3.762 MS 1992 [Renumbered 15.472 ]
 
 3.763 [Renumbered 15.473 ]
 
-3.764 [Renumbered 15.474 ]
+3.764 MS 1992 [Renumbered 15.474 ]
 
-3.765 [Renumbered 15.475 ]
+3.765 MS 1992 [Renumbered 15.475 ]
 
 3.77 [Repealed, 1976 c 331 s 42 ]
 
@@ -2398,7 +2420,9 @@ The commission shall make a continuing study and investigation of retirement ben
 
 ### Subd. 3. Membership.
 
-The commission consists of five members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration and five members of the house of representatives appointed by the speaker. Members shall be appointed at the commencement of each regular session of the legislature for a two-year term beginning January 16 of the first year of the regular session. Members continue to serve until their successors are appointed. Vacancies that occur while the legislature is in session shall be filled like regular appointments. If the legislature is not in session, senate vacancies shall be filled by the last Subcommittee on Committees of the senate Committee on Rules and Administration or other appointing authority designated by the senate rules, and house of representatives vacancies shall be filled by the last speaker of the house, or if the speaker is not available, by the last chair of the house of representatives Rules Committee.
+The commission consists of seven members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration and seven members of the house of representatives appointed by the speaker. No more than five members from each chamber may be from the majority caucus in that chamber. Members shall be appointed at the commencement of each regular session of the legislature for a two-year term beginning January 16 of the first year of the regular session. Members continue to serve until their successors are appointed. Vacancies that occur while the legislature is in session shall be filled like regular appointments. If the legislature is not in session, senate vacancies shall be filled by the last Subcommittee on Committees of the senate Committee on Rules and Administration or other appointing authority designated by the senate rules, and house of representatives vacancies shall be filled by the last speaker of the house, or if the speaker is not available, by the last chair of the house of representatives Rules Committee.
+
+[See Note.]
 
 ### Subd. 4. Office, meetings, officers.
 
@@ -2438,7 +2462,9 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 ### History:
 
-1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1
+1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1
+
+NOTE: The amendment to subdivision 3, by Laws 2011, First Special Session chapter 10, article 3, section 1, is effective January 16, 2013. Laws 2011, First Special Session chapter 10, article 3, section 1, the effective date.
 
 ## EMPLOYEE RELATIONS
 
@@ -3564,7 +3590,7 @@ If a legislative auditor's examination discloses that a state official or employ
 
 ( 3286-11 ) 1939 c 431 art 4 s 4 ; 1973 c 492 s 30 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1999 c 99 s 4 ; 2009 c 101 art 2 s 5
 
-3.976 [Renumbered 6.74 ]
+3.976 MS 1978 [Renumbered 6.74 ]
 
 3.977 [Renumbered 6.75 ]
 
