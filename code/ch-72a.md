@@ -814,13 +814,13 @@ An insurer may require reasonable proof that the applicant did not fail to maint
 
 ### Subd. 24. Cancellations and nonrenewals.
 
-No insurer shall cancel or fail to renew an individual life or individual health policy or an individual nonprofit health service plan subscriber contract for nonpayment of premium unless it mails or delivers to the named insured, at the address shown on the policy or subscriber contract at least 30 days before lapse, final notice of the cancellation or nonrenewal and the effective date of the cancellation or nonrenewal.
+(a) No insurer shall, within one year after default in the payment of any premium on an individual life insurance policy, declare the individual life insurance policy to be canceled or nonrenewed for nonpayment of premium unless it mails or delivers to the policy owner, at the policy owner's last known address, at least 30 days before lapse, final notice of the cancellation or nonrenewal and the effective date of the cancellation or nonrenewal. For purposes of this subdivision, "individual life insurance policy" includes policies in default on or after August 1, 2011.
 
-If the named insured is not the policy or subscriber contract owner, the notice required by this subdivision must be sent to the insured's last known address, if any, and to the owner's last known address.
+(b) No insurer on an individual health policy or on an individual nonprofit health service plan corporation subscriber contract shall cancel or fail to renew the policy or contract for nonpayment of premium unless it mails or delivers to the named policy owner or named contract owner, at the policy or subscriber contract owner's last known address, at least 30 days before lapse, final notice of the cancellation or nonrenewal. If the named insured is not the policy or subscriber contract owner of the individual health policy or the individual nonprofit health service plan subscriber contract, the notice required by this subdivision must also be sent to the named insured at the named insured's last known address.
 
-Proof of mailing of the notice of lapse for failure to pay the premium before the expiration of the grace period is sufficient proof that notice required in this subdivision has been given.
+(c) Proof of mailing of the notice of lapse under paragraph (a) or (b) for failure to pay the premium before the expiration of the grace period is sufficient proof that notice required in this subdivision has been given.
 
-This subdivision does not apply to a life or health insurance policy or contract upon which premiums are paid at a monthly interval or less and that contains any grace period required by statute for the payment of premiums during which time the insurance continues in force.
+(d) This subdivision does not apply to a life or health insurance policy or contract upon which premiums are paid at a monthly interval or less and that contains any grace period required by statute for the payment of premiums during which time the insurance continues in force.
 
 ### Subd. 25. Use of statements of a minor.
 
@@ -980,7 +980,7 @@ For purposes of this subdivision, "health care provider" and "provider" have the
 
 ### History:
 
-1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33
+1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
@@ -1158,9 +1158,11 @@ Where facts establish that a different rate in a specific geographic area actual
 
 "Minnesota law gives you the right to go to any glass vendor you choose, and prohibits me from pressuring you to choose a particular vendor.";
 
-(15) requiring that the repair or replacement of motor vehicle glass and related products and services be made in a particular place or shop or by a particular entity, or by otherwise limiting the ability of the insured to select the place, shop, or entity to repair or replace the motor vehicle glass and related products and services; or
+(15) requiring that the repair or replacement of motor vehicle glass and related products and services be made in a particular place or shop or by a particular entity, or by otherwise limiting the ability of the insured to select the place, shop, or entity to repair or replace the motor vehicle glass and related products and services;
 
-(16) engaging in any act or practice of intimidation, coercion, threat, incentive, or inducement for or against an insured to use a particular company or location to provide the motor vehicle glass repair or replacement services or products. For purposes of this section, a warranty shall not be considered an inducement or incentive.
+(16) engaging in any act or practice of intimidation, coercion, threat, incentive, or inducement for or against an insured to use a particular company or location to provide the motor vehicle glass repair or replacement services or products. For purposes of this section, a warranty shall not be considered an inducement or incentive; or
+
+(17) failing to inform an insured making a claim under collision or comprehensive coverage, that includes rental vehicle reimbursement coverage, of the insured's right to select any rental vehicle company. If the insurer recommends a rental vehicle company to the insured, the insurer must also provide the following advisory: "Minnesota law gives you the right to choose any rental vehicle company, and prohibits me from requiring you to choose a particular vendor."
 
 ### Subd. 7. Standards for releases.
 
@@ -1284,7 +1286,7 @@ Claims for medical expenses under a property and casualty insurance policy subje
 
 ### History:
 
-1984 c 555 s 3 ; 1987 c 64 s 1 ; 1989 c 193 s 1 ; 1989 c 260 s 21 -23; 1991 c 115 s 1 ,2; 1991 c 131 s 2 ; 1991 c 207 s 7 ; 1992 c 413 s 1 ; 1992 c 524 s 2 ; 1992 c 564 art 1 s 47 ; art 3 s 27; 1994 c 485 s 56 ,65; 1995 c 234 art 7 s 27 ; 1997 c 77 s 4 ; 1997 c 225 art 2 s 62 ; 1999 c 239 s 41 ; 2000 c 342 s 1 ; 2001 c 117 art 2 s 17 ; 2002 c 283 s 1 ; 2005 c 77 s 5 ; 2005 c 140 s 1 ; 2006 c 255 s 60 ; 2008 c 305 s 10 ; 2009 c 178 art 1 s 42
+1984 c 555 s 3 ; 1987 c 64 s 1 ; 1989 c 193 s 1 ; 1989 c 260 s 21 -23; 1991 c 115 s 1 ,2; 1991 c 131 s 2 ; 1991 c 207 s 7 ; 1992 c 413 s 1 ; 1992 c 524 s 2 ; 1992 c 564 art 1 s 47 ; art 3 s 27; 1994 c 485 s 56 ,65; 1995 c 234 art 7 s 27 ; 1997 c 77 s 4 ; 1997 c 225 art 2 s 62 ; 1999 c 239 s 41 ; 2000 c 342 s 1 ; 2001 c 117 art 2 s 17 ; 2002 c 283 s 1 ; 2005 c 77 s 5 ; 2005 c 140 s 1 ; 2006 c 255 s 60 ; 2008 c 305 s 10 ; 2009 c 178 art 1 s 42 ; 2011 c 78 s 1
 
 72A.202 [Repealed, 2002 c 283 s 3 ]
 
@@ -1492,7 +1494,7 @@ No person, firm or corporation engaged in the business of financing the purchase
 
 (4) require any policy of insurance covering the property to exceed the replacement cost of the buildings on the mortgaged premises.
 
-This section shall not prevent the disapproval of the insurer or a policy of insurance by any such person, firm, corporation, trustee, director, officer, agent or employee where there are reasonable grounds for believing that the insurer is insolvent or that such insurance is unsatisfactory as to placement with an unauthorized insurer, adequacy of the coverage, adequacy of the insurer to assume the risk to be insured, the assessment features to which the policy is subject, or other grounds which are based on the nature of the coverage and which are not arbitrary, unreasonable or discriminatory, nor shall this section prevent a mortgage lender or mortgage servicer from requiring that a policy of insurance or renewal thereof be in conformance with standards of the Federal National Mortgage Association or the Federal Home Loan Mortgage Corporation, nor shall this section forbid the securing of insurance or a renewal thereof at the request of the borrower or because of the borrower's failure to furnish the necessary insurance or renewal thereof. For purposes of this section, "insurer" includes a township mutual fire insurance company operating under sections 67A.01 to 67A.26 and a farmers mutual fire insurance company operating under sections 67A.27 to 67A.39 .
+This section shall not prevent the disapproval of the insurer or a policy of insurance by any such person, firm, corporation, trustee, director, officer, agent or employee where there are reasonable grounds for believing that the insurer is insolvent or that such insurance is unsatisfactory as to placement with an unauthorized insurer, adequacy of the coverage, adequacy of the insurer to assume the risk to be insured, the assessment features to which the policy is subject, or other grounds which are based on the nature of the coverage and which are not arbitrary, unreasonable or discriminatory, nor shall this section prevent a mortgage lender or mortgage servicer from requiring that a policy of insurance or renewal thereof be in conformance with standards of the Federal National Mortgage Association or the Federal Home Loan Mortgage Corporation, nor shall this section forbid the securing of insurance or a renewal thereof at the request of the borrower or because of the borrower's failure to furnish the necessary insurance or renewal thereof. For purposes of this section, "insurer" includes a township mutual fire insurance company operating under sections 67A.01 to 67A.26 .
 
 Upon notice of any such disapproval of or refusal to accept an insurer or a policy of insurance, the commissioner may order the approval of the insurer or the acceptance of the tendered policy of insurance, or both, if the commissioner determines such disapproval or refusal to accept is not in accordance with the foregoing requirements. Failure to comply with such an order of the commissioner of commerce shall be deemed a violation of this section.
 
@@ -1502,7 +1504,7 @@ It shall be unlawful in connection with any contract or subcontract calling for 
 
 ### History:
 
-1967 c 395 art 12 s 31 ; 1969 c 229 s 1 ; 1969 c 433 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 337 s 120
+1967 c 395 art 12 s 31 ; 1969 c 229 s 1 ; 1969 c 433 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 337 s 120 ; 2011 c 61 s 7
 
 ## 72A.32 VIOLATIONS, PROCEDURE.
 
@@ -1664,7 +1666,7 @@ It is unlawful for any company to enter into a contract of insurance as an insur
 
 (d) transactions in this state involving a policy of insurance or annuity issued prior to July 1, 1967;
 
-(e) contract of insurance procured under the authority of section 60A.19, subdivision 8 ; or
+(e) contract of insurance procured under the authority of section 60A.198, subdivision 8 ; or
 
 (f) transactions in this state involving contracts of insurance covering property or risks not located in this state.
 
@@ -1678,7 +1680,7 @@ The failure of a company to obtain a certificate of authority shall not impair t
 
 ### History:
 
-1967 c 590 s 2 ; 1969 c 6 s 17 ; 1980 c 436 s 3 ; 1987 c 384 art 2 s 15 ; 1994 c 485 s 57
+1967 c 590 s 2 ; 1969 c 6 s 17 ; 1980 c 436 s 3 ; 1987 c 384 art 2 s 15 ; 1994 c 485 s 57 ; 2011 c 108 s 49
 
 ## 72A.42 ENFORCEMENT AUTHORITY.
 
@@ -1904,6 +1906,10 @@ For the purposes of sections 72A.49 to 72A.505 , the following terms have the me
 
 "Residual market mechanism" means an association, organization, or other entity created under the laws of this state to provide insurance coverage to any person who is unable to obtain coverage through ordinary methods in the normal insurance markets.
 
+### Subd. 20a. Signed.
+
+"Signed" means a written signature or an electronic signature as defined in section 325L.02 , paragraph (h).
+
 ### Subd. 21. Termination of insurance coverage or termination of an insurance policy.
 
 "Termination of insurance coverage" or "termination of an insurance policy" means either a cancellation or nonrenewal of an insurance policy, in whole or in part, for any reason other than the failure to pay a premium as required by the policy.
@@ -1914,7 +1920,7 @@ For the purposes of sections 72A.49 to 72A.505 , the following terms have the me
 
 ### History:
 
-1989 c 316 s 3 ; 2000 c 468 s 20
+1989 c 316 s 3 ; 2000 c 468 s 20 ; 2011 c 52 s 3
 
 ## 72A.492 SCOPE.
 
@@ -2196,9 +2202,9 @@ An insurer or insurance agent may not base an adverse underwriting decision, in 
 
 ### Subdivision 1. Requirement; content.
 
-An authorization used by an insurer, insurance-support organization, or insurance agent to disclose or collect personal or privileged information must be in writing and must meet the following requirements:
+An authorization used by an insurer, insurance-support organization, or insurance agent to disclose or collect personal or privileged information is valid if it:
 
-(1) is written in plain language;
+(1) is in plain language;
 
 (2) is dated;
 
@@ -2220,7 +2226,7 @@ If the insurer, insurance-support organization, or insurance agent determines to
 
 (b) If the authorization is signed to collect information in connection with an application for a life, disability, and health insurance policy or contract, reinstatement, or request for change in benefits, the authorization is valid as long as the individual is continually insured with the insurer. At each renewal of the policy, the insurer must notify the insured in writing of the contents of the authorization and that the authorization remains in effect unless revoked.
 
-(c) This section and section 72A.502, subdivisions 1 and 12 , do not apply to the collection and use of a numeric product referred to as an insurance score or credit score that is used by a licensed insurance agent or insurer exclusively for the purpose of underwriting or rating an insurance policy, if the agent or insurer informs the policyholder or prospective policyholder requesting the insurance coverage that an insurance score or credit score will be obtained for the purpose of underwriting or rating the policy.
+(c) This section and section 72A.502 , subdivisions 1 and 12, do not apply to the collection and use of a numeric product referred to as an insurance score or credit score that is used by a licensed insurance agent or insurer exclusively for the purpose of underwriting or rating an insurance policy, if the agent or insurer informs the policyholder or prospective policyholder requesting the insurance coverage that an insurance score or credit score will be obtained for the purpose of underwriting or rating the policy.
 
 ### Subd. 3. Claims.
 
@@ -2234,15 +2240,19 @@ If the authorization is signed to collect information in connection with a claim
 
 If an authorization is submitted to an insurer, insurance-support organization, or insurance agent by a person other than an insurer, insurance-support organization, or insurance agent, the authorization must be dated, signed by the person, and obtained one year or less before the date a disclosure is sought.
 
+### Subd. 5. Verbal authorization in lieu of signed authorization.
+
+For purposes of this section, verbal authorization may be given in lieu of a signed authorization, provided that an electronic record of the verbal authorization is retained in compliance with section 325L.12 .
+
 ### History:
 
-1989 c 316 s 13 ; 1990 c 467 s 2 ; 2003 c 74 s 10 ; 2005 c 74 s 11 ,12
+1989 c 316 s 13 ; 1990 c 467 s 2 ; 2003 c 74 s 10 ; 2005 c 74 s 11 ,12; 2011 c 52 s 4 ,5
 
 ## 72A.502 DISCLOSURE OF INFORMATION; LIMITATIONS AND CONDITIONS.
 
 ### Subdivision 1. Requirement.
 
-An insurer, insurance agent, or insurance-support organization must not disclose any personal or privileged information about a person collected or received in connection with an insurance transaction without the written authorization of that person except as authorized by this section. An insurer, insurance agent, or insurance-support organization must not collect personal information about a policyholder or an applicant not relating to a claim from sources other than public records without a written authorization from the person.
+An insurer, insurance agent, or insurance-support organization must not disclose any personal or privileged information about a person collected or received in connection with an insurance transaction without the authorization of that person except as authorized by this section. An insurer, insurance agent, or insurance-support organization must not collect personal information about a policyholder or an applicant not relating to a claim from sources other than public records without an authorization from the person. The authorization to collect personal information must be in writing or in the same medium as the application for insurance.
 
 ### Subd. 2. Prevention of fraud.
 
@@ -2308,7 +2318,7 @@ Whenever an insurer, insurance agent, or insurance-support organization disclose
 
 ### History:
 
-1989 c 316 s 14 ; 1990 c 467 s 3 ,4
+1989 c 316 s 14 ; 1990 c 467 s 3 ,4; 2011 c 52 s 6
 
 ## 72A.503 PRIVATE REMEDIES.
 
