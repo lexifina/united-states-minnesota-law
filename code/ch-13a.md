@@ -52,7 +52,7 @@ Except as authorized by this chapter, no government authority may have access to
 
 (3) the financial records are disclosed in response to a judicial or administrative subpoena;
 
-(4) the financial records are disclosed to law enforcement, a lead agency as defined in section 626.5572, subdivision 13 , or prosecuting authority that is investigating financial exploitation of a vulnerable adult in response to a judicial subpoena or administrative subpoena under section 388.23 ; or
+(4) the financial records are disclosed to law enforcement, a lead investigative agency as defined in section 626.5572, subdivision 13 , or prosecuting authority that is investigating financial exploitation of a vulnerable adult in response to a judicial subpoena or administrative subpoena under section 388.23 ; or
 
 (5) the financial records are disclosed pursuant to section 609.535 or other statute or rule.
 
@@ -82,7 +82,7 @@ All financial records obtained by a government authority pursuant to this sectio
 
 ### History:
 
-1983 c 225 s 2 ; 1999 c 227 s 22 ; 2009 c 119 s 1 ,2; 2010 c 214 s 1
+1983 c 225 s 2 ; 1999 c 227 s 22 ; 2009 c 119 s 1 ,2; 2010 c 214 s 1 ; 2011 c 28 s 17
 
 ## 13A.03 DELAYED NOTICE.
 
