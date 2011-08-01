@@ -110,7 +110,7 @@ The agricultural chemical response and reimbursement account is established as a
 
 (a) The response and reimbursement fee consists of the surcharges and any adjustments made by the commissioner in this subdivision and shall be collected by the commissioner. The amount of the response and reimbursement fee shall be determined and imposed annually by the commissioner as required to satisfy the requirements in subdivision 3. The commissioner shall adjust the amount of the surcharges imposed in proportion to the amount of the surcharges listed in this subdivision. License application categories under paragraph (d) must be charged in proportion to the amount of surcharges imposed up to a maximum of 50 percent of the license fees set under chapters 18B and 18C.
 
-(b) The commissioner shall impose a surcharge on pesticides registered under chapter 18B to be collected as a surcharge on the gross sales under section 18B.26, subdivision 3 , that is equal to 0.1 percent of sales of the pesticide in the state and sales of pesticides for use in the state during the previous calendar year, except the surcharge may not be imposed on pesticides that are sanitizers or disinfectants as determined by the commissioner. No surcharge is required if the surcharge amount based on percent of annual gross sales is less than $10. Sales of pesticides in the state for use outside of the state are exempt from the surcharge in this paragraph if the registrant, agricultural pesticide dealer, or pesticide dealer properly documents the sale location and the distributors.
+(b) The commissioner shall impose a surcharge on pesticides registered under chapter 18B to be collected as a surcharge on the gross sales under section 18B.26, subdivision 3 , that is equal to 0.1 percent of sales of the pesticide in the state and sales of pesticides for use in the state during the previous calendar year, except the surcharge may not be imposed on pesticides that are sanitizers or disinfectants as determined by the commissioner. No surcharge is required if the surcharge amount based on percent of annual gross sales of a nonagricultural pesticide is less than $10. Sales of pesticides in the state for use outside of the state are exempt from the surcharge in this paragraph if the registrant, agricultural pesticide dealer, or pesticide dealer properly documents the sale location and the distributors.
 
 (c) The commissioner shall impose a ten cents per ton surcharge on the inspection fee under section 18C.425, subdivision 6 , for fertilizers, soil amendments, and plant amendments.
 
@@ -156,7 +156,7 @@ The amount of the response and reimbursement fee imposed under subdivisions 3 an
 
 ### History:
 
-1989 c 326 art 8 s 3 ; 1990 c 597 s 10 -13; 1991 c 355 s 1 ,2; 1993 c 367 s 19 -23; 1995 c 233 art 2 s 36 ; 1996 c 330 s 22 ; 1997 c 7 art 1 s 9 ; 1999 c 231 s 42 ; 2002 c 373 s 12 ; 1Sp2005 c 1 art 1 s 27 ; 2007 c 45 art 1 s 34 ; 2009 c 94 art 1 s 66 ,67
+1989 c 326 art 8 s 3 ; 1990 c 597 s 10 -13; 1991 c 355 s 1 ,2; 1993 c 367 s 19 -23; 1995 c 233 art 2 s 36 ; 1996 c 330 s 22 ; 1997 c 7 art 1 s 9 ; 1999 c 231 s 42 ; 2002 c 373 s 12 ; 1Sp2005 c 1 art 1 s 27 ; 2007 c 45 art 1 s 34 ; 2009 c 94 art 1 s 66 ,67; 2011 c 14 s 11
 
 ## 18E.035 FINANCIAL SECURITY; MUNICIPAL AIRPORTS.
 
