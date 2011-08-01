@@ -324,9 +324,17 @@ After a refusal or an anticipated refusal based on a prior refusal to allow entr
 
 (b) If a person fails to comply with a subpoena, or a witness refuses to produce evidence or to testify to a matter about which the person may be lawfully questioned, the district court shall, on application of the commissioner, compel obedience proceedings for contempt, as in the case of disobedience of the requirements of a subpoena issued by the court or a refusal to testify in court.
 
+### Subd. 7. Compliance and inspection frequency.
+
+(a) The commissioner may implement policies and procedures that provide for a decrease in the frequency of regulatory inspection for a person or site issued a certification of compliance pursuant to section 18C.111, subdivision 4 .
+
+(b) The commissioner must consider the compliance history, enforcement record, and other public safety or environmental risk factors in determining the eligibility of a person or site for the reduced frequency of inspection described in paragraph (a). If the commissioner determines that a person or site is ineligible, the commissioner must notify the person or site of that ineligibility and the reasons for that determination.
+
+(c) The compliance findings of the commissioner's inspection of a person or site that stores, handles, or distributes ammonia and anhydrous ammonia fertilizer may be used as a basis for decreased frequency of regulatory inspection, as described in paragraphs (a) and (b).
+
 ### History:
 
-1989 c 326 art 7 s 7 ; 2000 c 477 s 20
+1989 c 326 art 7 s 7 ; 2000 c 477 s 20 ; 2011 c 14 s 10
 
 ## ENFORCEMENT
 
