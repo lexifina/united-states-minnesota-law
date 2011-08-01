@@ -564,6 +564,8 @@ The commissioner shall establish guidelines not subject to chapter 14 for the su
 
 1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82
 
+NOTE: Subdivisions 1a, 2a, 3a, 4, and 10 are repealed by Laws 2011, chapter 14, section 16, effective June 30, 2013. Laws 2011, chapter 14, section 16, the effective date.
+
 ## 41A.10 CELLULOSIC BIOFUEL DEVELOPMENT.
 
 ### Subdivision 1. Definitions.
@@ -602,6 +604,14 @@ The state cellulosic biofuel production goal is one-quarter of the total amount 
 
 It is the goal of the state through the Department of Agriculture to research and develop energy sources to displace fossil fuels with renewable technology.
 
+### Subd. 1a. Definitions.
+
+For the purpose of this section:
+
+(1) "biobutanol facility" means a facility at which biobutanol is produced; and
+
+(2) "biobutanol" means fermentation isobutyl alcohol that is derived from agricultural products, including potatoes, cereal grains, cheese whey, and sugar beets; forest products; or other renewable resources, including residue and waste generated from the production, processing, and marketing of agricultural products, forest products, and other renewable resources.
+
 ### Subd. 2. NextGen Energy Board.
 
 There is created a NextGen Energy Board consisting of the commissioners of agriculture, commerce, natural resources, the Pollution Control Agency, and employment and economic development; the chairs of the house of representatives and senate committees with jurisdiction over energy finance; the chairs of the house of representatives and senate committees with jurisdiction over agriculture finance; one member of the second largest political party in the house of representatives, as appointed by the chairs of the house of representatives committees with jurisdiction over agriculture finance and energy finance; one member of the second largest political party in the senate, as appointed by the chairs of the senate committees with jurisdiction over agriculture finance and energy finance; and the executive director of the Agricultural Utilization Research Institute. In addition, the governor shall appoint eight members: two representing statewide agriculture organizations; two representing statewide environment and natural resource conservation organizations; one representing the University of Minnesota; one representing the Minnesota Institute for Sustainable Agriculture; one representing the Minnesota State Colleges and Universities system; and one representing the forest products industry.
@@ -632,7 +642,7 @@ This section expires June 30, 2014.
 
 ### History:
 
-2007 c 45 art 1 s 47 ; 2008 c 297 art 1 s 21
+2007 c 45 art 1 s 47 ; 2008 c 297 art 1 s 21 ; 2011 c 107 s 3
 
 ## 41A.11 TWENTY-FIVE BY TWENTY-FIVE GOAL.
 
