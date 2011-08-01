@@ -716,7 +716,7 @@ Within 30 days of receipt of the application described in subdivision 1, the wri
 
 ### Subd. 3. Preexisting conditions.
 
-No person who obtains coverage pursuant to this section shall be covered for any preexisting condition during the first six months of coverage under the state plan if the person was diagnosed or treated for that condition during the 90 days immediately preceding the date the application was received by the writing carrier, except as provided under subdivisions 4, 4a, 4b, 4c, 4d, 5, 6, and 7 and section 62E.18 .
+A person who obtains coverage pursuant to this section is not covered for any preexisting condition during the first six months of coverage under the state plan if the person was diagnosed or treated for that condition during the 90 days immediately preceding the date the application was received by the writing carrier, except as provided under subdivisions 3a, 4, 4a, 4b, 4c, 4d, 4e, 5, 6, and 7 and section 62E.18 .
 
 ### Subd. 3a. Waiver of preexisting condition.
 
@@ -796,6 +796,22 @@ A person may enroll in the comprehensive plan with a waiver of the preexisting c
 
 (3) the person submits an application for coverage that is received by the writing carrier no later than 90 days after termination from medical assistance, general assistance medical care, or MinnesotaCare program.
 
+### Subd. 4f. Waiver of preexisting conditions; persons covered by a community-based health care coverage program.
+
+A person may enroll in the comprehensive plan, with a waiver of preexisting condition limitation in subdivision 3, if the following requirements are met:
+
+(1) the person was formerly enrolled in a community-based health care coverage program under section 62Q.80 ;
+
+(2) the person is a Minnesota resident; and
+
+(3) the person submits an application for coverage that is received by the writing carrier no later than 90 days after coverage under the community-based health care program is terminated. For purposes of this clause, termination of coverage includes exceeding the maximum lifetime or annual benefit on existing coverage, or moving out of an area served by the program.
+
+### Subd. 4g. Waiver of preexisting conditions for persons covered by healthy Minnesota contribution program.
+
+A person may enroll in the comprehensive plan with a waiver of the preexisting condition limitation in subdivision 3 if the person is eligible for the healthy Minnesota contribution program, and has been denied coverage as described under section 256L.031, subdivision 6 .
+
+[See Note.]
+
 ### Subd. 5. Terminated employees.
 
 An employee who is voluntarily or involuntarily terminated or laid off from employment and unable to exercise the option to continue coverage under section 62A.17, and who is a Minnesota resident and who is otherwise eligible, may enroll in the comprehensive health insurance plan, by submitting an application that is received by the writing carrier no later than 90 days after termination or layoff, with a waiver of the preexisting condition limitation set forth in subdivision 3.
@@ -820,7 +836,9 @@ The application must include evidence of termination of the existing policy or c
 
 ### History:
 
-1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22
+1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2
+
+NOTE: Subdivision 4g, as added by Laws 2011, First Special Session chapter 9, article 6, section 2, is effective July 1, 2012. Laws 2011, First Special Session chapter 9, article 6, section 2, the effective date.
 
 ## 62E.141 INCLUSION IN EMPLOYER-SPONSORED PLAN.
 
