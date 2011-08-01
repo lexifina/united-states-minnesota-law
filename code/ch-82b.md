@@ -146,9 +146,9 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 "Licensed real property appraiser" means an individual licensed under this chapter to perform appraisals on noncomplex one-family to four-family residential units or agricultural property having a transactional value of less than $1,000,000 and complex one-family to four-family residential units or agricultural property having a transactional value of less than $250,000.
 
-### Subd. 19. Market analysis.
+### Subd. 19. Market analysis; broker price opinion.
 
-"Market analysis" means a price opinion prepared by a licensed real estate salesperson or broker for marketing purposes.
+"Market analysis" or "broker price opinion" means a price opinion prepared by a licensed real estate salesperson, broker, or real estate appraiser in accordance with section 82.735 .
 
 ### Subd. 20. Person.
 
@@ -202,7 +202,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### History:
 
-2009 c 63 s 61
+2009 c 63 s 61 ; 2011 c 15 s 5
 
 ## 82B.03 PROHIBITIONS.
 
@@ -232,6 +232,12 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 This chapter does not apply to a licensed real estate salesperson or broker who, in the ordinary course of the licensee's business, gives a market analysis of the price of real estate, if the market analysis is not referred to or construed as an appraisal.
 
+### Subd. 1a. Broker price opinion.
+
+(a) This chapter does not apply to a licensed real estate salesperson, broker, or real estate appraiser who prepares a broker price opinion in accordance with section 82.735 . In connection with the purchase of a consumer's principal dwelling, a broker price opinion may not be used as the primary basis to determine the value of a parcel of property for the purpose of a loan origination of a residential mortgage loan secured by the parcel of property.
+
+(b) An appraiser preparing a broker price opinion shall disclose that the appraiser is not acting as an appraiser in preparing the broker price opinion and that the broker price opinion is not an appraisal or appraisal assignment and, therefore, is not subject to USPAP.
+
 ### Subd. 2. Assessors.
 
 Nothing in this chapter shall be construed as requiring the licensing of persons employed and acting in their capacity as assessors for political subdivisions of the state and performing duties enumerated in section 273.061, subdivision 7 or 8.
@@ -246,7 +252,7 @@ This chapter does not require persons employed by, or under contract to, the Dep
 
 ### History:
 
-1989 c 341 art 1 s 3 ; 1993 c 309 s 23 ; 1993 c 375 art 3 s 1 ; 2008 c 337 s 64 ; 2010 c 354 s 1
+1989 c 341 art 1 s 3 ; 1993 c 309 s 23 ; 1993 c 375 art 3 s 1 ; 2008 c 337 s 64 ; 2010 c 354 s 1 ; 2011 c 15 s 6
 
 ## 82B.04 RESPONSIBILITY FOR AGENTS.
 
@@ -600,13 +606,13 @@ A certified general real property appraiser may appraise all types of real prope
 
 (1) the time required to complete the assignment; or
 
-(2) six months, with one extension allowed.
+(2) 12 months.
 
-The appraiser may request one extension of no more than six months on a form provided by the commissioner. If more than 12 months are necessary to complete the assignment, a new temporary application and fee is required.
+If more than 12 months are necessary to complete the assignment, a new temporary application and fee is required.
 
 ### History:
 
-1989 c 341 art 1 s 11 ; 1991 c 97 s 4 ; 1992 c 363 art 1 s 3 ; 1992 c 587 art 4 s 1 ,2; 1993 c 309 s 25 ; 2005 c 100 s 11 ; 2006 c 235 s 2 ,3
+1989 c 341 art 1 s 11 ; 1991 c 97 s 4 ; 1992 c 363 art 1 s 3 ; 1992 c 587 art 4 s 1 ,2; 1993 c 309 s 25 ; 2005 c 100 s 11 ; 2006 c 235 s 2 ,3; 2011 c 108 s 45
 
 ## 82B.12 EXAMINATION REQUIREMENT.
 
@@ -756,9 +762,19 @@ Certified general level total education requirements | 300 hours
 
 It is the responsibility of students to record the qualifying education they have completed in a student tracking manual broken down by required core curriculum modules and subtopics, and to maintain an orderly record of education, experience, and other requirements.
 
+### Subd. 8. Appraiser prelicense education.
+
+Notwithstanding section 45.22 , a college or university real estate course may be approved retroactively by the commissioner for appraiser prelicense education credit if:
+
+(1) the course was offered by a college or university physically located in Minnesota;
+
+(2) the college or university was an approved education provider at the time the course was offered; and
+
+(3) the commissioner's approval is made to the same extent in terms of courses and hours and with the same time limits as those specified by the Appraiser Qualifications Board.
+
 ### History:
 
-1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71
+1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71; 2011 c 108 s 46
 
 ## 82B.135 COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
 
@@ -788,21 +804,13 @@ As a prerequisite for licensing as a certified general real property appraiser, 
 
 (b) Each applicant for license under section 82B.11, subdivision 3 , 4, or 5, shall give under oath a detailed listing of the real estate appraisal reports or file memoranda for which experience is claimed by the applicant. Upon request, the applicant shall make available to the commissioner for examination, a sample of appraisal reports that the applicant has prepared in the course of appraisal practice.
 
-(c) Notwithstanding section 45.22 , a college or university real estate course may be approved retroactively by the commissioner for appraiser prelicense education credit if:
+(c) Applicants may not receive credit for experience accumulated while unlicensed, if the experience is based on activities which required a license under this section.
 
-(1) the course was offered by a college or university physically located in Minnesota;
-
-(2) the college or university was an approved education provider at the time the course was offered;
-
-(3) the commissioner's approval is made to the same extent in terms of courses and hours and with the same time limits as those specified by the Appraiser Qualifications Board.
-
-(d) Applicants may not receive credit for experience accumulated while unlicensed, if the experience is based on activities which required a license under this section.
-
-(e) Experience for all classifications must be obtained after January 30, 1989, and must be USPAP compliant.
+(d) Experience for all classifications must be obtained after January 30, 1989, and must be USPAP compliant.
 
 ### History:
 
-1989 c 341 art 1 s 14 ; 1991 c 97 s 8 ; 1992 c 587 art 4 s 4 ; 1993 c 309 s 26 ; 1997 c 222 s 40 ; 2000 c 483 s 47 ; 2001 c 208 s 19 ; 2005 c 100 s 16 ; 2006 c 235 s 9 ; 2010 c 384 s 82
+1989 c 341 art 1 s 14 ; 1991 c 97 s 8 ; 1992 c 587 art 4 s 4 ; 1993 c 309 s 26 ; 1997 c 222 s 40 ; 2000 c 483 s 47 ; 2001 c 208 s 19 ; 2005 c 100 s 16 ; 2006 c 235 s 9 ; 2010 c 384 s 82 ; 2011 c 108 s 47
 
 ## 82B.15 NONRESIDENT SERVICE OF PROCESS.
 
