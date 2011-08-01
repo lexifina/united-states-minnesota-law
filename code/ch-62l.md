@@ -18,7 +18,7 @@ Section | Headnote
 
 62L.055 | MS 2002 [Expired, 1999 c 181 s 4 ]
 
-62L.056 | SMALL EMPLOYER FLEXIBLE BENEFITS PLANS.
+62L.056 | MS 2010 [Repealed, 2010 c 384 s 104]
 
 62L.06 | DISCLOSURE OF UNDERWRITING RATING PRACTICES.
 
@@ -330,7 +330,7 @@ Paragraph (a) does not apply to a health benefit plan designed for a small emplo
 
 ### Subd. 3. Minimum participation and contribution.
 
-(a) A small employer that has at least 75 percent of its eligible employees who have not waived coverage participating in a health benefit plan and that contributes at least 50 percent toward the cost of coverage of each eligible employee must be guaranteed coverage on a guaranteed issue basis from any health carrier participating in the small employer market. The participation level of eligible employees must be determined at the initial offering of coverage and at the renewal date of coverage. A health carrier must not increase the participation requirements applicable to a small employer at any time after the small employer has been accepted for coverage. For the purposes of this subdivision, waiver of coverage includes only waivers due to: (1) coverage under another group health plan; (2) coverage under Medicare Parts A and B; (3) coverage under MCHA permitted under section 62E.141 ; or (4) coverage under medical assistance under chapter 256B or general assistance medical care under chapter 256D.
+(a) A small employer that has at least 75 percent of its eligible employees who have not waived coverage participating in a health benefit plan and that contributes at least 50 percent toward the cost of coverage of each eligible employee must be guaranteed coverage on a guaranteed issue basis from any health carrier participating in the small employer market. The participation level of eligible employees must be determined at the initial offering of coverage and at the renewal date of coverage. A health carrier must not increase the participation requirements applicable to a small employer at any time after the small employer has been accepted for coverage. For the purposes of this subdivision, waiver of coverage includes only waivers due to: (1) coverage under another group health plan; (2) coverage under Medicare Parts A and B; or (3) coverage under medical assistance under chapter 256B or general assistance medical care under chapter 256D.
 
 (b) If a small employer does not satisfy the contribution or participation requirements under this subdivision, a health carrier may voluntarily issue or renew individual health plans, or a health benefit plan which must fully comply with this chapter. A health carrier that provides a health benefit plan to a small employer that does not meet the contribution or participation requirements of this subdivision must maintain this information in its files for audit by the commissioner. A health carrier may not offer an individual health plan, purchased through an arrangement between the employer and the health carrier, to any employee unless the health carrier also offers the individual health plan, on a guaranteed issue basis, to all other employees of the same employer. An arrangement permitted under section 62L.12 , subdivision 2, paragraph (k), is not an arrangement between the employer and the health carrier for purposes of this paragraph.
 
@@ -378,7 +378,7 @@ Health carriers shall offer coverage to any eligible employee or dependent enrol
 
 ### History:
 
-1992 c 549 art 2 s 3 ; 1993 c 247 art 2 s 6 ,7; 1993 c 345 art 7 s 4 ,5; 1994 c 625 art 10 s 29 -33; 1995 c 234 art 7 s 16 -18; 1995 c 258 s 45 ; 1997 c 175 art 2 s 10 -14; 1999 c 177 s 53 ; 2002 c 330 s 24 ,25; 2006 c 255 s 28
+1992 c 549 art 2 s 3 ; 1993 c 247 art 2 s 6 ,7; 1993 c 345 art 7 s 4 ,5; 1994 c 625 art 10 s 29 -33; 1995 c 234 art 7 s 16 -18; 1995 c 258 s 45 ; 1997 c 175 art 2 s 10 -14; 1999 c 177 s 53 ; 2002 c 330 s 24 ,25; 2006 c 255 s 28 ; 2011 c 108 s 37
 
 ## 62L.04 COMPLIANCE REQUIREMENTS.
 
@@ -588,29 +588,7 @@ Each health carrier in the small employer market must provide information to sma
 
 62L.055 MS 2002 [Expired, 1999 c 181 s 4 ]
 
-## 62L.056 SMALL EMPLOYER FLEXIBLE BENEFITS PLANS.
-
-(a) Notwithstanding any provision of this chapter, chapter 363A, or any other law to the contrary, a health carrier may offer, sell, issue, and renew a health benefit plan that is a flexible benefits plan under this section to a small employer if the following requirements are satisfied:
-
-(1) the health benefit plan must be offered in compliance with this chapter, except as otherwise permitted in this section;
-
-(2) the health benefit plan to be offered must be designed to enable employers and covered persons to better manage costs and coverage options through the use of co-pays, deductibles, and other cost-sharing arrangements;
-
-(3) the health benefit plan must be issued and administered in compliance with sections 62E.141 ; 62L.03, subdivision 6 ; and 62L.12, subdivisions 3 and 4 , relating to prohibitions against enrolling in the Minnesota Comprehensive Health Association persons eligible for employer group coverage;
-
-(4) the health benefit plan may modify or exclude any or all coverages of benefits that would otherwise be required by law, except for maternity benefits and other benefits required under federal law;
-
-(5) each health benefit plan must be approved by the commissioner of commerce, but the commissioner may not disapprove a plan on the grounds of a modification or exclusion permitted under clause (4); and
-
-(6) prior to sale of the health benefit plan, the small employer must be given a written list of the coverages otherwise required by law that are modified or excluded in the health benefit plan. The list must include a description of each coverage in the list and indicate whether the coverage is modified or excluded. If a coverage is modified, the list must describe the modification. The list may, but need not, also list any or all coverages otherwise required by law that are included in the health benefit plan and indicate that they are included. The insurer must require that a copy of this written list be provided, prior to the effective date of the health benefit plan, to each employee who is eligible for health coverage under the employer's plan.
-
-(b) The definitions in section 62L.02 apply to this section as modified by this section.
-
-(c) An employer may provide a health benefit plan permitted under this section to its employees, the employees' dependents, and other persons eligible for coverage under the employer's plan, notwithstanding chapter 363A or any other law to the contrary.
-
-### History:
-
-2005 c 132 s 15
+62L.056 MS 2010 [Repealed, 2010 c 384 s 104]
 
 NOTE: This section is repealed by Laws 2010, chapter 384, section 104, effective January 1, 2012.
 
