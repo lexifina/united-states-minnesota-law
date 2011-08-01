@@ -338,7 +338,7 @@ Except as specifically provided in this chapter, the provisions of this chapter 
 
 ### Subdivision 1. Administration by commissioner.
 
-The commissioner shall administer, implement, and enforce this chapter and the Department of Agriculture is the lead state agency for the regulation of pesticides.
+The commissioner shall administer, implement, and enforce this chapter and the Department of Agriculture is the lead state agency for the regulation of pesticides. The commissioner has the sole regulatory authority over the terrestrial application of pesticides, including, but not limited to, the application of pesticides to agricultural crops, structures, and other nonaquatic environments. Except as provided in subdivision 3, a state agency other than the Department of Agriculture shall not regulate or require permits for the terrestrial or nonaquatic application of pesticides.
 
 ### Subd. 2. Delegation of duties.
 
@@ -350,7 +350,7 @@ The commissioner may, by written agreements, delegate specific inspection, enfor
 
 ### History:
 
-1987 c 358 s 45
+1987 c 358 s 45 ; 2011 c 14 s 7 ; 2011 c 107 s 2
 
 ## 18B.04 PESTICIDE IMPACT ON ENVIRONMENT.
 
