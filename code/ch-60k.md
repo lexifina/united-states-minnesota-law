@@ -1234,7 +1234,7 @@ This section does not apply to persons soliciting or selling solely on behalf of
 
 ### Subd. 6. Minimum education requirement.
 
-Each person subject to this section shall complete a minimum of 24 credit hours of courses accredited by the commissioner during each licensing period. No more than one-half of the credit hours per licensing period required under this section may be credited to a person for attending courses either sponsored by, offered by, or affiliated with an insurance company or its agents. For the purposes of this subdivision, a course provided by a bona fide insurance trade association is not considered to be sponsored by, offered by, or affiliated with an insurance company or its agents regardless of the location of the course offering. A licensee must obtain three hours of the credit hours per licensing period from a class or classes in the area of ethics. Courses sponsored by, offered by, or affiliated with an insurance company or agent may restrict its students to agents of the company or agency.
+Each person subject to this section shall complete a minimum of 24 credit hours of courses accredited by the commissioner during each licensing period. No more than one-half of the credit hours per licensing period required under this section may be credited to a person for attending courses either sponsored by, offered by, or affiliated with an insurance company or its agents. For the purposes of this subdivision, a course provided by a bona fide insurance trade association is not considered to be sponsored by, offered by, or affiliated with an insurance company or its agents regardless of the location of the course offering. A licensee must obtain three hours of the credit hours per licensing period from a class or classes in the area of ethics. Courses sponsored by, offered by, or affiliated with an insurance company or agent may restrict its students to agents of the company or agency. Courses not sponsored by an insurance company must be open to all unless an exception listed in section 45.30 applies.
 
 ### Subd. 7. Waiver of requirements.
 
@@ -1252,4 +1252,4 @@ If a person subject to this section fails to complete the minimum education or r
 
 ### History:
 
-2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8; 2009 c 63 s 31,78 ; 2010 c 275 art 1 s 5
+2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8; 2009 c 63 s 31,78 ; 2010 c 275 art 1 s 5 ; 2011 c 108 s 31
