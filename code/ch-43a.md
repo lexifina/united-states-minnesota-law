@@ -106,6 +106,8 @@ Section | Headnote
 
 43A.312 | MS 2008 [Renumbered 62J.63 ]
 
+43A.315 | STATE EMPLOYEE EFFICIENT USE OF HEALTH CARE INCENTIVE PROGRAM.
+
 43A.316 | PUBLIC EMPLOYEES INSURANCE PROGRAM.
 
 43A.317 | MINNESOTA EMPLOYEES INSURANCE PROGRAM.
@@ -1746,6 +1748,14 @@ The commissioner, in conjunction with the commissioner of human services and oth
 
 43A.312 MS 2008 [Renumbered 62J.63 ]
 
+## 43A.315 STATE EMPLOYEE EFFICIENT USE OF HEALTH CARE INCENTIVE PROGRAM.
+
+The commissioner of management and budget may develop and implement a program that creates an incentive for efficient use by state employees of State Employee Group Insurance Program (SEGIP). The program may reward employees covered by SEGIP as a group if per capita employee health care costs paid by SEGIP for a calendar year prove to be less than estimated by the commissioner prior to the beginning of the calendar year. The reward may consist of payments of one-half of the cost-savings into the employees' health reimbursement accounts, to be made no later than June 30 of the following calendar year.
+
+### History:
+
+1Sp2011 c 10 art 3 s 39
+
 ## 43A.316 PUBLIC EMPLOYEES INSURANCE PROGRAM.
 
 ### Subdivision 1. Intent.
@@ -1824,7 +1834,7 @@ The proportion of premium paid by the employer and employee is subject to collec
 
 ### Subd. 8. Continuation of coverage.
 
-(a) A former employee of an employer participating in the program who is receiving a public pension disability benefit or an annuity or has met the age and service requirements necessary to receive an annuity under chapter 353, 353C, 354, 354A, 356, 423, 423A, 424, or Minnesota Statutes 2008, chapter 422A, and the former employee's dependents, are eligible to participate in the program. This participation is at the person's expense unless a collective bargaining agreement or personnel policy provides otherwise. Premiums for these participants must be established by the commissioner.
+(a) A former employee of an employer participating in the program who is receiving a public pension disability benefit or an annuity or has met the age and service requirements necessary to receive an annuity under chapter 353, 353C, 354, 354A, 356, or 423, or Minnesota Statutes 2008, chapter 422A, and the former employee's dependents, are eligible to participate in the program. This participation is at the person's expense unless a collective bargaining agreement or personnel policy provides otherwise. Premiums for these participants must be established by the commissioner.
 
 The commissioner may provide policy exclusions for preexisting conditions only when there is a break in coverage between a participant's coverage under the employment-based group insurance program and the participant's coverage under this section. An employer shall notify an employee of the option to participate under this paragraph no later than the effective date of retirement. The retired employee or the employer of a participating group on behalf of a current or retired employee shall notify the commissioner within 30 days of the effective date of retirement of intent to participate in the program according to the rules established by the commissioner.
 
@@ -1836,6 +1846,8 @@ The commissioner may provide policy exclusions for preexisting conditions only w
 
 Persons participating under these paragraphs shall make appropriate premium payments in the time and manner established by the commissioner.
 
+[See Note.]
+
 ### Subd. 9. Insurance trust fund.
 
 The insurance trust fund in the state treasury consists of deposits of the premiums received from employers participating in the program and transfers before July 1, 1994, from the excess contributions holding account established by section 353.65, subdivision 7 . All money in the fund is appropriated to the commissioner to pay insurance premiums, approved claims, refunds, administrative costs, and other related service costs. Premiums paid by employers to the fund are exempt from the taxes imposed by chapter 297I. The commissioner shall reserve an amount of money to cover the estimated costs of claims incurred but unpaid. The State Board of Investment shall invest the money according to section 11A.24 . Investment income and losses attributable to the fund must be credited to the fund.
@@ -1846,7 +1858,9 @@ The public employee insurance program and, where applicable, the employers parti
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3
+
+NOTE: The amendment to subdivision 8 by Laws 2011, First Special Session chapter 8, article 8, section 3, is effective contingent on the approvals in Laws 2011, First Special Session chapter 8, articles 6, section 19, and 7, section 19. Laws 2011, First Special Session chapter 8, article 8, section 14.
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
