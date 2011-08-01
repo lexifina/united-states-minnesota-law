@@ -76,6 +76,8 @@ WATERCRAFT EQUIPMENT
 
 86B.505 | WATERCRAFT CAPACITY PLATES.
 
+86B.508 | AQUATIC INVASIVE SPECIES RULES DECAL.
+
 86B.511 | LIGHTS.
 
 86B.515 | SIRENS AND SOUND-PRODUCING DEVICES.
@@ -1190,6 +1192,18 @@ A person who does not comply with provisions of this section commits a violation
 
 1990 c 391 art 9 s 27
 
+## 86B.508 AQUATIC INVASIVE SPECIES RULES DECAL.
+
+(a) A watercraft owner or operator must obtain and display an aquatic invasive species rules decal issued by the commissioner on the owner or operator's watercraft prior to launching on, entering into, or operating on any waters of the state.
+
+(b) The aquatic invasive species rules decal must be attached to the watercraft.
+
+### History:
+
+2011 c 107 s 40
+
+NOTE: A violation of this section prior to August 1, 2014, shall not result in a penalty, but is punishable only by a warning. Laws 2011, chapter 107, section 105.
+
 ## 86B.511 LIGHTS.
 
 Except as provided in section 169.541 , a watercraft using the waters of this state, when underway or in use between sunset and sunrise, must carry and display the lights prescribed by the commissioner for the watercraft.
@@ -1478,6 +1492,10 @@ Unless a different penalty is specified, a person is guilty of a misdemeanor who
 
 (3) operates a watercraft if the operation is prohibited under subdivision 2.
 
+### Subd. 1a. Petty misdemeanor.
+
+A watercraft owner who fails to obtain or display an aquatic invasive species rules decal or a person who operates a watercraft that does not display an aquatic invasive species rules decal in violation of section 86B.508 is guilty of a petty misdemeanor.
+
 ### Subd. 2. Youth operator violations.
 
 (a) An operator age 13 or older but younger than age 18 adjudicated by a juvenile court as having violated section 86B.311, subdivision 1 , 86B.341 , or 169A.20 , shall have the operator's permit revoked by the commissioner.
@@ -1488,7 +1506,7 @@ Unless a different penalty is specified, a person is guilty of a misdemeanor who
 
 ### History:
 
-1990 c 391 art 9 s 39 ; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7
+1990 c 391 art 9 s 39 ; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7 ; 2011 c 107 s 41
 
 ## 86B.815 VIOLATION AS EVIDENCE IN CIVIL ACTION.
 
@@ -1546,11 +1564,15 @@ The definitions in this section apply to sections 86B.820 to 86B.920 .
 
 ### Subd. 10. Secured party.
 
-"Secured party" means a secured party as defined in section 336.9-102(a)(72) , having a security interest in a watercraft and includes a lienholder.
+"Secured party" means a secured party as defined in section 336.9-102(a)(73) , having a security interest in a watercraft and includes a lienholder.
+
+[See Note.]
 
 ### Subd. 11. Security agreement.
 
-"Security agreement" has the meaning given it in section 336.9-102(a)(73) .
+"Security agreement" has the meaning given it in section 336.9-102(a)(74) .
+
+[See Note.]
 
 ### Subd. 12. Security interest.
 
@@ -1584,7 +1606,9 @@ The definitions in this section apply to sections 86B.820 to 86B.920 .
 
 ### History:
 
-1989 c 335 art 1 s 222 ; 1990 c 391 art 10 s 3 ; 1993 c 310 s 4 ; 2001 c 185 s 20 ; 2001 c 195 art 2 s 3 ,4; 2004 c 162 art 3 s 5
+1989 c 335 art 1 s 222 ; 1990 c 391 art 10 s 3 ; 1993 c 310 s 4 ; 2001 c 185 s 20 ; 2001 c 195 art 2 s 3 ,4; 2004 c 162 art 3 s 5 ; 2011 c 31 art 2 s 1 ,2
+
+NOTE: The amendments to subdivisions 10 and 11 by Laws 2011, chapter 31, article 2, sections 1 and 2, are effective July 1, 2013. Laws 2011, chapter 31, article 1, section 16.
 
 ## 86B.825 CERTIFICATE OF TITLE REQUIRED.
 
@@ -1614,7 +1638,7 @@ A watercraft is not required to have a certificate of title if the watercraft is
 
 ### Subd. 3. Voluntary titling.
 
-The owner of a device used or designed for navigation on water and used on the waters of this state may obtain a certificate of title for the device, even though it is not a watercraft as defined in section 86B.820, subdivision 14 , in the same manner and with the same effect as the owner of a watercraft required to be titled under Laws 1989, chapter 335. Once titled, the device is a titled watercraft as defined in section 86B.820, subdivision 13 , and is and remains subject to Laws 1989, chapter 335, to the same extent as a watercraft required to be titled.
+The owner of a device used or designed for navigation on water and used on the waters of this state may obtain a certificate of title for the device, even though it is not a watercraft as defined in section 86B.820, subdivision 14 , in the same manner and with the same effect as the owner of a watercraft required to be titled under sections 86B.820 to 86B.920 . Once titled, the device is a titled watercraft as defined in section 86B.820, subdivision 13 , and is and remains subject to sections 86B.820 to 86B.920 , to the same extent as a watercraft required to be titled.
 
 ### Subd. 4. Title required for transfer.
 
@@ -1630,7 +1654,7 @@ The commissioner may not issue or renew a watercraft license to an owner of a ti
 
 ### History:
 
-1989 c 335 art 1 s 223 ; 1990 c 391 art 10 s 3 ; 1995 c 207 art 9 s 60 ; 2001 c 185 s 21 ; 2008 c 350 art 1 s 1
+1989 c 335 art 1 s 223 ; 1990 c 391 art 10 s 3 ; 1995 c 207 art 9 s 60 ; 2001 c 185 s 21 ; 2008 c 350 art 1 s 1 ; 2011 c 107 s 42
 
 ## 86B.830 APPLICATION AND ISSUANCE OF CERTIFICATE OF TITLE.
 
@@ -1658,7 +1682,7 @@ The owner of a titled watercraft must apply for the first certificate of title o
 
 (3) payment of the required fee.
 
-(b) The original certificate of title must be mailed to the first secured party disclosed in the application or, if none, to the owner named in the application.
+(b) The original certificate of title must be mailed to the owner named in the application. Secured parties, if any, must be mailed notification of their security interest filed.
 
 ### Subd. 3. Contents.
 
@@ -1730,7 +1754,7 @@ The commissioner may not issue a certificate of title if a required fee is not p
 
 ### History:
 
-1989 c 335 art 1 s 224 ; 1990 c 391 art 10 s 3 ; 2001 c 185 s 22
+1989 c 335 art 1 s 224 ; 1990 c 391 art 10 s 3 ; 2001 c 185 s 22 ; 2011 c 107 s 43
 
 ## 86B.835 DEALER ACQUISITION AND TRANSFER.
 
@@ -1826,13 +1850,13 @@ The commissioner may distribute permits in booklet form to licensed dealers. If 
 
 ### Subdivision 1. Form and issuance.
 
-(a) The commissioner may issue a duplicate certificate of title under this section. The duplicate certificate of title must be a certified copy plainly marked "duplicate" across its face and must contain the legend: "This duplicate certificate of title may be subject to the rights of a person under the original certificate." It must be mailed to the first secured party named in it or, if none, to the owner. The commissioner shall indicate in the department records that a duplicate has been issued.
+(a) The commissioner may issue a duplicate certificate of title under this section. The duplicate certificate of title must be a certified copy plainly marked "duplicate" across its face and must contain the legend: "This duplicate certificate of title may be subject to the rights of a person under the original certificate." It must be mailed to the owner. The commissioner shall indicate in the department records that a duplicate has been issued.
 
 (b) As a condition to issuing a duplicate certificate of title, the commissioner may require a bond from the applicant in the manner and form prescribed in section 86B.830, subdivision 4 , paragraph (b).
 
-### Subd. 2. Waiting period to issue new certificate of title.
+### Subd. 2.
 
-The commissioner may not issue a new certificate of title to a person acquiring a watercraft under an application made on a duplicate certificate of title until at least 15 days after receiving the application.
+[Repealed, 2011 c 107 s 108 ]
 
 ### Subd. 3. Disappearance of original certificate.
 
@@ -1848,7 +1872,7 @@ If a lost or stolen certificate of title for which a duplicate has been issued i
 
 ### History:
 
-1989 c 335 art 1 s 228 ; 1990 c 391 art 10 s 3
+1989 c 335 art 1 s 228 ; 1990 c 391 art 10 s 3 ; 2011 c 107 s 44
 
 ## 86B.855 SUSPENSION OR REVOCATION OF CERTIFICATE.
 
@@ -1988,13 +2012,13 @@ Paragraphs (a) to (d) apply if an owner creates a security interest in a titled 
 
 (b) The secured party shall immediately have the certificate, application, and required fee mailed or delivered to the commissioner.
 
-(c) Upon request of the owner or subordinate secured party, a secured party in possession of the certificate of title shall either (1) mail or deliver the certificate to the subordinate secured party for delivery to the commissioner, or (2) upon receiving from the subordinate secured party the owner's application and the required fee, mail or deliver them to the commissioner with the certificate. The delivery of the certificate does not affect the rights of the first secured party under the security agreement.
+(c) A second or subordinate secured party does not affect the rights of the first secured party under the security agreement.
 
-(d) Upon receiving the certificate of title, application, and required fee, the commissioner shall either endorse on the certificate or issue a new certificate containing the name and address of the new secured party, and mail or deliver the certificate to the first secured party named on it.
+(d) Upon receiving the certificate of title, application, and required fee, the commissioner shall either endorse on the certificate or issue a new certificate containing the name and address of the new secured party, and mail or deliver the certificate to the owner. The secured party or parties shall be issued a notification that the security interest has been recorded.
 
 ### History:
 
-1989 c 335 art 1 s 235 ; 1990 c 391 art 10 s 3
+1989 c 335 art 1 s 235 ; 1990 c 391 art 10 s 3 ; 2011 c 107 s 45
 
 ## 86B.890 LICENSED WATERCRAFT PREVIOUSLY PERFECTED.
 
