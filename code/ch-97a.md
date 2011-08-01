@@ -48,6 +48,8 @@ GENERAL PROVISIONS
 
 97A.051 | PUBLICATION OF RULES AND LAWS.
 
+97A.052 | PEACE OFFICER TRAINING ACCOUNT.
+
 97A.055 | GAME AND FISH FUND.
 
 97A.056 | OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
@@ -95,6 +97,8 @@ GENERAL PROVISIONS
 97A.131 | GAME FARMS AND HATCHERIES.
 
 97A.133 | STATE WILDLIFE MANAGEMENT AREAS.
+
+97A.134 | ADOPT-A-WMA PROGRAM.
 
 97A.135 | ACQUISITION OF WILDLIFE LANDS.
 
@@ -152,7 +156,7 @@ PENALTIES
 
 97A.315 | TRESPASS.
 
-97A.321 | DOGS PURSUING OR KILLING BIG GAME.
+97A.321 | DOGS PURSUING, WOUNDING, OR KILLING BIG GAME.
 
 97A.325 | PENALTIES FOR UNLAWFULLY BUYING OR SELLING WILD ANIMALS.
 
@@ -384,7 +388,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 24. Game birds.
 
-"Game birds" means migratory waterfowl, ring-necked pheasant, ruffed grouse, sharp-tailed grouse, Canada spruce grouse, prairie chickens, gray partridge, bobwhite quail, wild turkeys, coots, gallinules, sora and Virginia rails, mourning dove, American woodcock, and common snipe.
+"Game birds" means migratory waterfowl, ring-necked pheasant, ruffed grouse, sharp-tailed grouse, Canada spruce grouse, prairie chickens, gray partridge, bobwhite quail, wild turkeys, coots, gallinules, sora and Virginia rails, mourning dove, sandhill crane, American woodcock, and common snipe.
 
 ### Subd. 25. Game fish.
 
@@ -402,9 +406,9 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "In-the-round" means fish with heads, tails, fins, skins, and scales intact.
 
-### Subd. 26b. Intensive deer area.
+### Subd. 26b.
 
-"Intensive deer area" means an area of the state where taking a deer of either sex is allowed and where multiple bonus permits are authorized.
+[Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
 ### Subd. 26c. Immediately released or immediately returned to the water.
 
@@ -418,13 +422,13 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "License identification number" means a verification number issued under the authority of the commissioner in conjunction with the electronic purchase of a license or stamp and valid until the license is received by the purchaser.
 
-### Subd. 27b. Lottery deer area.
+### Subd. 27b.
 
-"Lottery deer area" means an area of the state where taking antlerless deer is allowed only by either-sex permit and where no bonus permits are authorized.
+[Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
-### Subd. 27c. Managed deer area.
+### Subd. 27c.
 
-"Managed deer area" means an area of the state where taking a deer of either sex is allowed and where one bonus permit is authorized.
+[Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
 ### Subd. 28. Migratory waterfowl.
 
@@ -520,7 +524,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 45. Small game.
 
-"Small game" means game birds, gray squirrel, fox squirrel, cottontail rabbit, snowshoe hare, jack rabbit, raccoon, lynx, bobcat, red fox and gray fox, fisher, pine marten, opossum, badger, cougar, wolverine, muskrat, mink, otter, and beaver.
+"Small game" means game birds, gray squirrel, fox squirrel, cottontail rabbit, snowshoe hare, jack rabbit, raccoon, lynx, bobcat, gray wolf, red fox and gray fox, fisher, pine marten, opossum, badger, cougar, wolverine, muskrat, mink, otter, and beaver.
 
 ### Subd. 46. Sunfish.
 
@@ -538,13 +542,11 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "Undressed bird" means:
 
-(1) a bird, excluding migratory waterfowl, pheasant, Hungarian partridge, turkey, or grouse, with feet and feathered head intact;
+(1) a bird, excluding ducks, with a fully feathered wing intact;
 
-(2) a migratory waterfowl, excluding geese, with a fully feathered wing and head attached;
+(2) a duck with a fully feathered wing and head attached; or
 
-(3) a pheasant, Hungarian partridge, turkey, or grouse with one leg and foot or the fully feathered head or wing intact; or
-
-(4) a goose with a fully feathered wing attached.
+(3) a pheasant, Hungarian partridge, or wild turkey with one leg and foot intact.
 
 ### Subd. 50. Undressed fish.
 
@@ -556,7 +558,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 52. Unprotected birds.
 
-"Unprotected birds" means English sparrow, blackbird, starling, magpie, cormorant, common pigeon, chukar partridge, quail other than bobwhite quail, and mute swan.
+"Unprotected birds" means English sparrow, blackbird, starling, magpie, cormorant, common pigeon, Eurasian collared dove, chukar partridge, quail other than bobwhite quail, and mute swan.
 
 ### Subd. 53. Unprotected wild animals.
 
@@ -568,11 +570,11 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 55. Wild animals.
 
-"Wild animals" means all living creatures, not human, wild by nature, endowed with sensation and power of voluntary motion, and includes mammals, birds, fish, amphibians, reptiles, crustaceans, and mollusks.
+"Wild animals" means all creatures, whether dead or alive, not human, wild by nature, endowed with sensation and power of voluntary motion, and includes mammals, birds, fish, amphibians, reptiles, crustaceans, and mollusks.
 
 ### History:
 
-1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10
+1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19
 
 ## 97A.021 CONSTRUCTION.
 
@@ -624,21 +626,21 @@ The commissioner shall establish a statewide program to provide technical assist
 
 ### Subd. 3. Emergency deterrent materials assistance.
 
-(a) For the purposes of this subdivision, "cooperative damage management agreement" means an agreement between a landowner or tenant and the commissioner that establishes a program for addressing the problem of destruction of the landowner's or tenant's specialty crops or stored forage crops by wild animals, or destruction of agricultural crops by flightless Canada geese.
+(a) For the purposes of this subdivision, "cooperative damage management agreement" means an agreement between a landowner or tenant and the commissioner that establishes a program for addressing the problem of destruction of the landowner's or tenant's specialty crops or stored forage crops by wild animals, destruction of agricultural crops by flightless Canada geese, or destruction of agricultural crops or pasture by elk within the native elk range, as determined by the commissioner.
 
-(b) A landowner or tenant may apply to the commissioner for emergency deterrent materials assistance in controlling destruction of the landowner's or tenant's specialty crops or stored forage crops by wild animals, or destruction of agricultural crops by flightless Canada geese. Subject to the availability of money appropriated for this purpose, the commissioner shall provide suitable deterrent materials when the commissioner determines that:
+(b) A landowner or tenant may apply to the commissioner for emergency deterrent materials assistance in controlling destruction of the landowner's or tenant's specialty crops or stored forage crops by wild animals, destruction of agricultural crops by flightless Canada geese, or destruction of agricultural crops or pasture by elk within the native elk range, as determined by the commissioner. Subject to the availability of money appropriated for this purpose, the commissioner shall provide suitable deterrent materials when the commissioner determines that:
 
 (1) immediate action is necessary to prevent significant damage from continuing; and
 
 (2) a cooperative damage management agreement cannot be implemented immediately.
 
-(c) A person may receive emergency deterrent materials assistance under this subdivision more than once, but the cumulative total value of deterrent materials provided to a person, or for use on a parcel, may not exceed $3,000 for specialty crops, $750 for protecting stored forage crops, or $500 for agricultural crops damaged by flightless Canada geese. If a person is a co-owner or cotenant with respect to the specialty crops for which the deterrent materials are provided, the deterrent materials are deemed to be "provided" to the person for the purposes of this paragraph.
+(c) A person may receive emergency deterrent materials assistance under this subdivision more than once, but the cumulative total value of deterrent materials provided to a person, or for use on a parcel, may not exceed $5,000 for specialty crops, $1,500 for protecting stored forage crops other than silage or grain, $3,000 for stored silage or grain, or $1,000 for agricultural crops damaged by flightless Canada geese. The value of deterrent materials provided to a person to help protect stored forage crops, agricultural crops, or pasture from damage by elk may not exceed $5,000. If a person is a co-owner or cotenant with respect to the crops for which the deterrent materials are provided, the deterrent materials are deemed to be "provided" to the person for the purposes of this paragraph.
 
 (d) As a condition of receiving emergency deterrent materials assistance under this subdivision, a landowner or tenant shall enter into a cooperative damage management agreement with the commissioner. Deterrent materials provided by the commissioner may include repellents, fencing materials, or other materials recommended in the agreement to alleviate the damage problem. If requested by a landowner or tenant, any fencing materials provided must be capable of providing long-term protection of specialty crops. A landowner or tenant who receives emergency deterrent materials assistance under this subdivision shall comply with the terms of the cooperative damage management agreement.
 
 ### History:
 
-1993 c 172 s 50 ; 1994 c 632 art 2 s 23 ; 1996 c 407 s 40 ,41; 1997 c 216 s 78 ,79; 2006 c 282 art 9 s 9 ; 2008 c 297 art 1 s 23
+1993 c 172 s 50 ; 1994 c 632 art 2 s 23 ; 1996 c 407 s 40 ,41; 1997 c 216 s 78 ,79; 2006 c 282 art 9 s 9 ; 2008 c 297 art 1 s 23 ; 1Sp2011 c 2 art 5 s 20
 
 ## 97A.031 WANTON WASTE.
 
@@ -942,6 +944,20 @@ When a rule is effective, it has the force and effect of law. Violation of a rul
 
 1986 c 386 art 1 s 9 ; 1989 c 155 s 3 ; 1991 c 243 s 1 ; 1991 c 259 s 12 -14,23; 1994 c 585 s 1 ; 2009 c 176 art 2 s 11
 
+## 97A.052 PEACE OFFICER TRAINING ACCOUNT.
+
+### Subdivision 1. Account established; sources.
+
+The peace officer training account is created in the game and fish fund in the state treasury. Revenue from the portion of the surcharges assessed to criminal and traffic offenders in section 357.021, subdivision 7 , clause (1), shall be deposited in the account. Money in the account may be spent only for the purposes provided in subdivision 2.
+
+### Subd. 2. Purposes of account.
+
+Money in the peace officer training account may only be spent by the commissioner for peace officer training for employees of the Department of Natural Resources who are licensed under sections 626.84 to 626.863 to enforce game and fish laws.
+
+### History:
+
+1Sp2011 c 2 art 4 s 9
+
 ## 97A.055 GAME AND FISH FUND.
 
 ### Subdivision 1. Establishment; purposes.
@@ -971,6 +987,10 @@ The commissioner of management and budget shall credit to the game and fish fund
 (a) Federal aid reimbursements under the Federal Aid in Wildlife Restoration Act, United States Code, title 16, sections 669 to 669i, shall be deposited in the game and fish fund.
 
 (b) Federal aid reimbursements under the Federal Aid in Fish Restoration Act, United States Code, title 16, sections 777 to 777k, shall be deposited in the game and fish fund.
+
+### Subd. 2b. Certified costs.
+
+Money for the certified costs under section 89.0385 is transferred annually for reimbursement of certified costs on state lands acquired by purchase or gift for game and fish purposes.
 
 ### Subd. 3. Game and fish fund fees.
 
@@ -1014,41 +1034,25 @@ To reduce yearly fluctuations of the game and fish fund balance and to provide i
 
 [Repealed, 2001 c 161 s 58 ]
 
-### Subd. 4b. Citizen oversight subcommittees.
+### Subd. 4b. Citizen oversight committees.
 
-(a) The commissioner shall appoint subcommittees of affected persons to review the reports prepared under subdivision 4; review the proposed work plans and budgets for the coming year; propose changes in policies, activities, and revenue enhancements or reductions; review other relevant information; and make recommendations to the legislature and the commissioner for improvements in the management and use of money in the game and fish fund.
+(a) The commissioner shall appoint committees of affected persons to review the reports prepared under subdivision 4; review the proposed work plans and budgets for the coming year; propose changes in policies, activities, and revenue enhancements or reductions; review other relevant information; and make recommendations to the legislature and the commissioner for improvements in the management and use of money in the game and fish fund.
 
-(b) The commissioner shall appoint the following subcommittees, each comprised of at least three affected persons:
+(b) The commissioner shall appoint the following committees, each comprised of at least ten affected persons:
 
-(1) a Fisheries Operations Subcommittee to review fisheries funding, excluding activities related to trout and salmon stamp and walleye stamp funding;
+(1) a Fisheries Oversight Committee to review fisheries funding and expenditures, including activities related to trout and salmon stamps and walleye stamps; and
 
-(2) a Wildlife Operations Subcommittee to review wildlife funding, excluding activities related to migratory waterfowl, pheasant, and wild turkey management funding and excluding review of the amounts available under section 97A.075, subdivision 1 , paragraphs (b) and (c);
+(2) a Wildlife Oversight Committee to review wildlife funding and expenditures, including activities related to migratory waterfowl, pheasant, and wild turkey management and deer and big game management.
 
-(3) a Big Game Subcommittee to review the report required in subdivision 4, paragraph (a), clause (2);
-
-(4) an Ecological Resources Subcommittee to review ecological services funding;
-
-(5) a subcommittee to review game and fish fund funding of enforcement and operations support;
-
-(6) a subcommittee to review the trout and salmon stamp report and address funding issues related to trout and salmon;
-
-(7) a subcommittee to review the report on the migratory waterfowl stamp and address funding issues related to migratory waterfowl;
-
-(8) a subcommittee to review the report on the pheasant stamp and address funding issues related to pheasants;
-
-(9) a subcommittee to review the report on the wild turkey management account and address funding issues related to wild turkeys; and
-
-(10) a subcommittee to review the walleye stamp and address funding issues related to walleye stocking.
-
-(c) The chairs of each of the subcommittees shall form a Budgetary Oversight Committee to coordinate the integration of the subcommittee reports into an annual report to the legislature; recommend changes on a broad level in policies, activities, and revenue enhancements or reductions; provide a forum to address issues that transcend the subcommittees; and submit a report for any subcommittee that fails to submit its report in a timely manner.
+(c) The chairs of the Fisheries Oversight Committee and the Wildlife Oversight Committee, and four additional members from each committee, shall form a Budgetary Oversight Committee to coordinate the integration of the fisheries and wildlife oversight committee reports into an annual report to the legislature; recommend changes on a broad level in policies, activities, and revenue enhancements or reductions; and provide a forum to address issues that transcend the fisheries and wildlife oversight committees.
 
 (d) The Budgetary Oversight Committee shall develop recommendations for a biennial budget plan and report for expenditures on game and fish activities. By August 15 of each even-numbered year, the committee shall submit the budget plan recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance.
 
-(e) Each subcommittee shall choose its own chair, except that the chair of the Budgetary Oversight Committee shall be appointed by the commissioner and may not be the chair of any of the subcommittees.
+(e) The chairs of the Fisheries Oversight Committee and the Wildlife Oversight Committee shall be chosen by their respective committees. The chair of the Budgetary Oversight Committee shall be appointed by the commissioner and may not be the chair of either of the other oversight committees.
 
-(f) The Budgetary Oversight Committee must make recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance for outcome goals from expenditures.
+(f) The Budgetary Oversight Committee may make recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance for outcome goals from expenditures.
 
-(g) Notwithstanding section 15.059, subdivision 5 , or other law to the contrary, the Budgetary Oversight Committee and subcommittees do not expire until June 30, 2010.
+(g) Notwithstanding section 15.059, subdivision 5 , or other law to the contrary, the Fisheries Oversight Committee, the Wildlife Oversight Committee, and the Budgetary Oversight Committee do not expire until June 30, 2015.
 
 ### Subd. 5. Pelting fees.
 
@@ -1056,13 +1060,17 @@ The commissioner may pay a pelting fee to a person who recovers, treats, preserv
 
 ### History:
 
-1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109
+1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10
 
 ## 97A.056 OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
 
 ### Subdivision 1. Outdoor heritage fund.
 
 An outdoor heritage fund, under article XI, section 15, of the Minnesota Constitution, is established as an account in the state treasury. All money earned by the outdoor heritage fund must be credited to the fund. At least 99 percent of the money appropriated from the fund must be expended to restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife.
+
+### Subd. 1a. Definitions.
+
+For the purpose of appropriations from the outdoor heritage fund, "recipient" means the entity responsible for deliverables financed by the outdoor heritage fund.
 
 ### Subd. 2. Lessard-Sams Outdoor Heritage Council.
 
@@ -1084,7 +1092,7 @@ An outdoor heritage fund, under article XI, section 15, of the Minnesota Constit
 
 (d) Legislative members appointed under paragraph (a) shall include the chairs of the legislative committees with jurisdiction over environment and natural resources finance or their designee, one member from the minority party of the senate, and one member from the minority party of the house of representatives.
 
-(e) Members serve four-year terms and shall be initially appointed according to the following schedule of terms:
+(e) Public members serve four-year terms. Appointed legislative members serve at the pleasure of the appointing authority. Public and legislative members continue to serve until their successors are appointed. Public members shall be initially appointed according to the following schedule of terms:
 
 (1) two public members appointed by the governor for a term ending the first Monday in January 2011;
 
@@ -1094,21 +1102,19 @@ An outdoor heritage fund, under article XI, section 15, of the Minnesota Constit
 
 (4) two public members appointed by the governor for a term ending the first Monday in January 2013;
 
-(5) one public member appointed by the senate Subcommittee on Committees of the Committee on Rules and Administration for a term ending the first Monday in January 2013;
+(5) one public member appointed by the senate Subcommittee on Committees of the Committee on Rules and Administration for a term ending the first Monday in January 2013; and
 
-(6) one public member appointed by the speaker of the house for a term ending the first Monday in January 2013; and
+(6) one public member appointed by the speaker of the house for a term ending the first Monday in January 2013.
 
-(7) two members of the senate appointed by the senate Subcommittee on Committees of the Committee on Rules and Administration for a term ending the first Monday in January 2013, and two members of the house of representatives appointed by the speaker of the house for a term ending the first Monday in January 2013.
-
-(f) Compensation and removal of public members are as provided in section 15.0575 . A vacancy on the council may be filled by the appointing authority for the remainder of the unexpired term.
+(f) Terms, compensation, and removal of public members are as provided in section 15.0575 . A vacancy on the council may be filled by the appointing authority for the remainder of the unexpired term.
 
 (g) The first meeting of the council shall be convened by the chair of the Legislative Coordinating Commission no later than December 1, 2008. Members shall elect a chair, vice-chair, secretary, and other officers as determined by the council. The chair may convene meetings as necessary to conduct the duties prescribed by this section.
 
-(h) Upon coordination with and approval by the Legislative Coordinating Commission, the council may appoint nonpartisan staff and contract with consultants as necessary to carry out the functions of the council. Up to one percent of the money appropriated from the fund may be used to pay for administrative expenses of the council and for compensation and expense reimbursement of council members.
+(h) Upon coordination with the Legislative Coordinating Commission, the council may appoint nonpartisan staff and contract with consultants as necessary to carry out the functions of the council. Up to one percent of the money appropriated from the fund may be used to pay for administrative expenses of the council and for compensation and expense reimbursement of council members.
 
 ### Subd. 3. Council recommendations.
 
-(a) The council shall make recommendations to the legislature on appropriations of money from the outdoor heritage fund that are consistent with the Constitution and state law and that will achieve the outcomes of existing natural resource plans, including, but not limited to, the Minnesota Statewide Conservation and Preservation Plan, that directly relate to the restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, and that prevent forest fragmentation, encourage forest consolidation, and expand restored native prairie. In making recommendations, the council shall consider a range of options that would best restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife, and shall not adopt definitions of "restore", "protect", or "enhance" that would limit the council from considering options that are consistent with the Constitution. The council shall submit its initial recommendations to the legislature no later than April 1, 2009. Subsequent recommendations shall be submitted no later than January 15 each year. The council shall present its recommendations to the senate and house of representatives committees with jurisdiction over the environment and natural resources budget by February 15 in odd-numbered years, and within the first four weeks of the legislative session in even-numbered years. The council's budget recommendations to the legislature shall be separate from the Department of Natural Resource's budget recommendations.
+(a) The council shall make recommendations to the legislature on appropriations of money from the outdoor heritage fund that are consistent with the Constitution and state law and that will achieve the outcomes of existing natural resource plans, including, but not limited to, the Minnesota Statewide Conservation and Preservation Plan, that directly relate to the restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, and that prevent forest fragmentation, encourage forest consolidation, and expand restored native prairie. In making recommendations, the council shall consider a range of options that would best restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife. The council's recommendations shall be submitted no later than January 15 each year. The council shall present its recommendations to the senate and house of representatives committees with jurisdiction over the environment and natural resources budget by February 15 in odd-numbered years, and within the first four weeks of the legislative session in even-numbered years. The council's budget recommendations to the legislature shall be separate from the Department of Natural Resource's budget recommendations.
 
 (b) To encourage and support local conservation efforts, the council shall establish a conservation partners program. Local, regional, state, or national organizations may apply for matching grants for restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, prevention of forest fragmentation, encouragement of forest consolidation, and expansion of restored native prairie.
 
@@ -1122,7 +1128,7 @@ An outdoor heritage fund, under article XI, section 15, of the Minnesota Constit
 
 (g) The council shall develop and implement a process that ensures that citizens and potential recipients of funds are included throughout the process, including the development and finalization of the council's recommendations. The process must include a fair, equitable, and thorough process for reviewing requests for funding and a clear and easily understood process for ranking projects.
 
-(h) The council shall use the regions of the state based upon the ecological regions and subregions developed by the Department of Natural Resources and establish objectives for each region and subregion to achieve the purposes of the fund outlined in the state constitution.
+(h) The council shall use the regions of the state based upon the ecological sections and subsections developed by the Department of Natural Resources and establish objectives for each region and subregion to achieve the purposes of the fund outlined in the state constitution.
 
 (i) The council shall develop and submit to the Legislative Coordinating Commission plans for the first ten years of funding, and a framework for 25 years of funding, consistent with statutory and constitutional requirements. The council may use existing plans from other legislative, state, and federal sources, as applicable.
 
@@ -1142,7 +1148,7 @@ An outdoor heritage fund, under article XI, section 15, of the Minnesota Constit
 
 ### Subd. 6. Audit.
 
-The legislative auditor shall audit the outdoor heritage fund expenditures, including administrative and staffing expenditures, every two years to ensure that the money is spent to restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife.
+The legislative auditor shall audit the outdoor heritage fund expenditures, including administrative and staffing expenditures, to ensure that the money is spent in compliance with all applicable law and the Constitution.
 
 ### Subd. 7. Legislative oversight.
 
@@ -1160,15 +1166,23 @@ When a parcel of land that was previously purchased with outdoor heritage funds 
 
 ### Subd. 9. Lands in public domain.
 
-Money appropriated from the outdoor heritage fund shall not be used to purchase any land in fee title or a permanent conservation easement if the land in question is fully or partially owned by the state of Minnesota or a political subdivision of the state, unless: (1) the purchase creates additional direct benefit to protect, restore, or enhance the state's wetlands, prairies, forests, or habitat for fish, game, and wildlife; and (2) the purchase is approved by an affirmative vote of at least nine members of the council. At least 15 business days prior to a decision under this subdivision, the council shall submit the planned decision item to the Legislative Coordinating Commission. The planned decision item takes effect 15 business days after it is submitted by the council.
+Money appropriated from the outdoor heritage fund shall not be used to purchase any land in fee title or a permanent conservation easement if the land in question is fully or partially owned by the state of Minnesota or a political subdivision of the state, unless: (1) the purchase creates additional direct benefit to protect, restore, or enhance the state's wetlands, prairies, forests, or habitat for fish, game, and wildlife; and (2) the purchase is approved by an affirmative vote of at least nine members of the council.
 
 ### Subd. 10. Restoration evaluations.
 
-Beginning July 1, 2011, the commissioner of natural resources and the Board of Water and Soil Resources shall convene a technical evaluation panel comprised of five members, including one technical representative from the Board of Water and Soil Resources, one technical representative from the Department of Natural Resources, one technical expert from the University of Minnesota or the Minnesota State Colleges and Universities, and two representatives with expertise in the project being evaluated. The board and the commissioner may add a technical representative from a unit of federal or local government. The members of the technical evaluation panel may not be associated with the restoration, may vary depending upon the projects being reviewed, and shall avoid any potential conflicts of interest. Each year, the board and the commissioner shall assign a coordinator to identify a sample of up to ten habitat restoration projects completed with outdoor heritage funding. The coordinator shall secure the restoration plans for the projects specified and direct the technical evaluation panel to evaluate the restorations relative to the law, current science, and the stated goals and standards in the restoration plan and, when applicable, to the Board of Water and Soil Resources' native vegetation establishment and enhancement guidelines. The coordinator shall summarize the findings of the panel and provide a report to the chair of the Lessard-Sams Outdoor Heritage Council and the chairs of the respective house of representatives and senate policy and finance committees with jurisdiction over natural resources and spending from the outdoor heritage fund. The report shall determine if the restorations are meeting planned goals, any problems with the implementation of restorations, and, if necessary, recommendations on improving restorations. The report shall be focused on improving future restorations. Up to one-tenth of one percent of forecasted receipts from the outdoor heritage fund may be used for restoration evaluations under this section.
+The commissioner of natural resources and the Board of Water and Soil Resources may convene a technical evaluation panel comprised of five members, including one technical representative from the Board of Water and Soil Resources, one technical representative from the Department of Natural Resources, one technical expert from the University of Minnesota or the Minnesota State Colleges and Universities, and two representatives with expertise in the project being evaluated. The board and the commissioner may add a technical representative from a unit of federal or local government. The members of the technical evaluation panel may not be associated with the restoration, may vary depending upon the projects being reviewed, and shall avoid any potential conflicts of interest. Each year, the board and the commissioner may assign a coordinator to identify a sample of up to ten habitat restoration projects completed with outdoor heritage funding. The coordinator shall secure the restoration plans for the projects specified and direct the technical evaluation panel to evaluate the restorations relative to the law, current science, and the stated goals and standards in the restoration plan and, when applicable, to the Board of Water and Soil Resources' native vegetation establishment and enhancement guidelines. The coordinator shall summarize the findings of the panel and provide a report to the chair of the Lessard-Sams Outdoor Heritage Council and the chairs of the respective house of representatives and senate policy and finance committees with jurisdiction over natural resources and spending from the outdoor heritage fund. The report shall determine if the restorations are meeting planned goals, any problems with the implementation of restorations, and, if necessary, recommendations on improving restorations. The report shall be focused on improving future restorations. Up to one-tenth of one percent of forecasted receipts from the outdoor heritage fund may be used for restoration evaluations under this section.
+
+### Subd. 11. Recipient requirements.
+
+(a) A state agency or other recipient of a direct appropriation from the outdoor heritage fund must compile and submit all information for funded projects or programs, including the proposed measurable outcomes and all other items required under section 3.303, subdivision 10 , to the Legislative Coordinating Commission as soon as practicable or by January 15 of the applicable fiscal year, whichever comes first. The Legislative Coordinating Commission must post submitted information on the Web site required under section 3.303, subdivision 10 , as soon as it becomes available.
+
+(b) When practicable, a direct recipient of an appropriation from the outdoor heritage fund shall prominently display on the recipient's Web site home page the legacy logo required under Laws 2009, chapter 172, article 5, section 10, as amended by Laws 2010, chapter 361, article 3, section 5, accompanied by the phrase "Click here for more information." When a person clicks on the legacy logo image, the Web site must direct the person to a Web page that includes both the contact information that a person may use to obtain additional information, as well as a link to the Legislative Coordinating Commission Web site required under section 3.303, subdivision 10 .
+
+(c) Future eligibility for money from the outdoor heritage fund is contingent upon a state agency or other recipient satisfying all applicable requirements in this section, as well as any additional requirements contained in applicable session law.
 
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -1196,7 +1210,7 @@ Money accruing to the state from fees charged for hunting and angling licenses s
 
 (3) three-fourths of one percent of the appraised value of purchased land actually used for public hunting and game refuges.
 
-(b) The payment shall be 50 percent of the dollar amount adjusted for inflation as determined under section 477A.12, subdivision 1 , paragraph (a), clause (1), multiplied by the number of acres of land in the county that are owned by another state agency for military purposes and designated as a game refuge under section 97A.085 .
+(b) The payment shall be 50 percent of the dollar amount as determined under section 477A.12, subdivision 1 , paragraph (a), clause (1), multiplied by the number of acres of land in the county that are owned by another state agency for military purposes and designated as a game refuge under section 97A.085 .
 
 (c) The payment must be reduced by the amount paid under subdivision 3 for croplands managed for wild geese.
 
@@ -1226,7 +1240,7 @@ Notwithstanding section 477A.14 , the amounts paid to a county under section 477
 
 ### History:
 
-1986 c 383 s 15 ; 1986 c 386 art 1 s 11 ; 1987 c 404 s 117 ; 1993 c 375 art 17 s 3 ,4; 1994 c 561 s 4 ,5; 2000 c 490 art 6 s 1 ,2; 1Sp2005 c 1 art 2 s 96 ; 2008 c 154 art 2 s 1
+1986 c 383 s 15 ; 1986 c 386 art 1 s 11 ; 1987 c 404 s 117 ; 1993 c 375 art 17 s 3 ,4; 1994 c 561 s 4 ,5; 2000 c 490 art 6 s 1 ,2; 1Sp2005 c 1 art 2 s 96 ; 2008 c 154 art 2 s 1 ; 1Sp2011 c 7 art 6 s 1
 
 ## 97A.065 DEDICATION OF CERTAIN RECEIPTS.
 
@@ -1272,7 +1286,7 @@ The wildlife acquisition account is established as an account in the game and fi
 
 ### Subd. 2. Revenue from small game license surcharge and lifetime licenses.
 
-Revenue from the small game surcharge and $6.50 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under sections 97A.473, subdivisions 3 and 5 , and 97A.474, subdivision 3 , shall be credited to the wildlife acquisition account and the money in the account shall be used by the commissioner only for the purposes of this section, and acquisition and development of wildlife lands under section 97A.145 and maintenance of the lands, in accordance with appropriations made by the legislature.
+Revenue from the small game surcharge and $6.50 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under sections 97A.473 , subdivisions 3 and 5, and 97A.474, subdivision 3 , shall be credited to the wildlife acquisition account and is appropriated to the commissioner. The money in the account shall be used by the commissioner only for the purposes of this section, and acquisition and development of wildlife lands under section 97A.145 and maintenance of the lands, in accordance with appropriations made by the legislature.
 
 ### Subd. 2a. Use of wildlife acquisition account money.
 
@@ -1304,7 +1318,7 @@ The wildlife acquisition account may be used for developing, preserving, restori
 
 ### History:
 
-1986 c 386 art 1 s 13 ; 1990 c 391 art 8 s 22 ; 1993 c 172 s 53 ; 1994 c 561 s 6 -9; 2000 c 341 s 1 ; 2003 c 128 art 1 s 50
+1986 c 386 art 1 s 13 ; 1990 c 391 art 8 s 22 ; 1993 c 172 s 53 ; 1994 c 561 s 6 -9; 2000 c 341 s 1 ; 2003 c 128 art 1 s 50 ; 1Sp2011 c 2 art 4 s 11
 
 ## 97A.075 USE OF LICENSE REVENUES.
 
@@ -1312,9 +1326,9 @@ The wildlife acquisition account may be used for developing, preserving, restori
 
 (a) For purposes of this subdivision, "deer license" means a license issued under section 97A.475, subdivisions 2, clauses (5), (6), (7), (13), (14), and (15), and 3, clauses (2), (3), (4), (10), (11), and (12), and licenses issued under section 97B.301, subdivision 4 .
 
-(b) $2 from each annual deer license and $2 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer management account and shall be used for deer habitat improvement or deer management programs.
+(b) $2 from each annual deer license and $2 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer management account and is appropriated to the commissioner for deer habitat improvement or deer management programs.
 
-(c) $1 from each annual deer license and each bear license and $1 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer and bear management account and shall be used for deer and bear management programs, including a computerized licensing system.
+(c) $1 from each annual deer license and each bear license and $1 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer and bear management account and is appropriated to the commissioner for deer and bear management programs, including a computerized licensing system.
 
 (d) Fifty cents from each deer license is credited to the emergency deer feeding and wild cervidae health management account and is appropriated for emergency deer feeding and wild cervidae health management. Money appropriated for emergency deer feeding and wild cervidae health management is available until expended. The commissioner must inform the legislative chairs of the natural resources finance committees every two years on how the money for emergency deer feeding and wild cervidae health management has been spent.
 
@@ -1322,7 +1336,7 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 
 ### Subd. 2. Minnesota migratory waterfowl stamp.
 
-(a) Ninety percent of the revenue from the Minnesota migratory waterfowl stamps must be credited to the waterfowl habitat improvement account. Money in the account may be used only for:
+(a) Ninety percent of the revenue from the Minnesota migratory waterfowl stamps must be credited to the waterfowl habitat improvement account and is appropriated to the commissioner only for:
 
 (1) development of wetlands and lakes in the state and designated waterfowl management lakes for maximum migratory waterfowl production including habitat evaluation, the construction of dikes, water control structures and impoundments, nest cover, rough fish barriers, acquisition of sites and facilities necessary for development and management of existing migratory waterfowl habitat and the designation of waters under section 97A.101 ;
 
@@ -1338,7 +1352,7 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 
 ### Subd. 3. Trout and salmon stamp.
 
-(a) Ninety percent of the revenue from trout and salmon stamps must be credited to the trout and salmon management account. Money in the account may be used only for:
+(a) Ninety percent of the revenue from trout and salmon stamps must be credited to the trout and salmon management account and is appropriated to the commissioner only for:
 
 (1) the development, restoration, maintenance, improvement, protection, and preservation of habitat for trout and salmon in trout streams and lakes, including, but not limited to, evaluating habitat; stabilizing eroding stream banks; adding fish cover; modifying stream channels; managing vegetation to protect, shade, or reduce runoff on stream banks; and purchasing equipment to accomplish these tasks;
 
@@ -1354,7 +1368,7 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 
 ### Subd. 4. Pheasant stamp.
 
-(a) Ninety percent of the revenue from pheasant stamps must be credited to the pheasant habitat improvement account. Money in the account may be used only for:
+(a) Ninety percent of the revenue from pheasant stamps must be credited to the pheasant habitat improvement account and is appropriated to the commissioner only for:
 
 (1) the development, restoration, and maintenance of suitable habitat for ringnecked pheasants on public and private land including the establishment of nesting cover, winter cover, and reliable food sources;
 
@@ -1374,7 +1388,7 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 
 ### Subd. 5. Turkey account.
 
-(a) $4.50 from each turkey license sold, except youth licenses under section 97A.475, subdivision 2 , clause (4), and subdivision 3, clause (7), must be credited to the wild turkey management account. Money in the account may be used only for:
+(a) $4.50 from each turkey license sold, except youth licenses under section 97A.475, subdivision 2 , clause (4), and subdivision 3, clause (7), must be credited to the wild turkey management account and is appropriated to the commissioner only for:
 
 (1) the development, restoration, and maintenance of suitable habitat for wild turkeys on public and private land including forest stand improvement and establishment of nesting cover, winter roost area, and reliable food sources;
 
@@ -1394,13 +1408,11 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 
 ### Subd. 6. Walleye stamp.
 
-(a) Revenue from walleye stamps must be credited to the walleye stamp account. Money in the account must be used only for stocking walleye in waters of the state and related activities.
-
-(b) Money in the account may not be used for costs unless they are directly related to a specific body of water under paragraph (a), or for costs associated with supplies and equipment to implement walleye stocking activities under paragraph (a).
+Revenue from walleye stamps must be credited to the walleye stamp account and is appropriated to the commissioner only for stocking walleyes purchased from the private sector in waters of the state.
 
 ### History:
 
-1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13
+1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21
 
 ## 97A.081 POSTING LAND.
 
@@ -1564,7 +1576,7 @@ The commissioner may designate and reserve public waters of the state to propaga
 
 ### Subd. 3. Fishing may not be restricted.
 
-Seasons or methods of taking fish may not be restricted under this section.
+Seasons or methods of taking fish other than minnows may not be restricted under this section.
 
 ### Subd. 4. Restrictions on airboats, watercraft, and recreational vehicles.
 
@@ -1576,7 +1588,7 @@ Seasons or methods of taking fish may not be restricted under this section.
 
 ### History:
 
-1986 c 386 art 1 s 19 ; 1990 c 391 art 8 s 23 ; 1991 c 199 art 1 s 13 ; 1997 c 226 s 18 ; 2004 c 221 s 37 ; 2006 c 281 art 2 s 21
+1986 c 386 art 1 s 19 ; 1990 c 391 art 8 s 23 ; 1991 c 199 art 1 s 13 ; 1997 c 226 s 18 ; 2004 c 221 s 37 ; 2006 c 281 art 2 s 21 ; 1Sp2011 c 2 art 5 s 22
 
 ## 97A.105 GAME AND FUR FARMS.
 
@@ -2316,6 +2328,28 @@ Wolf Trail Wildlife Management Area, Beltrami County.
 
 2007 c 57 art 1 s 82 ,168
 
+## 97A.134 ADOPT-A-WMA PROGRAM.
+
+### Subdivision 1. Creation.
+
+The Minnesota adopt-a-WMA (wildlife management area) program is established. The commissioner shall coordinate the program through the regional offices of the Department of Natural Resources.
+
+### Subd. 2. Purpose.
+
+The purpose of the program is to encourage sporting, outdoor, business, and civic groups or individuals to assist, on a volunteer basis, in improving and maintaining wildlife management areas.
+
+### Subd. 3. Agreements.
+
+(a) The commissioner shall enter into informal agreements with sporting, outdoor, business, and civic groups or individuals for volunteer services to maintain and make improvements to real property on state wildlife management areas in accordance with plans devised by the commissioner after consultation with the groups or individuals.
+
+(b) The commissioner may erect appropriate signs to recognize and express appreciation to groups and individuals providing volunteer services under the adopt-a-WMA program.
+
+(c) The commissioner may provide assistance to enhance the comfort and safety of volunteers and to facilitate the implementation and administration of the adopt-a-WMA program.
+
+### History:
+
+2011 c 98 s 3 ; 2011 c 107 s 50
+
 ## 97A.135 ACQUISITION OF WILDLIFE LANDS.
 
 ### Subdivision 1. Public hunting and wildlife areas.
@@ -2942,19 +2976,21 @@ In addition to other penalties, a license agent that violates a law or rule of t
 
 ### Subd. 5. Refunds.
 
-(a) The commissioner may issue a refund on a license, not including any issuing fees paid under section 97A.485, subdivision 6 , if:
+(a) The commissioner may issue a refund on a license, not including any issuing fees paid under section 97A.485, subdivision 6 , if the request is received within 90 days of the original license purchase and:
 
 (1) the licensee dies before the opening of the licensed season. The original license and a copy of the death certificate must be provided to the commissioner;
 
-(2) the licensee is unable to participate in the licensed activity because the licensee is called to active military duty or military leave is canceled during the entire open season of the licensed activity. The original license and a copy of the military orders or notice of cancellation of leave must be provided to the commissioner; or
+(2) the licensee is unable to participate in the licensed activity because the licensee is called to active military duty or military leave is canceled during the entire open season of the licensed activity. The original license and a copy of the military orders or notice of cancellation of leave must be provided to the commissioner;
 
-(3) the licensee purchased two licenses for the same license season in error.
+(3) the licensee purchased two licenses for the same license season in error; or
+
+(4) the licensee was not legally required to purchase the license to participate in the activity.
 
 (b) This subdivision does not apply to lifetime licenses.
 
 ### History:
 
-1986 c 386 art 1 s 47 ; 1987 c 149 art 1 s 21 ; 1991 c 259 s 23 ; 2004 c 255 s 28 ; 2008 c 368 art 2 s 19
+1986 c 386 art 1 s 47 ; 1987 c 149 art 1 s 21 ; 1991 c 259 s 23 ; 2004 c 255 s 28 ; 2008 c 368 art 2 s 19 ; 1Sp2011 c 2 art 5 s 23
 
 ## 97A.315 TRESPASS.
 
@@ -2980,11 +3016,11 @@ In addition to other penalties, a license agent that violates a law or rule of t
 
 1986 c 386 art 1 s 48 ; 1987 c 149 art 1 s 22
 
-## 97A.321 DOGS PURSUING OR KILLING BIG GAME.
+## 97A.321 DOGS PURSUING, WOUNDING, OR KILLING BIG GAME.
 
 ### Subdivision 1. Owner responsibility; penalty amount.
 
-The owner of a dog that pursues but does not kill a big game animal is subject to a civil penalty of $100 for each violation. The owner of a dog that kills a big game animal is subject to a civil penalty of $500 for each violation.
+The owner of a dog that pursues but does not kill or mortally wound a big game animal is subject to a civil penalty of $100 for each violation. The owner of a dog that kills or mortally wounds a big game animal is subject to a civil penalty of $500 for each violation.
 
 ### Subd. 2. Appeals.
 
@@ -3000,7 +3036,7 @@ Penalty amounts shall be remitted to the commissioner within 30 days of issuance
 
 ### History:
 
-1986 c 386 art 1 s 49 ; 2006 c 281 art 2 s 27 ; 2009 c 176 art 1 s 21
+1986 c 386 art 1 s 49 ; 2006 c 281 art 2 s 27 ; 2009 c 176 art 1 s 21 ; 1Sp2011 c 2 art 5 s 24
 
 ## 97A.325 PENALTIES FOR UNLAWFULLY BUYING OR SELLING WILD ANIMALS.
 
@@ -3044,6 +3080,10 @@ A person that knowingly transports big game taken in violation of the game and f
 
 A person that takes or illegally possesses big game during the closed season is guilty of a gross misdemeanor.
 
+### Subd. 4a. Hunting big game while under revocation.
+
+Notwithstanding section 97A.421, subdivision 7 , a person who takes big game during the time the person is prohibited from obtaining a license to take big game under section 97A.421 is guilty of a gross misdemeanor.
+
 ### Subd. 5. Moose; elk; caribou.
 
 A person that unlawfully takes, transports, or possesses moose, elk, or caribou in violation of the game and fish laws is guilty of a gross misdemeanor.
@@ -3058,7 +3098,7 @@ A person who takes, harasses, destroys, buys, sells, possesses, transports, or s
 
 ### History:
 
-1986 c 386 art 1 s 51 ; 1987 c 149 art 1 s 24 ; 2000 c 463 s 4 ; 2009 c 176 art 2 s 17
+1986 c 386 art 1 s 51 ; 1987 c 149 art 1 s 24 ; 2000 c 463 s 4 ; 2009 c 176 art 2 s 17 ; 1Sp2011 c 2 art 5 s 25
 
 ## 97A.335 PENALTIES RELATED TO FISHING.
 
@@ -3174,7 +3214,7 @@ Unless allowed under the game and fish laws, a person may not take, buy, sell, t
 
 (c) If the actual license has been issued and received, a receipt for license fees, a copy of a license, or evidence showing the issuance of a license, including the license identification number or stamp validation, does not entitle a licensee to exercise the rights or privileges conferred by a license.
 
-(d) A license issued electronically and not immediately provided to the licensee shall be mailed to the licensee within 30 days of purchase of the license. A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional $2 fee. A pictorial turkey stamp may be purchased for a $2 fee.
+(d) A license issued electronically and not immediately provided to the licensee shall be mailed to the licensee within 30 days of purchase of the license. A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional fee that covers the costs of producing and mailing a pictorial stamp. A pictorial turkey stamp may be purchased for a fee that covers the costs of producing and mailing the pictorial stamp. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees for providing the pictorial stamps. The fees must be set in an amount that does not recover significantly more or less than the cost of producing and mailing the stamps. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### Subd. 3. Duplicate licenses.
 
@@ -3206,7 +3246,7 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 ### History:
 
-1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18
+1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26
 
 ## 97A.411 VALIDITY OF LICENSES.
 
@@ -3244,9 +3284,9 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 Only one trapping and big game license of each kind may be issued to a person in a license year unless authorized by commissioner's rule.
 
-### Subd. 2. Transfer prohibited.
+### Subd. 2. Transfer.
 
-A person may not lend, transfer, borrow, or solicit a license or permit, license identification number, application for a license or permit, coupon, tag, or seal, or use a license, permit, license identification number, coupon, tag, or seal not issued to the person unless otherwise expressly authorized.
+A person may not lend, transfer, borrow, or solicit a license or permit, license identification number, application for a license or permit, coupon, tag, or seal, or use a license, permit, license identification number, coupon, tag, or seal not issued to the person unless otherwise expressly authorized. A person may transfer a license, as prescribed by the commissioner, for use by a person with a severe disability or critical illness who is participating in a hunting or fishing program sponsored by a nonprofit organization.
 
 ### Subd. 3. Nonresidents.
 
@@ -3254,7 +3294,7 @@ Nonresidents may not obtain a license for an activity unless the activity is exp
 
 ### History:
 
-1986 c 386 art 1 s 56 ; 1987 c 149 art 1 s 26 ; 1991 c 259 s 23 ; 1993 c 231 s 18 ; 1997 c 216 s 82
+1986 c 386 art 1 s 56 ; 1987 c 149 art 1 s 26 ; 1991 c 259 s 23 ; 1993 c 231 s 18 ; 1997 c 216 s 82 ; 1Sp2011 c 2 art 5 s 27
 
 ## 97A.418 PERMIT RULES.
 
@@ -3430,7 +3470,7 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 ### Subd. 3. Reports.
 
-Except for persons licensed to mount specimens of wild animals, an annual report covering the preceding license year must be submitted to the commissioner by March 15. The commissioner may require other reports for statistical purposes. The reports must be on forms supplied by the commissioner.
+Except for persons licensed to mount specimens of wild animals, an annual report covering the preceding license year must be submitted to the commissioner by March 15. The commissioner may require other reports for statistical purposes. The reports must be on forms supplied or approved by the commissioner.
 
 ### Subd. 4. Rules.
 
@@ -3438,7 +3478,7 @@ The commissioner may adopt rules, not inconsistent with subdivisions 1 to 3, gov
 
 ### History:
 
-1986 c 386 art 1 s 58 ; 1987 c 149 art 1 s 28 ; 1992 c 589 s 2 ; 2001 c 185 s 27
+1986 c 386 art 1 s 58 ; 1987 c 149 art 1 s 28 ; 1992 c 589 s 2 ; 2001 c 185 s 27 ; 1Sp2011 c 2 art 5 s 28
 
 ## 97A.431 MOOSE LICENSES.
 
@@ -3508,9 +3548,13 @@ An application for an elk license must be on a form provided by the commissioner
 
 (b) The commissioner may by rule establish criteria for determining eligible family members under this subdivision.
 
+### Subd. 5. Mandatory separate selection.
+
+The commissioner must conduct a separate selection for 20 percent of the elk licenses to be issued each year. Only individuals who have applied at least ten times for an elk license and who have never received a license are eligible for this separate selection.
+
 ### History:
 
-1987 c 373 s 5 ; 1991 c 259 s 23 ; 1993 c 231 s 22 ,23; 2008 c 368 art 2 s 22
+1987 c 373 s 5 ; 1991 c 259 s 23 ; 1993 c 231 s 22 ,23; 2008 c 368 art 2 s 22 ; 1Sp2011 c 2 art 5 s 29
 
 ## 97A.434 PRAIRIE CHICKEN LICENSES.
 
@@ -3538,9 +3582,9 @@ An application for a prairie chicken license must be made in a manner provided b
 
 ## 97A.435 TURKEY LICENSES; APPLICATION AND ELIGIBILITY.
 
-### Subdivision 1. Number of licenses to be issued.
+### Subdivision 1. License issuance.
 
-The commissioner shall include in a rule setting the dates for a turkey season the number of licenses to be issued.
+The commissioner shall include in rules setting turkey seasons the methods for issuing licenses for those seasons.
 
 ### Subd. 2. Eligibility.
 
@@ -3556,17 +3600,13 @@ An application for a turkey license must be on a form provided by the commission
 
 (b) The commissioner may by rule establish criteria for determining eligible family members under this subdivision.
 
-### Subd. 5. Spring season.
+### Subd. 5.
 
-(a) A person who has not applied for a turkey license through the lottery or applied for a license and was unsuccessful in the lottery, may purchase a turkey hunting license to hunt by archery for the spring turkey season during a combined seventh and eighth time period. A turkey hunting license under this subdivision is separate from the normal lottery process and is effective for hunting only in a wild turkey permit area in the state where 50 or more licenses are issued during an established time period.
-
-(b) Turkey lottery preference points shall not be reduced for a person purchasing a license under this subdivision.
-
-(c) A person may take only one bearded turkey in a spring turkey season regardless of whether the hunter purchased a license through the lottery system or as provided in this subdivision.
+[Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
 ### History:
 
-1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13
+1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13; 1Sp2011 c 2 art 5 s 30
 
 ## 97A.438 RELEASE OF WILD TURKEYS; PERMIT REQUIRED.
 
@@ -3646,7 +3686,13 @@ A resident age 16 years or older may take fish by angling without an angling or 
 
 ### Subd. 1a. Angling in a state park.
 
-A resident may take fish by angling without an angling license when shore fishing or wading on state-owned land within a state park. When angling from a boat or float, this subdivision applies only to those water bodies completely encompassed within the statutory boundary of the state park. The exemption from an angling license does not apply to waters where a trout stamp is required.
+(a) A resident may take fish by angling without an angling license:
+
+(1) when shore fishing or wading on state-owned land within a state park; or
+
+(2) when angling from a boat or float or through the ice on water bodies completely encompassed within the statutory boundary of the state park.
+
+(b) The exemption from an angling license does not apply to waters where a trout stamp is required.
 
 ### Subd. 2. Angling; institutional residents.
 
@@ -3680,7 +3726,7 @@ A resident over age 18 may take small game by hunting without a license during o
 
 ### History:
 
-1986 c 386 art 1 s 62 ; 1987 c 149 art 1 s 29 ; 1987 c 384 art 1 s 8 ; 1987 c 404 s 120 ; 1988 c 588 s 5 ; 1989 c 242 s 1 ; 1990 c 605 s 4 ; 1991 c 241 s 5 ; 1991 c 259 s 23 ; 2000 c 473 s 4 ; 2006 c 212 art 1 s 4 ; 2007 c 131 art 1 s 27 ; 2009 c 176 art 2 s 21 ,22
+1986 c 386 art 1 s 62 ; 1987 c 149 art 1 s 29 ; 1987 c 384 art 1 s 8 ; 1987 c 404 s 120 ; 1988 c 588 s 5 ; 1989 c 242 s 1 ; 1990 c 605 s 4 ; 1991 c 241 s 5 ; 1991 c 259 s 23 ; 2000 c 473 s 4 ; 2006 c 212 art 1 s 4 ; 2007 c 131 art 1 s 27 ; 2009 c 176 art 2 s 21 ,22; 1Sp2011 c 2 art 5 s 31
 
 ## 97A.451 LICENSE REQUIREMENTS AND EXEMPTIONS RELATING TO AGE.
 
@@ -3800,7 +3846,13 @@ A resident who is discharged from the United States armed forces during, or with
 
 (a) For purposes of this subdivision:
 
-(1) "qualified service member or veteran" means a Minnesota resident who is currently serving, or has served at any time during the past 24 months, in active service as a member of the United States armed forces, including the National Guard or other military reserves; and
+(1) "qualified service member or veteran" means a Minnesota resident who:
+
+(i) is currently serving, or has served at any time during the past 24 months, in active service as a member of the United States armed forces, including the National Guard or other military reserves;
+
+(ii) has received a Purple Heart medal for qualifying military service, as shown by official military records; or
+
+(iii) has a service-connected disability rated at 100 percent as defined by the United States Department of Veterans Affairs; and
 
 (2) "active service" means service defined under section 190.05, subdivision 5b or 5c.
 
@@ -3812,7 +3864,7 @@ The commissioner may by rule establish criteria, special seasons, and limits for
 
 ### History:
 
-1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25
+1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32
 
 ## 97A.471 NONRESIDENT COURTESY LICENSES.
 
@@ -4138,7 +4190,7 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (7) to take fish by spearing from a dark house, $37.50.
 
-(b) A $2 surcharge shall be added to all nonresident fishing licenses, except licenses issued under paragraph (a), clause (5). An additional commission may not be assessed on this surcharge.
+(b) A $2 surcharge shall be added to all nonresident fishing licenses, except licenses issued under paragraph (a), clause (5), and licenses purchased at the resident fee by nonresidents under age 16 under section 97A.451, subdivision 5 , paragraph (b). An additional commission may not be assessed on this surcharge.
 
 ### Subd. 8. Minnesota sporting.
 
@@ -4406,7 +4458,7 @@ The application fee for the Camp Ripley archery deer hunt is $8.
 
 ### History:
 
-1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36
+1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
@@ -4556,11 +4608,13 @@ A person may not take, import, transport, or sell an endangered species of wild 
 
 ## 97A.502 DEER KILLED BY MOTOR VEHICLES.
 
-Deer killed by a motor vehicle on a public road must be removed by the road authority, as defined by section 160.02, subdivision 25 . The commissioner of natural resources must provide to all road authorities standard forms for statistical purposes and the tracking of wild animals.
+(a) Deer killed by a motor vehicle on a public road must be removed by the road authority, as defined by section 160.02, subdivision 25 , unless the driver of the motor vehicle is allowed to possess the deer under paragraph (b). The commissioner of natural resources must provide to all road authorities standard forms for statistical purposes and the tracking of wild animals.
+
+(b) The driver of a motor vehicle that has collided with and killed a deer on a public road has priority for a possession permit for the entire deer if the facts indicate that the deer was not taken illegally.
 
 ### History:
 
-1987 c 404 s 133 ; 1988 c 437 s 4
+1987 c 404 s 133 ; 1988 c 437 s 4 ; 1Sp2011 c 2 art 5 s 34
 
 ## 97A.505 POSSESSION OF WILD ANIMALS.
 
@@ -4570,7 +4624,9 @@ Deer killed by a motor vehicle on a public road must be removed by the road auth
 
 ### Subd. 2. Possession of unlawful animals brought into state prohibited.
 
-A person may not possess a wild animal that has been unlawfully taken, bought, sold, or possessed outside the state, or unlawfully shipped into the state.
+(a) A person may not possess a wild animal that has been unlawfully taken, bought, sold, or possessed outside the state, or unlawfully shipped into the state.
+
+(b) When entering the state from Canada, a person who possesses fish that were unlawfully taken or possessed under paragraph (a) may be charged in the same manner as for possessing fish that were unlawfully taken or possessed in the state.
 
 ### Subd. 3.
 
@@ -4610,7 +4666,7 @@ A person may not possess live cervidae, except as authorized in sections 17.452 
 
 ### History:
 
-1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31
+1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31 ; 1Sp2011 c 2 art 5 s 35
 
 ## 97A.510 GAME FOR CONSUMPTION AT FUND-RAISING EVENTS.
 
@@ -4822,13 +4878,15 @@ A person must obtain a permit from the commissioner to ship game birds to anothe
 
 (1) were taken on a shooting preserve and are marked or identified in accordance with section 97A.121, subdivision 5 ;
 
-(2) were taken, dressed, and lawfully shipped or otherwise transported in another state; or
+(2) were taken, dressed, and lawfully shipped or otherwise transported in another state;
 
-(3) are migratory game birds that were lawfully tagged and packed by a federally permitted migratory bird preservation facility.
+(3) are migratory game birds that were lawfully tagged and packed by a federally permitted migratory bird preservation facility; or
+
+(4) are doves shipped or transported in accordance with federal law.
 
 ### History:
 
-1986 c 386 art 1 s 80 ; 1987 c 149 art 1 s 38 ; 1987 c 384 art 1 s 11 ; 1993 c 231 s 33 -36; 2004 c 215 s 17
+1986 c 386 art 1 s 80 ; 1987 c 149 art 1 s 38 ; 1987 c 384 art 1 s 11 ; 1993 c 231 s 33 -36; 2004 c 215 s 17 ; 1Sp2011 c 2 art 5 s 36
 
 ## 97A.551 POSSESSION AND TRANSPORTATION OF FISH.
 
