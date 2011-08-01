@@ -62,7 +62,7 @@ Section | Headnote
 
 5.31 | STATEWIDE VOTER REGISTRATION SYSTEM.
 
-5.32 | TEMPORARY TECHNOLOGY SURCHARGE.
+5.32 | MS 2010 [Expired, 2007 c 148 art 2 s 6 ; 2009 c 101 art 2 s 13 ]
 
 5.33 | RETURNING COMBAT VETERANS.
 
@@ -80,9 +80,13 @@ Section | Headnote
 
 As used in this chapter, the terms defined in this section have the meanings given them.
 
+### Subd. 1a. Attempt to provide notice.
+
+"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2, 3, and 4; 321.0809 ; 321.0906 ; 322B.935, subdivision 3 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an e-mail to the e-mail address provided by the business entity.
+
 ### Subd. 2. Business entity.
 
-"Business entity" means an organization that is formed under chapter 300, 301, 302A, 303, 308, 308A, 308B, 315, 317, 317A, 318, 319, 319A, 321, 322A, 322B, 323, or 323A and that has filed documents with the secretary of state.
+"Business entity" means an organization that is formed under chapter 300, 301, 302A, 303, 308, 308A, 308B, 315, 317, 317A, 319, 319A, 321, 322A, 322B, 323, or 323A and that has filed documents with the secretary of state.
 
 ### Subd. 3. Business entity filings.
 
@@ -94,7 +98,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### History:
 
-2009 c 101 art 2 s 9
+2009 c 101 art 2 s 9 ; 2011 c 106 s 1 ,2
 
 ## 5.002 E-MAIL ADDRESSES.
 
@@ -106,9 +110,9 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### History:
 
-2009 c 101 art 2 s 10
+2009 c 101 art 2 s 10 ; 2009 c 101 art 2 s 10
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 10, is effective 30 days after the secretary of state certifies the information systems of the Office of the Secretary of State have been modified to implement this section. Laws 2009, chapter 101, article 2, section 10, the effective date.
+NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 10, is effective September 6, 2011.
 
 ## 5.01 CUSTODIAN OF RECORDS AND STATE SEAL.
 
@@ -244,13 +248,13 @@ The secretary of state may impose a surcharge of $20 on each transaction involvi
 
 (b) Any document submitted to the Office of the Secretary of State online may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the application that the person is acting as the agent of the person whose signature would be required and that the person has been authorized to sign on behalf of the applicant. The name of the person signing, entered on the online application, constitutes a valid signature by such an agent.
 
-(c) Any document relating to a filing by a business entity or assumed name, or the filing of a document under chapter 270, 272, 336, or 336A, submitted to the Office of the Secretary of State on paper may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the document that it is acting as the agent of the person whose signature would be required and that it has been authorized to sign on behalf of that person.
+(c) Any document relating to a filing by a business entity or assumed name, or the filing of a document under chapter 270C, 272, 336, or 336A, submitted to the Office of the Secretary of State on paper may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the document that it is acting as the agent of the person whose signature would be required and that it has been authorized to sign on behalf of that person.
 
 ### History:
 
-1988 c 682 s 2 ; 2009 c 98 s 1 ; 2010 c 250 art 2 s 1
+1988 c 682 s 2 ; 2009 c 98 s 1 ; 2010 c 250 art 2 s 1 ; 2011 c 76 art 1 s 1
 
-NOTE: The amendment to this section by Laws 2009, chapter 98, section 1, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement the amendment to this section. Laws 2009, chapter 98, section 1, the effective date.
+NOTE: The amendment to this section by Laws 2009, chapter 98, section 1, is effective September 6, 2011.
 
 ## 5.16 CORRECTION OF DOCUMENTS.
 
@@ -444,7 +448,7 @@ NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 4, is eff
 
 2000 c 395 s 3 ; 2007 c 13 art 3 s 4 ; 2009 c 101 art 2 s 12
 
-NOTE: The amendment to this section by Laws 2009, chapter 101, article 2, section 12, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement the amendment to this section. Laws 2009, chapter 101, article 2, section 12, the effective date.
+NOTE: The amendment to this section by Laws 2009, chapter 101, article 2, section 12, is effective July 1, 2012.
 
 ## 5.30 HELP AMERICA VOTE ACT ACCOUNT.
 
@@ -468,33 +472,7 @@ The secretary of state may sell intellectual property rights associated with the
 
 2005 c 156 art 2 s 1
 
-## 5.32 TEMPORARY TECHNOLOGY SURCHARGE.
-
-### Subdivision 1. Surcharge.
-
-For fiscal years 2008, 2009, 2010, and 2011, the following technology surcharges are imposed on the filing fees required under the following statutes:
-
-(1) $25 for articles of incorporation filed under section 302A.151 ;
-
-(2) $25 for articles of organization filed under section 322B.17 ;
-
-(3) $25 for applications for certificates of authority to transact business in Minnesota filed under section 303.06 ;
-
-(4) $20 for annual reports filed by non-Minnesota corporations under section 303.14 ; and
-
-(5) $50 for reinstatements to authority to transact business in Minnesota filed under section 303.19 .
-
-### Subd. 2. Deposit.
-
-The surcharges listed in subdivision 1 shall be deposited into the uniform commercial code account.
-
-### Subd. 3. Expiration.
-
-This section expires June 30, 2011.
-
-### History:
-
-2007 c 148 art 2 s 6 ; 2009 c 101 art 2 s 13
+5.32 MS 2010 [Expired, 2007 c 148 art 2 s 6 ; 2009 c 101 art 2 s 13 ]
 
 ## 5.33 RETURNING COMBAT VETERANS.
 
@@ -546,7 +524,7 @@ Upon the dissolution or termination of the filing of any business entity or assu
 
 2009 c 98 s 5 ; 2010 c 250 art 2 s 4
 
-NOTE: This section, as added by Laws 2009, chapter 98, section 5, and amended by Laws 2010, chapter 250, article 2, section 4, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement this section. Laws 2009, chapter 98, section 5, Laws 2010, chapter 250, article 2, section 4, the effective dates.
+NOTE: This section, as added by Laws 2009, chapter 98, section 5, and amended by Laws 2010, chapter 250, article 2, section 4, is effective July 1, 2012.
 
 ## 5.36 REGISTERED AGENT FOR SERVICE OF PROCESS.
 
