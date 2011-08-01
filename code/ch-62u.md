@@ -24,6 +24,8 @@ Section | Headnote
 
 62U.10 | HEALTH CARE TRANSFER, SAVINGS, AND REPAYMENT.
 
+62U.15 | ALZHEIMER'S DISEASE; PREVALENCE AND SCREENING MEASURES.
+
 ## 62U.01 DEFINITIONS.
 
 ### Subdivision 1. Applicability.
@@ -186,7 +188,7 @@ If a provider does not meet the requirements of this paragraph, a provider's app
 
 (f) Beginning March 30, 2011, the commissioner shall no less than annually publish information on providers' condition-specific cost, condition-specific resource use, and condition-specific quality, and the results of the condition-specific portion of the peer grouping process. The results that are published must be on a risk-adjusted basis.
 
-(g) Prior to disseminating data to providers under paragraph (b) or (c) or publishing information under paragraph (e) or (f), the commissioner shall ensure the scientific validity and reliability of the results according to the standards described in paragraph (h). If additional time is needed to establish the scientific validity and reliability of the results, the commissioner may delay the dissemination of data to providers under paragraph (b) or (c), or the publication of information under paragraph (e) or (f). If the delay is more than 60 days, the commissioner shall report in writing to the Legislative Commission on Health Care Access the following information:
+(g) Prior to disseminating data to providers under paragraph (b) or (c) or publishing information under paragraph (e) or (f), the commissioner shall ensure the scientific validity and reliability of the results according to the standards described in paragraph (h). If additional time is needed to establish the scientific validity and reliability of the results, the commissioner may delay the dissemination of data to providers under paragraph (b) or (c), or the publication of information under paragraph (e) or (f). If the delay is more than 60 days, the commissioner shall report in writing to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance the following information:
 
 (1) the reason for the delay;
 
@@ -244,7 +246,7 @@ The commissioner of health shall convene a work group to develop strategies for 
 
 ### Subd. 9. Uses of information.
 
-(a) By no later than 12 months after the commissioner publishes the information in subdivision 3, paragraph (e):
+(a) For product renewals or for new products that are offered, after 12 months have elapsed from publication by the commissioner of the information in subdivision 3, paragraph (e):
 
 (1) the commissioner of management and budget shall use the information and methods developed under subdivision 3 to strengthen incentives for members of the state employee group insurance program to use high-quality, low-cost providers;
 
@@ -258,7 +260,7 @@ The commissioner of health shall convene a work group to develop strategies for 
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -294,7 +296,7 @@ In carrying out the responsibilities of this chapter, the commissioner of health
 
 ### Subd. 2. Legislative oversight.
 
-Beginning January 15, 2009, the commissioner of health shall submit to the Legislative Commission on Health Care Access periodic progress reports on the implementation of this chapter and sections 256B.0751 to 256B.0754 .
+Beginning January 15, 2009, the commissioner of health shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance periodic progress reports on the implementation of this chapter and sections 256B.0751 to 256B.0754 .
 
 ### Subd. 3. Rulemaking.
 
@@ -302,7 +304,7 @@ For purposes of this chapter, the commissioner may use the expedited rulemaking 
 
 ### History:
 
-2008 c 358 art 4 s 9
+2008 c 358 art 4 s 9 ; 1Sp2011 c 9 art 6 s 17
 
 ## 62U.07 SECTION 125 PLANS.
 
@@ -467,3 +469,33 @@ When accumulated savings accruing to state-administered health care programs, as
 ### History:
 
 2008 c 363 art 17 s 1 ; 2009 c 101 art 2 s 109
+
+## 62U.15 ALZHEIMER'S DISEASE; PREVALENCE AND SCREENING MEASURES.
+
+### Subdivision 1. Data from providers.
+
+(a) By July 1, 2012, the commissioner shall review currently available quality measures and make recommendations for future measurement aimed at improving assessment and care related to Alzheimer's disease and other dementia diagnoses, including improved rates and results of cognitive screening, rates of Alzheimer's and other dementia diagnoses, and prescribed care and treatment plans.
+
+(b) The commissioner may contract with a private entity to complete the requirements in this subdivision. If the commissioner contracts with a private entity already under contract through section 62U.02 , then the commissioner may use a sole source contract and is exempt from competitive procurement processes.
+
+### Subd. 2. Learning collaborative.
+
+By July 1, 2012, the commissioner shall develop a health care home learning collaborative curriculum that includes screening and education on best practices regarding identification and management of Alzheimer's and other dementia patients under section 256B.0751, subdivision 5 , for providers, clinics, care coordinators, clinic administrators, patient partners and families, and community resources including public health.
+
+### Subd. 3. Comparison data.
+
+The commissioner, with the commissioner of human services, the Minnesota Board on Aging, and other appropriate state offices, shall jointly review existing and forthcoming literature in order to estimate differences in the outcomes and costs of current practices for caring for those with Alzheimer's disease and other dementias, compared to the outcomes and costs resulting from:
+
+(1) earlier identification of Alzheimer's and other dementias;
+
+(2) improved support of family caregivers; and
+
+(3) improved collaboration between medical care management and community-based supports.
+
+### Subd. 4. Reporting.
+
+By January 15, 2013, the commissioner must report to the legislature on progress toward establishment and collection of quality measures required under this section.
+
+### History:
+
+1Sp2011 c 9 art 2 s 4
