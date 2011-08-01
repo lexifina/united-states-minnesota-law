@@ -140,6 +140,10 @@ The definitions in this section apply to this chapter.
 
 [Repealed, 2005 c 136 art 7 s 22 ]
 
+### Subd. 1b. Ammonia and anhydrous ammonia.
+
+"Ammonia" and "anhydrous ammonia" are used interchangeably and mean a compound formed by the chemical combinations of the elements nitrogen and hydrogen in the molar proportion of one part nitrogen to three parts hydrogen. This relationship is shown by the chemical formula, NH 3 . On a weight basis, the ratio is 14 parts nitrogen to three parts hydrogen or approximately 82 percent nitrogen to 18 percent hydrogen. Ammonia may exist in either a gaseous or a liquid state. Ammonia or anhydrous ammonia does not include aqua ammonia or ammonium hydroxide, which are solutions of ammonia in water and are sometimes called ammonia.
+
 ### Subd. 2. Best management practices.
 
 "Best management practices" means practices, techniques, and measures developed under section 103H.151, subdivision 2 .
@@ -348,7 +352,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1989 c 326 art 6 s 2 ; 1991 c 250 s 11 -16; 1993 c 367 s 11 ,12; 1996 c 330 s 8 -14; 2000 c 477 s 9 -12; 2002 c 345 s 1
+1989 c 326 art 6 s 2 ; 1991 c 250 s 11 -16; 1993 c 367 s 11 ,12; 1996 c 330 s 8 -14; 2000 c 477 s 9 -12; 2002 c 345 s 1 ; 2011 c 14 s 8
 
 ## GENERAL PROVISIONS
 
@@ -384,9 +388,19 @@ The commissioner may delegate duties under this chapter to designated employees 
 
 The commissioner may, by written agreements, delegate specific inspection, enforcement, and other regulatory duties of this chapter to officials of other agencies. The delegation may only be made to a state agency, a political subdivision, or a political subdivision's agency that has signed a joint powers agreement with the commissioner as provided in section 471.59 .
 
+### Subd. 4. Certification of regulatory compliance.
+
+(a) The commissioner may, under rules adopted under section 18C.121, subdivision 1 , certify a person to offer or perform a regulatory compliance inspection of any person or site that stores, handles, or distributes ammonia or anhydrous ammonia fertilizer.
+
+(b) Pursuant to those rules, a person certified under paragraph (a) may issue a certification of compliance to an inspected person or site if the certified person documents in writing full compliance with the provisions of this chapter and rules adopted under this chapter.
+
+(c) A person or site issued a certification of compliance must provide a copy of the certification to the commissioner immediately upon request or within 90 days following certification.
+
+(d) Certifications of compliance are valid for a period of three years. The commissioner may determine a different time period in the interest of public safety or for other reasonable cause.
+
 ### History:
 
-1989 c 326 art 6 s 4
+1989 c 326 art 6 s 4 ; 2011 c 14 s 9
 
 ## 18C.115 ADOPTION OF NATIONAL STANDARDS.
 
