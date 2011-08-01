@@ -16,6 +16,8 @@ Section | Headnote
 
 72B.05 | NONRESIDENTS.
 
+72B.055 | MULTIPLE PERIL CROP INSURANCE ADJUSTMENTS.
+
 72B.06 | CATASTROPHE OR EMERGENCY SITUATIONS.
 
 72B.07 | [Repealed, 1994 c 485 s 66 ]
@@ -158,9 +160,17 @@ For the purposes of sections 72B.01 to 72B.14 the terms defined in this section 
 
 An "emergency situation" means the occurrence of insured losses of such a number or severity that the ordinary staff adjuster personnel complement of the insurer and the available independent adjusters could not adjust all of the losses resulting from a common cause or related causes in reasonable time.
 
+### Subd. 23. Automated claims adjudication system.
+
+"Automated claims adjudication system" means a preprogrammed computer system designed for the collection, data entry, calculation, and final resolution of portable electronics insurance claims relating to coverage regulated by section 60K.381 , which:
+
+(1) may be utilized only by a licensed independent adjuster; licensed insurance producer as defined in section 60K.31, subdivision 6 ; or a supervised individual operating under section 72B.03, subdivision 1 , paragraph (a), clause (14); and
+
+(2) must comply with all claims payment requirements of the insurance laws of this state.
+
 ### History:
 
-1971 c 704 s 2 ; 1980 c 456 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1992 c 564 art 1 s 48 ; 2007 c 104 s 20 ; 2009 c 63 s 32 -43,78
+1971 c 704 s 2 ; 1980 c 456 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1992 c 564 art 1 s 48 ; 2007 c 104 s 20 ; 2009 c 63 s 32 -43,78; 2011 c 95 s 1
 
 ## 72B.03 LICENSES.
 
@@ -194,7 +204,13 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 (12) a licensed insurance producer, attorney-in-fact of a reciprocal insurer, or managing general agent of the insurer to whom claim authority has been granted by the insurer;
 
-(13) a person authorized to adjust workers' compensation or disability claims under the authority of a third-party administrator license pursuant to section 60A.23, subdivision 8.
+(13) a person authorized to adjust workers' compensation or disability claims under the authority of a third-party administrator license pursuant to section 60A.23, subdivision 8; or
+
+(14) an individual who:
+
+(i) collects claim information from, or furnishes claim information to, insureds or claimants; and
+
+(ii) conducts data entry including entering data into an automated claims adjudication system, provided that the individual is an employee of a licensed independent adjuster or its affiliate where no more than 25 such persons are under the supervision of one licensed independent adjuster or licensed insurance producer who is exempt from licensure under clause (12).
 
 ### Subd. 2. Classes of licenses.
 
@@ -238,7 +254,7 @@ No insurer, agent, or other representative of an insurer nor any adjuster shall 
 
 ### History:
 
-1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37
+1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2
 
 72B.04 [Repealed, 2009 c 63 s 77,78; 2010 c 384 s 104 ]
 
@@ -274,6 +290,8 @@ In the case of any applicant who has been convicted of a felony within the ten y
 
 (4) has paid the fees set forth in subdivision 9.
 
+(c) No resident of Canada may be licensed under this section or may designate Minnesota as the applicant's home state, unless the applicant has successfully passed the adjuster examination and has complied with the other applicable provisions of this section, except that such applicant shall not be subject to paragraph (a), clause (2), and section 270C.72, subdivision 4 .
+
 ### Subd. 2. Criminal history record check; fingerprints.
 
 (a) An individual applying for a resident independent or public adjuster license must:
@@ -293,6 +311,8 @@ In the case of any applicant who has been convicted of a felony within the ten y
 (e) The commissioner may require any documents reasonably necessary to verify the information contained in the application.
 
 (f) All applicants for a license as a public adjuster must attach to their application evidence that the bonding requirement in subdivision 3 has been satisfied.
+
+(g) All executive officers and directors of a business entity applying for a resident independent adjuster license to adjust claims relating to portable electronics insurance claims relating to coverage regulated by section 60K.381 and all executive officers and directors of entities and any individuals owning, directly or indirectly, more than 50 percent of the outstanding voting securities of that applicant, are subject to the requirements of this subdivision, paragraphs (a) to (e).
 
 ### Subd. 3. Bonding.
 
@@ -318,9 +338,9 @@ No initial or renewal public adjuster's license shall be issued to any applicant
 
 (b) A person licensed as an adjuster in another state based on an adjuster examination who establishes legal residency in this state must make application within 90 days to become a resident adjuster licensee pursuant to this section, with the exception that no prelicensing examination is required of this person.
 
-(c) A person who has held a license of any given class or in any field or fields within three years prior to the application shall be entitled to a renewal of the license in the same class or in the same fields without taking an examination.
+(c) A person applying for a license as a crop hail adjuster shall not be required to comply with the requirements of subdivision 4.
 
-(d) A person applying for a license as a crop hail adjuster shall not be required to comply with the requirements of subdivision 4.
+(d) A person applying for the crop line of authority who has satisfactorily completed the National Crop Insurance Services Crop Adjuster Proficiency Program or the loss adjustment training curriculum and competency testing required by the Federal Crop Insurance Corporation Standard Reinsurance Agreement is exempt from the requirements of subdivision 4.
 
 ### Subd. 6. License term.
 
@@ -340,9 +360,13 @@ Each licensee or holder of a temporary permit shall give written notice to the c
 
 A fee of $50 is imposed for each initial license or temporary permit and $50 for each renewal thereof or amendment thereto. A fee of $20 is imposed for the registration of each nonlicensed adjuster who is required to register under section 72B.06 . All fees shall be transmitted to the commissioner and shall be payable to the Department of Commerce.
 
+### Subd. 10. Business entity.
+
+All executive officers and directors of a business entity applying for a nonresident independent adjuster license to adjust claims relating to portable electronics insurance claims relating to coverage regulated by section 60K.381 and all executive officers and directors of entities and any individuals owning, directly or indirectly, more than 50 percent of the outstanding voting securities of that applicant, are subject to the requirements of subdivision 2, paragraphs (a) to (e). A nonresident business entity whose home state subjects the applicant to requirements substantially similar to those under subdivision 2 is not required to comply with subdivision 2.
+
 ### History:
 
-2009 c 63 s 45 ,78
+2009 c 63 s 45 ,78; 2011 c 95 s 3 -5; 2011 c 108 s 39
 
 ## 72B.045 CONTINUING EDUCATION.
 
@@ -378,9 +402,19 @@ This section does not apply to:
 
 (c) As a condition to the continuation of a nonresident adjuster license, the licensee must maintain a resident adjuster license in the licensee's home state. The nonresident adjuster license issued under this chapter must terminate and be surrendered immediately to the commissioner if the resident adjuster license terminates for any reason, unless the termination is due to the adjuster being issued a new resident adjuster license in the adjuster's new home state. The new state resident adjuster license must have reciprocity with the licensing nonresident states, otherwise, the nonresident adjuster license must terminate. Notice of resident adjuster license termination must be given to any state that issued a nonresident adjuster license. Notice must be given within 30 days of the termination date; if terminated for change in the resident home state, then the notice must include both the previous and current address. Maintaining a resident adjuster license is required for the nonresident adjuster license to remain valid.
 
+(d) No resident of Canada may be licensed under this section, unless the applicant is licensed as a resident adjuster under the laws of another state, except that such applicant shall not be subject to section 270C.72, subdivision 4 .
+
 ### History:
 
-1971 c 704 s 5 ; 1986 c 444 ; 1995 c 258 s 54 ; 2009 c 63 s 47,78
+1971 c 704 s 5 ; 1986 c 444 ; 1995 c 258 s 54 ; 2009 c 63 s 47,78 ; 2011 c 95 s 6
+
+## 72B.055 MULTIPLE PERIL CROP INSURANCE ADJUSTMENTS.
+
+A licensed crop hail adjuster who has satisfactorily completed the loss adjustment training curriculum and competency testing required by the Federal Crop Insurance Corporation (FCIC) Standard Reinsurance Agreement may act as an adjuster in this state in regard to Multiple Peril Crop Insurance policies regulated by the FCIC.
+
+### History:
+
+2011 c 108 s 40
 
 ## 72B.06 CATASTROPHE OR EMERGENCY SITUATIONS.
 
