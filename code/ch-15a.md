@@ -426,11 +426,11 @@ MS 1971 [Renumbered 43.328, subdivision 1 ]
 
 ### Subd. 2.
 
-[Renumbered 43.328, subd 2 ]
+MS 1971 [Renumbered 43.328, subd 2 ]
 
 ### Subd. 3.
 
-[Renumbered 43.328, subd 3 ]
+MS 1971 [Renumbered 43.328, subd 3 ]
 
 ### Subd. 4.
 
