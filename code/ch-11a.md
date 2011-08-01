@@ -450,7 +450,7 @@ The permanent school fund shall be invested by the state board subject to the pr
 
 ### Subd. 5. Calculation of income.
 
-As of the end of each fiscal year, the state board shall calculate the investment income earned by the permanent school fund. The investment income earned by the fund shall equal the amount of interest on debt securities and dividends on equity securities. Gains and losses arising from the sale of securities shall be apportioned as follows:
+As of the end of each fiscal year, the state board shall calculate the investment income earned by the permanent school fund. The investment income earned by the fund shall equal the amount of interest on debt securities, dividends on equity securities, and interest earned on certified monthly earnings prior to the transfer to the Department of Education. Gains and losses arising from the sale of securities shall be apportioned as follows:
 
 (a) If the sale of securities results in a net gain during a fiscal year, the gain shall be apportioned in equal installments over the next ten fiscal years to offset net losses in those years. If any portion of an installment is not needed to recover subsequent losses identified in paragraph (b) it shall be added to the principal of the fund.
 
@@ -462,7 +462,7 @@ Notwithstanding provisions of section 11A.12 , the income of the permanent schoo
 
 ### History:
 
-1980 c 607 art 14 s 14 ; 1984 c 482 s 3 ; 1992 c 539 s 2 ; 1999 c 86 art 1 s 3 ; 2009 c 101 art 2 s 109
+1980 c 607 art 14 s 14 ; 1984 c 482 s 3 ; 1992 c 539 s 2 ; 1999 c 86 art 1 s 3 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 11 art 1 s 1
 
 ## 11A.17 MINNESOTA SUPPLEMENTAL INVESTMENT FUND.
 
