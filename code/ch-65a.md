@@ -440,11 +440,11 @@ Any person who shall not, within 20 days after written request, appoint a qualif
 
 ### Subd. 2. Appraiser.
 
-No person shall be a qualified appraiser who is not a resident of the state, disinterested, and willing to act.
+No person shall be a qualified appraiser who is not disinterested and willing to act.
 
 ### History:
 
-1967 c 395 art 6 s 12
+1967 c 395 art 6 s 12 ; 2011 c 52 s 2
 
 ## 65A.13 LIABILITY OF COMPANY.
 
