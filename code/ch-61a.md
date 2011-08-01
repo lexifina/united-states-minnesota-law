@@ -100,7 +100,7 @@ CONTINGENCY RESERVE
 
 BENEFIT ACCOUNTS
 
-61A.275 | SEPARATE ACCOUNTS; PENSION PLANS.
+61A.275 | [Repealed, 2011 c 61 s 9 ]
 
 61A.276 | FUNDING AGREEMENTS.
 
@@ -1476,7 +1476,7 @@ Plan Type C: Policyholders may withdraw funds before expiration of interest rate
 
 (c) Reserves according to the commissioners reserve valuation method for (1) life insurance policies providing for a varying amount of insurance or requiring the payment of varying premiums, (2) group annuity and pure endowment contracts purchased under a retirement plan or plan of deferred compensation, established or maintained by an employer, including but not limited to a partnership or sole proprietorship, or by an employee organization, or by both, other than a plan providing individual retirement accounts or individual retirement annuities under Section 408 of the Internal Revenue Code, as amended, (3) disability and accidental death benefits in all policies and contracts, and (4) all other benefits, except life insurance and endowment benefits in life insurance policies and benefits provided by all other annuity and pure endowment contracts, shall be calculated by a method consistent with the principles of paragraphs (a) and (b), except that any extra premiums charged because of impairments or special hazards shall be disregarded in the determination of modified net premiums.
 
-(d) For a universal life insurance policy that guarantees coverage to remain in force as long as the accumulation of premiums paid satisfies a secondary guarantee requirement, reserves according to the commissioners reserve valuation method may be calculated using a lapse assumption only in accordance with and in the circumstances described in the National Association of Insurance Commissioners' accounting practices and procedures manual for policies issued on or after January 1, 2007, and on or before December 31, 2010.
+(d) For a universal life insurance policy that guarantees coverage to remain in force as long as the accumulation of premiums paid satisfies a secondary guarantee requirement, reserves according to the commissioners reserve valuation method may be calculated using a lapse assumption only in accordance with and in the circumstances described in the National Association of Insurance Commissioners' accounting practices and procedures manual.
 
 ### Subd. 4a. Annuity and pure endowment contracts.
 
@@ -1516,7 +1516,7 @@ The commissioner may adopt a rule containing the minimum standards applicable to
 
 ### History:
 
-1967 c 395 art 2 s 25 ; 1974 c 433 s 3 ,4; 1978 c 662 s 7 -13; 1982 c 589 s 15 -21; 1986 c 444 ; 1991 c 325 art 7 s 1 -5; 2007 c 104 s 4
+1967 c 395 art 2 s 25 ; 1974 c 433 s 3 ,4; 1978 c 662 s 7 -13; 1982 c 589 s 15 -21; 1986 c 444 ; 1991 c 325 art 7 s 1 -5; 2007 c 104 s 4 ; 2011 c 61 s 4
 
 ## 61A.255 SMOKER AND NONSMOKER MORTALITY TABLES.
 
@@ -1624,43 +1624,7 @@ Any life insurance company doing business in this state may accumulate and maint
 
 ## BENEFIT ACCOUNTS
 
-## 61A.275 SEPARATE ACCOUNTS; PENSION PLANS.
-
-### Subdivision 1. Establishment.
-
-Any domestic life insurance company, by adoption of a resolution by its governing body, may establish one or more separate accounts and may allocate thereto, in accordance with the terms of a written agreement, any amounts which are paid to or held by the company in connection with a pension, retirement, or profit-sharing plan described under section 401, 414(d), or 457 of the Internal Revenue Code of 1954, as amended through December 31, 1981. In connection with the separate accounts, the company may issue, subject to the terms of the written agreement, group policies or contracts with benefits payable in fixed or variable amounts.
-
-The assets held in a separate account pursuant to this section shall be owned by the company. The company shall not be, nor hold itself out to be, a trustee with respect to the assets.
-
-### Subd. 2. Allocations, credits, or charges.
-
-The income, if any, and gains or losses realized or unrealized on each separate account may be credited to or charged against the amount allocated to that separate account in accordance with the written agreement, without regard to the other income, gains, or losses of the company.
-
-### Subd. 3. Transfer of assets.
-
-No sale, exchange, or other transfer of assets may be made by a company between any of its separate accounts or between any other investment account and one or more of its separate accounts unless:
-
-(1) in case of a transfer into a separate account, the transfer is made solely to establish the account or to support the contractual obligations of the company with respect to the separate account to which the transfer is made; or
-
-(2) in case of a transfer from a separate account, the transfer would not cause the remaining assets of the account to become less than the reserves and other contract liabilities with respect to that separate account. A transfer, whether into or from a separate account, shall be made by a transfer of cash, or by a transfer of securities having a readily determinable market value, if the transfer of securities is approved by the commissioner. The commissioner may approve other transfers among separate accounts if, in the commissioner's opinion, the transfers would not be inequitable.
-
-Except as the commissioner may otherwise approve, where a company transfers assets into a separate account for the purpose of establishing the account, the transfer shall be in the form of cash and shall be made only from its surplus. Not more than five percent of its surplus may be so invested in its separate accounts.
-
-### Subd. 4. Application of investment law.
-
-Notwithstanding any inconsistent provision in the company's charter or other law, the amounts allocated to separate accounts and accumulations thereon may be invested and reinvested in any class of loans and investments. The loans and investments shall not be included in applying any of the limitations provided in section 61A.28 . However, unless otherwise approved by the commissioner, a portion of the assets of each separate account equal to the company's reserve liability with regard to the guaranteed benefits and funds, if any, shall be invested in accordance with the requirements otherwise applicable to the company's general assets.
-
-### Subd. 5. Valuation of assets.
-
-Unless otherwise approved by the commissioner, assets allocated to a separate account shall be valued at their market value on the date of valuation, or if there is no readily available market, then as provided under the terms of the contract or the requirements or other written agreement applicable to the separate account. However, unless otherwise approved by the commissioner, a portion of the assets of each separate account equal to the company's reserve liability with regard to the guaranteed benefits and funds, if any, shall be valued in accordance with the requirements otherwise applicable to the company's general assets.
-
-### Subd. 6. Other laws.
-
-No separate account established pursuant to this section shall be subject to the provisions of sections 61A.13 to 61A.21 , nor shall any of the provisions of this section be construed to have any application to separate accounts established pursuant to sections 61A.13 to 61A.21 .
-
-### History:
-
-1982 c 555 s 3 ; 1986 c 444
+61A.275 [Repealed, 2011 c 61 s 9 ]
 
 ## 61A.276 FUNDING AGREEMENTS.
 
@@ -1676,9 +1640,9 @@ The funding agreements may be issued to: (1) individuals; or (2) persons authori
 
 No amounts shall be guaranteed or credited under a funding agreement except upon reasonable assumptions as to investment income and expenses and on a basis equitable to all holders of funding agreements of a given class. The funding agreements shall not provide for payments to or by the insurer based on mortality or morbidity contingencies.
 
-### Subd. 4. Allocation to separate accounts.
+### Subd. 4.
 
-Amounts paid to the insurer, and proceeds applied under optional modes of settlement, under the funding agreements may be allocated by the insurer to one or more separate accounts pursuant to section 61A.275 , 61A.14 , or 60L.01 to 60L.15 . Notwithstanding the provisions of section 61A.275, subdivision 1 , a separate account for funding agreement proceeds may include funds from any source authorized to purchase a funding agreement pursuant to this section.
+[Repealed, 2011 c 61 s 9 ]
 
 ### Subd. 5. Rules.
 
@@ -1878,7 +1842,7 @@ As used in this subdivision, the term "custodian bank" means a bank or trust com
 
 A company may loan securities held by it under this chapter to a broker-dealer registered under the Securities and Exchange Act of 1934 or to a bank which is a member of the Federal Reserve System, under the following conditions:
 
-(a) The market value of loaned securities outstanding at any one time, excluding securities held in a separate account established pursuant to section 61A.14, subdivision 1 , or 61A.275 , shall not exceed 40 percent of the company's admitted assets as of the December 31 immediately preceding.
+(a) The market value of loaned securities outstanding at any one time, excluding securities held in a separate account established pursuant to section 61A.14, subdivision 1 , shall not exceed 40 percent of the company's admitted assets as of the December 31 immediately preceding.
 
 (b) The company is limited to no more than two percent of its admitted assets as of the December 31 immediately preceding being subject to lending of securities with any one borrower.
 
@@ -1898,7 +1862,7 @@ No officer, director, or member of any committee passing on investments shall bo
 
 ### History:
 
-1969 c 494 s 18 ; 1981 c 211 s 35 ; 1982 c 555 s 4 ; 1986 c 313 s 3 ; 1986 c 444 ; 1994 c 485 s 25
+1969 c 494 s 18 ; 1981 c 211 s 35 ; 1982 c 555 s 4 ; 1986 c 313 s 3 ; 1986 c 444 ; 1994 c 485 s 25 ; 2011 c 61 s 5
 
 ## 61A.283 ADMITTED ASSETS.
 
