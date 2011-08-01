@@ -28,9 +28,13 @@ Section | Headnote
 
 16C.07 | [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
+16C.075 | E-VERIFY.
+
 16C.08 | PROFESSIONAL OR TECHNICAL SERVICES.
 
 16C.081 | EXCEPTION FOR FEDERAL CONTRACTS.
+
+16C.082 | CONTRACTS FOR TAX-RELATED ACTIVITIES.
 
 16C.085 | WAIVER.
 
@@ -494,11 +498,11 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### Subd. 2. Restriction.
 
-After July 1, 2002, an agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery.
+After July 1, 2002, an agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery or private aquaculture businesses involved in state stocking contracts.
 
 ### History:
 
-1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5
+1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5 ; 1Sp2011 c 2 art 5 s 2
 
 ## 16C.06 ACQUISITIONS.
 
@@ -559,6 +563,14 @@ The preferences provided for under subdivision 7 and sections 16B.121 and 16C.16
 16C.066 [Expired, 1Sp2001 c 10 art 2 s 41 ]
 
 16C.07 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
+
+## 16C.075 E-VERIFY.
+
+A contract for services valued in excess of $50,000 must require certification from the vendor and any subcontractors that, as of the date services on behalf of the state of Minnesota will be performed, the vendor and all subcontractors have implemented or are in the process of implementing the federal E-Verify program for all newly hired employees in the United States who will perform work on behalf of the state of Minnesota. This section does not apply to contracts entered into by the State Board of Investment.
+
+### History:
+
+1Sp2011 c 10 art 3 s 29
 
 ## 16C.08 PROFESSIONAL OR TECHNICAL SERVICES.
 
@@ -687,6 +699,14 @@ Notwithstanding any law to the contrary, an agency may, when required by a feder
 ### History:
 
 1998 c 403 s 1 ; 1999 c 86 art 1 s 7 ,8; 1999 c 231 s 21 ; 1Sp2001 c 10 art 2 s 42
+
+## 16C.082 CONTRACTS FOR TAX-RELATED ACTIVITIES.
+
+An agency may not enter into a contract for tax fraud prevention or detection, or tax audit-related activities, that compensates a vendor based on a percentage of taxes assessed or collected. This section does not apply to the commissioner's authority to contract for debt collection under section 16D.04 .
+
+### History:
+
+2011 c 112 art 11 s 1
 
 ## 16C.085 WAIVER.
 
@@ -1222,8 +1242,6 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
 
-[See Note.]
-
 ### Subd. 7. Economically disadvantaged areas.
 
 (a) Except as otherwise provided in paragraph (b), the commissioner may award up to a six percent preference in the amount bid on state procurement to small businesses located in an economically disadvantaged area.
@@ -1264,21 +1282,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6
-
-NOTE: Subdivision 6a was also amended by Laws 2010, chapter 392, article 1, section 6, as follows:
-
-### "Subd. 6a. Veteran-owned small businesses.
-
-(a) The commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section except when mandated by the federal government as a condition of receiving federal funds, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by:
-
-(1) recently separated veterans who have served in active military service, at any time on or after September 11, 2001, and who have been discharged under honorable conditions from active service, as indicated by the person's United States Department of Defense form DD-214 or by the commissioner of veterans affairs;
-
-(2) veterans with service-connected disabilities, as determined at any time by the United States Department of Veterans Affairs; or
-
-(3) any other veteran-owned small businesses certified under section 16C.19 , paragraph (d).
-
-(b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota."
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
