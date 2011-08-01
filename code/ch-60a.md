@@ -194,15 +194,15 @@ SURPLUS LINES INSURANCE
 
 60A.197 | RATES AND FORMS.
 
-60A.198 | TRANSACTION OF SURPLUS LINES INSURANCE.
+60A.198 | TRANSACTION OF NONADMITTED INSURANCE.
 
 60A.199 | EXAMINATIONS.
 
 60A.20 | [Repealed, 1981 c 221 s 15 ]
 
-60A.201 | PLACEMENT OF INSURANCE BY LICENSEE.
+60A.201 | PLACEMENT OF INSURANCE BY BROKER.
 
-60A.202 | EVIDENCE OF PLACEMENT OF INSURANCE BY LICENSEE.
+60A.202 | EVIDENCE OF PLACEMENT OF INSURANCE BY BROKER.
 
 60A.203 | RETENTION OF RECORDS.
 
@@ -214,7 +214,7 @@ SURPLUS LINES INSURANCE
 
 60A.207 | POLICIES TO INCLUDE NOTICE.
 
-60A.208 | LICENSEE ASSOCIATION.
+60A.208 | BROKER ASSOCIATION.
 
 60A.2085 | SURPLUS LINES ASSOCIATION OF MINNESOTA.
 
@@ -994,13 +994,25 @@ Any insurance corporation or association heretofore or hereafter licensed to tra
 
 (c) This subdivision does not apply to policies permitted by subdivision 1, clause (4), that contain benefits providing acceleration of life, endowment, or annuity benefits in advance of the time they would otherwise be payable, or to long-term care policies as defined in section 62A.46, subdivision 2 , or chapter 62S.
 
+(d) This subdivision does not prohibit combining life coverage with one or more of the following coverages:
+
+(1) specified disease or illness coverage;
+
+(2) other limited benefit health coverage;
+
+(3) hospital indemnity coverage;
+
+(4) other fixed indemnity products,
+
+provided that the prescribed minimum standards applicable to those categories of coverage are met.
+
 ### Subd. 4. Vicarious liability; punitive damages.
 
 Any insurance corporation or association may insure against vicarious liability for punitive and exemplary damages within any of the kinds of business pertaining to the issuance of liability insurance that the insurance corporation or association is authorized to transact under subdivision 1 or 2.
 
 ### History:
 
-1967 c 395 art 1 s 6 ; 1969 c 7 s 5 ; 1973 c 634 s 1 ; 1986 c 444 ; 1986 c 455 s 4 ; 1989 c 125 s 1 ,2; 1995 c 258 s 1 ; 1999 c 177 s 5 ,6; 2000 c 304 s 1 ; 2001 c 215 s 1 ; 2008 c 347 s 1
+1967 c 395 art 1 s 6 ; 1969 c 7 s 5 ; 1973 c 634 s 1 ; 1986 c 444 ; 1986 c 455 s 4 ; 1989 c 125 s 1 ,2; 1995 c 258 s 1 ; 1999 c 177 s 5 ,6; 2000 c 304 s 1 ; 2001 c 215 s 1 ; 2008 c 347 s 1 ; 2011 c 108 s 9
 
 ## 60A.07 AUTHORIZATION AND REQUIREMENTS.
 
@@ -2632,7 +2644,7 @@ The definitions in this section apply to sections 60A.121 to 60A.127 .
 
 ### Subd. 5. Independent appraiser.
 
-"Independent appraiser" means a person not employed by the insurer, by an affiliate of the insurer, or by an investment advisor to the insurer who develops and communicates real estate appraisals and holds a current, valid license issued under section 82B.02 , or a similar law enacted by another state.
+"Independent appraiser" means a person not employed by the insurer, by an affiliate of the insurer, or by an investment advisor to the insurer who develops and communicates real estate appraisals and holds a current, valid license issued under section 82B.08 , or a similar law enacted by another state.
 
 ### Subd. 6. Internal appraisal.
 
@@ -2688,7 +2700,7 @@ A commercial mortgage loan will be "permanently impaired" when, based on current
 
 ### History:
 
-1991 c 325 art 19 s 1 ; 2000 c 350 s 3 -5
+1991 c 325 art 19 s 1 ; 2000 c 350 s 3 -5; 2011 c 76 art 1 s 4
 
 ## 60A.122 REQUIRED WRITTEN PROCEDURES FOR VALUATIONS.
 
@@ -3976,13 +3988,13 @@ This deposit shall be in exclusive trust for all its policyholders and creditors
 
 No policy of insurance issued to a resident of this state shall be invalidated by the occurrence of hostilities between any foreign country and the United States.
 
-### Subd. 8. Insurance from unlicensed foreign companies.
+### Subd. 8.
 
-Any person, firm, or corporation desiring to obtain insurance upon any property, interests, or risks of any nature other than life insurance in this state in companies not authorized to do business in the state must agree to file with the commissioner of revenue all returns required under chapter 297I and pay to the commissioner of revenue any amounts required to be paid under chapter 297I. Upon that agreement, the commissioner of commerce shall issue a license, good for one year. Insurance procured under the license is valid and the provisions of the policies are considered to be in accordance, and construed as if identical in effect, with the standard policy prescribed by the laws of this state. The insurers may enter the state to perform any act necessary or proper in the conduct of the business.
+MS 2010 [Renumbered, 60A.198 subd 8]
 
 ### History:
 
-1967 c 395 art 1 s 19 ; 1969 c 291 s 3 ; 1971 c 145 s 21 ; 1974 c 425 s 4 ; 1977 c 195 s 2 ; 1978 c 465 s 7 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 38 ,39; 1984 c 609 s 3 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1Sp1989 c 1 art 10 s 4 ; 1991 c 291 art 9 s 2 ; 1992 c 511 art 7 s 2 ; 1992 c 564 art 1 s 54 ; art 2 s 3; 1994 c 485 s 10 ; 1994 c 632 art 4 s 24 ; 1999 c 177 s 16 ; 1999 c 243 art 7 s 1 ; 2000 c 394 art 2 s 4 ,5
+1967 c 395 art 1 s 19 ; 1969 c 291 s 3 ; 1971 c 145 s 21 ; 1974 c 425 s 4 ; 1977 c 195 s 2 ; 1978 c 465 s 7 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 38 ,39; 1984 c 609 s 3 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1Sp1989 c 1 art 10 s 4 ; 1991 c 291 art 9 s 2 ; 1992 c 511 art 7 s 2 ; 1992 c 564 art 1 s 54 ; art 2 s 3; 1994 c 485 s 10 ; 1994 c 632 art 4 s 24 ; 1999 c 177 s 16 ; 1999 c 243 art 7 s 1 ; 2000 c 394 art 2 s 4 ,5; 2011 c 108 s 10
 
 ## SURPLUS LINES INSURANCE
 
@@ -3998,25 +4010,69 @@ Sections 60A.195 to 60A.209 shall be known and may be cited as the Minnesota Sur
 
 Unless the context otherwise requires, the following terms have the meanings given them for the purposes of sections 60A.195 to 60A.209 :
 
-(a) "Surplus lines insurance" means insurance placed with an insurer permitted to transact the business of insurance in this state only pursuant to sections 60A.195 to 60A.209 .
+(a) "Affiliated group" means a group which includes the insured and any entity, or group of entities, that controls, is controlled by, or is under common control with the insured. An entity has control over another entity when: (1) the entity directly, indirectly, or acting through one or more persons owns, controls, or has the power to vote 25 percent or more of any class of voting securities of the other entity; or (2) the entity controls in any manner the election of a majority of the directors or trustees of the other entity.
 
-(b) "Eligible surplus lines insurer" means an insurer recognized as eligible to write insurance business under sections 60A.195 to 60A.209 but not licensed by any other Minnesota law to transact the business of insurance.
+(b) "Alien insurer" means any insurer which is incorporated or otherwise organized outside of the United States.
 
-(c) "Ineligible surplus lines insurer" means an insurer not recognized as an eligible surplus lines insurer pursuant to sections 60A.195 to 60A.209 and not licensed by any other Minnesota law to transact the business of insurance. "Ineligible surplus lines insurer" includes a risk retention group as defined under the Liability Risk Retention Act, Public Law 99-563.
+(c) "Association" means an association registered under section 60A.208 .
 
-(d) "Surplus lines licensee" or "licensee" means a person licensed under sections 60A.195 to 60A.209 to place insurance with an eligible or ineligible surplus lines insurer.
+(d) "Eligible surplus lines insurer" means a nonadmitted insurer recognized as eligible to write insurance business under sections 60A.195 to 60A.209 .
 
-(e) "Association" means an association registered under section 60A.208 .
+(e) "Exempt commercial purchaser" means any person purchasing commercial insurance that, at the time of placement, meets the following requirements:
 
-(f) "Alien insurer" means any insurer which is incorporated or otherwise organized outside of the United States.
+(1) the person employs or retains a qualified risk manager to negotiate insurance coverage;
 
-(g) "Insurance laws" means chapters 60 to 79 inclusive.
+(2) the person has paid aggregate nationwide commercial property and casualty insurance premiums in excess of $100,000 in the immediately preceding 12 months;
 
-(h) "Stamping" means electronically assigning a unique identifying number that is specific to a submitted policy, contract, or insurance document.
+(3) the person meets at least one of the following criteria:
+
+(i) the person possesses a net worth in excess of $20,000,000, as such amount is adjusted pursuant to clause (4);
+
+(ii) the person generates annual revenues in excess of $50,000,000, as such amount is adjusted pursuant to clause (4);
+
+(iii) the person employs more than 500 full-time or full-time equivalent employees per individual insured or is a member of an affiliated group employing more than 1,000 employees in the aggregate;
+
+(iv) the person is a not-for-profit organization or public entity generating annual budgeted expenditures of at least $30,000,000, as such amount is adjusted pursuant to clause (4); or
+
+(v) the person is a municipality with a population in excess of 50,000 persons.
+
+(4) Effective January 1, 2015, and every five years thereafter, the amounts in clause (3), items (i), (ii), and (iv), shall be adjusted to reflect the percentage change for the five-year period in the Consumer Price Index for All Urban Consumers published by the Bureau of Labor Statistics of the Department of Labor.
+
+(f) "Home state" means the state in which an insured maintains its principal place of business, or in the case of an individual, the individual's principal residence. If 100 percent of the insured risk is located out of the state, the term means the state to which the greatest percentage of the insured's taxable premium for that insurance contract is allocated. If more than one insured from an affiliated group are named insureds on a single nonadmitted insurance contract, the term means the home state of the member of the affiliated group that has the largest percentage of premium attributed to it under that insurance contract.
+
+(g) "Ineligible surplus lines insurer" means a nonadmitted insurer not recognized as an eligible surplus lines insurer under sections 60A.195 to 60A.209 .
+
+(h) "Insurance laws" means chapters 60 to 79 inclusive.
+
+(i) "Nonadmitted insurance" means any property and casualty insurance permitted to be placed directly or through a surplus lines broker with a nonadmitted insurer in this state only under sections 60A.195 to 60A.209 .
+
+(j) "Nonadmitted insurer" means an insurer not licensed to engage in the business of insurance in Minnesota, but does not include a risk retention group, as the term is defined in section 2(a)(4) of the Liability Risk Retention Act of 1986, United States Code, title 15, section 3901(a)(4).
+
+(k) "Qualified risk manager" means, with respect to a policyholder of commercial insurance, a person who meets all of the following requirements:
+
+(1) the person is an employee of, or third-party consultant retained by, the commercial policyholder;
+
+(2) the person provides skilled services in loss prevention, loss reduction, or risk and insurance coverage analysis, and purchase of insurance;
+
+(3) the person:
+
+(i) has a bachelor's degree or higher from an accredited college or university in risk management, business administration, finance, economics, or any other field determined by a state insurance commissioner or other state regulatory official or entity to demonstrate minimum competence in risk management and has three years of experience in risk financing, claims administration, loss prevention, risk and insurance analysis, or purchasing commercial lines of insurance;
+
+(ii) has a designation as a Chartered Property and Casualty Underwriter (CPCU) issued by the American Institute for CPCU/Insurance Institute of America, an Associate in Risk Management (ARM) issued by the American Institute for CPCU/Insurance Institute of America, a Certified Risk Manager (CRM) issued by the National Alliance for Insurance Education and Research, a RIMS Fellow (RF) issued by the Global Risk Management Institute, or any other designation, certification, or license determined by a state insurance commissioner or other state insurance regulatory official or entity to demonstrate minimum competency in risk management;
+
+(iii) has at least seven years of experience in risk financing, claims administration, loss prevention, risk and insurance coverage analysis, or purchasing commercial lines of insurance and one of the designations specified in item (ii);
+
+(iv) has at least ten years of experience in risk financing, claims administration, loss prevention, risk and insurance coverage analysis, or purchasing commercial lines of insurance; or
+
+(v) has a graduate degree from an accredited college or university in risk management, business administration, finance, economics, or any other field determined by a state insurance commissioner or other state regulatory official or entity to demonstrate minimum competence in risk management.
+
+(l) "Stamping" means electronically assigning a unique identifying number that is specific to a submitted policy, contract, or insurance document.
+
+(m) "Surplus lines broker" or "broker" means an individual, firm, or corporation which is licensed in this state to sell, solicit, or negotiate insurance on properties, risks, or exposures located or to be performed in this state with nonadmitted insurers only under sections 60A.195 to 60A.209 .
 
 ### History:
 
-1981 c 221 s 2 ; 1987 c 337 s 11 ; 2008 c 366 art 17 s 1
+1981 c 221 s 2 ; 1987 c 337 s 11 ; 2008 c 366 art 17 s 1 ; 2011 c 108 s 11
 
 ## 60A.197 RATES AND FORMS.
 
@@ -4028,15 +4084,15 @@ Unless the context otherwise requires, the following terms have the meanings giv
 
 1981 c 221 s 3
 
-## 60A.198 TRANSACTION OF SURPLUS LINES INSURANCE.
+## 60A.198 TRANSACTION OF NONADMITTED INSURANCE.
 
 ### Subdivision 1. License required.
 
-A person, as defined in section 60A.02, subdivision 7 , shall not act in any other manner as an agent or broker in the transaction of surplus lines insurance unless licensed under sections 60A.195 to 60A.209 . A surplus lines license is not required for a licensed agent who assists in the placement of surplus lines insurance with a surplus lines licensee pursuant to sections 60A.195 to 60A.209 .
+A person, as defined in section 60A.02, subdivision 7 , shall not act in any other manner as an agent or broker in the transaction of nonadmitted insurance unless licensed under sections 60A.195 to 60A.209 . A surplus lines license is not required for a licensed agent who assists in the placement of nonadmitted insurance with a surplus lines broker pursuant to sections 60A.195 to 60A.209 . This subdivision does not apply to nonadmitted insurance procured by a surplus lines broker when an insured's home state is a state other than Minnesota.
 
 ### Subd. 2. Compliance with statutory provisions.
 
-A person shall not offer, solicit, make a quotation on, sell, or issue a policy of insurance, binder, or any other evidence of insurance with an eligible or ineligible surplus lines insurer, except in compliance with sections 60A.195 to 60A.209 .
+A person shall not offer, solicit, make a quotation on, sell, or issue a policy of insurance, binder, or any other evidence of insurance with a nonadmitted insurer, except in compliance with sections 60A.195 to 60A.209 . This subdivision does not apply when an insured's home state is a state other than Minnesota.
 
 ### Subd. 3. Procedure for obtaining license.
 
@@ -4054,33 +4110,41 @@ A person licensed as an agent in this state pursuant to other law may obtain a s
 
 (f) paying a fee as prescribed by section 60K.55 .
 
-### Subd. 4. Licensee's powers.
+### Subd. 4. Broker's powers.
 
-A surplus lines licensee may do any or all of the following:
+A surplus lines broker may do any or all of the following:
 
 (a) place insurance on risks in this state with eligible surplus lines insurers;
 
-(b) place insurance on risks in this state with ineligible surplus lines insurers in strict compliance with section 60A.209 . If the insurance is provided through the participation of several surplus lines insurers and the licensee has reason to believe that a substantial portion of the insurance would be assumed by eligible surplus lines insurers, then with respect to the ineligible surplus lines insurers, the insured or the insured's representative shall be informed as provided in section 60A.209, subdivision 1 , clause (a); or
+(b) place insurance on risks in this state with ineligible surplus lines insurers in strict compliance with section 60A.209 . If the insurance is provided through the participation of several nonadmitted insurers and the broker has reason to believe that a substantial portion of the insurance would be assumed by eligible surplus lines insurers, then with respect to the ineligible surplus lines insurers, the insured or the insured's representative shall be informed as provided in section 60A.209, subdivision 1 , clause (a); or
 
 (c) engage in any other acts expressly or implicitly authorized by sections 60A.195 to 60A.209 and the other insurance laws.
 
 ### Subd. 5. Disclosures.
 
-Before placement of insurance with an eligible surplus lines insurer, a surplus lines licensee shall inform an insured or the insured's representative that coverage may be placed in conformance with sections 60A.195 to 60A.209 with an insurer not licensed in this state and that payment of loss is not guaranteed in the event of insolvency of the eligible surplus lines insurer.
+Before placement of insurance with an eligible surplus lines insurer, a surplus lines broker shall inform an insured or the insured's representative that coverage may be placed in conformance with sections 60A.195 to 60A.209 with an insurer not licensed in this state and that payment of loss is not guaranteed in the event of insolvency of the eligible surplus lines insurer.
 
 ### Subd. 6.
 
 [Repealed, 2000 c 394 art 2 s 28 ]
 
+### Subd. 7. Participation in national producer database for surplus lines brokers.
+
+For the purposes of carrying out the provisions of the Nonadmitted and Reinsurance Reform Act of 2010, the commissioner is authorized to utilize the national insurance producer database of the National Association of Insurance Commissioners, or any other equivalent uniform national database, for the licensure of surplus lines brokers and for renewal of the licenses.
+
+### Subd. 8. Insurance from unlicensed foreign companies.
+
+Any person, firm, or corporation whose home state is Minnesota, that procures insurance on any property, interests, or risks of any nature other than life insurance directly from a nonadmitted insurer, must agree to file with the commissioner of revenue all returns required under chapter 297I and pay to the commissioner of revenue any amounts required to be paid under chapter 297I. Upon that agreement, the commissioner of commerce shall issue a license, good for one year. Insurance procured under the license is valid and the provisions of the policies are considered to be in accordance, and construed as if identical in effect, with the standard policy prescribed by the laws of this state. The insurers may enter the state to perform any act necessary or proper in the conduct of the business.
+
 ### History:
 
-1981 c 221 s 4 ; 1983 c 328 s 7 ; 1984 c 592 s 40 ; 1986 c 444 ; 1987 c 337 s 12 ; 1989 c 260 s 6 ; 1990 c 480 art 6 s 2 ; 1993 c 375 art 10 s 4 ; 1994 c 632 art 4 s 25 ; 2000 c 394 art 2 s 6 ; 2001 c 12 s 1 ; 2001 c 117 art 2 s 6 ; 2009 c 178 art 1 s 7 ,8
+1981 c 221 s 4 ; 1983 c 328 s 7 ; 1984 c 592 s 40 ; 1986 c 444 ; 1987 c 337 s 12 ; 1989 c 260 s 6 ; 1990 c 480 art 6 s 2 ; 1993 c 375 art 10 s 4 ; 1994 c 632 art 4 s 25 ; 2000 c 394 art 2 s 6 ; 2001 c 12 s 1 ; 2001 c 117 art 2 s 6 ; 2009 c 178 art 1 s 7 ,8; 1967 c 395 art 1 s 19 ; 1969 c 291 s 3 ; 1971 c 145 s 21 ; 1974 c 425 s 4 ; 1977 c 195 s 2 ; 1978 c 465 s 7 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 38 ,39; 1984 c 609 s 3 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1Sp1989 c 1 art 10 s 4 ; 1991 c 291 art 9 s 2 ; 1992 c 511 art 7 s 2 ; 1992 c 564 art 1 s 54 ; art 2 s 3; 1994 c 485 s 10 ; 1994 c 632 art 4 s 24 ; 1999 c 177 s 16 ; 1999 c 243 art 7 s 1 ; 2000 c 394 art 2 s 4 ,5; 2011 c 108 s 10,12,49
 
 ## 60A.199 EXAMINATIONS.
 
 ### Subdivision 1. Examination of books and records.
 
-If the commissioner considers it necessary, the commissioner may examine the books and records of a surplus lines licensee to determine whether the licensee is conducting business in accordance with sections 60A.195 to 60A.209 . For the purposes of facilitating examinations, the licensee shall allow the commissioner free access at reasonable times to all of the licensee's books and records relating to the transactions to which sections 60A.195 to 60A.209 apply. If an examination is conducted, the cost of the examination shall be paid by the surplus line agent or agency.
+If the commissioner considers it necessary, the commissioner may examine the books and records of a surplus lines broker to determine whether the broker is conducting business in accordance with sections 60A.195 to 60A.209 . For the purposes of facilitating examinations, the broker shall allow the commissioner free access at reasonable times to all of the broker's books and records relating to the transactions to which sections 60A.195 to 60A.209 apply. If an examination is conducted, the cost of the examination shall be paid by the surplus line agent or agency.
 
 ### Subd. 2.
 
@@ -4128,15 +4192,15 @@ If the commissioner considers it necessary, the commissioner may examine the boo
 
 ### History:
 
-1981 c 221 s 5 ; 1984 c 592 s 41 ; 1Sp1985 c 14 art 15 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1987 c 268 art 2 s 2 -10; art 17 s 41; 1990 c 480 art 1 s 46 ; 1993 c 375 art 10 s 5 ,6; 1995 c 264 art 13 s 2 ,3
+1981 c 221 s 5 ; 1984 c 592 s 41 ; 1Sp1985 c 14 art 15 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1987 c 268 art 2 s 2 -10; art 17 s 41; 1990 c 480 art 1 s 46 ; 1993 c 375 art 10 s 5 ,6; 1995 c 264 art 13 s 2 ,3; 2011 c 108 s 13
 
 60A.20 [Repealed, 1981 c 221 s 15 ]
 
-## 60A.201 PLACEMENT OF INSURANCE BY LICENSEE.
+## 60A.201 PLACEMENT OF INSURANCE BY BROKER.
 
 ### Subdivision 1. Restrictions.
 
-Insurance shall not be placed by the surplus lines licensee with an eligible or ineligible surplus lines insurer when coverage is available from a licensed insurer.
+Insurance shall not be placed by the surplus lines broker with a nonadmitted insurer when coverage is available from a licensed insurer.
 
 ### Subd. 2. Availability of other coverage; presumption.
 
@@ -4158,41 +4222,49 @@ There shall be a rebuttable presumption that the following coverages are unavail
 
 (a) coverages where one portion of the risk is acceptable to licensed insurers but another portion of the same risk is not acceptable. The entire coverage may be placed with eligible surplus lines insurers if it can be shown that the eligible surplus lines insurer will accept the entire coverage but not the rejected portion alone; and
 
-(b) any coverage that the licensee is unable to procure after diligent search among licensed insurers.
+(b) any coverage that the broker is unable to procure after diligent search among licensed insurers.
 
 ### Subd. 4.
 
 [Repealed, 2009 c 178 art 1 s 69 ]
 
+### Subd. 5. Streamlined application for exempt commercial purchasers.
+
+A surplus lines broker is not required to make a diligent search to determine whether the full amount or type of insurance can be obtained from licensed insurers when the broker is seeking to procure or place nonadmitted insurance for an exempt commercial purchaser provided:
+
+(1) the broker procuring or placing the nonadmitted insurance has disclosed to the exempt commercial purchaser that the insurance may or may not be available from a licensed insurer that may provide greater protection with more regulatory oversight; and
+
+(2) the exempt commercial purchaser has subsequently requested in writing for the broker to procure or place the insurance from a nonadmitted insurer.
+
 ### History:
 
-1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9
+1981 c 221 s 6 ; 1992 c 564 art 1 s 21 ; 2009 c 178 art 1 s 9 ; 2011 c 108 s 14
 
-## 60A.202 EVIDENCE OF PLACEMENT OF INSURANCE BY LICENSEE.
+## 60A.202 EVIDENCE OF PLACEMENT OF INSURANCE BY BROKER.
 
 ### Subdivision 1. Restriction.
 
-Only a surplus lines licensee shall issue evidence of placement of insurance with an eligible or ineligible surplus lines insurer.
+Only a surplus lines broker shall issue evidence of placement of insurance with a nonadmitted insurer.
 
 ### Subd. 2. Written communication of coverage to be delivered.
 
-A licensee shall, within seven working days after the date on which the risk was bound or the insured or applicant was advised that coverage has been or will be obtained, deliver to the insured or the insured's representative a policy, a written binder, a certificate or other written evidence of insurance placed with an eligible or ineligible surplus lines insurer.
+A broker shall, within seven working days after the date on which the risk was bound or the insured or applicant was advised that coverage has been or will be obtained, deliver to the insured or the insured's representative a policy, a written binder, a certificate or other written evidence of insurance placed with a nonadmitted insurer.
 
 ### Subd. 3. Contents of written communication.
 
-The written communication showing that insurance has been obtained shall identify all known surplus lines insurers directly assuming any risk of loss. If there is more than one surplus lines insurer, any document issued or certified by the licensee pursuant to subdivision 2 shall specify, to the extent known by the licensee, whether the obligation is joint or several, and if the obligation is several, the proportion of the obligation assumed by each insurer.
+The written communication showing that insurance has been obtained shall identify all known nonadmitted insurers directly assuming any risk of loss. If there is more than one nonadmitted insurer, any document issued or certified by the broker pursuant to subdivision 2 shall specify, to the extent known by the broker, whether the obligation is joint or several, and if the obligation is several, the proportion of the obligation assumed by each insurer.
 
 ### History:
 
-1981 c 221 s 7
+1981 c 221 s 7 ; 2011 c 108 s 15
 
 ## 60A.203 RETENTION OF RECORDS.
 
-Each surplus lines licensee shall keep a separate account of each transaction entered into pursuant to sections 60A.195 to 60A.209 . Evidence of these transactions shall be documented in the form and manner designated by the commissioner and retained by the licensee for a minimum of five years. The forms must be readily available for review and audit by the commissioner.
+Each surplus lines broker shall keep a separate account of each transaction entered into pursuant to sections 60A.195 to 60A.209 . Evidence of these transactions shall be documented in the form and manner designated by the commissioner and retained by the broker for a minimum of five years. The forms must be readily available for review and audit by the commissioner.
 
 ### History:
 
-1981 c 221 s 8 ; 1992 c 564 art 1 s 22
+1981 c 221 s 8 ; 1992 c 564 art 1 s 22 ; 2011 c 108 s 16
 
 ## 60A.204 FEES AND COMMISSIONS.
 
@@ -4202,7 +4274,7 @@ Each surplus lines licensee shall keep a separate account of each transaction en
 
 ### Subd. 2. Regulation of fees and commissions.
 
-A surplus lines licensee may charge a fee and commission, in addition to the premium, that is not excessive or discriminatory. The licensee shall maintain complete documentation of all fees and commissions charged.
+A surplus lines broker may charge a fee and commission, in addition to the premium, that is not excessive or discriminatory. The broker shall maintain complete documentation of all fees and commissions charged.
 
 ### Subd. 3.
 
@@ -4210,27 +4282,27 @@ A surplus lines licensee may charge a fee and commission, in addition to the pre
 
 ### History:
 
-1981 c 221 s 9 ; 2010 c 384 s 6
+1981 c 221 s 9 ; 2010 c 384 s 6 ; 2011 c 108 s 17
 
 ## 60A.205 COMPENSATION.
 
 ### Subdivision 1. Authorization.
 
-A surplus lines licensee may be compensated by an eligible surplus lines insurer and the licensee may compensate a licensed agent in this state for obtaining surplus lines insurance business. A licensed agent authorized by the licensee may collect a premium on behalf of the licensee, and as between the insured and the licensee, the licensee shall be considered to have received the premium if the premium payment has been made to the agent.
+A surplus lines broker may be compensated by an eligible surplus lines insurer and the broker may compensate a licensed agent in this state for obtaining nonadmitted insurance business. A licensed agent authorized by the broker may collect a premium on behalf of the broker, and as between the insured and the broker, the broker shall be considered to have received the premium if the premium payment has been made to the agent.
 
 ### Subd. 2. Consequences of receipt.
 
-If an eligible surplus lines insurer has assumed a risk, and if the premium for that risk has been received by the licensee who placed the insurance, then as between the insurer and the insured, the insurer shall be considered to have received the premium due to it for the coverage and shall be liable to the insured for any loss covered by the insurance and for the unearned premium upon cancellation of the insurance, regardless of whether the licensee is indebted to the insurer.
+If an eligible surplus lines insurer has assumed a risk, and if the premium for that risk has been received by the broker who placed the insurance, then as between the insurer and the insured, the insurer shall be considered to have received the premium due to it for the coverage and shall be liable to the insured for any loss covered by the insurance and for the unearned premium upon cancellation of the insurance, regardless of whether the broker is indebted to the insurer.
 
 ### History:
 
-1981 c 221 s 10 ; 2009 c 178 art 1 s 10
+1981 c 221 s 10 ; 2009 c 178 art 1 s 10 ; 2011 c 108 s 18 ,19
 
 ## 60A.206 QUALIFICATION AS ELIGIBLE SURPLUS LINES INSURER.
 
 ### Subdivision 1. Insurers to be recognized by commissioner.
 
-A surplus lines licensee shall place surplus lines insurance only with insurers which are in a stable and unimpaired financial condition. An insurer recognized by the commissioner as an eligible surplus lines insurer pursuant to subdivision 2 shall be considered to meet the requirements of this subdivision. Recognition as an eligible surplus lines insurer shall be conditioned upon the insurers continued compliance with sections 60A.195 to 60A.209 .
+A surplus lines broker shall place nonadmitted insurance only with insurers which are in a stable and unimpaired financial condition. An insurer recognized by the commissioner as an eligible surplus lines insurer pursuant to subdivision 2 shall be considered to meet the requirements of this subdivision. Recognition as an eligible surplus lines insurer shall be conditioned upon the insurers continued compliance with sections 60A.195 to 60A.209 .
 
 ### Subd. 2. Application for recognition.
 
@@ -4240,11 +4312,23 @@ An insurer not otherwise licensed to engage in the business of insurance in Minn
 
 (a) The commissioner shall recognize the insurer as an eligible surplus lines insurer when satisfied that the insurer is in a stable, unimpaired financial condition and that the insurer is qualified to provide coverage in compliance with sections 60A.195 to 60A.209 . If filed with full supporting documentation before July 1 of any year, applications submitted under subdivision 2 shall be acted upon by the commissioner before December 31 of the year of submission.
 
-(b) The commissioner shall not authorize an insurer as an eligible surplus lines insurer unless the insurer continuously maintains capital and surplus of at least $3,000,000 and transaction of business by the insurer is not hazardous, financially or otherwise, to its policyholders, its creditors, or the public. Each alien surplus lines insurer shall have current financial data filed with the National Association of Insurance Commissioners Nonadmitted Insurers Information Office.
+(b) The commissioner shall not authorize a foreign insurer as an eligible surplus lines insurer unless the insurer:
+
+(1) is domiciled within a United States jurisdiction and authorized to write the type of insurance in its domiciliary jurisdiction; and
+
+(2) qualifies under one of the following items:
+
+(i) has capital and surplus or its equivalent under the laws of its domiciliary jurisdiction which equals the greater of:
+
+(A) the minimum capital and surplus requirements under the laws of Minnesota; or
+
+(B) $15,000,000; or
+
+(ii) the requirements of item (i)(A) may be satisfied by an insurer's possessing less than the minimum capital and surplus upon an affirmative finding of acceptability by the commissioner. The finding shall be based upon factors such as quality of management, capital and surplus of any parent company, company underwriting profit and investment income trends, market availability, and company record and reputation within the industry. In no event shall the commissioner make an affirmative finding of acceptability when the surplus lines insurer's capital and surplus is less than $4,500,000.
 
 (c) Eligible surplus lines insurers domiciled within the United States shall file an annual statement and an annual financial audit, under the terms and conditions of section 60A.13, subdivisions 1, 3a, and 6 , and are subject to the penalties of section 72A.061 , and are subject to section 60A.03, subdivision 5 , in regard to those requirements. The commissioner also has the powers provided in section 60A.13, subdivision 2 , in regard to eligible surplus lines insurers.
 
-(d) Eligible surplus lines insurers domiciled outside the United States shall file an annual statement on the standard nonadmitted insurers information office financial reporting format as prescribed by the National Association of Insurance Commissioners and an annual financial audit performed by an independent accounting firm.
+(d) Eligible surplus lines insurers domiciled outside the United States shall file an annual statement on the standard nonadmitted insurers information office financial reporting format as prescribed by the National Association of Insurance Commissioners and an annual financial audit performed by an independent accounting firm. The commissioner shall not prohibit a surplus lines broker from placing nonadmitted insurance with, or procuring nonadmitted insurance from, an alien insurer that is included on the Quarterly Listing of Alien Insurers maintained by the National Association of Insurance Commissioners International Insurers Department.
 
 ### Subd. 4. Removal of insurers.
 
@@ -4264,23 +4348,23 @@ Each eligible surplus lines insurer shall appoint the commissioner as its reside
 
 ### History:
 
-1981 c 221 s 11 ; 1986 c 444 ; 1987 c 358 s 95 ; 1992 c 564 art 1 s 23 ; 1994 c 426 s 8 ; 1994 c 485 s 11
+1981 c 221 s 11 ; 1986 c 444 ; 1987 c 358 s 95 ; 1992 c 564 art 1 s 23 ; 1994 c 426 s 8 ; 1994 c 485 s 11 ; 2011 c 108 s 20 ,21
 
 ## 60A.207 POLICIES TO INCLUDE NOTICE.
 
-Each policy, cover note, or instrument evidencing surplus lines insurance from an eligible surplus lines insurer which is delivered to an insured or a representative of an insured shall have printed, typed, or stamped upon its face in not less than 10 point type, the following notice: "THIS INSURANCE IS ISSUED PURSUANT TO THE MINNESOTA SURPLUS LINES INSURANCE ACT. THE INSURER IS AN ELIGIBLE SURPLUS LINES INSURER BUT IS NOT OTHERWISE LICENSED BY THE STATE OF MINNESOTA. IN CASE OF INSOLVENCY, PAYMENT OF CLAIMS IS NOT GUARANTEED." This notice shall not be covered or concealed in any manner.
+Each policy, cover note, or instrument evidencing nonadmitted insurance from an eligible surplus lines insurer which is delivered to an insured or a representative of an insured shall have printed, typed, or stamped upon its face in not less than 10 point type, the following notice: "THIS INSURANCE IS ISSUED PURSUANT TO THE MINNESOTA SURPLUS LINES INSURANCE ACT. THE INSURER IS AN ELIGIBLE SURPLUS LINES INSURER BUT IS NOT OTHERWISE LICENSED BY THE STATE OF MINNESOTA. IN CASE OF INSOLVENCY, PAYMENT OF CLAIMS IS NOT GUARANTEED." This notice shall not be covered or concealed in any manner.
 
 ### History:
 
-1981 c 221 s 12 ; 2006 c 204 s 5
+1981 c 221 s 12 ; 2006 c 204 s 5 ; 2011 c 108 s 22
 
-## 60A.208 LICENSEE ASSOCIATION.
+## 60A.208 BROKER ASSOCIATION.
 
-### Subdivision 1. Licensee's right to associate.
+### Subdivision 1. Broker's right to associate.
 
-Surplus lines licensees may associate and the commissioner may register the association for one or more of the following purposes:
+Surplus lines brokers may associate and the commissioner may register the association for one or more of the following purposes:
 
-(a) advising the commissioner as to the availability of surplus lines coverage and market practices and standards for surplus lines insurers and licensees;
+(a) advising the commissioner as to the availability of nonadmitted insurance coverage and market practices and standards for nonadmitted insurers and brokers;
 
 (b) collecting and furnishing records and statistics; or
 
@@ -4316,13 +4400,13 @@ The commissioner may refuse to register, or may suspend or revoke the registrati
 
 (f) the association fails to meet other applicable requirements prescribed in sections 60A.195 to 60A.209 .
 
-### Subd. 4. Membership limited to licensees.
+### Subd. 4. Membership limited to brokers.
 
-An association shall deny membership to any person who is not a licensee.
+An association shall deny membership to any person who is not a broker.
 
 ### Subd. 5. Association is voluntary.
 
-No licensee may be compelled to join an association as a condition of receiving a license or continuing to be licensed under sections 60A.195 to 60A.209 .
+No broker may be compelled to join an association as a condition of receiving a license or continuing to be licensed under sections 60A.195 to 60A.209 .
 
 ### Subd. 6. Financial statement to be filed.
 
@@ -4334,25 +4418,25 @@ An association may submit reports and make recommendations to the commissioner r
 
 ### Subd. 8. Operating assessment.
 
-(a) Upon request from the association, the commissioner may approve the levy of an assessment of not more than one-half of one percent of premiums charged pursuant to sections 60A.195 to 60A.209 for operation of the association to the extent that the operation relieves the commissioner of duties otherwise required of the commissioner pursuant to sections 60A.195 to 60A.209 . Any assessment so approved may be subtracted from the premium tax owed by the licensee under chapter 297I.
+(a) Upon request from the association, the commissioner may approve the levy of an assessment of not more than one-half of one percent of premiums charged pursuant to sections 60A.195 to 60A.209 for operation of the association to the extent that the operation relieves the commissioner of duties otherwise required of the commissioner pursuant to sections 60A.195 to 60A.209 . Any assessment so approved may be subtracted from the premium tax owed by the broker under chapter 297I.
 
-(b) The association may revoke the membership and the commissioner may revoke the license in this state, of any licensee who fails to pay an assessment when due, if the assessment has been approved by the commissioner.
+(b) The association may revoke the membership and the commissioner may revoke the license in this state, of any broker who fails to pay an assessment when due, if the assessment has been approved by the commissioner.
 
 ### History:
 
-1981 c 221 s 13 ; 2000 c 394 art 2 s 7
+1981 c 221 s 13 ; 2000 c 394 art 2 s 7 ; 2011 c 108 s 23
 
 ## 60A.2085 SURPLUS LINES ASSOCIATION OF MINNESOTA.
 
 ### Subdivision 1. Association created; duties.
 
-There is hereby created a nonprofit association to be known as the Surplus Lines Association of Minnesota. The association is not a state agency for purposes of chapter 16A, 16B, 16C, or 43A. All surplus lines licensees are members of this association. Section 60A.208 does not apply to the association created pursuant to the provisions of this section. The association shall perform its functions under the plan of operation established under subdivision 3 and must exercise its powers through a board of directors established under subdivision 2 as set forth in the plan of operation. The association shall be authorized and have the duty to:
+There is hereby created a nonprofit association to be known as the Surplus Lines Association of Minnesota. The association is not a state agency for purposes of chapter 16A, 16B, 16C, or 43A. All surplus lines brokers are members of this association. Section 60A.208 does not apply to the association created pursuant to the provisions of this section. The association shall perform its functions under the plan of operation established under subdivision 3 and must exercise its powers through a board of directors established under subdivision 2 as set forth in the plan of operation. The association shall be authorized and have the duty to:
 
-(1) receive, record, and stamp all surplus lines insurance documents that surplus lines licensees are required to file with the association;
+(1) receive, record, and stamp all nonadmitted insurance documents that surplus lines brokers are required to file with the association;
 
 (2) prepare and deliver monthly to the commissioners of revenue and commerce a report regarding surplus lines business. The report must include a list of all the business procured during the preceding month, in the form the commissioners prescribe;
 
-(3) educate its members regarding the surplus lines law of this state including insurance tax responsibilities and the rules and regulations of the commissioners of revenue and commerce relative to surplus lines insurance;
+(3) educate its members regarding the surplus lines law of this state including insurance tax responsibilities and the rules and regulations of the commissioners of revenue and commerce relative to nonadmitted insurance;
 
 (4) communicate with organizations of agents, brokers, and admitted insurers with respect to the proper use of the surplus lines market;
 
@@ -4368,7 +4452,7 @@ There is hereby created a nonprofit association to be known as the Surplus Lines
 
 (10) file such applications and take such other action as necessary to establish and maintain the association as tax exempt pursuant to the federal income tax code;
 
-(11) recommend to the commissioner of commerce revisions to Minnesota law relating to the regulation of surplus lines insurance in order to improve the efficiency and effectiveness of that regulation; and
+(11) recommend to the commissioner of commerce revisions to Minnesota law relating to the regulation of nonadmitted insurance in order to improve the efficiency and effectiveness of that regulation; and
 
 (12) take other actions reasonably required to implement the provisions of this section.
 
@@ -4394,7 +4478,7 @@ Directors may serve until their successors are appointed or elected and their te
 
 ### Subd. 3. Plan of operation.
 
-(a) The plan of operation shall provide for the formation, operation, and governance of the association as a nonprofit corporation under chapter 317A. The plan of operation must provide for the election of a board of directors by the members of the association. The board of directors shall elect officers as provided for in the plan of operation. The plan of operation shall establish the manner of voting and may weigh each member's vote to reflect the annual surplus lines insurance premium written by the member. Members employed by the same or affiliated employers may consolidate their premiums written and delegate an individual officer or partner to represent the member in the exercise of association affairs, including service on the board of directors.
+(a) The plan of operation shall provide for the formation, operation, and governance of the association as a nonprofit corporation under chapter 317A. The plan of operation must provide for the election of a board of directors by the members of the association. The board of directors shall elect officers as provided for in the plan of operation. The plan of operation shall establish the manner of voting and may weigh each member's vote to reflect the annual nonadmitted insurance premium written by the member. Members employed by the same or affiliated employers may consolidate their premiums written and delegate an individual officer or partner to represent the member in the exercise of association affairs, including service on the board of directors.
 
 (b) The plan of operation shall provide for an independent audit once each year of all the books and records of the association and a report of such independent audit shall be made to the board of directors, the commissioner of revenue, and the commissioner of commerce, with a copy made available to each member to review at the association office.
 
@@ -4422,21 +4506,21 @@ There shall be no liability on the part of and no causes of action of any nature
 
 ### Subd. 7. Stamping fee.
 
-The services performed by the association shall be funded by a stamping fee assessed for each premium-bearing document submitted to the association. The stamping fee shall be established by the board of directors of the association from time to time. The stamping fee shall be paid by the insured to the surplus lines licensee and remitted to the association by the surplus lines licensee in the manner established by the association.
+The services performed by the association shall be funded by a stamping fee assessed for each premium-bearing document submitted to the association. The stamping fee shall be established by the board of directors of the association from time to time. The stamping fee shall be paid by the insured to the surplus lines broker and remitted to the association by the surplus lines broker in the manner established by the association.
 
 ### Subd. 8. Data classification.
 
-Unless otherwise classified by statute, a temporary classification under section 13.06 , or federal law, information obtained by the commissioner from the association is public, except that any data identifying insureds or the Social Security number of a licensee or any information derived therefrom is private data on individuals or nonpublic data as defined in section 13.02, subdivisions 9 and 12.
+Unless otherwise classified by statute, a temporary classification under section 13.06 , or federal law, information obtained by the commissioner from the association is public, except that any data identifying insureds or the Social Security number of a broker or any information derived therefrom is private data on individuals or nonpublic data as defined in section 13.02, subdivisions 9 and 12.
 
 ### History:
 
-2008 c 366 art 17 s 2 ; 2009 c 178 art 1 s 11 -14
+2008 c 366 art 17 s 2 ; 2009 c 178 art 1 s 11 -14; 2011 c 108 s 24 -27
 
 ## 60A.2086 LICENSEE'S DUTY TO SUBMIT DOCUMENTS; PENALTY.
 
 ### Subdivision 1. Submission of documents to Surplus Lines Association of Minnesota; certification.
 
-(a) A surplus lines licensee shall submit every insurance policy or contract issued under the licensee's license to the Surplus Lines Association of Minnesota for recording and stamping. The submission and stamping must be effected through electronic means. The submission must include:
+(a) A surplus lines broker shall submit every insurance policy or contract issued under the broker's license to the Surplus Lines Association of Minnesota for recording and stamping. The submission and stamping must be effected through electronic means. The submission must include:
 
 (1) the name of the insured;
 
@@ -4446,19 +4530,19 @@ Unless otherwise classified by statute, a temporary classification under section
 
 (4) the gross premiums charged or returned;
 
-(5) the name of the surplus lines insurer from whom coverage has been procured;
+(5) the name of the nonadmitted insurer from whom coverage has been procured;
 
 (6) the kind or kinds of insurance procured; and
 
 (7) the amount of premium subject to tax.
 
-(b) The submission of insurance policies or contracts to the Surplus Lines Association of Minnesota constitutes a certification by the surplus lines licensee, or by the insurance producer who presented the risk to the surplus lines licensee for placement as a surplus lines risk, that the insurance policies or contracts were procured in accordance with sections 60A.195 to 60A.209 .
+(b) The submission of insurance policies or contracts to the Surplus Lines Association of Minnesota constitutes a certification by the surplus lines broker, or by the insurance producer who presented the risk to the surplus lines broker for placement as a surplus lines risk, that the insurance policies or contracts were procured in accordance with sections 60A.195 to 60A.209 .
 
 ### Subd. 2. Stamping requirement; penalty.
 
-(a) It shall be unlawful for an insurance agent, broker, or surplus lines licensee to deliver in this state any surplus lines insurance policy or contract unless the insurance document is stamped by the association. A licensee's failure to comply with the requirements of this subdivision shall not affect the validity of the coverage.
+(a) It shall be unlawful for an insurance agent, broker, or surplus lines broker to deliver in this state any nonadmitted insurance policy or contract unless the insurance document is stamped by the association. A surplus lines broker's failure to comply with the requirements of this subdivision shall not affect the validity of the coverage.
 
-(b) Any insurance agent, broker, or surplus lines licensee who delivers in this state any insurance policy or contract that has not been stamped by the association shall be subject to a penalty payable to the commissioner as follows:
+(b) Any insurance agent or surplus lines broker who delivers in this state any insurance policy or contract that has not been stamped by the association shall be subject to a penalty payable to the commissioner as follows:
 
 (1) $50 for delivery of the first unstamped policy;
 
@@ -4468,13 +4552,13 @@ Unless otherwise classified by statute, a temporary classification under section
 
 ### History:
 
-2008 c 366 art 17 s 3
+2008 c 366 art 17 s 3 ; 2011 c 108 s 28 ,29
 
 ## 60A.209 INSURANCE PROCURED FROM INELIGIBLE INSURERS.
 
 ### Subdivision 1. Authorization; regulation.
 
-A resident of this state may obtain insurance from an ineligible surplus lines insurer in this state through a surplus lines licensee. The licensee shall first attempt to place the insurance with a licensed insurer, or if that is not possible, with an eligible surplus lines insurer. If coverage is not obtainable from a licensed insurer or an eligible surplus lines insurer, the licensee shall certify to the commissioner, on a form prescribed by the commissioner, that these attempts were made. Upon obtaining coverage from an ineligible surplus lines insurer, the licensee shall:
+A resident of this state may obtain insurance from an ineligible surplus lines insurer in this state through a surplus lines broker. The broker shall first attempt to place the insurance with a licensed insurer, or if that is not possible, with an eligible surplus lines insurer. If coverage is not obtainable from a licensed insurer or an eligible surplus lines insurer, the broker shall certify to the commissioner, on a form prescribed by the commissioner, that these attempts were made. Upon obtaining coverage from an ineligible surplus lines insurer, the broker shall:
 
 (a) Have printed, typed, or stamped in red ink upon the face of the policy in not less than 10-point type the following notice: "THIS INSURANCE IS ISSUED PURSUANT TO THE MINNESOTA SURPLUS LINES INSURANCE ACT. THIS INSURANCE IS PLACED WITH AN INSURER THAT IS NOT LICENSED BY THE STATE NOR RECOGNIZED BY THE COMMISSIONER OF COMMERCE AS AN ELIGIBLE SURPLUS LINES INSURER. IN CASE OF ANY DISPUTE RELATIVE TO THE TERMS OR CONDITIONS OF THE POLICY OR THE PRACTICES OF THE INSURER, THE COMMISSIONER OF COMMERCE WILL NOT BE ABLE TO ASSIST IN THE DISPUTE. IN CASE OF INSOLVENCY, PAYMENT OF CLAIMS IS NOT GUARANTEED." The notice may not be covered or concealed in any manner; and
 
@@ -4502,7 +4586,7 @@ Except with respect to placement pursuant to section 60A.198, subdivision 4 , if
 
 ### History:
 
-1981 c 221 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1987 c 268 art 2 s 11 ,12; 2000 c 394 art 2 s 8 ; 2010 c 389 art 6 s 1
+1981 c 221 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1987 c 268 art 2 s 11 ,12; 2000 c 394 art 2 s 8 ; 2010 c 389 art 6 s 1 ; 2011 c 108 s 30
 
 ## 60A.2095 CONSTRUCTION.
 
@@ -5580,7 +5664,7 @@ For the purposes of sections 60A.60 to 60A.696 , the terms defined in this secti
 
 ### Subd. 9. Negative trend.
 
-"Negative trend" means, with respect to a life and/or health insurer, negative trend over a period of time, as determined according to the "trend test calculation" included in the risk-based capital instructions.
+"Negative trend" means negative trend over a period of time, as determined according to the "trend test calculation" included in the risk-based capital instructions.
 
 ### Subd. 10. Risk-based capital instructions.
 
@@ -5616,7 +5700,7 @@ For the purposes of sections 60A.60 to 60A.696 , the terms defined in this secti
 
 ### History:
 
-1995 c 253 s 2
+1995 c 253 s 2 ; 2011 c 61 s 2
 
 ## 60A.61 RISK-BASED CAPITAL REPORTS.
 
