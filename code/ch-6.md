@@ -358,9 +358,11 @@ All powers and duties conferred and imposed upon the state auditor with respect 
 
 The state auditor shall bill said cities monthly for services rendered, including any examination, and the officials responsible for approving and paying claims shall cause said bill to be promptly paid.
 
+A city that first became a city of the first class after 2009 may provide for an audit to be performed by a certified public accountant firm meeting the requirements of section 326A.05 instead of having an audit performed by the state auditor. An audit performed under this paragraph must meet the standards and be in the form required by the state auditor. The state auditor may require additional information from the certified public accountant firm that the state auditor deems in the public interest, but the state auditor must accept the audit unless the state auditor determines that it does not meet recognized industry auditing standards or is not in the form required by the state auditor.
+
 ### History:
 
-( 3279 ) 1913 c 555 s 6 ; 1949 c 206 s 1 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 5
+( 3279 ) 1913 c 555 s 6 ; 1949 c 206 s 1 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 5 ; 1Sp2011 c 10 art 3 s 23
 
 ## 6.495 EXAMINATION OF FIRE AND POLICE RELIEF ASSOCIATIONS.
 
@@ -600,11 +602,13 @@ Any certified public accountant may engage in the practice of auditing the books
 
 ## 6.67 PUBLIC ACCOUNTANTS; REPORT OF POSSIBLE MISCONDUCT.
 
-Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A, 423B, 423C, or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
+Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
 
 ### History:
 
-1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1
+1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1
+
+NOTE: The amendment to this section by Laws 2011, First Special Session chapter 8, article 8, section 1, is effective contingent on the approvals in Laws 2011, First Special Session chapter 8, articles 6, section 19, and 7, section 19. Laws 2011, First Special Session chapter 8, article 8, section 14.
 
 ## 6.68 STATE AUDITOR MAY ASSIST PUBLIC ACCOUNTANT IN AUDIT.
 
