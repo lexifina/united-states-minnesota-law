@@ -276,7 +276,7 @@ When consent to the acquisition by the United States of any land or any right or
 
 ## 1.048 EFFECT OF REPEAL OF CERTAIN LAWS.
 
-Mason's Minnesota Statutes of 1927, sections 4 and 5, as amended by Laws 1941, chapter 66, and Mason's Minnesota Statutes of 1927, Sections 6, 6-2, 6-3, 6-4, 6-5, and 6-6, and Mason's Supplement 1940, Section 6-1, are repealed, but their repeal shall not affect any case in which the consent of the state to the acquisition of property or the exercise of jurisdiction by the United States was given by any of them and the acquisition of the property was completed before the taking effect of Laws 1943, chapter 343, nor any case in which the consent of the state was given by Laws 1941, chapter 66, before the taking effect of Laws 1943, chapter 343.
+Mason's Minnesota Statutes of 1927, sections 4 and 5, as amended by Laws 1941, chapter 66 , and Mason's Minnesota Statutes of 1927, Sections 6, 6-2, 6-3, 6-4, 6-5, and 6-6, and Mason's Supplement 1940, Section 6-1, are repealed, but their repeal shall not affect any case in which the consent of the state to the acquisition of property or the exercise of jurisdiction by the United States was given by any of them and the acquisition of the property was completed before the taking effect of Laws 1943, chapter 343 , nor any case in which the consent of the state was given by Laws 1941, chapter 66 , before the taking effect of Laws 1943, chapter 343 .
 
 ### History:
 
@@ -388,7 +388,7 @@ State agencies and departments using the seal, its impression, the scene within 
 
 ### Subdivision 1. Adoption.
 
-The design of the state flag proposed by the Legislative Interim Commission acting under Laws 1955, chapter 632, is adopted as the official state flag.
+The design of the state flag proposed by the Legislative Interim Commission acting under Laws 1955, chapter 632 , is adopted as the official state flag.
 
 ### Subd. 2. Photograph.
 
@@ -418,7 +418,7 @@ When folding the Minnesota State Flag for storage, the proper procedure is to fo
 
 ### History:
 
-1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444; 2010 c 333 art 2 s 1 ,2
+1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444 ; 2010 c 333 art 2 s 1 ,2
 
 ## 1.142 STATE FLOWER.
 
