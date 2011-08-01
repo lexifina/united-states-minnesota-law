@@ -32,7 +32,7 @@ COST CONTROLS
 
 62J.06 | IMMUNITY FROM LIABILITY.
 
-62J.07 | LEGISLATIVE OVERSIGHT COMMISSION.
+62J.07 | Subdivisions renumbered, repealed, or no longer in effect
 
 62J.09 | [Repealed, 1999 c 245 art 2 s 6 ]
 
@@ -112,11 +112,11 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 
 62J.38 | COST CONTAINMENT DATA FROM GROUP PURCHASERS.
 
-62J.381 | PRESCRIPTION DRUG PRICE DISCLOSURE.
+62J.381 | [Repealed, 1Sp2011 c 9 art 2 s 29 ]
 
 62J.40 | COST CONTAINMENT DATA FROM STATE AGENCIES AND OTHER GOVERNMENTAL UNITS.
 
-62J.41 | DATA FROM PROVIDERS.
+62J.41 | Subdivisions renumbered, repealed, or no longer in effect
 
 62J.42 | QUALITY, UTILIZATION, AND OUTCOME DATA.
 
@@ -394,7 +394,7 @@ The commissioner shall publish the final adjusted cost containment goal in the S
 
 The commissioner shall:
 
-(1) establish statewide and regional cost containment goals for total health care spending under this section and collect data as described in sections 62J.38 to 62J.41 to monitor statewide achievement of the cost containment goals;
+(1) establish statewide and regional cost containment goals for total health care spending under this section and collect data as described in sections 62J.38 and 62J.40 to monitor statewide achievement of the cost containment goals;
 
 (2) divide the state into no fewer than four regions, with one of those regions being the Minneapolis/St. Paul metropolitan statistical area but excluding Chisago, Isanti, Wright, and Sherburne Counties, for purposes of fostering the development of regional health planning and coordination of health care delivery among regional health care systems and working to achieve the cost containment goals;
 
@@ -434,11 +434,11 @@ The commissioner shall adopt rules under chapter 14 to implement this chapter.
 
 ### Subd. 9. Growth limits; federal programs.
 
-The commissioners of health and human services shall establish a rate methodology for Medicare and Medicaid risk-based contracting with health plan companies that is consistent with statewide growth limits. The methodology shall be presented for review by the Minnesota Health Care Commission and the Legislative Commission on Health Care Access prior to the submission of a waiver request to the Centers for Medicare and Medicaid Services and subsequent implementation of the methodology.
+The commissioners of health and human services shall establish a rate methodology for Medicare and Medicaid risk-based contracting with health plan companies that is consistent with statewide growth limits.
 
 ### History:
 
-1992 c 549 art 1 s 3 ; 1993 c 247 art 1 s 1 -6; 1993 c 345 art 1 s 1 ; art 3 s 2-4,18; art 5 s 7,8; art 6 s 2,3; 1994 c 625 art 8 s 16 -18; 1995 c 234 art 3 s 2 ; art 5 s 2; 1997 c 150 s 1 -3; 1997 c 187 art 1 s 5 ; 1998 c 254 art 1 s 11 ; 1999 c 245 art 2 s 2 ; 2000 c 260 s 83 ; 2002 c 277 s 32 ; 1Sp2003 c 14 art 7 s 88
+1992 c 549 art 1 s 3 ; 1993 c 247 art 1 s 1 -6; 1993 c 345 art 1 s 1 ; art 3 s 2-4,18; art 5 s 7,8; art 6 s 2,3; 1994 c 625 art 8 s 16 -18; 1995 c 234 art 3 s 2 ; art 5 s 2; 1997 c 150 s 1 -3; 1997 c 187 art 1 s 5 ; 1998 c 254 art 1 s 11 ; 1999 c 245 art 2 s 2 ; 2000 c 260 s 83 ; 2002 c 277 s 32 ; 1Sp2003 c 14 art 7 s 88 ; 1Sp2011 c 9 art 2 s 1 ; art 6 s 3
 
 ## 62J.041 INTERIM HEALTH PLAN COMPANY COST CONTAINMENT GOALS.
 
@@ -530,27 +530,23 @@ No member of the Health Technology Advisory Committee shall be held civilly or c
 
 1993 c 247 art 1 s 7 ; 1995 c 234 art 5 s 3 ; 1997 c 225 art 2 s 10 ; 1999 c 245 art 2 s 3 ; 1Sp2003 c 14 art 7 s 88
 
-## 62J.07 LEGISLATIVE OVERSIGHT COMMISSION.
+## 62J.07
 
-### Subdivision 1. Legislative oversight.
+### Subdivision 1.
 
-The Legislative Commission on Health Care Access shall make recommendations to the legislature on how to achieve the goal of universal health coverage as described in section 62Q.165 . The recommendations shall include a timetable in which measurable progress must be achieved toward this goal. The commission shall submit to the legislature by January 15, 2008, the recommendations and corresponding timetable.
+[Repealed, 1Sp2011 c 9 art 6 s 97 ]
 
-### Subd. 2. Membership.
+### Subd. 2.
 
-The Legislative Commission on Health Care Access consists of five members of the senate appointed under the rules of the senate and five members of the house of representatives appointed under the rules of the house of representatives. The Legislative Commission on Health Care Access must include three members of the majority party and two members of the minority party in each house.
+[Repealed, 1Sp2011 c 9 art 6 s 97 ]
 
-### Subd. 3. Reports to the commission.
+### Subd. 3.
 
-The commissioners of health, human services, commerce, and other state agencies shall provide assistance and technical support to the commission at the request of the commission. The commission may convene subcommittees to provide additional assistance and advice to the commission.
+[Repealed, 1Sp2011 c 9 art 6 s 97 ]
 
 ### Subd. 4.
 
 [Repealed, 1995 c 234 art 8 s 57 ]
-
-### History:
-
-1992 c 549 art 1 s 5 ; 1993 c 247 art 4 s 11 ; 1994 c 625 art 8 s 72 ; 1997 c 225 art 2 s 11 ,12; 1999 c 245 art 2 s 4 ,5; 2007 c 147 art 12 s 4 ,5
 
 62J.09 [Repealed, 1999 c 245 art 2 s 6 ]
 
@@ -700,7 +696,7 @@ Each hospital, outpatient surgical center, diagnostic imaging center, and physic
 
 (f) information on investments in electronic medical records systems.
 
-For hospitals and outpatient surgical centers, this information shall be included in reports to the commissioner that are required under section 144.698 . For diagnostic imaging centers, this information shall be included in reports to the commissioner that are required under section 144.565 . For physician clinics, this information shall be included in reports to the commissioner that are required under section 62J.41 . For all other health care providers that are subject to this reporting requirement, reports must be submitted to the commissioner by March 1 each year for the preceding calendar year.
+For hospitals and outpatient surgical centers, this information shall be included in reports to the commissioner that are required under section 144.698 . For diagnostic imaging centers, this information shall be included in reports to the commissioner that are required under section 144.565 . For all other health care providers that are subject to this reporting requirement, reports must be submitted to the commissioner by March 1 each year for the preceding calendar year.
 
 ### Subd. 5.
 
@@ -776,7 +772,7 @@ This subdivision shall apply only to those major spending commitments that are r
 
 ### History:
 
-1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4
+1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2
 
 62J.19 [Repealed, 1995 c 234 art 8 s 57 ]
 
@@ -1146,9 +1142,9 @@ Data collection must continue for a sufficient time to permit: adequate analysis
 
 (f) A provider or group purchaser may contest whether the data meets the criteria of section 62J.311, subdivision 2 , paragraph (a), clause (2), in accordance with a contested case proceeding as set forth in sections 14.57 to 14.62 , subject to appeal in accordance with sections 14.63 to 14.68 . To obtain a contested case hearing, the provider or group purchaser must make a written request to the commissioner before the end of the time period for review and comment. Within ten days of the assignment of an administrative law judge, the provider or group purchaser shall make a clear showing to the administrative law judge of probable success in a hearing on the issue of whether the data are accurate and valid and were collected based on the criteria of section 62J.311, subdivision 2 , paragraph (a), clause (2). If the administrative law judge determines that the provider or group purchaser has made such a showing, the data shall remain private or nonpublic during the contested case proceeding and appeal. If the administrative law judge determines that the provider or group purchaser has not made such a showing, the commissioner may publish the data immediately, with comments received in the release of the data. The contested case proceeding and subsequent appeal is not an exclusive remedy and any person may seek a remedy pursuant to section 13.08, subdivisions 1 to 4 , or as otherwise authorized by law.
 
-### Subd. 5a. Prescription drug price disclosure data.
+### Subd. 5a.
 
-Notwithstanding subdivisions 1 and 5, data collected under section 62J.381 shall be classified as public data.
+[Repealed, 1Sp2011 c 9 art 2 s 29 ]
 
 ### Subd. 6. Rulemaking.
 
@@ -1228,19 +1224,7 @@ In selecting additional data for collection, the commissioner shall consider the
 
 1993 c 345 art 3 s 10 ; 1994 c 625 art 8 s 28 ; 1995 c 234 art 5 s 11 ; 1Sp2001 c 9 art 16 s 4 ; 2002 c 379 art 1 s 113
 
-## 62J.381 PRESCRIPTION DRUG PRICE DISCLOSURE.
-
-By April 1, 1999, and annually thereafter, hospitals licensed under chapter 144 and group purchasers required to file a full report under section 62J.38 and the rules promulgated thereunder, must submit to the commissioner of health the total amount of:
-
-(1) aggregate purchases of or payments for prescription drugs; and
-
-(2) aggregate cash rebates, discounts, other payments received, and any fees associated with education, data collection, research, training, or market share movement, which are received during the previous calendar year from a manufacturer as defined under section 151.44, paragraph (c) , or wholesale drug distributor as defined under section 151.44, paragraph (d) .
-
-The data collected under this section shall be distributed through the information clearinghouse under section 62J.2930 . The identification of individual manufacturers or wholesalers or specific drugs shall not be required under this section.
-
-### History:
-
-1998 c 407 art 2 s 4
+62J.381 [Repealed, 1Sp2011 c 9 art 2 s 29 ]
 
 ## 62J.40 COST CONTAINMENT DATA FROM STATE AGENCIES AND OTHER GOVERNMENTAL UNITS.
 
@@ -1252,41 +1236,15 @@ The data collected under this section shall be distributed through the informati
 
 1993 c 345 art 3 s 11 ; 1995 c 234 art 5 s 12
 
-## 62J.41 DATA FROM PROVIDERS.
+## 62J.41
 
-### Subdivision 1. Cost containment data to be collected from providers.
+### Subdivision 1.
 
-The commissioner shall require health care providers to collect and provide both patient specific information and descriptive and financial aggregate data on:
+[Repealed, 1Sp2011 c 9 art 2 s 29 ]
 
-(1) the total number of patients served;
+### Subd. 2.
 
-(2) the total number of patients served by state of residence and Minnesota county;
-
-(3) the site or sites where the health care provider provides services;
-
-(4) the number of individuals employed, by type of employee, by the health care provider;
-
-(5) the services and their costs for which no payment was received;
-
-(6) total revenue by type of payer or by groups of payers, including but not limited to, revenue from Medicare, medical assistance, MinnesotaCare, nonprofit health service plan corporations, commercial insurers, health maintenance organizations, and individual patients;
-
-(7) revenue from research activities;
-
-(8) revenue from educational activities;
-
-(9) revenue from out-of-pocket payments by patients;
-
-(10) revenue from donations;
-
-(11) a report on health care capital expenditures during the previous year, as required by section 62J.17 ; and
-
-(12) any other data required by the commissioner, including data in unaggregated form, for the purposes of developing spending estimates, setting spending limits, monitoring actual spending, and monitoring costs.
-
-The commissioner may, by rule, modify the data submission categories listed above if the commissioner determines that this will reduce the reporting burden on providers without having a significant negative effect on necessary data collection efforts.
-
-### Subd. 2. Annual monitoring and estimates.
-
-The commissioner shall require health care providers to submit the required data for the period July 1, 1993 to December 31, 1993, by April 1, 1994. Health care providers shall submit data for the 1994 calendar year by April 1, 1995, and each April 1 thereafter shall submit data for the preceding calendar year. The commissioner of revenue may collect health care service revenue data from health care providers, if the commissioner of revenue and the commissioner agree that this is the most efficient method of collecting the data. The commissioners of health and revenue shall have the authority to share data collected pursuant to this section.
+[Repealed, 1Sp2011 c 9 art 2 s 29 ]
 
 ### Subd. 3.
 
@@ -1295,10 +1253,6 @@ The commissioner shall require health care providers to submit the required data
 ### Subd. 4.
 
 [Repealed, 1995 c 234 art 5 s 24 ]
-
-### History:
-
-1993 c 345 art 3 s 12 ; 1994 c 625 art 8 s 29 ; 1995 c 234 art 5 s 13 ,14; 1997 c 225 art 2 s 62 ; 2007 c 147 art 9 s 5
 
 ## 62J.42 QUALITY, UTILIZATION, AND OUTCOME DATA.
 
@@ -1514,9 +1468,109 @@ Development of state agency information systems necessary to implement this sect
 
 (3) assurance that the system complies with accessibility standards developed under section 16E.03, subdivision 9 .
 
+### Subd. 7. Authority to administer Minnesota electronic health record incentives program.
+
+The commissioner of human services shall administer an electronic health record incentives program according to section 4201 of the American Recovery and Reinvestment Act, Public Law 111-5 and Code of Federal Regulations, title 42, part 495.
+
+### Subd. 8. Definitions.
+
+For purposes of subdivisions 7 to 11, the following terms have the meanings given.
+
+(a) "Certified electronic health record technology" has the same meaning as defined in Code of Federal Regulations, title 42, part 495.4.
+
+(b) "Commissioner" means the commissioner of the Department of Human Services.
+
+(c) "National Level Repository" or "NLR" has the same meaning as defined in Code of Federal Regulations, title 42, part 495.
+
+(d) "SMHP" means the state Medicaid health information technology plan.
+
+(e) "MEIP" means the Minnesota electronic health record incentive program in this section.
+
+(f) "Pediatrician" means a physician who is certified by either the American Board of Pediatrics or the American Osteopathic Board of Pediatrics.
+
+### Subd. 9. Registration, application, and payment processing.
+
+(a) Eligible providers and eligible hospitals must successfully complete the NLR registration process defined by the Centers for Medicare and Medicaid Services before applying for the Minnesota electronic health record incentives program.
+
+(b) The commissioner shall collect any improper payments made under the Minnesota electronic health record incentives program.
+
+(c) Eligible providers and eligible hospitals enrolled in the Minnesota electronic health record incentives program must retain all records supporting eligibility for a minimum of six years.
+
+(d) The commissioner shall determine the allowable methodology options to be used by eligible providers and eligible hospitals for purposes of attesting to and calculating their Medicaid patient volume per Code of Federal Regulations, title 42, part 495.306 .
+
+(e) Minnesota electronic health record incentives program payments must be processed and paid to the tax identification number designated by the eligible provider or eligible hospital.
+
+(f) The payment mechanism for Minnesota electronic health record incentives program payments must be determined by the commissioner.
+
+(g) The commissioner shall determine the 12-month period selected by the state as referenced in Code of Federal Regulation, title 42, part 495.310 (g)(1)(i)(B).
+
+### Subd. 10. Audits.
+
+The commissioner is authorized to audit an eligible provider or eligible hospital that applies for an incentive payment through the Minnesota electronic health record incentives program, both before and after payment determination. The commissioner is authorized to use state and federal laws, regulations, and circulars to develop the department's audit criteria.
+
+### Subd. 11. Provider appeals.
+
+An eligible provider or eligible hospital who has received notification of an adverse action related to the Minnesota electronic health record incentives program may appeal the action pursuant to subdivision 8.
+
+### Subd. 12. MEIP appeals.
+
+An eligible provider or eligible hospital who has received notice of an appealable issue related to the Minnesota electronic health record incentives program may appeal the action in accordance with procedures in this section.
+
+### Subd. 13. Definitions.
+
+For purposes of subdivisions 12 to 15, the following terms have the meanings given.
+
+(a) "Provider" means an eligible provider or eligible hospital for purposes of the Minnesota electronic health record incentives program.
+
+(b) "Appealable issue" means one or more of the following issues related to the Minnesota electronic health record incentives program:
+
+(1) incentive payments;
+
+(2) incentive payment amounts;
+
+(3) provider eligibility determination; or
+
+(4) demonstration of adopting, implementing, and upgrading, and meaningful use eligibility for incentives.
+
+### Subd. 14. Filing an appeal.
+
+To appeal, the provider shall file with the commissioner a written notice of appeal. The appeal must be postmarked or received by the commissioner within 30 days of the date of issuance specified in the notice of action regarding the appealable issue. The notice of appeal must specify:
+
+(1) the appealable issues;
+
+(2) each disputed item;
+
+(3) the reason for the dispute;
+
+(4) the total dollar amount in dispute;
+
+(5) the computation that the provider believes is correct;
+
+(6) the authority relied upon for each disputed item;
+
+(7) the name and address of the person or firm with whom contacts may be made regarding the appeal; and
+
+(8) other information required by the commissioner.
+
+### Subd. 15. Appeals review process.
+
+(a) Upon receipt of an appeal notice satisfying subdivision 14, the commissioner shall review the appeal and issue a written appeal determination on each appealed item with 90 days. Upon mutual agreement, the commissioner and the provider may extend the time for issuing a determination for a specified period. The commissioner shall notify the provider by first class mail of the appeal determination. The appeal determination takes effect upon the date of issuance specified in the determination.
+
+(b) In reviewing the appeal, the commissioner may request additional written or oral information from the provider.
+
+(c) The provider has the right to present information by telephone, in writing, or in person concerning the appeal to the commissioner prior to the issuance of the appeal determination within 30 days of the date the appeal was received by the commissioner. The provider must request an in-person conference in writing, separate from the appeal letter. Statements made during the review process are not admissible in a contested case hearing absent an express stipulation by the parties to the contested case.
+
+(d) For an appeal item on which the provider disagrees with the appeal determination, the provider may file with the commissioner a written demand for a contested case hearing to determine the proper resolution of specified appeal items. The demand must be postmarked or received by the commissioner within 30 days of the date of issuance specified in the determination. A contested case demand for an appeal item nullifies the written appeal determination issued by the commissioner for that appeal item. The commissioner shall refer any contested case demand to the Office of the Attorney General.
+
+(e) A contested case hearing must be heard by an administrative law judge according to sections 14.48 to 14.56 . In any proceeding under this section, the appealing party must demonstrate by a preponderance of the evidence that the Minnesota electronic health record incentives program eligibility determination is incorrect.
+
+(f) Regardless of any appeal, the Minnesota electronic health record incentives program eligibility determination must remain in effect until final resolution of the appeal.
+
+(g) The commissioner has discretion to issue to the provider a proposed resolution for specified appeal items upon a request from the provider filed separately from the notice of appeal. The proposed resolution is final upon written acceptance by the provider within 30 days of the date the proposed resolution was mailed to or personally received by the provider, whichever is earlier.
+
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -2916,8 +2970,6 @@ For purposes of this section, the following definitions apply:
 
 (3) emphasizes primary care or specialties that are in undersupply in Minnesota.
 
-A clinical medical education program that trains pediatricians is requested to include in its program curriculum training in case management and medication management for children suffering from mental illness to be eligible for funds under subdivision 4.
-
 (b) A clinical medical education program for advanced practice nursing is eligible for funds under subdivision 4 if the program meets the eligibility requirements in paragraph (a), clauses (1) to (3), and is sponsored by the University of Minnesota Academic Health Center, the Mayo Foundation, or institutions that are part of the Minnesota State Colleges and Universities system or members of the Minnesota Private College Council.
 
 (c) Applications must be submitted to the commissioner by a sponsoring institution on behalf of an eligible clinical medical education program and must be received by October 31 of each year for distribution in the following year. An application for funds must contain the following information:
@@ -2926,7 +2978,7 @@ A clinical medical education program that trains pediatricians is requested to i
 
 (2) the name, title, and business address of those persons responsible for administering the funds;
 
-(3) for each clinical medical education program for which funds are being sought; the type and specialty orientation of trainees in the program; the name, site address, and medical assistance provider number of each training site used in the program; the total number of trainees at each training site; and the total number of eligible trainee FTEs at each site; and
+(3) for each clinical medical education program for which funds are being sought; the type and specialty orientation of trainees in the program; the name, site address, and medical assistance provider number and national provider identification number of each training site used in the program; the federal tax identification number of each training site used in the program, where available; the total number of trainees at each training site; and the total number of eligible trainee FTEs at each site; and
 
 (4) other supporting information the commissioner deems necessary to determine program eligibility based on the criteria in paragraphs (a) and (b) and to ensure the equitable distribution of funds.
 
@@ -2942,33 +2994,25 @@ A clinical medical education program that trains pediatricians is requested to i
 
 ### Subd. 4. Distribution of funds.
 
-(a) Following the distribution described under paragraph (b), the commissioner shall annually distribute the available medical education funds to all qualifying applicants based on a distribution formula that reflects a summation of two factors:
+(a) The commissioner shall annually distribute the available medical education funds to all qualifying applicants based on a distribution formula that reflects a summation of two factors:
 
 (1) a public program volume factor, which is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool; and
 
 (2) a supplemental public program volume factor, which is determined by providing a supplemental payment of 20 percent of each training site's grant to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment.
 
-Public program revenue for the distribution formula includes revenue from medical assistance, prepaid medical assistance, general assistance medical care, and prepaid general assistance medical care. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under paragraph (a), total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students.
+Public program revenue for the distribution formula includes revenue from medical assistance, prepaid medical assistance, general assistance medical care, and prepaid general assistance medical care. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under paragraph (a), total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students. Training sites whose training site level grant is less than $1,000, based on the formula described in this paragraph, are ineligible for funds available under this subdivision.
 
-(b) $5,350,000 of the available medical education funds shall be distributed as follows:
+(b) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
 
-(1) $1,475,000 to the University of Minnesota Medical Center-Fairview;
-
-(2) $2,075,000 to the University of Minnesota School of Dentistry; and
-
-(3) $1,800,000 to the Academic Health Center. $150,000 of the funds distributed to the Academic Health Center under this paragraph shall be used for a program to assist internationally trained physicians who are legal residents and who commit to serving underserved Minnesota communities in a health professional shortage area to successfully compete for family medicine residency programs at the University of Minnesota.
-
-(c) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
-
-(d) Funds shall be distributed to the sponsoring institutions indicating the amount to be distributed to each of the sponsor's clinical medical education programs based on the criteria in this subdivision and in accordance with the commissioner's approval letter. Each clinical medical education program must distribute funds allocated under paragraph (a) to the training sites as specified in the commissioner's approval letter. Sponsoring institutions, which are accredited through an organization recognized by the Department of Education or the Centers for Medicare and Medicaid Services, may contract directly with training sites to provide clinical training. To ensure the quality of clinical training, those accredited sponsoring institutions must:
+(c) Funds shall be distributed to the sponsoring institutions indicating the amount to be distributed to each of the sponsor's clinical medical education programs based on the criteria in this subdivision and in accordance with the commissioner's approval letter. Each clinical medical education program must distribute funds allocated under paragraph (a) to the training sites as specified in the commissioner's approval letter. Sponsoring institutions, which are accredited through an organization recognized by the Department of Education or the Centers for Medicare and Medicaid Services, may contract directly with training sites to provide clinical training. To ensure the quality of clinical training, those accredited sponsoring institutions must:
 
 (1) develop contracts specifying the terms, expectations, and outcomes of the clinical training conducted at sites; and
 
 (2) take necessary action if the contract requirements are not met. Action may include the withholding of payments under this section or the removal of students from the site.
 
-(e) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
+(d) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
 
-(f) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
+(e) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
 
 ### Subd. 5. Report.
 
@@ -2998,7 +3042,7 @@ The commissioner is authorized to distribute, in accordance with subdivision 4, 
 
 (3) other sources as identified and deemed appropriate by the legislature for inclusion in the fund.
 
-### Subd. 7. Transfers from the commissioner of human services.
+### Subd. 7. Transfers from commissioner of human services.
 
 Of the amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clauses (1) to (4), $21,714,000 shall be distributed as follows:
 
@@ -3036,7 +3080,7 @@ The commissioner shall use physician clinic rates where possible to maximize fed
 
 ### Subd. 9. Review of eligible providers.
 
-The commissioner and the Medical Education and Research Costs Advisory Committee may review provider groups included in the definition of a clinical medical education program to assure that the distribution of the funds continue to be consistent with the purpose of this section. The results of any such reviews must be reported to the Legislative Commission on Health Care Access.
+The commissioner and the Medical Education and Research Costs Advisory Committee may review provider groups included in the definition of a clinical medical education program to assure that the distribution of the funds continue to be consistent with the purpose of this section. The results of any such reviews must be reported to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance.
 
 ### Subd. 10.
 
@@ -3044,7 +3088,7 @@ The commissioner and the Medical Education and Research Costs Advisory Committee
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13
 
 ## 62J.693 MEDICAL RESEARCH.
 
@@ -3278,7 +3322,7 @@ A health plan company or health care provider shall not retaliate or take advers
 
 (a) A health care provider, as defined in section 62J.03, subdivision 8 , or the provider's designee as agreed to by that designee, shall, at the request of a consumer, and at no cost to the consumer or the consumer's employer, provide that consumer with a good faith estimate of the allowable payment the provider has agreed to accept from the consumer's health plan company for the services specified by the consumer, specifying the amount of the allowable payment due from the health plan company. Health plan companies must allow contracted providers, or their designee, to release this information. If a consumer has no applicable public or private coverage, the health care provider must give the consumer, and at no cost to the consumer, a good faith estimate of the average allowable reimbursement the provider accepts as payment from private third-party payers for the services specified by the consumer and the estimated amount the noncovered consumer will be required to pay. Payment information provided by a provider, or by the provider's designee as agreed to by that designee, to a patient pursuant to this subdivision does not constitute a legally binding estimate of the allowable charge for or cost to the consumer of services.
 
-(b) A health plan company, as defined in section 62J.03 , subdivision 10, shall, at the request of an enrollee or the enrollee's designee, provide that enrollee with a good faith estimate of the allowable amount the health plan company has contracted for with a specified provider within the network as total payment for a health care service specified by the enrollee and the portion of the allowable amount due from the enrollee and the enrollee's out-of-pocket costs. An estimate provided to an enrollee under this paragraph is not a legally binding estimate of the allowable amount or enrollee's out-of-pocket cost.
+(b) A health plan company, as defined in section 62J.03 , subdivision 10, shall, at the request of an enrollee intending to receive specific health care services or the enrollee's designee, provide that enrollee with a good faith estimate of the allowable amount the health plan company has contracted for with a specified provider within the network as total payment for a health care service specified by the enrollee and the portion of the allowable amount due from the enrollee and the enrollee's out-of-pocket costs. An estimate provided to an enrollee under this paragraph is not a legally binding estimate of the allowable amount or enrollee's out-of-pocket cost.
 
 ### Subd. 2. Applicability.
 
@@ -3286,7 +3330,7 @@ For purposes of this section, "consumer" does not include a medical assistance, 
 
 ### History:
 
-2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9
+2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9 ; 2011 c 108 s 36
 
 ## 62J.82 HOSPITAL INFORMATION REPORTING DISCLOSURE.
 
