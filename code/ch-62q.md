@@ -964,11 +964,11 @@ County board or community health service agencies may establish an office of omb
 
 (a) mediation or advocacy on behalf of a person accessing the complaint and appeal procedures to ensure that necessary medical services are provided by the health plan company; and
 
-(b) investigation of the quality of services provided to a person and determine the extent to which quality assurance mechanisms are needed or any other system change may be needed. The commissioner of health shall make recommendations for funding these functions including the amount of funding needed and a plan for distribution. The commissioner shall submit these recommendations to the Legislative Commission on Health Care Access by January 15, 1996.
+(b) investigation of the quality of services provided to a person and determine the extent to which quality assurance mechanisms are needed or any other system change may be needed.
 
 ### History:
 
-1994 c 625 art 7 s 2 ; 1995 c 234 art 8 s 18
+1994 c 625 art 7 s 2 ; 1995 c 234 art 8 s 18 ; 1Sp2011 c 9 art 6 s 14
 
 ## 62Q.33 LOCAL GOVERNMENT PUBLIC HEALTH FUNCTIONS.
 
@@ -2216,9 +2216,13 @@ For purposes of sections 62Q.76 to 62Q.79 , the terms defined in this section ha
 
 (iii) administers dental plans.
 
+### Subd. 8. Dental provider contract.
+
+"Dental provider contract" means a written agreement between a dentist or dental clinic and dental organization to provide dental care services.
+
 ### History:
 
-2000 c 410 s 1
+2000 c 410 s 1 ; 2011 c 64 s 1
 
 ## 62Q.77 TERMS OF COVERAGE DISCLOSURE.
 
@@ -2264,9 +2268,31 @@ A dental organization shall make available to an enrollee, upon request, a clear
 
 No contractual provision between a dental organization and a dentist shall in any way prohibit or limit a dentist from discussing all clinical options for treatment with the patient.
 
+### Subd. 4. Contract amendment.
+
+An amendment or change in terms of an existing contract between a dental organization and a dentist must be disclosed to the dentist at least 90 days before the effective date of the proposed change.
+
+### Subd. 5. Provider audits.
+
+(a) A dental organization that conducts audits of dental providers shall:
+
+(1) provide a written explanation to the dental provider of the reason for the audit and the process the dental organization intends to use to audit patient charts, as well as a written explanation of the processes available to the provider once the dental organization completes its review of the audited patient records; and
+
+(2) allow the provider a reasonable period of time from the date that the provider receives the verified audit or investigation findings to review, meet, and negotiate a resolution to the audit or investigation.
+
+(b) If a dental organization conducts a provider audit, the dental organization must use a licensed dentist whose license is in good standing to review patient charts.
+
+### Subd. 6. Payment for covered services.
+
+(a) No contract of any dental plan or dental organization that covers any dental services or dental provider agreement with a dentist may require, directly or indirectly, that a dentist provide services to an enrolled participant at a fee set by, or at a fee subject to the approval of, the dental plan or dental organization unless the dental services are covered services.
+
+(b) A dental plan or dental organization or other person providing third-party administrator services shall not make available any providers in its dentist network to a plan that sets dental fees for any services except covered services.
+
+(c) "Covered services" means dental care services for which a reimbursement is available under an enrollee's plan contract, or for which a reimbursement would be available but for the application of contractual limitations such as deductibles, co-payments, coinsurance, waiting periods, annual or lifetime maximums, frequency limitations, alternative benefit payments, or any other limitation.
+
 ### History:
 
-2000 c 410 s 3
+2000 c 410 s 3 ; 2011 c 64 s 2 -4
 
 ## 62Q.79 LIMITATIONS.
 
