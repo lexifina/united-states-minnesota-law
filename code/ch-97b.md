@@ -20,6 +20,8 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.021 | POSSESSION OF FIREARMS BY PERSONS UNDER AGE 16.
 
+97B.0215 | PARENT OR GUARDIAN RESPONSIBILITY; VIOLATION.
+
 97B.022 | APPRENTICE HUNTER VALIDATION.
 
 97B.025 | HUNTER AND TRAPPER EDUCATION.
@@ -124,6 +126,8 @@ BEAR
 
 97B.425 | BAITING BEARS.
 
+97B.426 | BAITING BEAR; USE OF DRUM.
+
 97B.431 | BEAR HUNTING OUTFITTERS.
 
 MOOSE
@@ -132,11 +136,11 @@ MOOSE
 
 97B.505 | MOOSE SEASON AND RESTRICTIONS.
 
-97B.511 | MOOSE STAND RESTRICTIONS.
+97B.511 | [Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
 ELK
 
-97B.515 | ELK; LICENSE REQUIRED, SEASONS, RESTRICTIONS.
+97B.515 | TAKING ELK.
 
 97B.516 | ELK MANAGEMENT PLAN.
 
@@ -176,7 +180,7 @@ SMALL GAME
 
 97B.665 | BEAVER DAMS; THREATS TO SAFETY OR PROPERTY.
 
-97B.667 | REMOVAL OF BEAVER DAMS AND LODGES BY ROAD AUTHORITIES.
+97B.667 | REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES.
 
 97B.671 | PREDATOR CONTROL PROGRAM.
 
@@ -508,6 +512,14 @@ A firearm seized under this section must be returned to the person from whom it 
 
 1986 c 386 art 2 s 5 ; 1996 c 410 s 38 ; 2006 c 281 art 2 s 35
 
+## 97B.0215 PARENT OR GUARDIAN RESPONSIBILITY; VIOLATION.
+
+A parent or legal guardian of a minor may not knowingly direct, allow, or permit the minor to hunt without the required license, permit, training, or certification, or in violation of the game and fish laws.
+
+### History:
+
+1Sp2011 c 2 art 5 s 37
+
 ## 97B.022 APPRENTICE HUNTER VALIDATION.
 
 ### Subdivision 1. Definition.
@@ -516,11 +528,11 @@ For the purpose of this section, "accompanied" means to stay within a distance o
 
 ### Subd. 2. Apprentice hunter validation requirements.
 
-A resident born after December 31, 1979, who is age 12 or older and who does not possess a firearms safety certificate may be issued an apprentice hunter validation. An apprentice hunter validation is valid for only one license year in a lifetime. An individual in possession of an apprentice hunter validation may hunt small game and deer only when accompanied by an adult licensed to hunt in Minnesota whose license was not obtained using an apprentice hunter validation. An apprentice hunter validation holder must obtain all required licenses and stamps.
+A resident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice hunter validation. An apprentice hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased. An individual in possession of an apprentice hunter validation may hunt small game, deer, and bear only when accompanied by an adult licensed to hunt in Minnesota whose license was not obtained using an apprentice hunter validation. An apprentice hunter validation holder must obtain all required licenses and stamps.
 
 ### History:
 
-2007 c 131 art 1 s 35
+2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38
 
 ## 97B.025 HUNTER AND TRAPPER EDUCATION.
 
@@ -574,7 +586,7 @@ Except as provided in section 609.66, subdivision 1h , a person may not own or p
 
 (a) Notwithstanding any other law to the contrary, the commissioner may issue a special permit, without a fee, to use a muzzleloader with a scope to take deer during the muzzleloader season to a person who obtains the required licenses and who has a visual impairment. The scope may not have magnification capabilities.
 
-(b) The visual impairment must be to the extent that the applicant is unable to identify targets and the rifle sights at the same time without a scope. The visual impairment and specific conditions must be established by medical evidence verified in writing by a licensed physician, ophthalmologist, or optometrist. The commissioner may request additional information from the physician if needed to verify the applicant's eligibility for the permit.
+(b) The visual impairment must be to the extent that the applicant is unable to identify targets and the rifle sights at the same time without a scope. The visual impairment and specific conditions must be established by medical evidence verified in writing by (1) a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician; (2) a licensed ophthalmologist; or (3) a licensed optometrist. The commissioner may request additional information from the physician if needed to verify the applicant's eligibility for the permit.
 
 (c) A permit issued under this subdivision may be valid for up to five years, based on the permanence of the visual impairment as determined by the licensed physician, ophthalmologist, or optometrist.
 
@@ -582,11 +594,11 @@ Except as provided in section 609.66, subdivision 1h , a person may not own or p
 
 (e) The commissioner may deny, modify, suspend, or revoke a permit issued under this subdivision for cause, including a violation of the game and fish laws or rules.
 
-(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this subdivision is guilty of a misdemeanor. A physician, ophthalmologist, or optometrist who fraudulently certifies to the commissioner that a person is visually impaired as described in this subdivision is guilty of a misdemeanor.
+(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this subdivision is guilty of a misdemeanor. A physician, certified nurse practitioner, certified physician assistant, ophthalmologist, or optometrist who fraudulently certifies to the commissioner that a person is visually impaired as described in this subdivision is guilty of a misdemeanor.
 
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -626,7 +638,7 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, b
 
 ## 97B.041 POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
-A person may not possess a firearm or ammunition outdoors during the period beginning the fifth day before the open firearms season and ending the second day after the close of the season within an area where deer may be taken by a firearm, except:
+(a) A person may not possess a firearm or ammunition outdoors during the period beginning the fifth day before the open firearms season and ending the second day after the close of the season within an area where deer may be taken by a firearm, except:
 
 (1) during the open season and in an area where big game may be taken, a firearm and ammunition authorized for taking big game in that area may be used to take big game in that area if the person has a valid big game license in possession;
 
@@ -640,11 +652,15 @@ A person may not possess a firearm or ammunition outdoors during the period begi
 
 (6) on a target range operated under a permit from the commissioner.
 
-This section does not apply during an open firearms season in an area where deer may be taken only by muzzleloader, except that muzzleloading firearms lawful for the taking of deer may be possessed only by persons with a valid license to take deer by muzzleloader during that season.
+(b) This section does not apply during an open firearms season in an area where deer may be taken only by muzzleloader, except that muzzleloading firearms lawful for the taking of deer may be possessed only by persons with a valid license to take deer by muzzleloader during the muzzleloader season. While muzzleloader hunting, a person with a valid license to take deer by muzzleloader may not possess a firearm other than:
+
+(1) a muzzleloader that is legal for taking deer under section 97B.031, subdivision 1; and
+
+(2) a firearm as described in paragraph (a), clauses (2) to (5).
 
 ### History:
 
-1986 c 386 art 2 s 9 ; 1987 c 149 art 1 s 43 ; 1993 c 269 s 11 ; 1994 c 623 art 1 s 29 ; 2008 c 368 art 2 s 42
+1986 c 386 art 2 s 9 ; 1987 c 149 art 1 s 43 ; 1993 c 269 s 11 ; 1994 c 623 art 1 s 29 ; 2008 c 368 art 2 s 42 ; 1Sp2011 c 2 art 5 s 40
 
 ## 97B.045 TRANSPORTATION OF FIREARMS.
 
@@ -672,13 +688,11 @@ The restrictions in subdivision 1 do not apply to a disabled person if:
 
 (1) within Anoka, Hennepin, or Ramsey County;
 
-(2) within an area where the discharge of a firearm has been prohibited under section 471.633 ;
+(2) within the boundaries of a home rule charter or statutory city with a population of 2,500 or more;
 
-(3) within the boundaries of a home rule charter or statutory city with a population of 2,500 or more;
+(3) on school grounds; or
 
-(4) on school grounds; or
-
-(5) otherwise restricted under section 97A.091 , 97B.081 , or 97B.086 .
+(4) otherwise restricted under section 97A.091 , 97B.081 , or 97B.086 .
 
 (b) For the purposes of this section, a "pistol" includes a weapon designed to be fired by the use of a single hand and with an overall length less than 26 inches, or having a barrel or barrels of a length less than 18 inches in the case of a shotgun or having a barrel of a length less than 16 inches in the case of a rifle:
 
@@ -690,7 +704,7 @@ Pistol does not include a device firing or ejecting a shot measuring .18 of an i
 
 ### History:
 
-1986 c 386 art 2 s 10 ; 1993 c 269 s 12 ; 2009 c 176 art 2 s 39 ,40
+1986 c 386 art 2 s 10 ; 1993 c 269 s 12 ; 2009 c 176 art 2 s 39 ,40; 1Sp2011 c 2 art 5 s 41
 
 ## 97B.051 TRANSPORTATION OF ARCHERY BOWS.
 
@@ -720,7 +734,7 @@ A person may not take a wild animal with a firearm or by archery from a motor ve
 
 (2) unable to walk any distance because of a permanent lung, heart, or other internal disease that requires the person to use supplemental oxygen to assist breathing.
 
-(b) The permanent physical disability must be established by medical evidence verified in writing by a licensed physician or chiropractor. The commissioner may request additional information from the physician or chiropractor if needed to verify the applicant's eligibility for the permit. Notwithstanding section 97A.418 , the commissioner may, in consultation with appropriate advocacy groups, establish reasonable minimum standards for permits to be issued under this section. In addition to providing the medical evidence of a permanent disability, the applicant must possess a valid disability parking certificate authorized by section 169.345 or license plates issued under section 168.021 .
+(b) The permanent physical disability must be established by medical evidence verified in writing by a licensed physician, chiropractor, or certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician. The commissioner may request additional information from the physician or chiropractor if needed to verify the applicant's eligibility for the permit. Notwithstanding section 97A.418 , the commissioner may, in consultation with appropriate advocacy groups, establish reasonable minimum standards for permits to be issued under this section. In addition to providing the medical evidence of a permanent disability, the applicant must possess a valid disability parking certificate authorized by section 169.345 or license plates issued under section 168.021 .
 
 (c) A person issued a special permit under this subdivision and hunting deer may take a deer of either sex, except in those antlerless permit areas and seasons where no antlerless permits are offered. This subdivision does not authorize another member of a party to take an antlerless deer under section 97B.301, subdivision 3 .
 
@@ -728,7 +742,7 @@ A person may not take a wild animal with a firearm or by archery from a motor ve
 
 (e) The commissioner may deny, modify, suspend, or revoke a permit issued under this section for cause, including a violation of the game and fish laws or rules.
 
-(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this section is guilty of a misdemeanor. A physician or chiropractor who fraudulently certifies to the commissioner that a person is permanently disabled as described in this section is guilty of a misdemeanor.
+(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this section is guilty of a misdemeanor. A physician, certified nurse practitioner, certified physician assistant, or chiropractor who fraudulently certifies to the commissioner that a person is permanently disabled as described in this section is guilty of a misdemeanor.
 
 (g) Notwithstanding paragraph (d), the commissioner may issue a permit valid for the entire life of the applicant if the commissioner determines that there is no chance that an applicant will become ineligible for a permit under this section and the applicant requests a lifetime permit.
 
@@ -738,7 +752,7 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ### History:
 
-1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42
+1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42
 
 ## 97B.061 REPORTS AND RECORDS.
 
@@ -918,11 +932,11 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 (b) Big game may be taken from one-half hour before sunrise until one-half hour after sunset.
 
-(c) Except as otherwise prescribed by the commissioner on or before the Saturday nearest October 8, waterfowl may be taken from one-half hour before sunrise until sunset during the entire season prescribed by the commissioner. On the opening day of the duck season, shooting hours for migratory game birds, except woodcock, begin at 9:00 a.m.
+(c) Except as otherwise prescribed by the commissioner on or before the Saturday nearest October 8, waterfowl may be taken from one-half hour before sunrise until sunset during the entire season prescribed by the commissioner.
 
 ### History:
 
-1986 c 386 art 2 s 16 ; 1991 c 259 s 23 ; 1994 c 623 art 1 s 31 ; 1Sp1995 c 1 s 29 ; 1997 c 226 s 29 ; 2004 c 215 s 20 ; 2007 c 131 art 1 s 39
+1986 c 386 art 2 s 16 ; 1991 c 259 s 23 ; 1994 c 623 art 1 s 31 ; 1Sp1995 c 1 s 29 ; 1997 c 226 s 29 ; 2004 c 215 s 20 ; 2007 c 131 art 1 s 39 ; 1Sp2011 c 2 art 5 s 43
 
 ## 97B.081 USING ARTIFICIAL LIGHTS TO LOCATE ANIMALS.
 
@@ -1086,7 +1100,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 (a) The commissioner may issue a special permit, without a fee, to take big game, small game, or rough fish with a crossbow to a person that is unable to hunt or take rough fish by archery because of a permanent or temporary physical disability. A crossbow permit issued under this section also allows the permittee to use a bow with a mechanical device that draws, releases, or holds the bow at full draw as provided in section 97B.035, subdivision 1 , paragraph (a).
 
-(b) To qualify for a crossbow permit under this section, a temporary disability must render the person unable to hunt or fish by archery for a minimum of two years after application for the permit is made. The permanent or temporary disability must be established by medical evidence, and the inability to hunt or fish by archery for the required period of time must be verified in writing by a licensed physician or chiropractor. A person who has received a special permit under this section because of a permanent disability is eligible for subsequent special permits without providing medical evidence and verification of the disability.
+(b) To qualify for a crossbow permit under this section, a temporary disability must render the person unable to hunt or fish by archery for a minimum of two years after application for the permit is made. The permanent or temporary disability must be established by medical evidence, and the inability to hunt or fish by archery for the required period of time must be verified in writing by (1) a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician; or (2) a licensed chiropractor. A person who has received a special permit under this section because of a permanent disability is eligible for subsequent special permits without providing medical evidence and verification of the disability.
 
 (c) The person must obtain the appropriate license.
 
@@ -1110,7 +1124,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ### History:
 
-1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44
+1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44
 
 ## 97B.111 SPECIAL FIREARM HUNTING SEASONS FOR PHYSICALLY DISABLED.
 
@@ -1174,7 +1188,9 @@ A person may not use a dog or horse to take big game.
 
 ### Subdivision 1. Possession of firearms prohibited.
 
-A person may not take deer by archery while in possession of a firearm.
+(a) A person may not take deer by archery while in possession of a firearm.
+
+(b) Paragraph (a) does not apply to a person carrying a handgun in compliance with section 624.714 .
 
 ### Subd. 2. Arrowhead requirements.
 
@@ -1182,7 +1198,7 @@ Arrowheads used for taking big game must be sharp, have a minimum of two metal c
 
 ### History:
 
-1986 c 386 art 2 s 25 ; 1987 c 183 s 1 ; 1993 c 269 s 15 ; 1994 c 623 art 1 s 32 ; 1997 c 226 s 31 ; 2008 c 368 art 2 s 45
+1986 c 386 art 2 s 25 ; 1987 c 183 s 1 ; 1993 c 269 s 15 ; 1994 c 623 art 1 s 32 ; 1997 c 226 s 31 ; 2008 c 368 art 2 s 45 ; 1Sp2011 c 2 art 5 s 45
 
 ## 97B.22 COLLECTING ANTLER SHEDS.
 
@@ -1302,11 +1318,11 @@ A person may not take deer with the aid of a snare, trap, set gun, or swivel gun
 
 ## 97B.325 DEER STAND RESTRICTIONS.
 
-A person may not take deer from a constructed platform or other structure that is located within the right-of-way of an improved public highway or is higher than 16 feet above the ground. The height restriction does not apply to a portable stand that is chained, belted, clamped, or tied with rope.
+A person may not take deer from a constructed platform or other structure that is located within the right-of-way of an improved public highway.
 
 ### History:
 
-1986 c 386 art 2 s 31 ; 1986 c 444 ; 1988 c 587 s 1 ; 1990 c 558 s 3
+1986 c 386 art 2 s 31 ; 1986 c 444 ; 1988 c 587 s 1 ; 1990 c 558 s 3 ; 1Sp2011 c 2 art 5 s 46
 
 ## 97B.326 STANDS AND BLINDS ON PUBLIC LANDS.
 
@@ -1366,11 +1382,11 @@ A person otherwise in compliance with this section who is hunting on private or 
 
 (a) The commissioner may limit the number of persons that may hunt bear in an area, if it is necessary to prevent an overharvest or improve the distribution of hunters. The commissioner may establish, by rule, a method, including a drawing, to impartially select the hunters for an area. The commissioner shall give preference to hunters that have previously applied and have not been selected.
 
-(b) In the case of a drawing, the commissioner shall allow a person to apply for a permit in more than one area at the same time and rank the person's choice of area.
+(b) A person selected through a drawing must purchase a license by August 1. Any remaining available licenses not purchased shall be issued to any eligible person as prescribed by the commissioner on a first-come, first-served basis beginning three business days after August 1.
 
 ### History:
 
-1986 c 386 art 2 s 33 ; 1991 c 259 s 23 ; 2008 c 368 art 2 s 53
+1986 c 386 art 2 s 33 ; 1991 c 259 s 23 ; 2008 c 368 art 2 s 53 ; 1Sp2011 c 2 art 5 s 47
 
 ## 97B.411 BEAR SEASON AND RESTRICTIONS.
 
@@ -1398,7 +1414,7 @@ A person may not use a snare to take a bear except under a permit from the commi
 
 ## 97B.425 BAITING BEARS.
 
-Notwithstanding section 609.68 , a person may place bait to take bear and must display a tag at each site where bait is placed and register the sites. The commissioner shall prescribe the method of tagging and registering the sites. The tag displayed at each site where bait is placed must contain identification information for a licensed bear hunter or a licensed bear outfitter. A person must have the license identification number of the person with the bear license in their possession or be a licensed bear outfitter while attending a bear bait station. To attract bear a person may not use a bait with:
+Notwithstanding section 609.68 , a person may place bait to take bear and must display a tag at each site where bait is placed and register the sites. The commissioner shall prescribe the method of tagging and registering the sites. The tag displayed at each site where bait is placed must contain: (i) the licensee's name and address; (ii) the licensee's driver's license number; or (iii) the "MDNR#" license identification number issued to the licensee for a licensed bear hunter or a licensed bear outfitter. A person must have the license identification number of the person with the bear license in their possession or be a licensed bear outfitter while attending a bear bait station. To attract bear a person may not use a bait with:
 
 (1) a carcass from a mammal, if the carcass contains more than 25 percent of the intact carcass;
 
@@ -1414,7 +1430,15 @@ Notwithstanding section 609.68 , a person may place bait to take bear and must d
 
 ### History:
 
-1986 c 386 art 2 s 37 ; 1988 c 531 s 1 ; 1988 c 677 s 1 ; 1993 c 231 s 38 ; 2008 c 368 art 2 s 54
+1986 c 386 art 2 s 37 ; 1988 c 531 s 1 ; 1988 c 677 s 1 ; 1993 c 231 s 38 ; 2008 c 368 art 2 s 54 ; 1Sp2011 c 2 art 5 s 48
+
+## 97B.426 BAITING BEAR; USE OF DRUM.
+
+Notwithstanding section 97B.425 , a private landowner or person authorized by the private landowner may use a drum to bait bear on the person's private land. The drum must be securely chained or cabled to a tree so that it cannot be moved from the site by a bear and the drum may not include a mechanical device for dispensing feed. The drum must be marked as provided in section 97B.425 . For purposes of this section, "drum" means a 30 gallon or larger drum.
+
+### History:
+
+1Sp2011 c 2 art 5 s 49
 
 ## 97B.431 BEAR HUNTING OUTFITTERS.
 
@@ -1444,17 +1468,11 @@ The commissioner may, by rule, prescribe the open season and the areas and condi
 
 1986 c 386 art 2 s 40 ; 1991 c 259 s 23
 
-## 97B.511 MOOSE STAND RESTRICTIONS.
-
-A person may not take moose from a constructed platform or other structure higher than nine feet above the ground. The restriction does not apply to a portable stand that is chained, belted, clamped, or tied with rope.
-
-### History:
-
-1986 c 386 art 2 s 41 ; 1986 c 444
+97B.511 [Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
 ## ELK
 
-## 97B.515 ELK; LICENSE REQUIRED, SEASONS, RESTRICTIONS.
+## 97B.515 TAKING ELK.
 
 ### Subdivision 1. License required.
 
@@ -1464,13 +1482,17 @@ A person may not take an elk without an elk license.
 
 The commissioner may, by rule, prescribe the open season and the areas and conditions for the taking of elk when the precalving population exceeds 20 animals.
 
-### Subd. 3. Stand restrictions.
+### Subd. 3.
 
-A person may not take elk from a constructed platform or other structure higher than nine feet above the ground. The restriction does not apply to a portable stand that is chained, belted, clamped, or tied with rope.
+[Repealed, 1Sp2011 c 2 art 5 s 70 ]
+
+### Subd. 4. Taking elk causing damage or nuisance.
+
+The commissioner may authorize licensed hunters to take elk that are causing damage or nuisance from August 15 to March 1 under rules prescribed by the commissioner. The commissioner may issue licenses to hunters impartially selected from a list of elk hunt applicants who indicated on their application that they would be interested and available to respond to an elk damage or nuisance situation. Notwithstanding section 97A.433, subdivision 2 , clause (2), a person receiving a license to hunt elk under this subdivision does not lose eligibility for future elk hunts.
 
 ### History:
 
-1987 c 373 s 13 ; 1991 c 259 s 23
+1987 c 373 s 13 ; 1991 c 259 s 23 ; 1Sp2011 c 2 art 5 s 50
 
 ## 97B.516 ELK MANAGEMENT PLAN.
 
@@ -1696,7 +1718,7 @@ An owner of a domestic pet may, at any time and without a permit, shoot or destr
 
 ### Subd. 9. Open season.
 
-There shall be no open season for gray wolves for five years after the gray wolf is delisted under the federal Endangered Species Act of 1973. After that time, the commissioner may prescribe open seasons and restrictions for taking gray wolves but must provide opportunity for public comment.
+There shall be no open season for gray wolves until after the gray wolf is delisted under the federal Endangered Species Act of 1973. After that time, the commissioner may prescribe open seasons and restrictions for taking gray wolves but must provide opportunity for public comment.
 
 ### Subd. 10. Release of wolf-dog hybrids and captive gray wolves.
 
@@ -1718,7 +1740,7 @@ Notwithstanding the provisions of this section, a person may not take, harass, b
 
 ### History:
 
-1986 c 386 art 2 s 51 ; 2000 c 463 s 15
+1986 c 386 art 2 s 51 ; 2000 c 463 s 15 ; 1Sp2011 c 2 art 5 s 51
 
 ## 97B.646 GRAY WOLF MANAGEMENT PLAN.
 
@@ -1786,13 +1808,13 @@ If a beaver dam causes a threat to personal safety or a serious threat to damage
 
 1986 c 386 art 2 s 55 ; 2010 c 361 art 4 s 47
 
-## 97B.667 REMOVAL OF BEAVER DAMS AND LODGES BY ROAD AUTHORITIES.
+## 97B.667 REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES.
 
-When a drainage watercourse is impaired by a beaver dam and the water damages or threatens to damage a public road, the road authority, as defined in section 160.02, subdivision 25 , may remove the impairment and any associated beaver lodge within 300 feet of the road.
+When a drainage watercourse is impaired by a beaver dam and the water damages or threatens to damage a public road, the road authority, as defined in section 160.02, subdivision 25 , may remove the impairment and any associated beaver lodge within 300 feet of the road. Notwithstanding any law to the contrary, the road authority may kill or arrange to have killed by any lawful means a beaver associated with the lodge. Before killing or arranging to kill a beaver under this section, the road authority must contact a conservation officer for a special beaver permit. The conservation officer must issue the permit for any beaver subject to this section. A road authority that kills or arranges to have killed a beaver under this section must notify a conservation officer or the officer's designee as specified in the permit within ten days after the animal is killed. A road authority may, after consultation with the Wildlife Division and the Board of Water and Soil Resources, implement a local beaver control program designed to reduce the number of incidents of beaver interfering with or damaging a public road. The local control program may include the offering of a bounty for the lawful taking of beaver.
 
 ### History:
 
-1994 c 623 art 1 s 33 ; 1997 c 216 s 84
+1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52
 
 ## 97B.671 PREDATOR CONTROL PROGRAM.
 
@@ -2042,13 +2064,11 @@ Except as provided in this section, a person required to possess a small game li
 
 ## 97B.803 MIGRATORY WATERFOWL SEASONS AND LIMITS.
 
-(a) The commissioner shall prescribe seasons, limits, and areas for taking migratory waterfowl in accordance with federal law.
-
-(b) The regular duck season may not open before the Saturday closest to October 1.
+The commissioner shall prescribe seasons, limits, and areas for taking migratory waterfowl in accordance with federal law.
 
 ### History:
 
-1991 c 259 s 21 ; 2005 c 146 s 39
+1991 c 259 s 21 ; 2005 c 146 s 39 ; 1Sp2011 c 2 art 5 s 53
 
 ## 97B.805 RESTRICTIONS ON METHOD OF TAKING WATERFOWL ON WATER.
 
