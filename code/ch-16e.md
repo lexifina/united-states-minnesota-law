@@ -6,15 +6,21 @@ Section | Headnote
 
 16E.015 | DEFINITIONS.
 
+16E.016 | RESPONSIBILITY FOR INFORMATION TECHNOLOGY SERVICES AND EQUIPMENT.
+
 16E.02 | OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
 
 16E.03 | STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
 
 16E.035 | TECHNOLOGY INVENTORY.
 
+16E.036 | ADVISORY COMMITTEE.
+
 16E.04 | INFORMATION AND TELECOMMUNICATIONS TECHNOLOGY POLICY.
 
 16E.0465 | TECHNOLOGY APPROVAL.
+
+16E.0475 | ADVISORY COMMITTEE FOR TECHNOLOGY STANDARDS FOR ACCESSIBILITY AND USABILITY.
 
 16E.05 | GOVERNMENT INFORMATION ACCESS.
 
@@ -35,6 +41,8 @@ Section | Headnote
 16E.13 | [Repealed, 1999 c 250 art 1 s 115 ]
 
 16E.14 | ENTERPRISE TECHNOLOGY REVOLVING FUND.
+
+16E.145 | INFORMATION TECHNOLOGY APPROPRIATION.
 
 16E.15 | SOFTWARE SALES.
 
@@ -156,6 +164,44 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 2009 c 131 s 6
 
+## 16E.016 RESPONSIBILITY FOR INFORMATION TECHNOLOGY SERVICES AND EQUIPMENT.
+
+(a) The chief information officer is responsible for providing or entering into managed services contracts for the provision, improvement, and development of the following information technology systems and services to state agencies:
+
+(1) state data centers;
+
+(2) mainframes including system software;
+
+(3) servers including system software;
+
+(4) desktops including system software;
+
+(5) laptop computers including system software;
+
+(6) a data network including system software;
+
+(7) database, electronic mail, office systems, reporting, and other standard software tools;
+
+(8) business application software and related technical support services;
+
+(9) help desk for the components listed in clauses (1) to (8);
+
+(10) maintenance, problem resolution, and break-fix for the components listed in clauses (1) to (8);
+
+(11) regular upgrades and replacement for the components listed in clauses (1) to (8); and
+
+(12) network-connected output devices.
+
+(b) All state agency employees whose work primarily involves functions specified in paragraph (a) are employees of the Office of Enterprise Technology. This includes employees who directly perform the functions in paragraph (a), as well as employees whose work primarily involves managing, supervising, or providing administrative services or support services to employees who directly perform these functions. The chief information officer may assign employees of the office to perform work exclusively for another state agency.
+
+(c) Subject to sections 16C.08 and 16C.09 , the chief information officer may allow a state agency to obtain services specified in paragraph (a) through a contract with an outside vendor when the chief information officer and the agency head agree that a contract would provide best value, as defined in section 16C.02 , under the service-level agreement. The chief information officer must require that agency contracts with outside vendors ensure that systems and services are compatible with standards established by the Office of Enterprise Technology.
+
+(d) The Minnesota State Retirement System, the Public Employees Retirement Association, the Teachers Retirement Association, the State Board of Investment, the Campaign Finance and Public Disclosure Board, the State Lottery, and the Statewide Radio Board are not state agencies for purposes of this section.
+
+### History:
+
+1Sp2011 c 10 art 4 s 2
+
 ## 16E.02 OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
 
 ### Subdivision 1. Office management and structure.
@@ -264,6 +310,36 @@ The chief information officer must prepare an inventory of technology owned or l
 
 1Sp2001 c 10 art 2 s 44 ; 2005 c 156 art 5 s 23
 
+## 16E.036 ADVISORY COMMITTEE.
+
+(a) The Technology Advisory Committee is created to advise the chief information officer. The committee consists of six members appointed by the governor who are individuals actively involved in business planning for state executive branch agencies, one county member designated by the Association of Minnesota Counties, one member appointed by the governor as a representative of a union that represents state information technology employees, and one member appointed by the governor to represent private businesses.
+
+(b) Membership terms, removal of members, and filling of vacancies are as provided in section 15.059 . Members do not receive compensation or reimbursement for expenses.
+
+(c) The committee shall select a chair from its members. The chief information officer shall provide administrative support to the committee.
+
+(d) The committee shall advise the chief information officer on:
+
+(1) development and implementation of the state information technology strategic plan;
+
+(2) critical information technology initiatives for the state;
+
+(3) standards for state information architecture;
+
+(4) identification of business and technical needs of state agencies;
+
+(5) strategic information technology portfolio management, project prioritization, and investment decisions;
+
+(6) the office's performance measures and fees for service agreements with executive branch agencies;
+
+(7) management of the state enterprise technology revolving fund; and
+
+(8) the efficient and effective operation of the office.
+
+### History:
+
+1Sp2011 c 10 art 4 s 3
+
 ## 16E.04 INFORMATION AND TELECOMMUNICATIONS TECHNOLOGY POLICY.
 
 ### Subdivision 1. Development.
@@ -282,11 +358,13 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 When state agencies have need for the same or similar public data, the chief information officer, in coordination with the affected agencies, shall manage the most efficient and cost-effective method of producing and storing data for or sharing data between those agencies. The development of this information architecture must include the establishment of standards and guidelines to be followed by state agencies. The office shall ensure compliance with the architecture.
 
-(c) The office shall assist state agencies in the planning and management of information systems so that an individual information system reflects and supports the state agency's mission and the state's requirements and functions. The office shall review and approve agency technology plans to ensure consistency with enterprise information and telecommunications technology strategy. By January 15 of each year, the chief information officer must report to the chairs and the ranking minority members of the legislative committees and divisions with jurisdiction over the office regarding the assistance provided under this paragraph. The report must include a listing of agencies that have developed or are developing plans under this paragraph.
+(c) The office shall, in cooperation with state agencies, plan and manage the development and improvement of information systems so that an individual information system reflects and supports the state agency's mission and the state's requirements and functions. The office shall review and approve agency technology plans to ensure consistency with enterprise information and telecommunications technology strategy. By January 15 of each year, the chief information officer must report to the chairs and the ranking minority members of the legislative committees and divisions with jurisdiction over the office regarding the assistance provided under this paragraph. The report must include a listing of agencies that have developed or are developing plans under this paragraph.
 
 (d) The office shall review and approve agency requests for funding for the development or purchase of information systems equipment or software before the requests may be included in the governor's budget.
 
-(e) The office shall review major purchases of information systems equipment to:
+(e) The office shall review and approve agency requests for grant funding that have an information and technology component.
+
+(f) The office shall review major purchases of information systems equipment to:
 
 (1) ensure that the equipment follows the standards and guidelines of the state information architecture;
 
@@ -294,9 +372,9 @@ When state agencies have need for the same or similar public data, the chief inf
 
 (3) ensure that the equipment is consistent with other systems in other state agencies so that data can be shared among agencies, unless the office determines that the agency purchasing the equipment has special needs justifying the inconsistency.
 
-(f) The office shall review the operation of information systems by state agencies and ensure that these systems are operated efficiently and securely and continually meet the standards and guidelines established by the office. The standards and guidelines must emphasize uniformity that is cost-effective for the enterprise, that encourages information interchange, open systems environments, and portability of information whenever practicable and consistent with an agency's authority and chapter 13.
+(g) The office shall review the operation of information systems by state agencies and ensure that these systems are operated efficiently and securely and continually meet the standards and guidelines established by the office. The standards and guidelines must emphasize uniformity that is cost-effective for the enterprise, that encourages information interchange, open systems environments, and portability of information whenever practicable and consistent with an agency's authority and chapter 13.
 
-(g) The office shall conduct a comprehensive review at least every three years of the information systems investments that have been made by state agencies and higher education institutions. The review must include recommendations on any information systems applications that could be provided in a more cost-beneficial manner by an outside source. The office must report the results of its review to the legislature and the governor.
+(h) The office shall conduct a comprehensive review at least every three years of the information systems investments that have been made by state agencies and higher education institutions. The review must include recommendations on any information systems applications that could be provided in a more cost-beneficial manner by an outside source. The office must report the results of its review to the legislature and the governor.
 
 ### Subd. 3. Risk assessment and mitigation.
 
@@ -306,7 +384,7 @@ When state agencies have need for the same or similar public data, the chief inf
 
 ### History:
 
-1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8
+1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4
 
 ## 16E.0465 TECHNOLOGY APPROVAL.
 
@@ -339,6 +417,76 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 ### History:
 
 1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15; 2009 c 101 art 2 s 109
+
+## 16E.0475 ADVISORY COMMITTEE FOR TECHNOLOGY STANDARDS FOR ACCESSIBILITY AND USABILITY.
+
+### Subdivision 1. Membership.
+
+(a) The Advisory Committee for Technology Standards for Accessibility and Usability consists of ten members, appointed as follows:
+
+(1) the state chief information officer, or the state chief information officer's designee;
+
+(2) a representative from State Services for the Blind, appointed by the commissioner of employment and economic development;
+
+(3) the commissioner of administration, or the commissioner's designee;
+
+(4) a representative selected by the Minnesota system of technology to achieve results program;
+
+(5) a representative selected by the Commission of Deaf, DeafBlind, and Hard-of-Hearing Minnesotans;
+
+(6) the commissioner of education, or the commissioner's designee;
+
+(7) the commissioner of health, or the commissioner's designee;
+
+(8) the commissioner of human services, or the commissioner's designee;
+
+(9) one representative from the Minnesota judicial system designated by the chief justice; and
+
+(10) one staff member from the legislature, appointed by the chair of the Legislative Coordinating Commission.
+
+(b) The appointing authorities under this subdivision must use their best efforts to ensure that the membership of the advisory committee includes at least one representative who is deaf, hard-of-hearing, or deafblind and at least one representative who is blind.
+
+(c) The advisory committee shall elect a chair from its membership.
+
+### Subd. 2. Duties.
+
+(a) The advisory committee shall:
+
+(1) review processes to be used for the evaluation or certification of accessibility of technology against accessibility standards;
+
+(2) review the exception process and thresholds for any deviation from the accessibility standards;
+
+(3) identify, in consultation with state agencies serving Minnesotans with disabilities, resources for training and technical assistance for state agency staff, including instruction regarding compliance with accessibility standards;
+
+(4) convene customer groups composed of individuals with disabilities to assist in implementation of accessibility standards;
+
+(5) review customer comments about accessibility and usability issues collected by State Services for the Blind;
+
+(6) develop proposals for funding captioning of live videoconferencing, live Webcasts, Web streaming, podcasts, and other emerging technologies;
+
+(7) provide advice and recommendations regarding the technology accessibility program operation and objectives;
+
+(8) review and make recommendations regarding individual agency accessibility plans;
+
+(9) review and make recommendations regarding new or amended accessibility standards and policies;
+
+(10) review and make recommendations regarding assessments of progress in implementing accessibility standards; and
+
+(11) consult with the chief information officer, if the chief information officer determines that any accessibility standard poses an undue burden to the state.
+
+(b) The advisory committee shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over state technology systems by January 15 each year regarding the findings, progress, and recommendations made by the advisory committee under this subdivision. The report shall include any draft legislation necessary to implement the committee's recommendations.
+
+### Subd. 3. Terms, compensation, and removal.
+
+The terms, compensation, and removal of members are governed by section 15.059 .
+
+### Subd. 4. Expiration.
+
+This section expires June 30, 2013.
+
+### History:
+
+1Sp2011 c 2 art 4 s 1
 
 ## 16E.05 GOVERNMENT INFORMATION ACCESS.
 
@@ -526,6 +674,16 @@ If the enterprise technology revolving fund is abolished or liquidated, the tota
 
 2005 c 156 art 5 s 18 ; 2009 c 101 art 2 s 109
 
+## 16E.145 INFORMATION TECHNOLOGY APPROPRIATION.
+
+An appropriation for a state agency information and telecommunications technology project must be made to the chief information officer. The chief information officer must manage and disburse the appropriation on behalf of the sponsoring state agency. Any appropriation for an information and telecommunications technology project made to a state agency other than the Office of Enterprise Technology is transferred to the chief information officer.
+
+### History:
+
+1Sp2011 c 10 art 4 s 5
+
+NOTE: This section, as added by Laws 2011, First Special Session chapter 10, article 4, section 5, is effective July 1, 2013, and applies to appropriations made on or after that date. Laws 2011, First Special Session chapter 10, article 4, section 5, the effective date.
+
 ## 16E.15 SOFTWARE SALES.
 
 ### Subdivision 1. Authorization.
@@ -534,15 +692,13 @@ The chief information officer may sell or license computer software products or 
 
 ### Subd. 2. Software sale fund.
 
-(a) Except as provided in paragraphs (b) and (c), proceeds of the sale or licensing of software products or services by the chief information officer must be credited to the enterprise technology revolving fund. If a state agency other than the Office of Enterprise Technology has contributed to the development of software sold or licensed under this section, the chief information officer may reimburse the agency by discounting computer services provided to that agency.
+(a) Except as provided in paragraph (b), proceeds of the sale or licensing of software products or services by the chief information officer must be credited to the enterprise technology revolving fund. If a state agency other than the Office of Enterprise Technology has contributed to the development of software sold or licensed under this section, the chief information officer may reimburse the agency by discounting computer services provided to that agency.
 
 (b) Proceeds of the sale or licensing of software products or services developed by the Pollution Control Agency, or custom developed by a vendor for the agency, must be credited to the environmental fund.
 
-(c) Proceeds of the sale or licensing of software products or services developed by the Department of Education, or custom developed by a vendor for the agency, to support the achieved savings assessment program, must be appropriated to the commissioner of education and credited to the weatherization program to support weatherization activities.
-
 ### History:
 
-1987 c 365 s 12 ; 1990 c 506 art 2 s 12 ; 1991 c 199 art 1 s 6 ; 1995 c 220 s 27 ; 1999 c 205 art 4 s 1 ; 2003 c 130 s 12 ; 2005 c 156 art 5 s 23 ; 2007 c 100 s 1
+1987 c 365 s 12 ; 1990 c 506 art 2 s 12 ; 1991 c 199 art 1 s 6 ; 1995 c 220 s 27 ; 1999 c 205 art 4 s 1 ; 2003 c 130 s 12 ; 2005 c 156 art 5 s 23 ; 2007 c 100 s 1 ; 2011 c 97 s 1
 
 ## 16E.16 MODIFICATION OF OPERATING AND MANAGEMENT PROCEDURES.
 
