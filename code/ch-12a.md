@@ -106,29 +106,29 @@ The commissioner may use state appropriations for disaster assistance. The commi
 
 ### Subdivision 1. Reinvest in Minnesota (RIM) conservation easements.
 
-The board may use appropriations to acquire easements from landowners on marginal lands in the disaster area to protect soil and water quality and to support fish and wildlife habitat as provided in section 103F.515 .
+The board may use appropriations to acquire easements from landowners on marginal or damaged lands in the disaster area to provide flood attenuation, to restore and protect soil and water resources, and to support related fish and wildlife habitat as provided in section 103F.515 .
 
-The board may use an appropriation, as provided in law, to implement the program.
+The board may use appropriations, as provided in law, to implement the program.
 
-### Subd. 2. Erosion, sediment, and water quality control cost-share program.
+### Subd. 2. Erosion and sediment control, water quality and watershed protection projects.
 
-The board may use appropriations to install, repair, or rehabilitate erosion and sediment control projects in the disaster area to protect soil and water quality and to support fish and wildlife habitat.
+The board may establish a disaster recovery program and use appropriations to install, repair, or rehabilitate erosion and sediment control and water quality and watershed protection projects in the disaster area.
 
-The board may use an appropriation, as provided in law, to implement the program.
+The board may use appropriations, as provided in law, to implement the disaster recovery program and to address critical conservation problems resulting from the disaster that are funded in whole or in part with state sources, to the extent that combined federal and state funding does not exceed 100 percent.
 
-### Subd. 3. Waivers authorized.
+### Subd. 3. Waivers and extensions authorized.
 
-The board may waive the provisions of Minnesota Rules, chapter 8400, in the disaster area on land damaged by the disaster. The waiver applies to all existing and future contracts to address critical conservation problems resulting from the disaster that are funded in whole or in part with state money, to the extent that combined federal and state funding does not exceed 100 percent. All existing state cost-share grant agreements in the disaster area are extended, as provided in law.
+The board may waive the provisions of Minnesota Rules, chapter 8400, in the disaster area on land damaged by the disaster. All existing grant agreements in the disaster area may be extended for up to two years.
 
 ### History:
 
-2008 c 247 s 5 ; 2010 c 382 s 2
+2008 c 247 s 5 ; 2010 c 382 s 2 ; 2011 c 67 s 1
 
 ## 12A.06 EDUCATION.
 
 ### Subdivision 1. Disaster enrollment impact aid.
 
-The commissioner may pay disaster enrollment impact aid to a school district in an amount set in law times the number of pupils lost as a result of the disaster. An eligible district must provide to the commissioner documentation of the number of pupils in average daily membership lost as a result of the disaster.
+The commissioner may pay disaster enrollment impact aid to a school district in an amount set in law times the number of adjusted pupil units lost as a result of the disaster. An eligible district must provide to the commissioner documentation of the number of pupils in average daily membership lost by grade level as a result of the disaster.
 
 ### Subd. 2. Disaster relief facilities grant.
 
@@ -144,17 +144,17 @@ The commissioner may make grants to eligible districts for the increased costs a
 
 ### History:
 
-2008 c 247 s 6
+2008 c 247 s 6 ; 2011 c 67 s 2
 
 ## 12A.07 EMPLOYMENT AND ECONOMIC DEVELOPMENT.
 
 ### Subdivision 1. Minnesota investment fund.
 
-The commissioner may use state appropriations for grants to local units of government for locally administered grants or loan programs as provided in this section for assistance to eligible organizations directly and adversely affected by the disaster.
+The commissioner may use state appropriations for grants to local units of government for locally administered grants or loan programs as provided in this section for assistance to eligible organizations directly and adversely affected by the disaster. Funds may be used only to address physical damage to buildings and such personal property as machinery, equipment, fixtures, and furniture. A loan may not duplicate or replace equivalent assistance available from insurance, other organizations, or government agencies.
 
 ### Subd. 2. Assistance.
 
-Criteria and requirements must be locally established with the approval of the commissioner. Local plans must specify the type of assistance to be provided to eligible organizations. Within the limits of the available grant amounts, assistance may be provided as loans with or without interest and as forgivable loans. The criteria must, at a minimum, specify that an organization receiving a forgivable loan must remain in the local community a minimum of ten years after the date of the loan. Loans made under this section must not be used to refinance debt that existed on the date of the disaster. Repayment of loan amounts is made to the local community.
+Criteria and requirements must be locally established with the approval of the commissioner. Local plans must specify the type of assistance to be provided to eligible organizations. Within the limits of the available grant amounts, assistance may be provided as loans with or without interest and as forgivable loans. The criteria must, at a minimum, specify that an organization receiving a forgivable loan must remain in the local community a minimum of five years after the date of the loan, after which the amount of loan forgiveness must follow a schedule provided by the commissioner for an additional five years. Loans made under this section must not be used to refinance debt that existed on the date of the disaster. Repayment of loan amounts is made to the local community.
 
 ### Subd. 3. Eligible organizations.
 
@@ -172,7 +172,7 @@ For the purposes of subdivisions 1 to 4, sections 116J.8731, subdivisions 3 , 4,
 
 ### History:
 
-2008 c 247 s 7
+2008 c 247 s 7 ; 2011 c 67 s 3 ,4
 
 ## 12A.08 HEALTH.
 
@@ -208,11 +208,11 @@ Grants may be made under section 462A.21 , subdivision 3b, to local units of gov
 
 ### Subd. 4. Waivers authorized.
 
-For assistance under subdivision 2, the requirements of section 462A.33, subdivision 3 , and Minnesota Rules, parts 4900.3632 and 4900.3634 , subdivision 4, are waived.
+For assistance under subdivision 2, the requirements of section 462A.33, subdivision 3 , and Minnesota Rules, parts 4900.3632 and 4900.3634 , subpart 4, are waived.
 
 ### History:
 
-2008 c 247 s 9
+2008 c 247 s 9 ; 2011 c 67 s 5
 
 ## 12A.10 HUMAN SERVICES.
 
@@ -228,9 +228,21 @@ In a residential program, the commissioner shall make payment under this section
 
 The commissioner shall pay costs under this section using money appropriated for medical assistance and shall seek federal cost sharing to the extent permitted under the Medicaid state plan or under waivers granted by the federal Centers for Medicare and Medicaid Services.
 
+### Subd. 4. Nursing home bed layaway.
+
+In consultation with the commissioner of human services, the commissioner of health may waive timelines specified in section 144A.071, subdivision 4b , at any time when a partial or complete evacuation occurs in response to a natural disaster, a possible natural disaster, or another event that threatens the health and safety of residents of a nursing home. For a nursing home placing beds in or removing them from layaway under this subdivision, property payment rates must not be adjusted.
+
+[See Note.]
+
 ### History:
 
-2008 c 247 s 10 ; 2009 c 93 art 2 s 14
+2008 c 247 s 10 ; 2009 c 93 art 2 s 14 ; 2011 c 22 art 1 s 1 ; 2011 c 67 s 6
+
+NOTE: Subdivision 4 was also amended by Laws 2011, chapter 22, article 1, section 1, to read as follows:
+
+### "Subd. 4. Nursing home bed layaway.
+
+In consultation with the commissioner of human services, the commissioner of health may waive timelines specified in section 144A.071, subdivision 4b , at any time when a partial or complete evacuation occurs in response to a natural disaster, or another event that threatens the health and safety of residents of a nursing home. Property payment rates must not be adjusted for a nursing home placing beds in or removing them from layaway under this subdivision."
 
 ## 12A.11 MINNESOTA HISTORICAL SOCIETY.
 
@@ -248,13 +260,17 @@ The commissioner may use state appropriations to rehabilitate and replace state 
 
 ### Subd. 2. Flood hazard mitigation grants.
 
-The commissioner may use state appropriations for the state's share of flood hazard mitigation grants for capital improvements to prevent or alleviate flood damage under section 103F.161 in the disaster area. The commissioner shall determine project priorities, as appropriate, based on need. These funds may also be used to buy out substantially damaged structures.
+The commissioner may use state appropriations for the state's share of flood hazard mitigation grants for capital improvements to prevent or alleviate flood damage under section 103F.161 in the disaster area. The commissioner shall determine project priorities, as appropriate, based on need.
 
 To the extent that the cost of a project funded under this subdivision in a given municipality exceeds two percent of the median household income in the municipality, multiplied by the number of households in the municipality, the commissioner may also use the appropriation for the local share of the project.
 
-### Subd. 3. Debris removal; lakes and streams.
+### Subd. 3. Debris removal; public waters.
 
-The commissioner may use appropriations for grants to remove debris attributable to the disaster from lakes and streams.
+The commissioner may use appropriations for expenditures in the disaster area, including removing flood debris from public waters and installing and repairing flood warning gauges.
+
+### Subd. 3a. Dam renovation and removal.
+
+The commissioner may use appropriations to provide cost share for renovating or removing publicly owned dams in the disaster area under sections 103G.511 and 103G.515 .
 
 ### Subd. 4. Waivers authorized.
 
@@ -262,7 +278,7 @@ The maximum grant award under section 103F.161, subdivision 2, is waived for gra
 
 ### History:
 
-2008 c 247 s 12
+2008 c 247 s 12 ; 2011 c 67 s 7 -9
 
 ## 12A.13 POLLUTION CONTROL AGENCY.
 
@@ -296,31 +312,39 @@ State appropriations may be used for payment of the state match for federal disa
 
 Within the limits of general fund appropriations in law, the commissioner may make grants to counties for costs related to the burial and removal of debris resulting from the disaster from residences and farms. The commissioner may require documentation of costs. Grants are available for debris removal and burial costs not covered by private insurance or federal reimbursement.
 
+### Subd. 2a. Long-term recovery assistance.
+
+The commissioner may use appropriations to provide technical assistance to local jurisdictions or to make grants to counties, regional consortia, and nonprofit organizations working in the disaster area to provide assistance in coordinating long-term recovery activities related to the disaster.
+
 ### Subd. 3. Waiver of contract approval procedures.
 
 State and federal disaster assistance distributed by the commissioner of public safety is not subject to the contract approval procedures of chapter 16A, 16B, or 16C, or any other law. The commissioner of public safety may adopt internal procedures to administer and monitor these aids and grants.
 
 ### History:
 
-2008 c 247 s 15 ; 2009 c 93 art 2 s 15
+2008 c 247 s 15 ; 2009 c 93 art 2 s 15 ; 2011 c 67 s 10
 
 ## 12A.16 TRANSPORTATION.
 
-### Subdivision 1. Operation and maintenance.
+### Subdivision 1. Transportation infrastructure operation and maintenance.
 
 The commissioner may use appropriations from the trunk highway fund for transportation infrastructure operation and maintenance related to a disaster.
 
-### Subd. 2. State trunk highway and bridge damage.
+### Subd. 1a. Emergency relief account in trunk highway fund.
+
+The commissioner may use appropriations from the emergency relief account in the trunk highway fund for infrastructure repair, maintenance, and operation related to a disaster.
+
+### Subd. 2. State highway and bridge reconstruction and repair.
 
 The commissioner is responsible to reconstruct and repair trunk highways and trunk highway bridges located in the disaster area and damaged by the disaster.
 
-### Subd. 3. Local road and bridge damage.
+### Subd. 3. Local road and bridge reconstruction and replacement.
 
-The commissioner may make grants to local governments for the capital costs of reconstructing and replacing local roads and bridges damaged or destroyed by the disaster. Before the commissioner releases grant money, a grantee must submit final plans to the commissioner for each project under this subdivision. The commissioner must determine project priorities, review project plans in light of those priorities, and, if necessary, require changes to the project plans to ensure the most prudent use of limited state resources.
+The commissioner may make grants to local governments for the capital costs of repairing, reconstructing, or replacing local roads and bridges, including necessary demolition and design costs, damaged or destroyed by the disaster. Grants may also be used for reasonable costs to mitigate damage from future disasters when to do so is part of a project to repair, reconstruct, or replace infrastructure damaged in the disaster. Before the commissioner releases grant money, a grantee must submit final plans to the commissioner for each project under this subdivision. The commissioner must determine project priorities, review project plans in light of those priorities, and, if necessary, require changes to the project plans to ensure the most prudent use of limited state resources.
 
 ### Subd. 4. Local guidelines.
 
-The commissioner, in consultation with the commissioner of public safety, must develop guidelines for local governments to use to respond to natural disasters in order to maximize the use of federal disaster assistance. The guidelines must address the use of local employees and equipment and contracted employees and equipment in the disaster response and the relative eligibility for federal reimbursement.
+The commissioner, in consultation with the commissioner of public safety, must develop guidelines for local governments to use to respond to natural disasters in order to maximize the use of federal disaster assistance. The guidelines must address the use of local employees and equipment and contracted employees and equipment in the disaster response and the relative eligibility for federal reimbursement and clarify agency roles and responsibilities for damage estimates used for developing emergency state appropriations.
 
 ### Subd. 5. Waivers authorized.
 
@@ -328,4 +352,4 @@ The requirements of section 174.50, subdivisions 5 , 6, 6a, and 7, are waived fo
 
 ### History:
 
-2008 c 247 s 16
+2008 c 247 s 16 ; 2011 c 67 s 11
