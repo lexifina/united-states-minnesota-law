@@ -286,7 +286,7 @@ The fees shall be retained by the commissioner for the sole purpose of administe
 
 (a) Each application for initial licensure shall be accompanied by a fee of $5,000.
 
-(b) Each application for renewal of the license must be received prior to the two-year expiration period with the renewal fee of $2,500.
+(b) Each application for renewal of the license must be received prior to its expiration with the renewal fee of $2,500.
 
 ### Subd. 3. Forfeiture.
 
@@ -294,7 +294,7 @@ All fees are nonrefundable except that an overpayment of a fee must be refunded 
 
 ### History:
 
-2010 c 347 art 6 s 16
+2010 c 347 art 6 s 16 ; 2011 c 108 s 48
 
 ## 82C.09 INVESTIGATIONS AND SUBPOENAS.
 
