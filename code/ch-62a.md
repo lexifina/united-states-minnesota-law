@@ -1016,11 +1016,11 @@ Nothing in sections 62A.01 , 62A.02 , 62A.03 , 62A.04 , 62A.05 , 62A.06 , 62A.07
 
 ### Subdivision 1. Applicability.
 
-(a) No health plan shall be offered, sold, or issued to a resident of this state, or to cover a resident of this state, unless the health plan complies with subdivision 2.
+(a) A health plan may not be offered, sold, or issued to a resident of this state, or to cover a resident of this state, unless the health plan complies with subdivision 2.
 
 (b) Health plans providing benefits under health care programs administered by the commissioner of human services are not subject to the limits described in subdivision 2 but are subject to the right of subrogation provisions under section 256B.37 and the lien provisions under section 256.015 ; 256B.042 ; 256D.03, subdivision 8 ; or 256L.03, subdivision 6 .
 
-For purposes of this section, "health plan" includes coverage that is excluded under section 62A.011 , subdivision 3, clauses (4), (7), and (10).
+For purposes of this section, "health plan" includes coverage that is excluded under section 62A.011 , subdivision 3, clauses (4), (6), (7), (8), (9), and (10).
 
 ### Subd. 2. Subrogation clause; limits.
 
@@ -1042,7 +1042,7 @@ No addition of, or amendment of, a subrogation, reimbursement, or similar clause
 
 ### History:
 
-1995 c 219 s 1 ; 1Sp2001 c 9 art 2 s 1 ; 2002 c 379 art 1 s 113 ; 2006 c 255 s 10
+1995 c 219 s 1 ; 1Sp2001 c 9 art 2 s 1 ; 2002 c 379 art 1 s 113 ; 2006 c 255 s 10 ; 2011 c 108 s 32
 
 ## 62A.096 NOTICE TO INSURER OF SUBROGATION CLAIM REQUIRED.
 
@@ -1512,7 +1512,7 @@ MS 2008 [Expired, 2009 c 33 s 1]
 
 ### Subd. 6. Conversion to individual policy.
 
-A group insurance policy that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a covered employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided by subdivision 2 to obtain from the insurer offering the group policy or group subscriber contract, at the employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual policy of insurance or an individual subscriber contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, and a number one qualified plan as provided by section 62E.06, subdivisions 1 to 3 , provided application is made to the insurer within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate premium. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. A health maintenance contract issued by a health maintenance organization that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a former employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided in subdivision 2 to obtain from the health maintenance organization, at the former employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual health maintenance contract. Effective January 1, 1985, enrollees who have become nonresidents of the health maintenance organization's service area shall be given the option, to be arranged by the health maintenance organization, of a number three qualified plan, a number two qualified plan, or a number one qualified plan as provided by section 62E.06, subdivisions 1 to 3 . This option shall be made available at the enrollee's expense, without further evidence of insurability and without interruption of coverage.
+A group insurance policy that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a covered employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided by subdivision 2 to obtain from the insurer offering the group policy or group subscriber contract, at the employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual policy of insurance or an individual subscriber contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, and a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3, provided application is made to the insurer within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate premium. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. A health maintenance contract issued by a health maintenance organization that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a former employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided in subdivision 2 to obtain from the health maintenance organization, at the former employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual health maintenance contract. Effective January 1, 1985, enrollees who have become nonresidents of the health maintenance organization's service area shall be given the option, to be arranged by the health maintenance organization, of a number three qualified plan, a number two qualified plan, or a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3. This option shall be made available at the enrollee's expense, without further evidence of insurability and without interruption of coverage.
 
 A policy providing reduced benefits at a reduced premium rate may be accepted by the employee, the spouse, or a dependent in lieu of the optional coverage otherwise required by this subdivision.
 
@@ -2930,11 +2930,11 @@ Medicare select policies and certificates under this section shall be regulated 
 
 ### Subd. 17. Types of plans.
 
-Medicare select policies and certificates must be either a basic plan or an extended basic plan. Before a Medicare select policy or certificate is sold or issued in this state, the applicant must be provided with an explanation of coverage for both a Medicare select basic and a Medicare select extended basic policy or certificate and must be provided with the opportunity of purchasing either a Medicare select basic or a Medicare select extended basic policy. The basic plan may also include any of the optional benefit riders authorized by section 62A.316 . Preventive care provided by Medicare select policies or certificates must be provided as set forth in section 62A.315 or 62A.316 , except that the benefits are as defined in chapter 62D.
+Medicare select policies and certificates offered by the issuer must provide the coverages specified in sections 62A.315 to 62A.3165 . Before a Medicare select policy or certificate is sold or issued in this state, the applicant must be provided with an explanation of coverage for each of the coverages specified in sections 62A.315 to 62A.3165 and must be provided with the opportunity of purchasing such coverage if offered by the issuer. The basic plan may also include any of the optional benefit riders authorized by section 62A.316 . Preventive care provided by Medicare select policies or certificates must be provided as set forth in section 62A.315 or 62A.316 , except that the benefits are as defined in chapter 62D.
 
 ### History:
 
-1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12
+1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12 ; 2011 c 108 s 33
 
 ## 62A.319 REPORTING OF MULTIPLE POLICIES.
 
