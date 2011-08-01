@@ -134,11 +134,9 @@ The Executive Council shall designate banks, trust companies, or credit unions w
 
 (2) have taken over or absorbed a bank, trust company, or credit union that has been organized for at least one year.
 
-### Subd. 2. Bond.
+### Subd. 2. Deposits exceeding applicable deposit insurance coverage.
 
-Except as provided in subdivision 3, a depository shall furnish and file with the commissioner of management and budget a corporate surety bond to secure state funds deposited with it. The Executive Council shall approve the bond.
-
-The Executive Council shall not approve any depository bond until fully satisfied that the bond is in proper form, the securities sufficient, the depository prosperous and financially sound, and the capital stock claimed by it fully paid up and not impaired. Each depository bond shall provide that during the time the bond is in force the depository will pay all the state funds deposited with it to the commissioner of management and budget, free of exchange, at any place in the state designated by the commissioner of management and budget. If the deposit is a time deposit it shall be paid, together with interest, only when due. At any time the Executive Council or the commissioner of management and budget may require a new or additional bond from any depository.
+To the extent that state funds on deposit at the close of a depository's banking day exceed applicable deposit insurance coverage, the state shall require the depository to furnish and file with the commissioner of management and budget a corporate security bond to secure state funds deposited with it, or to deposit with the commissioner collateral security as provided in subdivision 3. The Executive Council shall approve the bond when the council is fully satisfied that the bond is in proper form, the securities sufficient, the depository prosperous and financially sound, and the capital stock claimed by it fully paid up and not impaired. Each depository bond shall provide that during the time the bond is in force the depository will pay all the state funds deposited with it to the commissioner of management and budget, free of exchange, at any place in the state designated by the commissioner of management and budget. If the deposit is a time deposit it shall be paid, together with interest, only when due. At any time the Executive Council or the commissioner of management and budget may require a new or additional bond from any depository.
 
 ### Subd. 3. Collateral.
 
@@ -168,7 +166,7 @@ A depository may furnish more than one bond or both bonds and collateral to secu
 
 ### Subd. 5. Maximum deposit.
 
-The Executive Council shall prescribe the maximum amount that may be deposited in each depository. In no case shall the amount of the deposit exceed:
+The Executive Council shall prescribe the maximum amount that may be deposited in each depository. In no case shall the amount of the deposit in excess of applicable deposit insurance coverage exceed:
 
 (1) the penalty on the bonds;
 
@@ -224,7 +222,7 @@ Banks and trust companies designated as depositories must have received ratings 
 
 ### History:
 
-1953 c 492 s 3 ; 1965 c 32 s 1 ; 1965 c 45 s 1 ; 1976 c 239 s 1 ; 1986 c 444 ; 1991 c 42 s 1 ; 1992 c 587 art 2 s 1 ; 1995 c 171 s 1 ; 1996 c 414 art 1 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
+1953 c 492 s 3 ; 1965 c 32 s 1 ; 1965 c 45 s 1 ; 1976 c 239 s 1 ; 1986 c 444 ; 1991 c 42 s 1 ; 1992 c 587 art 2 s 1 ; 1995 c 171 s 1 ; 1996 c 414 art 1 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109 ; 2011 c 106 s 3 ,4
 
 9.035 [Expired]
 
