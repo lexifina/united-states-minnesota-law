@@ -162,7 +162,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 9. Environment.
 
-"Environment" means surface water, ground water, air, land, plants, humans, and animals and their interrelationships.
+"Environment" means surface water, groundwater, air, land, plants, humans, and animals and their interrelationships.
 
 ### Subd. 9a. Fixed location.
 
@@ -448,7 +448,7 @@ The commissioner of agriculture shall establish and operate a program to collect
 
 (a) For agricultural waste pesticides, the commissioner must designate a place in each county of the state that is available at least every other year for persons to dispose of unused portions of agricultural pesticides. The commissioner shall consult with the person responsible for solid waste management and disposal in each county to determine an appropriate location and to advertise each collection event. The commissioner may provide a collection opportunity in a county more frequently if the commissioner determines that a collection is warranted.
 
-(b) For nonagricultural waste pesticides, the commissioner must provide a disposal opportunity each year in each county.
+(b) For nonagricultural waste pesticides, the commissioner must provide a disposal opportunity each year in each county or enter into a contract with a group of counties under a joint powers agreement or contract for household hazardous waste disposal.
 
 (c) As provided under subdivision 7, the commissioner may enter into cooperative agreements with local units of government to provide the collections required under paragraph (a) or (b) and shall provide a local unit of government, as part of the cooperative agreement, with funding for reasonable costs incurred including, but not limited to, related supplies, transportation, advertising, and disposal costs as well as reasonable overhead costs.
 
@@ -494,9 +494,19 @@ The commissioner shall annually collect a waste pesticide program surcharge of $
 
 (c) Notwithstanding paragraph (b), if the amount available in the waste pesticide cooperative agreement account in any fiscal year exceeds the amount obligated to local units of government under subdivision 7, the excess is appropriated to the commissioner to perform waste pesticide collections under this section.
 
+### Subd. 10. Indemnification.
+
+(a) A local unit of government, when operating or participating in a waste pesticide collection program pursuant to a cooperative agreement with the commissioner under this section, is an employee of the state, certified to be acting within the scope of employment, for purposes of the indemnification provisions of section 3.736, subdivision 9 , for claims that arise out of the transportation, management, or disposal of any waste pesticide covered by the agreement:
+
+(1) from and after the time the waste permanently leaves the local unit of government's possession and comes into the possession of the state's authorized transporter; and
+
+(2) during the time the waste is transported between the local unit of government facilities by the state's authorized transporter.
+
+(b) The state is not obligated to defend or indemnify a local unit of government under this subdivision to the extent of the local unit of government's liability insurance. The local unit of government's right to indemnify is not a waiver of the limitation, defenses, and immunities available to either the local unit of government or the state by law.
+
 ### History:
 
-1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54
+1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5
 
 ## 18B.07 PESTICIDE USE, APPLICATION, AND EQUIPMENT CLEANING.
 
@@ -572,7 +582,7 @@ A person may not fill pesticide application equipment directly from a public wat
 
 (1) clean pesticide application equipment in surface waters of the state; or
 
-(2) fill or clean pesticide application equipment adjacent to surface waters, ditches, or wells where, because of the slope or other conditions, pesticides or materials contaminated with pesticides could enter or contaminate the surface waters, ground water, or wells, as a result of overflow, leakage, or other causes.
+(2) fill or clean pesticide application equipment adjacent to surface waters, ditches, or wells where, because of the slope or other conditions, pesticides or materials contaminated with pesticides could enter or contaminate the surface waters, groundwater, or wells, as a result of overflow, leakage, or other causes.
 
 (b) This subdivision does not apply to permitted application of aquatic pesticides to public waters.
 
@@ -1170,7 +1180,13 @@ A person licensed as an agricultural pesticide dealer, or a person licensed as a
 
 ### Subd. 6. Agricultural pesticide sales invoices.
 
-Sales invoices for agricultural pesticides sold in or into this state by a licensed agricultural pesticide dealer or a pesticide dealer under this section must show the percent of gross sales fee rate assessed and the gross sales fee paid under section 18B.26, subdivision 3 , paragraph (c). Only the person who actually will pay the gross sales fee may show the rate or the amount of the fee as a line item on the sales invoice.
+(a) Sales invoices for agricultural pesticides sold in or into this state by a licensed agricultural pesticide dealer or a pesticide dealer under this section must show the percent of gross sales fee rate assessed and the gross sales fee paid under section 18B.26, subdivision 3 , paragraph (c).
+
+(b) A licensed agricultural pesticide dealer or a pesticide dealer may request an exemption from paragraph (a). The request for exemption must be in writing to the commissioner and must include verifiable information to justify that compliance with paragraph (a) is an extreme business hardship for the licensed agricultural pesticide dealer or pesticide dealer. The commissioner may approve or reject a request for exemption based upon review of the submitted information. An approved exemption under this paragraph is valid for one calendar year. The commissioner must maintain a list of those licensed agricultural pesticide dealers or pesticide dealers that have been granted an exemption on the department's Web site.
+
+(c) A licensed agricultural pesticide dealer or a pesticide dealer issued an exemption under paragraph (b) must include the following statement on each sales invoice for any sale of an agricultural pesticide: "Minnesota Department of Agriculture Annual Gross Sales Fees of 0.55% have been Assessed and Paid on the Sale of an Agricultural Pesticide."
+
+(d) Only the person who actually will pay the gross sales fee may show the rate or the amount of the fee as a line item on the sales invoice.
 
 ### Subd. 7. License.
 
@@ -1210,7 +1226,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 ### History:
 
-2009 c 94 art 1 s 59 ; 2010 c 333 art 1 s 7
+2009 c 94 art 1 s 59 ; 2010 c 333 art 1 s 7 ; 2012 c 244 art 1 s 6
 
 ## 18B.32 STRUCTURAL PEST CONTROL LICENSE.
 
