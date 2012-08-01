@@ -540,7 +540,9 @@ It is an unfair trade practice, subject to regulation under sections 72A.17 thro
 
 ### Subdivision 1. Notice required.
 
-No person, including an insurer, agent, or affiliate of an insurer or agent shall sell, or offer for sale, a covered property and casualty insurance policy, unless the notice, in the form specified in subdivision 2, is given or obtained with or as a part of the application for that policy. This section does not apply to renewals, unless the renewal increases the dollar amount of a coverage by more than 100 percent. The notice must be given or obtained in writing or in the same medium as the application for insurance.
+No person, including an insurer, agent, or affiliate of an insurer or agent shall sell, or offer for sale, a covered property and casualty insurance policy, unless the notice, in the form specified in subdivision 2, is given or obtained with or as a part of the application for that policy.
+
+For telephonic sales, the notice may be given or obtained either with or as part of the application for, or at the time of delivery of, that policy, and the person offering the policy shall document the fact that the notice was given. This section does not apply to renewals, unless the renewal increases the dollar amount of a coverage by more than 100 percent. The notice must be given or obtained in writing or in the same medium as the application for insurance.
 
 ### Subd. 2. Form.
 
@@ -578,7 +580,7 @@ This section does not apply to fraternal benefit societies regulated under chapt
 
 ### History:
 
-1992 c 540 art 2 s 10 ; 1997 c 52 s 14 ; 2011 c 52 s 1
+1992 c 540 art 2 s 10 ; 1997 c 52 s 14 ; 2011 c 52 s 1 ; 2012 c 185 s 1
 
 ## 60C.22 NOTICE FOR POLICY OR CONTRACT NOT COVERED.
 
