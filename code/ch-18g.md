@@ -104,7 +104,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 14. Infested.
 
-"Infested" means a plant has been overrun by plant pests, including weeds.
+"Infested" means a plant has been overrun by plant pests, including weeds, or contains or harbors plant pests in a quantity that may threaten other plants.
 
 ### Subd. 15. Invasive species.
 
@@ -188,7 +188,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2003 c 128 art 4 s 2
+2003 c 128 art 4 s 2 ; 2012 c 244 art 1 s 7
 
 ## 18G.03 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -300,7 +300,7 @@ A quarantine may be repealed when its purpose has been accomplished. If a quaran
 
 ### Subdivision 1. Creation of registry.
 
-(a) The commissioner shall maintain a list of all persons and companies that provide tree care or tree trimming services in Minnesota. All tree care providers, tree trimmers, and persons who remove trees, limbs, branches, brush, or shrubs for hire must be registered by the commissioner.
+(a) The commissioner shall maintain a list of all persons, businesses, and companies that employ persons who provide tree care or tree trimming services in Minnesota. All commercial tree care providers, tree trimmers, and employers that direct employees to remove trees, limbs, branches, brush, or shrubs for hire must be registered with the commissioner.
 
 (b) Persons or companies who are required to be registered under paragraph (a) must register annually by providing the following to the commissioner:
 
@@ -310,7 +310,7 @@ A quarantine may be repealed when its purpose has been accomplished. If a quaran
 
 (3) a nonrefundable fee of $25 for initial application or renewing the registration.
 
-(c) All persons and companies required to be registered under paragraph (a) must register before conducting the activities specified in paragraph (a). Annual registration expires December 31, must be renewed annually, and the renewal fee remitted by January 7 of the year for which it is issued. In addition, a penalty of ten percent of the renewal fee due must be charged for each month, or portion of a month, that the fee is delinquent up to a maximum of 30 percent for any application for renewal postmarked after December 31.
+(c) All persons and companies required to be registered under paragraph (a) must register before conducting the activities specified in paragraph (a). Annual registration expires December 31, must be renewed annually, and the renewal fee remitted by January 1 of the year for which it is issued. In addition, a penalty of ten percent of the renewal fee due must be charged for each month, or portion of a month, that the fee is delinquent up to a maximum of 30 percent for any application for renewal postmarked after December 31.
 
 ### Subd. 2. Information dissemination.
 
@@ -322,7 +322,7 @@ It is unlawful for a person to advertise tree care or tree trimming services in 
 
 ### History:
 
-2003 c 128 art 4 s 7 ; 2010 c 333 art 1 s 10
+2003 c 128 art 4 s 7 ; 2010 c 333 art 1 s 10 ; 2012 c 244 art 1 s 8
 
 ## 18G.09 SHIPMENT OF PLANT PESTS AND BIOLOGICAL CONTROL AGENTS.
 
@@ -394,13 +394,19 @@ The commissioner may deny or cancel the issuance of a phytosanitary or export ce
 
 ### Subd. 7. Supplemental, additional, or other certificates and permits.
 
-(a) The commissioner may provide inspection, sampling, or certification services to ensure that Minnesota plant products or commodities meet import requirements of other states or countries.
+(a) The commissioner may provide inspection, sampling, or certification services to ensure that Minnesota plant treatment processes, plant products, or commodities meet import requirements of other states or countries.
 
-(b) The state plant regulatory official may issue permits and certificates verifying that various Minnesota agricultural products or commodities meet specified plant health requirements, treatment requirements, or pest absence assurances based on determinations by the commissioner.
+(b) The state plant regulatory official may issue permits and certificates verifying that various Minnesota agricultural plant treatment processes, products, or commodities meet specified plant health requirements, treatment requirements, or pest absence assurances based on determinations by the commissioner.
+
+### Subd. 8. Misuse of a certificate or permit.
+
+(a) Certificates and permits may not be altered, counterfeited, obtained, or used improperly, for any plant product.
+
+(b) Certificates and permits are not transferable to another location or another person.
 
 ### History:
 
-2003 c 128 art 4 s 9 ; 1Sp2005 c 1 art 1 s 29 ,30
+2003 c 128 art 4 s 9 ; 1Sp2005 c 1 art 1 s 29 ,30; 2012 c 244 art 1 s 9 ,10
 
 ## 18G.11 COOPERATION WITH OTHER JURISDICTIONS.
 
