@@ -96,17 +96,17 @@ Unused general fund money appropriated for a project or program in this chapter 
 
 ## 12A.04 AGRICULTURE.
 
-The commissioner may use state appropriations for disaster assistance. The commissioner, in consultation with the chairs of the house of representatives and senate committees with responsibility for agriculture finance, must develop eligibility criteria to distribute disaster assistance to affected agricultural producers according to need. Assistance may be provided for, but is not limited to, the following: livestock investment grants, organic certification assistance, forage production loss offsets for livestock producers, no-interest disaster recovery loans, other costs related to the disaster, and mental health counseling support to farm families and business operators through farm business management programs. To be eligible for disaster assistance under this section, a producer must operate an agricultural operation in the disaster area.
+The commissioner of agriculture may use state appropriations for disaster assistance. The commissioner, in consultation with the chairs of the house of representatives and senate committees with responsibility for agriculture finance, must develop eligibility criteria to distribute disaster assistance to affected agricultural producers according to need. Assistance may be provided for, but is not limited to, the following: livestock investment grants, organic certification assistance, forage production loss offsets for livestock producers, no-interest disaster recovery loans, other costs related to the disaster, and mental health counseling support to farm families and business operators through farm business management programs. To be eligible for disaster assistance under this section, a producer must operate an agricultural operation in the disaster area.
 
 ### History:
 
-2008 c 247 s 4
+2008 c 247 s 4 ; 2012 c 187 art 1 s 2
 
 ## 12A.05 BOARD OF WATER AND SOIL RESOURCES.
 
 ### Subdivision 1. Reinvest in Minnesota (RIM) conservation easements.
 
-The board may use appropriations to acquire easements from landowners on marginal or damaged lands in the disaster area to provide flood attenuation, to restore and protect soil and water resources, and to support related fish and wildlife habitat as provided in section 103F.515 .
+The Board of Water and Soil Resources (board) may use appropriations to acquire easements from landowners on marginal or damaged lands in the disaster area to provide flood attenuation, to restore and protect soil and water resources, and to support related fish and wildlife habitat as provided in section 103F.515 .
 
 The board may use appropriations, as provided in law, to implement the program.
 
@@ -122,13 +122,13 @@ The board may waive the provisions of Minnesota Rules, chapter 8400, in the disa
 
 ### History:
 
-2008 c 247 s 5 ; 2010 c 382 s 2 ; 2011 c 67 s 1
+2008 c 247 s 5 ; 2010 c 382 s 2 ; 2011 c 67 s 1 ; 2012 c 187 art 1 s 3
 
 ## 12A.06 EDUCATION.
 
 ### Subdivision 1. Disaster enrollment impact aid.
 
-The commissioner may pay disaster enrollment impact aid to a school district in an amount set in law times the number of adjusted pupil units lost as a result of the disaster. An eligible district must provide to the commissioner documentation of the number of pupils in average daily membership lost by grade level as a result of the disaster.
+As used in this section, "commissioner" means the commissioner of education. The commissioner may pay disaster enrollment impact aid to a school district in an amount set in law times the number of adjusted pupil units lost as a result of the disaster. An eligible district must provide to the commissioner documentation of the number of pupils in average daily membership lost by grade level as a result of the disaster.
 
 ### Subd. 2. Disaster relief facilities grant.
 
@@ -144,17 +144,17 @@ The commissioner may make grants to eligible districts for the increased costs a
 
 ### History:
 
-2008 c 247 s 6 ; 2011 c 67 s 2
+2008 c 247 s 6 ; 2011 c 67 s 2 ; 2012 c 187 art 1 s 4
 
 ## 12A.07 EMPLOYMENT AND ECONOMIC DEVELOPMENT.
 
 ### Subdivision 1. Minnesota investment fund.
 
-The commissioner may use state appropriations for grants to local units of government for locally administered grants or loan programs as provided in this section for assistance to eligible organizations directly and adversely affected by the disaster. Funds may be used only to address physical damage to buildings and such personal property as machinery, equipment, fixtures, and furniture. A loan may not duplicate or replace equivalent assistance available from insurance, other organizations, or government agencies.
+As used in this section, "commissioner" means the commissioner of employment and economic development. The commissioner may use state appropriations for grants to local units of government for locally administered grants or loan programs as provided in this section for assistance to eligible organizations directly and adversely affected by the disaster. Funds may be used only to address physical damage to buildings and such personal property as machinery, equipment, fixtures, and furniture. A loan may not duplicate or replace equivalent assistance available from insurance, other organizations, or government agencies.
 
 ### Subd. 2. Assistance.
 
-Criteria and requirements must be locally established with the approval of the commissioner. Local plans must specify the type of assistance to be provided to eligible organizations. Within the limits of the available grant amounts, assistance may be provided as loans with or without interest and as forgivable loans. The criteria must, at a minimum, specify that an organization receiving a forgivable loan must remain in the local community a minimum of five years after the date of the loan, after which the amount of loan forgiveness must follow a schedule provided by the commissioner for an additional five years. Loans made under this section must not be used to refinance debt that existed on the date of the disaster. Repayment of loan amounts is made to the local community.
+Criteria and requirements must be locally established with the approval of the commissioner. Local plans must specify the type of assistance to be provided to eligible organizations. Within the limits of the available grant amounts, assistance may be provided as loans with or without interest and as forgivable loans. The criteria must, at a minimum, specify that an organization receiving a forgivable loan must remain in the local community a minimum of five years after the date of the loan, after which the amount of loan forgiveness must follow a schedule provided by the commissioner for an additional five years. Loans made under this section must not be used to refinance debt that existed on the date of the disaster. Repayment of loan amounts is made to the local community consistent with subdivision 6. All assistance awards under this section must meet the requirements of section 116J.8731, subdivision 8 .
 
 ### Subd. 3. Eligible organizations.
 
@@ -170,15 +170,19 @@ To ensure the efficient use of disaster money, the commissioner must encourage c
 
 For the purposes of subdivisions 1 to 4, sections 116J.8731, subdivisions 3 , 4, 5, and 7; 116J.993 ; 116J.994 ; and 116J.995 are waived. Businesses that receive grants or loans under this subdivision must set goals for jobs retained and wages paid within the disaster area.
 
+### Subd. 6. Repayments.
+
+Any repayments of loans to the local government unit under this section shall be forwarded to the commissioner and deposited in the disaster contingency account in section 116J.8731, subdivision 8 .
+
 ### History:
 
-2008 c 247 s 7 ; 2011 c 67 s 3 ,4
+2008 c 247 s 7 ; 2011 c 67 s 3 ,4; 2012 c 187 art 1 s 5 ; 1Sp2012 c 1 art 1 s 17 ,18
 
 ## 12A.08 HEALTH.
 
 ### Subdivision 1. Commissioner responsibilities.
 
-In disaster-affected communities, the commissioner may provide for necessary assessment and evaluation of the following: access to health care; mental health concerns and needs; infectious disease concerns; indoor environments of public and nonprofit buildings and facilities including nursing homes and mass care facilities; food safety, lodging and shelter; public swimming pools; community and other drinking water systems; and private drinking water supply wells.
+As used in this section, "commissioner" means the commissioner of health. In disaster-affected communities, the commissioner may provide for necessary assessment and evaluation of the following: access to health care; mental health concerns and needs; infectious disease concerns; indoor environments of public and nonprofit buildings and facilities including nursing homes and mass care facilities; food safety, lodging and shelter; public swimming pools; community and other drinking water systems; and private drinking water supply wells.
 
 ### Subd. 2. Public health.
 
@@ -190,7 +194,7 @@ To implement the requirements of this section, the commissioner may cooperate wi
 
 ### History:
 
-2008 c 247 s 8
+2008 c 247 s 8 ; 2012 c 187 art 1 s 6
 
 ## 12A.09 HOUSING FINANCE.
 
@@ -200,7 +204,7 @@ The economic development and housing challenge program under section 462A.33 may
 
 ### Subd. 2. Assistance.
 
-Within the limits of state appropriations, assistance is provided to homeowners and rental property owners as forgivable loans up to a maximum set in law. Loans may be used for capital improvements to housing damaged by the disaster, including rehabilitation, replacement on the owner's site, or replacement on a different site within the disaster area. Loans are forgiven for owner-occupied housing if the home remains the borrower's primary residence for a period of time determined by the agency to encourage continued residence in the community after the date of the loan. Loans are forgiven for rental properties if the rents remain affordable to the local work force for at least ten years after the date of the loan. The agency may set income limits in excess of the limits established in section 462A.33, subdivision 5 . Eligible applicants for assistance under this subdivision must apply for and accept assistance from federal programs.
+Within the limits of state appropriations, assistance is provided to homeowners and rental property owners as forgivable loans up to a maximum set in law. Loans may be used for capital improvements to housing damaged by the disaster, including rehabilitation, replacement on the owner's site, or replacement on a different site within the disaster area. Loans are forgiven for owner-occupied housing if the home remains the borrower's primary residence for a period of time determined by the housing finance agency to encourage continued residence in the community after the date of the loan. Loans are forgiven for rental properties if the rents remain affordable to the local work force for at least ten years after the date of the loan. The housing finance agency may set income limits in excess of the limits established in section 462A.33, subdivision 5 . Eligible applicants for assistance under this subdivision must apply for and accept assistance from federal programs.
 
 ### Subd. 3. Capacity building grants.
 
@@ -210,15 +214,19 @@ Grants may be made under section 462A.21 , subdivision 3b, to local units of gov
 
 For assistance under subdivision 2, the requirements of section 462A.33, subdivision 3 , and Minnesota Rules, parts 4900.3632 and 4900.3634 , subpart 4, are waived.
 
+### Subd. 5. Repayments.
+
+Any repayments of loans made under this section must be deposited in the Housing Finance Agency's disaster relief contingency fund established in section 462A.21, subdivision 29 .
+
 ### History:
 
-2008 c 247 s 9 ; 2011 c 67 s 5
+2008 c 247 s 9 ; 2011 c 67 s 5 ; 2012 c 187 art 1 s 7 ; 1Sp2012 c 1 art 1 s 19
 
 ## 12A.10 HUMAN SERVICES.
 
 ### Subdivision 1. Costs eligible for payment.
 
-Notwithstanding the limitations of section 12A.01 and the requirement in section 12A.03 that all appropriations must be used to assist with recovery, the commissioner may pay parties under contract, provider agreement, or other arrangement with the commissioner as of the date of a natural disaster, or the date when action was taken in anticipation of a possible natural disaster or other event that threatens the health and safety of individuals served by a program that receives funding from medical assistance for the costs of evacuation, transportation, medical, remedial, or personal care services provided to vulnerable residents. Costs eligible for payment under this section are those necessary to ensure the health and safety of medical assistance recipients during and up to 60 days following the disaster. Only costs that are not already paid for by another source are eligible. The commissioner may make payments for documented incremental costs incurred by a party, may determine an estimate of the costs at the sole discretion of the commissioner, or may use a combination of these two methods. If after receiving payment from the commissioner for a documented cost, the provider is able to acquire payment from another source for that cost, the provider shall reimburse the commissioner in the amount paid.
+As used in this section, "commissioner" means the commissioner of human services. Notwithstanding the limitations of section 12A.01 and the requirement in section 12A.03 that all appropriations must be used to assist with recovery, the commissioner may pay parties under contract, provider agreement, or other arrangement with the commissioner as of the date of a natural disaster, or the date when action was taken in anticipation of a possible natural disaster or other event that threatens the health and safety of individuals served by a program that receives funding from medical assistance for the costs of evacuation, transportation, medical, remedial, or personal care services provided to vulnerable residents. Costs eligible for payment under this section are those necessary to ensure the health and safety of medical assistance recipients during and up to 60 days following the disaster. Only costs that are not already paid for by another source are eligible. The commissioner may make payments for documented incremental costs incurred by a party, may determine an estimate of the costs at the sole discretion of the commissioner, or may use a combination of these two methods. If after receiving payment from the commissioner for a documented cost, the provider is able to acquire payment from another source for that cost, the provider shall reimburse the commissioner in the amount paid.
 
 ### Subd. 2. Payment in residential program.
 
@@ -232,17 +240,9 @@ The commissioner shall pay costs under this section using money appropriated for
 
 In consultation with the commissioner of human services, the commissioner of health may waive timelines specified in section 144A.071, subdivision 4b , at any time when a partial or complete evacuation occurs in response to a natural disaster, a possible natural disaster, or another event that threatens the health and safety of residents of a nursing home. For a nursing home placing beds in or removing them from layaway under this subdivision, property payment rates must not be adjusted.
 
-[See Note.]
-
 ### History:
 
-2008 c 247 s 10 ; 2009 c 93 art 2 s 14 ; 2011 c 22 art 1 s 1 ; 2011 c 67 s 6
-
-NOTE: Subdivision 4 was also amended by Laws 2011, chapter 22, article 1, section 1, to read as follows:
-
-### "Subd. 4. Nursing home bed layaway.
-
-In consultation with the commissioner of human services, the commissioner of health may waive timelines specified in section 144A.071, subdivision 4b , at any time when a partial or complete evacuation occurs in response to a natural disaster, or another event that threatens the health and safety of residents of a nursing home. Property payment rates must not be adjusted for a nursing home placing beds in or removing them from layaway under this subdivision."
+2008 c 247 s 10 ; 2009 c 93 art 2 s 14 ; 2011 c 22 art 1 s 1 ; 2011 c 67 s 6 ; 2012 c 187 art 1 s 8,75
 
 ## 12A.11 MINNESOTA HISTORICAL SOCIETY.
 
@@ -256,7 +256,7 @@ The Minnesota Historical Society may use state appropriations for the costs of c
 
 ### Subdivision 1. Facility and natural resource damage.
 
-The commissioner may use state appropriations to rehabilitate and replace state facilities damaged by the disaster and to restore natural resources in the disaster area.
+As used in this section, "commissioner" means the commissioner of natural resources. The commissioner may use state appropriations to rehabilitate and replace state facilities damaged by the disaster and to restore natural resources in the disaster area.
 
 ### Subd. 2. Flood hazard mitigation grants.
 
@@ -278,7 +278,7 @@ The maximum grant award under section 103F.161, subdivision 2, is waived for gra
 
 ### History:
 
-2008 c 247 s 12 ; 2011 c 67 s 7 -9
+2008 c 247 s 12 ; 2011 c 67 s 7 -9; 2012 c 187 art 1 s 9
 
 ## 12A.13 POLLUTION CONTROL AGENCY.
 
