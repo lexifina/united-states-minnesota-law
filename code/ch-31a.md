@@ -48,11 +48,11 @@ Section | Headnote
 
 31A.23 | DETENTION OF ANIMALS OR PRODUCTS.
 
-31A.24 | SEIZURE AND CONDEMNATION.
+31A.24 | [Repealed, 2012 c 244 art 2 s 36 ]
 
 31A.25 | ACCESS BY INSPECTORS.
 
-31A.26 | VIOLATIONS AND PENALTIES.
+31A.26 | [Repealed, 2012 c 244 art 2 s 36 ]
 
 31A.27 | POWERS OF COMMISSIONER.
 
@@ -128,67 +128,19 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 13. Adulterated.
 
-"Adulterated" means a carcass, part of a carcass, meat, poultry, poultry food product, or meat food product under one or more of the following circumstances:
-
-(a) if it bears or contains a poisonous or harmful substance which may render it injurious to health; but if the substance is not an added substance, the article is not adulterated if the quantity of the substance in or on the article does not ordinarily make it injurious to health;
-
-(b) if it bears or contains, by administration of a substance to the live animal or otherwise, an added poisonous or harmful substance, other than (1) a pesticide chemical in or on a raw agricultural commodity; (2) a food additive; or (3) a color additive, which may, in the judgment of the commissioner, make the article unfit for human food;
-
-(c) if it is, in whole or in part, a raw agricultural commodity that bears or contains a pesticide chemical which is unsafe within the meaning of section 408 of the Federal Food, Drug, and Cosmetic Act;
-
-(d) if it bears or contains a food additive which is unsafe within the meaning of section 409 of the Federal Food, Drug, and Cosmetic Act;
-
-(e) if it bears or contains a color additive which is unsafe within the meaning of section 706 of the Federal Food, Drug, and Cosmetic Act;
-
-(f) if it contains a filthy, putrid, or decomposed substance or is for any other reason unfit for human food;
-
-(g) if it has been prepared, packed, or held under unsanitary conditions so that it may be contaminated with filth or harmful to health;
-
-(h) if it is wholly or partly the product of an animal which has died otherwise than by slaughter;
-
-(i) if its container is wholly or partly composed of a poisonous or harmful substance which may make the contents harmful to health;
-
-(j) if it has been intentionally subjected to radiation, unless the use of the radiation conformed with a regulation or exemption in effect under section 409 of the Federal Food, Drug, and Cosmetic Act;
-
-(k) if a valuable constituent has been wholly or partly omitted or removed from it; if a substance has been wholly or partly substituted for it; if damage or inferiority has been concealed; or if a substance has been added to it or mixed or packed with it so as to increase its bulk or weight, reduce its quality or strength, or make it appear better or of greater value than it is; or
-
-(l) if it is margarine containing animal fat and any of the raw material used in it wholly or partly consisted of a filthy, putrid, or decomposed substance.
+"Adulterated" means an item is covered by section 34A.02 .
 
 ### Subd. 14. Misbranded.
 
-"Misbranded" means a carcass, part of a carcass, meat, poultry, poultry food product, or meat food product under one or more of the following circumstances:
-
-(a) if its labeling is false or misleading;
-
-(b) if it is offered for sale under the name of another food;
-
-(c) if it is an imitation of another food, unless its label bears, in type of uniform size and prominence, the word "imitation" followed immediately by the name of the food imitated;
-
-(d) if its container is made, formed, or filled so as to be misleading;
-
-(e) if its package or other container does not have a label showing (1) the name and place of business of the manufacturer, packer, or distributor; and (2) an accurate statement of the quantity of the contents in terms of weight, measure, or numerical count subject to reasonable variations permitted and exemptions for small packages established in rules of the commissioner;
-
-(f) if a word, statement, or other information required by or under authority of this chapter to appear on the label or other labeling is not prominently and conspicuously placed on the label or labeling in terms that make it likely to be read and understood by the ordinary individual under customary conditions of purchase and use;
-
-(g) if it is represented as a food for which a definition and standard of identity or composition has been prescribed by rules of the commissioner under section 31A.07 , unless (1) it conforms to the definition and standard, and (2) its label bears the name of the food specified in the definition and standard and, if required by the rules, the common names of optional ingredients, other than spices, flavoring, and coloring, present in the food;
-
-(h) if it is represented as a food for which a standard of fill of container has been prescribed by rules of the commissioner under section 31A.07 , and it falls below the applicable standard of fill of container, unless its label bears, in the manner and form the rules specify, a statement that it falls below the standard;
-
-(i) if it is not subject to paragraph (g), unless its label bears (1) the usual name of the food, if there is one, and (2) in case it is fabricated from two or more ingredients, the common or usual name of each ingredient; except that spices, flavorings, and colorings may, when authorized by the commissioner, be designated as spices, flavorings, and colorings without naming each. To the extent that compliance with clause (2) is impracticable, or results in deception or unfair competition, the commissioner shall establish exemptions by rule;
-
-(j) if it purports to be or is represented for special dietary uses, unless its label bears the information concerning its vitamin, mineral, and other dietary properties that the commissioner, after consultation with the Secretary of Agriculture of the United States, determines by rule to be necessary to inform purchasers of its value for special dietary uses;
-
-(k) if it bears or contains any artificial flavoring, artificial coloring, or chemical preservative, unless it bears labeling stating that fact;
-
-(l) if it fails to bear, directly or on its container, as the commissioner by rule prescribes, the inspection legend and other information the commissioner may require by rule to assure that it will not have false or misleading labeling and that the public will be told how to keep the article wholesome.
+"Misbranded" means an item is covered by section 34A.03 .
 
 ### Subd. 15. Label.
 
-"Label" means a display of written, printed, or graphic matter on an article's immediate container, not including package liners.
+"Label" has the meaning given in section 34A.01, subdivision 6 .
 
 ### Subd. 16. Labeling.
 
-"Labeling" means labels and other written, printed, or graphic matter (1) on an article or its containers or wrappers, or (2) accompanying an article.
+"Labeling" has the meaning given in section 34A.01, subdivision 7 .
 
 ### Subd. 17. Federal Meat Inspection Act.
 
@@ -228,7 +180,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1969 c 225 s 2 ; 1983 c 300 s 17 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1993 c 375 art 9 s 9 ,10; 1999 c 231 s 59 -61; 2000 c 477 s 35 -39; 2006 c 212 art 1 s 22
+1969 c 225 s 2 ; 1983 c 300 s 17 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1993 c 375 art 9 s 9 ,10; 1999 c 231 s 59 -61; 2000 c 477 s 35 -39; 2006 c 212 art 1 s 22 ; 2012 c 244 art 2 s 16 -19
 
 ## 31A.03 INSPECTION OF LIVE ANIMALS; DISPOSITION OF DEFECTIVE ANIMALS.
 
@@ -516,31 +468,13 @@ A determination and order of the commissioner under this section is final unless
 
 ## 31A.23 DETENTION OF ANIMALS OR PRODUCTS.
 
-This section applies to a carcass, part of a carcass, meat, or meat food product of an animal, a product exempted from the definition of a meat food product, or a dead, dying, disabled, or diseased animal. If an authorized representative of the commissioner finds such an article or animal on premises where it is held for purposes of, during, or after distribution in intrastate commerce, and there is reason to believe that it is adulterated or misbranded and is usable as human food, or that it has not been inspected, in violation of sections 31A.01 to 31A.16 , the Federal Meat Inspection Act, or the Federal Food, Drug, and Cosmetic Act, or that the article or animal has been or is intended to be distributed in violation of a provision of those laws, it may be detained by the representative for up to 20 days pending action under section 31A.24 or notification of federal authorities having jurisdiction over the article or animal. It must not be moved by a person, firm, or corporation from the place at which it is located when detained, until released by the representative. The representative may require all official marks to be removed from the article or animal before it is released unless the commissioner is satisfied that the article or animal is eligible to retain the official marks.
+This section applies to a carcass, part of a carcass, meat, or meat food product of an animal, a product exempted from the definition of a meat food product, or a dead, dying, disabled, or diseased animal. If an authorized representative of the commissioner finds such an article or animal on premises where it is held for purposes of, during, or after distribution in intrastate commerce, and there is reason to believe that it is adulterated or misbranded and is usable as human food, or that it has not been inspected, in violation of sections 31A.01 to 31A.16 , the Federal Meat Inspection Act, or the Federal Food, Drug, and Cosmetic Act, or that the article or animal has been or is intended to be distributed in violation of a provision of those laws, it may be detained by the representative for up to 20 days pending action under section 34A.11, subdivision 2 , or notification of federal authorities having jurisdiction over the article or animal. It must not be moved by a person, firm, or corporation from the place at which it is located when detained, until released by the representative. The representative may require all official marks to be removed from the article or animal before it is released unless the commissioner is satisfied that the article or animal is eligible to retain the official marks.
 
 ### History:
 
-1969 c 225 s 23 ; 1988 c 469 art 2 s 1
+1969 c 225 s 23 ; 1988 c 469 art 2 s 1 ; 2012 c 244 art 2 s 20
 
-## 31A.24 SEIZURE AND CONDEMNATION.
-
-### Subdivision 1. What can be seized.
-
-This section applies to a carcass, part of a carcass, meat or meat food product of animals or to a dead, dying, disabled, or diseased animal that is being transported in intrastate commerce, or is held for sale in this state after transportation in intrastate commerce. These articles or animals may be proceeded against, seized, and condemned, if (1) they are or have been prepared, sold, transported, or otherwise distributed or offered or received for distribution in violation of sections 31A.01 to 31A.31 ; (2) they are usable as human food and are adulterated or misbranded; or (3) they are in any other way in violation of sections 31A.01 to 31A.31 . The department may act against the article or animal at any time, on a complaint in the district court of the judicial district where the article or animal is found.
-
-### Subd. 2. Sale of condemned items.
-
-If the article or animal is condemned it must, after entry of the decree, be disposed of by destruction or sale as the court directs. If it is sold, the proceeds must be paid to the state, less the court costs and fees and storage and other proper expenses, but the article or animal must not be sold contrary to this chapter, the Federal Meat Inspection Act, or the Federal Food, Drug, and Cosmetic Act. If a bond is delivered conditioned that the article or animal must not be sold or otherwise disposed of contrary to this chapter or federal law, the court may direct that the article or animal be delivered to its owner subject to supervision by authorized representatives of the commissioner that is necessary to assure compliance with the applicable laws.
-
-### Subd. 3. Types of proceedings; awards of costs.
-
-When a decree of condemnation is entered against the article or animal and it is released under bond or destroyed, court costs and fees and storage and other proper expenses must be awarded against the person, if any, intervening as claimant of the article or animal. The proceedings for condemnation must be in rem. Either party may demand trial by jury of any issue of fact joined in any case, and all proceedings must be at the suit of and in the name of the state.
-
-This section does not change the authority for condemnation or seizure conferred by other provisions of this chapter, or other laws.
-
-### History:
-
-1969 c 225 s 24 ; 1988 c 469 art 2 s 1
+31A.24 [Repealed, 2012 c 244 art 2 s 36 ]
 
 ## 31A.25 ACCESS BY INSPECTORS.
 
@@ -558,19 +492,7 @@ They may inspect a package, receptacle, or container found in those places appar
 
 1969 c 225 s 25 ; 1986 c 444 ; 1988 c 469 art 2 s 1
 
-## 31A.26 VIOLATIONS AND PENALTIES.
-
-### Subdivision 1. Misdemeanors.
-
-A person who violates a provision of this chapter or a rule adopted under it for which no other criminal penalty is provided is guilty of a misdemeanor.
-
-### Subd. 2. Minor violations.
-
-This chapter does not require the commissioner to report for prosecution or for the institution of injunction proceedings minor violations of sections 31A.01 to 31A.31 if the commissioner believes that the public interest will be adequately served by a suitable written warning.
-
-### History:
-
-1969 c 225 s 26 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1
+31A.26 [Repealed, 2012 c 244 art 2 s 36 ]
 
 ## 31A.27 POWERS OF COMMISSIONER.
 
