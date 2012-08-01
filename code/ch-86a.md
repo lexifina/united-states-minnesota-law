@@ -486,9 +486,9 @@ Article XI, section 5, clause (a), of the Constitution provides that state gener
 
 (e) Absolute cost must also be considered. It may be too high to warrant funding except by an additional appropriation, or so high as to warrant a recommendation to abandon the project. It may be so low as to permit payment out of the department's operating budget.
 
-### Subd. 5. Report.
+### Subd. 5.
 
-By January 15 of each year, the commissioner of natural resources shall submit to the commissioner of management and budget, the chairs of the legislative committees or divisions that currently oversee the appropriations to the Department of Natural Resources, and to the chairs of the senate and the house of representatives Capital Investment Committees, a list of the projects that have been funded with money under this program during the preceding calendar year, as well as a list of those priority projects for which state bond proceeds fund appropriations will be sought under this program during that year's legislative session.
+[Repealed, 2012 c 272 s 98 ]
 
 ### History:
 
