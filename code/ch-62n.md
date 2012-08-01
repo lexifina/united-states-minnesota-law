@@ -430,7 +430,7 @@ Upon an order of rehabilitation or liquidation, a guaranteeing organization shal
 
 (a) A community network's net worth requirement may be guaranteed provided that the guaranteeing organization:
 
-(1) transfers into a restricted asset account cash or securities permitted by section 61A.28, subdivisions 2 and 6 , in an amount necessary to satisfy the net worth requirement. Restricted asset accounts shall be considered admitted assets for the purpose of determining whether a guaranteeing organization is maintaining sufficient net worth. Permitted securities shall not be transferred to the restricted asset account in excess of the limits applied to the community network, unless approved by the commissioner in advance;
+(1) transfers into a restricted asset account cash or securities permitted by section 61A.28 , subdivisions 2 and 6, in an amount necessary to satisfy the net worth requirement. Restricted asset accounts shall be considered admitted assets for the purpose of determining whether a guaranteeing organization is maintaining sufficient net worth. Permitted securities shall not be transferred to the restricted asset account in excess of the limits applied to the community network, unless approved by the commissioner in advance;
 
 (2) designates the restricted asset account specifically for the purpose of funding the community network's net worth requirement;
 
