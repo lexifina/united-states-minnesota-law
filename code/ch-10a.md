@@ -472,9 +472,11 @@ A noncampaign disbursement is considered to be made in the year in which the can
 
 (22) director of Explore Minnesota Tourism;
 
-(23) citizen member of the Lessard-Sams Outdoor Heritage Council established in section 97A.056; or
+(23) citizen member of the Lessard-Sams Outdoor Heritage Council established in section 97A.056;
 
-(24) a citizen member of the Clean Water Council established in section 114D.30 .
+(24) citizen member of the Clean Water Council established in section 114D.30 ; or
+
+(25) member or chief executive of the Minnesota Sports Facilities Authority established in section 473J.07 .
 
 ### Subd. 36. State committee.
 
@@ -482,7 +484,7 @@ A noncampaign disbursement is considered to be made in the year in which the can
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -716,15 +718,19 @@ If a lobbyist or principal fails to file a report required by this section withi
 
 (a) A principal must report to the board as required in this subdivision by March 15 for the preceding calendar year.
 
-(b) The principal must report the total amount, rounded to the nearest $20,000, spent by the principal during the preceding calendar year to influence legislative action, administrative action, and the official action of metropolitan governmental units.
+(b) Except as provided in paragraph (d), the principal must report the total amount, rounded to the nearest $20,000, spent by the principal during the preceding calendar year to influence legislative action, administrative action, and the official action of metropolitan governmental units.
 
-(c) The principal must report under this subdivision a total amount that includes:
+(c) Except as provided in paragraph (d), the principal must report under this subdivision a total amount that includes:
 
 (1) all direct payments by the principal to lobbyists in this state;
 
 (2) all expenditures for advertising, mailing, research, analysis, compilation and dissemination of information, and public relations campaigns related to legislative action, administrative action, or the official action of metropolitan governmental units in this state; and
 
 (3) all salaries and administrative expenses attributable to activities of the principal relating to efforts to influence legislative action, administrative action, or the official action of metropolitan governmental units in this state.
+
+(d) A principal that must report spending to influence administrative action in cases of rate setting, power plant and powerline siting, and granting of certificates of need under section 216B.243 must report those amounts as provided in this subdivision, except that they must be reported separately and not included in the totals required under paragraphs (b) and (c).
+
+[See Note.]
 
 ### Subd. 7. Financial records.
 
@@ -736,7 +742,9 @@ The board may randomly audit the financial records of lobbyists and principals r
 
 ### History:
 
-1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6
+1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1
+
+NOTE: The amendment to subdivision 6 by Laws 2012, chapter 251, section 1, is effective for reports due March 15, 2013, and thereafter. Laws 2012, chapter 251, section 1, the effective date.
 
 ## 10A.05 LOBBYIST REPORT.
 
@@ -1190,8 +1198,6 @@ A person who has a bill, charge, or claim against a political committee, politic
 
 The treasurer of a political committee, political fund, principal campaign committee, or party unit must begin to file the reports required by this section in the first year it receives contributions or makes expenditures in excess of $100 and must continue to file until the committee, fund, or party unit is terminated. The reports must be filed electronically in a standards-based open format specified by the board. For good cause shown, the board must grant exemptions to the requirement that reports be filed electronically.
 
-[See Note.]
-
 ### Subd. 1a. If treasurer position is vacant.
 
 If the position of treasurer of a principal campaign committee, political committee, political fund, or party unit is vacant, the candidate, chair of a political committee or party unit, or association officer of a political fund is responsible for filing reports required by this section.
@@ -1340,8 +1346,6 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9
 
-NOTE: The amendment to subdivision 1 by Laws 2010, chapter 327, section 14, is effective January 1, 2012, and applies to reports for election years on or after that date. Laws 2010, chapter 327, section 14, the effective date.
-
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
 ## 10A.22
@@ -1442,9 +1446,9 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (3) for secretary of state and state auditor, separately, $214,800;
 
-(4) for state senator, $64,500;
+(4) for state senator, $68,100;
 
-(5) for state representative, $32,500.
+(5) for state representative, $34,300.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -1982,7 +1986,7 @@ For the purposes of this section, a write-in candidate is a candidate only upon 
 
 ### Subdivision 1. Calculation and certification of estimates.
 
-The commissioner of revenue must calculate and certify to the board one week before the first day for filing for office in each election year an estimate of the total amount in the state general account of the state elections campaign fund and the amount of money each candidate who qualifies, as provided in section 10A.31, subdivisions 6 and 7 , may receive from the candidate's party account in the state elections campaign fund. This estimate must be based upon the allocations and formulas in section 10A.31, subdivisions 5 and 5a , any necessary vote totals provided by the secretary of state to apply the formulas in section 10A.31, subdivisions 5 and 5a , and the amount of money expected to be available after 100 percent of the tax returns have been processed.
+The commissioner of revenue must calculate and certify to the board one week before the first day for filing for office in each election year an estimate of the total amount in the state general account of the state elections campaign fund and the amount of money each candidate who qualifies, as provided in section 10A.31 , subdivisions 6 and 7, may receive from the candidate's party account in the state elections campaign fund. This estimate must be based upon the allocations and formulas in section 10A.31 , subdivisions 5 and 5a, any necessary vote totals provided by the secretary of state to apply the formulas in section 10A.31 , subdivisions 5 and 5a, and the amount of money expected to be available after 100 percent of the tax returns have been processed.
 
 ### Subd. 2. Publication, certification, and notification procedures.
 
