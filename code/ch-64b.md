@@ -552,7 +552,7 @@ A society may create, maintain, invest, disburse, and apply any special fund or 
 
 ### Subd. 3. Separate accounts.
 
-A society may, pursuant to resolution of its supreme governing body, establish and operate one or more separate accounts and issue contracts on a variable basis, subject to the provisions of law regulating life insurers establishing such accounts and issuing such contracts. To the extent the society deems it necessary in order to comply with any applicable federal or state laws, or any rules issued thereunder, the society may adopt special procedures for the conduct of the business and affairs of a separate account, may, for persons having beneficial interests therein, provide special voting and other rights, including without limitation special rights and procedures relating to investment policy, investment advisor services, selection of certified public accountants, and selection of a committee to manage the business and affairs of the account, and may issue contracts on a variable basis to which section 64B.19, subdivisions 2 and 4 shall not apply.
+A society may, pursuant to resolution of its supreme governing body, establish and operate one or more separate accounts and issue contracts on a variable basis, subject to the provisions of law regulating life insurers establishing such accounts and issuing such contracts. To the extent the society deems it necessary in order to comply with any applicable federal or state laws, or any rules issued thereunder, the society may adopt special procedures for the conduct of the business and affairs of a separate account, may, for persons having beneficial interests therein, provide special voting and other rights, including without limitation special rights and procedures relating to investment policy, investment advisor services, selection of certified public accountants, and selection of a committee to manage the business and affairs of the account, and may issue contracts on a variable basis to which section 64B.19 , subdivisions 2 and 4 shall not apply.
 
 ### Subd. 4. Authority of fraternal benefit societies clarified.
 
@@ -770,7 +770,7 @@ All decisions and findings of the commissioner made under the provisions of this
 
 ### Subdivision 1. Violations generally.
 
-Any person violating the provisions of section 64B.14, subdivisions 2 and 3 , shall be guilty of a felony; and, upon conviction, liable to a fine of not more than $10,000, or to imprisonment for not more than five years, or to both fine and imprisonment.
+Any person violating the provisions of section 64B.14 , subdivisions 2 and 3, shall be guilty of a felony; and, upon conviction, liable to a fine of not more than $10,000, or to imprisonment for not more than five years, or to both fine and imprisonment.
 
 ### Subd. 2. False or fraudulent statements or representations.
 
