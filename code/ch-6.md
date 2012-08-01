@@ -606,9 +606,7 @@ Whenever a public accountant in the course of auditing the books and affairs of 
 
 ### History:
 
-1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1
-
-NOTE: The amendment to this section by Laws 2011, First Special Session chapter 8, article 8, section 1, is effective contingent on the approvals in Laws 2011, First Special Session chapter 8, articles 6, section 19, and 7, section 19. Laws 2011, First Special Session chapter 8, article 8, section 14.
+1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1 ,14
 
 ## 6.68 STATE AUDITOR MAY ASSIST PUBLIC ACCOUNTANT IN AUDIT.
 
