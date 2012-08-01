@@ -522,7 +522,7 @@ A person may not store, handle, distribute, or dispose of a fertilizer, rinsate,
 
 (2) that will cause unreasonable adverse effects on the environment; or
 
-(3) that will cause contamination of public or other waters of the state, as defined in section 103G.005, subdivisions 15 and 17 , from backsiphoning or backflowing of fertilizers through water wells or from the direct flowage of fertilizers.
+(3) that will cause contamination of public or other waters of the state, as defined in section 103G.005 , subdivisions 15 and 17, from backsiphoning or backflowing of fertilizers through water wells or from the direct flowage of fertilizers.
 
 ### Subd. 2. Use of public water supplies for filling equipment.
 
@@ -530,7 +530,7 @@ A person may not fill fertilizer application equipment directly from a public wa
 
 ### Subd. 3. Use of public waters for filling equipment.
 
-A person may not fill fertilizer application equipment directly from public or other waters of the state, as defined in section 103G.005, subdivisions 15 and 17 , unless the equipment contains proper and functioning anti-backsiphoning mechanisms.
+A person may not fill fertilizer application equipment directly from public or other waters of the state, as defined in section 103G.005 , subdivisions 15 and 17, unless the equipment contains proper and functioning anti-backsiphoning mechanisms.
 
 ### Subd. 4. Cleaning equipment in or near surface water.
 
