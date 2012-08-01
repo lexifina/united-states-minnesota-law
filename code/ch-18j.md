@@ -26,61 +26,61 @@ Section | Headnote
 
 ## 18J.01 DEFINITIONS.
 
-(a) The definitions in sections 18G.02 and 18H.02 apply to this chapter.
+(a) The definitions in sections 18G.02 , 18H.02 , 27.01 , 223.16 , 231.01 , and 232.21 apply to this chapter.
 
-(b) For purposes of this chapter, "associated rules" means rules adopted under this chapter, chapter 18G or 18H, or sections 21.80 to 21.92 .
+(b) For purposes of this chapter, "associated rules" means rules adopted under this chapter, chapter 18G, 18H, 27, 223, 231, or 232, or sections 21.80 to 21.92 .
 
 ### History:
 
-2003 c 128 art 6 s 1
+2003 c 128 art 6 s 1 ; 2012 c 244 art 1 s 15
 
 ## 18J.02 DUTIES OF COMMISSIONER.
 
-The commissioner shall administer and enforce this chapter, chapters 18G and 18H, sections 21.80 to 21.92 , and associated rules.
+The commissioner shall administer and enforce this chapter, chapters 18G, 18H, 27, 223, 231, and 232; sections 21.80 to 21.92 ; and associated rules.
 
 ### History:
 
-2003 c 128 art 6 s 2
+2003 c 128 art 6 s 2 ; 2012 c 244 art 1 s 16
 
 ## 18J.03 CIVIL LIABILITY.
 
-A person regulated by this chapter, chapter 18G or 18H, or sections 21.80 to 21.92 , is civilly liable for any violation of one of those statutes or associated rules by the person's employee or agent.
+A person regulated by this chapter, chapter 18G, 18H, 27, 223, 231, or 232, or sections 21.80 to 21.92 , is civilly liable for any violation of one of those statutes or associated rules by the person's employee or agent.
 
 ### History:
 
-2003 c 128 art 6 s 3
+2003 c 128 art 6 s 3 ; 2012 c 244 art 1 s 17
 
 ## 18J.04 INSPECTION, SAMPLING, ANALYSIS.
 
 ### Subdivision 1. Access and entry.
 
-The commissioner, upon presentation of official department credentials, must be granted immediate access at reasonable times to sites where a person manufactures, distributes, uses, handles, disposes of, stores, or transports seeds, plants, or other living or nonliving products or other objects regulated under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules.
+The commissioner, upon presentation of official department credentials, must be granted immediate access at reasonable times to sites where a person manufactures, distributes, uses, handles, disposes of, stores, or transports seeds, plants, grain, household goods, general merchandise, produce, or other living or nonliving products or other objects regulated under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules.
 
 ### Subd. 2. Purpose of entry.
 
 (a) The commissioner may enter sites for:
 
-(1) inspection of inventory and equipment for the manufacture, storage, handling, distribution, disposal, or any other process regulated under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules;
+(1) inspection of inventory and equipment for the manufacture, storage, handling, distribution, disposal, or any other process regulated under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules;
 
-(2) sampling of sites, seeds, plants, products, or other living or nonliving objects that are manufactured, stored, distributed, handled, or disposed of at those sites and regulated under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules;
+(2) sampling of sites, seeds, plants, products, grain, household goods, general merchandise, produce, or other living or nonliving objects that are manufactured, stored, distributed, handled, or disposed of at those sites and regulated under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules;
 
-(3) inspection of records related to the manufacture, distribution, storage, handling, or disposal of seeds, plants, products, or other living or nonliving objects regulated under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules;
+(3) inspection of records related to the manufacture, distribution, storage, handling, or disposal of seeds, plants, products, grain, household goods, general merchandise, produce, or other living or nonliving objects regulated under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules;
 
-(4) investigating compliance with chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules; or
+(4) investigating compliance with chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules; or
 
-(5) other purposes necessary to implement chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules.
+(5) other purposes necessary to implement chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules.
 
-(b) The commissioner may enter any public or private premises during or after regular business hours without notice of inspection when a suspected violation of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules may threaten public health or the environment.
+(b) The commissioner may enter any public or private premises during or after regular business hours without notice of inspection when a suspected violation of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules may threaten public health or the environment.
 
 ### Subd. 3. Notice of inspection samples and analyses.
 
 (a) The commissioner shall provide the owner, operator, or agent in charge with a receipt describing any samples obtained. If requested, the commissioner shall split any samples obtained and provide them to the owner, operator, or agent in charge. If an analysis is made of the samples, a copy of the results of the analysis must be furnished to the owner, operator, or agent in charge within 30 days after an analysis has been performed. If an analysis is not performed, the commissioner must notify the owner, operator, or agent in charge within 30 days of the decision not to perform the analysis.
 
-(b) The sampling and analysis must be done according to methods provided for under applicable provisions of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules. In cases not covered by those sections and methods or in cases where methods are available in which improved applicability has been demonstrated the commissioner may adopt appropriate methods from other sources.
+(b) The sampling and analysis must be done according to methods provided for under applicable provisions of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules. In cases not covered by those sections and methods or in cases where methods are available in which improved applicability has been demonstrated the commissioner may adopt appropriate methods from other sources.
 
 ### Subd. 4. Inspection requests by others.
 
-(a) A person who believes that a violation of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules has occurred may request an inspection by giving notice to the commissioner of the violation. The notice must be in writing, state with reasonable particularity the grounds for the notice, and be signed by the person making the request.
+(a) A person who believes that a violation of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules has occurred may request an inspection by giving notice to the commissioner of the violation. The notice must be in writing, state with reasonable particularity the grounds for the notice, and be signed by the person making the request.
 
 (b) If after receiving a notice of violation the commissioner reasonably believes that a violation has occurred, the commissioner shall make a special inspection in accordance with the provisions of this section as soon as practicable, to determine if a violation has occurred.
 
@@ -104,19 +104,19 @@ After a refusal, or an anticipated refusal based on a prior refusal, to allow en
 
 ### History:
 
-2003 c 128 art 6 s 4
+2003 c 128 art 6 s 4 ; 2012 c 244 art 1 s 18 -21
 
 ## 18J.05 ENFORCEMENT.
 
 ### Subdivision 1. Enforcement required.
 
-(a) A violation of chapter 18G or 18H, sections 21.80 to 21.92 , or an associated rule is a violation of this chapter.
+(a) A violation of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or an associated rule is a violation of this chapter.
 
-(b) Upon the request of the commissioner, county attorneys, sheriffs, and other officers having authority in the enforcement of the general criminal laws must take action to the extent of their authority necessary or proper for the enforcement of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules or valid orders, standards, stipulations, and agreements of the commissioner.
+(b) Upon the request of the commissioner, county attorneys, sheriffs, and other officers having authority in the enforcement of the general criminal laws must take action to the extent of their authority necessary or proper for the enforcement of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules or valid orders, standards, stipulations, and agreements of the commissioner.
 
 ### Subd. 2. Commissioner's discretion.
 
-If minor violations of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules occur or the commissioner believes the public interest will be best served by a suitable notice of warning in writing, this section does not require the commissioner to:
+If minor violations of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules occur or the commissioner believes the public interest will be best served by a suitable notice of warning in writing, this section does not require the commissioner to:
 
 (1) report the violation for prosecution;
 
@@ -138,25 +138,25 @@ For a criminal action, the county attorney from the county where a criminal viol
 
 ### Subd. 6. Agent for service of process.
 
-All persons licensed, permitted, registered, or certified under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules must appoint the commissioner as the agent upon whom all legal process may be served and service upon the commissioner is deemed to be service on the licensee, permittee, registrant, or certified person.
+All persons licensed, permitted, registered, or certified under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules must appoint the commissioner as the agent upon whom all legal process may be served and service upon the commissioner is deemed to be service on the licensee, permittee, registrant, or certified person.
 
 ### History:
 
-2003 c 128 art 6 s 5
+2003 c 128 art 6 s 5 ; 2012 c 244 art 1 s 22 -24
 
 ## 18J.06 FALSE STATEMENT OR RECORD.
 
 A person must not knowingly make or offer a false statement, record, or other information as part of:
 
-(1) an application for registration, license, certification, or permit under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules;
+(1) an application for registration, license, certification, or permit under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules;
 
-(2) records or reports required under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules; or
+(2) records or reports required under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules; or
 
-(3) an investigation of a violation of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules.
+(3) an investigation of a violation of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules.
 
 ### History:
 
-2003 c 128 art 6 s 6
+2003 c 128 art 6 s 6 ; 2012 c 244 art 1 s 25
 
 ## 18J.07 ADMINISTRATIVE ACTION.
 
@@ -170,23 +170,23 @@ The commissioner may, after written notice and hearing, revoke, suspend, or refu
 
 ### Subd. 3. Cancellation of registration, permit, license, certification.
 
-The commissioner may cancel or revoke a registration, permit, license, or certification provided for under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules or refuse to register, permit, license, or certify under provisions of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules if the registrant, permittee, licensee, or certified person has used fraudulent or deceptive practices in the evasion or attempted evasion of a provision of chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules.
+The commissioner may cancel or revoke a registration, permit, license, or certification provided for under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules or refuse to register, permit, license, or certify under provisions of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules if the registrant, permittee, licensee, or certified person has used fraudulent or deceptive practices in the evasion or attempted evasion of a provision of chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules.
 
 ### Subd. 4. Service of order or notice.
 
-(a) If a person is not available for service of an order, the commissioner may attach the order to the facility, site, seed or seed container, plant or other living or nonliving object regulated under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules and notify the owner, custodian, other responsible party, or registrant.
+(a) If a person is not available for service of an order, the commissioner may attach the order to the facility, site, seed or seed container, plant or other living or nonliving object regulated under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules and notify the owner, custodian, other responsible party, or registrant.
 
-(b) The seed, seed container, plant, or other living or nonliving object regulated under chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules may not be sold, used, tampered with, or removed until released under conditions specified by the commissioner, by an administrative law judge, or by a court.
+(b) The seed, seed container, plant, or other living or nonliving object regulated under chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules may not be sold, used, tampered with, or removed until released under conditions specified by the commissioner, by an administrative law judge, or by a court.
 
 ### Subd. 5. Unsatisfied judgments.
 
-(a) An applicant for a license, permit, registration, or certification under provisions of this chapter, chapter 18G or 18H, sections 21.80 to 21.92 , or associated rules may not allow a final judgment against the applicant for damages arising from a violation of those statutes or rules to remain unsatisfied for a period of more than 30 days.
+(a) An applicant for a license, permit, registration, or certification under provisions of this chapter, chapter 18G, 18H, 27, 223, 231, or 232; sections 21.80 to 21.92 ; or associated rules may not allow a final judgment against the applicant for damages arising from a violation of those statutes or rules to remain unsatisfied for a period of more than 30 days.
 
 (b) Failure to satisfy, within 30 days, a final judgment resulting from a violation of this chapter results in automatic suspension of the license, permit, registration, or certification.
 
 ### History:
 
-2003 c 128 art 6 s 7
+2003 c 128 art 6 s 7 ; 2012 c 244 art 1 s 26 -28
 
 ## 18J.08 APPEALS OF COMMISSIONER'S ORDERS.
 
