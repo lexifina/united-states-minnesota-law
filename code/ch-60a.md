@@ -54,11 +54,15 @@ INSURABLE INTEREST
 
 60A.0789 | REMEDIES.
 
-BREACH OF INSURANCE POLICY
+CONTRACTS
 
 60A.08 | CONTRACTS OF INSURANCE.
 
+AIRCRAFT INSURANCE
+
 60A.081 | AIRCRAFT INSURANCE.
+
+BREACH OF POLICY
 
 60A.0811 | BREACH OF INSURANCE POLICY; RECOVERY OF INTEREST.
 
@@ -1500,7 +1504,7 @@ Sections 60A.078 to 60A.0789 shall not:
 
 2009 c 52 s 9
 
-## BREACH OF INSURANCE POLICY
+## CONTRACTS
 
 ## 60A.08 CONTRACTS OF INSURANCE.
 
@@ -1606,6 +1610,8 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5
 
+## AIRCRAFT INSURANCE
+
 ## 60A.081 AIRCRAFT INSURANCE.
 
 ### Subdivision 1. Compliance exclusions prohibited; exception.
@@ -1634,6 +1640,8 @@ The provisions of this section shall not apply as to any policy issued covering 
 
 1969 c 629 s 1 ; 1976 c 241 s 1 ; 1985 c 248 s 70 ; 2008 c 182 s 1
 
+## BREACH OF POLICY
+
 ## 60A.0811 BREACH OF INSURANCE POLICY; RECOVERY OF INTEREST.
 
 ### Subdivision 1. Definitions.
@@ -1648,7 +1656,7 @@ For purposes of this section:
 
 (iii) a life insurance or disability insurance policy or contract; or
 
-(iv) a policy or contract issued by a township mutual fire insurance company or farmers mutual fire insurance company operating under chapter 65A or 67A;
+(iv) a policy or contract issued by a township mutual fire insurance company operating under chapter 65A;
 
 (2) "insured" means any named insured, additional insured, or insured under an insurance policy; and
 
@@ -1656,7 +1664,7 @@ For purposes of this section:
 
 (i) incorporated or organized in this state; or
 
-(ii) admitted, authorized, or licensed to do business or doing business in this state but not incorporated or organized in this state. Insurer does not include the joint underwriting association operating under chapter 62F or 62I; or a township mutual fire insurance company or farmers mutual fire insurance company operating under chapter 65A or 67A.
+(ii) admitted, authorized, or licensed to do business or doing business in this state but not incorporated or organized in this state. Insurer does not include the joint underwriting association operating under chapter 62F or 62I; or a township mutual fire insurance company operating under chapter 65A.
 
 ### Subd. 2. Interest.
 
@@ -1670,7 +1678,7 @@ This section applies to a court action or arbitration proceeding, including an a
 
 ### History:
 
-2009 c 148 s 1
+2009 c 148 s 1 ; 2012 c 187 art 1 s 10
 
 ## GROUP POLICIES
 
@@ -2858,7 +2866,7 @@ This section does not limit any powers otherwise available to the commissioner.
 
 ## 60A.1285 OTHER IMPAIRMENTS.
 
-If distressed or delinquent mortgage loans being valued according to section 60A.123, subdivisions 3 and 4 , are determined to be permanently impaired, a direct write-down must be recognized as a realized loss, and a new cost basis established.
+If distressed or delinquent mortgage loans being valued according to section 60A.123 , subdivisions 3 and 4, are determined to be permanently impaired, a direct write-down must be recognized as a realized loss, and a new cost basis established.
 
 ### History:
 
@@ -4316,15 +4324,13 @@ An insurer not otherwise licensed to engage in the business of insurance in Minn
 
 (1) is domiciled within a United States jurisdiction and authorized to write the type of insurance in its domiciliary jurisdiction; and
 
-(2) qualifies under one of the following items:
+(2) has capital and surplus or its equivalent under the laws of its domiciliary jurisdiction which equals the greater of:
 
-(i) has capital and surplus or its equivalent under the laws of its domiciliary jurisdiction which equals the greater of:
+(i) the minimum capital and surplus requirements under the laws of Minnesota; or
 
-(A) the minimum capital and surplus requirements under the laws of Minnesota; or
+(ii) $15,000,000.
 
-(B) $15,000,000; or
-
-(ii) the requirements of item (i)(A) may be satisfied by an insurer's possessing less than the minimum capital and surplus upon an affirmative finding of acceptability by the commissioner. The finding shall be based upon factors such as quality of management, capital and surplus of any parent company, company underwriting profit and investment income trends, market availability, and company record and reputation within the industry. In no event shall the commissioner make an affirmative finding of acceptability when the surplus lines insurer's capital and surplus is less than $4,500,000.
+The requirements of item (i) may be satisfied by an insurer's possessing less than the minimum capital and surplus upon an affirmative finding of acceptability by the commissioner. The finding shall be based upon factors such as quality of management, capital and surplus of any parent company, company underwriting profit and investment income trends, market availability, and company record and reputation within the industry. In no event shall the commissioner make an affirmative finding of acceptability when the surplus lines insurer's capital and surplus is less than $4,500,000.
 
 (c) Eligible surplus lines insurers domiciled within the United States shall file an annual statement and an annual financial audit, under the terms and conditions of section 60A.13, subdivisions 1, 3a, and 6 , and are subject to the penalties of section 72A.061 , and are subject to section 60A.03, subdivision 5 , in regard to those requirements. The commissioner also has the powers provided in section 60A.13, subdivision 2 , in regard to eligible surplus lines insurers.
 
@@ -4348,7 +4354,7 @@ Each eligible surplus lines insurer shall appoint the commissioner as its reside
 
 ### History:
 
-1981 c 221 s 11 ; 1986 c 444 ; 1987 c 358 s 95 ; 1992 c 564 art 1 s 23 ; 1994 c 426 s 8 ; 1994 c 485 s 11 ; 2011 c 108 s 20 ,21
+1981 c 221 s 11 ; 1986 c 444 ; 1987 c 358 s 95 ; 1992 c 564 art 1 s 23 ; 1994 c 426 s 8 ; 1994 c 485 s 11 ; 2011 c 108 s 20 ,21; 2012 c 187 art 1 s 11
 
 ## 60A.207 POLICIES TO INCLUDE NOTICE.
 
@@ -4510,7 +4516,7 @@ The services performed by the association shall be funded by a stamping fee asse
 
 ### Subd. 8. Data classification.
 
-Unless otherwise classified by statute, a temporary classification under section 13.06 , or federal law, information obtained by the commissioner from the association is public, except that any data identifying insureds or the Social Security number of a broker or any information derived therefrom is private data on individuals or nonpublic data as defined in section 13.02, subdivisions 9 and 12.
+Unless otherwise classified by statute, a temporary classification under section 13.06 , or federal law, information obtained by the commissioner from the association is public, except that any data identifying insureds or the Social Security number of a broker or any information derived therefrom is private data on individuals or nonpublic data as defined in section 13.02 , subdivisions 9 and 12.
 
 ### History:
 
@@ -5044,7 +5050,7 @@ An insurer or rate service organization otherwise required to file rates and for
 
 ### Subd. 2. Compliance certifications.
 
-An insurer or rate service organization shall file with the Department of Commerce on a prescribed form a description of the policy, amendment, or endorsement and a written certification signed by an officer of the insurer or the rate service organization that the forms, policies, amendments, and endorsements comply with all applicable Minnesota statutes, rules, and case law, and a copy of the policy, amendment, or endorsement. If the filing will impact rates, the filing must comply with section 70A.06, subdivisions 1 and 1a . Forms and rates filed under this procedure are effective upon receipt by the department. Anyone using the expedited filing procedures authorized by this section must provide copies of the form filings within 24 hours of receiving a request from the commissioner. Insurers may comply with this requirement by providing the form filings in paper or electronic format.
+An insurer or rate service organization shall file with the Department of Commerce on a prescribed form a description of the policy, amendment, or endorsement and a written certification signed by an officer of the insurer or the rate service organization that the forms, policies, amendments, and endorsements comply with all applicable Minnesota statutes, rules, and case law, and a copy of the policy, amendment, or endorsement. If the filing will impact rates, the filing must comply with section 70A.06 , subdivisions 1 and 1a. Forms and rates filed under this procedure are effective upon receipt by the department. Anyone using the expedited filing procedures authorized by this section must provide copies of the form filings within 24 hours of receiving a request from the commissioner. Insurers may comply with this requirement by providing the form filings in paper or electronic format.
 
 ### Subd. 3. Application of law.
 
@@ -5556,7 +5562,7 @@ Upon the occurrence of any of the following events, the health organization has 
 
 ### Subdivision 1. Confidentiality; prohibition on announcements.
 
-Section 60A.67, subdivisions 1 and 2 , apply to sections 60A.50 to 60A.592 .
+Section 60A.67 , subdivisions 1 and 2, apply to sections 60A.50 to 60A.592 .
 
 ### Subd. 2. Prohibition for rate making or premium setting.
 
@@ -5816,7 +5822,7 @@ Every domestic insurer that files a risk-based capital plan or revised risk-base
 
 (i) 15 days after the receipt of notice to file a copy of its risk-based capital plan or revised risk-based plan with the state; or
 
-(ii) the date on which the risk-based capital plan or revised risk-based capital plan is filed under section 60A.62, subdivisions 3 and 4 .
+(ii) the date on which the risk-based capital plan or revised risk-based capital plan is filed under section 60A.62 , subdivisions 3 and 4.
 
 ### History:
 
@@ -6664,7 +6670,7 @@ The insurer may employ suitable approximations and estimates, including, but not
 
 (1) all individual and group contracts with which level premiums are used; or
 
-(2) all individual and group contracts with respect to which, due to the gross premium pricing structure at issue, the value of the future benefits at any time exceeds the value of any appropriate future valuation net premiums at that time. This evaluation may be applied on a rating block basis if the total premiums for the block were developed to support the total risk assumed and expected expenses for the block each year, and a qualified actuary certifies the premium development. The actuary must state in the certification that premiums for the rating block were developed such that each year's premium was intended to cover that year's costs without any prefunding. If the premium is also intended to recover costs for any prior years, the actuary must also disclose the reasons for and magnitude of the recovery. The values specified in this clause must be determined on the basis specified in section 60A.766, subdivisions 1 to 4 .
+(2) all individual and group contracts with respect to which, due to the gross premium pricing structure at issue, the value of the future benefits at any time exceeds the value of any appropriate future valuation net premiums at that time. This evaluation may be applied on a rating block basis if the total premiums for the block were developed to support the total risk assumed and expected expenses for the block each year, and a qualified actuary certifies the premium development. The actuary must state in the certification that premiums for the rating block were developed such that each year's premium was intended to cover that year's costs without any prefunding. If the premium is also intended to recover costs for any prior years, the actuary must also disclose the reasons for and magnitude of the recovery. The values specified in this clause must be determined on the basis specified in section 60A.766 , subdivisions 1 to 4.
 
 (b) Contracts not requiring a contract reserve are:
 
@@ -7878,7 +7884,7 @@ A viatical settlement contract entered into in this state shall provide the viat
 
 ### Subd. 4. Right to rescind after mandated disclosures.
 
-The purchaser shall have the right to rescind a viatical settlement contract within three days after the disclosures mandated by section 60A.9577, subdivisions 5 and 6 , are received by the purchaser.
+The purchaser shall have the right to rescind a viatical settlement contract within three days after the disclosures mandated by section 60A.9577 , subdivisions 5 and 6, are received by the purchaser.
 
 ### Subd. 5. Payment of settlement proceeds.
 
@@ -8478,9 +8484,7 @@ Article VI. Meetings and Acts of the Commission
 
 3. The Commission shall meet at least once during each calendar year. Additional meeting shall be held as set forth in the Bylaws.
 
-Article VII. Rules and Operating Procedures: Rulemaking Functions
-
-of the Commission and Opting Out of Uniform Standards
+Article VII. Rules and Operating Procedures: Rulemaking Functions of the Commission and Opting Out of Uniform Standards
 
 1. Rulemaking Authority. The Commission shall promulgate reasonable Rules, including Uniform Standards, and Operating Procedures in order to effectively and efficiently achieve the purposes of this Compact. Notwithstanding the foregoing, in the event the Commission exercises its rulemaking authority in a manner that is beyond the scope of the purposes of this Act, or the powers granted hereunder, then such an action by the Commission shall be invalid and have no force and effect.
 
