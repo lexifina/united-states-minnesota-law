@@ -1,4 +1,4 @@
-### CHAPTER 3A. LEGISLATORS' RETIREMENT
+### CHAPTER 3A. LEGISLATORS RETIREMENT PLAN
 
 Section | Headnote
 
@@ -358,7 +358,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 (b) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring before July 1, 2003, must be paid from the legislators retirement fund created under section 3A.03, subdivision 3 , until the assets of the fund are exhausted and at that time, the amount necessary to fund the retirement allowances under this paragraph is appropriated from the general fund to the director to pay pension obligations to the retiree.
 
-(c) Retirement allowances payable to retired legislators and their survivors under this chapter must be adjusted as provided in sections 3A.02, subdivision 6, and 356.415 .
+(c) Retirement allowances payable to retired legislators and their survivors under this chapter must be adjusted as provided in sections 3A.02, subdivision 6 , and 356.415 .
 
 ### History:
 
