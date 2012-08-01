@@ -184,7 +184,7 @@ The director, at the direction of the state board, shall:
 
 (7) cause securities acquired to be kept in the custody of the commissioner of management and budget or other depositories consistent with chapter 356A, as the state board deems appropriate;
 
-(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year. The report must be prepared so as to provide the legislature and the people of the state with a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds whose assets are invested by the state board, and the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, money managers, and brokerage organizations and the amount of these commissions or other fees. The report must contain financial statements for funds managed by the board prepared in accordance with generally accepted accounting principles. The report must include an executive summary;
+(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year. The report must be prepared so as to provide the legislature and the people of the state with a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds whose assets are invested by the state board, and the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, money managers, and brokerage organizations and the amount of these commissions or other fees. The report must include an executive summary;
 
 (9) include on the state board's Web site its annual report and an executive summary of its quarterly reports;
 
@@ -208,7 +208,7 @@ The annual expenses incurred by the State Board of Investment will be apportione
 
 ### History:
 
-1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109
+1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109; 2012 c 286 art 10 s 1
 
 ## 11A.075 DISCLOSURE OF EXPENSE REIMBURSEMENT.
 
@@ -254,7 +254,7 @@ A member of the council shall be indemnified and held harmless by the state for 
 
 ### Subd. 6. Conflict of interest; economic interest statement.
 
-No member of the council may participate in deliberations or vote on any matter before the council which will or is likely to result in direct, measurable economic gain to the member. Additionally, no member of the council appointed by the state board may participate in deliberations or vote on any matter before the council which will or is likely to result in direct, measurable economic gain to that member's employer. Members of the council shall file with the Campaign Finance and Public Disclosure Board an economic interest statement in a manner as prescribed by section 10A.09, subdivisions 5 and 6 .
+No member of the council may participate in deliberations or vote on any matter before the council which will or is likely to result in direct, measurable economic gain to the member. Additionally, no member of the council appointed by the state board may participate in deliberations or vote on any matter before the council which will or is likely to result in direct, measurable economic gain to that member's employer. Members of the council shall file with the Campaign Finance and Public Disclosure Board an economic interest statement in a manner as prescribed by section 10A.09 , subdivisions 5 and 6.
 
 ### History:
 
@@ -356,13 +356,13 @@ Any realized gains or losses in the value of investments incurred by a transferr
 
 ### Subd. 9. Valuation of units.
 
-(1) Valuation of units for the accounts in the Minnesota combined investment funds shall be performed as of the last business day of each month, or more frequently should the state board determine that additional valuation dates are necessary.
+(a) Valuation of units for the accounts in the Minnesota combined investment funds shall be performed as of the last business day of each month, or more frequently should the state board determine that additional valuation dates are necessary.
 
-(2) The value of a unit for each account shall be determined by the following procedure:
+(b) The value of a unit for each account shall be determined by the following procedure:
 
-(a) As of the close of business on the valuation date the state board shall determine the fair market value of each asset in each account, using the references, pricing services, consultants, or other methods as the state board deems appropriate.
+(1) As of the close of business on the valuation date the state board shall determine the fair market value of each asset in each account, using the references, pricing services, consultants, or other methods as the state board deems appropriate.
 
-(b) The sum total of the market value of all securities plus cash, less the value of undistributed income in each account, shall be divided by the number of units issued and outstanding for the account to determine the value per account unit.
+(2) The sum total of the market value of all securities plus cash, less the value of undistributed income in each account, shall be divided by the number of units issued and outstanding for the account to determine the value per account unit.
 
 ### Subd. 10. Purchase and redemption of units.
 
@@ -394,11 +394,11 @@ The executive director of the state board shall keep accounting records. The rec
 
 ### Subd. 14. Reports required.
 
-As of each valuation date, or as often as the state board determines, each participant shall be informed of the number of units owned and the current value of the units. Annually, the state board shall provide each participant financial statements prepared in accordance with generally accepted accounting principles.
+As of each valuation date, or as often as the state board determines, each participant shall be informed of the number of units owned and the current value of the units.
 
 ### History:
 
-1980 c 607 art 14 s 12 ; 1981 c 37 s 2 ; 1984 c 383 s 1 ; 1985 c 224 s 1 ; 1990 c 426 art 1 s 3 ; 1992 c 539 s 1 ; 1993 c 300 s 2 -5
+1980 c 607 art 14 s 12 ; 1981 c 37 s 2 ; 1984 c 383 s 1 ; 1985 c 224 s 1 ; 1990 c 426 art 1 s 3 ; 1992 c 539 s 1 ; 1993 c 300 s 2 -5; 2012 c 286 art 10 s 2
 
 ## 11A.15 STATE BOND FUND.
 
@@ -692,23 +692,33 @@ The city may deposit money in the account and may withdraw money from the accoun
 
 ### Subdivision 1. Securities generally.
 
-The state board shall have the authority to purchase, sell, lend or exchange the following securities for funds or accounts specifically made subject to this section including puts and call options and future contracts traded on a contract market regulated by a governmental agency or by a financial institution regulated by a governmental agency. These securities may be owned as units in commingled trusts that own the securities described in subdivisions 2 to 6. Any agreement to lend securities must be concurrently collateralized with cash or securities with a market value of not less than 100 percent of the market value of the loaned securities at the time of the agreement. Any agreement for put and call options and futures contracts may only be entered into with a fully offsetting amount of cash or securities. Only securities authorized by this section, excluding those under subdivision 6, paragraph (a), clauses (1) to (4), may be accepted as collateral or offsetting securities.
+(a) The state board is authorized to purchase, sell, lend, and exchange the securities specified in this section, for funds or accounts specifically made subject to this section, including puts and call options and future contracts traded on a contract market regulated by a governmental agency or by a financial institution regulated by a governmental agency. These securities may be owned directly or through shares in exchange-traded or mutual funds, or as units in commingled trusts, subject to any limitations as specified in this section.
+
+(b) Any agreement to lend securities must be concurrently collateralized with cash or securities with a market value of not less than 100 percent of the market value of the loaned securities at the time of the agreement. Any agreement for put and call options and futures contracts may only be entered into with a fully offsetting amount of cash or securities. Only securities authorized by this section, excluding those under subdivision 6, paragraph (a), clauses (1) to (3), may be accepted as collateral or offsetting securities.
 
 ### Subd. 2. Government obligations.
 
-The state board may invest funds in governmental bonds, notes, bills, mortgages, and other evidences of indebtedness provided the issue is backed by the full faith and credit of the issuer or the issue is rated among the top four quality rating categories by a nationally recognized rating agency. The obligations in which the board may invest under this subdivision include guaranteed or insured issues of (a) the United States, its agencies, its instrumentalities, or organizations created and regulated by an act of Congress; (b) Canada and its provinces, provided the principal and interest is payable in United States dollars; (c) the states and their municipalities, political subdivisions, agencies or instrumentalities; (d) the International Bank for Reconstruction and Development, the Inter-American Development Bank, the Asian Development Bank, the African Development Bank, or any other United States government sponsored organization of which the United States is a member, provided the principal and interest is payable in United States dollars.
+The state board is authorized to invest funds in governmental bonds, notes, bills, mortgages, and other evidences of indebtedness if the issue is backed by the full faith and credit of the issuer or if the issue is rated among the top four quality rating categories by a nationally recognized rating agency. The obligations in which the board may invest under this subdivision are guaranteed or insured issues of:
+
+(1) the United States, its agencies, its instrumentalities, or organizations created and regulated by an act of Congress;
+
+(2) the Dominion of Canada or any of its provinces, provided the principal and interest are payable in United States dollars;
+
+(3) any of the states or any of their municipalities, political subdivisions, agencies, or instrumentalities; and
+
+(4) any United States government sponsored organization of which the United States is a member, if the principal and interest are payable in United States dollars.
 
 ### Subd. 3. Corporate obligations.
 
-(a) The state board may invest funds in bonds, notes, debentures, transportation equipment obligations, or any other longer term evidences of indebtedness issued or guaranteed by a corporation organized under the laws of the United States or any state thereof, or the Dominion of Canada or any province thereof provided that:
+(a) The state board is authorized to invest funds in bonds, notes, debentures, transportation equipment obligations, and any other longer term evidences of indebtedness issued or guaranteed by a corporation organized under the laws of the United States or any state of the United States, or the Dominion of Canada or any Canadian province if:
 
-(1) the principal and interest of obligations of corporations incorporated or organized under the laws of the Dominion of Canada or any province thereof shall be payable in United States dollars; and
+(1) the principal and interest of obligations of corporations incorporated or organized under the laws of the Dominion of Canada or any Canadian province are payable in United States dollars; and
 
-(2) obligations shall be rated among the top four quality categories by a nationally recognized rating agency.
+(2) the obligations are rated among the top four quality categories by a nationally recognized rating agency.
 
-(b) The state board may invest in unrated corporate obligations or in corporate obligations that are not rated among the top four quality categories as provided in paragraph (a), clause (2), provided that:
+(b) The state board may invest in unrated corporate obligations or in corporate obligations that are not rated among the top four quality categories as provided in paragraph (a), clause (2), if:
 
-(1) the aggregate value of these obligations may not exceed five percent of the market or book value, whichever is less, of the fund for which the state board is investing;
+(1) the aggregate value of these obligations does not exceed five percent of the market value of the fund for which the state board is investing;
 
 (2) the state board's participation is limited to 50 percent of a single offering subject to this paragraph; and
 
@@ -716,61 +726,61 @@ The state board may invest funds in governmental bonds, notes, bills, mortgages,
 
 ### Subd. 4. Other obligations.
 
-(a) The state board may invest funds in bankers acceptances, certificates of deposit, deposit notes, commercial paper, mortgage securities and asset backed securities, repurchase agreements and reverse repurchase agreements, guaranteed investment contracts, savings accounts, and guaranty fund certificates, surplus notes, or debentures of domestic mutual insurance companies if they conform to the following provisions:
+(a) The state board is authorized to invest funds in:
 
-(1) bankers acceptances and deposit notes of United States banks are limited to those issued by banks rated in the highest four quality categories by a nationally recognized rating agency;
+(1) bankers acceptances and deposit notes if issued by a United States bank that is rated in the highest four quality categories by a nationally recognized rating agency;
 
-(2) certificates of deposit are limited to those issued by (i) United States banks and savings institutions that are rated in the top four quality categories by a nationally recognized rating agency or whose certificates of deposit are fully insured by federal agencies; or (ii) credit unions in amounts up to the limit of insurance coverage provided by the National Credit Union Administration;
+(2) certificates of deposit if issued by a United States bank or savings institution that is rated in the top four quality categories by a nationally recognized rating agency or whose certificates of deposit are fully insured by federal agencies, or certificates of deposits issued by a credit union in an amount within the limit of the insurance coverage provided by the National Credit Union Administration;
 
-(3) commercial paper is limited to those issued by United States corporations or their Canadian subsidiaries and rated in the highest two quality categories by a nationally recognized rating agency;
+(3) commercial paper if issued by a United States corporation or its Canadian subsidiary and if rated in the highest two quality categories by a nationally recognized rating agency;
 
-(4) mortgage securities shall be rated in the top four quality categories by a nationally recognized rating agency;
+(4) mortgage securities and asset-backed securities if rated in the top four quality categories by a nationally recognized rating agency;
 
-(5) collateral for repurchase agreements and reverse repurchase agreements is limited to letters of credit and securities authorized in this section;
+(5) repurchase agreements and reverse repurchase agreements if collateralized with letters of credit or securities authorized in this section;
 
-(6) guaranteed investment contracts are limited to those issued by insurance companies or banks rated in the top four quality categories by a nationally recognized rating agency or to alternative guaranteed investment contracts where the underlying assets comply with the requirements of this section;
+(6) guaranteed investment contracts if issued by an insurance company or a bank that is rated in the top four quality categories by a nationally recognized rating agency or alternative guaranteed investment contracts if the underlying assets comply with the requirements of this section;
 
-(7) savings accounts are limited to those fully insured by federal agencies; and
+(7) savings accounts if fully insured by a federal agency; and
 
-(8) asset backed securities shall be rated in the top four quality categories by a nationally recognized rating agency.
+(8) guaranty fund certificates, surplus notes, or debentures if issued by a domestic mutual insurance company.
 
 (b) Sections 16A.58 , 16C.03, subdivision 4 , and 16C.05 do not apply to certificates of deposit and collateralization agreements executed by the state board under paragraph (a), clause (2).
 
-(c) In addition to investments authorized by paragraph (a), clause (4), the state board may purchase from the Minnesota Housing Finance Agency all or any part of a pool of residential mortgages, not in default, that has previously been financed by the issuance of bonds or notes of the agency. The state board may also enter into a commitment with the agency, at the time of any issue of bonds or notes, to purchase at a specified future date, not exceeding 12 years from the date of the issue, the amount of mortgage loans then outstanding and not in default that have been made or purchased from the proceeds of the bonds or notes. The state board may charge reasonable fees for any such commitment and may agree to purchase the mortgage loans at a price sufficient to produce a yield to the state board comparable, in its judgment, to the yield available on similar mortgage loans at the date of the bonds or notes. The state board may also enter into agreements with the agency for the investment of any portion of the funds of the agency. The agreement must cover the period of the investment, withdrawal privileges, and any guaranteed rate of return.
+(c) In addition to investments authorized by paragraph (a), clause (4), the state board is authorized to purchase from the Minnesota Housing Finance Agency all or any part of a pool of residential mortgages, not in default, that has previously been financed by the issuance of bonds or notes of the agency. The state board may also enter into a commitment with the agency, at the time of any issue of bonds or notes, to purchase at a specified future date, not exceeding 12 years from the date of the issue, the amount of mortgage loans then outstanding and not in default that have been made or purchased from the proceeds of the bonds or notes. The state board may charge reasonable fees for any such commitment and may agree to purchase the mortgage loans at a price sufficient to produce a yield to the state board comparable, in its judgment, to the yield available on similar mortgage loans at the date of the bonds or notes. The state board may also enter into agreements with the agency for the investment of any portion of the funds of the agency. The agreement must cover the period of the investment, withdrawal privileges, and any guaranteed rate of return.
 
 ### Subd. 5. Corporate stocks.
 
-The state board may invest funds in stocks or convertible issues of any corporation organized under the laws of the United States or the states thereof, the Dominion of Canada or its provinces, or any corporation listed on an exchange regulated by an agency of the United States or Canadian national government, if they conform to the following provisions:
+The state board is authorized to invest funds in stocks or convertible issues of any corporation organized under the laws of the United States or any of its states, the Dominion of Canada or any of its provinces, or any corporation listed on an exchange that is regulated by an agency of the United States or of the Canadian national government.
 
-(a) The aggregate value of corporate stock investments, as adjusted for realized profits and losses, shall not exceed 85 percent of the market or book value, whichever is less, of a fund, less the aggregate value of investments according to subdivision 6;
+An investment in any corporation must not exceed five percent of the total outstanding shares of that corporation, except that the state board may hold up to 20 percent of the shares of a real estate investment trust and up to 20 percent of the shares of a closed-end mutual fund.
 
-(b) Investments shall not exceed five percent of the total outstanding shares of any one corporation, except that the state board may hold up to 20 percent of the shares of a real estate investment trust and up to 20 percent of the shares of a closed-end mutual fund.
+### Subd. 5a. Asset mix limitations.
+
+The aggregate value of investments under subdivision 5, plus the aggregate value of all investments under subdivision 6, must not exceed 85 percent of the market value of a fund.
 
 ### Subd. 6. Other investments.
 
-(a) In addition to the investments authorized in subdivisions 1 to 5, and subject to the provisions in paragraph (b), the state board may invest funds in:
+(a) In addition to the investments authorized in subdivisions 1 to 5, and subject to the provisions in paragraph (b), the state board is authorized to invest funds in:
 
-(1) venture capital investment businesses through participation in limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations;
+(1) equity and debt investment businesses through participation in limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations;
 
-(2) real estate ownership interests or loans secured by mortgages or deeds of trust or shares of real estate investment trusts through investment in limited partnerships, bank sponsored collective funds, trusts, mortgage participation agreements, and insurance company commingled accounts, including separate accounts;
+(2) real estate ownership interests or loans secured by mortgages or deeds of trust or shares of real estate investment trusts through investment in limited partnerships, bank-sponsored collective funds, trusts, mortgage participation agreements, and insurance company commingled accounts, including separate accounts;
 
-(3) regional and mutual funds through bank sponsored collective funds and open-end investment companies registered under the Federal Investment Company Act of 1940, and closed-end mutual funds listed on an exchange regulated by a governmental agency;
+(3) resource investments through limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations; and
 
-(4) resource investments through limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations; and
-
-(5) international securities.
+(4) international securities.
 
 (b) The investments authorized in paragraph (a) must conform to the following provisions:
 
-(1) the aggregate value of all investments made according to paragraph (a), clauses (1) to (4), may not exceed 35 percent of the market value of the fund for which the state board is investing;
+(1) the aggregate value of all investments made under paragraph (a), clauses (1) to (3), may not exceed 35 percent of the market value of the fund for which the state board is investing;
 
-(2) there must be at least four unrelated owners of the investment other than the state board for investments made under paragraph (a), clause (1), (2), (3), or (4);
+(2) there must be at least four unrelated owners of the investment other than the state board for investments made under paragraph (a), clause (1), (2), or (3);
 
-(3) state board participation in an investment vehicle is limited to 20 percent thereof for investments made under paragraph (a), clause (1), (2), (3), or (4); and
+(3) state board participation in an investment vehicle is limited to 20 percent thereof for investments made under paragraph (a), clause (1), (2), or (3); and
 
 (4) state board participation in a limited partnership does not include a general partnership interest or other interest involving general liability. The state board may not engage in any activity as a limited partner which creates general liability.
 
-(c) All financial, business, or proprietary data collected, created, received, or maintained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (4), are nonpublic data under section 13.02, subdivision 9 . As used in this paragraph, "financial, business, or proprietary data" means data, as determined by the responsible authority for the state board, that is of a financial, business, or proprietary nature, the release of which could cause competitive harm to the state board, the legal entity in which the state board has invested or has considered an investment, the managing entity of an investment, or a portfolio company in which the legal entity holds an interest. As used in this section, "business data" is data described in section 13.591, subdivision 1 . Regardless of whether they could be considered financial, business, or proprietary data, the following data received, prepared, used, or retained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (4), are public at all times:
+(c) All financial, business, or proprietary data collected, created, received, or maintained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (3), are nonpublic data under section 13.02, subdivision 9 . As used in this paragraph, "financial, business, or proprietary data" means data, as determined by the responsible authority for the state board, that is of a financial, business, or proprietary nature, the release of which could cause competitive harm to the state board, the legal entity in which the state board has invested or has considered an investment, the managing entity of an investment, or a portfolio company in which the legal entity holds an interest. As used in this section, "business data" is data described in section 13.591, subdivision 1 . Regardless of whether they could be considered financial, business, or proprietary data, the following data received, prepared, used, or retained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (3), are public at all times:
 
 (1) the name and industry group classification of the legal entity in which the state board has invested or in which the state board has considered an investment;
 
@@ -786,11 +796,11 @@ The state board may invest funds in stocks or convertible issues of any corporat
 
 ### Subd. 7. Appropriation.
 
-There is annually appropriated to the state board, from the assets of the funds for which the state board invests pursuant to subdivision 6, clause (a), sums sufficient to pay the costs for the management of these funds by private management firms.
+There is annually appropriated to the state board, from the assets of the funds for which the state board invests relating to authorized investments under subdivision 6, paragraph (a), sums sufficient to pay the costs for the management of these assets by private management firms.
 
 ### History:
 
-1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90
+1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3
 
 ## 11A.241 INVESTMENT IN NORTHERN IRELAND.
 
