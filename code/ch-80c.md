@@ -594,17 +594,13 @@ As used in this section, the terms defined in this subdivision have the meanings
 
 (d) Nothing in this subdivision prohibits a motor fuel franchisor from altering, modifying, or remodeling a full-service station, without payment to the franchisee, following the expiration of the franchise relationship based upon termination or nonrenewal of the franchise relationship in accordance with United States Code, title 15, section 2802(b)(3)(D).
 
-[See Note.]
-
 ### Subd. 3. Enforcement.
 
 The attorney general or any aggrieved party may institute a civil action in the district court for an injunction prohibiting any violation of subdivision 2 and an award of costs, disbursements, and reasonable attorney's fees. It is no defense to the action that the state or aggrieved party may have adequate remedies at law.
 
 ### History:
 
-1984 c 444 s 1 -3; 1988 c 663 s 2 ,3; 2010 c 264 art 2 s 1
-
-NOTE: The amendment to subdivision 2 by Laws 2010, chapter 264, article 2, section 1, is effective August 1, 2011. Laws 2010, chapter 264, article 2, section 9.
+1984 c 444 s 1 -3; 1988 c 663 s 2 ,3; 2010 c 264 art 2 s 1 , 9
 
 ## 80C.147 CHANGE IN OWNERSHIP.
 
