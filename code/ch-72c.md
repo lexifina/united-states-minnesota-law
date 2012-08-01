@@ -232,7 +232,7 @@ A Flesch scale analysis readability score shall be measured as provided in this 
 
 (1) For contracts containing 10,000 words or less of text, the entire contract shall be analyzed. For contracts containing more than 10,000 words the readability of two 200 word samples per page may be analyzed in lieu of the entire contract. The samples shall be separated by at least 20 printed lines. For purposes of this clause a word shall be counted as five printed characters or spaces between characters.
 
-(2)(a)(i) The number of words and sentences in the text shall be counted and the total number of words divided by the total number of sentences. The figure obtained shall be multiplied by a factor of 1.015 .
+(2)(a)(i) The number of words and sentences in the text shall be counted and the total number of words divided by the total number of sentences. The figure obtained shall be multiplied by a factor of 1.015.
 
 (ii) The total number of syllables shall be counted and divided by the total number of words. The figure obtained shall be multiplied by a factor of 84.6.
 
