@@ -1134,13 +1134,13 @@ Data collection must continue for a sufficient time to permit: adequate analysis
 
 (b) Raw unaggregated data collected from household and employer surveys used by the commissioner to monitor the number of uninsured individuals, reasons for lack of insurance coverage, and to evaluate the effectiveness of health care reform, are subject to the same data classifications as data collected pursuant to sections 62J.301 to 62J.42 .
 
-(c) Notwithstanding sections 13.03, subdivisions 6 to 8 ; 13.10, subdivisions 1 to 4 ; and 138.17 , data received by the commissioner pursuant to sections 62J.301 to 62J.42 , shall retain the classification designated under this section and shall not be disclosed other than pursuant to this section.
+(c) Notwithstanding sections 13.03 , subdivisions 6 to 8; 13.10 , subdivisions 1 to 4; and 138.17 , data received by the commissioner pursuant to sections 62J.301 to 62J.42 , shall retain the classification designated under this section and shall not be disclosed other than pursuant to this section.
 
 (d) Summary data collected to fulfill the data and research initiatives authorized by sections 62J.301 to 62J.42 may be disseminated under section 13.05, subdivision 7 . For the purposes of this section, summary data includes nonpublic data not on individuals.
 
 (e) Notwithstanding paragraph (a), the commissioner may publish nonpublic or private data collected pursuant to sections 62J.301 to 62J.42 on health care costs and spending, quality and outcomes, and utilization for health care institutions, individual health care professionals and groups of health care professionals, and group purchasers, with a description of the methodology used for analysis. The commissioner may not make public any patient identifying information except as specified in law. The commissioner shall not reveal the name of an institution, group of professionals, individual health care professional, or group purchaser until after the institution, group of professionals, individual health care professional, or group purchaser has had 21 days to review the data and comment. The commissioner shall include comments received in the release of the data.
 
-(f) A provider or group purchaser may contest whether the data meets the criteria of section 62J.311, subdivision 2 , paragraph (a), clause (2), in accordance with a contested case proceeding as set forth in sections 14.57 to 14.62 , subject to appeal in accordance with sections 14.63 to 14.68 . To obtain a contested case hearing, the provider or group purchaser must make a written request to the commissioner before the end of the time period for review and comment. Within ten days of the assignment of an administrative law judge, the provider or group purchaser shall make a clear showing to the administrative law judge of probable success in a hearing on the issue of whether the data are accurate and valid and were collected based on the criteria of section 62J.311, subdivision 2 , paragraph (a), clause (2). If the administrative law judge determines that the provider or group purchaser has made such a showing, the data shall remain private or nonpublic during the contested case proceeding and appeal. If the administrative law judge determines that the provider or group purchaser has not made such a showing, the commissioner may publish the data immediately, with comments received in the release of the data. The contested case proceeding and subsequent appeal is not an exclusive remedy and any person may seek a remedy pursuant to section 13.08, subdivisions 1 to 4 , or as otherwise authorized by law.
+(f) A provider or group purchaser may contest whether the data meets the criteria of section 62J.311, subdivision 2 , paragraph (a), clause (2), in accordance with a contested case proceeding as set forth in sections 14.57 to 14.62 , subject to appeal in accordance with sections 14.63 to 14.68 . To obtain a contested case hearing, the provider or group purchaser must make a written request to the commissioner before the end of the time period for review and comment. Within ten days of the assignment of an administrative law judge, the provider or group purchaser shall make a clear showing to the administrative law judge of probable success in a hearing on the issue of whether the data are accurate and valid and were collected based on the criteria of section 62J.311, subdivision 2 , paragraph (a), clause (2). If the administrative law judge determines that the provider or group purchaser has made such a showing, the data shall remain private or nonpublic during the contested case proceeding and appeal. If the administrative law judge determines that the provider or group purchaser has not made such a showing, the commissioner may publish the data immediately, with comments received in the release of the data. The contested case proceeding and subsequent appeal is not an exclusive remedy and any person may seek a remedy pursuant to section 13.08 , subdivisions 1 to 4, or as otherwise authorized by law.
 
 ### Subd. 5a.
 
@@ -1462,7 +1462,7 @@ To meet the requirements of subdivision 1, hospitals and health care providers m
 
 Development of state agency information systems necessary to implement this section is subject to the authority of the Office of Enterprise Technology in chapter 16E, including, but not limited to:
 
-(1) evaluation and approval of the system as specified in section 16E.03, subdivisions 3 and 4;
+(1) evaluation and approval of the system as specified in section 16E.03 , subdivisions 3 and 4;
 
 (2) review of the system to ensure compliance with security policies, guidelines, and standards as specified in section 16E.03, subdivision 7 ; and
 
@@ -1496,7 +1496,7 @@ For purposes of subdivisions 7 to 11, the following terms have the meanings give
 
 (c) Eligible providers and eligible hospitals enrolled in the Minnesota electronic health record incentives program must retain all records supporting eligibility for a minimum of six years.
 
-(d) The commissioner shall determine the allowable methodology options to be used by eligible providers and eligible hospitals for purposes of attesting to and calculating their Medicaid patient volume per Code of Federal Regulations, title 42, part 495.306 .
+(d) The commissioner shall determine the allowable methodology options to be used by eligible providers and eligible hospitals for purposes of attesting to and calculating their Medicaid patient volume per Code of Federal Regulations, title 42, part 495.306.
 
 (e) Minnesota electronic health record incentives program payments must be processed and paid to the tax identification number designated by the eligible provider or eligible hospital.
 
@@ -1630,9 +1630,13 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 (2) federally qualified health centers;
 
-(3) entities that serve uninsured, underinsured, and medically underserved individuals, regardless of whether such area is urban or rural; and
+(3) entities that serve uninsured, underinsured, and medically underserved individuals, regardless of whether such area is urban or rural;
 
-(4) individual or small group practices that are primarily focused on primary care.
+(4) individual or small group practices that are primarily focused on primary care;
+
+(5) nursing facilities certified to participate in the medical assistance program; and
+
+(6) providers enrolled in the elderly waiver program of customized living or 24-hour customized living of the medical assistance program, if at least half of their annual operating revenue is paid under the medical assistance program.
 
 (c) An eligible applicant must submit a loan application to the commissioner of health on forms prescribed by the commissioner. The application must include, at a minimum:
 
@@ -1678,7 +1682,7 @@ Data collected by the commissioner of health on the application to determine eli
 
 ### History:
 
-2007 c 147 art 15 s 3 ; 2009 c 79 art 4 s 2 ; 2009 c 102 s 2
+2007 c 147 art 15 s 3 ; 2009 c 79 art 4 s 2 ; 2009 c 102 s 2 ; 2012 c 247 art 4 s 1
 
 ## ELECTRONIC PRESCRIPTION DRUG PROGRAM
 
@@ -1690,7 +1694,7 @@ For the purposes of this section, the following terms have the meanings given.
 
 (a) "Backward compatible" means that the newer version of a data transmission standard would retain, at a minimum, the full functionality of the versions previously adopted, and would permit the successful completion of the applicable transactions with entities that continue to use the older versions.
 
-(b) "Dispense" or "dispensing" has the meaning given in section 151.01, subdivision 30. Dispensing does not include the direct administering of a controlled substance to a patient by a licensed health care professional.
+(b) "Dispense" or "dispensing" has the meaning given in section 151.01, subdivision 30 . Dispensing does not include the direct administering of a controlled substance to a patient by a licensed health care professional.
 
 (c) "Dispenser" means a person authorized by law to dispense a controlled substance, pursuant to a valid prescription.
 
@@ -1727,6 +1731,8 @@ For the purposes of this section, the following terms have the meanings given.
 (b) If transactions described in this section are conducted, they must be done electronically using the standards described in this section. Nothing in this section requires providers, group purchasers, prescribers, or dispensers to electronically conduct transactions that are expressly prohibited by other sections or federal law.
 
 (c) Providers, group purchasers, prescribers, and dispensers must use either HL7 messages or the NCPDP SCRIPT Standard to transmit prescriptions or prescription-related information internally when the sender and the recipient are part of the same legal entity. If an entity sends prescriptions outside the entity, it must use the NCPDP SCRIPT Standard or other applicable standards required by this section. Any pharmacy within an entity must be able to receive electronic prescription transmittals from outside the entity using the adopted NCPDP SCRIPT Standard. This exemption does not supersede any Health Insurance Portability and Accountability Act (HIPAA) requirement that may require the use of a HIPAA transaction standard within an organization.
+
+(d) Notwithstanding paragraph (a), any clinic with two or fewer practicing physicians is exempt from this subdivision if the clinic is making a good-faith effort to meet the electronic health records system requirement under section 62J.495 that includes an electronic prescribing component. This paragraph expires January 1, 2015.
 
 ### Subd. 3. Standards for electronic prescribing.
 
@@ -1780,7 +1786,7 @@ For the purposes of this section, the following terms have the meanings given.
 
 ### History:
 
-2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5
+2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5; 2012 c 253 art 1 s 1
 
 ## HEALTH CARE INFORMATION EXCHANGE
 
@@ -2268,7 +2274,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### Subd. 16a. Standard transaction.
 
-"Standard transaction" means a transaction that is defined in Code of Federal Regulations, title 45, part 162.103 , and that meets the requirements of the single, uniform companion guides described in section 62J.536 .
+"Standard transaction" means a transaction that is defined in Code of Federal Regulations, title 45, part 162.103, and that meets the requirements of the single, uniform companion guides described in section 62J.536 .
 
 ### Subd. 17. Uniform billing form CMS 1450.
 
@@ -2388,15 +2394,15 @@ Subdivision 1a is effective concurrent with the date of required compliance for 
 
 (d) Beginning January 15, 2009, all health care providers must accept from group purchasers the eligibility for a health plan transaction described under Code of Federal Regulations, title 45, part 162, subpart L. Beginning December 15, 2009, all health care providers must accept from group purchasers the health care payment and remittance advice transaction described under Code of Federal Regulations, title 45, part 162, subpart P.
 
-(e) Beginning January 1, 2012, all health care providers, health care clearinghouses, and group purchasers must provide an appropriate, standard, electronic acknowledgment when receiving the health care claims or equivalent encounter information transaction or the health care payment and remittance advice transaction. The acknowledgment provided must be based on one or more of the following American National Standards Institute, Accredited Standards Committee X12 standard transactions:
+(e) Beginning January 1, 2012, all health care providers, health care clearinghouses, and group purchasers must provide an appropriate, standard, electronic acknowledgment when receiving the health care claims or equivalent encounter information transaction or the health care payment and remittance advice transaction. The acknowledgment provided must be based on one or more of the following American National Standards Institute, Accredited Standards Committee X12 standard transactions or National Council for Prescription Drug Program (NCPDP) standards:
 
 (1) TA1;
 
-(2) 997;
+(2) 999;
 
-(3) 999; or
+(3) 277CA; or
 
-(4) 277CA.
+(4) the appropriate NCPDP response standard as the electronic acknowledgment.
 
 Health care providers, health care clearinghouses, and group purchasers may send and receive more than one type of standard acknowledgment as mutually agreed upon. The mutually agreed upon acknowledgments must be exchanged electronically. Electronic exchanges of acknowledgments do not include e-mail or facsimile.
 
@@ -2548,7 +2554,7 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 ### History:
 
-2007 c 147 art 15 s 4 ; 2008 c 305 s 6 -8; 2010 c 243 s 3 -5
+2007 c 147 art 15 s 4 ; 2008 c 305 s 6 -8; 2010 c 243 s 3 -5; 2012 c 253 art 1 s 2
 
 ## 62J.54 IDENTIFICATION AND IMPLEMENTATION OF UNIQUE IDENTIFIERS.
 
@@ -2710,7 +2716,7 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 ### Subd. 3. Scope.
 
-For purposes of sections 62J.50 to 62J.61 , the uniform remittance advice report and the uniform explanation of benefits document format specified in subdivision 4 shall apply to all health care services delivered by a health care provider or health care provider organization in Minnesota, regardless of the location of the payer. Health care services not paid on an individual claims basis, such as capitated payments, are not included in this section. A health plan company is excluded from the requirements in subdivisions 1 and 2 if they comply with section 62A.01, subdivisions 2 and 3 .
+For purposes of sections 62J.50 to 62J.61 , the uniform remittance advice report and the uniform explanation of benefits document format specified in subdivision 4 shall apply to all health care services delivered by a health care provider or health care provider organization in Minnesota, regardless of the location of the payer. Health care services not paid on an individual claims basis, such as capitated payments, are not included in this section. A health plan company is excluded from the requirements in subdivisions 1 and 2 if they comply with section 62A.01 , subdivisions 2 and 3.
 
 ### Subd. 4. Specifications.
 
@@ -2738,7 +2744,7 @@ The requirements in subdivisions 1 and 2 are effective June 30, 2007. The requir
 
 ### Subdivision 1. Requirements for identification card.
 
-All individuals with health care coverage shall be issued Minnesota uniform health care identification cards by group purchasers as of January 1, 1998, unless the requirements of section 62A.01, subdivisions 2 and 3 , are met. If a health benefit plan issued by a group purchaser provides coverage for prescription drugs, the group purchaser shall include uniform prescription drug information on the uniform health care identification card issued to its enrollees on or after July 1, 2003. Nothing in this section requires a group purchaser to issue a separate card containing uniform prescription drug information, provided that the Minnesota uniform health care identification card can accommodate the information necessary to process prescription drug claims as required by this section. The Minnesota uniform health care identification cards shall comply with the standards prescribed in this section.
+All individuals with health care coverage shall be issued Minnesota uniform health care identification cards by group purchasers as of January 1, 1998, unless the requirements of section 62A.01 , subdivisions 2 and 3, are met. If a health benefit plan issued by a group purchaser provides coverage for prescription drugs, the group purchaser shall include uniform prescription drug information on the uniform health care identification card issued to its enrollees on or after July 1, 2003. Nothing in this section requires a group purchaser to issue a separate card containing uniform prescription drug information, provided that the Minnesota uniform health care identification card can accommodate the information necessary to process prescription drug claims as required by this section. The Minnesota uniform health care identification cards shall comply with the standards prescribed in this section.
 
 ### Subd. 1a. Definition; health benefit plan.
 
