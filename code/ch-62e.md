@@ -370,11 +370,11 @@ The association shall establish the following maximum premiums to be charged for
 
 (3) other plans of coverage similar to plans offered by the association based on generally accepted actuarial principles;
 
-(d) the premium for each type of Medicare supplement plan required to be offered by the association pursuant to section 62E.12 shall range from a minimum of 101 percent to a maximum of 125 percent of the weighted average of rates charged by those insurers and health maintenance organizations with individuals enrolled in:
+(d) the premium for each type of Medicare supplement plan required to be offered by the association pursuant to section 62E.12 shall be determined by calculating and applying the weighted average of the rate increases approved for the period for which the association premiums are to be effective for the three insurers or health maintenance organizations with the most individuals enrolled in:
 
 (1) Medicare supplement plans in force in Minnesota;
 
-(2) health maintenance organization Medicare supplement contracts of coverage which are in force in Minnesota; and
+(2) health maintenance organization Medicare supplement contracts of coverage which are in force in Minnesota; or
 
 (3) other plans of coverage similar to plans offered by the association based on generally accepted actuarial principles; and
 
@@ -392,13 +392,15 @@ In establishing premiums pursuant to this section, the association shall utilize
 
 The association may elect to use a sample of information from the insurers and health maintenance organizations for purposes of computing a weighted average. In no case, however, may a sample used by the association to compute a weighted average include information from fewer than the two insurers or health maintenance organizations highest in rank order.
 
+(f) Notwithstanding the provisions of this section, in calculating premiums to be effective January 1, 2014, and thereafter, the association may utilize rates for individual plans of insurance, individual health maintenance organization contracts, and other individual plans of coverage that are similar to plans offered by the association based upon generally accepted actuarial principles, so long as such plans and contracts have been filed with the Department of Commerce and are reasonably anticipated to be in force and individuals are reasonably anticipated to be enrolled in them during the period for which the association premiums are to be effective, regardless of whether they are in force in Minnesota or have individuals enrolled in them at the time the association is engaged in the rate-setting process mandated by this section and section 62E.091 . For purposes of determining a weighted average under paragraph (e), the association shall use generally accepted actuarial principles to project potential enrollment in plans of coverage for the period for which the association's premiums will be effective and for which no individuals have enrolled at the time the association engages in the premium setting process.
+
 ### Subd. 2. Self-supporting.
 
 Subject to subdivision 1, the schedule of premiums for coverage under the comprehensive health insurance plan shall be designed to be self-supporting and based on generally accepted actuarial principles.
 
 ### Subd. 3. Determination of rates.
 
-Premium rates under this section must be determined annually. These rates are effective July 1 of each year and must be based on a survey of approved rates of insurers and health maintenance organizations in effect, or to be in effect, on April 1 of the same calendar year. These rates may be trended to July 1 in order to reflect economic and inflationary changes.
+Premium rates under this section must be determined annually. These rates are effective July 1 of each year and must be based on a survey of approved rates of insurers and health maintenance organizations in effect, or to be in effect, on April 1 of the same calendar year. These rates may be trended to the midpoint of the period for which the premium rates will apply in order to reflect economic and inflationary changes. Notwithstanding the provisions of this subdivision, the association may set rates to be effective for the 18-month period July 1, 2012, through December 31, 2013. For calendar years beginning January 1, 2014, and thereafter, premium rates shall be determined annually and effective January 1 of each year. Premium rates shall be prospective and trended forward to the midpoint of the period for which the premium rates apply to ensure that the association's rates are based upon individual market rates for insurers and health maintenance organizations that will be in effect during the period for which the association's rates will be effective.
 
 ### Subd. 4. Smoker's rates.
 
@@ -406,7 +408,7 @@ The association may establish smoker and nonsmoker premium rates that are based 
 
 ### History:
 
-1976 c 296 art 1 s 8 ; 1977 c 409 s 12 ; 1979 c 272 s 6 ; 1983 c 123 s 1 ; 1991 c 165 s 2 ; 1993 c 324 s 1 ; 2000 c 398 s 2 ; 2003 c 109 s 2
+1976 c 296 art 1 s 8 ; 1977 c 409 s 12 ; 1979 c 272 s 6 ; 1983 c 123 s 1 ; 1991 c 165 s 2 ; 1993 c 324 s 1 ; 2000 c 398 s 2 ; 2003 c 109 s 2 ; 2012 c 170 s 1 ,2
 
 62E.081 [Repealed, 1987 c 384 art 3 s 34 ]
 
@@ -446,11 +448,11 @@ The association shall submit to the commissioner any premiums it proposes to bec
 
 (c) the degree to which the association's computations and conclusions are consistent with section 62E.08 ;
 
-(d) the degree to which any sample used to compute a weighted average by the association pursuant to section 62E.08 reasonably reflects circumstances existing in the private marketplace for individual coverage;
+(d) the degree to which any sample used to compute a weighted average by the association pursuant to section 62E.08 reasonably reflects circumstances projected to exist in the private marketplace for individual coverage through the use of accepted actuarial principles during the period to which the association's rates will apply;
 
-(e) the degree to which a weighted average computed pursuant to section 62E.08 that uses information pertaining to individual coverage available only on a renewal basis reflects the circumstances existing in the private marketplace for individual coverage;
+(e) the degree to which a weighted average computed pursuant to section 62E.08 that uses information pertaining to individual coverage available only on a renewal basis reflects the circumstances projected to exist through the use of accepted actuarial principles, in the private marketplace for individual coverage during the period to which the association's rates will apply;
 
-(f) a comparison of the proposed increases with increases in the cost of medical care and increases experienced in the private marketplace for individual coverage;
+(f) a comparison of the proposed increases with increases in the cost of medical care and increases projected to occur through the use of accepted actuarial principles in the private marketplace for individual coverage during the period to which the association's rates will apply;
 
 (g) the financial consequences to enrollees of the proposed increase;
 
@@ -464,7 +466,7 @@ In no case, however, may the commissioner approve premiums for those plans of co
 
 ### History:
 
-1993 c 324 s 3 ; 2003 c 109 s 3
+1993 c 324 s 3 ; 2003 c 109 s 3 ; 2012 c 170 s 3
 
 ## 62E.10 COMPREHENSIVE HEALTH ASSOCIATION.
 
@@ -808,9 +810,7 @@ A person may enroll in the comprehensive plan, with a waiver of preexisting cond
 
 ### Subd. 4g. Waiver of preexisting conditions for persons covered by healthy Minnesota contribution program.
 
-A person may enroll in the comprehensive plan with a waiver of the preexisting condition limitation in subdivision 3 if the person is eligible for the healthy Minnesota contribution program, and has been denied coverage as described under section 256L.031, subdivision 6 .
-
-[See Note.]
+A person may enroll in the comprehensive plan with a waiver of the preexisting condition limitation in subdivision 3 if the person is eligible for the healthy Minnesota contribution program, and has been denied coverage as described under section 256L.031, subdivision 6 . The six-month durational residency requirement specified in section 62E.02, subdivision 13 , does not apply to individuals enrolled in the healthy Minnesota contribution program.
 
 ### Subd. 5. Terminated employees.
 
@@ -836,9 +836,7 @@ The application must include evidence of termination of the existing policy or c
 
 ### History:
 
-1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2
-
-NOTE: Subdivision 4g, as added by Laws 2011, First Special Session chapter 9, article 6, section 2, is effective July 1, 2012. Laws 2011, First Special Session chapter 9, article 6, section 2, the effective date.
+1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2 ; 2012 c 247 art 1 s 1
 
 ## 62E.141 INCLUSION IN EMPLOYER-SPONSORED PLAN.
 
@@ -896,7 +894,7 @@ For Medicare supplement conversion policies issued prior to August 1, 1992, the 
 
 ## 62E.16 POLICY CONVERSION RIGHTS.
 
-Every program of self-insurance, policy of group accident and health insurance or contract of coverage by a health maintenance organization written or renewed in this state, shall include, in addition to the provisions required by section 62A.17 , the right to convert to an individual coverage qualified plan without the addition of underwriting restrictions after the individual insured has exhausted any continuation coverage provided under section 62A.146 ; 62A.148 ; 62A.17, subdivisions 1 and 2 ; 62A.20 ; 62A.21 ; 62C.142 ; 62D.101 ; or 62D.105 , or continuation coverage provided under federal law, if any continuation coverage is available to the individual, and then leaves the group regardless of the reason for leaving the group or if an employer member of a group ceases to remit payment so as to terminate coverage for its employees, or upon cancellation or termination of the coverage for the group except where uninterrupted and continuous group coverage is otherwise provided to the group. If the health maintenance organization has canceled coverage for the group because of a loss of providers in a service area, the health maintenance organization shall arrange for other health maintenance or indemnity conversion options that shall be offered to enrollees without the addition of underwriting restrictions. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. The person may exercise this right to conversion within 30 days of exhausting any continuation coverage provided under section 62A.146 ; 62A.148 ; 62A.17, subdivisions 1 and 2 ; 62A.20 ; or 62A.21 , or continuation coverage provided under federal law, and then leaving the group or within 30 days following receipt of due notice of cancellation or termination of coverage of the group or of the employer member of the group and upon payment of premiums from the date of termination or cancellation. Due notice of cancellation or termination of coverage for a group or of the employer member of the group shall be provided to each employee having coverage in the group by the insurer, self-insurer or health maintenance organization canceling or terminating the coverage except where reasonable evidence indicates that uninterrupted and continuous group coverage is otherwise provided to the group. Every employer having a policy of group accident and health insurance, group subscriber or contract of coverage by a health maintenance organization shall, upon request, provide the insurer or health maintenance organization a list of the names and addresses of covered employees. Plans of health coverage shall also include a provision which, upon the death of the individual in whose name the contract was issued, permits every other individual then covered under the contract to elect, within the period specified in the contract, to continue coverage under the same or a different contract without the addition of underwriting restrictions until the individual would have ceased to have been entitled to coverage had the individual in whose name the contract was issued lived. An individual conversion contract issued by a health maintenance organization shall not be deemed to be an individual enrollment contract for the purposes of section 62D.10 . An individual health plan offered under section 62A.65, subdivision 5 , paragraph (b), to a person satisfies the health carrier's obligation to offer conversion coverage under this section with respect to that person.
+Every program of self-insurance, policy of group accident and health insurance or contract of coverage by a health maintenance organization written or renewed in this state, shall include, in addition to the provisions required by section 62A.17 , the right to convert to an individual coverage qualified plan without the addition of underwriting restrictions after the individual insured has exhausted any continuation coverage provided under section 62A.146 ; 62A.148 ; 62A.17 , subdivisions 1 and 2; 62A.20 ; 62A.21 ; 62C.142 ; 62D.101 ; or 62D.105 , or continuation coverage provided under federal law, if any continuation coverage is available to the individual, and then leaves the group regardless of the reason for leaving the group or if an employer member of a group ceases to remit payment so as to terminate coverage for its employees, or upon cancellation or termination of the coverage for the group except where uninterrupted and continuous group coverage is otherwise provided to the group. If the health maintenance organization has canceled coverage for the group because of a loss of providers in a service area, the health maintenance organization shall arrange for other health maintenance or indemnity conversion options that shall be offered to enrollees without the addition of underwriting restrictions. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. The person may exercise this right to conversion within 30 days of exhausting any continuation coverage provided under section 62A.146 ; 62A.148 ; 62A.17 , subdivisions 1 and 2; 62A.20 ; or 62A.21 , or continuation coverage provided under federal law, and then leaving the group or within 30 days following receipt of due notice of cancellation or termination of coverage of the group or of the employer member of the group and upon payment of premiums from the date of termination or cancellation. Due notice of cancellation or termination of coverage for a group or of the employer member of the group shall be provided to each employee having coverage in the group by the insurer, self-insurer or health maintenance organization canceling or terminating the coverage except where reasonable evidence indicates that uninterrupted and continuous group coverage is otherwise provided to the group. Every employer having a policy of group accident and health insurance, group subscriber or contract of coverage by a health maintenance organization shall, upon request, provide the insurer or health maintenance organization a list of the names and addresses of covered employees. Plans of health coverage shall also include a provision which, upon the death of the individual in whose name the contract was issued, permits every other individual then covered under the contract to elect, within the period specified in the contract, to continue coverage under the same or a different contract without the addition of underwriting restrictions until the individual would have ceased to have been entitled to coverage had the individual in whose name the contract was issued lived. An individual conversion contract issued by a health maintenance organization shall not be deemed to be an individual enrollment contract for the purposes of section 62D.10 . An individual health plan offered under section 62A.65, subdivision 5 , paragraph (b), to a person satisfies the health carrier's obligation to offer conversion coverage under this section with respect to that person.
 
 ### History:
 
