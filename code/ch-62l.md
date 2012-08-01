@@ -18,7 +18,7 @@ Section | Headnote
 
 62L.055 | MS 2002 [Expired, 1999 c 181 s 4 ]
 
-62L.056 | MS 2010 [Repealed, 2010 c 384 s 104]
+62L.056 | [Repealed, 2010 c 384 s 104]
 
 62L.06 | DISCLOSURE OF UNDERWRITING RATING PRACTICES.
 
@@ -576,7 +576,7 @@ Nothing in this chapter prohibits a health maintenance organization from offerin
 
 ### Subd. 13. Notice of plan availability.
 
-Each health carrier in the small employer market must provide information to small employers regarding the availability of the plans described in subdivisions 2 and 3, and in section 62L.056 . At a minimum, each health carrier must provide information describing the plans and their availability:
+Each health carrier in the small employer market must provide information to small employers regarding the availability of the plans described in subdivisions 2 and 3, and in section 62Q.188 . At a minimum, each health carrier must provide information describing the plans and their availability:
 
 (1) displayed with other small employer product information on the health carrier's public Web site; and
 
@@ -584,13 +584,11 @@ Each health carrier in the small employer market must provide information to sma
 
 ### History:
 
-1992 c 549 art 2 s 5 ; 1993 c 247 art 2 s 8 ; 1993 c 345 art 7 s 7 -10; 1994 c 625 art 10 s 35 -37; 1999 c 177 s 54 ; 1999 c 181 s 2 ,3; 2001 c 215 s 21 ,22; 1Sp2003 c 14 art 7 s 21 ; 2005 c 56 s 1 ; 2008 c 231 s 1 ; 2010 c 384 s 23
+1992 c 549 art 2 s 5 ; 1993 c 247 art 2 s 8 ; 1993 c 345 art 7 s 7 -10; 1994 c 625 art 10 s 35 -37; 1999 c 177 s 54 ; 1999 c 181 s 2 ,3; 2001 c 215 s 21 ,22; 1Sp2003 c 14 art 7 s 21 ; 2005 c 56 s 1 ; 2008 c 231 s 1 ; 2010 c 384 s 23 ; 2012 c 187 art 1 s 12
 
 62L.055 MS 2002 [Expired, 1999 c 181 s 4 ]
 
-62L.056 MS 2010 [Repealed, 2010 c 384 s 104]
-
-NOTE: This section is repealed by Laws 2010, chapter 384, section 104, effective January 1, 2012.
+62L.056 [Repealed, 2010 c 384 s 104]
 
 ## 62L.06 DISCLOSURE OF UNDERWRITING RATING PRACTICES.
 
