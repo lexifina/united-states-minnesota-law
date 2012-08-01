@@ -68,6 +68,8 @@ Section | Headnote
 
 60K.381 | SALE OF PORTABLE ELECTRONICS INSURANCE.
 
+60K.383 | TRAVEL INSURANCE.
+
 60K.39 | NONRESIDENT LICENSING.
 
 60K.40 | INDIVIDUALS LICENSED IN ANOTHER STATE; EXEMPTION FROM EXAMINATION.
@@ -364,7 +366,7 @@ A resident individual applying for an insurance producer license shall pass a wr
 
 ### Subd. 2. Examination not required.
 
-A resident individual applying for a limited lines credit insurance, title insurance, travel baggage insurance, or bail bonds license is not required to take a written examination.
+A resident individual applying for a limited lines credit insurance, title insurance, travel insurance, or bail bonds license is not required to take a written examination.
 
 ### Subd. 3. Administration.
 
@@ -400,7 +402,7 @@ Examination results are valid for three years from the date of the examination.
 
 ### History:
 
-2001 c 117 art 1 s 7 ; 2005 c 100 s 3 ; 2009 c 63 s 26 ,27,78; 2010 c 347 art 6 s 1
+2001 c 117 art 1 s 7 ; 2005 c 100 s 3 ; 2009 c 63 s 26 ,27,78; 2010 c 347 art 6 s 1 ; 2012 c 157 s 1
 
 ## 60K.361 INSURANCE EDUCATION.
 
@@ -612,7 +614,7 @@ A resident individual applying for a variable life and variable annuity license 
 
 (3) title insurance;
 
-(4) travel baggage insurance; and
+(4) travel insurance; and
 
 (5) bail bonds.
 
@@ -642,7 +644,7 @@ In order to assist in the performance of the commissioner's duties, the commissi
 
 ### History:
 
-2001 c 117 art 1 s 9 ; 2005 c 100 s 5 ; 2010 c 347 art 6 s 2
+2001 c 117 art 1 s 9 ; 2005 c 100 s 5 ; 2010 c 347 art 6 s 2 ; 2012 c 157 s 2
 
 ## 60K.381 SALE OF PORTABLE ELECTRONICS INSURANCE.
 
@@ -672,7 +674,7 @@ For purposes of this section, the following terms have the following meanings:
 
 (2) the sale of a service related to the use of portable electronics by a vendor to a customer.
 
-(f) "Supervising agency" means a business entity that is a licensed insurance producer.
+(f) "Supervising entity" means a business entity that is a licensed insurer or insurance producer that is appointed by an insurer to supervise the administration of a portable electronics insurance program.
 
 (g) "Vendor" means a business entity in the business of engaging in portable electronics transactions, directly or indirectly.
 
@@ -680,9 +682,15 @@ For purposes of this section, the following terms have the following meanings:
 
 (a) A vendor is required to hold a limited lines license issued under this section to sell or offer coverage under a policy of portable electronics insurance in connection with, and incidental to, a portable electronics transaction with a customer.
 
-(b) A limited lines license issued under this section shall authorize any employee or authorized representative of the vendor to sell or offer coverage under a policy of portable electronics insurance to a customer in connection with, and incidental to, a portable electronics transaction at each location at which the vendor engages in portable electronics transactions. The application for such a limited lines license shall set forth each location at which the vendor offers coverage under a policy of portable electronics insurance. The vendor shall notify the commissioner within 30 days of adding or eliminating such a location.
+(b) A limited lines license issued under this section shall authorize any employee or authorized representative of the vendor to sell or offer coverage under a policy of portable electronics insurance to a customer in connection with, and incidental to, a portable electronics transaction at each location at which the vendor engages in portable electronics transactions. The application for such a limited lines license shall:
 
-(c) Notwithstanding any other provision of law, a license issued pursuant to this section shall authorize the licensee and its employees or authorized representatives to engage only in those activities that are expressly permitted in this section.
+(1) provide the name, residence address, and other information required by the commissioner for an employee or officer of the vendor that is designated by the applicant as the person responsible for the vendor's compliance with the requirements of this chapter. However, if the vendor derives more than 50 percent of its revenue from the sale of portable electronics insurance, the information noted above must be provided for all officers, directors, and shareholders of record having beneficial ownership of ten percent or more of any class of securities of the vendor registered under the federal securities law; and
+
+(2) contain a statement by the applicant indicating whether it intends to offer portable electronics from more than ten locations in this state. For purposes of this section, a vendor offering coverage to customers through a Web site is deemed to be offering portable electronics insurance coverage from more than ten locations.
+
+(c) A vendor, or the supervising entity that is appointed to oversee the vendor's portable electronics insurance program, shall maintain a registry of locations which are authorized to sell or solicit portable electronics insurance coverage in this state. Upon request by the commissioner and within ten days' notice to the vendor or supervising entity, the registry must be made available for inspection by the commissioner.
+
+(d) Notwithstanding any other provision of law, a license issued pursuant to this section shall authorize the licensee and its employees or authorized representatives to engage only in those activities that are expressly permitted in this section.
 
 ### Subd. 3. Requirements for sale of portable electronics insurance.
 
@@ -696,7 +704,7 @@ For purposes of this section, the following terms have the following meanings:
 
 (i) the identity of the insurer;
 
-(ii) the identity of the supervising agency;
+(ii) the identity of the supervising entity;
 
 (iii) the amount of any applicable deductible and how it is to be paid;
 
@@ -712,7 +720,7 @@ For purposes of this section, the following terms have the following meanings:
 
 (ii) any proof of loss requirements; and
 
-(5) state that the customer may cancel enrollment for coverage under a portable electronics insurance policy at any time and any unearned premium will be refunded on a pro rata basis.
+(5) state that the customer may cancel enrollment for coverage under a portable electronics insurance policy at any time and any unearned premium will be refunded or credited on a pro rata basis to the customer paying the premium.
 
 (b) Portable electronics insurance may be offered on a month-to-month or other periodic basis as a group or master commercial inland marine policy issued to a vendor of portable electronics under which individual customers may elect to enroll for coverage.
 
@@ -726,21 +734,75 @@ For purposes of this section, the following terms have the following meanings:
 
 (1) the vendor obtains a limited lines license to authorize its employees or authorized representatives to sell or offer portable electronics insurance pursuant to this section;
 
-(2) the insurer issuing the portable electronics insurance appoints a supervising agency to supervise the administration of the program including development of a training program for employees and authorized representatives of the vendors. The training required by this subdivision shall comply with the following:
+(2) the insurer issuing the portable electronics insurance either directly supervises or appoints a supervising entity to supervise the administration of the program including development of a training program for employees and authorized representatives of the vendors. The training required by this subdivision shall comply with the following:
 
 (i) the training shall be delivered to all employees and authorized representatives of the vendors who sell or offer portable electronics insurance;
 
-(ii) the training may be provided in electronic form. However, if conducted in an electronic form, the supervising agency shall implement a program of in-person training conducted by licensed employees of the supervising agency to supplement the electronic training; and
+(ii) the training may be provided in electronic form. However, if conducted in an electronic form, the supervising entity shall implement a supplemental education program regarding the portable electronics insurance product that is conducted by licensed employees of the supervising entity; and
 
 (iii) each employee and authorized representative shall receive basic instruction about the portable electronics insurance offered to customers and the disclosures required under subdivision 3; and
 
 (3) no employee or authorized representative of a vendor of portable electronics shall advertise, represent, or otherwise hold himself or herself out as a nonlimited lines licensed insurance producer.
 
-(b) The charges for insurance coverage may be billed and collected by the vendor of portable electronics. If billed and collected by the vendor, the charges shall be separately itemized from the charges for the purchase or lease of portable electronics or services. Vendors billing and collecting such charges shall not be required to maintain such funds in a segregated account provided that the vendor is authorized by the insurer to hold such funds in an alternative manner and remits such amounts to the supervising agency within 60 days of receipt. All funds received by a vendor from a customer for the sale of portable electronics insurance shall be considered funds held by the vendor in a fiduciary capacity for the benefit of the insurer. Vendors may receive compensation for billing and collection services.
+(b) The charges for portable electronics insurance coverage may be billed and collected by the vendor of portable electronics. Any charge to the covered customer for coverage that is not included in the cost associated with the purchase or lease of portable electronics or services shall be separately itemized from the charges for the purchase or lease of portable electronics or services. Vendors billing and collecting such charges shall not be required to maintain such funds in a segregated account provided that the vendor is authorized by the insurer to hold such funds in an alternative manner and remits such amounts to the supervising entity within 60 days of receipt. All funds received by a vendor from a customer for the sale of portable electronics insurance shall be considered funds held by the vendor in a fiduciary capacity for the benefit of the insurer. Vendors may receive compensation for billing and collection services.
+
+(c)(1) Whenever notice or correspondence with respect to a policy of portable electronics insurance is required pursuant to the policy or is otherwise required by law, the notice or correspondence may be sent either by mail or by electronic means in accordance with chapter 325L. If the notice or correspondence is mailed, it must be sent to the vendor at the vendor's mailing address specified for this purpose and to affected covered customers at their last known mailing addresses on file with the insurer. If the notice or correspondence is sent by electronic means, it must be sent to the vendor at the vendor's electronic mail address specified for such purpose and to affected covered customers at their last known electronic mail addresses as provided to the insurer or vendor, as the case may be.
+
+(2) Notice or correspondence required by a policy of portable electronics insurance or otherwise required by law may be sent on behalf of an insurer or vendor, as the case may be, by the supervising entity appointed by the insurer.
 
 ### History:
 
-2010 c 347 art 6 s 3
+2010 c 347 art 6 s 3 ; 2012 c 259 s 1
+
+## 60K.383 TRAVEL INSURANCE.
+
+### Subdivision 1. Definitions.
+
+(a) As used in this section, the terms in paragraphs (b) to (d) have the meanings given.
+
+(b) "Travel insurance" means insurance coverage for personal risks incident to planned travel, including, but not limited to:
+
+(1) interruption or cancellation of trip or event;
+
+(2) loss of baggage or personal effects;
+
+(3) damages to accommodations or rental vehicles; or
+
+(4) sickness, accident, disability, or death occurring during travel.
+
+Travel insurance does not include major medical plans, which provide comprehensive medical protection for travelers with trips lasting six months or longer, including those working overseas as an expatriate or military personnel being deployed.
+
+(c) "Travel insurance producer" means an insurer designee, such as a managing general underwriter, managing general agent, or licensed limited lines producer of travel insurance.
+
+(d) "Travel retailer" means a business entity that offers and disseminates travel insurance on behalf of and under the direction of a travel insurance producer.
+
+### Subd. 2. Travel retailer license.
+
+A travel retailer may offer and disseminate travel insurance on behalf of and under a travel insurance producer business entity license only if the travel insurance producer holds a business entity license, and:
+
+(1) the licensed business entity is clearly identified as the licensed producer on marketing materials and fulfillment packages distributed by travel retailers to customers; identification shall include the entity's name and contact information;
+
+(2) the licensed business entity keeps a register of each travel retailer that offers travel insurance on the licensed business entity's behalf. The register must include the name and contact information of the travel retailer and an officer or person who directs or controls the travel retailer's operations, and the travel retailer's federal Employer Identification Number. The licensed business entity shall also certify that the travel retailer registered complies with United States Code, title 18, section 1033. The licensed business entity shall submit the register within 30 days upon request by the commissioner;
+
+(3) the licensed business entity has designated one of its employees as a licensed individual producer, a "designated responsible producer" or "DRP," responsible for the business entity's compliance with Minnesota insurance laws and rules;
+
+(4) the DRP, president, secretary, treasurer, and any other officer or person who directs or controls the licensed business entity's insurance operations comply with the fingerprinting requirements applicable to insurance producers in the resident state of the business entity;
+
+(5) the licensed business entity has paid all applicable insurance producer licensing fees as set forth in Minnesota state law; and
+
+(6) the licensed business entity requires each employee of the travel retailer whose duties include offering and disseminating travel insurance to receive a program of instruction or training, which may be subject to review by the commissioner.
+
+### Subd. 3. Offer and dissemination of travel insurance; compensation.
+
+A travel retailer whose activities, and those of its employees, are limited to offering and disseminating travel insurance on behalf of and under the direction of a licensed business entity meeting the conditions stated in this section, is authorized to do so and receive related compensation, upon registration by the licensed business entity. For purposes of this section, "offering and disseminating" means providing general information, including a description of the coverage and price, as well as processing the application, collecting premiums, and performing other nonlicensable activities permitted by the state.
+
+### Subd. 4. Insurer designee.
+
+As the insurer designee, the travel insurance producer is responsible for the acts of the travel retailer.
+
+### History:
+
+2012 c 157 s 3
 
 ## 60K.39 NONRESIDENT LICENSING.
 
