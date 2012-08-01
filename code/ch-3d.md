@@ -8,11 +8,15 @@ Section | Headnote
 
 3D.03 | SUNSET ADVISORY COMMISSION.
 
-3D.04 | STAFF.
+3D.04 | STAFF; CONTRACTS.
+
+3D.045 | COORDINATION WITH LEGISLATIVE AUDITOR.
 
 3D.05 | RULES.
 
 3D.06 | AGENCY REPORT TO COMMISSION.
+
+3D.065 | REPORT ON PERSONNEL.
 
 3D.07 | COMMISSION DUTIES.
 
@@ -140,13 +144,21 @@ Seven members of the commission constitute a quorum. A final action or recommend
 
 1Sp2011 c 10 art 3 s 4
 
-## 3D.04 STAFF.
+## 3D.04 STAFF; CONTRACTS.
 
-The Legislative Coordinating Commission shall provide staff and administrative services for the commission.
+The Legislative Coordinating Commission shall provide staff and administrative services for the commission. The Sunset Advisory Commission may enter into contracts for evaluations of agencies under review.
 
 ### History:
 
-1Sp2011 c 10 art 3 s 5
+1Sp2011 c 10 art 3 s 5 ; 2012 c 278 art 1 s 1
+
+## 3D.045 COORDINATION WITH LEGISLATIVE AUDITOR.
+
+To the extent possible, the commission and the Office of the Legislative Auditor shall align their work so that audits and program evaluations conducted by the Office of the Legislative Auditor can inform the work of the commission. The commission may request the Office of the Legislative Auditor to provide updates on financial audits and program evaluations the Office of the Legislative Auditor has prepared on agencies scheduled for Sunset Advisory Commission review.
+
+### History:
+
+2012 c 278 art 2 s 5
 
 ## 3D.05 RULES.
 
@@ -158,21 +170,41 @@ The commission may adopt rules necessary to carry out this chapter.
 
 ## 3D.06 AGENCY REPORT TO COMMISSION.
 
-Before September 1 of the odd-numbered year before the year in which a state agency is subject to sunset review, the agency commissioner shall report to the commission:
+(a) Before September 1 of the odd-numbered year before the year in which a state agency is subject to sunset review, the agency commissioner shall report to the commission:
 
 (1) information regarding the application to the agency of the criteria in section 3D.10 ;
 
-(2) a priority-based budget for the agency;
+(2) an outcome-based budget for the agency;
 
 (3) an inventory of all boards, commissions, committees, and other entities related to the agency; and
 
 (4) any other information that the agency commissioner considers appropriate or that is requested by the commission.
 
-The September 1 deadline in this section does not apply in 2011.
+(b) The outcome-based budget required by paragraph (a) must be for each of the agency's activities, as the term activity is used in state budgeting and must:
+
+(1) identify the statutory authority for the activity;
+
+(2) include one or more performance goals and associated performance measures that measure outcomes, not inputs;
+
+(3) discuss the extent to which each performance measure is reliable and verifiable, and can be accurately measured;
+
+(4) discuss the extent to which the agency has met each performance measure, and the extent to which the budget devoted to the activity has permitted or prevented the agency from meeting its performance goals;
+
+(5) discuss efficiencies that would allow the agency to better meet its goals; and
+
+(6) identify agencies at any level of government or private sector entities that provide the same activities, and describe agency interaction with the activities provided by others.
 
 ### History:
 
-1Sp2011 c 10 art 3 s 7
+1Sp2011 c 10 art 3 s 7 ; 2012 c 278 art 1 s 2
+
+## 3D.065 REPORT ON PERSONNEL.
+
+By September 1 of the odd-numbered year before the year in which a state agency is subject to sunset review, the commissioner of management and budget must report to the Sunset Advisory Commission on the number of full-time equivalent employees and the salary structure for each agency under review.
+
+### History:
+
+2012 c 278 art 2 s 6
 
 ## 3D.07 COMMISSION DUTIES.
 
@@ -382,13 +414,13 @@ The commission may accept gifts, grants, and donations from any organization des
 
 ## 3D.21 SUNSET REVIEW.
 
-### Subdivision 1. Group 1.
+### Subdivision 1.
 
-The following agencies are sunset and, except as provided in section 3D.14 , expire on June 30, 2012: Capitol Area Architectural and Planning Board, Amateur Sports Commission, Combative Sports Commission, all health-related licensing boards listed in section 214.01 , Council on Affairs of Chicano/Latino People, Council on Black Minnesotans, Council on Asian-Pacific Minnesotans, Indian Affairs Council, Council on Disabilities, and all advisory groups associated with these agencies.
+[Repealed, 2012 c 278 art 1 s 7 ]
 
 ### Subd. 2. Group 2.
 
-The following agencies are sunset and, except as provided in section 3D.14 , expire on June 30, 2014: Department of Health, Department of Human Services, Department of Human Rights, Department of Education, Board of Teaching, Minnesota Office of Higher Education, and all advisory groups associated with these agencies.
+The following agencies are sunset and, except as provided in section 3D.14 , expire on June 30, 2014: Department of Health, Department of Human Services, Department of Human Rights, Department of Education, Board of Teaching, Minnesota Office of Higher Education, Emergency Medical Services Regulatory Board, Council on Affairs of Chicano/Latino People, Council on Black Minnesotans, Council on Asian-Pacific Minnesotans, Indian Affairs Council, and all advisory groups associated with these agencies.
 
 ### Subd. 3. Group 3.
 
@@ -396,7 +428,7 @@ The following agencies are sunset and, except as provided in section 3D.14 , exp
 
 ### Subd. 4. Group 4.
 
-The following agencies are sunset and, except as provided in section 3D.14 , expire on June 30, 2018: Department of Corrections, Department of Public Safety, Department of Transportation, Peace Officer Standards and Training Board, and all advisory groups associated with these agencies.
+The following agencies are sunset and, except as provided in section 3D.14 , expire on June 30, 2018: Department of Corrections, Department of Public Safety, Department of Transportation, Peace Officer Standards and Training Board, Capitol Area Architectural and Planning Board, Amateur Sports Commission, all health-related licensing boards listed in section 214.01 , Council on Disability, and all advisory groups associated with these agencies.
 
 ### Subd. 5. Group 5.
 
@@ -416,4 +448,4 @@ The commission may review, under the criteria in section 3D.10 , and propose to 
 
 ### History:
 
-1Sp2011 c 10 art 3 s 22
+1Sp2011 c 10 art 3 s 22 ; 2012 c 278 art 1 s 3 ,4
