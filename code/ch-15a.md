@@ -162,7 +162,7 @@ In deciding whether to approve a salary increase, the board shall consider the p
 
 ### Subd. 8. Expense allowance.
 
-Notwithstanding any law to the contrary, positions listed in section 15A.0815, subdivisions 2 and 3 , constitutional officers, the commissioner of Iron Range resources and rehabilitation, and the director of the State Lottery are authorized an annual expense allowance not to exceed $1,500 for necessary expenses in the normal performance of their duties for which no other reimbursement is provided. The expenditures under this subdivision are subject to any laws and rules relating to budgeting, allotment and encumbrance, preaudit and postaudit. The commissioner of management and budget may adopt rules to assure the proper expenditure of these funds and to provide for reimbursement.
+Notwithstanding any law to the contrary, positions listed in section 15A.0815 , subdivisions 2 and 3, constitutional officers, the commissioner of Iron Range resources and rehabilitation, and the director of the State Lottery are authorized an annual expense allowance not to exceed $1,500 for necessary expenses in the normal performance of their duties for which no other reimbursement is provided. The expenditures under this subdivision are subject to any laws and rules relating to budgeting, allotment and encumbrance, preaudit and postaudit. The commissioner of management and budget may adopt rules to assure the proper expenditure of these funds and to provide for reimbursement.
 
 ### Subd. 9. Transfer of vacation and sick leave; certain appointees.
 
@@ -252,9 +252,13 @@ Ombudsman for Mental Health and Developmental Disabilities;
 
 Chair, Metropolitan Council;
 
+School trust lands director;
+
 Executive director of pari-mutuel racing; and
 
 Commissioner, Public Utilities Commission.
+
+[See Note.]
 
 ### Subd. 4. Group III salary limits.
 
@@ -270,15 +274,17 @@ Chair, Metropolitan Airports Commission.
 
 (c) In making recommendations, the appointing authority shall consider the criteria established in section 43A.18, subdivision 8 , and the performance of individual incumbents. The performance evaluation must include a review of an incumbent's progress toward attainment of affirmative action goals. The appointing authority shall establish an objective system for quantifying knowledge, abilities, duties, responsibilities, and accountabilities, and in determining recommendations, rate each position by this system.
 
-(d) Before the appointing authority's recommended salaries take effect, the recommendations must be reviewed and approved, rejected, or modified by the Legislative Coordinating Commission and the legislature under section 3.855, subdivisions 2 and 3 . If, when the legislature is not in session, the commission fails to reject or modify salary recommendations of the governor within 30 calendar days of their receipt, the recommendations are deemed to be approved.
+(d) Before the appointing authority's recommended salaries take effect, the recommendations must be reviewed and approved, rejected, or modified by the Legislative Coordinating Commission and the legislature under section 3.855, subdivisions 2 and 3. If, when the legislature is not in session, the commission fails to reject or modify salary recommendations of the governor within 30 calendar days of their receipt, the recommendations are deemed to be approved.
 
 (e) The appointing authority shall set the initial salary of a head of a new agency or a chair of a new metropolitan board or commission whose salary is not specifically prescribed by law after consultation with the commissioner, whose recommendation is advisory only. The amount of the new salary must be comparable to the salary of an agency head or commission chair having similar duties and responsibilities.
 
-(f) The salary of a newly appointed head of an agency or chair of a metropolitan agency listed in subdivisions 2 to 4, may be increased or decreased by the appointing authority from the salary previously set for that position within 30 days of the new appointment after consultation with the commissioner. If the appointing authority increases a salary under this paragraph, the appointing authority shall submit the new salary to the Legislative Coordinating Commission and the full legislature for approval, modification, or rejection under section 3.855, subdivisions 2 and 3 . If, when the legislature is not in session, the commission fails to reject or modify salary recommendations of the governor within 30 calendar days of their receipt, the recommendations are deemed to be approved.
+(f) The salary of a newly appointed head of an agency or chair of a metropolitan agency listed in subdivisions 2 to 4, may be increased or decreased by the appointing authority from the salary previously set for that position within 30 days of the new appointment after consultation with the commissioner. If the appointing authority increases a salary under this paragraph, the appointing authority shall submit the new salary to the Legislative Coordinating Commission and the full legislature for approval, modification, or rejection under section 3.855, subdivisions 2 and 3. If, when the legislature is not in session, the commission fails to reject or modify salary recommendations of the governor within 30 calendar days of their receipt, the recommendations are deemed to be approved.
 
 ### History:
 
-2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109
+2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1
+
+NOTE: The amendment to subdivision 3 by Laws 2012, chapter 249, section 1, is effective July 1, 2013. Laws 2012, chapter 249, section 12.
 
 ## 15A.082 COMPENSATION COUNCIL.
 
@@ -288,11 +294,11 @@ A Compensation Council is created each even-numbered year to assist the legislat
 
 ### Subd. 2. Membership.
 
-The Compensation Council consists of 16 members: two members of the house of representatives appointed by the speaker of the house; two members of the senate appointed by the majority leader of the senate; one member of the house of representatives appointed by the minority leader of the house of representatives; one member of the senate appointed by the minority leader of the senate; two nonjudges appointed by the chief justice of the Supreme Court; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made by October 1. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059, subdivisions 3 and 4 . The Legislative Coordinating Commission shall provide the council with administrative and support services.
+The Compensation Council consists of 16 members: two members of the house of representatives appointed by the speaker of the house; two members of the senate appointed by the majority leader of the senate; one member of the house of representatives appointed by the minority leader of the house of representatives; one member of the senate appointed by the minority leader of the senate; two nonjudges appointed by the chief justice of the Supreme Court; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made by October 1. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059 , subdivisions 3 and 4. The Legislative Coordinating Commission shall provide the council with administrative and support services.
 
 ### Subd. 3. Submission of recommendations.
 
-(a) By May 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, legislators, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for legislators, judges, and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected. The salary recommendations for legislators are subject to additional terms that may be adopted according to section 3.099, subdivisions 1 and 3 .
+(a) By May 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, legislators, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for legislators, judges, and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected. The salary recommendations for legislators are subject to additional terms that may be adopted according to section 3.099 , subdivisions 1 and 3.
 
 (b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor.
 
