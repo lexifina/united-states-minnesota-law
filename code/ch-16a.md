@@ -6,6 +6,8 @@ Section | Headnote
 
 16A.011 | DEFINITIONS.
 
+WARRANTS; GIFTS; INVESTMENTS
+
 16A.012 | WARRANTS; DISCOUNTS.
 
 16A.013 | GIFTS; ACCEPTANCE.
@@ -17,6 +19,8 @@ Section | Headnote
 16A.016 | PAYMENT; APPROPRIATION.
 
 16A.02 | [Repealed, 1984 c 628 art 2 s 4 ]
+
+COMMISSIONER'S DUTIES; AUTHORITY
 
 16A.04 | BUDGET AND CASH PROJECTION.
 
@@ -44,11 +48,13 @@ Section | Headnote
 
 16A.09 | [Repealed, 1976 c 231 s 34 ]
 
+STATE BUDGET
+
 16A.095 | STATE BUDGET SYSTEM.
 
 16A.10 | BUDGET PREPARATION.
 
-16A.101 | SERVICE CONTRACTS.
+16A.101 | SERVICE CONTRACTS; EXPENDITURES.
 
 16A.102 | BUDGETING REVENUES RELATIVE TO PERSONAL INCOME.
 
@@ -56,7 +62,11 @@ Section | Headnote
 
 16A.105 | DEBT CAPACITY FORECAST.
 
+16A.106 | ADEQUACY OF BUDGETED AND FORECASTED DEFINED BENEFIT PLAN RETIREMENT CONTRIBUTIONS.
+
 16A.11 | BUDGET TO LEGISLATURE.
+
+STATE AGENCIES
 
 16A.115 | RELOCATION REQUESTS.
 
@@ -70,7 +80,11 @@ Section | Headnote
 
 16A.1245 | PROMPT PAYMENT TO SUBCONTRACTORS.
 
+STATE TRUST LANDS
+
 16A.125 | STATE TRUST LANDS.
+
+STATE AGENCIES
 
 16A.126 | REVOLVING FUND BILLING.
 
@@ -80,9 +94,11 @@ Section | Headnote
 
 16A.1281 | [Repealed, 1993 c 192 s 110 ]
 
-16A.1283 | LEGISLATIVE APPROVAL REQUIRED.
+16A.1283 | LEGISLATIVE APPROVAL REQUIRED FOR FEES.
 
-16A.1285 | DEPARTMENTAL EARNINGS.
+16A.1285 | DEPARTMENTAL EARNINGS; CHARGES LEVIED BY AGENCY.
+
+COMMISSIONER DUTIES; AUTHORITY
 
 16A.1286 | STATEWIDE SYSTEMS ACCOUNT.
 
@@ -90,17 +106,23 @@ Section | Headnote
 
 16A.13 | FEDERAL TAX WITHHOLDING.
 
+EMPLOYEES
+
 16A.131 | DEDUCTIONS FOR UNITED STATES SECURITIES, TRANSIT CARDS.
 
 16A.132 | [Repealed, 1984 c 628 art 2 s 4 ; 1984 c 654 art 2 s 155 ]
 
 16A.133 | CREDIT UNION, PARKING, OTHER DEDUCTIONS.
 
+STATE OFFICIALS
+
 16A.134 | CHARITABLE ORGANIZATIONS PAYROLL DEDUCTIONS.
 
 16A.138 | OFFICIALS NOT TO EXCEED APPROPRIATION.
 
 16A.139 | MISAPPROPRIATION OF MONEY.
+
+ACCOUNTING
 
 16A.14 | ALLOTMENT AND ENCUMBRANCE SYSTEM.
 
@@ -136,6 +158,8 @@ Section | Headnote
 
 16A.26 | ONE DEPOSITORY ACCOUNT FOR EACH TAX.
 
+DEPOSITS; TRANSFERS; CARRYFORWARDS
+
 16A.27 | STATE FUNDS; DEPOSIT; CONTROL BY COMMISSIONER.
 
 16A.271 | DEPOSITORIES, DESIGNATION.
@@ -164,6 +188,8 @@ Section | Headnote
 
 16A.36 | GRANTS FROM AND ADVANCES TO UNITED STATES.
 
+CLAIMS; WARRANTS; TRANSACTIONS
+
 16A.40 | WARRANTS AND ELECTRONIC FUND TRANSFERS.
 
 16A.41 | CLAIMS AGAINST STATE.
@@ -191,6 +217,8 @@ Section | Headnote
 16A.48 | REFUND OF ERRONEOUS DEPOSITS.
 
 16A.49 | REFUNDS OF $1 OR LESS.
+
+REPORTS; FUNDS; ACCOUNTS; PROJECTS
 
 16A.50 | FINANCIAL REPORT TO LEGISLATURE.
 
@@ -234,11 +262,13 @@ Section | Headnote
 
 16A.63 | [Repealed, 1984 c 597 s 55 ]
 
+BONDS; CERTIFICATES; NEGOTIABLE INSTRUMENTS
+
 16A.631 | BOND PROCEEDS FUND.
 
 16A.632 | CAPITAL ASSET PRESERVATION AND REPLACEMENT ACCOUNT.
 
-16A.633 | CAPITAL FUNDING CONTINGENT ON MAINTAINING DATA.
+16A.633 | CAPITAL FUNDING; MAINTAINING DATA AND REPORTING.
 
 16A.64 | [Repealed, 1984 c 597 s 55 ]
 
@@ -276,11 +306,15 @@ Section | Headnote
 
 16A.675 | PERSONS EXECUTING OBLIGATIONS NOT LIABLE.
 
+MISCELLANEOUS FINANCING
+
 16A.68 | FEDERAL FUNDS TO THE GAME AND FISH ACCOUNT.
 
 16A.69 | APPROPRIATIONS INTO SINGLE PROJECT ACCOUNT.
 
-16A.695 | PROPERTY PURCHASED WITH STATE BOND PROCEEDS.
+STATE BOND FINANCED PROPERTY
+
+16A.695 | STATE BOND FINANCED PROPERTY.
 
 16A.70 | [Repealed, 1994 c 416 art 1 s 65 ]
 
@@ -302,6 +336,10 @@ Section | Headnote
 
 16A.725 | HEALTH IMPACT FUND AND FUND REIMBURSEMENTS.
 
+16A.726 | SPORTS FACILITIES TRANSFERS; APPROPRIATIONS.
+
+16A.727 | BACKUP REVENUES; FOOTBALL STADIUM FUNDING.
+
 16A.73 | [Repealed, 1984 c 654 art 2 s 155 ]
 
 16A.75 | [Repealed, 1981 c 356 s 377 ]
@@ -320,6 +358,8 @@ Section | Headnote
 
 16A.80 | [Repealed, 1993 c 192 s 110 ]
 
+TECHNOLOGY; EQUIPMENT; CAPITOL IMPROVEMENT
+
 16A.81 | TECHNOLOGY DEVELOPMENT LEASE-PURCHASE FINANCING.
 
 16A.82 | TECHNOLOGY LEASE-PURCHASE APPROPRIATION.
@@ -330,7 +370,11 @@ Section | Headnote
 
 16A.87 | [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
+TRANSIT SYSTEMS
+
 16A.88 | TRANSIT ASSISTANCE FUND.
+
+IMPROVING STATE SERVICE
 
 16A.90 | EMPLOYEE GAINSHARING SYSTEM.
 
@@ -339,6 +383,10 @@ Section | Headnote
 16A.94 | PAY-FOR-PERFORMANCE PROGRAM.
 
 16A.96 | MINNESOTA PAY-FOR-PERFORMANCE PROGRAM; APPROPRIATION BONDS.
+
+16A.965 | STADIUM APPROPRIATION BONDS.
+
+TOBACCO SETTLEMENT REVENUES
 
 16A.97 | TOBACCO BONDS.
 
@@ -460,6 +508,8 @@ Unless otherwise modified, "treasury" means the state treasury.
 
 ( 48 ) 1913 c 140 s 1 ; 1969 c 399 s 1 ; 1984 c 597 s 31 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1988 c 469 art 1 s 1 ; 1993 c 192 s 43 -45; 2000 c 395 s 4 ; 2004 c 284 art 2 s 1 ,19; 2009 c 101 art 2 s 109
 
+## WARRANTS; GIFTS; INVESTMENTS
+
 ## 16A.012 WARRANTS; DISCOUNTS.
 
 The commissioner of management and budget shall in no case purchase, redeem, or receive any warrant at less than its face value, nor receive any fee or reward for transacting any official duty, other than the salary provided by law. If the public revenue shall suffer loss by reason of the commissioner's failure to call delinquents to account when required to do so by law, the commissioner shall be accountable for all sums due from such delinquents as if the same had been paid.
@@ -525,6 +575,8 @@ There is hereby appropriated from the fund in the state treasury created under s
 1907 c 170 s 4 ; 1941 c 353 s 2 ; 1959 c 158 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
 
 16A.02 [Repealed, 1984 c 628 art 2 s 4 ]
+
+## COMMISSIONER'S DUTIES; AUTHORITY
 
 ## 16A.04 BUDGET AND CASH PROJECTION.
 
@@ -808,7 +860,7 @@ The commissioner shall obtain from an executive agency any information needed to
 
 ### Subd. 9. First class city teacher retirement funds aids reporting.
 
-Each year, on or before April 15, the commissioner of management and budget shall report to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee on expenditures for state aids to the Minneapolis and Saint Paul teacher retirement fund associations under sections 354A.12 and 423A.02, subdivision 3 . This report shall include the amounts expended in the most recent fiscal year and estimates of expected expenditures for the current and next fiscal year.
+Each year, on or before April 15, the commissioner of management and budget shall report to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee on expenditures for state aids to the St. Paul Teacher Retirement Fund Association, and to the Teachers Retirement Association on behalf of the merged Minneapolis Teachers Retirement Fund Association, under sections 354.435, 354A.12, and 423A.02, subdivision 3 . This report shall include the amounts expended in the most recent fiscal year and estimates of expected expenditures for the current and next fiscal year.
 
 ### Subd. 10.
 
@@ -816,11 +868,15 @@ Each year, on or before April 15, the commissioner of management and budget shal
 
 ### Subd. 11. Permanent school fund reporting.
 
-The commissioner shall annually report to the Permanent School Fund Advisory Committee and the legislature the amount of the permanent school fund transfer and information about the investment of the permanent school fund provided by the State Board of Investment. The State Board of Investment shall provide information about how they maximized the long-term economic return of the permanent school fund.
+The commissioner shall annually report to the Legislative Permanent School Fund Commission and the legislature the amount of the permanent school fund transfer and information about the investment of the permanent school fund provided by the State Board of Investment. The State Board of Investment shall provide information about how they maximized the long-term economic return of the permanent school fund.
+
+[See Note.]
 
 ### History:
 
-1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109
+1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 2 ; 2012 c 286 art 8 s 1
+
+NOTE: The amendment to subdivision 11 by Laws 2012, chapter 249, section 2, is effective July 1, 2013. Laws 2012, chapter 249, section 12.
 
 ## 16A.061 MAY ISSUE COMMEMORATIVE MEDALLIONS.
 
@@ -847,6 +903,8 @@ Notwithstanding section 16A.41, subdivision 1 , the commissioner may allow an ag
 16A.08 [Repealed, 1984 c 628 art 2 s 4 ]
 
 16A.09 [Repealed, 1976 c 231 s 34 ]
+
+## STATE BUDGET
 
 ## 16A.095 STATE BUDGET SYSTEM.
 
@@ -920,7 +978,7 @@ Immediately after the election of a new governor, the commissioner shall report 
 
 ( 53-18m ) 1939 c 431 art 3 s 14 ; 1977 c 455 s 72 ,73; 1984 c 628 art 2 s 1 ; 1989 c 335 art 1 s 59 ; 1993 c 192 s 50 ,51; 1997 c 202 art 2 s 12 ; 1998 c 366 s 21 ; 1Sp2001 c 10 art 2 s 21 ; 2003 c 112 art 1 s 3 ,4; 2008 c 318 art 1 s 2
 
-## 16A.101 SERVICE CONTRACTS.
+## 16A.101 SERVICE CONTRACTS; EXPENDITURES.
 
 The state accounting system must list expenditures for professional and technical service contracts, as defined in section 16C.08, subdivision 1 , as a separate category. No other expenditures may be included in this category.
 
@@ -1008,6 +1066,78 @@ In February and November of each year the commissioner shall prepare a debt capa
 
 1991 c 342 s 1 ; 1993 c 192 s 52 ; 1998 c 404 s 28
 
+## 16A.106 ADEQUACY OF BUDGETED AND FORECASTED DEFINED BENEFIT PLAN RETIREMENT CONTRIBUTIONS.
+
+(a) On or before May 30 or the date occurring 30 days after the conclusion of the regular legislative session, whichever is later, in each odd-numbered year, the commissioner shall prepare a report to the legislature on the adequacy of the budgeted appropriations, including retirement-related state aids, and forecasted member and employer retirement contributions to meet the total calculated actuarial funding requirements of the statewide and major local defined benefit retirement plans.
+
+(b) The total calculated actuarial funding requirements are the sum of:
+
+(1) the normal cost;
+
+(2) the administrative expenses as defined in section 356.20, subdivision 4 , paragraph (c); and
+
+(3) the supplemental amortization contribution requirement using the amortization target date specified in section 356.215, subdivision 11 .
+
+The total calculated actuarial funding requirements must be as determined in the most recent actuarial valuation of the retirement plan prepared by an approved actuary under section 356.215 and the most recent standards for actuarial work adopted by the Legislative Commission on Pensions and Retirement.
+
+(c) The statewide and major local retirement plans are the defined benefit retirement plans listed in section 356.20, subdivision 2 , clauses (1) to (6), (9), (12), (13), and (14).
+
+(d) The report must also include as an exhibit as of the start of the most recent fiscal year, the following information for each statewide and major local retirement plan in a single comparative table:
+
+(1) the year the retirement plan was enacted or established;
+
+(2) the number of active members of the retirement plan;
+
+(3) the number of retirement annuitants and retirement benefit recipients;
+
+(4) whether or not the retirement plan supplements the federal Old Age, Survivors and Disability Insurance program;
+
+(5) the complete schedule of accrued benefit obligations and projected benefit obligations from the latest actuarial valuation reports;
+
+(6) whether or not the retirement plan permits the purchase of service credit for out-of-state service or time;
+
+(7) the percentage of covered salary employer contributions;
+
+(8) the percentage of covered salary member contributions;
+
+(9) the amount of unfunded actuarial accrued liability calculated using the actuarial value of assets and the market value of assets;
+
+(10) the percentage that assets, at actuarial value and at market value, represent of the actuarial accrued liability;
+
+(11) the normal retirement age or ages;
+
+(12) the salary base definition and the percentage of salary base benefit accrual rate per year of service credit formula for a normal retirement annuity;
+
+(13) the amount of automatic postretirement adjustment;
+
+(14) whether or not service credit is available for military service and any limitation on its acquisition;
+
+(15) the vesting period for a disability benefit and the definition of a disability qualifying for a disability benefit;
+
+(16) investment performance and interest rate actuarial assumptions;
+
+(17) the amortization target date;
+
+(18) four fiscal years running statistics of active retirement plan members;
+
+(19) four fiscal years running statistics of retirement annuitants and retirement benefit recipients;
+
+(20) four fiscal years running statistics of deferred annuitants;
+
+(21) four fiscal years running statistics of unfunded actuarial accrued liability determined on an actuarial value of assets basis and on a market value of assets basis;
+
+(22) four fiscal years running statistics of the percentage that assets, at actuarial value and at market value, represent of the actuarial accrued liability;
+
+(23) four fiscal years running statistics of actuarial value of assets; and
+
+(24) four fiscal years running statistics of market value of assets.
+
+(e) The report under this section also must be included on the Web site of the department.
+
+### History:
+
+2012 c 286 art 2 s 1
+
 ## 16A.11 BUDGET TO LEGISLATURE.
 
 ### Subdivision 1. When.
@@ -1059,6 +1189,8 @@ The detailed operating budget for each executive branch agency must include prop
 ### History:
 
 ( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1
+
+## STATE AGENCIES
 
 ## 16A.115 RELOCATION REQUESTS.
 
@@ -1180,6 +1312,8 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 1990 c 541 s 1
 
+## STATE TRUST LANDS
+
 ## 16A.125 STATE TRUST LANDS.
 
 ### Subdivision 1.
@@ -1204,7 +1338,7 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 (b) The commissioner of management and budget shall credit the revenue from the forest trust fund lands to the forest suspense account. The account must specify the trust funds interested in the lands and the respective receipts of the lands.
 
-(c) After a fiscal year, the commissioner of management and budget shall certify the total costs incurred for forestry during that year under appropriations for the protection, improvement, administration, and management of state forest trust fund lands and construction and improvement of forest roads to enhance the forest value of the lands. The certificate must specify the trust funds interested in the lands. The commissioner of natural resources shall supply the commissioner of management and budget with the information needed for the certificate.
+(c) After a fiscal year, the commissioner of management and budget shall certify the costs incurred for forestry during that year under appropriations for the improvement, administration, and management of state forest trust fund lands and construction and improvement of forest roads to enhance the forest value of the lands. The certificate must specify the trust funds interested in the lands. After presentation to the Legislative Permanent School Fund Commission, the commissioner of natural resources shall supply the commissioner of management and budget with the information needed for the certificate. The certificate shall include an analysis that compares costs certified under this section with costs incurred on other public and private lands with similar land assets.
 
 (d) After a fiscal year, the commissioner shall distribute the receipts credited to the suspense account during that fiscal year as follows:
 
@@ -1213,6 +1347,8 @@ Each state agency contract must require the prime contractor to pay any subcontr
 (2) the balance of the certified costs incurred by the state during the fiscal year shall be transferred to the general fund; and
 
 (3) the balance of the receipts shall then be returned prorated to the trust funds in proportion to their respective interests in the lands which produced the receipts.
+
+[See Note.]
 
 ### Subd. 5a. Appropriation from state forest development account.
 
@@ -1246,7 +1382,11 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### History:
 
-( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109
+( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3
+
+NOTE: The amendment to subdivision 5 by Laws 2012, chapter 249, section 3, is effective July 1, 2013. Laws 2012, chapter 249, section 12.
+
+## STATE AGENCIES
 
 ## 16A.126 REVOLVING FUND BILLING.
 
@@ -1326,7 +1466,7 @@ The legislative auditor may recommend waiver, and the Legislative Audit Commissi
 
 16A.1281 [Repealed, 1993 c 192 s 110 ]
 
-## 16A.1283 LEGISLATIVE APPROVAL REQUIRED.
+## 16A.1283 LEGISLATIVE APPROVAL REQUIRED FOR FEES.
 
 (a) Notwithstanding any law to the contrary, an executive branch state agency may not impose a new fee or increase an existing fee unless the new fee or increase is approved by law. For purposes of this section, a fee is any charge for goods, services, regulation, or licensure, and, notwithstanding paragraph (b), clause (3), includes charges for admission to or for use of public facilities owned by the state.
 
@@ -1348,7 +1488,7 @@ The legislative auditor may recommend waiver, and the Legislative Audit Commissi
 
 1999 c 250 art 1 s 49 ; 2001 c 206 s 1 ; 2003 c 28 art 1 s 1
 
-## 16A.1285 DEPARTMENTAL EARNINGS.
+## 16A.1285 DEPARTMENTAL EARNINGS; CHARGES LEVIED BY AGENCY.
 
 ### Subdivision 1. Definitions.
 
@@ -1383,6 +1523,8 @@ In a year following the election of a governor who had not been governor the pre
 ### History:
 
 1993 c 192 s 56 ; 1995 c 233 art 2 s 32 -34; 1997 c 202 art 2 s 17 ; 1Sp2003 c 1 art 2 s 33 ; 2009 c 101 art 2 s 109
+
+## COMMISSIONER DUTIES; AUTHORITY
 
 ## 16A.1286 STATEWIDE SYSTEMS ACCOUNT.
 
@@ -1462,6 +1604,8 @@ An employee shall prepare and send to the commissioner the information and forms
 
 1943 c 1 s 1 -4; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 58 ,59; 1986 c 444 ; 2003 s 112 art 2 s 26; 2009 c 101 art 2 s 109
 
+## EMPLOYEES
+
 ## 16A.131 DEDUCTIONS FOR UNITED STATES SECURITIES, TRANSIT CARDS.
 
 ### Subdivision 1.
@@ -1498,6 +1642,8 @@ With the written consent of an employee, an agency head shall deduct from the em
 
 1941 c 464 s 1 ; 1955 c 108 s 1 ; 1969 c 130 s 1 ; 1971 c 841 s 1 ,2; 1973 c 35 s 3 ; 1980 c 607 art 19 s 1 ; 1984 c 628 art 2 s 2 ; 1985 c 248 s 7 ; 1987 c 337 s 1 ; 1989 c 335 art 1 s 61 ; 1990 c 594 art 1 s 44 ; 1991 c 238 art 4 s 1 ; 2003 c 112 art 1 s 7 ; 2009 c 101 art 2 s 46
 
+## STATE OFFICIALS
+
 ## 16A.134 CHARITABLE ORGANIZATIONS PAYROLL DEDUCTIONS.
 
 An employee's contribution to a registered combined charitable organization defined in section 43A.50 may be deducted from the employee's pay. On the employee's written request, the commissioner shall deduct a requested amount from the pay of the employee for each pay period. The commissioner shall issue a warrant in that amount to the specified organization.
@@ -1523,6 +1669,8 @@ When there has been an appropriation for any purpose it shall be unlawful for an
 ### History:
 
 ( 125-14 ) 1937 c 457 s 36 ; 1979 c 333 s 60 ; 1986 c 444; 2009 c 101 art 2 s 47
+
+## ACCOUNTING
 
 ## 16A.14 ALLOTMENT AND ENCUMBRANCE SYSTEM.
 
@@ -1688,11 +1836,9 @@ On July 1, 2003, the commissioner of management and budget shall transfer $300,0
 
 (3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount;
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount; and
 
-(5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5; and
-
-(6) to the fire safety account in the special revenue fund, the amount necessary to restore transfers from the account to the general fund made in Laws 2010.
+(5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
@@ -1752,7 +1898,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -1881,6 +2027,8 @@ Notwithstanding sections 297F.10 , 297G.10 , 298.17 , 298.282 , 298.39 , and 298
 ### History:
 
 1973 c 492 s 14 ; 1973 c 720 s 65 ; 1978 c 674 s 6 ; 1980 c 509 s 4 ; 1984 c 628 art 2 s 1 ; 1985 c 305 art 12 s 5 ; 1Sp1985 c 16 art 2 s 26 ; 1987 c 268 art 9 s 1 ; 1989 c 209 art 2 s 4 ; 1997 c 106 art 2 s 1 ; 1997 c 179 art 2 s 1
+
+## DEPOSITS; TRANSFERS; CARRYFORWARDS
 
 ## 16A.27 STATE FUNDS; DEPOSIT; CONTROL BY COMMISSIONER.
 
@@ -2060,6 +2208,8 @@ The commissioner may, if required by the federal government or by agreement with
 
 ( 53-18a ) 1937 c 25 s 1 ; 1955 c 863 s 14 ; 1973 c 717 s 8 ; 1983 c 301 s 92 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 63 ; 1987 c 275 s 6
 
+## CLAIMS; WARRANTS; TRANSACTIONS
+
 ## 16A.40 WARRANTS AND ELECTRONIC FUND TRANSFERS.
 
 Money must not be paid out of the state treasury except upon the warrant of the commissioner or an electronic fund transfer approved by the commissioner. Warrants must be drawn on printed blanks that are in numerical order. The commissioner shall enter, in numerical order in a warrant register, the number, amount, date, and payee for every warrant issued.
@@ -2225,6 +2375,8 @@ A refund of $1 or less may not be paid from the treasury unless the receipts giv
 ### History:
 
 Ex1967 c 48 s 69 ; 1973 c 492 s 4 subd 3; 1984 c 628 art 2 s 1
+
+## REPORTS; FUNDS; ACCOUNTS; PROJECTS
 
 ## 16A.50 FINANCIAL REPORT TO LEGISLATURE.
 
@@ -2440,6 +2592,8 @@ Ex1967 c 48 s 97 ; 1969 c 399 s 4 ; 1984 c 628 art 2 s 1
 
 16A.63 [Repealed, 1984 c 597 s 55 ]
 
+## BONDS; CERTIFICATES; NEGOTIABLE INSTRUMENTS
+
 ## 16A.631 BOND PROCEEDS FUND.
 
 The bond proceeds fund is established to receive the proceeds of state bonds issued under the Constitution, article XI, section 5, clause (a). The commissioner shall establish in the fund accounts having titles that reflect the state purpose or program for which the bond proceeds are appropriated and authorized to be expended.
@@ -2494,7 +2648,7 @@ By January 15 of each year the commissioner of administration, with respect to e
 
 1990 c 610 art 1 s 34 ; 1996 c 463 s 30 ; 1997 c 187 art 3 s 1 ; 2002 c 393 s 34 ; 2009 c 101 art 2 s 109
 
-## 16A.633 CAPITAL FUNDING CONTINGENT ON MAINTAINING DATA.
+## 16A.633 CAPITAL FUNDING; MAINTAINING DATA AND REPORTING.
 
 ### Subdivision 1. State agencies.
 
@@ -2508,9 +2662,13 @@ The Board of Trustees of the Minnesota State Colleges and Universities shall est
 
 The Board of Regents of the University of Minnesota is requested to establish and maintain data on the location, description, and condition of university-owned facilities that is comparable with the database established by the Department of Administration. The university is requested to update the data annually and maintain both current inventory data and historical data. The Board of Regents is not eligible to receive capital funding unless the board has established and maintains the data required.
 
+### Subd. 4. Report on jobs created or retained.
+
+By September 1 of each odd-numbered year, the commissioner must report to legislative committees with jurisdiction over capital investment on the jobs created or retained as a result of capital project funding by the state, whether with state general obligation bond proceeds or other state funding sources, during the previous biennium. Each state agency must provide the commissioner the information necessary, and must require its capital project grantees to provide the information necessary, for the commissioner to make the report. The report must include, but is not limited to, the following information: the number and types of jobs for each project, whether the jobs are new or retained, where the jobs are located, and pay ranges of the jobs. The Board of Regents of the University of Minnesota, the Board of Trustees of the Minnesota State Colleges and Universities, and each state agency receiving an appropriation for a capital project shall collect and provide the information at the time and in the manner required by the commissioner.
+
 ### History:
 
-2000 c 488 art 12 s 13
+2000 c 488 art 12 s 13 ; 2012 c 293 s 28
 
 16A.64 [Repealed, 1984 c 597 s 55 ]
 
@@ -2572,9 +2730,9 @@ The bonds may be issued with or without regard to whether the interest to be pai
 
 ### Subd. 7. Credit of proceeds.
 
-(a) Proceeds of bonds issued under each law must be credited by the commissioner to a special fund, as provided in this subdivision.
+(a) Proceeds of bonds issued under each law must be credited by the commissioner to a special fund, as provided in this subdivision. For the purpose of this subdivision, "proceeds of bonds" means and includes the principal amount of the bonds and any premium and accrued interest received on the sale of the bonds.
 
-(b) Accrued interest received on sale of the bonds must be credited to the state bond fund created by the Constitution, article XI, section 7. Any premium received on the sale of the bonds on or prior to December 1, 2012, must be credited to the state bond fund. Any premium received on the sale of the bonds after December 1, 2012, must be credited to either the bond proceeds fund where it is used to reduce the par amount of the bonds issued or the state bond fund.
+(b) Accrued interest received on sale of the bonds must be credited to the state bond fund created by the Constitution, article XI, section 7. Any premium received on the sale of the bonds on or prior to December 1, 2012, must be credited to the state bond fund. Any premium received on the sale of the bonds, except for refunding bonds, after December 1, 2012, must be credited to either the bond proceeds fund where it is used to reduce the par amount of the bonds issued or the state bond fund or used to reduce the par amount of the bond issue at the time of sale. Any premium received on the sale of the refunding bonds, after December 1, 2012, must be used or credited in accordance with paragraph (f).
 
 (c) Except as otherwise provided by law, proceeds of state bonds issued under the Constitution, article XI, section 5, clause (a), must be credited to the bond proceeds fund established by section 16A.631 .
 
@@ -2582,7 +2740,7 @@ The bonds may be issued with or without regard to whether the interest to be pai
 
 (e) Proceeds of bonds issued for programs of grants or loans to political subdivisions must be credited to special accounts in the bond proceeds fund or to special funds established by laws stating the purposes of the grants or loans, and the standards and criteria under which an executive agency is authorized to make them.
 
-(f) Proceeds of refunding bonds must be credited to the state bond fund as provided in section 16A.66, subdivision 1 .
+(f) Proceeds of refunding bonds must be either: (1) credited to the state bond fund as provided in section 16A.66, subdivision 1 ; or (2) in the case of premium received on the sale of the refunding bonds, used to reduce the par amount of the bond issue at the time of the bond sale.
 
 (g) Proceeds of other bonds must be credited as provided in the law authorizing their issuance.
 
@@ -2616,7 +2774,7 @@ These funds must be used in accordance with the legislative authorization to sel
 
 (4) refunding bonds, as provided in section 16A.66, subdivision 1 .
 
-(b) All money credited, transferred, or appropriated to the state bond fund and all income from the investment of that money is appropriated to the commissioner for the payment of principal and interest on state bonds.
+(b) All money credited, transferred, or appropriated to the state bond fund and all income from the investment of that money is appropriated to the commissioner for the payment of principal and interest on state bonds or, in the case of premium received on the sale of refunding bonds, as provided by subdivision 7, paragraph (f).
 
 ### Subd. 10. Appropriation from general fund.
 
@@ -2636,7 +2794,7 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### History:
 
-1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38
+1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38; 2012 c 293 s 29 ,30
 
 NOTE: Subdivision 4a, as added by Laws 2009, chapter 93, article 1, section 22, expires July 1, 2013. Laws 2009, chapter 93, article 1, section 22, the effective date, as amended by Laws 2011, First Special Session chapter 12, section 38.
 
@@ -2816,11 +2974,11 @@ Tax credit bonds and interest subsidy bonds must be sold at a price not less tha
 
 ### Subdivision 1. Authority; reduction of tax and appropriation for refunded bonds.
 
-The commissioner may, with the approval by resolution of the Executive Council, issue state bonds in accordance with section 16A.641 to refund any outstanding state bonds and interest on them. The proceeds of refunding bonds shall be credited to the account established within the state bond fund for the bonds to be refunded, and shall be credited only against the appropriations in section 16A.641, subdivisions 9 and 10 and the tax required by the Constitution with respect to the refunded bonds and interest.
+The commissioner may, with the approval by resolution of the Executive Council, issue state bonds in accordance with section 16A.641 to refund any outstanding state bonds and interest on them. The proceeds of refunding bonds shall be credited to the account established within the state bond fund for the bonds to be refunded, and shall be credited only against the appropriations in section 16A.641 , subdivisions 9 and 10 and the tax required by the Constitution with respect to the refunded bonds and interest.
 
 ### Subd. 2. Special provisions for sale and issuance.
 
-Refunding bonds may be sold publicly, or directly to the State Board of Investment without bids, or may be exchanged for bonds refunded by agreement with their holders. The refunding bonds must be prepared, executed, delivered, and secured in the same way as the refunded bonds. The proceeds of refunding bonds may be deposited, invested, and applied to accomplish the refunding as provided in section 475.67, subdivisions 5 to 10 and 13. Bids for the securities to be purchased for the escrow account may be secured, at the commissioner's election, either through the State Board of Investment or a suitable financial institution. The interest rate on refunding bonds may exceed that on the refunded bonds if the purpose of refunding is to extend the maturities and to reduce the amount needed annually to pay and to secure the debt.
+Refunding bonds may be sold publicly, or directly to the State Board of Investment without bids, or may be exchanged for bonds refunded by agreement with their holders. The refunding bonds must be prepared, executed, delivered, and secured in the same way as the refunded bonds. The proceeds of refunding bonds may be deposited, invested, and applied to accomplish the refunding as provided in section 475.67 , subdivisions 5 to 10 and 13. Bids for the securities to be purchased for the escrow account may be secured, at the commissioner's election, either through the State Board of Investment or a suitable financial institution. The interest rate on refunding bonds may exceed that on the refunded bonds if the purpose of refunding is to extend the maturities and to reduce the amount needed annually to pay and to secure the debt.
 
 ### Subd. 3. Appropriation.
 
@@ -3116,6 +3274,8 @@ No officer or other person executing state bonds or certificates is liable perso
 
 1977 c 410 s 7 ; 1984 c 597 s 39 ; 1984 c 628 art 2 s 1 ; art 6 s 1
 
+## MISCELLANEOUS FINANCING
+
 ## 16A.68 FEDERAL FUNDS TO THE GAME AND FISH ACCOUNT.
 
 ### Subdivision 1. Pittman-Robertson Act funds.
@@ -3148,7 +3308,9 @@ The department shall set aside from a state appropriation available for that pur
 
 1969 c 1155 s 11; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1989 c 300 art 1 s 24 ; 1990 c 375 s 3 ; 1990 c 610 art 1 s 40 ; 1991 c 345 art 1 s 57 ; 1993 c 4 s 10 ; 1993 c 192 s 68 ; 1997 c 183 art 3 s 1 ; 1999 c 240 art 1 s 15 ; 2003 c 17 s 2 ; 2009 c 101 art 2 s 109
 
-## 16A.695 PROPERTY PURCHASED WITH STATE BOND PROCEEDS.
+## STATE BOND FINANCED PROPERTY
+
+## 16A.695 STATE BOND FINANCED PROPERTY.
 
 ### Subdivision 1. Definitions.
 
@@ -3368,6 +3530,38 @@ By April 30 of each year, the commissioner of human services shall certify to th
 
 1Sp2005 c 4 art 4 s 1 ; 2009 c 101 art 2 s 109
 
+## 16A.726 SPORTS FACILITIES TRANSFERS; APPROPRIATIONS.
+
+(a) If state appropriation bonds have not been issued under section 16A.965 , amounts not to exceed the increased revenues estimated by the commissioner of management and budget under section 297E.021, subdivision 2 , are appropriated from the general fund to the commissioner of management and budget to make transfers to the Minnesota Sports Facilities Authority for stadium costs as defined under section 473J.03, subdivision 9 .
+
+(b) The commissioner shall make transfers to the Minnesota Sports Facilities Authority required to make the state payments under section 473J.13, subdivisions 2 and 4, and for the amount of Minneapolis taxes withheld under section 297A.994, subdivision 4 , paragraph (a), clause (5). Amounts sufficient to make the transfers are appropriated to the commissioner from the general fund.
+
+(c) $2,700,000 is annually appropriated from the general fund from fiscal year 2014 through fiscal year 2033 to the commissioner of management and budget for a grant to the city of St. Paul for the operating or capital costs of new or existing sports facilities.
+
+### History:
+
+2012 c 299 art 1 s 5
+
+## 16A.727 BACKUP REVENUES; FOOTBALL STADIUM FUNDING.
+
+(a) If the commissioner of management and budget determines that the amount of revenues under section 297E.021, subdivision 2 , for the next fiscal year will be less than the amounts specified in section 297E.021, subdivision 3 , paragraph (a), clause (1), items (i) to (iii), for that fiscal year, the commissioner may implement the revenue options authorized in Laws 2012, chapter 299, article 6; provided that this section does not constitute a pledge of tax revenues as security for the payment of principal and interest on appropriation bonds issued under section 16A.695 . If the commissioner determines to exercise the authority under this section for a fiscal year, the commissioner must implement the revenue options, as necessary, in the following order:
+
+(1) a sports-themed lottery game under section 349A.20 ; and
+
+(2) a tax on suites as provided under section 473J.14 .
+
+(b) Revenue raised under the authority granted by this section must be deposited in the general fund.
+
+(c) If the commissioner determines to implement one or more of the revenue options authorized by this section, each subsequent year the commissioner must determine if the revenue is needed and will be imposed and collected for the next fiscal year. If the commissioner determines that one or more revenue options implemented for a fiscal year are not needed for a subsequent fiscal year, the commissioner must terminate them in the reverse order they were required to be implemented by paragraph (a) with the last option implemented terminated first and so forth.
+
+(d) Before implementing a revenue source authorized under this section, the commissioner must report the intent to do so to the Legislative Commission on Planning and Fiscal Policy. The commissioner must inform the commission of determinations to continue or discontinue each revenue source for a subsequent fiscal year.
+
+(e) The provisions of this section no longer apply after the Minnesota Sports Facilities Authority certifies to the commissioner that it has determined that the revenues of the general fund under section 297A.994 , the increased revenues under chapter 297E, and other available resources of the authority provide adequate financial security for the state and the authority.
+
+### History:
+
+2012 c 299 art 6 s 1
+
 16A.73 [Repealed, 1984 c 654 art 2 s 155 ]
 
 16A.75 [Repealed, 1981 c 356 s 377 ]
@@ -3391,6 +3585,8 @@ Specific appropriations that are made to match federal appropriations shall be c
 1990 c 594 art 1 s 45
 
 16A.80 [Repealed, 1993 c 192 s 110 ]
+
+## TECHNOLOGY; EQUIPMENT; CAPITOL IMPROVEMENT
 
 ## 16A.81 TECHNOLOGY DEVELOPMENT LEASE-PURCHASE FINANCING.
 
@@ -3576,6 +3772,8 @@ All requests for state assistance under this section must include the following 
 
 16A.87 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
+## TRANSIT SYSTEMS
+
 ## 16A.88 TRANSIT ASSISTANCE FUND.
 
 ### Subdivision 1. Transit assistance fund established.
@@ -3598,11 +3796,13 @@ The metropolitan area transit account is established within the transit assistan
 
 1Sp2001 c 5 art 3 s 2 ; 2002 c 220 art 7 s 7 ; 1Sp2003 c 19 art 2 s 2 ; 2007 c 143 art 2 s 1
 
+## IMPROVING STATE SERVICE
+
 ## 16A.90 EMPLOYEE GAINSHARING SYSTEM.
 
 The commissioner shall establish a program to provide onetime bonus compensation to state employees for efforts made to reduce the costs of operating state government or for ways of providing better or more efficient state services. The commissioner may authorize an executive branch appointing authority to make a onetime award to an employee or group of employees whose suggestion or involvement in a project is determined by the commissioner to have resulted in documented cost-savings to the state. Before authorizing awards under this section, the commissioner shall establish guidelines for the program including but not limited to:
 
-(1) the maximum award is ten percent of the documented savings in the first fiscal year in which the savings are realized up to $1,000 per individual or $2,500 per group of employees;
+(1) the maximum award is ten percent of the documented savings in the first fiscal year in which the savings are realized up to $50,000;
 
 (2) the award must be paid from the appropriation to which the savings accrued; and
 
@@ -3610,7 +3810,7 @@ The commissioner shall establish a program to provide onetime bonus compensation
 
 ### History:
 
-1Sp2011 c 10 art 3 s 25
+1Sp2011 c 10 art 3 s 25 ; 2012 c 205 s 1
 
 ## 16A.93 MINNESOTA PAY-FOR-PERFORMANCE ACT.
 
@@ -3730,9 +3930,145 @@ The amount needed to pay principal and interest on appropriation bonds issued un
 
 The commissioner may accept donations from private sources to defray administrative costs under this section. Amounts received are appropriated to the commissioner.
 
+### Subd. 10. Validation.
+
+(a) Appropriation bonds issued under this section may be validated in the manner provided by this subdivision. If comparable appropriation bonds are judicially determined to be valid, nothing in this subdivision shall be construed to prevent sale or delivery of any appropriation bonds or notes after entry of a judgment of validation by the Minnesota Supreme Court as provided in this subdivision with respect to the appropriation bonds authorized under this section.
+
+(b) Any appropriation bonds issued under this section that are validated shall be validated in the manner provided by this subdivision.
+
+(c) The Minnesota Supreme Court shall have original jurisdiction to determine the validation of appropriation bonds and all matters connected with the issuance of the bonds.
+
+(d) The commissioner may determine the commissioner's authority to issue appropriation bonds and the legality of all proceedings in connection with issuing bonds. For this purpose, a complaint shall be filed by the commissioner in the Minnesota Supreme Court against the state and the taxpayers and citizens.
+
+(e) As a condition precedent to filing of a complaint for the validation of appropriation bonds, the commissioner shall take action providing for the issuance of appropriation bonds in accordance with law.
+
+(f) The complaint shall set out the state's authority to issue appropriation bonds, the action or proceeding authorizing the issue and its adoption, all other essential proceedings had or taken in connection with issuing bonds, the amount of the appropriation bonds to be issued and the maximum interest they are to bear, and all other pertinent matters.
+
+(g) The Minnesota Supreme Court shall issue an order directed against the state and taxpayers, citizens, and others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected by the bonds, allowing all persons, in general terms and without naming them, and the state through its attorney general to appear before the Minnesota Supreme Court at a designated time and place and show why the complaint should not be granted and the proceedings and appropriation bonds validated. A copy of the complaint and order shall be served on the attorney general at least 20 days before the time fixed for hearing. The attorney general shall examine the complaint, and, if it appears or there is reason to believe that it is defective, insufficient, or untrue, or if in the opinion of the attorney general the issuance of the appropriation bonds in question has not been duly authorized, defense shall be made by the attorney general as the attorney general deems appropriate.
+
+(h) Before the date set for hearing, as directed by the Minnesota Supreme Court, either the clerk of the Minnesota Appellate Courts or the commissioner shall publish a copy of the order in a legal newspaper of general circulation in Ramsey County and the state, at least once each week for two consecutive weeks, commencing with the first publication, which shall not be less than 20 days before the date set for hearing. By this publication, all taxpayers, citizens, and others having or claiming any right, title, or interest in the state, are made parties defendant to the action and the Minnesota Supreme Court has jurisdiction of them to the same extent as if named as defendants in the complaint and personally served with process.
+
+(i) Any taxpayer, citizen, or person interested may become a party to the action by moving against or pleading to the complaint at or before the time set for hearing. The Minnesota Supreme Court shall determine all questions of law and fact and make orders that will enable it to properly try and determine the action and render a final judgment within 30 days of the hearing with the least possible delay.
+
+(j) If the judgment validates appropriation bonds, the judgment is forever conclusive as to all matters adjudicated and as against all parties affected and all others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected in any way by issuing the bonds, and the validity of appropriation bonds or of any revenues pledged for the payment of the bonds, or of the proceedings authorizing the issuance of the bonds, including any remedies provided for their collection, shall never be called in question in any court by any person or party.
+
+(k)(1) Appropriation bonds, when validated under this section, shall have stamped or written on the bonds, by the proper officers of the state issuing them, a statement in substantially the following form: "This bond is one of a series of appropriation bonds, which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ....., (year) ......"
+
+(2) A certified copy of the judgment or decree shall be received as evidence in any court in this state.
+
 ### History:
 
-1Sp2011 c 10 art 3 s 28
+1Sp2011 c 10 art 3 s 28 ; 2012 c 293 s 31
+
+## 16A.965 STADIUM APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision and in chapter 473J apply to this section.
+
+(b) "Appropriation bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (b);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (b);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
+
+### Subd. 2. Authorization to issue appropriation bonds.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including, in particular, the financing of all or a portion of the acquisition, construction, improving, and equipping of the stadium project of the Minnesota Sports Facilities Authority as provided by chapter 473J. Proceeds of the appropriation bonds must be credited to a special appropriation stadium bond proceeds fund in the state treasury. Net income from investment of the proceeds, as estimated by the commissioner, must be credited to the special appropriation stadium bond proceeds fund.
+
+(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds, not to exceed $498,000,000 net of costs of issuance, revenue generated under section 16A.6455 , and allocated by the commissioner of management and budget for this purpose and costs of credit enhancement for achieving the purposes authorized as provided under paragraph (a), and pay debt service including capitalized interest, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that appropriation bonds issued and unpaid shall not exceed $600,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4.
+
+(c) Appropriation bonds may be issued from time to time in one or more series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 30 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with, or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(f) The appropriation bonds are not subject to chapter 16C.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds must bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner from time to time may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the special appropriation stadium bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate funds sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds and interest credited to the special appropriation stadium bond proceeds fund are appropriated to the commissioner for payment of capital expenses including capitalized interest, debt service on outstanding indebtedness of the state, and for the operating and capital reserves of the authority, each as permitted by state and federal law, and nonsalary expenses incurred in conjunction with the sale of the appropriation bonds, and such proceeds may be granted, loaned, or otherwise provided to the authority for the public purpose provided by subdivision 2, paragraph (a).
+
+### Subd. 8. Appropriation for debt service and other purposes.
+
+The amount needed to pay principal and interest on appropriation bonds issued under this section is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special appropriation stadium bond proceeds fund.
+
+### Subd. 9. Waiver of immunity.
+
+The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
+
+### Subd. 10. Validation.
+
+(a) Appropriation bonds issued under this section may be validated in the manner provided by this subdivision. If comparable appropriation bonds are judicially determined to be valid, nothing in this subdivision shall be construed to prevent the sale or delivery of any appropriation bonds or notes without entry of a judgment of validation by the Minnesota Supreme Court pursuant to this subdivision with respect to the appropriation bonds authorized under this section.
+
+(b) Any appropriation bonds issued under this section that are validated shall be validated in the manner provided by this subdivision.
+
+(c) The Minnesota Supreme Court shall have original jurisdiction to determine the validation of appropriation bonds and all matters connected therewith.
+
+(d) The commissioner may determine the commissioner's authority to issue appropriation bonds and the legality of all proceedings in connection with issuing bonds. For this purpose, a complaint shall be filed by the commissioner in the Minnesota Supreme Court against the state and the taxpayers and citizens.
+
+(e) As a condition precedent to filing of a complaint for the validation of appropriation bonds, the commissioner shall take action providing for the issuance of appropriation bonds in accordance with law.
+
+(f) The complaint shall set out the state's authority to issue appropriation bonds, the action or proceeding authorizing the issue and its adoption, all other essential proceedings had or taken in connection with issuing bonds, the amount of the appropriation bonds to be issued and the maximum interest they are to bear, and all other pertinent matters.
+
+(g) The Minnesota Supreme Court shall issue an order directed against the state and taxpayers, citizens, and others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected by the bonds, allowing all persons, in general terms and without naming them, and the state through its attorney general, to appear before the Minnesota Supreme Court at a designated time and place and show why the complaint should not be granted and the proceedings and appropriation bonds validated. A copy of the complaint and order shall be served on the attorney general at least 20 days before the time fixed for hearing. The attorney general shall examine the complaint, and, if it appears or there is reason to believe that it is defective, insufficient, or untrue, or if in the opinion of the attorney general the issuance of the appropriation bonds in question has not been duly authorized, defense shall be made by the attorney general as the attorney general deems appropriate.
+
+(h) Before the date set for hearing, as directed by the Minnesota Supreme Court, either the clerk of the Minnesota appellate courts or the commissioner shall publish a copy of the order in a legal newspaper of general circulation in Ramsey County and the state, at least once each week for two consecutive weeks, commencing with the first publication, which shall not be less than 20 days before the date set for hearing. By this publication, all taxpayers, citizens, and others having or claiming any right, title, or interest in the state, are made parties defendant to the action and the Minnesota Supreme Court has jurisdiction of them to the same extent as if named as defendants in the complaint and personally served with process.
+
+(i) Any taxpayer, citizen, or person interested may become a party to the action by moving against or pleading to the complaint at or before the time set for hearing. The Minnesota Supreme Court shall determine all questions of law and fact and make orders that will enable it to properly try and determine the action and render a final judgment within 30 days of the hearing with the least possible delay.
+
+(j) If the judgment validates appropriation bonds, the judgment is forever conclusive as to all matters adjudicated and as against all parties affected and all others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected in any way by issuing the bonds, and the validity of appropriation bonds or of any revenues pledged for the payment of the bonds, or of the proceedings authorizing the issuance of the bonds, including any remedies provided for their collection, shall never be called in question in any court by any person or party.
+
+(k)(1) Appropriation bonds, when validated under this section, shall have stamped or written on the bonds, by the proper officers of the state issuing them, a statement in substantially the following form: "This appropriation bond is one of a series of appropriation bonds which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ……. , ....... (year)".
+
+(2) A certified copy of the judgment or decree shall be received as evidence in any court in this state.
+
+(l) The costs shall be paid by the state, except when a taxpayer, citizen, or other person contests the action or intervenes, the court may tax the whole or any part of the costs against the person that is equitable.
+
+(m) A justice of the Minnesota Supreme Court is not disqualified in any validation action because the justice is a landowner or taxpayer of the state.
+
+### History:
+
+2012 c 299 art 2 s 1
+
+## TOBACCO SETTLEMENT REVENUES
 
 ## 16A.97 TOBACCO BONDS.
 
