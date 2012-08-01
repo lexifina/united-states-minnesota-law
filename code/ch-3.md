@@ -418,9 +418,15 @@ LEGISLATIVE COMMISSION ON METROPOLITAN GOVERNMENT
 
 3.8841 | LEGISLATIVE COMMISSION ON METROPOLITAN GOVERNMENT.
 
+LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
+
+3.8842 | LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES.
+
 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
 3.885 | LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY.
+
+LEGISLATIVE ENERGY COMMISSION
 
 3.8851 | LEGISLATIVE ENERGY COMMISSION.
 
@@ -490,9 +496,7 @@ COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
 3.9279 | Subdivisions renumbered, repealed, or no longer in effect
 
-COMMISSION ON SERVICE INNOVATION
-
-3.9280 | COMMISSION ON SERVICE INNOVATION.
+3.9280 | MS 2010 [Expired, 2010 c 392 art 2 s 1]
 
 CONTINUITY OF THE LEGISLATURE
 
@@ -1398,11 +1402,11 @@ The commission shall also study the adequacy of programs and services relating t
 
 ### Subd. 8.
 
-MS 2010 [Expired, 2007 c 148 art 2 s 1; 2009 c 101 art 2 s 1]
+MS 2010 [Expired, 2007 c 148 art 2 s 1 ; 2009 c 101 art 2 s 1 ]
 
 ### Subd. 9.
 
-MS 2010 [Expired, 2007 c 148 art 2 s 2]
+MS 2010 [Expired, 2007 c 148 art 2 s 2 ]
 
 ### Subd. 10. Constitutionally dedicated funding accountability.
 
@@ -1432,7 +1436,7 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2]
 
 (x) for competitive grants, the name and a brief description of the qualifications of all board members or members of an equivalent governing body ultimately responsible for awarding the grants, as well as any grant-making advisory group. In addition, an entity that awards competitive grants, including but not limited to a state agency or any statewide, regional, or local organization, must report whether an employee, decision maker, advisory group member, or other person involved in the grant process disclosed a conflict of interest or potential conflict of interest. If the entity reports that a conflict of interest or potential conflict of interest was disclosed, the entity must provide the Legislative Coordinating Commission with a contact person for additional information and the Legislative Coordinating Commission must post this information on the Web site. An entity that awards competitive grants must obtain and apply the conflict of interest policies developed by the commissioner of administration under section 16B.98, subdivision 3 , unless the entity maintains and applies its own documented conflict of interest policies which are substantially similar to the commissioner of administration's policies;
 
-(3) actual measured outcomes and evaluation of projects as required under sections 85.53 , subdivision 2; 114D.50, subdivision 4; and 129D.17, subdivision 2;
+(3) actual measured outcomes and evaluation of projects as required under sections 85.53 , subdivision 2; 114D.50, subdivision 4 ; and 129D.17, subdivision 2 ;
 
 (4) education about the areas and issues the projects address, including, when feasible, maps of where projects have been undertaken;
 
@@ -1440,13 +1444,15 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2]
 
 (6) methods by which members of the public may apply for project funds under any of the constitutionally dedicated funds.
 
+Information that could be used to identify, contact, or locate an individual minor shall be withheld from the information required for the Web site.
+
 (b) As soon as practicable or by January 15 of the applicable fiscal year, whichever comes first, a state agency or other recipient of a direct appropriation from a fund covered under this section shall submit the information required under paragraph (a) and, when applicable, compile and submit the same information for any grant recipient or other subrecipient of funding. All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the Web site as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
 
 (c) The Legislative Coordinating Commission shall be responsible for receiving all ten-year plans and 25-year frameworks for each of the constitutionally dedicated funds. To the extent practicable, staff for the commission shall provide assistance and oversight to these planning efforts and shall coordinate public access to hearings and public meetings for all planning efforts.
 
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1
 
 ## 3.304 OFFICE OF LEGISLATIVE RESEARCH.
 
@@ -1752,11 +1758,13 @@ The total liability of the state and its employees acting within the scope of th
 
 (e) $1,000,000 for any number of claims arising out of a single occurrence, for claims arising on or after January 1, 2000, and before January 1, 2008;
 
-(f) $1,200,000 for any number of claims arising out of a single occurrence, for claims arising on or after January 1, 2008, and before July 1, 2009; or
+(f) $1,200,000 for any number of claims arising out of a single occurrence, for claims arising on or after January 1, 2008, and before July 1, 2009;
 
-(g) $1,500,000 for any number of claims arising out of a single occurrence, for claims arising on or after July 1, 2009.
+(g) $1,500,000 for any number of claims arising out of a single occurrence, for claims arising on or after July 1, 2009; or
 
-If the amount awarded to or settled upon multiple claimants exceeds the applicable limit under clause (d), (e), (f), or (g), any party may apply to the district court to apportion to each claimant a proper share of the amount available under the applicable limit under clause (d), (e), (f), or (g). The share apportioned to each claimant shall be in the proportion that the ratio of the award or settlement bears to the aggregate awards and settlements for all claims arising out of the occurrence.
+(h) $1,000,000 for any number of claims arising out of a single occurrence, if the claim involves a nonprofit organization engaged in or administering outdoor recreational activities funded in whole or in part by the state or operating under the authorization of a permit issued by an agency or department of the state.
+
+If the amount awarded to or settled upon multiple claimants exceeds the applicable limit under clause (d), (e), (f), (g), or (h), any party may apply to the district court to apportion to each claimant a proper share of the amount available under the applicable limit under clause (d), (e), (f), or (g). The share apportioned to each claimant shall be in the proportion that the ratio of the award or settlement bears to the aggregate awards and settlements for all claims arising out of the occurrence.
 
 The limitation imposed by this subdivision on individual claimants includes damages claimed for loss of services or loss of support arising out of the same tort.
 
@@ -1816,7 +1824,7 @@ The statute of limitations for all tort claims brought against the state is as p
 
 ### History:
 
-1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109
+1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 131 s 1
 
 ## 3.7365 LEGAL COUNSEL; REIMBURSEMENT.
 
@@ -1830,9 +1838,9 @@ If reimbursement is requested by the officer or employee, a state department or 
 
 ### Subdivision 1. Compensation required.
 
-(a) Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a livestock owner shall be compensated by the commissioner of agriculture for livestock that is destroyed by a gray wolf or is so crippled by a gray wolf that it must be destroyed. Except as provided in this section, the owner is entitled to the fair market value of the destroyed livestock as determined by the commissioner, upon recommendation of the fair market value by a university extension agent. In any fiscal year, a livestock owner may not be compensated for a destroyed animal claim that is less than $100 in value and may be compensated up to $20,000, as determined under this section. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
+(a) Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, a livestock owner shall be compensated by the commissioner of agriculture for livestock that is destroyed by a wolf or is so crippled by a wolf that it must be destroyed. Except as provided in this section, the owner is entitled to the fair market value of the destroyed livestock as determined by the commissioner, upon recommendation of the fair market value by a university extension agent. In any fiscal year, a livestock owner may not be compensated for a destroyed animal claim that is less than $100 in value and may be compensated up to $20,000, as determined under this section. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
-(b) A university extension agent, a conservation officer, an official from the Animal and Plant Health Inspection Service of the United States Department of Agriculture, a peace officer from the county sheriff's office, or a licensed veterinarian must make a personal inspection of the site and submit a report to the commissioner, including photographs, detailing the results of the investigation. The investigator must take into account factors in addition to a visual identification of a carcass when making a recommendation to the commissioner. The commissioner, upon recommendation of the investigator, shall determine whether the livestock was destroyed by a gray wolf. The owner shall file a claim on forms provided by the commissioner and available at the university extension agent's office.
+(b) A university extension agent, a conservation officer, an official from the Animal and Plant Health Inspection Service of the United States Department of Agriculture, a peace officer from the county sheriff's office, or a licensed veterinarian must make a personal inspection of the site and submit a report to the commissioner, including photographs, detailing the results of the investigation. The investigator must take into account factors in addition to a visual identification of a carcass when making a recommendation to the commissioner. The commissioner, upon recommendation of the investigator, shall determine whether the livestock was destroyed by a wolf. The owner shall file a claim on forms provided by the commissioner and available at the university extension agent's office.
 
 ### Subd. 2. Deduction from payment.
 
@@ -1844,19 +1852,19 @@ The commissioner shall adopt and may amend rules to carry out this section which
 
 ### Subd. 4. Payment; denial of compensation.
 
-(a) If the commissioner finds that the livestock owner has shown that the loss of the livestock was likely caused by a gray wolf, the commissioner shall pay compensation as provided in this section and in the rules of the department.
+(a) If the commissioner finds that the livestock owner has shown that the loss of the livestock was likely caused by a wolf, the commissioner shall pay compensation as provided in this section and in the rules of the department.
 
 (b) If the commissioner denies compensation claimed by an owner under this section, the commissioner shall issue a written decision based upon the available evidence. It shall include specification of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision shall be mailed to the owner.
 
 (c) A decision to deny compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but may be reviewed upon a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days of the filing.
 
-### Subd. 5. Gray wolf best management practices.
+### Subd. 5. Wolf best management practices.
 
-By September 1, 1999, the commissioner must develop best management practices to prevent gray wolf depredation on livestock farms. The commissioner shall periodically update the best management practices when new practices are found by the commissioner to prevent gray wolf depredation on livestock farms. The commissioner must provide an updated copy of the best management practices for gray wolf depredation to all livestock owners who are still engaged in livestock farming and have previously submitted livestock claims under this section.
+By September 1, 1999, the commissioner must develop best management practices to prevent wolf depredation on livestock farms. The commissioner shall periodically update the best management practices when new practices are found by the commissioner to prevent wolf depredation on livestock farms. The commissioner must provide an updated copy of the best management practices for wolf depredation to all livestock owners who are still engaged in livestock farming and have previously submitted livestock claims under this section.
 
 ### History:
 
-1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1 ,2
+1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1,2 ; 2012 c 277 art 1 s 90
 
 ## 3.7371 COMPENSATION FOR CROP OR FENCE DAMAGE CAUSED BY ELK.
 
@@ -2332,7 +2340,7 @@ The commission shall promote adequate and proper rules by agencies and an unders
 
 ### Subd. 2. Jurisdiction.
 
-The jurisdiction of the commission includes all rules as defined in section 14.02, subdivision 4 . The commission also has jurisdiction of rules filed with the secretary of state in accordance with sections 14.38, subdivisions 5, 6, 7, 8, 9, and 11 ; 14.386 ; and 14.388 .
+The jurisdiction of the commission includes all rules as defined in section 14.02, subdivision 4 . The commission also has jurisdiction of rules filed with the secretary of state in accordance with sections 14.38 , subdivisions 5, 6, 7, 8, 9, and 11; 14.386 ; and 14.388 .
 
 The commission may periodically review statutory exemptions to the rulemaking provisions of this chapter.
 
@@ -2498,9 +2506,9 @@ The commission shall also:
 
 (3) review and approve, reject, or modify recommendations for salaries submitted by the governor or other appointing authority under section 15A.0815, subdivision 5 , covering agency head positions listed in section 15A.0815 ;
 
-(4) review and approve, reject, or modify recommendations for salaries of officials of higher education systems under section 15A.081, subdivisions 7b and 7c ;
+(4) review and approve, reject, or modify recommendations for salaries of officials of higher education systems under section 15A.081 , subdivisions 7b and 7c;
 
-(5) review and approve, reject, or modify plans for compensation, terms, and conditions of employment proposed under section 43A.18, subdivisions 3a and 4 ; and
+(5) review and approve, reject, or modify plans for compensation, terms, and conditions of employment proposed under section 43A.18 , subdivisions 3a and 4; and
 
 (6) review and approve, reject, or modify the plan for compensation, terms, and conditions of employment of classified employees in the office of the legislative auditor under section 3.971, subdivision 2 .
 
@@ -2606,6 +2614,68 @@ The commission must monitor appointments to the Metropolitan Council and may mak
 
 1Sp2001 c 10 art 2 s 13
 
+## LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
+
+## 3.8842 LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES.
+
+### Subdivision 1. Purpose.
+
+The Legislative Commission on Minnesota Sports Facilities is established by and under the authority of the Legislative Coordinating Commission to oversee the Minnesota Sports Facilities Authority's operating and capital budgets. The legislature finds that continuous legislative review of the financial management of the authority is necessary to promote fiscal responsibility and good management, and strengthen the accountability of the authority. The commission is charged with:
+
+(1) providing financial oversight of the authority as described in subdivision 8;
+
+(2) adoption of a statewide authority structure for the operation and management of sports facilities and entertainment venues under the jurisdiction of the authority. The authority membership shall represent the interests of both the metropolitan area and greater Minnesota; and
+
+(3) creating a comprehensive management plan that alleviates booking and scheduling concerns regarding the sports facilities and entertainment venues under the jurisdiction of the authority.
+
+### Subd. 2. Membership.
+
+The commission consists of three senators appointed by the senate majority leader, three senators appointed by the senate minority leader, three state representatives appointed by the speaker of the house, and three state representatives appointed by the house minority leader. The appointing authorities must ensure balanced geographic representation. Each appointing authority must make appointments as soon as possible after the opening of the next regular session of the legislature in each odd-numbered year.
+
+### Subd. 3. Terms; vacancies.
+
+Members of the commission serve for a two-year term beginning upon appointment and expiring upon appointment of a successor after the opening of the next regular session of the legislature in the odd-numbered year. A vacancy in the membership of the commission must be filled for the unexpired term in a manner that will preserve the representation established by this section.
+
+### Subd. 4. Chair.
+
+The commission must meet as soon as practicable after members are appointed in each odd-numbered year to elect its chair and other officers as it may determine necessary. A chair serves a two-year term, expiring in the odd-numbered year after a successor is elected. The chair must alternate biennially between the senate and the house of representatives.
+
+### Subd. 5. Compensation.
+
+Members serve without compensation but may be reimbursed for their reasonable expenses as members of the legislature.
+
+### Subd. 6. Staff.
+
+Legislative staff must provide administrative and research assistance to the commission.
+
+### Subd. 7. Meetings; procedures.
+
+The commission meets at least semiannually. If there is a quorum, the commission may take action by a simple majority vote of commission members present.
+
+### Subd. 8. Powers; duties; Minnesota Sports Facilities Authority, budget oversight.
+
+The commission must monitor, review, and make recommendations to the authority and to the legislature for the following calendar year on:
+
+(1) any proposed increases in the rate or dollar amount of tax;
+
+(2) any proposed increases in the debt of the authority;
+
+(3) the overall work and role of the authority;
+
+(4) the authority's proposed operating and capital budgets;
+
+(5) the authority's implementation of the operating and capital budgets; and
+
+(6) any other topics as deemed necessary by the commission to fulfill the purpose described in subdivision 1.
+
+### Subd. 9. Report.
+
+The commission shall report on January 15 of the even-numbered year on the effectiveness and future prospects of the commission.
+
+### History:
+
+2012 c 299 art 1 s 1
+
 ## LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
 ## 3.885 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY.
@@ -2692,6 +2762,8 @@ The commission must form a Subcommittee on Government Accountability under secti
 
 1987 c 404 s 63 ; 1988 c 469 art 1 s 1 ; 1988 c 686 art 1 s 32 ; 1989 c 155 s 6 ; 1Sp1989 c 1 art 1 s 4 -9; 1990 c 604 art 10 s 1 ,2; 1991 c 345 art 2 s 5 ,6; 1Sp2003 c 1 art 2 s 1 ; 2008 c 204 s 42 ; 2008 c 318 art 1 s 1 ; 2009 c 101 art 2 s 109
 
+## LEGISLATIVE ENERGY COMMISSION
+
 ## 3.8851 LEGISLATIVE ENERGY COMMISSION.
 
 ### Subdivision 1. Establishment.
@@ -2732,7 +2804,7 @@ The commission may establish subcommittees as necessary to perform its duties.
 
 ### Subd. 4. Nuclear reports.
 
-The public utility that owns the Prairie Island and Monticello nuclear generation facilities shall update the reports required under section 116C.772, subdivisions 3 to 5 , and shall submit those updates periodically to the Public Utilities Commission with the utility's resource plan filing under section 216B.2422 and to the commission.
+The public utility that owns the Prairie Island and Monticello nuclear generation facilities shall update the reports required under section 116C.772 , subdivisions 3 to 5, and shall submit those updates periodically to the Public Utilities Commission with the utility's resource plan filing under section 216B.2422 and to the commission.
 
 ### Subd. 5. Subpoena power.
 
@@ -2876,7 +2948,7 @@ Meetings may be called by the chair or at the written request of five members of
 
 ### Subd. 5. Officers; personnel; authority.
 
-The council shall annually elect a chair and other officers as it may deem necessary. The chair may appoint subcommittees necessary to fulfill the duties of the council. It shall also employ and prescribe the duties of employees and agents as it deems necessary at the direction of elected tribal leaders. The compensation of the executive director of the council is as provided by section 43A.18 . All employees are in the unclassified service. Appropriations and other funds of the council are subject to chapter 16C. The council may contract in its own name. Contracts must be approved by a majority of the members of the council with the approval of elected tribal leaders and executed by the chair and the executive director. The council may apply for, receive, and spend in its own name, grants and gifts of money consistent with the powers and duties specified in this section. The council shall maintain its primary office in Bemidji. It shall also maintain personnel and office space in St. Paul.
+The council shall annually elect a chair and other officers as it may deem necessary. The chair may appoint subcommittees necessary to fulfill the duties of the council. It shall also employ and prescribe the duties of employees and agents as it deems necessary at the direction of elected tribal leaders. The compensation of the executive director of the council is as provided by section 43A.18 . All employees are in the unclassified service. Appropriations and other funds of the council are subject to chapter 16C . The council may contract in its own name. Contracts must be approved by a majority of the members of the council with the approval of elected tribal leaders and executed by the chair and the executive director. The council may apply for, receive, and spend in its own name, grants and gifts of money consistent with the powers and duties specified in this section. The council shall maintain its primary office in Bemidji. It shall also maintain personnel and office space in St. Paul.
 
 ### Subd. 6. Duties.
 
@@ -2920,9 +2992,13 @@ An advisory board on urban Indians shall advise the council on the unique proble
 
 Notwithstanding other law, the council does not have authority to adopt, amend, or repeal rules or to adjudicate contested cases or appeals. Rules adopted before July 1, 2001, may continue in effect until amended or repealed by law.
 
+### Subd. 11. Report.
+
+The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting American Indian people, make recommendations to address issues, and list the specific objectives that the council seeks to attain during the biennium. The council shall report on outcome measures.
+
 ### History:
 
-1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1,2; 1969 c 1129 art 3 s 1; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109
+1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1
 
 ## 3.9221 INDIAN TRIBES; COMPACTS TO BE NEGOTIATED.
 
@@ -3008,11 +3084,11 @@ Other state agencies shall supply the council upon request with advisory staff s
 
 ### Subd. 7. Report.
 
-The council shall prepare and distribute a report to the governor and legislature by November 15 of each even-numbered year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Chicano/Latino people, and list the specific objectives that the council seeks to attain during the next biennium.
+The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Chicano/Latino people, make recommendations to address issues, and list the specific objectives that the council seeks to attain during the next biennium. The council shall report on outcome measures.
 
 ### History:
 
-1978 c 510 s 1 -7; 1981 c 356 s 374 ,375; 1983 c 260 s 2 ; 1983 c 305 s 2 ; 1Sp1985 c 13 s 67 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 3 ; 1988 c 686 art 1 s 33 ; 1988 c 689 art 2 s 2 ; 1991 c 292 art 3 s 3 ; 1996 c 420 s 3
+1978 c 510 s 1 -7; 1981 c 356 s 374 ,375; 1983 c 260 s 2 ; 1983 c 305 s 2 ; 1Sp1985 c 13 s 67 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 3 ; 1988 c 686 art 1 s 33 ; 1988 c 689 art 2 s 2 ; 1991 c 292 art 3 s 3 ; 1996 c 420 s 3 ; 2012 c 278 art 2 s 2
 
 ## COUNCIL ON BLACK MINNESOTANS
 
@@ -3076,11 +3152,11 @@ Other state agencies shall supply the council upon request with advisory staff s
 
 ### Subd. 7. Report.
 
-The council shall prepare and distribute a report to the governor and legislature by November 15 of each even-numbered year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Black people, and list the specific objectives which the council seeks to attain during the next biennium.
+The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Black people, make recommendations to address issues, and list the specific objectives which the council seeks to attain during the next biennium. The council shall report on outcome measures.
 
 ### History:
 
-1980 c 614 s 187 ; 1981 c 20 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 4 ; 1988 c 686 art 1 s 34 ; 1988 c 689 art 2 s 3 ; 1991 c 292 art 3 s 4 ; 1992 c 408 s 1 ; 1996 c 420 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 39 s 1 ,2; 2010 c 392 art 1 s 1
+1980 c 614 s 187 ; 1981 c 20 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 4 ; 1988 c 686 art 1 s 34 ; 1988 c 689 art 2 s 3 ; 1991 c 292 art 3 s 4 ; 1992 c 408 s 1 ; 1996 c 420 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 39 s 1 ,2; 2010 c 392 art 1 s 1 ; 2012 c 278 art 2 s 3
 
 ## COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
@@ -3144,7 +3220,7 @@ At its request, state agencies shall supply the council with advisory staff serv
 
 ### Subd. 7. Report.
 
-The council shall prepare and distribute a report to the governor and legislature by November 15 of each even-numbered year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Asian-Pacific people, and list the specific objectives that the council seeks to attain during the next biennium.
+The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Asian-Pacific people, make recommendations to address issues, and list the specific objectives that the council seeks to attain during the next biennium. The council shall report on outcome measures.
 
 ### Subd. 8.
 
@@ -3152,7 +3228,7 @@ The council shall prepare and distribute a report to the governor and legislatur
 
 ### History:
 
-1Sp1985 c 13 s 68 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 5 ; 1988 c 686 art 1 s 35 ; 1988 c 689 art 2 s 4 ; 1989 c 343 s 1 ; 1991 c 292 art 3 s 5 ; 1992 c 408 s 2 ; 1996 c 420 s 5 -8; 2009 c 101 art 2 s 109
+1Sp1985 c 13 s 68 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 5 ; 1988 c 686 art 1 s 35 ; 1988 c 689 art 2 s 4 ; 1989 c 343 s 1 ; 1991 c 292 art 3 s 5 ; 1992 c 408 s 2 ; 1996 c 420 s 5 -8; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 4
 
 3.9227 [Repealed, 1995 c 248 art 2 s 8 ]
 
@@ -3238,101 +3314,7 @@ The council shall prepare and distribute a report to the governor and legislatur
 
 [Repealed, 1981 c 358 art 6 s 45 ]
 
-## COMMISSION ON SERVICE INNOVATION
-
-## 3.9280 COMMISSION ON SERVICE INNOVATION.
-
-### Subdivision 1. Establishment.
-
-The Commission on Service Innovation is established to provide the legislature with a strategic plan to reengineer the delivery of state and local government services, including the realignment of service delivery by region and proximity, the use of new technologies, shared facilities, centralized information technologies, and other means of improving efficiency.
-
-### Subd. 2. Membership.
-
-(a) The commission consists of 19 members, appointed as follows:
-
-(1) one representative of the Minnesota Chamber of Commerce;
-
-(2) one representative of the Minnesota Business Partnership;
-
-(3) one representative of the McKnight Foundation;
-
-(4) one representative of the Wilder Foundation;
-
-(5) one representative of the Bush Foundation;
-
-(6) one representative of the Minnesota Council of Nonprofits;
-
-(7) one representative of the Citizens League;
-
-(8) one representative of the Minnesota Association of Townships;
-
-(9) one representative of the Association of Minnesota Counties;
-
-(10) one representative of the League of Minnesota Cities;
-
-(11) one representative of the University of Minnesota;
-
-(12) one representative of the Minnesota State Colleges and Universities;
-
-(13) one representative of the Minnesota Association of School Administrators;
-
-(14) two representatives of the American Federation of State, County, and Municipal Employees, including one from council 5 and one from council 65;
-
-(15) one representative of the Minnesota Association of Professional Employees;
-
-(16) one representative of the Service Employees International Union;
-
-(17) one representative of the Minnesota High Tech Association; and
-
-(18) the state chief information officer.
-
-(b) The appointments required by this section must be completed by June 30, 2010. Appointing authorities shall notify the state chief information officer when making their appointments. The members of the commission shall serve at the pleasure of the appointing authorities.
-
-### Subd. 3. Organization.
-
-(a) Within two weeks after completion of the appointments under subdivision 2, the state chief information officer shall convene the first meeting of the commission. The state chief information officer shall provide meeting space for the commission. The commission shall select co-chairpersons from its appointed membership at the first meeting. Members of the legislature may attend the meetings of the commission and participate as nonvoting members of the commission.
-
-(b) The commission shall provide notice of its meetings to the public and to interested members of the legislature. Meetings of the commission shall be open to the public. The commission shall post all reports required under this section on the Legislative Coordinating Commission Web site.
-
-(c) The commission may solicit and receive private contributions. The commission must designate one of its members to serve as a fiscal agent for the commission. No public money may be used to provide payment of per diems or expenses for members of the commission. The commission may hire staff to assist the commission in its work. Staff hired by the commission are not state employees.
-
-(d) The commission shall solicit and coordinate public input. The commission must use its best efforts to maximize public involvement in the work of the commission, including the use of best practices in social media. The commission may retain an expert in the use of social media to assist in public outreach and involvement.
-
-### Subd. 4. Reporting.
-
-(a) Beginning August 1, 2010, the commission shall publish electronic monthly reports on its progress, including a description of upcoming agenda items.
-
-(b) By January 15 of each year, beginning in 2011, the commission shall report to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over state government policy and finance regarding its work under this section, with a strategic plan containing findings and recommendations to improve state and local government delivery of public services. The strategic plan must address:
-
-(1) how to enhance the public involvement and input as the public uses state and local government services and public schools;
-
-(2) how technology can be leveraged to reduce costs and enhance quality;
-
-(3) how service innovation will conserve substantial financial resources;
-
-(4) a transition plan and governance structure that will facilitate high-quality innovation and change in the future;
-
-(5) how to improve public sector employee productivity;
-
-(6) the security of individual data and government programs;
-
-(7) data transparency and accountability;
-
-(8) centralized and shared services; and
-
-(9) data interoperability across jurisdictions.
-
-The strategic plan shall also provide a process to review and modify recommendations at regular intervals in the future based on specific results measured at regular intervals.
-
-The strategic plan shall also include any proposed legislation necessary to implement the commission's recommendations.
-
-### Subd. 5. Expiration.
-
-This section expires June 30, 2012.
-
-### History:
-
-2010 c 392 art 2 s 1
+3.9280 MS 2010 [Expired, 2010 c 392 art 2 s 1]
 
 ## CONTINUITY OF THE LEGISLATURE
 
@@ -3492,7 +3474,7 @@ The legislative auditor shall establish a Financial Audits Division and a Progra
 
 ### Subd. 3a. Transfer of powers, duties, and responsibilities.
 
-All the powers, duties, and responsibilities of the Department of Public Examiner relating to the state of Minnesota, its departments and agencies as described in Minnesota Statutes 1971, section 215.03 , and any other law concerning powers, duties, and responsibilities of the public examiner not otherwise dealt with by Laws 1973, chapter 492, are transferred to the legislative auditor. Nothing in this subdivision shall supersede the powers conferred upon the commissioner of management and budget under section 16A.055 .
+All the powers, duties, and responsibilities of the Department of Public Examiner relating to the state of Minnesota, its departments and agencies as described in Minnesota Statutes 1971, section 215.03 , and any other law concerning powers, duties, and responsibilities of the public examiner not otherwise dealt with by Laws 1973, chapter 492 , are transferred to the legislative auditor. Nothing in this subdivision shall supersede the powers conferred upon the commissioner of management and budget under section 16A.055 .
 
 ### Subd. 4. Prescribed duties.
 
@@ -3504,11 +3486,11 @@ The legislature may, by rule, provide to the legislative auditor the testimonial
 
 ### Subd. 6. Financial audits.
 
-The legislative auditor shall audit the financial statements of the state of Minnesota required by section 16A.50 and, as resources permit, shall audit Minnesota State Colleges and Universities, the University of Minnesota, state agencies, departments, boards, commissions, courts, and other state organizations subject to audit by the legislative auditor, including the State Agricultural Society, Agricultural Utilization Research Institute, Enterprise Minnesota, Inc., Minnesota Historical Society, Labor Interpretive Center, Minnesota Partnership for Action Against Tobacco, Metropolitan Sports Facilities Commission, Metropolitan Airports Commission, and Metropolitan Mosquito Control District. Financial audits must be conducted according to generally accepted government auditing standards. The legislative auditor shall see that all provisions of law respecting the appropriate and economic use of public funds are complied with and may, as part of a financial audit or separately, investigate allegations of noncompliance.
+The legislative auditor shall audit the financial statements of the state of Minnesota required by section 16A.50 and, as resources permit, shall audit Minnesota State Colleges and Universities, the University of Minnesota, state agencies, departments, boards, commissions, courts, and other state organizations subject to audit by the legislative auditor, including the State Agricultural Society, Agricultural Utilization Research Institute, Enterprise Minnesota, Inc., Minnesota Historical Society, Labor Interpretive Center, Minnesota Partnership for Action Against Tobacco, Metropolitan Sports Facilities Commission, Minnesota Sports Facilities Authority, Metropolitan Airports Commission, and Metropolitan Mosquito Control District. Financial audits must be conducted according to generally accepted government auditing standards. The legislative auditor shall see that all provisions of law respecting the appropriate and economic use of public funds are complied with and may, as part of a financial audit or separately, investigate allegations of noncompliance.
 
 ### Subd. 7. Program evaluations.
 
-The legislative auditor shall conduct program evaluations to determine the degree to which the activities and programs entered into or funded by the state are accomplishing their goals and objectives, including a critical analysis of goals and objectives, measurement of program results and effectiveness, alternative means of achieving the same results, and efficiency in the allocation of resources. The legislative auditor shall recommend ways to improve the effectiveness of the programs, reduce the cost of providing state services, and eliminate services of one agency that overlap with or duplicate the services performed by another agency. At the direction of the commission the legislative auditor may conduct program evaluations of any state department, board, commission, or agency and any metropolitan agency, board, or commission created under chapter 473; or any program or activity established or funded, in whole or in part, by the state. After an evaluation report has been released, the legislative auditor may periodically conduct a follow-up review to assess what changes have occurred.
+The legislative auditor shall conduct program evaluations to determine the degree to which the activities and programs entered into or funded by the state are accomplishing their goals and objectives, including a critical analysis of goals and objectives, measurement of program results and effectiveness, alternative means of achieving the same results, and efficiency in the allocation of resources. The legislative auditor shall recommend ways to improve the effectiveness of the programs, reduce the cost of providing state services, and eliminate services of one agency that overlap with or duplicate the services performed by another agency. At the direction of the commission the legislative auditor may conduct program evaluations of any state department, board, commission, or agency and any metropolitan agency, board, or commission created under chapter 473 ; or any program or activity established or funded, in whole or in part, by the state. After an evaluation report has been released, the legislative auditor may periodically conduct a follow-up review to assess what changes have occurred.
 
 ### Subd. 8.
 
@@ -3516,7 +3498,7 @@ The legislative auditor shall conduct program evaluations to determine the degre
 
 ### History:
 
-( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109
+( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2
 
 ## 3.972 AUDITS OF AGENCIES.
 
@@ -3578,9 +3560,13 @@ The legislative auditor may enter into an interagency agreement with the Board o
 
 The outdoor heritage fund, the clean water fund, the parks and trails fund, and the arts and cultural heritage fund must each reimburse the general fund, in the manner prescribed in section 16A.127 , for costs incurred by the legislative auditor in examining financial activities relating to each fund.
 
+### Subd. 4. Minnesota Sports Facilities Authority.
+
+Upon the audit of the financial accounts and affairs of the Minnesota Sports Facilities Authority, the authority is liable to the state for the total cost and expenses of the audit, including the salaries paid to the examiners while actually engaged in making the examination. The legislative auditor may bill the authority either monthly or at the completion of the audit. All collections received for the audits must be deposited in the general fund.
+
 ### History:
 
-1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1
+1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1 ; 2012 c 299 art 1 s 3
 
 ## 3.975 DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
@@ -3618,7 +3604,7 @@ All public officials and their deputies and employees, and all corporations, fir
 
 ### Subdivision 1. Data practices.
 
-The legislative auditor is subject to the Government Data Practices Act, chapter 13, and shall protect from unlawful disclosure data classified as not public. If data provided by the legislative auditor to the commission is disseminated by the commission or its members or agents in violation of section 13.05, subdivision 4 , the commission is subject to liability under section 13.08, subdivisions 1 and 3 .
+The legislative auditor is subject to the Government Data Practices Act, chapter 13, and shall protect from unlawful disclosure data classified as not public. If data provided by the legislative auditor to the commission is disseminated by the commission or its members or agents in violation of section 13.05, subdivision 4 , the commission is subject to liability under section 13.08 , subdivisions 1 and 3.
 
 ### Subd. 2. Access to data by commission members.
 
