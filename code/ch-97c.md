@@ -22,7 +22,7 @@ FISHING HABITAT
 
 97C.025 | FISHING AND MOTORBOATS RESTRICTED IN CERTAIN AREAS.
 
-97C.031 | LAKES WITH UNBALANCED FISH POPULATIONS.
+97C.031 | [Repealed, 2012 c 277 art 1 s 91 ]
 
 97C.035 | ENDANGERED FISH POPULATIONS.
 
@@ -364,13 +364,7 @@ An area may be posted under this paragraph if necessary to prevent excessive dep
 
 1986 c 386 art 3 s 6 ; 1993 c 231 s 47 ; 1Sp1995 c 1 s 32 ; 2002 c 351 s 21 ; 2006 c 281 art 2 s 42
 
-## 97C.031 LAKES WITH UNBALANCED FISH POPULATIONS.
-
-The commissioner may establish and amend a list of lakes and rivers that have been found by the fisheries director to contain an unbalanced fish population, or to contain species of fish that have become stunted from overpopulation. The list may not include more than 100 lakes and rivers, or more than six in a county. The commissioner may, by rule, establish open seasons, limits, and methods of taking fish from lakes and rivers on the list. The rule must be published in each county containing the lake or river.
-
-### History:
-
-1986 c 386 art 3 s 7 ; 1991 c 259 s 23 ; 2002 c 323 s 15
+97C.031 [Repealed, 2012 c 277 art 1 s 91 ]
 
 ## 97C.035 ENDANGERED FISH POPULATIONS.
 
@@ -852,7 +846,7 @@ The fee for a conservation angling license issued under this section is two-thir
 
 ### Subdivision 1. Requirement.
 
-Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person over age 16 and under age 65 required to possess an angling license must have a trout and salmon stamp validation to:
+Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person over age 18 and under age 65 required to possess an angling license must have a trout and salmon stamp validation to:
 
 (1) take fish by angling in:
 
@@ -864,13 +858,15 @@ Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person
 
 (2) possess trout or salmon taken in the state by angling.
 
+[See Note.]
+
 ### Subd. 2. Exception.
 
 A trout and salmon stamp validation is not required to take fish by angling or to possess trout and salmon if:
 
 (1) the person:
 
-(i) possesses a license to take fish by angling for a period of 24 hours from the time of issuance under section 97A.475, subdivision 6 , clause (5), or subdivision 7, clause (5), and
+(i) possesses a license to take fish by angling for a period of 24 hours or 72 hours from the time of issuance under section 97A.475, subdivision 6 , clause (4) or (5); or 7, paragraph (a), clause (3) or (5), and
 
 (ii) is taking fish by angling, or the trout or salmon were taken by the person, during the period the license is valid;
 
@@ -878,9 +874,13 @@ A trout and salmon stamp validation is not required to take fish by angling or t
 
 (3) the person has a valid license issued under section 97A.441, subdivision 1 , 2, 3, 4, or 5.
 
+[See Note.]
+
 ### History:
 
-1986 c 386 art 3 s 23 ; 1988 c 437 s 5 ; 1995 c 220 s 90 ; 1Sp1995 c 1 s 34 ; 1996 c 410 s 44 ; 1997 c 216 s 88 ; 1Sp2001 c 2 s 119 ; 2002 c 323 s 16
+1986 c 386 art 3 s 23 ; 1988 c 437 s 5 ; 1995 c 220 s 90 ; 1Sp1995 c 1 s 34 ; 1996 c 410 s 44 ; 1997 c 216 s 88 ; 1Sp2001 c 2 s 119 ; 2002 c 323 s 16 ; 2012 c 277 art 2 s 32 ,33,38
+
+NOTE: The amendments to subdivisions 1 and 2 by Laws 2012, chapter 277, article 2, sections 32 and 33, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97C.311 LAKE SUPERIOR FISHING GUIDE LICENSE.
 
@@ -1028,7 +1028,7 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 (a) A person may not use live minnows imported from outside of the state, game fish, goldfish, or carp for bait. The commissioner may, by written order published in the State Register, authorize use of game fish eggs as bait and prescribe restrictions on their use. The order is exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
 
-(b) A person may not import or possess live, frozen, or processed bait from known waters where viral hemorrhagic septicemia has been identified as being present, except as provided in paragraph (c). For purposes of this paragraph, "bait" includes fish, aquatic worms, amphibians, invertebrates, and insects used for taking wild animals in waters of the state.
+(b) A person may not import or possess live, frozen, or processed bait from known waters where viral hemorrhagic septicemia has been identified as being present: (1) unless the bait has been processed to inactivate viral hemorrhagic septicemia in a manner prescribed by rules adopted by the commissioner; or (2) except as provided in paragraph (c). For purposes of this paragraph, "bait" includes fish, aquatic worms, amphibians, invertebrates, and insects used for taking wild animals in waters of the state.
 
 (c) Cisco and rainbow smelt taken under rules adopted by the commissioner may be used as:
 
@@ -1050,7 +1050,7 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 ### History:
 
-1986 c 386 art 3 s 30 ; 2008 c 307 s 14 ; 1Sp2011 c 2 art 5 s 61
+1986 c 386 art 3 s 30 ; 2008 c 307 s 14 ; 1Sp2011 c 2 art 5 s 61 ; 2012 c 272 s 26
 
 ## 97C.342 CERTIFICATION THAT FROZEN OR DEAD FISH BAIT ARE DISEASE FREE.
 
@@ -1060,7 +1060,7 @@ For purposes of this section, the following terms have the meanings given:
 
 (1) "Water body" means waters identified by a unique Department of Natural Resources public water identification number; a body of water that has defined boundaries and that has no Department of Natural Resources public water identification number; or a section of stream designated by a Kittle number, lock and dam numbering system, or to the upstream and downstream barrier.
 
-(2) "Commercial license" means a license issued under section 97A.475, subdivision 26, 27, 29, or 30.
+(2) "Commercial license" means a license issued under section 97A.475 , subdivision 26, 27, 29, or 30.
 
 ### Subd. 2. Bait restrictions.
 
@@ -1174,7 +1174,7 @@ A person may not possess a fish net unless specifically authorized or a tag is a
 
 ### Subdivision 1. Identification required.
 
-All shelters on the ice of state waters, including dark houses and fish houses, must have: (1) the owner's name and address, (2) the owner's driver's license number, or (3) the "MDNR#" license identification number issued to the owner legibly displayed on the exterior with characters at least two inches high.
+All shelters on the ice of state waters, except portable shelters under subdivision 2a but including dark houses and fish houses, must have: (1) the owner's name and address, (2) the owner's driver's license number, or (3) the "MDNR#" license identification number issued to the owner legibly displayed on the exterior with characters at least two inches high.
 
 ### Subd. 2. License required.
 
@@ -1185,6 +1185,10 @@ All shelters on the ice of state waters, including dark houses and fish houses, 
 (2) has the license tag attached to the exterior in a readily visible location, except as provided in this subdivision.
 
 (b) The commissioner must issue a tag with a dark house, fish house, or shelter license, marked with a number to correspond with the license and the year of issue. A dark house, fish house, or shelter license is not required of a resident on boundary waters where the adjacent state does not charge a fee for the same activity.
+
+### Subd. 2a. Portable shelters.
+
+A person using a portable shelter that is not identified under subdivision 1 must remain within 200 feet of the shelter while the shelter is on the ice of state waters.
 
 ### Subd. 3. Door must open from outside.
 
@@ -1228,7 +1232,7 @@ A fish house, dark house, or shelter left on the ice overnight must be marked wi
 
 ### History:
 
-1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59
+1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74
 
 ## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN THE BOUNDARY WATERS CANOE AREA.
 
@@ -1368,15 +1372,13 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 (2) for lake trout, from January 1 to October 31;
 
-(3) for the winter season for lake trout on all lakes located outside or partially within the Boundary Waters Canoe Area, from January 15 to March 31;
+(3) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located outside or partially within the Boundary Waters Canoe Area, from January 15 to March 31;
 
-(4) for the winter season for lake trout on all lakes located entirely within the Boundary Waters Canoe Area, from January 1 to March 31;
+(4) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located entirely within the Boundary Waters Canoe Area, from January 1 to March 31;
 
-(5) for brown trout, brook trout, rainbow trout, and splake, between January 1 to October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ;
+(5) for brown trout, brook trout, rainbow trout, and splake, between January 1 to October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ; and
 
-(6) for the winter season for brown trout, brook trout, rainbow trout, and splake on all lakes, from January 15 to March 31; and
-
-(7) for salmon, as prescribed by the commissioner by rule.
+(6) for salmon, as prescribed by the commissioner by rule.
 
 (b) The commissioner shall close the season in areas of the state where fish are spawning and closing the season will protect the resource.
 
@@ -1386,7 +1388,7 @@ For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, whi
 
 ### History:
 
-1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63
+1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75
 
 ## 97C.401 LIMITS.
 
@@ -1558,9 +1560,11 @@ A person may not bring live minnows into the state except as provided in this se
 
 ### Subd. 2. Permit for transportation.
 
-(a) A person may transport minnows through the state with a permit from the commissioner. The permit must state the name and address of the person, the number and species of minnows, the point of entry into the state, the destination, and the route through the state. The permit is not valid for more than 12 hours after it is issued.
+(a) A person may transport live minnows through the state with a permit from the commissioner. The permit must state the name and address of the person, the number and species of minnows, the point of entry into the state, the destination, and the route through the state. The permit is not valid for more than 12 hours after it is issued.
 
-(b) The commissioner may require the person transporting minnow species found on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services, to provide health certification for viral hemorrhagic septicemia or other certifiable diseases. For certifiable diseases not currently documented in Minnesota, the certification must be dated within the 12 months preceding transport.
+(b) Minnows transported under this subdivision must be in a tagged container. The tag number must correspond with tag numbers listed on the minnow transportation permit.
+
+(c) The commissioner may require the person transporting minnow species found on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services, to provide health certification for viral hemorrhagic septicemia. The certification must disclose any incidentally isolated replicating viruses, and must be dated within the 12 months preceding transport.
 
 ### Subd. 3.
 
@@ -1568,21 +1572,25 @@ A person may not bring live minnows into the state except as provided in this se
 
 ### Subd. 4. Private fish hatchery or aquatic farm.
 
-(a) A person with a private fish hatchery or aquatic farm license may transport minnows with a transportation permit from contiguous states to the private fish hatchery or aquatic farm, provided the minnows are used for processing or feeding hatchery fish.
+Live minnows used for feeding fish at a licensed private fish hatchery or aquatic farm must be obtained within the state. Dead minnows may be imported for feeding hatchery or aquatic farm fish according to section 97C.341 , paragraph (d).
 
-(b) The commissioner may require inspection of minnows and disease certification for species on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services, that are being transported from outside the state.
-
-(c) The commissioner may approve the import of minnows into areas or waters where certifiable diseases have been identified as being present.
+[See Note.]
 
 ### Subd. 5. Special permits.
 
-(a) The commissioner may issue a special permit, without a fee, to allow a person with a private fish hatchery license to import minnows from other states for export. A permit under this subdivision is not required for importation authorized under subdivision 4.
+(a) The commissioner may issue a special permit, without a fee, to allow a person with a private fish hatchery license, which private fish hatchery has been designated as a containment facility under section 17.4982, subdivision 8 , to import live minnows from other states for export. A containment facility for the purposes of this section applies to live minnows imported for later export and does not need to comply with section 17.4982, subdivision 8 , clause (4). The permit shall include conditions necessary to avoid spreading aquatic invasive species and fish pathogens. Permits shall not be issued to containment facilities located within a 25-year floodplain.
 
 (b) An applicant for a permit under this subdivision shall submit to the commissioner sufficient information to identify potential threats to native plant and animal species and an evaluation of the feasibility of the proposal. The permit may include reasonable restrictions on importation, transportation, possession, containment, disease certification, and disposal of minnows to ensure that native species are protected. The permit may have a term of up to two years and may be modified, suspended, or revoked by the commissioner for cause, including violation of a condition of the permit.
 
+(c) The premises, property, vehicles, private aquatic life, and equipment that are part of a containment facility permitted under this subdivision are subject to reasonable and necessary inspections at reasonable times by a fish health specialist delegated by the commissioner. The owner, operator, or designee may be present when inspections are conducted. During the inspection, a representative sample of imported minnows may be collected for the purpose of fish pathogen or invasive species screening.
+
+(d) The commissioner may require the applicant to furnish evidence of financial responsibility at the time of application for a permit under this section, as prescribed by the commissioner.
+
 ### History:
 
-1986 c 386 art 3 s 49 ; 1988 c 588 s 13 ; 1993 c 226 s 17 ,18; 1993 c 269 s 27 ; 2008 c 307 s 17 -19
+1986 c 386 art 3 s 49 ; 1988 c 588 s 13 ; 1993 c 226 s 17 ,18; 1993 c 269 s 27 ; 2008 c 307 s 17 -19; 2012 c 277 art 1 s 76 -78
+
+NOTE: The amendment to subdivision 4 by Laws 2012, chapter 277, article 1, section 77, is effective July 1, 2013. Laws 2012, chapter 277, article 1, section 77, the effective date.
 
 ## 97C.521 TRANSPORTATION OF CARP FINGERLINGS PROHIBITED.
 
