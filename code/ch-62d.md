@@ -326,7 +326,7 @@ Upon receipt of an application for a certificate of authority, the commissioner 
 
 (2) a health maintenance organization from having a provision in a group health maintenance contract allowing an adjustment of premiums paid based upon the actual health services utilization of the enrollees covered under the contract, except that at no time during the life of the contract shall the contract holder fully self-insure the financial risk of health care services delivered under the contract. Risk sharing arrangements shall be subject to the requirements of sections 62D.01 to 62D.30 ;
 
-(g) demonstrated that it has made provisions for and adopted a conflict of interest policy applicable to all members of the board of directors and the principal officers of the health maintenance organization. The conflict of interest policy shall include the procedures described in section 317A.255, subdivisions 1 and 2 . However, the commissioner is not precluded from finding that a particular transaction is an unreasonable expense as described in section 62D.19 even if the directors follow the required procedures; and
+(g) demonstrated that it has made provisions for and adopted a conflict of interest policy applicable to all members of the board of directors and the principal officers of the health maintenance organization. The conflict of interest policy shall include the procedures described in section 317A.255 , subdivisions 1 and 2. However, the commissioner is not precluded from finding that a particular transaction is an unreasonable expense as described in section 62D.19 even if the directors follow the required procedures; and
 
 (h) otherwise met the requirements of sections 62D.01 to 62D.30 .
 
@@ -756,13 +756,9 @@ A health maintenance organization shall submit to the commissioner unaudited fin
 
 (b) Every health maintenance organization must allocate investment income based on cumulative net income over time by business line or product and must submit this information, including investment income for dental services, using the reporting template provided by the commissioner of health.
 
-[See Note.]
-
 ### History:
 
 1973 c 670 s 8 ; 1974 c 284 s 2 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 20 -23; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 130 s 2 ; 1987 c 329 s 21 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 4 ,5; 1988 c 612 s 18 ; 1990 c 538 s 19 -21; 2001 c 170 s 1 ; 1Sp2010 c 1 art 20 s 2
-
-NOTE: Subdivision 7, as added by Laws 2010, First Special Session chapter 1, article 20, section 2, is effective January 1, 2013. Laws 2010, First Special Session chapter 1, article 20, section 2, the effective date.
 
 ## 62D.09 INFORMATION TO ENROLLEES.
 
@@ -938,7 +934,7 @@ No health maintenance contract which, in addition to covering an enrollee, also 
 
 ### Subd. 2. Conversion privilege.
 
-Every health maintenance contract, as described in subdivision 1 shall contain a provision allowing a former spouse and dependent children of an enrollee, without providing evidence of insurability, to obtain from the health maintenance organization at the expiration of any continuation of coverage required under subdivision 2a or sections 62A.146 and 62D.105 , an individual health maintenance contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, a number one qualified plan as provided by section 62E.06, subdivisions 1 to 3 , provided application is made to the health maintenance organization within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate fee. A contract providing reduced benefits at a reduced fee may be accepted by the former spouse and dependent children in lieu of the optional coverage otherwise required by this subdivision. The individual health maintenance contract shall be renewable at the option of the former spouse as long as the former spouse is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual contract shall apply to the former spouse's original age at entry and shall apply equally to all similar contracts issued by the health maintenance organization.
+Every health maintenance contract, as described in subdivision 1 shall contain a provision allowing a former spouse and dependent children of an enrollee, without providing evidence of insurability, to obtain from the health maintenance organization at the expiration of any continuation of coverage required under subdivision 2a or sections 62A.146 and 62D.105 , an individual health maintenance contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3, provided application is made to the health maintenance organization within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate fee. A contract providing reduced benefits at a reduced fee may be accepted by the former spouse and dependent children in lieu of the optional coverage otherwise required by this subdivision. The individual health maintenance contract shall be renewable at the option of the former spouse as long as the former spouse is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual contract shall apply to the former spouse's original age at entry and shall apply equally to all similar contracts issued by the health maintenance organization.
 
 ### Subd. 2a. Continuation privilege.
 
@@ -978,7 +974,7 @@ A health maintenance organization shall promptly evaluate the treatment needs of
 
 ## 62D.104 REQUIRED OUT-OF-AREA CONVERSION.
 
-Enrollees who have individual health maintenance organization contracts and who have become nonresidents of the health maintenance organization's service area but remain residents of the state of Minnesota shall be given the option, to be arranged by the health maintenance organization if an agreement with an insurer can reasonably be made, of a number three qualified plan, a number two qualified plan, or a number one qualified plan as provided by section 62E.06, subdivisions 1 to 3 , or, if such enrollees are covered by title XVIII of the Social Security Act (Medicare), they shall be given the option of a Medicare supplement plan as provided by chapter 62A.
+Enrollees who have individual health maintenance organization contracts and who have become nonresidents of the health maintenance organization's service area but remain residents of the state of Minnesota shall be given the option, to be arranged by the health maintenance organization if an agreement with an insurer can reasonably be made, of a number three qualified plan, a number two qualified plan, or a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3, or, if such enrollees are covered by title XVIII of the Social Security Act (Medicare), they shall be given the option of a Medicare supplement plan as provided by chapter 62A.
 
 This option shall be made available at the enrollee's expense, without further evidence of insurability and without interruption of coverage.
 
@@ -1082,7 +1078,7 @@ Notwithstanding subdivision 1, nothing in sections 62A.049 , 62A.60 , and 72A.20
 
 ### Subd. 2. Coverage cancellation; nonrenewal.
 
-No health maintenance organization may cancel or fail to renew the coverage of an enrollee except for (a) failure to pay the charge for health care coverage; (b) termination of the health care plan; (c) termination of the group plan; (d) enrollee moving out of the area served, subject to section 62A.17, subdivisions 1 and 6 , and section 62D.104 ; (e) enrollee moving out of an eligible group, subject to section 62A.17, subdivisions 1 and 6 , and section 62D.104 ; (f) failure to make co-payments required by the health care plan; (g) fraud or misrepresentation by the enrollee with respect to eligibility for coverage or any other material fact; or (h) other reasons established in rules promulgated by the commissioner of health.
+No health maintenance organization may cancel or fail to renew the coverage of an enrollee except for (a) failure to pay the charge for health care coverage; (b) termination of the health care plan; (c) termination of the group plan; (d) enrollee moving out of the area served, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (e) enrollee moving out of an eligible group, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (f) failure to make co-payments required by the health care plan; (g) fraud or misrepresentation by the enrollee with respect to eligibility for coverage or any other material fact; or (h) other reasons established in rules promulgated by the commissioner of health.
 
 ### Subd. 2a. Cancellation or nonrenewal notice.
 
@@ -1204,7 +1200,7 @@ The terminating health maintenance organization may also offer as replacement co
 
 ### Subd. 3. Required coverage.
 
-If health maintenance organization replacement coverage is not offered by the health maintenance organization, as explained under subdivisions 2 and 2a, the replacement coverage shall provide, for enrollees covered by title XVIII of the Social Security Act, coverage at least equivalent to a basic Medicare supplement plan as defined in section 62A.316 , except that the replacement coverage shall also cover the liability for any Medicare Part A and Part B deductible as defined under title XVIII of the Social Security Act. After satisfaction of the Medicare Part B deductible, the replacement coverage shall be at least 80 percent of usual and customary eligible medical expenses and supplies not covered by Medicare Part B eligible expenses. This does not include outpatient prescription drugs. The fee or premium of the replacement coverage shall not exceed the premium charged by the state comprehensive health plan as established under section 62E.08 , for a qualified Medicare supplement plan. All enrollees not covered by Medicare shall be given the option of a number three qualified plan or a number two qualified plan as defined in section 62E.06, subdivisions 1 and 2 , for replacement coverage. The fee or premium for a number three qualified plan shall not exceed 125 percent of the average of rates charged by the five insurers with the largest number of individuals in a number three qualified plan of insurance in force in Minnesota. The fee or premium for a number two qualified plan shall not exceed 125 percent of the average of rates charged by the five insurers with the largest number of individuals in a number two qualified plan of insurance in force in Minnesota.
+If health maintenance organization replacement coverage is not offered by the health maintenance organization, as explained under subdivisions 2 and 2a, the replacement coverage shall provide, for enrollees covered by title XVIII of the Social Security Act, coverage at least equivalent to a basic Medicare supplement plan as defined in section 62A.316 , except that the replacement coverage shall also cover the liability for any Medicare Part A and Part B deductible as defined under title XVIII of the Social Security Act. After satisfaction of the Medicare Part B deductible, the replacement coverage shall be at least 80 percent of usual and customary eligible medical expenses and supplies not covered by Medicare Part B eligible expenses. This does not include outpatient prescription drugs. The fee or premium of the replacement coverage shall not exceed the premium charged by the state comprehensive health plan as established under section 62E.08 , for a qualified Medicare supplement plan. All enrollees not covered by Medicare shall be given the option of a number three qualified plan or a number two qualified plan as defined in section 62E.06 , subdivisions 1 and 2, for replacement coverage. The fee or premium for a number three qualified plan shall not exceed 125 percent of the average of rates charged by the five insurers with the largest number of individuals in a number three qualified plan of insurance in force in Minnesota. The fee or premium for a number two qualified plan shall not exceed 125 percent of the average of rates charged by the five insurers with the largest number of individuals in a number two qualified plan of insurance in force in Minnesota.
 
 ### Subd. 3a. Fee.
 
@@ -1284,9 +1280,13 @@ The commissioner shall grant an exception to the requirements of this section ac
 
 (2) to service areas approved before May 24, 1993.
 
+### Subd. 5. Provider networks.
+
+The commissioner of health, the commissioner of commerce, and the commissioner of human services shall merge reporting requirements for health maintenance organizations and county-based purchasing plans related to Minnesota Department of Health oversight of network adequacy under this section and the provider network list reported to the Department of Human Services under Minnesota Rules, part 4685.2100 . The commissioners shall work with health maintenance organizations and county-based purchasing plans to ensure that the report merger is done in a manner that simplifies health maintenance organization and county-based purchasing plan reporting processes.
+
 ### History:
 
-1999 c 239 s 2
+1999 c 239 s 2 ; 2012 c 247 art 1 s 27
 
 ## 62D.13 POWERS OF INSURERS AND NONPROFIT HEALTH SERVICE PLANS.
 
@@ -1432,7 +1432,7 @@ After such hearing, or upon the failure of the health maintenance organization t
 
 ### Subdivision 1. Administrative penalty.
 
-The commissioner of health may, for any violation of statute or rule applicable to a health maintenance organization, or in lieu of suspension or revocation of a certificate of authority under section 62D.15 , levy an administrative penalty in an amount up to $25,000 for each violation. In the case of contracts or agreements made pursuant to section 62D.05, subdivisions 2 to 4 , each contract or agreement entered into or implemented in a manner which violates sections 62D.01 to 62D.30 shall be considered a separate violation. In determining the level of an administrative penalty, the commissioner shall consider the following factors:
+The commissioner of health may, for any violation of statute or rule applicable to a health maintenance organization, or in lieu of suspension or revocation of a certificate of authority under section 62D.15 , levy an administrative penalty in an amount up to $25,000 for each violation. In the case of contracts or agreements made pursuant to section 62D.05 , subdivisions 2 to 4, each contract or agreement entered into or implemented in a manner which violates sections 62D.01 to 62D.30 shall be considered a separate violation. In determining the level of an administrative penalty, the commissioner shall consider the following factors:
 
 (1) the number of enrollees affected by the violation;
 
@@ -1778,7 +1778,7 @@ The commissioner may rescind approval of a demonstration project if the commissi
 
 (3) a plan to evaluate and report to the commissioner and legislature as prescribed by paragraph (e).
 
-(c) For purposes of this subdivision, the commissioner must waive compliance with the following statutes and rules: the cost-sharing restrictions under section 62D.095, subdivisions 2, 3, and 4 , and Minnesota Rules, part 4685.0801 , subparts 1 to 7; for a period of at least two years, participation in government programs under section 62D.04, subdivision 5 , in the counties of the demonstration project if that compliance would have been required solely due to participation in the demonstration project and shall continue to waive this requirement beyond two years if the enrollment in the demonstration project is less than 10,000 enrollees; small employer marketing under section 62L.05, subdivisions 1 to 3 ; and small employer geographic premium variations under section 62L.08, subdivision 4 . The commissioner shall approve enrollee cost-sharing features desired by the coalition that appropriately share costs between employers, individuals, and the health maintenance organization.
+(c) For purposes of this subdivision, the commissioner must waive compliance with the following statutes and rules: the cost-sharing restrictions under section 62D.095, subdivisions 2, 3, and 4 , and Minnesota Rules, part 4685.0801 , subparts 1 to 7; for a period of at least two years, participation in government programs under section 62D.04, subdivision 5 , in the counties of the demonstration project if that compliance would have been required solely due to participation in the demonstration project and shall continue to waive this requirement beyond two years if the enrollment in the demonstration project is less than 10,000 enrollees; small employer marketing under section 62L.05 , subdivisions 1 to 3; and small employer geographic premium variations under section 62L.08, subdivision 4 . The commissioner shall approve enrollee cost-sharing features desired by the coalition that appropriately share costs between employers, individuals, and the health maintenance organization.
 
 (d) The health maintenance organization may make the starting date of the project contingent upon a minimum number of enrollees as cited in the application, provide for an initial term of contract with the purchasers of a minimum of three years, and impose a reasonable penalty for employers who withdraw early from the project. For purposes of this subdivision, loss ratios are to be determined as if the policies issued under this section are considered individual or small employer policies pursuant to section 62A.021, subdivision 1 , paragraph (f). The health maintenance organization may consider businesses of one to be a small employer under section 62L.02, subdivision 26 . The health maintenance organization may limit enrollment and establish enrollment criteria for businesses of one. Health improvement and purchasing coalitions under this subdivision are not associations under section 62L.045, subdivision 1 , paragraph (a).
 
