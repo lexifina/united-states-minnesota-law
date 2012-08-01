@@ -40,6 +40,8 @@ Section | Headnote
 
 43A.11 | VETERAN'S PREFERENCE.
 
+43A.111 | NONCOMPETITIVE APPOINTMENT OF CERTAIN DISABLED VETERANS.
+
 43A.12 | [Repealed, 2004 c 207 s 31 ]
 
 43A.121 | RANKING OF THE APPLICANT POOL.
@@ -95,6 +97,8 @@ Section | Headnote
 43A.27 | ELIGIBILITY FOR INDIVIDUAL PAID INSURANCE AND BENEFITS.
 
 43A.28 | ENROLLMENT.
+
+43A.281 | LIMIT ON TERMINATION OF DEPENDENT COVERAGE.
 
 43A.29 | CONTRIBUTIONS BY STATE.
 
@@ -452,15 +456,15 @@ The commissioner shall develop administrative procedures, which are not subject 
 
 Administrative procedures shall be reproduced and made available for comment to agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 , for at least 15 days prior to implementation and shall include but are not limited to:
 
-(a) maintenance and administration of a plan of classification for all positions in the classified service and for comparisons of unclassified positions with positions in the classified service;
+(1) maintenance and administration of a plan of classification for all positions in the classified service and for comparisons of unclassified positions with positions in the classified service;
 
-(b) procedures for administration of collective bargaining agreements and plans established pursuant to section 43A.18 concerning total compensation and the terms and conditions of employment for employees;
+(2) procedures for administration of collective bargaining agreements and plans established pursuant to section 43A.18 concerning total compensation and the terms and conditions of employment for employees;
 
-(c) procedures for effecting all personnel actions internal to the state service such as processes and requirements for agencies to publicize job openings and consider applicants who are referred or nominate themselves, conduct of selection procedures limited to employees, noncompetitive and qualifying appointments of employees and leaves of absence;
+(3) procedures for effecting all personnel actions internal to the state service such as processes and requirements for agencies to publicize job openings and consider applicants who are referred or nominate themselves, conduct of selection procedures limited to employees, noncompetitive and qualifying appointments of employees and leaves of absence;
 
-(d) maintenance and administration of employee performance appraisal, training and other programs; and
+(4) maintenance and administration of employee performance appraisal, training and other programs; and
 
-(e) procedures for pilots of the reengineered employee selection process. Employment provisions of this chapter, associated personnel rules adopted under subdivision 3, and administrative procedures established under clauses (a) and (c) may be waived for the purposes of these pilots. The pilots may affect the rights of and processes available to members of the general public seeking employment in the classified service. The commissioner will provide public notice of any pilot directly affecting the rights of and processes available to the general public and make the administrative procedures available for comment to the general public, agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 for at least 30 days prior to implementation.
+(5) procedures for pilots of the reengineered employee selection process. Employment provisions of this chapter, associated personnel rules adopted under subdivision 3, and administrative procedures established under clauses (1) and (3) may be waived for the purposes of these pilots. The pilots may affect the rights of and processes available to members of the general public seeking employment in the classified service. The commissioner will provide public notice of any pilot directly affecting the rights of and processes available to the general public and make the administrative procedures available for comment to the general public, agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 for at least 30 days prior to implementation.
 
 ### Subd. 5. Precedence of collective bargaining provisions.
 
@@ -758,7 +762,7 @@ The commissioner, upon request of an appointing authority, may authorize the tem
 
 ### Subd. 3. Unclassified titles; salary rates and ranges; investigations.
 
-Except for those positions listed in section 43A.18, subdivisions 4 and 6 , when a new position is to be established in the unclassified service, the commissioner shall compare the position to a class in the classified service if a comparable class exists or if not, establish a salary rate or range and official title for the position.
+Except for those positions listed in section 43A.18 , subdivisions 4 and 6, when a new position is to be established in the unclassified service, the commissioner shall compare the position to a class in the classified service if a comparable class exists or if not, establish a salary rate or range and official title for the position.
 
 The commissioner shall independently or upon request of an appointing authority or employee investigate the duties of a position unclassified under provisions of subdivision 1a or rule. If the commissioner determines the position is incorrectly placed in the unclassified service, the commissioner shall place the position in the classified service. If the commissioner determines the position is improperly compared or assigned to an inappropriate salary range, the commissioner shall recompare the position, change the title or establish a new title or reassign the position to a different salary rate or range.
 
@@ -798,11 +802,11 @@ A person may not be employed as a student worker in the unclassified service und
 
 ## 43A.09 RECRUITMENT.
 
-The commissioner in cooperation with appointing authorities of all state agencies shall maintain an active recruiting program publicly conducted and designed to attract sufficient numbers of well-qualified people to meet the needs of the civil service, and to enhance the image and public esteem of state service employment. Special emphasis shall be given to recruitment of protected group members to assist state agencies in meeting affirmative action goals to achieve a balanced work force.
+The commissioner in cooperation with appointing authorities of all state agencies shall maintain an active recruiting program publicly conducted and designed to attract sufficient numbers of well-qualified people to meet the needs of the civil service, and to enhance the image and public esteem of state service employment. Special emphasis shall be given to recruitment of veterans and protected group members to assist state agencies in meeting affirmative action goals to achieve a balanced work force.
 
 ### History:
 
-1981 c 210 s 9
+1981 c 210 s 9 ; 2012 c 192 s 2
 
 ## 43A.10 SELECTION PROCESS; ELIGIBILITY TO COMPETE.
 
@@ -919,6 +923,22 @@ If the appointing authority rejects a member of the finalist pool who has claime
 ### History:
 
 1981 c 210 s 11 ; 1982 c 560 s 17 -20; 1984 c 468 s 1 ; 1984 c 609 s 1 ; 1985 c 248 s 85 ; 1Sp1985 c 16 art 2 s 8 ; 1986 c 444 ; 2004 c 207 s 13 -16; 2009 c 94 art 3 s 6
+
+## 43A.111 NONCOMPETITIVE APPOINTMENT OF CERTAIN DISABLED VETERANS.
+
+(a) Whenever a vacancy occurs in a position in the classified service, the appointing authority may appoint a disabled veteran, on a noncompetitive basis, if all of the following occur:
+
+(1) the disabled veteran has served in the United States armed forces and is included on a United States armed forces permanent disability list with a disability rating of at least 30 percent or the disabled veteran has been rated by the United States Department of Veterans Affairs as having a compensable service-connected disability of at least 30 percent;
+
+(2) the disabled veteran presents to the appointing authority written documentation from an appropriate department of the federal government certifying the existence and extent of disability. The certification must have been issued by the appropriate department of the federal government within the year preceding appointment; and
+
+(3) the appointing authority determines that the disabled veteran meets the minimum qualifications for the vacant position.
+
+(b) If an appointing authority elects to appoint a disabled veteran to a vacant position on a noncompetitive basis under paragraph (a), an appointing authority is not required to interview any other person.
+
+### History:
+
+2012 c 231 s 1
 
 43A.12 [Repealed, 2004 c 207 s 31 ]
 
@@ -1078,7 +1098,7 @@ The salary, as established in section 15A.0815 , of the head of a state agency i
 
 ### Subd. 2. General compensation.
 
-For classes or positions covered under the provisions of section 43A.18, subdivision 1 , the commissioner shall negotiate compensation. For classes or positions covered under the provisions of section 43A.18, subdivisions 2 and 3 , the commissioner shall establish compensation. Employees covered under section 43A.18 shall receive salary at the appropriate single rate or within the limits of the salary range to which their class is assigned or their position compared except for any lump-sum payments including cost of living lump-sum payments. The commissioner may grant further exemptions from this subdivision as provided in subdivisions 3, 5, 6, and 7.
+For classes or positions covered under the provisions of section 43A.18, subdivision 1 , the commissioner shall negotiate compensation. For classes or positions covered under the provisions of section 43A.18 , subdivisions 2 and 3, the commissioner shall establish compensation. Employees covered under section 43A.18 shall receive salary at the appropriate single rate or within the limits of the salary range to which their class is assigned or their position compared except for any lump-sum payments including cost of living lump-sum payments. The commissioner may grant further exemptions from this subdivision as provided in subdivisions 3, 5, 6, and 7.
 
 ### Subd. 3. Unusual employment situations.
 
@@ -1182,7 +1202,7 @@ Except as provided in section 43A.01 , the compensation, terms and conditions of
 
 (a) The commissioner shall identify individual positions or groups of positions in the classified and unclassified service in the executive branch as being managerial. The list must not include positions listed in subdivision 4.
 
-(b) The commissioner shall periodically prepare a plan for total compensation and terms and conditions of employment for employees of those positions identified as being managerial and whose salaries and benefits are not otherwise provided for in law or other plans established under this chapter. Before becoming effective those portions of the plan establishing compensation and terms and conditions of employment must be reviewed and approved or modified by the Legislative Coordinating Commission and the legislature under section 3.855, subdivisions 2 and 3 .
+(b) The commissioner shall periodically prepare a plan for total compensation and terms and conditions of employment for employees of those positions identified as being managerial and whose salaries and benefits are not otherwise provided for in law or other plans established under this chapter. Before becoming effective those portions of the plan establishing compensation and terms and conditions of employment must be reviewed and approved or modified by the Legislative Coordinating Commission and the legislature under section 3.855 , subdivisions 2 and 3.
 
 (c) Incumbents of managerial positions as identified under this subdivision must be excluded from any bargaining units under chapter 179A.
 
@@ -1198,7 +1218,7 @@ Total compensation for unclassified positions not covered by a collective bargai
 
 ### Subd. 4. Plans not established but approved by commissioner.
 
-(a) Notwithstanding any other law to the contrary, terms and conditions of employment for employees listed in this subdivision must be set by appointing authorities within the limits of compensation plans that have been approved by the commissioner before becoming effective. Compensation plans established under paragraph (c) must be reviewed and approved, modified, or rejected by the legislature and the Legislative Coordinating Commission under section 3.855, subdivisions 2 and 3 , before becoming effective.
+(a) Notwithstanding any other law to the contrary, terms and conditions of employment for employees listed in this subdivision must be set by appointing authorities within the limits of compensation plans that have been approved by the commissioner before becoming effective. Compensation plans established under paragraph (c) must be reviewed and approved, modified, or rejected by the legislature and the Legislative Coordinating Commission under section 3.855 , subdivisions 2 and 3, before becoming effective.
 
 (b) Total compensation for employees who are not covered by a collective bargaining agreement in the offices of the governor, lieutenant governor, attorney general, secretary of state, and state auditor must be determined by the governor, lieutenant governor, attorney general, secretary of state, and state auditor, respectively.
 
@@ -1440,7 +1460,7 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (a) The commissioner shall annually audit the record of each agency to determine the rate of compliance with affirmative action requirements.
 
-(b) By March 1 of each odd-numbered year, the commissioner shall submit a report on affirmative action progress of each agency and the state as a whole to the governor and to the Finance Committee of the senate, the Ways and Means Committee of the house of representatives, the Governmental Operations Committees of both houses of the legislature, and the Legislative Coordinating Commission. The report must include noncompetitive appointments made under section 43A.08, subdivision 2a , or 43A.15, subdivisions 3 to 7 , 10, and 12, and cover each agency's rate of compliance with affirmative action requirements.
+(b) By March 1 of each odd-numbered year, the commissioner shall submit a report on affirmative action progress of each agency and the state as a whole to the governor and to the Finance Committee of the senate, the Ways and Means Committee of the house of representatives, the Governmental Operations Committees of both houses of the legislature, and the Legislative Coordinating Commission. The report must include noncompetitive appointments made under section 43A.08, subdivision 2a , or 43A.15 , subdivisions 3 to 7, 10, and 12, and cover each agency's rate of compliance with affirmative action requirements.
 
 (c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive and noncompetitive appointments according to criteria issued by the Department of Management and Budget. "Missed opportunity" includes failure to justify a nonaffirmative action hire. An agency must have 25 percent or less missed opportunities in competitive appointments and 25 percent or less missed opportunities in appointments made under sections 43A.08, subdivisions 1, clauses (9) , (11), and (16); and 2a; and 43A.15, subdivisions 3 , 10, 12, and 13. In addition, an agency shall:
 
@@ -1554,27 +1574,27 @@ Employees, including persons on layoff from a civil service position, and employ
 
 The following persons are eligible for state paid life insurance and hospital, medical, and dental benefits as determined in applicable collective bargaining agreements or by the commissioner or by plans pursuant to section 43A.18, subdivision 6 , or by the Board of Regents for employees of the University of Minnesota not covered by collective bargaining agreements. Coverages made available, including optional coverages, are as contained in the plan established pursuant to section 43A.18, subdivision 2 :
 
-(a) a member of the state legislature, provided that changes in benefits resulting in increased costs to the state shall not be effective until expiration of the term of the members of the existing house of representatives. An eligible member of the state legislature may decline to be enrolled for state paid coverages by filing a written waiver with the commissioner. The waiver shall not prohibit the member from enrolling the member or dependents for optional coverages, without cost to the state, as provided for in section 43A.26 . A member of the state legislature who returns from a leave of absence to a position previously occupied in the civil service shall be eligible to receive the life insurance and hospital, medical, and dental benefits to which the position is entitled;
+(1) a member of the state legislature, provided that changes in benefits resulting in increased costs to the state shall not be effective until expiration of the term of the members of the existing house of representatives. An eligible member of the state legislature may decline to be enrolled for state paid coverages by filing a written waiver with the commissioner. The waiver shall not prohibit the member from enrolling the member or dependents for optional coverages, without cost to the state, as provided for in section 43A.26 . A member of the state legislature who returns from a leave of absence to a position previously occupied in the civil service shall be eligible to receive the life insurance and hospital, medical, and dental benefits to which the position is entitled;
 
-(b) an employee of the legislature or an employee of a permanent study or interim committee or commission or a state employee on leave of absence to work for the legislature, during a regular or special legislative session, as determined by the Legislative Coordinating Commission;
+(2) an employee of the legislature or an employee of a permanent study or interim committee or commission or a state employee on leave of absence to work for the legislature, during a regular or special legislative session, as determined by the Legislative Coordinating Commission;
 
-(c) a judge of the appellate courts or an officer or employee of these courts; a judge of the district court, a judge of county court, or a judge of county municipal court; a district court referee, judicial officer, court reporter, or law clerk; a district administrator; an employee of the Office of the District Administrator that is not in the Second or Fourth Judicial District; a court administrator or employee of the court administrator in a judicial district under section 480.181, subdivision 1 , paragraph (b), and a guardian ad litem program employee;
+(3) a judge of the appellate courts or an officer or employee of these courts; a judge of the district court, a judge of county court, or a judge of county municipal court; a district court referee, judicial officer, court reporter, or law clerk; a district administrator; an employee of the Office of the District Administrator that is not in the Second or Fourth Judicial District; a court administrator or employee of the court administrator in a judicial district under section 480.181, subdivision 1 , paragraph (b), and a guardian ad litem program employee;
 
-(d) a salaried employee of the Public Employees Retirement Association;
+(4) a salaried employee of the Public Employees Retirement Association;
 
-(e) a full-time military or civilian officer or employee in the unclassified service of the Department of Military Affairs whose salary is paid from state funds;
+(5) a full-time military or civilian officer or employee in the unclassified service of the Department of Military Affairs whose salary is paid from state funds;
 
-(f) a salaried employee of the Minnesota Historical Society, whether paid from state funds or otherwise, who is not a member of the governing board;
+(6) a salaried employee of the Minnesota Historical Society, whether paid from state funds or otherwise, who is not a member of the governing board;
 
-(g) an employee of the regents of the University of Minnesota;
+(7) an employee of the regents of the University of Minnesota;
 
-(h) notwithstanding section 43A.27, subdivision 3 , an employee of the state of Minnesota or the regents of the University of Minnesota who is at least 60 and not yet 65 years of age on July 1, 1982, who is otherwise eligible for employee and dependent insurance and benefits pursuant to section 43A.18 or other law, who has at least 20 years of service and retires, earlier than required, within 60 days of March 23, 1982; or an employee who is at least 60 and not yet 65 years of age on July 1, 1982, who has at least 20 years of state service and retires, earlier than required, from employment at Rochester state hospital after July 1, 1981; or an employee who is at least 55 and not yet 65 years of age on July 1, 1982, and is covered by the Minnesota State Retirement System correctional employee retirement plan or the State Patrol retirement fund, who has at least 20 years of state service and retires, earlier than required, within 60 days of March 23, 1982. For purposes of this clause, a person retires when the person terminates active employment in state or University of Minnesota service and applies for a retirement annuity. Eligibility shall cease when the retired employee attains the age of 65, or when the employee chooses not to receive the annuity that the employee has applied for. The retired employee shall be eligible for coverages to which the employee was entitled at the time of retirement, subject to any changes in coverage through collective bargaining or plans established pursuant to section 43A.18 , for employees in positions equivalent to that from which retired, provided that the retired employee shall not be eligible for state-paid life insurance. Coverages shall be coordinated with relevant health insurance benefits provided through the federally sponsored Medicare program;
+(8) notwithstanding section 43A.27, subdivision 3 , an employee of the state of Minnesota or the regents of the University of Minnesota who is at least 60 and not yet 65 years of age on July 1, 1982, who is otherwise eligible for employee and dependent insurance and benefits pursuant to section 43A.18 or other law, who has at least 20 years of service and retires, earlier than required, within 60 days of March 23, 1982; or an employee who is at least 60 and not yet 65 years of age on July 1, 1982, who has at least 20 years of state service and retires, earlier than required, from employment at Rochester state hospital after July 1, 1981; or an employee who is at least 55 and not yet 65 years of age on July 1, 1982, and is covered by the Minnesota State Retirement System correctional employee retirement plan or the State Patrol retirement fund, who has at least 20 years of state service and retires, earlier than required, within 60 days of March 23, 1982. For purposes of this clause, a person retires when the person terminates active employment in state or University of Minnesota service and applies for a retirement annuity. Eligibility shall cease when the retired employee attains the age of 65, or when the employee chooses not to receive the annuity that the employee has applied for. The retired employee shall be eligible for coverages to which the employee was entitled at the time of retirement, subject to any changes in coverage through collective bargaining or plans established pursuant to section 43A.18 , for employees in positions equivalent to that from which retired, provided that the retired employee shall not be eligible for state-paid life insurance. Coverages shall be coordinated with relevant health insurance benefits provided through the federally sponsored Medicare program;
 
-(i) an employee of an agency of the state of Minnesota identified through the process provided in this paragraph who is eligible to retire prior to age 65. The commissioner and the exclusive representative of state employees shall enter into agreements under section 179A.22 to identify employees whose positions are in programs that are being permanently eliminated or reduced due to federal or state policies or practices. Failure to reach agreement identifying these employees is not subject to impasse procedures provided in chapter 179A. The commissioner must prepare a plan identifying eligible employees not covered by a collective bargaining agreement in accordance with the process outlined in section 43A.18, subdivisions 2 and 3 . For purposes of this paragraph, a person retires when the person terminates active employment in state service and applies for a retirement annuity. Eligibility ends as provided in the agreement or plan, but must cease at the end of the month in which the retired employee chooses not to receive an annuity, or the employee is eligible for employer-paid health insurance from a new employer. The retired employees shall be eligible for coverages to which they were entitled at the time of retirement, subject to any changes in coverage through collective bargaining or plans established under section 43A.18 for employees in positions equivalent to that from which they retired, provided that the retired employees shall not be eligible for state-paid life insurance;
+(9) an employee of an agency of the state of Minnesota identified through the process provided in this paragraph who is eligible to retire prior to age 65. The commissioner and the exclusive representative of state employees shall enter into agreements under section 179A.22 to identify employees whose positions are in programs that are being permanently eliminated or reduced due to federal or state policies or practices. Failure to reach agreement identifying these employees is not subject to impasse procedures provided in chapter 179A. The commissioner must prepare a plan identifying eligible employees not covered by a collective bargaining agreement in accordance with the process outlined in section 43A.18 , subdivisions 2 and 3. For purposes of this paragraph, a person retires when the person terminates active employment in state service and applies for a retirement annuity. Eligibility ends as provided in the agreement or plan, but must cease at the end of the month in which the retired employee chooses not to receive an annuity, or the employee is eligible for employer-paid health insurance from a new employer. The retired employees shall be eligible for coverages to which they were entitled at the time of retirement, subject to any changes in coverage through collective bargaining or plans established under section 43A.18 for employees in positions equivalent to that from which they retired, provided that the retired employees shall not be eligible for state-paid life insurance;
 
-(j) employees of the state Board of Public Defense, with eligibility determined by the state Board of Public Defense in consultation with the commissioner of management and budget; and
+(10) employees of the state Board of Public Defense, with eligibility determined by the state Board of Public Defense in consultation with the commissioner of management and budget; and
 
-(k) employees of supporting organizations of Enterprise Minnesota, Inc., established after July 1, 2003, under section 116O.05, subdivision 4 , as paid for by the supporting organization.
+(11) employees of supporting organizations of Enterprise Minnesota, Inc., established after July 1, 2003, under section 116O.05, subdivision 4 , as paid for by the supporting organization.
 
 ### Subd. 3.
 
@@ -1598,21 +1618,21 @@ The commissioner may make available to eligible persons and their dependents cer
 
 ### Subdivision 1. General.
 
-Notwithstanding any other provisions of this chapter, the persons listed in subdivisions 2 and 3, and their dependents, may elect to enroll at their own expense in the appropriate life insurance, hospital, medical and dental benefits, and optional coverages at the time, in the manner, and under conditions of eligibility the commissioner prescribes and otherwise approves. The commissioner may also provide for payroll deductions to be made in the same manner and under the same conditions as provided in section 43A.30, subdivision 2 authorizing payroll deductions for an eligible employee and the employee's dependents.
+Notwithstanding any other provisions of this chapter, the persons listed in subdivisions 2 and 3, and their dependents, may elect to enroll at their own expense in the appropriate life insurance, hospital, medical and dental benefits, and optional coverages at the time, in the manner, and under conditions of eligibility the commissioner prescribes and otherwise approves. The commissioner may also provide for payroll deductions to be made in the same manner and under the same conditions as provided in section 43A.30, subdivision 2 , authorizing payroll deductions for an eligible employee and the employee's dependents.
 
 ### Subd. 2. Elective eligibility.
 
 The following persons, if not otherwise covered by section 43A.24 , may elect coverage for themselves or their dependents at their own expense:
 
-(a) a state employee, including persons on layoff from a civil service position as provided in collective bargaining agreements or a plan established pursuant to section 43A.18 ;
+(1) a state employee, including persons on layoff from a civil service position as provided in collective bargaining agreements or a plan established pursuant to section 43A.18 ;
 
-(b) an employee of the Board of Regents of the University of Minnesota, including persons on layoff, as provided in collective bargaining agreements or by the Board of Regents;
+(2) an employee of the Board of Regents of the University of Minnesota, including persons on layoff, as provided in collective bargaining agreements or by the Board of Regents;
 
-(c) an officer or employee of the State Agricultural Society, State Horticultural Society, Sibley House Association, Minnesota Humanities Center, Minnesota Area Industry Labor Management Councils, Minnesota International Center, Minnesota Academy of Science, Science Museum of Minnesota, Minnesota Safety Council, state Office of Disabled American Veterans, state Office of the American Legion and its auxiliary, state Office of Veterans of Foreign Wars and its auxiliary, or state Office of the Military Order of the Purple Heart;
+(3) an officer or employee of the State Agricultural Society, State Horticultural Society, Sibley House Association, Minnesota Humanities Center, Minnesota Area Industry Labor Management Councils, Minnesota International Center, Minnesota Academy of Science, Science Museum of Minnesota, Minnesota Safety Council, state Office of Disabled American Veterans, state Office of the American Legion and its auxiliary, state Office of Veterans of Foreign Wars and its auxiliary, or state Office of the Military Order of the Purple Heart;
 
-(d) a civilian employee of the adjutant general who is paid from federal funds and who is not eligible for benefits from any federal civilian employee group life insurance or health benefits program; and
+(4) a civilian employee of the adjutant general who is paid from federal funds and who is not eligible for benefits from any federal civilian employee group life insurance or health benefits program; and
 
-(e) an officer or employee of the State Capitol Credit Union or the Highway Credit Union.
+(5) an officer or employee of the State Capitol Credit Union or the Highway Credit Union.
 
 ### Subd. 3. Retired employees.
 
@@ -1638,9 +1658,9 @@ The following persons, if not otherwise covered by section 43A.24 , may elect co
 
 (a) Retired judges or former legislators may elect to purchase coverage for themselves or their dependents at their own expense as provided in paragraphs (b) and (c).
 
-(b) A retired judge of the state Supreme Court, the Court of Appeals, a district court, a county court, a county municipal court, or a probate court may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (c). The commissioner shall notify judges no later than the effective date of their retirement of their right to exercise the option provided in this subdivision. A retired judge must notify the commissioner or designee of the commissioner within 30 days after the effective date of retirement if the judge intends to exercise the option.
+(b) A retired judge of the state Supreme Court, the Court of Appeals, a district court, a county court, a county municipal court, or a probate court may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (3). The commissioner shall notify judges no later than the effective date of their retirement of their right to exercise the option provided in this subdivision. A retired judge must notify the commissioner or designee of the commissioner within 30 days after the effective date of retirement if the judge intends to exercise the option.
 
-(c) A former member of the legislature may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (a).
+(c) A former member of the legislature may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (1).
 
 ### Subd. 5. Employees of exclusive representatives.
 
@@ -1656,11 +1676,35 @@ Upon request of an exclusive representative of state employees listed in section
 
 ## 43A.28 ENROLLMENT.
 
+### Subdivision 1. General.
+
 The time, manner, and conditions and terms of eligibility for enrollment of persons eligible for state paid or individual paid life insurance, hospital, medical and dental benefits, and optional coverages authorized shall be determined and prescribed by the commissioner according to collective bargaining agreements and plans established pursuant to section 43A.18 .
+
+### Subd. 2. Audit data.
+
+Data submitted to the commissioner by individuals for the purposes of a dependent eligibility audit conducted pursuant to Laws 2011, First Special Session chapter 10, article 3, section 40, for life insurance and hospital, medical, and dental benefits are private data on individuals as defined in section 13.02, subdivision 12 , provided that the data may be shared with and used by an employer if necessary to pursue any action arising out of apparent ineligibility of a dependent.
 
 ### History:
 
-1981 c 210 s 28
+1981 c 210 s 28 ; 2012 c 290 s 65
+
+## 43A.281 LIMIT ON TERMINATION OF DEPENDENT COVERAGE.
+
+(a) The commissioner of management and budget may not terminate the enrollment of a dependent in the state employee group insurance program as a result of a failure to submit documentation required under a dependent eligibility verification audit unless all of the following have occurred:
+
+(1) at least 30 days before the proposed termination of a dependent's coverage, the commissioner has notified the covered plan member by mail of each type of required documentation that has not been submitted;
+
+(2) at least 30 days before the proposed termination of a dependent's coverage, the commissioner has notified the covered plan member of the name, telephone number, and e-mail address of one or more employees of the Department of Management and Budget whom the covered plan member may contact regarding the proposed termination of the dependent's coverage;
+
+(3) at least 30 days before the proposed termination of a dependent's coverage, the commissioner has notified the covered plan member of how the covered plan member may appeal a finding that a dependent is not eligible to continue in the program, and the appeal process has been completed; and
+
+(4) if a covered plan member has demonstrated to the commissioner's satisfaction that it is impractical for the covered plan member to submit required documentation, the commissioner has provided the covered plan member an alternative compliance method that the commissioner has determined is a reasonable manner of proving eligible dependent status, and the covered plan member has not submitted documents required under this alternative method.
+
+(b) This section expires on January 1, 2014.
+
+### History:
+
+2012 c 290 s 66
 
 ## 43A.29 CONTRIBUTIONS BY STATE.
 
@@ -1846,21 +1890,17 @@ The commissioner may provide policy exclusions for preexisting conditions only w
 
 Persons participating under these paragraphs shall make appropriate premium payments in the time and manner established by the commissioner.
 
-[See Note.]
-
 ### Subd. 9. Insurance trust fund.
 
 The insurance trust fund in the state treasury consists of deposits of the premiums received from employers participating in the program and transfers before July 1, 1994, from the excess contributions holding account established by section 353.65, subdivision 7 . All money in the fund is appropriated to the commissioner to pay insurance premiums, approved claims, refunds, administrative costs, and other related service costs. Premiums paid by employers to the fund are exempt from the taxes imposed by chapter 297I. The commissioner shall reserve an amount of money to cover the estimated costs of claims incurred but unpaid. The State Board of Investment shall invest the money according to section 11A.24 . Investment income and losses attributable to the fund must be credited to the fund.
 
 ### Subd. 10. Exemption.
 
-The public employee insurance program and, where applicable, the employers participating in it are exempt from chapters 60A, 62A, 62C, 62D, 62E, and 62H, section 471.617, subdivisions 2 and 3 , and the bidding requirements of section 471.6161 .
+The public employee insurance program and, where applicable, the employers participating in it are exempt from chapters 60A, 62A, 62C, 62D, 62E, and 62H, section 471.617 , subdivisions 2 and 3, and the bidding requirements of section 471.6161 .
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3
-
-NOTE: The amendment to subdivision 8 by Laws 2011, First Special Session chapter 8, article 8, section 3, is effective contingent on the approvals in Laws 2011, First Special Session chapter 8, articles 6, section 19, and 7, section 19. Laws 2011, First Special Session chapter 8, article 8, section 14.
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
@@ -1990,7 +2030,7 @@ Notwithstanding sections 60K.49 and 72A.07 , the program may use, and pay referr
 
 ### Subdivision 1. Definitions.
 
-(a) Scope. For the purposes of this section, the terms defined have the meaning given them.
+(a) Scope. For the purposes of this section, the terms defined have the meanings given them.
 
 (b) Eligible person. "Eligible person" means:
 
@@ -2064,15 +2104,15 @@ No employee shall, directly or indirectly, during hours of employment solicit or
 
 Except as herein provided any officer or employee in the classified service shall:
 
-(a) Take leave of absence upon assuming an elected federal office or an elected state office other than state legislative office or, if elected to state legislative office, during times that the legislature is in session;
+(1) take leave of absence upon assuming an elected federal office or an elected state office other than state legislative office or, if elected to state legislative office, during times that the legislature is in session;
 
-(b) Take leave of absence upon assuming any elected public office other than enumerated in clause (a), if, in the opinion of the commissioner, the holding of the office conflicts with regular state employment; and
+(2) take leave of absence upon assuming any elected public office other than enumerated in clause (1), if, in the opinion of the commissioner, the holding of the office conflicts with regular state employment; and
 
-(c) Upon request, be granted leave of absence upon becoming a candidate, or during the course of candidacy, for any elected public office.
+(3) upon request, be granted leave of absence upon becoming a candidate, or during the course of candidacy, for any elected public office.
 
-All requests for opinions of the commissioner and all opinions from the commissioner under the provisions of clause (b) shall be in writing and shall be delivered by mail or by use of a facsimile machine.
+All requests for opinions of the commissioner and all opinions from the commissioner under the provisions of clause (2) shall be in writing and shall be delivered by mail or by use of a facsimile machine.
 
-The commissioner shall issue an opinion under the provisions of clause (b) within seven calendar days of receipt of the request.
+The commissioner shall issue an opinion under the provisions of clause (2) within seven calendar days of receipt of the request.
 
 ### Subd. 3. Leave of absence.
 
@@ -2130,13 +2170,13 @@ In an arbitration or hearing proceeding involving discipline of an employee for 
 
 ### Subd. 3. Procedures.
 
-Procedures for discipline and discharge of employees covered by collective bargaining agreements shall be governed by the agreements. Procedures for employees not covered by a collective bargaining agreement shall be governed by this subdivision and by the commissioner's and managerial plans.
+(a) Procedures for discipline and discharge of employees covered by collective bargaining agreements shall be governed by the agreements. Procedures for employees not covered by a collective bargaining agreement shall be governed by this subdivision and by the commissioner's and managerial plans.
 
-(a) For discharge, suspension without pay or demotion, no later than the effective date of such action, a permanent classified employee not covered by a collective bargaining agreement shall be given written notice by the appointing authority. The content of that notice as well as the employee's right to reply to the appointing authority shall be as prescribed in the grievance procedure contained in the applicable plan established pursuant to section 43A.18 . The notice shall also include a statement that the employee may elect to appeal the action to the Bureau of Mediation Services within 30 calendar days following the effective date of the disciplinary action. A copy of the notice and the employee's reply, if any, shall be filed by the appointing authority with the commissioner no later than ten calendar days following the effective date of the disciplinary action. The commissioner shall have final authority to decide whether the appointing authority shall settle the dispute prior to the hearing provided under subdivision 4.
+(b) For discharge, suspension without pay or demotion, no later than the effective date of such action, a permanent classified employee not covered by a collective bargaining agreement shall be given written notice by the appointing authority. The content of that notice as well as the employee's right to reply to the appointing authority shall be as prescribed in the grievance procedure contained in the applicable plan established pursuant to section 43A.18 . The notice shall also include a statement that the employee may elect to appeal the action to the Bureau of Mediation Services within 30 calendar days following the effective date of the disciplinary action. A copy of the notice and the employee's reply, if any, shall be filed by the appointing authority with the commissioner no later than ten calendar days following the effective date of the disciplinary action. The commissioner shall have final authority to decide whether the appointing authority shall settle the dispute prior to the hearing provided under subdivision 4.
 
-(b) For discharge, suspension, or demotion of an employee serving an initial probationary period, and for noncertification in any subsequent probationary period, grievance procedures shall be as provided in the plan established pursuant to section 43A.18 .
+(c) For discharge, suspension, or demotion of an employee serving an initial probationary period, and for noncertification in any subsequent probationary period, grievance procedures shall be as provided in the plan established pursuant to section 43A.18 .
 
-(c) Within ten days of receipt of the employee's written notice of appeal, the commissioner of the Bureau of Mediation Services shall provide both parties with a list of potential arbitrators according to the rules of the Bureau of Mediation Services to hear the appeal. The process of selecting the arbitrator from the list shall be determined by the plan.
+(d) Within ten days of receipt of the employee's written notice of appeal, the commissioner of the Bureau of Mediation Services shall provide both parties with a list of potential arbitrators according to the rules of the Bureau of Mediation Services to hear the appeal. The process of selecting the arbitrator from the list shall be determined by the plan.
 
 The hearing shall be conducted pursuant to the rules of the Bureau of Mediation Services. If the arbitrator finds, based on the hearing record, that the action appealed was not taken by the appointing authority for just cause, the employee shall be reinstated to the position, or an equal position in another division within the same agency, without loss of pay. If the arbitrator finds that there exists sufficient grounds for institution of the appointing authority's action but the hearing record establishes extenuating circumstances, the arbitrator may reinstate the employee, with full, partial, or no pay, or may modify the appointing authority's action. The appointing authority shall bear the costs of the arbitrator for hearings provided for in this section.
 
@@ -2364,25 +2404,25 @@ An employee in the executive branch shall not use confidential information to fu
 
 The following actions by an employee in the executive branch shall be deemed a conflict of interest and subject to procedures regarding resolution of the conflicts, section 43A.39 or disciplinary action as appropriate:
 
-(a) use or attempted use of the employee's official position to secure benefits, privileges, exemptions or advantages for the employee or the employee's immediate family or an organization with which the employee is associated which are different from those available to the general public;
+(1) use or attempted use of the employee's official position to secure benefits, privileges, exemptions or advantages for the employee or the employee's immediate family or an organization with which the employee is associated which are different from those available to the general public;
 
-(b) acceptance of other employment or contractual relationship that will affect the employee's independence of judgment in the exercise of official duties;
+(2) acceptance of other employment or contractual relationship that will affect the employee's independence of judgment in the exercise of official duties;
 
-(c) actions as an agent or attorney in any action or matter pending before the employing agency except in the proper discharge of official duties or on the employee's behalf; or
+(3) actions as an agent or attorney in any action or matter pending before the employing agency except in the proper discharge of official duties or on the employee's behalf; or
 
-(d) the solicitation of a financial agreement for the employee or entity other than the state when the state is currently engaged in the provision of the services which are the subject of the agreement or where the state has expressed an intention to engage in competition for the provision of the services; unless the affected state agency waives this clause.
+(4) the solicitation of a financial agreement for the employee or entity other than the state when the state is currently engaged in the provision of the services which are the subject of the agreement or where the state has expressed an intention to engage in competition for the provision of the services; unless the affected state agency waives this clause.
 
 ### Subd. 6. Determination of conflicts of interest.
 
 When an employee believes the potential for a conflict of interest exists, it is the employee's duty to avoid the situation. A conflict of interest shall be deemed to exist when a review of the situation by the employee, the appointing authority or the commissioner determines any one of the following conditions to be present:
 
-(a) the use for private gain or advantage of state time, facilities, equipment or supplies or badge, uniform, prestige or influence of state office or employment;
+(1) the use for private gain or advantage of state time, facilities, equipment or supplies or badge, uniform, prestige or influence of state office or employment;
 
-(b) receipt or acceptance by the employee of any money or other thing of value from anyone other than the state for the performance of an act which the employee would be required or expected to perform in the regular course or hours of state employment or as part of the duties as an employee;
+(2) receipt or acceptance by the employee of any money or other thing of value from anyone other than the state for the performance of an act which the employee would be required or expected to perform in the regular course or hours of state employment or as part of the duties as an employee;
 
-(c) employment by a business which is subject to the direct or indirect control, inspection, review, audit or enforcement by the employee;
+(3) employment by a business which is subject to the direct or indirect control, inspection, review, audit or enforcement by the employee;
 
-(d) the performance of an act in other than the employee's official capacity which may later be subject directly or indirectly to the control, inspection, review, audit or enforcement by the employee.
+(4) the performance of an act in other than the employee's official capacity which may later be subject directly or indirectly to the control, inspection, review, audit or enforcement by the employee.
 
 ### Subd. 7. Resolution of conflict of interest.
 
@@ -2406,15 +2446,15 @@ This section shall not be interpreted to apply to any activity which is protecte
 
 All employees shall comply with and aid in all proper ways the enforcement of the provisions of this chapter. No employee or any other person shall intentionally:
 
-(a) Make any false oral or written statement, mark, rating or report concerning any application, selection process, or appointment made under provisions of this chapter or in any manner commit or attempt to commit any fraud preventing the impartial execution of this chapter;
+(1) make any false oral or written statement, mark, rating or report concerning any application, selection process, or appointment made under provisions of this chapter or in any manner commit or attempt to commit any fraud preventing the impartial execution of this chapter;
 
-(b) Directly or indirectly, give, render, pay, offer, solicit, or accept any money, service or other valuable consideration for any appointment, proposed appointment, promotion or proposed promotion to, or any advantage in obtaining, a position in the civil service;
+(2) directly or indirectly, give, render, pay, offer, solicit, or accept any money, service or other valuable consideration for any appointment, proposed appointment, promotion or proposed promotion to, or any advantage in obtaining, a position in the civil service;
 
-(c) Defeat, deceive, or obstruct any person in exercising rights under this chapter, or furnish to any person any special or secret information for the purpose of affecting the rights or prospects of any person with respect to appointment, advancement or retention in the classified service;
+(3) defeat, deceive, or obstruct any person in exercising rights under this chapter, or furnish to any person any special or secret information for the purpose of affecting the rights or prospects of any person with respect to appointment, advancement or retention in the classified service;
 
-(d) Violate the provisions of section 43A.37 or 43A.38 ; or
+(4) violate the provisions of section 43A.37 or 43A.38 ; or
 
-(e) If in the classified service, engage in activities prohibited by section 43A.32 .
+(5) if in the classified service, engage in activities prohibited by section 43A.32 .
 
 ### Subd. 2. Noncompliance.
 
