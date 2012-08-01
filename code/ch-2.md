@@ -1,6 +1,6 @@
 ### CHAPTER 2. TERRITORIAL DIVISIONS
 
-NOTE: The legislative districts in sections 2.043 to 2.703 , with the exception of those in sections 2.444 and 2.448, and congressional districts in sections 2.742 to 2.812 are superseded by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
+NOTE: The legislative districts in sections 2.043 to 2.703 , with the exception of those in sections 2.444 and 2.448 , and congressional districts in sections 2.742 to 2.812 are superseded by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
 
 Section | Headnote
 
@@ -638,7 +638,7 @@ CONGRESSIONAL DISTRICTS
 
 2.91 | REDISTRICTING PLANS.
 
-NOTE: The legislative districts in sections 2.043 to 2.703 , with the exception of those in sections 2.444 and 2.448, and congressional districts in sections 2.742 to 2.812 are superseded by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
+NOTE: The legislative districts in sections 2.043 to 2.703 , with the exception of those in sections 2.444 and 2.448 , and congressional districts in sections 2.742 to 2.812 are superseded by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
 
 ## COUNTIES
 
@@ -687,8 +687,6 @@ The terms "county," "town," "township," "city," "ward," "precinct," "census trac
 ### History:
 
 Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c 612 s 1 ; 2009 c 86 art 1 s 1
-
-NOTE: The legislative districts, with the exception of those in sections 2.444 and 2.484, are set by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
 
 2.04 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
