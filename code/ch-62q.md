@@ -24,7 +24,7 @@ Section | Headnote
 
 62Q.096 | CREDENTIALING OF PROVIDERS.
 
-62Q.10 | NONDISCRIMINATION.
+62Q.10 | [Repealed, 2012 c 187 art 1 s 75 ]
 
 62Q.101 | EVALUATION OF PROVIDER PERFORMANCE.
 
@@ -124,7 +124,7 @@ Section | Headnote
 
 62Q.58 | ACCESS TO SPECIALTY CARE.
 
-62Q.64 | DISCLOSURE OF EXECUTIVE COMPENSATION.
+62Q.64 | [Repealed, 2012 c 247 art 1 s 32 ]
 
 62Q.645 | EFFICIENCY REPORTS AND DISTRIBUTION OF INFORMATION.
 
@@ -438,13 +438,7 @@ A health plan company shall not refuse to credential these providers on the grou
 
 1998 c 407 art 8 s 4
 
-## 62Q.10 NONDISCRIMINATION.
-
-If a health plan company, with the exception of a community integrated service network or an indemnity insurer licensed under chapter 60A who does not offer a product through a preferred provider network, offers coverage of a health care service as part of its plan, it may not deny provider network status to a qualified health care provider type who meets the credentialing requirements of the health plan company solely because the provider is an allied independent health care provider as defined in section 62Q.095 .
-
-### History:
-
-1994 c 625 art 1 s 18 ; art 2 s 18
+62Q.10 [Repealed, 2012 c 187 art 1 s 75 ]
 
 ## 62Q.101 EVALUATION OF PROVIDER PERFORMANCE.
 
@@ -770,8 +764,6 @@ An employer may provide a health plan permitted under this section to its employ
 
 2010 c 384 s 24
 
-NOTE: This section, as added by Laws 2010, chapter 384, section 24, is effective January 1, 2012. Laws 2010, chapter 384, section 24, the effective date.
-
 ## 62Q.19 ESSENTIAL COMMUNITY PROVIDERS.
 
 ### Subdivision 1. Designation.
@@ -796,7 +788,7 @@ NOTE: This section, as added by Laws 2010, chapter 384, section 24, is effective
 
 (5) a sole community hospital. For these rural hospitals, the essential community provider designation applies to all health services provided, including both inpatient and outpatient services. For purposes of this section, "sole community hospital" means a rural hospital that:
 
-(i) is eligible to be classified as a sole community hospital according to Code of Federal Regulations, title 42, section 412.92 , or is located in a community with a population of less than 5,000 and located more than 25 miles from a like hospital currently providing acute short-term services;
+(i) is eligible to be classified as a sole community hospital according to Code of Federal Regulations, title 42, section 412.92, or is located in a community with a population of less than 5,000 and located more than 25 miles from a like hospital currently providing acute short-term services;
 
 (ii) has experienced net operating income losses in two of the previous three most recent consecutive hospital fiscal years for which audited financial information is available; and
 
@@ -1394,7 +1386,7 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 
 ## 62Q.545 COVERAGE OF PRIVATE DUTY NURSING SERVICES.
 
-(a) Private duty nursing services, as provided under section 256B.0625, subdivision 7, with the exception of section 256B.0654, subdivision 4 , shall be covered under a health plan for persons who are concurrently covered by both the health plan and enrolled in medical assistance under chapter 256B.
+(a) Private duty nursing services, as provided under section 256B.0625, subdivision 7 , with the exception of section 256B.0654, subdivision 4 , shall be covered under a health plan for persons who are concurrently covered by both the health plan and enrolled in medical assistance under chapter 256B.
 
 (b) For purposes of this section, a period of private duty nursing services may be subject to the co-payment, coinsurance, deductible, or other enrollee cost-sharing requirements that apply under the health plan. Cost-sharing requirements for private duty nursing services must not place a greater financial burden on the insured or enrollee than those requirements applied by the health plan to other similar services or benefits. Nothing in this section is intended to prevent a health plan company from requiring prior authorization by the health plan company for such services as required by section 256B.0625, subdivision 7 , or use of contracted providers under the applicable provisions of the health plan.
 
@@ -1572,19 +1564,7 @@ Information regarding referral procedures must be included in member contracts o
 
 1997 c 237 s 13 ; 1Sp2001 c 9 art 16 s 8 ; 2002 c 379 art 1 s 113
 
-## 62Q.64 DISCLOSURE OF EXECUTIVE COMPENSATION.
-
-(a) Each health plan company doing business in this state whose annual Minnesota premiums exceed $10,000,000 based on the most recent assessment base of the Minnesota Comprehensive Health Association shall annually file with either the commissioner of commerce or the commissioner of health, as appropriate:
-
-(1) a copy of the health plan company's form 990 filed with the federal Internal Revenue Service; or
-
-(2) if the health plan company did not file a form 990 with the federal Internal Revenue Service, a list of the amount and recipients of the health plan company's five highest salaries, including all types of compensation, in excess of $50,000.
-
-(b) A filing under this section is public data under section 13.03 .
-
-### History:
-
-1997 c 237 s 14 ; 2008 c 344 s 17
+62Q.64 [Repealed, 2012 c 247 art 1 s 32 ]
 
 ## 62Q.645 EFFICIENCY REPORTS AND DISTRIBUTION OF INFORMATION.
 
@@ -2322,9 +2302,9 @@ In establishing performance measurements, the initiative shall use measures that
 
 (c) Any program established under this section shall not constitute a financial liability for the state, in that any financial risk involved in the operation or termination of the program shall be borne by the community-based initiative and the participating health care providers.
 
-### Subd. 1a. Demonstration project.
+### Subd. 1a.
 
-The commissioner of health and the commissioner of human services shall award demonstration project grants to community-based health care initiatives to develop and operate community-based health care coverage programs in Minnesota. The demonstration projects shall extend for five years and must comply with the requirements of this section.
+[Repealed by amendment, 2012 c 247 art 2 s 1 ]
 
 ### Subd. 2. Definitions.
 
@@ -2342,7 +2322,7 @@ For purposes of this section, the following definitions apply:
 
 ### Subd. 3. Approval.
 
-(a) Prior to the operation of a community-based health care coverage program, a community-based health initiative, defined in subdivision 2, paragraph (c), and receiving funds from the Department of Health, shall submit to the commissioner of health for approval the community-based health care coverage program developed by the initiative. Each community-based health initiative as defined in subdivision 2, paragraph (c), and receiving State Health Access Program (SHAP) grant funding shall submit to the commissioner of human services for approval prior to its operation the community-based health care coverage programs developed by the initiatives. The commissioners shall ensure that each program meets the federal grant requirements and any requirements described in this section and is actuarially sound based on a review of appropriate records and methods utilized by the community-based health initiative in establishing premium rates for the community-based health care coverage programs.
+(a) Prior to the operation of a community-based health care coverage program, a community-based health initiative, defined in subdivision 2, paragraph (c), shall submit to the commissioner of health for approval the community-based health care coverage program developed by the initiative. The commissioner shall ensure that each program meets the requirements described in this section and is actuarially sound based on a review of appropriate records and methods utilized by the community-based health initiative in establishing premium rates for the community-based health care coverage programs.
 
 (b) Prior to approval, the commissioner shall also ensure that:
 
@@ -2356,7 +2336,7 @@ For purposes of this section, the following definitions apply:
 
 ### Subd. 4. Establishment.
 
-The initiative shall establish and operate upon approval by the commissioners of health and human services community-based health care coverage programs. The operational structure established by the initiative shall include, but is not limited to:
+The initiative shall establish and operate upon approval by the commissioner of health community-based health care coverage programs. The operational structure established by the initiative shall include, but is not limited to:
 
 (1) establishing a process for enrolling eligible individuals and their dependents;
 
@@ -2426,7 +2406,7 @@ Any health care provider participating in the community-based health network mus
 
 (c) The initiatives may establish cost-sharing requirements. Any co-payment or deductible provisions established may not discriminate on the basis of age, sex, race, disability, economic status, or length of enrollment in the programs.
 
-(d) If any of the initiatives amends or alters the benefits offered through the program from the initial offering, that initiative must notify the commissioners of health and human services and all enrollees of the benefit change.
+(d) If any of the initiatives amends or alters the benefits offered through the program from the initial offering, that initiative must notify the commissioner of health and all enrollees of the benefit change.
 
 ### Subd. 9. Enrollee information.
 
@@ -2444,7 +2424,7 @@ Any health care provider participating in the community-based health network mus
 
 (6) a precise statement specifying that this program is not an insurance product and, as such, is exempt from state regulation of insurance products.
 
-(b) The commissioners of health and human services must approve a copy of the written statement prior to the operation of the program.
+(b) The commissioner of health must approve a copy of the written statement prior to the operation of the program.
 
 ### Subd. 10. Complaint resolution process.
 
@@ -2468,7 +2448,7 @@ The initiatives shall establish data privacy policies and procedures for the pro
 
 ### Subd. 13. Report.
 
-Each initiative shall submit quarterly status reports to the commissioner of health on January 15, April 15, July 15, and October 15 of each year, with the first report due January 15, 2008. Each initiative receiving funding from the Department of Human Services shall submit status reports to the commissioner of human services as defined in the terms of the contract with the Department of Human Services. Each status report shall include:
+Each initiative shall submit an annual status report to the commissioner of health on January 15 of each year, with the first report due January 15, 2008. Each status report shall include:
 
 (1) the financial status of the program, including the premium rates, cost per member per month, claims paid out, premiums received, and administrative expenses;
 
@@ -2478,12 +2458,12 @@ Each initiative shall submit quarterly status reports to the commissioner of hea
 
 (4) a description of the health outcomes to be achieved by the program and a status report on the performance measurements to be used and collected; and
 
-(5) any other information requested by the commissioners of health, human services, or commerce or the legislature.
+(5) any other information requested by the commissioner of health or commerce or the legislature.
 
-### Subd. 14. Sunset.
+### Subd. 14.
 
-This section expires August 31, 2014.
+[Repealed by amendment, 2012 c 247 art 2 s 1 ]
 
 ### History:
 
-2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1
+2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1 ; 2012 c 247 art 2 s 1
