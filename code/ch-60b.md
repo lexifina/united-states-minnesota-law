@@ -228,7 +228,7 @@ For the purposes of sections 60B.01 to 60B.61 , the following terms have the mea
 
 ### Subd. 10. Reciprocal state.
 
-"Reciprocal state" means any state other than this state in which in substance and effect sections 60B.21, subdivision 1 ; 60B.54, subdivisions 1 and 3 ; 60B.55 ; and 60B.57 to 60B.60 ; are in force, and in which provisions are in force requiring that the commissioner be the receiver of a delinquent insurer, and in which some provision exists for the avoidance of fraudulent conveyances and preferential transfers.
+"Reciprocal state" means any state other than this state in which in substance and effect sections 60B.21, subdivision 1 ; 60B.54 , subdivisions 1 and 3; 60B.55 ; and 60B.57 to 60B.60 ; are in force, and in which provisions are in force requiring that the commissioner be the receiver of a delinquent insurer, and in which some provision exists for the avoidance of fraudulent conveyances and preferential transfers.
 
 ### Subd. 11. General assets.
 
@@ -1230,7 +1230,7 @@ Payments by the reinsurer must be made directly to the ceding insurer or its rec
 
 ### Subdivision 1. Deadline for filing.
 
-Proof of all claims must be filed with the court in the form required by section 60B.38 on or before the last day for filing specified in the notice required under section 60B.26 , except that proof of preferred ownership claims and proprietary claims under section 60B.44, subdivisions 10 and 11 , need not be filed at all, and proof of claims for unearned premiums or subscription rates and claims for cash surrender values or other investment values in life insurance and annuities need not be filed unless the liquidator expressly so requires.
+Proof of all claims must be filed with the court in the form required by section 60B.38 on or before the last day for filing specified in the notice required under section 60B.26 , except that proof of preferred ownership claims and proprietary claims under section 60B.44 , subdivisions 10 and 11, need not be filed at all, and proof of claims for unearned premiums or subscription rates and claims for cash surrender values or other investment values in life insurance and annuities need not be filed unless the liquidator expressly so requires.
 
 ### Subd. 2. Excused late filings.
 
