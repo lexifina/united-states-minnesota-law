@@ -252,7 +252,7 @@ As a defense to a penalty or liability for damages, a person may prove that a vi
 
 ### Subd. 2. Contribution.
 
-If a responsible party is held liable under this chapter and establishes a proportionate share of the aggregate liability, the provisions of section 604.02, subdivisions 1 and 2 , shall apply with respect to contribution and reallocation of any uncollectible amounts, except that an administrative law judge may also perform the functions of a court identified in section 604.02, subdivision 2 .
+If a responsible party is held liable under this chapter and establishes a proportionate share of the aggregate liability, the provisions of section 604.02 , subdivisions 1 and 2, shall apply with respect to contribution and reallocation of any uncollectible amounts, except that an administrative law judge may also perform the functions of a court identified in section 604.02, subdivision 2 .
 
 ### History:
 
