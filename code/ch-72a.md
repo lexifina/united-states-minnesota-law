@@ -710,7 +710,7 @@ Refusing to renew, declining to offer or write, or charging differential rates f
 
 This subdivision prohibits an insurer from filing or charging different rates for different zip code areas within the same town or statutory or home rule charter city.
 
-This subdivision shall not prohibit the insurer from applying underwriting or rating standards which the insurer applies generally in all other locations in the state and which are not specifically prohibited by clauses (a) to (e). Such underwriting or rating standards shall specifically include but not be limited to standards based upon the proximity of the insured property to an extraordinary hazard or based upon the quality or availability of fire protection services or based upon the density or concentration of the insurer's risks. Clause (b) shall not prohibit the use of rating standards based upon the age of the insured structure's plumbing, electrical, heating or cooling system or other part of the structure, the age of which affects the risk of loss. Any insurer's failure to comply with section 65A.29, subdivisions 2 to 4 , either (1) by failing to give an insured or applicant the required notice or statement or (2) by failing to state specifically a bona fide underwriting or other reason for the refusal to write shall create a presumption that the insurer has violated this subdivision.
+This subdivision shall not prohibit the insurer from applying underwriting or rating standards which the insurer applies generally in all other locations in the state and which are not specifically prohibited by clauses (a) to (e). Such underwriting or rating standards shall specifically include but not be limited to standards based upon the proximity of the insured property to an extraordinary hazard or based upon the quality or availability of fire protection services or based upon the density or concentration of the insurer's risks. Clause (b) shall not prohibit the use of rating standards based upon the age of the insured structure's plumbing, electrical, heating or cooling system or other part of the structure, the age of which affects the risk of loss. Any insurer's failure to comply with section 65A.29 , subdivisions 2 to 4, either (1) by failing to give an insured or applicant the required notice or statement or (2) by failing to state specifically a bona fide underwriting or other reason for the refusal to write shall create a presumption that the insurer has violated this subdivision.
 
 ### Subd. 14. Application form refusal.
 
@@ -718,7 +718,7 @@ An insurance agent refusing to supply a requested application form for homeowner
 
 ### Subd. 15. Practices not held to be discrimination or rebates.
 
-Nothing in subdivision 8, 9, or 10, or in section 72A.12, subdivisions 3 and 4 , shall be construed as including within the definition of discrimination or rebates any of the following practices:
+Nothing in subdivision 8, 9, or 10, or in section 72A.12 , subdivisions 3 and 4, shall be construed as including within the definition of discrimination or rebates any of the following practices:
 
 (1) in the case of any contract of life insurance or annuity, paying bonuses to policyholders or otherwise abating their premiums in whole or in part out of surplus accumulated from nonparticipating insurance, provided that any bonuses or abatement of premiums shall be fair and equitable to policyholders and for the best interests of the company and its policyholders;
 
@@ -1052,7 +1052,7 @@ The following acts by an insurer, an adjuster, a self-insured, or a self-insuran
 
 (ii) for claims submitted under a health policy, the insurer must comply with all of the requirements of section 62Q.75 ;
 
-(iii) for claims submitted under a health policy that are accepted, the insurer must notify the insured or claimant no less than semiannually of the disposition of claims of the insured or claimant. Notwithstanding the requirements of section 72A.20, subdivision 37, this notification requirement is satisfied if the information related to the acceptance of the claim is made accessible to the insured or claimant on a secured Web site maintained by the insurer. For purposes of this clause, acceptance of a claim means that there is no additional financial liability for the insured or claimant, either because there is a flat co-payment amount specified in the health plan or because there is no co-payment, deductible, or coinsurance owed;
+(iii) for claims submitted under a health policy that are accepted, the insurer must notify the insured or claimant no less than semiannually of the disposition of claims of the insured or claimant. Notwithstanding the requirements of section 72A.20, subdivision 37 , this notification requirement is satisfied if the information related to the acceptance of the claim is made accessible to the insured or claimant on a secured Web site maintained by the insurer. For purposes of this clause, acceptance of a claim means that there is no additional financial liability for the insured or claimant, either because there is a flat co-payment amount specified in the health plan or because there is no co-payment, deductible, or coinsurance owed;
 
 (4) where evidence of suspected fraud is present, the requirement to disclose their reasons for failure to complete the investigation within the time period set forth in clause (3) need not be specific. The insurer must make this evidence available to the Department of Commerce if requested;
 
@@ -1200,7 +1200,7 @@ The following acts by an insurer, adjuster, or self-insured, or self-insurance a
 
 (ii) the demand was reasonable under the circumstances in which it was made;
 
-(7) denying a claim by an insured or claimant based on the evaluation of a chemical dependency claim reviewer selected by the insurer unless the reviewer meets the qualifications specified under subdivision 8a. An insurer that selects chemical dependency reviewers to conduct claim evaluations must annually file with the commissioner of commerce a report containing the specific evaluation standards and criteria used in these evaluations. The report must be filed at the same time its annual statement is submitted under section 60A.13 . The report must also include the number of evaluations performed on behalf of the insurer during the reporting period, the types of evaluations performed, the results, the number of appeals of denials based on these evaluations, the results of these appeals, and the number of complaints filed in a court of competent jurisdiction.
+(7) denying a claim by an insured or claimant based on the evaluation of a chemical dependency claim reviewer selected by the insurer unless the reviewer meets the qualifications specified under subdivision 8a. An insurer that selects chemical dependency reviewers to conduct claim evaluations must annually file with the commissioner of commerce a report containing the specific evaluation standards and criteria used in these evaluations. The report must be filed at the same time its annual statement is submitted under section 60A.13 .
 
 ### Subd. 8a. Chemical dependency claim reviewer qualifications.
 
@@ -1286,7 +1286,7 @@ Claims for medical expenses under a property and casualty insurance policy subje
 
 ### History:
 
-1984 c 555 s 3 ; 1987 c 64 s 1 ; 1989 c 193 s 1 ; 1989 c 260 s 21 -23; 1991 c 115 s 1 ,2; 1991 c 131 s 2 ; 1991 c 207 s 7 ; 1992 c 413 s 1 ; 1992 c 524 s 2 ; 1992 c 564 art 1 s 47 ; art 3 s 27; 1994 c 485 s 56 ,65; 1995 c 234 art 7 s 27 ; 1997 c 77 s 4 ; 1997 c 225 art 2 s 62 ; 1999 c 239 s 41 ; 2000 c 342 s 1 ; 2001 c 117 art 2 s 17 ; 2002 c 283 s 1 ; 2005 c 77 s 5 ; 2005 c 140 s 1 ; 2006 c 255 s 60 ; 2008 c 305 s 10 ; 2009 c 178 art 1 s 42 ; 2011 c 78 s 1
+1984 c 555 s 3 ; 1987 c 64 s 1 ; 1989 c 193 s 1 ; 1989 c 260 s 21 -23; 1991 c 115 s 1 ,2; 1991 c 131 s 2 ; 1991 c 207 s 7 ; 1992 c 413 s 1 ; 1992 c 524 s 2 ; 1992 c 564 art 1 s 47 ; art 3 s 27; 1994 c 485 s 56 ,65; 1995 c 234 art 7 s 27 ; 1997 c 77 s 4 ; 1997 c 225 art 2 s 62 ; 1999 c 239 s 41 ; 2000 c 342 s 1 ; 2001 c 117 art 2 s 17 ; 2002 c 283 s 1 ; 2005 c 77 s 5 ; 2005 c 140 s 1 ; 2006 c 255 s 60 ; 2008 c 305 s 10 ; 2009 c 178 art 1 s 42 ; 2011 c 78 s 1 ; 2012 c 247 art 1 s 2
 
 72A.202 [Repealed, 2002 c 283 s 3 ]
 
@@ -2360,7 +2360,7 @@ For the purposes of this section and section 72A.52 "date of purchase" means the
 
 ### Subd. 2. Return of policy or contract; notice.
 
-Any individual person may cancel an individual policy of insurance against loss or damage by reason of the sickness of the assured or the assured's dependents, a nonprofit health service plan contract providing benefits for hospital, surgical and medical care, a health maintenance organization subscriber contract, or a policy of insurance authorized by section 60A.06, subdivision 1 , clause (4), except Medicare-related coverage as defined in section 62A.3099, subdivision 17, and long-term care insurance as defined in section 62S.01, subdivision 18 , by returning the policy or contract and by giving written notice of cancellation any time before midnight of the tenth day following the date of purchase. Notice of cancellation may be given personally or by mail. The policy or contract may be returned personally or by mail. If by mail, the notice or return of the policy or contract is effective upon being postmarked, properly addressed and postage prepaid.
+Any individual person may cancel an individual policy of insurance against loss or damage by reason of the sickness of the assured or the assured's dependents, a nonprofit health service plan contract providing benefits for hospital, surgical and medical care, a health maintenance organization subscriber contract, or a policy of insurance authorized by section 60A.06, subdivision 1 , clause (4), except Medicare-related coverage as defined in section 62A.3099, subdivision 17 , and long-term care insurance as defined in section 62S.01, subdivision 18 , by returning the policy or contract and by giving written notice of cancellation any time before midnight of the tenth day following the date of purchase. Notice of cancellation may be given personally or by mail. The policy or contract may be returned personally or by mail. If by mail, the notice or return of the policy or contract is effective upon being postmarked, properly addressed and postage prepaid.
 
 ### Subd. 3. Refund of consideration.
 
