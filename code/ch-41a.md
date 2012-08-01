@@ -298,7 +298,7 @@ The following eligible small businesses have preference among all business appli
 
 (5) businesses that utilize state resources and reduce state dependence on outside resources, and that produce products or services consistent with the long-term social and economic needs of the state; and
 
-(6) businesses located in designated enterprise zones, as described in section 469.168 .
+(6) businesses located in border city enterprise zones, as described in section 469.166 .
 
 ### Subd. 3. Local governmental unit sponsor; resolution.
 
@@ -328,7 +328,7 @@ An eligible small business is not eligible to receive special assistance unless 
 
 ### History:
 
-1987 c 386 art 9 s 12 ; 1988 c 615 s 3 -5; 2003 c 128 art 13 s 3 ; 2009 c 78 art 6 s 3 ,4
+1987 c 386 art 9 s 12 ; 1988 c 615 s 3 -5; 2003 c 128 art 13 s 3 ; 2009 c 78 art 6 s 3 ,4; 2012 c 294 art 2 s 2
 
 ## 41A.04 APPLICATION AND APPROVAL.
 
@@ -484,6 +484,8 @@ It is a goal of the state that ethanol production plants in the state attain a t
 
 (5) 480,000,000 gallons in 2008 and subsequent years.
 
+[See Note.]
+
 ### Subd. 2.
 
 [Repealed, 1995 c 220 s 141 ]
@@ -528,9 +530,13 @@ For the purposes of this section, the terms defined in this subdivision have the
 
 (i) The commissioner may provide financial assistance under the agricultural growth, research, and innovation program in section 41A.12 with any amount of the annual appropriation for ethanol producer payments that is in excess of the amount required to make scheduled ethanol producer payments and deficiency payments under paragraphs (a) to (h).
 
+[See Note.]
+
 ### Subd. 4. Rulemaking authority.
 
 The commissioner shall adopt rules to implement this section.
+
+[See Note.]
 
 ### Subd. 5.
 
@@ -560,11 +566,13 @@ The commissioner shall adopt rules to implement this section.
 
 The commissioner shall establish guidelines not subject to chapter 14 for the submission and review of applications and the awarding of grants under subdivision 9.
 
+[See Note.]
+
 ### History:
 
 1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82
 
-NOTE: Subdivisions 1a, 2a, 3a, 4, and 10 are repealed by Laws 2011, chapter 14, section 16, effective June 30, 2013. Laws 2011, chapter 14, section 16, the effective date.
+NOTE: Subdivisions 1a, 3a, 4, and 10 are repealed by Laws 2011, chapter 14, section 16, effective June 30, 2013. Laws 2011, chapter 14, section 16, the effective date, as amended by Laws 2011, chapter 107, section 99.
 
 ## 41A.10 CELLULOSIC BIOFUEL DEVELOPMENT.
 
@@ -574,7 +582,7 @@ For the purposes of this section and section 103F.518 , the terms defined in thi
 
 (a) "Cellulosic biofuel" means transportation fuel derived from cellulosic materials.
 
-(b) "Cellulosic material" means an agricultural feedstock primarily comprised of cellulose, hemicellulose, or lignin or a combination of those ingredients grown on agricultural lands.
+(b) "Cellulosic material" means an agricultural or wood feedstock primarily comprised of cellulose, hemicellulose, or lignin or a combination of those ingredients grown on agricultural lands or harvested on timber lands.
 
 (c) "Agricultural land" means land used for horticultural, row, close grown, pasture, and hayland crops; growing nursery stocks; animal feedlots; farm yards; associated building sites; and public and private drainage systems and field roads located on any of that land.
 
@@ -596,7 +604,7 @@ The state cellulosic biofuel production goal is one-quarter of the total amount 
 
 ### History:
 
-2007 c 45 art 1 s 46
+2007 c 45 art 1 s 46 ; 2012 c 150 art 2 s 1
 
 ## 41A.105 NEXTGEN ENERGY.
 
@@ -660,7 +668,7 @@ The agricultural growth, research, and innovation program is established in orde
 
 ### Subd. 2. Activities authorized.
 
-For the purposes of this program, the commissioner may issue grants, loans, or other forms of financial assistance. Eligible activities include, but are not limited to, grants to livestock producers under the livestock investment grant program under section 17.118 , bioenergy awards made by the NextGen Energy Board under section 41A.105 , and financial assistance to support other rural economic infrastructure activities.
+For the purposes of this program, the commissioner may issue grants, loans, or other forms of financial assistance. Eligible activities include, but are not limited to, grants to livestock producers under the livestock investment grant program under section 17.118 , bioenergy awards made by the NextGen Energy Board under section 41A.105 , cost-share grants for the installation of biofuel blender pumps, and financial assistance to support other rural economic infrastructure activities.
 
 ### Subd. 3. Oversight.
 
@@ -668,8 +676,8 @@ The commissioner, in consultation with the chairs and ranking minority members o
 
 ### Subd. 4. Sunset.
 
-This section expires on June 30, 2013.
+This section expires on June 30, 2015.
 
 ### History:
 
-2009 c 94 art 1 s 83
+2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44
