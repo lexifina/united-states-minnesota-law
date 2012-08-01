@@ -44,6 +44,8 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.061 | REPORTS AND RECORDS.
 
+97B.063 | HUNTER SATISFACTION SURVEY.
+
 97B.065 | HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR A CONTROLLED SUBSTANCE.
 
 97B.066 | CHEMICAL TESTING.
@@ -71,6 +73,8 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 97B.106 | CROSSBOW PERMITS FOR HUNTING AND FISHING.
 
 97B.111 | SPECIAL FIREARM HUNTING SEASONS FOR PHYSICALLY DISABLED.
+
+97B.1115 | USE OF MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS BY PHYSICALLY DISABLED.
 
 97B.112 | SPECIAL HUNTS FOR YOUTH.
 
@@ -114,7 +118,7 @@ DEER
 
 BEAR
 
-97B.401 | BEAR LICENSE REQUIRED.
+97B.401 | BEAR LICENSE REQUIRED; APPLICATION.
 
 97B.405 | COMMISSIONER MAY LIMIT NUMBER OF BEAR HUNTERS.
 
@@ -166,11 +170,19 @@ SMALL GAME
 
 97B.641 | COUGAR, LYNX, AND WOLVERINE.
 
-97B.645 | GRAY WOLVES.
+WOLVES
 
-97B.646 | GRAY WOLF MANAGEMENT PLAN.
+97B.645 | WOLVES.
+
+97B.646 | WOLF MANAGEMENT PLAN.
+
+97B.647 | TAKING WOLVES.
+
+UNPROTECTED MAMMALS AND BIRDS
 
 97B.651 | UNPROTECTED MAMMALS AND BIRDS.
+
+ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.655 | TAKING ANIMALS CAUSING DAMAGE.
 
@@ -180,7 +192,7 @@ SMALL GAME
 
 97B.665 | BEAVER DAMS; THREATS TO SAFETY OR PROPERTY.
 
-97B.667 | REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES.
+97B.667 | REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
 97B.671 | PREDATOR CONTROL PROGRAM.
 
@@ -219,6 +231,8 @@ MIGRATORY WATERFOWL
 FUR-BEARING ANIMALS, TRAPPING
 
 97B.901 | REGISTRATION AND TAGGING OF FUR-BEARING ANIMALS.
+
+97B.903 | USE OF BODY-GRIPPING TRAPS.
 
 97B.905 | FUR DEALER'S LICENSES.
 
@@ -308,15 +322,15 @@ Except as provided in subdivision 3, a person on foot may, without permission of
 
 A person on foot may, without permission of the owner, occupant, or lessee, enter private land without a firearm to retrieve a hunting dog. After retrieving the dog, the person must immediately leave the premises.
 
-### Subd. 7. Taking with firearms in certain areas.
+### Subd. 7. Use of firearms and taking in certain areas.
 
 (a) A person may not take a wild animal with a firearm within 500 feet of a building occupied by a human or livestock without the written permission of the owner, occupant, or lessee:
 
-(1) on another person's private land; or
+(1) on another person's private land, if the land is not a licensed shooting preserve; or
 
 (2) on a public right-of-way.
 
-(b) A person may not take a wild animal with a firearm without the permission of the owner, occupant, or lessee, within 500 feet of a stockade or corral containing livestock.
+(b) No person may shoot a firearm within 500 feet of a stockade or corral containing livestock without the permission of the owner, occupant, or lessee. For the purposes of this paragraph, a "stockade or corral" means a fenced enclosure for containing livestock that does not enclose an area greater than one acre.
 
 (c) A person may not take a wild animal on any land where the person is prohibited from entering by this section.
 
@@ -332,7 +346,7 @@ A person may not:
 
 ### History:
 
-1986 c 386 art 2 s 1 ; 1987 c 149 art 1 s 40 -42; 1996 c 301 s 1 -7; 1Sp2001 c 2 s 117
+1986 c 386 art 2 s 1 ; 1987 c 149 art 1 s 40 -42; 1996 c 301 s 1 -7; 1Sp2001 c 2 s 117 ; 2012 c 277 art 1 s 49
 
 ## 97B.002 CIVIL TRESPASS.
 
@@ -358,7 +372,7 @@ Citations may be appealed under the procedures in section 116.072, subdivision 6
 
 ### Subd. 4. Enforcement of field citations.
 
-Field citations may be enforced under section 116.072, subdivisions 9 and 10 .
+Field citations may be enforced under section 116.072 , subdivisions 9 and 10.
 
 ### Subd. 5. Cumulative remedy.
 
@@ -460,7 +474,7 @@ The commissioner shall collect a fee, to include a $1 issuing fee for licensing 
 
 ## 97B.020 FIREARMS SAFETY CERTIFICATE REQUIRED.
 
-(a) Except as provided in this section and section 97A.451, subdivision 3a , a person born after December 31, 1979, may not obtain an annual license to take wild animals by firearms unless the person has:
+(a) Except as provided in this section and section 97A.451, subdivisions 3 and 3b, a person born after December 31, 1979, may not obtain an annual license to take wild animals by firearms unless the person has:
 
 (1) a firearms safety certificate or equivalent certificate;
 
@@ -478,7 +492,9 @@ The commissioner shall collect a fee, to include a $1 issuing fee for licensing 
 
 ### History:
 
-1991 c 63 s 1 ; 1999 c 231 s 125 ; 2000 c 341 s 9 ; 2002 c 323 s 6 ; 2003 c 28 art 1 s 14 ; 1Sp2005 c 1 art 2 s 107 ; 2007 c 131 art 1 s 34
+1991 c 63 s 1 ; 1999 c 231 s 125 ; 2000 c 341 s 9 ; 2002 c 323 s 6 ; 2003 c 28 art 1 s 14 ; 1Sp2005 c 1 art 2 s 107 ; 2007 c 131 art 1 s 34 ; 2012 c 277 art 2 s 29 ,38
+
+NOTE: The amendment to this section by Laws 2012, chapter 277, article 2, section 29, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97B.021 POSSESSION OF FIREARMS BY PERSONS UNDER AGE 16.
 
@@ -554,9 +570,9 @@ A person born after December 31, 1989, and who has not been issued a trapping li
 
 ## 97B.031 USE AND POSSESSION OF FIREARMS.
 
-### Subdivision 1. Firearms and ammunition that may be used to take big game.
+### Subdivision 1. Firearms and ammunition that may be used to take big game and wolves.
 
-A person may take big game with a firearm only if:
+A person may take big game and wolves with a firearm only if:
 
 (1) the rifle, shotgun, and handgun used is a caliber of at least .22 inches and with centerfire ignition;
 
@@ -572,7 +588,7 @@ A person may take big game with a firearm only if:
 
 ### Subd. 2. Handguns for small game.
 
-A person may take small game with a handgun of any caliber in a manner prescribed by the commissioner.
+A person may take small game with a handgun of any caliber in a manner prescribed by the commissioner, except that wolves may only be taken by hunting with the calibers specified in subdivision 1.
 
 ### Subd. 3. Firearms larger than ten gauge prohibited.
 
@@ -598,7 +614,7 @@ Except as provided in section 609.66, subdivision 1h , a person may not own or p
 
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -610,7 +626,7 @@ Except as provided in section 609.66, subdivision 1h , a person may not own or p
 
 ### Subd. 1a. Minimum draw weight.
 
-A bow used to take big game or turkey must have a pull that meets or exceeds 30 pounds at or before full draw.
+A bow used to take big game, turkey, or wolves must have a pull that meets or exceeds 30 pounds at or before full draw.
 
 ### Subd. 2. Possession of crossbows.
 
@@ -626,7 +642,7 @@ The commissioner may not impose restrictions on the possession, transportation, 
 
 ### History:
 
-1986 c 386 art 2 s 8 ; 1987 c 170 s 1 ; 1989 c 209 art 2 s 1 ; 1994 c 623 art 1 s 28 ; 2007 c 131 art 1 s 37 ; 2008 c 368 art 2 s 40 ; 2009 c 176 art 2 s 38
+1986 c 386 art 2 s 8 ; 1987 c 170 s 1 ; 1989 c 209 art 2 s 1 ; 1994 c 623 art 1 s 28 ; 2007 c 131 art 1 s 37 ; 2008 c 368 art 2 s 40 ; 2009 c 176 art 2 s 38 ; 2012 c 277 art 1 s 52
 
 ## 97B.036 CROSSBOW HUNTING DURING FIREARMS SEASON.
 
@@ -652,9 +668,9 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, b
 
 (6) on a target range operated under a permit from the commissioner.
 
-(b) This section does not apply during an open firearms season in an area where deer may be taken only by muzzleloader, except that muzzleloading firearms lawful for the taking of deer may be possessed only by persons with a valid license to take deer by muzzleloader during the muzzleloader season. While muzzleloader hunting, a person with a valid license to take deer by muzzleloader may not possess a firearm other than:
+(b) This section does not apply during an open firearms season in an area where deer may be taken only by muzzleloader, except that muzzle-loading firearms lawful for the taking of deer may be possessed only by persons with a valid license to take deer by muzzleloader during the muzzleloader season. While muzzleloader hunting, a person with a valid license to take deer by muzzleloader may not possess a firearm other than:
 
-(1) a muzzleloader that is legal for taking deer under section 97B.031, subdivision 1; and
+(1) a muzzleloader that is legal for taking deer under section 97B.031, subdivision 1 ; and
 
 (2) a firearm as described in paragraph (a), clauses (2) to (5).
 
@@ -761,6 +777,14 @@ The commissioner may request a person who has taken game to submit a report to t
 ### History:
 
 1986 c 386 art 2 s 13 ; 1987 c 149 art 1 s 44 ; 1Sp1995 c 1 s 28
+
+## 97B.063 HUNTER SATISFACTION SURVEY.
+
+The commissioner shall administer the collection of hunter information related to participation and satisfaction. This may include information on preferences, values, interests, participation rates and patterns, barriers to participation, or other factors. The data shall be collected using established social science methods.
+
+### History:
+
+2012 c 277 art 1 s 53
 
 ## 97B.065 HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR A CONTROLLED SUBSTANCE.
 
@@ -916,7 +940,7 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 (a) Except as provided in rules adopted under paragraph (c), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange. Blaze orange includes a camouflage pattern of at least 50 percent blaze orange within each foot square. This section does not apply to migratory waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
 
-(b) Except as provided in rules adopted under paragraph (c), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange. This paragraph does not apply to a person hunting by falconry.
+(b) Except as provided in rules adopted under paragraph (c), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
 
 (c) The commissioner may, by rule, prescribe an alternative color in cases where paragraph (a) or (b) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141.
 
@@ -924,19 +948,19 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 ### History:
 
-1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43
+1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54
 
 ## 97B.075 HUNTING RESTRICTED BETWEEN EVENING AND MORNING.
 
 (a) A person may not take protected wild animals, except raccoon and fox, with a firearm between the evening and morning times established by commissioner's rule, except as provided in this section.
 
-(b) Big game may be taken from one-half hour before sunrise until one-half hour after sunset.
+(b) Big game and wolves may be taken from one-half hour before sunrise until one-half hour after sunset.
 
 (c) Except as otherwise prescribed by the commissioner on or before the Saturday nearest October 8, waterfowl may be taken from one-half hour before sunrise until sunset during the entire season prescribed by the commissioner.
 
 ### History:
 
-1986 c 386 art 2 s 16 ; 1991 c 259 s 23 ; 1994 c 623 art 1 s 31 ; 1Sp1995 c 1 s 29 ; 1997 c 226 s 29 ; 2004 c 215 s 20 ; 2007 c 131 art 1 s 39 ; 1Sp2011 c 2 art 5 s 43
+1986 c 386 art 2 s 16 ; 1991 c 259 s 23 ; 1994 c 623 art 1 s 31 ; 1Sp1995 c 1 s 29 ; 1997 c 226 s 29 ; 2004 c 215 s 20 ; 2007 c 131 art 1 s 39 ; 1Sp2011 c 2 art 5 s 43 ; 2012 c 277 art 1 s 55
 
 ## 97B.081 USING ARTIFICIAL LIGHTS TO LOCATE ANIMALS.
 
@@ -1002,13 +1026,15 @@ A person may not use radio equipment to take unprotected wild animals without a 
 
 This section does not prohibit the use of:
 
-(1) one-way radio communication between a handler and a dog; or
+(1) radio communication between a handler and a dog;
 
-(2) a remote-controlled animal noise caller for taking crows, fur-bearing animals, and unprotected animals.
+(2) a remote-controlled animal noise caller for taking crows, fur-bearing animals, and unprotected animals; or
+
+(3) a remote-controlled motorized decoy used for taking migratory waterfowl under section 97B.811, subdivision 4a , or for taking mourning doves.
 
 ### History:
 
-1986 c 386 art 2 s 18 ; 1991 c 166 s 1 ; 1992 c 479 s 1 ; 2007 c 131 art 1 s 40
+1986 c 386 art 2 s 18 ; 1991 c 166 s 1 ; 1992 c 479 s 1 ; 2007 c 131 art 1 s 40 ; 2012 c 277 art 1 s 56
 
 ## 97B.086 POSSESSION OF NIGHT VISION EQUIPMENT.
 
@@ -1147,6 +1173,14 @@ The commissioner may establish criteria, special seasons, and limits for persons
 ### History:
 
 1991 c 72 s 1 ; 1993 c 269 s 14 ; 2005 c 146 s 30 ; 2009 c 176 art 2 s 45
+
+## 97B.1115 USE OF MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS BY PHYSICALLY DISABLED.
+
+Notwithstanding sections 97B.035, subdivision 1 , 97B.321 , and 97B.701 , subdivision 2, the commissioner may authorize a physically disabled hunter who has a verified statement of the disability from a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician to use a swivel or otherwise mounted firearm or bow or any electronic or mechanical device to discharge a firearm or bow as long as the participant is physically present at the site.
+
+### History:
+
+2012 c 277 art 1 s 57
 
 ## 97B.112 SPECIAL HUNTS FOR YOUTH.
 
@@ -1342,41 +1376,43 @@ A hunter legally taking a deer that is not a white-tailed or mule deer must repo
 
 ## 97B.328 BAITING PROHIBITED.
 
-### Subdivision 1. Hunting with aid of bait or feed prohibited.
+### Subdivision 1. Hunting with aid of bait prohibited.
 
-A person may not hunt deer:
-
-(1) with the aid or use of bait or feed; or
-
-(2) in the vicinity of bait or feed if the person knows or has reason to know that bait or feed is present.
+A person may not take deer with the aid or use of bait.
 
 ### Subd. 2. Removal of bait.
 
-An area is considered baited for ten days after the complete removal of all bait or feed.
+An area is considered baited for ten days after the complete removal of all bait.
 
 ### Subd. 3. Definition.
 
-For purposes of this section, "bait or feed" includes grains, fruits, vegetables, nuts, hay, or other food that is capable of attracting or enticing deer and that has been placed by a person. Liquid scents, salt, and minerals are not bait or feed. Food that has not been placed by a person and resulting from normal or accepted farming, forest management, wildlife food plantings, orchard management, or other similar land management activities is not bait or feed.
+(a) For purposes of this section, "bait" includes grains, fruits, vegetables, nuts, hay, or other food that is capable of attracting or enticing deer and that has been placed by a person. "Baiting" means placing, exposing, depositing, distributing, or scattering bait that is capable of attracting or enticing deer.
+
+(b) Liquid scents, salt, and minerals are not bait if they do not contain liquid or solid food ingredients.
+
+(c) Agricultural crops from normal or accepted farming, forest management, wildlife food plantings, orchard management, or other similar land management activities are not bait. This exclusion does not apply to agricultural crops that have been reintroduced and concentrated where a person is hunting.
 
 ### Subd. 4. Exception for bait or feed on adjacent land.
 
-A person otherwise in compliance with this section who is hunting on private or public property that is adjacent to property where bait or feed is present is not in violation of this section if the person has not participated in, been involved with, or agreed to baiting or feeding wildlife on the adjacent property.
+A person otherwise in compliance with this section who is hunting on private or public property that is adjacent to property where bait or food is present is not in violation of this section if the person has not participated in, been involved with, or agreed to baiting or feeding wildlife on the adjacent property.
 
 ### History:
 
-2007 c 131 art 1 s 45 ; 2008 c 368 art 2 s 51 ; 2009 c 176 art 2 s 46
+2007 c 131 art 1 s 45 ; 2008 c 368 art 2 s 51 ; 2009 c 176 art 2 s 46 ; 2012 c 277 art 1 s 58
 
 ## BEAR
 
-## 97B.401 BEAR LICENSE REQUIRED.
+## 97B.401 BEAR LICENSE REQUIRED; APPLICATION.
 
 (a) A person may not take bear without a bear license except as provided in section 97B.415 to protect property.
 
 (b) A person may not place bait for bears on or after the Friday nearest August 14 unless the person has a bear license or is operating under the direction of a person with a valid bear license.
 
+(c) An application for a bear license must be on a form provided by the commissioner and accompanied by a $4 application fee. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+
 ### History:
 
-1986 c 386 art 2 s 32 ; 2008 c 368 art 2 s 52
+1986 c 386 art 2 s 32 ; 2008 c 368 art 2 s 52 ; 2012 c 277 art 1 s 59
 
 ## 97B.405 COMMISSIONER MAY LIMIT NUMBER OF BEAR HUNTERS.
 
@@ -1528,39 +1564,41 @@ A nonresident may not take raccoon or bobcat by firearms without a separate lice
 
 ### Subd. 3a. Nonresidents; trapping small game.
 
-A nonresident may take small game by trapping only on land owned by the nonresident, if the nonresident possesses a trapping license and a small game license.
+A nonresident may take small game, except wolves, by trapping only on land owned by the nonresident, if the nonresident possesses a trapping license for fur-bearing animals other than wolves and a small game license.
 
 ### Subd. 4. Exception to license requirements.
 
-(a) A resident under age 16 may take small game without a small game license, and a resident under age 13 may trap without a trapping license, as provided in section 97A.451, subdivision 3 .
+(a) A resident under age 16 may take small game, other than wolves, without a small game license, and a resident under age 13 may trap small game and fur-bearing animals, other than wolves, without a trapping license, as provided in section 97A.451, subdivision 3 .
 
-(b) A person may take small game without a small game license on land occupied by the person as a principal residence.
+(b) A person may take small game, other than wolves, without a small game license on land occupied by the person as a principal residence.
 
 (c) An owner or occupant may take certain small game causing damage without a small game or trapping license as provided in section 97B.655 .
 
 (d) A person may use dogs to pursue and tree raccoons under section 97B.621, subdivision 2 , during the closed season without a license.
 
-(e) A person may take a turkey or a prairie chicken without a small game license.
+(e) A person may take a wolf, turkey, or prairie chicken without a small game license.
 
 ### History:
 
-1986 c 386 art 2 s 42 ; 1987 c 149 art 1 s 47 ; 1991 c 254 art 2 s 34 ; 2002 c 351 s 18 ; 2004 c 215 s 24 ,25; 1Sp2005 c 1 art 2 s 109 ; 2007 c 57 art 1 s 98
+1986 c 386 art 2 s 42 ; 1987 c 149 art 1 s 47 ; 1991 c 254 art 2 s 34 ; 2002 c 351 s 18 ; 2004 c 215 s 24 ,25; 1Sp2005 c 1 art 2 s 109 ; 2007 c 57 art 1 s 98 ; 2012 c 277 art 1 s 60 ,61
 
 ## 97B.603 TAKING SMALL GAME AS A PARTY.
 
-While two or more persons are taking small game as a party and maintaining unaided visual and vocal contact, a member of the party may take and possess more than one limit of small game, but the total number of small game taken and possessed by the party may not exceed the limit of the number of persons in the party that may take and possess small game. This section does not apply to the hunting of migratory game birds or turkeys, except that a licensed turkey hunter may assist another licensed turkey hunter for the same zone and time period as long as the hunter does not shoot or tag a turkey for the other hunter.
+(a) While two or more persons are taking small game as a party and maintaining unaided visual and vocal contact, a member of the party may take and possess more than one limit of small game, but the total number of small game taken and possessed by the party may not exceed the limit of the number of persons in the party that may take and possess small game.
+
+(b) This section does not apply to hunting wolves, migratory game birds, or turkeys, except that a licensed turkey hunter may assist another licensed turkey hunter and a licensed wolf hunter may assist another licensed wolf hunter for the same zone and time period as long as the hunter does not shoot or tag a turkey or wolf for the other hunter.
 
 ### History:
 
-1989 c 153 s 2 ; 1990 c 605 s 6 ; 1996 c 364 s 5 ; 2001 c 206 s 2
+1989 c 153 s 2 ; 1990 c 605 s 6 ; 1996 c 364 s 5 ; 2001 c 206 s 2 ; 2012 c 277 art 1 s 62
 
 ## 97B.605 COMMISSIONER MAY RESTRICT TAKING OF CERTAIN SMALL GAME ANIMALS.
 
-The commissioner may prescribe restrictions on and designate areas where gray and fox squirrels, cottontail and jack rabbits, snowshoe hare, raccoon, bobcat, red fox and gray fox, fisher, pine marten, opossum, and badger may be taken and possessed.
+The commissioner may prescribe restrictions on and designate areas where gray and fox squirrels, cottontail and jack rabbits, snowshoe hare, raccoon, bobcat, red fox and gray fox, fisher, pine marten, opossum, wolves, and badger may be taken and possessed.
 
 ### History:
 
-1986 c 386 art 2 s 43 ; 1987 c 149 art 1 s 48 ; 1Sp2005 c 1 art 2 s 110
+1986 c 386 art 2 s 43 ; 1987 c 149 art 1 s 48 ; 1Sp2005 c 1 art 2 s 110 ; 2012 c 277 art 1 s 63
 
 ## 97B.611 SQUIRRELS.
 
@@ -1664,91 +1702,129 @@ There is no open season for cougar, lynx, or wolverine.
 
 1986 c 386 art 2 s 50 ; 1Sp2005 c 1 art 2 s 112
 
-## 97B.645 GRAY WOLVES.
+## WOLVES
+
+## 97B.645 WOLVES.
 
 ### Subdivision 1. Use of dogs and horses prohibited; use of guard animals.
 
-Except as provided in this subdivision, a person may not use a dog or horse to take a gray wolf. A person may use a guard animal to harass, repel, or destroy wolves to protect a person's livestock, domestic animals, or pets. A person whose guard animal destroys a gray wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the gray wolf is destroyed.
+Except as provided in this subdivision, a person may not use a dog or horse to take a wolf. A person may use a guard animal to harass, repel, or destroy wolves to protect a person's livestock, domestic animals, or pets. A person whose guard animal destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
-### Subd. 2. Permit required to snare.
+### Subd. 2.
 
-A person may not use a snare to take a wolf except under a permit from the commissioner.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
-### Subd. 3. Destroying gray wolves in defense of human life.
+### Subd. 3. Destroying wolves in defense of human life.
 
-A person may, at any time and without a permit, take a gray wolf in defense of the person's own life or the life of another. A person who destroys a gray wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the gray wolf is destroyed.
+A person may, at any time and without a permit, take a wolf in defense of the person's own life or the life of another. A person who destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
-### Subd. 4. Harassment of gray wolves.
+### Subd. 4. Harassment of wolves.
 
-To discourage gray wolves from contact or association with people and domestic animals, a person may, at any time and without a permit, harass a gray wolf that is within 500 yards of people, buildings, dogs, livestock, or other domestic pets and animals. A gray wolf may not be purposely attracted, tracked, or searched out for the purpose of harassment. Harassment that results in physical injury to a gray wolf is prohibited.
+To discourage wolves from contact or association with people and domestic animals, a person may, at any time and without a permit, harass a wolf that is within 500 yards of people, buildings, dogs, livestock, or other domestic pets and animals. A wolf may not be purposely attracted, tracked, or searched out for the purpose of harassment. Harassment that results in physical injury to a wolf is prohibited.
 
-### Subd. 5. Destroying gray wolves threatening livestock, guard animals, or domestic animals.
+### Subd. 5. Destroying wolves threatening livestock, guard animals, or domestic animals.
 
-An owner of livestock, guard animals, or domestic animals, and the owner's agents may, at any time and without a permit, shoot or destroy a gray wolf when the gray wolf is posing an immediate threat to livestock, a guard animal, or a domestic animal located on property owned, leased, or occupied by the owner of the livestock, guard animal, or domestic animal. A person who destroys a gray wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the gray wolf is destroyed.
+An owner of livestock, guard animals, or domestic animals, and the owner's agents may, at any time and without a permit, shoot or destroy a wolf when the wolf is posing an immediate threat to livestock, a guard animal, or a domestic animal located on property owned, leased, or occupied by the owner of the livestock, guard animal, or domestic animal. A person who destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
-### Subd. 6. Destroying gray wolves threatening domestic pets.
+### Subd. 6. Destroying wolves threatening domestic pets.
 
-An owner of a domestic pet may, at any time and without a permit, shoot or destroy a gray wolf when the gray wolf is posing an immediate threat to a domestic pet under the supervision of the owner. A person who destroys a gray wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the gray wolf is destroyed.
+An owner of a domestic pet may, at any time and without a permit, shoot or destroy a wolf when the wolf is posing an immediate threat to a domestic pet under the supervision of the owner. A person who destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
-### Subd. 7. Investigation of reported gray wolf takings.
+### Subd. 7. Investigation of reported wolf takings.
 
-(a) In response to a reported gray wolf taking under subdivision 3, 5, or 6, the commissioner shall:
+(a) In response to a reported wolf taking under subdivision 3, 5, or 6, the commissioner shall:
 
 (1) investigate the reported taking;
 
 (2) collect appropriate written and photographic documentation of the circumstances and site of the taking, including, but not limited to, documentation of animal husbandry practices;
 
-(3) confiscate salvageable remains of the gray wolf killed; and
+(3) confiscate salvageable remains of the wolf killed; and
 
-(4) dispose of any salvageable gray wolf remains confiscated under this subdivision by sale or donation for educational purposes.
+(4) dispose of any salvageable wolf remains confiscated under this subdivision by sale or donation for educational purposes.
 
 (b) The commissioner shall produce monthly reports of activities under this subdivision.
 
-(c) In response to a reported gray wolf taking under subdivision 5, the commissioner must notify the county extension agent. The county extension agent must recommend what, if any, cost-conscious livestock best management practices and nonlethal wolf depredation controls are needed to prevent future wolf depredation. Any best management practices recommended by the county extension agent must be consistent with the best management practices developed by the commissioner of agriculture under section 3.737, subdivision 5 .
+(c) In response to a reported wolf taking under subdivision 5, the commissioner must notify the county extension agent. The county extension agent must recommend what, if any, cost-conscious livestock best management practices and nonlethal wolf depredation controls are needed to prevent future wolf depredation. Any best management practices recommended by the county extension agent must be consistent with the best management practices developed by the commissioner of agriculture under section 3.737, subdivision 5 .
 
-### Subd. 8. Shooting or trapping gray wolves to protect livestock, domestic animals, or pets in zone B.
+### Subd. 8. Shooting or trapping wolves to protect livestock, domestic animals, or pets in zone B.
 
 (a) Notwithstanding the provisions of subdivisions 1 and 4 to 7, and season and time of day restrictions in the game and fish laws, but subject to the remaining provisions of the game and fish laws, in zone B, a person may:
 
-(1) shoot a gray wolf on land owned, leased, or managed by the person at any time to protect the person's livestock, domestic animals, or pets; or
+(1) shoot a wolf on land owned, leased, or managed by the person at any time to protect the person's livestock, domestic animals, or pets; or
 
-(2) employ a predator controller certified under section 97B.671 to trap a gray wolf on land owned, leased, or managed by the person or on land within one mile of the land owned, leased, or managed by the person to protect the person's livestock, domestic animals, or pets.
+(2) employ a predator controller certified under section 97B.671 to trap a wolf on land owned, leased, or managed by the person or on land within one mile of the land owned, leased, or managed by the person to protect the person's livestock, domestic animals, or pets.
 
-(b) The person must report the gray wolf shot or trapped under this subdivision to a conservation officer as soon as practicable but no later than 48 hours after the gray wolf was shot or trapped. The gray wolf must be disposed of as prescribed by the commissioner.
+(b) The person must report the wolf shot or trapped under this subdivision to a conservation officer as soon as practicable but no later than 48 hours after the wolf was shot or trapped. The wolf must be disposed of as prescribed by the commissioner.
 
 ### Subd. 9. Open season.
 
-There shall be no open season for gray wolves until after the gray wolf is delisted under the federal Endangered Species Act of 1973. After that time, the commissioner may prescribe open seasons and restrictions for taking gray wolves but must provide opportunity for public comment.
+There shall be no open season for wolves until after the wolf is delisted under the federal Endangered Species Act of 1973. After that time, the commissioner may prescribe open seasons and restrictions for taking wolves but must provide opportunity for public comment.
 
-### Subd. 10. Release of wolf-dog hybrids and captive gray wolves.
+### Subd. 10. Release of wolf-dog hybrids and captive wolves.
 
-A person may not release a wolf-dog hybrid. A person may not release a captive gray wolf without a permit from the commissioner.
+A person may not release a wolf-dog hybrid. A person may not release a captive wolf without a permit from the commissioner.
 
 ### Subd. 11. Federal law.
 
-Notwithstanding the provisions of this section, a person may not take, harass, buy, sell, possess, transport, or ship gray wolves in violation of federal law.
+Notwithstanding the provisions of this section, a person may not take, harass, buy, sell, possess, transport, or ship wolves in violation of federal law.
 
 ### Subd. 12. Definitions.
 
 (a) For purposes of this section, the terms used have the meanings given.
 
-(b) "Guard animal" means a donkey, llama, dog, or other domestic animal specifically bred, trained, and used to protect livestock, domestic animals, or pets from gray wolf depredation.
+(b) "Guard animal" means a donkey, llama, dog, or other domestic animal specifically bred, trained, and used to protect livestock, domestic animals, or pets from wolf depredation.
 
-(c) "Immediate threat" means the observed behavior of a gray wolf in the act of stalking, attacking, or killing livestock, a guard animal, or a domestic pet under the supervision of the owner. If a gray wolf is not observed stalking or attacking, the presence of a gray wolf feeding on an already dead animal whose death was not caused by gray wolves is not an immediate threat.
+(c) "Immediate threat" means the observed behavior of a wolf in the act of stalking, attacking, or killing livestock, a guard animal, or a domestic pet under the supervision of the owner. If a wolf is not observed stalking or attacking, the presence of a wolf feeding on an already dead animal whose death was not caused by wolves is not an immediate threat.
 
 (d) "Zone B" means all that part of Minnesota south and west of a line beginning on state Trunk Highway No. 48 at the eastern boundary of the state; thence westerly along state Trunk Highway No. 48 to Interstate Highway No. 35; thence northerly on Interstate Highway No. 35 to state Highway No. 23; thence west one-half mile on state Highway No. 23 to state Trunk Highway No. 18; thence westerly along state Trunk Highway No. 18 to state Trunk Highway No. 65; thence northerly on state Trunk Highway No. 65 to state Trunk Highway No. 210; thence westerly along state Trunk Highway No. 210 to state Trunk Highway No. 6; thence northerly on state Trunk Highway No. 6 to Emily; thence westerly along County State-Aid Highway No. 1, Crow Wing County, to County State-Aid Highway No. 2, Cass County; thence westerly along County State-Aid Highway No. 2 to Pine River; thence northwesterly along state Trunk Highway No. 371 to Backus; thence westerly along state Trunk Highway No. 87 to U.S. Highway No. 71; thence northerly along U.S. Highway No. 71 to state Trunk Highway No. 200; thence northwesterly along state Trunk Highway No. 200 to County State-Aid Highway No. 2, Clearwater County; thence northerly along County State-Aid Highway No. 2 to Shevlin; thence along U.S. Highway No. 2 to Bagley; thence northerly along state Trunk Highway No. 92 to Gully; thence northerly along County State-Aid Highway No. 2, Polk County, to County State-Aid Highway No. 27, Pennington County; thence along County State-Aid Highway No. 27 to state Trunk Highway No. 1; thence easterly along state Trunk Highway No. 1 to County State-Aid Highway No. 28, Pennington County; thence northerly along County State-Aid Highway No. 28 to County State-Aid Highway No. 54, Marshall County; thence northerly along County State-Aid Highway No. 54 to Grygla; thence west and northerly along state Highway No. 89 to Roseau; thence northerly along state Trunk Highway No. 310 to the Canadian border.
 
 ### History:
 
-1986 c 386 art 2 s 51 ; 2000 c 463 s 15 ; 1Sp2011 c 2 art 5 s 51
+1986 c 386 art 2 s 51 ; 2000 c 463 s 15 ; 1Sp2011 c 2 art 5 s 51 ; 2012 c 277 art 1 s 64 ,90
 
-## 97B.646 GRAY WOLF MANAGEMENT PLAN.
+## 97B.646 WOLF MANAGEMENT PLAN.
 
-The commissioner, in consultation with the commissioner of agriculture, shall adopt a gray wolf management plan that includes goals to ensure the long-term survival of the gray wolf in Minnesota, to reduce conflicts between gray wolves and humans, to minimize depredation of livestock and domestic pets, and to manage the ecological impact of wolves on prey species and other predators.
+The commissioner, in consultation with the commissioner of agriculture, shall adopt a wolf management plan that includes goals to ensure the long-term survival of the wolf in Minnesota, to reduce conflicts between wolves and humans, to minimize depredation of livestock and domestic pets, and to manage the ecological impact of wolves on prey species and other predators.
 
 ### History:
 
-2000 c 463 s 16
+2000 c 463 s 16 ; 2012 c 277 art 1 s 90
+
+## 97B.647 TAKING WOLVES.
+
+### Subdivision 1. License required.
+
+Except as provided under section 97B.645 or 97B.671 , a person may not take a wolf without a wolf hunting or wolf trapping license.
+
+### Subd. 2. Open seasons.
+
+Wolves may be taken with legal firearms, with bow and arrow, and by trapping. The open season to take wolves with firearms begins each year on the same day as the opening of the firearms deer hunting season. The commissioner may by rule prescribe the open seasons for wolves according to this subdivision.
+
+### Subd. 3. Open areas.
+
+The commissioner may by rule designate areas where wolves may be taken.
+
+### Subd. 4. Daily and possession limits.
+
+The commissioner may establish by rule the daily and possession limits for wolves.
+
+### Subd. 5. Limit on number of hunters and trappers.
+
+The commissioner may by rule limit the number of persons that may hunt or trap wolves in an area, if it is necessary to prevent an overharvest or improve the distribution of hunters and trappers. The commissioner shall establish a method, including a drawing, to impartially select the hunters and trappers for an area.
+
+### Subd. 6. Application for license.
+
+An application for a wolf hunting or wolf trapping license must be made in a manner provided by the commissioner and accompanied by a $4 application fee and proof that the applicant holds a current or previous year hunting license. The $4 application fee shall be credited to the wolf management and monitoring account and appropriated to the commissioner to pay for costs associated with conducting the wolf license drawing and wolf management. A person may not make more than one application for each season as prescribed by the commissioner. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+
+### Subd. 7. Quotas.
+
+The commissioner may by rule set an annual quota for the number of wolves that can be taken by hunting and trapping. The commissioner may establish a method to monitor harvest and close the season when the quota is reached. The commissioner shall reserve a portion of the annual quota for the trapping season.
+
+### History:
+
+2012 c 277 art 1 s 65
+
+## UNPROTECTED MAMMALS AND BIRDS
 
 ## 97B.651 UNPROTECTED MAMMALS AND BIRDS.
 
@@ -1763,6 +1839,8 @@ A person may not export a live coyote out of the state or import a live coyote i
 ### History:
 
 1986 c 386 art 2 s 52 ; 2002 c 323 s 11 ; 2009 c 176 art 2 s 47
+
+## ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 ## 97B.655 TAKING ANIMALS CAUSING DAMAGE.
 
@@ -1808,13 +1886,43 @@ If a beaver dam causes a threat to personal safety or a serious threat to damage
 
 1986 c 386 art 2 s 55 ; 2010 c 361 art 4 s 47
 
-## 97B.667 REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES.
+## 97B.667 REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
-When a drainage watercourse is impaired by a beaver dam and the water damages or threatens to damage a public road, the road authority, as defined in section 160.02, subdivision 25 , may remove the impairment and any associated beaver lodge within 300 feet of the road. Notwithstanding any law to the contrary, the road authority may kill or arrange to have killed by any lawful means a beaver associated with the lodge. Before killing or arranging to kill a beaver under this section, the road authority must contact a conservation officer for a special beaver permit. The conservation officer must issue the permit for any beaver subject to this section. A road authority that kills or arranges to have killed a beaver under this section must notify a conservation officer or the officer's designee as specified in the permit within ten days after the animal is killed. A road authority may, after consultation with the Wildlife Division and the Board of Water and Soil Resources, implement a local beaver control program designed to reduce the number of incidents of beaver interfering with or damaging a public road. The local control program may include the offering of a bounty for the lawful taking of beaver.
+### Subdivision 1. Road authorities.
+
+(a) When a drainage watercourse is impaired by a beaver dam and the water damages or threatens to damage a public road, the road authority, as defined in section 160.02, subdivision 25 , may remove the impairment and any associated beaver lodge within 300 feet of the road.
+
+(b) The road authority may kill beaver associated with the lodge or damage in any manner, except by poison or artificial lights.
+
+(c) The road authority may arrange to have killed any beaver associated with the lodge by trapping through a third-party contract or under subdivision 4.
+
+### Subd. 2. Local government units.
+
+(a) Local government units may, as provided in this section, kill or arrange to have killed beaver that are causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the local government unit. Removal or destruction of any associated beaver lodge is subject to section 97A.401, subdivision 5 .
+
+(b) The local government unit may kill beaver associated with the lodge or damage in any manner, except by poison or artificial lights.
+
+(c) The local government unit may arrange to have killed any beaver associated with the lodge or damage by trapping through a third-party contract or under subdivision 4.
+
+### Subd. 3. Permits and notice; requirements.
+
+(a) Before killing or arranging to kill a beaver under this section, the road authority or local government unit must contact a conservation officer for a special beaver permit. The conservation officer must issue the permit for any beaver subject to this section.
+
+(b) A road authority or local government unit that kills or arranges to have killed a beaver under this section must notify a conservation officer or employee of the Wildlife Division within ten days after the animal is killed.
+
+### Subd. 4. Local beaver control programs.
+
+A road authority or local government unit may, after consultation with the Wildlife Division, implement a local beaver control program designed to reduce the number of incidents of beaver:
+
+(1) interfering with or damaging a public road; or
+
+(2) causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the local government unit.
+
+The local control program may include the offering of a bounty for the lawful taking of beaver.
 
 ### History:
 
-1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52
+1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66
 
 ## 97B.671 PREDATOR CONTROL PROGRAM.
 
@@ -1830,27 +1938,27 @@ If the commissioner determines that predators are damaging domestic or wild anim
 
 ### Subd. 3. Predator control payments.
 
-The commissioner shall pay a predator controller the amount the commissioner prescribes for each predator taken. The commissioner shall pay at least $25 but not more than $60 for each coyote taken. The commissioner may require the predator controller to submit proof of the taking and a signed statement concerning the predators taken.
+The commissioner shall pay a predator controller the amount the commissioner determines by written order published in the State Register for each coyote and fox taken. The commissioner may require the predator controller to submit proof of the taking and a signed statement concerning the predators taken. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
-### Subd. 4. Gray wolf control.
+### Subd. 4. Wolf control.
 
-(a) The commissioner shall provide a gray wolf control training program for certified predator controllers participating in gray wolf control.
+(a) The commissioner shall provide a wolf control training program for certified predator controllers participating in wolf control.
 
-(b) After the gray wolf is delisted under the federal Endangered Species Act of 1973, in zone B, as defined under section 97B.645, subdivision 12 , if the commissioner, after considering recommendations from an extension agent or conservation officer, has verified that livestock, domestic animals, or pets were destroyed by a gray wolf within the previous five years, and if the livestock, domestic animal, or pet owner requests gray wolf control, the commissioner shall open a predator control area for gray wolves.
+(b) After the wolf is delisted under the federal Endangered Species Act of 1973, in zone B, as defined under section 97B.645, subdivision 12 , if the commissioner, after considering recommendations from an extension agent or conservation officer, has verified that livestock, domestic animals, or pets were destroyed by a wolf within the previous five years, and if the livestock, domestic animal, or pet owner requests wolf control, the commissioner shall open a predator control area for wolves.
 
-(c) After the gray wolf is delisted under the federal Endangered Species Act of 1973, in zone A, as defined under paragraph (g), if the commissioner, after considering recommendations from an extension agent or conservation officer, verifies that livestock, domestic animals, or pets were destroyed by a gray wolf, and if the livestock, domestic animal, or pet owner requests gray wolf control, the commissioner shall open a predator control area for gray wolves for up to 60 days.
+(c) After the wolf is delisted under the federal Endangered Species Act of 1973, in zone A, as defined under paragraph (g), if the commissioner, after considering recommendations from an extension agent or conservation officer, verifies that livestock, domestic animals, or pets were destroyed by a wolf, and if the livestock, domestic animal, or pet owner requests wolf control, the commissioner shall open a predator control area for wolves for up to 60 days.
 
-(d) A predator control area opened for gray wolves may not exceed a one-mile radius surrounding the damage site.
+(d) A predator control area opened for wolves may not exceed a one-mile radius surrounding the damage site.
 
-(e) The commissioner shall pay a certified gray wolf predator controller $150 for each wolf taken. The certified gray wolf predator controller must dispose of unsalvageable remains as directed by the commissioner. All salvageable gray wolf remains must be surrendered to the commissioner.
+(e) The commissioner shall pay a certified wolf predator controller the amount the commissioner determines by written order published in the State Register for each wolf taken. The certified wolf predator controller must dispose of unsalvageable remains as directed by the commissioner. All salvageable wolf remains must be surrendered to the commissioner. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
-(f) The commissioner may, in consultation with the commissioner of agriculture, develop a cooperative agreement for gray wolf control activities with the United States Department of Agriculture. The cooperative agreement activities may include, but not be limited to, gray wolf control, training for state predator controllers, and control monitoring and record keeping.
+(f) The commissioner may, in consultation with the commissioner of agriculture, develop a cooperative agreement for wolf control activities with the United States Department of Agriculture. The cooperative agreement activities may include, but not be limited to, wolf control, training for state predator controllers, and control monitoring and record keeping.
 
 (g) For the purposes of this subdivision, "zone A" means that portion of the state lying outside of zone B, as defined under section 97B.645, subdivision 12 .
 
 ### History:
 
-1986 c 386 art 2 s 56 ; 1993 c 231 s 39 ,40; 2000 c 463 s 17 ,18
+1986 c 386 art 2 s 56 ; 1993 c 231 s 39 ,40; 2000 c 463 s 17 ,18; 2012 c 277 art 1 s 67 ,68
 
 ## BIRDS
 
@@ -1920,8 +2028,6 @@ A person who is authorized to take a great horned owl under a federal permit doe
 
 (b) The commissioner may by rule prescribe an open season for turkey in the spring.
 
-(c) The commissioner shall allow a four-week fall season for turkey in the area designated as turkey permit area 601 as of the 2008 season. All applicable local and state regulations apply.
-
 ### Subd. 2. Daily and possession limits for certain upland game birds.
 
 (a) A person may not take more than five in one day or possess more than ten of each of the following:
@@ -1948,7 +2054,7 @@ The commissioner may by rule prescribe methods and other restrictions for the ta
 
 ### History:
 
-1986 c 386 art 2 s 59 ; 1991 c 259 s 23 ; 1993 c 231 s 41 ,42; 1994 c 623 art 1 s 35 ,36; 2005 c 146 s 37 ; 2008 c 368 art 2 s 57
+1986 c 386 art 2 s 59 ; 1991 c 259 s 23 ; 1993 c 231 s 41 ,42; 1994 c 623 art 1 s 35 ,36; 2005 c 146 s 37 ; 2008 c 368 art 2 s 57 ; 2012 c 277 art 1 s 69
 
 ## 97B.715 PHEASANTS.
 
@@ -1958,11 +2064,15 @@ The commissioner may by rule prescribe methods and other restrictions for the ta
 
 (b) The following persons are exempt from this subdivision:
 
-(1) residents under age 18 or over age 65;
+(1) residents and nonresidents under age 18 and residents over age 65;
 
-(2) persons hunting on licensed commercial shooting preserves; and
+(2) persons hunting on licensed commercial shooting preserves;
 
-(3) resident disabled veterans with a license issued under section 97A.441, subdivision 6a .
+(3) resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and
+
+(4) residents and nonresidents hunting on licenses issued under section 97A.475 , subdivision 2, clause (16); or 3, paragraph (a), clause (13).
+
+[See Note.]
 
 ### Subd. 2. Daily and possession hen pheasant limits.
 
@@ -1974,7 +2084,9 @@ A person may not take pheasants between the evening time that the commissioner e
 
 ### History:
 
-1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99
+1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99 ; 2012 c 277 art 2 s 30 ,38
+
+NOTE: The amendment to subdivision 1 by Laws 2012, chapter 277, article 2, section 30, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97B.716 PRAIRIE CHICKENS.
 
@@ -2050,9 +2162,13 @@ The commissioner shall prescribe a 124-day open season and restrictions for taki
 
 (b) Residents under age 18 or over age 65; resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and persons hunting on their own property are not required to possess a stamp validation under this section.
 
+(c) Residents and nonresidents with licenses issued under section 97A.475 , subdivision 2, clause (16); or 3, paragraph (a), clause (13), are not required to possess a stamp validation under this section.
+
 ### History:
 
-1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100
+1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38
+
+NOTE: The amendment to this section by Laws 2012, chapter 277, article 2, section 31, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97B.802 SPECIAL CANADA GOOSE SEASON LICENSE REQUIRED.
 
@@ -2078,9 +2194,11 @@ The commissioner shall prescribe seasons, limits, and areas for taking migratory
 
 (1) within a natural growth of vegetation sufficient to partially conceal the person or boat;
 
-(2) on a river or stream that is not more than 100 yards in width; or
+(2) on a river or stream that is not more than 100 yards in width;
 
-(3) pursuing or shooting wounded birds.
+(3) pursuing or shooting wounded birds; or
+
+(4) in areas specifically designated for such taking by the commissioner by rule.
 
 (b) A person may not take migratory waterfowl, coots, or rails in public waters from a permanent artificial blind or sink box.
 
@@ -2098,7 +2216,7 @@ During the open season for waterfowl, a person may not leave an unattended boat 
 
 ### History:
 
-1986 c 386 art 2 s 65 ; 2005 c 146 s 40
+1986 c 386 art 2 s 65 ; 2005 c 146 s 40 ; 2012 c 277 art 1 s 70
 
 ## 97B.811 DECOYS AND BLINDS ON PUBLIC LANDS AND WATERS.
 
@@ -2140,11 +2258,27 @@ The commissioner may adopt rules for the use of blinds on public lands and publi
 
 (a) The commissioner may, by rule, require persons taking, possessing, and transporting fur-bearing animals to tag the animals. The commissioner shall prescribe the manner of issuance and the type of tag, which must show the year of issuance. The commissioner shall issue the tag, without a fee, upon request.
 
-(b) The pelt of each bobcat, fisher, pine marten, and otter must be presented, by the person taking it, to a state wildlife manager designee for registration before the pelt is sold and before the pelt is transported out of the state, but in no event more than 48 hours after the season closes for the species.
+(b) The pelt of each bobcat, fisher, pine marten, otter, and wolf must be presented, by the person taking it, to a state wildlife manager designee for registration before the pelt is sold and before the pelt is transported out of the state, but in no event more than 48 hours after the season closes for the species.
+
+(c) The whole carcass of each wolf, with the pelt removed, must be presented by the person taking it to a state wildlife manager designee for registration before the pelt is sold and before the pelt is transported out of the state, but in no event more than 48 hours after the season closes. The commissioner may require that the entire carcass or samples from the carcass be surrendered to the state wildlife manager designee.
 
 ### History:
 
-1986 c 386 art 2 s 67 ; 1991 c 259 s 23 ; 1993 c 269 s 20 ; 2001 c 206 s 3 ; 2004 c 215 s 27
+1986 c 386 art 2 s 67 ; 1991 c 259 s 23 ; 1993 c 269 s 20 ; 2001 c 206 s 3 ; 2004 c 215 s 27 ; 2012 c 277 art 1 s 71
+
+## 97B.903 USE OF BODY-GRIPPING TRAPS.
+
+A person may not set, place, or operate, except as a waterset, a body-gripping or conibear-type trap on public lands and waters that has a maximum jaw opening when set greater than 6-1/2 inches and less than 7-1/2 inches measured from the inside edges of the body-gripping portions of the jaws, unless:
+
+(1) the trap is in a baited or unbaited enclosure and the trap trigger is recessed seven inches or more from the top and frontmost portion of the open end of the enclosure;
+
+(2) no bait, lure, or other attractant is placed within 20 feet of the trap; or
+
+(3) the trap is elevated at least three feet above the surface of the ground or snowpack.
+
+### History:
+
+2012 c 277 art 1 s 72
 
 ## 97B.905 FUR DEALER'S LICENSES.
 
