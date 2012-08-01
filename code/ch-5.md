@@ -82,7 +82,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### Subd. 1a. Attempt to provide notice.
 
-"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2, 3, and 4; 321.0809 ; 321.0906 ; 322B.935, subdivision 3 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an e-mail to the e-mail address provided by the business entity.
+"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2 , 3, and 4; 321.0809 ; 321.0906 ; 322B.935, subdivision 3 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an e-mail to the e-mail address provided by the business entity.
 
 ### Subd. 2. Business entity.
 
@@ -110,9 +110,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### History:
 
-2009 c 101 art 2 s 10 ; 2009 c 101 art 2 s 10
-
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 10, is effective September 6, 2011.
+2009 c 101 art 2 s 10
 
 ## 5.01 CUSTODIAN OF RECORDS AND STATE SEAL.
 
@@ -254,8 +252,6 @@ The secretary of state may impose a surcharge of $20 on each transaction involvi
 
 1988 c 682 s 2 ; 2009 c 98 s 1 ; 2010 c 250 art 2 s 1 ; 2011 c 76 art 1 s 1
 
-NOTE: The amendment to this section by Laws 2009, chapter 98, section 1, is effective September 6, 2011.
-
 ## 5.16 CORRECTION OF DOCUMENTS.
 
 ### Subdivision 1. Procedure to correct inaccurate or defective instruments.
@@ -360,7 +356,7 @@ NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 2, is eff
 
 ### Subdivision 1. Who may be served.
 
-A process, notice, or demand required or permitted by law to be served upon an entity governed by chapter 221, 302A, 303, 317A, 321, 322B, 323, 330, 540, or 543 may be served on: (1) the registered agent, if any; (2) if no agent has been appointed then on an officer, manager, or general partner of the entity; or (3) if no agent, officer, manager, or general partner can be found at the address on file with the secretary of state, the secretary of state as provided in this section.
+A process, notice, or demand required or permitted by law to be served upon an entity governed by chapter 221, 302A, 303, 317A, 321, 322B, 323A, 330, 540, or 543 may be served on: (1) the registered agent, if any; (2) if no agent has been appointed then on an officer, manager, or general partner of the entity; or (3) if no agent, officer, manager, or general partner can be found at the address on file with the secretary of state, the secretary of state as provided in this section.
 
 ### Subd. 2. Service on motor carriers and unions, groups, or associations.
 
@@ -408,7 +404,7 @@ Nothing in this section limits the right of a person to serve any process, notic
 
 ### History:
 
-1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3
+1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1
 
 ## 5.26 GOOD STANDING.
 
@@ -447,8 +443,6 @@ NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 4, is eff
 ### History:
 
 2000 c 395 s 3 ; 2007 c 13 art 3 s 4 ; 2009 c 101 art 2 s 12
-
-NOTE: The amendment to this section by Laws 2009, chapter 101, article 2, section 12, is effective July 1, 2012.
 
 ## 5.30 HELP AMERICA VOTE ACT ACCOUNT.
 
@@ -523,8 +517,6 @@ Upon the dissolution or termination of the filing of any business entity or assu
 ### History:
 
 2009 c 98 s 5 ; 2010 c 250 art 2 s 4
-
-NOTE: This section, as added by Laws 2009, chapter 98, section 5, and amended by Laws 2010, chapter 250, article 2, section 4, is effective July 1, 2012.
 
 ## 5.36 REGISTERED AGENT FOR SERVICE OF PROCESS.
 
