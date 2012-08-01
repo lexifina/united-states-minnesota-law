@@ -54,6 +54,8 @@ Section | Headnote
 
 53B.26 | APPOINTMENT OF COMMISSIONER AS AGENT FOR SERVICE OF PROCESS.
 
+53B.27 | MONEY TRANSMITTERS; COOPERATION REQUIRED IN COMBATTING FRAUD.
+
 ## 53B.01 CITATION.
 
 This chapter may be cited as the "Minnesota Money Transmitters Act."
@@ -436,13 +438,15 @@ No licensee shall:
 
 (1) fail to comply with chapter 345 as it relates to unclaimed property requirements;
 
-(2) refuse to indemnify an instrument holder for any misappropriation of money caused by any of its authorized delegates in conducting activities on behalf of the licensee for whom it acts as an authorized delegate; or
+(2) refuse to indemnify an instrument holder for any misappropriation of money caused by any of its authorized delegates in conducting activities on behalf of the licensee for whom it acts as an authorized delegate;
 
-(3) fail to transmit all money received for wire transmission in accordance with the purchaser's instructions within five days.
+(3) fail to transmit all money received for wire transmission in accordance with the purchaser's instructions within five days; or
+
+(4) fail to comply with section 53B.27 .
 
 ### History:
 
-2001 c 148 s 19
+2001 c 148 s 19 ; 2012 c 234 s 1
 
 ## 53B.19 SUSPENSION OR REVOCATION OF LICENSES.
 
@@ -561,3 +565,25 @@ Service of process must be made in accordance with section 45.028, subdivision 2
 ### History:
 
 2001 c 148 s 27
+
+## 53B.27 MONEY TRANSMITTERS; COOPERATION REQUIRED IN COMBATTING FRAUD.
+
+### Subdivision 1. Fraud prevention measures required.
+
+Each money transmitter shall:
+
+(1) provide a clear, concise, and conspicuous consumer fraud warning on all transmittal forms used by consumers;
+
+(2) provide consumer fraud prevention training for agents involved with transmittals;
+
+(3) monitor agent activity relating to consumer transmittals; and
+
+(4) establish a toll-free number for consumers to call to report fraud or suspected fraud.
+
+### Subd. 2. Voluntary disqualification by customer.
+
+A money transmitter that originates money transfers in this state must allow an individual to voluntarily disqualify the individual from sending or receiving money transfers. The disqualification lasts for one year, unless the individual requests that it be in effect for a period longer than one year. The individual may terminate the disqualification at any time upon written notice to the money transmitter.
+
+### History:
+
+2012 c 234 s 2
