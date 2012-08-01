@@ -118,6 +118,8 @@ Section | Headnote
 
 16C.35 | JOB ORDER CONTRACTING.
 
+16C.36 | REORGANIZATION SERVICES UNDER MASTER CONTRACT.
+
 16C.01 [Repealed, 1985 c 285 s 54 ]
 
 ## 16C.02 DEFINITIONS.
@@ -316,11 +318,11 @@ The commissioner is authorized to issue policies, procedures, and standards appl
 
 ### Subd. 9. Employee purchasing.
 
-The commissioner is authorized to enter into contracts under which a vendor agrees to sell computer equipment and related products to state employees, for their own use related to work, at contract prices. Employees may make only one purchase under this subdivision. Under no circumstances shall the state be liable for purchases made under this subdivision. The provisions of section 43A.38, subdivisions 4 and 5 , clause (a), do not apply to this subdivision.
+The commissioner is authorized to enter into contracts under which a vendor agrees to sell computer equipment and related products to state employees, for their own use related to work, at contract prices. Employees may make only one purchase under this subdivision. Under no circumstances shall the state be liable for purchases made under this subdivision. The provisions of section 43A.38 , subdivisions 4 and 5, clause (1), do not apply to this subdivision.
 
 ### Subd. 10. Cooperative purchasing.
 
-The commissioner is authorized to enter into a cooperative purchasing agreement for the provision of goods, services, and utilities with one or more other states or governmental units, as described in section 471.59, subdivision 1; entities defined in section 16C.23, subdivision 1 ; a registered combined charitable organization and its affiliated agencies as defined by section 43A.50 ; a charitable organization defined in section 309.50, subdivision 4 , that is also a recipient of a state grant or contract; or a nonprofit community health clinic defined in section 145.9268 . The commissioner is authorized to enter into cooperative purchasing agreements for the purchase of goods, services, and utilities with health care facilities that are required to provide indigent care or any entity recognized by another state's statutes as authorized to use that state's commodity or service contracts.
+The commissioner is authorized to enter into a cooperative purchasing agreement for the provision of goods, services, and utilities with one or more other states or governmental units, as described in section 471.59, subdivision 1 ; entities defined in section 16C.23, subdivision 1 ; a registered combined charitable organization and its affiliated agencies as defined by section 43A.50 ; a charitable organization defined in section 309.50, subdivision 4 , that is also a recipient of a state grant or contract; or a nonprofit community health clinic defined in section 145.9268 . The commissioner is authorized to enter into cooperative purchasing agreements for the purchase of goods, services, and utilities with health care facilities that are required to provide indigent care or any entity recognized by another state's statutes as authorized to use that state's commodity or service contracts.
 
 ### Subd. 11. Surplus property.
 
@@ -656,8 +658,6 @@ Before approving a proposed contract for professional or technical services, the
 
 (4) include a written performance evaluation of the work done under the contract. The evaluation must include an appraisal of the contractor's timeliness, quality, cost, and overall performance in meeting the terms and objectives of the contract. Contractors may request copies of evaluations prepared under this subdivision and may respond in writing. Contractor responses must be maintained with the contract file.
 
-[See Note.]
-
 ### Subd. 4a.
 
 [Repealed, 2007 c 148 art 2 s 84 ]
@@ -689,8 +689,6 @@ This section does not apply to contracts with individuals or organizations for a
 ### History:
 
 1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40; 2009 c 131 s 3 ; 2010 c 302 s 1
-
-NOTE: The amendment to subdivision 4 by Laws 2010, chapter 302, section 1, is effective July 1, 2011, and applies to contracts completed on or after that date. Laws 2010, chapter 302, section 1, the effective date.
 
 ## 16C.081 EXCEPTION FOR FEDERAL CONTRACTS.
 
@@ -844,7 +842,7 @@ The solicitation process described in this chapter is not required for:
 
 (1) acquisition of goods or services, other than professional or technical services, in an amount of $2,500 or less; or
 
-(2) acquisition of professional or technical services in an amount of $5,000 or less, provided the requirements of section 16C.08, subdivisions 3 to 6 , are met.
+(2) acquisition of professional or technical services in an amount of $5,000 or less, provided the requirements of section 16C.08 , subdivisions 3 to 6, are met.
 
 ### Subd. 7. Reverse auction.
 
@@ -1256,7 +1254,7 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (3) the business is a certified rehabilitation facility or extended employment provider as described in chapter 268A.
 
-(d) The commissioner may designate one or more areas designated as targeted neighborhoods under section 469.202 or as enterprise zones under section 469.167 as economically disadvantaged areas for purposes of this subdivision if the commissioner determines that this designation would further the purposes of this section. If the owner of a small business resides or is employed in a designated area, the small business is eligible for any preference provided under this subdivision.
+(d) The commissioner may designate one or more areas designated as targeted neighborhoods under section 469.202 or as border city enterprise zones under section 469.166 as economically disadvantaged areas for purposes of this subdivision if the commissioner determines that this designation would further the purposes of this section. If the owner of a small business resides or is employed in a designated area, the small business is eligible for any preference provided under this subdivision.
 
 (e) The Department of Revenue shall gather data necessary to make the determinations required by paragraph (c), clause (1), and shall annually certify counties that qualify under paragraph (c), clause (1). An area designated a labor surplus area retains that status for 120 days after certified small businesses in the area are notified of the termination of the designation by the United States Department of Labor.
 
@@ -1282,7 +1280,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -1322,7 +1320,7 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 ## 16C.19 ELIGIBILITY; RULES.
 
-(a) A small business wishing to participate in the programs under section 16C.16, subdivisions 4 to 7 , must be certified by the commissioner. The commissioner shall adopt by rule standards and procedures for certifying that small businesses, small targeted group businesses, and small businesses located in economically disadvantaged areas are eligible to participate under the requirements of sections 16C.16 to 16C.21 . The commissioner shall adopt by rule standards and procedures for hearing appeals and grievances and other rules necessary to carry out the duties set forth in sections 16C.16 to 16C.21 .
+(a) A small business wishing to participate in the programs under section 16C.16 , subdivisions 4 to 7, must be certified by the commissioner. The commissioner shall adopt by rule standards and procedures for certifying that small businesses, small targeted group businesses, and small businesses located in economically disadvantaged areas are eligible to participate under the requirements of sections 16C.16 to 16C.21 . The commissioner shall adopt by rule standards and procedures for hearing appeals and grievances and other rules necessary to carry out the duties set forth in sections 16C.16 to 16C.21 .
 
 (b) The commissioner may make rules which exclude or limit the participation of nonmanufacturing business, including third-party lessors, brokers, franchises, jobbers, manufacturers' representatives, and others from eligibility under sections 16C.16 to 16C.21 .
 
@@ -1458,7 +1456,7 @@ Standard requirement price contracts for building and construction must be estab
 
 ### Subd. 3. Publication of notice; expenditures over $25,000.
 
-If the amount of an expenditure is estimated to exceed $25,000, bids or proposals must be solicited by public notice in a manner designated by the commissioner. To the extent practical, this must include posting on a state Web site. For expenditures over $50,000, when a call for bids is issued, the commissioner shall solicit sealed bids by providing notices to all prospective bidders known to the commissioner by posting notice on a state Web site at least seven days before the final date of submitting bids. All bids over $50,000 must be sealed when they are received and must be opened in public at the hour stated in the notice. All proposals responsive to a request for proposals according to section 16C.28, subdivision 1, paragraph (a), clause (2), and paragraph (c), shall be submitted and evaluated in the manner described in the request for proposals, regardless of the dollar amount. All original bids and proposals and all documents pertaining to the award of a contract must be retained and made a part of a permanent file or record and remain open to public inspection.
+If the amount of an expenditure is estimated to exceed $25,000, bids or proposals must be solicited by public notice in a manner designated by the commissioner. To the extent practical, this must include posting on a state Web site. For expenditures over $50,000, when a call for bids is issued, the commissioner shall solicit sealed bids by providing notices to all prospective bidders known to the commissioner by posting notice on a state Web site at least seven days before the final date of submitting bids. All bids over $50,000 must be sealed when they are received and must be opened in public at the hour stated in the notice. All proposals responsive to a request for proposals according to section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c), shall be submitted and evaluated in the manner described in the request for proposals, regardless of the dollar amount. All original bids and proposals and all documents pertaining to the award of a contract must be retained and made a part of a permanent file or record and remain open to public inspection.
 
 ### Subd. 4. Building and construction contracts; $50,000 or less.
 
@@ -1466,7 +1464,7 @@ An informal bid may be used for building, construction, and repair contracts tha
 
 ### Subd. 5. Standard specifications, security.
 
-Contracts must be based on the standard specifications prescribed and enforced by the commissioner under this chapter, unless otherwise expressly provided or as authorized under section 16C.28, subdivision 1, paragraph (a), clause (2), and paragraph (c). Each vendor or contractor must furnish security approved by the commissioner to ensure the making of the contract being bid for.
+Contracts must be based on the standard specifications prescribed and enforced by the commissioner under this chapter, unless otherwise expressly provided or as authorized under section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c). Each vendor or contractor must furnish security approved by the commissioner to ensure the making of the contract being bid for.
 
 ### Subd. 6. Noncompetitive bids.
 
@@ -1921,3 +1919,17 @@ The commissioner in requesting bidding for projects using job order contracting 
 ### History:
 
 2005 c 78 s 9
+
+## 16C.36 REORGANIZATION SERVICES UNDER MASTER CONTRACT.
+
+The commissioner of administration must make available under a master contract program a list of eligible contractors who can assist state agencies in using data analytics to:
+
+(1) accomplish agency reorganization along service rather than functional lines in order to provide more efficient and effective service; and
+
+(2) bring about internal reorganization of management functions in order to flatten the organizational structure by requiring that decisions are made closer to the service needed, eliminating redundancies, and optimizing the span of control ratios to public and private sector industry benchmarks.
+
+The commissioner of administration must report to the legislature by January 15, 2013, and January 15, 2014, on state agency use of eligible contractors under this section, and on improvements in efficiency and effectiveness, including the contract oversight process, of state services as a result of services provided by contractors.
+
+### History:
+
+2012 c 220 s 1
