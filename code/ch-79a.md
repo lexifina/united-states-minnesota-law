@@ -136,7 +136,7 @@ At the request of the commissioner, the committee shall meet and shall advise th
 
 ### Subd. 3. Audit of self-insurance application.
 
-(a) The self-insurers' security fund may retain a certified public accountant to perform services for, and report directly to, the commissioner of commerce. When requested by the Workers' Compensation Self-Insurers' Advisory Committee, the certified public accountant shall review an application to self-insure, including the applicant's financial data. The certified public accountant shall provide a report to the commissioner of commerce indicating whether that applicant has met the requirements of section 79A.03, subdivisions 2 and 3 . Additionally, the certified public accountant shall provide advice and counsel to the commissioner about relevant facts regarding that applicant's financial condition.
+(a) The self-insurers' security fund may retain a certified public accountant to perform services for, and report directly to, the commissioner of commerce. When requested by the Workers' Compensation Self-Insurers' Advisory Committee, the certified public accountant shall review an application to self-insure, including the applicant's financial data. The certified public accountant shall provide a report to the commissioner of commerce indicating whether that applicant has met the requirements of section 79A.03 , subdivisions 2 and 3. Additionally, the certified public accountant shall provide advice and counsel to the commissioner about relevant facts regarding that applicant's financial condition.
 
 (b) If the report of the certified public accountant is used by the commissioner as the basis for the commissioner's determination regarding the applicant's self-insurance status, the certified public accountant shall be made available to the commissioner for any hearings or other proceedings arising from that determination.
 
@@ -336,9 +336,9 @@ The commissioner of labor and industry shall notify the commissioner and the sec
 
 (1) the private self-insurer has failed to pay workers' compensation as required by chapter 176 and either:
 
-(a) the commissioner determines that a private self-insurer is the subject of a voluntary or involuntary petition under the United States Bankruptcy Code, title 11; or
+(i) the commissioner determines that a private self-insurer is the subject of a voluntary or involuntary petition under the United States Bankruptcy Code, title 11; or
 
-(b) the commissioner determines that a court of competent jurisdiction has declared the private self-insurer to be bankrupt or insolvent; or
+(ii) the commissioner determines that a court of competent jurisdiction has declared the private self-insurer to be bankrupt or insolvent; or
 
 (2) the commissioner issues a certificate of default against a private self-insurer for failure to pay workers' compensation as required by chapter 176; or
 
@@ -746,7 +746,7 @@ Written notification to the principal required by this bond shall be sent to:
 
  | City, State, Zip
 
-THIS bond is executed under an unrevoked appointment or power of attorney.
+This bond is executed under an unrevoked appointment or power of attorney.
 
 I certify (or declare) under penalty of perjury under the laws of the state of Minnesota that the foregoing is true and correct.
 
@@ -766,13 +766,13 @@ A copy of the transcript or record of the unrevoked appointment, power of attorn
 
 ## 79A.16 OPEN MEETING; ADMINISTRATIVE PROCEDURE ACT.
 
-The security fund and its board of trustees shall not be subject to (1) the Open Meeting Law, (2) the Open Appointments Law, (3) the Data Privacy Law, and (4) except where specifically set forth, the Administrative Procedure Act.
+The security fund and its board of trustees shall not be subject to (1) the Open Meeting Law, chapter 13D, (2) the Open Appointments Law, (3) the Minnesota Government Data Practices Act, chapter 13, and (4) except where specifically set forth, the Administrative Procedure Act.
 
 The Self-Insurers' Advisory Committee shall not be subject to clauses (2) and (4).
 
 ### History:
 
-1988 c 674 s 16
+1988 c 674 s 16 ; 2012 c 290 s 67
 
 ## 79A.17 RULES.
 
@@ -1270,17 +1270,17 @@ date: . |  | date: .
 
 The commercial self-insurance group security fund and its board of trustees shall not be subject to:
 
-(1) the Open Meeting Law;
+(1) the Open Meeting Law, chapter 13D;
 
 (2) the Open Appointments Law;
 
-(3) the Data Privacy Law; and
+(3) the Minnesota Government Data Practices Act, chapter 13; and
 
 (4) except where specifically set forth, the Administrative Procedure Act.
 
 ### History:
 
-1995 c 231 art 2 s 37
+1995 c 231 art 2 s 37 ; 2012 c 290 s 68
 
 ## 79A.29 RULES.
 
