@@ -344,7 +344,7 @@ With respect to private passenger, nonfleet automobiles, the facility shall prov
 
 (1) bodily injury liability and property damage liability coverage in the minimum amounts specified in section 65B.49, subdivision 3 ;
 
-(2) uninsured and underinsured motorist coverages as required by section 65B.49, subdivisions 3a and 4a ;
+(2) uninsured and underinsured motorist coverages as required by section 65B.49 , subdivisions 3a and 4a;
 
 (3) a reasonable selection of higher limits of liability coverage up to $50,000 because of bodily injury to or death of one person in any one accident and, subject to such limit for one person, up to $100,000 because of bodily injury to or death of two or more persons in any one accident, and up to $25,000 because of injury to or destruction of property of others in any one accident, or higher limits of liability coverage as recommended by the governing committee and approved by the commissioner;
 
@@ -664,17 +664,17 @@ No cancellation or reduction in the limits of liability of coverage during the p
 
 8. the insured automobile is:
 
-(1) so mechanically defective that its operation might endanger public safety; or
+(a) so mechanically defective that its operation might endanger public safety; or
 
-(2) used in carrying passengers for hire or compensation, provided however that the use of an automobile for a car pool shall not be considered use of an automobile for hire or compensation; or
+(b) used in carrying passengers for hire or compensation, provided however that the use of an automobile for a car pool shall not be considered use of an automobile for hire or compensation; or
 
-(3) used in the business of transportation of flammables or explosives; or
+(c) used in the business of transportation of flammables or explosives; or
 
-(4) an authorized emergency vehicle; or
+(d an authorized emergency vehicle; or
 
-(5) subject to an inspection law and has not been inspected or, if inspected, has failed to qualify within the period specified under such inspection law; or
+(e) subject to an inspection law and has not been inspected or, if inspected, has failed to qualify within the period specified under such inspection law; or
 
-(6) substantially changed in type or condition during the policy period, increasing the risk substantially, such as conversion to a commercial type vehicle, a dragster, sports car or so as to give clear evidence of a use other than the original use.
+(f) substantially changed in type or condition during the policy period, increasing the risk substantially, such as conversion to a commercial type vehicle, a dragster, sports car or so as to give clear evidence of a use other than the original use.
 
 ### Subd. 2. Nonapplication.
 
@@ -830,11 +830,11 @@ The Department of Public Safety, in consultation with other traffic safety and m
 
 ### Subd. 4. Completion certificate.
 
-Persons 55 years old and older may retake the original course or take the refresher course every three years and receive a course completion certificate to remain eligible for the premium reduction in subdivision 1. The Department of Public Safety shall provide criteria for the issuance of the course completion certificates.
+A person 55 years old and older may retake the original course or take the refresher course every three years and receive a course completion certificate to remain eligible for the premium reduction in subdivision 1. A person 58 years old and older who successfully completes a retaking of the original course or a refresher course more than three years from the date the person last was eligible for the premium reduction in subdivision 1 is entitled to reinstatement of this eligibility. The Department of Public Safety shall provide criteria for the issuance of the course completion certificates.
 
 ### History:
 
-1984 c 532 s 1 ; 1987 c 337 s 103 ; 1994 c 547 s 1 ; 1997 c 187 art 3 s 18
+1984 c 532 s 1 ; 1987 c 337 s 103 ; 1994 c 547 s 1 ; 1997 c 187 art 3 s 18 ; 2012 c 141 s 1
 
 ## 65B.285 ANTITHEFT PROTECTION DEVICE PREMIUM REDUCTION.
 
@@ -1248,7 +1248,7 @@ A person providing security pursuant to subdivision 3 is a "self-insurer."
 
 ### Subdivision 1. Issuance of card.
 
-Every obligor transacting business in this state shall provide an insurance identification card for each vehicle covered at the time of initiating each policy of automobile insurance, as defined in section 65B.14, subdivision 2 , and at the time of policy renewal. When an insured has five or more vehicles registered in this state, the obligor may use the designation "all owned vehicles" on each identification card in lieu of a specified description. The card must state:
+Every obligor transacting business in this state shall provide an insurance identification card for each vehicle covered at the time of initiating each policy of automobile insurance, as defined in section 65B.14, subdivision 2 , and at the time of policy renewal. The insurance identification card may be provided in an electronic format if the insured agrees. When an insured has five or more vehicles registered in this state, the obligor may use the designation "all owned vehicles" on each identification card in lieu of a specified description. The card must state:
 
 (1) the insured's name;
 
@@ -1268,7 +1268,7 @@ Every obligor transacting business in this state shall provide to the insured at
 
 ### History:
 
-1989 c 321 s 1 ; 1992 c 571 art 14 s 13
+1989 c 321 s 1 ; 1992 c 571 art 14 s 13 ; 2012 c 185 s 2
 
 ## 65B.49 INSURERS.
 
@@ -1536,7 +1536,7 @@ A reparation obligor who rejects a claim for benefits shall give to the claimant
 
 ### Subd. 6. Unethical practices.
 
-(a) A licensed health care provider shall not initiate direct contact, in person, over the telephone, or by other electronic means, with any person who has suffered an injury arising out of the maintenance or use of an automobile, for the purpose of influencing that person to receive treatment or to purchase any good or item from the licensee or anyone associated with the licensee. This subdivision prohibits such direct contact whether initiated by the licensee individually or on behalf of the licensee by any employee, independent contractor, agent, or third party. This subdivision does not apply when an injured person voluntarily initiates contact with a licensee.
+(a) A licensed health care provider shall not initiate direct contact, in person, over the telephone, or by other electronic means, with any person who has suffered an injury arising out of the maintenance or use of an automobile, for the purpose of influencing that person to receive treatment or to purchase any good or item from the licensee or anyone associated with the licensee. This subdivision prohibits such direct contact whether initiated by the licensee individually or on behalf of the licensee by any employee, independent contractor, agent, or third party, including a capper, runner, or steerer, as defined in section 609.612, subdivision 1 , paragraph (c). This subdivision does not apply when an injured person voluntarily initiates contact with a licensee.
 
 (b) This subdivision does not prohibit licensees, or persons acting on their behalf, from mailing advertising literature directly to such persons, so long as:
 
@@ -1550,9 +1550,9 @@ A reparation obligor who rejects a claim for benefits shall give to the claimant
 
 (c) This subdivision does not apply to:
 
-(1) advertising that does not involve direct contact with specific prospective patients, in public media such as telephone directories, professional directories, ads in newspapers and other periodicals, radio or television ads, Web sites, billboards, or similar media;
+(1) advertising that does not involve direct contact with specific prospective patients, in public media such as telephone directories, professional directories, ads in newspapers and other periodicals, radio or television ads, Web sites, billboards, mailed or electronically transmitted communication, or similar media if such advertisements comply with paragraph (d);
 
-(2) general marketing practices such as giving lectures; participating in special events, trade shows, or meetings of organizations; or making presentations relative to the benefits of chiropractic treatment;
+(2) general marketing practices, other than those described in clause (1), such as giving lectures; participating in special events, trade shows, or meetings of organizations; or making presentations relative to the benefits of a specific medical treatment;
 
 (3) contact with friends or relatives, or statements made in a social setting;
 
@@ -1566,11 +1566,13 @@ A reparation obligor who rejects a claim for benefits shall give to the claimant
 
 (iii) has received treatment related to the accident from the licensee.
 
-(d) A violation of this subdivision is grounds for the licensing authority to take disciplinary action against the licensee, including revocation in appropriate cases.
+(d) For purposes of this paragraph, "legal name," for an individual means the name under which an individual is licensed or registered as a health care professional in Minnesota or an adjacent state, and for a business entity, a name under which the entity is registered with the secretary of state in Minnesota or an adjacent state, so long as the name does not include any misleading description of the nature of its health care practice; and "health care provider" means an individual or business entity that provides medical treatment of an injury eligible as a medical expense claim under this chapter. In addition to any laws governing, or rules adopted by, a health care provider licensing board, any solicitation or advertisement for medical treatment, or for referral for medical treatment, of an injury eligible for treatment under this chapter must: (1) be undertaken only by or at the direction of a health care provider; (2) prominently display or reference the legal name of the health care provider; (3) display or reference the license type of the health care provider, or in the case of a health care provider that is a business entity, the license type of all of the owners of the health care provider but need not include the names of the owners; (4) not contain any false, deceptive, or misleading information, or misrepresent the services to be provided; (5) not include any reference to the dollar amounts of the potential benefits under this chapter; and (6) not imply endorsement by any law enforcement personnel or agency.
+
+(e) A violation of this subdivision is grounds for the licensing authority to take disciplinary action against the licensee, including revocation in appropriate cases.
 
 ### History:
 
-1974 c 408 s 14 ; 1979 c 190 s 3 ; 1986 c 444 ; 2008 c 214 s 1 ; 2009 c 178 art 1 s 38
+1974 c 408 s 14 ; 1979 c 190 s 3 ; 1986 c 444 ; 2008 c 214 s 1 ; 2009 c 178 art 1 s 38 ; 2012 c 255 s 1
 
 ## 65B.55 APPLICATION FOR BENEFITS UNDER PLAN OF SECURITY.
 
