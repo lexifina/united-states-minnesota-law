@@ -58,6 +58,8 @@ Section | Headnote
 
 1.148 | STATE GRAIN.
 
+1.1485 | STATE SOIL.
+
 1.149 | STATE MUSHROOM.
 
 1.1495 | STATE DRINK.
@@ -308,9 +310,13 @@ An employee, former employee, or prospective employee of the state who is aggrie
 
 An employee, former employee, or prospective employee of the state who is aggrieved by the state's violation of the Americans with Disabilities Act of 1990, United States Code, title 42, section 12101, as amended, may bring a civil action against the state in federal court or in any other court of competent jurisdiction for such legal or equitable relief as will effectuate the purposes of the act.
 
+### Subd. 5. Uniformed Services Employment and Reemployment Rights Act (USERRA).
+
+An employee, former employee, or prospective employee of the state who is aggrieved by the state's violation of the Uniformed Services Employment and Reemployment Rights Act, United States Code, title 38, sections 4301 to 4333, as amended, may bring a civil action against the state in federal court or another court of competent jurisdiction for legal or equitable relief that will effectuate the purposes of that act.
+
 ### History:
 
-2001 c 159 s 1 ; 2003 c 132 s 1
+2001 c 159 s 1 ; 2003 c 132 s 1 ; 2012 c 192 s 1
 
 ## 1.12 FEDERAL FLOWAGE EASEMENTS OVER HIGHWAYS.
 
@@ -432,7 +438,7 @@ A photograph of the pink and white lady slipper, obtained and approved by the co
 
 ### History:
 
-1967 c 291 s 1 ; 1969 c 1129 art 3 s 1; 1984 c 628 art 1 s 1
+1967 c 291 s 1 ; 1969 c 1129 art 3 s 1 ; 1984 c 628 art 1 s 1
 
 ## 1.143 STATE TREE.
 
@@ -513,6 +519,14 @@ A photograph of zizania aquatica, commonly known as wild rice or manomin, may be
 ### History:
 
 1977 c 348 s 1 ; 1984 c 628 art 1 s 1
+
+## 1.1485 STATE SOIL.
+
+Lester is designated as the official soil of the state of Minnesota.
+
+### History:
+
+2012 c 244 art 1 s 1
 
 ## 1.149 STATE MUSHROOM.
 
