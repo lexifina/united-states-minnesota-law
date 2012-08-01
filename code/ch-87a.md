@@ -1,4 +1,4 @@
-### CHAPTER 87A. SHOOTING RANGE PROTECTION
+### CHAPTER 87A. SHOOTING RANGES
 
 Section | Headnote
 
@@ -6,7 +6,7 @@ Section | Headnote
 
 87A.01 | DEFINITIONS.
 
-87A.02 | SHOOTING RANGE PERFORMANCE STANDARDS.
+87A.02 | SHOOTING RANGE PERFORMANCE STANDARDS; BEST PRACTICES.
 
 87A.03 | COMPLIANT RANGES; AUTHORIZED ACTIVITIES.
 
@@ -19,6 +19,8 @@ Section | Headnote
 87A.07 | CLOSURE OF SHOOTING RANGES.
 
 87A.08 | APPLICABILITY OF OTHER LAWS.
+
+87A.09 | PUBLIC SHOOTING RANGES; ACCESSIBILITY.
 
 87A.001 MS 2006 [Renumbered 15.001 ]
 
@@ -38,7 +40,7 @@ The definitions in this section apply to sections 87A.01 to 87A.08 .
 
 ### Subd. 4. Shooting range performance standards.
 
-"Shooting range performance standards" means those rules adopted by the commissioner of natural resources under section 87A.02 for the safe operation of shooting ranges.
+"Shooting range performance standards" means the best practices for shooting range performance standards identified in section 87A.02 .
 
 ### Subd. 5. Local unit of government.
 
@@ -46,27 +48,21 @@ The definitions in this section apply to sections 87A.01 to 87A.08 .
 
 ### History:
 
-2005 c 105 s 1
+2005 c 105 s 1 ; 2012 c 277 art 1 s 16
 
-## 87A.02 SHOOTING RANGE PERFORMANCE STANDARDS.
+## 87A.02 SHOOTING RANGE PERFORMANCE STANDARDS; BEST PRACTICES.
 
-### Subdivision 1. Adoption of standards; review.
+### Subdivision 1.
 
-(a) The commissioner of natural resources must develop and adopt shooting range performance standards, according to the expedited rulemaking process under section 14.389 . The shooting range performance standards must provide for compliance with applicable noise standards under section 87A.05 and for the safe use of shooting ranges within their boundaries, including the containment of projectiles.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
-(b) The shooting range performance standards must provide for the operation of shooting preserves within the boundaries of the preserve, including an exemption from any discharge distance limitations generally applicable to hunting on other land, when the shooting preserve is in compliance with all other applicable laws and is in operation on or before the effective date of the performance standards adopted under this section or prior to the development of any structure that would cause the preserve to be out of compliance with the discharge distance.
+### Subd. 2. Best practices.
 
-(c) The commissioner must review the shooting range performance standards at least once every five years and revise them if necessary for the safe operation of shooting ranges.
-
-(d) In the adoption of any amendments to the shooting range performance standards adopted under paragraph (a), the commissioner shall follow all notice and public hearing requirements for the regular rule adoption process under sections 14.001 to 14.28 .
-
-### Subd. 2. Interim standards.
-
-Until the commissioner of natural resources adopts the shooting range performance standards under subdivision 1, paragraph (a), the November 1999 revised edition of the National Rifle Association's Range Source Book: A Guide to Planning and Construction shall serve as the interim shooting range performance standards, having the full effect of the shooting range performance standards for purposes of this chapter. The interim shooting range performance standards sunset and have no further effect under this chapter upon the effective date of the shooting range performance standards adopted under subdivision 1, paragraph (a).
+For purposes of this chapter, the November 1999 revised edition of the National Rifle Association's Range Source Book: A Guide to Planning and Construction shall serve as best practices for shooting range performance standards.
 
 ### History:
 
-2005 c 105 s 2
+2005 c 105 s 2 ; 2012 c 277 art 1 s 17
 
 ## 87A.03 COMPLIANT RANGES; AUTHORIZED ACTIVITIES.
 
@@ -157,3 +153,13 @@ A court may grant a permanent injunction only against a particular activity or p
 ### History:
 
 2005 c 105 s 8
+
+## 87A.09 PUBLIC SHOOTING RANGES; ACCESSIBILITY.
+
+(a) A publicly owned or managed shooting range located in the seven-county metropolitan area that is funded in whole or part with public funds must be available at least twice during the spring and twice during the summer for use by participants in a Minnesota Department of Natural Resources firearms safety instruction course under section 97B.015 . The shooting range must be available during hours reasonable for youth participants. The range operator may charge a fee to cover any costs directly incurred from use required under this section, but may not charge a fee to offset costs for general maintenance and operation of the facility.
+
+(b) This section does not apply to cities of the first class or a shooting range located on the same premises as a correctional or detention facility that holds or incarcerates offenders.
+
+### History:
+
+2012 c 277 art 1 s 18
