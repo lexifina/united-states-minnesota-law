@@ -134,7 +134,7 @@ For purposes of applying chapter 302A to domestic mutual insurance companies, me
 
 ### Subd. 4. Exceptions.
 
-The following provisions of chapter 302A do not apply to domestic mutual insurance companies: sections 302A.011, subdivisions 2, 6, 6a, 7, 10, 20, 21, 25, 26, 27, 28, 29, 31, 32, and 37 to 59; 302A.105 ; 302A.137 ; 302A.161, subdivision 19 ; 302A.201, subdivision 2 ; 302A.401 to 302A.429 ; 302A.433, subdivisions 1, paragraphs (a), (b), (c), and (e), and 2 ; 302A.437, subdivision 2 ; 302A.443 ; 302A.445, subdivisions 3 to 6 ; 302A.449, subdivision 7 ; 302A.453 to 302A.457 ; 302A.461 ; 302A.463 ; 302A.471 to 302A.473 ; 302A.553 ; 302A.601 to 302A.651 ; 302A.671 to 302A.675 ; 302A.681 to 302A.691 ; and 302A.701 to 302A.791 . Those clauses of section 302A.111 that refer to any of the sections previously referenced in this subdivision do not apply to domestic mutual insurance companies. The following sections of chapter 302A are modified in their application to domestic mutual insurance companies in the manner indicated:
+The following provisions of chapter 302A do not apply to domestic mutual insurance companies: sections 302A.011, subdivisions 2, 6, 6a, 7, 10, 20, 21, 25, 26, 27, 28, 29, 31, 32, and 37 to 59; 302A.105 ; 302A.137 ; 302A.161, subdivision 19 ; 302A.201, subdivision 2 ; 302A.401 to 302A.429 ; 302A.433, subdivisions 1, paragraphs (a), (b), (c), and (e), and 2 ; 302A.437, subdivision 2 ; 302A.443 ; 302A.445 , subdivisions 3 to 6; 302A.449, subdivision 7 ; 302A.453 to 302A.457 ; 302A.461 ; 302A.463 ; 302A.471 to 302A.473 ; 302A.553 ; 302A.601 to 302A.651 ; 302A.671 to 302A.675 ; 302A.681 to 302A.691 ; and 302A.701 to 302A.791 . Those clauses of section 302A.111 that refer to any of the sections previously referenced in this subdivision do not apply to domestic mutual insurance companies. The following sections of chapter 302A are modified in their application to domestic mutual insurance companies in the manner indicated:
 
 (1) with regard to section 302A.133 , the articles may be amended pursuant to section 302A.171 by the incorporators or by the board before the issuance of any policies by the company;
 
@@ -146,7 +146,7 @@ The following provisions of chapter 302A do not apply to domestic mutual insuran
 
 (5) with regard to section 302A.203 , the board shall consist of no less than five directors;
 
-(6) with regard to section 302A.215, subdivisions 2 and 3 of that section only apply if the corporation's certificate of incorporation provides cumulative voting;
+(6) with regard to section 302A.215 , subdivisions 2 and 3 of that section only apply if the corporation's certificate of incorporation provides cumulative voting;
 
 (7) with regard to section 302A.433, subdivision 1 of that section, special meetings of the members may be called for any purpose or purposes at any time by a person or persons authorized in the articles or bylaws to call special meetings, and with regard to subdivision 3 of that section, special meetings must be held on the date and at the time and place fixed by a person or persons authorized by the articles or bylaws to call a meeting; and
 
@@ -200,7 +200,7 @@ For mutual life insurance holding companies, the notice of the annual meeting ma
 
 ### Subd. 3. Proxies.
 
-(a) Except as otherwise provided in paragraphs (b) and (c), proxies for voting at meetings of members of domestic mutual insurance companies are governed by the provisions of section 302A.449, subdivisions 1 to 6 and 8.
+(a) Except as otherwise provided in paragraphs (b) and (c), proxies for voting at meetings of members of domestic mutual insurance companies are governed by the provisions of section 302A.449 , subdivisions 1 to 6 and 8.
 
 (b) A member may vote by proxy at any regular or special meeting of the members by filing a written proxy appointment with the secretary of the company at its home office at least five days before the first meeting at which it is to be used, unless a different time period is specified in the company's bylaws.
 
@@ -356,7 +356,7 @@ When the articles of incorporation of any mutual insurance company not having a 
 
 ## 66A.11 REVOCATION OF LICENSE.
 
-In case of the failure of any insurance company to comply with any of the provisions of sections 66A.08 , 66A.09 , 66A.10 , 66A.14 , 66A.15 , and 66A.16, subdivisions 1 and 2 , its right to transact insurance business in this state shall cease and it shall be the duty of the commissioner to immediately proceed under chapter 60B or declare its license revoked and, in case of such revocation, the company shall not be again licensed to transact business in this state for a period of one year from the date of the revocation.
+In case of the failure of any insurance company to comply with any of the provisions of sections 66A.08 , 66A.09 , 66A.10 , 66A.14 , 66A.15 , and 66A.16 , subdivisions 1 and 2, its right to transact insurance business in this state shall cease and it shall be the duty of the commissioner to immediately proceed under chapter 60B or declare its license revoked and, in case of such revocation, the company shall not be again licensed to transact business in this state for a period of one year from the date of the revocation.
 
 ### History:
 
@@ -828,7 +828,7 @@ A mutual insurance holding company shall be incorporated pursuant to section 60A
 
 (c) As a condition to approval of the plan, the commissioner may require the mutual insurance holding company to comply with any provision of the insurance laws necessary to protect the interests of the policyholders as if the mutual insurance holding company were a domestic mutual insurance company.
 
-(d) No person or group of persons other than the chief executive officer of a mutual insurance holding company, or the chief executive officer's designee, shall seek to obtain proxies from the members of the mutual insurance holding company for the purposes of affecting a change of control of the mutual insurance holding company unless that person or persons have filed with the commissioner and have sent to the mutual insurance holding company a statement containing the information required by section 60D.17 . Section 60D.17, subdivisions 2 to 7 , apply in the event of a proxy solicitation regulated by this paragraph.
+(d) No person or group of persons other than the chief executive officer of a mutual insurance holding company, or the chief executive officer's designee, shall seek to obtain proxies from the members of the mutual insurance holding company for the purposes of affecting a change of control of the mutual insurance holding company unless that person or persons have filed with the commissioner and have sent to the mutual insurance holding company a statement containing the information required by section 60D.17 . Section 60D.17 , subdivisions 2 to 7, apply in the event of a proxy solicitation regulated by this paragraph.
 
 (e) For purposes of this subdivision, the term "control," including the terms "controlling," "controlled by," and "under common control with," means the possession, direct or indirect, of the power to direct or cause the direction of the management and policies of a person, whether through membership voting interests, by contract other than a commercial contract for goods or nonmanagement services, or otherwise, unless the power is the result of an official position with, corporate office held by, or court appointment of, the person. Control is presumed to exist if any person, directly or indirectly, owns, controls, holds with the power to vote, or holds proxies representing, ten percent or more of the membership voting interests of the mutual insurance holding company. This presumption may be rebutted by a showing made in the manner provided by section 60D.19, subdivision 11 , that control does not exist in fact. The commissioner may determine after furnishing all persons in interest notice and opportunity to be heard and making specific findings of fact to support the determination, that control exists in fact, notwithstanding the absence of a presumption to that effect.
 
@@ -838,7 +838,7 @@ A mutual insurance holding company shall be incorporated pursuant to section 60A
 
 (b) Section 66A.41 is applicable to demutualization of a mutual insurance holding company as if it were a mutual insurance company.
 
-(c) Section 66A.41, subdivisions 14 to 16 , are applicable to a reorganization or merger under this section.
+(c) Section 66A.41 , subdivisions 14 to 16, are applicable to a reorganization or merger under this section.
 
 ### Subd. 9. Membership interests.
 
