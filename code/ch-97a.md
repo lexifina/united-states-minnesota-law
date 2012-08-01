@@ -92,6 +92,8 @@ GENERAL PROVISIONS
 
 97A.125 | WILDLIFE HABITAT ON PRIVATE LAND.
 
+97A.126 | WALK-IN ACCESS PROGRAM.
+
 97A.127 | FINANCING WATERFOWL DEVELOPMENT.
 
 97A.131 | GAME FARMS AND HATCHERIES.
@@ -258,7 +260,7 @@ POSSESSION AND TRANSPORTATION OF WILD ANIMALS
 
 97A.551 | POSSESSION AND TRANSPORTATION OF FISH.
 
-97A.552 | FISHING REGULATIONS; EXECUTIVE ORDER.
+97A.552 | [Repealed, 2012 c 277 art 1 s 91 ]
 
 97A.001 MS 2006 [Renumbered 15.001 ]
 
@@ -288,7 +290,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 3a. Bonus permit.
 
-"Bonus permit" means a license to take and tag deer by archery or firearms, in addition to deer authorized to be taken under regular firearms or archery licenses.
+"Bonus permit" means a license to take and tag deer by archery or firearms, in addition to deer authorized to be taken under regular firearms or archery licenses, or a license issued under section 97A.441, subdivision 7 .
 
 ### Subd. 3b. Bow fishing.
 
@@ -452,7 +454,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 32a. Muzzleloader season.
 
-" Muzzleloader season" means the deer season open only for legal muzzleloading firearms, as prescribed by the commissioner.
+" Muzzleloader season" means the deer season open only for legal muzzle-loading firearms, as prescribed by the commissioner.
 
 ### Subd. 33. Nonresident.
 
@@ -472,7 +474,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 37. Predator.
 
-"Predator" means a gray wolf, coyote, fox, lynx, or bobcat.
+"Predator" means a wolf, coyote, fox, lynx, or bobcat.
 
 ### Subd. 37a. Processing.
 
@@ -484,7 +486,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 39. Protected wild animals.
 
-"Protected wild animals" are the following wild animals: big game, small game, game fish, rough fish, minnows, leeches, alewives, ciscoes, chubs, and lake whitefish, and the subfamily Coregoninae, rainbow smelt, frogs, turtles, clams, mussels, gray wolf, mourning doves, and wild animals that are protected by a restriction in the time or manner of taking, other than a restriction in the use of artificial lights, poison, or motor vehicles.
+"Protected wild animals" are the following wild animals: big game, small game, game fish, rough fish, minnows, leeches, alewives, ciscoes, chubs, and lake whitefish, and the subfamily Coregoninae, rainbow smelt, frogs, turtles, clams, mussels, wolf, mourning doves, and wild animals that are protected by a restriction in the time or manner of taking, other than a restriction in the use of artificial lights, poison, or motor vehicles.
 
 ### Subd. 40. Public access.
 
@@ -524,7 +526,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 45. Small game.
 
-"Small game" means game birds, gray squirrel, fox squirrel, cottontail rabbit, snowshoe hare, jack rabbit, raccoon, lynx, bobcat, gray wolf, red fox and gray fox, fisher, pine marten, opossum, badger, cougar, wolverine, muskrat, mink, otter, and beaver.
+"Small game" means game birds, gray squirrel, fox squirrel, cottontail rabbit, snowshoe hare, jack rabbit, raccoon, lynx, bobcat, wolf, red fox and gray fox, fisher, pine marten, opossum, badger, cougar, wolverine, muskrat, mink, otter, and beaver.
 
 ### Subd. 46. Sunfish.
 
@@ -554,7 +556,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 51. Unloaded.
 
-"Unloaded" means, with reference to a firearm, without ammunition in the barrels and magazine, if the magazine is in the firearm. A muzzle loading firearm with a flintlock ignition is unloaded if it does not have priming powder in a pan. A muzzle loading firearm with percussion ignition is unloaded if it does not have a percussion cap on a nipple.
+"Unloaded" means, with reference to a firearm, without ammunition in the barrels and magazine, if the magazine is in the firearm. A muzzle-loading firearm with a flintlock ignition is unloaded if it does not have priming powder in a pan. A muzzle-loading firearm with percussion ignition is unloaded if it does not have a percussion cap on a nipple.
 
 ### Subd. 52. Unprotected birds.
 
@@ -562,7 +564,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 53. Unprotected wild animals.
 
-"Unprotected wild animals" means wild animals that are not protected wild animals including weasel, coyote (brush wolf), gopher, porcupine, striped skunk, and unprotected birds.
+"Unprotected wild animals" means wild animals that are not protected wild animals including weasel, coyote, gopher, porcupine, striped skunk, and unprotected birds.
 
 ### Subd. 54. Waters of this state; state waters.
 
@@ -574,7 +576,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### History:
 
-1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19
+1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90
 
 ## 97A.021 CONSTRUCTION.
 
@@ -784,9 +786,9 @@ The commissioner shall collect, compile, publish, and disseminate statistics, bu
 
 (b) The commissioner shall make rules governing contests for selecting a design for each stamp, including those stamps not required to be in possession while taking game or fish. The commissioner shall ensure that stamp design and characteristics are consistent with the design and characteristics that are sought by pictorial stamp collectors.
 
-### Subd. 8. Hunting and fishing license reciprocity with Wisconsin.
+### Subd. 8.
 
-The commissioner may enter into an agreement with game and fish licensing authorities in the state of Wisconsin under which Wisconsin residents owning real property in Minnesota are allowed to purchase annual nonresident game and fish licenses at fees required of Minnesota residents, provided Minnesota residents owning real property in Wisconsin are allowed to purchase identical nonresident licenses in Wisconsin upon payment of the Wisconsin resident license fee. The commissioners of natural resources in Minnesota and Wisconsin must agree on joint standards for defining real property ownership. The commissioner shall present the joint standards to the senate and house of representatives committees having jurisdiction over environment and natural resources matters.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
 ### Subd. 9. Notice of rulemaking.
 
@@ -816,9 +818,9 @@ As used in this subdivision, "conviction" includes a plea of guilty or a forfeit
 
 Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees providing for the use of state wildlife management area or aquatic management area lands for specific purposes, including dog trials, special events, and commercial uses. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
 
-### Subd. 13. Collection of deer and elk in bovine tuberculosis zone.
+### Subd. 13.
 
-The commissioner of natural resources, in consultation with the Board of Animal Health, shall remove, upon request, deceased deer and elk within the modified accredited bovine tuberculosis zone proposed by the Board of Animal Health. The commissioner shall make a good faith effort to inform the state's residents of this requirement and how a person may make a deer or elk removal request. The commissioner is not required to continue these collections once the split state zone is upgraded by the United States Department of Agriculture to a bovine tuberculosis status of modified accredited advanced or better.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
 ### History:
 
@@ -1016,7 +1018,7 @@ To reduce yearly fluctuations of the game and fish fund balance and to provide i
 
 (v) the wild turkey management account under section 97A.075, subdivision 5 ;
 
-(vi) the deer license donations and surcharges under section 97A.475, subdivisions 3, paragraph (b), and 3a; and
+(vi) the deer license donations and surcharges under section 97A.475, subdivisions 3 , paragraph (b), and 3a; and
 
 (vii) the walleye stamp under section 97A.475, subdivision 10a ;
 
@@ -1058,9 +1060,13 @@ To reduce yearly fluctuations of the game and fish fund balance and to provide i
 
 The commissioner may pay a pelting fee to a person who recovers, treats, preserves, or transports the pelt of a fur-bearing animal that is accidentally killed or is lawfully taken under section 97B.655 . The commissioner may adopt rules setting pelting fees and governing their payment. The amounts necessary to pay the fees are appropriated from the game and fish fund to the commissioner.
 
+### Subd. 6. Land acquisition restriction.
+
+Except as provided in section 97A.475 , subdivision 4, revenue from the sale of game and fish licenses and permits, excluding revenue from hunting and fishing stamps, shall not be used to acquire land in fee or easement.
+
 ### History:
 
-1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10
+1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1
 
 ## 97A.056 OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
 
@@ -1180,9 +1186,113 @@ The commissioner of natural resources and the Board of Water and Soil Resources 
 
 (c) Future eligibility for money from the outdoor heritage fund is contingent upon a state agency or other recipient satisfying all applicable requirements in this section, as well as any additional requirements contained in applicable session law.
 
+### Subd. 12. Accomplishment plans.
+
+It is a condition of acceptance of money appropriated from the outdoor heritage fund that the agency or entity using the appropriation submits an accomplishment plan and periodic accomplishment reports to the Lessard-Sams Outdoor Heritage Council in the form determined by the council. The accomplishment plan must identify the project manager responsible for expending the appropriation and the final product. The accomplishment plan must account for the use of the appropriation and outcomes of the expenditure in measures of wetlands, prairies, forests, and fish, game, and wildlife habitat restored, protected, and enhanced. The plan must include an evaluation of results. If lands are acquired by fee with money from the outdoor heritage fund, the accomplishment plan must include a hunting and fishing management plan for the lands acquired by fee. No money appropriated from the outdoor heritage fund may be expended unless the council has approved the pertinent accomplishment plan.
+
+### Subd. 13. Project requirements.
+
+(a) As a condition of accepting money appropriated from the outdoor heritage fund, an agency or entity receiving money from an appropriation must comply with this subdivision for any project funded in whole or in part with funds from the appropriation.
+
+(b) All conservation easements acquired with money appropriated from the outdoor heritage fund must:
+
+(1) be permanent;
+
+(2) specify the parties to the easement;
+
+(3) specify all of the provisions of an agreement that are permanent;
+
+(4) specify the habitat types and location being protected;
+
+(5) where appropriate for conservation or water protection outcomes, require the grantor to employ practices retaining water on the eased land as long as practicable;
+
+(6) specify the responsibilities of the parties for habitat enhancement and restoration and the associated costs of these activities;
+
+(7) be sent to the office of the Lessard-Sams Outdoor Heritage Council;
+
+(8) include a long-term stewardship plan and identify the sources and amount of funding for monitoring and enforcing the easement agreement; and
+
+(9) identify the parties responsible for monitoring and enforcing the easement agreement.
+
+(c) For all restorations, a recipient must prepare and retain an ecological restoration and management plan that, to the degree practicable, is consistent with current conservation science and ecological goals for the restoration site. Consideration should be given to soil, geology, topography, and other relevant factors that would provide the best chance for long-term success and durability of the restoration. The plan must include the proposed timetable for implementing the restoration, including, but not limited to, site preparation, establishment of diverse plant species, maintenance, and additional enhancement to establish the restoration; identify long-term maintenance and management needs of the restoration and how the maintenance, management, and enhancement will be financed; and use current conservation science to achieve the best restoration.
+
+(d) For new lands acquired, a recipient must prepare a restoration and management plan in compliance with paragraph (c), including identification of sufficient funding for implementation.
+
+(e) To ensure public accountability for the use of public funds, a recipient must provide to the Lessard-Sams Outdoor Heritage Council documentation of the process used to select parcels acquired in fee or as permanent conservation easements and must provide the council with documentation of all related transaction costs, including, but not limited to, appraisals, legal fees, recording fees, commissions, other similar costs, and donations. This information must be provided for all parties involved in the transaction. The recipient must also report to the Lessard-Sams Outdoor Heritage Council any difference between the acquisition amount paid to the seller and the state-certified or state-reviewed appraisal, if a state-certified or state-reviewed appraisal was conducted. Acquisition data such as appraisals may remain private during negotiations but must ultimately be made public according to chapter 13.
+
+(f) Except as otherwise provided in the appropriation, all restoration and enhancement projects funded with money appropriated from the outdoor heritage fund must be on land permanently protected by a conservation easement or public ownership or in public waters as defined in section 103G.005 , subdivision 15.
+
+(g) To the extent an appropriation is used to acquire an interest in real property, a recipient of an appropriation from the outdoor heritage fund must provide to the Lessard-Sams Outdoor Heritage Council and the commissioner of management and budget an analysis of increased operation and maintenance costs likely to be incurred by public entities as a result of the acquisition and of how the costs are to be paid.
+
+(h) A recipient of money appropriated from the outdoor heritage fund must give consideration to and make timely written contact with Conservation Corps Minnesota for possible use of the corps' services to contract for restoration and enhancement services. A copy of the written contact must be filed with the Lessard-Sams Outdoor Heritage Council within 15 days of execution.
+
+(i) A recipient of money appropriated from the outdoor heritage fund must erect signage according to Laws 2009, chapter 172, article 5, section 10.
+
+### Subd. 14. Purchase of recycled and recyclable materials.
+
+A political subdivision, public or private corporation, or other entity that receives money appropriated from the outdoor heritage fund must use the money in compliance with sections 16B.121 , regarding purchase of recycled, repairable, and durable materials, and 16B.122 , regarding purchase and use of paper stock and printing.
+
+### Subd. 15. Land acquisition restrictions.
+
+(a) An interest in real property, including, but not limited to, an easement or fee title, that is acquired with money appropriated from the outdoor heritage fund must be used in perpetuity or for the specific term of an easement interest for the purpose for which the appropriation was made. The ownership of the interest in real property transfers to the state if: (1) the holder of the interest in real property fails to comply with the terms and conditions of the grant agreement or accomplishment plan; or (2) restrictions are placed on the land that preclude its use for the intended purpose as specified in the appropriation.
+
+(b) A recipient of funding that acquires an interest in real property subject to this subdivision may not alter the intended use of the interest in real property or convey any interest in the real property acquired with the appropriation without the prior review and approval of the Lessard-Sams Outdoor Heritage Council or its successor. The council shall notify the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the outdoor heritage fund at least 15 business days before approval under this paragraph. The council shall establish procedures to review requests from recipients to alter the use of or convey an interest in real property. These procedures shall allow for the replacement of the interest in real property with another interest in real property meeting the following criteria:
+
+(1) the interest must be at least equal in fair market value, as certified by the commissioner of natural resources, to the interest being replaced; and
+
+(2) the interest must be in a reasonably equivalent location and have a reasonably equivalent useful conservation purpose compared to the interest being replaced, taking into consideration all effects from fragmentation of the whole habitat.
+
+(c) A recipient of funding who acquires an interest in real property under paragraph (a) must separately record a notice of funding restrictions in the appropriate local government office where the conveyance of the interest in real property is filed. The notice of funding agreement must contain:
+
+(1) a legal description of the interest in real property covered by the funding agreement;
+
+(2) a reference to the underlying funding agreement;
+
+(3) a reference to this section; and
+
+(4) the following statement: "This interest in real property shall be administered in accordance with the terms, conditions, and purposes of the grant agreement controlling the acquisition of the property. The interest in real property, or any portion of the interest in real property, shall not be sold, transferred, pledged, or otherwise disposed of or further encumbered without obtaining the prior written approval of the Lessard-Sams Outdoor Heritage Council or its successor. The ownership of the interest in real property transfers to the state if: (1) the holder of the interest in real property fails to comply with the terms and conditions of the grant agreement or accomplishment plan; or (2) restrictions are placed on the land that preclude its use for the intended purpose as specified in the appropriation."
+
+### Subd. 16. Real property interest report.
+
+(a) By December 1 each year, a recipient of money appropriated from the outdoor heritage fund that is used for the acquisition of an interest in real property, including, but not limited to, an easement or fee title, must submit annual reports on the status of the real property to the Lessard-Sams Outdoor Heritage Council or its successor in a form determined by the council. If lands are acquired by fee with money from the outdoor heritage fund, the real property interest report must include a verification of the status of the hunting and fishing management plan for the lands acquired by fee. The responsibility for reporting under this subdivision may be transferred by the recipient of the appropriation to another person or entity that holds the interest in the real property. To complete the transfer of reporting responsibility, the recipient of the appropriation must:
+
+(1) inform the person to whom the responsibility is transferred of that person's reporting responsibility;
+
+(2) inform the person to whom the responsibility is transferred of the property restrictions under subdivision 15; and
+
+(3) provide written notice to the council of the transfer of reporting responsibility, including contact information for the person to whom the responsibility is transferred.
+
+(b) After the transfer, the person or entity that holds the interest in the real property is responsible for reporting requirements under this subdivision.
+
+### Subd. 17. Easement monitoring and enforcement requirements.
+
+Money appropriated from the outdoor heritage fund for easement monitoring and enforcement may be spent only on activities included in an easement monitoring and enforcement plan contained within the accomplishment plan. Money received for monitoring and enforcement, including earnings on the money received, shall be kept in a monitoring and enforcement fund held by the organization and is appropriated for monitoring and enforcing conservation easements in the state. Within 120 days after the close of the entity's fiscal year, an entity receiving appropriations for easement monitoring and enforcement must provide an annual financial report to the Lessard-Sams Outdoor Heritage Council on the easement monitoring and enforcement fund as specified in the accomplishment plan. Money appropriated from the outdoor heritage fund for monitoring and enforcement of easements and earnings on the money appropriated shall revert to the state if:
+
+(1) the easement transfers to the state under subdivision 15;
+
+(2) the holder of the easement fails to file an annual report and then fails to cure that default within 30 days of notification of the default by the state; or
+
+(3) the holder of the easement fails to comply with the terms of the monitoring and enforcement plan contained within the accomplishment plan and fails to cure that default within 90 days of notification of the default by the state.
+
+### Subd. 18. Successor organizations.
+
+The Lessard-Sams Outdoor Heritage Council may approve the continuation of a project with an organization that has adopted a new name. Continuation of a project with an organization that has undergone a significant change in mission, structure, or purpose requires:
+
+(1) notice to the chairs of the legislative committees and divisions with jurisdiction over the outdoor heritage fund; and
+
+(2) presentation by the council of proposed legislation either ratifying or rejecting continued involvement with the new organization.
+
+### Subd. 19. Fee title acquisition; open season.
+
+(a) Lands acquired by fee with money appropriated from the outdoor heritage fund that are held by the state must be open to the public taking of fish and game during the open season, unless otherwise provided by state law.
+
+(b) Lands acquired by fee with money appropriated from the outdoor heritage fund that are held by the United States Fish and Wildlife Service must be open to the public taking of fish and game during the open season according to the National Wildlife Refuge System Improvement Act, United States Code, title 16, section 668dd, et seq.
+
+(c) Except as provided in paragraph (b), lands acquired by fee with money appropriated from the outdoor heritage fund that are held by a nonstate entity must be open to the public taking of fish and game during the open season, unless otherwise prescribed by the commissioner of natural resources.
+
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -1244,9 +1354,9 @@ Notwithstanding section 477A.14 , the amounts paid to a county under section 477
 
 ## 97A.065 DEDICATION OF CERTAIN RECEIPTS.
 
-### Subdivision 1. Fish and turtles from rough fish removal.
+### Subdivision 1.
 
-Money received from the sale of fish and turtles taken under rough fish removal operations is continuously available for rough fish removal.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
 ### Subd. 2. Fines and forfeited bail.
 
@@ -1270,13 +1380,13 @@ Money collected from restitution under section 97A.341 for wild animals killed, 
 
 ### Subd. 6. Deer license donations and surcharges.
 
-(a) The surcharges and donations collected under section 97A.475, subdivision 3 , paragraph (b), and subdivision 3a, shall be deposited in an account in the special revenue fund and are appropriated to the commissioner for deer management, including for grants or payments to agencies, organizations, or individuals for assisting with the cost of processing deer taken for population management purposes for venison donation programs. None of the additional license fees shall be transferred to any other agency for administration of programs other than venison donation. If any money transferred by the commissioner is not used for a venison donation program, it shall be returned to the commissioner.
+(a) The surcharges collected under section 97A.475, subdivision 3a , paragraph (b), shall be deposited in an account in the special revenue fund and are appropriated to the commissioner for deer management, including for grants or payments to agencies, organizations, or individuals for assisting with the cost of processing deer taken for population management purposes for venison donation programs. None of the additional license fees shall be transferred to any other agency for administration of programs other than venison donation. If any money transferred by the commissioner is not used for a venison donation program, it shall be returned to the commissioner.
 
-(b) By February 10, 2010, the commissioner shall report to the legislature on the participation in and the effectiveness of the venison donation program.
+(b) The surcharges and donations under section 97A.475, subdivisions 3 , paragraph (b); 3a, paragraph (a); and 4, paragraph (b), shall be deposited in an account in the special revenue fund and are appropriated to the commissioner for the walk-in access program.
 
 ### History:
 
-1986 c 386 art 1 s 12 ; 1986 c 429 s 1 ; 1987 c 149 art 1 s 8 ; 1987 c 384 art 1 s 5 ; 1987 c 404 s 118 ; 1989 c 19 s 2 ; 1989 c 298 s 1 ; 1993 c 184 s 6 ; 1996 c 410 s 58 ; 1Sp1997 c 2 s 7 ; 1998 c 367 art 8 s 1 ; 1999 c 243 art 11 s 1 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 29 ; 2001 c 185 s 23 ; 1Sp2001 c 5 art 5 s 1 ; 2003 c 28 art 1 s 13 ; 2003 c 112 art 2 s 50 ; 2006 c 281 art 2 s 18 ; 2007 c 57 art 1 s 81 ; 2009 c 101 art 2 s 109
+1986 c 386 art 1 s 12 ; 1986 c 429 s 1 ; 1987 c 149 art 1 s 8 ; 1987 c 384 art 1 s 5 ; 1987 c 404 s 118 ; 1989 c 19 s 2 ; 1989 c 298 s 1 ; 1993 c 184 s 6 ; 1996 c 410 s 58 ; 1Sp1997 c 2 s 7 ; 1998 c 367 art 8 s 1 ; 1999 c 243 art 11 s 1 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 29 ; 2001 c 185 s 23 ; 1Sp2001 c 5 art 5 s 1 ; 2003 c 28 art 1 s 13 ; 2003 c 112 art 2 s 50 ; 2006 c 281 art 2 s 18 ; 2007 c 57 art 1 s 81 ; 2009 c 101 art 2 s 109 ; 2012 c 277 art 1 s 21
 
 ## 97A.071 WILDLIFE ACQUISITION ACCOUNT.
 
@@ -1324,15 +1434,19 @@ The wildlife acquisition account may be used for developing, preserving, restori
 
 ### Subdivision 1. Deer, bear, and lifetime licenses.
 
-(a) For purposes of this subdivision, "deer license" means a license issued under section 97A.475, subdivisions 2, clauses (5), (6), (7), (13), (14), and (15), and 3, clauses (2), (3), (4), (10), (11), and (12), and licenses issued under section 97B.301, subdivision 4 .
+(a) For purposes of this subdivision, "deer license" means a license issued under section 97A.475, subdivisions 2, clauses (5), (6), (7), (13), (14), and (15); 3, paragraph (a), clauses (2), (3), (4), (10), (11), and (12); and 8, paragraph (b), and licenses issued under section 97B.301, subdivision 4 .
 
 (b) $2 from each annual deer license and $2 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer management account and is appropriated to the commissioner for deer habitat improvement or deer management programs.
 
 (c) $1 from each annual deer license and each bear license and $1 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer and bear management account and is appropriated to the commissioner for deer and bear management programs, including a computerized licensing system.
 
-(d) Fifty cents from each deer license is credited to the emergency deer feeding and wild cervidae health management account and is appropriated for emergency deer feeding and wild cervidae health management. Money appropriated for emergency deer feeding and wild cervidae health management is available until expended. The commissioner must inform the legislative chairs of the natural resources finance committees every two years on how the money for emergency deer feeding and wild cervidae health management has been spent.
+(d) Fifty cents from each deer license is credited to the emergency deer feeding and wild cervidae health management account and is appropriated for emergency deer feeding and wild cervidae health management. Money appropriated for emergency deer feeding and wild cervidae health management is available until expended.
 
 When the unencumbered balance in the appropriation for emergency deer feeding and wild cervidae health management exceeds $2,500,000 at the end of a fiscal year, the unencumbered balance in excess of $2,500,000 is canceled and available for deer and bear management programs and computerized licensing.
+
+(e) Fifty cents from each annual deer license and 50 cents annually from the lifetime fish and wildlife trust fund established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the wolf management and monitoring account under subdivision 7.
+
+[See Note.]
 
 ### Subd. 2. Minnesota migratory waterfowl stamp.
 
@@ -1410,9 +1524,17 @@ When the unencumbered balance in the appropriation for emergency deer feeding an
 
 Revenue from walleye stamps must be credited to the walleye stamp account and is appropriated to the commissioner only for stocking walleyes purchased from the private sector in waters of the state.
 
+### Subd. 7. Wolf licenses; account established.
+
+(a) For purposes of this subdivision, "wolf license" means a license or permit issued under section 97A.475, subdivision 2 , clause (16); 3, paragraph (a), clause (13); or 20, paragraph (b).
+
+(b) A wolf management and monitoring account is created in the game and fish fund. Revenue from wolf licenses must be credited to the wolf management and monitoring account and is appropriated to the commissioner only for wolf management, research, damage control, enforcement, and education.
+
 ### History:
 
-1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21
+1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38
+
+NOTE: The amendments to subdivision 1, paragraphs (a) and (e), by Laws 2012, chapter 277, article 2, section 2, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97A.081 POSTING LAND.
 
@@ -1472,9 +1594,13 @@ A state game refuge includes all public lands, waters, highways, and railroad ri
 
 A state game refuge may be vacated or modified by the commissioner under the same procedures required for establishment of the refuge, except that a refuge established or modified under subdivision 2 or 3 may be vacated or modified following a public hearing as specified in subdivision 4a.
 
+### Subd. 9. Vacating refuges open to hunting.
+
+Notwithstanding subdivision 8, the commissioner may vacate a state game refuge by publishing a notice in the State Register if the refuge has been open to trapping and hunting small game including waterfowl, deer or bear by archery, and deer or bear by firearms for at least five years.
+
 ### History:
 
-1986 c 386 art 1 s 16 ; 1987 c 149 art 1 s 10 ,11; 1992 c 462 s 6 -11; 1997 c 187 art 3 s 23 ; 1997 c 226 s 17 ; 2002 c 323 s 4 ; 2004 c 215 s 2 -4; 2006 c 281 art 2 s 20
+1986 c 386 art 1 s 16 ; 1987 c 149 art 1 s 10 ,11; 1992 c 462 s 6 -11; 1997 c 187 art 3 s 23 ; 1997 c 226 s 17 ; 2002 c 323 s 4 ; 2004 c 215 s 2 -4; 2006 c 281 art 2 s 20 ; 2012 c 277 art 1 s 24
 
 ## 97A.091 HUNTING ON GAME REFUGES.
 
@@ -1536,15 +1662,15 @@ Except as otherwise provided by law, scientific and natural areas are closed to 
 
 ### Subdivision 1. Migratory waterfowl sanctuary.
 
-The commissioner may designate by rule any part of a state game refuge or any part of a public water that is designated for management purposes under section 97A.101, subdivision 2 , as a migratory waterfowl sanctuary if there is presented to the commissioner a petition signed by ten resident licensed hunters describing an area that is primarily a migratory waterfowl refuge. The commissioner shall post the area as a migratory waterfowl sanctuary. A person may not enter a posted migratory waterfowl sanctuary during the open migratory waterfowl season unless accompanied by or under a permit issued by a conservation officer or wildlife manager. Upon a request from a private landowner within a migratory waterfowl sanctuary, an annual permit must be issued to provide access to the property during the waterfowl season. The permit shall include conditions that allow no activity which would disturb waterfowl using the refuge during the waterfowl season.
+The commissioner may designate by rule any part of a state game refuge or any part of a public water that is designated for management purposes under section 97A.101, subdivision 2 , as a migratory waterfowl sanctuary. The commissioner must consider an area for designation upon presentation of a petition signed by at least ten residents demonstrating that the area is primarily a migratory waterfowl refuge. The commissioner shall post the area as a migratory waterfowl sanctuary. A person may not enter a posted migratory waterfowl sanctuary during the open migratory waterfowl season or during other times prescribed by the commissioner unless accompanied by or under a permit issued by a conservation officer or wildlife manager. Upon a request from a private landowner within a migratory waterfowl sanctuary, an annual permit must be issued to provide access to the property during the waterfowl season. The permit shall include conditions that allow no activity which would disturb waterfowl using the refuge during the waterfowl season.
 
 ### Subd. 2. Waterfowl feeding and resting areas.
 
-The commissioner may, by rule, designate any part of a lake as a migratory feeding and resting area. Before designation, the commissioner must receive a petition signed by at least ten local resident licensed hunters describing the area of a lake that is a substantial feeding or resting area for migratory waterfowl, and find that the statements in the petition are correct, and that adequate, free public access to the lake exists near the designated area. The commissioner shall post the area as a migratory waterfowl feeding and resting area. Except as authorized in rules adopted by the commissioner, a person may not enter a posted migratory waterfowl feeding and resting area, during a period when hunting of migratory waterfowl is allowed, with watercraft or aircraft propelled by a motor, other than an electric motor with battery power of 12 volts or less. The commissioner may, by rule, further restrict the use of electric motors in migratory waterfowl feeding and resting areas.
+The commissioner may, by rule, designate any part of a lake as a migratory feeding and resting area if there is adequate, free public access to the area. Before designation, the commissioner must describe the area in a public notice and receive public comments for 30 days. The commissioner must consider an area for designation upon presentation of a petition signed by at least ten residents demonstrating that the area is a substantial feeding or resting area for migratory waterfowl. The commissioner shall post the area as a migratory waterfowl feeding and resting area. Except as authorized in rules adopted by the commissioner, a person may not enter a posted migratory waterfowl feeding and resting area, during a period when hunting of migratory waterfowl is allowed, with watercraft or aircraft propelled by a motor, other than an electric motor with battery power of 12 volts or less. The commissioner may, by rule, further restrict the use of electric motors in migratory waterfowl feeding and resting areas.
 
-### Subd. 3. Hunting on Muskrat Lake.
+### Subd. 3.
 
-The commissioner may prohibit migratory waterfowl hunting on Muskrat Lake in Beltrami County by posting accordingly.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
 ### Subd. 4. Swan Lake Migratory Waterfowl Sanctuary.
 
@@ -1552,7 +1678,7 @@ The land described in Laws 1999, chapter 81, section 2, is designated Swan Lake 
 
 ### History:
 
-1986 c 386 art 1 s 18 ; 1987 c 119 s 1 ; 1991 c 259 s 23 ; 1993 c 231 s 11 ; 1999 c 81 s 1 ; 2000 c 495 s 30 ; 2004 c 215 s 5 -7; 2009 c 176 art 2 s 14
+1986 c 386 art 1 s 18 ; 1987 c 119 s 1 ; 1991 c 259 s 23 ; 1993 c 231 s 11 ; 1999 c 81 s 1 ; 2000 c 495 s 30 ; 2004 c 215 s 5 -7; 2009 c 176 art 2 s 14 ; 2012 c 277 art 1 s 25 ,26
 
 ## 97A.098 TRESPASS ON FEDERAL LANDS.
 
@@ -1745,6 +1871,36 @@ The commissioner may enter into agreements with landowners to develop or improve
 ### History:
 
 1986 c 386 art 1 s 24
+
+## 97A.126 WALK-IN ACCESS PROGRAM.
+
+### Subdivision 1. Establishment.
+
+A walk-in access program is established to provide public access to wildlife habitat on private land for hunting, excluding trapping, as provided under this section. The commissioner may enter into agreements with other units of government and landowners to provide private land hunting access.
+
+### Subd. 2. Use of enrolled lands.
+
+(a) From September 1 to May 31, a person must have a walk-in access hunter validation in possession to hunt on private lands, including agricultural lands, that are posted as being enrolled in the walk-in access program.
+
+(b) Hunting on private lands that are posted as enrolled in the walk-in access program is allowed from one-half hour before sunrise to one-half hour after sunset.
+
+(c) Hunter access on private lands that are posted as enrolled in the walk-in access program is restricted to nonmotorized use, except by hunters with disabilities operating motor vehicles on established trails or field roads who possess a valid permit to shoot from a stationary vehicle under section 97B.055, subdivision 3 .
+
+(d) The general provisions for use of wildlife management areas adopted under sections 86A.06 and 97A.137 , relating to overnight use, alcoholic beverages, use of motorboats, firearms and target shooting, hunting stands, abandonment of trash and property, destruction or removal of property, introduction of plants or animals, and animal trespass, apply to hunters on lands enrolled in the walk-in access program.
+
+(e) Any use of enrolled lands other than hunting according to this section is prohibited, including:
+
+(1) harvesting bait, including minnows, leeches, and other live bait;
+
+(2) training dogs or using dogs for activities other than hunting; and
+
+(3) constructing or maintaining any building, dock, fence, billboard, sign, hunting blind, or other structure, unless constructed or maintained by the landowner.
+
+### History:
+
+2012 c 277 art 1 s 27
+
+NOTE: This section, as added by Laws 2012, chapter 277, article 1, section 27, is effective March 1, 2013. Laws 2012, chapter 277, article 1, section 27, the effective date.
 
 ## 97A.127 FINANCING WATERFOWL DEVELOPMENT.
 
@@ -2176,7 +2332,7 @@ Roseau Lake Wildlife Management Area, Roseau County.
 
 ### History:
 
-2000 c 485 s 16 ,21,27
+2000 c 485 s 16 ,21,27; 2011 c 98 s 9
 
 ### Subd. 48.
 
@@ -2420,11 +2576,11 @@ The commissioner may issue a special permit, without a fee, authorizing a hunter
 
 ### Subd. 5. Portable stands.
 
-Prior to the Saturday on or nearest September 16, a portable stand may be left overnight in a wildlife management area by a person with a valid bear license who is hunting within 100 yards of a bear bait site that is legally tagged and registered as prescribed under section 97B.425 . Any person leaving a portable stand overnight under this subdivision must affix the person's name and address to the stand in such a manner that it can be read from the ground.
+Prior to the Saturday on or nearest September 16, a portable stand may be left overnight in a wildlife management area by a person with a valid bear license who is hunting within 100 yards of a bear bait site that is legally tagged and registered as prescribed under section 97B.425 . Any person leaving a portable stand overnight under this subdivision must affix a tag with: (1) the person's name and address; (2) the licensee's driver's license number; or (3) the "MDNR#" license identification number issued to the licensee. The tag must be affixed to the stand in a manner that it can be read from the ground.
 
 ### History:
 
-1991 c 259 s 18 ; 1993 c 231 s 15 ; 2000 c 265 s 1 ; 2009 c 176 art 2 s 15 ,16
+1991 c 259 s 18 ; 1993 c 231 s 15 ; 2000 c 265 s 1 ; 2009 c 176 art 2 s 15 ,16; 2012 c 277 art 1 s 28
 
 ## 97A.141 PUBLIC WATER ACCESS SITES.
 
@@ -2854,11 +3010,11 @@ This section is effective with respect to another state or the United States to 
 
 ## 97A.245 REWARDS.
 
-The commissioner may pay rewards for information leading to the conviction of a person that has violated a provision of laws relating to wild animals or threatened or endangered species of wildlife. A reward may not exceed $500, except a reward for information relating to big game or threatened or endangered species of wildlife, may be up to $1,000 and a reward for information relating to gray wolves may be up to $2,500. The rewards may only be paid from funds donated to the commissioner for these purposes and may not be paid to salaried conservation officers or peace officers.
+The commissioner may pay rewards for information leading to the conviction of a person that has violated a provision of laws relating to wild animals or threatened or endangered species of wildlife. A reward may not exceed $500, except a reward for information relating to big game or threatened or endangered species of wildlife, may be up to $1,000 and a reward for information relating to wolves may be up to $2,500. The rewards may only be paid from funds donated to the commissioner for these purposes and may not be paid to salaried conservation officers or peace officers.
 
 ### History:
 
-1986 c 386 art 1 s 42 ; 1998 c 401 s 34 ; 2000 c 463 s 22
+1986 c 386 art 1 s 42 ; 1998 c 401 s 34 ; 2000 c 463 s 22 ; 2012 c 277 art 1 s 90
 
 ## 97A.251 OBSTRUCTION OF OFFICERS.
 
@@ -3092,9 +3248,9 @@ A person that unlawfully takes, transports, or possesses moose, elk, or caribou 
 
 A person that takes, transports, or possesses pine marten, otter, fisher, or wolverine in violation of the game and fish laws is guilty of a gross misdemeanor.
 
-### Subd. 7. Gray wolf.
+### Subd. 7.
 
-A person who takes, harasses, destroys, buys, sells, possesses, transports, or ships a gray wolf in violation of the game and fish laws is guilty of a gross misdemeanor.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
 ### History:
 
@@ -3168,7 +3324,7 @@ The court administrator shall forward restitution collected under this section t
 
 ### Subdivision 1. Commissioner's authority.
 
-The commissioner may issue special permits for the activities in this section.
+The commissioner may issue special permits for the activities in this section. A special permit may be issued in the form of a general permit to a governmental subdivision or to the general public to conduct one or more activities under subdivisions 2 to 7.
 
 ### Subd. 2. Zoological specimen collecting.
 
@@ -3198,7 +3354,7 @@ The commissioner shall prescribe conditions and may issue permits for persons to
 
 ### History:
 
-1986 c 386 art 1 s 53 ; 1986 c 450 s 2 ; 1989 c 287 s 2 ; 1993 c 231 s 17 ; 1Sp1995 c 1 s 21 ; 1996 c 410 s 24 ; 2003 c 128 art 1 s 55 ; 2005 c 146 s 9 ; 2007 c 131 art 1 s 21
+1986 c 386 art 1 s 53 ; 1986 c 450 s 2 ; 1989 c 287 s 2 ; 1993 c 231 s 17 ; 1Sp1995 c 1 s 21 ; 1996 c 410 s 24 ; 2003 c 128 art 1 s 55 ; 2005 c 146 s 9 ; 2007 c 131 art 1 s 21 ; 2012 c 272 s 24
 
 ## 97A.405 LICENSE REQUIREMENTS.
 
@@ -3220,19 +3376,31 @@ Unless allowed under the game and fish laws, a person may not take, buy, sell, t
 
 The commissioner shall prescribe rules for issuing duplicate licenses to persons whose licenses are lost or destroyed. A duplicate license may not be issued unless the applicant takes an oath covering the facts of loss or destruction of the license.
 
-### Subd. 4. Replacement licenses.
+### Subd. 4. Replacement deer licenses.
 
-(a) The commissioner may permit licensed deer hunters to change zone, license, or season options. The commissioner may issue a replacement license if the applicant submits the original deer license and unused tags that are being replaced and the applicant pays any increase in cost between the original and the replacement license. A refund of the difference in fees may be issued when a person changes from a regular deer license to a youth deer license.
+(a) The commissioner may permit licensed deer hunters to change zone, license, or season options. The commissioner may issue a replacement deer license if the applicant submits the original deer license and unused tags that are being replaced and the applicant pays any increase in cost between the original and the replacement deer license. A refund of the difference in fees may be issued when a person changes from a regular deer license to a youth deer license.
 
-(b) A replacement license may be issued only if the applicant has not used any tag from the original license or licenses and meets the conditions of paragraph (c). The original license or licenses and all unused tags for the licenses being replaced must be submitted to the issuing agent at the time the replacement license is issued.
+(b) A replacement deer license may be issued only if the applicant has not used any tag from the original deer license or licenses and meets the conditions of paragraph (c). The original deer license or licenses and all unused tags for the deer licenses being replaced must be submitted to the issuing agent at the time the replacement deer license is issued.
 
-(c) A replacement license may be issued under the following conditions, or as otherwise prescribed by rule of the commissioner:
+(c) A replacement deer license may be issued under the following conditions, or as otherwise prescribed by rule of the commissioner:
 
-(1) when the season for the license being surrendered has not yet opened; or
+(1) when the season for the deer license being surrendered has not yet opened; or
 
 (2) when the person is changing from a regular deer license to a youth deer license.
 
-(d) Notwithstanding section 97A.411, subdivision 3 , a replacement license is valid immediately upon issuance if the license being surrendered is valid at that time.
+(d) Notwithstanding section 97A.411, subdivision 3 , a replacement deer license is valid immediately upon issuance if the deer license being surrendered is valid at that time.
+
+### Subd. 4a. Replacement turkey licenses.
+
+(a) The commissioner may permit licensed turkey hunters to change permit areas or time periods within the fall turkey season, or within the spring turkey season. The commissioner may issue a replacement turkey license if the applicant submits the original turkey license and unused tags that are being replaced, and the applicant pays the fee for a replacement license under section 97A.475, subdivision 44 .
+
+(b) A replacement turkey license may be issued only if the applicant has not used the tag from the original turkey license and meets the requirements of paragraph (c). The original turkey licenses and all unused tags for the turkey licenses being replaced must be submitted to the issuing agent at the time the replacement turkey license is issued.
+
+(c) A turkey replacement license may be issued under the following conditions, or as otherwise prescribed by rule of the commissioner:
+
+(1) when the permit area or time period for the turkey license being surrendered has not yet opened; and
+
+(2) licenses are available for the replacement turkey license permit area or time period for (i) areas that are not lottery areas, (ii) lottery areas that have remaining licenses, or (iii) the applicant is a youth hunter age 17 or younger.
 
 ### Subd. 5. Resident licenses.
 
@@ -3246,21 +3414,25 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 ### History:
 
-1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26
+1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30
 
 ## 97A.411 VALIDITY OF LICENSES.
 
 ### Subdivision 1. License period.
 
-(a) Except as provided in paragraphs (b), (d), and (e), a license is valid during the lawful time within the license year that the licensed activity may be performed. Except as provided in paragraph (c), a license year begins on the first day of March and ends on the last day of February.
+(a) Except as provided in paragraphs (b), (d), (e), and (f), a license is valid during the lawful time within the license year that the licensed activity may be performed. Except as provided in paragraphs (c) and (f), a license year begins on the first day of March and ends on the last day of February.
 
-(b) A license issued under section 97A.475, subdivision 6 , clause (5), 97A.475, subdivision 7 , clause (2), (3), (5), or (6), or 97A.475, subdivision 12 , clause (2), is valid for the full license period even if this period extends into the next license year, provided that the license period selected by the licensee begins at the time of issuance.
+(b) A short-term license issued under section 97A.475 that is limited by the number of days or hours under section 97A.475 , is valid for the full license period even if this period extends into the next license year, provided that the license period selected by the licensee begins at the time of issuance.
 
-(c) The license year for resident fishing, the angling portion of a sporting license, nonresident fishing, resident fish house, resident dark house, and nonresident fish house begins on March 1 and ends on April 30 of the following year.
+(c) The license year for resident fish house, resident dark house, and nonresident fish house begins on March 1 and ends on April 30 of the following year.
 
 (d) A lifetime license issued under section 97A.473 or 97A.474 is valid during the lawful time within the license year that the licensed activity may be performed for the lifetime of the licensee.
 
 (e) A three-year fish house or dark house license is valid during the license year that it is purchased and the two succeeding license years.
+
+(f) A three-year individual angling license is valid during the license year in which it is purchased and the two succeeding license years.
+
+[See Note.]
 
 ### Subd. 2.
 
@@ -3274,9 +3446,19 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 (c) Paragraph (a) does not apply to deer licenses for discharged military personnel under section 97A.465, subdivision 4 .
 
+### Subd. 4. Validity of license when age or residency status changes.
+
+A license to take wild animals that was lawfully obtained continues to be valid for the balance of the license period if the licensee's age, residency, or student qualification status changes.
+
+[See Note.]
+
 ### History:
 
-1986 c 386 art 1 s 55 ; 1992 c 462 s 13 ; 1996 c 410 s 25 ; 1997 c 226 s 19 ,20; 1998 c 252 s 1 ; 2000 c 341 s 3 ; 1Sp2001 c 2 s 107 ; 2007 c 57 art 1 s 85 ; 2007 c 131 art 1 s 24
+1986 c 386 art 1 s 55 ; 1992 c 462 s 13 ; 1996 c 410 s 25 ; 1997 c 226 s 19 ,20; 1998 c 252 s 1 ; 2000 c 341 s 3 ; 1Sp2001 c 2 s 107 ; 2007 c 57 art 1 s 85 ; 2007 c 131 art 1 s 24 ; 2012 c 277 art 2 s 3 ,4,38
+
+NOTE: The amendment to subdivision 1 by Laws 2012, chapter 277, article 2, section 3, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
+
+NOTE: Subdivision 4, as added by Laws 2012, chapter 277, article 2, section 4, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97A.415 LICENSE RESTRICTIONS.
 
@@ -3400,7 +3582,7 @@ A person may not obtain a license to take any wild animal or take wild animals u
 
 ### Subd. 3. Issuance of a big game license after conviction.
 
-A person may not obtain any big game license or take big game under a lifetime license, issued under section 97A.473 , for three years after the person is convicted of:
+(a) A person may not obtain any big game license or take big game under a lifetime license, issued under section 97A.473 , for three years after the person is convicted of:
 
 (1) a gross misdemeanor violation under the game and fish laws relating to big game;
 
@@ -3408,13 +3590,17 @@ A person may not obtain any big game license or take big game under a lifetime l
 
 (3) the second violation within three years under the game and fish laws relating to big game.
 
+(b) A person may not obtain any deer license or take deer under a lifetime license issued under section 97A.473 for one year after the person is convicted of hunting deer with the aid or use of bait under section 97B.328 .
+
+(c) The revocation period under paragraphs (a) and (b) doubles if the conviction is for a deer that is a trophy deer scoring higher than 170 using the scoring method established for wildlife restitution values adopted under section 97A.345 .
+
 ### Subd. 4. Issuance after intoxication or narcotics conviction.
 
 A person convicted of a violation under section 97B.065 , relating to hunting while intoxicated or using narcotics, may not obtain a license to hunt with a firearm or by archery or hunt with a firearm or by archery under a lifetime license, issued under section 97A.473 or 97A.474 , for five years after conviction.
 
 ### Subd. 4a. Suspension for failure to appear in court or pay a fine or surcharge.
 
-When a court reports to the commissioner that a person (1) has failed to appear in court under the summons issued for a violation of the game and fish laws or (2) has been convicted of violating a provision of the game and fish laws, has been sentenced to the payment of a fine or had a surcharge levied against them, and refused or failed to comply with that sentence or to pay the fine or surcharge, the commissioner shall suspend the game and fish license and permit privileges of the person until notified by the court that the person has appeared in court under clause (1) or that any fine or surcharge due the court has been paid under clause (2).
+When a court reports to the commissioner that a person: (1) has failed to appear in court in response to a notice to appear or fails to comply with other orders of the court regarding the appearance or proceedings for a violation of the game and fish laws; or (2) has been convicted of violating a provision of the game and fish laws, has been sentenced to the payment of a fine or had a surcharge levied against them, and refused or failed to comply with that sentence or to pay the fine or surcharge, the commissioner shall suspend the game and fish license and permit privileges of the person until notified by the court that the person has appeared in court under clause (1) or that any fine or surcharge due the court has been paid under clause (2).
 
 ### Subd. 5. Commissioner may reinstate certain licenses after conviction.
 
@@ -3438,7 +3624,7 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 ### History:
 
-1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19
+1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31
 
 ## 97A.425 RECORD AND REPORTING REQUIREMENTS FOR DEALERS, TANNERS, AND TAXIDERMISTS.
 
@@ -3500,7 +3686,7 @@ Persons eligible for a moose license shall be determined under this section and 
 
 ### Subd. 3. Application for license.
 
-An application for a moose license must be on a form provided by the commissioner and accompanied by a $3 nonrefundable application fee per person. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+An application for a moose license must be on a form provided by the commissioner and accompanied by a $4 nonrefundable application fee per person. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
 
 ### Subd. 4. Separate selection; eligibility.
 
@@ -3518,7 +3704,7 @@ An application for a moose license must be on a form provided by the commissione
 
 ### History:
 
-1986 c 386 art 1 s 59 ; 1987 c 373 s 4 ; 1991 c 254 art 2 s 28 ; 1991 c 259 s 23 ; 1993 c 231 s 20 ,21; 2000 c 473 s 1 ; 2000 c 495 s 32 ; 2008 c 368 art 2 s 21
+1986 c 386 art 1 s 59 ; 1987 c 373 s 4 ; 1991 c 254 art 2 s 28 ; 1991 c 259 s 23 ; 1993 c 231 s 20 ,21; 2000 c 473 s 1 ; 2000 c 495 s 32 ; 2008 c 368 art 2 s 21 ; 2012 c 277 art 1 s 32
 
 ## 97A.433 ELK LICENSES.
 
@@ -3540,9 +3726,9 @@ Persons eligible for an elk license shall be determined under this section and c
 
 ### Subd. 3. Application for license.
 
-An application for an elk license must be on a form provided by the commissioner and accompanied by a $10 nonrefundable application fee per person. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+An application for an elk license must be on a form provided by the commissioner and accompanied by a $4 nonrefundable application fee per person. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
 
-### Subd. 4. Separate selection; eligibility.
+### Subd. 4. Discretionary separate selection; eligibility.
 
 (a) The commissioner may conduct a separate selection for up to 20 percent of the elk licenses to be issued for an area. Only owners of, and tenants living on, at least 160 acres of agricultural or grazing land in the area, and their family members, are eligible for the separate selection. Persons that are unsuccessful in a separate selection must be included in the selection for the remaining licenses. Persons who obtain an elk license in a separate selection must allow public elk hunting on their land during the elk season for which the license is valid.
 
@@ -3554,7 +3740,7 @@ The commissioner must conduct a separate selection for 20 percent of the elk lic
 
 ### History:
 
-1987 c 373 s 5 ; 1991 c 259 s 23 ; 1993 c 231 s 22 ,23; 2008 c 368 art 2 s 22 ; 1Sp2011 c 2 art 5 s 29
+1987 c 373 s 5 ; 1991 c 259 s 23 ; 1993 c 231 s 22 ,23; 2008 c 368 art 2 s 22 ; 1Sp2011 c 2 art 5 s 29 ; 2012 c 277 art 1 s 33
 
 ## 97A.434 PRAIRIE CHICKEN LICENSES.
 
@@ -3588,11 +3774,13 @@ The commissioner shall include in rules setting turkey seasons the methods for i
 
 ### Subd. 2. Eligibility.
 
-Persons eligible for a turkey license shall be determined by this section and commissioner's rule. A person is eligible for a turkey license only if the person is at least age 16 before the season opens, possesses a firearms safety certificate, or, if under age 12, is accompanied by a parent or guardian.
+Persons eligible for a turkey license shall be determined by this section and commissioner's rule.
+
+[See Note.]
 
 ### Subd. 3. Application for license.
 
-An application for a turkey license must be on a form provided by the commissioner and accompanied by a $3 application fee. A person may not make more than one application for each season. If a person makes more than one application the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+An application for a turkey license must be on a form provided by the commissioner and accompanied by a $4 application fee. A person may not make more than one application for each season. If a person makes more than one application the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
 
 ### Subd. 4. Separate selection of eligible licensees.
 
@@ -3606,7 +3794,9 @@ An application for a turkey license must be on a form provided by the commission
 
 ### History:
 
-1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13; 1Sp2011 c 2 art 5 s 30
+1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13; 1Sp2011 c 2 art 5 s 30 ; 2012 c 277 art 1 s 34 ; art 2 s 5,38
+
+NOTE: The amendment to subdivision 2 by Laws 2012, chapter 277, article 2, section 5, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97A.438 RELEASE OF WILD TURKEYS; PERMIT REQUIRED.
 
@@ -3658,7 +3848,7 @@ A person authorized to issue licenses must issue, without a fee, a license to ta
 
 ### Subd. 7. Owners or tenants of agricultural land.
 
-(a) The commissioner may issue, without a fee, a license to take an antlerless deer to a resident who is an owner or tenant, or a nonresident who is an owner, of at least 80 acres of agricultural land, as defined in section 97B.001 , in deer permit areas that have deer archery licenses to take additional deer under section 97B.301, subdivision 4 . A person may receive only one license per year under this subdivision. For properties with co-owners or cotenants, only one co-owner or cotenant may receive a license under this subdivision per year. The license issued under this subdivision is restricted to land leased for agricultural purposes or owned by the holder of the license within the permit area where the qualifying land is located. The holder of the license may transfer the license to the holder's spouse or dependent. Notwithstanding sections 97A.415, subdivision 1 , and 97B.301, subdivision 2 , the holder of the license may purchase an additional license for taking deer and may take an additional deer under that license.
+(a) The commissioner may issue, without a fee, a license to take an antlerless deer to a resident who is an owner or tenant, or a nonresident who is an owner, of at least 80 acres of agricultural land, as defined in section 97B.001 , in deer permit areas that allow the taking of antlerless deer without a lottery application. A person may receive only one license per year under this subdivision. For properties with co-owners or cotenants, only one co-owner or cotenant may receive a license under this subdivision per year. The license issued under this subdivision is restricted to land leased for agricultural purposes or owned by the holder of the license within the permit area where the qualifying land is located. The holder of the license may transfer the license to the holder's spouse or dependent. Deer taken under this subdivision do not count towards the total bag limit for the permit area. Notwithstanding sections 97A.415, subdivision 1 , and 97B.301, subdivision 2 , the holder of the license may purchase additional licenses or permits for taking deer and may take additional deer under those licenses or permits, provided the holder adheres to the bag limits established for that permit area.
 
 (b) A person who obtains a license under paragraph (a) must allow public deer hunting on their land during that deer hunting season, with the exception of the first Saturday and Sunday during the deer hunting season applicable to the license issued under section 97A.475, subdivision 2 , clause (5).
 
@@ -3676,7 +3866,7 @@ The commissioner may issue, without a fee, licenses to take wild animals for the
 
 ### History:
 
-1986 c 386 art 1 s 61 ; 1987 c 384 art 1 s 7 ; 1993 c 172 s 55 ; 1993 c 231 s 26 ; 1994 c 623 art 1 s 23 ; 1994 c 632 art 2 s 24 ; 1997 c 95 s 1 ; 2000 c 473 s 3 ; 2001 c 185 s 28 ; 2003 c 128 art 1 s 56 ,57; 2005 c 56 s 1 ; 2005 c 146 s 14 ; 2007 c 131 art 1 s 26 ; 2008 c 368 art 2 s 24 ; 2009 c 176 art 2 s 20
+1986 c 386 art 1 s 61 ; 1987 c 384 art 1 s 7 ; 1993 c 172 s 55 ; 1993 c 231 s 26 ; 1994 c 623 art 1 s 23 ; 1994 c 632 art 2 s 24 ; 1997 c 95 s 1 ; 2000 c 473 s 3 ; 2001 c 185 s 28 ; 2003 c 128 art 1 s 56 ,57; 2005 c 56 s 1 ; 2005 c 146 s 14 ; 2007 c 131 art 1 s 26 ; 2008 c 368 art 2 s 24 ; 2009 c 176 art 2 s 20 ; 2012 c 277 art 1 s 35
 
 ## 97A.445 EXEMPTIONS FROM LICENSE REQUIREMENT.
 
@@ -3742,7 +3932,7 @@ A resident over age 18 may take small game by hunting without a license during o
 
 ### Subd. 3. Residents under age 16; small game.
 
-(a) A resident under age 16 must obtain a small game license in order to take small game by firearms or bow and arrow without paying the applicable fees under section 97A.475 , subdivisions 2, 4, and 5, if the resident is:
+(a) A resident under age 16 may not obtain a small game license but may take small game by firearms or bow and arrow without a license if the resident is:
 
 (1) age 14 or 15 and possesses a firearms safety certificate;
 
@@ -3752,41 +3942,69 @@ A resident over age 18 may take small game by hunting without a license during o
 
 (4) age 12 or under and is accompanied by a parent or guardian.
 
-(b) A resident under age 16 may take small game by trapping without a small game license, but a resident 13 years of age or older must have a trapping license. A resident under age 13 may trap without a trapping license, but may not register fisher, otter, bobcat, or pine marten unless the resident is at least age five. Any fisher, otter, bobcat, or pine marten taken by a resident under age five must be included in the limit of the accompanying parent or guardian.
+(b) A resident under age 16 may take small game, other than wolves, by trapping without a small game license, but a resident 13 years of age or older must have a trapping license. A resident under age 13 may trap small game, other than wolves, without a trapping license, but may not register fisher, otter, bobcat, or pine marten unless the resident is at least age five. Any fisher, otter, bobcat, or pine marten taken by a resident under age five must be included in the limit of the accompanying parent or guardian.
 
-(c) A resident under age 12 may apply for a turkey license and may take a turkey without a firearms safety certificate if the resident is accompanied by an adult parent or guardian who has a firearms safety certificate.
+(c) A resident under age 13 must obtain a free turkey license to take turkey and may take a turkey without a firearms safety certificate if the resident is accompanied by an adult parent or guardian who has a firearms safety certificate.
 
-(d) A resident under age 12 may apply for a prairie chicken license and may take a prairie chicken without a firearms safety certificate if the resident is accompanied by an adult parent or guardian who has a firearms safety certificate.
+(d) A resident under age 13 may apply for a prairie chicken license and may take a prairie chicken without a firearms safety certificate if the resident is accompanied by an adult parent or guardian who has a firearms safety certificate.
 
-### Subd. 3a. Nonresidents under age 18; small game.
+[See Note.]
 
-(a) A nonresident under age 18 may obtain a small game license at the resident fee under section 97A.475 , subdivision 2, clause (2), if the nonresident:
+### Subd. 3a.
 
-(1) possesses a firearms safety certificate; or
+[Repealed, 2012 c 277 art 2 s 37]
 
-(2) if age 13 or under, is accompanied by a parent or guardian when purchasing the license.
+[See Note.]
 
-(b) A nonresident age 13 or under must be accompanied by a parent or guardian to take small game. A nonresident age 12 or under is not required to possess a firearms safety certificate under section 97B.020 to take small game.
+### Subd. 3b. Nonresidents under age 18; small game.
 
-### Subd. 4. Persons under age 16; big game.
+(a) A nonresident age 16 or over and under age 18 may take small game by firearms or archery and may obtain a small game license at the youth fee under section 97A.475, subdivision 3 , paragraph (a), clause (14), if the nonresident possesses a firearms safety certificate.
 
-(a) A person age 12, 13, 14, or 15 may not obtain a license to take big game unless the person possesses a firearms safety certificate. A person age 12 or 13 must be accompanied by a parent or guardian to hunt big game.
+(b) A nonresident under age 16 may take small game by firearms or archery and may obtain a small game license without paying the applicable fees under section 97A.475 , subdivisions 3, 4, and 5, if the nonresident is:
 
-(b) A person age 10 or 11 may take big game provided the person is under the direct supervision of a parent or guardian where the parent or guardian is within immediate reach. Until March 1, 2009, a person age 10 or 11 may take big game under a parent or guardian's license. Beginning March 1, 2009, a person age 10 or 11 must obtain a license in order to take big game and may obtain the license without paying the fee required under section 97A.475, subdivision 2 .
+(1) age 14 or 15 and possesses a firearms safety certificate;
 
-### Subd. 5. Nonresidents under age 16.
+(2) age 13, possesses a firearms safety certificate, and is accompanied by a parent or guardian; or
 
-(a) A nonresident under the age of 16 may take fish by angling without a license if a parent or guardian has a fishing license. Fish taken by a nonresident under the age of 16 without a license must be included in the limit of the parent or guardian.
+(3) age 12 or under and is accompanied by a parent or guardian.
 
-(b) A nonresident under age 16 may purchase a fishing license at the resident fee or be included under a nonresident family license, take fish by angling, and possess a limit of fish.
+[See Note.]
+
+### Subd. 4. Residents under age 13; big game.
+
+A resident age ten or over and under age 13 may take big game, provided the person is under the direct supervision of a parent or guardian where the parent or guardian is within immediate reach. A resident age ten or over and under age 13 must obtain a license to take big game and may obtain the license without paying the fee required under section 97A.475, subdivision 2 .
+
+[See Note.]
+
+### Subd. 4a. Nonresidents under age 16; big game.
+
+(a) A nonresident age 12, 13, 14, or 15 may not obtain a license to take big game unless the person possesses a firearms safety certificate. A nonresident age 12 or 13 must be accompanied by a parent or guardian to hunt big game.
+
+(b) A nonresident age 10 or 11 may take big game provided the person is under the direct supervision of a parent or guardian where the parent or guardian is within immediate reach. A nonresident age 10 or 11 must obtain a license to take big game and must pay the fee required under section 97A.475, subdivision 3 .
+
+### Subd. 5. Nonresident youth; angling.
+
+(a) A nonresident under age 16 may:
+
+(1) take fish by angling without a license if a parent or guardian has a fishing license. Fish taken by a nonresident under age 16 without a license must be included in the limit of the parent or guardian;
+
+(2) purchase a youth fishing license under section 97A.475, subdivision 7 , paragraph (a), clause (8), and possess a limit of fish; or
+
+(3) be included under a nonresident family angling license and possess a limit of fish.
+
+(b) A nonresident age 16 or over and under age 18 must purchase a youth license to angle under section 97A.475, subdivision 7 , paragraph (a), clause (8).
+
+[See Note.]
 
 ### Subd. 6. Nonresidents under age 16 attending camps; fishing.
 
 A nonresident under the age of 16 that is attending a camp conducted by a nonprofit organization may take fish by angling in adjacent and connected public waters without a license. The organization must have a certificate from the commissioner that describes the public waters where the fishing is allowed. The nonresident must possess a document, prescribed by the commissioner, for identification of the nonresident and the authorized fishing waters. The document must be signed and dated within the current calendar year by the person in charge of the camp.
 
-### Subd. 7. Residents over age 65; spearing.
+### Subd. 7.
 
-A resident age 65 or over may take fish by spearing without a spearing license if the resident has an angling license.
+[Repealed, 2012 c 277 art 2 s 37]
+
+[See Note.]
 
 ### Subd. 8. Residents 90 years of age or older; fishing.
 
@@ -3794,7 +4012,21 @@ A resident age 90 or older may take fish without a license.
 
 ### History:
 
-1986 c 386 art 1 s 63 ; 1987 c 149 art 1 s 30 ,31; 1989 c 168 s 1 ; 1Sp1995 c 1 s 22 ; 1996 c 410 s 26 ,27; 2002 c 323 s 5 ; 2005 c 146 s 15 ,16; 2007 c 57 art 1 s 86 ; 2007 c 131 art 1 s 28 ; 2008 c 368 art 2 s 25 ,26; 2009 c 176 art 2 s 23 ,24,64
+1986 c 386 art 1 s 63 ; 1987 c 149 art 1 s 30 ,31; 1989 c 168 s 1 ; 1Sp1995 c 1 s 22 ; 1996 c 410 s 26 ,27; 2002 c 323 s 5 ; 2005 c 146 s 15 ,16; 2007 c 57 art 1 s 86 ; 2007 c 131 art 1 s 28 ; 2008 c 368 art 2 s 25 ,26; 2009 c 176 art 2 s 23 ,24,64; 2012 c 277 art 1 s 36 -38; art 2 s 6-9,37,38
+
+NOTE: The amendments to subdivisions 3 and 5 by Laws 2012, chapter 277, article 2, sections 6 and 9, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
+
+NOTE: Subdivisions 3a and 7 are repealed by Laws 2012, chapter 277, article 2, section 37, effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
+
+NOTE: Subdivision 3b, as added by Laws 2012, chapter 277, article 2, section 7, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
+
+NOTE: The amendments to subdivision 4 by Laws 2012, chapter 277, article 2, section 8, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38. Subdivision 4 was also amended by Laws 2012, chapter 277, article 1, section 37. Until March 1, 2013, subdivision 4 reads as follows:
+
+### "Subd. 4. Residents under age 16; big game.
+
+(a) A resident age 12, 13, 14, or 15 may not obtain a license to take big game unless the person possesses a firearms safety certificate. A resident age 12 or 13 must be accompanied by a parent or guardian to hunt big game.
+
+(b) A resident age 10 or 11 may take big game provided the person is under the direct supervision of a parent or guardian where the parent or guardian is within immediate reach. A resident age 10 or 11 must obtain a license to take big game and may obtain the license without paying the fee required under section 97A.475, subdivision 2 ."
 
 ## 97A.455 NONRESIDENT STUDENTS; FISHING, SMALL GAME, AND BIG GAME.
 
@@ -3912,13 +4144,15 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (b) The fees for a resident lifetime angling license are:
 
-(1) age 3 and under, $227;
+(1) age 3 and under, $304;
 
-(2) age 4 to age 15, $300;
+(2) age 4 to age 15, $415;
 
-(3) age 16 to age 50, $383; and
+(3) age 16 to age 50, $508; and
 
-(4) age 51 and over, $203.
+(4) age 51 and over, $335.
+
+[See Note.]
 
 ### Subd. 2a. Lifetime spearing license; fee.
 
@@ -3940,27 +4174,31 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (b) The fees for a resident lifetime angling and spearing license are:
 
-(1) age 3 and under, $485;
+(1) age 3 and under, $380;
 
-(2) age 4 to age 15, $620;
+(2) age 4 to age 15, $509;
 
-(3) age 16 to age 50, $755; and
+(3) age 16 to age 50, $617; and
 
-(4) age 51 and over, $376.
+(4) age 51 and over, $386.
+
+[See Note.]
 
 ### Subd. 3. Lifetime small game hunting license; fee.
 
-(a) A resident lifetime small game hunting license authorizes a person to hunt and trap small game in the state. The license authorizes those hunting and trapping activities authorized by the annual resident small game hunting and trapping licenses. The license does not include a turkey stamp validation or any other hunting stamps required by law.
+(a) A resident lifetime small game hunting license authorizes a person to hunt and trap small game, other than wolves, in the state. The license authorizes those hunting and trapping activities authorized by the annual resident small game hunting license and the trapping license for fur-bearing animals other than wolves. The license does not include a turkey stamp validation or any other hunting stamps required by law.
 
 (b) The fees for a resident lifetime small game hunting license are:
 
-(1) age 3 and under, $217;
+(1) age 3 and under, $223;
 
-(2) age 4 to age 15, $290;
+(2) age 4 to age 15, $301;
 
-(3) age 16 to age 50, $363; and
+(3) age 16 to age 50, $430; and
 
-(4) age 51 and over, $213.
+(4) age 51 and over, $274.
+
+[See Note.]
 
 ### Subd. 4. Lifetime deer hunting license; fee.
 
@@ -3968,31 +4206,35 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (b) The fees for a resident lifetime firearm or archery deer hunting license are:
 
-(1) age 3 and under, $337;
+(1) age 3 and under, $406;
 
-(2) age 4 to age 15, $450;
+(2) age 4 to age 15, $538;
 
-(3) age 16 to age 50, $573; and
+(3) age 16 to age 50, $656; and
 
-(4) age 51 and over, $383.
+(4) age 51 and over, $468.
+
+[See Note.]
 
 ### Subd. 5. Lifetime sporting license; fee.
 
-(a) A resident lifetime sporting license authorizes a person to take fish by angling and hunt and trap small game in the state. The license authorizes those activities authorized by the annual resident angling, resident small game hunting, and resident trapping licenses. The license does not include a trout and salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
+(a) A resident lifetime sporting license authorizes a person to take fish by angling and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling and resident small game hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout and salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
 
 (b) The fees for a resident lifetime sporting license are:
 
-(1) age 3 and under, $357;
+(1) age 3 and under, $528;
 
-(2) age 4 to age 15, $480;
+(2) age 4 to age 15, $728;
 
-(3) age 16 to age 50, $613; and
+(3) age 16 to age 50, $861; and
 
-(4) age 51 and over, $413.
+(4) age 51 and over, $602.
+
+[See Note.]
 
 ### Subd. 5a. Lifetime sporting with spearing option license; fee.
 
-(a) A resident lifetime sporting with spearing option license authorizes a person to take fish by angling or spearing and hunt and trap small game in the state. The license authorizes those activities authorized by the annual resident angling, spearing, resident small game hunting, and resident trapping licenses. The license does not include a trout and salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
+(a) A resident lifetime sporting with spearing option license authorizes a person to take fish by angling or spearing and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling, spearing, and resident small game hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout and salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
 
 (b) The fees for a resident lifetime sporting with spearing option license are:
 
@@ -4006,7 +4248,9 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 ### History:
 
-2000 c 341 s 5 ; 1Sp2001 c 2 s 108 -110; 2002 c 351 s 8 ,9; 2007 c 57 art 1 s 89 ,90; 2008 c 368 art 2 s 27 ,28; 2009 c 176 art 2 s 26 -29
+2000 c 341 s 5 ; 1Sp2001 c 2 s 108 -110; 2002 c 351 s 8 ,9; 2007 c 57 art 1 s 89 ,90; 2008 c 368 art 2 s 27 ,28; 2009 c 176 art 2 s 26 -29; 2012 c 277 art 1 s 39 -41; art 2 s 10-14,38
+
+NOTE: The amendments to subdivisions 2, 2b, 3, 4, and 5 by Laws 2012, chapter 277, article 2, sections 10 to 14, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97A.474 NONRESIDENT LIFETIME LICENSES.
 
@@ -4026,13 +4270,15 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (b) The fees for a nonresident lifetime angling license are:
 
-(1) age 3 and under, $447;
+(1) age 3 and under, $726;
 
-(2) age 4 to age 15, $600;
+(2) age 4 to age 15, $925;
 
-(3) age 16 to age 50, $773; and
+(3) age 16 to age 50, $1,054; and
 
-(4) age 51 and over, $513.
+(4) age 51 and over, $702.
+
+[See Note.]
 
 ### Subd. 3. Nonresident lifetime small game hunting license; fee.
 
@@ -4050,7 +4296,9 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 ### History:
 
-2000 c 341 s 6 ; 1Sp2001 c 2 s 111 ,112; 2008 c 368 art 2 s 29
+2000 c 341 s 6 ; 1Sp2001 c 2 s 111 ,112; 2008 c 368 art 2 s 29 ; 2012 c 277 art 2 s 15 ,38
+
+NOTE: The amendment to subdivision 2 by Laws 2012, chapter 277, article 2, section 15, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97A.4742 LIFETIME FISH AND WILDLIFE TRUST FUND.
 
@@ -4066,9 +4314,9 @@ Money in the lifetime fish and wildlife trust fund shall be invested by the Stat
 
 By October 15 of each even-numbered year, the commissioner shall report on the adequacy of lifetime license fees and make specific requests for fee adjustments for the lifetime licenses to the legislative committees with jurisdiction over environment and natural resources finance and the commissioner of management and budget. The commissioner of management and budget shall review the fee report and make recommendations to the governor and legislature for each fee category under sections 97A.473 and 97A.474 , as part of the biennial budget, under sections 16A.10 and 16A.11 .
 
-### Subd. 4. Annual report.
+### Subd. 4.
 
-By December 15 each year, the commissioner shall submit a report to the legislative committees having jurisdiction over environment and natural resources appropriations and environment and natural resources policy. The report shall state the amount of revenue received in and expenditures made from revenue transferred from the lifetime fish and wildlife trust fund to the game and fish fund. The report may be included in the game and fish fund report required by section 97A.055, subdivision 4 . The commissioner shall make the annual report available to the public.
+[Repealed, 2012 c 272 s 98 ]
 
 ### History:
 
@@ -4084,73 +4332,97 @@ A license shall be issued when the requirements of the law are met and the licen
 
 Fees for the following licenses, to be issued to residents only, are:
 
-(1) for persons age 18 or over and under age 65 to take small game, $12.50;
+(1) for persons age 18 or over and under age 65 to take small game, $15.50;
 
-(2) for persons ages 16 and 17 and age 65 or over, $6 to take small game;
+(2) for persons age 65 or over, $7 to take small game;
 
-(3) for persons age 18 or over to take turkey, $23;
+(3) for persons age 18 or over to take turkey, $26;
 
-(4) for persons under age 18 to take turkey, $12;
+(4) for persons age 13 or over and under age 18 to take turkey, $5;
 
-(5) for persons age 18 or over to take deer with firearms during the regular firearms season, $26;
+(5) for persons age 18 or over to take deer with firearms during the regular firearms season, $30;
 
-(6) for persons age 18 or over to take deer by archery, $26;
+(6) for persons age 18 or over to take deer by archery, $30;
 
-(7) for persons age 18 or over to take deer by muzzleloader during the muzzleloader season, $26;
+(7) for persons age 18 or over to take deer by muzzleloader during the muzzleloader season, $30;
 
-(8) to take moose, for a party of not more than six persons, $310;
+(8) to take moose, for a party of not more than six persons, $356;
 
-(9) to take bear, $38;
+(9) to take bear, $44;
 
-(10) to take elk, for a party of not more than two persons, $250;
+(10) to take elk, for a party of not more than two persons, $287;
 
 (11) to take Canada geese during a special season, $4;
 
-(12) to take prairie chickens, $20;
+(12) to take prairie chickens, $23;
 
-(13) for persons under age 18 to take deer with firearms during the regular firearms season, $13;
+(13) for persons age 13 or over and under age 18 to take deer with firearms during the regular firearms season, $5;
 
-(14) for persons under age 18 to take deer by archery, $13; and
+(14) for persons age 13 or over and under age 18 to take deer by archery, $5;
 
-(15) for persons under age 18 to take deer by muzzleloader during the muzzleloader season, $13.
+(15) for persons age 13 or over and under age 18 to take deer by muzzleloader during the muzzleloader season, $5;
+
+(16) for persons age 18 or over to take small game for a consecutive 72-hour period selected by the licensee, $19, of which an amount equal to: one-half of the fee for the migratory waterfowl stamp under subdivision 5, clause (1), shall be deposited in the waterfowl habitat improvement account under section 97A.075, subdivision 2 ; one-half of the fee for the pheasant stamp under subdivision 5, clause (2), shall be deposited in the pheasant habitat improvement account under section 97A.075, subdivision 4 ; and one-half of the small game surcharge under subdivision 4, shall be deposited in the wildlife acquisition account;
+
+(17) for persons age 16 or over and under age 18 to take small game, $5; and
+
+(18) to take wolf, $30.
+
+[See Note.]
 
 ### Subd. 3. Nonresident hunting.
 
 (a) Fees for the following licenses, to be issued to nonresidents, are:
 
-(1) for persons age 18 or over to take small game, $73;
+(1) for persons age 18 or over to take small game, $90.50;
 
-(2) for persons age 18 or over to take deer with firearms during the regular firearms season, $135;
+(2) for persons age 18 or over to take deer with firearms during the regular firearms season, $160;
 
-(3) for persons age 18 or over to take deer by archery, $135;
+(3) for persons age 18 or over to take deer by archery, $160;
 
-(4) for persons age 18 or over to take deer by muzzleloader during the muzzleloader season, $135;
+(4) for persons age 18 or over to take deer by muzzleloader during the muzzleloader season, $160;
 
-(5) to take bear, $195;
+(5) to take bear, $225;
 
-(6) for persons age 18 and older to take turkey, $78;
+(6) for persons age 18 or over to take turkey, $91;
 
-(7) for persons under age 18 to take turkey, $12;
+(7) for persons age 13 or over and under age 18 to take turkey, $13;
 
-(8) to take raccoon or bobcat, $155;
+(8) to take raccoon or bobcat, $178;
 
 (9) to take Canada geese during a special season, $4;
 
-(10) for persons under age 18 to take deer with firearms during the regular firearms season in any open season option or time period, $13;
+(10) for persons age 13 or over and under age 18 to take deer with firearms during the regular firearms season in any open season option or time period, $15;
 
-(11) for persons under age 18 to take deer by archery, $13; and
+(11) for persons age 13 or over and under age 18 to take deer by archery, $15;
 
-(12) for persons under age 18 to take deer during the muzzleloader season, $13.
+(12) for persons age 13 or over and under age 18 to take deer during the muzzleloader season, $15;
 
-(b) A $5 surcharge shall be added to nonresident hunting licenses issued under paragraph (a), clauses (1) to (8). An additional commission may not be assessed on this surcharge.
+(13) for persons age 18 or over to take small game for a consecutive 72-hour period selected by the licensee, $75, of which an amount equal to: one-half of the fee for the migratory waterfowl stamp under subdivision 5, clause (1), shall be deposited in the waterfowl habitat improvement account under section 97A.075, subdivision 2 ; one-half of the fee for the pheasant stamp under subdivision 5, clause (2), shall be deposited in the pheasant habitat improvement account under section 97A.075, subdivision 4 ; and one-half of the small game surcharge under subdivision 4, shall be deposited into the wildlife acquisition account;
 
-### Subd. 3a. Deer license surcharge.
+(14) for persons age 16 and over and under age 18 to take small game, $15; and
 
-A person may agree to add a donation of $1, $3, or $5 to the fees for annual resident and nonresident licenses to take deer by firearms or archery established under subdivisions 2, clauses (5), (6), (7), (11), and (13), and 3, clauses (2), (3), (4), and (9). Beginning March 1, 2008, fees for bonus licenses to take deer by firearms or archery established under section 97B.301, subdivision 4 , must be increased by a surcharge of $1. An additional commission may not be assessed on the donation or surcharge and the following statement must be included in the annual deer hunting regulations: "The deer license donations and surcharges are being paid by hunters for deer management, including assisting with the costs of processing deer donated for charitable purposes."
+(15) to take wolf, $250.
 
-### Subd. 4. Small game surcharge.
+(b) A $5 surcharge shall be added to nonresident hunting licenses issued under paragraph (a), clauses (1) to (6) and (8). An additional commission may not be assessed on this surcharge.
 
-Fees for annual licenses to take small game must be increased by a surcharge of $6.50. An additional commission may not be assessed on the surcharge and the following statement must be included in the annual small game hunting regulations: "This $6.50 surcharge is being paid by hunters for the acquisition and development of wildlife lands."
+[See Note.]
+
+### Subd. 3a. Deer license donation and surcharge.
+
+(a) A person may agree to add a donation of $1, $3, or $5 to the fees for annual resident and nonresident licenses to take deer by firearms or archery established under subdivisions 2, clauses (5), (6), (7), (11), and (13), and 3, paragraph (a), clauses (2), (3), (4), and (9).
+
+(b) Beginning March 1, 2008, fees for bonus licenses to take deer by firearms or archery established under section 97B.301, subdivision 4 , must be increased by a surcharge of $1.
+
+(c) An additional commission may not be assessed on the donation or surcharge.
+
+### Subd. 4. Small game surcharge and donation.
+
+(a) Fees for annual licenses to take small game must be increased by a surcharge of $6.50, except licenses under subdivisions 2, clauses (16) and (17); and 3, paragraph (a), clause (13). An additional commission may not be assessed on the surcharge and the following statement must be included in the annual small game hunting regulations: "This $6.50 surcharge is being paid by hunters for the acquisition and development of wildlife lands."
+
+(b) A person may agree to add a donation of $1, $3, or $5 to the fees for annual resident and nonresident licenses to take small game. An additional commission may not be assessed on the donation. The following statement must be included in the annual small game hunting regulations: "The small game license donations are being paid by hunters for administration of the walk-in access program."
+
+[See Note.]
 
 ### Subd. 5. Hunting stamps.
 
@@ -4164,41 +4436,65 @@ Fees for the following stamps and stamp validations are:
 
 Fees for the following licenses, to be issued to residents only, are:
 
-(1) to take fish by angling, $17;
+(1) for persons age 18 or over to take fish by angling, $22;
 
-(2) to take fish by angling, for a combined license for a married couple, $25;
+(2) for persons age 18 or over to take fish by angling, for a combined license for a married couple, $35;
 
-(3) to take fish by spearing from a dark house, $17; and
+(3) for persons age 18 or over to take fish by spearing from a dark house, $5, and the person must possess an angling license;
 
-(4) to take fish by angling for a 24-hour period selected by the licensee, $8.50.
+(4) for persons age 18 or over to take fish by angling for a 24-hour period selected by the licensee, $10;
+
+(5) for persons age 18 or over to take fish by angling for a consecutive 72-hour period selected by the licensee, $12;
+
+(6) for persons age 18 or over to take fish by angling for three consecutive years, $63; and
+
+(7) for persons age 16 or over and under age 18 to take fish by angling, $5.
+
+[See Note.]
 
 ### Subd. 7. Nonresident fishing.
 
 (a) Fees for the following licenses, to be issued to nonresidents, are:
 
-(1) to take fish by angling, $37.50;
+(1) for persons age 18 or over to take fish by angling, $40;
 
-(2) to take fish by angling limited to seven consecutive days selected by the licensee, $26.50;
+(2) for persons age 18 or over to take fish by angling limited to seven consecutive days selected by the licensee, $33;
 
-(3) to take fish by angling for a 72-hour period selected by the licensee, $22;
+(3) for persons age 18 or over to take fish by angling for a consecutive 72-hour period selected by the licensee, $27;
 
-(4) to take fish by angling for a combined license for a family for one or both parents and dependent children under the age of 16, $50.50;
+(4) for persons age 18 or over to take fish by angling for a combined license for a family for one or both parents and dependent children under the age of 16, $55;
 
-(5) to take fish by angling for a 24-hour period selected by the licensee, $8.50;
+(5) for persons age 18 or over to take fish by angling for a 24-hour period selected by the licensee, $12;
 
-(6) to take fish by angling for a combined license for a married couple, limited to 14 consecutive days selected by one of the licensees, $38.50; and
+(6) to take fish by angling for a combined license for a married couple, limited to 14 consecutive days selected by one of the licensees, $43;
 
-(7) to take fish by spearing from a dark house, $37.50.
+(7) for persons age 18 or over to take fish by spearing from a dark house, $10, and the person must possess an angling license; and
 
-(b) A $2 surcharge shall be added to all nonresident fishing licenses, except licenses issued under paragraph (a), clause (5), and licenses purchased at the resident fee by nonresidents under age 16 under section 97A.451, subdivision 5 , paragraph (b). An additional commission may not be assessed on this surcharge.
+(8) for persons age 16 or over and under age 18 to take fish by angling, $5.
 
-### Subd. 8. Minnesota sporting.
+(b) A $5 surcharge shall be added to all nonresident fishing licenses, except licenses issued under paragraph (a), clauses (5) and (8). An additional commission may not be assessed on this surcharge.
 
-The commissioner shall issue Minnesota sporting licenses to residents only. The licensee may take fish by angling and small game. The fee for the license is:
+[See Note.]
 
-(1) for an individual, $23; and
+### Subd. 8. Minnesota sporting; super sports.
 
-(2) for a combined license for a married couple to take fish and for one spouse to take small game, $32.
+(a) The commissioner shall issue Minnesota sporting licenses to residents only. The licensee may take fish by angling and small game. The fee for the license is:
+
+(1) for an individual, $31.50; and
+
+(2) for a combined license for a married couple to take fish and for one spouse to take small game, $45.50.
+
+(b) The commissioner shall issue Minnesota super sports licenses to residents only. The licensee may take fish by angling, including trout; small game, including pheasant and waterfowl; and deer by firearms or muzzleloader or by archery. The fee for the super sports license, including all required stamp validations is:
+
+(1) for an individual age 18 or over, $92.50; and
+
+(2) for a combined license for a married couple to take fish, including the trout and salmon stamp validation, and for one spouse to take small game, including pheasant and waterfowl, and deer, $118.50.
+
+(c) Revenue for the stamp endorsements under paragraph (b) shall be deposited according to section 97A.075, subdivisions 2 , 3, and 4.
+
+(d) Revenue for the deer license endorsement under paragraph (b) shall be deposited according to section 97A.075, subdivision 1 .
+
+[See Note.]
 
 ### Subd. 9.
 
@@ -4216,23 +4512,27 @@ A person may agree to purchase a walleye stamp validation for $5.
 
 Fees for the following licenses are:
 
-(1) annual for a fish house, dark house, or shelter that is not rented, $11.50;
+(1) annual for a fish house, dark house, or shelter that is not rented, $15;
 
-(2) annual for a fish house, dark house, or shelter that is rented, $26;
+(2) annual for a fish house, dark house, or shelter that is rented, $30;
 
-(3) three-year for a fish house, dark house, or shelter that is not rented, $34.50; and
+(3) three-year for a fish house, dark house, or shelter that is not rented, $42; and
 
-(4) three-year for a fish house, dark house, or shelter that is rented, $78.
+(4) three-year for a fish house, dark house, or shelter that is rented, $87.
+
+[See Note.]
 
 ### Subd. 12. Fish houses, dark houses, and shelters; nonresident.
 
 Fees for fish house, dark house, and shelter licenses for a nonresident are:
 
-(1) annual, $33;
+(1) annual, $37;
 
-(2) seven consecutive days, $19; and
+(2) seven consecutive days selected by the licensee, $21; and
 
-(3) three-year, $99.
+(3) three-year, $111.
+
+[See Note.]
 
 ### Subd. 13. Netting whitefish and ciscoes for personal consumption.
 
@@ -4278,17 +4578,21 @@ The fee for a taxidermist license, to be issued for a three-year period to resid
 
 (2) for persons under age 18, $27.50.
 
-### Subd. 20. Trapping license.
+### Subd. 20. Trapping licenses.
 
-The fee for a license to trap fur-bearing animals is:
+(a) The fee for a license to trap fur-bearing animals, other than wolves, is:
 
-(1) for residents over age 13 and under age 18, $6;
+(1) for residents over age 13 and under age 18, $5;
 
-(2) for residents age 18 or over and under age 65, $20;
+(2) for residents age 18 or over and under age 65, $23;
 
-(3) for residents age 65 or over, $10; and
+(3) for residents age 65 or over, $11.50; and
 
-(4) for nonresidents, $73.
+(4) for nonresidents, $84.
+
+(b) The fee for a license to trap wolves is $30, to be issued to residents only.
+
+[See Note.]
 
 ### Subd. 21. Fur buying and selling; residents.
 
@@ -4444,21 +4748,29 @@ The fee for the licenses to deal in frogs that are to be used for purposes other
 
 The fees for duplicate licenses are:
 
-(1) for licenses to take big game, $5; and
+(1) for licenses to take big game, $5, except licenses issued under subdivision 8, paragraph (b); and
 
 (2) for other licenses, $2.
 
+[See Note.]
+
 ### Subd. 44. Replacement licenses.
 
-The fee for a replacement firearms deer license is $5.
+The fee for a replacement deer or turkey license is $5, except there is no fee for replacing a deer license issued under subdivision 8, paragraph (b).
+
+[See Note.]
 
 ### Subd. 45. Camp Ripley archery deer hunt.
 
-The application fee for the Camp Ripley archery deer hunt is $8.
+The application fee for the Camp Ripley archery deer hunt is $12.
+
+[See Note.]
 
 ### History:
 
-1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33
+1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38
+
+NOTE: The amendments to subdivisions 2, 3, 4, 6, 7, 8, 11, 12, 20, 43, 44, and 45 by Laws 2012, chapter 277, article 2, sections 16 to 27, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
@@ -4474,11 +4786,9 @@ All information required on a license application form must be furnished. The ap
 
 (b) The Social Security numbers collected by the commissioner on game and fish license applications are private data under section 13.355, subdivision 1 , and must be provided by the commissioner to the commissioner of human services for child support enforcement purposes. Title IV-D of the Social Security Act, United States Code, title 42, section 666(a)(13), requires the collection of Social Security numbers on game and fish license applications for child support enforcement purposes.
 
-(c) The commissioners of human services and natural resources shall request a waiver from the secretary of health and human services to exclude any applicant under the age of 16 from the requirement under this section and under cross-country ski licensing sections to provide the applicant's Social Security number. If a waiver is granted, this section will be so amended effective January 1, 2006, or upon the effective date of the waiver, whichever is later.
-
 ### History:
 
-1Sp2003 c 14 art 10 s 2 ; 2004 c 228 art 1 s 22 ; 1Sp2005 c 1 art 2 s 101
+1Sp2003 c 14 art 10 s 2 ; 2004 c 228 art 1 s 22 ; 1Sp2005 c 1 art 2 s 101 ; 2012 c 277 art 1 s 48
 
 ## 97A.485 ISSUANCE OF LICENSES.
 
@@ -4548,13 +4858,9 @@ An agent must promptly deposit and remit all money received from the sale of lic
 
 ### Subd. 7. Electronic licensing system commission.
 
-The commissioner shall retain for the operation of the electronic licensing system the commission established under section 84.027, subdivision 15 , and issuing fees collected by the commissioner on all license fees collected, excluding:
+The commissioner shall retain for the operation of the electronic licensing system the commission established under section 84.027, subdivision 15 , and issuing fees collected by the commissioner on all license fees.
 
-(1) the small game surcharge;
-
-(2) the deer license surcharges or donations under section 97A.475, subdivisions 3 , paragraph (b), and 3a; and
-
-(3) $2.50 of the license fee for the licenses in section 97A.475, subdivisions 6, clauses (1) , (2), and (4), 7, 8, 12, and 13.
+[See Note.]
 
 ### Subd. 8.
 
@@ -4572,9 +4878,9 @@ A license to guide bear hunters may not be issued after the day before the openi
 
 The commissioner shall prescribe rules for the accounting and procedural requirements necessary to assure the efficient handling of licenses and license fees. The commissioner may, by rule, establish standards for the appointment and revocation of agents to assure the efficient distribution of licenses throughout the state.
 
-### Subd. 12. Youth deer license.
+### Subd. 12.
 
-The commissioner may, for a fee of $5.50, issue to a resident under the age of 16 a license, without a tag, to take deer with firearms. A youth holding a license issued under this subdivision may hunt under the license only if accompanied by a licensed hunter who is at least 18 years of age and possesses a valid tag. A deer taken by a youth holding a license issued under this subdivision must be promptly tagged by the licensed hunter accompanying the youth. Section 97B.301, subdivision 6 , does not apply to a youth holding a license issued under this subdivision.
+[Repealed, 2012 c 277 art 1 s 91 ]
 
 ### Subd. 13. One-day paper fishing licenses.
 
@@ -4582,7 +4888,9 @@ The commissioner must allow one-day paper fishing licenses to be sold by fishing
 
 ### History:
 
-1986 c 386 art 1 s 70 ; 1987 c 404 s 132 ; 1988 c 437 s 3 ; 1989 c 287 s 4 ; 1989 c 335 art 1 s 124 ; 1990 c 608 art 7 s 1 ; 1991 c 227 s 1 ; 1991 c 254 art 2 s 33 ; 1991 c 259 s 23 ; 1992 c 462 s 14 ; 1993 c 231 s 28 ,29; 1993 c 310 s 5 ; 1994 c 561 s 21 ,22; 1994 c 623 art 1 s 25 ; 1994 c 632 art 2 s 25 ; 1997 c 226 s 25 -27; 2000 c 463 s 14 ; 1Sp2001 c 2 s 116 ; 2002 c 376 s 9 ; 2003 c 128 art 1 s 74 ; 2004 c 255 s 32 -37; 2005 c 146 s 20 ; 1Sp2005 c 1 art 2 s 102 ,103; 2007 c 57 art 1 s 96 ; 2008 c 368 art 2 s 36
+1986 c 386 art 1 s 70 ; 1987 c 404 s 132 ; 1988 c 437 s 3 ; 1989 c 287 s 4 ; 1989 c 335 art 1 s 124 ; 1990 c 608 art 7 s 1 ; 1991 c 227 s 1 ; 1991 c 254 art 2 s 33 ; 1991 c 259 s 23 ; 1992 c 462 s 14 ; 1993 c 231 s 28 ,29; 1993 c 310 s 5 ; 1994 c 561 s 21 ,22; 1994 c 623 art 1 s 25 ; 1994 c 632 art 2 s 25 ; 1997 c 226 s 25 -27; 2000 c 463 s 14 ; 1Sp2001 c 2 s 116 ; 2002 c 376 s 9 ; 2003 c 128 art 1 s 74 ; 2004 c 255 s 32 -37; 2005 c 146 s 20 ; 1Sp2005 c 1 art 2 s 102 ,103; 2007 c 57 art 1 s 96 ; 2008 c 368 art 2 s 36 ; 2012 c 277 art 2 s 28 ,38
+
+NOTE: The amendment to subdivision 7 by Laws 2012, chapter 277, article 2, section 28, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## POSSESSION AND TRANSPORTATION OF WILD ANIMALS
 
@@ -4922,26 +5230,4 @@ The commissioner may, by rule, require persons taking, possessing, and transport
 
 1986 c 386 art 1 s 81 ; 1987 c 149 art 1 s 39 ; 1993 c 185 s 1 ; 1993 c 231 s 37 ; 1Sp2005 c 1 art 2 s 104 ; 2006 c 281 art 2 s 34
 
-## 97A.552 FISHING REGULATIONS; EXECUTIVE ORDER.
-
-### Subdivision 1. Order authorized.
-
-(a) The governor may by executive order:
-
-(1) require that fish that are lawfully taken by angling and possessed in Canada be brought into the state in-the-round;
-
-(2) authorize fish lawfully taken by angling in Canada to be transported within the state or out of the state by a nonresident;
-
-(3) require that a Minnesota resident transporting in Minnesota fish that have been taken by angling in Canada possess a Minnesota angling license; and
-
-(4) require that any advertisement of fishing resorts or facilities in Canada in printed or broadcast form originating or distributed within the state must contain a summary of the requirement of clause (1) and penalty for noncompliance.
-
-(b) An executive order issued under paragraph (a) is effective the day following the filing of a certified copy thereof in the Office of the Secretary of State, and remains in effect until rescinded by order of the governor.
-
-### Subd. 2. Penalty for noncompliance.
-
-A violation of an executive order imposing the requirement in subdivision 1, paragraph (a), clause (1), is a misdemeanor, and in addition to any criminal penalty imposed, fish brought into or transported within the state contrary to that executive order must be confiscated, and a penalty of $10 for each fish must be imposed.
-
-### History:
-
-1995 c 224 s 52 ; 1Sp1995 c 1 s 26
+97A.552 [Repealed, 2012 c 277 art 1 s 91 ]
