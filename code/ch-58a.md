@@ -180,8 +180,6 @@ This subdivision is subject to final approval by the United States Department of
 
 An individual, unless specifically exempted from this chapter under subdivision 2, shall not engage in the business of a mortgage loan originator with respect to a dwelling located in this state without first obtaining and maintaining a license under this chapter. An individual may not engage in the mortgage loan business unless the individual is employed and supervised by an entity which is either licensed or exempt from licensing under chapter 58. A licensed mortgage loan originator must register with and maintain a valid unique identifier issued by the Nationwide Mortgage Licensing System and Registry.
 
-[See Note.]
-
 ### Subd. 2. Exemptions.
 
 The following are exempt from this chapter:
@@ -203,8 +201,6 @@ A loan processor or underwriter who is an independent contractor may not engage 
 ### History:
 
 2010 c 347 art 4 s 3
-
-NOTE: Subdivision 1, as added by Laws 2010, chapter 347, article 4, section 3, is effective July 31, 2010, or a later date approved by the secretary of the United States Department of Housing and Urban Development, under the authority granted in Public Law 110-289, section 1508(a). Laws 2010, chapter 347, article 4, section 3, the effective date.
 
 ## 58A.04 STATE LICENSE AND REGISTRATION APPLICATION AND ISSUANCE.
 
