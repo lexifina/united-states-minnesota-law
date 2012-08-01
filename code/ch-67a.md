@@ -66,8 +66,6 @@ TOWNSHIP MUTUAL FIRE INSURANCE COMPANIES
 
 67A.26 | PENALTIES.
 
-FARMERS MUTUAL FIRE INSURANCE COMPANIES
-
 67A.27 | [Repealed, 2011 c 61 s 9 ]
 
 67A.28 | [Repealed, 2011 c 61 s 9 ]
@@ -120,29 +118,29 @@ It shall be lawful for any number of persons, not less than 25, residing in adjo
 
 (a) A township mutual fire insurance company may be authorized to write business in up to nine adjoining counties in the aggregate at the same time. If policyholder surplus is at least $500,000 as reported in the company's last annual financial statement filed with the commissioner, the company may, if approval has been granted by the commissioner, be authorized to write business in ten or more counties in the aggregate at the same time, subject to a maximum of 20 adjoining counties, in accordance with the following schedule:
 
- | Number of Counties |  | Surplus Requirement | 
+Number of Counties | Surplus Requirement | 
 
- | 10 |  | $500,000 | 
+10 | $500,000 | 
 
- | 11 |  | 600,000 | 
+11 | 600,000 | 
 
- | 12 |  | 700,000 | 
+12 | 700,000 | 
 
- | 13 |  | 800,000 | 
+13 | 800,000 | 
 
- | 14 |  | 900,000 | 
+14 | 900,000 | 
 
- | 15 |  | 1,000,000 | 
+15 | 1,000,000 | 
 
- | 16 |  | 1,100,000 | 
+16 | 1,100,000 | 
 
- | 17 |  | 1,200,000 | 
+17 | 1,200,000 | 
 
- | 18 |  | 1,300,000 | 
+18 | 1,300,000 | 
 
- | 19 |  | 1,400,000 | 
+19 | 1,400,000 | 
 
- | 20 |  | 1,500,000 | 
+20 | 1,500,000 | 
 
 (b) In the case of a merger of two or more companies having contiguous territories, the surviving company in the merger may transact business in the entire territory of the merged companies; however, the territory of the surviving company in the merger may not be larger than 20 counties.
 
@@ -460,15 +458,15 @@ The company may annul and cancel any policy after giving not less than ten days'
 
 ### Subdivision 1. Qualified risks.
 
-A township mutual fire insurance company may issue an insurance policy for qualified and secondary property as defined in section 67A.14, subdivision 1 , in combination with a policy issued by an insurer authorized to sell property and casualty insurance in this state. The portions of the combination policy issued by a township mutual insurance company are excluded from all provisions of the insurance laws of this state as provided in section 67A.25, subdivision 2 .
+A township mutual fire insurance company may issue an insurance policy for qualified and secondary property as defined in section 67A.14, subdivision 1 , in combination with a policy issued by an insurer authorized to sell property and casualty insurance in this state. The portions of the combination policy issued by a township mutual insurance company, including those that insure dwellings, whether or not owner occupied, are excluded from all provisions of the insurance laws of this state as provided in section 67A.25, subdivision 2 .
 
 ### Subd. 2. Homeowner's risks.
 
-A township mutual fire insurance company may issue policies known as "homeowner's insurance" as defined in section 65A.27, subdivision 4 , only in combination with a policy issued by an insurer authorized to sell property and casualty insurance in this state. All portions of the combination policy providing homeowner's insurance, including those issued by a township mutual insurance company, are subject to the provisions of chapter 65A and sections 72A.20 and 72A.201 .
+A township mutual fire insurance company may market and issue policies known as "homeowner's insurance" as defined in section 65A.27, subdivision 4 , only in combination with a policy issued by an insurer authorized to sell property and casualty insurance in this state. All portions of the combination policy providing homeowner's insurance, including those issued by a township mutual insurance company, are subject to the provisions of chapter 65A and sections 72A.20 and 72A.201 .
 
 ### History:
 
-1994 c 564 s 1 ; 1998 c 297 s 1 ; 2004 c 202 s 2 ; 2009 c 178 art 1 s 39
+1994 c 564 s 1 ; 1998 c 297 s 1 ; 2004 c 202 s 2 ; 2009 c 178 art 1 s 39 ; 2012 c 162 s 1
 
 ## 67A.20 REINSURANCE.
 
@@ -604,8 +602,6 @@ Any officer of any such company, or employee thereof, who shall neglect or refus
 
 1967 c 395 art 8 s 26 ; 1971 c 23 s 8 ,9; 1986 c 444
 
-## FARMERS MUTUAL FIRE INSURANCE COMPANIES
-
 67A.27 [Repealed, 2011 c 61 s 9 ]
 
 67A.28 [Repealed, 2011 c 61 s 9 ]
@@ -650,7 +646,7 @@ Any officer of any such company, or employee thereof, who shall neglect or refus
 
 ### Subdivision 1. Organization and purpose.
 
-Not less than six duly licensed township mutual fire insurance companies or farmers mutual fire insurance companies may organize a mutual association for the purpose of reinsuring any part or all of any risk or risks, written by any of the member companies.
+Not less than six duly licensed township mutual fire insurance companies may organize a mutual association for the purpose of reinsuring any part or all of any risk or risks, written by any of the member companies.
 
 ### Subd. 2. Articles of incorporation, contents and filing.
 
@@ -674,7 +670,7 @@ The board of directors at its first meeting shall adopt bylaws, which shall be f
 
 ### History:
 
-1967 c 395 art 8 s 40 ; 1969 c 7 s 28 ; 1986 c 444 ; 2005 c 69 art 3 s 15
+1967 c 395 art 8 s 40 ; 1969 c 7 s 28 ; 1986 c 444 ; 2005 c 69 art 3 s 15 ; 2012 c 187 art 1 s 13
 
 ## 67A.41 PREMIUMS AND ASSESSMENTS.
 
