@@ -352,7 +352,7 @@ The following transactions are exempt from the provisions of this chapter:
 
 ### Subd. 2. Partial transactional exemptions.
 
-The following transactions are exempt from the provisions of sections 82A.03 ; 82A.04 ; 82A.05 ; 82A.07 ; 82A.08 ; 82A.11, subdivisions 2 and 4 ; 82A.14 ; 82A.16 ; and 82A.17 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
+The following transactions are exempt from the provisions of sections 82A.03 ; 82A.04 ; 82A.05 ; 82A.07 ; 82A.08 ; 82A.11 , subdivisions 2 and 4; 82A.14 ; 82A.16 ; and 82A.17 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
 
 (1) the offeror has given at least ten days prior written notice to the commissioner of its intention to offer or sell membership camping contracts to residents of this state pursuant to this exemption and paid a fee of $50;
 
