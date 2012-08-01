@@ -20,6 +20,8 @@ Section | Headnote
 
 13D.07 | CITATION.
 
+13D.08 | OPEN MEETING LAW CODED ELSEWHERE.
+
 ## 13D.01 MEETINGS MUST BE OPEN TO THE PUBLIC; EXCEPTIONS.
 
 ### Subdivision 1. In executive branch, local government.
@@ -72,8 +74,6 @@ of a public body; and
 
 (2) a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A.
 
-[See Note.]
-
 ### Subd. 2. Exceptions.
 
 This chapter does not apply
@@ -114,9 +114,7 @@ shall be available in the meeting room for inspection by the public while the go
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2
-
-NOTE: The amendment to subdivision 1 by Laws 2011, First Special Session chapter 8, article 8, section 2, is effective contingent on the approvals in Laws 2011, First Special Session chapter 8, articles 6, section 19, and 7, section 19. Laws 2011, First Special Session chapter 8, article 8, section 14.
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2 ,14
 
 ## 13D.015 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
 
@@ -150,11 +148,11 @@ If telephone or another electronic means is used to conduct a meeting, the entit
 
 ### Subd. 5. Notice.
 
-If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by electronic means, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its Web site at least ten days before the meeting.
+If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by electronic means, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its Web site at least ten days before any regular meeting as defined in section 13D.04, subdivision 1 .
 
 ### History:
 
-2009 c 80 s 1
+2009 c 80 s 1 ; 2012 c 290 s 63
 
 ## 13D.02 MEETINGS CONDUCTED BY INTERACTIVE TV; CONDITIONS.
 
@@ -405,3 +403,81 @@ This chapter may be cited as the "Minnesota Open Meeting Law."
 ### History:
 
 1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2
+
+## 13D.08 OPEN MEETING LAW CODED ELSEWHERE.
+
+### Subdivision 1. Board of Animal Health.
+
+Certain meetings of the Board of Animal Health are governed by section 35.0661, subdivision 1 .
+
+### Subd. 2. Minnesota Life and Health Guaranty Association.
+
+Meetings of the Minnesota Life and Health Guaranty Association Board of Directors are governed by section 61B.22 .
+
+### Subd. 3. Comprehensive Health Association.
+
+Certain meetings of the Comprehensive Health Association are governed by section 62E.10, subdivision 4 .
+
+### Subd. 4. Health Technology Advisory Committee.
+
+Certain meetings of the Health Technology Advisory Committee are governed by section 62J.156 .
+
+### Subd. 5. Health Coverage Reinsurance Association.
+
+Meetings of the Health Coverage Reinsurance Association are governed by section 62L.13, subdivision 3 .
+
+### Subd. 6. Self-insurers' security fund.
+
+Meetings of the self-insurers' security fund and its board of trustees are governed by section 79A.16 .
+
+### Subd. 7. Commercial self-insurance group security fund.
+
+Meetings of the commercial self-insurance group security fund are governed by section 79A.28 .
+
+### Subd. 8. Lessard-Sams Outdoor Heritage Council.
+
+Certain meetings of the Lessard-Sams Outdoor Heritage Council are governed by section 97A.056, subdivision 5 .
+
+### Subd. 9. Enterprise Minnesota, Inc.
+
+Certain meetings of the board of directors of Enterprise Minnesota, Inc. are governed by section 116O.03 .
+
+### Subd. 10. Minnesota Business Finance, Inc.
+
+Certain meetings of Minnesota Business Finance, Inc. are governed by section 116S.02 .
+
+### Subd. 11. Northern Technology Initiative, Inc.
+
+Certain meetings of Northern Technology Initiative, Inc. are governed by section 116T.02 .
+
+### Subd. 12. Agricultural Utilization Research Institute.
+
+Certain meetings of the Agricultural Utilization Research Institute are governed by section 116V.01, subdivision 10 .
+
+### Subd. 13. Hospital authorities.
+
+Certain meetings of hospitals established under section 144.581 are governed by section 144.581, subdivisions 4 and 5.
+
+### Subd. 14. Advisory Council on Workers' Compensation.
+
+Certain meetings of the Advisory Council on Workers' Compensation are governed by section 175.007 , subdivision 3.
+
+### Subd. 15. Electric cooperatives.
+
+Meetings of a board of directors of an electric cooperative that has more than 50,000 members are governed by section 308A.327 .
+
+### Subd. 16. Town boards.
+
+Certain meetings of town boards are governed by section 366.01, subdivision 11 .
+
+### Subd. 17. Hennepin County Medical Center and HMO.
+
+Certain meetings of the Hennepin County Board on behalf of the HMO or Hennepin Healthcare System, Inc. are governed by section 383B.217 .
+
+### Subd. 18. Hennepin Healthcare System, Inc.
+
+Certain meetings of the Hennepin Healthcare System, Inc. are governed by section 383B.917 .
+
+### History:
+
+2012 c 290 s 64
