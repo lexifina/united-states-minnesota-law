@@ -36,9 +36,9 @@ Section | Headnote
 
 28A.11 | ADJUSTMENTS.
 
-28A.12 | VIOLATIONS.
+28A.12 | [Repealed, 2012 c 244 art 2 s 36 ]
 
-28A.13 | POWER TO SUSPEND OR REVOKE LICENSES.
+28A.13 | [Repealed, 2012 c 244 art 2 s 36 ]
 
 28A.14 | TRANSFER OF BUSINESS.
 
@@ -80,7 +80,7 @@ The definitions in this section apply to sections 28A.01 to 28A.16 .
 
 ### Subd. 3. Person.
 
-"Person" means any individual, firm, corporation, company, association, cooperative, or partnership and includes any trustee, receiver, assignee, or other similar representative thereof.
+"Person" has the meaning given in section 34A.01, subdivision 10 .
 
 ### Subd. 4. Place of business.
 
@@ -90,21 +90,11 @@ Any vehicle or similar mobile unit from which food is sold shall be considered a
 
 ### Subd. 5. Food.
 
-"Food" includes every article used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans, whether simple, mixed or compound.
-
-(a) "Perishable food" is food which includes, but is not limited to fresh fruits, fresh vegetables, and other products which need protection from extremes of temperatures in order to avoid decomposition by microbial growth or otherwise.
-
-(b) "Readily perishable food" is food or a food ingredient consisting in whole or in part of milk, milk products, eggs, meat, fish, poultry or other food or food ingredient which is capable of supporting rapid and progressive growth of infectious or toxigenic microorganisms.
-
-(c) "Frozen food" is food which is processed and preserved by freezing in accordance with good commercial practices and which is intended to be sold in the frozen state.
-
-(d) For the purposes of this definition, packaged food in hermetically sealed containers processed by heat to prevent spoilage; packaged pickles; jellies, jams and condiments in sealed containers; bakery products such as bread, rolls, buns, donuts, fruit-filled pies and pastries; dehydrated packaged food; and dry or packaged food so low in moisture content as to preclude development of microorganisms are not "perishable food," "readily perishable food," or "frozen food" within the meaning of paragraphs (a), (b), and (c), when they are stored and handled in accordance with good commercial practices.
-
-(e) "Nonperishable food" is food described in paragraph (d) with a shelf life of more than 90 days.
+"Food," "nonperishable food," "frozen food," "perishable food," and "readily perishable food" have the meanings given in section 34A.01 .
 
 ### Subd. 6. Sell; sale.
 
-"Sell" and "sale" include the keeping, offering, or exposing for sale, use, transporting, transferring, negotiating, soliciting, or exchange of food, the having in possession with intent to sell, use, transport, negotiate, solicit, or exchange the same and the storing, or carrying thereof in aid of traffic therein whether done or permitted in person or through others.
+"Sell" and "sale" have the meanings given in section 34A.01, subdivision 12 .
 
 ### Subd. 7. Principal mode of business.
 
@@ -124,7 +114,7 @@ Any vehicle or similar mobile unit from which food is sold shall be considered a
 
 ### History:
 
-1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17 ; 2008 c 297 art 1 s 10
+1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17 ; 2008 c 297 art 1 s 10 ; 2012 c 244 art 2 s 4 -6
 
 ## 28A.04 LICENSE REQUIRED; CUSTOM PROCESSING PERMIT APPLICATIONS; RENEWALS.
 
@@ -472,21 +462,9 @@ The commissioner shall make appropriate license fee adjustments for up to one ye
 
 1971 c 339 s 11
 
-## 28A.12 VIOLATIONS.
+28A.12 [Repealed, 2012 c 244 art 2 s 36 ]
 
-Any person who does not comply with the provisions of sections 28A.01 to 28A.16 or rules issued thereunder shall be guilty of a misdemeanor.
-
-### History:
-
-1971 c 339 s 12 ; 1985 c 248 s 70
-
-## 28A.13 POWER TO SUSPEND OR REVOKE LICENSES.
-
-Whenever the commissioner has reason to believe that any provision of law relating to the manufacturing, processing, distribution, handling and sale of food, or rule issued by the commissioner thereunder, has been violated, the commissioner may suspend or revoke a license or permit granted under section 28A.04 , or may limit the permission of the license or permit to only those aspects of the licensee's or permittee's business which are in conformity with the law and rules. Any person may be restrained by injunction from engaging in any business operation or category thereof for which that person is not validly licensed or for which a permit has not been issued. This suspension or revocation shall be made only after notice to the licensee or permittee and an opportunity to be heard with reference to the grounds for suspension or revocation, and this action by the commissioner shall in no way exempt such licensee or permittee from the penalties otherwise imposed in this chapter. The commissioner shall serve upon the licensee or permittee by registered letter containing a copy thereof, an order to show cause why the license or permit should not be permanently revoked, stating the grounds thereof, and the time and place of hearing, which time shall not be less than ten days after the date of mailing of the order. At the appointed time and place, and at such times as the matter may be adjourned to, the commissioner, or an appointed hearing officer, shall hear all proper evidence relating to the cause of the proposed revocation and, within a reasonable time thereafter, shall make and file a decision of the matter and forthwith mail to the licensee or permittee a copy thereof.
-
-### History:
-
-1971 c 339 s 13 ; 1977 c 160 s 3 ; 1985 c 248 s 70 ; 1986 c 444
+28A.13 [Repealed, 2012 c 244 art 2 s 36 ]
 
 ## 28A.14 TRANSFER OF BUSINESS.
 
@@ -644,8 +622,8 @@ The task force shall:
 
 ### Subd. 6. Expiration.
 
-Notwithstanding section 15.059, subdivision 5 , this section expires June 30, 2012.
+Notwithstanding section 15.059, subdivision 5 , this section expires June 30, 2017.
 
 ### History:
 
-2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78
+2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7
