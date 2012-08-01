@@ -204,7 +204,7 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 (12) a licensed insurance producer, attorney-in-fact of a reciprocal insurer, or managing general agent of the insurer to whom claim authority has been granted by the insurer;
 
-(13) a person authorized to adjust workers' compensation or disability claims under the authority of a third-party administrator license pursuant to section 60A.23, subdivision 8; or
+(13) a person authorized to adjust workers' compensation or disability claims under the authority of a third-party administrator license pursuant to section 60A.23, subdivision 8 ; or
 
 (14) an individual who:
 
@@ -234,7 +234,7 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 (c) Any person holding a license pursuant to this section is not required to hold any other independent adjuster, public adjuster, insurance, or self-insurance administrator license in this state pursuant to section 60A.23, subdivision 8 , or any other provision, provided that the person does not act as an adjuster with respect to life, health, or annuity insurance, other than disability insurance.
 
-(d) An adjuster license remains in effect unless probated, suspended, revoked, or refused as long as the fee set forth in section 72B.041, subdivision 9, is paid and all other requirements for license renewal are met by the due date, otherwise, the license expires.
+(d) An adjuster license remains in effect unless probated, suspended, revoked, or refused as long as the fee set forth in section 72B.041, subdivision 9 , is paid and all other requirements for license renewal are met by the due date, otherwise, the license expires.
 
 (e) An adjuster whose license expires may, within 12 months of the renewal date, be reissued an adjuster license upon receipt of the renewal request, as prescribed by the commissioner; however, a penalty in the amount of double the unpaid renewal fee is required to reissue the expired license.
 
@@ -524,7 +524,7 @@ The commissioner may request a voluntary revocation or suspension of a license o
 
 ### Subd. 8. Bond.
 
-In the case of any licensee or permit holder who has had a license or permit suspended or revoked or whose license renewal has been prohibited by a lawful order of the commissioner, the commissioner may condition the issuance of a new license on the filing of a surety bond in an amount not to exceed $10,000, made and conditioned in accordance with the requirements of section 72B.041, subdivision 3, relating to public adjusters' bonds. Nothing in this subdivision shall reduce or alter the bonding requirements for a public adjuster.
+In the case of any licensee or permit holder who has had a license or permit suspended or revoked or whose license renewal has been prohibited by a lawful order of the commissioner, the commissioner may condition the issuance of a new license on the filing of a surety bond in an amount not to exceed $10,000, made and conditioned in accordance with the requirements of section 72B.041, subdivision 3 , relating to public adjusters' bonds. Nothing in this subdivision shall reduce or alter the bonding requirements for a public adjuster.
 
 ### Subd. 9. Civil and criminal liability.
 
@@ -604,7 +604,7 @@ When a damaged vehicle is towed to a motor vehicle repair shop, the storage and 
 
 ## 72B.10 STAFF ADJUSTERS.
 
-A staff adjuster who adjusts losses or claims in this state shall not be subject to the application, licensing, or examination requirements or other qualifications set forth in sections 72B.01 to 72B.14 . Such a staff adjuster shall not, however, engage in any of the practices forbidden to a licensee under section 72B.08, subdivision 1 , clause (c), (d), (e), (f), (g) or (h). If the commissioner has information, which if true, would establish that a staff adjuster has engaged or is engaging in any such prohibited practices, the commissioner may issue an order for a hearing to determine the facts involved. The order shall fix the time and place for hearing. The staff adjuster and one or more representatives of the insurer or insurers employing the staff adjuster shall make an appearance at the hearing unless the commissioner expressly waives the appearance of one or more such parties. If, following the hearing, the commissioner determines that the staff adjuster has engaged or is engaging in any prohibited practices, the commissioner may impose a fine, not in excess of $500, on the staff adjuster or on the employing insurer or insurers, or on both such parties. In addition, the commissioner may order the employing insurer to suspend the staff adjuster from all duties for such period as the commissioner may deem appropriate.
+A staff adjuster who adjusts losses or claims in this state shall not be subject to the application, licensing, or examination requirements or other qualifications set forth in sections 72B.01 to 72B.14 . Such a staff adjuster shall not, however, engage in any of the practices forbidden to a licensee under section 72B.08, subdivision 1 , clause (3), (4), (5), (6), (7), or (8). If the commissioner has information, which if true, would establish that a staff adjuster has engaged or is engaging in any such prohibited practices, the commissioner may issue an order for a hearing to determine the facts involved. The order shall fix the time and place for hearing. The staff adjuster and one or more representatives of the insurer or insurers employing the staff adjuster shall make an appearance at the hearing unless the commissioner expressly waives the appearance of one or more such parties. If, following the hearing, the commissioner determines that the staff adjuster has engaged or is engaging in any prohibited practices, the commissioner may impose a fine, not in excess of $500, on the staff adjuster or on the employing insurer or insurers, or on both such parties. In addition, the commissioner may order the employing insurer to suspend the staff adjuster from all duties for such period as the commissioner may deem appropriate.
 
 Any final order of the commissioner shall be subject to judicial review. Any hearing or judicial review under this section shall be in accordance with the contested case provisions of chapter 14.
 
