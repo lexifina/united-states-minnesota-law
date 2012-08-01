@@ -240,7 +240,7 @@ This chapter does not apply to a licensed real estate salesperson or broker who,
 
 ### Subd. 2. Assessors.
 
-Nothing in this chapter shall be construed as requiring the licensing of persons employed and acting in their capacity as assessors for political subdivisions of the state and performing duties enumerated in section 273.061, subdivision 7 or 8.
+Nothing in this chapter shall be construed as requiring the licensing of persons employed and acting in their capacity as assessors for political subdivisions of the state and performing duties enumerated in section 273.061 , subdivision 7 or 8.
 
 ### Subd. 3. Geologists or engineers.
 
@@ -896,7 +896,7 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 ### Subdivision 1. Compliance with uniform standards of professional appraisal practice.
 
-In addition to an act compelled or prohibited by this chapter, an appraiser must act according to the standards of professional appraisal practice defined in section 82B.021 , subdivision 31.
+In addition to an act compelled or prohibited by this chapter, an appraiser must act according to the standards of professional appraisal practice defined in section 82B.021 , subdivision 26.
 
 ### Subd. 2. Disclosure requirements.
 
@@ -968,7 +968,7 @@ Failure to comply with the provisions of this section is a prohibited practice u
 
 ### History:
 
-2009 c 63 s 75
+2009 c 63 s 75 ; 2012 c 187 art 1 s 14
 
 ## 82B.20 PROHIBITED PRACTICES.
 
