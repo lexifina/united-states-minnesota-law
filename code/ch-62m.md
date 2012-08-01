@@ -168,7 +168,7 @@ For the purposes of sections 62M.01 to 62M.16 , the terms defined in this sectio
 
 ### Subdivision 1. Licensed utilization review organization.
 
-Beginning January 1, 1993, any organization that meets the definition of utilization review organization in section 62M.02, subdivision 21 , must be licensed under chapter 60A, 62C, 62D, 62N, 62T, or 64B, or registered under this chapter and must comply with sections 62M.01 to 62M.16 and section 72A.201, subdivisions 8 and 8a . Each licensed community integrated service network or health maintenance organization that has an employed staff model of providing health care services shall comply with sections 62M.01 to 62M.16 and section 72A.201, subdivisions 8 and 8a , for any services provided by providers under contract.
+Beginning January 1, 1993, any organization that meets the definition of utilization review organization in section 62M.02, subdivision 21 , must be licensed under chapter 60A, 62C, 62D, 62N, 62T, or 64B, or registered under this chapter and must comply with sections 62M.01 to 62M.16 and section 72A.201 , subdivisions 8 and 8a. Each licensed community integrated service network or health maintenance organization that has an employed staff model of providing health care services shall comply with sections 62M.01 to 62M.16 and section 72A.201 , subdivisions 8 and 8a, for any services provided by providers under contract.
 
 ### Subd. 2. Nonlicensed utilization review organization.
 
@@ -432,7 +432,7 @@ If the utilization review organization and the claims administrator are separate
 
 (2) a system for providing prompt notification of its determinations to enrollees and providers and for notifying the provider, enrollee, or enrollee's designee of appeal procedures under clause (4);
 
-(3) compliance with section 62M.05, subdivisions 3a and 3b , regarding time frames for approving and disapproving prior authorization requests;
+(3) compliance with section 62M.05 , subdivisions 3a and 3b, regarding time frames for approving and disapproving prior authorization requests;
 
 (4) written procedures for appeals of denials of prior authorization which specify the responsibilities of the enrollee and provider, and which meet the requirements of sections 62M.06 and 72A.285 , regarding release of summary review findings; and
 
@@ -528,15 +528,9 @@ A utilization review organization must have a formalized program of orientation 
 
 A utilization review organization must have written documentation of an active quality assessment program.
 
-### Subd. 9. Annual report.
+### Subd. 9.
 
-A utilization review organization shall file an annual report with the annual financial statement it submits to the commissioner of commerce that includes:
-
-(1) per 1,000 utilization reviews, the number and rate of determinations not to certify based on medical necessity for each procedure or service; and
-
-(2) the number and rate of denials overturned on appeal.
-
-A utilization review organization that is not a licensed health carrier must submit the annual report required by this subdivision on April 1 of each year.
+[Repealed, 2012 c 247 art 1 s 32 ]
 
 ### History:
 
