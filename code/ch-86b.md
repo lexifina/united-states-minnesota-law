@@ -26,6 +26,8 @@ GENERAL PROVISIONS
 
 86B.125 | LEASED WATERCRAFT.
 
+86B.13 | AQUATIC INVASIVE SPECIES PREVENTION PROGRAM.
+
 REGULATION OF SURFACE WATER USE
 
 86B.201 | STATE LAW AND LOCAL ORDINANCE AUTHORITY.
@@ -76,7 +78,7 @@ WATERCRAFT EQUIPMENT
 
 86B.505 | WATERCRAFT CAPACITY PLATES.
 
-86B.508 | AQUATIC INVASIVE SPECIES RULES DECAL.
+86B.508 | [Repealed, 2012 c 272 s 98 ]
 
 86B.511 | LIGHTS.
 
@@ -410,6 +412,40 @@ The commissioner shall prescribe safety standards for watercraft offered for lea
 
 1990 c 391 art 9 s 8
 
+## 86B.13 AQUATIC INVASIVE SPECIES PREVENTION PROGRAM.
+
+### Subdivision 1. Establishment.
+
+The commissioner shall establish a statewide course in preventing the spread of aquatic invasive species. The commissioner must develop an educational course and testing program that address identification of aquatic invasive species and best practices to prevent the spread of aquatic invasive species when moving water-related equipment, as defined under section 84D.01, subdivision 18a .
+
+### Subd. 2. Aquatic invasive species trailer decal.
+
+The commissioner shall issue an aquatic invasive species trailer decal for each trailer owned by a person that satisfactorily completes the required course of instruction.
+
+### Subd. 3. Contracting for services.
+
+The commissioner may contract for services to provide training and testing services under this section.
+
+### Subd. 4. Aquatic invasive species trailer decal display required.
+
+(a) A person may not transport watercraft or water-related equipment, as defined under section 84D.01 , subdivision 18a, with a trailer unless the person has an aquatic invasive species trailer decal issued under this section. Temporary authorizations valid for seven days can be requested by persons that have not completed the required course of instruction.
+
+(b) Aquatic invasive species trailer decals are valid for three years.
+
+(c) The aquatic invasive species trailer decal must be adhered to the side of the trailer frame tongue near the hitch in a manner that it is readily visible and does not interfere with the display of any registration requirements under section 169.79 .
+
+(d) Aquatic invasive species trailer decals are not transferable.
+
+(e) Violation of this section shall not result in a penalty, but is punishable only by a warning.
+
+[See Note.]
+
+### History:
+
+2012 c 272 s 21
+
+NOTE: Subdivision 4, as added by Laws 2012, chapter 272, section 21, is effective July 1, 2015. Laws 2012, chapter 272, section 21, the effective date.
+
 ## REGULATION OF SURFACE WATER USE
 
 ## 86B.201 STATE LAW AND LOCAL ORDINANCE AUTHORITY.
@@ -596,9 +632,7 @@ A watercraft license is not required for:
 
 (8) a seaplane; and
 
-(9) a nonmotorized watercraft nine feet in length or less.
-
-[See Note.]
+(9) a nonmotorized watercraft ten feet in length or less.
 
 ### Subd. 3. Temporary certificate.
 
@@ -606,9 +640,7 @@ A person may operate a watercraft and allow another person to operate a watercra
 
 ### History:
 
-1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38
-
-NOTE: The amendment to subdivision 2 by Laws 2010, chapter 361, article 4, section 38, is effective the day following a notice published in the State Register by the commissioner of natural resources that the change in clause (3) has been approved by the United States Coast Guard pursuant to Code of Federal Regulations, title 33, section 174.7. Laws 2010, chapter 361, article 4, section 38, the effective date.
+1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12
 
 ## 86B.305 YOUTH OPERATORS.
 
@@ -810,9 +842,9 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 (b) An owner or other person having charge or control of a motorboat may not knowingly authorize or allow a person, who by reason of a physical or mental disability is incapable of operating the motorboat, to operate the motorboat in operation on the waters of this state.
 
-(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A. In addition to the applicable sanctions under chapter 169A, a person who is convicted of violating section 169A.20 or an ordinance in conformity with it while operating a motorboat, shall be prohibited from operating the motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person operating the motorboat refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or an ordinance in conformity with it, the person shall be prohibited from operating the motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
+(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A. In addition to the applicable sanctions under chapter 169A, a person who is convicted of violating section 169A.20 or an ordinance in conformity with it while operating a motorboat, shall be prohibited from operating a motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person operating the motorboat refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or an ordinance in conformity with it, the person shall be prohibited from operating a motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
 
-(d) Administrative and judicial review of the operating privileges prohibition is governed by section 97B.066, subdivisions 7 to 9 , if the person does not have a prior impaired driving conviction or prior license revocation, as defined in section 169A.03 . Otherwise, administrative and judicial review of the prohibition is governed by section 169A.53 .
+(d) Administrative and judicial review of the operating privileges prohibition is governed by section 97B.066 , subdivisions 7 to 9, if the person does not have a prior impaired driving conviction or prior license revocation, as defined in section 169A.03 . Otherwise, administrative and judicial review of the prohibition is governed by section 169A.53 .
 
 (e) The court shall promptly forward to the commissioner and the Department of Public Safety copies of all convictions and criminal and civil sanctions imposed under this section and chapters 169 and 169A relating to motorboats.
 
@@ -854,7 +886,7 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 ### History:
 
-1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23
+1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22
 
 ## 86B.335 TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
 
@@ -1046,11 +1078,13 @@ The commissioner shall issue distinguishable government watercraft licenses with
 
 ### Subdivision 1. Watercraft 19 feet or less.
 
-The fee for a watercraft license for watercraft 19 feet or less in length is $27 except:
+(a) Except as provided in paragraph (b) and subdivision 1a, the fee for a watercraft license for watercraft 19 feet or less in length is $27.
+
+(b) The watercraft license fee:
 
 (1) for watercraft, other than personal watercraft, 19 feet in length or less that is offered for rent or lease, the fee is $9;
 
-(2) for a canoe, kayak, sailboat, sailboard, paddle boat, or rowing shell 19 feet in length or less, the fee is $10.50;
+(2) for a sailboat, 19 feet in length or less, the fee is $10.50;
 
 (3) for a watercraft 19 feet in length or less used by a nonprofit corporation for teaching boat and water safety, the fee is as provided in subdivision 4;
 
@@ -1060,9 +1094,13 @@ The fee for a watercraft license for watercraft 19 feet or less in length is $27
 
 (6) for a watercraft less than 17 feet in length, other than a watercraft listed in clauses (1) to (5), the fee is $18.
 
+### Subd. 1a. Canoes, kayaks, sailboards, paddle boards, paddle boats, or rowing shells.
+
+The fee for a watercraft license for a canoe, kayak, sailboard, paddle board, paddle boat, or rowing shell over ten feet in length is $10.50.
+
 ### Subd. 2. Watercraft over 19 feet.
 
-Except as provided in subdivisions 3, 4, and 5, the watercraft license fee:
+Except as provided in subdivisions 1a, 3, 4, and 5, the watercraft license fee:
 
 (1) for a watercraft more than 19 feet but less than 26 feet in length is $45;
 
@@ -1122,7 +1160,7 @@ The commissioner may issue a refund on a license or title, not including any iss
 
 ### History:
 
-1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9
+1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15
 
 ## 86B.421 LICENSING BY POLITICAL SUBDIVISIONS.
 
@@ -1192,17 +1230,7 @@ A person who does not comply with provisions of this section commits a violation
 
 1990 c 391 art 9 s 27
 
-## 86B.508 AQUATIC INVASIVE SPECIES RULES DECAL.
-
-(a) A watercraft owner or operator must obtain and display an aquatic invasive species rules decal issued by the commissioner on the owner or operator's watercraft prior to launching on, entering into, or operating on any waters of the state.
-
-(b) The aquatic invasive species rules decal must be attached to the watercraft.
-
-### History:
-
-2011 c 107 s 40
-
-NOTE: A violation of this section prior to August 1, 2014, shall not result in a penalty, but is punishable only by a warning. Laws 2011, chapter 107, section 105.
+86B.508 [Repealed, 2012 c 272 s 98 ]
 
 ## 86B.511 LIGHTS.
 
@@ -1492,9 +1520,9 @@ Unless a different penalty is specified, a person is guilty of a misdemeanor who
 
 (3) operates a watercraft if the operation is prohibited under subdivision 2.
 
-### Subd. 1a. Petty misdemeanor.
+### Subd. 1a.
 
-A watercraft owner who fails to obtain or display an aquatic invasive species rules decal or a person who operates a watercraft that does not display an aquatic invasive species rules decal in violation of section 86B.508 is guilty of a petty misdemeanor.
+[Repealed, 2012 c 272 s 98 ]
 
 ### Subd. 2. Youth operator violations.
 
@@ -1564,19 +1592,19 @@ The definitions in this section apply to sections 86B.820 to 86B.920 .
 
 ### Subd. 10. Secured party.
 
-"Secured party" means a secured party as defined in section 336.9-102(a)(73) , having a security interest in a watercraft and includes a lienholder.
+"Secured party" means a secured party as defined in section 336.9-102 (a)(73), having a security interest in a watercraft and includes a lienholder.
 
 [See Note.]
 
 ### Subd. 11. Security agreement.
 
-"Security agreement" has the meaning given it in section 336.9-102(a)(74) .
+"Security agreement" has the meaning given it in section 336.9-102 (a)(74).
 
 [See Note.]
 
 ### Subd. 12. Security interest.
 
-"Security interest" has the meaning given it in section 336.1-201(b)(35) , and includes statutory liens for which lien statements are filed.
+"Security interest" has the meaning given it in section 336.1-201 (b)(35), and includes statutory liens for which lien statements are filed.
 
 ### Subd. 13. Titled watercraft.
 
