@@ -112,7 +112,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 14. Infested.
 
-"Infested" means a plant has been overrun by plant pests, including weeds.
+"Infested" means a plant has been overrun by plant pests, including weeds, or contains or harbors plant pests in a quantity that may threaten other plants.
 
 ### Subd. 15.
 
@@ -121,6 +121,10 @@ The definitions in this section apply to this chapter.
 ### Subd. 16. Mark.
 
 "Mark" means an official indicator affixed by the commissioner for purposes of identification or separation to, on, around, or near plants or plant material known or suspected to be infected with a plant pest. This includes, but is not limited to, paint, markers, tags, seals, stickers, tape, ribbons, signs, or placards.
+
+### Subd. 16a. Nonhardy.
+
+"Nonhardy" means a plant that cannot be expected to survive or reliably produce flowers and fruit in average minimum winter temperatures at the growing site as determined by the commissioner based upon independent field trials and industry input represented by the United States Department of Agriculture Plant Hardiness Zone designations.
 
 ### Subd. 17. Nursery.
 
@@ -216,7 +220,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72
+2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72; 2012 c 244 art 1 s 11 ,12
 
 ## 18H.03 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -446,11 +450,15 @@ All nursery stock originating from out of state and offered for sale in Minnesot
 
 ## 18H.10 STORAGE OF NURSERY STOCK.
 
-All nursery stock must be kept and displayed under conditions of temperature, light, and moisture sufficient to maintain the viability and vigor of the nursery stock. Packaged dormant nursery stock must be stored under conditions that retard growth, prevent etiolated growth, and protect its viability.
+(a) All nursery stock must be kept and displayed under conditions of temperature, light, and moisture sufficient to maintain the viability and vigor of the nursery stock.
+
+(b) Packaged dormant nursery stock must be stored under conditions that retard growth, prevent etiolated growth, and protect its viability.
+
+(c) Balled and burlapped nursery stock being held for sale to the public must be kept in a moisture-holding material approved by the commissioner and not toxic to plants. The moisture-holding material must adequately cover and protect the ball of earth and must be kept moist at all times.
 
 ### History:
 
-2003 c 128 art 5 s 9 ; 2009 c 94 art 1 s 76
+2003 c 128 art 5 s 9 ; 2009 c 94 art 1 s 76 ; 2012 c 244 art 1 s 13
 
 ## 18H.11 NURSERY STOCK STANDARDS.
 
@@ -512,11 +520,15 @@ A person who acts as the representative of a transportation company, private car
 
 (a) Plants, plant materials, or nursery stock must not be labeled or advertised with false or misleading information including, but not limited to, scientific name, variety, place of origin, hardiness zone as defined by the United States Department of Agriculture, and growth habit.
 
-(b) A person may not offer for distribution plants, plant materials, or nursery stock, represented by some specific or special form of notation, including, but not limited to, "free from" or "grown free of," unless the plants are produced under a specific program approved by the commissioner to address the specific plant properties addressed in the special notation claim.
+(b) All nonhardy nursery stock as designated by the commissioner must be labeled "nonhardy" in Minnesota.
+
+(c) A person may not offer for distribution plants, plant materials, or nursery stock, represented by some specific or special form of notation, including, but not limited to, "free from" or "grown free of," unless the plants are produced under a specific program approved by the commissioner to address the specific plant properties addressed in the special notation claim.
+
+(d) Nursery stock collected from the wild state must be inspected and certified prior to sale and at the time of sale must be labeled "Collected from the Wild." The label must remain on each plant or clump of plants while it is offered for sale and during the distribution process. The collected stock may be grown in nursery rows at least two years, after which the plants may be sold without the labeling required by this paragraph.
 
 ### History:
 
-2003 c 128 art 5 s 13
+2003 c 128 art 5 s 13 ; 2012 c 244 art 1 s 14
 
 ## 18H.15 VIOLATIONS.
 
