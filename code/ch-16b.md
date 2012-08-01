@@ -166,6 +166,8 @@ CAPITAL IMPROVEMENTS
 
 16B.322 | STATE ENERGY IMPROVEMENT FINANCING PROGRAM.
 
+16B.323 | SOLAR ENERGY IN STATE BUILDINGS.
+
 16B.325 | SUSTAINABLE BUILDING GUIDELINES.
 
 16B.326 | HEATING AND COOLING SYSTEMS; STATE-FUNDED BUILDINGS.
@@ -189,6 +191,8 @@ SERVICES TO STATE AGENCIES
 16B.36 | INVESTIGATIONS.
 
 16B.37 | REORGANIZATION OF AGENCIES.
+
+16B.371 | ASSISTANCE TO SMALL AGENCIES.
 
 16B.38 | DISSOLVED OR SUSPENDED AGENCIES.
 
@@ -362,7 +366,7 @@ NONGOVERNMENTAL PHARMACEUTICAL CONTRACTING ALLIANCE
 
 16B.98 | GRANTS MANAGEMENT PROCESS.
 
-16B.99 | GEOSPATIAL INFORMATION OFFICE.
+16B.99 | MS 2010 [Renumbered 16E.30 ]
 
 16B.001 MS 2006 [Renumbered 15.001 ]
 
@@ -518,7 +522,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### Subdivision 1. Federal Assistive Technology Act.
 
-(a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the Assistive Technology Act, as provided by Public Law 108-364, as amended. Because the existence of this council is required by federal law, this council does not expire and the expiration date provided in section 15.059, subdivision 5, does not apply.
+(a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the Assistive Technology Act, as provided by Public Law 108-364, as amended. Because the existence of this council is required by federal law, this council does not expire and the expiration date provided in section 15.059, subdivision 5 , does not apply.
 
 (b) The governor shall appoint the membership of the council as required by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. After the governor has completed the appointments required by this subdivision, the commissioner of administration, or the commissioner's designee, shall convene the first meeting of the council following the appointments. Members shall serve two-year terms commencing July 1 of each odd-numbered year, and receive the compensation specified by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The members of the council shall select their chair at the first meeting following their appointment.
 
@@ -1384,6 +1388,50 @@ Beginning January 15, 2009, and each year thereafter, the commissioner of admini
 
 2008 c 356 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 138 art 2 s 9 -11; 2010 c 369 s 2 -6
 
+## 16B.323 SOLAR ENERGY IN STATE BUILDINGS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Made in Minnesota" means the manufacture in this state of:
+
+(i) components of a solar thermal system certified by the Solar Rating and Certification Corporation; or
+
+(ii) solar photovoltaic modules that:
+
+(1) are manufactured at a manufacturing facility in Minnesota that is registered and authorized to manufacture those solar photovoltaic modules by Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency;
+
+(2) bear certification marks from Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency; and
+
+(3) meet the requirements of section 116C.7791, subdivision 3 , paragraph (a), clauses (1), (5), and (6).
+
+For the purposes of clause (ii), "manufactured" has the meaning given in section 116C.7791, subdivision 1 , paragraph (b), clauses (1) and (2).
+
+(c) "Major renovation" means a substantial addition to an existing building, or a substantial change to the interior configuration or the energy system of an existing building.
+
+(d) "Solar energy system" means solar photovoltaic modules alone or installed in conjunction with a solar thermal system.
+
+(e) "Solar photovoltaic module" has the meaning given in section 116C.7791, subdivision 1 , paragraph (e).
+
+(f) "Solar thermal system" has the meaning given "qualifying solar thermal project" in section 216B.2411, subdivision 2 , paragraph (e).
+
+(g) "State building" means a building whose construction or renovation is paid wholly or in part by the state from the bond proceeds fund.
+
+### Subd. 2. Solar energy system.
+
+(a) As provided in paragraphs (b) and (c), a project for the construction or major renovation of a state building, after the completion of a cost-benefit analysis, may include installation of "Made in Minnesota" solar energy systems of 40 kilowatts capacity on, adjacent, or in proximity to the state building.
+
+(b) The capacity of a solar system must be less than 40 kilowatts to the extent necessary to match the electrical load of the building or to the extent necessary to keep the costs for the installation below the five percent maximum set by paragraph (c).
+
+(c) The cost of the solar system must not exceed five percent of the appropriations from the bond proceeds fund for the construction or renovation of the state building. Purchase and installation of a solar thermal system may account for no more than 25 percent of the cost of a solar system installation.
+
+(d) A project subject to this section is ineligible to receive a rebate for the installation of a solar energy system under section 116C.7791 or from any utility.
+
+### History:
+
+2012 c 293 s 32 ; 2012 c 298 s 6
+
 ## 16B.325 SUSTAINABLE BUILDING GUIDELINES.
 
 ### Subdivision 1. Development of sustainable building guidelines.
@@ -1771,6 +1819,20 @@ With the approval of the governor and by agreement of the heads of the departmen
 ### History:
 
 1984 c 544 s 42 ; 1986 c 444 ; 1991 c 262 s 1 ; 1996 c 398 s 13 ; 2009 c 101 art 2 s 109
+
+## 16B.371 ASSISTANCE TO SMALL AGENCIES.
+
+(a) The commissioner may provide administrative support services to small agencies. To promote efficiency and cost-effective use of state resources, and to improve financial controls, the commissioner may require a small agency to receive administrative support services through the Department of Administration or through another agency designated by the commissioner. Services subject to this section include finance, accounting, payroll, purchasing, human resources, and other services designated by the commissioner. The commissioner may determine what constitutes a small agency for purposes of this section. The commissioner, in consultation with the commissioner of management and budget and small agencies, shall evaluate small agencies' needs for administrative support services. If the commissioner provides administrative support services to a small agency, the commissioner must enter into a service level agreement with the agency, specifying the services to be provided and the costs and anticipated outcomes of the services.
+
+(b) The Chicano Latino Affairs Council, the Council on Black Minnesotans, the Council on Asian-Pacific Minnesotans, the Indian Affairs Council, and the Minnesota State Council on Disability must use the services specified in paragraph (a).
+
+(c) The commissioner of administration may assess agencies for services it provides under this section. The amounts assessed are appropriated to the commissioner.
+
+(d) For agencies covered in this section, the commissioner has the authority to require the agency to comply with applicable state finance, accounting, payroll, purchasing, and human resources policies. The agencies served retain the ownership and responsibility for spending decisions and for ongoing implementation of appropriate business operations.
+
+### History:
+
+2012 c 278 art 2 s 7
 
 ## 16B.38 DISSOLVED OR SUSPENDED AGENCIES.
 
@@ -2408,7 +2470,7 @@ The commissioner may request bids from insurance carriers or negotiate with insu
 
 ### Subd. 5. Risk management fund not considered insurance.
 
-A state agency, including an entity defined as a part of the state in section 3.732, subdivision 1 , clause (1), may procure insurance against liability of the agency and its employees for damages resulting from the torts of the agency and its employees. The procurement of this insurance constitutes a waiver of the limits of governmental liability under section 3.736, subdivisions 4 and 4a , only to the extent that valid and collectible insurance, including where applicable, proceeds from the Minnesota Insurance Guaranty Association, exceeds those limits and covers the claim. Purchase of insurance has no other effect on the liability of the agency and its employees. Procurement of commercial insurance, participation in the risk management fund under this section, or provisions of an individual self-insurance plan with or without a reserve fund or reinsurance does not constitute a waiver of any governmental immunities or exclusions.
+A state agency, including an entity defined as a part of the state in section 3.732, subdivision 1 , clause (1), may procure insurance against liability of the agency and its employees for damages resulting from the torts of the agency and its employees. The procurement of this insurance constitutes a waiver of the limits of governmental liability under section 3.736 , subdivisions 4 and 4a, only to the extent that valid and collectible insurance, including where applicable, proceeds from the Minnesota Insurance Guaranty Association, exceeds those limits and covers the claim. Purchase of insurance has no other effect on the liability of the agency and its employees. Procurement of commercial insurance, participation in the risk management fund under this section, or provisions of an individual self-insurance plan with or without a reserve fund or reinsurance does not constitute a waiver of any governmental immunities or exclusions.
 
 ### History:
 
@@ -2664,9 +2726,11 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 (a) A grant agreement is not valid and the state is not bound by the grant unless:
 
-(1) the grant has been executed by the head of the agency or a delegate who is party to the grant; and
+(1) the grant has been executed by the head of the agency or a delegate who is party to the grant;
 
-(2) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner.
+(2) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner; and
+
+(3) the grant agreement includes an effective date that references either section 16C.05, subdivision 2 , or 16B.98, subdivisions 5 and 7, as determined by the granting agency.
 
 (b) The combined grant agreement and amendments must not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless the commissioner determines that a longer duration is in the best interest of the state.
 
@@ -2682,7 +2746,7 @@ A granting agency shall diligently administer and monitor any grant it has enter
 
 ### Subd. 7. Grant payments.
 
-Payments to the grantee may not be issued until the grant agreement is fully executed.
+Payments to the grantee may not be issued until the grant agreement is fully executed. Encumbrances for grants issued by June 30 may be certified for a period of one year beyond the year in which the funds were originally appropriated as provided by section 16A.28, subdivision 6 .
 
 ### Subd. 8. Audit.
 
@@ -2700,100 +2764,6 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### History:
 
-2007 c 148 art 2 s 23
+2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2
 
-## 16B.99 GEOSPATIAL INFORMATION OFFICE.
-
-### Subdivision 1. Creation.
-
-The Minnesota Geospatial Information Office is created under the supervision of the chief geospatial information officer, who is appointed by the chief information officer.
-
-### Subd. 2. Responsibilities; authority.
-
-The office has authority to provide coordination, guidance, and leadership, and to plan the implementation of Minnesota's geospatial information technology. The office must identify, coordinate, and guide strategic investments in geospatial information technology systems, data, and services to ensure effective implementation and use of Geospatial Information Systems (GIS) by state agencies to maximize benefits for state government as an enterprise.
-
-### Subd. 3. Duties.
-
-The office must:
-
-(1) coordinate and guide the efficient and effective use of available federal, state, local, and public-private resources to develop statewide geospatial information technology, data, and services;
-
-(2) provide leadership and outreach, and ensure cooperation and coordination for all Geospatial Information Systems (GIS) functions in state and local government, including coordination between state agencies, intergovernment coordination between state and local units of government, and extragovernment coordination, which includes coordination with academic and other private and nonprofit sector GIS stakeholders;
-
-(3) review state agency and intergovernment geospatial technology, data, and services development efforts involving state or intergovernment funding, including federal funding;
-
-(4) provide information to the legislature regarding projects reviewed, and recommend projects for inclusion in the governor's budget under section 16A.11 ;
-
-(5) coordinate management of geospatial technology, data, and services between state and local governments;
-
-(6) provide coordination, leadership, and consultation to integrate government technology services with GIS infrastructure and GIS programs;
-
-(7) work to avoid or eliminate unnecessary duplication of existing GIS technology services and systems, including services provided by other public and private organizations while building on existing governmental infrastructures;
-
-(8) promote and coordinate consolidated geospatial technology, data, and services and shared geospatial Web services for state and local governments; and
-
-(9) promote and coordinate geospatial technology training, technical guidance, and project support for state and local governments.
-
-### Subd. 4. Duties of chief information officer.
-
-(a) In consultation with the state geospatial advisory council, the commissioner of administration, the commissioner of management and budget, and the chief geospatial information officer, the chief information officer must identify when it is cost-effective for agencies to develop and use shared information and geospatial technology systems, data, and services. The chief information officer may require agencies to use shared information and geospatial technology systems, data, and services.
-
-(b) The chief information officer, in consultation with the state geospatial advisory council, must establish reimbursement rates in cooperation with the commissioner of management and budget to bill agencies and other governmental entities sufficient to cover the actual development, operation, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
-
-### Subd. 5. Fees.
-
-(a) The chief information officer must set fees under section 16A.1285 that reflect the actual cost of providing information products and services to clients. Fees collected must be deposited in the state treasury and credited to the Minnesota Geospatial Information Office revolving account. Money in the account is appropriated to the chief information officer for providing Geospatial Information Systems (GIS) consulting services, software, data, Web services, and map products on a cost-recovery basis, including the cost of services, supplies, material, labor, and equipment as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the delivery of these products and services. Money in the account must not be used for the general operation of the Minnesota Geospatial Information Office.
-
-(b) The chief information officer may require a state agency to make an advance payment to the revolving account sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving account is abolished or liquidated, the total net profit from the operation of the account must be distributed to the various funds from which purchases were made. For a given period of time, the amount of total net profit to be distributed to each fund must reflect the same ratio of total purchases attributable to each fund divided by the total purchases from all funds.
-
-### Subd. 6. Accountability.
-
-The chief geospatial information officer is appointed by the Minnesota chief information officer who shall advise on technology projects, standards, and services.
-
-### Subd. 7. Discretionary powers.
-
-The office may:
-
-(1) enter into contracts for goods or services with public or private organizations and charge fees for services it provides;
-
-(2) apply for, receive, and expend money from public agencies;
-
-(3) apply for, accept, and disburse grants and other aids from the federal government and other public or private sources;
-
-(4) enter into contracts with agencies of the federal government, local government units, the University of Minnesota and other educational institutions, and private persons and other nongovernment organizations as necessary to perform its statutory duties;
-
-(5) appoint committees and task forces to assist the office in carrying out its duties;
-
-(6) sponsor and conduct conferences and studies, collect and disseminate information, and issue reports relating to geospatial information and technology issues;
-
-(7) participate in the activities and conferences related to geospatial information and communications technology issues;
-
-(8) review the Geospatial Information Systems (GIS) technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of GIS information and technology infrastructure development potential;
-
-(9) sponsor, support, and facilitate innovative and collaborative geospatial systems technology, data, and services projects; and
-
-(10) review and recommend alternative sourcing strategies for state geospatial information systems technology, data, and services.
-
-### Subd. 8. Geospatial advisory councils created.
-
-The chief information officer must establish a governance structure that includes advisory councils to provide recommendations for improving the operations and management of geospatial technology within state government and also on issues of importance to users of geospatial technology throughout the state.
-
-(a) A statewide geospatial advisory council must advise the Minnesota Geospatial Information Office regarding the improvement of services statewide through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must appoint the members of the council. The members must represent a cross-section of organizations including counties, cities, universities, business, nonprofit organizations, federal agencies, tribal governments, and state agencies. No more than 20 percent of the members may be employees of a state agency. In addition, the chief geospatial information officer must be a nonvoting member.
-
-(b) A state government geospatial advisory council must advise the Minnesota Geospatial Information Office on issues concerning improving state government services through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must designate up to 15 state government agencies and constitutional offices, including the Office of Enterprise Technology and the Minnesota Geospatial Information Office, to be represented on the council. The council must be chaired by the chief geographic information officer. A representative of the statewide geospatial advisory council must serve as a nonvoting member.
-
-(c) Members of both the statewide geospatial advisory council and the state government advisory council must be recommended by a process that ensures that each member is designated to represent a clearly identified agency or interested party category. Members of the statewide geospatial advisory council must be selected in compliance with the state's open appointment process. Members of the state government geospatial advisory council must be appointed by the heads of their respective agencies or constitutional offices. One member of the state government geospatial advisory council must be appointed by the Legislative Coordinating Commission. Members shall serve a term of two years.
-
-(d) The Minnesota Geospatial Information Office must provide administrative support for both geospatial advisory councils.
-
-(e) This subdivision expires June 30, 2015.
-
-### Subd. 9.
-
-[Repealed, 2011 c 68 s 2 ]
-
-### History:
-
-2009 c 101 art 2 s 55 ,107,109; 2011 c 68 s 1 ; 1Sp2011 c 10 art 4 s 1,8
-
-NOTE: This section will be recodified as section 16E.30 when the conditions in Laws 2011, First Special Session chapter 10, article 4, section 6, paragraph (d), are met. Laws 2011, First Special Session chapter 10, article 4, section 8.
+16B.99 MS 2010 [Renumbered 16E.30 ]
