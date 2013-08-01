@@ -34,9 +34,9 @@ Section | Headnote
 
 82A.15 | PRESERVATION OF PURCHASER'S CLAIMS AND DEFENSES.
 
-82A.16 | LICENSURE REQUIREMENT.
+82A.16 | [Repealed, 2013 c 135 art 1 s 10 ]
 
-82A.17 | DENIAL; SUSPENSION; REVOCATION OF LICENSES.
+82A.17 | [Repealed, 2013 c 135 art 1 s 10 ]
 
 82A.18 | ENFORCEMENT; PENALTIES AND REMEDIES.
 
@@ -352,7 +352,7 @@ The following transactions are exempt from the provisions of this chapter:
 
 ### Subd. 2. Partial transactional exemptions.
 
-The following transactions are exempt from the provisions of sections 82A.03 ; 82A.04 ; 82A.05 ; 82A.07 ; 82A.08 ; 82A.11 , subdivisions 2 and 4; 82A.14 ; 82A.16 ; and 82A.17 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
+The following transactions are exempt from the provisions of sections 82A.03 ; 82A.04 ; 82A.05 ; 82A.07 ; 82A.08 ; 82A.11 , subdivisions 2 and 4; and 82A.14 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
 
 (1) the offeror has given at least ten days prior written notice to the commissioner of its intention to offer or sell membership camping contracts to residents of this state pursuant to this exemption and paid a fee of $50;
 
@@ -364,7 +364,7 @@ The following transactions are exempt from the provisions of sections 82A.03 ; 8
 
 ### History:
 
-1985 c 129 s 6 ; 1986 c 444
+1985 c 129 s 6 ; 1986 c 444; 2013 c 135 art 1 s 5
 
 ## 82A.07 AMENDMENT OF REGISTRATION.
 
@@ -578,7 +578,7 @@ The commissioner may make necessary public or private investigations within or o
 
 ### Subdivision 1. Untrue statements filed in documents.
 
-No person shall make or cause to be made any untrue statement of a material fact in an application or other document filed with the commissioner under this chapter, or omit to state in the application or other document any material fact which is required to be stated therein, or fail to notify the commissioner of any material change as required by sections 82A.07 and 82A.16, subdivision 3 .
+No person shall make or cause to be made any untrue statement of a material fact in an application or other document filed with the commissioner under this chapter, or omit to state in the application or other document any material fact which is required to be stated therein, or fail to notify the commissioner of any material change as required by section 82A.07 .
 
 ### Subd. 2. Fraud.
 
@@ -598,7 +598,7 @@ No person may represent or cause to be represented to any prospective purchaser 
 
 ### History:
 
-1985 c 129 s 13 ; 1989 c 252 s 3
+1985 c 129 s 13 ; 1989 c 252 s 3 ; 2013 c 135 art 1 s 6
 
 ## 82A.14 UNFAIR PRACTICES.
 
@@ -662,89 +662,9 @@ Any assignee of a membership camping contract or obligation relating to membersh
 
 1985 c 129 s 15
 
-## 82A.16 LICENSURE REQUIREMENT.
+82A.16 [Repealed, 2013 c 135 art 1 s 10 ]
 
-### Subdivision 1. Salesperson or broker.
-
-A salesperson or broker may not offer or sell a membership camping contract until duly licensed under this chapter.
-
-### Subd. 2. Fee and contents.
-
-A salesperson or broker may apply for a license by filing a fee of $50 and an application with the commissioner which includes the following information:
-
-(1) the applicant's name, age, residence address, and, in the case of a salesperson, the name and place of business of the membership camping operator or broker on whose behalf the salesperson will be acting;
-
-(2) the applicant's date and place of birth;
-
-(3) a statement whether or not the applicant within the past ten years has been convicted of a misdemeanor or felony involving theft, fraud, or dishonesty or whether or not the applicant within the past ten years has been enjoined from, had any civil penalty assessed for, or been found to have engaged in any violation of any securities, land sales, camping, or consumer protection statutes;
-
-(4) a statement whether or not the applicant is named as a defendant in a pending criminal indictment or proceeding involving fraud, theft, or dishonesty or is a defendant in a pending lawsuit arising out of alleged violations of securities, land sales, camping, or consumer protection statutes. A copy of the charge, complaint, or lawsuit shall be provided to the commissioner;
-
-(5) a statement describing the applicant's employment history for the past five years and whether or not any termination of employment during the last five years was occasioned by a theft, fraud, or act of dishonesty;
-
-(6) an affidavit certifying that the applicant is knowledgeable concerning the provisions of this section and sections 82A.05 , 82A.13 , and 82A.14 , and any rules adopted under those sections;
-
-(7) a statement whether or not the applicant has ever been licensed by this state or its political subdivisions to engage in any other business or profession; whether any such license has been denied, suspended, or revoked and, if so, the circumstances of the denial, suspension, or revocation;
-
-(8) such other information as the commissioner may reasonably deem necessary to administer the provisions of sections 82A.01 to 82A.26 , by rule or order.
-
-### Subd. 3. Amendments.
-
-Each licensee shall, within 15 days after the occurrence of any material change in the information contained in the initial application for license, file with the commissioner an amendment to the application setting forth the facts of change. The following shall be material changes requiring amendment:
-
-(1) any termination of employment with a membership camping operator or broker;
-
-(2) any new employment with a different membership camping operator or broker;
-
-(3) upon any occasion when the salesperson or broker is named as a defendant in any criminal indictment or proceeding involving fraud, theft, or dishonesty or is a defendant in any pending lawsuit arising out of alleged violations of this chapter or any securities, land sales, or consumer protection statutes. A copy of the complaint or lawsuit shall be provided to the commissioner; and
-
-(4) a change of name or address.
-
-### Subd. 4. Salespersons.
-
-A salesperson must be licensed to act on behalf of a registered membership camping operator or licensed broker and may not be licensed to act on behalf of more than one membership camping operator or broker in this state during the same period of time. The license of each salesperson shall be mailed to and remain in the possession of the salesperson until canceled.
-
-### Subd. 5. Expiration.
-
-Every license issued pursuant to this chapter shall expire on the February 28 next following the issuance of the license.
-
-### Subd. 6. Renewal.
-
-The license of a salesperson and broker shall be renewed annually by the filing of a form prescribed by the commissioner and payment of a fee of $25.
-
-### Subd. 7. Alternative system.
-
-Notwithstanding the provisions of subdivisions 5 and 6, the commissioner may institute a system by rule pursuant to chapter 14 to provide three-year licenses from the date of issuance for any license prescribed by this section.
-
-### Subd. 8. Responsibility of operator.
-
-Each membership camping operator or broker shall be responsible for any violations of section 82A.13 or 82A.14 by any and all of its salespersons while acting as its agents in connection with the offer or sale of membership camping contracts. Unless the broker is liable for such violations pursuant to section 82A.19, subdivision 2 , the operator's or broker's liability under this subdivision shall be limited to rescission and refund of the purchaser's payments for the membership camping contract.
-
-### History:
-
-1985 c 129 s 16 ; 1999 c 223 art 2 s 13 ,14
-
-## 82A.17 DENIAL; SUSPENSION; REVOCATION OF LICENSES.
-
-### Subdivision 1. Grounds.
-
-The commissioner may by order deny a license application, suspend or revoke any license, or may censure a licensee on finding that the order is in the public interest, and that the applicant or licensee:
-
-(1) has filed an application for a license which is incomplete in any material respect or contains any statement which, in light of the circumstances under which it is made, is false or misleading with respect to any material fact;
-
-(2) has engaged in a fraudulent or deceptive practice;
-
-(3) is permanently or temporarily enjoined by any court of competent jurisdiction from engaging in or continuing any conduct or practice involving any aspect of the membership camping contract business or any other statute designed to protect consumers; or
-
-(4) has materially or intentionally violated or failed to comply with any provision of this chapter or any rule or order under this chapter.
-
-### Subd. 2. Order to show cause.
-
-The commissioner shall issue an order requiring a licensee or applicant for a license to show cause why the license should not be revoked or suspended, or the licensee censured, or the application denied. The order shall be calculated to give reasonable notice of the time and place for hearing thereon, and shall state the reasons for the entry of the order. If the commissioner finds that there are reasonable grounds to believe that, unless an order is issued promptly, there is an immediate and significant risk of harm to purchasers, the commissioner may by order summarily suspend a license pending final determination of any order to show cause. If a license is suspended pending final determination of an order to show cause, a hearing on the merits shall be held within 30 days of the issuance of the order of suspension. All hearings shall be conducted in accordance with the provisions of chapter 14. After the hearing, the commissioner shall enter an order making such disposition of the matter as the facts require. If the licensee or applicant fails to appear at a hearing of which that person has been duly notified, the person shall be deemed in default, and the proceeding may be determined against that person upon consideration of the order to show cause, the allegations of which may be deemed to be true.
-
-### History:
-
-1985 c 129 s 17 ; 1986 c 444
+82A.17 [Repealed, 2013 c 135 art 1 s 10 ]
 
 ## 82A.18 ENFORCEMENT; PENALTIES AND REMEDIES.
 
@@ -754,7 +674,7 @@ Whenever the commissioner has reasonable cause to believe that any person has en
 
 ### Subd. 2. Civil penalty.
 
-Any person who materially or repeatedly violates section 82A.03 , 82A.05 , 82A.09 , 82A.13 , 82A.14 , or 82A.16 shall be subject to a fine of not more than $1,000 for each violation provided, however, that the total recovery arising from the same failure to comply, but involving different purchasers, shall be limited to $5,000. A fine authorized by this subdivision may be imposed in a civil action brought by the attorney general on behalf of the state of Minnesota, and shall be deposited into the state treasury.
+Any person who materially or repeatedly violates section 82A.03 , 82A.05 , 82A.09 , 82A.13 , or 82A.14 shall be subject to a fine of not more than $1,000 for each violation provided, however, that the total recovery arising from the same failure to comply, but involving different purchasers, shall be limited to $5,000. A fine authorized by this subdivision may be imposed in a civil action brought by the attorney general on behalf of the state of Minnesota, and shall be deposited into the state treasury.
 
 ### Subd. 3. Penalty for unpaid fees.
 
@@ -762,7 +682,7 @@ Any person who fails to pay the filing fees required by this chapter and continu
 
 ### History:
 
-1985 c 129 s 18 ; 1986 c 444
+1985 c 129 s 18 ; 1986 c 444; 2013 c 135 art 1 s 7
 
 ## 82A.19 CIVIL LIABILITY.
 
