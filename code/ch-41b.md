@@ -536,7 +536,7 @@ With respect to loans that are eligible for restructuring under sections 41B.01 
 
 (d) For an amortized restructured loan, payments must include installments on primary principal and interest on the primary principal. An amortized restructured loan must be amortized over a time period and upon terms to be established by the authority by rule.
 
-(e) A borrower may prepay the restructured loan, with all primary and secondary principal and interest and deferred interest at any time without prepayment penalty.
+(e) A borrower may prepay the restructured loan, with all primary and secondary principal and interest and deferred interest at any time.
 
 (f) The authority may not participate in refinancing a restructured loan at the conclusion of the restructured loan.
 
@@ -574,7 +574,7 @@ The authority may impose a reasonable nonrefundable application fee for each app
 
 ### History:
 
-1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85
+1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51
 
 ## 41B.042 SELLER-SPONSORED PROGRAM.
 
