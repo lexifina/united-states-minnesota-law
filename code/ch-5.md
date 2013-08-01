@@ -74,6 +74,8 @@ Section | Headnote
 
 5.37 | NAMES INCLUDING WORDS: BANK, TRUST, INSURANCE.
 
+5.38 | AUTHORITY TO ACCEPT FUNDS.
+
 ## 5.001 DEFINITIONS.
 
 ### Subdivision 1. Applicability.
@@ -106,11 +108,11 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 (b) Except as provided in paragraph (c), the business entity, holder of assumed name, or other person providing the e-mail address under this section may indicate on the screen that they do not wish the e-mail address provided under this section to be provided as bulk data.
 
-(c) If the e-mail address in paragraph (b) is provided as a portion of a digitally scanned image, the e-mail address on that image is public.
+(c) If the e-mail address in paragraph (b) is provided to the requester as a portion of a digitally scanned or digitally created image, as part of a specific request for the records of the entity or of a specific lien debtor, the e-mail address on that image is public.
 
 ### History:
 
-2009 c 101 art 2 s 10
+2009 c 101 art 2 s 10 ; 2013 c 110 s 1
 
 ## 5.01 CUSTODIAN OF RECORDS AND STATE SEAL.
 
@@ -563,3 +565,11 @@ Any business entity document filed through the online filing system of the secre
 ### History:
 
 2010 c 250 art 2 s 6
+
+## 5.38 AUTHORITY TO ACCEPT FUNDS.
+
+The secretary of state may enter into agreements with a local governmental unit to provide a technological service or project to enhance the state's election system. The secretary of state and the local governmental unit shall agree to the amount of consideration to be paid under the agreement. In addition, the secretary of state may accept federal funds for election purposes. If the secretary of state accepts federal funds and the terms of the grant do not require the state to maintain its effort, section 3.3005 does not apply. If the secretary of state accepts federal funds and the terms of the grant do require the state to maintain its effort, section 3.3005 applies. The funds accepted under this section must be deposited in accounts in the special revenue fund and are appropriated to the secretary of state for the uses authorized by this section. The secretary of state shall report by January 15 each year to the chairs and ranking minority members of the finance committees of the house of representatives and the senate with jurisdiction over the secretary of state the total amounts received in the preceding calendar year, the sources of those funds, and the uses to which those funds were or will be put. For purposes of this section, "local governmental unit" means a county, home rule charter or statutory city, town, or school district.
+
+### History:
+
+2013 c 142 art 3 s 8
