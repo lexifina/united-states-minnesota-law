@@ -420,7 +420,7 @@ Except within the first 30 days after an independent appraiser is first added to
 
 (ii) filed an application for a license that is incomplete in any material respect or contains a statement that, in light of the circumstances under which it is made, is false or misleading with respect to a material fact;
 
-(iii) failed to maintain compliance with the affirmations made under section 80C.03 , subdivision 5;
+(iii) failed to maintain compliance with the affirmations made under section 82C.03 , subdivision 5;
 
 (iv) violated a standard of conduct or engaged in a fraudulent, coercive, deceptive, or dishonest act or practice, whether or not the act or practice involves the appraisal management company;
 
@@ -448,4 +448,4 @@ If a license lapses, is surrendered, withdrawn, terminated, or otherwise becomes
 
 ### History:
 
-2010 c 347 art 6 s 24
+2010 c 347 art 6 s 24 ; 2013 c 135 art 1 s 8
