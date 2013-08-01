@@ -496,7 +496,7 @@ An agricultural land preservation and conservation assistance program is created
 
 ### Subd. 2. Eligible recipients.
 
-All counties within the state, municipalities that prepare plans and official controls instead of a county, and districts are eligible for assistance under the program. Counties and districts may apply for assistance on behalf of other municipalities. In order to be eligible for financial assistance a county or municipality must agree to levy at least 0.01209 percent of taxable market value for agricultural land preservation and conservation activities or otherwise spend the equivalent amount of local money on those activities, or spend $15,000 of local money, whichever is less.
+All counties within the state, municipalities that prepare plans and official controls instead of a county, and districts are eligible for assistance under the program. Counties and districts may apply for assistance on behalf of other municipalities. In order to be eligible for financial assistance a county or municipality must agree to levy at least 0.01209 percent of estimated market value for agricultural land preservation and conservation activities or otherwise spend the equivalent amount of local money on those activities, or spend $15,000 of local money, whichever is less.
 
 ### Subd. 3. Program development.
 
@@ -512,7 +512,7 @@ The commissioner shall provide for technical assistance for eligible recipients.
 
 ### History:
 
-1984 c 654 art 3 s 45 ; 1Sp1985 c 13 s 144 ; 1988 c 719 art 5 s 84 ; 1989 c 277 art 4 s 4
+1984 c 654 art 3 s 45 ; 1Sp1985 c 13 s 144 ; 1988 c 719 art 5 s 84 ; 1989 c 277 art 4 s 4 ; 2013 c 143 art 14 s 2
 
 ## 40A.151 MINNESOTA CONSERVATION FUND.
 
