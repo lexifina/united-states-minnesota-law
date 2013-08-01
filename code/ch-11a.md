@@ -692,7 +692,7 @@ The city may deposit money in the account and may withdraw money from the accoun
 
 ### Subdivision 1. Securities generally.
 
-(a) The state board is authorized to purchase, sell, lend, and exchange the securities specified in this section, for funds or accounts specifically made subject to this section, including puts and call options and future contracts traded on a contract market regulated by a governmental agency or by a financial institution regulated by a governmental agency. These securities may be owned directly or through shares in exchange-traded or mutual funds, or as units in commingled trusts, subject to any limitations as specified in this section.
+(a) Pursuant to an investment policy adopted by the state board, the state board is authorized to purchase, sell, lend, and exchange the securities specified in this section, for funds or accounts specifically made subject to this section. This authority includes puts and call options, future contracts, and swap contracts marked to market, if these options and contracts are traded on a contract market regulated by a governmental agency or by a financial institution regulated by a governmental agency. These securities may be owned directly or through shares in exchange-traded or mutual funds, or as units in commingled trusts, subject to any limitations as specified in this section.
 
 (b) Any agreement to lend securities must be concurrently collateralized with cash or securities with a market value of not less than 100 percent of the market value of the loaned securities at the time of the agreement. Any agreement for put and call options and futures contracts may only be entered into with a fully offsetting amount of cash or securities. Only securities authorized by this section, excluding those under subdivision 6, paragraph (a), clauses (1) to (3), may be accepted as collateral or offsetting securities.
 
@@ -800,7 +800,7 @@ There is annually appropriated to the state board, from the assets of the funds 
 
 ### History:
 
-1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3
+1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3 ; 2013 c 111 art 1 s 1
 
 ## 11A.241 INVESTMENT IN NORTHERN IRELAND.
 
