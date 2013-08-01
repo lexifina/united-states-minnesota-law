@@ -152,8 +152,6 @@ To comply with the requirements of this section, a financial institution may eit
 
 A financial institution shall elect either method in writing upon written request of the public authority, and the election remains in effect unless the public authority agrees in writing to a change.
 
-The commissioner shall keep track of the number of financial institutions that elect to report under clauses (1) and (2) respectively and shall report this information to the legislature by December 1, 1999.
-
 ### Subd. 5. Means to provide data.
 
 A financial institution may provide the required data by submitting electronic media in a compatible format, delivering, mailing, or telefaxing a copy of the data, or by other means authorized by the commissioner of human services that will result in timely reporting.
@@ -166,7 +164,7 @@ A financial institution may provide the required data by submitting electronic m
 
 ### Subd. 7. Fees.
 
-A financial institution may charge and collect a fee from the public authority for providing account information to the public authority. The commissioner may pay a financial institution up to $150 each quarter if the commissioner and the financial institution have entered into a signed agreement that complies with federal law. The commissioner shall develop procedures for the financial institutions to charge and collect the fee. Payment of the fee is limited by the amount of the appropriation for this purpose. If the appropriation is insufficient, or if fund availability in the fourth quarter would allow payments for actual costs in excess of $150, the commissioner shall prorate the available funds among the financial institutions that have submitted a claim for the fee. No financial institution shall charge or collect a fee that exceeds its actual costs of complying with this section. The commissioner, together with an advisory group consisting of representatives of the financial institutions in the state, shall evaluate whether the fee paid to financial institutions compensates them for their actual costs, including start-up costs, of complying with this section and shall submit a report to the legislature by July 1, 2002, with a recommendation for retaining or modifying the fee.
+A financial institution may charge and collect a fee from the public authority for providing account information to the public authority. The commissioner may pay a financial institution up to $150 each quarter if the commissioner and the financial institution have entered into a signed agreement that complies with federal law. The commissioner shall develop procedures for the financial institutions to charge and collect the fee. Payment of the fee is limited by the amount of the appropriation for this purpose. If the appropriation is insufficient, or if fund availability in the fourth quarter would allow payments for actual costs in excess of $150, the commissioner shall prorate the available funds among the financial institutions that have submitted a claim for the fee. No financial institution shall charge or collect a fee that exceeds its actual costs of complying with this section.
 
 ### Subd. 8. Failure to respond to request for information.
 
@@ -194,7 +192,7 @@ A financial institution that provides or reasonably attempts to provide informat
 
 ### History:
 
-1997 c 203 art 6 s 3 ; 1997 c 245 art 3 s 1 -4; 1999 c 196 art 2 s 1 ; 2000 c 458 s 1 ; 1Sp2001 c 9 art 12 s 1 ; 2002 c 379 art 1 s 113
+1997 c 203 art 6 s 3 ; 1997 c 245 art 3 s 1 -4; 1999 c 196 art 2 s 1 ; 2000 c 458 s 1 ; 1Sp2001 c 9 art 12 s 1 ; 2002 c 379 art 1 s 113 ; 2013 c 125 art 1 s 3 ,4
 
 ## 13B.07 TAX DEBTOR DATA MATCHES.
 
@@ -252,7 +250,7 @@ A financial institution must provide the required data in encrypted form by secu
 
 ### Subd. 7. Fees.
 
-A financial institution may charge and collect a fee from the commissioner for providing account information to the commissioner. The commissioner may pay a financial institution up to $150 each quarter. The commissioner shall develop procedures for the financial institutions to charge and collect the fee. Payment of the fee is limited by the amount of the appropriation for this purpose. If the appropriation is insufficient, or if fund availability in the fourth quarter would allow payments for actual costs in excess of $150, the commissioner shall prorate the available funds among the financial institutions that have submitted a claim for the fee. No financial institution shall charge or collect a fee that exceeds its actual costs of complying with this section. The commissioner, together with an advisory group consisting of representatives of the financial institutions in the state, shall evaluate whether the fees paid to financial institutions compensate them for their actual costs, including start-up costs, of complying with this section, and shall evaluate whether the amount appropriated to the commissioner for the costs of administering the data match system compensates the commissioner for the costs incurred by the department. The advisory group shall submit a report to the legislature by February 1, 2009, with a recommendation for retaining or modifying the fee.
+A financial institution may charge and collect a fee from the commissioner for providing account information to the commissioner. The commissioner may pay a financial institution up to $150 each quarter. The commissioner shall develop procedures for the financial institutions to charge and collect the fee. Payment of the fee is limited by the amount of the appropriation for this purpose. If the appropriation is insufficient, or if fund availability in the fourth quarter would allow payments for actual costs in excess of $150, the commissioner shall prorate the available funds among the financial institutions that have submitted a claim for the fee. No financial institution shall charge or collect a fee that exceeds its actual costs of complying with this section.
 
 ### Subd. 8. Failure to respond to request for information.
 
@@ -268,4 +266,4 @@ A financial institution that provides or reasonably attempts to provide informat
 
 ### History:
 
-2008 c 363 art 13 s 14
+2008 c 363 art 13 s 14 ; 2013 c 125 art 1 s 5
