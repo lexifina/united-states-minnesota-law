@@ -670,7 +670,7 @@ No cancellation or reduction in the limits of liability of coverage during the p
 
 (c) used in the business of transportation of flammables or explosives; or
 
-(d an authorized emergency vehicle; or
+(d) an authorized emergency vehicle; or
 
 (e) subject to an inspection law and has not been inspected or, if inspected, has failed to qualify within the period specified under such inspection law; or
 
@@ -1906,7 +1906,9 @@ Whoever violates the provisions of subdivision 1 or 2 is guilty of a misdemeanor
 
 (vii) providing financial support for automobile theft educational and training programs for state and local law enforcement officials, driver and vehicle services exam and inspections staff, and members of the judiciary.
 
-(b) The commissioner may not spend in any fiscal year more than ten percent of the money in the fund for the program's administrative and operating costs. The commissioner is annually appropriated and must distribute the amount of the proceeds credited to the automobile theft prevention special revenue account each year, less the transfer of $1,300,000 each year to the general fund described in section 168A.40, subdivision 4 .
+(b) The commissioner may not spend in any fiscal year more than ten percent of the money in the fund for the program's administrative and operating costs. The commissioner is annually appropriated and must distribute the amount of the proceeds credited to the automobile theft prevention special revenue account each year, less the transfer of $1,300,000 each year to the general fund described in section 297I.11, subdivision 2 .
+
+(c) At the end of each fiscal year, the commissioner may transfer any unobligated balances in the auto theft prevention account to the insurance fraud prevention account under section 45.0135, subdivision 6 .
 
 ### Subd. 2. Annual report.
 
@@ -1940,4 +1942,4 @@ An Automobile Theft Prevention Advisory Board is established to advise the commi
 
 ### History:
 
-2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5
+2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2
