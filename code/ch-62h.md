@@ -84,13 +84,15 @@ No joint self-insurance plan may offer marketing, risk management, or administra
 
 (c) A joint self-insurance plan is exempt from section 62L.03, subdivision 1 , if the plan offers an annual open enrollment period of no less than 15 days during which all employers that qualify for membership may enter the plan without preexisting condition limitations or exclusions except those permitted under chapter 62L.
 
-(d) A joint self-insurance plan is exempt from sections 62A.146 , 62A.16 , 62A.17 , 62A.20 , 62A.21 , 62A.65, subdivision 5 , paragraph (b), and 62E.16 if the joint self-insurance plan complies with the continuation requirements under the Employee Retirement Income Security Act of 1974, United States Code, title 29, sections 1001, et seq., for all employers and not just for the employers with 20 or more employees who are covered by that federal law.
+(d) A joint self-insurance plan is exempt from sections 62A.146 , 62A.16 , 62A.17 , 62A.20 , 62A.21 , and 62A.65, subdivision 5 , paragraph (b), if the joint self-insurance plan complies with the continuation requirements under the Employee Retirement Income Security Act of 1974, United States Code, title 29, sections 1001, et seq., for all employers and not just for the employers with 20 or more employees who are covered by that federal law.
 
 (e) A joint self-insurance plan must provide to all employers the maternity coverage required by federal law for employers with 15 or more employees.
 
+(f) A joint self-insurance plan must comply with all the provisions and requirements of the Affordable Care Act as defined under section 62A.011, subdivision 1a , to the extent that they apply to such plans.
+
 ### History:
 
-1983 c 241 s 4 ; 1987 c 337 s 76 ; 1995 c 234 art 7 s 10 ; 2002 c 330 s 18 ; 2004 c 288 art 6 s 6
+1983 c 241 s 4 ; 1987 c 337 s 76 ; 1995 c 234 art 7 s 10 ; 2002 c 330 s 18 ; 2004 c 288 art 6 s 6 ; 2013 c 84 art 1 s 43
 
 ## 62H.05 MANAGEMENT OF FUNDS.
 
