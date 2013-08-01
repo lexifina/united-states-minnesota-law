@@ -128,6 +128,10 @@ FINANCIAL REGULATION
 
 60A.1291 | ANNUAL AUDIT.
 
+60A.1295 | ACTUARIAL OPINION OF RESERVES AND SUPPORTING DOCUMENTATION.
+
+60A.1296 | CONFIDENTIALITY.
+
 60A.13 | ANNUAL STATEMENT, INQUIRIES, RENEWAL LICENSES.
 
 60A.131 | OTHER BUSINESS AND INSURANCE INTERESTS, DISCLOSURE.
@@ -137,6 +141,8 @@ FINANCIAL REGULATION
 60A.136 | ACQUISITIONS AND DISPOSITIONS OF ASSETS.
 
 60A.137 | NONRENEWALS, CANCELLATIONS, OR REVISIONS OF CEDED REINSURANCE AGREEMENTS.
+
+60A.139 | ELECTRONIC NOTICES AND DOCUMENTS.
 
 FEES
 
@@ -1606,9 +1612,25 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (e) All forms, rates, and related information filed with the commissioner under section 79.56 shall be nonpublic data until the filing becomes effective.
 
+(f) Notwithstanding paragraphs (b) and (c), for all rate increases subject to review under section 2794 of the Public Health Services Act and any amendments to, or regulations, or guidance issued under the act that are filed with the commissioner on or after September 1, 2011, the commissioner:
+
+(1) may acknowledge receipt of the information;
+
+(2) may acknowledge that the corresponding rate filing is pending review;
+
+(3) must provide public access from the Department of Commerce's Web site to parts I and II of the Preliminary Justifications of the rate increases subject to review; and
+
+(4) must provide notice to the public on the Department of Commerce's Web site of the review of the proposed rate, which must include a statement that the public has 30 calendar days to submit written comments to the commissioner on the rate filing subject to review.
+
+### Subd. 16. Foreign language policies and advertising.
+
+(a) Insurance policies, endorsements, riders, and any explanatory or advertising material may be issued in a language other than English. In the event of a dispute or complaint regarding the insurance or advertising material, the English language version of the insurance coverage shall control the resolution of the dispute or complaint. Any insurance policy, endorsement, rider, or advertising material required by law to be filed with the commissioner that is prepared in a language other than English must be accompanied by an English language translation certifying that the English version is substantively identical to the filed version.
+
+(b) This subdivision does not limit the application of chapter 72A.
+
 ### History:
 
-1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5
+1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5 ; 2013 c 84 art 1 s 3 ; 2013 c 130 s 1
 
 ## AIRCRAFT INSURANCE
 
@@ -3172,6 +3194,70 @@ An annual statement, report, or document related to the business of insurance mu
 
 2009 c 37 art 3 s 11
 
+## 60A.1295 ACTUARIAL OPINION OF RESERVES AND SUPPORTING DOCUMENTATION.
+
+### Subdivision 1. Statement of actuarial opinion.
+
+Every property and casualty insurance company doing business in this state, unless otherwise exempted by the domiciliary commissioner, shall annually submit the opinion of an appointed actuary entitled "Statement of Actuarial Opinion." This opinion must be filed in accordance with the appropriate National Association of Insurance Commissioners (NAIC) Property and Casualty Annual Statement Instructions.
+
+### Subd. 2. Actuarial opinion summary.
+
+(a) Every property and casualty insurance company domiciled in this state that is required to submit a statement of actuarial opinion shall annually submit an actuarial opinion summary, written by the company's appointed actuary. This actuarial opinion summary must be filed in accordance with the appropriate NAIC Property and Casualty Annual Statement Instructions and must be considered as a document supporting the actuarial opinion required in subdivision 1.
+
+(b) A company licensed but not domiciled in this state shall provide the actuarial opinion summary upon request.
+
+### Subd. 3. Actuarial report and workpapers.
+
+(a) An actuarial report and its underlying workpapers as required by the appropriate NAIC Property and Casualty Annual Statement Instructions must be prepared to support each actuarial opinion.
+
+(b) If the insurance company fails to provide a supporting actuarial report and/or workpapers at the request of the commissioner or the commissioner determines that the supporting actuarial report or workpapers provided by the insurance company are otherwise unacceptable to the commissioner, the commissioner may engage a qualified actuary at the expense of the company to review the opinion and the basis for the opinion and prepare the supporting actuarial report or workpapers.
+
+### Subd. 4. Liability.
+
+The appointed actuary shall not be liable for damages to any person, other than the insurance company and the commissioner, for any act, error, omission, decision, or conduct with respect to the actuary's opinion, except in cases of fraud or willful misconduct on the part of the appointed actuary.
+
+### History:
+
+2013 c 135 art 3 s 6
+
+## 60A.1296 CONFIDENTIALITY.
+
+### Subdivision 1. Actuarial opinion; public document.
+
+The statement of actuarial opinion must be provided with the annual statement in accordance with the appropriate National Association of Insurance Commissioners (NAIC) Property and Casualty Annual Statement Instructions and must be treated as a public document.
+
+### Subd. 2. Supporting materials; confidential and privileged.
+
+(a) Documents, materials, or other information in the possession or control of the Department of Commerce that are considered an actuarial report, workpapers, or actuarial opinion summary provided in support of the opinion, and any other material provided by the company to the commissioner in connection with the actuarial report, workpapers, or actuarial opinion summary, are confidential data on individuals or protected nonpublic data as defined in section 13.02 , shall not be subject to subpoena, and shall not be subject to discovery or admissible in evidence in any private civil action.
+
+(b) This provision shall not be construed to limit the commissioner's authority to:
+
+(1) release the documents to the Actuarial Board for Counseling and Discipline (ABCD) so long as the material is required for the purpose of professional disciplinary proceedings and the ABCD establishes procedures satisfactory to the commissioner for preserving the confidentiality of the documents; or
+
+(2) use the documents, materials, or other information in furtherance of any regulatory or legal action brought as part of the commissioner's official duties.
+
+### Subd. 3. Protections.
+
+Neither the commissioner nor any person who received the documents, materials, or other information while acting under the authority of the commissioner shall be permitted or required to testify in any private civil action concerning any confidential documents, materials, or information subject to subdivision 2.
+
+### Subd. 4. Exceptions.
+
+In order to assist in the performance of the commissioner's duties, the commissioner:
+
+(1) may share documents, materials, or other information, including the confidential and privileged documents, materials, or information subject to subdivision 2 with other state, federal, and international regulatory agencies; with the NAIC and its affiliates and subsidiaries; and with state, federal, and international law enforcement authorities, provided that the recipient agrees to maintain the confidentiality and privileged status of the document, material, or other information and has the legal authority to maintain confidentiality;
+
+(2) may receive documents, materials, or information, including otherwise confidential and privileged documents, materials, or information, from NAIC and its affiliates and subsidiaries, and from regulatory and law enforcement officials of other foreign or domestic jurisdictions, and shall maintain as confidential or privileged any document, material, or information received with notice or the understanding that it is confidential or privileged under the laws of the jurisdiction that is the source of the document, material, or information; and
+
+(3) may enter into agreements governing sharing and use of information consistent with subdivisions 2 to 4.
+
+### Subd. 5. Nonwaiver.
+
+No waiver of applicable privilege or claim of confidentiality in the documents, materials, or information shall occur as a result of disclosure to the commissioner under this section or as a result of sharing as authorized in subdivision 4.
+
+### History:
+
+2013 c 135 art 3 s 7
+
 ## 60A.13 ANNUAL STATEMENT, INQUIRIES, RENEWAL LICENSES.
 
 ### Subdivision 1. Annual statements required.
@@ -3340,6 +3426,138 @@ No acquisitions or dispositions of assets need be reported pursuant to section 6
 
 1995 c 214 s 9
 
+## 60A.139 ELECTRONIC NOTICES AND DOCUMENTS.
+
+### Subdivision 1. Terms defined.
+
+In this section, the following words have the meanings given them:
+
+(1) "delivered by electronic means" includes:
+
+(i) delivery to an e-mail address at which a party has consented to receive notices or documents; or
+
+(ii) posting on an electronic network or Web site accessible via the Internet, mobile application, computer, mobile device, tablet, or other electronic device, together with separate notice of posting, which must be provided by electronic mail to the address at which the party has consented to receive notice or by any other delivery method that has been consented to by the party; and
+
+(2) "party" means a recipient of a notice or document required as part of an insurance transaction including, but not limited to, an applicant, an insured, a policyholder, or an annuity contract holder.
+
+### Subd. 2. Requirements.
+
+Subject to subdivision 4, a notice to a party or other document required under applicable law in an insurance transaction or that is to serve as evidence of insurance coverage may be delivered, stored, and presented by electronic means so long as it meets the requirements of the Uniform Electronic Transactions Act, chapter 325L.
+
+### Subd. 3. Equivalent to other required methods.
+
+Delivery of a notice or document in accordance with this section is considered equivalent to a delivery method required under applicable law, including delivery by first class mail; first class mail, postage prepaid; certified mail; certificate of mail; or certificate of mailing.
+
+### Subd. 4. Conditions for electronic delivery.
+
+A notice or document may be delivered by electronic means by an insurer to a party under this section if:
+
+(1) the party has affirmatively consented to that method of delivery and has not withdrawn the consent;
+
+(2) the party, before giving consent, is provided with a clear and conspicuous statement informing the party of:
+
+(i) a right or option of the party to have the notice or document provided or made available in paper or another nonelectronic form;
+
+(ii) the right of the party to withdraw consent to have a notice or document delivered by electronic means and any fees, conditions, or consequences imposed in the event consent is withdrawn;
+
+(iii) whether the party's consent applies:
+
+(A) only to the particular transaction as to which the notice or document must be given; or
+
+(B) to identified categories of notices or documents that may be delivered by electronic means during the course of the parties' relationship;
+
+(iv)(A) the means, after consent is given, by which a party may obtain a paper copy of a notice or document delivered by electronic means; and
+
+(B) the fee, if any, for the paper copy; and
+
+(v) the procedure a party must follow to withdraw consent to have a notice or document delivered by electronic means and to update information needed to contact the party electronically;
+
+(3) the party:
+
+(i) before giving consent, is provided with a statement of the hardware and software requirements for access to and retention of a notice or document delivered by electronic means; and
+
+(ii) consents electronically, or confirms consent electronically, in a manner that reasonably demonstrates that the party can access information in the electronic form that will be used for notices or documents delivered by electronic means to which the party has given consent; and
+
+(4) after consent of the party is given, the insurer, in the event a change in the hardware or software requirements needed to access or retain a notice or document delivered by electronic means creates a material risk that the party will not be able to access or retain a subsequent notice or document to which the consent applies:
+
+(i) provides the party with a statement of:
+
+(A) the revised hardware and software requirements for access to and retention of a notice or document delivered by electronic means;
+
+(B) the right of the party to withdraw consent without the imposition of a fee, condition, or consequence that was not disclosed under clause (2); and
+
+(ii) complies with clause (2).
+
+### Subd. 5. Content or timing not affected.
+
+This section does not affect requirements related to content or timing of a notice or document required under applicable law.
+
+### Subd. 6. Verification or acknowledgement of receipt.
+
+If a provision of applicable law requiring a notice or document to be provided to a party expressly requires verification or acknowledgement of receipt of the notice or document, the notice or document may be delivered by electronic means only if the method used provides for verification or acknowledgement of receipt.
+
+### Subd. 7. Failure to obtain consent.
+
+The legal effectiveness, validity, or enforceability of a contract or policy of insurance executed by a party may not be denied solely because of the failure to obtain electronic consent or confirmation of consent of the party in accordance with subdivision 4, clause (3), item (ii).
+
+### Subd. 8. Withdrawal of consent.
+
+(a) A withdrawal of consent by a party does not affect the legal effectiveness, validity, or enforceability of a notice or document delivered by electronic means to the party before the withdrawal of consent is effective.
+
+(b) A withdrawal of consent by a party is effective within a reasonable period of time after receipt of the withdrawal by the insurer.
+
+(c) Failure by an insurer to comply with subdivision 4, clause (4), may be treated, at the election of the party, as a withdrawal of consent for purposes of this section.
+
+### Subd. 9. Prior consent.
+
+If the consent of a party to receive certain notices or documents in an electronic form is on file with an insurer before August 1, 2013, and, pursuant to this section, an insurer intends to deliver additional notices or documents to the party in an electronic form then, before delivering the additional notices or documents electronically, the insurer shall notify the party of:
+
+(1) the notices or documents that may be delivered by electronic means under this section that were not previously delivered electronically; and
+
+(2) the party's right to withdraw consent to have notices or documents delivered by electronic means.
+
+### Subd. 10. Property and casualty policies and endorsements.
+
+Notwithstanding any other provisions of this section and of section 60A.08, subdivision 3 , standard property and casualty insurance policies and endorsements that do not contain personally identifiable information may be mailed, delivered, or posted on the insurer's Web site. If the insurer elects to post insurance policies and endorsements on its Web site in lieu of mailing or delivering them to the insured, it must comply with all of the following conditions:
+
+(1) the policy and endorsements must be accessible and remain that way for as long as the policy is in force;
+
+(2) after the expiration of the policy, the insurer must archive its expired policies and endorsements for a period of five years and make them available upon request;
+
+(3) the policies and endorsements must be posted in a manner that enables the insured to print and save the policy and endorsements using programs or applications that are widely available on the Internet and free to use;
+
+(4) the insurer provides the following information in or simultaneously with each declarations page provided at the time of issuance of the initial policy and any renewals of that policy:
+
+(i) a description of the exact policy and endorsement forms purchased by the insured;
+
+(ii) a method by which the insured may obtain, upon request and without charge, a paper copy of the policy; and
+
+(iii) the Internet address where the policy and endorsements are posted; and
+
+(5) the insurer provides notice, in the manner it customarily communicates with an insured, of any changes to the forms or endorsements, the insured's right to obtain, upon request and without charge, a paper copy of such forms or endorsements, and the Internet address where such forms or endorsements are posted.
+
+### Subd. 11. Oral communications.
+
+Except as otherwise provided by law, if an oral communication or a recording of an oral communication from a party can be reliably stored and reproduced by an insurer, the oral communication or recording may qualify as a notice or document delivered by electronic means for purposes of this section. If a provision of this title or applicable law requires a signature or notice or document to be notarized, acknowledged, verified, or made under oath, the requirement is satisfied if the electronic signature of the person authorized to perform those acts, together with all other information required to be included by the provision, is attached to or logically associated with the signature, notice, or document.
+
+### Subd. 12. Effect or other law.
+
+This section may not be construed to modify, limit, or supersede the provisions of the federal Electronic Signatures in Global and National Commerce Act, Public Law 106-229, as amended.
+
+### Subd. 13. Application.
+
+This section does not apply to:
+
+(1) a nonprofit health service plan corporation licensed under chapter 62C;
+
+(2) a health maintenance organization licensed under chapter 62D; or
+
+(3) a health carrier, as defined under section 62A.011, subdivision 2 , that is affiliated with a nonprofit health service plan corporation licensed under chapter 62C or a health maintenance organization licensed under chapter 62D.
+
+### History:
+
+2013 c 130 s 2
+
 ## FEES
 
 ## 60A.14 FEES.
@@ -3384,7 +3602,7 @@ In addition to the fees and charges provided for examinations, the following fee
 
 (5) for receiving and filing certificates of policies by the company's actuary, or by the commissioner of insurance of any other state or territory, $50;
 
-(6) for each appointment of an agent filed with the commissioner, $10;
+(6) for each appointment of an agent filed with the commissioner, $30;
 
 (7) for filing forms, rates, and compliance certifications under section 60A.315 , $140 per filing, or $125 per filing when submitted via electronic filing system. Filing fees may be paid on a quarterly basis in response to an invoice. Billing and payment may be made electronically;
 
@@ -3398,7 +3616,7 @@ When, by the laws of any other state or nation, any fines, penalties, licenses, 
 
 ### History:
 
-1967 c 395 art 1 s 14 ; 1969 c 7 s 17 ; 1969 c 291 s 4 ; 1974 c 5 s 1 ; 1978 c 470 s 2 ; 1978 c 793 s 59 ; 1981 c 307 s 2 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 3 ; 1984 c 592 s 9 ; 1984 c 655 art 1 s 92 ; 1987 c 358 s 94 ; 1Sp1989 c 1 art 10 s 2 ; 1991 c 233 s 42 ; 1991 c 325 art 10 s 8 ; 1992 c 513 art 3 s 24 ; 1994 c 485 s 9 ; 1994 c 632 art 4 s 23 ; 1999 c 223 art 2 s 4 ; 2001 c 117 art 2 s 4 ; 2001 c 215 s 5 ; 2002 c 330 s 1 ; 2002 c 336 s 3 ; 2005 c 74 s 2 ; 2005 c 132 s 1 ; 1Sp2005 c 1 art 4 s 4 ; 2009 c 37 art 2 s 6
+1967 c 395 art 1 s 14 ; 1969 c 7 s 17 ; 1969 c 291 s 4 ; 1974 c 5 s 1 ; 1978 c 470 s 2 ; 1978 c 793 s 59 ; 1981 c 307 s 2 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 3 ; 1984 c 592 s 9 ; 1984 c 655 art 1 s 92 ; 1987 c 358 s 94 ; 1Sp1989 c 1 art 10 s 2 ; 1991 c 233 s 42 ; 1991 c 325 art 10 s 8 ; 1992 c 513 art 3 s 24 ; 1994 c 485 s 9 ; 1994 c 632 art 4 s 23 ; 1999 c 223 art 2 s 4 ; 2001 c 117 art 2 s 4 ; 2001 c 215 s 5 ; 2002 c 330 s 1 ; 2002 c 336 s 3 ; 2005 c 74 s 2 ; 2005 c 132 s 1 ; 1Sp2005 c 1 art 4 s 4 ; 2009 c 37 art 2 s 6 ; 2013 c 85 art 6 s 2
 
 60A.15 [Repealed, 2000 c 394 art 2 s 28 ]
 
@@ -5770,9 +5988,11 @@ If a domestic insurer files a risk-based capital report that in the judgment of 
 
 (1) the filing of a risk-based capital report by an insurer which indicates that:
 
-(i) the insurer's total adjusted capital is greater than or equal to its regulatory action level risk-based capital but less than its company action level risk-based capital; or
+(i) the insurer's total adjusted capital is greater than or equal to its regulatory action level risk-based capital but less than its company action level risk-based capital;
 
-(ii) if a life and/or health insurer, the insurer has total adjusted capital that is greater than or equal to its company action level risk-based capital but less than the product of its authorized control level risk-based capital and 2.5 and has a negative trend;
+(ii) if a life and/or health insurer, the insurer has total adjusted capital that is greater than or equal to its company action level risk-based capital but less than the product of its authorized control level risk-based capital and 3.0 and has a negative trend; or
+
+(iii) if a property and casualty insurer, the insurer has total adjusted capital which is greater than or equal to its company action level risk-based capital but less than the product of its authorized control level risk-based capital and 3.0 and triggers the trend test determined in accordance with the trend test calculation included in the property and casualty risk-based capital instructions;
 
 (2) the notification by the commissioner to the insurer of an adjusted risk-based capital report that indicates an event in clause (1), provided the insurer does not challenge the adjusted risk-based report under section 60A.66 ; or
 
@@ -5826,7 +6046,7 @@ Every domestic insurer that files a risk-based capital plan or revised risk-base
 
 ### History:
 
-1995 c 253 s 4
+1995 c 253 s 4 ; 2013 c 135 art 3 s 8
 
 ## 60A.63 REGULATORY ACTION LEVEL EVENT.
 
@@ -7206,7 +7426,7 @@ The definitions in this section apply to sections 60A.951 to 60A.956 .
 
 ### Subd. 2. Authorized person.
 
-"Authorized person" means the county attorney, sheriff, or chief of police responsible for investigations in the county where the suspected insurance fraud occurred; the superintendent of the Bureau of Criminal Apprehension; the commissioner of commerce; the Division of Insurance Fraud; the commissioner of labor and industry; the attorney general; or any duly constituted criminal investigative department or agency of the United States.
+"Authorized person" means the county attorney, sheriff, or chief of police responsible for investigations in the county where the suspected insurance fraud occurred; the superintendent of the Bureau of Criminal Apprehension; the commissioner of commerce; the Commerce Fraud Bureau; the commissioner of labor and industry; the attorney general; or any duly constituted criminal investigative department or agency of the United States.
 
 ### Subd. 3. Commissioner.
 
@@ -7272,7 +7492,7 @@ The definitions in this section apply to sections 60A.951 to 60A.956 .
 
 ### History:
 
-1994 c 574 s 1 ; 1995 c 258 s 9 ,10; 1997 c 225 art 2 s 1 ; 2002 c 331 s 2 -8
+1994 c 574 s 1 ; 1995 c 258 s 9 ,10; 1997 c 225 art 2 s 1 ; 2002 c 331 s 2 -8; 2013 c 135 art 3 s 22
 
 ## 60A.952 DISCLOSURE OF INFORMATION.
 
@@ -7280,9 +7500,9 @@ The definitions in this section apply to sections 60A.951 to 60A.956 .
 
 After receiving a written request from an authorized person stating that the authorized person has reason to believe that a crime or civil fraud has been committed in connection with an insurance claim, insurance transaction, payment, or application, an insurer must release to the authorized person all relevant information in the insurer's possession.
 
-### Subd. 2. Notice to and cooperation with the Division of Insurance Fraud Prevention.
+### Subd. 2. Notice to and cooperation with the Commerce Fraud Bureau.
 
-Any insurer or insurance professional that has reasonable belief that an act of insurance fraud will be, is being, or has been committed, shall furnish and disclose all relevant information to the Division of Insurance Fraud Prevention or to any authorized person and cooperate fully with any investigation conducted by the Division of Insurance Fraud Prevention. Any person that has a reasonable belief that an act of insurance fraud will be, is being, or has been committed, or any person who collects, reviews, or analyzes information concerning insurance fraud may furnish and disclose any information in its possession concerning the act to the Division of Insurance Fraud Prevention, any authorized person, or to an authorized representative of an insurer that requests the information for the purpose of detecting, prosecuting, or preventing insurance fraud. The insurer may also release relevant information to any person authorized to receive the information under section 72A.502, subdivision 2 . If disclosure is made to an authorized person other than the Division of Insurance Fraud Prevention, a copy of the disclosure must be sent to the Division of Insurance Fraud Prevention.
+Any insurer or insurance professional that has reasonable belief that an act of insurance fraud will be, is being, or has been committed, shall furnish and disclose all relevant information to the Commerce Fraud Bureau or to any authorized person and cooperate fully with any investigation conducted by the Commerce Fraud Bureau. Any person that has a reasonable belief that an act of insurance fraud will be, is being, or has been committed, or any person who collects, reviews, or analyzes information concerning insurance fraud may furnish and disclose any information in its possession concerning the act to the Commerce Fraud Bureau, any authorized person, or to an authorized representative of an insurer that requests the information for the purpose of detecting, prosecuting, or preventing insurance fraud. The insurer may also release relevant information to any person authorized to receive the information under section 72A.502, subdivision 2 . If disclosure is made to an authorized person other than the Commerce Fraud Bureau, a copy of the disclosure must be sent to the Commerce Fraud Bureau.
 
 ### Subd. 3. Immunity from liability.
 
@@ -7290,15 +7510,15 @@ If insurers, agents acting on the insurers' behalf, or authorized persons releas
 
 ### Subd. 4. Tolling of time periods.
 
-If an insurer has a reasonable or probable cause to believe that an insurance fraud has been committed in connection with an insurance claim, and has properly notified the Division of Insurance Fraud Prevention of its suspicions according to subdivision 2, the notification tolls any applicable time period in any unfair claims practices statute or related regulations, or any action on the claim against the insurer to whom the claim had been presented for bad faith, until 30 days after determination by the Division of Insurance Fraud Prevention and notice to the insurer that the division will not recommend action on the claim.
+If an insurer has a reasonable or probable cause to believe that an insurance fraud has been committed in connection with an insurance claim, and has properly notified the Commerce Fraud Bureau of its suspicions according to subdivision 2, the notification tolls any applicable time period in any unfair claims practices statute or related regulations, or any action on the claim against the insurer to whom the claim had been presented for bad faith, until 30 days after determination by the Commerce Fraud Bureau and notice to the insurer that the division will not recommend action on the claim.
 
 ### Subd. 5. Reward for information.
 
-The Division of Insurance Fraud Prevention, in cooperation with authorized insurers and insurance professionals, may establish a voluntary fund to reward persons not connected with the insurance industry who provide information or furnish evidence leading to the arrest and conviction of persons responsible for insurance fraud.
+The Commerce Fraud Bureau, in cooperation with authorized insurers and insurance professionals, may establish a voluntary fund to reward persons not connected with the insurance industry who provide information or furnish evidence leading to the arrest and conviction of persons responsible for insurance fraud.
 
 ### History:
 
-1994 c 574 s 2 ; 2002 c 331 s 9 -12
+1994 c 574 s 2 ; 2002 c 331 s 9 -12; 2013 c 135 art 3 s 22
 
 ## 60A.953 ENFORCEMENT; REFUSAL TO COOPERATE WITH AN INVESTIGATION.
 
@@ -7338,11 +7558,11 @@ All insurance claim forms issued by an insurer for use in submitting a claim for
 
 ## 60A.956 OTHER LAW ENFORCEMENT AUTHORITY.
 
-Nothing in sections 60A.951 to 60A.956 preempts the authority of or relieves the duty of any other law enforcement agencies to investigate and prosecute alleged violations of law, prevents or prohibits a person from voluntarily disclosing any information concerning insurance fraud to any law enforcement agency other than the Division of Insurance Fraud Prevention, or limits any of the powers granted elsewhere by the laws of this state to the commissioner of commerce to investigate alleged violations of law and to take appropriate action.
+Nothing in sections 60A.951 to 60A.956 preempts the authority of or relieves the duty of any other law enforcement agencies to investigate and prosecute alleged violations of law, prevents or prohibits a person from voluntarily disclosing any information concerning insurance fraud to any law enforcement agency other than the Commerce Fraud Bureau, or limits any of the powers granted elsewhere by the laws of this state to the commissioner of commerce to investigate alleged violations of law and to take appropriate action.
 
 ### History:
 
-2002 c 331 s 14
+2002 c 331 s 14 ; 2013 c 135 art 3 s 22
 
 ## VIATICAL SETTLEMENTS
 
