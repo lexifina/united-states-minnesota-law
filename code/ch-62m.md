@@ -358,7 +358,7 @@ A utilization review organization must have written procedures for providing not
 
 (c) When an initial determination is made not to certify, notification must be provided by telephone, by facsimile to a verified number, or by electronic mail to a secure electronic mailbox within one working day after making the determination to the attending health care professional and hospital as applicable. Written notification must also be sent to the hospital as applicable and attending health care professional if notification occurred by telephone. For purposes of this subdivision, notification may be made by facsimile to a verified number or by electronic mail to a secure electronic mailbox. Written notification must be sent to the enrollee and may be sent by United States mail, facsimile to a verified number, or by electronic mail to a secure mailbox. The written notification must include the principal reason or reasons for the determination and the process for initiating an appeal of the determination. Upon request, the utilization review organization shall provide the provider or enrollee with the criteria used to determine the necessity, appropriateness, and efficacy of the health care service and identify the database, professional treatment parameter, or other basis for the criteria. Reasons for a determination not to certify may include, among other things, the lack of adequate information to certify after a reasonable attempt has been made to contact the provider or enrollee.
 
-(d) When an initial determination is made not to certify, the written notification must inform the enrollee and the attending health care professional of the right to submit an appeal to the internal appeal process described in section 62M.06 and the procedure for initiating the internal appeal.
+(d) When an initial determination is made not to certify, the written notification must inform the enrollee and the attending health care professional of the right to submit an appeal to the internal appeal process described in section 62M.06 and the procedure for initiating the internal appeal. The written notice shall be provided in a culturally and linguistically appropriate manner consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a .
 
 ### Subd. 3b. Expedited review determination.
 
@@ -376,13 +376,15 @@ If the utilization review organization and the claims administrator are separate
 
 ### History:
 
-1992 c 574 s 5 ; 1994 c 485 s 65 ; 1994 c 625 art 2 s 12 ; 1999 c 239 s 23 ; 2001 c 215 s 25 ; 2009 c 178 art 1 s 32
+1992 c 574 s 5 ; 1994 c 485 s 65 ; 1994 c 625 art 2 s 12 ; 1999 c 239 s 23 ; 2001 c 215 s 25 ; 2009 c 178 art 1 s 32 ; 2013 c 84 art 1 s 58
 
 ## 62M.06 APPEALS OF DETERMINATIONS NOT TO CERTIFY.
 
 ### Subdivision 1. Procedures for appeal.
 
-A utilization review organization must have written procedures for appeals of determinations not to certify. The right to appeal must be available to the enrollee and to the attending health care professional.
+(a) A utilization review organization must have written procedures for appeals of determinations not to certify. The right to appeal must be available to the enrollee and to the attending health care professional.
+
+(b) The enrollee shall be allowed to review the information relied upon in the course of the appeal, present evidence and testimony as part of the appeals process, and receive continued coverage pending the outcome of the appeals process. This paragraph does not apply to managed care plans or county-based purchasing plans serving state public health care program enrollees under section 256B.69 , 256B.692 , or chapter 256L, or to grandfathered plans as defined under section 62A.011, subdivision 1c . Nothing in this paragraph shall be construed to limit or restrict the appeal rights of state public health care program enrollees provided under section 256.045 and Code of Federal Regulations, title 42, section 438.420 (d).
 
 ### Subd. 2. Expedited appeal.
 
@@ -422,7 +424,7 @@ If the utilization review organization and the claims administrator are separate
 
 ### History:
 
-1992 c 574 s 6 ; 1994 c 625 art 2 s 13 ; 1999 c 239 s 24 ; 2001 c 137 s 1
+1992 c 574 s 6 ; 1994 c 625 art 2 s 13 ; 1999 c 239 s 24 ; 2001 c 137 s 1 ; 2013 c 84 art 1 s 59
 
 ## 62M.07 PRIOR AUTHORIZATION OF SERVICES.
 
