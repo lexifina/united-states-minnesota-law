@@ -28,7 +28,9 @@ Section | Headnote
 
 15C.13 | DISTRIBUTION TO PRIVATE PLAINTIFF IN CERTAIN ACTIONS.
 
-15C.14 | EMPLOYER RESTRICTIONS; LIABILITY.
+15C.14 | [Repealed, 2013 c 16 s 8 ]
+
+15C.145 | RELIEF FROM RETALIATORY ACTIONS.
 
 15C.15 | DEPOSIT OF STATE FUNDS; FALSE CLAIMS ACCOUNT.
 
@@ -42,7 +44,13 @@ For purposes of this chapter, the terms in this section have the meanings given 
 
 ### Subd. 2. Claim.
 
-"Claim" includes a request or demand, whether under a contract or otherwise, for money or property that is made by a contractor, grantee, or other recipient to the state or a political subdivision if the state or the political subdivision has provided or will provide a portion of the money or property that is requested or demanded, or if the state or the political subdivision has reimbursed or will reimburse the contractor, grantee, or other recipient for a portion of the money or property that is requested or demanded.
+"Claim" includes a request or demand, whether under a contract or otherwise, for money or property and whether or not the state or a political subdivision has title to the money or property, that:
+
+(1) is presented to an officer, employee, or agent of the state or a political subdivision; or
+
+(2) is made to a contractor, grantee, or other recipient if the money or property is to be spent or used on behalf of the state or the political subdivision or to advance the state's or political subdivision's program or interest, and if the state or political subdivision provides or has provided a portion of the money or property that is requested or demanded, or if the state or the political subdivision has reimbursed or will reimburse the contractor, grantee, or other recipient for a portion of the money or property that is requested or demanded.
+
+Claim does not include requests or demands for money or property that the state or a political subdivision has paid to an individual as compensation for state or political subdivision employment, or as an income subsidy with no restrictions on that individual's use of the money or property.
 
 ### Subd. 3. Knowing and knowingly.
 
@@ -56,9 +64,21 @@ For purposes of this chapter, the terms in this section have the meanings given 
 
 No proof of specific intent to defraud is required, but in no case is a person who acts merely negligently, inadvertently, or mistakenly with respect to information deemed to have acted knowingly.
 
+### Subd. 3a. Material.
+
+"Material" means having a natural tendency to influence, or be capable of influencing, the payment or receipt of money or property.
+
+### Subd. 3b. Obligation.
+
+"Obligation" means an established duty, whether or not fixed, arising from an express or implied contractual, grantor-grantee, or licensor-licensee relationship from a fee-based or similar relationship, from statute or regulation, or from the retention of any overpayment.
+
 ### Subd. 4. Original source.
 
-"Original source" means a person who has direct and independent knowledge of information that is probative of an essential element of the allegations in an action brought under this chapter that was not obtained from a public source and who either voluntarily provided the information to the state or the political subdivision before bringing an action based on the information or whose information provided the basis for or caused an investigation, hearing, audit, or report that led to the public disclosure of the allegations or transactions upon which an action brought under this chapter is based.
+"Original source" means a person who either:
+
+(1) prior to a public disclosure under section 15C.05 , paragraph (f), has voluntarily disclosed to the state or a political subdivision the information on which allegations or transactions in a claim are based; or
+
+(2) has knowledge that is independent of and materially adds to the publicly disclosed allegations or transactions, and has voluntarily provided the information to the state or a political subdivision before filing an action under this chapter.
 
 ### Subd. 5. Person.
 
@@ -82,27 +102,27 @@ No proof of specific intent to defraud is required, but in no case is a person w
 
 ### History:
 
-2009 c 101 art 2 s 24
+2009 c 101 art 2 s 24 ; 2013 c 16 s 1
 
 ## 15C.02 LIABILITY FOR CERTAIN ACTS.
 
 (a) A person who commits any act described in clauses (1) to (7) is liable to the state or the political subdivision for a civil penalty of not less than $5,500 and not more than $11,000 per false or fraudulent claim, plus three times the amount of damages that the state or the political subdivision sustains because of the act of that person, except as otherwise provided in paragraph (b):
 
-(1) knowingly presents, or causes to be presented, to an officer or employee of the state or a political subdivision a false or fraudulent claim for payment or approval;
+(1) knowingly presents, or causes to be presented, a false or fraudulent claim for payment or approval;
 
-(2) knowingly makes or uses, or causes to be made or used, a false record or statement to get a false or fraudulent claim paid or approved by the state or a political subdivision;
+(2) knowingly makes or uses, or causes to be made or used, a false record or statement material to a false or fraudulent claim;
 
-(3) knowingly conspires to either present a false or fraudulent claim to the state or a political subdivision for payment or approval or makes, uses, or causes to be made or used a false record or statement to obtain payment or approval of a false or fraudulent claim;
+(3) knowingly conspires to commit a violation of clause (1), (2), (4), (5), (6), or (7);
 
-(4) has possession, custody, or control of public property or money used, or to be used, by the state or a political subdivision and knowingly delivers or causes to be delivered to the state or a political subdivision less money or property than the amount for which the person receives a receipt;
+(4) has possession, custody, or control of property or money used, or to be used, by the state or a political subdivision and knowingly delivers or causes to be delivered less than all of that money or property;
 
-(5) is authorized to prepare or deliver a receipt for money or property used, or to be used, by the state or a political subdivision and knowingly prepares or delivers a receipt that falsely represents the money or property;
+(5) is authorized to make or deliver a document certifying receipt for money or property used, or to be used, by the state or a political subdivision and, intending to defraud the state or a political subdivision, makes or delivers the receipt without completely knowing that the information on the receipt is true;
 
 (6) knowingly buys, or receives as a pledge of an obligation or debt, public property from an officer or employee of the state or a political subdivision who lawfully may not sell or pledge the property; or
 
-(7) knowingly makes or uses, or causes to be made or used, a false record or statement to conceal, avoid, or decrease an obligation to pay or transmit money or property to the state or a political subdivision.
+(7) knowingly makes or uses, or causes to be made or used, a false record or statement material to an obligation to pay or transmit money or property to the state or a political subdivision, or knowingly conceals or knowingly and improperly avoids or decreases an obligation to pay or transmit money or property to the state or a political subdivision.
 
-(b) The court may assess not less than two times the amount of damages that the state or the political subdivision sustains because of the act of the person if:
+(b) Notwithstanding paragraph (a), the court may assess not less than two times the amount of damages that the state or the political subdivision sustains because of the act of the person if:
 
 (1) the person committing a violation under paragraph (a) furnished an officer or employee of the state or the political subdivision responsible for investigating the false or fraudulent claim violation with all information known to the person about the violation within 30 days after the date on which the person first obtained the information;
 
@@ -114,17 +134,9 @@ No proof of specific intent to defraud is required, but in no case is a person w
 
 (d) A person is not liable under this section for mere negligence, inadvertence, or mistake with respect to activities involving a false or fraudulent claim.
 
-(e) An employer is not liable for an act committed by a nonmanagerial employee that violates this section, unless the employer had knowledge of the act, ratified the act, or was reckless in the hiring or supervision of the employee.
-
-(f) Except in cases where proof of specific intent to defraud the state or a political subdivision is found, a person is not liable under this section if:
-
-(1) the person has been informed by the original source that single or multiple false or fraudulent claims have been made against the state or a political subdivision; and
-
-(2) the person repays the amount of actual damages to the state or the political subdivision within 45 days after being so informed. If the person has a compliance office, an original source is not considered to have informed the person of a false or fraudulent claim unless the original source reported it to the person's compliance office.
-
 ### History:
 
-2009 c 101 art 2 s 25
+2009 c 101 art 2 s 25 ; 2013 c 16 s 2
 
 ## 15C.03 EXCLUSION.
 
@@ -150,25 +162,33 @@ In connection with an investigation under this section, the attorney general has
 
 ## 15C.05 PRIVATE REMEDIES; COMPLAINT UNDER SEAL; COPY OF COMPLAINT AND WRITTEN DISCLOSURE OF EVIDENCE TO BE SENT TO PROSECUTING ATTORNEY.
 
-(a) Except as otherwise provided in this section, a person may maintain an action under this chapter on the person's own account and that of the state if money, property, or services provided by the state are involved; the person's own account and that of a political subdivision if money, property, or services provided by the political subdivision are involved; or on the person's own account and that of both the state and a political subdivision if both are involved. After an action is commenced, it may be voluntarily dismissed only if the court and the prosecuting attorney give written consent to the dismissal and their reasons for consenting.
+(a) Except as otherwise provided in this section, a person may maintain an action under this chapter on the person's own account and that of the state; the person's own account and that of a political subdivision; or on the person's own account and that of both the state and a political subdivision. After an action is commenced, it may be voluntarily dismissed only if the court and the prosecuting attorney give written consent to the dismissal and their reasons for consenting.
 
 (b) If an action is brought under this section, no other person may bring another action under this section based on the same facts that are the subject of the pending action.
 
 (c) An action may not be maintained under this section:
 
-(1) against the state, the legislature, the judiciary, the executive branch, or a political subdivision, or respective officers, members, or employees;
+(1) against the state, the legislature, the judiciary, the executive branch, or a political subdivision, or respective officers, members, or employees if the action is based on evidence or information known to the state or political subdivision when the action was brought; or
 
-(2) if the action is based upon allegations or transactions that are the subject of a civil action or an administrative proceeding for a monetary penalty to which the state or a political subdivision is already a party; or
-
-(3) unless the action is brought by an original source of the information or the prosecuting attorney initiates or intervenes in the action, if the action is based upon the public disclosure of allegations or transactions: (i) in a criminal, civil, or administrative hearing; (ii) in an investigation, report, hearing, or audit conducted by or at the request of the house of representatives or the senate; (iii) by an auditor or the governing body of a political subdivision; or (iv) by the news media.
+(2) if the action is based upon allegations or transactions that are the subject of a civil action or an administrative proceeding for a monetary penalty to which the state or a political subdivision is already a party.
 
 (d) A complaint in an action under this section must be commenced by filing the complaint with the court in chambers and the court must place it under seal for at least 60 days. No service may be made upon the defendant until the complaint is unsealed.
 
 (e) If a complaint is filed under this section, the plaintiff shall serve a copy of the complaint on the prosecuting attorney in accordance with the Minnesota Rules of Civil Procedure and at the same time shall serve a written disclosure of all material evidence and information the plaintiff possesses.
 
+(f) A court must dismiss an action or claim under this section, unless opposed by the prosecuting attorney, if substantially the same allegations or transactions as alleged in the action or claim were publicly disclosed:
+
+(1) in a criminal, civil, or administrative hearing in which the state or a political subdivision or its agent is a party;
+
+(2) in a report, hearing, audit, or investigation of the legislature, the governing body of a political subdivision, the legislative auditor, or the state auditor; or
+
+(3) by the news media.
+
+This paragraph does not apply if the action or claim is brought by the prosecuting attorney or the person bringing the action or claim is an original source of the information.
+
 ### History:
 
-2009 c 101 art 2 s 28
+2009 c 101 art 2 s 28 ; 2013 c 16 s 3
 
 ## 15C.06 PROSECUTING ATTORNEY INTERVENTION; MOTION TO EXTEND TIME; UNSEALING OF COMPLAINT.
 
@@ -194,15 +214,17 @@ When unsealed, the complaint must be served on the defendant pursuant to Rule 3 
 
 (a) Except as otherwise provided by this section, if the prosecuting attorney does not intervene at the outset in an action brought by a person under section 15C.05 , the person has the same rights in conducting the action as the prosecuting attorney would have. A copy of each pleading or other paper filed in the action and a copy of the transcript of each deposition taken must be mailed to the prosecuting attorney if the prosecuting attorney so requests and pays the cost of doing so.
 
-(b) If the prosecuting attorney elects not to intervene at the outset of the action, the prosecuting attorney may intervene subsequently, upon timely application and good cause shown. If the prosecuting attorney so intervenes, the prosecuting attorney subsequently has primary responsibility for conducting the action.
+(b) If the prosecuting attorney elects not to intervene at the outset of the action, the court, without limiting the status and rights of the person initiating the action, may nevertheless permit the prosecuting attorney to intervene at a later date, upon a showing of good cause. If the prosecuting attorney so intervenes, the prosecuting attorney subsequently has primary responsibility for conducting the action.
 
 (c) If the prosecuting attorney elects at the outset of the action to intervene, the prosecuting attorney has the primary responsibility for prosecuting the action. The person who initially brought the action remains a party but the person's acts do not bind the prosecuting attorney.
 
-(d) Whether or not the prosecuting attorney intervenes in the action, the prosecuting attorney may move to dismiss the action for good cause. The person who brought the action must be notified of the filing of the motion and may oppose it and present evidence at the hearing. The prosecuting attorney may also settle the action. If the prosecuting attorney intends to settle the action, the prosecuting attorney shall notify the person who brought the action. The state or the political subdivision may settle the action with the defendant notwithstanding the objections of the person initiating the action if the court determines, after a hearing, that the proposed settlement is fair, adequate, and reasonable under all the circumstances. Upon a showing of good cause, the hearing may be held in chambers.
+(d) If the prosecuting attorney elects to intervene, either at the outset or subsequently, the prosecuting attorney may file the prosecuting attorney's own complaint or amend the complaint of the person who initially brought the action to clarify or add details to the claims in which the prosecuting attorney is intervening and to add any additional claims with respect to which the prosecuting attorney contends the prosecuting attorney is entitled to relief. For statute of limitations purposes, any prosecuting attorney pleading relates back to the filing date of the complaint of the person who originally brought the action, to the extent that the claim of the prosecuting attorney arises out of the conduct, transactions, or occurrences set forth, or attempted to be set forth, in the prior complaint of that person.
+
+(e) Whether or not the prosecuting attorney intervenes in the action, the prosecuting attorney may move to dismiss the action for good cause. The person who brought the action must be notified of the filing of the motion and may oppose it and present evidence at the hearing. The prosecuting attorney may also settle the action. If the prosecuting attorney intends to settle the action, the prosecuting attorney shall notify the person who brought the action. The state or the political subdivision may settle the action with the defendant notwithstanding the objections of the person initiating the action if the court determines, after a hearing, that the proposed settlement is fair, adequate, and reasonable under all the circumstances. Upon a showing of good cause, the hearing may be held in chambers.
 
 ### History:
 
-2009 c 101 art 2 s 31
+2009 c 101 art 2 s 31 ; 2013 c 16 s 4
 
 ## 15C.09 STAY OF DISCOVERY; EXTENSION.
 
@@ -238,31 +260,33 @@ Upon a showing by the prosecuting attorney in an action in which the prosecuting
 
 ## 15C.12 AWARD OF EXPENSES AND ATTORNEY FEES.
 
-If the prosecuting attorney or a person who brought an action under section 15C.05 prevails in or settles an action under this chapter, the court may authorize the prosecuting attorney or person to recover reasonable costs, reasonable attorney fees, and the reasonable fees of expert consultants and expert witnesses. These expenses must be awarded against the defendant and are not allowed against the state or a political subdivision. If the prosecuting attorney does not intervene in the action and the person bringing the action conducts the action and the defendant prevails in the action, the court shall award to the defendant reasonable expenses and attorney fees against the person bringing the action if it finds that the action was clearly frivolous or vexatious or brought in substantial part for harassment. The state or a political subdivision is not liable for expenses, attorney fees, or other costs incurred by a person in bringing or defending an action under this chapter.
+If the prosecuting attorney or a person who brought an action under section 15C.05 prevails in or settles an action under this chapter, the court shall award the prosecuting attorney or person reasonable costs, reasonable attorney fees, and the reasonable fees of expert consultants and expert witnesses. These expenses must be awarded against the defendant and are not allowed against the state or a political subdivision. If the prosecuting attorney does not intervene in the action and the person bringing the action conducts the action and the defendant prevails in the action, the court shall award to the defendant reasonable expenses and attorney fees against the person bringing the action if it finds that the action was clearly frivolous or vexatious or brought in substantial part for harassment. The state or a political subdivision is not liable for expenses, attorney fees, or other costs incurred by a person in bringing or defending an action under this chapter.
 
 ### History:
 
-2009 c 101 art 2 s 35
+2009 c 101 art 2 s 35 ; 2013 c 16 s 5
 
 ## 15C.13 DISTRIBUTION TO PRIVATE PLAINTIFF IN CERTAIN ACTIONS.
 
-If the prosecuting attorney intervenes at the outset in an action brought by a person under section 15C.05 , the person is entitled to receive not less than 15 percent or more than 25 percent of any recovery in proportion to the person's contribution to the conduct of the action. If the prosecuting attorney does not intervene in the action at any time, the person is entitled to receive not less than 25 percent or more than 30 percent of any recovery of the civil penalty and damages, or settlement, as the court determines is reasonable. If the prosecuting attorney does not intervene in the action at the outset but subsequently intervenes, the person is entitled to receive not less than 15 percent or more than 30 percent of any recovery, as the court determines is reasonable based on the person's participation in the action before the prosecuting attorney intervened. For recoveries whose distribution is governed by federal code or rule, the basis for calculating the portion of the recovery the person is entitled to receive shall not include amounts reserved for distribution to the federal government or designated in their use by federal code or rule.
+If the prosecuting attorney intervenes at the outset in an action brought by a person under section 15C.05 , the person is entitled to receive not less than 15 percent or more than 25 percent of any recovery of the civil penalty and damages or settlement, depending on the extent to which the person substantially contributed to the conduct of the action. If the prosecuting attorney does not intervene in the action at any time, the person is entitled to receive not less than 25 percent or more than 30 percent of any recovery of the civil penalty and damages, or settlement, as the court determines is reasonable. If the prosecuting attorney does not intervene in the action at the outset but subsequently intervenes, the person is entitled to receive not less than 15 percent or more than 30 percent of any recovery of the civil penalty and damages or settlement, as the court determines, depending on the extent to which the person substantially contributed to the prosecution of the action. For recoveries whose distribution is governed by federal code or rule, the basis for calculating the portion of the recovery the person is entitled to receive shall not include amounts reserved for distribution to the federal government or designated in their use by federal code or rule.
 
 ### History:
 
-2009 c 101 art 2 s 36 ; 2010 c 310 art 14 s 1
+2009 c 101 art 2 s 36 ; 2010 c 310 art 14 s 1 ; 2013 c 16 s 6
 
-## 15C.14 EMPLOYER RESTRICTIONS; LIABILITY.
+15C.14 [Repealed, 2013 c 16 s 8 ]
 
-(a) An employer must not adopt or enforce any rule or policy forbidding an employee to disclose information to the state, a political subdivision, or a law enforcement agency, or to act in furtherance of an action under this chapter, including investigation for, bringing, or testifying in the action.
+## 15C.145 RELIEF FROM RETALIATORY ACTIONS.
 
-(b) An employer must not discharge, demote, suspend, threaten, harass, deny promotion to, or otherwise discriminate against an employee in the terms or conditions of employment because of lawful acts done by the employee on the employee's behalf or on behalf of others in disclosing information to the state, a political subdivision, or a law enforcement agency in furtherance of an action under this chapter, including investigation for bringing or testifying in the action.
+(a) An employee, contractor, or agent is entitled to all relief necessary to make that employee, contractor, or agent whole if that employee, contractor, or agent is discharged, demoted, suspended, threatened, harassed, or in any other manner discriminated against in the terms and conditions of employment because of lawful acts done by the employee, contractor, agent, or associated others in furtherance of an action under this chapter or other efforts to stop one or more violations of this chapter.
 
-(c) An employer who violates this section is liable to the affected employee in a civil action for damages and other relief, including reinstatement, twice the amount of lost compensation, interest on the lost compensation, any special damage sustained as a result of the discrimination, and punitive damages if appropriate. The employer is also liable for expenses recoverable under section 15C.12 , including costs and attorney fees.
+(b) Relief under paragraph (a) shall include reinstatement with the same seniority status that the employee, contractor, or agent would have had but for the discrimination, two times the amount of back pay, interest on the back pay, and compensation for any special damages sustained as a result of the discrimination, including litigation costs and reasonable attorney fees.
+
+(c) A civil action under this section may not be brought more than three years after the date when the retaliation occurred.
 
 ### History:
 
-2009 c 101 art 2 s 37
+2013 c 16 s 7
 
 ## 15C.15 DEPOSIT OF STATE FUNDS; FALSE CLAIMS ACCOUNT.
 
