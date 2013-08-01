@@ -1606,9 +1606,13 @@ For preneed insurance contracts, the minimum mortality standard for determining 
 
 (b) The method used in determining the standard for the minimum nonforfeiture values for preneed insurance shall be the method defined in section 61A.24 .
 
+### Subd. 5. Exception.
+
+A policy providing preneed insurance or designed to cover, in whole or in part, the goods and services described in subdivision 1, clause (3), is not subject to section 72A.207 .
+
 ### History:
 
-2009 c 37 art 3 s 14
+2009 c 37 art 3 s 14 ; 2013 c 53 s 1
 
 61A.26 [Renumbered 66A.34 ]
 
