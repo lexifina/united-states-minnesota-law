@@ -120,7 +120,7 @@ BROKER-DEALERS, AGENTS, INVESTMENT ADVISERS, INVESTMENT ADVISER REPRESENTATIVES,
 
 80A.60 | SECTION 405; FEDERAL COVERED INVESTMENT ADVISER NOTICE FILING REQUIREMENT.
 
-80A.61 | SECTION 406; REGISTRATION BY BROKER-DEALER, AGENT, AND INVESTMENT ADVISER.
+80A.61 | SECTION 406; REGISTRATION BY BROKER-DEALER, AGENT, FUNDING PORTAL, INVESTMENT ADVISER, AND INVESTMENT ADVISER REPRESENTATIVE.
 
 80A.62 | SECTION 407; SUCCESSION AND CHANGE IN REGISTRATION OF BROKER-DEALER OR INVESTMENT ADVISER.
 
@@ -480,7 +480,7 @@ In this chapter, unless the context otherwise requires:
 
 (N) a "major U.S. institutional investor" as defined in Rule 15a-6(b)(4)(i) adopted under the Securities Exchange Act of 1934 (17 C.F.R. 240.15a-6);
 
-(O) any other person, other than an individual, of institutional character with total assets in excess of $10,000,000 not organized for the specific purpose of evading this chapter; or
+(O) any other person, other than an individual or a private fund, of institutional character with total assets in excess of $10,000,000 not organized for the specific purpose of evading this chapter; or
 
 (P) any other person specified by rule adopted or order issued under this chapter;
 
@@ -596,11 +596,23 @@ A noncontributory employee benefit plan within the meaning of Title I of the Emp
 
 (33) "State" means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands, or any territory or insular possession subject to the jurisdiction of the United States.
 
-(34) "Associated with" with respect to a person means any partner, officer, director, or manager of such person or any person occupying a similar status or performing similar functions or any person directly or indirectly controlling, controlled by, or in common control with, such person, but does not include a person whose primary duties are ministerial or clerical.
+(34) "Associated with" with respect to a person means any partner, officer, director, manager, or employee of such person or any person occupying a similar status or performing similar functions or any person directly or indirectly controlling, controlled by, or in common control with, such person, but does not include a person whose primary duties are ministerial or clerical. "Employee" includes an independent contractor who performs advisory functions on behalf of an investment adviser.
+
+(35) "Private fund" means an issuer that would be an investment company as defined in Section 3 of the Investment Company Act of 1940 but for section 3(c)(1) or 3(c)(7) of that act.
+
+(36) "Private fund adviser" means an investment adviser whose only advisory clients are one or more qualifying private funds.
+
+(37) "Qualifying private fund" means a private fund that meets the definition of a qualifying private fund in SEC Rule 203(m)-1, Code of Federal Regulations, title 17, section 275.203(m)-1.
+
+(38) "3(c)(1) fund" means a qualifying private fund that is eligible for the exclusion from the definition of an investment company under section 3(c)(1) of the Investment Company Act of 1940, United States Code, title 15, section 80a-3(c)(1).
+
+(39) "Venture capital fund" means a private fund that meets the definition of a venture capital fund in SEC Rule 203(1)-1, Code of Federal Regulations, title 17, section 275.203(1)-1.
+
+(40) "Funding portal" means any person acting as a funding portal as defined in section 3(a)(80) of the Securities Exchange Act of 1934, United States Code, title 15, section 78c(a)(80), and any rule adopted or order issued thereunder.
 
 ### History:
 
-2006 c 196 art 1 s 2 ,52; 2008 c 256 s 2 ; 2010 c 384 s 44
+2006 c 196 art 1 s 2 ,52; 2008 c 256 s 2 ; 2010 c 384 s 44 ; 2013 c 106 s 1
 
 ## 80A.42 SECTION 103; REFERENCES TO FEDERAL STATUTES.
 
@@ -1066,9 +1078,11 @@ It is unlawful for a person to offer or sell a security in this state unless:
 
 (4) the issuer's enterprise or method of business includes or would include activities that are unlawful where performed;
 
-(5) with respect to a security sought to be registered under section 80A.51, there has been a failure to comply with the undertaking required by section 80A.51(b)(4); or
+(5) the terms of the securities offering are unfair and inequitable; provided, however, that the commissioner may not determine that an offering is unfair and inequitable solely on the grounds that the securities are to be sold at an excessive price where the offering price has been determined by arm's-length negotiation between nonaffiliated parties. The selling price of any security being sold by a broker-dealer licensed in this state who is unaffiliated with the issuer shall be presumed to have been determined by arm's-length negotiation;
 
-(6) the applicant or registrant has not paid the filing fee, but the administrator shall void the order if the deficiency is corrected.
+(6) with respect to a security sought to be registered under section 80A.51, there has been a failure to comply with the undertaking required by section 80A.51(b)(4); or
+
+(7) the applicant or registrant has not paid the filing fee, but the administrator shall void the order if the deficiency is corrected.
 
 (b) Institution of stop order. The administrator may not institute a stop order proceeding against an effective registration statement on the basis of conduct or a transaction known to the administrator when the registration statement became effective unless the proceeding is instituted within 30 days after the registration statement became effective.
 
@@ -1086,7 +1100,7 @@ It is unlawful for a person to offer or sell a security in this state unless:
 
 ### History:
 
-2006 c 196 art 1 s 15 ,52; 2008 c 256 s 6
+2006 c 196 art 1 s 15 ,52; 2008 c 256 s 6 ; 2013 c 106 s 2
 
 ## 80A.55 SECTION 307; WAIVER AND MODIFICATION.
 
@@ -1210,7 +1224,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 ## 80A.58 SECTION 403; INVESTMENT ADVISER REGISTRATION REQUIREMENT AND EXEMPTIONS.
 
-(a) Registration requirement. It is unlawful for a person to transact business in this state as an investment adviser unless the person is registered under this chapter as an investment adviser or is exempt from registration as an investment adviser under subsection (b).
+(a) Registration requirement. It is unlawful for a person to transact business in this state as an investment adviser or investment adviser representative unless the person is registered under this chapter or is exempt from registration under subsection (b).
 
 (b) Exemptions from registration. The following persons are exempt from the registration requirement of subsection (a):
 
@@ -1218,23 +1232,57 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (A) federal covered investment advisers, investment advisers registered under this chapter, or broker-dealers registered under this chapter;
 
-(B) institutional investors;
+(B) bona fide preexisting clients whose principal places of residence are not in this state if the investment adviser is registered under the securities act of the state in which the clients maintain principal places of residence; or
 
-(C) accredited investors;
+(C) any other client exempted by rule adopted or order issued under this chapter;
 
-(D) bona fide preexisting clients whose principal places of residence are not in this state if the investment adviser is registered under the securities act of the state in which the clients maintain principal places of residence; or
+(2) a person without a place of business in this state if the person has had, during the preceding 12 months, not more than five clients that are resident in this state in addition to those specified under paragraph (1);
 
-(E) any other client exempted by rule adopted or order issued under this chapter;
+(3) A private fund advisor, subject to the additional requirements of subsection (c), if the private fund adviser satisfies each of the following conditions:
 
-(2) a person without a place of business in this state if the person has had, during the preceding 12 months, not more than five clients that are resident in this state in addition to those specified under paragraph (1); or
+(i) neither the private fund adviser nor any of its advisory affiliates are subject to a disqualification as described in Rule 262 of SEC Regulation A, Code of Federal Regulations, title 17, section 230.262;
 
-(3) any other person exempted by rule adopted or order issued under this chapter.
+(ii) the private fund adviser files with the state each report and amendment thereto that an exempt reporting adviser is required to file with the Securities and Exchange Commission pursuant to SEC Rule 204-4, Code of Federal Regulations, title 17, section 275.204-4; or
 
-(c) Limits on employment or association. It is unlawful for an investment adviser, directly or indirectly, to employ or associate with an individual to engage in an activity related to investment advice in this state if the registration of the individual is suspended or revoked or the individual is barred from employment or association with an investment adviser, federal covered investment adviser, or broker-dealer by an order under this chapter, the Securities and Exchange Commission, or a self-regulatory organization, unless the investment adviser did not know, and in the exercise of reasonable care could not have known, of the suspension, revocation, or bar. Upon request from the investment adviser and for good cause, the administrator, by order, may waive, in whole or in part, the application of the prohibitions of this subsection to the investment adviser.
+(4) any other person exempted by rule adopted or order issued under this chapter.
+
+(c) Additional requirements for private fund advisers to certain 3(c)(1) funds. In order to qualify for the exemption described in subsection (b)(3), a private fund adviser who advises at least one 3(c)(1) fund that is not a venture capital fund shall, in addition to satisfying each of the conditions specified in subsection (b)(3), comply with the following requirements:
+
+(1) The private fund adviser shall advise only those 3(c)(1) funds, other than venture capital funds, whose outstanding securities, other than short-term paper, are beneficially owned entirely by persons who, after deducting the value of the primary residence from the person's net worth, would each meet the definition of a qualified client in SEC Rule 205-3, Code of Federal Regulations, title 17, section 275.205-3, at the time the securities are purchased from the issuer;
+
+(2) At the time of purchase, the private fund adviser shall disclose the following in writing to each beneficial owner of a 3(c)(1) fund that is not a venture capital fund:
+
+(i) all services, if any, to be provided to individual beneficial owners;
+
+(ii) all duties, if any, the investment adviser owes to the beneficial owners; and
+
+(iii) any other material information affecting the rights or responsibilities of the beneficial owners; and
+
+(3) The private fund adviser shall obtain on an annual basis audited financial statements of each 3(c)(1) fund that is not a venture capital fund and shall deliver a copy of such audited financial statements to each beneficial owner of the fund.
+
+(d) Federal covered investment advisers. If a private fund adviser is registered with the Securities and Exchange Commission, the adviser shall not be eligible for the private fund adviser exemption under paragraph (b), clause (3), and shall comply with the state notice filing requirements applicable to federal covered investment advisers in section 80A.58 .
+
+(e) Investment adviser representatives. A person is exempt from the registration requirements of section 80A.58 , paragraph (a), if he or she is employed by or associated with an investment adviser that is exempt from registration in this state pursuant to the private fund adviser exemption under paragraph (b), clause (3), and does not otherwise engage in activities that would require registration as an investment adviser representative.
+
+(f) Electronic filings. The report filings described in subsection (b)(3)(ii) shall be made electronically through the IARD. A report shall be deemed filed when the report and the fee required by sections 80A.60 and 80A.65 are filed and accepted by the IARD on the state's behalf.
+
+(g) Transition. An investment adviser who becomes ineligible for the exemption provided by this section must comply with all applicable laws and rules requiring registration or notice filing within 90 days from the date of the investment adviser's eligibility for this exemption ceases.
+
+(h) Grandfathering for investment advisers to 3(c)(1) funds with nonqualified clients. An investment adviser to a 3(c)(1) fund (other than a venture capital fund) that has one or more beneficial owners who are not qualified clients as described in paragraph (c), clause (1), is eligible for the exemption contained in paragraph (b), clause (3), if the following conditions are satisfied:
+
+(1) the subject fund existed prior to August 1, 2013;
+
+(2) as of August 1, 2013, the subject fund ceases to accept beneficial owners who are not qualified clients, as described in paragraph (c), clause (1);
+
+(3) the investment adviser discloses in writing the information described in paragraph (c), clause (2), to all beneficial owners of the fund; and
+
+(4) as of August 1, 2013, the investment adviser delivers audited financial statements as required by paragraph (c), clause (3).
+
+(i) Limits on employment or association. It is unlawful for an investment adviser, directly or indirectly, to employ or associate with an individual to engage in an activity related to investment advice in this state if the registration of the individual is suspended or revoked or the individual is barred from employment or association with an investment adviser, federal covered investment adviser, or broker-dealer by an order under this chapter, the Securities and Exchange Commission, or a self-regulatory organization, unless the investment adviser did not know, and in the exercise of reasonable care could not have known, of the suspension, revocation, or bar. Upon request from the investment adviser and for good cause, the administrator, by order, may waive, in whole or in part, the application of the prohibitions of this subsection to the investment adviser.
 
 ### History:
 
-2006 c 196 art 1 s 19 ,52; 2008 c 256 s 10
+2006 c 196 art 1 s 19 ,52; 2008 c 256 s 10 ; 2013 c 106 s 3
 
 ## 80A.60 SECTION 405; FEDERAL COVERED INVESTMENT ADVISER NOTICE FILING REQUIREMENT.
 
@@ -1266,9 +1314,9 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 2006 c 196 art 1 s 20 ,52; 2008 c 256 s 11
 
-## 80A.61 SECTION 406; REGISTRATION BY BROKER-DEALER, AGENT, AND INVESTMENT ADVISER.
+## 80A.61 SECTION 406; REGISTRATION BY BROKER-DEALER, AGENT, FUNDING PORTAL, INVESTMENT ADVISER, AND INVESTMENT ADVISER REPRESENTATIVE.
 
-(a) Application for initial registration. A person shall register as a broker-dealer, agent, or investment adviser by filing an application and a consent to service of process complying with section 80A.88, and paying the fee specified in section 80A.65 and any reasonable fees charged by the designee of the administrator for processing the filing. The application must contain:
+(a) Application for initial registration by broker-dealer, agent, or investment adviser. A person shall register as a broker-dealer, agent, or investment adviser by filing an application and a consent to service of process complying with section 80A.88, and paying the fee specified in section 80A.65 and any reasonable fees charged by the designee of the administrator for processing the filing. The application must contain:
 
 (1) the information or record required for the filing of a uniform application; and
 
@@ -1282,9 +1330,35 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (e) Additional conditions or waivers. A rule adopted or order issued under this chapter may impose such other conditions, not inconsistent with the National Securities Markets Improvement Act of 1996. An order issued under this chapter may waive, in whole or in part, specific requirements in connection with registration as are in the public interest and for the protection of investors.
 
+(f) Funding portal registration. A funding portal that has its principal place of business in the state of Minnesota shall register with the state of Minnesota by filing with the administrator a copy of the information or record required for the filing of an application for registration as a funding portal in the manner established by the Securities and Exchange Commission and/or the Financial Institutions Regulatory Authority (FINRA), along with any rule adopted or order issued, and any amendments thereto.
+
+(g) Application for investment adviser representative registration.
+
+(1) The application for initial registration as an investment adviser representative pursuant to section 80A.58 is made by completing Form U-4 (Uniform Application for Securities Industry Registration or Transfer) in accordance with the form instructions and by filing the form U-4 with the IARD. The application for initial registration must also include the following:
+
+(i) proof of compliance by the investment adviser representative with the examination requirements of:
+
+(A) the Uniform Investment Adviser Law Examination (Series 65); or
+
+(B) the General Securities Representative Examination (Series 7) and the Uniform Combined State Law Examination (Series 66);
+
+(ii) any other information the administrator may reasonably require.
+
+(2) The application for the annual renewal registration as an investment adviser representative shall be filed with the IARD.
+
+(3)(i) The investment adviser representative is under a continuing obligation to update information required by Form U-4 as changes occur;
+
+(ii) An investment adviser representative and the investment adviser must file promptly with the IARD any amendments to the representative's Form U-4; and
+
+(iii) An amendment will be considered to be filed promptly if the amendment is filed within 30 days of the event that requires the filing of the amendment.
+
+(4) An application for initial or renewal of registration is not considered filed for purposes of section 80A.58 until the required fee and all required submissions have been received by the administrator.
+
+(5) The application for withdrawal of registration as an investment adviser representative pursuant to section 80A.58 shall be completed by following the instructions on Form U-5 (Uniform Termination Notice for Securities Industry Registration) and filed upon Form U-5 with the IARD.
+
 ### History:
 
-2006 c 196 art 1 s 21 ,52
+2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4
 
 ## 80A.62 SECTION 407; SUCCESSION AND CHANGE IN REGISTRATION OF BROKER-DEALER OR INVESTMENT ADVISER.
 
@@ -1396,21 +1470,49 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 (2) broker-dealer records required to be maintained under paragraph (1) may be maintained in any form of data storage acceptable under Section 17(a) of the Securities Exchange Act of 1934 (15 U.S.C. Section 78q(a)) if they are readily accessible to the administrator; and
 
-(3) investment adviser records required to be maintained under paragraph (1) may be maintained in any form of data storage required by rule adopted or order issued under this chapter.
+(3) Investment adviser records required to be maintained under paragraph (d)(1) may be maintained in any form of data storage required by rule adopted or order issued under this chapter.
 
-(d) Audits or inspections. The records of a broker-dealer registered or required to be registered under this chapter and of an investment adviser registered or required to be registered under this chapter are subject to such reasonable periodic, special, or other audits or inspections by a representative of the administrator, within or without this state, as the administrator considers necessary or appropriate in the public interest and for the protection of investors. An audit or inspection may be made at any time and without prior notice. The administrator may copy, and remove for audit or inspection copies of, all records the administrator reasonably considers necessary or appropriate to conduct the audit or inspection. The administrator may assess a reasonable charge for conducting an audit or inspection under this subsection.
+(d) Records and reports of private funds.
 
-(e) Custody and discretionary authority bond or insurance. Subject to Section 15(h) of the Securities Exchange Act of 1934 (15 U.S.C. Section 78o(h)) or Section 222 of the Investment Advisers Act of 1940 (15 U.S.C. Section 80b-22), a rule adopted or order issued under this chapter may require a broker-dealer or investment adviser that has custody of or discretionary authority over funds or securities of a customer or client to obtain insurance or post a bond or other satisfactory form of security in an amount not to exceed $25,000. The administrator may determine the requirements of the insurance, bond, or other satisfactory form of security. Insurance or a bond or other satisfactory form of security may not be required of a broker-dealer registered under this chapter whose net capital exceeds, or of an investment adviser registered under this chapter whose minimum financial requirements exceed, the amounts required by rule or order under this chapter. The insurance, bond, or other satisfactory form of security must permit an action by a person to enforce any liability on the insurance, bond, or other satisfactory form of security if instituted within the time limitations in section 80A.76(j)(2).
+(1) In general. An investment adviser to a private fund shall maintain such records of, and file with the administrator such reports and amendments thereto, that an exempt reporting adviser is required to file with the Securities and Exchange Commission pursuant to SEC Rule 204-4, Code of Federal Regulations, title 17, section 275.204-4.
 
-(f) Requirements for custody. Subject to Section 15(h) of the Securities Exchange Act of 1934 (15 U.S.C. Section 78o(h)) or Section 222 of the Investment Advisers Act of 1940 (15 U.S.C. Section 80b-22), an agent may not have custody of funds or securities of a customer except under the supervision of a broker-dealer and an investment adviser representative may not have custody of funds or securities of a client except under the supervision of an investment adviser or a federal covered investment adviser. A rule adopted or order issued under this chapter may prohibit, limit, or impose conditions on a broker-dealer regarding custody of funds or securities of a customer and on an investment adviser regarding custody of securities or funds of a client.
+(2) Treatment of records. The records and reports of any private fund to which an investment adviser provides investment advice shall be deemed to be the records and reports of the investment adviser.
 
-(g) Investment adviser brochure rule. With respect to an investment adviser registered or required to be registered under this chapter, a rule adopted or order issued under this chapter may require that information or other record be furnished or disseminated to clients or prospective clients in this state as necessary or appropriate in the public interest and for the protection of investors and advisory clients.
+(3) Required information. The records and reports required to be maintained by an investment adviser, which are subject to inspection by a representative of the administrator at any time, shall include for each private fund advised by the investment adviser, a description of:
 
-(h) Continuing education. A rule adopted or order issued under this chapter may require an individual registered under section 80A.57 to participate in a continuing education program approved by the Securities and Exchange Commission and administered by a self-regulatory organization.
+(A) the amount of assets under management;
+
+(B) the use of leverage, including off-balance-sheet leverage, as to the assets under management;
+
+(C) counterparty credit risk exposure;
+
+(D) trading and investment positions;
+
+(E) valuation policies and practices of the fund;
+
+(F) types of assets held;
+
+(G) side arrangements or side letters, whereby certain investors in a fund obtain more favorable rights or entitlements than other investors;
+
+(H) trading practices; and
+
+(I) such other information as the administrator determines is necessary and appropriate in the public interest and for the protection of investors, which may include the establishment of different reporting requirements for different classes of fund advisers, based on the type or size of the private fund being advised.
+
+(4) Filing of records. A rule or order under this chapter may require each investment adviser to a private fund to file reports containing such information as the administrator deems necessary and appropriate in the public interest and for the protection of investors.
+
+(e) Audits or inspections. The records of a broker-dealer registered or required to be registered under this chapter and of an investment adviser registered or required to be registered under this chapter, including the records of a private fund described in paragraph (d) and the records of investment advisers to private funds, are subject to such reasonable periodic, special, or other audits or inspections by a representative of the administrator, within or without this state, as the administrator considers necessary or appropriate in the public interest and for the protection of investors. An audit or inspection may be made at any time and without prior notice. The administrator may copy, and remove for audit or inspection copies of, all records the administrator reasonably considers necessary or appropriate to conduct the audit or inspection. The administrator may assess a reasonable charge for conducting an audit or inspection under this subsection.
+
+(f) Custody and discretionary authority bond or insurance. Subject to Section 15(h) of the Securities Exchange Act of 1934 (15 U.S.C. Section 78o(h)) or Section 222 of the Investment Advisers Act of 1940 (15 U.S.C. Section 80b-22), a rule adopted or order issued under this chapter may require a broker-dealer or investment adviser that has custody of or discretionary authority over funds or securities of a customer or client to obtain insurance or post a bond or other satisfactory form of security in an amount of at least $25,000, but not to exceed $100,000. The administrator may determine the requirements of the insurance, bond, or other satisfactory form of security. Insurance or a bond or other satisfactory form of security may not be required of a broker-dealer registered under this chapter whose net capital exceeds, or of an investment adviser registered under this chapter whose minimum financial requirements exceed, the amounts required by rule or order under this chapter. The insurance, bond, or other satisfactory form of security must permit an action by a person to enforce any liability on the insurance, bond, or other satisfactory form of security if instituted within the time limitations in section 80A.76(j)(2).
+
+(g) Requirements for custody. Subject to Section 15(h) of the Securities Exchange Act of 1934 (15 U.S.C. Section 78o(h)) or Section 222 of the Investment Advisers Act of 1940 (15 U.S.C. Section 80b-22), an agent may not have custody of funds or securities of a customer except under the supervision of a broker-dealer and an investment adviser representative may not have custody of funds or securities of a client except under the supervision of an investment adviser or a federal covered investment adviser. A rule adopted or order issued under this chapter may prohibit, limit, or impose conditions on a broker-dealer regarding custody of funds or securities of a customer and on an investment adviser regarding custody of securities or funds of a client.
+
+(h) Investment adviser brochure rule. With respect to an investment adviser registered or required to be registered under this chapter, a rule adopted or order issued under this chapter may require that information or other record be furnished or disseminated to clients or prospective clients in this state as necessary or appropriate in the public interest and for the protection of investors and advisory clients.
+
+(i) Continuing education. A rule adopted or order issued under this chapter may require an individual registered under section 80A.57 to participate in a continuing education program approved by the Securities and Exchange Commission and administered by a self-regulatory organization.
 
 ### History:
 
-2006 c 196 art 1 s 26 ,52; 2008 c 256 s 14
+2006 c 196 art 1 s 26 ,52; 2008 c 256 s 14 ; 2013 c 106 s 5
 
 ## 80A.67 SECTION 412; DENIAL, REVOCATION, SUSPENSION, WITHDRAWAL, RESTRICTION, CONDITION, OR LIMITATION OF REGISTRATION.
 
