@@ -62,7 +62,7 @@ STATE BUDGET
 
 16A.105 | DEBT CAPACITY FORECAST.
 
-16A.106 | ADEQUACY OF BUDGETED AND FORECASTED DEFINED BENEFIT PLAN RETIREMENT CONTRIBUTIONS.
+16A.106 | [Repealed, 2013 c 134 s 31 ]
 
 16A.11 | BUDGET TO LEGISLATURE.
 
@@ -334,7 +334,7 @@ STATE BOND FINANCED PROPERTY
 
 16A.724 | HEALTH CARE ACCESS FUND.
 
-16A.725 | HEALTH IMPACT FUND AND FUND REIMBURSEMENTS.
+16A.725 | [Repealed, 2013 c 143 art 5 s 28 ]
 
 16A.726 | SPORTS FACILITIES TRANSFERS; APPROPRIATIONS.
 
@@ -752,7 +752,7 @@ The Web site required by this section must include a link to a Web site containi
 
 ### Subd. 7. Retention of data.
 
-The database required under this section must include information beginning with fiscal year 2010 appropriations and must retain data for at least ten years.
+The database required under this section must include information beginning with fiscal year 2012 appropriations and must retain data for at least ten years.
 
 ### Subd. 8. Consultation.
 
@@ -760,7 +760,7 @@ The commissioner of management and budget must consult with the chairs of the ho
 
 ### History:
 
-2009 c 101 art 2 s 43 ,109
+2009 c 101 art 2 s 43 ,109; 2013 c 134 s 15
 
 NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 43, is effective the day following certification by the commissioner of management and budget that a new statewide accounting and procurement system has been implemented. Laws 2009, chapter 101, article 2, section 43, the effective date.
 
@@ -858,9 +858,9 @@ The commissioner shall obtain from an executive agency any information needed to
 
 [Repealed, 1994 c 632 art 3 s 65 ]
 
-### Subd. 9. First class city teacher retirement funds aids reporting.
+### Subd. 9.
 
-Each year, on or before April 15, the commissioner of management and budget shall report to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee on expenditures for state aids to the St. Paul Teacher Retirement Fund Association, and to the Teachers Retirement Association on behalf of the merged Minneapolis Teachers Retirement Fund Association, under sections 354.435, 354A.12, and 423A.02, subdivision 3 . This report shall include the amounts expended in the most recent fiscal year and estimates of expected expenditures for the current and next fiscal year.
+[Repealed, 2013 c 134 s 31 ]
 
 ### Subd. 10.
 
@@ -914,15 +914,15 @@ MS 1976 [Repealed, 1977 c 455 s 95 ]
 
 ### Subdivision 1. Rules and instructions.
 
-The commissioner shall make rules and instructions for budget preparation. They must deal with classifying expenditures and with the content and submission of budget requests and appropriation measures.
+The commissioner shall make rules and instructions for budget preparation. They must deal with classifying expenditures and with the content and submission of budget requests and performance measures for each budget activity.
 
 ### Subd. 2. Budget improvements.
 
-The commissioner may choose executive agencies to test improvements in the budget system. The commissioner shall recommend required legislation to install improvements in the budget system for all executive agencies. The budget system must, to the greatest extent practicable, emphasize alternative approaches in program development and criteria to evaluate and measure performance.
+The commissioner may choose executive agencies to test improvements in the budget system. The commissioner shall recommend required legislation to install improvements in the budget system for all agencies that submit budget information in the system. The budget system must classify expenditures by programs and budget activities and, to the greatest extent practicable, emphasize alternative approaches in program development and criteria to evaluate and measure performance.
 
 ### Subd. 2a. Mutual cooperation; due regard.
 
-Executive agencies must cooperate with the commissioner in making a budget. The budget must meet the commissioner's requirements while giving due regard to the executive agencies' requirements.
+Executive agencies must cooperate with the commissioner in preparing the budget. The budget must meet the commissioner's requirements while giving due regard to the executive agencies' requirements.
 
 ### Subd. 3.
 
@@ -930,13 +930,13 @@ Executive agencies must cooperate with the commissioner in making a budget. The 
 
 ### History:
 
-1976 c 231 s 4 ; 1977 c 455 s 71 ; 1984 c 628 art 2 s 1
+1976 c 231 s 4 ; 1977 c 455 s 71 ; 1984 c 628 art 2 s 1 ; 2013 c 134 s 16
 
 ## 16A.10 BUDGET PREPARATION.
 
 ### Subdivision 1. Budget format.
 
-In each even-numbered calendar year the commissioner shall prepare budget forms and instructions for all agencies, including guidelines for reporting agency performance measures, subject to the approval of the governor. The commissioner shall request and receive advisory recommendations from the chairs of the senate Finance Committee and house of representatives Ways and Means Committee before adopting a format for the biennial budget document. By June 15, the commissioner shall send the proposed budget forms to the appropriations and finance committees. The committees have until July 15 to give the commissioner their advisory recommendations on possible improvements. To facilitate this consultation, the commissioner shall establish a working group consisting of executive branch staff and designees of the chairs of the senate Finance and house of representatives Ways and Means Committees. The commissioner must involve this group in all stages of development of budget forms and instructions. The budget format must show actual expenditures and receipts for the most recent fiscal year, estimated expenditures and receipts for the current fiscal year, and estimates for each fiscal year of the next biennium. Estimated expenditures must be classified by funds and character of expenditures and may be subclassified by programs and activities. Agency revenue estimates must show how the estimates were made and what factors were used. Receipts must be classified by funds, programs, and activities. Expenditure and revenue estimates must be based on the law in existence at the time the estimates are prepared.
+In each even-numbered calendar year the commissioner shall prepare budget forms and instructions for all agencies, including guidelines for reporting agency performance measures, subject to the approval of the governor. The commissioner shall request and receive advisory recommendations from the chairs of the senate Finance Committee and house of representatives Ways and Means Committee before adopting a format for the biennial budget document. By June 15, the commissioner shall send the proposed budget forms to the appropriations and finance committees. The committees have until July 15 to give the commissioner their advisory recommendations on possible improvements. To facilitate this consultation, the commissioner shall establish a working group consisting of executive branch staff and designees of the chairs of the senate Finance and house of representatives Ways and Means Committees. The commissioner must involve this group in all stages of development of budget forms and instructions. The budget format must show actual expenditures and receipts for the most recent fiscal year, estimated expenditures and receipts for the current fiscal year, and estimates for each fiscal year of the next biennium. Estimated expenditures must be classified by funds and character of expenditures and subclassified by programs and activities. Agency revenue estimates must have supporting documentation to show how the estimates were made and what factors were used. Receipts must be classified by funds, programs, and activities. Expenditure and revenue estimates must be based on the law in existence at the time the estimates are prepared.
 
 ### Subd. 1a. Purpose of performance data.
 
@@ -954,7 +954,7 @@ Agencies shall present performance data that measures the performance of program
 
 ### Subd. 1c. Performance measures for change items.
 
-For each change item in the budget proposal requesting new or increased funding, the budget document must present proposed performance measures that can be used to determine if the new or increased funding is accomplishing its goals. To the extent possible, each budget change item must identify relevant Minnesota Milestones and other statewide goals and indicators related to the proposed initiative. The commissioner must report to the Subcommittee on Government Accountability established under section 3.885, subdivision 10 , regarding the format to be used for the presentation and selection of Minnesota Milestones and other statewide goals and indicators.
+For each change item in the budget proposal requesting new or increased funding, the budget document must present proposed performance measures that can be used to determine if the new or increased funding is accomplishing its goals. To the extent possible, each budget change item must identify relevant statewide goals and indicators related to the proposed initiative.
 
 ### Subd. 2. By October 15 and November 30.
 
@@ -976,7 +976,7 @@ Immediately after the election of a new governor, the commissioner shall report 
 
 ### History:
 
-( 53-18m ) 1939 c 431 art 3 s 14 ; 1977 c 455 s 72 ,73; 1984 c 628 art 2 s 1 ; 1989 c 335 art 1 s 59 ; 1993 c 192 s 50 ,51; 1997 c 202 art 2 s 12 ; 1998 c 366 s 21 ; 1Sp2001 c 10 art 2 s 21 ; 2003 c 112 art 1 s 3 ,4; 2008 c 318 art 1 s 2
+( 53-18m ) 1939 c 431 art 3 s 14 ; 1977 c 455 s 72 ,73; 1984 c 628 art 2 s 1 ; 1989 c 335 art 1 s 59 ; 1993 c 192 s 50 ,51; 1997 c 202 art 2 s 12 ; 1998 c 366 s 21 ; 1Sp2001 c 10 art 2 s 21 ; 2003 c 112 art 1 s 3 ,4; 2008 c 318 art 1 s 2 ; 2013 c 134 s 17 ,18; 2013 c 142 art 3 s 15
 
 ## 16A.101 SERVICE CONTRACTS; EXPENDITURES.
 
@@ -1050,9 +1050,9 @@ In February and November of each year, the commissioner of revenue shall prepare
 
 [Repealed, 1999 c 250 art 1 s 115 ]
 
-### Subd. 4. Report on expenditure increases.
+### Subd. 4.
 
-By January 10 of an odd-numbered year, the commissioner of management and budget must report on those programs or components of programs for which expenditures for the next biennium according to the forecast issued the previous November are projected to increase more than 15 percent over the expenditures for that program in the current biennium. The report must include an analysis of the factors that are causing the increases in expenditures.
+[Repealed, 2013 c 134 s 31 ]
 
 ### History:
 
@@ -1066,77 +1066,7 @@ In February and November of each year the commissioner shall prepare a debt capa
 
 1991 c 342 s 1 ; 1993 c 192 s 52 ; 1998 c 404 s 28
 
-## 16A.106 ADEQUACY OF BUDGETED AND FORECASTED DEFINED BENEFIT PLAN RETIREMENT CONTRIBUTIONS.
-
-(a) On or before May 30 or the date occurring 30 days after the conclusion of the regular legislative session, whichever is later, in each odd-numbered year, the commissioner shall prepare a report to the legislature on the adequacy of the budgeted appropriations, including retirement-related state aids, and forecasted member and employer retirement contributions to meet the total calculated actuarial funding requirements of the statewide and major local defined benefit retirement plans.
-
-(b) The total calculated actuarial funding requirements are the sum of:
-
-(1) the normal cost;
-
-(2) the administrative expenses as defined in section 356.20, subdivision 4 , paragraph (c); and
-
-(3) the supplemental amortization contribution requirement using the amortization target date specified in section 356.215, subdivision 11 .
-
-The total calculated actuarial funding requirements must be as determined in the most recent actuarial valuation of the retirement plan prepared by an approved actuary under section 356.215 and the most recent standards for actuarial work adopted by the Legislative Commission on Pensions and Retirement.
-
-(c) The statewide and major local retirement plans are the defined benefit retirement plans listed in section 356.20, subdivision 2 , clauses (1) to (6), (9), (12), (13), and (14).
-
-(d) The report must also include as an exhibit as of the start of the most recent fiscal year, the following information for each statewide and major local retirement plan in a single comparative table:
-
-(1) the year the retirement plan was enacted or established;
-
-(2) the number of active members of the retirement plan;
-
-(3) the number of retirement annuitants and retirement benefit recipients;
-
-(4) whether or not the retirement plan supplements the federal Old Age, Survivors and Disability Insurance program;
-
-(5) the complete schedule of accrued benefit obligations and projected benefit obligations from the latest actuarial valuation reports;
-
-(6) whether or not the retirement plan permits the purchase of service credit for out-of-state service or time;
-
-(7) the percentage of covered salary employer contributions;
-
-(8) the percentage of covered salary member contributions;
-
-(9) the amount of unfunded actuarial accrued liability calculated using the actuarial value of assets and the market value of assets;
-
-(10) the percentage that assets, at actuarial value and at market value, represent of the actuarial accrued liability;
-
-(11) the normal retirement age or ages;
-
-(12) the salary base definition and the percentage of salary base benefit accrual rate per year of service credit formula for a normal retirement annuity;
-
-(13) the amount of automatic postretirement adjustment;
-
-(14) whether or not service credit is available for military service and any limitation on its acquisition;
-
-(15) the vesting period for a disability benefit and the definition of a disability qualifying for a disability benefit;
-
-(16) investment performance and interest rate actuarial assumptions;
-
-(17) the amortization target date;
-
-(18) four fiscal years running statistics of active retirement plan members;
-
-(19) four fiscal years running statistics of retirement annuitants and retirement benefit recipients;
-
-(20) four fiscal years running statistics of deferred annuitants;
-
-(21) four fiscal years running statistics of unfunded actuarial accrued liability determined on an actuarial value of assets basis and on a market value of assets basis;
-
-(22) four fiscal years running statistics of the percentage that assets, at actuarial value and at market value, represent of the actuarial accrued liability;
-
-(23) four fiscal years running statistics of actuarial value of assets; and
-
-(24) four fiscal years running statistics of market value of assets.
-
-(e) The report under this section also must be included on the Web site of the department.
-
-### History:
-
-2012 c 286 art 2 s 1
+16A.106 [Repealed, 2013 c 134 s 31 ]
 
 ## 16A.11 BUDGET TO LEGISLATURE.
 
@@ -1432,7 +1362,7 @@ There is annually appropriated from all direct appropriated nongeneral funds an 
 
 ### Subd. 4. Federal proposals.
 
-Agency applications for federal money shall include necessary submissions to recover both statewide and agency indirect costs. A copy of the indirect cost submission must be submitted to the commissioner for review. An agency indirect cost plan is unnecessary if the commissioner determines that the costs incurred in preparing and maintaining it exceed the benefit received by the state. If less than the entire agency proposal is federally approved, the commissioner may accept reimbursement of less than all of the federal receipts. If no federal funds are approved for indirect costs, the agency must document that fact to the commissioner.
+Agency applications for federal money shall include necessary submissions to recover both statewide and agency indirect costs. An agency indirect cost plan is unnecessary if the commissioner determines that the costs incurred in preparing and maintaining it exceed the benefit received by the state. If less than the entire agency proposal is federally approved, the commissioner may accept reimbursement of less than all of the federal receipts. If no federal funds are approved for indirect costs, the agency must document that fact to the commissioner.
 
 ### Subd. 5. Federal reimbursement.
 
@@ -1460,7 +1390,7 @@ The legislative auditor may recommend waiver, and the Legislative Audit Commissi
 
 ### History:
 
-1976 c 231 s 6 ; 1983 c 301 s 89 ,90; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 57 ; 1Sp1985 c 13 s 97 -100; 1987 c 264 s 1 ; 1987 c 275 s 4 ; 1987 c 404 s 76 ; 1990 c 375 s 3 ; 1Sp1993 c 2 art 3 s 2 ; 1994 c 632 art 3 s 26 ; 1995 c 254 art 1 s 46 ; 1996 c 395 s 18 ; 2003 c 112 art 1 s 5 ; art 2 s 50; 2009 c 101 art 2 s 109
+1976 c 231 s 6 ; 1983 c 301 s 89 ,90; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 57 ; 1Sp1985 c 13 s 97 -100; 1987 c 264 s 1 ; 1987 c 275 s 4 ; 1987 c 404 s 76 ; 1990 c 375 s 3 ; 1Sp1993 c 2 art 3 s 2 ; 1994 c 632 art 3 s 26 ; 1995 c 254 art 1 s 46 ; 1996 c 395 s 18 ; 2003 c 112 art 1 s 5 ; art 2 s 50; 2009 c 101 art 2 s 109 ; 2013 c 134 s 19
 
 16A.128 [Repealed, 1993 c 192 s 110 ]
 
@@ -2308,11 +2238,21 @@ A person may not seek or receive from another person, or contract with a person 
 
 ## 16A.46 LOST OR DESTROYED WARRANT DUPLICATE; INDEMNITY.
 
-The commissioner may issue a duplicate of an unpaid warrant to an owner if the owner certifies that the original was lost or destroyed. The commissioner may require certification be documented by affidavit. When the duplicate is issued, the original is void. The commissioner may require an indemnity bond from the applicant to the state for double the amount of the warrant for anyone damaged by the issuance of the duplicate. The commissioner may refuse to issue a duplicate of an unpaid state warrant. If the commissioner acts in good faith the commissioner is not liable, whether the application is granted or denied. For an unpaid refund or rebate issued under a tax law administered by the commissioner of revenue that has been lost or destroyed, an affidavit is not required for the commissioner to issue a duplicate if the duplicate is issued to the same name and Social Security number as the original warrant and that information is verified on a tax return filed by the recipient.
+### Subdivision 1. Duplicate warrant.
+
+The commissioner may issue a duplicate of an unpaid warrant to an owner if the owner certifies that the original was lost or destroyed. The commissioner may require certification be documented by affidavit. The commissioner may refuse to issue a duplicate of an unpaid state warrant. If the commissioner acts in good faith, the commissioner is not liable, whether the application is granted or denied.
+
+### Subd. 2. Original warrant is void.
+
+When the duplicate is issued, the original is void. The commissioner may require an indemnity bond from the applicant to the state for double the amount of the warrant for anyone damaged by the issuance of the duplicate. The commissioner is not liable to any holder who took the void original warrant for value, whether or not the commissioner required an indemnity bond from the applicant.
+
+### Subd. 3. Unpaid refund or rebate.
+
+For an unpaid refund or rebate issued under a tax law administered by the commissioner of revenue that has been lost or destroyed, an affidavit is not required for the commissioner to issue a duplicate if the duplicate is issued to the same name and Social Security number as the original warrant and that information is verified on a tax return filed by the recipient.
 
 ### History:
 
-( 74 ) RL s 36 ; 1955 c 863 s 9 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 2000 c 490 art 13 s 2 ; 2003 c 112 art 1 s 11
+( 74 ) RL s 36 ; 1955 c 863 s 9 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 2000 c 490 art 13 s 2 ; 2003 c 112 art 1 s 11 ; 2013 c 143 art 18 s 1
 
 ## 16A.461 DUPLICATE BONDS ISSUED.
 
@@ -2712,11 +2652,9 @@ State bonds must be sold and issued upon competitive bids in the manner and on t
 
 (7) the form of the bonds and the method of execution, delivery, payment, registration, conversion, and exchange, in accordance with section 16A.672 .
 
-### Subd. 4a. Negotiated sales; temporary authority.
+### Subd. 4a.
 
-Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2013, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
-
-[See Note.]
+MS 2012 [Expired, 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 38 ]
 
 ### Subd. 5. Planning maturities.
 
@@ -2795,8 +2733,6 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 ### History:
 
 1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38; 2012 c 293 s 29 ,30
-
-NOTE: Subdivision 4a, as added by Laws 2009, chapter 93, article 1, section 22, expires July 1, 2013. Laws 2009, chapter 93, article 1, section 22, the effective date, as amended by Laws 2011, First Special Session chapter 12, section 38.
 
 ## 16A.642 STATE BONDS: REPORTS; CANCELLATIONS.
 
@@ -2986,7 +2922,7 @@ The money needed to carry out this section is appropriated annually.
 
 ### History:
 
-1969 c 1047 s 2; 1973 c 35 s 1 ; 1973 c 492 s 14 ; 1976 c 2 s 172 ; 1Sp1981 c 1 art 10 s 1 ; 1983 c 301 s 96 -98; 1984 c 597 s 36 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 2010 c 189 s 31
+1969 c 1047 s 2 ; 1973 c 35 s 1 ; 1973 c 492 s 14 ; 1976 c 2 s 172 ; 1Sp1981 c 1 art 10 s 1 ; 1983 c 301 s 96 -98; 1984 c 597 s 36 ; 1984 c 628 art 2 s 1 ; art 6 s 1 ; 2010 c 189 s 31
 
 ## 16A.661 GENERAL OBLIGATION SPECIAL TAX BONDS.
 
@@ -3498,9 +3434,13 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
+(c) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund after the transfer required in paragraph (a), effective for the biennium beginning July 1, 2013, the commissioner of management and budget shall transfer $1,000,000 each fiscal year from the health access fund to the medical education and research costs fund established under section 62J.692 , for distribution under section 62J.692, subdivision 4 , paragraph (c).
+
 ### Subd. 3. MinnesotaCare federal receipts.
 
-Receipts received as a result of federal participation pertaining to administrative costs of the Minnesota health care reform waiver shall be deposited as nondedicated revenue in the health care access fund. Receipts received as a result of federal participation pertaining to grants shall be deposited in the federal fund and shall offset health care access funds for payments to providers.
+All federal funding received by Minnesota for implementation and administration of MinnesotaCare as a basic health program, as authorized in section 1331 of the Affordable Care Act, Public Law 111-148, as amended by Public Law 111-152, is dedicated to that program and shall be deposited into the health care access fund. Federal funding that is received for implementing and administering MinnesotaCare as a basic health program and deposited in the fund shall be used only for that program to purchase health care coverage for enrollees and reduce enrollee premiums and cost-sharing or provide additional enrollee benefits.
+
+[See Note.]
 
 ### Subd. 4. MinnesotaCare funding.
 
@@ -3508,27 +3448,11 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1
 
-## 16A.725 HEALTH IMPACT FUND AND FUND REIMBURSEMENTS.
+NOTE: The amendment to subdivision 3 by Laws 2013, chapter 108, article 1, section 1, is effective January 1, 2015. Laws 2013, chapter 108, article 1, section 1, the effective date.
 
-### Subdivision 1. Health impact fund.
-
-There is created in the state treasury a health impact fund to which must be credited all revenue from the health impact fee under section 256.9658 and any floor stocks fee enacted into law.
-
-### Subd. 2. Certified tobacco expenditures.
-
-By April 30 of each year, the commissioner of human services shall certify to the commissioner of management and budget the state share, by fund, of tobacco use attributable costs for the previous fiscal year in Minnesota health care programs, including medical assistance, general assistance medical care, and MinnesotaCare, or other applicable expenditures.
-
-### Subd. 3. Fund reimbursements.
-
-(a) Each fiscal year, the commissioner of management and budget shall first transfer from the health impact fund to the general fund an amount sufficient to offset the general fund cost of the certified expenditures under subdivision 2 or the balance of the fund, whichever is less.
-
-(b) If any balance remains in the health impact fund after the transfer in paragraph (a), the commissioner of management and budget shall transfer to the health care access fund the amount sufficient to offset the health care access fund cost of the certified expenditures in subdivision 2, or the balance of the fund, whichever is less.
-
-### History:
-
-1Sp2005 c 4 art 4 s 1 ; 2009 c 101 art 2 s 109
+16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
 ## 16A.726 SPORTS FACILITIES TRANSFERS; APPROPRIATIONS.
 
@@ -3544,7 +3468,7 @@ By April 30 of each year, the commissioner of human services shall certify to th
 
 ## 16A.727 BACKUP REVENUES; FOOTBALL STADIUM FUNDING.
 
-(a) If the commissioner of management and budget determines that the amount of revenues under section 297E.021, subdivision 2 , for the next fiscal year will be less than the amounts specified in section 297E.021, subdivision 3 , paragraph (a), clause (1), items (i) to (iii), for that fiscal year, the commissioner may implement the revenue options authorized in Laws 2012, chapter 299, article 6; provided that this section does not constitute a pledge of tax revenues as security for the payment of principal and interest on appropriation bonds issued under section 16A.695 . If the commissioner determines to exercise the authority under this section for a fiscal year, the commissioner must implement the revenue options, as necessary, in the following order:
+(a) If the commissioner of management and budget determines that the amount of revenues under section 297E.021, subdivision 2 , for the next fiscal year, plus $20,000,000, will be less than the amounts specified in section 297E.021, subdivision 3 , clause (1), items (i) to (iii), for that fiscal year, the commissioner may implement the revenue options authorized in Laws 2012, chapter 299, article 6; provided that this section does not constitute a pledge of tax revenues as security for the payment of principal and interest on appropriation bonds issued under section 16A.695 . If the commissioner determines to exercise the authority under this section for a fiscal year, the commissioner must implement the revenue options, as necessary, in the following order:
 
 (1) a sports-themed lottery game under section 349A.20 ; and
 
@@ -3560,7 +3484,7 @@ By April 30 of each year, the commissioner of human services shall certify to th
 
 ### History:
 
-2012 c 299 art 6 s 1
+2012 c 299 art 6 s 1 ; 2013 c 125 art 1 s 10 ; 2013 c 143 art 13 s 1
 
 16A.73 [Repealed, 1984 c 654 art 2 s 155 ]
 
@@ -3680,11 +3604,11 @@ The following amounts are appropriated from the general fund to the commissioner
 
  | Fiscal year 2019 | $8,968,500
 
-Of these appropriations, up to $2,000 per year may be used to pay the annual trustee fees for the lease-purchase agreements authorized in this section and section 270C.145 . Any unexpended portions of this appropriation cancel to the general fund at the close of each biennium. This section expires June 30, 2019.
+Of these appropriations, up to $2,000 per year may be used to pay the annual trustee fees for the lease-purchase agreements authorized in this section. Any unexpended portions of this appropriation cancel to the general fund at the close of each biennium. This section expires June 30, 2019.
 
 ### History:
 
-2009 c 101 art 2 s 51 ; 2010 c 215 art 12 s 24
+2009 c 101 art 2 s 51 ; 2010 c 215 art 12 s 24 ; 2013 c 142 art 5 s 1
 
 ## 16A.85 MASTER LEASE.
 
@@ -3884,7 +3808,7 @@ The commissioner must report to the governor and legislative committees with jur
 
 (a) Subject to the limitations of this subdivision, the commissioner of management and budget may sell and issue appropriation bonds of the state under this section for the purposes of the Minnesota pay-for-performance program established in sections 16A.93 to 16A.96 . Proceeds of the bonds must be credited to a special appropriation bond proceeds account in the state treasury. Net income from investment of the proceeds, as estimated by the commissioner, must be credited to the special appropriation bond proceeds account.
 
-(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds for achieving the purposes authorized as provided under paragraph (a), and pay debt service, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that bonds issued and unpaid shall not exceed $10,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4. During the biennium ending June 30, 2013, the commissioner may sell and issue bonds only in an amount that the commissioner determines will result in principal and interest payments less than the amount of savings to be generated through pay-for-performance contracts under section 16A.94 . For programs achieving savings under a pay-for-performance contract, the commissioner must reduce general fund appropriations by at least the amount of principal and interest payments on bonds issued under this section.
+(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds for achieving the purposes authorized as provided under paragraph (a), and pay debt service, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that bonds issued and unpaid shall not exceed $10,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4. The commissioner may sell and issue bonds only in an amount that the commissioner determines will result in principal and interest payments less than the amount of savings to be generated through pay-for-performance contracts under section 16A.94 . For programs achieving savings under a pay-for-performance contract, the commissioner must reduce general fund appropriations by at least the amount of principal and interest payments on bonds issued under this section.
 
 (c) Appropriation bonds may be issued in one or more series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of bonds may not exceed 20 years.
 
@@ -3958,7 +3882,7 @@ The commissioner may accept donations from private sources to defray administrat
 
 ### History:
 
-1Sp2011 c 10 art 3 s 28 ; 2012 c 293 s 31
+1Sp2011 c 10 art 3 s 28 ; 2012 c 293 s 31 ; 2013 c 134 s 20
 
 ## 16A.965 STADIUM APPROPRIATION BONDS.
 
@@ -3982,7 +3906,7 @@ The commissioner may accept donations from private sources to defray administrat
 
 (a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including, in particular, the financing of all or a portion of the acquisition, construction, improving, and equipping of the stadium project of the Minnesota Sports Facilities Authority as provided by chapter 473J. Proceeds of the appropriation bonds must be credited to a special appropriation stadium bond proceeds fund in the state treasury. Net income from investment of the proceeds, as estimated by the commissioner, must be credited to the special appropriation stadium bond proceeds fund.
 
-(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds, not to exceed $498,000,000 net of costs of issuance, revenue generated under section 16A.6455 , and allocated by the commissioner of management and budget for this purpose and costs of credit enhancement for achieving the purposes authorized as provided under paragraph (a), and pay debt service including capitalized interest, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that appropriation bonds issued and unpaid shall not exceed $600,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4.
+(b) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds, not to exceed $498,000,000 net of costs of issuance, revenue generated under section 297E.021 , and allocated by the commissioner of management and budget for this purpose and costs of credit enhancement for achieving the purposes authorized as provided under paragraph (a), and pay debt service including capitalized interest, pay costs of issuance, make deposits to reserve funds, pay the costs of credit enhancement, or make payments under other agreements entered into under paragraph (d); provided, however, that appropriation bonds issued and unpaid shall not exceed $600,000,000 in principal amount, excluding refunding bonds sold and issued under subdivision 4.
 
 (c) Appropriation bonds may be issued from time to time in one or more series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 30 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
 
@@ -4066,7 +3990,7 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 ### History:
 
-2012 c 299 art 2 s 1
+2012 c 299 art 2 s 1 ; 2013 c 125 art 1 s 11
 
 ## TOBACCO SETTLEMENT REVENUES
 
