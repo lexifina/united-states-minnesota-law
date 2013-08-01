@@ -76,7 +76,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.1115 | USE OF MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS BY PHYSICALLY DISABLED.
 
-97B.112 | SPECIAL HUNTS FOR YOUTH.
+97B.112 | SPECIAL HUNTS.
 
 97B.115 | COMPUTER-ASSISTED REMOTE HUNTING PROHIBITION.
 
@@ -530,11 +530,11 @@ A firearm seized under this section must be returned to the person from whom it 
 
 ## 97B.0215 PARENT OR GUARDIAN RESPONSIBILITY; VIOLATION.
 
-A parent or legal guardian of a minor may not knowingly direct, allow, or permit the minor to hunt without the required license, permit, training, or certification, or in violation of the game and fish laws.
+A parent or guardian of a minor may not knowingly direct, allow, or permit the minor to hunt without the required license, permit, training, or certification, or in violation of the game and fish laws.
 
 ### History:
 
-1Sp2011 c 2 art 5 s 37
+1Sp2011 c 2 art 5 s 37 ; 2013 c 121 s 42
 
 ## 97B.022 APPRENTICE HUNTER VALIDATION.
 
@@ -544,11 +544,17 @@ For the purpose of this section, "accompanied" means to stay within a distance o
 
 ### Subd. 2. Apprentice hunter validation requirements.
 
-A resident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice hunter validation. An apprentice hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased. An individual in possession of an apprentice hunter validation may hunt small game, deer, and bear only when accompanied by an adult licensed to hunt in Minnesota whose license was not obtained using an apprentice hunter validation. An apprentice hunter validation holder must obtain all required licenses and stamps.
+(a) A resident or nonresident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice hunter validation. An apprentice hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased.
+
+(b) An individual in possession of an apprentice hunter validation may hunt small game, deer, and bear only when accompanied by an adult who has a valid license to hunt the same species of game in Minnesota and whose license was not obtained using an apprentice hunter validation.
+
+(c) When an individual in possession of an apprentice hunter validation is hunting turkey or prairie chicken under paragraph (b), the accompanying adult may be licensed for another permit area or time period but must be licensed for the same season as the apprentice hunter. If the accompanying adult is not licensed for the same permit area or time period as the apprentice hunter, the accompanying adult may not shoot or possess a firearm or bow while accompanying the apprentice hunter under this paragraph.
+
+(d) An apprentice hunter validation holder must obtain all required licenses and stamps.
 
 ### History:
 
-2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38
+2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38 ; 2013 c 121 s 43
 
 ## 97B.025 HUNTER AND TRAPPER EDUCATION.
 
@@ -740,7 +746,7 @@ Except as specified under section 97B.055, subdivision 2 , a person may not tran
 
 ### Subd. 2. Restrictions related to motor vehicles.
 
-A person may not take a wild animal with a firearm or by archery from a motor vehicle except as permitted in this section. Notwithstanding section 97B.091 , a person may transport a bow uncased while in an electric motor-powered boat and may take rough fish while in the boat.
+A person may not take a wild animal with a firearm or by archery from a motor vehicle except as permitted in this section. Notwithstanding section 97B.091 , a person may transport a bow uncased while in a motorized watercraft and may take rough fish while in the boat as provided in section 97C.376, subdivision 3 .
 
 ### Subd. 3. Hunting from vehicle by disabled hunters.
 
@@ -768,7 +774,7 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ### History:
 
-1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42
+1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44
 
 ## 97B.061 REPORTS AND RECORDS.
 
@@ -1182,13 +1188,13 @@ Notwithstanding sections 97B.035, subdivision 1 , 97B.321 , and 97B.701 , subdiv
 
 2012 c 277 art 1 s 57
 
-## 97B.112 SPECIAL HUNTS FOR YOUTH.
+## 97B.112 SPECIAL HUNTS.
 
-The commissioner may by rule establish criteria, special seasons, and limits for youth hunters to take big game and small game by firearms or archery in designated areas or times. The criteria may also include provisions for an unlicensed adult to assist a youth hunter during a special season or special hunt established under this section.
+The commissioner may by rule establish criteria, special seasons, and limits for youth and adult hunters to take big game and small game by firearms or archery in designated areas or times as part of the agency's overall effort in hunter recruitment and retention. The criteria may also include provisions for an unlicensed adult to assist a hunter during a special season or special hunt established under this section.
 
 ### History:
 
-1997 c 226 s 30
+1997 c 226 s 30 ; 2013 c 121 s 45
 
 ## 97B.115 COMPUTER-ASSISTED REMOTE HUNTING PROHIBITION.
 
