@@ -470,21 +470,9 @@ The commissioner shall employ, with the concurrence of the board, an executive d
 
 [Repealed, 2003 c 128 art 3 s 47 ]
 
-### Subd. 1a. Ethanol production goal.
+### Subd. 1a.
 
-It is a goal of the state that ethanol production plants in the state attain a total annual production level of:
-
-(1) 240,000,000 gallons in 2003;
-
-(2) 300,000,000 gallons in 2004;
-
-(3) 360,000,000 gallons in 2005 and 2006;
-
-(4) 420,000,000 gallons in 2007; and
-
-(5) 480,000,000 gallons in 2008 and subsequent years.
-
-[See Note.]
+MS 2012 [Repealed, 2011 c 14 s 16 ]
 
 ### Subd. 2.
 
@@ -510,33 +498,13 @@ For the purposes of this section, the terms defined in this subdivision have the
 
 [Repealed, 1995 c 220 s 141 ]
 
-### Subd. 3a. Ethanol producer payments.
+### Subd. 3a.
 
-(a) The commissioner shall make cash payments to producers of ethanol located in the state that have begun production at a specific location by June 30, 2000. For the purpose of this subdivision, an entity that holds a controlling interest in more than one ethanol plant is considered a single producer. The amount of the payment for each producer's annual production, except as provided in paragraph (c), is 20 cents per gallon for each gallon of ethanol produced at a specific location on or before June 30, 2000, or ten years after the start of production, whichever is later. Annually, within 90 days of the end of its fiscal year, an ethanol producer receiving payments under this subdivision must file a disclosure statement on a form provided by the commissioner. The initial disclosure statement must include a summary description of the organization of the business structure of the claimant, a listing of the percentages of ownership by any person or other entity with an ownership interest of five percent or greater, and a copy of its annual audited financial statements, including the auditor's report and footnotes. The disclosure statement must include information demonstrating what percentage of the entity receiving payments under this section is owned by farmers or other entities eligible to farm or own agricultural land in Minnesota under the provisions of section 500.24 . Subsequent annual reports must affirm that majority ownership of the entity is held by farmers or other entities eligible to farm or own agricultural land under section 500.24 or individuals residing within 30 miles of the plant. The report need not disclose the identity of the persons or entities eligible to farm or own agricultural land with ownership interests, individuals residing within 30 miles of the plant, or of any other entity with less than ten percent ownership interest, but the claimant must retain information within its files confirming the accuracy of the data provided. This data must be made available to the commissioner upon request. Not later than the 15th day of February in each year the commissioner shall deliver to the chairs of the standing committees of the senate and the house of representatives that deal with agricultural policy and agricultural finance issues an annual report summarizing aggregated data from plants receiving payments under this section during the preceding calendar year. Audited financial statements and notes and disclosure statements submitted to the commissioner are nonpublic data under section 13.02, subdivision 9 . Notwithstanding the provisions of chapter 13 relating to nonpublic data, summaries of the submitted audited financial reports and notes and disclosure statements will be contained in the report to the committee chairs and will be public data.
+MS 2012 [Repealed, 2011 c 14 s 16 ]
 
-(b) No payments shall be made for ethanol production that occurs after June 30, 2010. A producer of ethanol shall not transfer the producer's eligibility for payments under this section to an ethanol plant at a different location.
+### Subd. 4.
 
-(c) If the level of production at an ethanol plant increases due to an increase in the production capacity of the plant, the payment under paragraph (a) applies to the additional increment of production until ten years after the increased production began. Once a plant's production capacity reaches 15,000,000 gallons per year, no additional increment will qualify for the payment.
-
-(d) Total payments under paragraphs (a) and (c) to a producer in a fiscal year may not exceed $3,000,000.
-
-(e) By the last day of October, January, April, and July, each producer shall file a claim for payment for ethanol production during the preceding three calendar months. A producer that files a claim under this subdivision shall include a statement of the producer's total ethanol production in Minnesota during the quarter covered by the claim. For each claim and statement of total ethanol production filed under this subdivision, the volume of ethanol production must be examined by an independent certified public accountant in accordance with standards established by the American Institute of Certified Public Accountants.
-
-(f) Payments shall be made November 15, February 15, May 15, and August 15. A separate payment shall be made for each claim filed. Except as provided in paragraph (g), the total quarterly payment to a producer under this paragraph may not exceed $750,000.
-
-(g) Notwithstanding the quarterly payment limits of paragraph (f), the commissioner shall make an additional payment in the fourth quarter of each fiscal year to ethanol producers for the lesser of: (1) 20 cents per gallon of production in the fourth quarter of the year that is greater than 3,750,000 gallons; or (2) the total amount of payments lost during the first three quarters of the fiscal year due to plant outages, repair, or major maintenance. Total payments to an ethanol producer in a fiscal year, including any payment under this paragraph, must not exceed the total amount the producer is eligible to receive based on the producer's approved production capacity. The provisions of this paragraph apply only to production losses that occur in quarters beginning after December 31, 1999.
-
-(h) The commissioner shall reimburse ethanol producers for any deficiency in payments during earlier quarters if the deficiency occurred because of unallotment or because appropriated money was insufficient to make timely payments in the full amount provided in paragraph (a). Notwithstanding the quarterly or annual payment limitations in this subdivision, the commissioner shall begin making payments for earlier deficiencies in each fiscal year that appropriations for ethanol payments exceed the amount required to make eligible scheduled payments. Payments for earlier deficiencies must continue until the deficiencies for each producer are paid in full, except the commissioner shall not make a deficiency payment to an entity that no longer produces ethanol on a commercial scale at the location for which the entity qualified for producer payments or to an assignee of the entity, or an entity that is not majority owned by farmers or other entities eligible to farm or own agricultural land under section 500.24 or individuals residing within 30 miles of the plant.
-
-(i) The commissioner may provide financial assistance under the agricultural growth, research, and innovation program in section 41A.12 with any amount of the annual appropriation for ethanol producer payments that is in excess of the amount required to make scheduled ethanol producer payments and deficiency payments under paragraphs (a) to (h).
-
-[See Note.]
-
-### Subd. 4. Rulemaking authority.
-
-The commissioner shall adopt rules to implement this section.
-
-[See Note.]
+MS 2012 [Repealed, 2011 c 14 s 16 ]
 
 ### Subd. 5.
 
@@ -562,15 +530,13 @@ The commissioner shall adopt rules to implement this section.
 
 [Repealed, 2007 c 45 art 1 s 66 ]
 
-### Subd. 10. Guidelines.
+### Subd. 10.
 
-The commissioner shall establish guidelines not subject to chapter 14 for the submission and review of applications and the awarding of grants under subdivision 9.
-
-[See Note.]
+MS 2012 [Repealed, 2011 c 14 s 16 ]
 
 ### History:
 
-1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82
+1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82 ; 2011 c 107 s 99
 
 NOTE: Subdivisions 1a, 3a, 4, and 10 are repealed by Laws 2011, chapter 14, section 16, effective June 30, 2013. Laws 2011, chapter 14, section 16, the effective date, as amended by Laws 2011, chapter 107, section 99.
 
@@ -600,11 +566,15 @@ For the purposes of this section and section 103F.518 , the terms defined in thi
 
 ### Subd. 2. Cellulosic biofuel production goal.
 
-The state cellulosic biofuel production goal is one-quarter of the total amount necessary for ethanol use required under section 239.791, subdivision 1a , by 2015 or when cellulosic biofuel facilities in the state attain a total annual production level of 60,000,000 gallons, whichever is first.
+The state cellulosic biofuel production goal is one-quarter of the total amount necessary for biofuel use required under section 239.791, subdivision 1 , by 2015 or when cellulosic biofuel facilities in the state attain a total annual production level of 60,000,000 gallons, whichever is first.
+
+### Subd. 3. Expiration.
+
+This section expires January 1, 2015.
 
 ### History:
 
-2007 c 45 art 1 s 46 ; 2012 c 150 art 2 s 1
+2007 c 45 art 1 s 46 ; 2012 c 150 art 2 s 1 ; 2013 c 114 art 2 s 44 ,45
 
 ## 41A.105 NEXTGEN ENERGY.
 
@@ -616,9 +586,13 @@ It is the goal of the state through the Department of Agriculture to research an
 
 For the purpose of this section:
 
-(1) "biobutanol facility" means a facility at which biobutanol is produced; and
+(1) "biobased content" means a chemical, polymer, monomer, or plastic that is not sold primarily for use as food, feed, or fuel and that has a biobased percentage of at least 51 percent as determined by testing representative samples using American Society for Testing and Materials specification D6866;
 
-(2) "biobutanol" means fermentation isobutyl alcohol that is derived from agricultural products, including potatoes, cereal grains, cheese whey, and sugar beets; forest products; or other renewable resources, including residue and waste generated from the production, processing, and marketing of agricultural products, forest products, and other renewable resources.
+(2) "biobased formulated product" means a product that is not sold primarily for use as food, feed, or fuel and that has a biobased content percentage of at least ten percent as determined by testing representative samples using American Society for Testing and Materials specification D6866, or that contains a biobased chemical constituent that displaces a known hazardous or toxic constituent previously used in the product formulation;
+
+(3) "biobutanol facility" means a facility at which biobutanol is produced; and
+
+(4) "biobutanol" means fermentation isobutyl alcohol that is derived from agricultural products, including potatoes, cereal grains, cheese whey, and sugar beets; forest products; or other renewable resources, including residue and waste generated from the production, processing, and marketing of agricultural products, forest products, and other renewable resources.
 
 ### Subd. 2. NextGen Energy Board.
 
@@ -630,15 +604,17 @@ The board shall research and report to the commissioner of agriculture and to th
 
 (1) examine the future of fuels, such as synthetic gases, biobutanol, hydrogen, methanol, biodiesel, and ethanol within Minnesota;
 
-(2) develop equity grant programs to assist locally owned facilities;
+(2) examine the opportunity for biobased content and biobased formulated product production at integrated biorefineries or stand-alone facilities using agricultural and forestry feedstocks;
 
-(3) study the proper role of the state in creating financing and investing and providing incentives;
+(3) develop equity grant programs to assist locally owned facilities;
 
-(4) evaluate how state and federal programs, including the Farm Bill, can best work together and leverage resources;
+(4) study the proper role of the state in creating financing and investing and providing incentives;
 
-(5) work with other entities and committees to develop a clean energy program; and
+(5) evaluate how state and federal programs, including the Farm Bill, can best work together and leverage resources;
 
-(6) report to the legislature before February 1 each year with recommendations as to appropriations and results of past actions and projects.
+(6) work with other entities and committees to develop a clean energy program; and
+
+(7) report to the legislature before February 1 each year with recommendations as to appropriations and results of past actions and projects.
 
 ### Subd. 4. Commissioner's duties.
 
@@ -646,11 +622,11 @@ The commissioner of agriculture shall administer this section.
 
 ### Subd. 5. Expiration.
 
-This section expires June 30, 2014.
+This section expires June 30, 2015.
 
 ### History:
 
-2007 c 45 art 1 s 47 ; 2008 c 297 art 1 s 21 ; 2011 c 107 s 3
+2007 c 45 art 1 s 47 ; 2008 c 297 art 1 s 21 ; 2011 c 107 s 3 ; 2013 c 114 art 2 s 46 -48
 
 ## 41A.11 TWENTY-FIVE BY TWENTY-FIVE GOAL.
 
@@ -672,7 +648,11 @@ For the purposes of this program, the commissioner may issue grants, loans, or o
 
 ### Subd. 3. Oversight.
 
-The commissioner, in consultation with the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over agriculture finance, must allocate available funds among eligible uses, develop competitive eligibility criteria, and award funds on a needs basis.
+The commissioner, in consultation with the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over agriculture finance, must allocate available funds among eligible uses, develop competitive eligibility criteria, and award funds on a needs basis. By February 1 each year, the commissioner shall report to the legislature on the allocation among eligible uses and any financial assistance provided under this section.
+
+### Subd. 3a. Grant awards.
+
+Grant projects may continue for up to three years. Multiyear projects must be reevaluated by the commissioner before second- and third-year funding is approved. A project is limited to one grant for its funding.
 
 ### Subd. 4. Sunset.
 
@@ -680,4 +660,4 @@ This section expires on June 30, 2015.
 
 ### History:
 
-2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44
+2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50
