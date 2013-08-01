@@ -4,7 +4,7 @@ Section | Headnote
 
 3A.01 | DEFINITIONS.
 
-3A.011 | ADMINISTRATION OF PLAN.
+3A.011 | ADMINISTRATION OF PLANS.
 
 3A.02 | RETIREMENT ALLOWANCE.
 
@@ -36,7 +36,9 @@ Section | Headnote
 
 3A.13 | EXEMPTION FROM PROCESS AND TAXATION; HEALTH PREMIUM DEDUCTION.
 
-3A.15 | COORDINATED PROGRAM OF LEGISLATORS RETIREMENT PLAN.
+3A.15 | PROGRAMS OF THE LEGISLATORS RETIREMENT PLAN.
+
+3A.17 | CONSTITUTIONAL OFFICERS.
 
 ## 3A.01 DEFINITIONS.
 
@@ -114,13 +116,13 @@ Each of the terms defined in this section, for the purposes of this chapter has 
 
 1965 c 896 s 1 ; 1974 c 445 s 1 ; 1975 c 368 s 1 ,2; 1978 c 796 s 1 ,2; 1981 c 224 s 2 ,3,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; art 16 s 1,2; 1995 c 186 s 1 ; 2006 c 271 art 10 s 1 -11
 
-## 3A.011 ADMINISTRATION OF PLAN.
+## 3A.011 ADMINISTRATION OF PLANS.
 
-The executive director and the board of directors of the Minnesota State Retirement System shall administer the legislators retirement plan in accordance with this chapter and chapter 356A.
+The executive director and the board of directors of the Minnesota State Retirement System shall administer the plans specified in this chapter consistent with this chapter and chapters 356 and 356A.
 
 ### History:
 
-1989 c 319 art 8 s 1 ; 2006 c 271 art 10 s 12
+1989 c 319 art 8 s 1 ; 2006 c 271 art 10 s 12 ; 2013 c 111 art 2 s 2
 
 ## 3A.02 RETIREMENT ALLOWANCE.
 
@@ -162,9 +164,9 @@ The executive director and the board of directors of the Minnesota State Retirem
 
 [Repealed, 2006 c 271 art 10 s 33 ]
 
-### Subd. 3. Appropriation.
+### Subd. 3.
 
-The amounts required for payment of retirement allowances provided by this section are appropriated annually to the director from the legislators retirement fund or from the general fund as provided in section 3A.115 . The retirement allowance is payable monthly to the recipients entitled to those retirement allowances.
+[Repealed, 2013 c 111 art 2 s 33 ]
 
 ### Subd. 4. Deferred annuities augmentation.
 
@@ -196,7 +198,7 @@ A retirement allowance under this section is eligible for postretirement adjustm
 
 ### History:
 
-1965 c 896 s 2 ; 1967 c 877 s 1 ,2; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1; 1971 c 928 s 1 ,2; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 ,4; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1; 2007 c 134 art 2 s 1 ; art 11 s 2; 2009 c 169 art 1 s 1 ,2; 2010 c 359 art 1 s 1
+1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1
 
 ## 3A.021 OPTIONAL DIVISION OF RETIREMENT ALLOWANCE.
 
@@ -240,13 +242,13 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 ### Subd. 3. Legislators retirement fund.
 
-(a) The legislators retirement fund, a special retirement fund, is created within the state treasury and must be credited with assets equal to the participation of the legislators retirement plan in the Minnesota postretirement investment fund as of June 30, 2009, and any investment proceeds on those assets.
+(a) The legislators retirement fund, a special retirement fund, is created within the state treasury. The legislators retirement fund must be credited with any investment proceeds on the assets of the retirement fund.
 
 (b) The payment of annuities under section 3A.115 , paragraph (b), is appropriated from the legislators retirement fund.
 
 ### History:
 
-1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3
+1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3 ; 2013 c 111 art 2 s 3
 
 3A.031 [Repealed, 1989 c 319 art 16 s 8 ]
 
@@ -302,7 +304,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 ### History:
 
-1965 c 896 s 4 ; 1967 c 877 s 3 ,4; 1969 c 399 s 1 ; 1969 c 1115 s 2,3; 1971 c 928 s 4 -6; 1973 c 653 s 5 ,6; 1974 c 445 s 7 ,8; 1975 c 368 s 7 ,8; 1977 c 429 s 1 -3; 1978 c 796 s 8 ,9; 1980 c 614 s 38 ,39; 1981 c 224 s 5 -8,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; 1991 c 269 art 2 s 1 ; 1996 c 438 art 1 s 1 ; 2006 c 271 art 10 s 20 -24; art 12 s 2; 2009 c 169 art 1 s 4
+1965 c 896 s 4 ; 1967 c 877 s 3 , 4 ; 1969 c 399 s 1 ; 1969 c 1115 s 2 , 3 ; 1971 c 928 s 4 -6; 1973 c 653 s 5 , 6 ; 1974 c 445 s 7 , 8 ; 1975 c 368 s 7 , 8 ; 1977 c 429 s 1 -3; 1978 c 796 s 8 , 9 ; 1980 c 614 s 38 , 39 ; 1981 c 224 s 5 -8, 274 ; 1986 c 444 ; 1989 c 319 art 11 s 13 ; 1991 c 269 art 2 s 1 ; 1996 c 438 art 1 s 1 ; 2006 c 271 art 10 s 20 -24; art 12 s 2 ; 2009 c 169 art 1 s 4
 
 ## 3A.05 APPLICATION FOR SURVIVOR BENEFIT.
 
@@ -318,7 +320,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 ## 3A.07 APPLICATION.
 
-(a) Except as provided in paragraph (b), this chapter applies to members of the legislature in service after July 1, 1965, who otherwise meet the requirements of this chapter.
+(a) Except as provided in paragraph (b) and section 3A.17 , this chapter applies to members of the legislature in service after July 1, 1965, who otherwise meet the requirements of this chapter.
 
 (b) Members of the legislature who were elected for the first time after June 30, 1997, or members of the legislature who were elected before July 1, 1997, and who, after July 1, 1998, elect not to be members of the plan established by this chapter are covered by the unclassified employees retirement program governed by chapter 352D.
 
@@ -326,7 +328,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 ### History:
 
-1965 c 896 s 7 ; 1981 c 224 s 274 ; 1997 c 233 art 2 s 1 ; 2006 c 271 art 10 s 26
+1965 c 896 s 7 ; 1981 c 224 s 274 ; 1997 c 233 art 2 s 1 ; 2006 c 271 art 10 s 26 ; 2013 c 111 art 2 s 4
 
 3A.08 [Repealed, 1979 c 303 art 3 s 41 ]
 
@@ -354,15 +356,15 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 ## 3A.115 RETIREMENT ALLOWANCE APPROPRIATION; POSTRETIREMENT ADJUSTMENT.
 
-(a) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring after June 30, 2003, is appropriated from the general fund to the director to pay pension obligations due to the retiree.
+(a) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring after June 30, 2003, or to that legislator's survivor, and the retirement allowance granted under section 3A.17 to a former constitutional officer or the survivor of that constitutional officer is appropriated from the general fund to the director to pay pension obligations due to the retiree.
 
-(b) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring before July 1, 2003, must be paid from the legislators retirement fund created under section 3A.03, subdivision 3 , until the assets of the fund are exhausted and at that time, the amount necessary to fund the retirement allowances under this paragraph is appropriated from the general fund to the director to pay pension obligations to the retiree.
+(b) The amount necessary to fund the retirement allowance granted under this chapter to a former legislator retiring before July 1, 2003, must be paid from the legislators retirement fund created under section 3A.03, subdivision 3 , until the assets of the fund are exhausted and at that time, the amount necessary to fund the retirement allowances under this paragraph is appropriated from the general fund to the director to pay pension obligations to the retiree and survivor.
 
 (c) Retirement allowances payable to retired legislators and their survivors under this chapter must be adjusted as provided in sections 3A.02, subdivision 6 , and 356.415 .
 
 ### History:
 
-1Sp2003 c 1 art 2 s 3 ; 2009 c 169 art 1 s 5
+1Sp2003 c 1 art 2 s 3 ; 2009 c 169 art 1 s 5 ; 2013 c 111 art 2 s 5
 
 ## 3A.12 COVERAGE BY MORE THAN ONE RETIREMENT SYSTEM OR ASSOCIATION.
 
@@ -386,18 +388,34 @@ A former legislator who has received a refund as provided in section 3A.03 , sub
 
 ## 3A.13 EXEMPTION FROM PROCESS AND TAXATION; HEALTH PREMIUM DEDUCTION.
 
-(a) The provisions of section 356.401 apply to the legislators retirement plan.
+(a) The provisions of section 356.401 apply to the plans specified in this chapter.
 
-(b) The executive director of the Minnesota State Retirement System must, at the request of a retired legislator who is enrolled in a health insurance plan covering state employees, deduct the person's health insurance premiums from the person's annuity and transfer the amount of the premium to a health insurance carrier covering state employees.
-
-### History:
-
-1993 c 307 art 1 s 2 ; 1998 c 390 art 2 s 1 ; 1Sp2005 c 8 art 10 s 1
-
-## 3A.15 COORDINATED PROGRAM OF LEGISLATORS RETIREMENT PLAN.
-
-The coordinated program of the legislators retirement plan is created. The provisions of sections 3A.01 to 3A.13 apply to the coordinated program.
+(b) The executive director of the Minnesota State Retirement System must, at the request of a retired legislator or constitutional officer who is enrolled in a health insurance plan covering state employees, deduct the person's health insurance premiums from the person's annuity and transfer the amount of the premium to a health insurance carrier covering state employees.
 
 ### History:
 
-2002 c 392 art 15 s 1
+1993 c 307 art 1 s 2 ; 1998 c 390 art 2 s 1 ; 1Sp2005 c 8 art 10 s 1 ; 2013 c 111 art 2 s 6
+
+## 3A.15 PROGRAMS OF THE LEGISLATORS RETIREMENT PLAN.
+
+The provisions of sections 3A.01 to 3A.13 apply to the coordinated and basic programs of the legislators retirement plan.
+
+### History:
+
+2002 c 392 art 15 s 1 ; 2013 c 111 art 2 s 7
+
+## 3A.17 CONSTITUTIONAL OFFICERS.
+
+### Subdivision 1. Application.
+
+(a) This section specifies the retirement plan applicable to a former constitutional officer who was first elected to a constitutional office after July 1, 1967, and before July 1, 1997. The plan includes the applicable portions of chapters 352C and 356 in effect on the date on which the person terminated active service as a constitutional officer.
+
+(b) Nothing in this section, this act, or Laws 2006, chapter 271, article 10, section 33, subdivision 2, is intended to increase or reduce the benefits of former constitutional officers or their survivors or to adversely modify their eligibility for benefits in effect as of June 30, 2012.
+
+### Subd. 2. Benefit adjustments.
+
+Retirement allowances payable to retired constitutional officers and surviving spouse benefits payable must be adjusted under section 356.415 .
+
+### History:
+
+2013 c 111 art 2 s 8
