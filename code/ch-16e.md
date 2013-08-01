@@ -1,8 +1,8 @@
-### CHAPTER 16E. OFFICE OF ENTERPRISE TECHNOLOGY
+### CHAPTER 16E. OFFICE OF MN.IT SERVICES
 
 Section | Headnote
 
-16E.01 | OFFICE OF ENTERPRISE TECHNOLOGY.
+16E.01 | OFFICE OF MN.IT SERVICES.
 
 16E.015 | DEFINITIONS.
 
@@ -20,6 +20,8 @@ Section | Headnote
 
 16E.0465 | TECHNOLOGY APPROVAL.
 
+16E.0466 | STATE AGENCY TECHNOLOGY PROJECTS.
+
 16E.0475 | ADVISORY COMMITTEE FOR TECHNOLOGY STANDARDS FOR ACCESSIBILITY AND USABILITY.
 
 16E.05 | GOVERNMENT INFORMATION ACCESS.
@@ -29,6 +31,8 @@ Section | Headnote
 16E.06 | DATA PRIVACY.
 
 16E.07 | NORTH STAR.
+
+16E.071 | E-GOVERNMENT ADVISORY COUNCIL.
 
 16E.08 | [Repealed, 1Sp2001 c 10 art 2 s 102 ]
 
@@ -40,7 +44,7 @@ Section | Headnote
 
 16E.13 | [Repealed, 1999 c 250 art 1 s 115 ]
 
-16E.14 | ENTERPRISE TECHNOLOGY REVOLVING FUND.
+16E.14 | MN.IT SERVICES REVOLVING FUND.
 
 16E.145 | INFORMATION TECHNOLOGY APPROPRIATION.
 
@@ -62,11 +66,11 @@ Section | Headnote
 
 16E.30 | GEOSPATIAL INFORMATION OFFICE.
 
-## 16E.01 OFFICE OF ENTERPRISE TECHNOLOGY.
+## 16E.01 OFFICE OF MN.IT SERVICES.
 
 ### Subdivision 1. Creation; chief information officer.
 
-The Office of Enterprise Technology, referred to in this chapter as the "office," is an agency in the executive branch headed by the state chief information officer. The appointment of the chief information officer is subject to the advice and consent of the senate under section 15.066 .
+The Office of MN.IT Services, referred to in this chapter as the "office," is an agency in the executive branch headed by a commissioner, who also is the state chief information officer. The appointment of the commissioner is subject to the advice and consent of the senate under section 15.066 .
 
 ### Subd. 1a. Responsibilities.
 
@@ -142,7 +146,7 @@ The office may:
 
 ### History:
 
-1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5
+1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36
 
 ## 16E.015 DEFINITIONS.
 
@@ -158,13 +162,17 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 "Infrastructure hardware" means servers, routers, switches, and non-end-user platform devices and their operating systems.
 
+### Subd. 3a. State information network.
+
+"State information network" means optical fiber facilities and terminal equipment used in the delivery of high-speed telecommunications services.
+
 ### Subd. 4. Undue burden.
 
 "Undue burden" means significant difficulty or expense determined and documented by the funding agency, including but not limited to difficulty or expense associated with technical feasibility.
 
 ### History:
 
-2009 c 131 s 6
+2009 c 131 s 6 ; 2013 c 134 s 22
 
 ## 16E.016 RESPONSIBILITY FOR INFORMATION TECHNOLOGY SERVICES AND EQUIPMENT.
 
@@ -194,15 +202,15 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 (12) network-connected output devices.
 
-(b) All state agency employees whose work primarily involves functions specified in paragraph (a) are employees of the Office of Enterprise Technology. This includes employees who directly perform the functions in paragraph (a), as well as employees whose work primarily involves managing, supervising, or providing administrative services or support services to employees who directly perform these functions. The chief information officer may assign employees of the office to perform work exclusively for another state agency.
+(b) All state agency employees whose work primarily involves functions specified in paragraph (a) are employees of the Office of MN.IT Services. This includes employees who directly perform the functions in paragraph (a), as well as employees whose work primarily involves managing, supervising, or providing administrative services or support services to employees who directly perform these functions. The chief information officer may assign employees of the office to perform work exclusively for another state agency.
 
-(c) Subject to sections 16C.08 and 16C.09 , the chief information officer may allow a state agency to obtain services specified in paragraph (a) through a contract with an outside vendor when the chief information officer and the agency head agree that a contract would provide best value, as defined in section 16C.02 , under the service-level agreement. The chief information officer must require that agency contracts with outside vendors ensure that systems and services are compatible with standards established by the Office of Enterprise Technology.
+(c) Subject to sections 16C.08 and 16C.09 , the chief information officer may allow a state agency to obtain services specified in paragraph (a) through a contract with an outside vendor when the chief information officer and the agency head agree that a contract would provide best value, as defined in section 16C.02 , under the service-level agreement. The chief information officer must require that agency contracts with outside vendors ensure that systems and services are compatible with standards established by the Office of MN.IT Services.
 
 (d) The Minnesota State Retirement System, the Public Employees Retirement Association, the Teachers Retirement Association, the State Board of Investment, the Campaign Finance and Public Disclosure Board, the State Lottery, and the Statewide Radio Board are not state agencies for purposes of this section.
 
 ### History:
 
-1Sp2011 c 10 art 4 s 2
+1Sp2011 c 10 art 4 s 2 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16E.02 OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
 
@@ -228,7 +236,7 @@ The commissioner of administration must provide office space and administrative 
 
 ### History:
 
-1997 c 202 art 3 s 8 ; 1999 c 250 art 1 s 69 ; 2000 c 260 s 8 ; 2005 c 156 art 5 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 7 ; 2010 c 392 art 1 s 7
+1997 c 202 art 3 s 8 ; 1999 c 250 art 1 s 69 ; 2000 c 260 s 8 ; 2005 c 156 art 5 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 7 ; 2010 c 392 art 1 s 7 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16E.03 STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
 
@@ -334,13 +342,13 @@ The chief information officer must prepare an inventory of technology owned or l
 
 (6) the office's performance measures and fees for service agreements with executive branch agencies;
 
-(7) management of the state enterprise technology revolving fund; and
+(7) management of the state MN.IT services revolving fund; and
 
 (8) the efficient and effective operation of the office.
 
 ### History:
 
-1Sp2011 c 10 art 4 s 3
+1Sp2011 c 10 art 4 s 3 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16E.04 INFORMATION AND TELECOMMUNICATIONS TECHNOLOGY POLICY.
 
@@ -360,7 +368,7 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 When state agencies have need for the same or similar public data, the chief information officer, in coordination with the affected agencies, shall manage the most efficient and cost-effective method of producing and storing data for or sharing data between those agencies. The development of this information architecture must include the establishment of standards and guidelines to be followed by state agencies. The office shall ensure compliance with the architecture.
 
-(c) The office shall, in cooperation with state agencies, plan and manage the development and improvement of information systems so that an individual information system reflects and supports the state agency's mission and the state's requirements and functions. The office shall review and approve agency technology plans to ensure consistency with enterprise information and telecommunications technology strategy. By January 15 of each year, the chief information officer must report to the chairs and the ranking minority members of the legislative committees and divisions with jurisdiction over the office regarding the assistance provided under this paragraph. The report must include a listing of agencies that have developed or are developing plans under this paragraph.
+(c) The office shall, in cooperation with state agencies, plan and manage the development and improvement of information systems so that an individual information system reflects and supports the state agency's mission and the state's requirements and functions.
 
 (d) The office shall review and approve agency requests for funding for the development or purchase of information systems equipment or software before the requests may be included in the governor's budget.
 
@@ -376,8 +384,6 @@ When state agencies have need for the same or similar public data, the chief inf
 
 (g) The office shall review the operation of information systems by state agencies and ensure that these systems are operated efficiently and securely and continually meet the standards and guidelines established by the office. The standards and guidelines must emphasize uniformity that is cost-effective for the enterprise, that encourages information interchange, open systems environments, and portability of information whenever practicable and consistent with an agency's authority and chapter 13.
 
-(h) The office shall conduct a comprehensive review at least every three years of the information systems investments that have been made by state agencies and higher education institutions. The review must include recommendations on any information systems applications that could be provided in a more cost-beneficial manner by an outside source. The office must report the results of its review to the legislature and the governor.
-
 ### Subd. 3. Risk assessment and mitigation.
 
 (a) A risk assessment and risk mitigation plan are required for all information systems development projects undertaken by a state agency in the executive or judicial branch or by a constitutional officer. The chief information officer must contract with an entity outside of state government to conduct the initial assessment and prepare the mitigation plan for a project estimated to cost more than $5,000,000. The outside entity conducting the risk assessment and preparing the mitigation plan must not have any other direct or indirect financial interest in the project. The risk assessment and risk mitigation plan must provide for periodic monitoring by the commissioner until the project is completed.
@@ -386,7 +392,7 @@ When state agencies have need for the same or similar public data, the chief inf
 
 ### History:
 
-1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4
+1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4 ; 2013 c 134 s 23
 
 ## 16E.0465 TECHNOLOGY APPROVAL.
 
@@ -404,7 +410,7 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 
 (a) A state agency receiving an appropriation for an information and telecommunications technology project subject to this section must divide the project into phases.
 
-(b) The commissioner of management and budget may not authorize the encumbrance or expenditure of an appropriation of state funds to a state agency for any phase of a project, device, or system subject to this section unless the Office of Enterprise Technology has reviewed each phase of the project, device, or system, and based on this review, the chief information officer has determined for each phase that:
+(b) The commissioner of management and budget may not authorize the encumbrance or expenditure of an appropriation of state funds to a state agency for any phase of a project, device, or system subject to this section unless the Office of MN.IT Services has reviewed each phase of the project, device, or system, and based on this review, the chief information officer has determined for each phase that:
 
 (1) the project is compatible with the state information architecture and other policies and standards established by the chief information officer;
 
@@ -418,7 +424,15 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 
 ### History:
 
-1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15; 2009 c 101 art 2 s 109
+1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15; 2009 c 101 art 2 s 109 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
+
+## 16E.0466 STATE AGENCY TECHNOLOGY PROJECTS.
+
+Every state agency with an information or telecommunications project must consult with the Office of MN.IT Services to determine the information technology cost of the project. Upon agreement between the commissioner of a particular agency and the chief information officer, the agency must transfer the information technology cost portion of the project to the Office of MN.IT Services. Service level agreements must document all project-related transfers under this section. Those agencies specified in section 16E.016 , paragraph (d), are exempt from the requirements of this section.
+
+### History:
+
+2013 c 134 s 30 ; 2013 c 142 art 3 s 23 ,36
 
 ## 16E.0475 ADVISORY COMMITTEE FOR TECHNOLOGY STANDARDS FOR ACCESSIBILITY AND USABILITY.
 
@@ -636,9 +650,73 @@ The office may promote the availability of government online information and ser
 
 The office shall identify information technology services with broad public impact and advanced development requirements. Those services shall assist in the development of and utilization of core services to the greatest extent possible where appropriate, cost-effective, and technically feasible. This includes, but is not limited to, higher education, statewide online library, economic and community development, and K-12 educational technology services. North Star shall participate in electronic commerce research and development initiatives with the University of Minnesota and other partners. The statewide online library service shall consult, collaborate, and work with North Star to ensure development of proposals for advanced government information locator and electronic depository and archive systems.
 
+### Subd. 12. Private entity services; fee authority.
+
+(a) The office may enter into a contract with a private entity to manage, maintain, support, and expand North Star and online government information services to citizens and businesses.
+
+(b) A contract established under paragraph (a) may provide for compensation of the private entity through a fee established under paragraph (c).
+
+(c) The office, subject to the approval of the agency or office responsible for the data or services involved in the transaction, may charge and may authorize a private entity that enters into a contract under paragraph (a) to charge a convenience fee for users of North Star and online government information services up to a total of $2 per transaction, provided that no fee shall be charged for viewing or inspecting data. The office shall consider the recommendation of the E-Government Advisory Council under section 16E.071 in setting the convenience fee. A fee established under this paragraph is in addition to any fees or surcharges authorized under other law.
+
+(d) Receipts from the convenience fee shall be deposited in the North Star account established in subdivision 7. Notwithstanding section 16A.1285, subdivision 2 , receipts credited to the account are appropriated to the office for payment to the contracted private entity under paragraph (a). In lieu of depositing the receipts in the North Star account, the office can directly transfer the receipts to the private entity or allow the private entity to retain the receipts pursuant to a contract established under this subdivision.
+
+(e) The office shall report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over state government finance by January 15 of each odd-numbered year regarding the convenience fee receipts and the status of North Star projects and online government information services developed and supported by convenience fee receipts.
+
 ### History:
 
-1997 c 202 art 2 s 63 ; art 3 s 13; 1998 c 366 s 46 ; 1998 c 386 art 2 s 15 ; 1999 c 250 art 1 s 114 ; 1Sp2003 c 1 art 2 s 59 ; 2005 c 156 art 5 s 17 ,23; 2009 c 131 s 13
+1997 c 202 art 2 s 63 ; art 3 s 13; 1998 c 366 s 46 ; 1998 c 386 art 2 s 15 ; 1999 c 250 art 1 s 114 ; 1Sp2003 c 1 art 2 s 59 ; 2005 c 156 art 5 s 17 ,23; 2009 c 131 s 13 ; 2013 c 142 art 3 s 24
+
+## 16E.071 E-GOVERNMENT ADVISORY COUNCIL.
+
+### Subdivision 1. E-Government Advisory Council established.
+
+The E-Government Advisory Council is established for the purpose of improving online government information services to citizens and businesses.
+
+### Subd. 2. Membership.
+
+The council shall consist of nine members as follows:
+
+(1) the state chief information officer or the chief information officer's designee;
+
+(2) one public member appointed by the speaker of the house;
+
+(3) one public member appointed by the senate Subcommittee on Committees of the Rules and Administration Committee;
+
+(4) five members appointed by the governor representing state executive branch agencies that are actively involved with private businesses, the private business community, or the public; and
+
+(5) one member appointed by the governor who is knowledgeable in public access to government data.
+
+### Subd. 3. Initial appointments and first meeting.
+
+Appointing authorities shall make the first appointments to the council by September 1, 2013. The first member appointed by the speaker of the house shall serve until the first Monday in January 2015. The governor shall designate three initial appointees to serve until the first Monday in January 2015. The term of the other three initial appointees of the governor and the first member appointed by the senate shall be until the first Monday in January 2017. The chief information officer or the chief information officer's designee shall convene the council's first meeting by November 1, 2013, and shall act as chair until the council elects a chair at its first meeting.
+
+### Subd. 4. Terms; removal; vacancies; compensation.
+
+Membership terms, removal of member, and filling of vacancies are as provided in section 15.059 , except that members shall not receive compensation or be reimbursed for expenses and except that terms of initial appointees are as provided in subdivision 3.
+
+### Subd. 5. Chair.
+
+The council shall annually elect a chair from its members.
+
+### Subd. 6. Duties.
+
+The council shall recommend to the office the priority of North Star projects and online government information services to be developed and supported by convenience fee receipts. The council shall provide oversight on the convenience fee and its receipts in the North Star account. The council shall by majority quorum vote to recommend to approve or disapprove establishing the convenience fee on particular types of transactions, the fee amount, and any changes in the fee amount. If the convenience fee receipts are retained by or transferred to the private entity in lieu of deposit in the North Star account, the council may audit the private entity's convenience fee receipts, expenses paid by the receipts, and associated financial statements.
+
+### Subd. 7. Staff.
+
+The office shall provide administrative support to the council.
+
+### Subd. 8. Sunset.
+
+The council shall expire the first Monday in January 2017.
+
+### Subd. 9. Reports.
+
+By June 1, 2014, and every year thereafter, the council shall report to the office with its recommendations regarding establishing the convenience fee, the fee amount, and changes to the fee amount.
+
+### History:
+
+2013 c 142 art 3 s 25
 
 16E.08 [Repealed, 1Sp2001 c 10 art 2 s 102 ]
 
@@ -650,39 +728,39 @@ The office shall identify information technology services with broad public impa
 
 16E.13 [Repealed, 1999 c 250 art 1 s 115 ]
 
-## 16E.14 ENTERPRISE TECHNOLOGY REVOLVING FUND.
+## 16E.14 MN.IT SERVICES REVOLVING FUND.
 
 ### Subdivision 1. Creation.
 
-The enterprise technology revolving fund is created in the state treasury.
+The MN.IT services revolving fund is created in the state treasury.
 
 ### Subd. 2. Appropriation and uses of fund.
 
-Money in the enterprise technology revolving fund is appropriated annually to the chief information officer to operate information and telecommunications services, including management, consultation, and design services.
+Money in the MN.IT services revolving fund is appropriated annually to the chief information officer to operate information and telecommunications services, including management, consultation, and design services.
 
 ### Subd. 3. Reimbursements.
 
-Except as specifically provided otherwise by law, each agency shall reimburse the enterprise technology revolving fund for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, which the chief information officer is authorized and directed to furnish an agency. The chief information officer shall report the rates to be charged for the revolving fund no later than July 1 each year to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Office of Enterprise Technology.
+Except as specifically provided otherwise by law, each agency shall reimburse the MN.IT services revolving fund for the cost of all services, supplies, materials, labor, and depreciation of equipment, including reasonable overhead costs, which the chief information officer is authorized and directed to furnish an agency. The chief information officer shall report the rates to be charged for the revolving fund no later than July 1 each year to the chair of the committee or division in the senate and house of representatives with primary jurisdiction over the budget of the Office of MN.IT Services.
 
 ### Subd. 4. Cash flow.
 
-The commissioner of management and budget shall make appropriate transfers to the revolving fund when requested by the chief information officer. The chief information officer may make allotments and encumbrances in anticipation of such transfers. In addition, the chief information officer, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the chief information officer under this section must be deposited in the enterprise technology revolving fund.
+The commissioner of management and budget shall make appropriate transfers to the revolving fund when requested by the chief information officer. The chief information officer may make allotments and encumbrances in anticipation of such transfers. In addition, the chief information officer, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the chief information officer under this section must be deposited in the MN.IT services revolving fund.
 
 ### Subd. 5. Liquidation.
 
-If the enterprise technology revolving fund is abolished or liquidated, the total net profit from the operation of the fund must be distributed to the various funds from which purchases were made. The amount to be distributed to each fund must bear to the net profit the same ratio as the total purchases from each fund bears to the total purchases from all the funds during the same period of time.
+If the MN.IT services revolving fund is abolished or liquidated, the total net profit from the operation of the fund must be distributed to the various funds from which purchases were made. The amount to be distributed to each fund must bear to the net profit the same ratio as the total purchases from each fund bears to the total purchases from all the funds during the same period of time.
 
 ### History:
 
-2005 c 156 art 5 s 18 ; 2009 c 101 art 2 s 109
+2005 c 156 art 5 s 18 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16E.145 INFORMATION TECHNOLOGY APPROPRIATION.
 
-An appropriation for a state agency information and telecommunications technology project must be made to the chief information officer. The chief information officer must manage and disburse the appropriation on behalf of the sponsoring state agency. Any appropriation for an information and telecommunications technology project made to a state agency other than the Office of Enterprise Technology is transferred to the chief information officer.
+An appropriation for a state agency information and telecommunications technology project must be made to the chief information officer. The chief information officer must manage and disburse the appropriation on behalf of the sponsoring state agency. Any appropriation for an information and telecommunications technology project made to a state agency other than the Office of MN.IT Services is transferred to the chief information officer.
 
 ### History:
 
-1Sp2011 c 10 art 4 s 5
+1Sp2011 c 10 art 4 s 5 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 NOTE: This section, as added by Laws 2011, First Special Session chapter 10, article 4, section 5, is effective July 1, 2013, and applies to appropriations made on or after that date. Laws 2011, First Special Session chapter 10, article 4, section 5, the effective date.
 
@@ -694,13 +772,13 @@ The chief information officer may sell or license computer software products or 
 
 ### Subd. 2. Software sale fund.
 
-(a) Except as provided in paragraph (b), proceeds of the sale or licensing of software products or services by the chief information officer must be credited to the enterprise technology revolving fund. If a state agency other than the Office of Enterprise Technology has contributed to the development of software sold or licensed under this section, the chief information officer may reimburse the agency by discounting computer services provided to that agency.
+(a) Except as provided in paragraph (b), proceeds of the sale or licensing of software products or services by the chief information officer must be credited to the MN.IT services revolving fund. If a state agency other than the Office of MN.IT Services has contributed to the development of software sold or licensed under this section, the chief information officer may reimburse the agency by discounting computer services provided to that agency.
 
 (b) Proceeds of the sale or licensing of software products or services developed by the Pollution Control Agency, or custom developed by a vendor for the agency, must be credited to the environmental fund.
 
 ### History:
 
-1987 c 365 s 12 ; 1990 c 506 art 2 s 12 ; 1991 c 199 art 1 s 6 ; 1995 c 220 s 27 ; 1999 c 205 art 4 s 1 ; 2003 c 130 s 12 ; 2005 c 156 art 5 s 23 ; 2007 c 100 s 1 ; 2011 c 97 s 1
+1987 c 365 s 12 ; 1990 c 506 art 2 s 12 ; 1991 c 199 art 1 s 6 ; 1995 c 220 s 27 ; 1999 c 205 art 4 s 1 ; 2003 c 130 s 12 ; 2005 c 156 art 5 s 23 ; 2007 c 100 s 1 ; 2011 c 97 s 1 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16E.16 MODIFICATION OF OPERATING AND MANAGEMENT PROCEDURES.
 
@@ -752,7 +830,7 @@ Except as provided in subdivision 4, the chief information officer, through the 
 
 (a) The chief information officer shall:
 
-(1) arrange for information technology and telecommunications services to the state and to political subdivisions through an account in the enterprise technology revolving fund;
+(1) arrange for information technology and telecommunications services to the state and to political subdivisions through an account in the MN.IT services revolving fund;
 
 (2) manage vendor relationships, network function, and capacity planning in order to be responsive to the needs of the state information infrastructure users;
 
@@ -786,15 +864,15 @@ The chief information officer may, but is not required to, approve community-bas
 
 ### Subd. 7. Appropriation.
 
-Money appropriated for the state information infrastructure and fees for telecommunications services must be deposited in an account in the enterprise technology revolving fund. Money in the account is appropriated annually to the chief information officer to carry out the purposes of this section.
+Money appropriated for the state information infrastructure and fees for telecommunications services must be deposited in an account in the MN.IT services revolving fund. Money in the account is appropriated annually to the chief information officer to carry out the purposes of this section.
 
 ### Subd. 8. Exemption.
 
-The system is exempt from the five-year limitation on contracts set by sections 16C.05, subdivision 2 , paragraph (b), 16C.08, subdivision 3 , clause (5), and 16C.09 , clause (6).
+The state information network is exempt from the five- and ten-year limitation on contracts set by sections 16C.03, subdivision 17 ; 16C.05, subdivision 2 , paragraph (b); 16C.08, subdivision 3 , clause (5); and 16C.09 , clause (6). A contract compliance review must be performed by the office on a five-year basis for any contract that has a total term greater than five years. The review must detail any compliance or performance issues on the part of the contractor.
 
 ### History:
 
-1989 c 246 s 2 ; 1989 c 335 art 1 s 64 ; 1990 c 594 art 1 s 47 ; 1991 c 345 art 1 s 64 ; 1992 c 514 s 10 -12; 1994 c 634 art 1 s 8 ,9; 1Sp1995 c 3 art 12 s 1 ; 1996 c 398 s 15 ; 1997 c 202 art 3 s 4 ; 1998 c 359 s 9 ; 1998 c 386 art 2 s 14 ; 1998 c 397 art 11 s 3 ; 1998 c 398 art 5 s 55 ; 1999 c 86 art 1 s 10 ; 1999 c 214 art 2 s 1 ; 1999 c 250 art 1 s 61 ; 2001 c 162 s 5 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 41 ,42; 2005 c 156 art 5 s 23 ; 2007 c 100 s 2 -4; 2009 c 101 art 2 s 109
+1989 c 246 s 2 ; 1989 c 335 art 1 s 64 ; 1990 c 594 art 1 s 47 ; 1991 c 345 art 1 s 64 ; 1992 c 514 s 10 -12; 1994 c 634 art 1 s 8 ,9; 1Sp1995 c 3 art 12 s 1 ; 1996 c 398 s 15 ; 1997 c 202 art 3 s 4 ; 1998 c 359 s 9 ; 1998 c 386 art 2 s 14 ; 1998 c 397 art 11 s 3 ; 1998 c 398 art 5 s 55 ; 1999 c 86 art 1 s 10 ; 1999 c 214 art 2 s 1 ; 1999 c 250 art 1 s 61 ; 2001 c 162 s 5 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 41 ,42; 2005 c 156 art 5 s 23 ; 2007 c 100 s 2 -4; 2009 c 101 art 2 s 109 ; 2013 c 134 s 24 ,30; 2013 c 142 art 3 s 36
 
 ## 16E.19 ADMINISTRATION OF STATE COMPUTER FACILITIES.
 
@@ -826,15 +904,15 @@ The chief information officer shall develop and implement a system under which:
 
 ### Subdivision 1. Account established; appropriation.
 
-The information and telecommunications technology systems and services account is created in the special revenue fund. Receipts credited to the account are appropriated to the Office of Enterprise Technology for the purpose of defraying the costs of personnel and technology for activities that create government efficiencies in accordance with this chapter.
+The information and telecommunications technology systems and services account is created in the special revenue fund. Receipts credited to the account are appropriated to the Office of MN.IT Services for the purpose of defraying the costs of personnel and technology for activities that create government efficiencies in accordance with this chapter.
 
 ### Subd. 2. Charges.
 
-Upon agreement of the participating agency, the Office of Enterprise Technology may collect a charge for purchases of information and telecommunications technology systems and services by state agencies and other governmental entities through state contracts for purposes described in subdivision 1. Charges collected under this section must be credited to the information and telecommunications technology systems and services account.
+Upon agreement of the participating agency, the Office of MN.IT Services may collect a charge for purchases of information and telecommunications technology systems and services by state agencies and other governmental entities through state contracts for purposes described in subdivision 1. Charges collected under this section must be credited to the information and telecommunications technology systems and services account.
 
 ### History:
 
-2006 c 282 art 14 s 9
+2006 c 282 art 14 s 9 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16E.22 STATEWIDE ELECTRONIC LICENSING SYSTEM.
 
@@ -914,17 +992,13 @@ The office must:
 
 (9) promote and coordinate geospatial technology training, technical guidance, and project support for state and local governments.
 
-### Subd. 4. Duties of chief information officer.
+### Subd. 4.
 
-(a) In consultation with the state geospatial advisory council, the commissioner of administration, the commissioner of management and budget, and the chief geospatial information officer, the chief information officer must identify when it is cost-effective for agencies to develop and use shared information and geospatial technology systems, data, and services. The chief information officer may require agencies to use shared information and geospatial technology systems, data, and services.
+[Repealed, 2013 c 95 s 5 ]
 
-(b) The chief information officer, in consultation with the state geospatial advisory council, must establish reimbursement rates in cooperation with the commissioner of management and budget to bill agencies and other governmental entities sufficient to cover the actual development, operation, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
+### Subd. 5.
 
-### Subd. 5. Fees.
-
-(a) The chief information officer must set fees under section 16A.1285 that reflect the actual cost of providing information products and services to clients. Fees collected must be deposited in the state treasury and credited to the Minnesota Geospatial Information Office revolving account. Money in the account is appropriated to the chief information officer for providing Geospatial Information Systems (GIS) consulting services, software, data, Web services, and map products on a cost-recovery basis, including the cost of services, supplies, material, labor, and equipment as well as the portion of the general support costs and statewide indirect costs of the office that is attributable to the delivery of these products and services. Money in the account must not be used for the general operation of the Minnesota Geospatial Information Office.
-
-(b) The chief information officer may require a state agency to make an advance payment to the revolving account sufficient to cover the agency's estimated obligation for a period of 60 days or more. If the revolving account is abolished or liquidated, the total net profit from the operation of the account must be distributed to the various funds from which purchases were made. For a given period of time, the amount of total net profit to be distributed to each fund must reflect the same ratio of total purchases attributable to each fund divided by the total purchases from all funds.
+[Repealed, 2013 c 95 s 5 ]
 
 ### Subd. 6. Accountability.
 
@@ -934,44 +1008,36 @@ The chief geospatial information officer is appointed by the Minnesota chief inf
 
 The office may:
 
-(1) enter into contracts for goods or services with public or private organizations and charge fees for services it provides;
+(1) review the Geospatial Information Systems (GIS) technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of GIS information and technology infrastructure development potential;
 
-(2) apply for, receive, and expend money from public agencies;
+(2) sponsor, support, and facilitate innovative and collaborative geospatial systems technology, data, and services projects; and
 
-(3) apply for, accept, and disburse grants and other aids from the federal government and other public or private sources;
+(3) review and recommend alternative sourcing strategies for state geospatial information systems technology, data, and services.
 
-(4) enter into contracts with agencies of the federal government, local government units, the University of Minnesota and other educational institutions, and private persons and other nongovernment organizations as necessary to perform its statutory duties;
+### Subd. 8. Geospatial Advisory Council created.
 
-(5) appoint committees and task forces to assist the office in carrying out its duties;
+(a) The chief information officer must utilize a governance structure that includes an advisory council to provide recommendations for improving the operations and management of geospatial technology within state government and also on issues of importance to users of geospatial technology throughout the state.
 
-(6) sponsor and conduct conferences and studies, collect and disseminate information, and issue reports relating to geospatial information and technology issues;
+(b) The Geospatial Advisory Council must advise the Minnesota Geospatial Information Office regarding the improvement of services statewide through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must appoint the members of the council. The members must represent a cross-section of organizations including counties, cities, universities, business, nonprofit organizations, federal agencies, tribal governments, and state agencies. In addition, the chief geospatial information officer must be a nonvoting member.
 
-(7) participate in the activities and conferences related to geospatial information and communications technology issues;
+(c) Members of the Geospatial Advisory Council must be recommended by a process that ensures that each member is designated to represent a clearly identified agency or interested party category. Members of the Geospatial Advisory Council must be selected in compliance with the state's open appointment process. Members shall serve a term of two years.
 
-(8) review the Geospatial Information Systems (GIS) technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of GIS information and technology infrastructure development potential;
-
-(9) sponsor, support, and facilitate innovative and collaborative geospatial systems technology, data, and services projects; and
-
-(10) review and recommend alternative sourcing strategies for state geospatial information systems technology, data, and services.
-
-### Subd. 8. Geospatial advisory councils created.
-
-The chief information officer must establish a governance structure that includes advisory councils to provide recommendations for improving the operations and management of geospatial technology within state government and also on issues of importance to users of geospatial technology throughout the state.
-
-(a) A statewide geospatial advisory council must advise the Minnesota Geospatial Information Office regarding the improvement of services statewide through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must appoint the members of the council. The members must represent a cross-section of organizations including counties, cities, universities, business, nonprofit organizations, federal agencies, tribal governments, and state agencies. No more than 20 percent of the members may be employees of a state agency. In addition, the chief geospatial information officer must be a nonvoting member.
-
-(b) A state government geospatial advisory council must advise the Minnesota Geospatial Information Office on issues concerning improving state government services through the coordinated, affordable, reliable, and effective use of geospatial technology. The chief information officer must designate up to 15 state government agencies and constitutional offices, including the Office of Enterprise Technology and the Minnesota Geospatial Information Office, to be represented on the council. The council must be chaired by the chief geographic information officer. A representative of the statewide geospatial advisory council must serve as a nonvoting member.
-
-(c) Members of both the statewide geospatial advisory council and the state government advisory council must be recommended by a process that ensures that each member is designated to represent a clearly identified agency or interested party category. Members of the statewide geospatial advisory council must be selected in compliance with the state's open appointment process. Members of the state government geospatial advisory council must be appointed by the heads of their respective agencies or constitutional offices. One member of the state government geospatial advisory council must be appointed by the Legislative Coordinating Commission. Members shall serve a term of two years.
-
-(d) The Minnesota Geospatial Information Office must provide administrative support for both geospatial advisory councils.
-
-(e) This subdivision expires June 30, 2015.
+(d) The Minnesota Geospatial Information Office must provide administrative support for the Geospatial Advisory Council.
 
 ### Subd. 9.
 
 [Repealed, 2011 c 68 s 2 ]
 
+### Subd. 10. Electronic geospatial data defined.
+
+"Electronic geospatial data" means digital data using geographic or projected map coordinate values, identification codes, and associated descriptive data to locate and describe boundaries or features on, above, or below the surface of the earth or characteristics of the earth's inhabitants or its natural or human-constructed features.
+
+### Subd. 11. Government sharing of electronic geospatial data.
+
+(a) The definitions in section 13.02 apply to this subdivision.
+
+(b) Electronic geospatial government data must be shared at no cost with government entities, the notification center established under section 216D.03 , and federal and tribal government agencies. Data received under this subdivision may be reproduced or shared with other government entities or agencies. A release of data under this subdivision must include metadata or other documentation that identifies the original authoritative data source. Government entities providing data under this subdivision are not required to provide data in an alternate format specified by the requestor. A government entity is not required to provide the same data to the same requestor more than four times per year, unless required by law or court order. Government entities and agencies sharing and receiving electronic geospatial data under this subdivision are immune from civil liability arising out of the use of the shared electronic geospatial data. This subdivision does not authorize the release of data that are not public data.
+
 ### History:
 
-2009 c 101 art 2 s 55 ,107,109; 2011 c 68 s 1 ; 1Sp2011 c 10 art 4 s 1,8
+2009 c 101 art 2 s 55 ,107,109; 2011 c 68 s 1 ; 1Sp2011 c 10 art 4 s 1,8 ; 2013 c 95 s 1 -4
