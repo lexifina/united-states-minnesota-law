@@ -132,7 +132,15 @@ The definitions in this section apply to this chapter.
 
 "Bulk pesticide" means a pesticide that is held in an individual container, with a pesticide content of 56 United States gallons or more, or 100 pounds or greater net dry weight.
 
-### Subd. 4a. Collection site.
+### Subd. 4a.
+
+MS 2012 [Renumbered subd 4b]
+
+### Subd. 4a. Bulk pesticide storage facility.
+
+"Bulk pesticide storage facility" means a facility that is required to have a permit under section 18B.14 .
+
+### Subd. 4b. Collection site.
 
 "Collection site" means a permanent or temporary designated location with scheduled hours for authorized collection where pesticide end users may bring their waste pesticides.
 
@@ -324,7 +332,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47
+1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68
 
 ## 18B.02 PREEMPTION OF LOCAL LAW.
 
@@ -562,21 +570,23 @@ Pesticides must be applied in accordance with the product label or labeling and 
 
 Sites being treated with pesticides through irrigation systems must be posted throughout the period of pesticide treatment. The posting must be done in accordance with labeling and rules adopted under this chapter.
 
-### Subd. 4. Pesticide safeguards at application sites.
+### Subd. 4. Pesticide storage safeguards.
 
-A person may not allow a pesticide, rinsate, or unrinsed pesticide container to be stored, kept, or to remain in or on any site without safeguards adequate to prevent an incident.
+A person may not allow a pesticide, rinsate, or unrinsed pesticide container to be stored, kept, or to remain in or on any site without safeguards adequate to prevent an incident. Pesticides may not be stored in an area with access to an open drain, unless a safeguard is provided.
 
-### Subd. 5. Use of public water supplies for filling equipment.
+### Subd. 5. Use of water supplies for filling application equipment.
 
-A person may not fill pesticide application equipment directly from a public water supply, as defined in section 144.382 , unless the outlet from the public water supply is equipped with a backflow prevention device that complies with the Minnesota Plumbing Code under Minnesota Rules, parts 4715.2000 to 4715.2280 .
+(a) A person may not fill pesticide application equipment directly from a public water supply, as defined in section 144.382 , or from public waters, as defined in section 103G.005 , subdivision 15, unless the equipment or water supply is equipped with a backflow prevention device that complies with the Minnesota Plumbing Code under Minnesota Rules, parts 4715.2000 to 4715.2280 .
 
-### Subd. 6. Use of public waters for filling equipment.
+(b) Cross connections between a water supply used for filling pesticide application equipment are prohibited.
 
-(a) A person may not fill pesticide application equipment directly from public or other waters of the state, as defined in section 103G.005, subdivision 15 , unless the equipment contains proper and functioning anti-backsiphoning mechanisms. The person may not introduce pesticides into the application equipment until after filling the equipment from the public waters.
+(c) This subdivision does not apply to permitted applications of aquatic pesticides to public waters.
 
-(b) This subdivision does not apply to permitted applications of aquatic pesticides to public waters.
+### Subd. 6.
 
-### Subd. 7. Cleaning equipment in or near surface water.
+[Repealed, 2013 c 114 art 2 s 69 ]
+
+### Subd. 7. Pesticide handling restrictions.
 
 (a) A person may not:
 
@@ -592,7 +602,7 @@ A person may only dispose of pesticide, rinsate, and pesticide containers in acc
 
 ### History:
 
-1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6
+1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6 ; 2013 c 114 art 2 s 29 -31
 
 ## 18B.08 CHEMIGATION.
 
@@ -866,7 +876,7 @@ For purposes of training only, the commissioner may enter into agreements with q
 
 (a) For an agricultural pesticide, a registrant shall pay an annual registration application fee for each agricultural pesticide of $350. The fee is due by December 31 preceding the year for which the application for registration is made. The fee is nonrefundable.
 
-(b) For a nonagricultural pesticide, a registrant shall pay a minimum annual registration application fee for each nonagricultural pesticide of $350. The fee is due by December 31 preceding the year for which the application for registration is made. The fee is nonrefundable. The registrant of a nonagricultural pesticide shall pay, in addition to the $350 minimum fee, a fee of 0.5 percent of annual gross sales of the nonagricultural pesticide in the state and the annual gross sales of the nonagricultural pesticide sold into the state for use in this state. The commissioner may not assess a fee under this paragraph if the amount due based on percent of annual gross sales is less than $10. The registrant shall secure sufficient sales information of nonagricultural pesticides distributed into this state from distributors and dealers, regardless of distributor location, to make a determination. Sales of nonagricultural pesticides in this state and sales of nonagricultural pesticides for use in this state by out-of-state distributors are not exempt and must be included in the registrant's annual report, as required under paragraph (g), and fees shall be paid by the registrant based upon those reported sales. Sales of nonagricultural pesticides in the state for use outside of the state are exempt from the gross sales fee in this paragraph if the registrant properly documents the sale location and distributors. A registrant paying more than the minimum fee shall pay the balance due by March 1 based on the gross sales of the nonagricultural pesticide by the registrant for the preceding calendar year. A pesticide determined by the commissioner to be a sanitizer or disinfectant is exempt from the gross sales fee.
+(b) For a nonagricultural pesticide, a registrant shall pay a minimum annual registration application fee for each nonagricultural pesticide of $350. The fee is due by December 31 preceding the year for which the application for registration is made. The fee is nonrefundable. The registrant of a nonagricultural pesticide shall pay, in addition to the $350 minimum fee, a fee of 0.5 percent of annual gross sales of the nonagricultural pesticide in the state and the annual gross sales of the nonagricultural pesticide sold into the state for use in this state. No fee is required if the fee due amount based on percent of annual gross sales of a nonagricultural pesticide is less than $10. The registrant shall secure sufficient sales information of nonagricultural pesticides distributed into this state from distributors and dealers, regardless of distributor location, to make a determination. Sales of nonagricultural pesticides in this state and sales of nonagricultural pesticides for use in this state by out-of-state distributors are not exempt and must be included in the registrant's annual report, as required under paragraph (g), and fees shall be paid by the registrant based upon those reported sales. Sales of nonagricultural pesticides in the state for use outside of the state are exempt from the gross sales fee in this paragraph if the registrant properly documents the sale location and distributors. A registrant paying more than the minimum fee shall pay the balance due by March 1 based on the gross sales of the nonagricultural pesticide by the registrant for the preceding calendar year. A pesticide determined by the commissioner to be a sanitizer or disinfectant is exempt from the gross sales fee.
 
 (c) For agricultural pesticides, a licensed agricultural pesticide dealer or licensed pesticide dealer shall pay a gross sales fee of 0.55 percent of annual gross sales of the agricultural pesticide in the state and the annual gross sales of the agricultural pesticide sold into the state for use in this state.
 
@@ -916,7 +926,7 @@ To ensure complete withdrawal from distribution or further use of a pesticide, a
 
 ### History:
 
-1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56
+1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32
 
 ## 18B.27 PESTICIDE REGISTRATION FOR SPECIAL LOCAL NEEDS.
 
@@ -1052,31 +1062,37 @@ A person may not use a restricted use pesticide without a license or certificati
 
 ### Subdivision 1. Education and training.
 
-(a) The commissioner shall develop, in conjunction with the University of Minnesota Extension Service, innovative educational and training programs addressing pesticide concerns including:
+(a) The commissioner, as the lead agency, shall develop, implement or approve, and evaluate, in consultation with University of Minnesota Extension, the Minnesota State Colleges and Universities system, and other educational institutions, innovative educational and training programs addressing pesticide concerns including:
 
 (1) water quality protection;
 
-(2) endangered species;
+(2) endangered species protection;
 
-(3) pesticide residues in food and water;
+(3) minimizing pesticide residues in food and water;
 
-(4) worker protection;
+(4) worker protection and applicator safety;
 
 (5) chronic toxicity;
 
-(6) integrated pest management; and
+(6) integrated pest management and pest resistance;
 
-(7) pesticide disposal.
+(7) pesticide disposal;
 
-(b) The commissioner shall appoint educational planning committees which must include representatives of industry.
+(8) pesticide drift;
 
-(c) Specific current regulatory concerns must be discussed and, if appropriate, incorporated into each training session.
+(9) relevant laws including pesticide labels and labeling and state and federal rules and regulations; and
 
-(d) The commissioner may approve programs from private industry and nonprofit organizations that meet minimum requirements for education, training, and certification.
+(10) current science and technology updates.
+
+(b) The commissioner shall appoint educational planning committees which must include representatives of industry and applicators.
+
+(c) Specific current regulatory concerns must be discussed and, if appropriate, incorporated into each training session. Relevant changes to pesticide product labels or labeling or state and federal rules and regulations may be included.
+
+(d) The commissioner may approve programs from private industry, higher education institutions, and nonprofit organizations that meet minimum requirements for education, training, and certification.
 
 ### Subd. 2. Training manual and examination development.
 
-The commissioner, in conjunction with the University of Minnesota Extension Service, shall continually revise and update pesticide applicator training manuals and examinations. The manuals and examinations must be written to meet or exceed the minimum standards required by the United States Environmental Protection Agency and pertinent state specific information. Questions in the examinations must be determined by the responsible agencies. Manuals and examinations must include pesticide management practices that discuss prevention of pesticide occurrence in groundwaters of the state.
+The commissioner, in consultation with University of Minnesota Extension and other higher education institutions, shall continually revise and update pesticide applicator training manuals and examinations. The manuals and examinations must be written to meet or exceed the minimum standards required by the United States Environmental Protection Agency and pertinent state specific information. Questions in the examinations must be determined by the commissioner in consultation with other responsible agencies. Manuals and examinations must include pesticide management practices that discuss prevention of pesticide occurrence in groundwater and surface water of the state.
 
 ### Subd. 3.
 
@@ -1084,7 +1100,7 @@ The commissioner, in conjunction with the University of Minnesota Extension Serv
 
 ### History:
 
-1989 c 326 art 5 s 34 ; 1997 c 192 s 13 ; 2001 c 161 s 8
+1989 c 326 art 5 s 34 ; 1997 c 192 s 13 ; 2001 c 161 s 8 ; 2013 c 114 art 2 s 33
 
 ## 18B.31 PESTICIDE DEALER LICENSE.
 
@@ -1148,9 +1164,9 @@ A pesticide dealer license:
 
 ### Subdivision 1. Requirement.
 
-(a) A person must not distribute or sell an agricultural pesticide in the state or into the state without first obtaining an agricultural pesticide dealer license.
+(a) A person must not offer for sale or sell an agricultural pesticide in the state or into the state without first obtaining an agricultural pesticide dealer license.
 
-(b) Each location or place of business from which an agricultural pesticide is distributed or sold in the state or into the state is required to have a separate agricultural pesticide dealer license.
+(b) Each location or place of business from which an agricultural pesticide is offered for sale or sold in the state or into the state is required to have a separate agricultural pesticide dealer license.
 
 (c) A person who is a licensed pesticide dealer under section 18B.31 is not required to also be licensed under this subdivision.
 
@@ -1160,7 +1176,7 @@ A person who is a pesticide registrant under provisions of this chapter is exemp
 
 ### Subd. 3. Resident agent.
 
-A person required to be licensed under subdivisions 1 and 2, or a person licensed as a pesticide dealer pursuant to section 18B.31 and who operates from a location or place of business outside the state and who distributes or sells an agricultural pesticide into the state, must continuously maintain in this state the following:
+A person required to be licensed under subdivisions 1 and 2, or a person licensed as a pesticide dealer pursuant to section 18B.31 and who operates from a location or place of business outside the state and who offers for sale or sells an agricultural pesticide into the state, must continuously maintain in this state the following:
 
 (1) a registered office; and
 
@@ -1172,7 +1188,7 @@ For licensees under section 18B.31 who are located in the state, the licensee is
 
 ### Subd. 4. Responsibility.
 
-The resident agent is responsible for the acts of a licensed agricultural pesticide dealer, or of a licensed pesticide dealer under section 18B.31 who operates from a location or place of business outside the state and who distributes or sells an agricultural pesticide into the state, as well as the acts of the employees of those licensees.
+The resident agent is responsible for the acts of a licensed agricultural pesticide dealer, or of a licensed pesticide dealer under section 18B.31 who operates from a location or place of business outside the state and who offers for sale or sells an agricultural pesticide into the state, as well as the acts of the employees of those licensees.
 
 ### Subd. 5. Records.
 
@@ -1202,13 +1218,13 @@ An agricultural pesticide dealer license:
 
 ### Subd. 8. Report of sales and payment to commissioner.
 
-A person who is an agricultural pesticide dealer, or is a licensed pesticide dealer under section 18B.31 , who distributes or sells an agricultural pesticide in or into the state, and a pesticide registrant pursuant to section 18B.26, subdivision 3 , paragraph (d), shall no later than January 31 of each year report and pay applicable fees on annual gross sales of agricultural pesticides to the commissioner pursuant to requirements under section 18B.26, subdivision 3 , paragraphs (c) and (h).
+A person who is an agricultural pesticide dealer, or is a licensed pesticide dealer under section 18B.31 , who offers for sale or sells an agricultural pesticide in or into the state, and a pesticide registrant pursuant to section 18B.26, subdivision 3 , paragraph (d), shall no later than January 31 of each year report and pay applicable fees on annual gross sales of agricultural pesticides to the commissioner pursuant to requirements under section 18B.26, subdivision 3 , paragraphs (c) and (h).
 
 ### Subd. 9. Application.
 
 (a) A person must apply to the commissioner for an agricultural pesticide dealer license on forms and in a manner approved by the commissioner.
 
-(b) The applicant must be the person in charge of each location or place of business from which agricultural pesticides are distributed or sold in or into the state.
+(b) The applicant must be the person in charge of each location or place of business from which agricultural pesticides are offered for sale or sold in or into the state.
 
 (c) The commissioner may require that the applicant provide information regarding the applicant's proposed operations and other information considered pertinent by the commissioner.
 
@@ -1226,7 +1242,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 ### History:
 
-2009 c 94 art 1 s 59 ; 2010 c 333 art 1 s 7 ; 2012 c 244 art 1 s 6
+2009 c 94 art 1 s 59 ; 2010 c 333 art 1 s 7 ; 2012 c 244 art 1 s 6 ; 2013 c 114 art 2 s 34 -38
 
 ## 18B.32 STRUCTURAL PEST CONTROL LICENSE.
 
@@ -1570,9 +1586,9 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (d) A copy of the record must be given to a person who ordered the application that is present at the site where the structural pest control application is conducted, placed in a conspicuous location at the site where the structural pest control application is conducted immediately after the application of the pesticides, or delivered to the person who ordered an application or the owner of the site. The commissioner must make sample forms available that meet the requirements of this subdivision.
 
-### Subd. 4. Storage, handling, incident response, and disposal plan.
+### Subd. 4. Incident response plan.
 
-A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control applicator or the business that the applicator is employed by must develop and maintain a plan that describes its pesticide storage, handling, incident response, and disposal practices. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request on forms provided by the commissioner. The plan must be available for inspection by the commissioner.
+A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control business must develop and maintain an incident response plan that describes the actions that will be taken to prevent and respond to pesticide incidents. The plan must contain the same information as forms provided by the commissioner. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request.
 
 ### Subd. 5. Inspection of records.
 
@@ -1590,7 +1606,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### History:
 
-1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9
+1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39
 
 ## 18B.38 PROTECTION OF TRADE SECRETS.
 
