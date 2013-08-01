@@ -244,6 +244,10 @@ The definitions in this section apply to this chapter.
 
 "Rent" watercraft means to make a watercraft available for the use of others in connection with a business.
 
+### Subd. 15a. Rice boat.
+
+"Rice boat" means a nonmotorized watercraft being used for harvesting wild rice.
+
 ### Subd. 16. Sailboard.
 
 "Sailboard" means a single passenger, nonmotorized watercraft using a surfboard type hull and a free sail system which, without capsizing, allows the sail to lie flat in the water when not being supported by the operator.
@@ -260,11 +264,15 @@ The definitions in this section apply to this chapter.
 
 "Watercraft" means any contrivance used or designed for navigation on water, except:
 
-(1) a duck boat during the duck hunting season;
+(1) a waterfowl boat during the waterfowl hunting seasons;
 
 (2) a rice boat during the harvest season; or
 
 (3) a seaplane.
+
+### Subd. 18a. Waterfowl boat.
+
+"Waterfowl boat" means a watercraft being used while hunting waterfowl.
 
 ### Subd. 19. Waters of this state.
 
@@ -272,7 +280,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2
+1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23
 
 ## GENERAL PROVISIONS
 
@@ -418,6 +426,12 @@ The commissioner shall prescribe safety standards for watercraft offered for lea
 
 The commissioner shall establish a statewide course in preventing the spread of aquatic invasive species. The commissioner must develop an educational course and testing program that address identification of aquatic invasive species and best practices to prevent the spread of aquatic invasive species when moving water-related equipment, as defined under section 84D.01, subdivision 18a .
 
+### Subd. 1a. Training for offenders.
+
+A person who is convicted of or subject to a final order for a violation of chapter 84D involving water-related equipment must successfully complete the training course in subdivision 1 before continuing operation or use of water-related equipment.
+
+[See Note.]
+
 ### Subd. 2. Aquatic invasive species trailer decal.
 
 The commissioner shall issue an aquatic invasive species trailer decal for each trailer owned by a person that satisfactorily completes the required course of instruction.
@@ -442,9 +456,11 @@ The commissioner may contract for services to provide training and testing servi
 
 ### History:
 
-2012 c 272 s 21
+2012 c 272 s 21 ; 2013 c 121 s 24
 
 NOTE: Subdivision 4, as added by Laws 2012, chapter 272, section 21, is effective July 1, 2015. Laws 2012, chapter 272, section 21, the effective date.
+
+NOTE: Subdivision 1a, as added by Laws 2013, chapter 121, section 24, is effective July 1, 2015. Laws 2013, chapter 121, section 24, the effective date.
 
 ## REGULATION OF SURFACE WATER USE
 
@@ -626,13 +642,17 @@ A watercraft license is not required for:
 
 (5) a watercraft that has been issued a valid marine document by the United States government;
 
-(6) a duck boat during duck hunting season;
+(6) a waterfowl boat during waterfowl hunting season;
 
 (7) a rice boat during the harvest season;
 
-(8) a seaplane; and
+(8) a seaplane;
 
-(9) a nonmotorized watercraft ten feet in length or less.
+(9) a nonmotorized watercraft ten feet in length or less; and
+
+(10) a watercraft that is covered by a valid license or number issued by a federally recognized Indian tribe in the state under a federally approved licensing or numbering system and that is owned by a member of that tribe.
+
+[See Note.]
 
 ### Subd. 3. Temporary certificate.
 
@@ -640,7 +660,9 @@ A person may operate a watercraft and allow another person to operate a watercra
 
 ### History:
 
-1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12
+1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12 ; 2013 c 121 s 25
+
+NOTE: The amendment to subdivision 2, adding clause (10), by Laws 2013, chapter 121, section 25, is effective January 1, 2015. Laws 2013, chapter 121, section 25, the effective date.
 
 ## 86B.305 YOUTH OPERATORS.
 
@@ -1176,7 +1198,7 @@ A political subdivision may not require watercraft to be licensed.
 
 ### Subdivision 1. Personal flotation or lifesaving devices.
 
-(a) Watercraft and duck boats using the waters of this state must be equipped with the number and type of personal flotation or lifesaving devices prescribed by the commissioner.
+(a) Watercraft and waterfowl boats using the waters of this state must be equipped with the number and type of personal flotation or lifesaving devices prescribed by the commissioner.
 
 (b) The commissioner may not:
 
@@ -1208,7 +1230,7 @@ Notwithstanding subdivision 1, a member of a rowing team that is sanctioned by a
 
 ### History:
 
-1990 c 391 art 9 s 26 ; 2005 c 31 s 1 ; 2010 c 361 art 4 s 39
+1990 c 391 art 9 s 26 ; 2005 c 31 s 1 ; 2010 c 361 art 4 s 39 ; 2013 c 121 s 26
 
 ## 86B.505 WATERCRAFT CAPACITY PLATES.
 
@@ -1656,7 +1678,7 @@ A watercraft is not required to have a certificate of title if the watercraft is
 
 (4) owned by the United States, a state, this state, or a political subdivision;
 
-(5) a duck boat used only during duck hunting season;
+(5) a waterfowl boat used only during waterfowl hunting season;
 
 (6) a rice boat used only during the wild rice harvesting season;
 
@@ -1682,7 +1704,7 @@ The commissioner may not issue or renew a watercraft license to an owner of a ti
 
 ### History:
 
-1989 c 335 art 1 s 223 ; 1990 c 391 art 10 s 3 ; 1995 c 207 art 9 s 60 ; 2001 c 185 s 21 ; 2008 c 350 art 1 s 1 ; 2011 c 107 s 42
+1989 c 335 art 1 s 223 ; 1990 c 391 art 10 s 3 ; 1995 c 207 art 9 s 60 ; 2001 c 185 s 21 ; 2008 c 350 art 1 s 1 ; 2011 c 107 s 42 ; 2013 c 121 s 27
 
 ## 86B.830 APPLICATION AND ISSUANCE OF CERTIFICATE OF TITLE.
 
