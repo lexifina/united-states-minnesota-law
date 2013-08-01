@@ -730,7 +730,7 @@ Unclassified positions are held by employees who are:
 
 ### Subd. 1a. Additional unclassified positions.
 
-Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
+Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Office of MN.IT Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
 
 A position designated by an appointing authority according to this subdivision must meet the following standards and criteria:
 
@@ -774,7 +774,7 @@ A person may not be employed as a student worker in the unclassified service und
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109
+1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25
 
 ## 43A.081
 
@@ -1094,19 +1094,15 @@ If during the probationary period an employee with permanent status is dismissed
 
 As used in subdivisions 1 to 9, "salary" means hourly, monthly, or annual rate of pay including any lump-sum payments and cost-of-living adjustment increases but excluding payments due to overtime worked, shift or equipment differentials, work out of class as required by collective bargaining agreements or plans established under section 43A.18 , and back pay on reallocation or other payments related to the hours or conditions under which work is performed rather than to the salary range or rate to which a class is assigned. For presidents of state universities, "salary" does not include a housing allowance provided through a compensation plan approved under section 43A.18, subdivision 3a .
 
-The salary, as established in section 15A.0815 , of the head of a state agency in the executive branch is the upper limit on the salaries of individual employees in the agency. However, if an agency head is assigned a salary that is lower than the current salary of another agency employee, the employee retains the salary, but may not receive an increase in salary as long as the salary is above that of the agency head. The commissioner may grant exemptions from these upper limits as provided in subdivisions 3 and 4.
-
 ### Subd. 2. General compensation.
 
 For classes or positions covered under the provisions of section 43A.18, subdivision 1 , the commissioner shall negotiate compensation. For classes or positions covered under the provisions of section 43A.18 , subdivisions 2 and 3, the commissioner shall establish compensation. Employees covered under section 43A.18 shall receive salary at the appropriate single rate or within the limits of the salary range to which their class is assigned or their position compared except for any lump-sum payments including cost of living lump-sum payments. The commissioner may grant further exemptions from this subdivision as provided in subdivisions 3, 5, 6, and 7.
 
 ### Subd. 3. Unusual employment situations.
 
-(a) Upon the request of the appointing authority, and when the commissioner determines that changes in employment situations create difficulties in attracting or retaining employees, the commissioner may approve an unusual employment situation increase to advance an employee within the compensation plan.
+(a) Upon the request of the appointing authority, and when the commissioner determines that changes in employment situations create difficulties in attracting or retaining employees, the commissioner may approve an unusual employment situation increase to advance an employee within the salary range.
 
-(b) If the commissioner determines that a position requires special expertise necessitating a higher salary to attract or retain qualified persons, the commissioner may grant an exemption not to exceed 120 percent of the salary of the head of the agency or the maximum rate established for the position, whichever is less.
-
-(c) The following conditions apply to a request under paragraph (a) to advance an employee within a compensation plan or under paragraph (b) to exceed the salary of the agency head:
+(b) The following conditions apply to a request under paragraph (a) to advance an employee within a salary range:
 
 (1) the appointing authority making the request must submit a detailed written statement for each position contained in the request, specifying the changes in employment situations that create difficulties in attracting or retaining an employee for the position;
 
@@ -1118,17 +1114,9 @@ For classes or positions covered under the provisions of section 43A.18, subdivi
 
 (5) the commissioner shall report the granting of a request to the chair of the Legislative Coordinating Commission within three working days.
 
-### Subd. 4. Exceptions.
+### Subd. 4.
 
-(a) The commissioner may without regard to subdivision 1 establish special salary rates and plans of compensation designed to attract and retain exceptionally qualified doctors of medicine and doctors of dental surgery. These rates and plans shall be included in the commissioner's plan. In establishing salary rates and eligibility for nomination for payment at special rates, the commissioner shall consider the standards of eligibility established by national medical specialty boards where appropriate. The incumbents assigned to these special ranges shall be excluded from the collective bargaining process.
-
-(b) The commissioner may without regard to subdivision 1, but subject to collective bargaining agreements or compensation plans, establish special salary rates designed to attract and retain exceptionally qualified employees in the following positions:
-
-(1) information systems staff;
-
-(2) actuaries in the Departments of Health, Human Services, and Commerce; and
-
-(3) epidemiologists in the Department of Health.
+[Repealed, 2013 c 142 art 6 s 13 ]
 
 ### Subd. 5. Salary on demotion; special cases.
 
@@ -1186,7 +1174,7 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 ### History:
 
-1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4
+1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10
 
 ## 43A.18 TOTAL COMPENSATION; COLLECTIVE BARGAINING AGREEMENTS; PLANS.
 
@@ -1538,15 +1526,7 @@ For purposes of training and development, the commissioner is authorized to appl
 
 (b) All self-insured hospital and medical service products must comply with coverage mandates, data reporting, and consumer protection requirements applicable to the licensed carrier administering the product, had the product been insured, including chapters 62J, 62M, and 62Q. Any self-insured products that limit coverage to a network of providers or provide different levels of coverage between network and nonnetwork providers shall comply with section 62D.123 and geographic access standards for health maintenance organizations adopted by the commissioner of health in rule under chapter 62D.
 
-(c) Notwithstanding paragraph (b), a self-insured hospital and medical product offered under sections 43A.22 to 43A.30 is not required to extend dependent coverage to an eligible employee's unmarried child under the age of 25 to the full extent required under chapters 62A and 62L. Dependent coverage must, at a minimum, extend to an eligible employee's unmarried child who is under the age of 19 or an unmarried child under the age of 25 who is a full-time student. A person who is at least 19 years of age but who is under the age of 25 and who is not a full-time student must be permitted to be enrolled as a dependent of an eligible employee until age 25 if the person:
-
-(1) was a full-time student immediately prior to being ordered into active military service, as defined in section 190.05, subdivision 5b or 5c;
-
-(2) has been separated or discharged from active military service; and
-
-(3) would be eligible to enroll as a dependent of an eligible employee, except that the person is not a full-time student.
-
-The definition of "full-time student" for purposes of this paragraph includes any student who by reason of illness, injury, or physical or mental disability as documented by a physician is unable to carry what the educational institution considers a full-time course load so long as the student's course load is at least 60 percent of what otherwise is considered by the institution to be a full-time course load. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this definition of "full-time student."
+(c) Notwithstanding paragraph (b), a self-insured hospital and medical product offered under sections 43A.22 to 43A.30 is required to extend dependent coverage to an eligible employee's child to the full extent required under chapters 62A and 62L. Dependent child coverage must, at a minimum, extend to an eligible employee's dependent child to the limiting age as defined in section 62Q.01, subdivision 9 , disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 .
 
 (d) Beginning January 1, 2010, the health insurance benefit plans offered in the commissioner's plan under section 43A.18, subdivision 2 , and the managerial plan under section 43A.18, subdivision 3 , must include an option for a health plan that is compatible with the definition of a high-deductible health plan in section 223 of the United States Internal Revenue Code.
 
@@ -1560,9 +1540,17 @@ The definition of "full-time student" for purposes of this paragraph includes an
 
 The commissioner of management and budget may contract with carriers authorized to provide coverage under the state employees group insurance plan to extend coverage to eligible employees who incur medical expenses due to a personal injury which results from their state employment which is compensable under chapter 176.
 
+### Subd. 4. Coverage for autism spectrum disorders.
+
+For participants in the state employee group insurance program, the commissioner of management and budget must administer the identical benefit as is required under section 62A.3094 .
+
+[See Note.]
+
 ### History:
 
-1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109
+1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 1 ; 2013 c 108 art 12 s 2
+
+NOTE: Subdivision 4, as added by Laws 2013, chapter 108, article 12, section 2, is effective January 1, 2016, or the date a collective bargaining agreement or compensation plan that includes changes to this section is approved under Minnesota Statutes, section 3.855, whichever is earlier. Laws 2013, chapter 108, article 12, section 2, the effective date.
 
 ## 43A.24 ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
@@ -1752,9 +1740,9 @@ The commissioner shall maintain a contingency reserve within the employee insura
 
 The commissioner shall maintain records, prepare reports, and perform all functions necessary to carry out the intent of sections 43A.22 to 43A.30 . Upon request of the commissioner, the commissioner of management and budget shall perform necessary accounting and disbursement functions.
 
-### Subd. 2. Commissioner reports.
+### Subd. 2.
 
-The commissioner shall transmit a report each biennium to the Legislative Commission on Employee Relations concerning the operation of sections 43A.22 to 43A.30 , including a study of local and statewide market trends regarding provider concentration, costs, and other factors as they may relate to the state's health benefits purchasing strategy. The commissioner shall consult with the commissioners of commerce and health in the conduct of this study. The commissioner shall also report the number, type, and disposition of complaints relating to the insurance programs offered by the commissioner.
+[Repealed, 2013 c 134 s 31 ]
 
 ### Subd. 3. Agency reports and records.
 
@@ -1960,17 +1948,17 @@ After the commissioner consults as required in subdivision 3 and then determines
 
 (c) Other individuals. An employer may elect to cover under its plan:
 
-(1) the spouse, dependent children, and dependent grandchildren of a covered employee;
+(1) the spouse, dependent children to the limiting age as defined in section 62Q.01 , subdivision 9, disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 ;
 
-(2) a retiree who is eligible to receive a pension or annuity from the employer and a covered retiree's spouse, dependent children, and dependent grandchildren;
+(2) a retiree who is eligible to receive a pension or annuity from the employer and a covered retiree's spouse, dependent children to the limiting age as defined in section 62Q.01, subdivision 9 , disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 ;
 
-(3) the surviving spouse, dependent children, and dependent grandchildren of a deceased employee or retiree, if the spouse, children, or grandchildren were covered at the time of the death;
+(3) the surviving spouse, dependent children to the limiting age as defined in section 62Q.01, subdivision 9 , disabled children, and dependent grandchildren of a deceased employee or retiree, if the spouse, children, or grandchildren were covered at the time of the death;
 
 (4) a covered employee who becomes disabled, as provided in sections 62A.147 and 62A.148 ; or
 
 (5) any other categories of individuals for whom group coverage is required by state or federal law.
 
-An employer shall determine when it applies to the program the criteria individuals in these categories must meet to be eligible for coverage. An employer may subsequently change the criteria annually, or at other times with approval of the commissioner. The criteria for dependent children and dependent grandchildren may be no more inclusive than the criteria under section 43A.18, subdivision 2 . This paragraph shall not be interpreted as relieving the program from compliance with any federal and state continuation of coverage requirements.
+An employer shall determine when it applies to the program the criteria individuals in these categories must meet to be eligible for coverage. An employer may subsequently change the criteria annually, or at other times with approval of the commissioner. The criteria for dependent children to the limiting age as defined in section 62Q.01, subdivision 9, disabled children, and dependent grandchildren may be no more inclusive than the criteria under section 43A.18, subdivision 2 . This paragraph shall not be interpreted as relieving the program from compliance with any federal and state continuation of coverage requirements.
 
 (d) Waiver and late entrance. An eligible individual may waive coverage at the time the employer joins the program or when coverage first becomes available. The commissioner may establish a preexisting condition exclusion of not more than 18 months for late entrants as defined in section 62L.02, subdivision 19 .
 
@@ -2024,7 +2012,7 @@ Notwithstanding sections 60K.49 and 72A.07 , the program may use, and pay referr
 
 ### History:
 
-1992 c 549 art 3 s 1 ; 1993 c 13 art 1 s 15 ; 1993 c 247 art 3 s 1 -3; 1993 c 345 art 8 s 1 ; 1994 c 625 art 10 s 1 ,50; 1995 c 234 art 5 s 23 ; 1995 c 248 art 10 s 14 ; 1997 c 225 art 2 s 62 ; 1998 c 366 s 51 ; 1999 c 182 s 15 ,16; 2000 c 394 art 2 s 3 ; 2001 c 117 art 2 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1992 c 549 art 3 s 1 ; 1993 c 13 art 1 s 15 ; 1993 c 247 art 3 s 1 -3; 1993 c 345 art 8 s 1 ; 1994 c 625 art 10 s 1 ,50; 1995 c 234 art 5 s 23 ; 1995 c 248 art 10 s 14 ; 1997 c 225 art 2 s 62 ; 1998 c 366 s 51 ; 1999 c 182 s 15 ,16; 2000 c 394 art 2 s 3 ; 2001 c 117 art 2 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 2
 
 ## 43A.318 PUBLIC EMPLOYEES GROUP LONG-TERM CARE INSURANCE PROGRAM.
 
