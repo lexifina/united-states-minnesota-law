@@ -222,7 +222,15 @@ For purposes of construction, building, alteration, improvement, or repair servi
 
 ### Subd. 13. Resident vendor.
 
-"Resident vendor" means a person, firm, or corporation authorized to conduct business in the state of Minnesota on the date a solicitation for a contract is first advertised or announced. It includes a foreign corporation duly authorized to engage in business in Minnesota.
+"Resident vendor" means a person, firm, or corporation that:
+
+(1) is authorized to conduct business in the state of Minnesota on the date a solicitation for a contract is first advertised or announced. It includes a foreign corporation duly authorized to engage in business in Minnesota;
+
+(2) has paid unemployment taxes or income taxes in this state during the 12 calendar months immediately preceding submission of the bid or proposal for which any preference is sought;
+
+(3) has a business address in the state; and
+
+(4) has affirmatively claimed that status in the bid or proposal submission.
 
 ### Subd. 14. Response.
 
@@ -258,7 +266,7 @@ For purposes of construction, building, alteration, improvement, or repair servi
 
 ### History:
 
-1998 c 386 art 1 s 3 ; 1Sp2001 c 10 art 2 s 33 ; 1Sp2003 c 1 art 2 s 45 ; 2007 c 148 art 2 s 24 -29; art 3 s 1,2; 2009 c 131 s 1
+1998 c 386 art 1 s 3 ; 1Sp2001 c 10 art 2 s 33 ; 1Sp2003 c 1 art 2 s 45 ; 2007 c 148 art 2 s 24 -29; art 3 s 1,2; 2009 c 131 s 1 ; 2013 c 142 art 3 s 16
 
 ## 16C.03 COMMISSIONER'S AUTHORITY; POWERS AND DUTIES.
 
@@ -514,7 +522,7 @@ Notices of solicitations for acquisitions estimated to be more than $25,000, or 
 
 ### Subd. 2. Solicitation process.
 
-(a) A formal solicitation must be used to acquire all goods, service contracts, and utilities estimated at or more than $50,000, or in the case of a Department of Transportation solicitation, at or more than $100,000, unless otherwise provided for. All formal responses must be sealed when they are received and must be opened in public at the hour stated in the solicitation. Formal responses must be authenticated by the responder in a manner specified by the commissioner.
+(a) A formal solicitation must be used to acquire all goods, service contracts, and utilities estimated at or more than $50,000, or in the case of a Department of Transportation solicitation, at or more than $100,000, unless otherwise provided for. All formal responses must be sealed when they are received and must be made publicly available as required by section 13.591 . Formal responses must be authenticated by the responder in a manner specified by the commissioner.
 
 (b) An informal solicitation may be used to acquire all goods, service contracts, and utilities that are estimated at less than $50,000, or in the case of a Department of Transportation solicitation, at or less than $100,000. The number of vendors required to receive solicitations may be determined by the commissioner. Informal responses must be authenticated by the responder in a manner specified by the commissioner.
 
@@ -556,7 +564,7 @@ The preferences provided for under subdivision 7 and sections 16B.121 and 16C.16
 
 ### History:
 
-1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51
+1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51 ; 2013 c 142 art 3 s 17
 
 16C.064 MS 2006 [Repealed, 2005 c 156 art 2 s 21 paragraph (e)]
 
@@ -724,7 +732,7 @@ An agency may not enter into a contract for operation of a call center, or a con
 
 ## 16C.09 PROCEDURE FOR SERVICE CONTRACTS.
 
-(a) Before entering into or approving a service contract, the commissioner must determine, at least, that:
+(a) Before entering into or approving a service contract valued in excess of $5,000, the commissioner must determine, at least, that:
 
 (1) no current state employee is able and available to perform the services called for by the contract;
 
@@ -754,7 +762,7 @@ An employee is not available if the employee is doing other work, is retired, or
 
 ### History:
 
-1998 c 386 art 1 s 10 ; 1999 c 230 s 2 ; 2005 c 136 art 13 s 1
+1998 c 386 art 1 s 10 ; 1999 c 230 s 2 ; 2005 c 136 art 13 s 1 ; 2013 c 142 art 3 s 18
 
 ## 16C.095 SELECTION OF CERTAIN PROFESSIONAL SERVICE CONTRACTORS.
 
@@ -826,7 +834,7 @@ The solicitation process described in this chapter is not required for acquisiti
 
 (3) goods and services from the Minnesota correctional facilities;
 
-(4) goods and services from rehabilitation facilities and extended employment providers that are certified by the commissioner of employment and economic development, and day training and habilitation services licensed under sections 245B.01 to 245B.08 ;
+(4) goods and services from rehabilitation facilities and extended employment providers that are certified by the commissioner of employment and economic development, and day services licensed under chapter 245D;
 
 (5) goods and services for use by a community-based facility operated by the commissioner of human services;
 
@@ -840,7 +848,7 @@ The solicitation process described in this chapter is not required for acquisiti
 
 The solicitation process described in this chapter is not required for:
 
-(1) acquisition of goods or services, other than professional or technical services, in an amount of $2,500 or less; or
+(1) acquisition of goods or services, other than professional or technical services, in an amount of $5,000 or less; or
 
 (2) acquisition of professional or technical services in an amount of $5,000 or less, provided the requirements of section 16C.08 , subdivisions 3 to 6, are met.
 
@@ -852,7 +860,7 @@ The solicitation process described in this chapter is not required for:
 
 ### History:
 
-1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2
+1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19
 
 ## 16C.11 COOPERATIVE PURCHASING VENTURE; REVOLVING FUND.
 
@@ -1084,9 +1092,9 @@ The commissioner may enter into a guaranteed energy-savings agreement with a qua
 
 (2) the qualified provider agrees to submit an engineering report prior to the execution of the guaranteed energy-savings agreement. The cost of the engineering report may be considered as part of the implementation costs if the commissioner enters into a guaranteed energy-savings agreement with the provider;
 
-(3) the term of the guaranteed energy-savings agreement shall not exceed 15 years from the date of final installation;
+(3) the term of the guaranteed energy-savings agreement shall not exceed 25 years from the date of final installation;
 
-(4) the commissioner finds that the amount it would spend on the utility cost-savings measures recommended in the engineering report will not exceed the amount to be saved in utility operation and maintenance costs over 15 years from the date of implementation of utility cost-savings measures;
+(4) the commissioner finds that the amount it would spend on the utility cost-savings measures recommended in the engineering report will not exceed the amount to be saved in utility operation and maintenance costs over 25 years from the date of implementation of utility cost-savings measures;
 
 (5) the qualified provider provides a written guarantee that the annual utility, operation, and maintenance cost savings during the term of the guaranteed energy-savings agreement will meet or exceed the annual payments due under a lease purchase agreement. The qualified provider shall reimburse the state for any shortfall of guaranteed utility, operation, and maintenance cost savings; and
 
@@ -1110,7 +1118,7 @@ By January 15, 2007, the commissioner of administration shall submit to the comm
 
 ### History:
 
-1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109
+1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109 ; 2013 c 85 art 13 s 1
 
 ## 16C.145 NONVISUAL TECHNOLOGY ACCESS STANDARDS.
 
@@ -1128,9 +1136,11 @@ By January 15, 2007, the commissioner of administration shall submit to the comm
 
 (c) Nothing in this section requires the installation of software or peripheral devices used for nonvisual access when the information technology is being used by individuals who are not blind or visually impaired.
 
+(d) Executive branch state agencies subject to section 16E.03, subdivision 9 , are not required to include nonvisual technology access standards developed under this section in contracts for the procurement of information technology.
+
 ### History:
 
-1998 c 366 s 27 ; 1999 c 250 art 1 s 54
+1998 c 366 s 27 ; 1999 c 250 art 1 s 54 ; 2013 c 142 art 3 s 20
 
 ## 16C.147 DOCUMENT IMAGING; USE OF PERSONS WITH DEVELOPMENTAL DISABILITIES.
 
@@ -1152,7 +1162,7 @@ The commissioner, in consultation with the commissioner of employment and econom
 
 ### Subdivision 1. Service contracts.
 
-The commissioner of administration shall ensure that a portion of all contracts for janitorial services; document imaging; document shredding; and mailing, collating, and sorting services be awarded by the state to rehabilitation programs and extended employment providers that are certified by the commissioner of employment and economic development, and day training and habilitation services licensed under sections 245B.01 to 245B.08 . The amount of each contract awarded under this section may exceed the estimated fair market price as determined by the commissioner for the same goods and services by up to six percent. The aggregate value of the contracts awarded to eligible providers under this section in any given year must exceed 19 percent of the total value of all contracts for janitorial services; document imaging; document shredding; and mailing, collating, and sorting services entered into in the same year. For the 19 percent requirement to be applicable in any given year, the contract amounts proposed by eligible providers must be within six percent of the estimated fair market price for at least 19 percent of the contracts awarded for the corresponding service area.
+The commissioner of administration shall ensure that a portion of all contracts for janitorial services; document imaging; document shredding; and mailing, collating, and sorting services be awarded by the state to rehabilitation programs and extended employment providers that are certified by the commissioner of employment and economic development, and day services licensed under chapter 245D. The amount of each contract awarded under this section may exceed the estimated fair market price as determined by the commissioner for the same goods and services by up to six percent. The aggregate value of the contracts awarded to eligible providers under this section in any given year must exceed 19 percent of the total value of all contracts for janitorial services; document imaging; document shredding; and mailing, collating, and sorting services entered into in the same year. For the 19 percent requirement to be applicable in any given year, the contract amounts proposed by eligible providers must be within six percent of the estimated fair market price for at least 19 percent of the contracts awarded for the corresponding service area.
 
 ### Subd. 2. Agency notification.
 
@@ -1188,7 +1198,7 @@ The commissioner shall track, by the commodity code for each service area identi
 
 ### History:
 
-2007 c 147 art 8 s 1 ; 2010 c 266 s 1
+2007 c 147 art 8 s 1 ; 2010 c 266 s 1 ; 2013 c 108 art 9 s 2
 
 ## 16C.16 DESIGNATION OF PROCUREMENTS FROM SMALL BUSINESSES.
 
@@ -1704,7 +1714,7 @@ A board member may not participate in the review, discussion, or selection of a 
 
 (10) the criteria shall not impose unnecessary conditions beyond reasonable requirements to ensure maximum participation of qualified design-builders. The criteria shall not consider the collective bargaining status of the design-builder.
 
-(c) Notice of requests for qualifications or proposals must be advertised in the State Register.
+(c) Notice of requests for qualifications or proposals must be advertised in a manner designated by the commissioner.
 
 ### Subd. 4. University of Minnesota projects.
 
@@ -1816,7 +1826,7 @@ The contract between the commissioner and the design-builder selected under subd
 
 ### History:
 
-2005 c 78 s 7 ; 2006 c 212 art 3 s 1
+2005 c 78 s 7 ; 2006 c 212 art 3 s 1 ; 2013 c 142 art 3 s 21
 
 ## 16C.34 CONSTRUCTION MANAGER AT RISK.
 
@@ -1846,7 +1856,7 @@ The contract between the commissioner and the design-builder selected under subd
 
 (9) criteria shall not impose unnecessary conditions beyond reasonable requirements to ensure maximum participation of construction managers at risk. The criteria shall not consider the collective bargaining status of the construction manager at risk.
 
-(d) Notice of requests for qualifications must be advertised in the State Register.
+(d) Notice of requests for qualifications must be advertised in a manner designated by the commissioner.
 
 ### Subd. 2. Construction manager at risk selection process.
 
@@ -1876,7 +1886,7 @@ In a construction manager at risk selection process, the following shall apply:
 
 ### History:
 
-2005 c 78 s 8
+2005 c 78 s 8 ; 2013 c 142 art 3 s 22
 
 ## 16C.35 JOB ORDER CONTRACTING.
 
