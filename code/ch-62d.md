@@ -652,7 +652,7 @@ ENROLLEE INFORMATION
 
 (3) REFERRALS: Certain services are covered only upon referral. See section (section number) of your contract for referral requirements. All referrals to non-(name of health maintenance organization) providers and certain types of health care providers must be authorized by (name of health maintenance organization).
 
-(4) EMERGENCY SERVICES: Emergency services from providers who are not affiliated with (name of health maintenance organization) will be covered only if proper procedures are followed. Your contract explains the procedures and benefits associated with emergency care from (name of health maintenance organization) and non-(name of health maintenance organization) providers.
+(4) EMERGENCY SERVICES: Emergency services from providers who are not affiliated with (name of health maintenance organization) will be covered. Your contract explains the procedures and benefits associated with emergency care from (name of health maintenance organization) and non-(name of health maintenance organization) providers.
 
 (5) EXCLUSIONS: Certain services or medical supplies are not covered. You should read the contract for a detailed explanation of all exclusions.
 
@@ -710,7 +710,7 @@ An individual health maintenance organization contract and an evidence of covera
 
 ### History:
 
-1973 c 670 s 7 ; 1977 c 305 s 45 ; 1984 c 464 s 16 -19; 1986 c 444 ; 1988 c 434 s 3 ; 1988 c 592 s 2 ; 1997 c 205 s 7
+1973 c 670 s 7 ; 1977 c 305 s 45 ; 1984 c 464 s 16 -19; 1986 c 444 ; 1988 c 434 s 3 ; 1988 c 592 s 2 ; 1997 c 205 s 7 ; 2013 c 84 art 1 s 34
 
 ## 62D.08 ANNUAL REPORT.
 
@@ -856,35 +856,27 @@ A health maintenance contract may contain enrollee cost-sharing provisions as sp
 
 ### Subd. 2. Co-payments.
 
-(a) A health maintenance contract may impose a co-payment as authorized under Minnesota Rules, part 4685.0801 , or under this section.
-
-(b) A health maintenance organization may impose a flat fee co-payment on outpatient office visits not to exceed 40 percent of the median provider's charges for similar services or goods received by the enrollees as calculated under Minnesota Rules, part 4685.0801 . A health maintenance organization may impose a flat fee co-payment on outpatient prescription drugs not to exceed 50 percent of the median provider's charges for similar services or goods received by the enrollees as calculated under Minnesota Rules, part 4685.0801 .
-
-(c) If a health maintenance contract is permitted to impose a co-payment for preexisting health status under sections 62D.01 to 62D.30 , these provisions may vary with respect to length of enrollment in the health plan.
+A health maintenance contract may impose a co-payment and coinsurance consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a .
 
 ### Subd. 3. Deductibles.
 
-(a) A health maintenance contract issued by a health maintenance organization that is assessed less than three percent of the total annual amount assessed by the Minnesota comprehensive health association may impose deductibles not to exceed $3,000 per person, per year and $6,000 per family, per year. For purposes of the percentage calculation, a health maintenance organization's assessments include those of its affiliates.
-
-(b) All other health maintenance contracts may impose deductibles not to exceed $2,250 per person, per year and $4,500 per family, per year.
+A health maintenance contract may impose a deductible consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a .
 
 ### Subd. 4. Annual out-of-pocket maximums.
 
-(a) A health maintenance contract issued by a health maintenance organization that is assessed less than three percent of the total annual amount assessed by the Minnesota comprehensive health association must include a limitation not to exceed $4,500 per person and $7,500 per family on total annual out-of-pocket enrollee cost-sharing expenses. For purposes of the percentage calculation, a health maintenance organization's assessments include those of its affiliates.
-
-(b) All other health maintenance contracts must include a limitation not to exceed $3,000 per person and $6,000 per family on total annual out-of-pocket enrollee cost-sharing expenses.
+A health maintenance contract may impose an annual out-of-pocket maximum consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a .
 
 ### Subd. 5. Exceptions.
 
-No co-payments or deductibles may be imposed on preventive health care services as described in Minnesota Rules, part 4685.0801 , subpart 8.
+No co-payments or deductibles may be imposed on preventive health care services consistent with the provisions of the Affordable Care Act as defined under section 62A.011 , subdivision 1a.
 
 ### Subd. 6. Public programs.
 
-This section does not apply to the prepaid medical assistance program, the MinnesotaCare program, the prepaid general assistance program, the federal Medicare program, or the health plans provided through any of those programs.
+This section does not apply to the prepaid medical assistance program, the MinnesotaCare program, the federal Medicare program, or the health plans provided through any of those programs.
 
 ### History:
 
-2002 c 387 s 3 ; 1Sp2003 c 14 art 7 s 8 ,9
+2002 c 387 s 3 ; 1Sp2003 c 14 art 7 s 8 ,9; 2013 c 84 art 1 s 35
 
 ## 62D.10 PROVISIONS APPLICABLE TO ALL HEALTH PLANS.
 
@@ -1280,13 +1272,19 @@ The commissioner shall grant an exception to the requirements of this section ac
 
 (2) to service areas approved before May 24, 1993.
 
+(c) Beginning for coverage effective on or after January 1, 2015, subdivisions 1 to 4 shall only apply to individual or small group health plans that are grandfathered plans, as defined under section 62A.011, subdivision 1c .
+
+[See Note.]
+
 ### Subd. 5. Provider networks.
 
 The commissioner of health, the commissioner of commerce, and the commissioner of human services shall merge reporting requirements for health maintenance organizations and county-based purchasing plans related to Minnesota Department of Health oversight of network adequacy under this section and the provider network list reported to the Department of Human Services under Minnesota Rules, part 4685.2100 . The commissioners shall work with health maintenance organizations and county-based purchasing plans to ensure that the report merger is done in a manner that simplifies health maintenance organization and county-based purchasing plan reporting processes.
 
 ### History:
 
-1999 c 239 s 2 ; 2012 c 247 art 1 s 27
+1999 c 239 s 2 ; 2012 c 247 art 1 s 27; 2013 c 84 art 2 s 1
+
+NOTE: The amendment to subdivision 4 by Laws 2013, chapter 84, article 2, section 1, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
 
 ## 62D.13 POWERS OF INSURERS AND NONPROFIT HEALTH SERVICE PLANS.
 
@@ -1560,7 +1558,7 @@ The duration of alternative coverage issued under this section is:
 
 ### Subd. 7. Replacement coverage; limitations.
 
-The association is not obligated to offer replacement coverage under this chapter or conversion coverage under section 62E.16 at the end of the periods specified in subdivision 6. Any continuation obligation arising under this chapter or chapter 62A will cease at the end of the periods specified in subdivision 6.
+The association is not obligated to offer replacement coverage under this chapter at the end of the periods specified in subdivision 6. Any continuation obligation arising under this chapter or chapter 62A will cease at the end of the periods specified in subdivision 6.
 
 ### Subd. 8. Claims expenses exceeding premiums.
 
@@ -1572,7 +1570,7 @@ If an insolvent health maintenance organization or community integrated service 
 
 ### History:
 
-1988 c 612 s 24 ; 1989 c 258 s 11 ; 1995 c 234 art 1 s 6 -9; 1997 c 225 art 2 s 62
+1988 c 612 s 24 ; 1989 c 258 s 11 ; 1995 c 234 art 1 s 6 -9; 1997 c 225 art 2 s 62 ; 2013 c 84 art 1 s 36
 
 ## 62D.182 LIABILITIES.
 
