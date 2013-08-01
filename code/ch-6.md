@@ -108,11 +108,15 @@ Section | Headnote
 
 6.47 | ACCOUNTING AND BUDGETING SYSTEMS; INVESTIGATION, FORMS.
 
+6.475 | CITY AND TOWN ACCOUNTING SYSTEM SOFTWARE.
+
 6.48 | EXAMINATION OF COUNTIES; COST, FEES.
 
 6.49 | CITIES OF FIRST CLASS.
 
 6.495 | EXAMINATION OF FIRE AND POLICE RELIEF ASSOCIATIONS.
+
+6.496 | VOLUNTEER FIREFIGHTER RELIEF ASSOCIATIONS; STATE BOARD OF INVESTMENT OPTIONS.
 
 6.50 | CITIES OF SECOND, THIRD, OR FOURTH CLASS.
 
@@ -136,7 +140,9 @@ Section | Headnote
 
 6.57 | COST OF EXAMINATION, COLLECTION.
 
-6.58 | GENERAL FUND.
+6.58 | [Repealed, 2013 c 142 art 3 s 37 ]
+
+6.581 | STATE AUDITOR ENTERPRISE FUND.
 
 6.582 | PERSONNEL PLAN.
 
@@ -342,15 +348,27 @@ The state auditor shall inquire into the accounting and budgeting systems of all
 
 ( 3286-14 ) 1939 c 431 art 4 s 7 ; 1953 c 319 s 2 ; 1973 c 492 s 14 ; 2008 c 200 s 2
 
+## 6.475 CITY AND TOWN ACCOUNTING SYSTEM SOFTWARE.
+
+(a) The state auditor may charge a onetime user fee to cities, towns, and other government entities for the development, maintenance, and distribution of the small city and town accounting system software. The amount of this fee shall be set by the state auditor in consultation with the Minnesota Association of Townships, the League of Minnesota Cities, and the Minnesota Association of Small Cities.
+
+(b) A city and town accounting systems (CTAS) account is established in the special revenue fund.
+
+(c) Amounts received under paragraph (a) shall be credited to the CTAS account in the special revenue fund and are appropriated to the state auditor for all costs associated with the development, maintenance, and distribution of the small city and town accounting system software. If at any time the small city and town accounting system software ceases to be offered by the state auditor, any amount remaining in the CTAS account shall be equitably refunded to users. The amount of the refund shall be set by the state auditor in consultation with the Minnesota Association of Townships, the League of Minnesota Cities, and the Minnesota Association of Small Cities, and the account shall be closed.
+
+### History:
+
+2013 c 142 art 3 s 10
+
 ## 6.48 EXAMINATION OF COUNTIES; COST, FEES.
 
 All the powers and duties conferred and imposed upon the state auditor shall be exercised and performed by the state auditor in respect to the offices, institutions, public property, and improvements of several counties of the state. At least once in each year, if funds and personnel permit, the state auditor may visit, without previous notice, each county and make a thorough examination of all accounts and records relating to the receipt and disbursement of the public funds and the custody of the public funds and other property. If the audit is performed by a private certified public accountant, the state auditor may require additional information from the private certified public accountant as the state auditor deems in the public interest. The state auditor may accept the audit or make additional examinations as the state auditor deems to be in the public interest. The state auditor shall prescribe and install systems of accounts and financial reports that shall be uniform, so far as practicable, for the same class of offices. A copy of the report of such examination shall be filed and be subject to public inspection in the office of the state auditor and another copy in the office of the auditor of the county thus examined. The state auditor may accept the records and audit, or any part thereof, of the Department of Human Services in lieu of examination of the county social welfare funds, if such audit has been made within any period covered by the state auditor's audit of the other records of the county. If any such examination shall disclose malfeasance, misfeasance, or nonfeasance in any office of such county, such report shall be filed with the county attorney of the county, and the county attorney shall institute such civil and criminal proceedings as the law and the protection of the public interests shall require.
 
-The county receiving any examination shall pay to the state general fund, notwithstanding the provisions of section 16A.125 , the total cost and expenses of such examinations, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor on deeming it advisable may bill counties, having a population of 200,000 or over, monthly for services rendered and the officials responsible for approving and paying claims shall cause said bill to be promptly paid. The general fund shall be credited with all collections made for any such examinations.
+The county receiving any examination shall pay to the state auditor enterprise fund the total cost and expenses of such examinations, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor on deeming it advisable may bill counties periodically for services rendered and the officials responsible for approving and paying claims shall cause said bill to be promptly paid. The state auditor enterprise fund shall be credited with all collections made for any such examinations.
 
 ### History:
 
-( 3278 ) 1913 c 555 s 5 ; 1931 c 125 s 1 ; 1931 c 246 s 1 ; 1945 c 392 s 1 ; 1949 c 33 s 3 ; 1951 c 57 s 1 ; 1953 c 593 s 2 ; 1955 c 441 s 1 ; 1969 c 1129 art 10 s 2; 1973 c 492 s 14 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1989 c 335 art 4 s 2 ; 2001 c 185 s 1 ; 1Sp2003 c 1 art 2 s 4
+( 3278 ) 1913 c 555 s 5 ; 1931 c 125 s 1 ; 1931 c 246 s 1 ; 1945 c 392 s 1 ; 1949 c 33 s 3 ; 1951 c 57 s 1 ; 1953 c 593 s 2 ; 1955 c 441 s 1 ; 1969 c 1129 art 10 s 2 ; 1973 c 492 s 14 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1989 c 335 art 4 s 2 ; 2001 c 185 s 1 ; 1Sp2003 c 1 art 2 s 4 ; 2013 c 142 art 3 s 11
 
 ## 6.49 CITIES OF FIRST CLASS.
 
@@ -368,9 +386,9 @@ A city that first became a city of the first class after 2009 may provide for an
 
 ### Subdivision 1. Audit and examinations.
 
-All powers and duties conferred and imposed upon the state auditor with respect to state, county, and first-class city officers, institutions, and property are hereby extended to the various fire and police relief associations in the state. The state auditor shall annually audit the special and general funds of the relief association or, at the request of the board of trustees or the municipality, the state auditor may contract for an annual audit by a certified public accountant. The state auditor may determine that an annual audit is not necessary, in which case the state auditor shall develop a plan for examination of unaudited relief associations, and shall prescribe suitable systems of accounts and budgeting, and forms, books, and instructions concerning the same.
+All powers and duties conferred and imposed upon the state auditor with respect to state, county, and first-class city officers, institutions, and property are hereby extended to the various fire relief associations in the state. The state auditor shall annually audit the special and general funds of the relief association or, at the request of the board of trustees or the municipality, the state auditor may contract for an annual audit by a certified public accountant. The state auditor may determine that an annual audit is not necessary, in which case the state auditor shall develop a plan for examination of unaudited relief associations, and shall prescribe suitable systems of accounts and budgeting, and forms, books, and instructions concerning the same.
 
-Copies of the written report of the state auditor on the financial condition and accounts of the relief association shall be filed with the board of trustees of the relief association and the governing body of the municipality associated with the relief association. If the report discloses malfeasance, misfeasance, or nonfeasance with regard to relief association funds, copies thereof shall be filed with the city attorney or county attorney in the city or county in which the relief association is located, and these officials of the law shall institute proceedings, civil or criminal, as the law and public interest require.
+Copies of the written report of the state auditor on the financial condition and accounts of the relief association must be filed with the board of trustees of the relief association and the governing body of the municipality associated with the relief association. If the report discloses malfeasance, misfeasance, or nonfeasance with regard to relief association funds, copies thereof must be filed with the city attorney or county attorney in the city or county in which the relief association is located, and these officials of the law shall institute proceedings, civil or criminal, as the law and public interest require.
 
 ### Subd. 2.
 
@@ -380,13 +398,25 @@ Copies of the written report of the state auditor on the financial condition and
 
 The state auditor shall file with the commissioner of revenue a financial compliance report certifying for each relief association:
 
-(1) the completion of the annual financial report required pursuant to section 69.051 and the auditing or certification of those financial reports pursuant to subdivision 1; and
+(1) the completion of the annual financial report required under section 69.051 and the auditing or certification of those financial reports under subdivision 1; and
 
-(2) the receipt of any actuarial valuations required pursuant to section 69.77 or 69.773 .
+(2) the receipt of any actuarial valuations required under section 424A.093 or Laws 2013, chapter 111, article 5, sections 31 to 42.
 
 ### History:
 
-1986 c 359 s 2
+1986 c 359 s 2 ; 2013 c 111 art 5 s 1 ,2,80
+
+## 6.496 VOLUNTEER FIREFIGHTER RELIEF ASSOCIATIONS; STATE BOARD OF INVESTMENT OPTIONS.
+
+(a) Annually, on or before March 1, the state auditor shall provide all volunteer firefighter relief associations with recent and historic investment performance results of the various accounts of the Minnesota supplemental investment fund and information on the process and procedures for a volunteer firefighter relief association to utilize the Minnesota supplemental investment fund as an investment option.
+
+(b) Annually, on or before March 1, the state auditor shall provide all volunteer firefighter relief associations with basic information on the voluntary statewide lump-sum volunteer firefighter retirement plan, that a fire department has the option annually to join the retirement plan, and that, if the fire department joins the retirement plan, future asset investments would be the responsibility of the State Board of Investment.
+
+(c) The information provision required by paragraphs (a) and (b) may be provided in an electronic or other format if the state auditor determines that the format is reasonably accessible by a preponderance of volunteer firefighter relief associations.
+
+### History:
+
+2013 c 111 art 8 s 1
 
 ## 6.50 CITIES OF SECOND, THIRD, OR FOURTH CLASS.
 
@@ -486,7 +516,7 @@ Notwithstanding the provisions of any law to the contrary, any county nursing ho
 
 ### Subd. 2. Billings by state auditor.
 
-Upon the examination of the books, records, accounts, and affairs of any political subdivision, as provided by law, such political subdivision shall be liable to the state for the total cost and expenses of such examination, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor may bill such political subdivision monthly for service rendered and the officials responsible for approving and paying claims are authorized to pay said bill promptly. Said payments shall be without prejudice to any defense against said claims that may exist or be asserted. The general fund shall be credited with all collections made for any such examinations, including interest payments made pursuant to subdivision 3.
+Upon the examination of the books, records, accounts, and affairs of any political subdivision, as provided by law, such political subdivision shall be liable to the state for the total cost and expenses of such examination, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor may bill such political subdivision periodically for service rendered and the officials responsible for approving and paying claims are authorized to pay said bill promptly. Said payments shall be without prejudice to any defense against said claims that may exist or be asserted. The state auditor enterprise fund shall be credited with all collections made for any such examinations, including interest payments made pursuant to subdivision 3.
 
 ### Subd. 3. Payment of interest on late payments required.
 
@@ -500,7 +530,7 @@ Upon the examination of the books, records, accounts, and affairs of any politic
 
 ### History:
 
-( 3286-3 ) 1929 c 259 s 3 ; 1949 c 33 s 5 ; 1951 c 187 s 1 ; 1955 c 870 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1989 c 335 art 4 s 3 ; 1993 c 315 s 2
+( 3286-3 ) 1929 c 259 s 3 ; 1949 c 33 s 5 ; 1951 c 187 s 1 ; 1955 c 870 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1989 c 335 art 4 s 3 ; 1993 c 315 s 2 ; 2013 c 142 art 3 s 12
 
 ## 6.57 COST OF EXAMINATION, COLLECTION.
 
@@ -510,13 +540,29 @@ On July 1 of each year, the state auditor shall certify all uncollected claims f
 
 ( 3286-4 ) 1929 c 259 s 4 ; 1955 c 870 s 1 ; 1969 c 359 s 2 ; 1973 c 123 art 5 s 7 ; 1974 c 406 s 42 ; 1978 c 674 s 60 ; 2008 c 200 s 7
 
-## 6.58 GENERAL FUND.
+6.58 [Repealed, 2013 c 142 art 3 s 37 ]
 
-The general fund shall be used to provide personnel, pay other expenses, and for the acquisition of equipment used in connection with reimbursable examinations and other duties pursuant to law. When full-time personnel are not available, the state auditor may contract with private persons, firms, or corporations for accounting and other technical services. Notwithstanding any law to the contrary, the acquisition of equipment may include duplicating equipment to be used in producing the reports issued by the department. All receipts from such reimbursable examinations shall be deposited in the general fund. The state auditor is directed to adjust the schedule of charges for such examinations to provide that such charges shall be sufficient to cover all costs of such examinations and that the aggregate charges collected shall be sufficient to pay all salaries and other expenses including charges for the use of the equipment used in connection with such reimbursable examinations and including the cost of contracting for accounting and other technical services. The schedule of charges shall be based upon an estimate of the cost of performing reimbursable examinations including, but not limited to, salaries, office overhead, equipment, authorized contracts, and other expenses. The state auditor may allocate a proportionate part of the total costs to an hourly or daily charge for each person or class of persons engaged in the performance of an examination. The schedule of charges shall reflect an equitable charge for the expenses incurred in the performance of any given examination. The state auditor shall review and adjust the schedule of charges for such examinations at least annually and have all schedules of charges approved by the commissioner of management and budget before they are adopted so as to ensure that the amount collected shall be sufficient to pay all the costs connected with such examinations during the fiscal year.
+## 6.581 STATE AUDITOR ENTERPRISE FUND.
+
+### Subdivision 1. State auditor enterprise fund.
+
+A state auditor enterprise fund is established in the state treasury. All amounts received for the costs and expenses of examinations performed under this chapter shall be credited to the fund. Amounts credited to the fund are annually appropriated to the state auditor to pay the costs and expenses related to the examinations performed, including, but not limited to, salaries, office overhead, equipment, authorized contracts, and other expenses.
+
+### Subd. 2. Contract with private parties; equipment acquisition.
+
+When full-time personnel are not available, the state auditor may contract with a private entity for accounting and other technical services. Notwithstanding any law to the contrary, the acquisition of equipment may include duplicating equipment to be used in producing the reports issued by the Office of the State Auditor.
+
+### Subd. 3. Schedule of charges.
+
+The state auditor may adjust the schedule of charges for the examinations performed so that the charges are sufficient to cover all costs of the examinations performed and that the aggregate charges collected are sufficient to pay all salaries and other expenses, including the charges for the use of the equipment used in connection with the reimbursable examinations performed, and the cost of contracting for accounting and other technical services. The schedule of charges shall be based on an estimate of the cost of performing reimbursable examinations including, but not limited to, salaries, office overhead, equipment, authorized contracts, and other expenses. The state auditor may allocate a proportionate part of the total costs to an hourly or daily charge for each person or class of persons engaged in the performance of an examination. The schedule of charges shall reflect an equitable charge for the expenses incurred in the performance of any given examination. The state auditor shall review and adjust the schedule of charges for the examinations performed at least annually. All schedules of charges must be approved by the commissioner of management and budget before the charges are adopted to ensure that the amount collected is sufficient to pay all the costs connected with the examinations performed during the fiscal year.
+
+### Subd. 4. Reports to legislature.
+
+At least 30 days before implementing increased charges for examinations, the state auditor must report the proposed increases to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over the budget of the state auditor. By January 15 of each odd-numbered year, the state auditor must report to the chairs and ranking minority members of the legislative committees and divisions with primary jurisdiction over the budget of the state auditor a summary of the state auditor enterprise fund anticipated revenues, and expenditures for the biennium ending June 30 of that year. The report must also include for the biennium the number of full-time equivalents paid by the fund, any audit rate changes stated as a percentage, the number of audit reports issued, and the number of counties audited.
 
 ### History:
 
-1947 c 634 s 24 ; 1959 c 518 s 4 ; 1969 c 399 s 49 ; 1974 c 149 s 1 ; 1978 c 674 s 1 ; 1980 c 431 s 1 ; 1986 c 444 ; 1989 c 335 art 4 s 4 ; 2009 c 101 art 2 s 109
+2013 c 142 art 3 s 13
 
 ## 6.582 PERSONNEL PLAN.
 
@@ -602,11 +648,11 @@ Any certified public accountant may engage in the practice of auditing the books
 
 ## 6.67 PUBLIC ACCOUNTANTS; REPORT OF POSSIBLE MISCONDUCT.
 
-Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A or 424A, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
+Whenever a public accountant in the course of auditing the books and affairs of a political subdivision or a local public pension plan governed by chapter 354A or 424A or Laws 2013, chapter 111, article 5, sections 31 to 42, discovers evidence pointing to nonfeasance, misfeasance, or malfeasance, on the part of an officer or employee in the conduct of duties and affairs, the public accountant shall promptly make a report of such discovery to the state auditor and the county attorney of the county in which the governmental unit is situated and the public accountant shall also furnish a copy of the report of audit upon completion to said officers. The county attorney shall act on such report in the same manner as required by law for reports made to the county attorney by the state auditor.
 
 ### History:
 
-1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1 ,14
+1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1 ,14; 2013 c 111 art 5 s 3 ,80
 
 ## 6.68 STATE AUDITOR MAY ASSIST PUBLIC ACCOUNTANT IN AUDIT.
 
