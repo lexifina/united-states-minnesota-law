@@ -426,9 +426,9 @@ Construction work shall be sequenced to maintain occupancy in the house of repre
 
 ### Subd. 4. Duties of commissioner.
 
-(a) By January 15, 2013, the commissioner of administration shall submit a space recommendation report to the majority leader of the senate, the speaker of the house, and the chairs of the legislative committees with primary jurisdiction over the Capitol Area Architectural and Planning Board. The space recommendation report shall identify appropriate and required functions of the Capitol building and make recommendations to address space requirements for the tenants currently located in the Capitol building for the effective and efficient function of state government. In preparing the report, the commissioner shall consult with the Capitol Preservation Commission and representatives designated by the governor, the secretary of the senate, the chief clerk of the house of representatives, the director of the Minnesota Historical Society, and the state court administrator. Before the appropriations in subdivision 2, clauses (4) and (5), may be spent, the recommendations in the report must be approved by the governor, the secretary of the senate, and the chief clerk of the house of representatives.
+(a) By January 15, 2013, the commissioner of administration shall submit a space recommendation report to the majority leader of the senate, the speaker of the house, and the chairs of the legislative committees with primary jurisdiction over the Capitol Area Architectural and Planning Board. The space recommendation report shall identify appropriate and required functions of the Capitol building and make recommendations to address space requirements for the tenants currently located in the Capitol building for the effective and efficient function of state government. In preparing the report, the commissioner shall consult with the Capitol Preservation Commission and representatives designated by the governor, the secretary of the senate, the chief clerk of the house of representatives, the director of the Minnesota Historical Society, and the state court administrator. Before the appropriations in Laws 2012, chapter 293, section 13, subdivision 3, paragraph (a), clauses (4) and (5), may be spent, the recommendations in the report must be approved by the governor, the secretary of the senate, and the chief clerk of the house of representatives.
 
-(b) By July 15, 2013, the commissioner shall submit a report describing final plans and specifications for the restoration of the Capitol building to the majority leader of the senate, the speaker of the house, and to the chairs of the committees in the senate and house of representatives with primary jurisdiction over the Capitol Area Architectural and Planning Board. Before the appropriations in subdivision 2, clauses (4) and (5), may be spent, the plans and specifications must be approved by the governor, the secretary of the senate, and the chief clerk of the house of representatives.
+(b) By July 15, 2013, the commissioner shall submit a report describing final plans and specifications for the restoration of the Capitol building to the majority leader of the senate, the speaker of the house, and to the chairs of the committees in the senate and house of representatives with primary jurisdiction over the Capitol Area Architectural and Planning Board. Before the appropriations in Laws 2012, chapter 293, section 13, subdivision 3, paragraph (a), clauses (4) and (5), may be spent, the plans and specifications must be approved by the governor, the secretary of the senate, and the chief clerk of the house of representatives.
 
 (c) Notwithstanding sections 16C.05, subdivision 2 , paragraph (b); and 16C.08 , subdivision 3, clause (5), the commissioner of administration may enter into consultant and construction contracts on the Capitol restoration and repair project with a term of up to ten years.
 
@@ -440,7 +440,7 @@ Construction work shall be sequenced to maintain occupancy in the house of repre
 
 ### History:
 
-2012 c 293 s 27
+2012 c 293 s 27 ; 2013 c 125 art 1 s 9
 
 ## 15B.17 CAPITOL AREA PROPOSALS.
 
