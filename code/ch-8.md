@@ -62,11 +62,11 @@ Section | Headnote
 
 ## 8.01 APPEARANCE.
 
-The attorney general shall appear for the state in all causes in the supreme and federal courts wherein the state is directly interested; also in all civil causes of like nature in all other courts of the state whenever, in the attorney general's opinion, the interests of the state require it. Upon request of the county attorney, the attorney general shall appear in court in such criminal cases as the attorney general deems proper. Upon request of a county attorney, the attorney general may assume the duties of the county attorney in sexual psychopathic personality and sexually dangerous person commitment proceedings under section 253B.185 . Whenever the governor shall so request, in writing, the attorney general shall prosecute any person charged with an indictable offense, and in all such cases may attend upon the grand jury and exercise the powers of a county attorney.
+The attorney general shall appear for the state in all causes in the supreme and federal courts wherein the state is directly interested; also in all civil causes of like nature in all other courts of the state whenever, in the attorney general's opinion, the interests of the state require it. Upon request of the county attorney, the attorney general shall appear in court in such criminal cases as the attorney general deems proper. Upon request of a county attorney, the attorney general may assume the duties of the county attorney in sexual psychopathic personality and sexually dangerous person commitment proceedings under chapter 253D. Whenever the governor shall so request, in writing, the attorney general shall prosecute any person charged with an indictable offense, and in all such cases may attend upon the grand jury and exercise the powers of a county attorney.
 
 ### History:
 
-( 109 ) 1905 c 227 s 1 ; 1973 c 90 s 1 ; 1986 c 444 ; 1992 c 571 art 3 s 1 ; 1Sp1994 c 1 art 2 s 1
+( 109 ) 1905 c 227 s 1 ; 1973 c 90 s 1 ; 1986 c 444 ; 1992 c 571 art 3 s 1 ; 1Sp1994 c 1 art 2 s 1 ; 2013 c 49 s 22
 
 ## 8.02 DEPUTIES, ASSISTANTS.
 
@@ -216,7 +216,7 @@ In any action in which the state of Minnesota or any of its officers is a party 
 
 The attorney general in consultation with the commissioner of management and budget shall develop a fee schedule to be used by the attorney general in developing the agreements authorized in subdivision 3. The attorney general must submit a billing rate for the next biennium to the commissioner of management and budget by August 1 of each even-numbered year.
 
-The attorney general may not assess a county any fee for legal services rendered in connection with a commitment proceeding under section 253B.185 for which the attorney general assumes responsibility under section 8.01 .
+The attorney general may not assess a county any fee for legal services rendered in connection with a commitment proceeding under chapter 253D for which the attorney general assumes responsibility under section 8.01 .
 
 ### Subd. 2. Biennial budget request.
 
@@ -256,7 +256,7 @@ State agencies receiving legal services from the attorney general for nongeneral
 
 ### History:
 
-1Sp1985 c 13 s 75 ; 1987 c 404 s 69 ; 1988 c 686 art 1 s 39 ; 1989 c 335 art 1 s 56 ; 1991 c 345 art 1 s 43 ; 1992 c 571 art 3 s 2 ; 1993 c 192 s 36 ; 1994 c 636 art 10 s 2 ; 1Sp1994 c 1 art 2 s 2 ; 1996 c 390 s 9 ; 1999 c 250 art 1 s 38 -40; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 2
+1Sp1985 c 13 s 75 ; 1987 c 404 s 69 ; 1988 c 686 art 1 s 39 ; 1989 c 335 art 1 s 56 ; 1991 c 345 art 1 s 43 ; 1992 c 571 art 3 s 2 ; 1993 c 192 s 36 ; 1994 c 636 art 10 s 2 ; 1Sp1994 c 1 art 2 s 2 ; 1996 c 390 s 9 ; 1999 c 250 art 1 s 38 -40; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 2 ; 2013 c 49 s 22
 
 ## 8.16 ATTORNEY GENERAL; ADMINISTRATIVE SUBPOENAS.
 
@@ -386,7 +386,7 @@ The attorney general shall:
 
 ### History:
 
-1969 c 1129 art 4 s 4; 1973 c 513 s 1 ; 1978 c 746 s 1 ; 1983 c 216 art 1 s 13 ; 1983 c 289 s 23 ,24,114 subd 2; 1984 c 641 s 1 ; 1Sp1986 c 3 art 1 s 1
+1969 c 1129 art 4 s 4 ; 1973 c 513 s 1 ; 1978 c 746 s 1 ; 1983 c 216 art 1 s 13 ; 1983 c 289 s 23 , 24 , 114 subd 2; 1984 c 641 s 1 ; 1Sp1986 c 3 art 1 s 1
 
 ## 8.33 REPRESENTATION OF CONSUMER AND SMALL BUSINESS INTEREST IN PUBLIC UTILITY MATTERS.
 
