@@ -92,6 +92,20 @@ REGULATION OF TRADE PRACTICES
 
 72A.202 | [Repealed, 2002 c 283 s 3 ]
 
+72A.203 | EXEMPTIONS.
+
+72A.2031 | DEFINITIONS.
+
+72A.2032 | DUTIES OF INSURERS AND INSURANCE PRODUCERS.
+
+72A.2033 | INSURANCE PRODUCER TRAINING.
+
+72A.2034 | PENALTIES.
+
+72A.2035 | RECORD KEEPING.
+
+72A.2036 | RELATIONSHIP TO OTHER LAWS; ENFORCEMENT.
+
 72A.204 | PROHIBITED USES OF SENIOR-SPECIFIC CERTIFICATIONS AND PROFESSIONAL DESIGNATIONS.
 
 72A.205 | [Repealed, 1996 c 446 art 1 s 72 ; 1998 c 339 s 72 ]
@@ -896,7 +910,7 @@ In the case of group insurance marketed on a direct response basis without the u
 
 ### Subd. 35. Determination of health plan policy limits.
 
-Any health plan that includes a specific policy limit within its insurance policy, certificate, or subscriber agreement shall calculate the policy limit by using the amount actually paid on behalf of the insured, subscriber, or dependents for services covered under the policy, subscriber agreement, or certificate unless the amount paid is greater than the billed charge.
+Any health plan under section 62A.011, subdivision 3 , that includes a specific policy limit within its insurance policy, certificate, or subscriber agreement shall calculate the policy limit by using the amount actually paid on behalf of the insured, subscriber, or dependents for services covered under the policy, subscriber agreement, or certificate unless the amount paid is greater than the billed charge. This provision does not permit the application of a specific policy limit within a health plan where the limit is prohibited under the Affordable Care Act as defined in section 62A.011, subdivision 1a .
 
 ### Subd. 36. Limitations on the use of credit information.
 
@@ -926,7 +940,7 @@ Any health plan that includes a specific policy limit within its insurance polic
 
 ### Subd. 37. Electronic transmission of required information.
 
-(a) A health carrier, as defined in section 62A.011, subdivision 2 , is not in violation of this chapter for electronically transmitting or electronically making available information otherwise required to be delivered in writing under chapters 62A to 62Q and 72A to an enrollee as defined in section 62Q.01, subdivision 2a , or to a health plan as defined in paragraph (b), and with the requirements of those chapters if the following conditions are met:
+(a) A health carrier, as defined in section 62A.011, subdivision 2 , is not in violation of this chapter for electronically transmitting or electronically making available information otherwise required to be delivered in writing under chapters 62A to 62Q and 72A to an enrollee as defined in section 62Q.01, subdivision 2b , or to a health plan as defined in paragraph (b), and with the requirements of those chapters if the following conditions are met:
 
 (1) the health carrier informs the group policyholder or the enrollee or both that electronic transmission or access is available and, at the discretion of the health carrier, the enrollee is given one of the following options:
 
@@ -980,7 +994,7 @@ For purposes of this subdivision, "health care provider" and "provider" have the
 
 ### History:
 
-1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38
+1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38 ; 2013 c 84 art 1 s 91
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
@@ -1290,6 +1304,338 @@ Claims for medical expenses under a property and casualty insurance policy subje
 
 72A.202 [Repealed, 2002 c 283 s 3 ]
 
+## 72A.203 EXEMPTIONS.
+
+Unless otherwise specifically included, sections 72A.203 to 72A.2036 do not apply to annuity transactions involving:
+
+(1) direct response marketing of group insurance as provided for in section 72A.20 , subdivision 34;
+
+(2) contracts used to fund group plans under:
+
+(i) an employee pension or welfare benefit plan that is covered by the Employee Retirement and Income Security Act of 1974 (ERISA), United States Code, title 29, sections 1001 to 1461;
+
+(ii) a plan described by section 401(a), 401(k), 403(b), 408(k), or 408(p) of the Internal Revenue Code of 1986, as amended, if established or maintained by an employer;
+
+(iii) a government or church plan defined in section 414 of the Internal Revenue Code of 1986, as amended, a government or church welfare benefit plan, or a deferred compensation plan of a state or local government or tax-exempt organization under section 457 of the Internal Revenue Code of 1986, as amended; or
+
+(iv) a nonqualified deferred compensation arrangement established or maintained by an employer or plan sponsor; and
+
+(3) contracts used to fund:
+
+(i) settlements of or assumptions of liabilities associated with personal injury litigation or a dispute or claim resolution process; or
+
+(ii) formal prepaid funeral contracts.
+
+### History:
+
+2013 c 54 s 1
+
+## 72A.2031 DEFINITIONS.
+
+### Subdivision 1. Definitions.
+
+For purposes of sections 72A.203 to 72A.2036 , the terms defined in this section have the meanings given them.
+
+### Subd. 2. Annuity.
+
+"Annuity" means an annuity that is an insurance product under state law that is individually solicited, whether the product is classified as an individual or group annuity.
+
+### Subd. 3. Broker-dealer.
+
+"Broker-dealer" means a person engaged in the business of effecting transactions in securities for the account of others or for the person's own account. The term does not include:
+
+(1) an agent;
+
+(2) an issuer;
+
+(3) a depository institution, provided such activities are conducted in accordance with rules as may be adopted by the administrator;
+
+(4) an international banking institution; or
+
+(5) a person excluded by rule adopted or order issued under this chapter.
+
+### Subd. 4. Continuing education credit or CE credit.
+
+"Continuing education credit" or "CE credit" means one continuing education credit earned pursuant to section 45.30 , subdivision 4.
+
+### Subd. 5. Continuing education provider or CE provider.
+
+"Continuing education provider" or "CE provider" means an approved education provider under chapter 45.
+
+### Subd. 6. FINRA.
+
+"FINRA" means the Financial Industry Regulatory Authority or a succeeding agency.
+
+### Subd. 7. Insurer.
+
+"Insurer" means a company required to be licensed under the laws of this state to provide insurance products, including annuities.
+
+### Subd. 8. Insurance producer.
+
+"Insurance producer" means a person required to be licensed under the laws of this state to sell, solicit, or negotiate insurance, including annuities.
+
+### Subd. 9. Registered principal.
+
+"Registered principal" means a person associated with a FINRA member broker-dealer, who is actively engaged in the management of the FINRA member broker-dealer investment banking or securities business, including supervision, solicitation, conduct of business, or the training of persons associated with a FINRA member broker-dealer for any of these functions.
+
+### Subd. 10. Replacement.
+
+"Replacement" means a transaction in which a new policy or contract is to be purchased, and it is known or should be known to the proposing producer, or the proposing insurer, whether or not there is an insurance producer, that by reason of the transaction, an existing policy or contract has been or is to be any of the following:
+
+(1) lapsed, forfeited, surrendered or partially surrendered, assigned to the replacing insurer, or otherwise terminated;
+
+(2) converted to reduced paid-up insurance, continued as extended term insurance, or otherwise reduced in value by the use of nonforfeiture benefits or other policy values;
+
+(3) amended so as to effect either a reduction in benefits or in the term for which coverage would otherwise remain in force or for which benefits would be paid;
+
+(4) reissued with any reduction in cash value; or
+
+(5) used in a financed purchase.
+
+### Subd. 11. Suitability information.
+
+"Suitability information" means information that is reasonably appropriate to determine the suitability of a recommendation, including but not limited to the following:
+
+(1) age;
+
+(2) annual income and anticipated material changes in annual income;
+
+(3) financial situation and needs, including the financial resources used for the funding of the annuity, and including anticipated material changes in financial situation and needs;
+
+(4) financial experience;
+
+(5) financial objectives;
+
+(6) intended use of the annuity;
+
+(7) financial time horizon;
+
+(8) existing assets, including investment and life insurance holdings and anticipated material changes in existing assets;
+
+(9) liquidity needs and anticipated material changes in liquidity needs;
+
+(10) liquid net worth and anticipated material changes in liquid net worth;
+
+(11) risk tolerance;
+
+(12) tax status; and
+
+(13) whether or not the consumer has a reverse mortgage.
+
+### History:
+
+2013 c 54 s 2
+
+## 72A.2032 DUTIES OF INSURERS AND INSURANCE PRODUCERS.
+
+### Subdivision 1. Suitability standard.
+
+In recommending to a consumer the purchase of an annuity or the exchange of an annuity that results in another insurance transaction or series of insurance transactions, the insurance producer, or the insurer where no producer is involved, shall have reasonable grounds for believing, after a reasonable inquiry, that the recommendation is suitable for the consumer, under the totality of the circumstances based on the facts disclosed by the consumer as to the consumer's investments and other insurance products and as to the consumer's financial situation and needs, including the consumer's suitability information, and that there is a reasonable basis to believe all of the following:
+
+(1) the consumer has been reasonably informed of various features of the annuity, such as the potential surrender period and surrender charge, potential tax penalty if the consumer sells, exchanges, surrenders, redeems, or annuitizes the annuity, mortality and expense fees, investment advisory fees, potential charges for and features of riders, limitations on interest returns, insurance and investment components, and market risk;
+
+(2) the consumer would receive a tangible net benefit from the transaction;
+
+(3) for the particular consumer based on the consumer's suitability information:
+
+(i) the particular annuity as a whole, the underlying subaccounts to which funds are allocated at the time of purchase or exchange of the annuity, and riders and similar product enhancements, if any, are suitable; and
+
+(ii) in the case of an exchange or replacement, the transaction as a whole is suitable taking into account, among other things, the age of the consumer; and
+
+(4) in the case of an exchange or replacement of an annuity, the exchange or replacement is suitable including taking into consideration all of the following:
+
+(i) the consumer will incur a surrender charge; be subject to the commencement of a new surrender period; lose existing benefits, such as death, living, or other contractual benefits; or be subject to increased fees, investment advisory fees, or charges for riders and similar product enhancements;
+
+(ii) the consumer would receive a tangible net benefit from the transaction, and in the case of a person 65 years of age or older, neither a producer nor an insurer shall recommend a replacement or exchange of an annuity that requires the insured to pay a surrender charge for the annuity being replaced or exchanged if the replacement or exchange does not confer a substantial financial benefit over the life of the annuity to the consumer so that a reasonable person would believe the purchase is unnecessary; and
+
+(iii) the consumer has had another annuity exchange or replacement and, in particular, an exchange or replacement within the preceding 60 months.
+
+### Subd. 2. Obtaining suitability information.
+
+Before the execution of a purchase, exchange, or replacement of an annuity resulting from a recommendation, an insurance producer, or an insurer where no producer is involved, shall make reasonable efforts to obtain the consumer's suitability information, and record this information on a form, inventory, or similar record. The producer, upon request, shall provide to the consumer or the consumer's legal representative a copy of the information used in the making of the suitability determination.
+
+### Subd. 3. Restriction on issuance of annuity.
+
+Except as permitted under subdivision 4, an insurer shall not issue an annuity recommended to a consumer unless there is a reasonable basis to believe the annuity is suitable based on the consumer's suitability information.
+
+### Subd. 4. Exception.
+
+(a) Except as provided under paragraph (b), an insurance producer, or an insurer, does not have any obligation to a consumer under subdivision 1 or 3 related to an annuity transaction if:
+
+(1) a recommendation was made and was later found to have been prepared based on materially inaccurate information provided by the consumer; or
+
+(2) a consumer refuses to provide relevant suitability information and the annuity transaction is not recommended.
+
+(b) An insurer's issuance of an annuity subject to paragraph (a) shall be reasonable under all the circumstances actually known, or which after reasonable inquiry should be known to the insurer or the insurance producer, at the time the annuity is issued.
+
+### Subd. 5. Documentation.
+
+An insurance producer or, where no insurance producer is involved, the responsible insurer representative shall at the time of sale:
+
+(1) make a record of any recommendation subject to subdivision 1;
+
+(2) obtain a consumer signed statement documenting a consumer's refusal to provide suitability information, if any; and
+
+(3) obtain a customer signed statement acknowledging that an annuity transaction is not recommended if a customer decides to enter into an annuity transaction that is not based on the insurance producer's or insurer's recommendation.
+
+### Subd. 6. Supervision system.
+
+(a) An insurer shall establish a supervision system that is reasonably designed to achieve the insurer's and its insurance producers' compliance with sections 72A.203 to 72A.2036 , including, but not limited to, all of the following:
+
+(1) the insurer shall maintain reasonable procedures to inform its insurance producers of the requirements of sections 72A.203 to 72A.2036 and shall incorporate the requirements of sections 72A.203 to 72A.2036 into relevant insurance producer training programs and manuals;
+
+(2) the insurer shall establish standards for insurance producer product training and shall maintain reasonable procedures to require its insurance producers to comply with the requirements of section 72A.2033 ;
+
+(3) the insurer shall provide product-specific training and training materials which explain all material features of its annuity products to its insurance producers;
+
+(4) the insurer shall maintain procedures for review of each recommendation before issuance of an annuity that are designed to ensure that there is a reasonable basis to determine that a recommendation is suitable. The review procedures shall apply a screening system for the purpose of identifying selected transactions for additional review and may be accomplished electronically or through other reasonable means including, but not limited to, physical review. The electronic or other system shall be designed to require an elevated individual review for those transactions involving consumers 65 years of age or older on the basis of the review procedure's thresholds for liquidity, liquid net worth, income, and anticipated material changes in their financial situation and needs and the elevated review shall be conducted by a natural person or persons;
+
+(5) the insurer shall maintain reasonable procedures to detect recommendations that are not suitable. This may include, but is not limited to, confirmation of consumer suitability information, systematic customer surveys, interviews, confirmation letters, and programs of internal monitoring. Nothing in this clause prevents an insurer from complying with this clause by applying sampling procedures, or by confirming suitability information after issuance or delivery of the annuity; and
+
+(6) the insurer shall annually provide a report to senior management, including to the senior manager responsible for audit functions, which details a review, with appropriate testing, reasonably designed to determine the effectiveness of the supervision system, the exceptions found, and corrective action taken or recommended, if any.
+
+(b)(1) Nothing in this subdivision restricts an insurer from contracting for performance of a function, including maintenance of procedures, required under paragraph (a). An insurer is responsible for taking appropriate corrective action and may be subject to sanctions and penalties pursuant to section 72A.2034 regardless of whether the insurer contracts for performance of a function and regardless of the insurer's compliance with subdivision 2, and an insurer is responsible for the compliance of an insurance producer with the provisions of sections 72A.203 to 72A.2036 regardless of whether the insurer contracts for performance of a function required under this paragraph; and
+
+(2) an insurer's supervision system under paragraph (a) must include supervision of contractual performance under this clause. This includes, but is not limited to, the following:
+
+(i) monitoring and, as appropriate, conducting audits to assure that the contracted function is properly performed; and
+
+(ii) annually obtaining a certification from a senior manager who has responsibility for the contracted function that the manager has a reasonable basis to represent, and does represent, that the function is properly performed.
+
+(c) An insurer is not required to include in its system of supervision an insurance producer's recommendations to consumers of products other than the annuities offered by the insurer.
+
+### Subd. 7. Undue influence.
+
+An insurance producer or insurer shall not dissuade, or attempt to dissuade, a consumer from:
+
+(1) providing suitability information to the insurance producer or insurer and truthfully responding to an insurer's request for confirmation of suitability information;
+
+(2) filing a complaint; or
+
+(3) cooperating with the investigation of a complaint.
+
+### Subd. 8. FINRA compliance.
+
+(a) Sales of annuities made by broker-dealers satisfy the requirements under sections 72A.203 to 72A.2036 , so long as:
+
+(1) those sales comply with FINRA requirements pertaining to suitability and supervision of annuity transactions; and
+
+(2) a registered principal reviews and approves the transaction based on review criteria that include consideration of the customer's age, income, liquidity needs, and financial situation.
+
+(b) The insurer remains responsible for the suitability of every transaction and must take reasonably appropriate corrective action for any consumer harmed by violation of law and is subject to the penalty provisions described in section 72A.2034, subdivision 1 .
+
+(c) For paragraph (a) to apply, an insurer shall:
+
+(1) monitor the FINRA member broker-dealer using information collected in the normal course of the insurer's business; and
+
+(2) provide to the FINRA member broker-dealer information and reports that are reasonably appropriate to assist the FINRA member broker-dealer to maintain its supervision system.
+
+(d) Nothing in this subdivision limits:
+
+(1) the responsibilities of the insurer to monitor the broker-dealer as provided in this subdivision; and
+
+(2) the commissioner of commerce's ability to enforce the provisions of sections 72A.203 to 72A.2036 with respect to sales made in compliance with FINRA requirements and federal law.
+
+### History:
+
+2013 c 54 s 3
+
+## 72A.2033 INSURANCE PRODUCER TRAINING.
+
+### Subdivision 1. Requirement.
+
+An insurance producer shall not solicit the sale of an annuity product unless the insurance producer has adequate knowledge of the product to recommend the annuity and the insurance producer is in compliance with the insurer's standards for product training. An insurance producer may rely on insurer-provided product-specific training standards and materials to comply with this subdivision.
+
+### Subd. 2. Initial training.
+
+(a) An insurance producer who is otherwise entitled to engage in the sale of annuity products shall complete a onetime four-credit training course approved by the commissioner and provided by a continuing education provider approved by the commissioner prior to commencing the transaction of annuities.
+
+Insurance producers who hold a life insurance line of authority on June 1, 2013, and who desire to sell annuities shall complete the requirements of this subdivision no later than six months after January 1, 2014. Individuals who obtain a life insurance line of authority on or after January 1, 2014, may not engage in the sale of annuities until the annuity training course required under this subdivision has been completed.
+
+(b) The length of the training required under this subdivision must be four continuing education hours.
+
+(c) The training required under this subdivision must include information on the following topics:
+
+(1) the types of annuities and various classifications of annuities;
+
+(2) identification of the parties to an annuity;
+
+(3) how fixed, variable, and indexed annuity contract provisions affect consumers;
+
+(4) the application of income taxation of qualified and nonqualified annuities;
+
+(5) the primary uses of annuities;
+
+(6) appropriate and lawful sales practices, replacement, and disclosure requirements, and suitability information and whether an annuity is suitable for a consumer; and
+
+(7) the recognition of indicators that a prospective insured may lack the short-term memory or judgment to knowingly purchase an insurance product.
+
+(d) Providers of courses intended to comply with this subdivision shall cover all topics listed in the prescribed outline and shall not present any marketing information or provide training on sales techniques or provide specific information about a particular insurer's products.
+
+(e) A provider of an annuity training course intended to comply with this subdivision must be an approved continuing education provider in this state and comply with the requirements applicable to insurance producer continuing education courses.
+
+(f) Annuity training courses may be conducted and completed by classroom or self-study methods in accordance with chapter 45. In order to assist compliance with this section, all courses approved by the commissioner for the purposes of this section shall be given the course title "Annuity Suitability and Disclosure." Only courses satisfying the requirements of this section shall use this course title after June 1, 2013.
+
+(g) Providers of annuity training shall comply with the course completion reporting requirements of chapter 45.
+
+(h) The satisfaction of the training requirements of another state that are substantially similar to the provisions of this subdivision satisfies the training requirements of this subdivision in this state, but does not satisfy any of the continuing education requirements of chapter 60K unless the training requirements of the other state are satisfied through one or more continuing education courses approved by the commissioner.
+
+(i) An insurer shall verify that an insurance producer has completed the annuity training course required under this subdivision before allowing the producer to sell an annuity product for that insurer. An insurer may satisfy its responsibility under this subdivision by obtaining certificates of completion of the training course or obtaining reports provided by commissioner-sponsored database systems, vendors, or from a reasonably reliable commercial database vendor that has a reporting arrangement with approved insurance education providers. If such data collection and reporting arrangements are not in place, an insurer must maintain records verifying that the producer has completed the annuity training course required under this subdivision and make the records available to the commissioner upon request.
+
+### History:
+
+2013 c 54 s 4
+
+## 72A.2034 PENALTIES.
+
+### Subdivision 1. Imposition.
+
+(a) An insurer is responsible for compliance with sections 72A.203 to 72A.2036 . If a violation occurs, either because of the action or inaction of the insurer or its insurance producer, the commissioner may order, in addition to any available penalties, remedies, or administrative actions:
+
+(1) an insurer to take reasonably appropriate corrective action, including but not limited to canceling a transaction action for any consumer harmed by the insurer's, or by its insurance producer's, violation of sections 72A.203 to 72A.2036 ;
+
+(2) a general agency, independent agency, or the insurance producer to take reasonably appropriate corrective action for any consumer harmed by the insurance producer's violation of sections 72A.203 to 72A.2036 ; and
+
+(3) appropriate penalties and sanctions.
+
+(b) Nothing in sections 72A.203 to 72A.2036 shall affect any obligation of an insurer for the acts of its insurance producers, or any consumer remedy or any cause of action that is otherwise provided for under applicable federal or state law, including without limitation chapter 60K.
+
+### Subd. 2. Aggravation or mitigation.
+
+Any applicable penalty for a violation of sections 72A.203 to 72A.2036 may be increased or decreased upon consideration of any aggravating or mitigating circumstances.
+
+### History:
+
+2013 c 54 s 5
+
+## 72A.2035 RECORD KEEPING.
+
+### Subdivision 1. Duration.
+
+Insurers and insurance producers shall maintain or be able to make available to the commissioner records of the information collected from the consumer and other information used in making the recommendations that were the basis for insurance transactions for ten years after the insurance transaction is completed by the insurer. An insurer is permitted, but shall not be required, to maintain documentation on behalf of an insurance producer.
+
+### Subd. 2. Medium.
+
+Records required to be maintained by sections 72A.203 to 72A.2036 may be maintained in paper, photographic, microprocess, magnetic, mechanical, or electronic media or by any process that accurately reproduces the actual document.
+
+### History:
+
+2013 c 54 s 6
+
+## 72A.2036 RELATIONSHIP TO OTHER LAWS; ENFORCEMENT.
+
+(a) Nothing in sections 72A.203 to 72A.2036 shall be interpreted to:
+
+(1) change, alter, or modify any of the obligations, duties, or responsibilities of insurers or insurance producers, pursuant to any orders of the commissioner or consent decrees in effect as of June 1, 2013; or
+
+(2) limit the commissioner's authority to make any investigation or take any action under chapter 45 or other applicable state law with respect to any insurer, insurance producer, broker-dealer, third-party contractor, or other entity engaged in any activity involving the sale of an annuity that is subject to sections 72A.203 to 72A.2036 .
+
+(b) In addition to any other penalties provided by the laws of this state, a violation of sections 72A.203 to 72A.2036 shall be considered a violation of section 72A.20 .
+
+### History:
+
+2013 c 54 s 7
+
 ## 72A.204 PROHIBITED USES OF SENIOR-SPECIFIC CERTIFICATIONS AND PROFESSIONAL DESIGNATIONS.
 
 ### Subdivision 1. Purpose and scope.
@@ -1362,9 +1708,11 @@ For the purpose of this section, a graded death benefit is a provision within a 
 
 No policy of life insurance paying a graded death benefit may be issued in this state unless the graded death benefit is equal to at least four times the first year premium. This section does not prohibit the return of premiums or premiums plus interest in connection with the voluntary or judicially ordered rescission of the policy, or according to the terms of the exclusions from coverage for suicide, aviation, or war risk.
 
+A policy providing preneed insurance as defined in section 61A.258 , or designed to cover, in whole or in part, the goods and services described in section 61A.258 , subdivision 1, clause (3), is not subject to this section.
+
 ### History:
 
-1996 c 446 art 1 s 66
+1996 c 446 art 1 s 66 ; 2013 c 53 s 2
 
 ## 72A.21 POWER OF COMMISSIONER.
 
