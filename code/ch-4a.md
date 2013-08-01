@@ -40,11 +40,11 @@ The commissioner must act in coordination with the commissioner of management an
 
 ### Subd. 3. Report.
 
-The commissioner must submit a report to the governor and chairs and ranking minority members of the senate and house of representatives committees with jurisdiction on state government finance by January 15 of each year that provides economic, social, and environmental demographic information to assist public and elected officials with long-term management decisions. The report must identify and assess the information important to understanding the state's two-, ten-, and 50-year outlook, including the budget implications for those time periods. The report must include the demographic forecast required by section 4A.02 , paragraph (e), and information to assist with the preparation of the milestones report required by section 4A.11 , and may include policy recommendations based upon the information and assessment provided.
+The commissioner must submit a report to the governor and chairs and ranking minority members of the senate and house of representatives committees with jurisdiction on state government finance by January 15 of each year that provides economic, social, and environmental demographic information to assist public and elected officials with long-term management decisions. The report must identify and assess the information important to understanding the state's two-, ten-, and 50-year outlook. The report must include the demographic forecast required by section 4A.02 , paragraph (e), and information to assist with the preparation of the milestones report required by section 4A.11 , and may include policy recommendations based upon the information and assessment provided.
 
 ### History:
 
-1991 c 345 art 2 s 2 ; 2009 c 101 art 2 s 6,109
+1991 c 345 art 2 s 2 ; 2009 c 101 art 2 s 6,109 ; 2013 c 134 s 9
 
 ## 4A.02 STATE DEMOGRAPHER.
 
@@ -80,13 +80,11 @@ The commissioner must submit a report to the governor and chairs and ranking min
 
 (d) The state demographer shall certify the estimates of population and household size to the commissioner of revenue by July 15 each year, including any estimates still under objection.
 
-(e) The state demographer shall release a demographic forecast in conjunction with the commissioner of management and budget and the November state economic forecast.
-
-(f) The state demographer may contract for the development of data and research required under this chapter, including, but not limited to, population estimates and projections, the preparation of maps, and other estimates.
+(e) The state demographer may contract for the development of data and research required under this chapter, including, but not limited to, population estimates and projections, the preparation of maps, and other estimates.
 
 ### History:
 
-1991 c 345 art 2 s 3 ; 1992 c 511 art 5 s 1 ; 1997 c 87 s 1 ; 2003 c 2 art 5 s 1 ; 1Sp2003 c 21 art 5 s 1 ; 2005 c 151 art 4 s 1 ; 2008 c 196 art 2 s 1 ; 2009 c 101 art 2 s 7 ,109
+1991 c 345 art 2 s 3 ; 1992 c 511 art 5 s 1 ; 1997 c 87 s 1 ; 2003 c 2 art 5 s 1 ; 1Sp2003 c 21 art 5 s 1 ; 2005 c 151 art 4 s 1 ; 2008 c 196 art 2 s 1 ; 2009 c 101 art 2 s 7 ,109; 2013 c 134 s 10
 
 ## 4A.03 POPULATION ESTIMATES AND PROJECTIONS; STATE AGENCIES.
 
