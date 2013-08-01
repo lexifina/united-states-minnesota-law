@@ -116,7 +116,9 @@ The board shall comply with all federal laws and any rules or regulations prescr
 
 ### Subd. 10. Wild animal exemption.
 
-The board shall not be subject to the provisions of chapters 17, 19, 97, 98, 99, 100, and 101, and section 343.21, subdivision 8 , relating to purchase, barter, sale, possession, breeding, or transporting wild animals.
+(a) The board shall not be subject to the provisions of chapters 17, 35, 97A, 97B, and 97C, and section 343.21, subdivision 8 , relating to purchase, barter, sale, possession, breeding, or transporting wild animals, but must comply with paragraph (b).
+
+(b) The board must request a permit from the Board of Animal Health for any exemption from the provisions of chapter 35 or rules adopted thereunder and from the Department of Natural Resources for any exemption from the provisions of chapter 97A, 97B, or 97C or rules adopted thereunder.
 
 ### Subd. 11. Operation.
 
@@ -154,7 +156,7 @@ The board may contract for supplies, materials, purchase or rental of equipment,
 
 ### History:
 
-1969 c 868 s 2 ; 1969 c 1129 art 10 s 2; 1973 c 207 s 1 ,4; 1974 c 406 s 60 ; 1975 c 382 s 2 ,3; 1977 c 455 s 78 ; 1979 c 333 s 75 ; 1980 c 433 s 1 ; 1985 c 248 s 70 ; 1Sp1985 c 13 s 204 -214; 1987 c 404 s 105 ; 1988 c 629 s 16 ; 1989 c 155 s 6 ; 1989 c 335 art 1 s 73 -78; 1995 c 220 s 70 ; 1996 c 305 art 3 s 7 ; 1997 c 187 art 5 s 11 ; 2Sp1997 c 3 s 13 ; 1998 c 254 art 1 s 20 ; 1998 c 386 art 2 s 27 -30; 1999 c 99 s 11 ; 2000 c 501 s 3 ; 2002 c 220 art 8 s 10 ; 2003 c 128 art 1 s 46 ; 2004 c 284 art 2 s 10 ; 2008 c 194 s 3 ; 2009 c 101 art 2 s 109
+1969 c 868 s 2 ; 1969 c 1129 art 10 s 2; 1973 c 207 s 1 ,4; 1974 c 406 s 60 ; 1975 c 382 s 2 ,3; 1977 c 455 s 78 ; 1979 c 333 s 75 ; 1980 c 433 s 1 ; 1985 c 248 s 70 ; 1Sp1985 c 13 s 204 -214; 1987 c 404 s 105 ; 1988 c 629 s 16 ; 1989 c 155 s 6 ; 1989 c 335 art 1 s 73 -78; 1995 c 220 s 70 ; 1996 c 305 art 3 s 7 ; 1997 c 187 art 5 s 11 ; 2Sp1997 c 3 s 13 ; 1998 c 254 art 1 s 20 ; 1998 c 386 art 2 s 27 -30; 1999 c 99 s 11 ; 2000 c 501 s 3 ; 2002 c 220 art 8 s 10 ; 2003 c 128 art 1 s 46 ; 2004 c 284 art 2 s 10 ; 2008 c 194 s 3 ; 2009 c 101 art 2 s 109 ; 2013 c 121 s 20
 
 85A.03 [Repealed, 1Sp1985 c 13 s 376 ]
 
