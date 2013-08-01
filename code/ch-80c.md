@@ -306,9 +306,13 @@ Such statement shall set forth the court and date of conviction or judgment, any
 
 To the extent that such document is currently accurate, any document filed under sections 80C.01 to 80C.22 may be incorporated by reference in a subsequent application filed under this section if it was filed within two years prior to the filing of such subsequent application or is otherwise available in the files of the commissioner.
 
+### Subd. 3. Withdrawal due to inactivity.
+
+If no activity occurs with respect to the public offering statement for a period of 120 days, the commissioner may declare by order the application withdrawn.
+
 ### History:
 
-1973 c 612 s 4 ; 1986 c 444 ; 1991 c 233 s 45
+1973 c 612 s 4 ; 1986 c 444 ; 1991 c 233 s 45 ; 2013 c 106 s 6
 
 ## 80C.05 REGISTRATION PROVISIONS.
 
