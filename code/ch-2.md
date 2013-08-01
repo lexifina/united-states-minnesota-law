@@ -308,6 +308,8 @@ LEGISLATIVE DISTRICTS
 
 2.393 | [Repealed, 2003 c 2 art 1 s 45 ]
 
+2.395 | THIRTY-NINTH DISTRICT.
+
 2.40 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
 2.401 | [Repealed, 1983 c 191 s 5 ]
@@ -348,7 +350,7 @@ LEGISLATIVE DISTRICTS
 
 2.443 | [Repealed, 2003 c 2 art 1 s 45 ]
 
-2.444 | FORTY-FIRST DISTRICT.
+2.444 | [Repealed, 2013 c 125 art 1 s 108 ; 2013 c 131 art 2 s 85 ]
 
 2.45 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -382,7 +384,7 @@ LEGISLATIVE DISTRICTS
 
 2.483 | [Repealed, 2003 c 2 art 1 s 45 ]
 
-2.484 | FORTY-FIFTH DISTRICT.
+2.484 | [Repealed, 2013 c 125 art 1 s 108 ; 2013 c 131 art 2 s 85 ]
 
 2.49 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -391,6 +393,8 @@ LEGISLATIVE DISTRICTS
 2.492 | [Repealed, 1991 c 246 s 69 ]
 
 2.493 | [Repealed, 2003 c 2 art 1 s 45 ]
+
+2.495 | FORTY-NINTH DISTRICT.
 
 2.50 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -680,9 +684,9 @@ Ex1966 c 1 s 1 ; 1983 c 191 s 3
 
 The representatives in the senate and house of representatives are apportioned throughout the state in 67 senate districts and 134 house of representatives districts. Each senate district is entitled to elect one senator and each house of representatives district is entitled to elect one representative.
 
-### Subd. 2. Definition.
+### Subd. 2.
 
-The terms "county," "town," "township," "city," "ward," "precinct," "census tract," "block," and "unorganized territory" when used in a description of a legislative district in section 2.444 or 2.484 , mean a geographical area established as such by law and as it existed for purposes of the 2000 federal census.
+[Repealed, 2013 c 125 art 1 s 108 ]
 
 ### History:
 
@@ -1048,6 +1052,26 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 
 2.393 [Repealed, 2003 c 2 art 1 s 45 ]
 
+## 2.395 THIRTY-NINTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Senate District 39 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012).
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012), Senate District 39, as described in that order, is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 39A consists of the district as described in that order, with the modification contained in file L39A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its Web site on March 9, 2012.
+
+(b) House of Representatives District 39B consists of that district as described in that order, with the modification contained in file L39B-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its Web site on March 9, 2012.
+
+### History:
+
+2013 c 131 art 2 s 1
+
+NOTE: This section, as added by Laws 2013, chapter 131, article 2, section 1, is effective for the state primary and state general elections conducted in 2014 for terms of office beginning on the first Monday in January 2015, and for all elections held thereafter. Laws 2013, chapter 131, article 2, section 1, the effective date.
+
 2.40 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
 2.40 MS 1961 [Repealed, Ex1966 c 1 s 71 ]
@@ -1098,23 +1122,7 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 
 2.443 [Repealed, 2003 c 2 art 1 s 45 ]
 
-## 2.444 FORTY-FIRST DISTRICT.
-
-### Subdivision 1. Senate district.
-
-Senate District 41 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
-
-### Subd. 2. House of representatives district.
-
-Notwithstanding the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002), Senate District 41, as described in that order, is divided into two house of representatives districts as follows:
-
-(a) House of Representatives District 41A consists of that portion of the city of Edina lying north of a line described as follows: commencing at the intersection of the western boundary of the city of Edina with Valley View Road, easterly along Valley View Road to the service road east of U.S. 169, southerly along the service road to Braemar Boulevard, easterly and northerly along Braemar Boulevard to Valley View Road, northeasterly along Valley View Road to Antrim Road, southerly along Antrim Road to West 70th Street, easterly along West 70th Street to France Avenue, southerly along France Avenue to Parklawn Avenue, easterly along Parklawn Avenue to York Avenue, northerly along York Avenue to the southern boundary of Independent School District No. 273, Edina, and easterly along the southern boundary of Independent School District No. 273 to the eastern boundary of the city of Edina.
-
-(b) House of Representatives District 41B consists of that portion of Senate District 41 not included in House of Representatives District 41A.
-
-### History:
-
-2004 c 170 s 1
+2.444 [Repealed, 2013 c 125 art 1 s 108 ; 2013 c 131 art 2 s 85 ]
 
 2.45 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1156,25 +1164,7 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Zachma
 
 2.483 [Repealed, 2003 c 2 art 1 s 45 ]
 
-## 2.484 FORTY-FIFTH DISTRICT.
-
-### Subdivision 1. Senate district.
-
-Senate District 45 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. C0-01-160 (March 19, 2002).
-
-### Subd. 2. House of representatives districts.
-
-Notwithstanding the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. C0-01-160 (March 19, 2002), Senate District 45, as described in that order, is divided into two house of representatives districts as follows:
-
-(a) House of Representatives District 45A consists of House of Representatives District 45A as described in that order, except for the portion of that House of Representatives District 45A described as follows:
-
-Beginning at the intersection of the center lines of 35th Avenue North and Nevada Avenue North, then south along the center line of Nevada Avenue North to the center line of 34th Avenue North, then west along the center line of 34th Avenue North to the center line of Winpark Drive, then north along the center line of Winpark Drive to the center line of 35th Avenue North, then west along the center line of 35th Avenue North to the center line of Winnetka Avenue North, then north along the center line of Winnetka Avenue North to the north municipal boundary line of Crystal, then west along that municipal boundary line to the west municipal boundary line of Crystal, then south along that municipal boundary line to the center line of 33rd Avenue North, then east along the center line of 33rd Avenue North to the center line of Wisconsin Avenue North, then north along the center line of Wisconsin Avenue North to the center line of 35th Avenue North, then east along the center line of 35th Avenue North to the center line of Utah Avenue North, then south along the center line of Utah Avenue North to the center line of 33rd Place North, then east along the center line of 33rd Place North to the center line of Winnetka Avenue North, then south along the center line of Winnetka Avenue North to the center line of 32nd Avenue North, then east along the center line of 32nd Avenue North to the center line of Nevada Avenue, then north along the center line of Nevada Avenue to the center line of Valley Place, then east along the center line of Valley Place to the center line of Louisiana Avenue North, then north along the center line of Louisiana Avenue North to the center line of 35th Avenue North, then west along the center line of 35th Avenue North to the center line of Nevada Avenue North, which was the place of beginning.
-
-(b) House of Representatives District 45B consists of that portion of Senate District 45 not included in House of Representatives District 45A.
-
-### History:
-
-1Sp2003 c 16 s 13
+2.484 [Repealed, 2013 c 125 art 1 s 108 ; 2013 c 131 art 2 s 85 ]
 
 2.49 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1185,6 +1175,26 @@ Beginning at the intersection of the center lines of 35th Avenue North and Nevad
 2.492 [Repealed, 1991 c 246 s 69 ]
 
 2.493 [Repealed, 2003 c 2 art 1 s 45 ]
+
+## 2.495 FORTY-NINTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Senate District 49 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012).
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012), Senate District 49 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 49A consists of the district as described in that order, with the modification contained in file L49A-2, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its Web site on March 28, 2012.
+
+(b) House of Representatives District 49B consists of the district as described in that order, with the modification contained in file L49B-2, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its Web site on March 28, 2012.
+
+### History:
+
+2013 c 131 art 2 s 2
+
+NOTE: This section, as added by Laws 2013, chapter 131, article 2, section 2, is effective for the state primary and state general elections conducted in 2014 for terms of office beginning on the first Monday in January 2015, and for all elections held thereafter. Laws 2013, chapter 131, article 2, section 2, the effective date.
 
 2.50 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
