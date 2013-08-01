@@ -612,9 +612,11 @@ The definitions in this subdivision apply to this section.
 
 (6) use reusable binding materials or staples and bind documents by methods that do not use glue;
 
-(7) use soy-based inks; and
+(7) use soy-based inks;
 
-(8) produce reports, publications, and periodicals that are readily recyclable within the state resource recovery program.
+(8) produce reports, publications, and periodicals that are readily recyclable within the state resource recovery program; and
+
+(9) purchase paper which has been made on a paper machine located in Minnesota.
 
 (b) Paragraph (a), clause (1), does not apply to coated paper that is made with at least 50 percent postconsumer material.
 
@@ -630,7 +632,7 @@ The definitions in this subdivision apply to this section.
 
 ### History:
 
-1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1
+1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1
 
 16B.123 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -1668,7 +1670,7 @@ A recipient to whom a direct appropriation is made for a capital improvement pro
 
 ### Subd. 5. Information technology.
 
-Agency requests for construction and remodeling funds shall include money for cost-effective information technology investments that would enable an agency to reduce its need for office space, provide more of its services electronically, and decentralize its operations. The Office of Enterprise Technology must review and approve the information technology portion of construction and major remodeling program plans before the plans are submitted to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee for their recommendations and the chair of the house of representatives Capital Investment Committee is notified as required by subdivision 1.
+Agency requests for construction and remodeling funds shall include money for cost-effective information technology investments that would enable an agency to reduce its need for office space, provide more of its services electronically, and decentralize its operations. The Office of MN.IT Services must review and approve the information technology portion of construction and major remodeling program plans before the plans are submitted to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee for their recommendations and the chair of the house of representatives Capital Investment Committee is notified as required by subdivision 1.
 
 ### Subd. 6. Information technology review precondition.
 
@@ -1676,7 +1678,7 @@ No state agency or department shall propose and the legislature shall not consid
 
 ### History:
 
-1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34
+1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
 ## 16B.34 INMATE LABOR.
 
