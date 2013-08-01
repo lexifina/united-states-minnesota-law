@@ -348,7 +348,7 @@ Except for group contracts or certificates, a subscriber's contract or other wri
 
 ### Subd. 5. Disabled dependents.
 
-A subscriber's individual contract or any group contract delivered or issued for delivery in this state and providing that coverage of a dependent child of the subscriber or a dependent child of a covered group member shall terminate upon attainment of a specified age shall also provide in substance that attainment of that age shall not terminate coverage while the child is (a) incapable of self-sustaining employment by reason of developmental disability, mental illness or disorder, or physical disability, and (b) chiefly dependent upon the subscriber or employee for support and maintenance, provided proof of incapacity and dependency is furnished by the subscriber within 31 days of attainment of the age, and subsequently as required by the corporation, but not more frequently than annually after a two-year period following attainment of the age. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this provision.
+A subscriber's individual contract or any group contract delivered or issued for delivery in this state and providing that coverage of a dependent child of the subscriber or a dependent child of a covered group member shall terminate upon attainment of a specified limiting age as defined in section 62Q.01 , subdivision 9, shall also provide in substance that attainment of that age shall not terminate coverage while the child is (a) incapable of self-sustaining employment by reason of developmental disability, mental illness or disorder, or physical disability, and (b) chiefly dependent upon the subscriber or employee for support and maintenance, provided proof of incapacity and dependency is furnished by the subscriber within 31 days of attainment of the limiting age as defined in section 62Q.01, subdivision 9 , and subsequently as required by the corporation, but not more frequently than annually after a two-year period following attainment of the age. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this provision.
 
 ### Subd. 5a. Maternity benefits.
 
@@ -402,7 +402,7 @@ No subscriber's individual contract or any group contract which provides for cov
 
 ### History:
 
-1971 c 568 s 14 ; 1973 c 303 s 3 ; 1973 c 494 s 5 ; 1973 c 651 s 2 ,3; 1975 c 323 s 3 ; 1976 c 121 s 4 ; 1980 c 589 s 26 ; 1983 c 247 s 32 ; 1986 c 444 ; 1986 c 455 s 13 ; 1995 c 258 s 37 ,38; 1996 c 446 art 1 s 40 ; 2003 c 40 s 3 ; 2004 c 288 art 3 s 4 ; 2005 c 56 s 1 ; 2006 c 255 s 17 ,18
+1971 c 568 s 14 ; 1973 c 303 s 3 ; 1973 c 494 s 5 ; 1973 c 651 s 2 ,3; 1975 c 323 s 3 ; 1976 c 121 s 4 ; 1980 c 589 s 26 ; 1983 c 247 s 32 ; 1986 c 444 ; 1986 c 455 s 13 ; 1995 c 258 s 37 ,38; 1996 c 446 art 1 s 40 ; 2003 c 40 s 3 ; 2004 c 288 art 3 s 4 ; 2005 c 56 s 1 ; 2006 c 255 s 17 ,18; 2013 c 84 art 1 s 32
 
 62C.141 [Repealed, 1995 c 207 art 10 s 25 ]
 
@@ -414,7 +414,7 @@ No subscriber contract of a nonprofit health service plan corporation which, in 
 
 ### Subd. 2. Conversion privilege.
 
-Every subscriber contract, other than a contract whose continuance is contingent upon continued employment or membership, which contains a provision for termination of coverage of the spouse upon dissolution of marriage shall contain a provision allowing a former spouse and dependent children of a subscriber, without providing evidence of insurability, to obtain from the corporation at the expiration of any continuation of coverage required under subdivision 2a or section 62A.146 , or upon termination of coverage by reason of an entry of a valid decree of dissolution which does not require the insured to provide continued coverage for the former spouse, an individual subscriber contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3, provided application is made to the corporation within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate fee. A subscriber contract providing reduced benefits at a reduced fee may be accepted by the former spouse and dependent children in lieu of the optional coverage otherwise required by this subdivision. The individual subscriber contract shall be renewable at the option of the former spouse as long as the former spouse is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual subscriber contract shall apply to the former spouse's original age at entry and shall apply equally to all similar contracts issued by the corporation.
+An individual subscriber contract issued as conversion coverage shall be renewable at the option of the former spouse as long as the former spouse is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual subscriber contract shall apply to the former spouse's original age at entry and shall apply equally to all similar contracts issued as conversion coverage by the corporation.
 
 ### Subd. 2a. Continuation privilege.
 
@@ -434,7 +434,7 @@ Subdivisions 2 and 2a apply to every subscriber contract which is delivered, iss
 
 ### History:
 
-1977 c 186 s 2 ; 1982 c 555 s 9 ; 1982 c 642 s 15 ; 1990 c 403 s 9 ; 1992 c 564 art 4 s 9 ; 2000 c 483 s 13
+1977 c 186 s 2 ; 1982 c 555 s 9 ; 1982 c 642 s 15 ; 1990 c 403 s 9 ; 1992 c 564 art 4 s 9 ; 2000 c 483 s 13 ; 2013 c 84 art 1 s 33
 
 62C.143 [Repealed, 1995 c 207 art 10 s 25 ]
 
