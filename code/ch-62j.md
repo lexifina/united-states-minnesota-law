@@ -212,7 +212,7 @@ MEDICAL EDUCATION AND RESEARCH
 
 62J.692 | MEDICAL EDUCATION.
 
-62J.693 | MEDICAL RESEARCH.
+62J.693 | [Repealed, 2013 c 108 art 12 s 109 ]
 
 62J.694 | [Repealed, 2006 c 282 art 14 s 15 ]
 
@@ -1460,7 +1460,7 @@ To meet the requirements of subdivision 1, hospitals and health care providers m
 
 ### Subd. 6. State agency information system.
 
-Development of state agency information systems necessary to implement this section is subject to the authority of the Office of Enterprise Technology in chapter 16E, including, but not limited to:
+Development of state agency information systems necessary to implement this section is subject to the authority of the Office of MN.IT Services in chapter 16E, including, but not limited to:
 
 (1) evaluation and approval of the system as specified in section 16E.03 , subdivisions 3 and 4;
 
@@ -1554,7 +1554,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### Subd. 15. Appeals review process.
 
-(a) Upon receipt of an appeal notice satisfying subdivision 14, the commissioner shall review the appeal and issue a written appeal determination on each appealed item with 90 days. Upon mutual agreement, the commissioner and the provider may extend the time for issuing a determination for a specified period. The commissioner shall notify the provider by first class mail of the appeal determination. The appeal determination takes effect upon the date of issuance specified in the determination.
+(a) Upon receipt of an appeal notice satisfying subdivision 14, the commissioner shall review the appeal and issue a written appeal determination on each appealed item with 90 days. Upon mutual agreement, the commissioner and the provider may extend the time for issuing a determination for a specified period. The commissioner shall notify the provider of the appeal determination. The appeal determination takes effect upon the date of issuance specified in the determination.
 
 (b) In reviewing the appeal, the commissioner may request additional written or oral information from the provider.
 
@@ -1570,7 +1570,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -2316,7 +2316,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 (b) The instructions and definitions for the use of the uniform billing form CMS 1450 shall be in accordance with the uniform billing form manual specified by the commissioner. In promulgating these instructions, the commissioner may utilize the manual developed by the National Uniform Billing Committee.
 
-(c) Services to be billed using the uniform billing form CMS 1450 include: institutional inpatient hospital services and distinct units in the hospital such as psychiatric unit services, physical therapy unit services, swing bed (SNF) services, inpatient state psychiatric hospital services, inpatient skilled nursing facility services, home health services (Medicare part A), and hospice services; ancillary services, where benefits are exhausted or patient has no Medicare part A, from hospitals, state psychiatric hospitals, skilled nursing facilities, ICF/MR's, and home health (Medicare part B); institutional owned or operated outpatient services such as waivered services, hospital outpatient services, including ambulatory surgical center services, hospital referred laboratory services, hospital-based ambulance services, and other hospital outpatient services, skilled nursing facilities, home health, freestanding renal dialysis centers, comprehensive outpatient rehabilitation facilities (CORF), outpatient rehabilitation facilities (ORF), rural health clinics, federally qualified health centers, and community mental health centers; home health services such as home health intravenous therapy providers and hospice; and any other health care provider certified by the Medicare program to use this form.
+(c) Services to be billed using the uniform billing form CMS 1450 include: institutional inpatient hospital services and distinct units in the hospital such as psychiatric unit services, physical therapy unit services, swing bed (SNF) services, inpatient state psychiatric hospital services, inpatient skilled nursing facility services, home health services (Medicare part A), and hospice services; ancillary services, where benefits are exhausted or patient has no Medicare part A, from hospitals, state psychiatric hospitals, skilled nursing facilities, ICFs/DD, and home health (Medicare part B); institutional owned or operated outpatient services such as waivered services, hospital outpatient services, including ambulatory surgical center services, hospital referred laboratory services, hospital-based ambulance services, and other hospital outpatient services, skilled nursing facilities, home health, freestanding renal dialysis centers, comprehensive outpatient rehabilitation facilities (CORF), outpatient rehabilitation facilities (ORF), rural health clinics, federally qualified health centers, and community mental health centers; home health services such as home health intravenous therapy providers and hospice; and any other health care provider certified by the Medicare program to use this form.
 
 (d) On and after January 1, 1996, a mother and newborn child must be billed separately, and must not be combined on one claim form.
 
@@ -2350,7 +2350,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### History:
 
-1994 c 625 art 9 s 3 ; 2000 c 460 s 4 -6; 1Sp2003 c 14 art 7 s 14 ,15; 2005 c 106 s 3 -5; 2007 c 147 art 9 s 6 ,7; 2008 c 305 s 3 -5
+1994 c 625 art 9 s 3 ; 2000 c 460 s 4 -6; 1Sp2003 c 14 art 7 s 14 ,15; 2005 c 106 s 3 -5; 2007 c 147 art 9 s 6 ,7; 2008 c 305 s 3 -5; 2013 c 125 art 1 s 107
 
 ## 62J.53 ACCEPTANCE OF UNIFORM BILLING FORMS BY GROUP PURCHASERS.
 
@@ -2948,11 +2948,11 @@ The legislature finds that medical education and research are important to the h
 
 For purposes of this section, the following definitions apply:
 
-(a) "Accredited clinical training" means the clinical training provided by a medical education program that is accredited through an organization recognized by the Department of Education, the Centers for Medicare and Medicaid Services, or another national body who reviews the accrediting organizations for multiple disciplines and whose standards for recognizing accrediting organizations are reviewed and approved by the commissioner of health in consultation with the Medical Education and Research Advisory Committee.
+(a) "Accredited clinical training" means the clinical training provided by a medical education program that is accredited through an organization recognized by the Department of Education, the Centers for Medicare and Medicaid Services, or another national body who reviews the accrediting organizations for multiple disciplines and whose standards for recognizing accrediting organizations are reviewed and approved by the commissioner of health.
 
 (b) "Commissioner" means the commissioner of health.
 
-(c) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), and physician assistants.
+(c) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
 
 (d) "Sponsoring institution" means a hospital, school, or consortium located in Minnesota that sponsors and maintains primary organizational and financial responsibility for a clinical medical education program in Minnesota and which is accountable to the accrediting body.
 
@@ -2968,7 +2968,7 @@ For purposes of this section, the following definitions apply:
 
 ### Subd. 3. Application process.
 
-(a) A clinical medical education program conducted in Minnesota by a teaching institution to train physicians, doctor of pharmacy practitioners, dentists, chiropractors, or physician assistants is eligible for funds under subdivision 4 if the program:
+(a) A clinical medical education program conducted in Minnesota by a teaching institution to train physicians, doctor of pharmacy practitioners, dentists, chiropractors, physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, or community health workers is eligible for funds under subdivision 4 if the program:
 
 (1) is funded, in part, by patient care revenues;
 
@@ -3000,25 +3000,35 @@ For purposes of this section, the following definitions apply:
 
 ### Subd. 4. Distribution of funds.
 
-(a) The commissioner shall annually distribute the available medical education funds to all qualifying applicants based on a distribution formula that reflects a summation of two factors:
+(a) The commissioner shall annually distribute the available medical education funds to all qualifying applicants based on a public program volume factor, which is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool.
 
-(1) a public program volume factor, which is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool; and
+Public program revenue for the distribution formula includes revenue from medical assistance, prepaid medical assistance, general assistance medical care, and prepaid general assistance medical care. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under this paragraph, total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students. Training sites whose training site level grant is less than $5,000, based on the formula described in this paragraph, or that train fewer than 0.1 FTE eligible trainees, are ineligible for funds available under this subdivision. No training sites shall receive a grant per FTE trainee that is in excess of the 95th percentile grant per FTE across all eligible training sites; grants in excess of this amount will be redistributed to other eligible sites based on the formula described in this paragraph.
 
-(2) a supplemental public program volume factor, which is determined by providing a supplemental payment of 20 percent of each training site's grant to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment.
+(b) For funds distributed in fiscal years 2014 and 2015, the distribution formula shall include a supplemental public program volume factor, which is determined by providing a supplemental payment to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. The supplemental public program volume factor shall be equal to ten percent of each training site's grant for funds distributed in fiscal year 2014 and for funds distributed in fiscal year 2015. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment. For fiscal year 2016 and beyond, the distribution of funds shall be based solely on the public program volume factor as described in paragraph (a).
 
-Public program revenue for the distribution formula includes revenue from medical assistance, prepaid medical assistance, general assistance medical care, and prepaid general assistance medical care. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under paragraph (a), total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students. Training sites whose training site level grant is less than $1,000, based on the formula described in this paragraph, are ineligible for funds available under this subdivision.
+(c) Of available medical education funds, $1,000,000 shall be distributed each year for grants to family medicine residency programs located outside the seven-county metropolitan area, as defined in section 473.121, subdivision 4 , focused on eduction and training of family medicine physicians to serve communities outside the metropolitan area. To be eligible for a grant under this paragraph, a family medicine residency program must demonstrate that over the most recent three calendar years, at least 25 percent of its residents practice in Minnesota communities outside the metropolitan area. Grant funds must be allocated proportionally based on the number of residents per eligible residency program.
 
-(b) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
+(d) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
 
-(c) Funds shall be distributed to the sponsoring institutions indicating the amount to be distributed to each of the sponsor's clinical medical education programs based on the criteria in this subdivision and in accordance with the commissioner's approval letter. Each clinical medical education program must distribute funds allocated under paragraph (a) to the training sites as specified in the commissioner's approval letter. Sponsoring institutions, which are accredited through an organization recognized by the Department of Education or the Centers for Medicare and Medicaid Services, may contract directly with training sites to provide clinical training. To ensure the quality of clinical training, those accredited sponsoring institutions must:
+(e) Funds shall be distributed to the sponsoring institutions indicating the amount to be distributed to each of the sponsor's clinical medical education programs based on the criteria in this subdivision and in accordance with the commissioner's approval letter. Each clinical medical education program must distribute funds allocated under paragraphs (a) and (b) to the training sites as specified in the commissioner's approval letter. Sponsoring institutions, which are accredited through an organization recognized by the Department of Education or the Centers for Medicare and Medicaid Services, may contract directly with training sites to provide clinical training. To ensure the quality of clinical training, those accredited sponsoring institutions must:
 
 (1) develop contracts specifying the terms, expectations, and outcomes of the clinical training conducted at sites; and
 
 (2) take necessary action if the contract requirements are not met. Action may include the withholding of payments under this section or the removal of students from the site.
 
-(d) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
+(f) Use of funds is limited to expenses related to clinical training program costs for eligible programs.
 
-(e) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
+(g) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
+
+(h) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
+
+### Subd. 4a. Alternative distribution.
+
+If federal approval is not received for the formula described in subdivision 4, paragraphs (a) and (b), 100 percent of available medical education and research funds shall be distributed based on a distribution formula that reflects a summation of two factors:
+
+(1) a public program volume factor, that is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool; and
+
+(2) a supplemental public program volume factor, that is determined by providing a supplemental payment of 20 percent of each training site's grant to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment.
 
 ### Subd. 5. Report.
 
@@ -3028,15 +3038,15 @@ Public program revenue for the distribution formula includes revenue from medica
 
 (1) the total number of eligible trainee FTEs in each clinical medical education program;
 
-(2) the name of each funded program and, for each program, the dollar amount distributed to each training site;
+(2) the name of each funded program and, for each program, the dollar amount distributed to each training site and a training site expenditure report;
 
 (3) documentation of any discrepancies between the initial grant distribution notice included in the commissioner's approval letter and the actual distribution;
 
 (4) a statement by the sponsoring institution stating that the completed grant verification report is valid and accurate; and
 
-(5) other information the commissioner, with advice from the advisory committee, deems appropriate to evaluate the effectiveness of the use of funds for medical education.
+(5) other information the commissioner deems appropriate to evaluate the effectiveness of the use of funds for medical education.
 
-(c) By February 15 of each year, the commissioner, with advice from the advisory committee, shall provide an annual summary report to the legislature on the implementation of this section.
+(c) Each year, the commissioner shall provide an annual summary report to the legislature on the implementation of this section.
 
 ### Subd. 6. Other available funds.
 
@@ -3086,7 +3096,7 @@ The commissioner shall use physician clinic rates where possible to maximize fed
 
 ### Subd. 9. Review of eligible providers.
 
-The commissioner and the Medical Education and Research Costs Advisory Committee may review provider groups included in the definition of a clinical medical education program to assure that the distribution of the funds continue to be consistent with the purpose of this section. The results of any such reviews must be reported to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance.
+The commissioner may review provider groups included in the definition of a clinical medical education program to assure that the distribution of the funds continue to be consistent with the purpose of this section. The results of any such reviews must be reported to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance.
 
 ### Subd. 10.
 
@@ -3094,23 +3104,9 @@ The commissioner and the Medical Education and Research Costs Advisory Committee
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9
 
-## 62J.693 MEDICAL RESEARCH.
-
-### Subdivision 1. Definitions.
-
-For purposes of this section, health care research means approved clinical, outcomes, and health services investigations.
-
-### Subd. 2. Grant application process.
-
-(a) The commissioner of health shall make recommendations for a process for the submission, review, and approval of research grant applications. The process shall give priority for grants to applications that are intended to gather preliminary data for submission for a subsequent proposal for funding from a federal agency or foundation, which awards research money on a competitive, peer-reviewed basis. Grant recipients must be able to demonstrate the ability to comply with federal regulations on human subjects research in accordance with Code of Federal Regulations, title 45, section 46, and shall conduct the proposed research. Grants may be awarded to the University of Minnesota, the Mayo Clinic, or any other public or private organization in the state involved in medical research. The commissioner shall report to the legislature by January 15, 2000, with recommendations.
-
-(b) The commissioner may appoint a research advisory committee to provide advice and oversight on the grant application process. If the commissioner appoints a research advisory committee, the committee shall be governed by section 15.059 for membership terms and removal of members.
-
-### History:
-
-1999 c 245 art 2 s 11 ; 2007 c 133 art 3 s 1
+62J.693 [Repealed, 2013 c 108 art 12 s 109 ]
 
 62J.694 [Repealed, 2006 c 282 art 14 s 15 ]
 
