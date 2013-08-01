@@ -206,7 +206,7 @@ Whenever the United States of America, pursuant to federal law or any rule or re
 
 ### Subd. 2. State agency named to act instead.
 
-The governor may designate a state agency or agencies to act for the governor in applying for, receiving, and accepting federal funds under the provisions of subdivision 1. Such designation of a state department or agency shall be filed in the Office of the Secretary of State.
+The governor may designate a state agency or agencies to act for the governor in applying for, receiving, and accepting federal funds under the provisions of subdivision 1.
 
 ### Subd. 3. Federal and state law; appropriation of funds.
 
@@ -214,7 +214,7 @@ The governor or any state department or agency designated by the governor shall 
 
 ### History:
 
-1965 c 901 s 87 ; 1986 c 444 ; 1998 c 366 s 16
+1965 c 901 s 87 ; 1986 c 444 ; 1998 c 366 s 16 ; 2013 c 134 s 8
 
 ## 4.071 OIL OVERCHARGE MONEY.
 
