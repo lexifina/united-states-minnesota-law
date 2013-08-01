@@ -76,11 +76,11 @@ Specific powers and duties of the council are to:
 
 ### Subd. 4. Expiration.
 
-This section expires on June 30, 2013.
+This section expires on June 30, 2018.
 
 ### History:
 
-1997 c 183 art 3 s 2 ; 2001 c 6 s 1 -3; 2003 c 107 s 27 ; 2003 c 130 s 12 ; 2003 c 133 art 2 s 1 ; 2007 c 144 art 2 s 2 ; 2008 c 297 art 1 s 22
+1997 c 183 art 3 s 2 ; 2001 c 6 s 1 -3; 2003 c 107 s 27 ; 2003 c 130 s 12 ; 2003 c 133 art 2 s 1 ; 2007 c 144 art 2 s 2 ; 2008 c 297 art 1 s 22 ; 2013 c 114 art 2 s 52
 
 ## 41D.02 AGRICULTURE EDUCATION GRANT PROGRAM.
 
