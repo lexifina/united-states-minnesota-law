@@ -94,7 +94,7 @@ FISHING METHODS
 
 97C.345 | RESTRICTIONS ON USE AND POSSESSION OF NETS AND SPEARS.
 
-97C.346 | PROHIBITION ON RETURNING CERTAIN NETTED ROUGH FISH TO WATERS.
+97C.346 | [Repealed, 2013 c 121 s 59 ]
 
 97C.347 | [Repealed, 1988 c 588 s 17 ]
 
@@ -1026,7 +1026,7 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 ## 97C.341 CERTAIN AQUATIC LIFE PROHIBITED FOR BAIT.
 
-(a) A person may not use live minnows imported from outside of the state, game fish, goldfish, or carp for bait. The commissioner may, by written order published in the State Register, authorize use of game fish eggs as bait and prescribe restrictions on their use. The order is exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) A person may not use live minnows imported from outside of the state, game fish, goldfish, or carp for bait. Notwithstanding paragraphs (b) and (d), the commissioner may adopt rules to authorize the use of game fish eggs as bait in Lake Superior and its tributaries below the posted boundaries and prescribe restrictions on their use.
 
 (b) A person may not import or possess live, frozen, or processed bait from known waters where viral hemorrhagic septicemia has been identified as being present: (1) unless the bait has been processed to inactivate viral hemorrhagic septicemia in a manner prescribed by rules adopted by the commissioner; or (2) except as provided in paragraph (c). For purposes of this paragraph, "bait" includes fish, aquatic worms, amphibians, invertebrates, and insects used for taking wild animals in waters of the state.
 
@@ -1050,7 +1050,7 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 ### History:
 
-1986 c 386 art 3 s 30 ; 2008 c 307 s 14 ; 1Sp2011 c 2 art 5 s 61 ; 2012 c 272 s 26
+1986 c 386 art 3 s 30 ; 2008 c 307 s 14 ; 1Sp2011 c 2 art 5 s 61 ; 2012 c 272 s 26 ; 2013 c 121 s 46
 
 ## 97C.342 CERTIFICATION THAT FROZEN OR DEAD FISH BAIT ARE DISEASE FREE.
 
@@ -1118,13 +1118,13 @@ A person on, or taking wild animals in, waters of the state with frozen or dead 
 
 ### Subdivision 1. Period when use prohibited.
 
-Except as specifically authorized, a person may not take fish from the third Monday in February to April 30 with a spear, fish trap, net, dip net, seine, or other device capable of taking fish.
+Except as specifically authorized, a person may not take fish with a spear from the third Monday in February to the Friday before the last Saturday in April and may not take fish with a fish trap, net, dip net, seine, or other device capable of taking fish from the third Monday in February to April 30.
 
 ### Subd. 2. Possession.
 
 (a) Except as specifically authorized, a person may not possess a spear, fish trap, net, dip net, seine, or other device capable of taking fish on or near any waters. Possession includes personal possession and in a vehicle.
 
-(b) A person may possess spears, dip nets, and spear guns allowed under section 97C.381 on or near waters between sunrise and sunset from May 1 to the last Sunday in February, or as otherwise prescribed by the commissioner.
+(b) A person may possess dip nets and spear guns allowed under section 97C.381 on or near waters between sunrise and sunset from May 1 to the last Sunday in February, or as otherwise prescribed by the commissioner. A person may possess a spear on or near waters between sunrise and sunset from the last Saturday in April to the last Sunday in February, or as otherwise prescribed by the commissioner.
 
 ### Subd. 3. Dip nets.
 
@@ -1150,15 +1150,9 @@ The commissioner may adopt rules to regulate the use of nets to take fish.
 
 ### History:
 
-1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57
+1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48
 
-## 97C.346 PROHIBITION ON RETURNING CERTAIN NETTED ROUGH FISH TO WATERS.
-
-A person may not release carp or buffalo taken by netting back into the water.
-
-### History:
-
-2009 c 176 art 2 s 58
+97C.346 [Repealed, 2013 c 121 s 59 ]
 
 97C.347 [Repealed, 1988 c 588 s 17 ]
 
@@ -1272,25 +1266,39 @@ Nonresidents may spear from a fish house or dark house.
 
 ## 97C.375 TAKING ROUGH FISH BY SPEARING.
 
-A resident or nonresident may take rough fish by spearing during the times, in waters, and in the manner prescribed by the commissioner.
+(a) A resident or nonresident may take rough fish by spearing according to paragraph (b) and during the times, in waters, and in the manner prescribed by the commissioner.
+
+(b) Suckers may be taken by spearing from the last Saturday in April through the last Sunday in February.
 
 ### History:
 
-1986 c 386 art 3 s 37 ; 1993 c 269 s 26 ; 2009 c 176 art 2 s 61
+1986 c 386 art 3 s 37 ; 1993 c 269 s 26 ; 2009 c 176 art 2 s 61 ; 2013 c 121 s 49
 
 ## 97C.376 BOW FISHING.
 
 ### Subdivision 1. Season.
 
-The bow fishing season for residents and nonresidents is from May 1 to the last Sunday in February at any time of the day.
+(a) The regular bow fishing season for residents and nonresidents is from the last Saturday in April to the last Sunday in February at any time of the day.
+
+(b) The early bow fishing season for residents and nonresidents is open only south of State Highway 210 from the Monday after the last Sunday in February to the Friday before the last Saturday in April at any time of the day. During the early season, a person may bow fish:
+
+(1) only from a boat; and
+
+(2) only while on a lake or on the Mississippi, Minnesota, or St. Croix River.
 
 ### Subd. 2. Possession of bows and arrows.
 
-A person may possess bows and arrows for the purposes of bow fishing on or within 100 feet of waters at any time from May 1 to the last Sunday in February, subject to local ordinances. A person must take reasonable measures to retrieve arrows and wounded fish.
+A person may possess bows and arrows for the purposes of bow fishing on or within 100 feet of waters at any time from the last Saturday in April to the last Sunday in February and at other times on lakes and rivers south of State Highway 210 as specified in subdivision 1, paragraph (b), subject to local ordinances. A person must take reasonable measures to retrieve arrows and wounded fish.
 
 ### Subd. 3. Nighttime restrictions on motors.
 
-From sunset to sunrise, a person bow fishing with the assistance of a gasoline-powered motor must use a four-stroke engine powered generator. The noise limits for total noise while bow fishing from sunset to sunrise shall not exceed a noise level of 65 decibels on the A scale measured at a distance of 50 feet from the motorboat or equivalent noise levels at other distances as specified by the commissioner in a pass-by test or 67 decibels on the A scale measured at idle in a stationary test at least four feet above the water and at least four feet behind the transom of the motorboat being tested. The noise levels under section 86B.321 apply to persons traveling to and from bow fishing sites from sunset to sunrise.
+(a) From sunset to sunrise, the noise limits for total noise while bow fishing must not exceed a noise level of 65 decibels on the A scale measured at a distance of 50 feet from the motorboat or equivalent noise levels at other distances as specified by the commissioner in a pass-by test.
+
+(b) The noise limits under paragraph (a) shall be determined under a test procedure approved by the commissioner under section 86B.321, subdivision 2 .
+
+(c) The noise limits in paragraph (a) do not preclude enforcement of other laws relating to motorboat noise.
+
+(d) The noise levels under section 86B.321 apply to persons traveling to and from bow fishing sites from sunset to sunrise.
 
 ### Subd. 4. Nighttime structure and campground setback requirements.
 
@@ -1302,7 +1310,7 @@ Rough fish taken by bow fishing shall not be returned to the water and rough fis
 
 ### History:
 
-2009 c 176 art 2 s 62
+2009 c 176 art 2 s 62 ; 2013 c 121 s 50 -52
 
 ## 97C.381 HARPOONING ROUGH FISH.
 
