@@ -116,11 +116,11 @@ The authority must comply with all applicable laws and rules relating to quarant
 
 ## 32C.04 ACCOUNTS; AUDITS.
 
-The authority may establish funds and accounts that it determines to be reasonable and necessary to conduct the business of the authority. The board shall provide for and pay the cost of an independent annual audit of its official books and records by the state auditor. A copy of this audit must be filed with the secretary of state.
+The authority may establish funds and accounts that it determines to be reasonable and necessary to conduct the business of the authority. The board shall be subject to audit by the legislative auditor. A copy of an audit must be filed with the secretary of state.
 
 ### History:
 
-2012 c 244 art 1 s 37
+2012 c 244 art 1 s 37 ; 2013 c 142 art 3 s 26
 
 ## 32C.05 ANNUAL REPORT.
 
