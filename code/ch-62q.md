@@ -62,6 +62,8 @@ Section | Headnote
 
 62Q.185 | GUARANTEED RENEWABILITY; LARGE EMPLOYER GROUP.
 
+62Q.186 | PROHIBITION ON RESCISSIONS OF HEALTH PLANS.
+
 62Q.188 | FLEXIBLE BENEFITS PLANS.
 
 62Q.19 | ESSENTIAL COMMUNITY PROVIDERS.
@@ -94,6 +96,8 @@ Section | Headnote
 
 62Q.45 | COVERAGE FOR OUT-OF-AREA PRIMARY CARE.
 
+62Q.46 | PREVENTIVE ITEMS AND SERVICES.
+
 62Q.47 | ALCOHOLISM, MENTAL HEALTH, AND CHEMICAL DEPENDENCY SERVICES.
 
 62Q.471 | EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
@@ -108,6 +112,8 @@ Section | Headnote
 
 62Q.525 | COVERAGE FOR OFF-LABEL DRUG USE.
 
+62Q.526 | COVERAGE FOR PARTICIPATION IN APPROVED CLINICAL TRIALS.
+
 62Q.527 | NONFORMULARY ANTIPSYCHOTIC DRUGS; REQUIRED COVERAGE.
 
 62Q.53 | MENTAL HEALTH COVERAGE; MEDICALLY NECESSARY CARE.
@@ -121,6 +127,8 @@ Section | Headnote
 62Q.55 | EMERGENCY SERVICES.
 
 62Q.56 | CONTINUITY OF CARE.
+
+62Q.57 | DESIGNATION OF PRIMARY CARE PROVIDER.
 
 62Q.58 | ACCESS TO SPECIALTY CARE.
 
@@ -137,6 +145,8 @@ Section | Headnote
 62Q.675 | HEARING AIDS; PERSONS 18 OR YOUNGER.
 
 62Q.676 | MEDICATION THERAPY MANAGEMENT.
+
+62Q.677 | LIFETIME AND ANNUAL LIMITS.
 
 COMPLAINT RESOLUTION
 
@@ -192,6 +202,10 @@ DENTAL PLANS
 
 62Q.80 | COMMUNITY-BASED HEALTH CARE COVERAGE PROGRAM.
 
+62Q.81 | ESSENTIAL HEALTH BENEFIT PACKAGE REQUIREMENTS.
+
+62Q.82 | BENEFITS AND COVERAGE EXPLANATION.
+
 62Q.001 MS 2006 [Renumbered 15.001 ]
 
 ## 62Q.01 DEFINITIONS.
@@ -200,13 +214,63 @@ DENTAL PLANS
 
 For purposes of this chapter, the terms defined in this section have the meanings given.
 
+### Subd. 1a. Affordable Care Act.
+
+"Affordable Care Act" means the Affordable Care Act as defined in section 62A.011, subdivision 1a .
+
+### Subd. 1b. Bona fide association.
+
+"Bona fide association" means an association that meets all of the following criteria:
+
+(1) serves a single profession that requires a significant amount of education, training, or experience, or a license or certificate from a state authority to practice that profession;
+
+(2) has been actively in existence for five years;
+
+(3) has a constitution and bylaws or other analogous governing documents;
+
+(4) has been formed and maintained in good faith for purposes other than obtaining insurance;
+
+(5) is not owned or controlled by a health plan company or affiliated with a health plan company;
+
+(6) does not condition membership in the association on any health status-related factor;
+
+(7) has at least 1,000 members if it is a national association, 500 members if it is a state association, or 200 members if it is a local association;
+
+(8) all members and dependents of members are eligible for coverage regardless of any health status-related factor;
+
+(9) does not make health plans offered through the association available other than in connection with a member of the association;
+
+(10) is governed by a board of directors and sponsors an annual meeting of its members; and
+
+(11) produces only market association memberships, accepts applications for membership, or signs up members in the professional association where the subject individuals are actively engaged in, or directly related to, the profession represented by the association.
+
 ### Subd. 2. Commissioner.
 
 "Commissioner" means the commissioner of health for purposes of regulating health maintenance organizations, and community integrated service networks, or the commissioner of commerce for purposes of regulating all other health plan companies. For all other purposes, "commissioner" means the commissioner of health.
 
-### Subd. 2a. Enrollee.
+### Subd. 2a.
+
+MS 2012 [Renumbered subd 2b]
+
+### Subd. 2a. Dependent child to the limiting age.
+
+"Dependent child to the limiting age" or "dependent children to the limiting age" means those individuals who are eligible and covered as a dependent child under the terms of a health plan who have not yet attained 26 years of age. A health plan company must not deny or restrict eligibility for a dependent child to the limiting age based on financial dependency, residency, marital status, or student status. For coverage under plans offered by the Minnesota Comprehensive Health Association, dependent to the limiting age means dependent as defined in section 62A.302, subdivision 3 . Notwithstanding the provisions in this subdivision, a health plan may include:
+
+(1) eligibility requirements regarding the absence of other health plan coverage as permitted by the Affordable Care Act for grandfathered plan coverage; or
+
+(2) an age greater than 26 in its policy, contract, or certificate of coverage.
+
+### Subd. 2b. Enrollee.
 
 "Enrollee" means a natural person covered by a health plan and includes an insured, policyholder, subscriber, contract holder, member, covered person, or certificate holder.
+
+### Subd. 2c. Grandfathered plan.
+
+"Grandfathered plan" means a health plan as defined in section 62A.011, subdivision 1b .
+
+### Subd. 2d. Group health plan.
+
+"Group health plan" means a group health plan as defined in section 62A.011, subdivision 1c .
 
 ### Subd. 3. Health plan.
 
@@ -224,6 +288,14 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 "High deductible health plans" means those health coverage plans issued by a health plan company as defined under the provisions of sections 220 and 223 of the Internal Revenue Code of 1986, and implementing regulations.
 
+### Subd. 4b. Individual health plan.
+
+"Individual health plan" means an individual health plan as defined in section 62A.011, subdivision 4 .
+
+### Subd. 4c. Life-threatening condition.
+
+"Life-threatening condition" means a disease or condition from which the likelihood of death is probable unless the course of the disease or condition is interrupted.
+
 ### Subd. 5. Managed care organization.
 
 "Managed care organization" means: (1) a health maintenance organization operating under chapter 62D; (2) a community integrated service network as defined under section 62N.02, subdivision 4a ; or (3) an insurance company licensed under chapter 60A, nonprofit health service plan corporation operating under chapter 62C, fraternal benefit society operating under chapter 64B, or any other health plan company, to the extent that it covers health care services delivered to Minnesota residents through a preferred provider organization or a network of selected providers.
@@ -232,9 +304,13 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 "Medicare-related coverage" means a policy, contract, or certificate issued as a supplement to Medicare, regulated under sections 62A.3099 to 62A.44 , including Medicare select coverage; policies, contracts, or certificates that supplement Medicare issued by health maintenance organizations; or policies, contracts, or certificates governed by sections 1833 (known as "cost" or "HCPP" contracts), 1851 to 1859 (Medicare Advantage), 1860D (Medicare Part D), or 1876 (known as "TEFRA" or "risk" contracts) of the federal Social Security Act, United States Code, title 42, section 1395, et seq., as amended; or Section 4001 of the Balanced Budget Act of 1997 (BBA)(Public Law 105-33), Sections 1851 to 1859 of the Social Security Act establishing Part C of the Medicare program, known as the "Medicare Advantage program."
 
+### Subd. 7. Primary care provider.
+
+"Primary care provider" means a health care professional who specializes in the practice of family medicine, general internal medicine, obstetrics and gynecology, or general pediatrics and is a licensed physician, a licensed and certified advanced practice registered nurse, or a licensed physician assistant.
+
 ### History:
 
-1994 c 625 art 2 s 14 ; 1995 c 234 art 2 s 2 -6; art 3 s 5; 1997 c 225 art 2 s 37 -39,62; 1998 c 254 art 1 s 15 ; 2001 c 215 s 26 ; 2004 c 268 s 7 ; 2005 c 17 art 1 s 14 ; art 3 s 2
+1994 c 625 art 2 s 14 ; 1995 c 234 art 2 s 2 -6; art 3 s 5; 1997 c 225 art 2 s 37 -39,62; 1998 c 254 art 1 s 15 ; 2001 c 215 s 26 ; 2004 c 268 s 7 ; 2005 c 17 art 1 s 14 ; art 3 s 2; 2013 c 84 art 1 s 60 -67
 
 ## 62Q.02 APPLICABILITY OF CHAPTER.
 
@@ -250,11 +326,17 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ## 62Q.021 FEDERAL ACT; COMPLIANCE REQUIRED.
 
-Each health plan company shall comply with the federal Health Insurance Portability and Accountability Act of 1996, including any federal regulations adopted under that act, to the extent that it imposes a requirement that applies in this state and that is not also required by the laws of this state. This section does not require compliance with any provision of the federal act prior to the effective date provided for that provision in the federal act. The commissioner shall enforce this section.
+### Subdivision 1. Compliance with 1996 federal law.
+
+Each health plan company shall comply with the federal Health Insurance Portability and Accountability Act of 1996, including any federal regulations adopted under that act, to the extent that it imposes a requirement that applies in this state and that is not also required by the laws of this state. This section does not require compliance with any provision of the federal act prior to the effective date provided for that provision in the federal act. The commissioner shall enforce this subdivision.
+
+### Subd. 2. Compliance with 2010 federal law.
+
+Each health plan company shall comply with the Affordable Care Act to the extent that it imposes a requirement that applies in this state but is not required under the laws of this state. This section does not require compliance with any provision of the Affordable Care Act before the effective date provided for that provision in the Affordable Care Act. The commissioner shall enforce this subdivision.
 
 ### History:
 
-1997 c 175 art 4 s 2
+1997 c 175 art 4 s 2 ; 2013 c 84 art 1 s 68
 
 ## 62Q.025 PRODUCT APPROVALS.
 
@@ -464,11 +546,13 @@ All health plan companies shall use the assessment criteria in Minnesota Rules, 
 
 ## 62Q.106 DISPUTE RESOLUTION BY COMMISSIONER.
 
-A complainant may at any time submit a complaint to the appropriate commissioner to investigate. After investigating a complaint, or reviewing a company's decision, the appropriate commissioner may order a remedy as authorized under chapter 45, 60A, or 62D.
+(a) A complainant may at any time submit a complaint to the appropriate commissioner to investigate. After investigating a complaint, or reviewing a company's decision, the appropriate commissioner may order a remedy as authorized under chapter 45, 60A, or 62D.
+
+(b) In investigating a complaint filed against a health maintenance organization regarding a vulnerable adult, upon request, the commissioner of health must interview at least one family member of the complainant or the subject of the complaint. If the complainant or the subject of the complaint does not want any family members to be interviewed, this information will be included in the investigative file.
 
 ### History:
 
-1995 c 234 art 2 s 23 ; 1997 c 225 art 2 s 41 ; 1999 c 239 s 32
+1995 c 234 art 2 s 23 ; 1997 c 225 art 2 s 41 ; 1999 c 239 s 32 ; 2013 c 43 s 2
 
 ## 62Q.107 PROHIBITED PROVISION; JUDICIAL REVIEW.
 
@@ -604,7 +688,7 @@ The governing structure of the pool shall set a minimum time period for membersh
 
 ### Subd. 6. Employer-based purchasing pools.
 
-Employer-based purchasing pools must, with respect to small employers as defined in section 62L.02 , meet all the requirements of chapter 62L. The experience of the pool must be pooled and the rates blended across all groups. Pools may decide to create tiers within the pool, based on experience of group members. These tiers must be designed within the requirements of section 62L.08 . The governing structure may establish criteria limiting movement between tiers. Tiers must be phased out within two years of the pool's creation.
+Employer-based purchasing pools must, with respect to small employers as defined in section 62L.02 , meet all the requirements of chapter 62L. The experience of the pool must be pooled and the rates blended across all groups.
 
 ### Subd. 7. Individual members.
 
@@ -636,7 +720,7 @@ Purchasing pools must register prior to offering coverage, and annually on July 
 
 ### History:
 
-1994 c 625 art 6 s 2 ; 1995 c 234 art 7 s 24 -26
+1994 c 625 art 6 s 2 ; 1995 c 234 art 7 s 24 -26; 2013 c 84 art 1 s 69
 
 ## 62Q.18 PORTABILITY OF COVERAGE.
 
@@ -698,9 +782,13 @@ To the extent that this subdivision conflicts with chapter 62L, chapter 62L gove
 
 [Repealed, 1995 c 234 art 4 s 4 ]
 
+### Subd. 10. Guaranteed issue.
+
+No health plan company shall offer, sell, or issue any health plan that does not make coverage available on a guaranteed issue basis in accordance with the Affordable Care Act.
+
 ### History:
 
-1994 c 625 art 6 s 3 ; art 8 s 72; 1995 c 96 s 2 ; 1995 c 234 art 4 s 2 ; 1997 c 175 art 3 s 1 ,2; 1997 c 225 art 2 s 63
+1994 c 625 art 6 s 3 ; art 8 s 72; 1995 c 96 s 2 ; 1995 c 234 art 4 s 2 ; 1997 c 175 art 3 s 1 ,2; 1997 c 225 art 2 s 63 ; 2013 c 84 art 1 s 70
 
 ## 62Q.181 WRITTEN CERTIFICATION OF COVERAGE.
 
@@ -735,6 +823,46 @@ A health plan company shall provide the written certifications of coverage requi
 ### History:
 
 1997 c 175 art 3 s 3 ; 1999 c 177 s 57
+
+## 62Q.186 PROHIBITION ON RESCISSIONS OF HEALTH PLANS.
+
+### Subdivision 1. Definitions.
+
+(a) "Rescission" means a cancellation or discontinuance of coverage under a health plan that has a retroactive effect.
+
+(b) "Rescission" does not include:
+
+(1) a cancellation or discontinuance of coverage under a health plan if:
+
+(i) the cancellation or discontinuance of coverage has only a prospective effect; or
+
+(ii) the cancellation or discontinuance of coverage is effective retroactively to the extent it is attributable to a failure to timely pay required premiums or contributions toward the cost of coverage; or
+
+(2) when the health plan covers only active employees and, if applicable, dependents and those covered under continuation coverage provisions, the employee pays no premiums for coverage after termination of employment and the cancellation or discontinuance of coverage is effective retroactively back to the date of termination of employment due to a delay in administrative record keeping.
+
+### Subd. 2. Prohibition on rescissions.
+
+(a) A health plan company shall not rescind coverage under a health plan with respect to an individual, including a group to which the individual belongs or family coverage in which the individual is included, after the individual is covered under the health plan, unless:
+
+(1) the individual, or a person seeking coverage on behalf of the individual, performs an act, practice, or omission that constitutes fraud; or
+
+(2) the individual makes an intentional misrepresentation or omission of material fact, as prohibited by the terms of the health plan.
+
+For purposes of this section, a person seeking coverage on behalf of an individual does not include an insurance producer or employee or authorized representative of the health carrier.
+
+(b) This section does not apply to any benefits classified as excepted benefits under United States Code, title 42, section 300gg-91(c), or regulations enacted thereunder from time to time.
+
+### Subd. 3. Notice required.
+
+A health plan company shall provide at least 30 days' advance written notice to each individual who would be affected by the proposed rescission of coverage before coverage under the health plan may be terminated retroactively.
+
+### Subd. 4. Compliance with other restrictions on rescissions.
+
+Nothing in this section allows rescission if rescission would otherwise be prohibited under section 62A.04, subdivision 2 , clause (2), or 62A.615 .
+
+### History:
+
+2013 c 84 art 1 s 71
 
 ## 62Q.188 FLEXIBLE BENEFITS PLANS.
 
@@ -792,9 +920,15 @@ An employer may provide a health plan permitted under this section to its employ
 
 (ii) has experienced net operating income losses in two of the previous three most recent consecutive hospital fiscal years for which audited financial information is available; and
 
-(iii) consists of 40 or fewer licensed beds; or
+(iii) consists of 40 or fewer licensed beds;
 
-(6) a birth center licensed under section 144.615 .
+(6) a birth center licensed under section 144.615 ; or
+
+(7) a hospital and affiliated specialty clinics that predominantly serve patients who are under 21 years of age and meet the following criteria:
+
+(i) provide intensive specialty pediatric services that are routinely provided in fewer than five hospitals in the state; and
+
+(ii) serve children from at least one-half of the counties in the state.
 
 (b) Prior to designation, the commissioner shall publish the names of all applicants in the State Register. The public shall have 30 days from the date of publication to submit written comments to the commissioner on the application. No designation shall be made by the commissioner until the 30-day period has expired.
 
@@ -844,7 +978,7 @@ By January 1, 1996, the commissioner shall adopt rules for establishing essentia
 
 ### History:
 
-1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4
+1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4 ; 2013 c 108 art 12 s 10
 
 62Q.21 [Repealed, 1995 c 234 art 2 s 36 ]
 
@@ -932,13 +1066,13 @@ A community health clinic may require an individual or family enrolled in the cl
 
 (a) Health plan companies shall comply with all continuation and conversion of coverage requirements applicable to health maintenance organizations under state or federal law.
 
-(b) Health plan companies shall comply with sections 62A.047 , 62A.27 , and any other coverage required under chapter 62A of newborn infants, dependent children who do not reside with a covered person, disabled children and dependents, and adopted children. A health plan company providing dependent coverage shall comply with section 62A.302 .
+(b) Health plan companies shall comply with sections 62A.047 , 62A.27 , and any other coverage required under chapter 62A of newborn infants, dependent children to the limiting age as defined in section 62Q.01 , subdivision 9, disabled dependent children, and adopted children. A health plan company providing dependent coverage shall comply with section 62A.302 .
 
 (c) Health plan companies shall comply with the equal access requirements of section 62A.15 .
 
 ### History:
 
-1994 c 625 art 4 s 8 ; 2005 c 56 s 1
+1994 c 625 art 4 s 8 ; 2005 c 56 s 1 ; 2013 c 84 art 1 s 72
 
 62Q.25 [Repealed, 1997 c 225 art 2 s 63 ]
 
@@ -1070,9 +1204,9 @@ The health plan company shall:
 
 (2) provide the commissioner a copy of the most current final audit report issued by the nationally recognized independent organization.
 
-### Subd. 5. Accreditation not required.
+### Subd. 5.
 
-Nothing in this section requires a health plan company to seek an acceptable accreditation status from a nationally recognized independent organization.
+[Repealed, 2013 c 84 art 1 s 94 ]
 
 ### Subd. 6. Continued authority.
 
@@ -1102,11 +1236,11 @@ For purposes of this section, "closed-panel health plan" means a health plan as 
 
 ### Subd. 2. Access requirement.
 
-Every closed-panel health plan must allow enrollees who are full-time students under the age of 25 years to change their designated clinic or physician at least once per month, as long as the clinic or physician is part of the health plan company's statewide clinic or physician network. A health plan company shall not charge enrollees who choose this option higher premiums or cost sharing than would otherwise apply to enrollees who do not choose this option. A health plan company may require enrollees to provide 15 days' written notice of intent to change their designated clinic or physician.
+Every closed-panel health plan must allow enrollees under the age of 26 years to change their designated clinic or physician at least once per month, as long as the clinic or physician is part of the health plan company's statewide clinic or physician network. A health plan company shall not charge enrollees who choose this option higher premiums or cost sharing than would otherwise apply to enrollees who do not choose this option. A health plan company may require enrollees to provide 15 days' written notice of intent to change their designated clinic or physician.
 
 ### History:
 
-1995 c 234 art 2 s 27
+1995 c 234 art 2 s 27 ; 2013 c 84 art 1 s 73
 
 ## 62Q.45 COVERAGE FOR OUT-OF-AREA PRIMARY CARE.
 
@@ -1128,6 +1262,38 @@ For purposes of this section, "managed care organization" means:
 
 1995 c 234 art 2 s 28 ; 1997 c 225 art 2 s 44
 
+## 62Q.46 PREVENTIVE ITEMS AND SERVICES.
+
+### Subdivision 1. Coverage for preventive items and services.
+
+(a) "Preventive items and services" has the meaning specified in the Affordable Care Act.
+
+(b) A health plan company must provide coverage for preventive items and services at a participating provider without imposing cost-sharing requirements, including a deductible, coinsurance, or co-payment. Nothing in this section prohibits a health plan company that has a network of providers from excluding coverage or imposing cost-sharing requirements for preventive items or services that are delivered by an out-of-network provider.
+
+(c) A health plan company is not required to provide coverage for any items or services specified in any recommendation or guideline described in paragraph (a) if the recommendation or guideline is no longer included as a preventive item or service as defined in paragraph (a). Annually, a health plan company must determine whether any additional items or services must be covered without cost-sharing requirements or whether any items or services are no longer required to be covered.
+
+(d) Nothing in this section prevents a health plan company from using reasonable medical management techniques to determine the frequency, method, treatment, or setting for a preventive item or service to the extent not specified in the recommendation or guideline.
+
+(e) This section does not apply to grandfathered plans.
+
+(f) This section does not apply to plans offered by the Minnesota Comprehensive Health Association.
+
+### Subd. 2. Coverage for office visits in conjunction with preventive items and services.
+
+(a) A health plan company may impose cost-sharing requirements with respect to an office visit if a preventive item or service is billed separately or is tracked separately as individual encounter data from the office visit.
+
+(b) A health plan company must not impose cost-sharing requirements with respect to an office visit if a preventive item or service is not billed separately or is not tracked separately as individual encounter data from the office visit and the primary purpose of the office visit is the delivery of the preventive item or service.
+
+(c) A health plan company may impose cost-sharing requirements with respect to an office visit if a preventive item or service is not billed separately or is not tracked separately as individual encounter data from the office visit and the primary purpose of the office visit is not the delivery of the preventive item or service.
+
+### Subd. 3. Additional services not prohibited.
+
+Nothing in this section prohibits a health plan company from providing coverage for preventive items and services in addition to those specified in the Affordable Care Act, or from denying coverage for preventive items and services that are not recommended as preventive items and services under the Affordable Care Act. A health plan company may impose cost-sharing requirements for a treatment not described in the Affordable Care Act even if the treatment results from a preventive item or service described in the Affordable Care Act.
+
+### History:
+
+2013 c 84 art 1 s 74
+
 ## 62Q.47 ALCOHOLISM, MENTAL HEALTH, AND CHEMICAL DEPENDENCY SERVICES.
 
 (a) All health plans, as defined in section 62Q.01 , that provide coverage for alcoholism, mental health, or chemical dependency services, must comply with the requirements of this section.
@@ -1136,9 +1302,11 @@ For purposes of this section, "managed care organization" means:
 
 (c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health and inpatient hospital and residential chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6660 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
 
+(d) All health plans must meet the requirements of the federal Mental Health Parity Act of 1996, Public Law 104-204; Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008; the Affordable Care Act; and any amendments to, and federal guidance or regulations issued under, those acts.
+
 ### History:
 
-1995 c 234 art 2 s 29 ; 2008 c 344 s 16
+1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75
 
 ## 62Q.471 EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
 
@@ -1212,23 +1380,45 @@ This section does not apply to a health plan company with fewer than 50,000 enro
 
 ## 62Q.52 DIRECT ACCESS TO OBSTETRIC AND GYNECOLOGIC SERVICES.
 
-(a) Health plan companies shall allow female enrollees direct access to obstetricians and gynecologists for the following services:
+### Subdivision 1. Direct access.
 
-(1) annual preventive health examinations, which shall include a gynecologic examination, and any subsequent obstetric or gynecologic visits determined to be medically necessary by the examining obstetrician or gynecologist, based upon the findings of the examination;
+(a) Health plan companies shall allow female enrollees direct access to providers who specialize in obstetrics and gynecology for the following services:
+
+(1) evaluation and necessary treatment for obstetric conditions or emergencies;
 
 (2) maternity care; and
 
-(3) evaluation and necessary treatment for acute gynecologic conditions or emergencies.
+(3) evaluation and necessary treatment for gynecologic conditions or emergencies, including annual preventive health examinations.
 
-(b) For purposes of this section, "direct access" means that a female enrollee may obtain the obstetric and gynecologic services specified in paragraph (a) from obstetricians and gynecologists in the enrollee's network without a referral from, or prior approval through, another physician, the health plan company, or its representatives.
+(b) For purposes of this section, "direct access" means that a female enrollee may obtain the obstetric and gynecologic services specified in paragraph (a) from providers who specialize in obstetrics and gynecology in the enrollee's network without a referral from, or prior approval through a primary care provider, another physician, the health plan company, or its representatives.
 
-(c) Health plan companies shall not require higher co-payments, coinsurance, deductibles, or other enrollee cost-sharing for direct access.
+(c) The health plan company shall treat the provision of obstetrical and gynecological care and the ordering of related obstetrical and gynecological items and services, pursuant to paragraph (a), by a participating health care provider who specializes in obstetrics or gynecology as the authorization of a primary care provider.
 
-(d) This section applies only to services described in paragraph (a) that are covered by the enrollee's coverage, but coverage of a preventive health examination for female enrollees must not exclude coverage of a gynecologic examination.
+(d) The health plan company may require the health care provider to agree to otherwise adhere to the health plan company's policies and procedures, including procedures for obtaining prior authorization and for providing services in accordance with a treatment plan, if any, approved by the health plan company.
+
+(e) Health plan companies shall not require higher co-payments, coinsurance, deductibles, or other enrollee cost-sharing for direct access.
+
+(f) This section applies only to services described in paragraph (a) that are covered by the enrollee's coverage, but coverage of a preventive health examination for female enrollees must not exclude coverage of a gynecologic examination.
+
+(g) For purposes of this section, a health care provider who specializes in obstetrics or gynecology means any individual, including an individual other than a physician, who is authorized under state law to provide obstetrical or gynecological care.
+
+(h) This section does not:
+
+(1) waive any exclusions of coverage under the terms and conditions of the health plan with respect to coverage of obstetrical or gynecological care; or
+
+(2) preclude the health plan company from requiring that the participating health care provider providing obstetrical or gynecological care notify the primary care provider or the health plan company of treatment decisions.
+
+### Subd. 2. Notice.
+
+A health plan company shall provide notice to enrollees of the provisions of subdivision 1 in accordance with the requirements of the Affordable Care Act.
+
+### Subd. 3. Enforcement.
+
+The commissioner of health shall enforce this section.
 
 ### History:
 
-1997 c 26 s 1
+1997 c 26 s 1 ; 2013 c 84 art 1 s 76
 
 ## 62Q.525 COVERAGE FOR OFF-LABEL DRUG USE.
 
@@ -1273,6 +1463,80 @@ This section must not be construed to:
 ### History:
 
 1998 c 301 s 1 ; 2009 c 159 s 3
+
+## 62Q.526 COVERAGE FOR PARTICIPATION IN APPROVED CLINICAL TRIALS.
+
+### Subdivision 1. Definitions.
+
+As used in this section, the following definitions apply:
+
+(a) "Approved clinical trial" means a phase I, phase II, phase III, or phase IV clinical trial that is conducted in relation to the prevention, detection, or treatment of cancer or a life-threatening condition and is not designed exclusively to test toxicity or disease pathophysiology and must be:
+
+(1) conducted under an investigational new drug application reviewed by the United States Food and Drug Administration (FDA);
+
+(2) exempt from obtaining an investigational new drug application; or
+
+(3) approved or funded by:
+
+(i) the National Institutes of Health (NIH), the Centers for Disease Control and Prevention, the Agency for Health Care Research and Quality, the Centers for Medicare and Medicaid Services, or a cooperating group or center of any of the entities described in this item;
+
+(ii) a cooperative group or center of the United States Department of Defense or the United States Department of Veterans Affairs;
+
+(iii) a qualified nongovernmental research entity identified in the guidelines issued by the NIH for center support grants; or
+
+(iv) the United States Departments of Veterans Affairs, Defense, or Energy if the trial has been reviewed or approved through a system of peer review determined by the secretary to:
+
+(A) be comparable to the system of peer review of studies and investigations used by the NIH; and
+
+(B) provide an unbiased scientific review by qualified individuals who have no interest in the outcome of the review.
+
+(b) "Qualified individual" means an individual with health plan coverage who is eligible to participate in an approved clinical trial according to the trial protocol for the treatment of cancer or a life-threatening condition because:
+
+(1) the referring health care professional is participating in the trial and has concluded that the individual's participation in the trial would be appropriate; or
+
+(2) the individual provides medical and scientific information establishing that the individual's participation in the trial is appropriate because the individual meets the conditions described in the trial protocol.
+
+(c)(1) "Routine patient costs" includes all items and services covered by the health benefit plan of individual market health insurance coverage when the items or services are typically covered for an enrollee who is not a qualified individual enrolled in an approved clinical trial.
+
+(2) Routine patient costs does not include:
+
+(i) an investigational item, device, or service that is part of the trial;
+
+(ii) an item or service provided solely to satisfy data collection and analysis needs for the trial if the item or service is not used in the direct clinical management of the patient;
+
+(iii) a service that is clearly inconsistent with widely accepted and established standards of care for the individual's diagnosis; or
+
+(iv) an item or service customarily provided and paid for by the sponsor of a trial.
+
+### Subd. 2. Prohibited acts.
+
+A health plan company that offers a health plan to a Minnesota resident may not:
+
+(1) deny participation by a qualified individual in an approved clinical trial;
+
+(2) deny, limit, or impose additional conditions on the coverage of routine patient costs for items or services furnished in connection with participation in the trial; or
+
+(3) discriminate against an individual on the basis of an individual's participation in an approved clinical trial.
+
+### Subd. 3. Network plan conditions.
+
+A health plan company that designates a network or networks of contracted providers may require a qualified individual who wishes to participate in an approved clinical trial to participate in a trial that is offered through a health care provider who is part of the plan's network if the provider is participating in the trial and the provider accepts the individual as a participant in the trial.
+
+### Subd. 4. Application to clinical trials outside of the state.
+
+This section applies to a qualified individual residing in this state who participates in an approved clinical trial that is conducted outside of this state.
+
+### Subd. 5. Construction.
+
+(a) This section shall not be construed to require a health plan company offering health plan coverage through a network or networks of contracted providers to provide benefits for routine patient costs if the services are provided outside of the plan's network unless the out-of-network benefits are otherwise provided under the coverage.
+
+(b) This section shall not be construed to limit a health plan company's coverage with respect to clinical trials.
+
+(c) This section shall apply to all health plan companies offering a health plan to a Minnesota resident, unless otherwise amended by federal regulations under the Affordable Care Act.
+
+### History:
+
+2013 c 84 art 1 s 77
 
 ## 62Q.527 NONFORMULARY ANTIPSYCHOTIC DRUGS; REQUIRED COVERAGE.
 
@@ -1396,7 +1660,9 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 
 ## 62Q.55 EMERGENCY SERVICES.
 
-(a) Enrollees have the right to available and accessible emergency services, 24 hours a day and seven days a week. The health plan company shall inform its enrollees how to obtain emergency care and, if prior authorization for emergency services is required, shall make available a toll-free number, which is answered 24 hours a day, to answer questions about emergency services and to receive reports and provide authorizations, where appropriate, for treatment of emergency medical conditions. Emergency services shall be covered whether provided by participating or nonparticipating providers and whether provided within or outside the health plan company's service area. In reviewing a denial for coverage of emergency services, the health plan company shall take the following factors into consideration:
+### Subdivision 1. Access to emergency services.
+
+(a) Enrollees have the right to available and accessible emergency services, 24 hours a day and seven days a week. The health plan company shall inform its enrollees how to obtain emergency care for treatment of emergency medical conditions. Emergency services shall be covered whether provided by participating or nonparticipating providers and whether provided within or outside the health plan company's service area. In reviewing a denial for coverage of emergency services, the health plan company shall take the following factors into consideration:
 
 (1) a reasonable layperson's belief that the circumstances required immediate medical care that could not wait until the next working day or next available clinic appointment;
 
@@ -1410,11 +1676,31 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 
 (b) The health plan company may require enrollees to notify the health plan company of nonreferred emergency care as soon as possible, but not later than 48 hours, after the emergency care is initially provided. However, emergency care which would have been covered under the contract had notice been provided within the set time frame must be covered.
 
-(c) Notwithstanding paragraphs (a) and (b), a health plan company, health insurer, or health coverage plan that is in compliance with the rules regarding accessibility of services adopted under section 62D.20 is in compliance with this section.
+(c) Notwithstanding paragraphs (a) and (b), a health plan company that is in compliance with the rules regarding accessibility of services adopted under section 62D.20 is in compliance with this section.
+
+### Subd. 2. Emergency medical condition.
+
+For purposes of this section, "emergency medical condition" means a medical condition manifesting itself by acute symptoms of sufficient severity, including severe pain, such that a prudent layperson, who possesses an average knowledge of health and medicine, could reasonably expect the absence of immediate medical attention to result in a condition described in clause (i), (ii), or (iii), of section 1867(e)(1)(A) of the Social Security Act.
+
+### Subd. 3. Emergency services.
+
+As used in this section, "emergency services" means, with respect to an emergency medical condition:
+
+(1) a medical screening examination, as required under section 1867 of the Social Security Act, that is within the capability of the emergency department of a hospital, including ancillary services routinely available to the emergency department to evaluate such emergency medical condition; and
+
+(2) within the capabilities of the staff and facilities available at the hospital, such further medical examination and treatment as are required under section 1867 of the Social Security Act to stabilize the patient.
+
+### Subd. 4. Stabilize.
+
+For purposes of this section, "stabilize," with respect to an emergency medical condition, has the meaning given in section 1867(e)(3) of the Social Security Act, United States Code, title 42, section 1395dd(e)(3).
+
+### Subd. 5. Coverage restrictions or limitations.
+
+If emergency services are provided by a nonparticipating provider, with or without prior authorization, the health plan company shall not impose coverage restrictions or limitations that are more restrictive than apply to emergency services received from a participating provider. Cost-sharing requirements that apply to emergency services received out-of-network must be the same as the cost-sharing requirements that apply to services received in-network.
 
 ### History:
 
-1997 c 237 s 11
+1997 c 237 s 11 ; 2013 c 84 art 1 s 78
 
 ## 62Q.56 CONTINUITY OF CARE.
 
@@ -1521,6 +1807,30 @@ Information regarding an enrollee's rights under this section must be included i
 ### History:
 
 1997 c 237 s 12 ; 1Sp2001 c 9 art 16 s 7 ; 2002 c 379 art 1 s 113
+
+## 62Q.57 DESIGNATION OF PRIMARY CARE PROVIDER.
+
+### Subdivision 1. Choice of primary care provider.
+
+(a) If a health plan company offering a group health plan, or an individual health plan that is not a grandfathered plan, requires or provides for the designation by an enrollee of a participating primary care provider, the health plan company shall permit each enrollee to:
+
+(1) designate any participating primary care provider available to accept the enrollee; and
+
+(2) for a child, designate any participating physician who specializes in pediatrics as the child's primary care provider and is available to accept the child.
+
+(b) This section does not waive any exclusions of coverage under the terms and conditions of the health plan with respect to coverage of pediatric care.
+
+### Subd. 2. Notice.
+
+A health plan company shall provide notice to enrollees of the provisions of subdivision 1 in accordance with the requirements of the Affordable Care Act.
+
+### Subd. 3. Enforcement.
+
+The commissioner shall enforce this section.
+
+### History:
+
+2013 c 84 art 1 s 79
 
 ## 62Q.58 ACCESS TO SPECIALTY CARE.
 
@@ -1662,13 +1972,75 @@ Nothing in this section shall be construed to expand or modify the scope of prac
 
 2009 c 79 art 4 s 7
 
+## 62Q.677 LIFETIME AND ANNUAL LIMITS.
+
+### Subdivision 1. Applicability and scope.
+
+Except as provided in subdivision 2, this section applies to a health plan company providing coverage under an individual or group health plan. For purposes of this section, essential health benefits is defined under section 62Q.81 .
+
+### Subd. 2. Grandfathered plan limits.
+
+(a) The prohibition on lifetime limits applies to grandfathered plans providing individual health plan coverage or group health plan coverage.
+
+(b) The prohibition and limits on annual limits apply to grandfathered plans providing group health plan coverage, but do not apply to grandfathered plans providing individual health plan coverage.
+
+### Subd. 3. Prohibition on lifetime and annual limits.
+
+(a) Except as provided in subdivisions 4 and 5, a health plan company offering coverage under an individual or group health plan shall not establish a lifetime limit on the dollar amount of essential health benefits for any individual.
+
+(b) Except as provided in subdivisions 4, 5, and 6, a health plan company shall not establish any annual limit on the dollar amount of essential health benefits for any individual.
+
+### Subd. 4. Nonessential benefits; out-of-network providers.
+
+(a) Subdivision 3 does not prevent a health plan company from placing annual or lifetime dollar limits for any individual on specific covered benefits that are not essential health benefits as defined in section 62Q.81, subdivision 4 , to the extent that the limits are otherwise permitted under applicable federal or state law.
+
+(b) Subdivision 3 does not prevent a health plan company from placing an annual or lifetime limit for services provided by out-of-network providers.
+
+### Subd. 5. Excluded benefits.
+
+This section does not prohibit a health plan company from excluding all benefits for a given condition.
+
+### Subd. 6. Annual limits prior to January 1, 2014.
+
+For plan or policy years beginning before January 1, 2014, for any individual, a health plan company may establish an annual limit on the dollar amount of benefits that are essential health benefits provided the limit is no less than the following:
+
+(1) for a plan or policy year beginning after September 22, 2010, but before September 23, 2011, $750,000;
+
+(2) for a plan or policy year beginning after September 22, 2011, but before September 23, 2012, $1,250,000; and
+
+(3) for a plan or policy year beginning after September 22, 2012, but before January 1, 2014, $2,000,000.
+
+In determining whether an individual has received benefits that meet or exceed the allowable limits, a health plan company shall take into account only essential health benefits.
+
+### Subd. 7. Waivers.
+
+For plan or policy years beginning before January 1, 2014, a health plan is exempt from the annual limit requirements if the health plan is approved for a waiver from the requirements by the United States Department of Health and Human Services, but the exemption only applies for the specified period of time that the waiver from the United States Department of Health and Human Services is applicable.
+
+### Subd. 8. Notices.
+
+(a) At the time a health plan company receives a waiver from the United States Department of Health and Human Services, the health plan company shall notify prospective applicants and affected policyholders and the commissioner in each state where prospective applicants and any affected insured are known to reside.
+
+(b) At the time the waiver expires or is otherwise no longer in effect, the health plan company shall notify affected policyholders and the commissioner in each state where any affected insured is known to reside.
+
+### Subd. 9. Reinstatement.
+
+A health plan company shall comply with all provisions of the Affordable Care Act with regard to reinstatement of coverage for individuals whose coverage or benefits under a health plan ended by reason of reaching a lifetime dollar limit on the dollar value of all benefits for the individual.
+
+### Subd. 10. Compliance.
+
+This section does not require compliance with any provision of the Affordable Care Act before the effective date provided for that provision in the Affordable Care Act. The commissioner shall enforce this section.
+
+### History:
+
+2013 c 84 art 1 s 80
+
 ## COMPLAINT RESOLUTION
 
 ## 62Q.68 DEFINITIONS.
 
 ### Subdivision 1. Application.
 
-For purposes of sections 62Q.68 to 62Q.72 , the terms defined in this section have the meanings given them. For purposes of sections 62Q.69 and 62Q.70 , the term "health plan company" does not include an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 or a nonprofit health service plan corporation regulated under chapter 62C that only provides dental coverage or vision coverage. For purposes of sections 62Q.69 through 62Q.73 , the term "health plan company" does not include the Comprehensive Health Association created under chapter 62E.
+For purposes of sections 62Q.68 to 62Q.72 , the terms defined in this section have the meanings given them. For purposes of sections 62Q.69 and 62Q.70 , the term "health plan company" does not include an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 or a nonprofit health service plan corporation regulated under chapter 62C that only provides dental coverage or vision coverage. For purposes of sections 62Q.69 through 62Q.73 , the term "health plan company" does not include the Comprehensive Health Association created under chapter 62E. Section 62Q.70 does not apply to individual coverage. However, a health plan company offering individual coverage may, pursuant to section 62Q.69, subdivision 3 , paragraph (c), follow the process outlined in section 62Q.70 .
 
 ### Subd. 2. Complaint.
 
@@ -1680,7 +2052,7 @@ For purposes of sections 62Q.68 to 62Q.72 , the terms defined in this section ha
 
 ### History:
 
-1999 c 239 s 34 ; 2002 c 330 s 28
+1999 c 239 s 34 ; 2002 c 330 s 28 ; 2013 c 84 art 1 s 81
 
 ## 62Q.69 COMPLAINT RESOLUTION.
 
@@ -1708,27 +2080,31 @@ Each health plan company must establish and maintain an internal complaint resol
 
 (a) The health plan company must notify the complainant in writing of its decision and the reasons for it as soon as practical but in no case later than 30 days after receipt of a written complaint. If the health plan company cannot make a decision within 30 days due to circumstances outside the control of the health plan company, the health plan company may take up to 14 additional days to notify the complainant of its decision. If the health plan company takes any additional days beyond the initial 30-day period to make its decision, it must inform the complainant, in advance, of the extension and the reasons for the extension.
 
-(b) If the decision is partially or wholly adverse to the complainant, the notification must inform the complainant of the right to appeal the decision to the health plan company's internal appeal process described in section 62Q.70 and the procedure for initiating an appeal.
+(b) For group health plans, if the decision is partially or wholly adverse to the complainant, the notification must inform the complainant of the right to appeal the decision to the health plan company's internal appeal process described in section 62Q.70 and the procedure for initiating an appeal.
 
-(c) The notification must also inform the complainant of the right to submit the complaint at any time to either the commissioner of health or commerce for investigation and the toll-free telephone number of the appropriate commissioner.
+(c) For individual health plans, if the decision is partially or wholly adverse to the complainant, the notification must inform the complainant of the right to submit the complaint decision to the external review process described in section 62Q.73 and the procedure for initiating the external review process. Notwithstanding the provisions in this subdivision, a health plan company offering individual coverage may instead follow the process for group health plans outlined in paragraph (b).
+
+(d) The notification must also inform the complainant of the right to submit the complaint at any time to either the commissioner of health or commerce for investigation and the toll-free telephone number of the appropriate commissioner.
 
 ### History:
 
-1999 c 239 s 35 ; 2008 c 221 s 1
+1999 c 239 s 35 ; 2008 c 221 s 1 ; 2013 c 84 art 1 s 82
 
 ## 62Q.70 APPEAL OF THE COMPLAINT DECISION.
 
 ### Subdivision 1. Establishment.
 
-(a) Each health plan company shall establish an internal appeal process for reviewing a health plan company's decision regarding a complaint filed in accordance with section 62Q.69 . The appeal process must meet the requirements of this section.
+(a) Each health plan company shall establish an internal appeal process for reviewing a health plan company's decision regarding a complaint filed in accordance with section 62Q.69 . The appeal process must meet the requirements of this section. This section applies only to group health plans. However, a health plan company offering individual coverage may, pursuant to section 62Q.69 , subdivision 3, paragraph (c), follow the process outlined in this section.
 
 (b) The person or persons with authority to resolve or recommend the resolution of the internal appeal must not be solely the same person or persons who made the complaint decision under section 62Q.69 .
 
-(c) The internal appeal process must permit the receipt of testimony, correspondence, explanations, or other information from the complainant, staff persons, administrators, providers, or other persons as deemed necessary by the person or persons investigating or presiding over the appeal.
+(c) The internal appeal process must permit the enrollee to review the information relied upon in the course of the appeal and the receipt of testimony, correspondence, explanations, or other information from the complainant, staff persons, administrators, providers, or other persons as deemed necessary by the person or persons investigating or presiding over the appeal.
+
+(d) The enrollee must be allowed to receive continued coverage pending the outcome of the appeals process.
 
 ### Subd. 2. Procedures for filing an appeal.
 
-If a complainant notifies the health plan company of the complainant's desire to appeal the health plan company's decision regarding the complaint through the internal appeal process, the health plan company must provide the complainant the option for the appeal to occur either in writing or by hearing.
+The health plan company must provide notice to enrollees of its internal appeals process in a culturally and linguistically appropriate manner consistent with the provisions of the Affordable Care Act. If a complainant notifies the health plan company of the complainant's desire to appeal the health plan company's decision regarding the complaint through the internal appeal process, the health plan company must provide the complainant the option for the appeal to occur either in writing or by hearing.
 
 ### Subd. 3. Notification of appeal decisions.
 
@@ -1740,7 +2116,7 @@ If a complainant notifies the health plan company of the complainant's desire to
 
 ### History:
 
-1999 c 239 s 36
+1999 c 239 s 36 ; 2013 c 84 art 1 s 83 ,84
 
 ## 62Q.71 NOTICE TO ENROLLEES.
 
@@ -1750,17 +2126,23 @@ Each health plan company shall provide to enrollees a clear and concise descript
 
 (2) if the health plan includes utilization review requirements, how to notify the utilization review organization in a timely manner and how to obtain certification for health care services;
 
-(3) how to request an appeal either through the procedures described in sections 62Q.69 and 62Q.70 or through the procedures described in chapter 62M;
+(3) how to request an appeal either through the procedures described in section 62Q.70 , if applicable, or through the procedures described in chapter 62M;
 
 (4) of the right to file a complaint with either the commissioner of health or commerce at any time during the complaint and appeal process;
 
 (5) of the toll-free telephone number of the appropriate commissioner; and
 
-(6) of the right to obtain an external review under section 62Q.73 and a description of when and how that right may be exercised.
+(6) of the right, for individual and group coverage, to obtain an external review under section 62Q.73 and a description of when and how that right may be exercised, including that under most circumstances an enrollee must exhaust the internal complaint or appeal process prior to external review. However, an enrollee may proceed to external review without exhausting the internal complaint or appeal process under the following circumstances:
+
+(i) the health plan company waives the exhaustion requirement;
+
+(ii) the health plan company is considered to have waived the exhaustion requirement by failing to substantially comply with any requirements including, but not limited to, time limits for internal complaints or appeals; or
+
+(iii) the enrollee has applied for an expedited external review at the same time the enrollee qualifies for and has applied for an expedited internal review under chapter 62M.
 
 ### History:
 
-1999 c 239 s 37 ; 2003 c 2 art 1 s 8
+1999 c 239 s 37 ; 2003 c 2 art 1 s 8 ; 2013 c 84 art 1 s 85
 
 ## 62Q.72 RECORD KEEPING; REPORTING.
 
@@ -1782,11 +2164,17 @@ Each health plan company shall submit to the appropriate commissioner, as part o
 
 For purposes of this section, "adverse determination" means:
 
-(1) a complaint decision relating to a health care service or claim that has been appealed in accordance with section 62Q.70 and the appeal decision is partially or wholly adverse to the complainant;
+(1) for individual health plans, a complaint decision relating to a health care service or claim that is partially or wholly adverse to the complainant;
 
-(2) any initial determination not to certify that has been appealed in accordance with section 62M.06 and the appeal did not reverse the initial determination not to certify; or
+(2) an individual health plan that is grandfathered plan coverage may instead apply the definition of adverse determination for group coverage in clause (3);
 
-(3) a decision relating to a health care service made by a health plan company licensed under chapter 60A that denies the service on the basis that the service was not medically necessary.
+(3) for group health plans, a complaint decision relating to a health care service or claim that has been appealed in accordance with section 62Q.70 and the appeal decision is partially or wholly adverse to the complainant;
+
+(4) any initial determination not to certify that has been appealed in accordance with section 62M.06 and the appeal did not reverse the initial determination not to certify;
+
+(5) a decision relating to a health care service made by a health plan company licensed under chapter 60A that denies the service on the basis that the service was not medically necessary; or
+
+(6) the enrollee has met the requirements of subdivision 6, paragraph (e).
 
 An adverse determination does not include complaints relating to fraudulent marketing practices or agent misrepresentation.
 
@@ -1794,27 +2182,29 @@ An adverse determination does not include complaints relating to fraudulent mark
 
 (a) This section does not apply to governmental programs except as permitted under paragraph (b). For purposes of this subdivision, "governmental programs" means the prepaid medical assistance program, the MinnesotaCare program, the prepaid general assistance medical care program, the demonstration project for people with disabilities, and the federal Medicare program.
 
-(b) In the course of a recipient's appeal of a medical determination to the commissioner of human services under section 256.045 , the recipient may request an expert medical opinion be arranged by the external review entity under contract to provide independent external reviews under this section. If such a request is made, the cost of the review shall be paid by the commissioner of human services. Any medical opinion obtained under this paragraph shall only be used by a state human services referee as evidence in the recipient's appeal to the commissioner of human services under section 256.045 .
+(b) In the course of a recipient's appeal of a medical determination to the commissioner of human services under section 256.045 , the recipient may request an expert medical opinion be arranged by the external review entity under contract to provide independent external reviews under this section. If such a request is made, the cost of the review shall be paid by the commissioner of human services. Any medical opinion obtained under this paragraph shall only be used by a state human services judge as evidence in the recipient's appeal to the commissioner of human services under section 256.045 .
 
 (c) Nothing in this subdivision shall be construed to limit or restrict the appeal rights provided in section 256.045 for governmental program recipients.
 
 ### Subd. 3. Right to external review.
 
-(a) Any enrollee or anyone acting on behalf of an enrollee who has received an adverse determination may submit a written request for an external review of the adverse determination, if applicable under section 62Q.68, subdivision 1 , or 62M.06 , to the commissioner of health if the request involves a health plan company regulated by that commissioner or to the commissioner of commerce if the request involves a health plan company regulated by that commissioner. Notification of the enrollee's right to external review must accompany the denial issued by the insurer. The written request must be accompanied by a filing fee of $25. The fee may be waived by the commissioner of health or commerce in cases of financial hardship.
+(a) Any enrollee or anyone acting on behalf of an enrollee who has received an adverse determination may submit a written request for an external review of the adverse determination, if applicable under section 62Q.68, subdivision 1 , or 62M.06 , to the commissioner of health if the request involves a health plan company regulated by that commissioner or to the commissioner of commerce if the request involves a health plan company regulated by that commissioner. Notification of the enrollee's right to external review must accompany the denial issued by the insurer. The written request must be accompanied by a filing fee of $25. The fee may be waived by the commissioner of health or commerce in cases of financial hardship and must be refunded if the adverse determination is completely reversed. No enrollee may be subject to filing fees totaling more than $75 during a plan year for group coverage or policy year for individual coverage.
 
 (b) Nothing in this section requires the commissioner of health or commerce to independently investigate an adverse determination referred for independent external review.
 
 (c) If an enrollee requests an external review, the health plan company must participate in the external review. The cost of the external review in excess of the filing fee described in paragraph (a) shall be borne by the health plan company.
 
+(d) The enrollee must request external review within six months from the date of the adverse determination.
+
 ### Subd. 4. Contract.
 
-Pursuant to a request for proposal, the commissioner of administration, in consultation with the commissioners of health and commerce, shall contract with an organization or business entity to provide independent external reviews of all adverse determinations submitted for external review. The contract shall ensure that the fees for services rendered in connection with the reviews be reasonable.
+Pursuant to a request for proposal, the commissioner of administration, in consultation with the commissioners of health and commerce, shall contract with at least three organizations or business entities to provide independent external reviews of all adverse determinations submitted for external review. The contract shall ensure that the fees for services rendered in connection with the reviews are reasonable.
 
 ### Subd. 5. Criteria.
 
-(a) The request for proposal must require that the entity demonstrate:
+The request for proposal must require that the entity demonstrate:
 
-(1) no conflicts of interest in that it is not owned, a subsidiary of, or affiliated with a health plan company or utilization review organization;
+(1) no conflicts of interest in that it is not owned, a subsidiary of, or affiliated with a health plan company, utilization review organization, or a trade organization of health care providers;
 
 (2) an expertise in dispute resolution;
 
@@ -1822,19 +2212,49 @@ Pursuant to a request for proposal, the commissioner of administration, in consu
 
 (4) an ability to conduct reviews using a variety of alternative dispute resolution procedures depending upon the nature of the dispute;
 
-(5) an ability to provide data to the commissioners of health and commerce on reviews conducted; and
+(5) an ability to maintain written records, for at least three years, regarding reviews conducted and provide data to the commissioners of health and commerce upon request on reviews conducted;
 
-(6) an ability to ensure confidentiality of medical records and other enrollee information.
+(6) an ability to ensure confidentiality of medical records and other enrollee information;
 
-(b) The commissioner of administration shall take into consideration, in awarding the contract according to subdivision 4, any national accreditation standards that pertain to an external review entity.
+(7) accreditation by nationally recognized private accrediting organization; and
+
+(8) the ability to provide an expedited external review process.
 
 ### Subd. 6. Process.
 
-(a) Upon receiving a request for an external review, the external review entity must provide immediate notice of the review to the enrollee and to the health plan company. Within ten business days of receiving notice of the review, the health plan company and the enrollee must provide the external review entity with any information that they wish to be considered. Each party shall be provided an opportunity to present its version of the facts and arguments. An enrollee may be assisted or represented by a person of the enrollee's choice.
+(a) Upon receiving a request for an external review, the commissioner shall assign an external review entity on a random basis. The assigned external review entity must provide immediate notice of the review to the enrollee and to the health plan company. Within ten business days of receiving notice of the review, the health plan company and the enrollee must provide the assigned external review entity with any information that they wish to be considered. Each party shall be provided an opportunity to present its version of the facts and arguments. The assigned external review entity must furnish to the health plan company any additional information submitted by the enrollee within one business day of receipt. An enrollee may be assisted or represented by a person of the enrollee's choice.
 
 (b) As part of the external review process, any aspect of an external review involving a medical determination must be performed by a health care professional with expertise in the medical issue being reviewed.
 
-(c) An external review shall be made as soon as practical but in no case later than 40 days after receiving the request for an external review and must promptly send written notice of the decision and the reasons for it to the enrollee, the health plan company, and the commissioner who is responsible for regulating the health plan company.
+(c) An external review shall be made as soon as practical but in no case later than 45 days after receiving the request for an external review and must promptly send written notice of the decision and the reasons for it to the enrollee, the health plan company, and the commissioner who is responsible for regulating the health plan company.
+
+(d) The external review entity and the clinical reviewer assigned must not have a material professional, familial, or financial conflict of interest with:
+
+(1) the health plan company that is the subject of the external review;
+
+(2) the enrollee, or any parties related to the enrollee, whose treatment is the subject of the external review;
+
+(3) any officer, director, or management employee of the health plan company;
+
+(4) a plan administrator, plan fiduciaries, or plan employees;
+
+(5) the health care provider, the health care provider's group, or practice association recommending treatment that is the subject of the external review;
+
+(6) the facility at which the recommended treatment would be provided; or
+
+(7) the developer or manufacturer of the principal drug, device, procedure, or other therapy being recommended.
+
+(e)(1) An expedited external review must be provided if the enrollee requests it after receiving:
+
+(i) an adverse determination that involves a medical condition for which the time frame for completion of an expedited internal appeal would seriously jeopardize the life or health of the enrollee or would jeopardize the enrollee's ability to regain maximum function and the enrollee has simultaneously requested an expedited internal appeal;
+
+(ii) an adverse determination that concerns an admission, availability of care, continued stay, or health care service for which the enrollee received emergency services but has not been discharged from a facility; or
+
+(iii) an adverse determination that involves a medical condition for which the standard external review time would seriously jeopardize the life or health of the enrollee or jeopardize the enrollee's ability to regain maximum function.
+
+(2) The external review entity must make its expedited determination to uphold or reverse the adverse determination as expeditiously as possible but within no more than 72 hours after the receipt of the request for expedited review and notify the enrollee and the health plan company of the determination.
+
+(3) If the external review entity's notification is not in writing, the external review entity must provide written confirmation of the determination within 48 hours of the notification.
 
 ### Subd. 7. Standards of review.
 
@@ -1843,6 +2263,8 @@ Pursuant to a request for proposal, the commissioner of administration, in consu
 (b) For an external review of any issue in an adverse determination by a health plan company licensed under chapter 62D that requires a medical necessity determination, the external review must determine whether the adverse determination was consistent with the definition of medically necessary care in Minnesota Rules, part 4685.0100 , subpart 9b.
 
 (c) For an external review of any issue in an adverse determination by a health plan company, other than a health plan company licensed under chapter 62D, that requires a medical necessity determination, the external review must determine whether the adverse determination was consistent with the definition of medically necessary care in section 62Q.53, subdivision 2 .
+
+(d) For an external review of an adverse determination involving experimental or investigational treatment, the external review entity must base its decision on all documents submitted by the health plan company and enrollee, including medical records, the attending physician or health care professional's recommendation, consulting reports from health care professionals, the terms of coverage, federal Food and Drug Administration approval, and medical or scientific evidence or evidence-based standards.
 
 ### Subd. 8. Effects of external review.
 
@@ -1858,7 +2280,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 ### History:
 
-1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27
+1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9
 
 ## 62Q.731 EXTERNAL REVIEW OF ADVERSE DETERMINATION.
 
@@ -2110,7 +2532,7 @@ Upon request of the commissioner, a health plan company licensed under chapters 
 
 (a) For purposes of this section, the following terms have the meanings given to them.
 
-(b) "Clean claim" means a claim that has no defect or impropriety, including any lack of any required substantiating documentation, including, but not limited to, coordination of benefits information, or particular circumstance requiring special treatment that prevents timely payment from being made on a claim under this section. Nothing in this section alters an enrollee's obligation to disclose information as required by law.
+(b) "Clean claim" means a claim that has no defect or impropriety, including any lack of any required substantiating documentation, including, but not limited to, coordination of benefits information, or particular circumstance requiring special treatment that prevents timely payment from being made on a claim under this section. A special circumstance includes, but is not limited to, a claim held pending payment of an overdue premium for the time period during which the expense was incurred as allowed by the Affordable Care Act. Nothing in this section alters an enrollee's obligation to disclose information as required by law.
 
 (c) "Third-party administrator" means a third-party administrator or other entity subject to section 60A.23, subdivision 8 , and Minnesota Rules, chapter 2767.
 
@@ -2148,7 +2570,7 @@ Unless otherwise provided by contract, by section 16A.124, subdivision 4a , or b
 
 ### History:
 
-2000 c 349 s 1 ; 2004 c 246 s 10 ; 2005 c 77 s 4 ; 2010 c 331 s 4 ,5
+2000 c 349 s 1 ; 2004 c 246 s 10 ; 2005 c 77 s 4 ; 2010 c 331 s 4 ,5; 2013 c 84 art 1 s 87
 
 ## 62Q.751 COLLECTING DEDUCTIBLES AND COINSURANCE.
 
@@ -2318,7 +2740,7 @@ For purposes of this section, the following definitions apply:
 
 (d) "Community-based health network" means a contract-based network of health care providers organized by the community-based health initiative to provide or support the delivery of health care services to enrollees of the community-based health care coverage program on a risk-sharing or nonrisk-sharing basis.
 
-(e) "Dependent" means an eligible employee's spouse or unmarried child who is under the age of 19 years.
+(e) "Dependent" means an eligible employee's spouse or child who is under the age of 26 years.
 
 ### Subd. 3. Approval.
 
@@ -2466,4 +2888,84 @@ Each initiative shall submit an annual status report to the commissioner of heal
 
 ### History:
 
-2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1 ; 2012 c 247 art 2 s 1
+2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1 ; 2012 c 247 art 2 s 1 ; 2013 c 84 art 1 s 88
+
+## 62Q.81 ESSENTIAL HEALTH BENEFIT PACKAGE REQUIREMENTS.
+
+### Subdivision 1. Essential health benefits package.
+
+(a) Health plan companies offering individual and small group health plans must include the essential health benefits package required under section 1302(a) of the Affordable Care Act and as described in this subdivision.
+
+(b) The essential health benefits package means coverage that:
+
+(1) provides essential health benefits as outlined in the Affordable Care Act;
+
+(2) limits cost-sharing for such coverage in accordance with the Affordable Care Act, as described in subdivision 2; and
+
+(3) subject to subdivision 3, provides bronze, silver, gold, or platinum level of coverage in accordance with the Affordable Care Act.
+
+### Subd. 2. Coverage for enrollees under the age of 21.
+
+If a health plan company offers health plans in any level of coverage specified under section 1302(d) of the Affordable Care Act, as described in subdivision 1, paragraph (b), clause (3), the health plan company shall also offer coverage in that level to individuals who have not attained 21 years of age as of the beginning of a policy year.
+
+### Subd. 3. Alternative compliance for catastrophic plans.
+
+A health plan company that does not provide an individual or small group health plan in the bronze, silver, gold, or platinum level of coverage, as described in subdivision 1, paragraph (b), clause (3), shall be treated as meeting the requirements of section 1302(d) of the Affordable Care Act with respect to any policy year if the health plan company provides a catastrophic plan that meets the requirements of section 1302(e) of the Affordable Care Act.
+
+### Subd. 4. Essential health benefits; definition.
+
+For purposes of this section, "essential health benefits" has the meaning given under section 1302(b) of the Affordable Care Act and includes:
+
+(1) ambulatory patient services;
+
+(2) emergency services;
+
+(3) hospitalization;
+
+(4) laboratory services;
+
+(5) maternity and newborn care;
+
+(6) mental health and substance use disorder services, including behavioral health treatment;
+
+(7) pediatric services, including oral and vision care;
+
+(8) prescription drugs;
+
+(9) preventive and wellness services and chronic disease management;
+
+(10) rehabilitative and habilitative services and devices; and
+
+(11) additional essential health benefits included in the EHB-benchmark plan, as defined under the Affordable Care Act.
+
+### Subd. 5. Exception.
+
+This section does not apply to a dental plan described in section 1311(d)(2)(B)(ii) of the Affordable Care Act.
+
+### History:
+
+2013 c 84 art 1 s 89
+
+## 62Q.82 BENEFITS AND COVERAGE EXPLANATION.
+
+### Subdivision 1. Summary.
+
+Health plan companies offering health plans shall provide a summary of benefits and coverage explanation as required by the Affordable Care Act to:
+
+(1) an applicant at the time of application;
+
+(2) an enrollee prior to the time of enrollment or reenrollment, as applicable; and
+
+(3) a policyholder at the time of issuance of the policy.
+
+### Subd. 2. Compliance.
+
+A health plan company described in subdivision 1 shall be deemed to have complied with subdivision 1 if the summary of benefits and coverage explanation is provided in paper or electronic form as required under the Affordable Care Act.
+
+### Subd. 3. Notice of modification.
+
+Except in connection with a policy renewal or reissuance, if a health plan company makes any material modifications in any of the terms of the coverage, as defined for purposes of section 102 of the federal Employee Retirement Income Security Act of 1974, as amended, that is not reflected in the most recently provided summary of benefits and coverage explanation, the health plan company shall provide notice of the modification to enrollees not later than 60 days prior to the date on which the modification will become effective.
+
+### History:
+
+2013 c 84 art 1 s 90
