@@ -138,6 +138,8 @@ POLICIES, RATES, AND COVERAGES
 
 62A.302 | COVERAGE OF DEPENDENTS.
 
+62A.3021 | COVERAGE OF DEPENDENTS BY PLANS OTHER THAN HEALTH PLANS.
+
 62A.303 | PROHIBITION; SEVERING OF GROUPS.
 
 62A.304 | COVERAGE FOR PORT-WINE STAIN ELIMINATION.
@@ -159,6 +161,8 @@ POLICIES, RATES, AND COVERAGES
 62A.3092 | EQUAL TREATMENT OF SURGICAL FIRST ASSISTING SERVICES.
 
 62A.3093 | COVERAGE FOR DIABETES.
+
+62A.3094 | COVERAGE FOR AUTISM SPECTRUM DISORDERS.
 
 MEDICARE SUPPLEMENT INSURANCE
 
@@ -282,7 +286,7 @@ DISCLOSURES
 
 62A.61 | DISCLOSURE OF METHODS USED BY HEALTH CARRIERS TO DETERMINE USUAL AND CUSTOMARY FEES.
 
-62A.615 | PREEXISTING CONDITIONS DISCLOSED AT TIME OF APPLICATION.
+62A.615 | [Repealed, 2013 c 84 art 1 s 94 ]
 
 NURSING HOME COVERAGE FOR TERMINALLY ILL
 
@@ -354,6 +358,22 @@ Section 60A.08, subdivision 4 , shall not be construed as requiring a certificat
 
 For purposes of this chapter, the terms defined in this section have the meanings given.
 
+### Subd. 1a. Affordable Care Act.
+
+"Affordable Care Act" means the federal Patient Protection and Affordable Care Act, Public Law 111-148, as amended, including the federal Health Care and Education Reconciliation Act of 2010, Public Law 111-152, and any amendments to, and any federal guidance or regulations issued under, these acts.
+
+### Subd. 1b. Grandfathered plan.
+
+"Grandfathered plan" means a health plan in which an individual was enrolled on March 23, 2010, for as long as it maintains that status in accordance with the Affordable Care Act. Unless otherwise specified, grandfathered plans include both individual and group health plans.
+
+### Subd. 1c. Group health plan.
+
+"Group health plan" means a policy or certificate issued to an employer or an employee organization that is both:
+
+(1) a health plan as defined in subdivision 3; and
+
+(2) an employee welfare benefit plan as defined in the Employee Retirement Income Security Act of 1974, United States Code, title 29, section 1002, if the plan provides payment for medical care to employees, including both current and former employees, or their dependents, directly or through insurance, reimbursement, or otherwise, including employee welfare benefit plans specifically exempt from the provisions of the Employee Retirement Income Security Act of 1974 under United States Code, title 29, section 1003.
+
 ### Subd. 2. Health carrier.
 
 "Health carrier" means an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 ; a nonprofit health service plan corporation operating under chapter 62C; a health maintenance organization operating under chapter 62D; a fraternal benefit society operating under chapter 64B; or a joint self-insurance employee health plan operating under chapter 62H.
@@ -366,9 +386,9 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 (2) automobile medical payment coverage;
 
-(3) supplemental to liability insurance;
+(3) liability insurance, including general liability insurance and automobile liability insurance, or coverage issued as a supplement to liability insurance;
 
-(4) designed solely to provide payments on a per diem, fixed indemnity, or non-expense-incurred basis;
+(4) designed solely to provide payments on a per diem, fixed indemnity, or non-expense-incurred basis, including coverage only for a specified disease or illness or hospital indemnity or other fixed indemnity insurance, if the benefits are provided under a separate policy, certificate, or contract for insurance; there is no coordination between the provision of benefits and any exclusion of benefits under any group health plan maintained by the same plan sponsor; and the benefits are paid with respect to an event without regard to whether benefits are provided with respect to such an event under any group health plan maintained by the same plan sponsor;
 
 (5) credit accident and health insurance as defined in section 62B.02 ;
 
@@ -380,15 +400,35 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 (9) a long-term care policy as defined in section 62A.46 or 62S.01 ;
 
-(10) issued as a supplement to Medicare, as defined in sections 62A.3099 to 62A.44 , or policies, contracts, or certificates that supplement Medicare issued by health maintenance organizations or those policies, contracts, or certificates governed by section 1833 or 1876 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., as amended;
+(10) issued as a supplement to Medicare, as defined in sections 62A.3099 to 62A.44 , or policies, contracts, or certificates that supplement Medicare issued by health maintenance organizations or those policies, contracts, or certificates governed by section 1833 or 1876, section 1851, et seq.; or section 1860D-1, et seq., of title XVIII of the federal Social Security Act, et seq., as amended;
 
-(11) workers' compensation insurance; or
+(11) workers' compensation insurance;
 
-(12) issued solely as a companion to a health maintenance contract as described in section 62D.12, subdivision 1a , so long as the health maintenance contract meets the definition of a health plan.
+(12) issued solely as a companion to a health maintenance contract as described in section 62D.12, subdivision 1a , so long as the health maintenance contract meets the definition of a health plan;
+
+(13) coverage for on-site medical clinics; or
+
+(14) coverage supplemental to the coverage provided under United States Code, title 10, chapter 55, Civilian Health and Medical Program of the Uniformed Services (CHAMPUS).
+
+### Subd. 4. Individual health plan.
+
+"Individual health plan" means a health plan as defined in subdivision 3 that is offered to individuals in the individual market as defined in subdivision 5, but does not mean short-term coverage as defined in section 62A.65 , subdivision 7. For purposes of this chapter, a health carrier shall not be deemed to be offering individual health plan coverage solely because the carrier maintains a conversion policy in connection with a group health plan.
+
+### Subd. 5. Individual market.
+
+"Individual market" means the market for health insurance coverage offered to individuals other than in connection with a group health plan.
+
+### Subd. 6. MNsure.
+
+"MNsure" means MNsure as defined in section 62V.02 .
+
+### Subd. 7. Qualified health plan.
+
+"Qualified health plan" means a health plan that meets the definition in section 1301(a) of the Affordable Care Act and has been certified by the board of MNsure in accordance with chapter 62V to be offered through MNsure.
 
 ### History:
 
-1992 c 549 art 3 s 2 ; 1993 c 247 art 3 s 4 ; 1994 c 625 art 10 s 3 ; 1997 c 71 art 2 s 3 ; 2005 c 17 art 1 s 14 ; 2009 c 178 art 1 s 20
+1992 c 549 art 3 s 2 ; 1993 c 247 art 3 s 4 ; 1994 c 625 art 10 s 3 ; 1997 c 71 art 2 s 3 ; 2005 c 17 art 1 s 14 ; 2009 c 178 art 1 s 20 ; 2013 c 84 art 1 s 4 -11; 2013 c 108 art 1 s 67
 
 ## 62A.02 POLICY FORMS.
 
@@ -490,9 +530,13 @@ Any order or decision of the commissioner under this section shall be subject to
 
 A domestic insurer may file with the commissioner for informational purposes only a policy or certificate of insurance that is not intended to be offered or sold within this state. This subdivision only applies to the filing in Minnesota of a policy or certificate of insurance issued to an insured or certificate holder located outside of this state when the filing is for the express purpose of complying with the law of the state in which the insured or certificate holder resides. In no event may a policy or certificate of insurance filed under this subdivision for out-of-state use be issued or delivered in Minnesota unless and until the policy or certificate of insurance is approved under subdivision 2.
 
+### Subd. 8. Filing by health carriers for purposes of complying with the certification requirements of MNsure.
+
+No qualified health plan shall be offered through MNsure until its form and the premium rates pertaining to the form have been approved by the commissioner of commerce or health, as appropriate, and the health plan has been determined to comply with the certification requirements of MNsure in accordance with an agreement between the commissioners of commerce and health and MNsure.
+
 ### History:
 
-1967 c 395 art 3 s 2 ; 1976 c 296 art 2 s 10 ,11; 1977 c 409 s 1 ; 1979 c 207 s 1 ; 1980 c 509 s 18 ; 1982 c 424 s 130 ; 1983 c 247 s 31 ; 1986 c 444 ; 1986 c 455 s 9 ,10; 1992 c 549 art 3 s 3 -7; 1993 c 247 art 3 s 5 ; 1996 c 446 art 1 s 22 ; 2002 c 330 s 8 ; 2002 c 387 s 1 ; 2005 c 17 art 1 s 14 ; 2006 c 255 s 7 ,8
+1967 c 395 art 3 s 2 ; 1976 c 296 art 2 s 10 ,11; 1977 c 409 s 1 ; 1979 c 207 s 1 ; 1980 c 509 s 18 ; 1982 c 424 s 130 ; 1983 c 247 s 31 ; 1986 c 444 ; 1986 c 455 s 9 ,10; 1992 c 549 art 3 s 3 -7; 1993 c 247 art 3 s 5 ; 1996 c 446 art 1 s 22 ; 2002 c 330 s 8 ; 2002 c 387 s 1 ; 2005 c 17 art 1 s 14 ; 2006 c 255 s 7 ,8; 2013 c 84 art 1 s 12 ; 2013 c 108 art 1 s 67
 
 ## 62A.021 HEALTH CARE POLICY RATES.
 
@@ -568,11 +612,9 @@ No policy of individual accident and sickness insurance may be delivered or issu
 
 (b) wife,
 
-(c) dependent children,
+(c) dependent children as described in sections 62A.302 and 62A.3021 , or
 
-(d) any children under a specified age of 19 years or less, or
-
-(e) any other person dependent upon the policyholder.
+(d) any other person dependent upon the policyholder.
 
 (4) Appearance. The style, arrangement, and overall appearance of the policy give no undue prominence to any portion of the text and every printed portion of the text of the policy and of any endorsements or attached papers is plainly printed in light-face type of a style in general use. The type size must be uniform and not less than ten point with a lowercase unspaced alphabet length not less than 120 point. The "text" includes all printed matter except the name and address of the insurer, name or title of the policy, the brief description, if any, the reference to renewal or cancellation by a separate statement, if any, and the captions and subcaptions.
 
@@ -594,7 +636,7 @@ If any policy is issued by an insurer domiciled in this state for delivery to a 
 
 ### History:
 
-1967 c 395 art 3 s 3 ; 1969 c 985 s 1 ; 1974 c 30 s 1 ; 1983 c 221 s 1
+1967 c 395 art 3 s 3 ; 1969 c 985 s 1 ; 1974 c 30 s 1 ; 1983 c 221 s 1 ; 2013 c 84 art 1 s 13
 
 ## 62A.04 STANDARD PROVISIONS.
 
@@ -620,7 +662,7 @@ After this policy has been in force for a period of two years during the lifetim
 
 (b) No claim for loss incurred or disability (as defined in the policy) commencing after two years from the date of issue of this policy shall be reduced or denied on the ground that a disease or physical condition not excluded from coverage by name or specific description effective on the date of loss had existed prior to the effective date of coverage of this policy.
 
-(3) A provision as follows:
+(3)(a) Except as required for qualified health plans sold through MNsure to individuals receiving advance payments of the premium tax credit, a provision as follows:
 
 GRACE PERIOD: A grace period of ..... (insert a number not less than "7" for weekly premium policies, "10" for monthly premium policies and "31" for all other policies) days will be granted for the payment of each premium falling due after the first premium, during which grace period the policy shall continue in force.
 
@@ -631,6 +673,8 @@ subject to the right of the insurer to cancel in accordance with the cancellatio
 A policy in which the insurer reserves the right to refuse any renewal shall have, at the beginning of the above provision,
 
 Unless not less than five days prior to the premium due date the insurer has delivered to the insured or has mailed to the insured's last address as shown by the records of the insurer written notice of its intention not to renew this policy beyond the period for which the premium has been accepted.
+
+(b) For qualified health plans sold through MNsure to individuals receiving advance payments of the premium tax credit, a grace period provision must be included that complies with the Affordable Care Act and is no less restrictive than the grace period required by the Affordable Care Act.
 
 (4) A provision as follows:
 
@@ -782,7 +826,7 @@ A policy of accident and sickness insurance as defined in section 62A.01 may con
 
 ### History:
 
-1967 c 395 art 3 s 4 ; 1975 c 359 s 23 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 642 s 1 ; 1995 c 75 s 1 ; 1999 c 177 s 37
+1967 c 395 art 3 s 4 ; 1975 c 359 s 23 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 642 s 1 ; 1995 c 75 s 1 ; 1999 c 177 s 37 ; 2013 c 84 art 1 s 14 ; 2013 c 108 art 1 s 67
 
 ## 62A.041 MATERNITY BENEFITS.
 
@@ -916,7 +960,7 @@ If a health carrier is advised by a covered person that all health plans coverin
 
 ## 62A.047 CHILDREN'S HEALTH SUPERVISION SERVICES AND PRENATAL CARE SERVICES.
 
-A policy of individual or group health and accident insurance regulated under this chapter, or individual or group subscriber contract regulated under chapter 62C, health maintenance contract regulated under chapter 62D, or health benefit certificate regulated under chapter 64B, issued, renewed, or continued to provide coverage to a Minnesota resident, must provide coverage for child health supervision services and prenatal care services. The policy, contract, or certificate must specifically exempt reasonable and customary charges for child health supervision services and prenatal care services from a deductible, co-payment, or other coinsurance or dollar limitation requirement. Nothing in this section prohibits a health carrier that has a network of providers from imposing a deductible, co-payment, or other coinsurance or dollar limitation requirement for child health supervision services and prenatal care services that are delivered by an out-of-network provider. This section does not prohibit the use of policy waiting periods or preexisting condition limitations for these services. Minimum benefits may be limited to one visit payable to one provider for all of the services provided at each visit cited in this section subject to the schedule set forth in this section. Nothing in this section applies to a policy designed primarily to provide coverage payable on a per diem, fixed indemnity, or non-expense-incurred basis, or a policy that provides only accident coverage.
+A policy of individual or group health and accident insurance regulated under this chapter, or individual or group subscriber contract regulated under chapter 62C, health maintenance contract regulated under chapter 62D, or health benefit certificate regulated under chapter 64B, issued, renewed, or continued to provide coverage to a Minnesota resident, must provide coverage for child health supervision services and prenatal care services. The policy, contract, or certificate must specifically exempt reasonable and customary charges for child health supervision services and prenatal care services from a deductible, co-payment, or other coinsurance or dollar limitation requirement. This section does not prohibit the use of policy waiting periods for these services. Minimum benefits may be limited to one visit payable to one provider for all of the services provided at each visit cited in this section subject to the schedule set forth in this section. Nothing in this section applies to a commercial health insurance policy issued as a companion to a health maintenance organization contract, a policy designed primarily to provide coverage payable on a per diem, fixed indemnity, or nonexpense incurred basis, or a policy that provides only accident coverage. A policy, contract, or certificate described under this section may not apply to preexisting condition limitations to individuals under 19 years of age. This section does not apply to individual coverage under a grandfathered plan.
 
 "Child health supervision services" means pediatric preventive services, appropriate immunizations, developmental assessments, and laboratory services appropriate to the age of a child from birth to age six, and appropriate immunizations from ages six to 18, as defined by Standards of Child Health Care issued by the American Academy of Pediatrics. Reimbursement must be made for at least five child health supervision visits from birth to 12 months, three child health supervision visits from 12 months to 24 months, once a year from 24 months to 72 months.
 
@@ -924,7 +968,7 @@ A policy of individual or group health and accident insurance regulated under th
 
 ### History:
 
-1988 c 571 s 1 ; 1989 c 69 s 1 ; 1994 c 485 s 26 ; 1996 c 465 art 5 s 1 ; 2012 c 247 art 5 s 1
+1988 c 571 s 1 ; 1989 c 69 s 1 ; 1994 c 485 s 26 ; 1996 c 465 art 5 s 1 ; 2012 c 247 art 5 s 1 ; 2013 c 84 art 1 s 15
 
 NOTE: The amendment to this section by Laws 2012, chapter 247, article 5, section 1, is effective for policies issued on or after August 1, 2012, and expires June 30, 2013. Laws 2012, chapter 247, article 5, section 1, the effective date.
 
@@ -940,11 +984,11 @@ NOTE: The amendment to this section by Laws 2012, chapter 247, article 5, sectio
 
 ## 62A.049 LIMITATION ON PREAUTHORIZATIONS; EMERGENCIES.
 
-No policy of accident and sickness insurance or group subscriber contract regulated under chapter 62C issued or renewed in this state may contain a provision that makes an insured person ineligible to receive full benefits because of the insured's failure to obtain preauthorization, if that failure occurs because of the need for emergency confinement or emergency treatment. The insured or an authorized representative of the insured shall notify the insurer as soon after the beginning of emergency confinement or emergency treatment as reasonably possible. However, to the extent that the insurer suffers actual prejudice caused by the failure to obtain preauthorization, the insured may be denied all or part of the insured's benefits. This provision does not apply to admissions for treatment of chemical dependency and nervous and mental disorders.
+No policy of accident and sickness insurance or group subscriber contract regulated under chapter 62C issued or renewed in this state may contain a provision that makes an insured person ineligible to receive full benefits because of the insured's failure to obtain preauthorization, if that failure occurs because of the need for emergency confinement or emergency treatment. The insured or an authorized representative of the insured shall notify the insurer as soon after the beginning of emergency confinement or emergency treatment as reasonably possible. However, to the extent that the insurer suffers actual prejudice caused by the failure to obtain preauthorization, the insured may be denied all or part of the insured's benefits.
 
 ### History:
 
-1989 c 330 s 10
+1989 c 330 s 10 ; 2013 c 84 art 1 s 16
 
 ## 62A.05 CONSTRUCTION OF PROVISIONS.
 
@@ -1218,11 +1262,11 @@ For purposes of this section, fixed indemnity policies issued without the use of
 
 ## 62A.136 HEARING, DENTAL, AND VISION PLAN COVERAGE.
 
-The following provisions do not apply to health plans as defined in section 62A.011, subdivision 3 , clause (6), providing hearing, dental, or vision coverage only: sections 62A.041 ; 62A.0411 ; 62A.047 ; 62A.149 ; 62A.151 ; 62A.152 ; 62A.154 ; 62A.155 ; 62A.17, subdivision 6 ; 62A.21, subdivision 2b ; 62A.26 ; 62A.28 ; 62A.285 ; 62A.30 ; 62A.304 ; 62A.3093 ; and 62E.16 .
+The following provisions do not apply to health plans as defined in section 62A.011, subdivision 3 , clause (6), providing hearing, dental, or vision coverage only: sections 62A.041 ; 62A.0411 ; 62A.047 ; 62A.149 ; 62A.151 ; 62A.152 ; 62A.154 ; 62A.155 ; 62A.17, subdivision 6 ; 62A.21, subdivision 2b ; 62A.26 ; 62A.28 ; 62A.285 ; 62A.30 ; 62A.304 ; and 62A.3093 .
 
 ### History:
 
-1994 c 485 s 28 ; 1995 c 258 s 25 ; 2000 c 483 s 11 ; 2005 c 132 s 9 ; 2009 c 178 art 1 s 21
+1994 c 485 s 28 ; 1995 c 258 s 25 ; 2000 c 483 s 11 ; 2005 c 132 s 9 ; 2009 c 178 art 1 s 21 ; 2013 c 84 art 1 s 17
 
 ## 62A.14 DISABLED CHILDREN.
 
@@ -1312,7 +1356,7 @@ No employer or insurer of that employer shall terminate, suspend or otherwise re
 
 ### Subdivision 1. Application.
 
-The provisions of this section apply to all group policies of accident and health insurance and group subscriber contracts offered by nonprofit health service plan corporations regulated under chapter 62C, and to a plan or policy that is individually underwritten or provided for a specific individual and family members as a nongroup policy unless the individual elects in writing to refuse benefits under this subdivision in exchange for an appropriate reduction in premiums or subscriber charges under the policy or plan, when the policies or subscriber contracts are issued or delivered in Minnesota or provide benefits to Minnesota residents enrolled thereunder.
+The provisions of this section apply to all group policies of accident and health insurance and group subscriber contracts offered by nonprofit health service plan corporations regulated under chapter 62C, and to a plan or policy that is individually underwritten or provided for a specific individual and family members as a nongroup policy, when the policies or subscriber contracts are issued or delivered in Minnesota or provide benefits to Minnesota residents enrolled thereunder.
 
 This section does not apply to policies designed primarily to provide coverage payable on a per diem, fixed indemnity or nonexpense incurred basis or policies that provide accident only coverage.
 
@@ -1324,7 +1368,7 @@ Every insurance policy or subscriber contract included within the provisions of 
 
 ### History:
 
-1973 c 585 s 1 ,2; 1976 c 262 s 1 ; 1978 c 793 s 60 ; 1980 c 496 s 2 ; 1986 c 444 ; 2008 c 344 s 9
+1973 c 585 s 1 ,2; 1976 c 262 s 1 ; 1978 c 793 s 60 ; 1980 c 496 s 2 ; 1986 c 444 ; 2008 c 344 s 9 ; 2013 c 84 art 1 s 18
 
 ## 62A.15 COVERAGE OF CERTAIN LICENSED HEALTH PROFESSIONAL SERVICES.
 
@@ -1466,7 +1510,7 @@ Upon request by the terminated or laid off employee, a health carrier must provi
 
 ### Subd. 2. Responsibility of employee.
 
-Every covered employee electing to continue coverage shall pay the former employer, on a monthly basis, the cost of the continued coverage. The policy, contract, or plan must require the group policyholder or contract holder to, upon request, provide the employee with written verification from the insurer of the cost of this coverage promptly at the time of eligibility for this coverage and at any time during the continuation period. If the policy, contract, or health care plan is administered by a trust, every covered employee electing to continue coverage shall pay the trust the cost of continued coverage according to the eligibility rules established by the trust. In no event shall the amount of premium charged exceed 102 percent of the cost to the plan for such period of coverage for similarly situated employees with respect to whom neither termination nor layoff has occurred, without regard to whether such cost is paid by the employer or employee. The employee shall be eligible to continue the coverage until the employee becomes covered under another group health plan, or for a period of 18 months after the termination of or lay off from employment, whichever is shorter. If the employee becomes covered under another group policy, contract, or health plan and the new group policy, contract, or health plan contains any preexisting condition limitations, the employee may, subject to the 18-month maximum continuation limit, continue coverage with the former employer until the preexisting condition limitations have been satisfied. The new policy, contract, or health plan is primary except as to the preexisting condition. In the case of a newborn child who is a dependent of the employee, the new policy, contract, or health plan is primary upon the date of birth of the child, regardless of which policy, contract, or health plan coverage is deemed primary for the mother of the child.
+Every covered employee electing to continue coverage shall pay the former employer, on a monthly basis, the cost of the continued coverage. The policy, contract, or plan must require the group policyholder or contract holder to, upon request, provide the employee with written verification from the insurer of the cost of this coverage promptly at the time of eligibility for this coverage and at any time during the continuation period. If the policy, contract, or health care plan is administered by a trust, every covered employee electing to continue coverage shall pay the trust the cost of continued coverage according to the eligibility rules established by the trust. In no event shall the amount of premium charged exceed 102 percent of the cost to the plan for such period of coverage for similarly situated employees with respect to whom neither termination nor layoff has occurred, without regard to whether such cost is paid by the employer or employee. The employee shall be eligible to continue the coverage until the employee becomes covered under another group health plan, or for a period of 18 months after the termination of or lay off from employment, whichever is shorter. For an individual age 19 or older, if the employee becomes covered under another group policy, contract, or health plan and the new group policy, contract, or health plan contains any preexisting condition limitations, the employee may, subject to the 18-month maximum continuation limit, continue coverage with the former employer until the preexisting condition limitations have been satisfied. The new policy, contract, or health plan is primary except as to the preexisting condition. In the case of a newborn child who is a dependent of the employee, the new policy, contract, or health plan is primary upon the date of birth of the child, regardless of which policy, contract, or health plan coverage is deemed primary for the mother of the child.
 
 ### Subd. 3.
 
@@ -1514,15 +1558,11 @@ MS 2008 [Expired, 2009 c 33 s 1]
 
 ### Subd. 6. Conversion to individual policy.
 
-A group insurance policy that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a covered employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided by subdivision 2 to obtain from the insurer offering the group policy or group subscriber contract, at the employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual policy of insurance or an individual subscriber contract providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, and a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3, provided application is made to the insurer within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate premium. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. A health maintenance contract issued by a health maintenance organization that provides posttermination or layoff coverage as required by this section shall also include a provision allowing a former employee, surviving spouse, or dependent at the expiration of the posttermination or layoff coverage provided in subdivision 2 to obtain from the health maintenance organization, at the former employee's, spouse's, or dependent's option and expense, without further evidence of insurability and without interruption of coverage, an individual health maintenance contract. Effective January 1, 1985, enrollees who have become nonresidents of the health maintenance organization's service area shall be given the option, to be arranged by the health maintenance organization, of a number three qualified plan, a number two qualified plan, or a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3. This option shall be made available at the enrollee's expense, without further evidence of insurability and without interruption of coverage.
-
-A policy providing reduced benefits at a reduced premium rate may be accepted by the employee, the spouse, or a dependent in lieu of the optional coverage otherwise required by this subdivision.
-
-The individual policy or contract shall be renewable at the option of the individual as long as the individual is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual policy shall apply to the covered person's original age at entry and shall apply equally to all similar policies issued by the insurer.
+An individual policy or contract issued as a conversion policy prior to January 1, 2014, shall be renewable at the option of the individual as long as the individual is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual policy shall apply to the covered person's original age at entry and shall apply equally to all similar conversion policies issued by the insurer.
 
 ### History:
 
-1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22 ; 2010 c 384 s 17
+1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22 ; 2010 c 384 s 17 ; 2013 c 84 art 1 s 19 ,20
 
 ## 62A.18 PROHIBITION AGAINST DISABILITY OFFSETS.
 
@@ -1594,9 +1634,7 @@ Upon request by the insured's former spouse or dependent child, a health carrier
 
 ### Subd. 2b. Conversion privilege.
 
-Every policy described in subdivision 1 shall contain a provision allowing a former spouse and dependent children of an insured, without providing evidence of insurability, to obtain from the insurer at the expiration of any continuation of coverage required under subdivision 2a or sections 62A.146 and 62A.20 , conversion coverage providing at least the minimum benefits of a qualified plan as prescribed by section 62E.06 and the option of a number three qualified plan, a number two qualified plan, a number one qualified plan as provided by section 62E.06 , subdivisions 1 to 3, provided application is made to the insurer within 30 days following notice of the expiration of the continued coverage and upon payment of the appropriate premium. The individual policy shall be renewable at the option of the covered person as long as the covered person is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual policy shall apply to the covered person's original age at entry and shall apply equally to all similar policies issued by the insurer.
-
-A policy providing reduced benefits at a reduced premium rate may be accepted by the covered person in lieu of the optional coverage otherwise required by this subdivision.
+An individual policy or contract issued as a conversion policy prior to January 1, 2014, shall be renewable at the option of the covered person as long as the covered person is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual policy shall apply to the covered person's original age at entry and shall apply equally to all similar conversion policies issued by the insurer.
 
 ### Subd. 3. Application.
 
@@ -1606,7 +1644,7 @@ Subdivisions 2a and 2b apply to every policy of accident and health insurance wh
 
 ### History:
 
-1977 c 186 s 1 ; 1981 c 329 s 1 -3; 1982 c 555 s 7 ,8; 1987 c 337 s 52 ; 1990 c 403 s 2 ; 1992 c 564 art 1 s 31 ; art 4 s 7; 2001 c 215 s 11
+1977 c 186 s 1 ; 1981 c 329 s 1 -3; 1982 c 555 s 7 ,8; 1987 c 337 s 52 ; 1990 c 403 s 2 ; 1992 c 564 art 1 s 31 ; art 4 s 7; 2001 c 215 s 11 ; 2013 c 84 art 1 s 21
 
 ## 62A.22 REFUSAL TO PROVIDE COVERAGE BECAUSE OF OPTION UNDER WORKERS' COMPENSATION.
 
@@ -1726,11 +1764,11 @@ This section applies to all policies of accident and health insurance, health ma
 
 Every policy, plan, certificate, or contract referred to in subdivision 1 issued or renewed after August 1, 1987, must provide coverage for scalp hair prostheses worn for hair loss suffered as a result of alopecia areata.
 
-The coverage required by this section is subject to the co-payment, coinsurance, deductible, and other enrollee cost-sharing requirements that apply to similar types of items under the policy, plan, certificate, or contract, and is limited to a maximum of $350 in any benefit year.
+The coverage required by this section is subject to the co-payment, coinsurance, deductible, and other enrollee cost-sharing requirements that apply to similar types of items under the policy, plan, certificate, or contract and may be limited to one prosthesis per benefit year.
 
 ### History:
 
-1987 c 202 s 1 ; 1992 c 564 art 1 s 54 ; 2004 c 288 art 7 s 1
+1987 c 202 s 1 ; 1992 c 564 art 1 s 54 ; 2004 c 288 art 7 s 1 ; 2013 c 84 art 1 s 22
 
 ## 62A.285 PROHIBITED UNDERWRITING; BREAST IMPLANTS.
 
@@ -1872,19 +1910,67 @@ For purposes of subdivision 2:
 
 This section applies to:
 
-(1) a health plan as defined in section 62A.011 ;
+(1) a health plan as defined in section 62A.011 ; and
 
-(2) coverage described in section 62A.011, subdivision 3 , clauses (4), (6), (7), (8), (9), and (10); and
-
-(3) a policy, contract, or certificate issued by a community integrated service network licensed under chapter 62N.
+(2) a policy, contract, or certificate issued by a community integrated service network licensed under chapter 62N.
 
 ### Subd. 2. Required coverage.
 
-Every health plan included in subdivision 1 that provides dependent coverage must define "dependent" no more restrictively than the definition provided in section 62L.02 .
+Every health plan included in subdivision 1 that provides dependent coverage must define "dependent" no more restrictively than the definition provided in section 62L.02, subdivision 11 .
+
+### Subd. 3. No additional restrictions permitted.
+
+Any health plan included in subdivision 1 that provides dependent coverage of children shall make that coverage available to children until the child attains 26 years of age. A health carrier must not place restrictions on this coverage and must comply with the following requirements:
+
+(1) with respect to a child who has not attained 26 years of age, a health carrier shall not define dependent for purposes of eligibility for dependent coverage of children other than the terms of a relationship between a child and the enrollee or spouse of the enrollee;
+
+(2) a health carrier must not deny or restrict coverage for a child who has not attained 26 years of age based on (i) the presence or absence of the child's financial dependency upon the participant, primary subscriber, or any other person; (ii) residency with the participant and in the individual market the primary subscriber, or with any other person; (iii) marital status; (iv) student status; (v) employment; or (vi) any combination of those factors; and
+
+(3) a health carrier must not deny or restrict coverage of a child based on eligibility for other coverage, except as provided in subdivision 5.
+
+### Subd. 4. Grandchildren.
+
+Nothing in this section requires a health carrier to make coverage available for a grandchild, unless the grandparent becomes the legal guardian or adoptive parent of that grandchild or unless the grandchild meets the requirements of section 62A.042 . For grandchildren included under a grandparent's policy pursuant to section 62A.042 , coverage for the grandchild may terminate if the grandchild does not continue to reside with the covered grandparent continuously from birth, if the grandchild does not remain financially dependent upon the covered grandparent, or when the grandchild reaches age 25, except as provided in section 62A.14 or if coverage is continued under section 62A.20 .
+
+### Subd. 5. Terms of coverage of dependents.
+
+The terms of coverage in a health plan offered by a health carrier providing dependent coverage of children cannot vary based on age except for children who are 26 years of age or older.
+
+### Subd. 6. Opportunity to enroll.
+
+A health carrier must comply with all provisions of the Affordable Care Act in regards to providing an opportunity to enroll in coverage to any child whose coverage ended, or was not eligible for coverage under a group health plan or individual health plan because, under the terms of the coverage, the availability of dependent coverage of a child ended before age 26.
+
+### Subd. 7. Grandfathered plan coverage.
+
+(a) For plan years beginning before January 1, 2014, a group health plan that is a grandfathered plan and makes available dependent coverage of children may exclude an adult child who has not attained 26 years of age from coverage only if the adult child is eligible to enroll in an eligible employer-sponsored health benefit plan, as defined in section 5000A(f)(2) of the Internal Revenue Code, other than the group health plan of a parent.
+
+(b) For plan years beginning on or after January 1, 2014, a group health plan that is a grandfathered plan must comply with all requirements of this section.
+
+### Subd. 8. Compliance.
+
+This section does not require compliance with any provision of the Affordable Care Act before the effective date provided for that provision in the Affordable Care Act.
+
+### Subd. 9. Enforcement.
+
+The commissioner shall enforce this section.
 
 ### History:
 
-1992 c 549 art 3 s 9 ; 2001 c 215 s 12
+1992 c 549 art 3 s 9 ; 2001 c 215 s 12 ; 2013 c 84 art 1 s 23
+
+## 62A.3021 COVERAGE OF DEPENDENTS BY PLANS OTHER THAN HEALTH PLANS.
+
+### Subdivision 1. Scope of coverage.
+
+This section applies to coverage described in section 62A.011, subdivision 3 , clauses (4), (6), (7), (8), (9), and (10).
+
+### Subd. 2. Dependent.
+
+"Dependent" means an eligible employee's spouse, unmarried child who is under the age of 25, dependent child of any age who is disabled and who meets the eligibility criteria in section 62A.14, subdivision 2 , or any other person whom state or federal law requires to be treated as a dependent for purposes of health plans. For the purpose of this definition, a child includes a child for whom the employee or the employee's spouse has been appointed legal guardian and an adoptive child as provided in section 62A.27 . A child also includes grandchildren as provided in section 62A.042 with continued eligibility of grandchildren as provided in section 62A.302, subdivision 4 .
+
+### History:
+
+2013 c 84 art 1 s 24
 
 ## 62A.303 PROHIBITION; SEVERING OF GROUPS.
 
@@ -2043,6 +2129,56 @@ This subdivision does not apply to a health plan providing the coverage specifie
 ### History:
 
 1994 c 538 s 1 ; 1995 c 52 s 1 ; 1997 c 57 s 1 ; 2006 c 255 s 12
+
+## 62A.3094 COVERAGE FOR AUTISM SPECTRUM DISORDERS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in paragraphs (b) to (d) have the meanings given.
+
+(b) "Autism spectrum disorders" means the conditions as determined by criteria set forth in the most recent edition of the Diagnostic and Statistical Manual of Mental Disorders of the American Psychiatric Association.
+
+(c) "Medically necessary care" means health care services appropriate, in terms of type, frequency, level, setting, and duration, to the enrollee's condition, and diagnostic testing and preventative services. Medically necessary care must be consistent with generally accepted practice parameters as determined by physicians and licensed psychologists who typically manage patients who have autism spectrum disorders.
+
+(d) "Mental health professional" means a mental health professional as defined in section 245.4871, subdivision 27 , clause (1), (2), (3), (4), or (6), who has training and expertise in autism spectrum disorder and child development.
+
+### Subd. 2. Coverage required.
+
+(a) A health plan issued to a large employer, as defined in section 62Q.18, subdivision 1 , must provide coverage for the diagnosis, evaluation, multidisciplinary assessment, and medically necessary care of children under 18 with autism spectrum disorders, including but not limited to the following:
+
+(1) early intensive behavioral and developmental therapy based in behavioral and developmental science, including, but not limited to, all types of applied behavior analysis, intensive early intervention behavior therapy, and intensive behavior intervention;
+
+(2) neurodevelopmental and behavioral health treatments and management;
+
+(3) speech therapy;
+
+(4) occupational therapy;
+
+(5) physical therapy; and
+
+(6) medications.
+
+(b) The diagnosis, evaluation, and assessment must include an assessment of the child's developmental skills, functional behavior, needs, and capacities.
+
+(c) The coverage required under this subdivision must include treatment that is in accordance with an individualized treatment plan prescribed by the enrollee's treating physician or mental health professional.
+
+(d) A health carrier may not refuse to renew or reissue, or otherwise terminate or restrict, coverage of an individual solely because the individual is diagnosed with an autism spectrum disorder.
+
+(e) A health carrier may request an updated treatment plan only once every six months, unless the health carrier and the treating physician or mental health professional agree that a more frequent review is necessary due to emerging circumstances.
+
+(f) An independent progress evaluation conducted by a mental health professional with expertise and training in autism spectrum disorder and child development must be completed to determine if progress toward function and generalizable gains, as determined in the treatment plan, is being made.
+
+### Subd. 3. No effect on other law.
+
+Nothing in this section limits the coverage required under section 62Q.47 .
+
+### Subd. 4. State health care programs.
+
+This section does not affect benefits available under the medical assistance and MinnesotaCare programs and does not limit, restrict, or otherwise reduce coverage under these programs.
+
+### History:
+
+2013 c 108 art 12 s 3
 
 ## MEDICARE SUPPLEMENT INSURANCE
 
@@ -4008,13 +4144,13 @@ In cases where the subscriber or insured is liable for costs beyond applicable c
 
 1993 c 345 art 8 s 3 ; 1997 c 225 art 2 s 5 ; 1999 c 177 s 40
 
-## 62A.615 PREEXISTING CONDITIONS DISCLOSED AT TIME OF APPLICATION.
+62A.615 [Repealed, 2013 c 84 art 1 s 94 ]
 
-No insurer may cancel or rescind a health insurance policy for a preexisting condition of which the application or other information provided by the insured reasonably gave the insurer notice. No insurer may restrict coverage for a preexisting condition of which the application or other information provided by the insured reasonably gave the insurer notice unless the coverage is restricted at the time the policy is issued and the restriction is disclosed in writing to the insured at the time the policy is issued.
+NOTE: This section is repealed effective January 1, 2014. Laws 2013, chapter 84, article 1, section 94.
 
-### History:
+NOTE: This section was also amended by Laws 2013, chapter 84, article 1, section 25, effective May 25, 2013, to read as follows:
 
-1994 c 485 s 33
+No insurer may cancel or rescind a health insurance policy for a preexisting condition of which the application or other information provided by the insured reasonably gave the insurer notice. No insurer may restrict coverage for a preexisting condition of which the application or other information provided by the insured reasonably gave the insurer notice unless the coverage is restricted at the time the policy is issued and the restriction is disclosed in writing to the insured at the time the policy is issued. In addition, no health plan may restrict coverage for a preexisting condition for an individual who is under 19 years of age. This section does not apply to individual health plans that are grandfathered plans."
 
 ## NURSING HOME COVERAGE FOR TERMINALLY ILL
 
@@ -4124,33 +4260,61 @@ No individual health plan may be offered, sold, issued, or renewed to a Minnesot
 
 No individual health plan may be offered, sold, issued, or renewed to a Minnesota resident unless the premium rate charged is determined in accordance with the following requirements:
 
-(a) Premium rates must be no more than 25 percent above and no more than 25 percent below the index rate charged to individuals for the same or similar coverage, adjusted pro rata for rating periods of less than one year. The premium variations permitted by this paragraph must be based only upon health status, claims experience, and occupation. For purposes of this paragraph, health status includes refraining from tobacco use or other actuarially valid lifestyle factors associated with good health, provided that the lifestyle factor and its effect upon premium rates have been determined by the commissioner to be actuarially valid and have been approved by the commissioner. Variations permitted under this paragraph must not be based upon age or applied differently at different ages. This paragraph does not prohibit use of a constant percentage adjustment for factors permitted to be used under this paragraph.
+(a) Premium rates may vary based upon the ages of covered persons in accordance with the provisions of the Affordable Care Act.
 
-(b) Premium rates may vary based upon the ages of covered persons only as provided in this paragraph. In addition to the variation permitted under paragraph (a), each health carrier may use an additional premium variation based upon age of up to plus or minus 50 percent of the index rate.
+(b) Premium rates may vary based upon geographic rating area. The commissioner shall grant approval if the following conditions are met:
 
-(c) A health carrier may request approval by the commissioner to establish separate geographic regions determined by the health carrier and to establish separate index rates for each such region. The commissioner shall grant approval if the following conditions are met:
-
-(1) the geographic regions must be applied uniformly by the health carrier;
+(1) the areas are established in accordance with the Affordable Care Act;
 
 (2) each geographic region must be composed of no fewer than seven counties that create a contiguous region; and
 
-(3) the health carrier provides actuarial justification acceptable to the commissioner for the proposed geographic variations in index rates, establishing that the variations are based upon differences in the cost to the health carrier of providing coverage.
+(3) the health carrier provides actuarial justification acceptable to the commissioner for the proposed geographic variations in premium rates for each area, establishing that the variations are based upon differences in the cost to the health carrier of providing coverage.
 
-(d) Health carriers may use rate cells and must file with the commissioner the rate cells they use. Rate cells must be based upon the number of adults or children covered under the policy and may reflect the availability of Medicare coverage. The rates for different rate cells must not in any way reflect generalized differences in expected costs between principal insureds and their spouses.
+(c) Premium rates may vary based upon tobacco use, in accordance with the provisions of the Affordable Care Act.
 
-(e) In developing its index rates and premiums for a health plan, a health carrier shall take into account only the following factors:
+(d) In developing its premiums for a health plan, a health carrier shall take into account only the following factors:
 
-(1) actuarially valid differences in rating factors permitted under paragraphs (a) and (b); and
+(1) actuarially valid differences in rating factors permitted under paragraphs (a) and (c); and
 
-(2) actuarially valid geographic variations if approved by the commissioner as provided in paragraph (c).
+(2) actuarially valid geographic variations if approved by the commissioner as provided in paragraph (b).
+
+(e) The premium charged with respect to any particular individual health plan shall not be adjusted more frequently than annually or January 1 of the year following initial enrollment, except that the premium rates may be changed to reflect:
+
+(1) changes to the family composition of the policyholder;
+
+(2) changes in geographic rating area of the policyholder, as provided in paragraph (b);
+
+(3) changes in age, as provided in paragraph (a);
+
+(4) changes in tobacco use, as provided in paragraph (c);
+
+(5) transfer to a new health plan requested by the policyholder; or
+
+(6) other changes required by or otherwise expressly permitted by state or federal law or regulations.
 
 (f) All premium variations must be justified in initial rate filings and upon request of the commissioner in rate revision filings. All rate variations are subject to approval by the commissioner.
 
 (g) The loss ratio must comply with the section 62A.021 requirements for individual health plans.
 
-(h) The rates must not be approved, unless the commissioner has determined that the rates are reasonable. In determining reasonableness, the commissioner shall consider the growth rates applied under section 62J.04, subdivision 1 , paragraph (b), to the calendar year or years that the proposed premium rate would be in effect, actuarially valid changes in risks associated with the enrollee populations, and actuarially valid changes as a result of statutory changes in Laws 1992, chapter 549.
+(h) The rates must not be approved, unless the commissioner has determined that the rates are reasonable. In determining reasonableness, the commissioner shall consider the growth rates applied under section 62J.04, subdivision 1 , paragraph (b), to the calendar year or years that the proposed premium rate would be in effect and actuarially valid changes in risks associated with the enrollee populations.
 
-(i) An insurer may, as part of a minimum lifetime loss ratio guarantee filing under section 62A.02 , subdivision 3a, include a rating practices guarantee as provided in this paragraph. The rating practices guarantee must be in writing and must guarantee that the policy form will be offered, sold, issued, and renewed only with premium rates and premium rating practices that comply with subdivisions 2, 3, 4, and 5. The rating practices guarantee must be accompanied by an actuarial memorandum that demonstrates that the premium rates and premium rating system used in connection with the policy form will satisfy the guarantee. The guarantee must guarantee refunds of any excess premiums to policyholders charged premiums that exceed those permitted under subdivision 2, 3, 4, or 5. An insurer that complies with this paragraph in connection with a policy form is exempt from the requirement of prior approval by the commissioner under paragraphs (c), (f), and (h).
+(i) A health carrier may, as part of a minimum lifetime loss ratio guarantee filing under section 62A.02 , subdivision 3a, include a rating practices guarantee as provided in this paragraph. The rating practices guarantee must be in writing and must guarantee that the policy form will be offered, sold, issued, and renewed only with premium rates and premium rating practices that comply with subdivisions 2, 3, 4, and 5. The rating practices guarantee must be accompanied by an actuarial memorandum that demonstrates that the premium rates and premium rating system used in connection with the policy form will satisfy the guarantee. The guarantee must guarantee refunds of any excess premiums to policyholders charged premiums that exceed those permitted under subdivision 2, 3, 4, or 5. A health carrier that complies with this paragraph in connection with a policy form is exempt from the requirement of prior approval by the commissioner under paragraphs (b), (f), and (h).
+
+(j) The commissioner may establish regulations to implement the provisions of this subdivision.
+
+### Subd. 3a. Disclosure.
+
+(a) In connection with the offering for sale of a health plan in the individual market, a health carrier shall make a reasonable disclosure, as part of its solicitation and sales materials, of all of the following:
+
+(1) the provisions of the coverage concerning the health carrier's right to change premium rates and the factors that may affect changes in premium rates; and
+
+(2) a listing of and descriptive information, including benefits and premiums, about all individual health plans actively marketed by the health carrier and the availability of the individual health plans for which the individual is qualified.
+
+(b) Paragraph (a), clause (2), may be satisfied by referring individuals to the Health and Human Services Web portal, as defined under the Affordable Care Act.
+
+### Subd. 3b. Single risk pool.
+
+A health carrier shall consider all enrollees in all health plans, other than short-term and grandfathered plan coverage, offered by the health carrier in the individual market, including those enrollees who enroll in qualified health plans offered through MNsure, to be members of a single risk pool.
 
 ### Subd. 4. Gender rating prohibited.
 
@@ -4160,13 +4324,15 @@ No individual health plan may be offered, sold, issued, or renewed to a Minnesot
 
 ### Subd. 5. Portability and conversion of coverage.
 
-(a) No individual health plan may be offered, sold, issued, or with respect to children age 18 or under renewed, to a Minnesota resident that contains a preexisting condition limitation, preexisting condition exclusion, or exclusionary rider, unless the limitation or exclusion is permitted under this subdivision and under chapter 62L, provided that, except for children age 18 or under, underwriting restrictions may be retained on individual contracts that are issued without evidence of insurability as a replacement for prior individual coverage that was sold before May 17, 1993. The individual may be subjected to an 18-month preexisting condition limitation, unless the individual has maintained continuous coverage as defined in section 62L.02 . The individual must not be subjected to an exclusionary rider. An individual who has maintained continuous coverage may be subjected to a onetime preexisting condition limitation of up to 12 months, with credit for time covered under qualifying coverage as defined in section 62L.02 , at the time that the individual first is covered under an individual health plan by any health carrier. Credit must be given for all qualifying coverage with respect to all preexisting conditions, regardless of whether the conditions were preexisting with respect to any previous qualifying coverage. The individual must not be subjected to an exclusionary rider. Thereafter, the individual must not be subject to any preexisting condition limitation, preexisting condition exclusion, or exclusionary rider under an individual health plan by any health carrier, except an unexpired portion of a limitation under prior coverage, so long as the individual maintains continuous coverage as defined in section 62L.02 .
+(a) For plan years beginning on or after January 1, 2014, no individual health plan may be offered, sold, issued, or renewed, to a Minnesota resident that contains a preexisting condition limitation, preexisting condition exclusion, or exclusionary rider. An individual age 19 or older may be subjected to an 18-month preexisting condition limitation during plan years beginning prior to January 1, 2014, unless the individual has maintained continuous coverage as defined in section 62L.02 . The individual must not be subjected to an exclusionary rider. During plan years beginning prior to January 1, 2014, an individual who is age 19 or older and who has maintained continuous coverage may be subjected to a onetime preexisting condition limitation of up to 12 months, with credit for time covered under qualifying coverage as defined in section 62L.02 , at the time that the individual first is covered under an individual health plan by any health carrier. Credit must be given for all qualifying coverage with respect to all preexisting conditions, regardless of whether the conditions were preexisting with respect to any previous qualifying coverage. The individual must not be subjected to an exclusionary rider. Thereafter, the individual who is age 19 or older must not be subject to any preexisting condition limitation, preexisting condition exclusion, or exclusionary rider under an individual health plan by any health carrier, except an unexpired portion of a limitation under prior coverage, so long as the individual maintains continuous coverage as defined in section 62L.02 . The prohibition on preexisting condition limitations for children age 18 or under does not apply to individual health plans that are grandfathered plans. The prohibition on preexisting condition limitations for adults age 19 and over beginning for plan years on or after January 1, 2014, does not apply to individual health plans that are grandfathered plans.
 
-(b) A health carrier must offer an individual health plan to any individual previously covered under a group health plan issued by that health carrier, regardless of the size of the group, so long as the individual maintained continuous coverage as defined in section 62L.02 . If the individual has available any continuation coverage provided under sections 62A.146 ; 62A.148 ; 62A.17 , subdivisions 1 and 2; 62A.20 ; 62A.21 ; 62C.142 ; 62D.101 ; or 62D.105 , or continuation coverage provided under federal law, the health carrier need not offer coverage under this paragraph until the individual has exhausted the continuation coverage. The offer must not be subject to underwriting, except as permitted under this paragraph. A health plan issued under this paragraph must be a qualified plan as defined in section 62E.02 and must not contain any preexisting condition limitation, preexisting condition exclusion, or exclusionary rider, except for any unexpired limitation or exclusion under the previous coverage. The individual health plan must cover pregnancy on the same basis as any other covered illness under the individual health plan. The offer of coverage by the health carrier must inform the individual that the coverage, including what is covered and the health care providers from whom covered care may be obtained, may not be the same as the individual's coverage under the group health plan. The offer of coverage by the health carrier must also inform the individual that the individual, if a Minnesota resident, may be eligible to obtain coverage from (i) other private sources of health coverage, or (ii) the Minnesota Comprehensive Health Association, without a preexisting condition limitation, and must provide the telephone number used by that association for enrollment purposes. The initial premium rate for the individual health plan must comply with subdivision 3. The premium rate upon renewal must comply with subdivision 2. In no event shall the premium rate exceed 100 percent of the premium charged for comparable individual coverage by the Minnesota Comprehensive Health Association, and the premium rate must be less than that amount if necessary to otherwise comply with this section. An individual health plan offered under this paragraph to a person satisfies the health carrier's obligation to offer conversion coverage under section 62E.16 , with respect to that person. Coverage issued under this paragraph must provide that it cannot be canceled or nonrenewed as a result of the health carrier's subsequent decision to leave the individual, small employer, or other group market. Section 72A.20, subdivision 28 , applies to this paragraph.
+(b) A health carrier must offer an individual health plan to any individual previously covered under a group health plan issued by that health carrier, regardless of the size of the group, so long as the individual maintained continuous coverage as defined in section 62L.02 . If the individual has available any continuation coverage provided under sections 62A.146 ; 62A.148 ; 62A.17 , subdivisions 1 and 2; 62A.20 ; 62A.21 ; 62C.142 ; 62D.101 ; or 62D.105 , or continuation coverage provided under federal law, the health carrier need not offer coverage under this paragraph until the individual has exhausted the continuation coverage. The offer must not be subject to underwriting, except as permitted under this paragraph. A health plan issued under this paragraph must be a qualified plan as defined in section 62E.02 and must not contain any preexisting condition limitation, preexisting condition exclusion, or exclusionary rider, except for any unexpired limitation or exclusion under the previous coverage. The individual health plan must cover pregnancy on the same basis as any other covered illness under the individual health plan. The offer of coverage by the health carrier must inform the individual that the coverage, including what is covered and the health care providers from whom covered care may be obtained, may not be the same as the individual's coverage under the group health plan. The offer of coverage by the health carrier must also inform the individual that the individual, if a Minnesota resident, may be eligible to obtain coverage from (i) other private sources of health coverage, or (ii) the Minnesota Comprehensive Health Association, without a preexisting condition limitation, and must provide the telephone number used by that association for enrollment purposes. The initial premium rate for the individual health plan must comply with subdivision 3. The premium rate upon renewal must comply with subdivision 2. In no event shall the premium rate exceed 100 percent of the premium charged for comparable individual coverage by the Minnesota Comprehensive Health Association, and the premium rate must be less than that amount if necessary to otherwise comply with this section. Coverage issued under this paragraph must provide that it cannot be canceled or nonrenewed as a result of the health carrier's subsequent decision to leave the individual, small employer, or other group market. Section 72A.20, subdivision 28 , applies to this paragraph.
 
-### Subd. 6. Guaranteed issue not required.
+### Subd. 6.
 
-Nothing in this section requires a health carrier to initially issue a health plan to a Minnesota resident, except as otherwise expressly provided in subdivision 4 or 5.
+[Repealed, 2013 c 84 art 1 s 94 ]
+
+[See Note.]
 
 ### Subd. 7. Short-term coverage.
 
@@ -4186,8 +4352,6 @@ Nothing in this section requires a health carrier to initially issue a health pl
 
 (d) The 365-day coverage limitation provided in paragraph (a) applies to the total number of days of short-term coverage that covers a person, regardless of the number of policies, contracts, or health carriers that provide the coverage. A written application for short-term coverage must ask the applicant whether the applicant has been covered by short-term coverage by any health carrier within the 555 days immediately preceding the effective date of the coverage being applied for. Short-term coverage issued in violation of the 365-day limitation is valid until the end of its term and does not lose its status as short-term coverage, in spite of the violation. A health carrier that knowingly issues short-term coverage in violation of the 365-day limitation is subject to the administrative penalties otherwise available to the commissioner of commerce or the commissioner of health, as appropriate.
 
-(e) Time spent under short-term coverage counts as time spent under a preexisting condition limitation for purposes of group or individual health plans, other than short-term coverage, subsequently issued to that person, or to cover that person, by any health carrier, if the person maintains continuous coverage as defined in section 62L.02 . Short-term coverage is a health plan and is qualifying coverage as defined in section 62L.02 . Notwithstanding any other law to the contrary, a health carrier is not required under any circumstances to provide a person covered by short-term coverage the right to obtain coverage on a guaranteed issue basis under another health plan offered by the health carrier, as a result of the person's enrollment in short-term coverage.
-
 ### Subd. 7a. Short-term coverage; applicability.
 
 Notwithstanding subdivision 3, paragraph (g), and subdivision 7, paragraph (c), short-term coverage is not subject to section 62A.021 .
@@ -4198,7 +4362,15 @@ Notwithstanding the provisions of subdivisions 1 to 7, a health carrier may elec
 
 ### History:
 
-1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20
+1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20 ; 2013 c 84 art 1 s 26 -31; 2013 c 108 art 1 s 67; 2013 c 144 s 21
+
+NOTE: Subdivision 6 was also amended by Laws 2013, chapter 84, article 1, section 30, to read as follows:
+
+### "Subd. 6. Guaranteed issue required.
+
+(a) Nothing in this section requires a health carrier to initially issue a health plan to a Minnesota resident who is age 19 or older on the date the health plan becomes effective if the effective date is prior to January 1, 2014, except as otherwise expressly provided in subdivision 4 or 5.
+
+(b) Guaranteed issue is required for all health plans, except grandfathered plans, beginning January 1, 2014."
 
 62A.651 [Repealed, 2000 c 483 s 55 ]
 
