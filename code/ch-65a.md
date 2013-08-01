@@ -142,7 +142,7 @@ On any policy of insurance regulated under this chapter, the signature of an off
 
 ### Subd. 3. Policy provisions.
 
-On said policy following such matter as provided in subdivisions 1 and 2, printed in the English language in type of such size or sizes and arranged in such manner, as is approved by the commissioner of commerce, the following provisions and subject matter shall be stated in the following words and in the following sequence, but with the convenient placing, if desired, of such matter as will act as a cover or back for such policy when folded, with the blanks below indicated being left to be filled in at the time of the issuing of the policy, to wit:
+On said policy following such matter as provided in subdivisions 1 and 2, printed in type of such size or sizes and arranged in such manner, as is approved by the commissioner of commerce, the following provisions and subject matter shall be stated in the following words and in the following sequence, but with the convenient placing, if desired, of such matter as will act as a cover or back for such policy when folded, with the blanks below indicated being left to be filled in at the time of the issuing of the policy, to wit:
 
 (Space for listing the amounts of insurance, rates and premiums for the basic coverages provided under the standard form of policy and for additional coverages or perils provided under endorsements attached. The description and location of the property covered and the insurable value(s) of any building(s) or structure(s) covered by the policy or its attached endorsements; also in the above space may be stated whether other insurance is limited and if limited the total amount permitted.)
 
@@ -288,7 +288,7 @@ When policies covered by this section are subject to limitations or cancellation
 
 ### History:
 
-1967 c 395 art 6 s 1 ; 1978 c 769 s 1 -3; 1979 c 115 s 2 ; 1983 c 208 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 50 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 337 s 89 ; 1994 c 435 s 1 ; 1994 c 485 s 51 ,65; 1995 c 258 s 46 ; 1996 c 446 art 1 s 53 ; 1999 c 177 s 61 -63; 2003 c 10 s 1 ; 2004 c 202 s 1
+1967 c 395 art 6 s 1 ; 1978 c 769 s 1 -3; 1979 c 115 s 2 ; 1983 c 208 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 50 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 337 s 89 ; 1994 c 435 s 1 ; 1994 c 485 s 51 ,65; 1995 c 258 s 46 ; 1996 c 446 art 1 s 53 ; 1999 c 177 s 61 -63; 2003 c 10 s 1 ; 2004 c 202 s 1 ; 2013 c 130 s 3
 
 ## PROVISIONS RELATING TO OPERATIONS
 
