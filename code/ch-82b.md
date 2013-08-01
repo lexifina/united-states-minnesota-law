@@ -370,6 +370,24 @@ The commissioner shall issue a license as a real estate appraiser to a person wh
 
 An applicant must be at least 18 years of age when making application.
 
+### Subd. 2a. Criminal history record check; fingerprints.
+
+(a) An applicant for a license must:
+
+(1) consent to a criminal history record check;
+
+(2) submit a fingerprint card in a form acceptable to the commissioner; and
+
+(3) pay the fee required to perform criminal history record checks with the Minnesota Bureau of Criminal Apprehension and the Federal Bureau of Investigation.
+
+(b) The commissioner may contract for the collection and transmission of fingerprints required under this chapter and may order the fee for collecting and transmitting fingerprints to be payable directly to the contractor by the applicant. The commissioner may agree to a reasonable fingerprinting fee to be charged by the contractor.
+
+(c) The commissioner shall submit the applicant's fingerprints, consent, and the required fee to the superintendent of the Bureau of Criminal Apprehension. The superintendent shall perform a check of the state criminal history repository and is authorized to exchange the applicant's fingerprints with the Federal Bureau of Investigation to obtain the national criminal history record. The superintendent shall return the results of the state and national criminal history records checks to the commissioner.
+
+(d) This subdivision applies to an applicant for an initial license or a renewal license.
+
+[See Note.]
+
 ### Subd. 3. Application for license; contents.
 
 (a) An applicant for a license must apply in writing upon forms prescribed by the commissioner. Each application must be signed and sworn to by the applicant and must be accompanied by the license fee required by this chapter.
@@ -426,7 +444,9 @@ If a license lapses or becomes ineffective due to the licensee's failure to time
 
 ### History:
 
-1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52
+1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52 ; 2013 c 135 art 3 s 9
+
+NOTE: Subdivision 2a, as added by Laws 2013, chapter 135, article 3, section 9, is effective January 1, 2015, and applies to persons applying for a license pursuant to Minnesota Statutes, chapter 82B, on or after that date who were not previously fingerprinted in compliance with the terms of subdivision 2a. Laws 2013, chapter 135, article 3, section 9, the effective date.
 
 ## 82B.09 FEES.
 
@@ -476,19 +496,23 @@ In addition to the fees required for licensure under this section, the commissio
 
 (a) A certified residential real property appraiser or a certified general real property appraiser, in good standing, may engage a trainee real property appraiser to assist in the performance of real estate appraisals, provided that the certified residential real property appraiser or a certified general real property appraiser:
 
-(1) has not been the subject of any license or certificate suspension or revocation or has not been prohibited from supervising activities in this state or any other state within the previous two years;
+(1) has been licensed in good standing as either a certified residential real property appraiser or a certified general real property appraiser for a total of at least three years;
 
-(2) has no more than three trainee real property appraisers working under supervision at any one time;
+(2) has completed a course that is specifically oriented to the requirements and responsibilities of supervisory appraisers and trainee appraisers;
 
-(3) actively and personally supervises the trainee real property appraiser, which includes ensuring that research of general and specific data has been adequately conducted and properly reported, application of appraisal principles and methodologies has been properly applied, that the analysis is sound and adequately reported, and that any analyses, opinions, or conclusions are adequately developed and reported so that the appraisal report is not misleading;
+(3) has not been the subject of any license or certificate suspension or revocation or has not been prohibited from supervising activities in this state or any other state within the previous two years;
 
-(4) discusses with the trainee real property appraiser any necessary and appropriate changes that are made to a report, involving any trainee appraiser, before it is transmitted to the client. Changes not discussed with the trainee real property appraiser that are made by the supervising appraiser must be provided in writing to the trainee real property appraiser upon completion of the appraisal report;
+(4) has no more than three trainee real property appraisers working under supervision at any one time;
 
-(5) accompanies the trainee real property appraiser on the inspections of the subject properties and drive-by inspections of the comparable sales on all appraisal assignments for which the trainee will perform work until the trainee appraiser is determined to be competent, in accordance with the competency rule of USPAP for the property type;
+(5) actively and personally supervises the trainee real property appraiser, which includes ensuring that research of general and specific data has been adequately conducted and properly reported, application of appraisal principles and methodologies has been properly applied, that the analysis is sound and adequately reported, and that any analyses, opinions, or conclusions are adequately developed and reported so that the appraisal report is not misleading;
 
-(6) accepts full responsibility for the appraisal report by signing and certifying that the report complies with USPAP; and
+(6) discusses with the trainee real property appraiser any necessary and appropriate changes that are made to a report, involving any trainee appraiser, before it is transmitted to the client. Changes not discussed with the trainee real property appraiser that are made by the supervising appraiser must be provided in writing to the trainee real property appraiser upon completion of the appraisal report;
 
-(7) reviews and signs the trainee real property appraiser's appraisal report or reports or if the trainee appraiser is not signing the report, states in the appraisal the name of the trainee and scope of the trainee's significant contribution to the report.
+(7) accompanies the trainee real property appraiser on the inspections of the subject properties and drive-by inspections of the comparable sales on all appraisal assignments for which the trainee will perform work until the trainee appraiser is determined to be competent, in accordance with the competency rule of USPAP for the property type;
+
+(8) accepts full responsibility for the appraisal report by signing and certifying that the report complies with USPAP; and
+
+(9) reviews and signs the trainee real property appraiser's appraisal report or reports or if the trainee appraiser is not signing the report, states in the appraisal the name of the trainee and scope of the trainee's significant contribution to the report.
 
 (b) The supervising appraiser must review and sign the applicable experience log required to be kept by the trainee real property appraiser.
 
@@ -500,23 +524,21 @@ In addition to the fees required for licensure under this section, the commissio
 
 ### History:
 
-2009 c 178 art 1 s 54
+2009 c 178 art 1 s 54 ; 2013 c 135 art 3 s 10
 
 ## 82B.095 APPRAISER QUALIFICATION COMPONENTS.
 
-### Subdivision 1. Components before January 1, 2009.
+### Subdivision 1.
 
-The three components required for a real property appraiser license are education, experience, and examination. Applicants for a class of license must document that they have met at least the component criteria that were in effect at the time they completed that component, provided that at a minimum, the January 1, 2003, criteria has been met.
+[Repealed, 2013 c 135 art 3 s 23 ]
 
-### Subd. 2. Components on or after January 1, 2009.
+### Subd. 2. Conformance to Appraiser Qualifications Board criteria.
 
-(a) On or after January 1, 2009, an applicant for a class of license must document that the applicant has met the education, experience, and examination components in effect after January 1, 2008.
-
-(b) Qualifications for all levels of licensing must conform to the Real Property Qualification Criteria established by the Appraisal Qualifications Board for implementation effective January 1, 2008.
+Qualifications for all levels of licensing must conform to the Real Property Qualification Criteria established by the Appraisal Qualifications Board for implementation effective January 1, 2015.
 
 ### History:
 
-2005 c 100 s 9 ; 2006 c 235 s 1
+2005 c 100 s 9 ; 2006 c 235 s 1 ; 2013 c 135 art 3 s 11
 
 ## 82B.10 EXAMINATIONS.
 
@@ -533,6 +555,10 @@ The three components required for a real property appraiser license are educatio
 (e) To qualify for a license as a certified residential real property appraiser, an applicant must pass a current uniform certified residential real property appraiser examination approved by the Appraiser Qualifications Board. The examination must test the applicant's knowledge of appraisal terms, principles, theories, and ethics as provided in this chapter.
 
 (f) To qualify for a license as a certified general real property appraiser, an applicant must pass a current uniform certified general real property appraiser examination approved by the Appraiser Qualifications Board. The examination must test the applicant's knowledge of appraisal terms, principles, theories, and ethics as provided in this chapter.
+
+(g) An applicant must complete the applicable education prerequisites in section 82B.13 and the experience requirements in section 82B.14 before the applicant takes the examination required under this section.
+
+[See Note.]
 
 ### Subd. 2. Reexaminations.
 
@@ -568,7 +594,9 @@ The commissioner must not accept the scores of a person who has cheated on an ex
 
 ### History:
 
-1989 c 341 art 1 s 10 ; 2005 c 100 s 10 ; 2009 c 63 s 68
+1989 c 341 art 1 s 10 ; 2005 c 100 s 10 ; 2009 c 63 s 68 ; 2013 c 135 art 3 s 12
+
+NOTE: The amendment to subdivision 1 by Laws 2013, chapter 135, article 3, section 12, is effective January 1, 2015, and applies to an applicant for a license on or after that date. Laws 2013, chapter 135, article 3, section 12, the effective date.
 
 ## 82B.11 CLASSES OF LICENSE.
 
@@ -638,13 +666,23 @@ An original license as a licensed real estate appraiser must be issued to a pers
 
 ## 82B.13 EDUCATION PREREQUISITES.
 
-### Subdivision 1. Trainee real property appraiser or licensed real property appraiser.
+### Subdivision 1. Trainee real property appraiser.
 
-As a prerequisite for licensing as a trainee real property appraiser or licensed real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed at least 90 classroom hours of prelicense courses. The courses must consist of 75 hours of general real estate appraisal principles and the 15-hour national USPAP course.
+(a) As a prerequisite for licensing as a trainee real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
 
-(a) After January 1, 2008, a trainee real property appraiser applicant must present evidence satisfactory to the commissioner that the person has successfully completed at least 75 hours of prelicense courses approved by the commissioner.
+(1) at least 75 hours of prelicense courses approved by the commissioner. Fifteen of the 75 hours must include successful completion of the 15-hour national USPAP course; and
 
-(b) After January 1, 2008, a licensed real property appraiser applicant must present evidence satisfactory to the commissioner that the person has successfully completed at least 150 hours of prelicense courses approved by the commissioner.
+(2) in addition to the required hours under clause (1), a course that is specifically oriented to the requirements and responsibilities of supervisory appraisers and trainee appraisers.
+
+(b) All qualifying education must be completed within the five-year period prior to the date of submission of a trainee real property appraiser license application.
+
+### Subd. 1a. Licensed real property appraiser.
+
+As a prerequisite for licensing as a licensed real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
+
+(1) at least 150 hours of prelicense courses approved by the commissioner. The courses must consist of 75 hours of general real estate appraisal principles and the 15-hour national USPAP course; and
+
+(2) an associate degree or higher from an accredited college or university. In lieu of the required degree, the applicant may present satisfactory documentation of successful completion of 30 semester credit hours of instruction from an accredited college or university.
 
 ### Subd. 2.
 
@@ -656,23 +694,23 @@ The courses and instruction and procedures of courses must be approved by the co
 
 ### Subd. 4. Certified residential real property appraiser.
 
-As a prerequisite for licensing as a certified residential real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed at least 120 classroom hours of prelicense courses, with particular emphasis on the appraisal of one to four unit residential properties. Fifteen of the 120 hours must include successful completion of the 15-hour national USPAP course.
+As a prerequisite for licensing as a certified residential real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
 
-After January 1, 2008, a certified residential real property appraiser applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
+(1) at least 200 hours of prelicense courses approved by the commissioner, with particular emphasis on the appraisal of one to four unit residential properties. Fifteen of the 200 hours must include successful completion of the 15-hour national USPAP course; and
 
-(1) 200 hours of prelicense courses approved by the commissioner; and
+(2) a bachelor's degree or higher from an accredited college or university.
 
-(2) an associate degree from an accredited college or university. In lieu of the required degree the applicant may present satisfactory documentation of completion of 21 semester credit hours from an accredited college or university covering the following subject matter courses: English composition; principles of economics (micro or macro); finance; algebra, geometry, or higher mathematics; statistics; computer science; and business or real estate law. If an applicant has completed education requirements before January 1, 2008, no college degree is required.
+[See Note.]
 
 ### Subd. 5. Certified general real property appraiser.
 
-As a prerequisite for licensing as a certified general real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed at least 180 classroom hours of prelicense courses, with particular emphasis on the appraisal of nonresidential properties. Fifteen of the 180 hours must include successful completion of the 15-hour national USPAP course.
+As a prerequisite for licensing as a certified general real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
 
-After January 1, 2008, a certified general real property appraiser applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
+(1) at least 300 hours of prelicense courses approved by the commissioner, with particular emphasis on the appraisal of nonresidential properties. Fifteen of the 300 hours must include successful completion of the 15-hour national USPAP course; and
 
-(1) 300 hours of prelicense courses approved by the commissioner; and
+(2) a bachelor's degree or higher from an accredited college or university.
 
-(2) a bachelor's degree from an accredited college or university. In lieu of the required degree the applicant may present satisfactory documentation of completion of 30 semester credit hours from an accredited college or university covering the following subject matters courses: English composition; micro economics; macro economics; finance; algebra, geometry, or higher mathematics; statistics; computer science; business or real estate law; and two elective courses in accounting, geography, ag-economics, business management, or real estate. If an applicant has complete education requirements before January 1, 2008, no college degree is required.
+[See Note.]
 
 ### Subd. 6. All appraiser license levels.
 
@@ -764,7 +802,9 @@ It is the responsibility of students to record the qualifying education they hav
 
 ### Subd. 8. Appraiser prelicense education.
 
-Notwithstanding section 45.22 , a college or university real estate course may be approved retroactively by the commissioner for appraiser prelicense education credit if:
+(a) Credit toward the qualifying education requirements of this section may also be obtained via the completion of a degree in real estate from an accredited degree-granting college or university approved by the Association to Advance Collegiate Schools of Business, or a regional or national accreditation agency recognized by the United States Secretary of Education, provided that the college or university has had its curriculum reviewed and approved by the Appraiser Qualifications Board.
+
+(b) Notwithstanding section 45.22 , a college or university real estate course may be approved retroactively by the commissioner for appraiser prelicense education credit if:
 
 (1) the course was offered by a college or university physically located in Minnesota;
 
@@ -774,7 +814,9 @@ Notwithstanding section 45.22 , a college or university real estate course may b
 
 ### History:
 
-1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71; 2011 c 108 s 46
+1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71; 2011 c 108 s 46 ; 2013 c 135 art 3 s 13 -17
+
+NOTE: The amendments to subdivisions 4 and 5 by Laws 2013, chapter 135, article 3, sections 15 and 16, are effective January 1, 2015, and apply to an applicant for a license on or after that date. Laws 2013, chapter 135, article 3, sections 15 and 16, the effective dates.
 
 ## 82B.135 COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
 
