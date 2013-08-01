@@ -72,7 +72,7 @@ of a public body; and
 
 (1) a statewide public pension plan defined in section 356A.01, subdivision 24 ; or
 
-(2) a local public pension plan governed by section 69.77 , sections 69.771 to 69.775 , or chapter 354A.
+(2) a local public pension plan governed by sections 424A.091 to 424A.096 , or chapter 354A, or Laws 2013, chapter 111, article 5, sections 31 to 42.
 
 ### Subd. 2. Exceptions.
 
@@ -114,7 +114,7 @@ shall be available in the meeting room for inspection by the public while the go
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2 ,14
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2 ,14; 2013 c 111 art 5 s 4 ,80
 
 ## 13D.015 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
 
@@ -426,6 +426,10 @@ Certain meetings of the Health Technology Advisory Committee are governed by sec
 
 Meetings of the Health Coverage Reinsurance Association are governed by section 62L.13, subdivision 3 .
 
+### Subd. 5a. MNsure.
+
+Meetings of MNsure are governed by section 62V.03, subdivision 2 .
+
 ### Subd. 6. Self-insurers' security fund.
 
 Meetings of the self-insurers' security fund and its board of trustees are governed by section 79A.16 .
@@ -480,4 +484,4 @@ Certain meetings of the Hennepin Healthcare System, Inc. are governed by section
 
 ### History:
 
-2012 c 290 s 64
+2012 c 290 s 64 ; 2013 c 9 s 2 ; 2013 c 108 art 1 s 67
