@@ -390,7 +390,7 @@ The commissioner may, by written agreements, delegate specific inspection, enfor
 
 ### Subd. 4. Certification of regulatory compliance.
 
-(a) The commissioner may, under rules adopted under section 18C.121, subdivision 1 , certify a person to offer or perform a regulatory compliance inspection of any person or site that stores, handles, or distributes ammonia or anhydrous ammonia fertilizer.
+(a) The commissioner may, under rules adopted under section 18C.121, subdivision 1 , certify a person to offer or perform a regulatory compliance inspection of any person or site that stores, handles, or distributes ammonia or anhydrous ammonia fertilizer. The deadlines established in section 14.125 are extended until June 30, 2014, for rules adopted under this subdivision.
 
 (b) Pursuant to those rules, a person certified under paragraph (a) may issue a certification of compliance to an inspected person or site if the certified person documents in writing full compliance with the provisions of this chapter and rules adopted under this chapter.
 
@@ -400,7 +400,7 @@ The commissioner may, by written agreements, delegate specific inspection, enfor
 
 ### History:
 
-1989 c 326 art 6 s 4 ; 2011 c 14 s 9
+1989 c 326 art 6 s 4 ; 2011 c 14 s 9 ; 2013 c 114 art 2 s 40
 
 ## 18C.115 ADOPTION OF NATIONAL STANDARDS.
 
@@ -1096,11 +1096,19 @@ If an application for renewal of a registration under section 18C.411 or a licen
 
 ### Subdivision 1. Requirement.
 
-(a) Except as provided in paragraph (c), after March 1, 2000, a person may not manage or apply animal wastes for hire without a valid commercial animal waste technician license. This section does not apply to a person managing or applying animal waste on land managed by the person's employer.
+(a) A person may not manage or apply animal wastes to the land for hire:
+
+(1) without a valid commercial animal waste technician applicator license;
+
+(2) without a valid commercial animal waste technician site manager license; or
+
+(3) as a sole proprietorship, company, partnership, or corporation unless a commercial animal waste technician company license is held and a commercial animal waste technical site manager is employed by the entity.
 
 (b) A person managing or applying animal wastes for hire must have a valid license identification card when managing or applying animal wastes for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The commissioner shall prescribe the information required on the license identification card.
 
-(c) A person who is not a licensed commercial animal waste technician who has had at least two hours of training or experience in animal waste management may manage or apply animal waste for hire under the supervision of a commercial animal waste technician.
+(c) A commercial animal waste technician applicator must have a minimum of two hours of certification training in animal waste management and may only manage or apply animal waste for hire under the supervision of a commercial animal waste technician site manager. The commissioner shall prescribe the conditions of the supervision and the form and format required on the certification training.
+
+(d) This section does not apply to a person managing or applying animal waste on land managed by the person's employer.
 
 ### Subd. 2. Responsibility.
 
@@ -1108,23 +1116,27 @@ A person required to be licensed under this section who performs animal waste ma
 
 ### Subd. 3. License.
 
-A commercial animal waste technician license:
+(a) A commercial animal waste technician license, including applicator, site manager, and company:
 
-(1) is valid for three years and expires on December 31 of the third year for which it is issued, unless suspended or revoked before that date;
+(1) is valid for one year and expires on December 31 of the year for which it is issued, unless suspended or revoked before that date;
 
 (2) is not transferable to another person; and
 
 (3) must be prominently displayed to the public in the commercial animal waste technician's place of business.
 
+(b) The commercial animal waste technician company license number assigned by the commissioner must appear on the application equipment when a person manages or applies animal waste for hire.
+
 ### Subd. 4. Application.
 
-(a) A person must apply to the commissioner for a commercial animal waste technician license on forms and in the manner required by the commissioner and must include the application fee. The commissioner shall prescribe and administer an examination or equivalent measure to determine if the applicant is eligible for the commercial animal waste technician license.
+(a) A person must apply to the commissioner for a commercial animal waste technician license on forms and in the manner required by the commissioner and must include the application fee. The commissioner shall prescribe and administer an examination or equivalent measure to determine if the applicant is eligible for the commercial animal waste technician license, site manager license, or applicator license.
 
-(b) The commissioner of agriculture, in cooperation with the Minnesota Extension Service and appropriate educational institutions, shall establish and implement a program for training and licensing commercial animal waste technicians.
+(b) The commissioner of agriculture, in cooperation with University of Minnesota Extension and appropriate educational institutions, shall establish and implement a program for training and licensing commercial animal waste technicians.
 
 ### Subd. 5. Renewal application.
 
-A person must apply to the commissioner of agriculture to renew a commercial animal waste technician license and must include the application fee. The commissioner may renew a commercial animal waste technician license, subject to reexamination, attendance at workshops approved by the commissioner, or other requirements imposed by the commissioner to provide the animal waste technician with information regarding changing technology and to help ensure a continuing level of competence and ability to manage and apply animal wastes properly. The applicant may renew a commercial animal waste technician license within 12 months after expiration of the license without having to meet initial testing requirements. The commissioner may require additional demonstration of animal waste technician qualification if a person has had a license suspended or revoked or has had a history of violations of this section.
+(a) A person must apply to the commissioner of agriculture to renew a commercial animal waste technician license and must include the application fee. The commissioner may renew a commercial animal waste technician applicator or site manager license, subject to reexamination, attendance at workshops approved by the commissioner, or other requirements imposed by the commissioner to provide the animal waste technician with information regarding changing technology and to help ensure a continuing level of competence and ability to manage and apply animal wastes properly. The applicant may renew a commercial animal waste technician license within 12 months after expiration of the license without having to meet initial testing requirements. The commissioner may require additional demonstration of animal waste technician qualification if a person has had a license suspended or revoked or has had a history of violations of this section.
+
+(b) An applicant who meets renewal requirements by reexamination instead of attending workshops must pay a fee for the reexamination as determined by the commissioner.
 
 ### Subd. 6. Financial responsibility.
 
@@ -1138,11 +1150,15 @@ A person must apply to the commissioner of agriculture to renew a commercial ani
 
 ### Subd. 7. Application fee.
 
-A person initially applying for or renewing a commercial animal waste technician license must pay a nonrefundable application fee of $50 and a fee of $10 for each additional identification card requested.
+(a) A person initially applying for or renewing a commercial animal waste technician applicator license must pay a nonrefundable fee of $25. A person initially applying for or renewing a commercial animal waste technician site manager license must pay a nonrefundable application fee of $50. A person initially applying for or renewing a commercial animal waste technician company license must pay a nonrefundable application fee of $100.
+
+(b) A license renewal application received after March 1 in the year for which the license is to be issued is subject to a penalty fee of 50 percent of the application fee. The penalty fee must be paid before the renewal license may be issued.
+
+(c) An application for a duplicate commercial animal waste technician license must be accompanied by a nonrefundable fee of $10.
 
 ### History:
 
-1998 c 401 s 17
+1998 c 401 s 17 ; 2013 c 114 art 2 s 41
 
 ## 18C.432 MANURE APPLICATOR EDUCATION AND TRAINING.
 
@@ -1170,7 +1186,7 @@ The commissioner, in conjunction with the University of Minnesota Extension Serv
 
 ### Subdivision 1. Requirement.
 
-Beginning January 1, 2006, only a commercial animal waste technician, may apply animal waste from a feedlot that:
+Beginning January 1, 2006, only a commercial animal waste technician site manager or commercial animal waste technician applicator may apply animal waste from a feedlot that:
 
 (1) has a capacity of 300 animal units or more; and
 
@@ -1186,7 +1202,7 @@ Beginning January 1, 2006, only a commercial animal waste technician, may apply 
 
 ### History:
 
-2000 c 435 s 2 ; 2004 c 254 s 4
+2000 c 435 s 2 ; 2004 c 254 s 4 ; 2013 c 114 art 2 s 42
 
 18C.501 [Repealed, 1989 c 326 art 6 s 34 ]
 
