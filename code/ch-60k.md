@@ -62,6 +62,8 @@ Section | Headnote
 
 60K.365 | PRODUCER TRAINING REQUIREMENTS FOR LONG-TERM CARE INSURANCE PRODUCTS.
 
+60K.366 | PRODUCER TRAINING REQUIREMENTS FOR FLOOD INSURANCE PRODUCTS.
+
 60K.37 | APPLICATION FOR LICENSE.
 
 60K.38 | LICENSE.
@@ -519,6 +521,16 @@ The training required by this section must not include training that is insurer 
 ### History:
 
 2007 c 57 art 3 s 32
+
+## 60K.366 PRODUCER TRAINING REQUIREMENTS FOR FLOOD INSURANCE PRODUCTS.
+
+An individual may not sell, solicit, or negotiate flood insurance through the National Flood Insurance Program (NFIP) unless the individual is licensed as an insurance producer for one or more lines of authority under section 60K.38, subdivision 1 , paragraph (b), clauses (3), (4), and (6), and has in addition to the training otherwise required by this chapter satisfied the minimum training and education requirements established by the Federal Emergency Management Agency (FEMA) for all insurance producers who sell insurance through the NFIP and published at 70 Federal Register 52, 117.
+
+Upon request of the commissioner, an issuer must demonstrate to the commissioner that its appointed producers who sell flood insurance through the NFIP have complied with the minimum training and education requirements established by FEMA.
+
+### History:
+
+2013 c 135 art 1 s 1
 
 ## 60K.37 APPLICATION FOR LICENSE.
 
