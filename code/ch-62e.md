@@ -42,7 +42,7 @@ Section | Headnote
 
 62E.15 | SOLICITATION OF ELIGIBLE PERSONS.
 
-62E.16 | POLICY CONVERSION RIGHTS.
+62E.16 | [Repealed, 2013 c 84 art 1 s 94 ]
 
 62E.17 | [Repealed, 1Sp1985 c 9 art 2 s 104 ]
 
@@ -50,7 +50,7 @@ Section | Headnote
 
 62E.19 | PAYMENTS FOR PREEXISTING CONDITIONS.
 
-62E.20 | RELATIONSHIP TO TEMPORARY FEDERAL HIGH-RISK POOL.
+62E.20 | [Repealed, 2013 c 84 art 1 s 94 ]
 
 62E.51 | [Repealed, 1994 c 625 art 10 s 49 ]
 
@@ -82,6 +82,10 @@ For the purposes of sections 62E.01 to 62E.19 , the terms and phrases defined in
 
 "Employer" means any person, partnership, association, trust, estate or corporation, including the state of Minnesota or any agency, instrumentality or governmental subdivision thereof, which employs ten or more individuals who are residents of this state.
 
+### Subd. 2a. Essential health benefits.
+
+"Essential health benefits" has the meaning given under section 62Q.81, subdivision 4 .
+
 ### Subd. 3. Health maintenance organization.
 
 "Health maintenance organization" means a nonprofit corporation licensed and operated as provided in chapter 62D.
@@ -98,9 +102,9 @@ For the purposes of sections 62E.01 to 62E.19 , the terms and phrases defined in
 
 "Commissioner" means the commissioner of commerce.
 
-### Subd. 7. Dependent.
+### Subd. 7.
 
-"Dependent" means a spouse or unmarried child under the age of 25, or a dependent child of any age who is disabled.
+[Repealed, 2013 c 84 art 1 s 94 ]
 
 ### Subd. 8. Employee.
 
@@ -178,7 +182,7 @@ For purposes of eligibility under section 62E.14, subdivision 4c , paragraph (b)
 
 ### History:
 
-1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21
+1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21 ; 2013 c 84 art 1 s 37
 
 ## 62E.03
 
@@ -208,7 +212,7 @@ For each type of qualified plan described in section 62E.06 , an insurer or frat
 
 ### Subd. 4. Major medical coverage.
 
-Each insurer and fraternal shall affirmatively offer coverage of major medical expenses to every applicant who applies to the insurer or fraternal for a new unqualified policy, which has a lifetime benefit limit of less than $1,000,000, at the time of application and annually to every holder of such an unqualified policy of accident and health insurance renewed by the insurer or fraternal. The coverage shall provide that when a covered individual incurs out-of-pocket expenses of $5,000 or more within a calendar year for services covered in section 62E.06, subdivision 1 , benefits shall be payable, subject to any co-payment authorized by the commissioner, up to a maximum lifetime limit of not less than $1,000,000. The offer of coverage of major medical expenses may consist of the offer of a rider on an existing unqualified policy or a new policy which is a qualified plan.
+Each insurer and fraternal shall affirmatively offer coverage of major medical expenses to every applicant who applies to the insurer or fraternal for a new unqualified policy, which has a lifetime benefit limit of less than $1,000,000, at the time of application and annually to every holder of such an unqualified policy of accident and health insurance renewed by the insurer or fraternal. The coverage shall provide that when a covered individual incurs out-of-pocket expenses of $5,000 or more within a calendar year for services covered in section 62E.06, subdivision 1 , benefits shall be payable, subject to any co-payment authorized by the commissioner, and shall not contain a lifetime maximum on essential health benefits. The offer of coverage of major medical expenses may consist of the offer of a rider on an existing unqualified policy or a new policy which is a qualified plan.
 
 ### Subd. 5. Effect of noncompliance.
 
@@ -234,9 +238,13 @@ No policy of accident and health insurance shall contain any provision denying o
 
 [Repealed, 1995 c 207 art 10 s 25 ]
 
+### Subd. 11. Essential health benefits package.
+
+For individual or small group health plans that include the essential health benefits package and are offered, sold, issued, or renewed on or after January 1, 2014, the requirements of this section do not apply.
+
 ### History:
 
-1976 c 296 art 1 s 4 ; 1977 c 409 s 9 ,10; 1979 c 174 s 3 ; 1979 c 272 s 4 ; 1988 c 689 art 2 s 14 ,15; 1988 c 704 s 1 ; 1996 c 305 art 1 s 21 ; 1999 c 139 art 4 s 2 ; 2000 c 483 s 14 ; 2001 c 215 s 18
+1976 c 296 art 1 s 4 ; 1977 c 409 s 9 ,10; 1979 c 174 s 3 ; 1979 c 272 s 4 ; 1988 c 689 art 2 s 14 ,15; 1988 c 704 s 1 ; 1996 c 305 art 1 s 21 ; 1999 c 139 art 4 s 2 ; 2000 c 483 s 14 ; 2001 c 215 s 18 ; 2013 c 84 art 1 s 38 ,39
 
 ## 62E.05 INFORMATION ON QUALIFIED PLANS.
 
@@ -258,9 +266,9 @@ The state of Minnesota or any of its departments, agencies, programs, instrument
 
 A plan of health coverage shall be certified as a number three qualified plan if it otherwise meets the requirements established by chapters 62A, 62C, and 62Q, and the other laws of this state, whether or not the policy is issued in Minnesota, and meets or exceeds the following minimum standards:
 
-(a) The minimum benefits for a covered individual shall, subject to the other provisions of this subdivision, be equal to at least 80 percent of the cost of covered services in excess of an annual deductible which does not exceed $150 per person. The coverage shall include a limitation of $3,000 per person on total annual out-of-pocket expenses for services covered under this subdivision. The coverage shall be subject to a maximum lifetime benefit of not less than $1,000,000.
+(a) The minimum benefits for a covered individual shall, subject to the other provisions of this subdivision, be equal to at least 80 percent of the cost of covered services in excess of an annual deductible which does not exceed $150 per person. The coverage shall include a limitation of $3,000 per person on total annual out-of-pocket expenses for services covered under this subdivision. The coverage shall not be subject to a lifetime maximum on essential health benefits.
 
-The $3,000 limitation on total annual out-of-pocket expenses and the $1,000,000 maximum lifetime benefit shall not be subject to change or substitution by use of an actuarially equivalent benefit.
+The prohibition on lifetime maximums for essential health benefits and $3,000 limitation on total annual out-of-pocket expenses shall not be subject to change or substitution by use of an actuarially equivalent benefit.
 
 (b) Covered expenses shall be the usual and customary charges for the following services and articles when prescribed by a physician:
 
@@ -330,7 +338,7 @@ A health maintenance organization which provides the services required by chapte
 
 ### History:
 
-1975 c 359 s 23 ; 1976 c 296 art 1 s 6 ; 1977 c 409 s 11 ; 1979 c 272 s 5 ; 1980 c 496 s 3 ; 1981 c 265 s 2 ; 1Sp1985 c 9 art 2 s 2 ; 1986 c 444 ; 1987 c 202 s 2 ; 1987 c 337 s 66 ; 1988 c 704 s 2 ; 1989 c 330 s 24 ; 2001 c 215 s 19 ; 1Sp2003 c 14 art 7 s 10
+1975 c 359 s 23 ; 1976 c 296 art 1 s 6 ; 1977 c 409 s 11 ; 1979 c 272 s 5 ; 1980 c 496 s 3 ; 1981 c 265 s 2 ; 1Sp1985 c 9 art 2 s 2 ; 1986 c 444 ; 1987 c 202 s 2 ; 1987 c 337 s 66 ; 1988 c 704 s 2 ; 1989 c 330 s 24 ; 2001 c 215 s 19 ; 1Sp2003 c 14 art 7 s 10 ; 2013 c 84 art 1 s 40
 
 ## 62E.07 QUALIFIED MEDICARE SUPPLEMENT PLAN.
 
@@ -428,7 +436,7 @@ The commissioner may:
 
 (f) contract with the federal government or any other unit of government to ensure coordination of the state plan with other governmental assistance programs;
 
-(g) undertake directly or through contracts with other persons studies or demonstration programs to develop awareness of the benefits of sections 62E.01 to 62E.16 , so that the residents of this state may best avail themselves of the health care benefits provided by these sections;
+(g) undertake directly or through contracts with other persons studies or demonstration programs to develop awareness of the benefits of sections 62E.01 to 62E.15 , so that the residents of this state may best avail themselves of the health care benefits provided by these sections;
 
 (h) contract with insurers and others for administrative services; and
 
@@ -436,7 +444,7 @@ The commissioner may:
 
 ### History:
 
-1976 c 296 art 1 s 9 ; 1977 c 409 s 13 ; 1987 c 384 art 2 s 1 ; 1993 c 324 s 2 ; 1996 c 305 art 2 s 7 ; 1999 c 177 s 46
+1976 c 296 art 1 s 9 ; 1977 c 409 s 13 ; 1987 c 384 art 2 s 1 ; 1993 c 324 s 2 ; 1996 c 305 art 2 s 7 ; 1999 c 177 s 46 ; 2013 c 84 art 1 s 41
 
 ## 62E.091 APPROVAL OF STATE PLAN PREMIUMS.
 
@@ -514,7 +522,7 @@ The association may:
 
 (d) Establish administrative and accounting procedures for the operation of the association;
 
-(e) Provide for the reinsuring of risks incurred as a result of issuing the coverages required by sections 62E.04 and 62E.16 by members of the association. Each member which elects to reinsure its required risks shall determine the categories of coverage it elects to reinsure in the association. The categories of coverage are:
+(e) Provide for the reinsuring of risks incurred as a result of issuing the coverages required by section 62E.04 by members of the association. Each member which elects to reinsure its required risks shall determine the categories of coverage it elects to reinsure in the association. The categories of coverage are:
 
 (1) individual qualified plans, excluding group conversions;
 
@@ -554,7 +562,7 @@ The association may establish an enrollee incentive based on enrollee participat
 
 ### History:
 
-1976 c 296 art 1 s 10 ; 1977 c 409 s 14 -16; 1979 c 272 s 7 ; 1981 c 253 s 23 ; 1982 c 424 s 130 ; 1Sp1985 c 10 s 63 ; 1987 c 337 s 67 -69; 1987 c 384 art 2 s 1 ; 1988 c 612 s 28 ; 1990 c 422 s 10 ; 1990 c 523 s 2 ; 1991 c 165 s 3 ,4; 1991 c 264 s 1 ; 1992 c 549 art 3 s 14 ; 1992 c 554 art 1 s 15 ; 1992 c 564 art 1 s 35 ; art 4 s 11; 1993 c 324 s 4 ; 1994 c 426 s 12 ; 1994 c 625 art 8 s 11 -13; art 10 s 50; 1997 c 187 art 5 s 10 ; 1997 c 225 art 2 s 62 ; 2000 c 394 art 2 s 14 ; 2000 c 398 s 3 ; 2004 c 268 s 2 ,3; 2008 c 344 s 13
+1976 c 296 art 1 s 10 ; 1977 c 409 s 14 -16; 1979 c 272 s 7 ; 1981 c 253 s 23 ; 1982 c 424 s 130 ; 1Sp1985 c 10 s 63 ; 1987 c 337 s 67 -69; 1987 c 384 art 2 s 1 ; 1988 c 612 s 28 ; 1990 c 422 s 10 ; 1990 c 523 s 2 ; 1991 c 165 s 3 ,4; 1991 c 264 s 1 ; 1992 c 549 art 3 s 14 ; 1992 c 554 art 1 s 15 ; 1992 c 564 art 1 s 35 ; art 4 s 11; 1993 c 324 s 4 ; 1994 c 426 s 12 ; 1994 c 625 art 8 s 11 -13; art 10 s 50; 1997 c 187 art 5 s 10 ; 1997 c 225 art 2 s 62 ; 2000 c 394 art 2 s 14 ; 2000 c 398 s 3 ; 2004 c 268 s 2 ,3; 2008 c 344 s 13 ; 2013 c 84 art 1 s 42
 
 ## 62E.101 MANAGED CARE DELIVERY METHOD.
 
@@ -810,7 +818,7 @@ A person may enroll in the comprehensive plan, with a waiver of preexisting cond
 
 ### Subd. 4g. Waiver of preexisting conditions for persons covered by healthy Minnesota contribution program.
 
-A person may enroll in the comprehensive plan with a waiver of the preexisting condition limitation in subdivision 3 if the person is eligible for the healthy Minnesota contribution program, and has been denied coverage as described under section 256L.031, subdivision 6 . The six-month durational residency requirement specified in section 62E.02, subdivision 13 , does not apply to individuals enrolled in the healthy Minnesota contribution program.
+A person may enroll in the comprehensive plan with a waiver of the preexisting condition limitation in subdivision 3 if the person is eligible for the healthy Minnesota contribution program, and has been denied coverage. The six-month durational residency requirement specified in section 62E.02, subdivision 13 , does not apply to individuals enrolled in the healthy Minnesota contribution program.
 
 ### Subd. 5. Terminated employees.
 
@@ -836,7 +844,7 @@ The application must include evidence of termination of the existing policy or c
 
 ### History:
 
-1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2 ; 2012 c 247 art 1 s 1
+1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2 ; 2012 c 247 art 1 s 1 ; 2013 c 108 art 1 s 67
 
 ## 62E.141 INCLUSION IN EMPLOYER-SPONSORED PLAN.
 
@@ -892,13 +900,7 @@ For Medicare supplement conversion policies issued prior to August 1, 1992, the 
 
 1976 c 296 art 1 s 15 ; 1984 c 592 s 49 ; 1990 c 523 s 6 ; 1992 c 564 art 1 s 38 -41; 1999 c 177 s 50 ; 2000 c 398 s 7
 
-## 62E.16 POLICY CONVERSION RIGHTS.
-
-Every program of self-insurance, policy of group accident and health insurance or contract of coverage by a health maintenance organization written or renewed in this state, shall include, in addition to the provisions required by section 62A.17 , the right to convert to an individual coverage qualified plan without the addition of underwriting restrictions after the individual insured has exhausted any continuation coverage provided under section 62A.146 ; 62A.148 ; 62A.17 , subdivisions 1 and 2; 62A.20 ; 62A.21 ; 62C.142 ; 62D.101 ; or 62D.105 , or continuation coverage provided under federal law, if any continuation coverage is available to the individual, and then leaves the group regardless of the reason for leaving the group or if an employer member of a group ceases to remit payment so as to terminate coverage for its employees, or upon cancellation or termination of the coverage for the group except where uninterrupted and continuous group coverage is otherwise provided to the group. If the health maintenance organization has canceled coverage for the group because of a loss of providers in a service area, the health maintenance organization shall arrange for other health maintenance or indemnity conversion options that shall be offered to enrollees without the addition of underwriting restrictions. The required conversion contract must treat pregnancy the same as any other covered illness under the conversion contract. The person may exercise this right to conversion within 30 days of exhausting any continuation coverage provided under section 62A.146 ; 62A.148 ; 62A.17 , subdivisions 1 and 2; 62A.20 ; or 62A.21 , or continuation coverage provided under federal law, and then leaving the group or within 30 days following receipt of due notice of cancellation or termination of coverage of the group or of the employer member of the group and upon payment of premiums from the date of termination or cancellation. Due notice of cancellation or termination of coverage for a group or of the employer member of the group shall be provided to each employee having coverage in the group by the insurer, self-insurer or health maintenance organization canceling or terminating the coverage except where reasonable evidence indicates that uninterrupted and continuous group coverage is otherwise provided to the group. Every employer having a policy of group accident and health insurance, group subscriber or contract of coverage by a health maintenance organization shall, upon request, provide the insurer or health maintenance organization a list of the names and addresses of covered employees. Plans of health coverage shall also include a provision which, upon the death of the individual in whose name the contract was issued, permits every other individual then covered under the contract to elect, within the period specified in the contract, to continue coverage under the same or a different contract without the addition of underwriting restrictions until the individual would have ceased to have been entitled to coverage had the individual in whose name the contract was issued lived. An individual conversion contract issued by a health maintenance organization shall not be deemed to be an individual enrollment contract for the purposes of section 62D.10 . An individual health plan offered under section 62A.65, subdivision 5 , paragraph (b), to a person satisfies the health carrier's obligation to offer conversion coverage under this section with respect to that person.
-
-### History:
-
-1976 c 296 art 1 s 16 ; 1977 c 335 s 1 ; 1Sp1985 c 10 s 65 ; 1986 c 444 ; 1988 c 434 s 22 ; 1992 c 564 art 1 s 42 ; 1994 c 625 art 10 s 15 ; 1998 c 407 art 8 s 3
+62E.16 [Repealed, 2013 c 84 art 1 s 94 ]
 
 62E.17 [Repealed, 1Sp1985 c 9 art 2 s 104 ]
 
@@ -938,37 +940,7 @@ Subdivision 1 does not apply to a termination of or failure to implement an empl
 
 1990 c 523 s 7 ; 1991 c 199 art 1 s 11 ; 1994 c 485 s 35 ; 2004 c 206 s 52
 
-## 62E.20 RELATIONSHIP TO TEMPORARY FEDERAL HIGH-RISK POOL.
-
-### Subdivision 1. Definitions.
-
-(a) For purposes of this section, the terms defined in this subdivision have the meanings given.
-
-(b) "Association" means the Minnesota Comprehensive Health Association.
-
-(c) "Federal law" means Title I, subtitle B, section 1101, of the federal Patient Protection and Affordable Care Act, Public Law 111-148, including any federal regulations adopted under it.
-
-(d) "Federal qualified high-risk pool" means an arrangement established by the federal secretary of health and human services that meets the requirements of the federal law.
-
-### Subd. 2. Timing of this section.
-
-This section applies beginning the date the temporary federal qualified high-risk health pool created under the federal law begins to provide coverage in this state.
-
-### Subd. 3. Maintenance of effort.
-
-The assessments made by the comprehensive health association on its member insurers must comply with the maintenance of effort requirement contained in paragraph (b), clause (3), of the federal law, to the extent that the requirement applies to assessments made by the association.
-
-### Subd. 4. Coordination with state health care programs.
-
-The commissioner of commerce and the Minnesota Comprehensive Health Association shall ensure that applicants for coverage through the federal qualified high-risk pool, or through the Minnesota Comprehensive Health Association, are referred to the medical assistance or MinnesotaCare programs if they are determined to be potentially eligible for coverage through those programs. The commissioner of human services shall ensure that applicants for coverage under medical assistance or MinnesotaCare who are determined not to be eligible for those programs are provided information about coverage through the federal qualified high-risk pool and the Minnesota Comprehensive Health Association.
-
-### Subd. 5. Federal funding.
-
-Minnesota shall coordinate its efforts with the United States Department of Health and Human Services (HHS) to obtain the federal funds to implement in Minnesota the federal qualified high-risk pool.
-
-### History:
-
-1Sp2010 c 1 art 22 s 1
+62E.20 [Repealed, 2013 c 84 art 1 s 94 ]
 
 62E.51 [Repealed, 1994 c 625 art 10 s 49 ]
 
