@@ -1,0 +1,3 @@
+# 350.50. Violations of this chapter; administrative penalties; fines; revocation; reinspection fees. Any person found in violation of this chapter may be subject to penalties including administrative fines, and/or action to suspend, revoke or deny any current or future licenses. In addition to any other administrative action, a reinspection fee of one hundred dollars
+
+($100.00) shall be assessed for subsequent inspections, when orders are not complied with, within the specified time frame. All such action initiated under this section shall comply with due process considerations. All actions initiated by the licensing official are subject to review by the city council. (89-Or-143, § 1, 8-11-89; 98-Or-095, § 3, 9-18-98; 2013-Or-217, § 2, 12-6-13)
