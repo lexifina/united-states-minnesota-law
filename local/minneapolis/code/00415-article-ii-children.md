@@ -1,0 +1,11 @@
+# ARTICLE II. CHILDREN
+
+219.13 0. Attendance at school prohibited. No parent or guardian of any minor child shall permit such child, if afflicted with any contagious or infectious disease, or any other child of the same family or resident in the same house in which said afflicted child is living, to attend any private or public day school, night school or Sunday School. Every principal or teacher in charge of any private or public day school, night school or Sunday School shall report to the Minneapolis Health Department the name and residence of any child affected with any contagious or infectious disease who shall present himself or herself for attendance at such school, shall cause such child to return home immediately, and shall exclude from attendance at such school any child so affected and any other child who may belong to the same family or live in the same residence as that to or at which such affected child may belong or reside, until such time as the Minneapolis Health Department shall issue a written permit providing for the readmission of such child to the school. (Code 1960, As Amend., § 752.010; Pet. No. 251060, § 10, 12-15-89; 2013-Or-149, § 10, 12-6-13)
+
+219.14 0. Unnecessary exposure prohibited. No parent, guardian or custodian of any minor child shall permit such child to be unnecessarily exposed to contagion or infection from any contagious or infectious disease. (Code 1960, As Amend., § 752.020)
+
+219.15 0. Vaccination required. Every parent, guardian or custodian of a minor or other individual shall cause and procure such minor or other individual to be promptly, frequently and effectively vaccinated. (Code 1960, As Amend., § 752.030)
+
+219.16 0. Certificate of vaccination. No principal, teacher or other person in authority over any public or private school, academy, college or university shall permit any pupil or student to enter or be enrolled in such school, academy, college or university unless that pupil or student shall present a certificate of vaccination, signed by a physician in actual practice within the city, and the said certificate of vaccination shall be preserved and recorded by such principal, teacher or other person in authority. (Code 1960, As Amend., § 752.040; Pet. No. 251060, § 1,12-15-89)
+
+219.170—219.180. Reserved.
