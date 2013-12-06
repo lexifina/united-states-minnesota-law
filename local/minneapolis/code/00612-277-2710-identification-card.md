@@ -1,0 +1,3 @@
+# 277.2710. Identification card.
+
+The licensing official, upon application by the licensee, shall provide the licensee and each billposter and sign painter employed by the licensee an identification card to be carried by the licensee and each employee at all times while engaged in such business or occupation. The identification card shall have upon it the name of the licensee, the name of the employee employed by the licensee and authorized to carry such identification card, and the words "Minneapolis Billposter and Sign Painter, License No. ________." (Code 1960, As Amend., § 327.080; Pet. No. 251179, § 127, 12-29-89; 2013-Or-176, § 15, 12-6-13)
