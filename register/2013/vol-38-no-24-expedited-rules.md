@@ -1,0 +1,22 @@
+# Minnesota State Register Vol. 38, No. 24 (2013-12-09) — Expedited Rules
+
+Expedited Rules
+ Provisions exist for the Commissioners of some state agencies to adopt expedited rules when conditions exist that do
+ not allow the Commissioner to comply with the requirements for normal rules. The Commissioner must submit the rule to the
+ attorney general for review and must publish a notice of adoption that includes a copy of the rule and the conditions.
+ Expedited rules are effective upon publication in the State Register, and may be effective up to seven days before
+ publication under certain conditions.
+ Expedited rules are effective for the period stated or up to 18 months. Specific Minnesota Statute citations accompany-
+ ing these expedited rules detail the agency's rulemaking authority.
+ KEY: Proposed Rules - Underlining indicates additions to existing rule language. S trikeouts indicate deletions from existing
+ rule language. If a proposed rule is totally new, it is designated “all new material.” Adopted Rules - Underlining indicates additions
+ to proposed rule language. Strikeout indicates deletions from proposed rule language.
+Minnesota Department of Health (MDH)
+Adopted Expedited Rules Relating to Health Care Quality Measures
+ The rules proposed and published at State Register, V olume 38, Number 7, pages 219-221, August 12, 2013 (38 SR 219), are adopted
+with the following modifications:
+4654.0800INCORPORATION BY REFERENCE.
+ “Minnesota Statewide Quality Reporting and Measurement System: Appendices to Minnesota Administrative Rules, Chapter 4654,”
+issued by the Minnesota Department of Health, August November 2013, is incorporated by reference. It is available through the Minitex
+interlibrary loan system and the Minnesota Department of Health Web site at http://www.health.state.mn.us/healthreform/measurement/
+index.html. They are not subject to frequent change.
