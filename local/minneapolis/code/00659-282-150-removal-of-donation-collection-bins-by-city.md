@@ -1,0 +1,3 @@
+# 282.150. Removal of donation collection bins by city.
+
+Upon the revocation or expiration of any license without renewal, if the licensee fails promptly to remove a donation bin, the city may do so within ten (10) days after written notice given by mail directed to the address of the licensee on file, and if the licensee shall fail to pay the cost of removal and storage thereof within a period of sixty (60) days after the giving of such notice, the licensee’s rights in said bin shall be forfeited, but such forfeiture shall not excuse the licensee from the payment of the cost of removal and storage of said collection bin. (2014-Or-035, § 1, 7-18-14)
