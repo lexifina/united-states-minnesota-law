@@ -18,6 +18,8 @@ Section | Headnote
 
 13D.06 | CIVIL FINES; FORFEITURE OF OFFICE; OTHER REMEDIES.
 
+13D.065 | USE OF SOCIAL MEDIA.
+
 13D.07 | CITATION.
 
 13D.08 | OPEN MEETING LAW CODED ELSEWHERE.
@@ -298,11 +300,13 @@ The notice requirements of this section apply to closed meetings.
 
 ### Subd. 6. State agencies.
 
-For a meeting of an agency, board, commission, or department of the state:
+For a meeting of an agency, board, commission, or department of the state required or permitted by law to transact public business in a meeting:
 
-(1) the notice requirements of this section apply only if a statute governing meetings of the agency, board, or commission does not contain specific reference to the method of providing notice; and
+(1) the notice requirements of this section apply only if a statute governing meetings of the agency, board, or commission does not contain specific reference to the method of providing notice;
 
-(2) all provisions of this section relating to publication are satisfied by publication in the State Register.
+(2) all provisions of this section relating to publication are satisfied by publication in the State Register or posting on the Web site of the agency, board, commission, or department; and
+
+(3) a schedule of the regular meetings shall be kept on file at the primary offices or posted on the Web site of the agency, board, commission, or department.
 
 ### Subd. 7. Actual notice.
 
@@ -310,7 +314,7 @@ If a person receives actual notice of a meeting of a public body at least 24 hou
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 2014 c 274 s 1
 
 ## 13D.05 MEETINGS HAVING DATA CLASSIFIED AS NOT PUBLIC.
 
@@ -395,6 +399,14 @@ An action to enforce the penalty in subdivision 1 may be brought by any person i
 ### History:
 
 1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 2008 c 335 s 2
+
+## 13D.065 USE OF SOCIAL MEDIA.
+
+The use of social media by members of a public body does not violate this chapter so long as the social media use is limited to exchanges with all members of the general public. For purposes of this section, e-mail is not considered a type of social media.
+
+### History:
+
+2014 c 274 s 2
 
 ## 13D.07 CITATION.
 
