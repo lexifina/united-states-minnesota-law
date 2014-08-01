@@ -160,7 +160,7 @@ LEGISLATIVE COORDINATING COMMISSION
 
 3.303 | LEGISLATIVE COORDINATING COMMISSION; CREATION AND ORGANIZATION; STAFF; DUTIES.
 
-3.304 | OFFICE OF LEGISLATIVE RESEARCH.
+3.304 | Subdivisions renumbered, repealed, or no longer in effect
 
 3.305 | LEGISLATIVE COORDINATING COMMISSION; BICAMERAL LEGISLATIVE ADMINISTRATION.
 
@@ -424,6 +424,8 @@ LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
 
 3.8842 | LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES.
 
+3.8843 | LEGISLATIVE COMMISSION ON DATA PRACTICES.
+
 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
 3.885 | LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY.
@@ -434,7 +436,11 @@ LEGISLATIVE ENERGY COMMISSION
 
 3.8852 | PLANNING STRATEGY FOR SUSTAINABLE ENERGY FUTURE.
 
-3.887 | [Repealed, 1989 c 326 art 2 s 1 ]
+LEGISLATIVE WATER COMMISSION
+
+3.886 | LEGISLATIVE WATER COMMISSION.
+
+3.887 | MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
 
 3.89 | [Repealed, 1974 c 470 s 43 ]
 
@@ -988,11 +994,11 @@ Any bill that creates, renews, or continues a tax expenditure must include a sta
 
 (a) Except as provided in subdivision 4, a report to the legislature required of a department or agency shall be made, unless otherwise specifically required by law, by filing two copies with the Legislative Reference Library, and by making the report available electronically to the Legislative Reference Library. The same distribution procedure shall be followed for other reports and publications unless otherwise requested by a legislator or the Legislative Reference Library.
 
-(b) A public entity as defined in section 16B.122 , shall not distribute a report or publication to a member or employee of the legislature, except the Legislative Reference Library, unless the entity has determined that the member or employee wants the reports or publications published by that entity or the member or employee has requested the report or publication. This prohibition applies to both mandatory and voluntary reports and publications. A report or publication may be summarized in an executive summary and distributed as the entity chooses. Distribution of a report to legislative committee or commission members during a committee or commission hearing is not prohibited by this section.
+(b) A public entity as defined in section 16C.073 shall not distribute a report or publication to a member or employee of the legislature, except the Legislative Reference Library, unless the entity has determined that the member or employee wants the reports or publications published by that entity or the member or employee has requested the report or publication. This prohibition applies to both mandatory and voluntary reports and publications. A report or publication may be summarized in an executive summary and distributed as the entity chooses. Distribution of a report to legislative committee or commission members during a committee or commission hearing is not prohibited by this section.
 
 (c) A report or publication produced by a public entity may not be sent to both the home address and the office address of a representative or senator unless mailing to both addresses is requested by the representative or senator.
 
-(d) Reports, publications, periodicals, and summaries under this subdivision must be printed in a manner consistent with section 16B.122 .
+(d) Reports, publications, periodicals, and summaries under this subdivision must be printed in a manner consistent with section 16C.073 .
 
 ### Subd. 2. Identification of documents.
 
@@ -1010,7 +1016,7 @@ The Legislative Reference Library shall monthly publish on its Web site a checkl
 
 ### History:
 
-1974 c 456 s 1 ; 1976 c 30 s 1 ; 1983 c 255 s 1 ; 1988 c 469 art 1 s 1 ; 1991 c 337 s 1 ; 2009 c 32 s 1 ,2; 2009 c 83 art 3 s 1 ,2
+1974 c 456 s 1 ; 1976 c 30 s 1 ; 1983 c 255 s 1 ; 1988 c 469 art 1 s 1 ; 1991 c 337 s 1 ; 2009 c 32 s 1 ,2; 2009 c 83 art 3 s 1 ,2; 2014 c 196 art 1 s 5
 
 ## 3.196 AUDITS.
 
@@ -1472,7 +1478,7 @@ The commission may accept gifts and grants for purposes related to the duties of
 
 1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2
 
-## 3.304 OFFICE OF LEGISLATIVE RESEARCH.
+## 3.304
 
 ### Subdivision 1.
 
@@ -1482,13 +1488,13 @@ The commission may accept gifts and grants for purposes related to the duties of
 
 [Repealed, 1995 c 248 art 2 s 8 ]
 
-### Subd. 2a. Joint legislative studies.
+### Subd. 2a.
 
-The Legislative Coordinating Commission shall oversee and coordinate all joint legislative studies mandated by the legislature and may require regular progress reports to the commission and appropriate standing committees of the house of representatives and the senate. Appropriations for all joint legislative studies except those specifically assigned to an existing legislative commission shall be made to the Legislative Coordinating Commission. Responsibility and appropriations for a joint legislative study may be delegated by the Legislative Coordinating Commission to an existing staff office of the house of representatives or senate, a legislative commission, a joint legislative committee or office or a state agency. The office, commission, joint committee, or agency responsible for the study may contract with another agent for assistance.
+MS 2012 [Renumbered 3.305, subd 9 ]
 
-### Subd. 3. State agencies to cooperate with Legislative Coordinating Commission.
+### Subd. 3.
 
-The Legislative Coordinating Commission may call upon any agency or political subdivision of the state for available data, and the agencies shall cooperate with the commission to the fullest possible extent.
+MS 2012 [Renumbered 3.305, subd 10 ]
 
 ### Subd. 4.
 
@@ -1505,10 +1511,6 @@ The Legislative Coordinating Commission may call upon any agency or political su
 ### Subd. 7.
 
 [Repealed, 1975 c 252 s 10 ]
-
-### History:
-
-1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1981 c 356 s 251 ; 1986 c 444 ; 1988 c 469 art 1 s 1
 
 ## 3.305 LEGISLATIVE COORDINATING COMMISSION; BICAMERAL LEGISLATIVE ADMINISTRATION.
 
@@ -1550,9 +1552,17 @@ The appointment of a member to a legislative commission, except a member serving
 
 Upon written request of two or more of its members or five or more members of the legislature, the Legislative Coordinating Commission shall review a state agency rule as defined in section 14.02, subdivision 4 . The commission may perform this review by holding one or more commission meetings or by establishing a bicameral group as provided in subdivision 6 to hold these meetings.
 
+### Subd. 9. Joint legislative studies.
+
+The Legislative Coordinating Commission shall oversee and coordinate all joint legislative studies mandated by the legislature and may require regular progress reports to the commission and appropriate standing committees of the house of representatives and the senate. Appropriations for all joint legislative studies except those specifically assigned to an existing legislative commission shall be made to the Legislative Coordinating Commission. Responsibility and appropriations for a joint legislative study may be delegated by the Legislative Coordinating Commission to an existing staff office of the house of representatives or senate, a legislative commission, a joint legislative committee or office or a state agency. The office, commission, joint committee, or agency responsible for the study may contract with another agent for assistance.
+
+### Subd. 10. State agencies to cooperate with Legislative Coordinating Commission.
+
+The Legislative Coordinating Commission may call upon any agency or political subdivision of the state for available data, and the agencies shall cooperate with the commission to the fullest possible extent.
+
 ### History:
 
-1978 c 548 s 1 ; 1983 c 299 s 1 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1
+1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1
 
 ## 3.3056 COMMITTEES; TASK FORCES.
 
@@ -1676,7 +1686,7 @@ A legislative commission may appoint legislators to a committee, subcommittee, o
 
 As used in this section and section 3.736 the terms defined in this section have the meanings given them.
 
-(1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Higher Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Iron Range Resources and Rehabilitation Board, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
+(1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Higher Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Iron Range Resources and Rehabilitation Board, the Minnesota Historical Society, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
 
 (2) "Employee of the state" means all present or former officers, members, directors, or employees of the state, members of the Minnesota National Guard, members of a bomb disposal unit approved by the commissioner of public safety and employed by a municipality defined in section 466.01 when engaged in the disposal or neutralization of bombs or other similar hazardous explosives, as defined in section 299C.063 , outside the jurisdiction of the municipality but within the state, or persons acting on behalf of the state in an official capacity, temporarily or permanently, with or without compensation. It does not include either an independent contractor except, for purposes of this section and section 3.736 only, a guardian ad litem acting under court appointment, or members of the Minnesota National Guard while engaged in training or duty under United States Code, title 10, or title 32, section 316, 502, 503, 504, or 505, as amended through December 31, 1983. Notwithstanding sections 43A.02 and 611.263 , for purposes of this section and section 3.736 only, "employee of the state" includes a district public defender or assistant district public defender in the Second or Fourth Judicial District, a member of the Health Technology Advisory Committee, and any officer, agent, or employee of the state of Wisconsin performing work for the state of Minnesota pursuant to a joint state initiative.
 
@@ -1706,7 +1716,7 @@ The head of each department or agency, or a designee, acting on behalf of the st
 
 ### History:
 
-1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2
+1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2 ; 2014 c 174 s 1
 
 3.735 [Repealed, 1976 c 331 s 42 ]
 
@@ -2232,7 +2242,7 @@ For the purpose of medical assistance and MinnesotaCare, the Department of Human
 
 ## 3.7396 DISPOSITION OF REMNANT STEEL OF I-35W BRIDGE.
 
-(a) After completion of the special claims process under section 3.7393 and all litigation relating to the I-35W bridge collapse, and notwithstanding any provisions in sections 16C.03 , 16C.23 , and 161.41 , the commissioner of transportation is authorized to declare as surplus all structural steel and any other materials salvaged from the I-35W bridge collapse. The commissioner is authorized to distribute, free of charge, pieces of remnant steel from the bridge to the following persons or institutions in order of priority:
+(a) After completion of the special claims process under section 3.7393 and all litigation relating to the I-35W bridge collapse, and notwithstanding any provisions in sections 16B.2975 , 16C.03 , and 161.41 , the commissioner of transportation is authorized to declare as surplus all structural steel and any other materials salvaged from the I-35W bridge collapse. The commissioner is authorized to distribute, free of charge, pieces of remnant steel from the bridge to the following persons or institutions in order of priority:
 
 (1) the Minnesota Historical Society;
 
@@ -2470,8 +2480,6 @@ The commission shall make a continuing study and investigation of retirement ben
 
 The commission consists of seven members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration and seven members of the house of representatives appointed by the speaker. No more than five members from each chamber may be from the majority caucus in that chamber. Members shall be appointed at the commencement of each regular session of the legislature for a two-year term beginning January 16 of the first year of the regular session. Members continue to serve until their successors are appointed. Vacancies that occur while the legislature is in session shall be filled like regular appointments. If the legislature is not in session, senate vacancies shall be filled by the last Subcommittee on Committees of the senate Committee on Rules and Administration or other appointing authority designated by the senate rules, and house of representatives vacancies shall be filled by the last speaker of the house, or if the speaker is not available, by the last chair of the house of representatives Rules Committee.
 
-[See Note.]
-
 ### Subd. 4. Office, meetings, officers.
 
 The commission shall maintain an office in the Capitol group of buildings in space which the commissioner of administration shall provide. The commission shall hold meetings at the times and places it may designate. It shall select a chair, a vice-chair, and other officers from its membership as it deems necessary.
@@ -2511,8 +2519,6 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 ### History:
 
 1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4
-
-NOTE: The amendment to subdivision 3, by Laws 2011, First Special Session chapter 10, article 3, section 1, is effective January 16, 2013. Laws 2011, First Special Session chapter 10, article 3, section 1, the effective date.
 
 ## EMPLOYEE RELATIONS
 
@@ -2716,6 +2722,46 @@ The commission shall report on January 15 of the even-numbered year on the effec
 
 2012 c 299 art 1 s 1
 
+## 3.8843 LEGISLATIVE COMMISSION ON DATA PRACTICES.
+
+### Subdivision 1. Established.
+
+The Legislative Commission on Data Practices and Personal Data Privacy is created to study issues relating to government data practices and individuals' personal data privacy rights and to review legislation impacting data practices, data security, and personal data privacy.
+
+### Subd. 2. Membership.
+
+The commission consists of four senators appointed by the senate Subcommittee on Committees of the Committee on Rules and Administration, and four members of the house of representatives appointed by the speaker. Two members from each chamber must be from the majority party in that chamber and two members from each chamber must be from the minority party in that chamber. Each appointing authority must make appointments as soon as possible after the beginning of the regular legislative session in the odd-numbered year. The ranking senator from the majority party appointed to the commission must convene the first meeting of a biennium by February 15 in the odd-numbered year. The commission may elect up to four former legislators who have demonstrated an interest in, or have a history of working in, the areas of government data practices and personal data privacy to serve as nonvoting members of the commission. The former legislators must not be registered lobbyists and shall be compensated as provided under section 15.0575, subdivision 3 .
+
+### Subd. 3. Terms; vacancies.
+
+Members of the commission serve for terms beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term.
+
+### Subd. 4. Officers.
+
+The commission must elect a chair and may elect other officers as it determines are necessary. The chair alternates between a member of the senate and a member of the house of representatives in January of each odd-numbered year.
+
+### Subd. 5. Staff.
+
+Legislative staff must provide administrative and research assistance to the commission.
+
+### Subd. 6. Duties.
+
+The commission shall:
+
+(1) review and provide the legislature with research and analysis of emerging issues relating to government data practices and security and privacy of personal data;
+
+(2) review and make recommendations on legislative proposals relating to the Minnesota Government Data Practices Act; and
+
+(3) review and make recommendations on legislative proposals impacting personal data privacy rights, data security, and other related issues.
+
+### Subd. 7. Expiration.
+
+This section expires June 30, 2017.
+
+### History:
+
+2014 c 193 s 1
+
 ## LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
 ## 3.885 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY.
@@ -2914,7 +2960,55 @@ A state agency shall reply promptly to a request for data from the commission, s
 
 2013 c 85 art 12 s 1
 
-3.887 [Repealed, 1989 c 326 art 2 s 1 ]
+## LEGISLATIVE WATER COMMISSION
+
+## 3.886 LEGISLATIVE WATER COMMISSION.
+
+### Subdivision 1. Establishment.
+
+A Legislative Water Commission is established.
+
+### Subd. 2. Membership.
+
+(a) The Legislative Water Commission consists of 12 members appointed as follows:
+
+(1) six members of the senate, including three majority party members appointed by the majority leader and three minority party members appointed by the minority leader; and
+
+(2) six members of the house of representatives, including three majority party members appointed by the speaker of the house and three minority party members appointed by the minority leader.
+
+(b) Members serve at the pleasure of the appointing authority and continue to serve until their successors are appointed or until a member is no longer a member of the legislative body that appointed the member to the commission. Vacancies shall be filled in the same manner as the original positions. Vacancies occurring on the commission do not affect the authority of the remaining members of the Legislative Water Commission to carry out the function of the commission.
+
+(c) Members shall elect a chair, vice chair, and other officers as determined by the commission. The chair may convene meetings as necessary to conduct the duties prescribed by this section.
+
+### Subd. 3. Commission staffing.
+
+The Legislative Coordinating Commission must employ staff and contract with consultants as necessary to enable the Legislative Water Commission to carry out its duties and functions.
+
+### Subd. 4. Powers and duties.
+
+(a) The Legislative Water Commission shall review water policy reports and recommendations of the Environmental Quality Board, the Board of Water and Soil Resources, the Pollution Control Agency, the Department of Natural Resources, the Metropolitan Council, and other water-related reports as may be required by law or the legislature.
+
+(b) The commission may conduct public hearings and otherwise secure data and comments.
+
+(c) The commission shall make recommendations as it deems proper to assist the legislature in formulating legislation.
+
+(d) Data or information compiled by the Legislative Water Commission or its subcommittees shall be made available to the Legislative-Citizen Commission on Minnesota Resources, the Clean Water Council, and standing and interim committees of the legislature on request of the chair of the respective commission, council, or committee.
+
+(e) The commission shall coordinate with the Clean Water Council.
+
+### Subd. 5. Compensation.
+
+Members of the commission may receive per diem and expense reimbursement incurred doing the work of the commission in the manner and amount prescribed for per diem and expense payments by the senate Committee on Rules and Administration and the house of representatives Committee on Rules and Legislative Administration.
+
+### Subd. 6. Expiration.
+
+This section expires July 1, 2019.
+
+### History:
+
+2014 c 312 art 4 s 3
+
+3.887 MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
 
 3.89 [Repealed, 1974 c 470 s 43 ]
 
@@ -3062,7 +3156,7 @@ In carrying out these objectives and to ascertain the needs of members of federa
 
 ### Subd. 8. Advisory board.
 
-An advisory board on urban Indians shall advise the council on the unique problems and concerns of Minnesota Indians who reside in urban areas of the state. The board must be appointed by the council at the direction of the elected tribal leadership and consist of six Indians residing in the vicinity of Minneapolis, St. Paul, Bemidji, and Duluth. At least one member of the board must be a resident of each city. The terms, compensation, and removal of members are as provided in section 15.059 , but the expiration dates provided in that section do not apply.
+An advisory board on urban Indians shall advise the council on the unique problems and concerns of Minnesota Indians who reside in urban areas of the state. The board must be appointed by the council at the direction of the elected tribal leadership and consist of six Indians residing in the vicinity of Minneapolis, St. Paul, Bemidji, and Duluth. At least one member of the board must be a resident of each city. The terms, compensation, and removal of members are as provided in section 15.059 .
 
 ### Subd. 9.
 
@@ -3078,7 +3172,7 @@ The council shall prepare and submit a report to the governor and legislature by
 
 ### History:
 
-1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1
+1963 c 888 s 2 subd 2-4,6-8; 1965 c 888 s 7 subd 1,3; 1967 c 299 s 9 ; Ex1967 c 55 s 1 ,2; 1969 c 540 s 3 ; 1969 c 975 s 17 ; 1969 c 1005 s 1 ,2; 1969 c 1129 art 3 s 1 ; 1974 c 539 s 1 ; 1975 c 54 s 1 ; 1975 c 271 s 6 ; 1976 c 314 s 1 ; 1980 c 374 s 1 ; 1981 c 356 s 68 ; 1983 c 260 s 1 ; 1983 c 289 s 115 subd 1; 1983 c 299 s 3 ; 1983 c 301 s 59 ; 1984 c 654 art 5 s 58 ; 1986 c 344 s 1 ; 1986 c 444 ; 1987 c 186 s 15 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 375 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 1 ,2; 1988 c 689 art 2 s 1 ; 1991 c 292 art 3 s 1 ,2; 1Sp1995 c 3 art 16 s 13 ; 1996 c 420 s 1 ,2; 1998 c 386 art 2 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 88 s 1 ; 1Sp2001 c 4 art 2 s 1 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 1 ; 2006 c 234 s 1 ; 2007 c 130 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 1 ; 2014 c 286 art 8 s 1
 
 ## 3.9221 INDIAN TRIBES; COMPACTS TO BE NEGOTIATED.
 
@@ -3652,9 +3746,29 @@ The outdoor heritage fund, the clean water fund, the parks and trails fund, and 
 
 Upon the audit of the financial accounts and affairs of the Minnesota Sports Facilities Authority, the authority is liable to the state for the total cost and expenses of the audit, including the salaries paid to the examiners while actually engaged in making the examination. The legislative auditor may bill the authority either monthly or at the completion of the audit. All collections received for the audits must be deposited in the general fund.
 
+### Subd. 5. State data security; account, appropriation.
+
+(a) The data security account is created in the special revenue fund.
+
+(b) Subject to available funds appropriated under paragraph (a), the legislative auditor shall:
+
+(1) review and audit the audit reports of subscribers and requesters submitted under section 168.327, subdivision 6 , including producing findings and opinions;
+
+(2) in collaboration with the commissioner and affected subscribers and requesters, recommend corrective action plans to remediate any deficiencies identified under clause (1); and
+
+(3) review and audit driver records subscription services and bulk data practices of the Department of Public Safety, including identifying any deficiencies and making recommendations to the commissioner.
+
+(c) The legislative auditor shall submit any reports, findings, and recommendations under this subdivision to the legislative commission on data practices.
+
+[See Note.]
+
 ### History:
 
-1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1 ; 2012 c 299 art 1 s 3
+1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1 ; 2012 c 299 art 1 s 3 ; 2014 c 293 s 1
+
+NOTE: The following language enacted in subdivision 5, paragraph (a), by Laws 2014, chapter 293, section 1, was line item vetoed by the governor:
+
+"Receipts credited to the account are appropriated to the legislative auditor for the purpose of oversight relating to security of data stored and transmitted by state systems."
 
 ## 3.975 DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
