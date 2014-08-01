@@ -128,7 +128,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subdivision 1. Membership.
 
-For the purposes of assisting the commissioner, there is established a Workers' Compensation Self-insurers' Advisory Committee of five members that are employers authorized to self-insure in Minnesota. Three of the members and three alternates shall be elected by the self-insurers' security fund board of trustees and two members and two alternates shall be appointed by the commissioner. Notwithstanding section 15.059 , the advisory committee does not expire.
+For the purposes of assisting the commissioner, there is established a Workers' Compensation Self-insurers' Advisory Committee of five members that are employers authorized to self-insure in Minnesota. Three of the members and three alternates shall be elected by the self-insurers' security fund board of trustees and two members and two alternates shall be appointed by the commissioner.
 
 ### Subd. 2. Advice to commissioner.
 
@@ -150,7 +150,7 @@ After each fifth anniversary from the date each individual and group self-insure
 
 ### History:
 
-1988 c 674 s 2 ; 1992 c 510 art 5 s 1 ,2; 1995 c 231 art 2 s 20 -22; 1995 c 258 s 60 ; 1999 c 177 s 74 -76; 2001 c 215 s 36 ; 2003 c 2 art 1 s 12
+1988 c 674 s 2 ; 1992 c 510 art 5 s 1 ,2; 1995 c 231 art 2 s 20 -22; 1995 c 258 s 60 ; 1999 c 177 s 74 -76; 2001 c 215 s 36 ; 2003 c 2 art 1 s 12 ; 2014 c 286 art 8 s 6
 
 ## 79A.03 SELF-INSURANCE APPLICATIONS.
 
@@ -646,19 +646,17 @@ IN THE MATTER OF THE CERTIFICATE OF | ) |
 
 Employer, Certificate No: . | ) | 
 
-KNOW ALL PERSONS BY THESE PRESENTS:
+ | KNOW ALL PERSONS BY THESE PRESENTS:
 
-That .
+That | .
 
-That .
-
-(Employer)
+ | (Employer)
 
 whose address is .
 
 as Principal, and .
 
-(Surety)
+ | (Surety)
 
 a corporation organized under the laws of .................... and authorized to transact a general surety business in the State of Minnesota, as Surety, are held and firmly bound to the State of Minnesota in the penal sum of .................... dollars ($.........) for which payment we bind ourselves, our heirs, executors, administrators, successors, and assigns, jointly and severally, firmly by these presents.
 
@@ -750,7 +748,7 @@ This bond is executed under an unrevoked appointment or power of attorney.
 
 I certify (or declare) under penalty of perjury under the laws of the state of Minnesota that the foregoing is true and correct.
 
-. . | .
+................................... | .
 
 Date | Signature of Attorney-In-Fact
 
