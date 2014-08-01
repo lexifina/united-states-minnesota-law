@@ -70,6 +70,8 @@ HOMEOWNER'S INSURANCE
 
 65A.28 | DISCLOSURE AND FILING REQUIREMENTS.
 
+65A.285 | SURCHARGE PROHIBITION.
+
 65A.29 | CANCELLATION; NONRENEWAL; REFUSAL TO WRITE.
 
 65A.295 | HOMEOWNER'S INSURANCE COVERAGE.
@@ -656,6 +658,24 @@ The commissioner may prescribe rules necessary to carry out the purposes of this
 
 1979 c 207 s 3 ; 1986 c 444
 
+## 65A.285 SURCHARGE PROHIBITION.
+
+### Subdivision 1. Surcharge prohibition.
+
+An insurer may not impose a surcharge on homeowners insurance solely as a result of a consumer inquiry.
+
+### Subd. 2. Definitions.
+
+For purposes of this section:
+
+(1) "consumer inquiry" means a telephone call or other communication made to an insurer that does not result in a paid claim and that is in regard to the general terms or conditions of or coverage offered under an insurance policy. The term includes a question concerning the process for filing a claim and whether a policy will cover a loss; and
+
+(2) "surcharge" means an increase in premium for a policy, including the removal of a claim-free discount.
+
+### History:
+
+2014 c 198 art 4 s 7
+
 ## 65A.29 CANCELLATION; NONRENEWAL; REFUSAL TO WRITE.
 
 ### Subdivision 1. Cancellation.
@@ -992,13 +1012,15 @@ The Minnesota FAIR plan shall amend the plan of operation on its own initiative,
 
 (6) The plan of operation must provide for adequate compensation of public directors. A per diem amount and a procedure for reimbursement of expenses incurred in the discharge of their duties must be included in the plan. Private directors are not eligible for compensation.
 
+(7) At the option of the board, employees may participate in an insurance plan administered by the commissioner of management and budget under chapter 43A, except as otherwise provided in section 43A.27, subdivision 2 , clause (6).
+
 ### Subd. 6. Participation.
 
 All members of the Minnesota FAIR plan shall participate in its expenses, losses, and equity distribution in the proportion that the premiums written as defined in this subdivision, but excluding that portion, if any, of premiums attributable to the reinsurance arrangement maintained by the facility, by each such member during the second preceding calendar year bear to the aggregate premiums written in this state by all members of the plan. Participation by each member in the plan is determined annually by the plan on the basis of such premiums written during the second preceding calendar year as disclosed in the annual statements and other reports filed by the member with the NAIC.
 
 ### History:
 
-1969 c 483 s 5 ; 1979 c 207 s 5 ; 1986 c 444 ; 1986 c 455 s 45 ,46; 1987 c 337 s 93 ; 1993 c 248 s 8 ; 2003 c 40 s 12
+1969 c 483 s 5 ; 1979 c 207 s 5 ; 1986 c 444 ; 1986 c 455 s 45 ,46; 1987 c 337 s 93 ; 1993 c 248 s 8 ; 2003 c 40 s 12 ; 2014 c 184 s 2
 
 ## 65A.36 UNDERWRITING.
 
