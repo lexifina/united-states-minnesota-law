@@ -14,6 +14,8 @@ Section | Headnote
 
 18B.05 | PESTICIDE REGULATORY ACCOUNT.
 
+18B.055 | COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
+
 18B.06 | RULES.
 
 18B.063 | STATE USES OF PESTICIDES AND NUTRIENTS.
@@ -120,9 +122,21 @@ The definitions in this section apply to this chapter.
 
 "Agricultural pesticide dealer" means a person who distributes an agricultural pesticide in the state or into the state to an end user. This action would commonly be described as a retail sale.
 
+### Subd. 1c. Apiary.
+
+"Apiary" means a place where a collection of one or more hives or colonies of bees or the nuclei of bees are kept.
+
 ### Subd. 2. Approved agency.
 
 "Approved agency" means a state agency, other than the Department of Agriculture, or an agency of a county, municipality, or other political subdivision that has signed a joint powers agreement under section 471.59 with the commissioner.
+
+### Subd. 2a. Bee.
+
+"Bee" means any stage of the common honeybee, Apis mellifera (L).
+
+### Subd. 2b. Bee owner.
+
+"Bee owner" means a person who owns an apiary.
 
 ### Subd. 3. Beneficial insects.
 
@@ -143,6 +157,10 @@ MS 2012 [Renumbered subd 4b]
 ### Subd. 4b. Collection site.
 
 "Collection site" means a permanent or temporary designated location with scheduled hours for authorized collection where pesticide end users may bring their waste pesticides.
+
+### Subd. 4c. Colony.
+
+"Colony" means the aggregate of worker bees, drones, the queen, and developing young bees living together as a family unit in a hive or other dwelling.
 
 ### Subd. 5. Commercial applicator.
 
@@ -191,6 +209,10 @@ MS 2012 [Renumbered subd 4b]
 ### Subd. 11. Hazardous waste.
 
 "Hazardous waste" means any substance identified or listed as hazardous waste in the rules adopted under section 116.07, subdivision 4 .
+
+### Subd. 11a. Hive.
+
+"Hive" means a frame hive, box hive, box, barrel, log gum, skep, or any other receptacle or container, natural or artificial, or any part of one, which is used as a domicile for bees.
 
 ### Subd. 12. Incident.
 
@@ -255,6 +277,10 @@ MS 2012 [Renumbered subd 4b]
 ### Subd. 20. Plant regulator.
 
 "Plant regulator" means a substance or mixture of substances intended through physiological action to accelerate or retard the rate of growth or rate of maturation of a plant, or to otherwise alter the behavior of ornamental or crop plants or the produce of the plants. Plant regulator does not include substances to the extent that they are intended as plant nutrients, trace elements, nutritional chemicals, plant inoculants, or soil amendments.
+
+### Subd. 20a. Pollinator.
+
+"Pollinator" means an insect that pollinates flowers.
 
 ### Subd. 21. Private applicator.
 
@@ -332,7 +358,7 @@ MS 2012 [Renumbered subd 4b]
 
 ### History:
 
-1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68
+1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8
 
 ## 18B.02 PREEMPTION OF LOCAL LAW.
 
@@ -356,23 +382,29 @@ The functions vested in the commissioner by this chapter may be delegated to des
 
 The commissioner may, by written agreements, delegate specific inspection, enforcement, and other regulatory duties of this chapter to officials of approved agencies.
 
+### Subd. 4. Pollinator enforcement.
+
+The commissioner may take enforcement action under chapter 18D for a violation of this chapter, or any rule adopted under this chapter, that results in harm to pollinators, including but not limited to applying a pesticide in a manner inconsistent with the pesticide product's label or labeling and resulting in pollinator death or willfully applying pesticide in a manner inconsistent with the pesticide product's label or labeling. The commissioner must deposit any penalty collected under this subdivision in the pesticide regulatory account in section 18B.05 .
+
 ### History:
 
-1987 c 358 s 45 ; 2011 c 14 s 7 ; 2011 c 107 s 2
+1987 c 358 s 45 ; 2011 c 14 s 7 ; 2011 c 107 s 2 ; 2014 c 312 art 13 s 9
 
 ## 18B.04 PESTICIDE IMPACT ON ENVIRONMENT.
 
-The commissioner shall:
+(a) The commissioner shall:
 
 (1) determine the impact of pesticides on the environment, including the impacts on surface water and groundwater in this state;
 
 (2) develop best management practices involving pesticide distribution, storage, handling, use, and disposal; and
 
-(3) cooperate with and assist other state agencies and local governments to protect public health and the environment from harmful exposure to pesticides.
+(3) cooperate with and assist other state agencies and local governments to protect public health, pollinators, and the environment from harmful exposure to pesticides.
+
+(b) The commissioner may assemble a group of experts under section 16C.10 , subdivision 2, to consult in the investigation of pollinator deaths or illnesses. The group of experts may include representatives from local, state, and federal agencies; academia, including the University of Minnesota; the state pollinator bank; or other professionals as deemed necessary by the commissioner. The amount necessary for the purposes of this paragraph, not to exceed $100,000 per fiscal year, is appropriated from the pesticide regulatory account in section 18B.05 .
 
 ### History:
 
-1987 c 358 s 46 ; 1989 c 326 art 5 s 16
+1987 c 358 s 46 ; 1989 c 326 art 5 s 16 ; 2014 c 312 art 13 s 10
 
 ## 18B.045 PESTICIDE MANAGEMENT PLAN.
 
@@ -401,6 +433,52 @@ A pesticide regulatory account is established in the agricultural fund. Fees, as
 ### History:
 
 1987 c 358 s 47 ; 1991 c 199 art 2 s 4 ; 1993 c 172 s 23 ; 1999 c 231 s 38 ; 1Sp2005 c 1 art 1 s 15
+
+## 18B.055 COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
+
+### Subdivision 1. Compensation required.
+
+(a) The commissioner of agriculture must compensate a person for an acute pesticide poisoning resulting in the death of bees or loss of bee colonies owned by the person, provided:
+
+(1) the person who applied the pesticide cannot be determined;
+
+(2) the person who applied the pesticide did so in a manner consistent with the pesticide product's label or labeling; or
+
+(3) the person who applied the pesticide did so in a manner inconsistent with the pesticide product's label or labeling.
+
+(b) Except as provided in this section, the bee owner is entitled to the fair market value of the dead bees and bee colonies losses as determined by the commissioner upon recommendation by academic experts and bee keepers. In any fiscal year, a bee owner must not be compensated for a claim that is less than $100 or compensated more than $20,000 for all eligible claims.
+
+### Subd. 2. Applicator responsible.
+
+In the event a person applies a pesticide in a manner inconsistent with the pesticide product's label or labeling requirements as approved by the commissioner and is determined to have caused the acute pesticide poisoning of bees, resulting in death or loss of a bee colony kept for commercial purposes, then the person so identified must bear the responsibility of restitution for the value of the bees to the owner. In these cases the commissioner must not provide compensation as provided in this section.
+
+### Subd. 3. Claim form.
+
+The bee owner must file a claim on forms provided by the commissioner and available on the Department of Agriculture's Web site.
+
+### Subd. 4. Determination.
+
+The commissioner must determine whether the death of the bees or loss of bee colonies was caused by an acute pesticide poisoning, whether the pesticide applicator can be determined, and whether the pesticide applicator applied the pesticide product in a manner consistent with the pesticide product's label or labeling.
+
+### Subd. 5. Payments; denial of compensation.
+
+(a) If the commissioner determines the bee death or loss of bee colony was caused by an acute pesticide poisoning and either the pesticide applicator cannot be determined or the pesticide applicator applied the pesticide product in a manner consistent with the pesticide product's label or labeling, the commissioner may award compensation from the pesticide regulatory account. If the pesticide applicator can be determined and the applicator applied the pesticide product in a manner inconsistent with the product's label or labeling, the commissioner may collect a penalty from the pesticide applicator sufficient to compensate the bee owner for the fair market value of the dead bees and bee colonies losses, and must award the money to the bee owner.
+
+(b) If the commissioner denies compensation claimed by a bee owner under this section, the commissioner must issue a written decision based upon the available evidence. The decision must include specification of the facts upon which the decision is based and the conclusions on the material issues of the claim. The commissioner must mail a copy of the decision to the bee owner.
+
+(c) A decision to deny compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but may be reviewed upon a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator must mail a copy to the commissioner and set a time for hearing within 90 days of the filing.
+
+### Subd. 6. Deduction from payment.
+
+The commissioner must reduce payments made under this section by any compensation received by the bee owner for dead bees and bee colonies losses as proceeds from an insurance policy or from another source.
+
+### Subd. 7. Appropriation.
+
+The amount necessary to pay claims under this section, not to exceed $150,000 per fiscal year, is appropriated from the pesticide regulatory account in section 18B.05 .
+
+### History:
+
+2014 c 312 art 13 s 11
 
 ## 18B.06 RULES.
 
