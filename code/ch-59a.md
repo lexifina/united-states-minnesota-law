@@ -306,7 +306,7 @@ No filing of the premium finance agreement or recording of a premium finance tra
 
 ## 59A.15 APPLICABILITY OF CHAPTER 14.
 
-The provisions of chapter 14, shall apply to sections 59A.01 to 59A.15 .
+The provisions of chapter 14 shall apply to sections 59A.01 to 59A.15 .
 
 ### History:
 
