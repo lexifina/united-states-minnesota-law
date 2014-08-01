@@ -22,6 +22,8 @@ Section | Headnote
 
 87A.09 | PUBLIC SHOOTING RANGES; ACCESSIBILITY.
 
+87A.10 | TRAP SHOOTING SPORTS FACILITY GRANTS.
+
 87A.001 MS 2006 [Renumbered 15.001 ]
 
 ## 87A.01 DEFINITIONS.
@@ -163,3 +165,11 @@ A court may grant a permanent injunction only against a particular activity or p
 ### History:
 
 2012 c 277 art 1 s 18
+
+## 87A.10 TRAP SHOOTING SPORTS FACILITY GRANTS.
+
+The commissioner of natural resources shall administer a program to provide cost-share grants to local recreational shooting clubs for up to 50 percent of the costs of developing or rehabilitating trap shooting sports facilities for public use. A facility rehabilitated or developed with a grant under this section must be open to the general public at reasonable times and for a reasonable fee on a walk-in basis. The commissioner shall give preference to projects that will provide the most opportunities for youth.
+
+### History:
+
+2014 c 290 s 13 ; 2014 c 312 art 13 s 18
