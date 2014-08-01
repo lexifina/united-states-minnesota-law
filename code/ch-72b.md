@@ -100,9 +100,9 @@ For the purposes of sections 72B.01 to 72B.14 the terms defined in this section 
 
 "Staff adjuster" means an adjuster who is a salaried employee of an insurance company or an affiliate of an insurance company and who is engaged in adjusting insured losses solely for that company or other companies under common control or ownership.
 
-### Subd. 8. Public adjuster solicitor.
+### Subd. 8.
 
-"Public adjuster solicitor" means any person who for money, commission or any other thing of value solicits in any manner or aids in securing for a public adjuster any contract or agreement for the adjustment of a loss.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### Subd. 9. Appraiser.
 
@@ -176,7 +176,7 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 ### Subdivision 1. Requirement; exceptions.
 
-(a) A person shall not act or hold out as an independent adjuster, public adjuster, or public adjuster solicitor unless the person is licensed as an independent adjuster, public adjuster, or public adjuster solicitor in accordance with this chapter, or is exempt from licensure as an independent adjuster, public adjuster, or public adjuster solicitor under this chapter.
+(a) A person shall not act or hold out as an independent adjuster or public adjuster unless the person is licensed as an independent adjuster or public adjuster in accordance with this chapter, or is exempt from licensure as an independent adjuster or public adjuster under this chapter.
 
 (b) The definition of adjuster does not include, and a license as an adjuster is not required of, the following:
 
@@ -214,15 +214,13 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 ### Subd. 2. Classes of licenses.
 
-(a) Unless denied licensure pursuant to section 72B.08 , persons who have met the requirements of section 72B.041 must be issued an adjuster license. There shall be four classes of licenses, as follows:
+(a) Unless denied licensure pursuant to section 72B.08 , persons who have met the requirements of section 72B.041 must be issued an adjuster license. There shall be three classes of licenses, as follows:
 
 (1) independent adjuster's license;
 
-(2) public adjuster's license;
+(2) public adjuster's license; and
 
-(3) public adjuster solicitor's license; and
-
-(4) crop hail adjuster's license.
+(3) crop hail adjuster's license.
 
 (b) An independent adjuster and a public adjuster may qualify for a license in one or more of the following lines of authority:
 
@@ -250,11 +248,11 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 ### Subd. 3. Payment for services; unlawful practice.
 
-No insurer, agent, or other representative of an insurer nor any adjuster shall pay any fee or other compensation to any person for acting as an adjuster, or a public adjuster solicitor, except to a person duly licensed to so act or to a person not required to be licensed by sections 72B.01 to 72B.14 ; and it shall be unlawful for any person to act as an independent adjuster, a public adjuster or a public adjuster solicitor, who is not duly licensed, or excluded from the licensing requirement.
+No insurer, agent, or other representative of an insurer nor any adjuster shall pay any fee or other compensation to any person for acting as an adjuster, except to a person duly licensed to so act or to a person not required to be licensed by sections 72B.01 to 72B.14 ; and it shall be unlawful for any person to act as an independent adjuster or a public adjuster who is not duly licensed, or excluded from the licensing requirement.
 
 ### History:
 
-1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2
+1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2 ; 2014 c 222 art 1 s 12
 
 72B.04 [Repealed, 2009 c 63 s 77,78; 2010 c 384 s 104 ]
 
@@ -275,10 +273,6 @@ No insurer, agent, or other representative of an insurer nor any adjuster shall 
 (5) has successfully passed the examination for the lines of authority for which the individual has applied; and
 
 (6) has paid the fees set forth in subdivision 9.
-
-An applicant for licensing as a public adjuster solicitor under sections 72B.01 to 72B.14 must be at least 18 years of age, must be competent and trustworthy, and must not have been engaged in any practice which would be grounds for suspension or revocation of a license under sections 72B.01 to 72B.14 within the three years next preceding the date of the application.
-
-In the case of any applicant who has been convicted of a felony within the ten years next preceding the date of the application, and who in the judgment of the commissioner, meets the other qualifications, the commissioner may impose the additional requirement of the filing of a bond in accordance with the requirements of section 72B.08, subdivision 8 .
 
 (b) A business entity applying for a resident adjuster license must make application to the commissioner on the appropriate NAIC Uniform Business Entity Application in a format prescribed by the commissioner and declare under penalty of suspension, revocation, or refusal of the license that the statements made in the application are true, correct, and complete to the best of the business entity's knowledge and belief. Before approving the application, the commissioner shall find that the business entity:
 
@@ -366,7 +360,7 @@ All executive officers and directors of a business entity applying for a nonresi
 
 ### History:
 
-2009 c 63 s 45 ,78; 2011 c 95 s 3 -5; 2011 c 108 s 39
+2009 c 63 s 45 ,78; 2011 c 95 s 3 -5; 2011 c 108 s 39 ; 2014 c 222 art 1 s 13
 
 ## 72B.045 CONTINUING EDUCATION.
 
@@ -460,11 +454,11 @@ The commissioner may place on probation, suspend, revoke, or refuse to issue or 
 
 (4) improperly withholding, misappropriating, or converting any money or properties received in the course of doing insurance business;
 
-(5) intentionally misrepresenting the terms of an actual or proposed insurance contract or application for insurance, with intent to deceive, or engaging in, or attempting to engage in, any fraudulent transaction with respect to a claim or loss that the licensee or holder of a temporary permit is adjusting and, in the case of a public adjuster solicitor, misrepresenting the services offered or the fees or commission to be charged;
+(5) intentionally misrepresenting the terms of an actual or proposed insurance contract or application for insurance, with intent to deceive, or engaging in, or attempting to engage in, any fraudulent transaction with respect to a claim or loss that the licensee or holder of a temporary permit is adjusting;
 
 (6) conviction of a felony under the laws of this state, any other state, the United States, or any foreign country;
 
-(7) the licensee or holder of a temporary permit has demonstrated incompetency or untrustworthiness to act as an adjuster or public adjuster solicitor;
+(7) the licensee or holder of a temporary permit has demonstrated incompetency or untrustworthiness to act as an adjuster;
 
 (8) refusal to comply with any lawful order of the commissioner;
 
@@ -532,7 +526,7 @@ This section shall not relieve a person from civil liability or from criminal pr
 
 ### History:
 
-1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444; 2009 c 63 s 49 -51,78; 2010 c 384 s 40
+1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444; 2009 c 63 s 49 -51,78; 2010 c 384 s 40 ; 2014 c 222 art 1 s 14
 
 72B.09 [Repealed, 1976 c 149 s 63 ]
 
@@ -680,7 +674,7 @@ An insured who has entered into a contract with a public adjuster involving the 
 
 ### Subd. 2. Writing required; notice of right to cancel; notice of cancellation.
 
-(a) Before entering a contract referred to in subdivision 1, the public adjuster must:
+Before entering a contract referred to in subdivision 1, the public adjuster must:
 
 (1) furnish the insured with a statement in boldface type of a minimum size of ten points, in substantially the following form:
 
@@ -692,15 +686,15 @@ An insured who has entered into a contract with a public adjuster involving the 
 
  | . | 
 
- | (enter date of contract) | 
+ | (Enter date of contract) | 
 
-If you do not want to go forward with the contract with the public adjuster, you may cancel the contract by mailing or delivering a signed and dated copy of this cancellation notice or any other written notice, or send a telegram to (Name of Public Adjuster), at (Address of Public Adjuster's Place of Business) not later than midnight of (Date). If you cancel, any payments made by you under the contract will be returned within ten business days following receipt by the public adjuster of your cancellation notice.
+If you do not want to go forward with the contract with the public adjuster, you may cancel the contract by mailing or delivering a signed and dated copy of this cancellation notice or any other written notice to (Name of Public Adjuster), at (Address of Public Adjuster's Place of Business) not later than midnight of (Date). If you cancel, any payments made by you under the contract will be returned within ten business days following receipt by the public adjuster of your cancellation notice.
 
  | I HEREBY CANCEL THIS TRANSACTION.
 
  | . | 
 
- | (date) |  | 
+ | (Date) |  | 
 
  | . | 
 
@@ -750,7 +744,7 @@ No public adjuster shall:
 
 ### History:
 
-1988 c 663 s 1 ; 1990 c 514 s 1 -3; 2009 c 63 s 55 -57,78
+1988 c 663 s 1 ; 1990 c 514 s 1 -3; 2009 c 63 s 55 -57,78; 2014 c 222 art 1 s 15
 
 ## 72B.136 ESCROW OR TRUST ACCOUNTS.
 
