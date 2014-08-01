@@ -2,6 +2,8 @@
 
 Section | Headnote
 
+16C.001 | COMMISSIONER'S AUTHORITY; SCOPE.
+
 16C.01 | [Repealed, 1985 c 285 s 54 ]
 
 16C.02 | DEFINITIONS.
@@ -18,7 +20,7 @@ Section | Headnote
 
 16C.055 | BARTER ARRANGEMENTS LIMITED.
 
-16C.06 | ACQUISITIONS.
+16C.06 | PROCUREMENT REQUIREMENTS.
 
 16C.064 | MS 2006 [Repealed, 2005 c 156 art 2 s 21 paragraph (e)]
 
@@ -28,23 +30,41 @@ Section | Headnote
 
 16C.07 | [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
+16C.071 | EXCEPTION FOR FEDERAL CONTRACTS.
+
+16C.072 | CONTRACTS FOR TAX-RELATED ACTIVITIES.
+
+RECYCLABILITY AND ENERGY EFFICIENCY
+
+16C.0725 | PURCHASE OF RECYCLED, REPAIRABLE, AND DURABLE MATERIALS.
+
+16C.073 | PURCHASE AND USE OF PAPER STOCK; PRINTING.
+
+16C.074 | CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
+
+16C.0745 | FUNDS FOR ENERGY EFFICIENT BULBS.
+
 16C.075 | E-VERIFY.
 
 16C.08 | PROFESSIONAL OR TECHNICAL SERVICES.
 
-16C.081 | EXCEPTION FOR FEDERAL CONTRACTS.
+16C.081 | MS 2012 [Renumbered 16C.071 ]
 
-16C.082 | CONTRACTS FOR TAX-RELATED ACTIVITIES.
+16C.082 | MS 2012 [Renumbered 16C.072 ]
 
-16C.085 | WAIVER.
+16C.085 | [Repealed, 2014 c 196 art 2 s 16 ]
 
 16C.086 | CALL CENTER.
 
-16C.09 | PROCEDURE FOR SERVICE CONTRACTS.
+16C.087 | SELECTION OF CERTAIN PROFESSIONAL SERVICE CONTRACTORS.
 
-16C.095 | SELECTION OF CERTAIN PROFESSIONAL SERVICE CONTRACTORS.
+16C.09 | PROCEDURE FOR GENERAL SERVICE CONTRACTS.
 
-16C.10 | EXCEPTIONS TO THE SOLICITATION PROCESS.
+16C.095 | MS 2012 [Renumbered 16C.087 ]
+
+16C.10 | EXCEPTIONS AUTHORIZED.
+
+16C.105 | COOPERATIVES AUTHORIZED.
 
 16C.11 | COOPERATIVE PURCHASING VENTURE; REVOLVING FUND.
 
@@ -72,6 +92,8 @@ Section | Headnote
 
 16C.15 | REHABILITATION FACILITIES AND EXTENDED EMPLOYMENT PROVIDERS.
 
+16C.151 | PURCHASES FROM CORRECTIONS INDUSTRIES.
+
 16C.155 | JANITORIAL CONTRACTS; REHABILITATION PROGRAMS AND EXTENDED EMPLOYMENT PROVIDERS.
 
 16C.16 | DESIGNATION OF PROCUREMENTS FROM SMALL BUSINESSES.
@@ -86,13 +108,13 @@ Section | Headnote
 
 16C.21 | CRIMINAL PENALTY.
 
-16C.22 | DISTRICT HEATING.
+16C.22 | [Repealed, 2014 c 196 art 2 s 16 ]
 
-16C.23 | SURPLUS PROPERTY ACQUISITION, DISTRIBUTION, AND DISPOSAL.
+16C.23 | MS 2012 [Renumbered 16B.2975 ]
 
-16C.231 | SURPLUS PROPERTY.
+16C.231 | MS 2012 [Renumbered 16B.298 ]
 
-16C.24 | RULES.
+16C.24 | [Repealed, 2014 c 196 art 2 s 16 ]
 
 16C.25 | BUILDING AND CONSTRUCTION CONTRACTS.
 
@@ -100,9 +122,13 @@ Section | Headnote
 
 16C.26 | COMPETITIVE BIDS OR PROPOSALS.
 
-16C.27 | BIDS NOT REQUIRED.
+16C.27 | [Repealed, 2014 c 196 art 2 s 16 ]
 
 16C.28 | CONTRACTS; AWARD.
+
+16C.285 | RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
+
+16C.285 | RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
 
 16C.29 | CONTRACT MANAGEMENT AND REVIEW.
 
@@ -118,7 +144,13 @@ Section | Headnote
 
 16C.35 | JOB ORDER CONTRACTING.
 
-16C.36 | REORGANIZATION SERVICES UNDER MASTER CONTRACT.
+## 16C.001 COMMISSIONER'S AUTHORITY; SCOPE.
+
+The commissioner's authority in this section applies to an agency and is subject to other provisions of this chapter and chapter 16B. Unless otherwise provided, the provisions in this chapter and chapter 16B do not apply to the Minnesota State Colleges and Universities.
+
+### History:
+
+1998 c 386 art 1 s 4 ; 2009 c 101 art 2 s 109 ; 2014 c 196 art 2 s 15
 
 16C.01 [Repealed, 1985 c 285 s 54 ]
 
@@ -128,9 +160,9 @@ Section | Headnote
 
 For purposes of this chapter, the following terms have the meanings given them, unless the context clearly indicates otherwise.
 
-### Subd. 1a. Accessibility and accessible.
+### Subd. 1a.
 
-"Accessibility" and "accessible" are defined by the accessibility standards developed and required under section 16E.03, subdivision 9 .
+[Repealed by amendment, 2014 c 196 art 2 s 1 ]
 
 ### Subd. 2. Agency.
 
@@ -140,7 +172,7 @@ Unless specifically provided elsewhere in this chapter, agency does not include 
 
 ### Subd. 3. Award.
 
-"Award" means a commissioner's written acceptance of a bid or proposal to provide goods, services, or utilities.
+"Award" means a commissioner's written acceptance of a bid or proposal to provide goods, services, construction, or utilities.
 
 ### Subd. 3a. Best and final offer.
 
@@ -150,45 +182,41 @@ Unless specifically provided elsewhere in this chapter, agency does not include 
 
 "Best value" describes a result intended in the acquisition of all goods and services. Price must be one of the evaluation criteria when acquiring goods and services. Other evaluation criteria may include, but are not limited to, environmental considerations, quality, and vendor performance. In achieving "best value" strategic sourcing tools, including but not limited to best and final offers, negotiations, contract consolidation, product standardization, and mandatory-use enterprise contracts shall be used at the commissioner's discretion.
 
-### Subd. 4a. Best value; construction.
+### Subd. 4a.
 
-For purposes of construction, building, alteration, improvement, or repair services, "best value" describes the result determined by a procurement method that considers price and performance criteria, which may include, but are not limited to:
-
-(1) the quality of the vendor's or contractor's performance on previous projects;
-
-(2) the timeliness of the vendor's or contractor's performance on previous projects;
-
-(3) the level of customer satisfaction with the vendor's or contractor's performance on previous projects;
-
-(4) the vendor's or contractor's record of performing previous projects on budget and ability to minimize cost overruns;
-
-(5) the vendor's or contractor's ability to minimize change orders;
-
-(6) the vendor's or contractor's ability to prepare appropriate project plans;
-
-(7) the vendor's or contractor's technical capacities;
-
-(8) the individual qualifications of the contractor's key personnel; or
-
-(9) the vendor's or contractor's ability to assess and minimize risks.
-
-"Performance on previous projects" does not include the exercise or assertion of a person's legal rights. This definition does not apply to sections 16C.32 , 16C.33 , 16C.34 , and 16C.35 .
+[Repealed by amendment, 2014 c 196 art 2 s 1 ]
 
 ### Subd. 5. Commissioner.
 
 "Commissioner" means the commissioner of administration.
 
+### Subd. 5a. Competitive proposal.
+
+"Competitive proposal" means a response to a request for proposal in which the evaluation criteria upon which an award is based consists of price and other factors such as vendor qualifications.
+
+### Subd. 5b. Construction.
+
+"Construction" means building construction, alteration improvements, or repair. Construction does not mean highway construction.
+
 ### Subd. 6. Contract.
 
-"Contract" means any written instrument or electronic document containing the elements of offer, acceptance, and consideration to which an agency is a party, including an amendment to or extension of a contract.
+"Contract" means any written instrument or electronic document containing the elements of offer, acceptance, and consideration to which an agency is a party.
 
 ### Subd. 6a. Enterprise procurement.
 
 "Enterprise procurement" means the process undertaken by the commissioner to leverage economies of scale of multiple end users to achieve cost savings and other favorable terms in contracts for goods and services.
 
+### Subd. 6b. Emergency.
+
+"Emergency" means a threat to public health, welfare, or safety that threatens the functioning of government, the protection of property, or the health or safety of people.
+
 ### Subd. 7. Formal solicitation.
 
 "Formal solicitation" means a solicitation which requires a sealed response.
+
+### Subd. 7a. General services.
+
+"General services" means any nonprofessional or technical services. General services does not include construction.
 
 ### Subd. 8. Goods.
 
@@ -240,13 +268,13 @@ For purposes of construction, building, alteration, improvement, or repair servi
 
 "Sealed" means a method determined by the commissioner to prevent the contents being revealed or known before the deadline for submission of responses.
 
-### Subd. 16. Service contract.
+### Subd. 16.
 
-"Service contract" means a contract for any nonprofessional or technical services.
+[Repealed by amendment, 2014 c 196 art 2 s 1 ]
 
 ### Subd. 17. Services.
 
-"Services" means, unless otherwise indicated, both professional or technical services and service performed under a service contract.
+"Services" means, unless otherwise indicated, both professional or technical services and service performed under a general service contract.
 
 ### Subd. 18. Single source.
 
@@ -256,9 +284,9 @@ For purposes of construction, building, alteration, improvement, or repair servi
 
 "Solicitation" means the process used to communicate procurement requirements and to request responses from interested vendors. A solicitation may be, but is not limited to, a request for bid and request for proposal.
 
-### Subd. 20. Strategic sourcing.
+### Subd. 20.
 
-"Strategic sourcing" means methods used to analyze and reduce spending on goods and services, including but not limited to spend analysis, product standardization, contract consolidation, negotiations, multiple jurisdiction purchasing alliances, reverse and forward auctions, life-cycle costing, and other techniques.
+[Repealed by amendment, 2014 c 196 art 2 s 1 ]
 
 ### Subd. 21. Vendor.
 
@@ -266,17 +294,17 @@ For purposes of construction, building, alteration, improvement, or repair servi
 
 ### History:
 
-1998 c 386 art 1 s 3 ; 1Sp2001 c 10 art 2 s 33 ; 1Sp2003 c 1 art 2 s 45 ; 2007 c 148 art 2 s 24 -29; art 3 s 1,2; 2009 c 131 s 1 ; 2013 c 142 art 3 s 16
+1998 c 386 art 1 s 3 ; 1Sp2001 c 10 art 2 s 33 ; 1Sp2003 c 1 art 2 s 45 ; 2007 c 148 art 2 s 24 -29; art 3 s 1,2; 2009 c 131 s 1 ; 2013 c 142 art 3 s 16 ; 2014 c 196 art 2 s 1
 
 ## 16C.03 COMMISSIONER'S AUTHORITY; POWERS AND DUTIES.
 
-### Subdivision 1. Scope.
+### Subdivision 1.
 
-The commissioner's authority in this section applies to an agency and is subject to other provisions of this chapter and chapter 16B. Unless otherwise provided, the provisions in this chapter and chapter 16B do not apply to the Minnesota State Colleges and Universities.
+MS 2012 [Renumbered 16C.001 ]
 
 ### Subd. 2. Rulemaking authority.
 
-Subject to chapter 14, the commissioner may adopt rules, consistent with this chapter and chapter 16B, relating to the following topics:
+(a) Subject to chapter 14, the commissioner may adopt rules, consistent with this chapter and chapter 16B, relating to the following topics:
 
 (1) procurement process including solicitations and responses to solicitations, bid security, vendor errors, opening of responses, award of contracts, tied bids, and award protest process;
 
@@ -292,25 +320,27 @@ Subject to chapter 14, the commissioner may adopt rules, consistent with this ch
 
 (7) surplus property acquisition, distribution, and disposal.
 
+(b) Minnesota Rules, parts 1230.0100 to 1230.4300 , adopted under chapter 16B, govern under this chapter until amended, repealed, or superseded by rules adopted under chapter 16B or this chapter. In the event rules adopted under chapter 16B conflict with provisions of this chapter, this chapter governs.
+
 ### Subd. 3. Acquisition authority.
 
-The commissioner shall acquire all goods, services, and utilities needed by agencies. The commissioner shall acquire goods, services, and utilities by requests for bids, requests for proposals, reverse auctions as provided in section 16C.10, subdivision 7 , or other methods provided by law, unless a section of law requires a particular method of acquisition to be used. The commissioner shall make all decisions regarding acquisition activities. The determination of the acquisition method and all decisions involved in the acquisition process, unless otherwise provided for by law, shall be based on best value which includes an evaluation of price and may include other considerations including, but not limited to, environmental considerations, quality, and vendor performance. A best value determination must be based on the evaluation criteria detailed in the solicitation document. If criteria other than price are used, the solicitation document must state the relative importance of price and other factors. Any or all responses may be rejected. When using the request for bid process, the bid must be awarded to the lowest responsive and responsible bidder, taking into consideration conformity with the specifications, terms of delivery, the purpose for which the contract or purchase is intended, the status and capability of the vendor, and other considerations imposed in the request for bids. The commissioner may decide which is the lowest responsible bidder for all purchases and may use the principles of life-cycle costing, where appropriate, in determining the lowest overall bid. The duties set forth in this subdivision are subject to delegation pursuant to this section.
+The commissioner shall acquire all goods, general services, building construction, and utilities needed by agencies. The commissioner shall make all decisions regarding acquisition activities. The commissioner shall conduct all contracting by, for, and between agencies and perform all contract management and review functions for contracts, except those functions specifically delegated to be performed by the contracting agency, the attorney general, or as otherwise provided for by law.
 
-### Subd. 3a. Acquisition authority; construction contracts.
+### Subd. 3a. Acquisition authority; best value construction contracts.
 
-For all building and construction contracts, the commissioner shall award contracts pursuant to section 16C.28 , and "best value" shall be defined and applied as set forth in sections 16C.02 , subdivision 4a, and 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c). The duties set forth in this subdivision are subject to delegation pursuant to this section. The commissioner shall establish procedures for developing and awarding best value requests for proposals for construction projects. The criteria to be used to evaluate the proposals must be included in the solicitation document and must be evaluated in an open and competitive manner.
+The commissioner is authorized to award construction contracts based on best value pursuant to section 16C.28 .
 
-### Subd. 4. Contracting authority.
+### Subd. 4. Enterprise contracts.
 
-The commissioner shall conduct all contracting by, for, and between agencies and perform all contract management and review functions for contracts, except those functions specifically delegated to be performed by the contracting agency, the attorney general, or otherwise provided for by law. The commissioner may require that agency staff participate in the development of enterprise procurements including the development of product standards, the application of accessibility standards, specifications, and other requirements.
+The commissioner may require that agency staff participate in the development of enterprise procurements.
 
 ### Subd. 4a. Commissioner approval.
 
-Notwithstanding any law to the contrary, after January 1, 2002, any contract entered into by the Department of Transportation must be approved by the commissioner, unless the commissioner has delegated approval authority to the Department of Transportation under subdivision 16.
+Notwithstanding any law to the contrary, any contract entered into by the Department of Transportation must be approved by the commissioner.
 
-### Subd. 5. Amendments, cancellations, and appeals.
+### Subd. 5. Amendments, cancellations, and protests.
 
-The commissioner shall, in addition to the duties set forth in subdivisions 3 and 4, make all decisions regarding amendments, cancellations, and appeals of all agency acquisition activities unless the duties are delegated pursuant to this section.
+The commissioner shall make all decisions regarding agency amendments, cancellations, and protests.
 
 ### Subd. 6. Lease and installment purchases.
 
@@ -322,27 +352,27 @@ The commissioner is authorized to enter into lease, lease purchase, rental, or i
 
 ### Subd. 8. Policy and procedures.
 
-The commissioner is authorized to issue policies, procedures, and standards applicable to all acquisition activities by and for agencies. Consistent with the authority specified in this chapter, the commissioner shall develop and implement policies, procedures, and standards ensuring the optimal use of strategic sourcing techniques.
+The commissioner is authorized to issue policies, procedures, and standards applicable to all acquisition activities by and for agencies.
 
-### Subd. 9. Employee purchasing.
+### Subd. 9.
 
-The commissioner is authorized to enter into contracts under which a vendor agrees to sell computer equipment and related products to state employees, for their own use related to work, at contract prices. Employees may make only one purchase under this subdivision. Under no circumstances shall the state be liable for purchases made under this subdivision. The provisions of section 43A.38 , subdivisions 4 and 5, clause (1), do not apply to this subdivision.
+[Repealed by amendment, 2014 c 196 art 2 s 2 ]
 
 ### Subd. 10. Cooperative purchasing.
 
-The commissioner is authorized to enter into a cooperative purchasing agreement for the provision of goods, services, and utilities with one or more other states or governmental units, as described in section 471.59, subdivision 1 ; entities defined in section 16C.23, subdivision 1 ; a registered combined charitable organization and its affiliated agencies as defined by section 43A.50 ; a charitable organization defined in section 309.50, subdivision 4 , that is also a recipient of a state grant or contract; or a nonprofit community health clinic defined in section 145.9268 . The commissioner is authorized to enter into cooperative purchasing agreements for the purchase of goods, services, and utilities with health care facilities that are required to provide indigent care or any entity recognized by another state's statutes as authorized to use that state's commodity or service contracts.
+The commissioner is authorized to enter into a cooperative purchasing agreement for the provision of goods, services, construction, and utilities in accordance with section 16C.105 .
 
-### Subd. 11. Surplus property.
+### Subd. 11.
 
-The commissioner is authorized to purchase, accept, transfer, warehouse, sell, distribute, or dispose of surplus property in accordance with state and federal rules and regulations. The commissioner may charge a fee to cover any expenses incurred in connection with any of these acts.
+[Repealed by amendment, 2014 c 196 art 2 s 2 ]
 
-### Subd. 12. Central distribution center.
+### Subd. 12.
 
-The commissioner is authorized to provide and manage a central distribution center for federal and state surplus personal property, as defined in section 16C.23 , and may provide and manage a warehouse facility.
+[Repealed by amendment, 2014 c 196 art 2 s 2 ]
 
-### Subd. 13. Central stores.
+### Subd. 13.
 
-The commissioner is authorized to provide agencies with supplies and equipment and operate all central stores and supply rooms serving more than one agency.
+[Repealed by amendment, 2014 c 196 art 2 s 2 ]
 
 ### Subd. 14. Provision of goods, services, and utilities.
 
@@ -350,15 +380,15 @@ The commissioner has the authority to provide goods, services, and utilities und
 
 ### Subd. 15. Reimbursement for goods, services, and utilities.
 
-The commissioner is authorized to charge a fee to cover costs and expenses associated with operating a revolving fund or an enterprise fund to acquire goods, services, and utilities. The fees are appropriated to the commissioner to administer and manage the programs and facilities covered under this section.
+The commissioner is authorized to charge a fee to cover costs and expenses associated with operating a revolving fund or an enterprise fund to acquire goods, services, construction, and utilities. The fees are appropriated to the commissioner to administer and manage the programs and facilities covered under this section.
 
 ### Subd. 16. Delegation of duties.
 
-The commissioner may delegate duties imposed by this chapter to the head of an agency and to any subordinate of the agency head. Delegated duties shall be exercised in the name of the commissioner and under the commissioner's direct supervision and control. A delegation of duties may include, but is not limited to, allowing individuals within agencies to acquire goods, services, and utilities within dollar limitations and for designated types of acquisitions. Delegation of contract management and review functions must be filed with the secretary of state and may not, except with respect to delegations within the Department of Administration, exceed two years in duration. The commissioner may withdraw any delegation at the commissioner's sole discretion. The commissioner may require an agency head or subordinate to accept delegated responsibility to procure goods or services intended for the exclusive use of the agency receiving the delegation.
+The commissioner may delegate duties imposed by this chapter to the head of an agency and to any subordinate of the agency head.
 
-### Subd. 17. Contract extension.
+### Subd. 17.
 
-The term of a contract may be extended for a time longer than the time specified in this chapter, up to a total term of ten years, if the commissioner, in consultation with the commissioner of management and budget, determines that the contractor will incur upfront costs under the contract that cannot be recovered within a two-year period and that will provide cost savings to the state and that these costs will be amortized over the life of the contract.
+[Repealed by amendment, 2014 c 196 art 2 s 2 ]
 
 ### Subd. 18. Contracts with foreign vendors.
 
@@ -370,13 +400,13 @@ The term of a contract may be extended for a time longer than the time specified
 
 (d) The provisions of this subdivision may be waived by the commissioner or the legislative branch when the vendor is the single source of such goods or services, in the event of an emergency, or when it is in the best interests of the state as determined by the commissioner in consultation with the commissioner of revenue. Such consultation is not a disclosure violation under chapter 270B.
 
-### Subd. 19. Training.
+### Subd. 19.
 
-Any personnel administering procurement procedures for a user of best value procurement or any consultant retained by a local unit of government to prepare or evaluate solicitation documents must be trained, either by the department or through other training, in the request for proposals process for best value contracting for construction projects. The commissioner may establish a training program for state and local officials, and vendors and contractors, on best value procurement for construction projects, including those governed by section 16C.28 . If the commissioner establishes such a training program, the state may charge a fee for providing training.
+[Repealed, 2014 c 196 art 2 s 2,16 ]
 
 ### History:
 
-1998 c 386 art 1 s 4 ; 2000 c 420 s 1 ; 1Sp2001 c 10 art 2 s 34 ,35; 1Sp2003 c 1 art 2 s 46 ; 1Sp2005 c 3 art 5 s 1 ; 2007 c 67 s 1 ; 2007 c 83 s 1 ; 2007 c 139 s 1 ; 2007 c 148 art 2 s 30 -33; art 3 s 3-5; 2008 c 277 art 1 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 2
+1998 c 386 art 1 s 4 ; 2000 c 420 s 1 ; 1Sp2001 c 10 art 2 s 34 ,35; 1Sp2003 c 1 art 2 s 46 ; 1Sp2005 c 3 art 5 s 1 ; 2007 c 67 s 1 ; 2007 c 83 s 1 ; 2007 c 139 s 1 ; 2007 c 148 art 2 s 30 -33; art 3 s 3-5; 2008 c 277 art 1 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 2 ; 2014 c 196 art 2 s 2 ,15
 
 ## 16C.04 ETHICAL PRACTICES AND CONFLICT OF INTEREST.
 
@@ -386,7 +416,7 @@ An employee of the executive branch involved directly or indirectly in the acqui
 
 ### Subd. 2. Conflict of interest policy development.
 
-(a) The commissioner must develop policies regarding code of ethics and conflict of interest designed to prevent conflicts of interest for employees involved in the acquisition of goods, services, and utilities or the award and administration of grant contracts. The policies must apply to employees who are directly or indirectly involved in the acquisition of goods, services, and utilities, developing requests for proposals, evaluating bids or proposals, awarding the contract, selecting the final vendor, drafting and entering into contracts, evaluating performance under these contracts, and authorizing payments under the contract.
+(a) The commissioner must develop policies regarding code of ethics and conflict of interest designed to prevent conflicts of interest for employees involved in the acquisition of goods, services, construction, and utilities or the award and administration of grant contracts. The policies must apply to employees who are directly or indirectly involved in the acquisition of goods, services, and utilities, developing requests for proposals, evaluating bids or proposals, awarding the contract, selecting the final vendor, drafting and entering into contracts, evaluating performance under these contracts, and authorizing payments under the contract.
 
 (b) The policies must contain a process for making employees aware of policy and laws relating to conflict of interest, and for training employees on how to avoid and deal with potential conflicts.
 
@@ -400,7 +430,7 @@ An employee of the executive branch involved directly or indirectly in the acqui
 
 ### History:
 
-1998 c 386 art 1 s 5 ; 1Sp2001 c 10 art 2 s 36 ; 2002 c 298 s 1 ,2
+1998 c 386 art 1 s 5 ; 1Sp2001 c 10 art 2 s 36 ; 2002 c 298 s 1 ,2; 2014 c 196 art 2 s 3
 
 ## 16C.045 REPORTING OF VIOLATIONS.
 
@@ -448,41 +478,41 @@ NOTE: The repeal of this section by Laws 2009, chapter 101, article 2, section 1
 
 ## 16C.05 CONTRACT MANAGEMENT; VALIDITY AND REVIEW.
 
-### Subdivision 1. Agency cooperation.
+### Subdivision 1. Agency cooperation and delegation.
 
-Agencies shall fully cooperate with the commissioner in the management and review of state contracts and in the development and implementation of strategic sourcing techniques.
+Agencies shall fully cooperate with the commissioner in the creation, management, and oversight of state contracts. Authority delegated to agencies shall be exercised in the name of the commissioner and under the commissioner's direct supervision and control. A delegation of duties may include, but is not limited to, allowing individuals within agencies to acquire goods, services, construction, and utilities within dollar limitations and for designated types of acquisitions. Delegation of contract management and review functions must be filed with the secretary of state. The commissioner may withdraw any delegation at the commissioner's sole discretion. The commissioner may require an agency head or subordinate to accept delegated responsibility to procure goods, services, or construction intended for the exclusive use of the agency receiving the delegation.
 
 ### Subd. 2. Creation and validity of contracts.
 
-(a) A contract is not valid and the state is not bound by it and no agency, without the prior written approval of the commissioner granted pursuant to subdivision 2a, may authorize work to begin on it unless:
+(a) A contract and amendments are not valid and the state is not bound by them and no agency, without the prior written approval of the commissioner granted pursuant to subdivision 2a, may authorize work to begin on them unless:
 
-(1) it has first been executed by the head of the agency or a delegate who is a party to the contract;
+(1) they have first been executed by the head of the agency or a delegate who is a party to the contract;
 
-(2) it has been approved by the commissioner; and
+(2) they have been approved by the commissioner; and
 
-(3) the accounting system shows an encumbrance for the amount of the contract liability, except as allowed by policy approved by the commissioner and commissioner of management and budget for routine, low-dollar procurements.
+(3) the accounting system shows an encumbrance for the amount of the contract liability, except as allowed by policy approved by the commissioner and commissioner of management and budget for routine, low-dollar procurements and section 16B.98, subdivision 11.
 
-(b) The combined contract and amendments must not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless otherwise provided for by law. The term of the original contract must not exceed two years unless the commissioner determines that a longer duration is in the best interest of the state.
+(b) Grants, interagency agreements, purchase orders, work orders, and annual plans need not, in the discretion of the commissioner and attorney general, require the signature of the commissioner and/or the attorney general. A signature is not required for work orders and amendments to work orders related to Department of Transportation contracts. Bond purchase agreements by the Minnesota Public Facilities Authority do not require the approval of the commissioner.
 
-(c) Grants, interagency agreements, purchase orders, work orders, and annual plans need not, in the discretion of the commissioner and attorney general, require the signature of the commissioner and/or the attorney general. A signature is not required for work orders and amendments to work orders related to Department of Transportation contracts. Bond purchase agreements by the Minnesota Public Facilities Authority do not require the approval of the commissioner.
+(c) Amendments to contracts must entail tasks that are substantially similar to those in the original contract or involve tasks that are so closely related to the original contract that it would be impracticable for a different contractor to perform the work. The commissioner or an agency official to whom the commissioner has delegated contracting authority under section 16C.03, subdivision 16 , must determine that an amendment would serve the interest of the state better than a new contract and would cost no more.
 
-(d) Amendments to contracts must entail tasks that are substantially similar to those in the original contract or involve tasks that are so closely related to the original contract that it would be impracticable for a different contractor to perform the work. The commissioner or an agency official to whom the commissioner has delegated contracting authority under section 16C.03, subdivision 16 , must determine that an amendment would serve the interest of the state better than a new contract and would cost no more.
+(d) A record must be kept of all responses to solicitations, including names of bidders and amounts of bids or proposals. A fully executed copy of every contract, amendments to the contract, and performance evaluations relating to the contract must be kept on file at the contracting agency for a time equal to that specified for contract vendors and other parties in subdivision 5. These records are open to public inspection, subject to section 13.591 and other applicable law.
 
-(e) A fully executed copy of every contract, amendments to the contract, and performance evaluations relating to the contract must be kept on file at the contracting agency for a time equal to that specified for contract vendors and other parties in subdivision 5.
+(e) The attorney general must periodically review and evaluate a sample of state agency contracts to ensure compliance with laws.
 
-(f) The attorney general must periodically review and evaluate a sample of state agency contracts to ensure compliance with laws.
+(f) Before executing a contract or license agreement involving intellectual property developed or acquired by the state, a state agency shall seek review and comment from the attorney general on the terms and conditions of the contract or agreement.
 
 ### Subd. 2a. Emergency authorization.
 
 The commissioner may grant an agency approval to authorize work to begin on a contract prior to the full execution of the contract in the event of an emergency as defined in section 16C.10, subdivision 2 .
 
-### Subd. 3. Exception.
+### Subd. 3.
 
-The requirements of subdivision 2 do not apply to contracts of the Department of Employment and Economic Development distributing state and federal funds for the purpose of subcontracting the provision of program services to eligible recipients. For these contracts, the commissioner of employment and economic development is authorized to directly enter into agency contracts and encumber available funds. For contracts distributing state or federal funds pursuant to the federal Workforce Investment Act, United States Code, title 29, section 2911 et seq., or section 116L.17 , the commissioner of employment and economic development in consultation with the Job Skills Partnership Board is authorized to directly enter into agency contracts and encumber available funds to ensure a rapid response to the needs of dislocated workers. The commissioner of employment and economic development shall adopt internal procedures to administer and monitor funds distributed under these contracts. This exception also applies to any contracts entered into by the commissioner of education that were previously entered into by the commissioner of employment and economic development.
+[Repealed by amendment, 2014 c 196 art 2 s 4 ]
 
 ### Subd. 4. Contract administration.
 
-A contracting agency shall diligently administer and monitor any contract it has entered into, pursuant to a delegation of duties from the commissioner. The commissioner may require an agency to report to the commissioner at any time on the status of any contracts to which the agency is a party.
+A contracting agency shall diligently administer and monitor any contract it has entered into. The commissioner may require an agency to report to the commissioner at any time on the status of any contracts to which the agency is a party.
 
 ### Subd. 5. Subject to audit.
 
@@ -498,7 +528,7 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### History:
 
-1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109
+1994 c 632 art 3 s 33 ; 1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109 ; 2014 c 187 s 3 ; 2014 c 196 art 1 s 5 ; art 2 s 4
 
 ## 16C.055 BARTER ARRANGEMENTS LIMITED.
 
@@ -508,21 +538,21 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### Subd. 2. Restriction.
 
-After July 1, 2002, an agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery or private aquaculture businesses involved in state stocking contracts.
+An agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery or private aquaculture businesses involved in state stocking contracts.
 
 ### History:
 
-1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5 ; 1Sp2011 c 2 art 5 s 2
+1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5 ; 1Sp2011 c 2 art 5 s 2 ; 2014 c 196 art 2 s 5
 
-## 16C.06 ACQUISITIONS.
+## 16C.06 PROCUREMENT REQUIREMENTS.
 
-### Subdivision 1. Publication requirements.
+### Subdivision 1. Public notice required over $25,000.
 
-Notices of solicitations for acquisitions estimated to be more than $25,000, or $100,000 in the case of a Department of Transportation acquisition, must be publicized in a manner designated by the commissioner. To the extent practical, this must include posting on a state Web site.
+Unless otherwise required by law, public notice of solicitations is required for all purchases for goods and general services, professional and technical services contracts, and construction estimated to be more than $25,000, or $100,000 in the case of the Department of Transportation. To the extent practical, this must include posting on a state Web site. The manner of publication shall be designated by the commissioner. Notice requirements for procurement transactions $25,000 and under shall be determined by the commissioner.
 
 ### Subd. 2. Solicitation process.
 
-(a) A formal solicitation must be used to acquire all goods, service contracts, and utilities estimated at or more than $50,000, or in the case of a Department of Transportation solicitation, at or more than $100,000, unless otherwise provided for. All formal responses must be sealed when they are received and must be made publicly available as required by section 13.591 . Formal responses must be authenticated by the responder in a manner specified by the commissioner.
+(a) A formal solicitation must be used to acquire all goods, service contracts, and utilities estimated at or more than $50,000, or in the case of a Department of Transportation solicitation, at or more than $100,000, unless otherwise provided for. Formal responses must be authenticated by the responder in a manner specified by the commissioner.
 
 (b) An informal solicitation may be used to acquire all goods, service contracts, and utilities that are estimated at less than $50,000, or in the case of a Department of Transportation solicitation, at or less than $100,000. The number of vendors required to receive solicitations may be determined by the commissioner. Informal responses must be authenticated by the responder in a manner specified by the commissioner.
 
@@ -530,21 +560,35 @@ Notices of solicitations for acquisitions estimated to be more than $25,000, or 
 
 [Repealed, 2001 c 202 s 21 ]
 
-### Subd. 3a. Information in bids and proposals.
+### Subd. 3a.
 
-Data relating to bids and proposals are governed by section 13.591 .
+[Repealed by amendment, 2014 c 196 art 2 s 6 ]
+
+### Subd. 3b. Term of contracts.
+
+(a) For goods, general services, and building construction, the combined contract and amendments must not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless otherwise provided for by law. The term of the original contract must not exceed two years unless the commissioner determines that a longer duration is in the best interest of the state.
+
+(b) For professional or technical services, the combined contract and amendments must not exceed five years, unless otherwise provided for by law. The term of the original contract must not exceed two years unless the commissioner determines that a longer duration is in the best interest of the state.
+
+(c) The term of a contract may be extended for a time longer than the time specified in this section, up to a total term of ten years, if the commissioner, in consultation with the commissioner of management and budget, determines that the contractor will incur upfront costs under the contract that cannot be recovered within a two-year period and that will provide cost savings to the state and that these costs will be amortized over the life of the contract.
+
+(d) The commissioner is authorized to enter into or approve a written agreement not to exceed 31 years with a district heating or cooling utility that will specify, but not be limited to, the appropriate terms and conditions for the interchange of district heating or cooling services.
 
 ### Subd. 4. Multiple awards.
 
 The commissioner may award a contract to more than one vendor if, in the opinion of the commissioner, it is in the best interest of the state.
 
-### Subd. 5. State as responder.
+### Subd. 5.
 
-The head of an agency, in consultation with the requesting agency and the commissioner, may respond to a solicitation or request if the goods and services meet the needs of the requesting agency and provide the state with the best value. When an agency responds to a solicitation, all work product relating to the response is classified by section 13.591, subdivision 4 .
+[Repealed by amendment, 2014 c 196 art 2 s 6 ]
 
 ### Subd. 6. Awards.
 
-Awards must be based on best value, which includes an evaluation of price, and may include other considerations including, but not limited to, environmental considerations, quality, and vendor performance. If criteria other than price are used, the solicitation document must state the relative importance of price and other factors.
+(a) Contract awards shall be made utilizing requests for bids, requests for proposals, reverse auctions as provided in section 16C.10, subdivision 7 , or other methods provided by law, unless a section of law requires a particular method of acquisition to be used. The determination of the acquisition method and all decisions involved in the acquisition process, unless otherwise provided for by law, shall be determined by the commissioner. The commissioner is authorized to utilize tools, including but not limited to contract consolidation, product standardization, and mandatory-use enterprise contracts to the extent determined to be in the best interest of the state.
+
+(b) Awards based on competitive proposals must include an evaluation of price and other considerations, such as environmental considerations, quality, and vendor performance. The solicitation document used to obtain competitive proposals must state the relative importance of price and the other factors.
+
+(c) Awards based on a low bid process must be made to the lowest responsive and responsible bidder, taking into consideration conformity with the specifications, terms of delivery, the purpose for which the contract or purchase is intended, the status and capability of the vendor, and other considerations imposed in the request for bids. The commissioner may decide which is the lowest responsible bidder for all purchases and may use the principles of life-cycle costing, where appropriate, in determining the lowest overall bid.
 
 ### Subd. 7. Other states with resident preference.
 
@@ -560,11 +604,15 @@ At the discretion of the commissioner, any or all responses may be rejected if i
 
 ### Subd. 10. Preferences not cumulative.
 
-The preferences provided for under subdivision 7 and sections 16B.121 and 16C.16 are not cumulative. The total percentage of preference granted on a contract may not exceed the highest percentage of preference allowed for that contract under any one of these statutory sections.
+The preferences provided for under subdivision 7 and sections 16C.0725 and 16C.16 are not cumulative. The total percentage of preference granted on a contract may not exceed the highest percentage of preference allowed for that contract under any one of these statutory sections.
+
+### Subd. 11. Noncompetitive bids.
+
+Agencies are encouraged to contract with small targeted group businesses designated under section 16C.16 when entering into contracts that are not subject to competitive bidding procedures.
 
 ### History:
 
-1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51 ; 2013 c 142 art 3 s 17
+1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 2002 c 254 s 2 ; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51 ; 2013 c 142 art 3 s 17 ; 2014 c 196 art 1 s 5 ; art 2 s 6,15
 
 16C.064 MS 2006 [Repealed, 2005 c 156 art 2 s 21 paragraph (e)]
 
@@ -573,6 +621,112 @@ The preferences provided for under subdivision 7 and sections 16B.121 and 16C.16
 16C.066 [Expired, 1Sp2001 c 10 art 2 s 41 ]
 
 16C.07 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
+
+## 16C.071 EXCEPTION FOR FEDERAL CONTRACTS.
+
+Notwithstanding any law to the contrary, an agency may, when required by a federal agency entering into an intergovernmental contract, negotiate contract terms providing for full or partial prepayment to the federal agency before work is performed or services are provided.
+
+### History:
+
+1998 c 403 s 1 ; 1999 c 86 art 1 s 7 ,8; 1999 c 231 s 21 ; 1Sp2001 c 10 art 2 s 42 ; 2014 c 196 art 2 s 15
+
+## 16C.072 CONTRACTS FOR TAX-RELATED ACTIVITIES.
+
+An agency may not enter into a contract for tax fraud prevention or detection, or tax audit-related activities, that compensates a vendor based on a percentage of taxes assessed or collected. This section does not apply to the commissioner's authority to contract for debt collection under section 16D.04 .
+
+### History:
+
+2011 c 112 art 11 s 1 ; 2014 c 196 art 2 s 15
+
+## RECYCLABILITY AND ENERGY EFFICIENCY
+
+## 16C.0725 PURCHASE OF RECYCLED, REPAIRABLE, AND DURABLE MATERIALS.
+
+The commissioner shall take the recycled content and recyclability of commodities to be purchased into consideration in bid specifications. When feasible and when the price of recycled materials does not exceed the price of nonrecycled materials by more than ten percent, the commissioner, and state agencies when purchasing under delegated authority, shall purchase recycled materials. In order to maximize the quantity and quality of recycled materials purchased, the commissioner, and state agencies when purchasing under delegated authority, may also use other appropriate procedures to acquire recycled materials at the most economical cost to the state.
+
+When purchasing commodities and services, the commissioner, and state agencies when purchasing under delegated authority, shall apply and promote the preferred waste management practices listed in section 115A.02 , with special emphasis on reduction of the quantity and toxicity of materials in waste. The commissioner, and state agencies when purchasing under delegated authority, in developing bid specifications, shall consider the extent to which a commodity or product is durable, reusable, or recyclable and marketable through the state resource recovery program and the extent to which the commodity or product contains postconsumer material.
+
+### History:
+
+1Sp1989 c 1 art 18 s 1 ; 1992 c 514 s 3 ; 1992 c 593 art 1 s 1 ; 1993 c 249 s 1 ; 2014 c 196 art 1 s 5
+
+## 16C.073 PURCHASE AND USE OF PAPER STOCK; PRINTING.
+
+### Subdivision 1. Definitions.
+
+The definitions in this subdivision apply to this section.
+
+(a) "Copier paper" means paper purchased for use in copying machines.
+
+(b) "Office paper" means notepads, loose-leaf fillers, tablets, and other paper commonly used in offices.
+
+(c) "Postconsumer material" means a finished material that would normally be discarded as a solid waste, having completed its life cycle as a consumer item.
+
+(d) "Practicable" means capable of being used, consistent with performance, in accordance with applicable specifications, and availability within a reasonable time.
+
+(e) "Printing paper" means paper designed for printing, other than newsprint, such as offset and publication paper.
+
+(f) "Public entity" means the state, an office, agency, or institution of the state, the Metropolitan Council, a metropolitan agency, the Metropolitan Mosquito Control District, the legislature, the courts, a county, a statutory or home rule charter city, a town, a school district, another special taxing district, or any contractor acting pursuant to a contract with a public entity.
+
+(g) "Soy-based ink" means printing ink made from soy oil.
+
+(h) "Uncoated" means not coated with plastic, clay, or other material used to create a glossy finish.
+
+### Subd. 2. Purchases; printing.
+
+(a) Whenever practicable, a public entity shall:
+
+(1) purchase uncoated office paper and printing paper;
+
+(2) purchase recycled content paper with at least ten percent postconsumer material by weight;
+
+(3) purchase paper which has not been dyed with colors, excluding pastel colors;
+
+(4) purchase recycled content paper that is manufactured using little or no chlorine bleach or chlorine derivatives;
+
+(5) use no more than two colored inks, standard or processed, except in formats where they are necessary to convey meaning;
+
+(6) use reusable binding materials or staples and bind documents by methods that do not use glue;
+
+(7) use soy-based inks;
+
+(8) produce reports, publications, and periodicals that are readily recyclable within the state resource recovery program; and
+
+(9) purchase paper which has been made on a paper machine located in Minnesota.
+
+(b) Paragraph (a), clause (1), does not apply to coated paper that is made with at least 50 percent postconsumer material.
+
+(c) A public entity shall print documents on both sides of the paper where commonly accepted publishing practices allow.
+
+(d) Notwithstanding paragraph (a), clause (2), and section 16C.0725 , copier paper purchased by a state agency must contain at least ten percent postconsumer material by fiber content.
+
+### Subd. 3. Public entity purchasing.
+
+(a) Notwithstanding section 365.37 , 375.21 , 412.311 , or 473.705 , a public entity may purchase recycled materials when the price of the recycled materials does not exceed the price of nonrecycled materials by more than ten percent. In order to maximize the quantity and quality of recycled materials purchased, a public entity also may use other appropriate procedures to acquire recycled materials at the most economical cost to the public entity.
+
+(b) When purchasing commodities and services, a public entity shall apply and promote the preferred waste management practices listed in section 115A.02 , with special emphasis on reduction of the quantity and toxicity of materials in waste. A public entity, in developing bid specifications, shall consider the extent to which a commodity or product is durable, reusable, or recyclable and marketable through the applicable local or regional recycling program and the extent to which the commodity or product contains postconsumer material. When a project by a public entity involves the replacement of carpeting, the public entity may require all persons who wish to bid on the project to designate a carpet recycling company in their bids.
+
+### History:
+
+1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1 ; 2014 c 196 art 1 s 5
+
+## 16C.074 CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
+
+(a) The state, counties, towns, and home rule charter or statutory cities shall include consideration of environmental impacts in selecting a recycling facility for the recycling of scrap metal.
+
+(b) For the purposes of this section, "recycling facility" has the meaning given in section 115A.03, subdivision 25c .
+
+### History:
+
+1995 c 247 art 1 s 2 ; 2014 c 196 art 1 s 5
+
+## 16C.0745 FUNDS FOR ENERGY EFFICIENT BULBS.
+
+State agencies in the executive, legislative, and judicial branches that purchase replacement bulbs in accordance with section 326B.106, subdivision 4 , paragraph (j), must use money allocated for utility expenditures for the purchase.
+
+### History:
+
+1991 c 149 s 1 ; 2001 c 7 s 8 ; 2007 c 140 art 4 s 61 ; art 13 s 4; 2014 c 196 art 1 s 5
 
 ## 16C.075 E-VERIFY.
 
@@ -592,51 +746,47 @@ For the purposes of this section, "professional or technical services" means ser
 
 Notwithstanding section 15.061 or any other law, the commissioner shall, to the fullest extent practicable, conduct enterprise procurements that result in the establishment of professional or technical contracts for use by multiple state agencies. The commissioner is authorized to mandate use of any contract entered into as a result of an enterprise procurement process. Agencies shall fully cooperate in the development and use of contracts entered into under this section.
 
-### Subd. 2. Duties of contracting agency.
+### Subd. 2. Duties of contracting agencies.
 
-(a) Before an agency may seek approval of a professional or technical services contract valued in excess of $5,000, it must provide the following:
+The following applies to all contracts for professional or technical services:
 
-(1) a description of how the proposed contract or amendment is necessary and reasonable to advance the statutory mission of the agency;
+(1) no contract shall be entered into if a current state agency employee is able and available to perform the services called for by the contract;
 
-(2) a description of the agency's plan to notify firms or individuals who may be available to perform the services called for in the solicitation;
+(2) unless otherwise authorized by law, a competitive proposal process shall be used to acquire professional or technical services. A competitive bidding process shall not be utilized to acquire professional or technical services;
 
-(3) a description of the performance measures or other tools, including accessibility measures if applicable, that will be used to monitor and evaluate contract performance; and
+(3) agencies shall assign specific agency personnel to manage each contract;
 
-(4) an explanation detailing, if applicable, why this procurement is being pursued unilaterally by the agency and not as an enterprise procurement.
+(4) agencies shall not allow a contractor to begin work before the contract is fully executed unless an exception under section 16C.05, subdivision 2a , has been granted by the commissioner and funds are fully encumbered;
 
-(b) In addition to paragraph (a), the agency must certify that:
+(5) a contract shall not establish an employment relationship between the state or the agency and any persons performing under the contract;
 
-(1) no current state employee is able and available to perform the services called for by the contract;
+(6) in the event the results of the contract work will be carried out or continued by state employees upon completion of the contract, the contractor is required to include state employees in development and training, to the extent necessary to ensure that after completion of the contract, state employees can perform any ongoing work related to the same function;
 
-(2) the normal competitive bidding mechanisms will not provide for adequate performance of the services;
+(7) agencies shall not contract out their previously eliminated jobs for four years without first considering the same former employees who are on the seniority unit layoff list who meet the minimum qualifications determined by the agency;
 
-(3) reasonable efforts will be made to publicize the availability of the contract to the public;
+(8) the contractor and agents must not be employees of the state;
 
-(4) the agency will develop and implement a written plan providing for the assignment of specific agency personnel to manage the contract, including a monitoring and liaison function, the periodic review of interim reports or other indications of past performance, and the ultimate utilization of the final product of the services;
+(9) a professional or technical services contract must by its terms permit the commissioner to unilaterally terminate the contract prior to completion, upon payment of just compensation, if the commissioner determines that further performance under the contract would not serve agency purposes; and
 
-(5) the agency will not allow the contractor to begin work before the contract is fully executed unless an exception under section 16C.05, subdivision 2a , has been granted by the commissioner and funds are fully encumbered;
+(10) the terms of a contract must provide that no more than 90 percent of the amount due under the contract may be paid until the final product has been reviewed by the head of the agency entering into the contract and the head of the agency has certified that the contractor has satisfactorily fulfilled the terms of the contract, unless specifically excluded or modified in writing by the commissioner. This clause does not apply to contracts for professional services as defined in sections 326.02 to 326.15 .
 
-(6) the contract will not establish an employment relationship between the state or the agency and any persons performing under the contract;
+### Subd. 3. Review of professional or technical services transactions.
 
-(7) in the event the results of the contract work will be carried out or continued by state employees upon completion of the contract, the contractor is required to include state employees in development and training, to the extent necessary to ensure that after completion of the contract, state employees can perform any ongoing work related to the same function; and
+Before issuing notice of a proposed contract for professional or technical services in excess of $25,000, the agency must provide the solicitation document along with the following for review and approval by the commissioner:
 
-(8) the agency will not contract out its previously eliminated jobs for four years without first considering the same former employees who are on the seniority unit layoff list who meet the minimum qualifications determined by the agency.
+(1) a certification that all provisions of subdivision 2 and section 16C.16 have been verified or complied with;
 
-(c) A contract establishes an employment relationship for purposes of paragraph (b), clause (6), if, under federal laws governing the distinction between an employee and an independent contractor, a person would be considered an employee.
+(2) a description demonstrating that the work to be performed under the contract is necessary to the agency's achievement of its statutory responsibilities and there is statutory authority to enter into the contract;
 
-### Subd. 3. Procedure for professional or technical services contracts.
+(3) a description of the agency's plan to notify firms or individuals who may be available to perform the services called for in the solicitation;
 
-Before approving a proposed contract for professional or technical services, the commissioner must determine, at least, that:
+(4) a description of the performance measures or other tools that will be used to monitor and evaluate contractor performance; and
 
-(1) all provisions of subdivision 2 and section 16C.16 have been verified or complied with;
+(5) a description of the procurement method to be utilized to address accessibility standards for technology services.
 
-(2) the agency has demonstrated that the work to be performed under the contract is necessary to the agency's achievement of its statutory responsibilities and there is statutory authority to enter into the contract;
+### Subd. 3a. Single source requests.
 
-(3) the contractor and agents are not employees of the state;
-
-(4) the contracting agency has specified a satisfactory method of evaluating and using the results of the work to be performed; and
-
-(5) the combined contract and amendments will not exceed five years, unless otherwise provided for by law. The term of the original contract must not exceed two years unless the commissioner determines that a longer duration is in the best interest of the state.
+The commissioner is required to review and approve all agency requests to enter into contracts based on single source authority specified in section 16C.10, subdivision 1 . Agencies shall submit a written request to the commissioner describing the search conducted and reasons supporting the request for single source authority along with the information specified in subdivision 3, clauses (1), (2), and (4).
 
 ### Subd. 4. Reports.
 
@@ -680,11 +830,9 @@ No action may be maintained by a contractor against an employee or agency who di
 
 (3) the information was acted upon in a manner that caused harm to the current or former contractor.
 
-### Subd. 5. Contract terms.
+### Subd. 5.
 
-(a) A professional or technical services contract must by its terms permit the commissioner to unilaterally terminate the contract prior to completion, upon payment of just compensation, if the commissioner determines that further performance under the contract would not serve agency purposes.
-
-(b) The terms of a contract must provide that no more than 90 percent of the amount due under the contract may be paid until the final product has been reviewed by the head of the agency entering into the contract and the head of the agency has certified that the contractor has satisfactorily fulfilled the terms of the contract, unless specifically excluded in writing by the commissioner. This paragraph does not apply to contracts for professional services as defined in sections 326.02 to 326.15 .
+[Repealed by amendment, 2014 c 196 art 2 s 7 ]
 
 ### Subd. 6. Filing copy.
 
@@ -696,31 +844,13 @@ This section does not apply to contracts with individuals or organizations for a
 
 ### History:
 
-1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40; 2009 c 131 s 3 ; 2010 c 302 s 1
+1998 c 386 art 1 s 9 ; 1999 c 116 s 1 ; 1Sp2003 c 1 art 2 s 51 -54; 1Sp2003 c 8 art 1 s 7 ; 2007 c 148 art 2 s 37 -40; 2009 c 131 s 3 ; 2010 c 302 s 1 ; 2014 c 196 art 2 s 7
 
-## 16C.081 EXCEPTION FOR FEDERAL CONTRACTS.
+16C.081 MS 2012 [Renumbered 16C.071 ]
 
-Notwithstanding any law to the contrary, an agency may, when required by a federal agency entering into an intergovernmental contract, negotiate contract terms providing for full or partial prepayment to the federal agency before work is performed or services are provided.
+16C.082 MS 2012 [Renumbered 16C.072 ]
 
-### History:
-
-1998 c 403 s 1 ; 1999 c 86 art 1 s 7 ,8; 1999 c 231 s 21 ; 1Sp2001 c 10 art 2 s 42
-
-## 16C.082 CONTRACTS FOR TAX-RELATED ACTIVITIES.
-
-An agency may not enter into a contract for tax fraud prevention or detection, or tax audit-related activities, that compensates a vendor based on a percentage of taxes assessed or collected. This section does not apply to the commissioner's authority to contract for debt collection under section 16D.04 .
-
-### History:
-
-2011 c 112 art 11 s 1
-
-## 16C.085 WAIVER.
-
-Notwithstanding sections 16C.08 , 16C.09 , 43A.047 , or other law to the contrary, the commissioner of administration may enter into or approve a service contract for printing services or services provided by the DocuComm Division without determining that no current state employee is able and available to perform the services called for by the contract.
-
-### History:
-
-1Sp2003 c 1 art 2 s 55
+16C.085 [Repealed, 2014 c 196 art 2 s 16 ]
 
 ## 16C.086 CALL CENTER.
 
@@ -730,41 +860,7 @@ An agency may not enter into a contract for operation of a call center, or a con
 
 2007 c 148 art 2 s 41
 
-## 16C.09 PROCEDURE FOR SERVICE CONTRACTS.
-
-(a) Before entering into or approving a service contract valued in excess of $5,000, the commissioner must determine, at least, that:
-
-(1) no current state employee is able and available to perform the services called for by the contract;
-
-(2) the work to be performed under the contract is necessary to the agency's achievement of its statutory responsibilities and there is statutory authority to enter into the contract;
-
-(3) the contract will not establish an employment relationship between the state or the agency and any persons performing under the contract;
-
-(4) the contractor and agents are not employees of the state;
-
-(5) the contracting agency has specified a satisfactory method of evaluating and using the results of the work to be performed; and
-
-(6) the combined contract and amendments will not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless otherwise provided for by law. The term of the original contract must not exceed two years, unless the commissioner determines that a longer duration is in the best interest of the state.
-
-(b) For purposes of paragraph (a), clause (1), employees are available if qualified and:
-
-(1) are already doing the work in question; or
-
-(2) are on layoff status in classes that can do the work in question.
-
-An employee is not available if the employee is doing other work, is retired, or has decided not to do the work in question.
-
-(c) This section does not apply to an agency's use of inmates pursuant to sections 241.20 to 241.23 or to an agency's use of persons required by a court to provide:
-
-(1) community service; or
-
-(2) conservation or maintenance services on lands under the jurisdiction and control of the state.
-
-### History:
-
-1998 c 386 art 1 s 10 ; 1999 c 230 s 2 ; 2005 c 136 art 13 s 1 ; 2013 c 142 art 3 s 18
-
-## 16C.095 SELECTION OF CERTAIN PROFESSIONAL SERVICE CONTRACTORS.
+## 16C.087 SELECTION OF CERTAIN PROFESSIONAL SERVICE CONTRACTORS.
 
 ### Subdivision 1. Professional services covered.
 
@@ -802,9 +898,43 @@ Subject to subdivision 2, procedures for screening and selection of contractors 
 
 ### History:
 
-2001 c 100 s 1
+2001 c 100 s 1 ; 2014 c 196 art 2 s 15
 
-## 16C.10 EXCEPTIONS TO THE SOLICITATION PROCESS.
+## 16C.09 PROCEDURE FOR GENERAL SERVICE CONTRACTS.
+
+(a) Before entering into or approving a general service contract valued in excess of $5,000, the commissioner must determine that:
+
+(1) no current state employee is able and available to perform the services called for by the contract;
+
+(2) the work to be performed under the contract is necessary to the agency's achievement of its statutory responsibilities and there is statutory authority to enter into the contract;
+
+(3) the contract will not establish an employment relationship between the state or the agency and any persons performing under the contract;
+
+(4) the contractor and agents are not employees of the state; and
+
+(5) the contracting agency has specified a satisfactory method of evaluating and using the results of the work to be performed.
+
+(b) For purposes of paragraph (a), clause (1), employees are available if qualified and:
+
+(1) are already doing the work in question; or
+
+(2) are on layoff status in classes that can do the work in question.
+
+An employee is not available if the employee is doing other work, is retired, or has decided not to do the work in question.
+
+(c) This section does not apply to an agency's use of inmates pursuant to sections 241.20 to 241.23 or to an agency's use of persons required by a court to provide:
+
+(1) community service; or
+
+(2) conservation or maintenance services on lands under the jurisdiction and control of the state.
+
+### History:
+
+1998 c 386 art 1 s 10 ; 1999 c 230 s 2 ; 2005 c 136 art 13 s 1 ; 2013 c 142 art 3 s 18 ; 2014 c 196 art 2 s 8
+
+16C.095 MS 2012 [Renumbered 16C.087 ]
+
+## 16C.10 EXCEPTIONS AUTHORIZED.
 
 ### Subdivision 1. Single source.
 
@@ -812,9 +942,7 @@ The solicitation process described in this chapter is not required when there is
 
 ### Subd. 2. Emergency acquisition.
 
-(a) For the purpose of this subdivision, "emergency" means a threat to public health, welfare, or safety that threatens the functioning of government, the protection of property, or the health or safety of people.
-
-(b) The solicitation process described in this chapter is not required in emergencies. In emergencies, the commissioner may make any purchases necessary for the repair, rehabilitation, and improvement of a state-owned structure or may authorize an agency to do so and may purchase, or may authorize an agency to purchase, goods, services, or utility services directly for immediate use.
+The solicitation process described in this chapter is not required in emergencies. In emergencies, the commissioner may make any purchases necessary for the repair, rehabilitation, and improvement of a state-owned structure or may authorize an agency to do so and may purchase, or may authorize an agency to purchase, goods, services, or utility services directly for immediate use.
 
 ### Subd. 3. Federal agency price schedules.
 
@@ -840,17 +968,15 @@ The solicitation process described in this chapter is not required for acquisiti
 
 (6) goods purchased at auction or when submitting a sealed bid at auction provided that before authorizing such an action, the commissioner consult with the requesting agency to determine a fair and reasonable value for the goods considering factors including, but not limited to, costs associated with submitting a bid, travel, transportation, and storage. This fair and reasonable value must represent the limit of the state's bid;
 
-(7) utility services where no competition exists or where rates are fixed by law or ordinance; and
+(7) utility services where no competition exists or where rates are fixed by law or ordinance;
 
-(8) goods and services from Minnesota sex offender program facilities.
+(8) goods and services from Minnesota sex offender program facilities; and
+
+(9) contracts of the Department of Employment and Economic Development distributing state and federal funds for the purpose of subcontracting the provision of program services to eligible recipients. For these contracts, the commissioner of employment and economic development is authorized to directly enter into agency contracts and encumber available funds. For contracts distributing state or federal funds pursuant to the federal Workforce Investment Act, United States Code, title 29, section 2911 et seq., the commissioner of employment and economic development in consultation with the Job Skills Partnership Board is authorized to directly enter into agency contracts and encumber available funds to ensure a rapid response to the needs of dislocated workers. The commissioner of employment and economic development shall adopt internal procedures to administer and monitor funds distributed under these contracts. This exception also applies to any contracts entered into by the commissioner of education that were previously entered into by the commissioner of employment and economic development.
 
 ### Subd. 6. Expenditures under specified amounts.
 
-The solicitation process described in this chapter is not required for:
-
-(1) acquisition of goods or services, other than professional or technical services, in an amount of $5,000 or less; or
-
-(2) acquisition of professional or technical services in an amount of $5,000 or less, provided the requirements of section 16C.08 , subdivisions 3 to 6, are met.
+A competitive solicitation process described in this chapter is not required for the acquisition of goods, services, construction, and utilities in an amount of $5,000 or less.
 
 ### Subd. 7. Reverse auction.
 
@@ -860,7 +986,27 @@ The solicitation process described in this chapter is not required for:
 
 ### History:
 
-1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19
+1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9
+
+## 16C.105 COOPERATIVES AUTHORIZED.
+
+The following entities are authorized to enter into cooperative purchasing agreements with the commissioner in accordance with section 16C.03, subdivision 10 :
+
+(1) one or more other states or governmental units, as described in section 471.59 , subdivision 1;
+
+(2) entities defined in section 16B.2975, subdivision 1 ;
+
+(3) a registered combined charitable organization and its affiliated agencies as defined by section 43A.50 ;
+
+(4) a charitable organization defined in section 309.50, subdivision 4 , that is also a recipient of a state grant or contract;
+
+(5) a nonprofit community health clinic defined in section 145.9268 ; and
+
+(6) health care facilities that are required to provide indigent care, or any entity recognized by another state's statutes as authorized to use that state's commodity or service contracts.
+
+### History:
+
+2014 c 196 art 2 s 10 ,15
 
 ## 16C.11 COOPERATIVE PURCHASING VENTURE; REVOLVING FUND.
 
@@ -910,23 +1056,21 @@ When purchasing fuel for use in the central motor pool or for use in a motor veh
 
 ### Subd. 3. Vehicle purchases.
 
-When purchasing a motor vehicle for the central motor pool or for use by an agency, the commissioner or the agency shall purchase a motor vehicle that is capable of being powered by cleaner fuels, or a motor vehicle powered by electricity or by a combination of electricity and liquid fuel, if such a motor vehicle is reasonably available at similar costs to other vehicles and if the vehicle is capable of carrying out the purpose for which it is purchased.
+Consistent with section 16C.137, subdivision 1 , when purchasing a motor vehicle for the central motor pool or for use by an agency, the commissioner or the agency shall purchase a motor vehicle that is capable of being powered by cleaner fuels, or a motor vehicle powered by electricity or by a combination of electricity and liquid fuel, if the total life-cycle cost of ownership is less than or comparable to that of other vehicles and if the vehicle is capable of carrying out the purpose for which it is purchased.
 
 ### History:
 
-2002 c 312 s 1
+2002 c 312 s 1 ; 2014 c 281 s 1
 
 ## 16C.137 MINIMIZING ENERGY USE; RENEWABLE FUELS.
 
 ### Subdivision 1. Goals and actions.
 
-(a) Using 2005 as a baseline, the state of Minnesota shall reduce the use of gasoline by on-road vehicles owned by state departments by 25 percent by 2010 and by 50 percent by 2015, and the use of petroleum-based diesel fuel in diesel-fueled vehicles by ten percent by 2010 and 25 percent by 2015.
-
-(b) To meet the goals established in paragraph (a), each state department must, whenever legally, technically, and economically feasible, subject to the specific needs of the department and responsible management of agency finances:
+Each state department must, whenever legally, technically, and economically feasible, subject to the specific needs of the department and responsible management of agency finances:
 
 (1) ensure that all new on-road vehicles purchased, excluding emergency and law enforcement vehicles:
 
-(i) use "cleaner fuels" as that term is defined in section 16C.135, subdivision 1 , clauses (1), (3), and (4);
+(i) use "cleaner fuels" as that term is defined in section 16C.135, subdivision 1 ;
 
 (ii) have fuel efficiency ratings that exceed 30 miles per gallon for city usage or 35 miles per gallon for highway usage, including but not limited to hybrid electric cars and hydrogen-powered vehicles; or
 
@@ -936,13 +1080,11 @@ When purchasing a motor vehicle for the central motor pool or for use by an agen
 
 (3) increase its use of Web-based Internet applications and other electronic information technologies to enhance the access to and delivery of government information and services to the public, and reduce the reliance on the department's fleet for the delivery of such information and services.
 
-### Subd. 2. SmartFleet Committee.
+### Subd. 2. Report.
 
-(a) The commissioner of administration, or the commissioner's designee, shall chair a SmartFleet Committee consisting of representatives designated by the commissioners of the Pollution Control Agency, the Departments of Agriculture and Commerce, and other state departments that wish to participate. To ensure effective and efficient state participation, the SmartFleet Committee must assist state departments in implementing the requirements of this section, including providing information, guidance, sample policies and procedures, and technical and planning assistance.
+(a) The commissioner of administration, in collaboration with the commissioners of the Pollution Control Agency, the Departments of Agriculture, Commerce, Natural Resources, and Transportation, and other state departments, must evaluate the goals and directives established in this section and report their findings to the governor and the appropriate committees of the legislature by February 1 of each odd-numbered year. In the report, the committee must make recommendations for new or adjusted goals, directives, or legislative initiatives, in light of the progress the state has made implementing this section and the availability of new or improved technologies.
 
-(b) The SmartFleet Committee must evaluate the goals and directives established in this section by December 2006 and periodically thereafter. The committee may make recommendations to the governor and appropriate committees of the legislature for new or adjusted goals and directives, in light of the progress the state has made implementing this section, and of the availability of new or improved technologies.
-
-(c) For the systematic and efficient monitoring of progress in implementing this section by the SmartFleet Committee, the Department of Administration shall implement a fleet reporting and information management system. Each department will use this management system to demonstrate its progress in complying with this section.
+(b) The Department of Administration shall implement a fleet reporting and information management system. Each department will use this management system to demonstrate its progress in complying with this section.
 
 ### Subd. 3. Exclusion.
 
@@ -950,7 +1092,7 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### History:
 
-1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1
+1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3
 
 ## 16C.138 STATE PURCHASING OF ELECTRIC AND PLUG-IN HYBRID ELECTRIC VEHICLES.
 
@@ -964,11 +1106,11 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### Subd. 2. Notice of state procurement policy in bid documents.
 
-All solicitation documents for the purchase of a passenger automobile, as defined in section 168.002, subdivision 24 ; pickup truck, as defined in section 168.002, subdivision 26 ; or van, as defined in section 168.002, subdivision 40 , issued under the jurisdiction of the Department of Administration after June 30, 2006, must contain the following language: "It is the intention of the state of Minnesota to begin purchasing electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles as soon as they become commercially available, meet the state's performance specifications, and are priced no more than ten percent above the price for comparable gasoline-powered vehicles. It is the intention of the state to purchase electric vehicles, plug-in hybrid electric vehicles, and neighborhood electric vehicles whenever practicable after these conditions have been met and as fleet needs dictate for at least five years after these conditions have been met."
+All solicitation documents for the purchase of a passenger automobile, as defined in section 168.002, subdivision 24 ; pickup truck, as defined in section 168.002, subdivision 26 ; or van, as defined in section 168.002, subdivision 40 , issued under the jurisdiction of the Department of Administration after June 30, 2006, must contain the following language: "It is the intention of the state of Minnesota to begin purchasing electric vehicles, plug-in hybrid electric vehicles, neighborhood electric vehicles, and natural gas vehicles if the total life-cycle cost of ownership is less than or comparable to that of gasoline-powered vehicles. It is the intention of the state to purchase electric vehicles, plug-in hybrid electric vehicles, neighborhood electric vehicles, and natural gas vehicles whenever practicable after these conditions have been met and as fleet needs dictate for at least five years after these conditions have been met."
 
 ### History:
 
-2006 c 245 s 1 ; 2009 c 134 s 7 ,9; 2010 c 382 s 8
+2006 c 245 s 1 ; 2009 c 134 s 7 ,9; 2010 c 382 s 8 ; 2014 c 281 s 4
 
 ## 16C.14 ENERGY EFFICIENCY INSTALLMENT PURCHASES.
 
@@ -1102,15 +1244,15 @@ The commissioner may enter into a guaranteed energy-savings agreement with a qua
 
 ### Subd. 3. Lease purchase agreement.
 
-The commissioner may enter into a lease purchase agreement with any party for the implementation of utility cost-savings measures in accordance with the guaranteed energy-savings agreement. The implementation costs of the utility cost-savings measures recommended in the engineering report shall not exceed the amount to be saved in utility and operation and maintenance costs over the term of the lease purchase agreement. The term of the lease purchase agreement shall not exceed 15 years from the date of final installation. The lease is assignable in accordance with terms approved by the commissioner of management and budget.
+The commissioner may enter into a lease purchase agreement with any party for the implementation of utility cost-savings measures in accordance with the guaranteed energy-savings agreement. The implementation costs of the utility cost-savings measures recommended in the engineering report shall not exceed the amount to be saved in utility and operation and maintenance costs over the term of the lease purchase agreement. The term of the lease purchase agreement shall not exceed 25 years from the date of final installation. The lease is assignable in accordance with terms approved by the commissioner of management and budget.
 
 ### Subd. 4. Use of capital cost avoidance.
 
 The affected state agency may contribute funds for capital cost avoidance for guaranteed energy-savings agreements. Use of capital cost avoidance is subject to the guaranteed energy-savings program guidelines within the Department of Administration.
 
-### Subd. 5. Report.
+### Subd. 5. Independent report.
 
-By January 15, 2007, the commissioner of administration shall submit to the commissioner of management and budget and the chairs of the senate and house of representatives capital investment committees a list of projects in the agency that have been funded using guaranteed energy savings, as outlined in this section, during the preceding biennium. For each guaranteed energy-savings agreement entered into, the commissioner of administration shall contract with an independent third party to evaluate the cost-effectiveness of each utility cost-savings measure implemented to ensure that such measures were the least-cost measures available. For the purposes of this section, "independent third party" means an entity not affiliated with the qualified provider, that is not involved in creating or providing conservation project services to that provider, and that has expertise (or access to expertise) in energy-savings practices.
+For each guaranteed energy-savings agreement entered into, the commissioner of administration shall contract with an independent third party to evaluate the cost-effectiveness of each utility cost-savings measure implemented to ensure that such measures were the least-cost measures available. For the purposes of this section, "independent third party" means an entity not affiliated with the qualified provider, that is not involved in creating or providing conservation project services to that provider, and that has expertise (or access to expertise) in energy-savings practices.
 
 ### Subd. 6.
 
@@ -1118,7 +1260,7 @@ By January 15, 2007, the commissioner of administration shall submit to the comm
 
 ### History:
 
-1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109 ; 2013 c 85 art 13 s 1
+1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109 ; 2013 c 85 art 13 s 1 ; 2014 c 196 art 2 s 11 ; 2014 c 254 s 1
 
 ## 16C.145 NONVISUAL TECHNOLOGY ACCESS STANDARDS.
 
@@ -1157,6 +1299,28 @@ The commissioner, in consultation with the commissioner of employment and econom
 ### History:
 
 1998 c 386 art 1 s 16 ; 1Sp2003 c 8 art 1 s 10 ; 2004 c 206 s 52
+
+## 16C.151 PURCHASES FROM CORRECTIONS INDUSTRIES.
+
+### Subdivision 1. Definitions.
+
+As used in this section:
+
+(1) "public entity" or "public entities" includes the state and an agency, department, or institution of the state, any governmental unit as defined in section 471.59 , the state legislative and judicial branches, and state colleges and universities; and
+
+(2) "items" includes articles, products, supplies, and services.
+
+### Subd. 2. Public entities; purchases from corrections industries.
+
+(a) The commissioner of corrections, in consultation with the commissioner of administration, shall prepare updated lists of the items available for purchase from Department of Corrections industries and annually forward a copy of the most recent list to all public entities within the state. A public entity that is supported in whole or in part with funds from the state treasury may purchase items directly from corrections industries. The bid solicitation process is not required for these purchases.
+
+(b) The commissioner of administration shall develop a contract or contracts to enable public entities to purchase items directly from corrections industries. The commissioner of administration shall require that all requests for bids or proposals, for items provided by corrections industries, be forwarded to the commissioner of corrections to enable corrections industries to submit bids. The commissioner of corrections shall consult with the commissioner of administration prior to introducing new products to the state agency market.
+
+(c) No public entity may evade the intent of this section by adopting slight variations in specifications, when Minnesota corrections industry items meet the reasonable needs and specifications of the public entity.
+
+### History:
+
+1995 c 226 art 5 s 1 ; 1996 c 408 art 8 s 1 ; 1998 c 386 art 1 s 2 ; 2001 c 161 s 4 ; 2001 c 210 s 1 ; 2002 c 379 art 1 s 114 ; 2004 c 206 s 52 ; 2007 c 54 art 6 s 2 ; 2007 c 133 art 2 s 2 ; 2014 c 196 art 1 s 5
 
 ## 16C.155 JANITORIAL CONTRACTS; REHABILITATION PROGRAMS AND EXTENDED EMPLOYMENT PROVIDERS.
 
@@ -1240,13 +1404,7 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 ### Subd. 6a. Veteran-owned small businesses.
 
-(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by:
-
-(1) recently separated veterans who have served in active military service, at any time on or after September 11, 2001, and who have been discharged under honorable conditions from active service, as indicated by the person's United States Department of Defense form DD-214 or by the commissioner of veterans affairs;
-
-(2) veterans with service-connected disabilities, as determined at any time by the United States Department of Veterans Affairs; or
-
-(3) any other veteran-owned small businesses certified under section 16C.19 , paragraph (d).
+(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by veterans.
 
 (b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
 
@@ -1272,9 +1430,9 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 Surety bonds guaranteed by the federal Small Business Administration and second party bonds are acceptable security for a construction award under this section. "Second party bond" means a bond that designates as principal, guarantor, or both, a person or persons in addition to the person to whom the contract is proposed for award.
 
-### Subd. 9. Determination of ability to perform.
+### Subd. 9.
 
-Before making an award under the preference programs established in subdivisions 4 to 7, the commissioner shall evaluate whether the small business or small targeted group business scheduled to receive the award is able to perform the contract. This determination shall include consideration of production and financial capacity and technical competence.
+[Repealed, 2014 c 196 art 2 s 16 ]
 
 ### Subd. 10. Limits.
 
@@ -1290,7 +1448,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -1330,7 +1488,7 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 ## 16C.19 ELIGIBILITY; RULES.
 
-(a) A small business wishing to participate in the programs under section 16C.16 , subdivisions 4 to 7, must be certified by the commissioner. The commissioner shall adopt by rule standards and procedures for certifying that small businesses, small targeted group businesses, and small businesses located in economically disadvantaged areas are eligible to participate under the requirements of sections 16C.16 to 16C.21 . The commissioner shall adopt by rule standards and procedures for hearing appeals and grievances and other rules necessary to carry out the duties set forth in sections 16C.16 to 16C.21 .
+(a) A small business wishing to participate in the programs under section 16C.16 , subdivisions 4 to 7, must be certified by the commissioner. The commissioner shall adopt by rule standards and procedures for certifying that small targeted group businesses, small businesses located in economically disadvantaged areas, and veteran-owned small businesses are eligible to participate under the requirements of sections 16C.16 to 16C.21 . The commissioner shall adopt by rule standards and procedures for hearing appeals and grievances and other rules necessary to carry out the duties set forth in sections 16C.16 to 16C.21 .
 
 (b) The commissioner may make rules which exclude or limit the participation of nonmanufacturing business, including third-party lessors, brokers, franchises, jobbers, manufacturers' representatives, and others from eligibility under sections 16C.16 to 16C.21 .
 
@@ -1338,9 +1496,11 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 (d) Notwithstanding paragraph (c), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business, the principal place of business of which is in Minnesota, is certified if it has been verified by the United States Department of Veterans Affairs as being either a veteran-owned small business or a service-disabled veteran-owned small business, in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74.
 
+(e) Until rules are adopted pursuant to paragraph (a) for the purpose of certifying veteran-owned small businesses, the provisions of Minnesota Rules, part 1230.1700 , may be read to include veteran-owned small businesses. In addition to the documentation required in Minnesota Rules, part 1230.1700 , the veteran owner must have been discharged under honorable conditions from active service, as indicated by the veteran owner's most current United States Department of Defense form DD-214.
+
 ### History:
 
-1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4
+1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4 ; 2014 c 312 art 4 s 8
 
 ## 16C.20 CERTIFICATION.
 
@@ -1358,93 +1518,21 @@ A person who knowingly provides false information to a public official or employ
 
 1998 c 386 art 1 s 22
 
-## 16C.22 DISTRICT HEATING.
+16C.22 [Repealed, 2014 c 196 art 2 s 16 ]
 
-Notwithstanding any other law, general or special, the commissioner is authorized to enter into or approve a written agreement not to exceed 31 years with a district heating or cooling utility that will specify, but not be limited to, the appropriate terms and conditions for the interchange of district heating or cooling services.
+16C.23 MS 2012 [Renumbered 16B.2975 ]
 
-### History:
+16C.231 MS 2012 [Renumbered 16B.298 ]
 
-1998 c 386 art 1 s 23 ; 1Sp2001 c 10 art 2 s 43
-
-## 16C.23 SURPLUS PROPERTY ACQUISITION, DISTRIBUTION, AND DISPOSAL.
-
-### Subdivision 1. Definitions.
-
-"Governmental unit or nonprofit organization" means a governmental unit as defined in section 471.59, subdivision 1 , an Indian tribal government, and any nonprofit and tax-exempt medical institution, hospital, clinic, health center, school, school system, college, university, or other institution organized and existing for any purpose authorized by federal law to accept surplus federal property.
-
-### Subd. 2. Surplus property.
-
-"Surplus property" means state or federal commodities, equipment, materials, supplies, books, printed matter, buildings, and other personal or real property that is obsolete, unused, not needed for a public purpose, or ineffective for current use. Surplus property does not include products manufactured by or held in inventory by prison industries for sale to the general public in the normal course of its business.
-
-### Subd. 3. Authorization.
-
-(a) The commissioner is the state agency designated to transfer, purchase, accept, sell, or dispose of surplus property for the state and for the benefit of any other governmental unit or nonprofit organization for any purpose authorized by state and federal law and in accordance with state and federal rules and regulations. Any governmental unit or nonprofit organization may designate the commissioner to purchase or accept surplus property for it upon mutually agreeable terms and conditions. The commissioner may acquire, accept, warehouse, and distribute surplus property and charge a fee to cover any expenses incurred in connection with any of these acts.
-
-(b) Federal surplus property that has been transferred to the state for donation to public agencies and nonprofit organizations must be transferred or sold in accordance with the plan developed under paragraph (c). Expenses incurred in connection with the acquisition, warehousing, distribution, and disposal of federal surplus property must be paid from the surplus services revolving fund. Proceeds of sales, minus any expenses, must be deposited in the surplus services revolving fund.
-
-(c) The commissioner shall develop a detailed plan for disposal of donated federal property in conformance with state law and federal regulations. The plan must be submitted to the governor for certification and submission to the federal administrator of general services.
-
-(d) The commissioner, after consultation with one or more nonprofit organizations with an interest in providing housing for homeless veterans and their families, may acquire property from the United States government that is designated by the General Services Administration as surplus property. The commissioner may lease the property to a qualified nonprofit organization that agrees to develop or rehabilitate the property for the purpose of providing suitable housing for veterans and their families. The lease agreement with the nonprofit organization may require that the property be developed for use as housing for homeless and displaced veterans and their families and for veterans and their families who lose their housing.
-
-### Subd. 4. Deposit of receipts.
-
-The surplus services revolving fund is a separate fund in the state treasury. All money resulting from the acquisition, acceptance, warehousing, distribution, and public sale of surplus property, must be deposited in the fund. Money paid into the surplus services revolving fund is appropriated to the commissioner for the purposes of the programs and services referred to in this section.
-
-### Subd. 5. Transfer or sale.
-
-(a) When the state or an agency operating under a legislative appropriation obtains surplus property from the commissioner, the commissioner of management and budget must, at the commissioner's request, transfer the cost of the surplus property, including any expenses of acquiring, accepting, warehousing, and distributing the surplus property, from the appropriation of the agency receiving the surplus property to the surplus services revolving fund. The determination of the commissioner is final as to the cost of the surplus property to the agency receiving the property.
-
-(b) When any governmental unit or nonprofit organization other than an agency receives surplus property from the commissioner, the governmental unit or nonprofit organization must reimburse the surplus services revolving fund for the cost of the property, including the expenses of acquiring, accepting, warehousing, and distributing it, in an amount the commissioner sets. The commissioner may, however, require the governmental unit or nonprofit organization to deposit in advance in the surplus services revolving fund the cost of the surplus property upon mutually agreeable terms and conditions.
-
-(c) The commissioner may transfer or sell state surplus property to any person at public auction, at prepriced sale, or by sealed bid process in accordance with applicable state laws.
-
-### Subd. 6. State surplus property.
-
-The commissioner may do any of the following to dispose of state surplus property:
-
-(1) transfer it to or between state agencies;
-
-(2) transfer it to a governmental unit or nonprofit organization in Minnesota; or
-
-(3) sell it and charge a fee to cover expenses incurred by the commissioner in the disposal of the surplus property.
-
-The proceeds of the sale less the fee must be deposited in an account in a fund other than the general fund and are appropriated to the agency for whose account the sale was made, to be used and expended by that agency to purchase similar state property.
-
-### Subd. 6a. Computers for schools.
-
-The commissioner may transfer state surplus computers to Minnesota Computers for Schools for refurbishing and distribution to any school, school system, college, or university in Minnesota.
-
-### Subd. 7. Gifts.
-
-The commissioner is authorized to solicit and accept donated money and fixed and consumable property for the benefit of the state and any other governmental unit or nonprofit organization for any purpose authorized by state and federal law and in accordance with federal regulations and rules. The gift acceptance procedures of sections 16A.013 to 16A.016 do not apply to this subdivision.
-
-### History:
-
-1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 4
-
-## 16C.231 SURPLUS PROPERTY.
-
-Notwithstanding section 15.054 or 16C.23 , the commissioner may sell a surplus gun used by a state trooper to the trooper who used the gun in the course of employment. The sale price must be the fair market value of the gun, as determined by the commissioner.
-
-### History:
-
-2005 c 156 art 2 s 26
-
-## 16C.24 RULES.
-
-Minnesota Rules, parts 1230.0100 to 1230.4300 , adopted under chapter 16B, govern under this chapter until amended, repealed, or superseded by rules adopted under chapter 16B or this chapter. In the event rules adopted under chapter 16B conflict with provisions of this chapter, this chapter governs.
-
-### History:
-
-1998 c 386 art 1 s 25
+16C.24 [Repealed, 2014 c 196 art 2 s 16 ]
 
 ## 16C.25 BUILDING AND CONSTRUCTION CONTRACTS.
 
-Notwithstanding sections 16C.06 and 16C.10 , sections 16C.26 to 16C.29 , and other provisions of law not inconsistent with the provisions of sections 16C.26 to 16C.29 apply to building and construction contracts entered into on or after August 1, 2002.
+Notwithstanding sections 16C.06 and 16C.10 , sections 16C.251 to 16C.29 , and other provisions of law not inconsistent with the provisions of sections 16C.251 to 16C.29, apply to building and construction contracts entered into on or after August 1, 2002.
 
 ### History:
 
-1998 c 386 art 1 s 26 ; 2002 c 254 s 1
+1998 c 386 art 1 s 26 ; 2002 c 254 s 1 ; 2014 c 196 art 2 s 12
 
 ## 16C.251 BEST AND FINAL OFFER.
 
@@ -1458,7 +1546,7 @@ A "best and final offer" solicitation process may not be used for building and c
 
 ### Subdivision 1. Application.
 
-Except as otherwise provided by sections 16C.10 , 16C.26 and 16C.27 , all contracts for building and construction or repairs must be based on competitive bids or proposals. "Competitive proposals" specifically refers to the method of procurement described in section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c).
+Except as otherwise provided by section 16C.10 and this section, all contracts for building and construction or repairs must be based on competitive bids or proposals. "Competitive proposals" specifically refers to the method of procurement described in section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c).
 
 ### Subd. 2. Requirement contracts.
 
@@ -1466,7 +1554,7 @@ Standard requirement price contracts for building and construction must be estab
 
 ### Subd. 3. Publication of notice; expenditures over $25,000.
 
-If the amount of an expenditure is estimated to exceed $25,000, bids or proposals must be solicited by public notice in a manner designated by the commissioner. To the extent practical, this must include posting on a state Web site. For expenditures over $50,000, when a call for bids is issued, the commissioner shall solicit sealed bids by providing notices to all prospective bidders known to the commissioner by posting notice on a state Web site at least seven days before the final date of submitting bids. All bids over $50,000 must be sealed when they are received and must be opened in public at the hour stated in the notice. All proposals responsive to a request for proposals according to section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c), shall be submitted and evaluated in the manner described in the request for proposals, regardless of the dollar amount. All original bids and proposals and all documents pertaining to the award of a contract must be retained and made a part of a permanent file or record and remain open to public inspection.
+If the amount of an expenditure is estimated to exceed $25,000, bids or proposals must be solicited by public notice in a manner designated by the commissioner. To the extent practical, this must include posting on a state Web site. For expenditures over $50,000, when a solicitation is issued, the commissioner shall solicit sealed responses by posting notices at least seven days before the due date and time. All bids over $50,000 must be sealed when they are received and must be opened in public or electronically at the hour stated in the notice. All proposals responsive to a request for proposals according to section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c), shall be submitted and evaluated in the manner described in the request for proposals, regardless of the dollar amount. All original bids and proposals and all documents pertaining to the award of a contract must be retained and made a part of a permanent file or record and remain open to public inspection.
 
 ### Subd. 4. Building and construction contracts; $50,000 or less.
 
@@ -1476,31 +1564,15 @@ An informal bid may be used for building, construction, and repair contracts tha
 
 Contracts must be based on the standard specifications prescribed and enforced by the commissioner under this chapter, unless otherwise expressly provided or as authorized under section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c). Each vendor or contractor must furnish security approved by the commissioner to ensure the making of the contract being bid for.
 
-### Subd. 6. Noncompetitive bids.
+### Subd. 6.
 
-Agencies are encouraged to contract with small targeted group businesses designated under section 16C.16 when entering into contracts that are not subject to competitive bidding procedures.
-
-### History:
-
-2002 c 254 s 2 ; 2005 c 78 s 3 ,4; 2005 c 156 art 2 s 27 ,28; 2007 c 148 art 3 s 6
-
-## 16C.27 BIDS NOT REQUIRED.
-
-### Subdivision 1. Single source of supply.
-
-Competitive bidding or proposals are not required for contracts clearly and legitimately limited to a single source of supply, and the contract price may be best established by direct negotiation.
-
-### Subd. 2. Negotiated contracts.
-
-In lieu of any of the other requirements of sections 16C.26 to 16C.28 , the commissioner may negotiate a contract for public work to be performed at a state-owned institution or installation if the cost does not exceed $15,000 and if the head of the affected state agency requests the commissioner to do so. The commissioner shall have prepared whatever plans and specifications for the public work deemed necessary by the commissioner to protect the public interest. Contractor's bonds or security pursuant to chapter 574 are not required for contracts entered into under this subdivision.
-
-### Subd. 3. Emergency purchases.
-
-In emergencies, the commissioner may, without calling for bids, contract directly for the repair, rehabilitation, and improvement of a state-owned structure or may authorize an agency to do so. An emergency for the purposes of this subdivision is an unforeseen occurrence or combination of circumstances which calls for immediate action in the public interest.
+MS 2012 [Renumbered 16C.06, subd. 11 ]
 
 ### History:
 
-2002 c 254 s 3 ; 2007 c 148 art 3 s 7
+2002 c 254 s 2 ; 2005 c 78 s 3 ,4; 2005 c 156 art 2 s 27 ,28; 2007 c 148 art 3 s 6 ; 2014 c 196 art 2 s 13 ,15
+
+16C.27 [Repealed, 2014 c 196 art 2 s 16 ]
 
 ## 16C.28 CONTRACTS; AWARD.
 
@@ -1510,7 +1582,7 @@ In emergencies, the commissioner may, without calling for bids, contract directl
 
 (1) the lowest responsible bidder, taking into consideration conformity with the specifications, terms of delivery, the purpose for which the contract is intended, the status and capability of the vendor or contractor, other considerations imposed in the call for bids, and, where appropriate, principles of life-cycle costing; or
 
-(2) the vendor or contractor offering the best value, taking into account the specifications of the request for proposals, the price and performance criteria as set forth in section 16C.02, subdivision 4a , and described in the solicitation document.
+(2) the vendor or contractor offering the best value, taking into account the specifications of the request for proposals, the price and performance criteria as set forth in subdivision 1b, and described in the solicitation document.
 
 (b) The vendor or contractor must secure bonding, commercial general insurance coverage, and workers' compensation insurance coverage under paragraph (a), clause (1) or (2). The commissioner shall determine whether to use the procurement process described in paragraph (a), clause (1), or the procurement process described in paragraph (a), clause (2), and paragraph (c). If the commissioner uses the method in paragraph (a), clause (2), and paragraph (c), the head of the agency shall determine which vendor or contractor offers the best value, subject to the approval of the commissioner. Any or all bids or proposals may be rejected.
 
@@ -1518,39 +1590,43 @@ In emergencies, the commissioner may, without calling for bids, contract directl
 
 ### Subd. 1a. Establishment and purpose.
 
-(a) The state recognizes the importance of the inclusion of a best value contracting system for construction as an alternative to the current low-bid system of procurement. In order to accomplish that goal, state and local governmental entities shall be able to choose the best value system in different phases.
+(a) The state recognizes the importance of the inclusion of a best value contracting system for construction as an alternative to the current low-bid system of procurement. In order to accomplish that goal, state and local governmental entities shall be able to use best value.
 
-(b) "Best value" means the procurement method defined in section 16C.02 , subdivision 4a.
+(b) "Best value" means the procurement method defined in subdivision 1b.
 
-(c) The following entities are eligible to participate in phase I:
+(c) The commissioner or any agency for which competitive bids or proposals are required may not use best value contracting for more than one project annually, or 20 percent of its projects, whichever is greater, in each of the first three fiscal years in which best value construction contracting is used.
 
-(1) state agencies;
+### Subd. 1b. Best value; definition.
 
-(2) counties;
+For the purposes of construction, building, alteration, improvement, or repair services, "best value" describes the result determined by a procurement method that considers price and other criteria, which may include, but are not limited to:
 
-(3) cities; and
+(1) the quality of the vendor's or contractor's performance on previous projects;
 
-(4) school districts with the highest 25 percent enrollment of students in the state.
+(2) the timeliness of the vendor's or contractor's performance on previous projects;
 
-Phase I begins on July 1, 2007.
+(3) the level of customer satisfaction with the vendor's or contractor's performance on previous projects;
 
-(d) The following entities are eligible to participate in phase II:
+(4) the vendor's or contractor's record of performing previous projects on budget and ability to minimize cost overruns;
 
-(1) those entities included in phase I; and
+(5) the vendor's or contractor's ability to minimize change orders;
 
-(2) school districts with the highest 50 percent enrollment of students in the state.
+(6) the vendor's or contractor's ability to prepare appropriate project plans;
 
-Phase II begins two years from July 1, 2007.
+(7) the vendor's or contractor's technical capabilities;
 
-(e) The following entities are eligible to participate in phase III:
+(8) the individual qualifications of the contractor's key personnel; or
 
-(1) all entities included in phases I and II; and
+(9) the vendor's or contractor's ability to assess and minimize risks.
 
-(2) all other townships, school districts, and political subdivisions in the state.
+"Performance on previous projects" does not include the exercise or assertion of a person's legal rights. This definition does not apply to sections 16C.32 , 16C.33 , 16C.34 , and 16C.35 .
 
-Phase III begins three years from July 1, 2007.
+### Subd. 1c. Procedures.
 
-(f) The commissioner or any agency for which competitive bids or proposals are required may not use best value contracting as defined in section 16C.02, subdivision 4a , for more than one project annually, or 20 percent of its projects, whichever is greater, in each of the first three fiscal years in which best value construction contracting is used.
+The commissioner shall establish procedures for developing and awarding best value requests for proposals for construction projects. The criteria to be used to evaluate the proposals must be included in the solicitation document and must be evaluated in an open and competitive manner.
+
+### Subd. 1d. Training.
+
+Any personnel administering procurement procedures for a user of best value procurement or any consultant retained by a local unit of government to prepare or evaluate solicitation documents must be trained, either by the department or through other training, in the request for proposals process for best value contracting or construction projects.
 
 ### Subd. 2. Alterations and erasures.
 
@@ -1560,13 +1636,13 @@ A bid containing an alteration or erasure of any price contained in the bid whic
 
 The commissioner may reject the bid or proposal of any vendor or contractor who has failed to perform a previous contract with the state. In the case of identical low bids from two or more bidders, the commissioner may use negotiated procurement methods with the tied low bidders for that particular transaction so long as the price paid does not exceed the low tied bid price. The commissioner may award contracts to more than one vendor or contractor in accordance with subdivision 1, if doing so does not decrease the service level or diminish the effect of competition.
 
-### Subd. 4. Record.
+### Subd. 4.
 
-A record must be kept of all bids or proposals, including names of bidders, amounts of bids or proposals, and each successful bid or proposal. This record is open to public inspection, subject to section 13.591 and other applicable law.
+[Repealed by amendment, 2014 c 196 art 2 s 14 ]
 
-### Subd. 5. Preferences not cumulative.
+### Subd. 5.
 
-The preferences under sections 16B.121 , 16C.06, subdivision 7 , and 16C.16 apply, but are not cumulative. The total percentage of preference granted on a contract may not exceed the highest percentage of preference allowed for that contract under any one of those sections.
+[Repealed by amendment, 2014 c 196 art 2 s 14 ]
 
 ### Subd. 6. Contract awards.
 
@@ -1580,7 +1656,231 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 ### History:
 
-2002 c 254 s 4 ; 2005 c 78 s 5 ; 2005 c 156 art 2 s 29 ; 2007 c 148 art 3 s 8 ; 2009 c 78 art 5 s 1
+2002 c 254 s 4 ; 2005 c 78 s 5 ; 2005 c 156 art 2 s 29 ; 2007 c 148 art 3 s 8 ; 2009 c 78 art 5 s 1 ; 2014 c 196 art 2 s 14
+
+## 16C.285 RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Construction contract" means a contract or subcontract of any tier for work on a project.
+
+(c) "Contractor" means a prime contractor or subcontractor, and does not include a material supplier.
+
+(d) "Contracting authority" means a state agency, the Minnesota State Colleges and Universities, the University of Minnesota, the Metropolitan Council, the Metropolitan Airports Commission, or a municipality that enters into a construction contract or authorizes or directs entering into a construction contract.
+
+(e) "Municipality" means a county, town, home rule charter or statutory city, school district, housing and redevelopment authority, port authority, economic development authority, sports facilities authority, joint powers board or organization created under section 471.59 or other statute, special district, instrumentality, drainage authority, watershed district, destination medical center corporation, or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.
+
+(f) "Prime contractor" means a vendor that submits a bid or proposal or otherwise responds to a solicitation document of a contracting authority for work on a project or is awarded a construction contract by a contracting authority for work on a project. A prime contractor includes a construction manager for purposes of this section.
+
+(g) "Principal" means an owner holding at least a 25 percent ownership interest in a business.
+
+(h) "Project" means building, erection, construction, alteration, remodeling, demolition, or repair of buildings, real property, highways, roads, bridges, or other construction work performed pursuant to a construction contract.
+
+(i) "Related entity" means:
+
+(1) a firm, partnership, corporation, joint venture, or other legal entity substantially under the control of a contractor or vendor;
+
+(2) a predecessor corporation or other legal entity having one or more of the same principals as the contractor or vendor;
+
+(3) a subsidiary of a contractor or vendor;
+
+(4) one or more principals of a contractor or vendor; and
+
+(5) a person, firm, partnership, corporation, joint venture, or other legal entity that substantially controls a contractor or vendor.
+
+(j) "Solicitation document" means an invitation to bid, bid specifications, request for proposals, request for qualifications, or other solicitation of contractors for purposes of a construction contract.
+
+(k) "Subcontractor" means a vendor that seeks to enter into a subcontract or enters into a subcontract for work on a project.
+
+(l) "Vendor" means a business, including a construction contractor or a natural person, and includes both if the natural person is engaged in a business.
+
+### Subd. 2. Responsible contractor required.
+
+(a) A contractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a construction contract as the lowest responsible bidder or the vendor or contractor offering the best value as provided in section 16C.28 , 103D.811 , 103E.505 , 116A.13 , 123B.52 , 160.17 , 160.262 , 161.32 , 161.3206 , 161.3209 , 161.38 , 162.17 , 365.37 , 374.13 , 375.21 , 383C.094 , 412.311 , 429.041 , 458D.21 , 469.015 , 469.068 , 469.101 , 471.345 , 473.4057 , 473.523 , 473.652 , 473.756 , 473J.11 , or any of their successor provisions.
+
+(b) This section applies to publicly owned or financed projects where the contracting authority's construction contract with the prime contractor is estimated to exceed $50,000 and is awarded pursuant to a lowest responsible bidder selection method or a best value selection method. A subcontractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a subcontract on a project regardless of the value of the subcontract.
+
+(c) If only one prime contractor responds to a solicitation document, a contracting authority may award a construction contract to the responding prime contractor even if the minimum criteria in subdivision 3 are not met.
+
+### Subd. 3. Minimum criteria.
+
+"Responsible contractor" means a contractor that conforms to the responsibility requirements in the solicitation document for its portion of the work on the project and verifies that it meets the following minimum criteria:
+
+(1) the contractor:
+
+(i) is in compliance with workers' compensation and unemployment insurance requirements;
+
+(ii) is currently registered with the Department of Revenue and the Department of Employment and Economic Development if it has employees;
+
+(iii) has a valid federal tax identification number or a valid Social Security number if an individual; and
+
+(iv) has filed a certificate of authority to transact business in Minnesota with the secretary of state if a foreign corporation or cooperative;
+
+(2) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 177.24 , 177.25 , 177.41 to 177.44 , 181.13 , 181.14 , or 181.722 , and has not violated United States Code, title 29, sections 201 to 219, or United States Code, title 40, sections 3141 to 3148. For purposes of this clause, a violation occurs when a contractor or related entity:
+
+(i) repeatedly fails to pay statutorily required wages or penalties on one or more separate projects for a total underpayment of $25,000 or more within the three-year period;
+
+(ii) has been issued an order to comply by the commissioner of labor and industry that has become final;
+
+(iii) has been issued at least two determination letters within the three-year period by the Department of Transportation finding an underpayment by the contractor or related entity to its own employees;
+
+(iv) has been found by the commissioner of labor and industry to have repeatedly or willfully violated any of the sections referenced in this clause pursuant to section 177.27 ;
+
+(v) has been issued a ruling or findings of underpayment by the administrator of the Wage and Hour Division of the United States Department of Labor that have become final or have been upheld by an administrative law judge or the Administrative Review Board; or
+
+(vi) has been found liable for underpayment of wages or penalties or misrepresenting a construction worker as an independent contractor in an action brought in a court having jurisdiction.
+
+Provided that, if the contractor or related entity contests a determination of underpayment by the Department of Transportation in a contested case proceeding, a violation does not occur until the contested case proceeding has concluded with a determination that the contractor or related entity underpaid wages or penalties;
+
+(3) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 181.723 or chapter 326B. For purposes of this clause, a violation occurs when a contractor or related entity has been issued a final administrative or licensing order;
+
+(4) the contractor or related entity has not, more than twice during the three-year period before submitting the verification, had a certificate of compliance under section 363A.36 revoked or suspended based on the provisions of section 363A.36 , with the revocation or suspension becoming final because it was upheld by the Office of Administrative Hearings or was not appealed to the office;
+
+(5) the contractor or related entity has not received a final determination assessing a monetary sanction from the Department of Administration or Transportation for failure to meet targeted group business, disadvantaged business enterprise, or veteran-owned business goals, due to a lack of good faith effort, more than once during the three-year period before submitting the verification;
+
+(6) the contractor or related entity is not currently suspended or debarred by the federal government or the state of Minnesota or any of its departments, commissions, agencies, or political subdivisions; and
+
+(7) all subcontractors that the contractor intends to use to perform project work have verified to the contractor through a signed statement under oath by an owner or officer that they meet the minimum criteria listed in clauses (1) to (6).
+
+Any violations, suspensions, revocations, or sanctions, as defined in clauses (2) to (5), occurring prior to July 1, 2014, shall not be considered in determining whether a contractor or related entity meets the minimum criteria.
+
+### Subd. 4. Verification of compliance.
+
+A contractor responding to a solicitation document of a contracting authority shall submit to the contracting authority a signed statement under oath by an owner or officer verifying compliance with each of the minimum criteria in subdivision 3 at the time that it responds to the solicitation document. A contracting authority may accept a sworn statement as sufficient to demonstrate that a contractor is a responsible contractor and shall not be held liable for awarding a contract in reasonable reliance on that statement. Failure to verify compliance with any one of the minimum criteria or a false statement under oath in a verification of compliance shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project for which the verification was submitted. A false statement under oath verifying compliance with any of the minimum criteria may result in termination of a construction contract that has already been awarded to a prime contractor or subcontractor that submits a false statement. A contracting authority shall not be liable for declining to award a contract or terminating a contract based on a reasonable determination that the contractor failed to verify compliance with the minimum criteria or falsely stated that it meets the minimum criteria.
+
+### Subd. 5. Subcontractor verification.
+
+A prime contractor or subcontractor shall include in its verification of compliance under subdivision 4 a list of all of its first-tier subcontractors that it intends to retain for work on the project. If a prime contractor or any subcontractor retains additional subcontractors on the project after submitting its verification of compliance, the prime contractor or subcontractor shall obtain verifications of compliance from each additional subcontractor with which it has a direct contractual relationship and shall submit a supplemental verification confirming compliance with subdivision 3, clause (7), within 14 days of retaining the additional subcontractors. A prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7). A prime contractor and subcontractors shall not be responsible for the false statements of any subcontractor with which they do not have a direct contractual relationship. A prime contractor and subcontractors shall be responsible for false statements by their first-tier subcontractors with which they have a direct contractual relationship only if they accept the verification of compliance with actual knowledge that it contains a false statement.
+
+### Subd. 6. Additional criteria.
+
+Nothing in this section shall restrict the discretion of a contracting authority to establish additional criteria for defining a responsible contractor.
+
+### Subd. 7. Implementation.
+
+The definition of responsible contractor, as defined in subdivision 3, or a statement that the term responsible contractor as used in the solicitation document means a contractor as defined in subdivision 3, shall be included in the solicitation document for all projects covered by this section. The solicitation document for any project shall state that any prime contractor or subcontractor that does not meet the minimum criteria in subdivision 3 or fails to verify that it meets those criteria is not a responsible contractor and is not eligible to be awarded a construction contract for the project or to perform work on the project. The solicitation document shall provide that a false statement under oath verifying compliance with any of the minimum criteria shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project and may result in termination of a contract awarded to a prime contractor or subcontractor that submits a false statement. The solicitation document shall state that a prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7).
+
+### Subd. 8. Effective date.
+
+This section is effective January 1, 2015, and shall apply to all construction contracts entered into based on solicitation documents issued on or after that date.
+
+### History:
+
+2014 c 253 s 1 ; 2014 c 305 s 31
+
+## 16C.285 RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Construction contract" means a contract or subcontract of any tier for work on a project.
+
+(c) "Contractor" means a prime contractor or subcontractor, and does not include a material supplier.
+
+(d) "Contracting authority" means a state agency, the Minnesota State Colleges and Universities, the University of Minnesota, the Metropolitan Council, the Metropolitan Airports Commission, or a municipality that enters into a construction contract or authorizes or directs entering into a construction contract.
+
+(e) "Municipality" means a county, town, home rule charter or statutory city, school district, housing and redevelopment authority, port authority, economic development authority, sports facilities authority, joint powers board or organization created under section 471.59 or other statute, special district, instrumentality, drainage authority, watershed district, destination medical center corporation, or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.
+
+(f) "Prime contractor" means a vendor that submits a bid or proposal or otherwise responds to a solicitation document of a contracting authority for work on a project or is awarded a construction contract by a contracting authority for work on a project. A prime contractor includes a construction manager for purposes of this section.
+
+(g) "Principal" means an owner holding at least a 25 percent ownership interest in a business.
+
+(h) "Project" means building, erection, construction, alteration, remodeling, demolition, or repair of buildings, real property, highways, roads, bridges, or other construction work performed pursuant to a construction contract.
+
+(i) "Related entity" means:
+
+(1) a firm, partnership, corporation, joint venture, or other legal entity substantially under the control of a contractor or vendor;
+
+(2) a predecessor corporation or other legal entity having one or more of the same principals as the contractor or vendor;
+
+(3) a subsidiary of a contractor or vendor;
+
+(4) one or more principals of a contractor or vendor; and
+
+(5) a person, firm, partnership, corporation, joint venture, or other legal entity that substantially controls a contractor or vendor.
+
+(j) "Solicitation document" means an invitation to bid, bid specifications, request for proposals, request for qualifications, or other solicitation of contractors for purposes of a construction contract.
+
+(k) "Subcontractor" means a vendor that seeks to enter into a subcontract or enters into a subcontract for work on a project.
+
+(l) "Vendor" means a business, including a construction contractor or a natural person, and includes both if the natural person is engaged in a business.
+
+### Subd. 2. Responsible contractor required.
+
+(a) A contractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a construction contract as the lowest responsible bidder or the vendor or contractor offering the best value as provided in section 16C.28 , 103D.811 , 103E.505 , 116A.13 , 123B.52 , 160.17 , 160.262 , 161.32 , 161.3206 , 161.3209 , 161.38 , 162.17 , 365.37 , 374.13 , 375.21 , 383C.094 , 412.311 , 429.041 , 458D.21 , 469.015 , 469.068 , 469.101 , 471.345 , 473.4057 , 473.523 , 473.652 , 473.756 , 473J.11 , or any of their successor provisions.
+
+(b) This section applies to publicly owned or financed projects where the contracting authority's construction contract with the prime contractor is estimated to exceed $50,000 and is awarded pursuant to a lowest responsible bidder selection method or a best value selection method. A subcontractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a subcontract on a project regardless of the value of the subcontract.
+
+(c) If only one prime contractor responds to a solicitation document, a contracting authority may award a construction contract to the responding prime contractor even if the minimum criteria in subdivision 3 are not met.
+
+### Subd. 3. Minimum criteria.
+
+"Responsible contractor" means a contractor that conforms to the responsibility requirements in the solicitation document for its portion of the work on the project and verifies that it meets the following minimum criteria:
+
+(1) the contractor:
+
+(i) is in compliance with workers' compensation and unemployment insurance requirements;
+
+(ii) is currently registered with the Department of Revenue and the Department of Employment and Economic Development if it has employees;
+
+(iii) has a valid federal tax identification number or a valid Social Security number if an individual; and
+
+(iv) has filed a certificate of authority to transact business in Minnesota with the secretary of state if a foreign corporation or cooperative;
+
+(2) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 177.24 , 177.25 , 177.41 to 177.44 , 181.13 , 181.14 , or 181.722 , and has not violated United States Code, title 29, sections 201 to 219, or United States Code, title 40, sections 3141 to 3148. For purposes of this clause, a violation occurs when a contractor or related entity:
+
+(i) repeatedly fails to pay statutorily required wages or penalties on one or more separate projects for a total underpayment of $25,000 or more within the three-year period;
+
+(ii) has been issued an order to comply by the commissioner of labor and industry that has become final;
+
+(iii) has been issued at least two determination letters within the three-year period by the Department of Transportation finding an underpayment by the contractor or related entity to its own employees;
+
+(iv) has been found by the commissioner of labor and industry to have repeatedly or willfully violated any of the sections referenced in this clause pursuant to section 177.27 ;
+
+(v) has been issued a ruling or findings of underpayment by the administrator of the Wage and Hour Division of the United States Department of Labor that have become final or have been upheld by an administrative law judge or the Administrative Review Board; or
+
+(vi) has been found liable for underpayment of wages or penalties or misrepresenting a construction worker as an independent contractor in an action brought in a court having jurisdiction.
+
+Provided that, if the contractor or related entity contests a determination of underpayment by the Department of Transportation in a contested case proceeding, a violation does not occur until the contested case proceeding has concluded with a determination that the contractor or related entity underpaid wages or penalties;
+
+(3) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 181.723 or chapter 326B. For purposes of this clause, a violation occurs when a contractor or related entity has been issued a final administrative or licensing order;
+
+(4) the contractor or related entity has not, more than twice during the three-year period before submitting the verification, had a certificate of compliance under section 363A.36 revoked or suspended based on the provisions of section 363A.36 , with the revocation or suspension becoming final because it was upheld by the Office of Administrative Hearings or was not appealed to the office;
+
+(5) the contractor or related entity has not received a final determination assessing a monetary sanction from the Department of Administration or Transportation for failure to meet targeted group business, disadvantaged business enterprise, or veteran-owned business goals, due to a lack of good faith effort, more than once during the three-year period before submitting the verification;
+
+(6) the contractor or related entity is not currently suspended or debarred by the federal government or the state of Minnesota or any of its departments, commissions, agencies, or political subdivisions; and
+
+(7) all subcontractors that the contractor intends to use to perform project work have verified to the contractor through a signed statement under oath by an owner or officer that they meet the minimum criteria listed in clauses (1) to (6).
+
+Any violations, suspensions, revocations, or sanctions, as defined in clauses (2) to (5), occurring prior to July 1, 2014, shall not be considered in determining whether a contractor or related entity meets the minimum criteria.
+
+### Subd. 4. Verification of compliance.
+
+A contractor responding to a solicitation document of a contracting authority shall submit to the contracting authority a signed statement under oath by an owner or officer verifying compliance with each of the minimum criteria in subdivision 3 at the time that it responds to the solicitation document. A contracting authority may accept a sworn statement as sufficient to demonstrate that a contractor is a responsible contractor and shall not be held liable for awarding a contract in reasonable reliance on that statement. Failure to verify compliance with any one of the minimum criteria or a false statement under oath in a verification of compliance shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project for which the verification was submitted. A false statement under oath verifying compliance with any of the minimum criteria may result in termination of a construction contract that has already been awarded to a prime contractor or subcontractor that submits a false statement. A contracting authority shall not be liable for declining to award a contract or terminating a contract based on a reasonable determination that the contractor failed to verify compliance with the minimum criteria or falsely stated that it meets the minimum criteria.
+
+### Subd. 5. Subcontractor verification.
+
+A prime contractor or subcontractor shall include in its verification of compliance under subdivision 4 a list of all of its first-tier subcontractors that it intends to retain for work on the project. If a prime contractor or any subcontractor retains additional subcontractors on the project after submitting its verification of compliance, the prime contractor or subcontractor shall obtain verifications of compliance from each additional subcontractor with which it has a direct contractual relationship and shall submit a supplemental verification confirming compliance with subdivision 3, clause (7), within 14 days of retaining the additional subcontractors. A prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7). A prime contractor and subcontractors shall not be responsible for the false statements of any subcontractor with which they do not have a direct contractual relationship. A prime contractor and subcontractors shall be responsible for false statements by their first-tier subcontractors with which they have a direct contractual relationship only if they accept the verification of compliance with actual knowledge that it contains a false statement.
+
+### Subd. 6. Additional criteria.
+
+Nothing in this section shall restrict the discretion of a contracting authority to establish additional criteria for defining a responsible contractor.
+
+### Subd. 7. Implementation.
+
+The definition of responsible contractor, as defined in subdivision 3, or a statement that the term responsible contractor as used in the solicitation document means a contractor as defined in subdivision 3, shall be included in the solicitation document for all projects covered by this section. The solicitation document for any project shall state that any prime contractor or subcontractor that does not meet the minimum criteria in subdivision 3 or fails to verify that it meets those criteria is not a responsible contractor and is not eligible to be awarded a construction contract for the project or to perform work on the project. The solicitation document shall provide that a false statement under oath verifying compliance with any of the minimum criteria shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project and may result in termination of a contract awarded to a prime contractor or subcontractor that submits a false statement. The solicitation document shall state that a prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7).
+
+### Subd. 8. Effective date.
+
+This section is effective January 1, 2015, and shall apply to all construction contracts entered into based on solicitation documents issued on or after that date.
+
+### History:
+
+2014 c 253 s 1
 
 ## 16C.29 CONTRACT MANAGEMENT AND REVIEW.
 
@@ -1622,7 +1922,7 @@ As used in sections 16C.32 to 16C.35 , the following terms have the meanings giv
 
 (11) "design and price-based selection" means the selection of a design-builder as described in section 16C.33, subdivision 8 ;
 
-(12) "design criteria package" means performance criteria prepared by a design criteria professional who shall be either an employee of the commissioner or shall be selected in compliance with section 16B.33 , 16C.08 , or 16C.095 ;
+(12) "design criteria package" means performance criteria prepared by a design criteria professional who shall be either an employee of the commissioner or shall be selected in compliance with section 16B.33 , 16C.08 , or 16C.087 ;
 
 (13) "design criteria professional" means a person licensed under chapter 326, or a person who employs an individual or individuals licensed under chapter 326, required to design a project, and who is employed by or under contract to the commissioner to provide professional, architectural, or engineering services in connection with the preparation of the design criteria package;
 
@@ -1664,15 +1964,15 @@ As used in sections 16C.32 to 16C.35 , the following terms have the meanings giv
 
 (e) The commissioner shall, for each design-build or construction manager at risk contract, make a written determination, including specific findings, indicating whether use of the design-build or construction manager at risk procurement serves the public interest.
 
-(f) The solicitation of requests for qualifications or proposals does not obligate the commissioner to enter into a design-build or construction manager at risk contract. In accordance with the stated criteria and subcriteria for evaluating qualifications or proposals, the commissioner may accept or reject any or all responses received as a result of the request. The solicitation for qualifications or proposals may be canceled at any time in the commissioner's sole discretion if it is considered to be in the public's best interest. If the commissioner rejects all responses or cancels the solicitation for proposals, the commissioner may resolicit a request for qualifications or proposals using the same or different requirements or request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.095 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
+(f) The solicitation of requests for qualifications or proposals does not obligate the commissioner to enter into a design-build or construction manager at risk contract. In accordance with the stated criteria and subcriteria for evaluating qualifications or proposals, the commissioner may accept or reject any or all responses received as a result of the request. The solicitation for qualifications or proposals may be canceled at any time in the commissioner's sole discretion if it is considered to be in the public's best interest. If the commissioner rejects all responses or cancels the solicitation for proposals, the commissioner may resolicit a request for qualifications or proposals using the same or different requirements or request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.087 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
 
-### Subd. 3. Report to legislature.
+### Subd. 3.
 
-The commissioner shall report to the legislature by January 15, 2010, the number of projects and the total cost of those projects that were delivered under contracts authorized under subdivision 2.
+[Repealed, 2014 c 196 art 2 s 16 ]
 
 ### History:
 
-2005 c 78 s 6
+2005 c 78 s 6 ; 2014 c 196 art 2 s 15
 
 ## 16C.33 DESIGN-BUILD.
 
@@ -1738,7 +2038,7 @@ In a design-build qualifications-based selection process, the following shall ap
 
 (2) revise the request for qualifications and thereafter solicit new proposals using the revised request for qualifications; or
 
-(3) request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.095 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
+(3) request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.087 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
 
 (c) The board shall conduct formal interviews with the short list of proposers, but shall not disclose any proprietary or confidential information contained in one proposal to another proposer.
 
@@ -1784,7 +2084,7 @@ The contract between the commissioner and the design-builder selected under subd
 
 (2) revise the request for qualifications and thereafter solicit new proposals using the revised request for qualifications; or
 
-(3) request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.095 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
+(3) request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.087 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
 
 (c) The commissioner shall issue a request for proposals to the selected design-builders. The submitted proposals shall consist of, at a minimum, the following elements:
 
@@ -1826,7 +2126,7 @@ The contract between the commissioner and the design-builder selected under subd
 
 ### History:
 
-2005 c 78 s 7 ; 2006 c 212 art 3 s 1 ; 2013 c 142 art 3 s 21
+2005 c 78 s 7 ; 2006 c 212 art 3 s 1 ; 2013 c 142 art 3 s 21 ; 2014 c 196 art 2 s 15
 
 ## 16C.34 CONSTRUCTION MANAGER AT RISK.
 
@@ -1868,7 +2168,7 @@ In a construction manager at risk selection process, the following shall apply:
 
 (c)(1) The selection committee shall review the proposers' qualifications and create a short list of three to five proposals of construction managers at risk; (2) the commissioner shall issue a request for proposal requiring fee and expense proposals and other information as desired from the short-listed construction managers at risk; (3) the selection committee shall conduct formal interviews with the short-listed construction managers at risk but shall not disclose any proprietary or confidential information contained in one proposal to another proposer; and (4) the selection committee shall recommend the construction manager at risk achieving the highest score on the evaluation criteria as described in subdivision 1, paragraph (b).
 
-(d) The board shall select the primary designer as described in section 16B.33 or in the case of the commissioner, section 16C.08 or 16C.095 .
+(d) The board shall select the primary designer as described in section 16B.33 or in the case of the commissioner, section 16C.08 or 16C.087 .
 
 ### Subd. 3. Construction manager at risk contract.
 
@@ -1886,7 +2186,7 @@ In a construction manager at risk selection process, the following shall apply:
 
 ### History:
 
-2005 c 78 s 8 ; 2013 c 142 art 3 s 22
+2005 c 78 s 8 ; 2013 c 142 art 3 s 22 ; 2014 c 196 art 2 s 15
 
 ## 16C.35 JOB ORDER CONTRACTING.
 
@@ -1929,17 +2229,3 @@ The commissioner in requesting bidding for projects using job order contracting 
 ### History:
 
 2005 c 78 s 9
-
-## 16C.36 REORGANIZATION SERVICES UNDER MASTER CONTRACT.
-
-The commissioner of administration must make available under a master contract program a list of eligible contractors who can assist state agencies in using data analytics to:
-
-(1) accomplish agency reorganization along service rather than functional lines in order to provide more efficient and effective service; and
-
-(2) bring about internal reorganization of management functions in order to flatten the organizational structure by requiring that decisions are made closer to the service needed, eliminating redundancies, and optimizing the span of control ratios to public and private sector industry benchmarks.
-
-The commissioner of administration must report to the legislature by January 15, 2013, and January 15, 2014, on state agency use of eligible contractors under this section, and on improvements in efficiency and effectiveness, including the contract oversight process, of state services as a result of services provided by contractors.
-
-### History:
-
-2012 c 220 s 1
