@@ -1,7 +1,5 @@
 ### CHAPTER 2. TERRITORIAL DIVISIONS
 
-NOTE: The legislative districts in sections 2.043 to 2.703 , with the exception of those in sections 2.444 and 2.448 , and congressional districts in sections 2.742 to 2.812 are superseded by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
-
 Section | Headnote
 
 COUNTIES
@@ -641,8 +639,6 @@ CONGRESSIONAL DISTRICTS
 2.82 | [Repealed, 2 Ex1961 c 2 s 10 ]
 
 2.91 | REDISTRICTING PLANS.
-
-NOTE: The legislative districts in sections 2.043 to 2.703 , with the exception of those in sections 2.444 and 2.448 , and congressional districts in sections 2.742 to 2.812 are superseded by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
 
 ## COUNTIES
 
@@ -1521,8 +1517,6 @@ The state of Minnesota is divided into eight congressional districts, each of wh
 ### History:
 
 2 Ex1961 c 2 s 1
-
-NOTE: The congressional districts in section 2.742 to 2.812 are set by the order of the Minnesota Special Redistricting Panel in Zachman v. Kiffmeyer, No. CO-01-160 (March 19, 2002).
 
 2.74 [Repealed, 2 Ex1961 c 2 s 10 ]
 
