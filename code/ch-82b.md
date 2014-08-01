@@ -12,9 +12,9 @@ Section | Headnote
 
 82B.04 | RESPONSIBILITY FOR AGENTS.
 
-82B.05 | REAL ESTATE APPRAISER ADVISORY BOARD.
+82B.05 | Subdivisions renumbered, repealed, or no longer in effect
 
-82B.06 | POWERS OF THE BOARD.
+82B.06 | [Repealed, 2014 c 286 art 5 s 5 ]
 
 82B.07 | POWERS OF THE COMMISSIONER.
 
@@ -31,6 +31,8 @@ Section | Headnote
 82B.095 | APPRAISER QUALIFICATION COMPONENTS.
 
 82B.10 | EXAMINATIONS.
+
+82B.105 | RECIPROCITY.
 
 82B.11 | CLASSES OF LICENSE.
 
@@ -110,9 +112,9 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 "Appraiser Qualifications Board" means the independent board of the Appraisal Foundation responsible for promulgation of qualification criteria for licensure of real estate appraisers authorized to conduct appraisals on federally related transactions, and for issuing or endorsing a uniform state real estate appraiser qualification examination.
 
-### Subd. 10. Board.
+### Subd. 10.
 
-"Board" means the Real Estate Appraisal Advisory Board established under section 82B.05 .
+[Repealed, 2014 c 286 art 5 s 5 ]
 
 ### Subd. 11. Certified general real property appraiser.
 
@@ -262,65 +264,37 @@ A real estate appraiser is responsible for the acts of persons acting on the app
 
 1989 c 341 art 1 s 4
 
-## 82B.05 REAL ESTATE APPRAISER ADVISORY BOARD.
+## 82B.05
 
-### Subdivision 1. Members.
+### Subdivision 1.
 
-The Real Estate Appraiser Advisory Board consists of nine members appointed by the commissioner of commerce. Three of the members must be consumers of appraisal services, of whom one member must be employed in the financial lending industry, and six must be real estate appraisers who are currently licensed in good standing, of whom three members must be certified residential real property appraisers and three members must be certified general real property appraisers. At least one member of the board must be certified by the Appraisal Qualification Board of the Appraisal Foundation to teach the Uniform Standards of Professional Appraisal Practice. Each of the three categories of members must include at least one member who lives or works outside of the seven-county metropolitan area. The board is governed by section 15.0575 .
+[Repealed, 2014 c 286 art 5 s 5 ]
 
 ### Subd. 2.
 
 [Repealed, 1991 c 97 s 17 ]
 
-### Subd. 3. Terms.
+### Subd. 3.
 
-The term of office for members is three years.
-
-Upon expiration of their terms, members of the board shall continue to hold office until the appointment and qualification of their successors. No person may serve as a member of the board for more than two consecutive terms. The commissioner may remove a member for cause.
+[Repealed, 2014 c 286 art 5 s 5 ]
 
 ### Subd. 4.
 
 [Repealed by amendment, 2010 c 384 s 80 ]
 
-### Subd. 5. Conduct of meetings.
+### Subd. 5.
 
-Places of regular board meetings must be decided by the vote of members. Written notice must be given to each member of the time and place of each meeting of the board at least ten days before the scheduled date of regular board meetings. The board shall establish procedures for emergency board meetings and other operational procedures, subject to the approval of the commissioner.
+[Repealed, 2014 c 286 art 5 s 5 ]
 
-The members of the board shall elect a chair to preside at board meetings, a vice-chair, and a secretary from among the members.
+### Subd. 6.
 
-A quorum of the board is five members.
+[Repealed, 2014 c 286 art 5 s 5 ]
 
-The board shall meet at least once every three months as determined by a majority vote of the members or a call of the commissioner.
+### Subd. 7.
 
-### Subd. 6. Compensation.
+[Repealed, 2014 c 286 art 5 s 5 ]
 
-Each member of the board is entitled to a per diem allowance of $35 for each meeting of the board at which the member is present and for each day or substantial part of a day actually spent in the conduct of the business of the board, plus all appropriate expenses unless a greater amount is authorized by section 15.0575 .
-
-### Subd. 7. Enforcement data.
-
-The commissioner shall, on a regular basis, provide the board with the commissioner's public enforcement data.
-
-### History:
-
-1989 c 341 art 1 s 5 ; 1991 c 97 s 3 ; 1992 c 363 art 1 s 2 ; 1993 c 309 s 24 ,31; 2001 c 161 s 16 ; 1Sp2005 c 1 art 4 s 7 ,8; 2009 c 63 s 62 ; 2010 c 347 art 6 s 5 -7; 2010 c 384 s 80
-
-## 82B.06 POWERS OF THE BOARD.
-
-The board shall make recommendations to the commissioner as the commissioner requests or at the board's own initiative on:
-
-(1) rules with respect to each category of licensed real estate appraiser, the type of educational experience, appraisal experience, and equivalent experience that will meet the requirements of this chapter;
-
-(2) examination specifications for each category of licensed real estate appraiser, to assist in providing or obtaining appropriate examination questions and answers, and procedures for grading examinations;
-
-(3) rules with respect to each category of licensed real estate appraiser, the continuing education requirements for the renewal of licensing that will meet the requirements provided in this chapter;
-
-(4) periodic review of the standards for the development and communication of real estate appraisals provided in this chapter and rules explaining and interpreting the standards; and
-
-(5) other matters necessary in carrying out the provisions of this chapter.
-
-### History:
-
-1989 c 341 art 1 s 6 ; 2010 c 347 art 6 s 8 ; 2010 c 384 s 81
+82B.06 [Repealed, 2014 c 286 art 5 s 5 ]
 
 ## 82B.07 POWERS OF THE COMMISSIONER.
 
@@ -386,8 +360,6 @@ An applicant must be at least 18 years of age when making application.
 
 (d) This subdivision applies to an applicant for an initial license or a renewal license.
 
-[See Note.]
-
 ### Subd. 3. Application for license; contents.
 
 (a) An applicant for a license must apply in writing upon forms prescribed by the commissioner. Each application must be signed and sworn to by the applicant and must be accompanied by the license fee required by this chapter.
@@ -446,8 +418,6 @@ If a license lapses or becomes ineffective due to the licensee's failure to time
 
 1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52 ; 2013 c 135 art 3 s 9
 
-NOTE: Subdivision 2a, as added by Laws 2013, chapter 135, article 3, section 9, is effective January 1, 2015, and applies to persons applying for a license pursuant to Minnesota Statutes, chapter 82B, on or after that date who were not previously fingerprinted in compliance with the terms of subdivision 2a. Laws 2013, chapter 135, article 3, section 9, the effective date.
-
 ## 82B.09 FEES.
 
 ### Subdivision 1. Amounts.
@@ -496,11 +466,11 @@ In addition to the fees required for licensure under this section, the commissio
 
 (a) A certified residential real property appraiser or a certified general real property appraiser, in good standing, may engage a trainee real property appraiser to assist in the performance of real estate appraisals, provided that the certified residential real property appraiser or a certified general real property appraiser:
 
-(1) has been licensed in good standing as either a certified residential real property appraiser or a certified general real property appraiser for a total of at least three years;
+(1) has been licensed in good standing as either a certified residential real property appraiser or a certified general real property appraiser for the three-year period immediately preceding the individual's application to become a supervisor;
 
-(2) has completed a course that is specifically oriented to the requirements and responsibilities of supervisory appraisers and trainee appraisers;
+(2) has completed a six-hour course, approved in advance by the commissioner and provided by an education provider approved by the commissioner, that is specifically oriented to the requirements and responsibilities of supervisory appraisers and trainee appraisers. A course approved by the commissioner for the purposes of this section must be given the course title "Minnesota Supervisor/Trainee Appraiser Course";
 
-(3) has not been the subject of any license or certificate suspension or revocation or has not been prohibited from supervising activities in this state or any other state within the previous two years;
+(3) has not been the subject of any license or certificate suspension or revocation or has not been prohibited from supervising activities in this state or any other state within the three years immediately preceding the individual's application to become a supervisor;
 
 (4) has no more than three trainee real property appraisers working under supervision at any one time;
 
@@ -524,7 +494,7 @@ In addition to the fees required for licensure under this section, the commissio
 
 ### History:
 
-2009 c 178 art 1 s 54 ; 2013 c 135 art 3 s 10
+2009 c 178 art 1 s 54 ; 2013 c 135 art 3 s 10 ; 2014 c 198 art 1 s 3
 
 ## 82B.095 APPRAISER QUALIFICATION COMPONENTS.
 
@@ -558,8 +528,6 @@ Qualifications for all levels of licensing must conform to the Real Property Qua
 
 (g) An applicant must complete the applicable education prerequisites in section 82B.13 and the experience requirements in section 82B.14 before the applicant takes the examination required under this section.
 
-[See Note.]
-
 ### Subd. 2. Reexaminations.
 
 An examination must be required before renewal of a license that has been suspended, or before the issuance of a license to a person whose license has been ineffective for a period of two years. No reexamination is required of an individual who has failed to renew an existing license because of absence from the state while on active duty with the armed services of the United States of America.
@@ -580,9 +548,9 @@ Except as provided in subdivision 2, no examination is required for the renewal 
 
 No applicant may take an examination if a license as a real estate appraiser has been revoked in this or another state within two years of the date of the application.
 
-### Subd. 7. Reciprocity.
+### Subd. 7.
 
-This section may be waived by the commissioner for individuals of other jurisdictions if: (1) a written reciprocal licensing agreement is in effect between the commissioner and the licensing officials of that jurisdiction, (2) the individual is licensed in that jurisdiction, and (3) the licensing requirements of that jurisdiction are substantially similar to the provisions of this chapter.
+[Repealed, 2014 c 198 art 1 s 11 ]
 
 ### Subd. 8. Fees.
 
@@ -596,7 +564,13 @@ The commissioner must not accept the scores of a person who has cheated on an ex
 
 1989 c 341 art 1 s 10 ; 2005 c 100 s 10 ; 2009 c 63 s 68 ; 2013 c 135 art 3 s 12
 
-NOTE: The amendment to subdivision 1 by Laws 2013, chapter 135, article 3, section 12, is effective January 1, 2015, and applies to an applicant for a license on or after that date. Laws 2013, chapter 135, article 3, section 12, the effective date.
+## 82B.105 RECIPROCITY.
+
+The education, experience, and examination requirements of this chapter may be waived by the commissioner for individuals of other jurisdictions if: (1) the individual is licensed in another jurisdiction and is listed in good standing on the National Registry maintained by the Appraisal Subcommittee, and (2) the licensing requirements of that jurisdiction are substantially similar to the provisions of this chapter.
+
+### History:
+
+2014 c 198 art 1 s 4
 
 ## 82B.11 CLASSES OF LICENSE.
 
@@ -672,7 +646,7 @@ An original license as a licensed real estate appraiser must be issued to a pers
 
 (1) at least 75 hours of prelicense courses approved by the commissioner. Fifteen of the 75 hours must include successful completion of the 15-hour national USPAP course; and
 
-(2) in addition to the required hours under clause (1), a course that is specifically oriented to the requirements and responsibilities of supervisory appraisers and trainee appraisers.
+(2) in addition to the required hours under clause (1), a six-hour course that is specifically oriented to the requirements and responsibilities of supervisory appraisers and trainee appraisers. A course approved by the commissioner for the purposes of this subdivision must be given the course title "Minnesota Supervisor/Trainee Appraiser Course." This course must not be counted toward qualifying education to upgrade to a higher level appraiser license.
 
 (b) All qualifying education must be completed within the five-year period prior to the date of submission of a trainee real property appraiser license application.
 
@@ -700,8 +674,6 @@ As a prerequisite for licensing as a certified residential real property apprais
 
 (2) a bachelor's degree or higher from an accredited college or university.
 
-[See Note.]
-
 ### Subd. 5. Certified general real property appraiser.
 
 As a prerequisite for licensing as a certified general real property appraiser, an applicant must present evidence satisfactory to the commissioner that the person has successfully completed:
@@ -709,8 +681,6 @@ As a prerequisite for licensing as a certified general real property appraiser, 
 (1) at least 300 hours of prelicense courses approved by the commissioner, with particular emphasis on the appraisal of nonresidential properties. Fifteen of the 300 hours must include successful completion of the 15-hour national USPAP course; and
 
 (2) a bachelor's degree or higher from an accredited college or university.
-
-[See Note.]
 
 ### Subd. 6. All appraiser license levels.
 
@@ -814,15 +784,13 @@ It is the responsibility of students to record the qualifying education they hav
 
 ### History:
 
-1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71; 2011 c 108 s 46 ; 2013 c 135 art 3 s 13 -17
-
-NOTE: The amendments to subdivisions 4 and 5 by Laws 2013, chapter 135, article 3, sections 15 and 16, are effective January 1, 2015, and apply to an applicant for a license on or after that date. Laws 2013, chapter 135, article 3, sections 15 and 16, the effective dates.
+1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71; 2011 c 108 s 46 ; 2013 c 135 art 3 s 13 -17; 2014 c 198 art 1 s 5
 
 ## 82B.135 COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
 
 ### Subdivision 1. Submitting to commissioner.
 
-An applicant for a real estate appraiser license must submit to the commissioner, along with an application for licensure, a copy of the course completion certificate for all required prelicensing education coursework applicable to the class of license sought.
+An applicant for a real estate appraiser license must submit to the commissioner, along with an application for licensure and in a manner prescribed by the commissioner, evidence that the applicant has completed all required prelicensing education coursework applicable to the class of license sought.
 
 ### Subd. 2. Forms.
 
@@ -834,7 +802,7 @@ Students are responsible for maintaining copies of course completion certificate
 
 ### History:
 
-2009 c 63 s 72
+2009 c 63 s 72 ; 2014 c 198 art 1 s 6
 
 ## 82B.14 EXPERIENCE REQUIREMENT.
 
@@ -906,13 +874,17 @@ No license may be issued under this chapter to a corporation, partnership, firm,
 
 ### Subdivision 1. License renewals.
 
-(a) A licensed real estate appraiser must present evidence satisfactory to the commissioner of having met the continuing education requirements of this chapter before the commissioner renews a license.
+(a) The commissioner must determine that a licensed real estate appraiser has met the continuing education requirements of this chapter before the commissioner renews a license. This determination must be based on, for a resident appraiser, course completion records uploaded electronically in a manner prescribed by the commissioner and, for a nonresident appraiser, course completion records presented by electronic transmission or uploaded electronically in a manner prescribed by the commissioner.
 
 The basic continuing education requirement for renewal of a license is the completion by the applicant either as a student or as an instructor, during the immediately preceding term of licensing, of at least 30 classroom hours of instruction in courses or seminars that have received the approval of the commissioner. Classroom hour credit must not be accepted for courses of less than two hours. As part of the continuing education requirements of this section, the commissioner must require that all real estate appraisers successfully complete the seven-hour national USPAP update course every two years. If the applicant's immediately preceding term of licensing consisted of six or more months, but fewer than 24 months, the applicant must provide evidence of completion of 15 hours of instruction during the license period. The credit hours required under this section may be credited to a person for distance education courses that meet Appraiser Qualifications Board criteria. An approved prelicense education course may be taken for continuing education credit.
 
 (b) The 15-hour USPAP course cannot be used to satisfy the requirement to complete the seven-hour national USPAP update course every two years.
 
-(c) Notwithstanding section 326.56, subdivision 2 , a licensed real estate appraiser returning from active military duty may be placed in active status for a period of up to 90 days pending completion of all continuing education requirements.
+### Subd. 1a. Deferral.
+
+(a) Deferrals may not be granted to appraisers, except in the case of individuals returning from active military duty, or individuals impacted by a state-declared or federally declared disaster. The commissioner may allow appraisers returning from active military duty to be placed in active status for a period of up to 90 days pending completion of all continuing education requirements. The commissioner may allow appraisers impacted by a state-declared or federally declared disaster that occurs within 90 days before the end of the continuing education cycle to remain or be placed in active status for a period of up to 90 days after the end of the appraiser's continuing education cycle, pending completion of all continuing education requirements.
+
+(b) This subdivision supersedes any conflicting provision in section 326.56 , subdivision 2.
 
 ### Subd. 2. Rules.
 
@@ -924,7 +896,7 @@ The basic continuing education requirement for renewal of a license is the compl
 
 ### Subd. 3. Reinstatements.
 
-A license as a real estate appraiser that has been revoked as a result of disciplinary action by the commissioner may not be reinstated unless the applicant presents evidence of completion of the continuing education required by this chapter. This requirement may not be imposed upon an applicant for reinstatement who has been required to successfully complete the examination for real estate appraiser as a condition to reinstatement of a license.
+A license as a real estate appraiser that has been suspended for less than two years as a result of disciplinary action by the commissioner may not be reinstated unless the applicant presents evidence of completion of the continuing education required by this chapter. This requirement may not be imposed upon an applicant for reinstatement who has been required to successfully complete the current experience, education, and examination requirements for real estate appraiser licensure as a condition to reinstatement of a license.
 
 ### Subd. 4. Renewal of accreditation.
 
@@ -932,7 +904,7 @@ The commissioner is authorized to establish a procedure for renewal of course ac
 
 ### History:
 
-1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74
+1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9
 
 ## 82B.195 STANDARDS OF CONDUCT.
 
