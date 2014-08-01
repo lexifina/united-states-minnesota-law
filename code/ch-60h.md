@@ -22,7 +22,7 @@ Section | Headnote
 
 ## 60H.01 SHORT TITLE.
 
-This chapter may be cited as the Managing General Agents Act.
+This chapter may be cited as the "Managing General Agents Act."
 
 ### History:
 
