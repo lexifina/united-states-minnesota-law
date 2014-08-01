@@ -48,7 +48,9 @@ Each of the terms defined in this section, for the purposes of this chapter has 
 
 ### Subd. 1a. Actuarial equivalent.
 
-"Actuarial equivalent" means the condition of one allowance or benefit having an equal actuarial present value to another allowance or benefit, determined by the actuary retained under section 356.214 as of a given date at a specified age with each actuarial present value based on the mortality table applicable for the plan and approved under section 356.215, subdivision 18 , and using the applicable preretirement or postretirement interest rate assumption specified in section 356.215, subdivision 8 .
+(a) "Actuarial equivalent" means the condition of one allowance or benefit having an equal actuarial present value to another allowance or benefit, determined by the actuary retained under section 356.214 as of a given date at a specified age with each actuarial present value based on the mortality table applicable for the plan and approved under section 356.215, subdivision 18 , and using the applicable preretirement or postretirement interest rate assumption specified in section 356.215, subdivision 8 .
+
+(b) For purposes of computing a joint and survivor annuity, the postretirement interest rate assumption specified in section 356.461 must be used, rather than the postretirement interest rate specified in section 356.215, subdivision 8 .
 
 ### Subd. 1b. Average monthly salary.
 
@@ -114,7 +116,7 @@ Each of the terms defined in this section, for the purposes of this chapter has 
 
 ### History:
 
-1965 c 896 s 1 ; 1974 c 445 s 1 ; 1975 c 368 s 1 ,2; 1978 c 796 s 1 ,2; 1981 c 224 s 2 ,3,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; art 16 s 1,2; 1995 c 186 s 1 ; 2006 c 271 art 10 s 1 -11
+1965 c 896 s 1 ; 1974 c 445 s 1 ; 1975 c 368 s 1 ,2; 1978 c 796 s 1 ,2; 1981 c 224 s 2 ,3,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; art 16 s 1,2; 1995 c 186 s 1 ; 2006 c 271 art 10 s 1 -11; 2014 c 296 art 4 s 1
 
 ## 3A.011 ADMINISTRATION OF PLANS.
 
