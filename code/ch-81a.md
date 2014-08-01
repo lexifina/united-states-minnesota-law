@@ -16,7 +16,7 @@ Section | Headnote
 
 81A.07 | SUSPENSION, REVOCATION, OR REFUSAL TO RENEW REGISTRATION.
 
-81A.08 | TEMPORARY REGISTRATION.
+81A.08 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 81A.09 | REGISTRATION AND RENEWAL FEES.
 
@@ -36,7 +36,7 @@ Section | Headnote
 
 81A.17 | ADMINISTRATIVE PENALTY.
 
-81A.18 | UNIFORMITY OF APPLICATION AND CONSTRUCTION.
+81A.18 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 81A.19 | ELECTRONIC SIGNATURES IN GLOBAL AND NATIONAL COMMERCE ACT.
 
@@ -272,13 +272,7 @@ The commissioner may deny, suspend, revoke, or refuse to renew a certificate of 
 
 2002 c 332 s 7
 
-## 81A.08 TEMPORARY REGISTRATION.
-
-The commissioner may issue a temporary certificate of registration while an application for registration or renewal of registration is pending.
-
-### History:
-
-2002 c 332 s 8
+81A.08 [Repealed, 2014 c 222 art 1 s 58 ]
 
 ## 81A.09 REGISTRATION AND RENEWAL FEES.
 
@@ -466,13 +460,7 @@ The commissioner may assess a civil penalty against an athlete agent not to exce
 
 2002 c 332 s 17
 
-## 81A.18 UNIFORMITY OF APPLICATION AND CONSTRUCTION.
-
-In applying and construing this uniform act, consideration must be given to the need to promote uniformity of the law with respect to its subject matter among states that enact it.
-
-### History:
-
-2002 c 332 s 18
+81A.18 [Repealed, 2014 c 222 art 1 s 58 ]
 
 ## 81A.19 ELECTRONIC SIGNATURES IN GLOBAL AND NATIONAL COMMERCE ACT.
 
