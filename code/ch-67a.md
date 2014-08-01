@@ -100,7 +100,7 @@ MUTUAL REINSURANCE OR GUARANTY ASSOCIATIONS
 
 67A.42 | WITHDRAWAL BY MEMBERS.
 
-67A.43 | COMMISSIONER OF COMMERCE.
+67A.43 | COMMISSIONER'S POWERS AND DUTIES.
 
 DEFINITIONS
 
@@ -688,7 +688,7 @@ Any member of the association may withdraw from membership upon giving 90 days' 
 
 1967 c 395 art 8 s 42
 
-## 67A.43 COMMISSIONER OF COMMERCE.
+## 67A.43 COMMISSIONER'S POWERS AND DUTIES.
 
 ### Subdivision 1. To have supervision.
 
