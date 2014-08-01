@@ -130,19 +130,19 @@ An individual who became a program participant as a minor assumes responsibility
 
 (c) The Office of the Secretary of State shall forward all mail sent to the designated address to the proper program participants.
 
-(d) If a program participant has notified a person in writing, on a form prescribed by the program, that the individual is a program participant and of the requirements of this section, the person must not knowingly disclose the program participant's name, home address, work address, or school address, unless the person to whom the address is disclosed also lives, works, or goes to school at the address disclosed, or the participant has provided written consent to disclosure of the participant's name, home address, work address, or school address for the purpose for which the disclosure will be made. This paragraph does not apply to records of the judicial branch governed by rules adopted by the Supreme Court.
+(d) If a program participant has notified a person in writing, on a form prescribed by the program, that the individual is a program participant and of the requirements of this section, the person must not knowingly disclose the program participant's name, home address, work address, or school address, unless the person to whom the address is disclosed also lives, works, or goes to school at the address disclosed, or the participant has provided written consent to disclosure of the participant's name, home address, work address, or school address for the purpose for which the disclosure will be made. This paragraph does not apply to records of the judicial branch governed by rules adopted by the Supreme Court or government entities governed by section 13.045 .
 
 ### History:
 
-2006 c 242 s 5 ; 2013 c 76 s 4
+2006 c 242 s 5 ; 2013 c 76 s 4 ; 2014 c 173 s 1
 
 ## 5B.06 VOTING BY PROGRAM PARTICIPANT; ABSENTEE BALLOT.
 
-A program participant who is otherwise eligible to vote may register with the secretary of state as a permanent absentee voter. Notwithstanding section 203B.04 , subdivision 5, the secretary of state is not required to send an absentee ballot application prior to each election to a program participant registered as a permanent absentee voter under this section. As soon as practicable before each election, the secretary of state shall determine the precinct in which the residential address of the program participant is located and shall request from and receive from the county auditor or other election official the ballot for that precinct and shall forward the absentee ballot to the program participant with the other materials for absentee balloting as required by Minnesota law. The program participant shall complete the ballot and return it to the secretary of state, who shall review the ballot in the manner provided by section 203B.24. If the ballot and ballot materials comply with the requirements of that section, the ballot must be certified by the secretary of state as the ballot of a program participant, and must be forwarded to the appropriate electoral jurisdiction for tabulation along with all other ballots. The name and address of a program participant must not be listed in the statewide voter registration system.
+A program participant who is otherwise eligible to vote may register with the secretary of state as a permanent absentee voter. Notwithstanding section 203B.04 , subdivision 5, the secretary of state is not required to send an absentee ballot application prior to each election to a program participant registered as a permanent absentee voter under this section. As soon as practicable before each election, the secretary of state shall determine the precinct in which the residential address of the program participant is located and shall request from and receive from the county auditor or other election official the ballot for that precinct and shall forward the absentee ballot to the program participant with the other materials for absentee balloting as required by Minnesota law. The program participant shall complete the ballot and return it to the secretary of state, who shall review the ballot in the manner provided by section 203B.121 , subdivision 2. If the ballot and ballot materials comply with the requirements of that section, the ballot must be certified by the secretary of state as the ballot of a program participant, and must be forwarded to the appropriate electoral jurisdiction for tabulation along with all other ballots. The name and address of a program participant must not be listed in the statewide voter registration system.
 
 ### History:
 
-2006 c 242 s 6 ; 2013 c 131 art 1 s 1
+2006 c 242 s 6 ; 2013 c 131 art 1 s 1 ; 2014 c 264 s 1
 
 ## 5B.07 DATA CLASSIFICATION.
 
