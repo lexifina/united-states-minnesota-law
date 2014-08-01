@@ -40,8 +40,6 @@ This chapter may be cited as the "Minnesota Health Plan Market Rules."
 
 2013 c 84 art 2 s 2 ,17
 
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 2, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
-
 ## 62K.02 PURPOSE AND SCOPE.
 
 ### Subdivision 1. Purpose.
@@ -166,9 +164,7 @@ The commissioner of commerce shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 7 ; 2013 c 108 art 1 s 67
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 7, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 7 ,17; 2013 c 108 art 1 s 67
 
 ## 62K.07 INFORMATION DISCLOSURES.
 
@@ -198,9 +194,7 @@ NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 7, is 
 
 ### History:
 
-2013 c 84 art 2 s 8 ; 2013 c 108 art 1 s 67
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 8, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 8 ,17; 2013 c 108 art 1 s 67
 
 ## 62K.08 MARKETING STANDARDS.
 
@@ -246,9 +240,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 10 ; 2013 c 108 art 1 s 67
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 10, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 10 ,17; 2013 c 108 art 1 s 67
 
 ## 62K.10 GEOGRAPHIC ACCESSIBILITY; PROVIDER NETWORK ADEQUACY.
 
@@ -306,9 +298,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 11
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 11, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 11 ,17
 
 ## 62K.11 BALANCE BILLING PROHIBITED.
 
@@ -354,9 +344,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 13
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 13, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 13 ,17
 
 ## 62K.13 SERVICE AREA REQUIREMENTS.
 
@@ -368,9 +356,7 @@ NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 13, is
 
 ### History:
 
-2013 c 84 art 2 s 14
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 14, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 14 ,17
 
 ## 62K.14 LIMITED-SCOPE PEDIATRIC DENTAL PLANS.
 
@@ -388,9 +374,7 @@ NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 14, is
 
 ### History:
 
-2013 c 84 art 2 s 15
-
-NOTE: Paragraphs (a) and (b) are effective for health plans and dental plans that are offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 15, the effective date.
+2013 c 84 art 2 s 15 ,17
 
 ## 62K.15 ANNUAL OPEN ENROLLMENT PERIODS.
 
@@ -402,6 +386,4 @@ NOTE: Paragraphs (a) and (b) are effective for health plans and dental plans tha
 
 ### History:
 
-2013 c 84 art 2 s 16 ; 2013 c 108 art 1 s 67
-
-NOTE: This section, as added by Laws 2013, chapter 84, article 2, section 16, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+2013 c 84 art 2 s 16 ,17; 2013 c 108 art 1 s 67
