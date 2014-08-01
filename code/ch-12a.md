@@ -50,7 +50,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 2. Appropriation.
 
-"Appropriation" means an appropriation provided in law specifically to implement this chapter.
+"Appropriation" means an appropriation provided in law specifically to implement this chapter, including but not limited to a statutory appropriation to provide the required cost-share for federal disaster assistance under section 12.221 .
 
 ### Subd. 3. Commissioner.
 
@@ -64,9 +64,17 @@ The definitions in this section apply to this chapter.
 
 "Disaster area" means the area of Minnesota included in a presidential declaration of major disaster whether included in the original declaration or added later by federal government action.
 
+### Subd. 6. Local government.
+
+"Local government" has the meaning given in section 12.03, subdivision 5d .
+
+### Subd. 7. Nonfederal share.
+
+"Nonfederal share" means that portion of total FEMA Public Assistance Program costs that is no more than 25 percent and is not eligible for FEMA reimbursement.
+
 ### History:
 
-2008 c 247 s 2
+2008 c 247 s 2 ; 2014 c 312 art 7 s 5 -7
 
 ## 12A.03 STATE ASSISTANCE.
 
@@ -80,7 +88,7 @@ State assistance under this chapter may be made available for relief in a disast
 
 ### Subd. 3. Nonduplication of federal assistance.
 
-State assistance may not duplicate or supplement eligible FEMA Public Assistance Program assistance. For eligible Public Assistance Program costs, any state matching money made available for that assistance must be disbursed by the Department of Public Safety to a state agency, local political subdivision, Indian tribe, or other applicant. State assistance distributed by a state agency, other than the Department of Public Safety, to a political subdivision or other applicant for disaster costs that are eligible for FEMA Public Assistance Program assistance constitutes an advance of funds. Such advances must be repaid to the applicable state agency when the applicant has received the FEMA Public Assistance Program assistance, and whatever state matching money may be made available for that assistance, from the Department of Public Safety.
+State assistance may not duplicate or supplement eligible FEMA Public Assistance Program assistance. For eligible Public Assistance Program costs, any state cost-share money made available for that assistance must be disbursed by the Department of Public Safety to a state agency, local government, or other applicant. State assistance distributed by a state agency, other than the Department of Public Safety, to a local government or other applicant for disaster costs that are eligible for FEMA Public Assistance Program assistance constitutes an advance of funds. Such advances must be repaid to the applicable state agency when the applicant has received the FEMA Public Assistance Program assistance, and whatever state cost-share money may be made available for that assistance, from the Department of Public Safety.
 
 ### Subd. 4. Reporting.
 
@@ -92,7 +100,7 @@ Unused general fund money appropriated for a project or program in this chapter 
 
 ### History:
 
-2008 c 247 s 3 ; 2009 c 101 art 2 s 109
+2008 c 247 s 3 ; 2009 c 101 art 2 s 109 ; 2014 c 312 art 7 s 8
 
 ## 12A.04 AGRICULTURE.
 
@@ -304,9 +312,9 @@ For the purposes of this section, criteria, limitations, and repayment requireme
 
 ## 12A.15 PUBLIC SAFETY.
 
-### Subdivision 1. State match for federal assistance.
+### Subdivision 1. State cost-share for federal assistance.
 
-State appropriations may be used for payment of the state match for federal disaster assistance to state agencies. If authorized in law, state appropriations may be used to pay all or a portion of the local share of the match for federal funds for political subdivisions under section 12.221 . An appropriation from the bond proceeds fund may be used to fund federal match obligations for publicly owned capital improvement projects resulting from the receipt of federal disaster assistance.
+State appropriations may be used to pay 100 percent of the nonfederal share for state agencies and local governments under section 12.221 . An appropriation from the bond proceeds fund may be used as cost-share for federal disaster assistance for publicly owned capital improvement projects.
 
 ### Subd. 2. Grants for debris removal.
 
@@ -322,7 +330,7 @@ State and federal disaster assistance distributed by the commissioner of public 
 
 ### History:
 
-2008 c 247 s 15 ; 2009 c 93 art 2 s 15 ; 2011 c 67 s 10
+2008 c 247 s 15 ; 2009 c 93 art 2 s 15 ; 2011 c 67 s 10 ; 2014 c 312 art 7 s 9
 
 ## 12A.16 TRANSPORTATION.
 
@@ -348,8 +356,16 @@ The commissioner, in consultation with the commissioner of public safety, must d
 
 ### Subd. 5. Waivers authorized.
 
-The requirements of section 174.50, subdivisions 5 , 6, 6a, and 7, are waived for grants under subdivision 3.
+The requirements of section 174.50, subdivisions 5 to 7, are waived for grants under subdivision 3.
+
+[See Note.]
 
 ### History:
 
-2008 c 247 s 16 ; 2011 c 67 s 11
+2008 c 247 s 16 ; 2011 c 67 s 11 ; 2014 c 227 art 2 s 1 ; 2014 c 295 s 14
+
+NOTE: Subdivision 5 was also amended by Laws 2014, chapter 227, article 2, section 1, to read as follows:
+
+### "Subd. 5. Waivers authorized.
+
+The requirements of section 174.50, subdivisions 5 , 6, and 7, are waived for grants under subdivision 3."
