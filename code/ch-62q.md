@@ -122,7 +122,7 @@ Section | Headnote
 
 62Q.54 | REFERRALS FOR RESIDENTS OF HEALTH CARE FACILITIES.
 
-62Q.545 | COVERAGE OF PRIVATE DUTY NURSING SERVICES.
+62Q.545 | COVERAGE OF HOME CARE NURSING.
 
 62Q.55 | EMERGENCY SERVICES.
 
@@ -858,11 +858,11 @@ A health plan company shall provide at least 30 days' advance written notice to 
 
 ### Subd. 4. Compliance with other restrictions on rescissions.
 
-Nothing in this section allows rescission if rescission would otherwise be prohibited under section 62A.04, subdivision 2 , clause (2), or 62A.615 .
+Nothing in this section allows rescission if rescission would otherwise be prohibited under section 62A.04, subdivision 2 , clause (2).
 
 ### History:
 
-2013 c 84 art 1 s 71
+2013 c 84 art 1 s 71 ; 2014 c 275 art 1 s 8
 
 ## 62Q.188 FLEXIBLE BENEFITS PLANS.
 
@@ -1312,11 +1312,11 @@ Nothing in this section prohibits a health plan company from providing coverage 
 
 (a) No health plan may exclude or reduce coverage for health care for an enrollee who is otherwise covered under the health plan on the basis that the need for the health care arose out of a suicide or suicide attempt by the enrollee.
 
-(b) For purposes of this section, "health plan" has the meaning given in section 62Q.01, subdivision 3 , but includes the coverages described in section 62A.011 , clauses (4), (6), and (7) through (10).
+(b) For purposes of this section, "health plan" has the meaning given in section 62Q.01, subdivision 3 , but includes the coverages described in section 62A.011 , subdivision 3, clauses (4), (6), and (7) through (10).
 
 ### History:
 
-1Sp2001 c 9 art 9 s 1 ; 2002 c 379 art 1 s 113 ; 2005 c 132 s 16
+1Sp2001 c 9 art 9 s 1 ; 2002 c 379 art 1 s 113 ; 2005 c 132 s 16 ; 2014 c 275 art 1 s 9
 
 ## 62Q.49 ENROLLEE COST SHARING; NEGOTIATED PROVIDER PAYMENTS.
 
@@ -1648,15 +1648,15 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 
 1997 c 225 art 2 s 45
 
-## 62Q.545 COVERAGE OF PRIVATE DUTY NURSING SERVICES.
+## 62Q.545 COVERAGE OF HOME CARE NURSING.
 
-(a) Private duty nursing services, as provided under section 256B.0625, subdivision 7 , with the exception of section 256B.0654, subdivision 4 , shall be covered under a health plan for persons who are concurrently covered by both the health plan and enrolled in medical assistance under chapter 256B.
+(a) Home care nursing services, as provided under section 256B.0625, subdivision 7 , with the exception of section 256B.0654, subdivision 4 , shall be covered under a health plan for persons who are concurrently covered by both the health plan and enrolled in medical assistance under chapter 256B.
 
-(b) For purposes of this section, a period of private duty nursing services may be subject to the co-payment, coinsurance, deductible, or other enrollee cost-sharing requirements that apply under the health plan. Cost-sharing requirements for private duty nursing services must not place a greater financial burden on the insured or enrollee than those requirements applied by the health plan to other similar services or benefits. Nothing in this section is intended to prevent a health plan company from requiring prior authorization by the health plan company for such services as required by section 256B.0625, subdivision 7 , or use of contracted providers under the applicable provisions of the health plan.
+(b) For purposes of this section, a period of home care nursing services may be subject to the co-payment, coinsurance, deductible, or other enrollee cost-sharing requirements that apply under the health plan. Cost-sharing requirements for home care nursing services must not place a greater financial burden on the insured or enrollee than those requirements applied by the health plan to other similar services or benefits. Nothing in this section is intended to prevent a health plan company from requiring prior authorization by the health plan company for such services as required by section 256B.0625, subdivision 7 , or use of contracted providers under the applicable provisions of the health plan.
 
 ### History:
 
-1Sp2010 c 1 art 19 s 1
+1Sp2010 c 1 art 19 s 1 ; 2014 c 291 art 9 s 5
 
 ## 62Q.55 EMERGENCY SERVICES.
 
