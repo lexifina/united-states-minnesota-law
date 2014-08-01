@@ -22,6 +22,8 @@ Section | Headnote
 
 28A.0752 | DELEGATION OF POWERS AND DUTIES.
 
+28A.0753 | ENFORCEMENT OF LAWS BY COMMISSIONER.
+
 28A.08 | LICENSE FEES; PENALTIES.
 
 28A.081 | CERTIFICATE FEES.
@@ -43,6 +45,8 @@ Section | Headnote
 28A.14 | TRANSFER OF BUSINESS.
 
 28A.15 | EXCLUSIONS.
+
+28A.151 | FARMERS' MARKET OR COMMUNITY EVENT; FOOD PRODUCT SAMPLING AND DEMONSTRATION.
 
 28A.16 | PERSONS SELLING LIQUOR.
 
@@ -148,13 +152,13 @@ All persons required to have a license under section 28A.04 shall be classified 
 
 (b) Wholesale food handlers are persons who sell to others for resale. A person who handles food in job lots (jobbers) is included in this classification.
 
-(c) Wholesale food processors or manufacturers are persons who process or manufacture raw materials and other food ingredients into food items, or who reprocess food items, or who package food for sale to others for resale, or who commercially slaughter animals or poultry. Included herein are persons who can, extract, ferment, distill, pickle, bake, freeze, dry, smoke, grind, mix, stuff, pack, bottle, recondition, or otherwise treat or preserve food for sale to others for resale, cold storage warehouse operators as defined in section 28.01, subdivision 3 , salvage food processors as defined in section 31.495, subdivision 1 , dairy plants as defined in section 32.01, subdivision 6 , and nonresident manufacturers of frozen foods as described in section 32.59 .
+(c) Wholesale food processors or manufacturers are persons who process or manufacture raw materials and other food ingredients into food items, or who reprocess food items, or who package food for sale to others for resale, or who commercially slaughter animals or poultry. Included herein are persons who can, extract, ferment, distill, pickle, bake, freeze, dry, smoke, grind, mix, stuff, pack, bottle, recondition, or otherwise treat or preserve food for sale to others for resale, cold storage warehouse operators as defined in section 28.01, subdivision 3 , salvage food processors as defined in section 31.495, subdivision 1 , and dairy plants as defined in section 32.01, subdivision 6 .
 
 (d) A food broker is a person who buys and sells food and who negotiates between a buyer and a seller of food, but who at no time has custody of the food being bought and sold.
 
 ### History:
 
-1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1 ; 2008 c 297 art 1 s 11
+1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1 ; 2008 c 297 art 1 s 11 ; 2014 c 181 s 5
 
 ## 28A.06 EXTENT OF LICENSE.
 
@@ -196,15 +200,15 @@ Prior to the issuance or renewal of any license herein, the commissioner may cau
 
 ## 28A.0752 DELEGATION OF POWERS AND DUTIES.
 
-### Subdivision 1. Agreements to perform duties of the commissioner.
+### Subdivision 1. Agreements to perform duties of commissioner.
 
-(a) Agreements to delegate licensing and inspection duties pertaining to retail grocery or convenience stores shall include licensing, inspection, reporting, and enforcement duties authorized under sections 17.04 , 29.21 , 29.23 , 29.235 , 29.236 , 29.237 , 29.24 , 29.25 , 29.26 , 29.27 , 30.003 , 30.01 , 30.099 , 30.103 , 30.104 , 30.15 , 30.19 , 30.49 , 30.55 , 30.56 , 30.57 , 30.58 , and 30.59 , appropriate sections of the Minnesota Food Law, chapters 31 and 34A, and applicable Minnesota food rules.
+(a) Agreements to delegate licensing and inspection duties pertaining to retail grocery or convenience stores shall include licensing, inspection, reporting, and enforcement duties authorized under sections 17.04 , 29.21 , 29.23 , 29.235 , 29.236 , 29.237 , 29.24 , 29.25 , 29.26 , 29.27 , and 30.49 , appropriate sections of the Minnesota Food Law, chapters 31 and 34A, and applicable Minnesota food rules.
 
 (b) Agreements are subject to subdivision 3.
 
 (c) This subdivision does not affect agreements entered into under section 28A.075 or current cooperative agreements which base inspections and licensing responsibility on the firm's most predominant mode of business.
 
-### Subd. 2. Agreements to perform duties of the commissioner.
+### Subd. 2. Approval of agreements.
 
 An agreement to delegate licensing and inspection of retail food handlers that are grocery or convenience stores to a local board of health must be approved by the commissioner and is subject to subdivision 3.
 
@@ -230,7 +234,25 @@ An agreement to delegate licensing and inspection of retail food handlers that a
 
 ### History:
 
-1999 c 231 s 51 ; 1Sp2001 c 2 s 45 ; 2013 c 125 art 1 s 13
+1999 c 231 s 51 ; 1Sp2001 c 2 s 45 ; 2013 c 125 art 1 s 13 ; 2014 c 181 s 6
+
+## 28A.0753 ENFORCEMENT OF LAWS BY COMMISSIONER.
+
+### Subdivision 1. Actions commenced; forfeiture of license; annulment of corporate existence.
+
+The commissioner is authorized, if upon investigation the commissioner is satisfied that the laws of the state, relative to any laws placed within the commissioner's jurisdiction, have been violated, to cause to be instituted, in the commissioner's own name as commissioner or in the name of the state, actions in the proper court, to secure punishment of the guilty party; and, if the party complained against is a corporation, to secure the cancellation of its authority and the annulment of its corporate existence, if a domestic corporation; or, if a foreign corporation, the forfeiture of its license to do business in this state.
+
+### Subd. 2. Reports to prosecuting officers.
+
+If, after an investigation, it appears to the commissioner that the laws of this state have been violated in any respect, the commissioner shall present all available information bearing upon such apparent violation to the proper law enforcing or prosecuting officer of the state or of the United States.
+
+### Subd. 3. Food manufacturer, processor, or distributor; licensing, preemption by state.
+
+When a food manufacturer, processor, or distributor is licensed by the commissioner of agriculture, the food manufacturer, processor or distributor is exempt from the licensing requirements of any municipal corporation or subdivision of state government, except for licensing requirements which may be imposed by the municipal corporation or subdivision of state government in which the manufacturer, processor, or distributor locates a plant. All delivery equipment used by such a food manufacturer, processor or distributor is included within the meaning of this section, whether owned or operated, independently contracted, or contracted with a common carrier approved by the commissioner of agriculture. This delivery equipment is exempt from licensing by any municipal corporation or subdivision of state government except for those requirements which may be imposed by the municipal corporation or subdivision of state government in which the equipment is principally located. Delivery equipment approved by the commissioner of agriculture shall carry, at all times, a certificate of approval for the purposes for which the equipment is utilized. Nothing in this section is intended to permit the enactment of an ordinance regulating an activity where the state has preempted the field.
+
+### History:
+
+( 6025 , 6244 ) 1919 c 444 s 3 ; Ex1919 c 47 s 4 ; 1921 c 78 s 3 ; 1923 c 261 s 3 ; 1967 c 756 s 1 ; 1986 c 444 ; 2014 c 181 s 13
 
 ## 28A.08 LICENSE FEES; PENALTIES.
 
@@ -256,7 +278,7 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
  | (c) Having $50,001 to $250,000 gross sales or service for the immediately previous license or fiscal year |  | $155 | $ 51 | $102
 
- | (d) Having $250,001 to $1,000,000 gross sales or service for the immediately previous license or fiscal year |  | $276 | $ 91 | $ 182
+ | (d) Having $250,001 to $1,000,000 gross sales or service for the immediately previous license or fiscal year |  | $276 | $ 91 | $182
 
  | (e) Having $1,000,001 to $5,000,000 gross sales or service for the immediately previous license or fiscal year |  | $799 | $264 | $527
 
@@ -346,15 +368,13 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
 7. | Wholesale food manufacturer having the permission of the commissioner to use the name Minnesota Farmstead cheese |  | $ 30 | $ 10 | $ 15
 
-8. | Nonresident frozen dairy manufacturer |  | $200 | $ 50 | $ 75
+8. | Wholesale food manufacturer processing less than 700,000 pounds per year of raw milk |  | $ 30 | $ 10 | $ 15
 
-9. | Wholesale food manufacturer processing less than 700,000 pounds per year of raw milk |  | $ 30 | $ 10 | $ 15
-
-10. | A milk marketing organization without facilities for processing or manufacturing that purchases milk from milk producers for delivery to a licensed wholesale food processor or manufacturer |  | $ 50 | $ 15 | $ 25
+9. | A milk marketing organization without facilities for processing or manufacturing that purchases milk from milk producers for delivery to a licensed wholesale food processor or manufacturer |  | $ 50 | $ 15 | $ 25
 
 ### History:
 
-1971 c 339 s 8 ; 1975 c 412 s 12 ; 1977 c 114 s 2 ; 1981 c 356 s 266 ; 1983 c 293 s 53 ; 1987 c 396 art 11 s 4 ; 1991 c 254 art 3 s 15 ; 1992 c 513 art 2 s 17 ; 1995 c 220 s 43 ; 1996 c 407 s 19 ; 1997 c 216 s 53 ; 1999 c 59 s 2 ; 1999 c 231 s 52 ; 2003 c 128 art 3 s 28 ; 2008 c 297 art 1 s 12
+1971 c 339 s 8 ; 1975 c 412 s 12 ; 1977 c 114 s 2 ; 1981 c 356 s 266 ; 1983 c 293 s 53 ; 1987 c 396 art 11 s 4 ; 1991 c 254 art 3 s 15 ; 1992 c 513 art 2 s 17 ; 1995 c 220 s 43 ; 1996 c 407 s 19 ; 1997 c 216 s 53 ; 1999 c 59 s 2 ; 1999 c 231 s 52 ; 2003 c 128 art 3 s 28 ; 2008 c 297 art 1 s 12 ; 2014 c 181 s 7
 
 ## 28A.081 CERTIFICATE FEES.
 
@@ -456,7 +476,7 @@ All such licenses shall be issued for a period of one year and shall be posted o
 
 ## 28A.11 ADJUSTMENTS.
 
-The commissioner shall make appropriate license fee adjustments for up to one year from July 1, 1971 for persons required to be licensed hereunder, who hold validly issued licenses as of the date of this act under the provisions of law amended or repealed herein. The commissioner may also make appropriate license fee adjustments for licensees changing their classification under section 28A.05 prior to the expiration date of their current license.
+The commissioner shall make appropriate license fee adjustments for up to one year from July 1, 1971, for persons required to be licensed hereunder, who hold validly issued licenses as of the date of this act under the provisions of law amended or repealed herein. The commissioner may also make appropriate license fee adjustments for licensees changing their classification under section 28A.05 prior to the expiration date of their current license.
 
 ### History:
 
@@ -540,6 +560,58 @@ An individual who prepares and sells food that is not potentially hazardous food
 
 1971 c 339 s 15 ; 1974 c 2 s 2 -4; 1975 c 412 s 13 ; 1980 c 509 s 17 ; 1985 c 237 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 384 art 2 s 7 ; 1992 c 602 s 1 ,2; 1996 c 407 s 21 -23; 1996 c 451 art 4 s 70 ; 2002 c 383 s 1 ; 2004 c 254 s 5 ; 2006 c 265 s 2
 
+## 28A.151 FARMERS' MARKET OR COMMUNITY EVENT; FOOD PRODUCT SAMPLING AND DEMONSTRATION.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given them.
+
+(b) "Farmers' market" means an association of three or more persons who assemble at a defined location that is open to the public for the purpose of selling directly to the consumer the products of a farm or garden occupied and cultivated by the person selling the product.
+
+(c) "Food product sampling" means distributing to individuals at a farmers' market or community event, for promotional or educational purposes, small portions of a food item that include as a main ingredient a product sold by the vendor at the farmers' market or community event. For purposes of this subdivision, "small portion" means a portion that is no more than three ounces of food or beverage.
+
+(d) "Food product demonstration" means cooking or preparing food products to distribute to individuals at a farmers' market or community event for promotional or educational purposes.
+
+### Subd. 2. Food sampling and demonstration.
+
+The licensing provisions of sections 28A.01 to 28A.16 shall not apply to persons engaged in food product sampling or food product demonstrations.
+
+### Subd. 3. Food required to be provided at no cost.
+
+Food provided through food product sampling or food product demonstrations must be provided at no cost to the individual.
+
+### Subd. 4. Regulatory authority oversight.
+
+Any person conducting food product sampling or food product demonstrations shall provide to the regulatory authority upon request the following information related to the food product sampling or food product demonstration conducted by the person:
+
+(1) the source of the food used in the sampling or demonstration and whether or not the food was produced at the person's farm or garden;
+
+(2) the type and volume of food to be served, held, prepared, packaged, or otherwise provided for human consumption;
+
+(3) the equipment used to serve, hold, prepare, package, or otherwise provide food for human consumption;
+
+(4) the time period and location of the food product sampling or food product demonstration;
+
+(5) the availability of facilities for hand washing by persons conducting the food product sampling or food product demonstrations;
+
+(6) information on facilities available for ware washing of multiuse utensils and equipment;
+
+(7) the available source of water; and
+
+(8) methods of liquid and solid waste disposal.
+
+### Subd. 5. Food safety and equipment standards.
+
+Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules, parts 4626.1855 , items B to O, Q, and R; and 4626.0330 .
+
+### Subd. 6. Definition exception.
+
+The definition of farmers' market in subdivision 1, paragraph (b), does not prohibit a farmers' market association from establishing a definition of farmers' market that applies to its membership that is more restrictive than the definition in subdivision 1, paragraph (b).
+
+### History:
+
+2014 c 163 s 1
+
 ## 28A.16 PERSONS SELLING LIQUOR.
 
 The provisions of the Minnesota consolidated food licensing law, sections 28A.01 to 28A.16 and acts amendatory thereto, shall not apply to persons licensed to sell 3.2 percent malt liquor "on-sale" as provided in section 340A.403 , or to persons licensed to sell intoxicating liquors "on-sale" or "off-sale" as provided in sections 340A.404 to 340A.407 , provided that these persons sell only ice manufactured and packaged by another, or bottled or canned soft drinks and prepacked candy at retail.
@@ -622,8 +694,8 @@ The task force shall:
 
 ### Subd. 6. Expiration.
 
-Notwithstanding section 15.059, subdivision 5 , this section expires June 30, 2017.
+This section expires June 30, 2017.
 
 ### History:
 
-2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7
+2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4
