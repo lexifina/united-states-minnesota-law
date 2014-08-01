@@ -1290,7 +1290,7 @@ After August 1, 2003, a company may elect to apply its provisions to annuity con
 
 ### Subdivision 1. Citation.
 
-This section shall be known as the Standard Valuation Law.
+This section shall be known as the "Standard Valuation Law."
 
 ### Subd. 2. Valuation of reserves.
 
@@ -1842,6 +1842,8 @@ As used in this subdivision, the term "custodian bank" means a bank or trust com
 
 (d) Where an investment is not evidenced by a certificate, except as provided in paragraph (b), adequate evidence of the company's investment shall be obtained from the issuer or its transfer or recording agent and retained by the company, a custodian bank, or clearing corporation. Adequate evidence, for purposes of this section, shall mean a written receipt or other verification issued by the depository or issuer or a custodian bank which shows that the investment is held for the company. Transfers of ownership of investments held as described in paragraphs (a)(3), (b), and (c) may be evidenced by bookkeeping entry on the books of the issuer of the investment or its transfer or recording agent or the clearing corporation without physical delivery of certificates, if any, evidencing the company's investment.
 
+(e) Investments or cash posted as collateral or variation margin (other than initial margin amounts) in connection with qualified financial contracts, as defined in section 60B.03, subdivision 22 , are not subject to this subdivision.
+
 ### Subd. 2. Lending of securities.
 
 A company may loan securities held by it under this chapter to a broker-dealer registered under the Securities and Exchange Act of 1934 or to a bank which is a member of the Federal Reserve System, under the following conditions:
@@ -1866,7 +1868,7 @@ No officer, director, or member of any committee passing on investments shall bo
 
 ### History:
 
-1969 c 494 s 18 ; 1981 c 211 s 35 ; 1982 c 555 s 4 ; 1986 c 313 s 3 ; 1986 c 444 ; 1994 c 485 s 25 ; 2011 c 61 s 5
+1969 c 494 s 18 ; 1981 c 211 s 35 ; 1982 c 555 s 4 ; 1986 c 313 s 3 ; 1986 c 444 ; 1994 c 485 s 25 ; 2011 c 61 s 5 ; 2014 c 198 art 4 s 6
 
 ## 61A.283 ADMITTED ASSETS.
 
@@ -2338,39 +2340,39 @@ Policy or contract number |  | Insured birthdate
 
 . |  | .
 
- | The proposed policy or contract is: | 
+ | The proposed policy or contract is: |  | 
 
- | . | $ .
+ | . |  | $ .
 
- | type of policy- or contract-generic name | face amount
-
- | .
-
- | signature of applicant | date
+ | type of policy- or contract-generic name |  | face amount
 
  | .
 
- | address of applicant . city . | state
-
- | I certify that this form was given to and completed by | 
+ | signature of applicant |  | date
 
  | .
 
- | (applicant-please print or type)
+ | address of applicant | city | state
+
+ | I certify that this form was given to and completed by
+
+ | .
+
+ | (applicant-please print or type) | 
 
  | prior to taking an application and that I am leaving a signed copy for the applicant.
 
  | .
 
- | agent's signature | date
+ | agent's signature |  | date
 
  | .
 
- | address
+ |  | address | 
 
  | .
 
- | city | state
+ |  | city | state
 
 Note important statement on reverse side
 
