@@ -12,7 +12,7 @@ FISHING HABITAT
 
 97C.007 | NORTHERN PIKE EXPERIMENTAL AND SPECIAL MANAGEMENT WATERS.
 
-97C.011 | MUSKELLUNGE LAKES.
+97C.011 | [Repealed, 2014 c 290 s 70 ]
 
 97C.015 | [Repealed, 2005 c 146 s 52 ]
 
@@ -134,11 +134,13 @@ FISHING METHODS
 
 97C.415 | TROUT AND SALMON.
 
-97C.417 | REPORTING ASIAN CARP.
+97C.417 | REPORTING INVASIVE CARP.
 
 MINNOWS
 
 97C.501 | MINNOW LICENSES REQUIRED.
+
+97C.502 | MINNOWS AND LEECHES; INVASIVE SPECIES TRAINING REQUIRED.
 
 97C.505 | MINNOWS.
 
@@ -186,7 +188,7 @@ NETTING AND COMMERCIAL FISHING
 
 97C.825 | LAKE OF THE WOODS AND RAINY LAKE FISHING.
 
-97C.827 | LAKE OF THE WOODS; COMMERCIAL FISHING OF ROUGH FISH.
+97C.827 | [Repealed, 2014 c 290 s 70 ]
 
 97C.831 | NAMAKAN AND SAND POINT LAKES; COMMERCIAL FISHING.
 
@@ -286,31 +288,7 @@ The combined number of lakes designated for northern pike under sections 97C.001
 
 1Sp2011 c 2 art 5 s 55
 
-## 97C.011 MUSKELLUNGE LAKES.
-
-(a) The commissioner may, after preparing a statement of need and reasonableness and holding a public meeting, designate waters with muskellunge as muskellunge waters.
-
-(b) The commissioner may prescribe rules for each designated muskellunge waters that:
-
-(1) restrict spearing from a dark house;
-
-(2) restrict angling from a dark house;
-
-(3) limit the open season to take fish;
-
-(4) limit the size of fish that may be kept; and
-
-(5) limit the number of each species of fish that may be kept.
-
-(c) The commissioner must give notice and hold a hearing before adopting rules under this subdivision. The rules must have a termination date and may only be extended upon a showing by the commissioner, at a hearing, that the muskellunge population in the designated waters has been enhanced.
-
-(d) The provisions of section 97C.385, subdivision 1 , requiring the angling season on a lake to be closed in proportion to the spearing season do not apply to designated muskellunge lakes.
-
-(e) The commissioner, in designating a muskellunge water on lakes wholly or partially within an Indian reservation, may not designate a whole lake larger than 29,775 acres in surface area, except that sensitive areas of lakes larger than 29,775 acres may be designated if clause (a) is complied with.
-
-### History:
-
-1986 c 386 art 3 s 3 ; 1988 c 714 s 2
+97C.011 [Repealed, 2014 c 290 s 70 ]
 
 97C.015 [Repealed, 2005 c 146 s 52 ]
 
@@ -544,9 +522,9 @@ A person may conduct a fishing contest without a permit from the commissioner if
 
 (b) By March 1, 2011, the commissioner shall develop a best practices certification program for fishing contest organizers to ensure the proper handling and release of fish.
 
-### Subd. 5. Ice fishing contest in conjunction with raffle.
+### Subd. 5.
 
-An organization that is permitted under this section and licensed by the lawful Gambling Control Board to conduct raffles may conduct a raffle in conjunction with an ice fishing contest. The organization may sell a combined ticket for a single price for the ice fishing contest and raffle, provided that the combined ticket states in at least eight-point type the amount of the price that applies to the ice fishing contest and the amount that applies to the raffle. All other provisions of sections 349.11 to 349.23 apply to the raffle.
+[Repealed, 2014 c 290 s 70 ]
 
 ### Subd. 6. Permit application process.
 
@@ -858,8 +836,6 @@ Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person
 
 (2) possess trout or salmon taken in the state by angling.
 
-[See Note.]
-
 ### Subd. 2. Exception.
 
 A trout and salmon stamp validation is not required to take fish by angling or to possess trout and salmon if:
@@ -874,13 +850,9 @@ A trout and salmon stamp validation is not required to take fish by angling or t
 
 (3) the person has a valid license issued under section 97A.441, subdivision 1 , 2, 3, 4, or 5.
 
-[See Note.]
-
 ### History:
 
 1986 c 386 art 3 s 23 ; 1988 c 437 s 5 ; 1995 c 220 s 90 ; 1Sp1995 c 1 s 34 ; 1996 c 410 s 44 ; 1997 c 216 s 88 ; 1Sp2001 c 2 s 119 ; 2002 c 323 s 16 ; 2012 c 277 art 2 s 32 ,33,38
-
-NOTE: The amendments to subdivisions 1 and 2 by Laws 2012, chapter 277, article 2, sections 32 and 33, are effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97C.311 LAKE SUPERIOR FISHING GUIDE LICENSE.
 
@@ -1446,9 +1418,9 @@ The commissioner may prescribe, by rule, the method of taking and possessing sal
 
 1986 c 386 art 3 s 45 ; 1991 c 259 s 23
 
-## 97C.417 REPORTING ASIAN CARP.
+## 97C.417 REPORTING INVASIVE CARP.
 
-A person who takes any of the following Asian carp species must report the type of carp taken to the commissioner within seven days of taking:
+A person who takes any of the following invasive carp species must report the type of carp taken to the commissioner within seven days of taking:
 
 (1) grass carp (Ctenopharyngodon idella);
 
@@ -1458,7 +1430,7 @@ A person who takes any of the following Asian carp species must report the type 
 
 ### History:
 
-2007 c 131 art 1 s 50
+2007 c 131 art 1 s 50 ; 2014 c 289 s 48
 
 ## MINNOWS
 
@@ -1493,6 +1465,26 @@ A resident under age 18 may take leeches, sell leeches at retail, and transport 
 ### History:
 
 1986 c 386 art 3 s 46 ; 1990 c 502 s 4 ; 1997 c 216 s 89 ; 2000 c 495 s 42 ,43; 2004 c 255 s 39
+
+## 97C.502 MINNOWS AND LEECHES; INVASIVE SPECIES TRAINING REQUIRED.
+
+### Subdivision 1. Minnows; invasive species training required.
+
+A minnow dealer, and each person working under the minnow dealer's license, must annually satisfactorily complete aquatic invasive species-related training provided by the commissioner before taking, selling, or transporting for sale minnows within the state.
+
+### Subd. 2. Training certification required.
+
+Minnow dealers, and each person working under the minnow dealer's license, must have a valid invasive species training certification in possession while taking, selling, or transporting for sale minnows within the state. A person who only sells minnows for the licensed minnow dealer at a retail location is not required to have a training certification.
+
+### Subd. 3. Leeches; invasive species training required.
+
+A resident under age 18 must annually satisfactorily complete aquatic invasive species-related training provided by the commissioner before taking, selling, or transporting for sale leeches within the state. A resident under age 18 must have a valid invasive species training certification in possession while taking, selling, or transporting for sale leeches within the state.
+
+### History:
+
+2014 c 290 s 54
+
+NOTE: This section, as added by Laws 2014, chapter 290, section 54, is effective March 1, 2015. Laws 2014, chapter 290, section 54, the effective date.
 
 ## 97C.505 MINNOWS.
 
@@ -1582,8 +1574,6 @@ A person may not bring live minnows into the state except as provided in this se
 
 Live minnows used for feeding fish at a licensed private fish hatchery or aquatic farm must be obtained within the state. Dead minnows may be imported for feeding hatchery or aquatic farm fish according to section 97C.341 , paragraph (d).
 
-[See Note.]
-
 ### Subd. 5. Special permits.
 
 (a) The commissioner may issue a special permit, without a fee, to allow a person with a private fish hatchery license, which private fish hatchery has been designated as a containment facility under section 17.4982, subdivision 8 , to import live minnows from other states for export. A containment facility for the purposes of this section applies to live minnows imported for later export and does not need to comply with section 17.4982, subdivision 8 , clause (4). The permit shall include conditions necessary to avoid spreading aquatic invasive species and fish pathogens. Permits shall not be issued to containment facilities located within a 25-year floodplain.
@@ -1597,8 +1587,6 @@ Live minnows used for feeding fish at a licensed private fish hatchery or aquati
 ### History:
 
 1986 c 386 art 3 s 49 ; 1988 c 588 s 13 ; 1993 c 226 s 17 ,18; 1993 c 269 s 27 ; 2008 c 307 s 17 -19; 2012 c 277 art 1 s 76 -78
-
-NOTE: The amendment to subdivision 4 by Laws 2012, chapter 277, article 1, section 77, is effective July 1, 2013. Laws 2012, chapter 277, article 1, section 77, the effective date.
 
 ## 97C.521 TRANSPORTATION OF CARP FINGERLINGS PROHIBITED.
 
@@ -1994,11 +1982,21 @@ The commissioner shall consult with representatives of the Inland Commercial Fis
 
 ## 97C.821 POSSESSION, SALE, AND TRANSPORTATION OF COMMERCIAL FISH.
 
-Subject to the applicable provisions of the game and fish laws, fish taken under commercial fishing licenses may be possessed in any quantity, bought, sold, and transported at any time. Commercial fishing licensees may transport their catch live to holding facilities, if the licensee has exclusive control of the facilities. Commercial fishing licensees may harvest fish from their holding facilities at any time with their licensed gear. The commissioner may prohibit the transport of live fish taken under a commercial fishing license from waters that contain nonnative species, are designated as infested waters, or are infected with any certifiable disease.
+### Subdivision 1. Transporting and holding commercial fish.
+
+Subject to the applicable provisions of the game and fish laws, fish taken under commercial fishing licenses may be possessed in any quantity, bought, sold, and transported at any time. Commercial fishing licensees may transport their catch live to holding facilities, if the licensee has exclusive control of the facilities. Licensees must annually provide the legal description and verification of exclusive control on forms provided by the commissioner with the license application. Commercial fishing licensees may harvest fish from their holding facilities at any time with their licensed gear. The commissioner may prohibit the transport of live fish taken under a commercial fishing license from waters that contain nonnative species, are listed as infested waters, or are infected with any certifiable disease.
+
+### Subd. 2. Invasive species certification.
+
+(a) A commercial fishing licensee, and each apprentice working under the licensee's commercial fishing license, must annually complete invasive species training provided by the commissioner and pass an examination to qualify to take, sell, or transport commercial fish within the state.
+
+(b) A commercial fishing licensee, and each apprentice working under the licensee's commercial fishing license, must have a valid invasive species training certification in possession while taking, selling, or transporting commercial fish within the state.
 
 ### History:
 
-1986 c 386 art 3 s 64 ; 1Sp1995 c 1 s 44 ; 2004 c 243 s 38 ; 2008 c 307 s 20
+1986 c 386 art 3 s 64 ; 1Sp1995 c 1 s 44 ; 2004 c 243 s 38 ; 2008 c 307 s 20 ; 2014 c 289 s 49 ; 2014 c 290 s 55
+
+NOTE: The amendment to this section by Laws 2014, chapter 290, section 55, is effective March 1, 2015. Laws 2014, chapter 290, section 55, the effective date.
 
 ## 97C.825 LAKE OF THE WOODS AND RAINY LAKE FISHING.
 
@@ -2062,19 +2060,7 @@ The commissioner may require a person licensed to take fish for commercial purpo
 
 1985 c 248 s 70 ; 1986 c 386 art 3 s 65 ; 1991 c 259 s 23 ; 2005 c 146 s 48
 
-## 97C.827 LAKE OF THE WOODS; COMMERCIAL FISHING OF ROUGH FISH.
-
-### Subdivision 1. Promotion.
-
-The commissioner shall promote and encourage taking rough fish from Lake of the Woods.
-
-### Subd. 2. Issuance of licenses.
-
-The commissioner shall issue commercial fishing licenses to take rough fish on Lake of the Woods. The issuance of the commercial fishing licenses may not be restricted because a person holds other licenses under the game and fish laws or operates particular kinds of businesses.
-
-### History:
-
-1990 c 502 s 6
+97C.827 [Repealed, 2014 c 290 s 70 ]
 
 ## 97C.831 NAMAKAN AND SAND POINT LAKES; COMMERCIAL FISHING.
 
