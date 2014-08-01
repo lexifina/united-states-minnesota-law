@@ -54,7 +54,7 @@ Section | Headnote
 
 80C.22 | COMMISSIONER'S DUTIES.
 
-80C.30 | BURGLAR ALARM FRANCHISES.
+80C.30 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 ## 80C.01 DEFINITIONS.
 
@@ -752,10 +752,4 @@ Orders of the commissioner shall be served by mailing a copy thereof by mail to 
 
 1973 c 612 s 22 ; 1980 c 516 s 2 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1993 c 372 s 3
 
-## 80C.30 BURGLAR ALARM FRANCHISES.
-
-A manufacturer of a burglar alarm product having been sold to a distributor in this state for at least five years may establish itself as a franchisor as provided in this section. Such franchisor may require a distributor to begin paying an annual franchise fee and/or a sign up fee for operations within this state provided the manufacturer gives an existing nonfranchised distributor ten years' notice of intent to establish a franchisor/franchisee relationship and grants an automatic extension of the existing distributor contractual arrangement during the notice period. The manufacturer may not establish any business in this state in competition with the distributor during the notice period. A manufacturer terminating an existing burglar alarm distributor contract in this state must wait ten years before opening a distributorship in this state.
-
-### History:
-
-1988 c 561 s 2
+80C.30 [Repealed, 2014 c 222 art 1 s 58 ]
