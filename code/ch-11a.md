@@ -470,9 +470,11 @@ Notwithstanding provisions of section 11A.12 , the income of the permanent schoo
 
 (a) The purpose of the supplemental investment fund is to provide an investment vehicle for the assets of various public retirement plans and funds.
 
-(b) The fund consists of eight investment accounts: an income share account, a growth share account, an international share account, a money market account, a fixed interest account, a bond market account, a common stock index account, and a volunteer firefighter account.
+(b) The state board shall determine and make available investment accounts within the supplemental investment fund. These accounts shall include an appropriate array of diversified investment options for participants of the public retirement plans under subdivision 5.
 
-(c) The supplemental investment fund is a continuation of the supplemental retirement fund in existence on January 1, 1980.
+(c) The assets of the supplemental investment fund must be invested by the state board in types of investments permitted under section 11A.24 .
+
+(d) The state board shall make available a volunteer firefighter account for the voluntary statewide lump-sum volunteer firefighter retirement plan under section 353G.02 .
 
 ### Subd. 2. Assets.
 
@@ -486,17 +488,9 @@ Notwithstanding provisions of section 11A.12 , the income of the permanent schoo
 
 The supplemental investment fund shall be managed by the state board.
 
-### Subd. 4. Investment.
+### Subd. 4.
 
-The assets of the supplemental investment fund must be invested by the state board subject to section 11A.24 ; provided, however, that:
-
-(1) the bond market account and the money market account must be invested entirely in debt obligations;
-
-(2) the growth share account and the common stock index account may be invested entirely in corporate stocks;
-
-(3) the international share account may be invested entirely in international stocks; and
-
-(4) the fixed interest account may be invested in guaranteed investment contracts and debt obligations.
+[Repealed, 2014 c 296 art 13 s 28 ]
 
 ### Subd. 5. Participating public retirement plans or funds.
 
@@ -516,7 +510,9 @@ The state board shall redeem shares in the investment account or accounts on the
 
 ### Subd. 9. Valuation of investment shares.
 
-The value of investment shares in the income share account, the growth share account, the international share account, the bond market account, and the common stock index account must be determined by dividing the total market value of the securities constituting the respective account by the total number of shares then outstanding in the investment account. The value of investment shares in the money market account and the fixed interest account is $1 a share. Terms as to withdrawal schedules will be agreed upon by the public retirement fund and the state board.
+(a) The value of shares for each investment account, excluding a money market account, must be determined by dividing the total market value of the securities constituting the respective account by the total number of shares then outstanding in the investment account.
+
+(b) The value of shares in a money market account must be $1 a share.
 
 ### Subd. 10. Certifications for investment and requests for redemption.
 
@@ -554,7 +550,7 @@ The state board shall transmit sufficient copies of the prospectus to each publi
 
 ### History:
 
-1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2
+1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2; 2014 c 296 art 13 s 1 ,2
 
 11A.18 [Repealed, 2009 c 169 art 1 s 77 ]
 
