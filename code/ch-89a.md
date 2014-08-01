@@ -20,9 +20,11 @@ Section | Headnote
 
 89A.09 | INTERAGENCY INFORMATION COOPERATIVE.
 
-89A.10 | CONTINUING EDUCATION; CERTIFICATION.
+89A.10 | CONTINUING EDUCATION.
 
-89A.11 | REPEALER.
+89A.105 | IMPLEMENTATION.
+
+89A.11 | SUNSET.
 
 ## 89A.01 DEFINITIONS.
 
@@ -60,7 +62,7 @@ Unless the language or context clearly indicates that a different meaning is int
 
 ### Subd. 9. Landscape.
 
-"Landscape" means a heterogenous land area composed of interacting sustainable forest resources that are defined by natural features and socially defined attributes.
+"Landscape" means a heterogeneous land area composed of interacting sustainable forest resources that are defined by natural features and socially defined attributes.
 
 ### Subd. 10. Landscape-level.
 
@@ -94,21 +96,21 @@ It is the policy of the state to:
 
 (2) encourage cooperation and collaboration between public and private sectors in the management of the state's forest resources;
 
-(3) recognize and consider forest resource issues, concerns, and impacts at the site and landscape levels; and
+(3) recognize and consider forest resource issues, concerns, and impacts at the site level and landscape level; and
 
-(4) recognize the broad array of perspectives regarding the management, use, and protection of the state's forest resources, and establish processes and mechanisms that seek and incorporate these perspectives in the planning and management of the state's forest resources.
+(4) recognize the broad array of perspectives regarding the management, use, and protection of the state's forest resources, and establish and maintain processes and mechanisms that seek and incorporate these perspectives in the planning and management of the state's forest resources.
 
 Nothing in this chapter abolishes, repeals, or negates any existing authorities related to managing and protecting the state's forest resources.
 
 ### History:
 
-1995 c 220 s 79 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 115 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108
+1995 c 220 s 79 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 115 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 289 s 31
 
 ## 89A.03 MINNESOTA FOREST RESOURCES COUNCIL.
 
 ### Subdivision 1. Membership.
 
-The governor must appoint a chair and 15 other members to the Minnesota Forest Resources Council. The Indian Affairs Council will appoint one additional member. When making appointments to the council, the governor must appoint knowledgeable individuals with an understanding of state forest resource issues who fairly reflect a balance of the various interests in the sustainable management, use, and protection of the state's forest resources in order to achieve the purpose and policies specified in subdivision 2 and section 89A.02 . The council membership appointed by the governor must include the following individuals:
+The governor must appoint a chair and 15 other members to the Minnesota Forest Resources Council. The Indian Affairs Council will appoint one additional member. When making appointments to the council, the governor must appoint knowledgeable individuals with an understanding of state forest resource issues who reflect a balance of the various interests in the sustainable management, use, and protection of the state's forest resources in order to achieve the purpose and policies specified in subdivision 2 and section 89A.02 . The council membership must include the following individuals:
 
 (1) two representatives from organizations representing environmental interests within the state;
 
@@ -124,7 +126,7 @@ The governor must appoint a chair and 15 other members to the Minnesota Forest R
 
 (7) a faculty or researcher of a Minnesota research or higher educational institution;
 
-(8) an owner of nonindustrial, private forest land of 40 acres or more;
+(8) a representative from an association representing family forest woodlands who is an owner of nonindustrial, private forest land of 40 acres or more;
 
 (9) an owner of nonindustrial, private forest land;
 
@@ -132,13 +134,15 @@ The governor must appoint a chair and 15 other members to the Minnesota Forest R
 
 (11) a county land commissioner who is a member of the Minnesota Association of County Land Commissioners;
 
-(12) a representative from the United States Forest Service unit with land management responsibility in Minnesota;
+(12) a representative from the United States Department of Agriculture Forest Service unit with land management responsibility in Minnesota;
 
 (13) a representative from a labor organization with membership having an interest in forest resource issues;
 
-(14) an individual representing a secondary wood products manufacturing organization; and
+(14) an individual representing a secondary wood products manufacturing organization;
 
-(15) a chair.
+(15) a chair; and
+
+(16) an individual representing the Minnesota Indian Affairs Council.
 
 ### Subd. 2. Purpose.
 
@@ -148,7 +152,7 @@ The council must develop recommendations to the governor and to federal, state, 
 
 (2) give equal consideration to the long-term economic, ecological, and social needs and limits of the state's forest resources;
 
-(3) foster the productivity of the state's forests to provide a diversity of sustainable benefits at site-levels and landscape-levels;
+(3) foster the productivity of the state's forests to provide a diversity of sustainable benefits at site levels and landscape levels;
 
 (4) enhance the ability of the state's forest resources to provide future benefits and services;
 
@@ -170,11 +174,11 @@ The council shall employ an executive director who shall have the authority to e
 
 ### Subd. 5. Membership regulation.
 
-Terms, compensation, nomination, appointment, and removal of council members are governed by section 15.059 . Section 15.059, subdivision 5 , does not govern the expiration date of the council.
+Terms, compensation, nomination, appointment, and removal of council members are governed by section 15.059 .
 
-### Subd. 6. Report.
+### Subd. 6. Biennial report.
 
-The council must report to the governor and to the legislative committees and divisions with jurisdiction over environment and natural resource policy and finance by February 1 of each year. The report must describe the progress and accomplishments made by the council during the preceding year.
+The council must report to the governor and to the legislative committees and divisions with jurisdiction over environment and natural resource policy and finance by February 1 of each odd-numbered year. The report must describe the progress and accomplishments made by the council during the preceding two years.
 
 ### Subd. 7.
 
@@ -182,21 +186,21 @@ The council must report to the governor and to the legislative committees and di
 
 ### History:
 
-1995 c 220 s 80 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1998 c 401 s 30 ; 1999 c 231 s 116 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108
+1995 c 220 s 80 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1998 c 401 s 30 ; 1999 c 231 s 116 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 286 art 8 s 8 ; 2014 c 289 s 32 ,33
 
 ## 89A.04 PARTNERSHIP.
 
-It is the policy of the state to encourage forest landowners, forest managers, and loggers to establish a partnership in which the implementation of council recommendations can occur in a timely and coordinated manner across ownerships. The partnership shall serve as a forum for discussing operational implementation issues and problem solving related to forest resources management and planning concerns, and be responsive to the recommendations of the council. This partnership shall also actively foster collaboration and coordination among forest managers and landowners in addressing landscape-level operations and concerns. In fulfilling its responsibilities as identified in this chapter, the partnership may advise the council. Nothing in this section shall imply extra rights or influence for the partnership.
+It is the policy of the state to encourage forest landowners, forest managers, and loggers to maintain a partnership in which the implementation of council recommendations can occur in a timely and coordinated manner across ownerships. The partnership shall serve as a forum for discussing operational implementation issues and problem solving related to forest resources management and planning concerns, and be responsive to the recommendations of the council. This partnership shall also actively foster collaboration and coordination among forest managers, landowners, and loggers in addressing landscape-level operations and concerns. In fulfilling its responsibilities as identified in this chapter, the partnership may advise the council. Nothing in this section shall imply extra rights or influence for the partnership.
 
 ### History:
 
-1995 c 220 s 81 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 117 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108
+1995 c 220 s 81 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 117 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 289 s 34
 
 ## 89A.05 TIMBER HARVESTING AND FOREST MANAGEMENT GUIDELINES.
 
-### Subdivision 1. Development.
+### Subdivision 1. Development and revision.
 
-The council shall coordinate the development of comprehensive timber harvesting and forest management guidelines. The guidelines must address the water, air, soil, biotic, recreational, and aesthetic resources found in forest ecosystems by focusing on those impacts commonly associated with applying site-level forestry practices. The guidelines must reflect a range of practical and sound practices based on the best available scientific information, and be integrated to minimize conflicting recommendations while being easy to understand and implement. By June 30, 2003, the council shall review the guidelines and identify potential revisions. If deemed necessary, the council shall update the guidelines by June 30, 2005. Changes to the guidelines shall be peer reviewed prior to final adoption by the council. By December 1999, the council must undertake a peer review of the recommendations in the forest management guidelines adopted in December 1998 for protecting forest riparian areas and seasonal ponds.
+The council shall coordinate the development and periodic revision of comprehensive timber harvesting and forest management guidelines based on the information derived from forest resources, practices, implementation, and effectiveness monitoring programs, and other information deemed appropriate by the council. The guidelines must address the water, air, soil, biotic, recreational, cultural, and aesthetic resources found in forest ecosystems by focusing on those impacts commonly associated with applying site-level forestry practices. The guidelines must reflect a range of practical and sound practices based on the best available scientific information, and be integrated to minimize conflicting recommendations while being easy to understand and implement. Changes to the guidelines shall be peer reviewed prior to final adoption by the council.
 
 ### Subd. 2. Economic considerations.
 
@@ -206,27 +210,27 @@ Before the implementation of timber harvesting and forest management guidelines,
 
 (2) encourage public resource agencies to provide sustainable, predictable supplies of high-quality forest resource benefits, including timber supplies that are consistent with their multiple mandates and diverse management objectives. These benefits should be provided by public resource agencies in proportion to their forest land's capability to do so.
 
-### Subd. 2a. Review.
+### Subd. 2a.
 
-In reviewing the guidelines, the council must consider information from forest resources, practices, compliance, and effectiveness monitoring programs of the department. The council's recommendations relating to revisions to the forest management guidelines must be subject to peer reviewers appointed by the council. The council must consider recommendations of peer reviewers prior to final adoption of revisions to the guidelines.
+[Repealed, 2014 c 289 s 70 ]
 
 ### Subd. 3. Application.
 
-The timber harvesting and forest management guidelines are voluntary. Prior to their actual use, the council must develop guideline implementation goals for each major forest land ownership category. If the information developed as a result of forest resources, practices, compliance, and effectiveness monitoring programs conducted by the department or other information obtained by the council indicates the implementation goals for the guidelines are not being met and the council determines significant adverse impacts are occurring, the council shall recommend to the governor additional measures to address those impacts. The council must incorporate the recommendations as part of the council's biennial report required by section 89A.03, subdivision 6 .
+The timber harvesting and forest management guidelines are voluntary. The council must develop and periodically assess guideline implementation goals that will sustain forest resources. If the information developed as a result of forest resources, practices, implementation, and effectiveness monitoring programs conducted by the department or other information obtained by the council indicates the implementation goals for the guidelines are not being met and the council determines significant adverse impacts are occurring, the council shall recommend to the governor additional measures to address those impacts. The council must incorporate the recommendations as part of the council's biennial report required by section 89A.03, subdivision 6 .
 
-### Subd. 4. Monitoring riparian forests.
+### Subd. 4.
 
-The commissioner, with program advice from the council, shall accelerate monitoring the extent and condition of riparian forests, the extent to which harvesting occurs within riparian management zones and seasonal ponds, and the use and effectiveness of timber harvesting and forest management guidelines applied in riparian management zones and seasonal ponds. This information shall, to the extent possible, be consistent with the monitoring programs identified in section 89A.07 . Information gathered on riparian forests and timber harvesting in riparian management zones and seasonal ponds as specified in this subdivision shall be presented to the legislature by February 2001 and in subsequent reports required in section 89A.03, subdivision 6 .
+[Repealed, 2014 c 289 s 70 ]
 
 ### History:
 
-1995 c 220 s 82 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 118 ,191; 1Sp2001 c 2 s 151 ; 2002 c 376 s 4 ; 2002 c 379 art 1 s 108
+1995 c 220 s 82 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 118 ,191; 1Sp2001 c 2 s 151 ; 2002 c 376 s 4 ; 2002 c 379 art 1 s 108 ; 2014 c 289 s 35 ,36
 
 ## 89A.06 LANDSCAPE-LEVEL FOREST RESOURCE PLANNING AND COORDINATION.
 
 ### Subdivision 1. Framework.
 
-The council must establish a framework that will enable long-range strategic planning and landscape coordination to occur, to the extent possible, across all forested regions of the state and across all ownerships. The framework must include:
+The council must maintain a framework that will enable long-range strategic planning and coordination to occur, to the extent possible, across all forested regions of the state and across all ownerships. The framework must include:
 
 (1) identification of the landscapes within which long-range strategic planning of forest resources can occur, provided that the landscapes must be delineated based on broadly defined ecological units and existing classification systems, yet recognize existing political and administrative boundaries and planning processes;
 
@@ -236,35 +240,29 @@ The council must establish a framework that will enable long-range strategic pla
 
 ### Subd. 2. Regional forest resource committees.
 
-To foster landscape-based forest resource planning, the council must establish regional forest resource committees. Each regional committee shall:
+To foster landscape-based forest resource planning, the council must maintain regional forest resource committees. Each regional committee shall:
 
 (1) include representative interests in a particular region that are committed to and involved in landscape planning and coordination activities;
 
 (2) serve as a forum for landowners, managers, and representative interests to discuss landscape forest resource issues;
 
-(3) identify and implement an open and public process whereby landscape-based strategic planning of forest resources can occur;
+(3) implement an open and public process whereby landscape-based strategic planning of forest resources can occur;
 
-(4) integrate its report with existing public and private landscape planning efforts in the region;
+(4) integrate its landscape planning efforts with existing public and private land management planning efforts in the region;
 
-(5) facilitate landscape coordination between existing regional landscape planning efforts of land managers, both public and private;
+(5) facilitate landscape coordination between land managers in the region, both public and private;
 
-(6) identify and facilitate opportunities for public participation in existing landscape planning efforts in this region;
+(6) identify and facilitate opportunities for public participation in landscape planning and coordination efforts in the region;
 
-(7) identify sustainable forest resource goals for the landscape and strategies to achieve those goals; and
+(7) identify sustainable forest resource goals for the landscape and objectives to achieve those goals;
 
-(8) provide a regional perspective to the council with respect to council activities.
+(8) periodically recommend that the council undertake revisions of the region's landscape plan; and
 
-### Subd. 2a. Regional forest committee reporting.
+(9) provide regional perspectives to the council with respect to council activities.
 
-The council must report annually on the activities and progress made by the regional forest committees established under subdivision 2, including the following:
+### Subd. 2a.
 
-(1) by December 1, 1999, the regional committee for the council's northeast landscape will complete the identification of draft desired future outcomes, key issues, and strategies for the landscape;
-
-(2) by July 1, 2000, the council will complete assessments for the council's north central and southeast landscape regions;
-
-(3) by July 1, 2001, the regional committees for the north central and southeast landscapes will complete draft desired future outcomes, key issues, and strategies for their respective landscapes; and
-
-(4) by June 30, 2002, all remaining landscape regions must complete assessments and by June 30, 2003, desired future outcomes and strategies for all remaining regions except the northern, east central, metropolitan, and prairie regions. By June 30, 2004, the northern region must complete desired future outcomes and strategies, and by June 30, 2005, the east central region must complete desired future outcomes and strategies.
+[Repealed, 2014 c 289 s 70 ]
 
 ### Subd. 3. Regional committee officers and staff.
 
@@ -272,69 +270,71 @@ The council chair may appoint a chair from the regional committee participants. 
 
 ### Subd. 4. Report.
 
-Each regional committee must report to the council its work activities and accomplishments.
+By November 1 of each even-numbered year, each regional committee must report to the council its work activities and accomplishments.
 
 ### History:
 
-1995 c 220 s 83 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 119 ,191; 1Sp2001 c 2 s 102 ,151; 2002 c 376 s 5 ; 2002 c 379 art 1 s 108
+1995 c 220 s 83 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 119 ,191; 1Sp2001 c 2 s 102 ,151; 2002 c 376 s 5 ; 2002 c 379 art 1 s 108 ; 2014 c 289 s 37 -39
 
 ## 89A.07 MONITORING.
 
 ### Subdivision 1. Forest resource monitoring.
 
-The commissioner shall establish a program for monitoring broad trends and conditions in the state's forest resources at statewide, landscape, and site levels. The council shall provide oversight and program direction for the development and implementation of the monitoring program. To the extent possible, the information generated under the monitoring program must be reported in formats consistent with the landscape regions used to accomplish the planning and coordination activities specified in section 89A.06 . To the extent possible, the program must incorporate data generated by existing resource monitoring programs. The commissioner shall report to the council information on current conditions and recent trends in the state's forest resources.
+The commissioner shall maintain a program for monitoring broad trends and conditions in the state's forest resources at statewide, landscape, and site levels. The council shall provide oversight and program direction for the implementation of the monitoring program. To the extent possible, the information generated under the monitoring program must be reported in formats consistent with the landscape regions used to accomplish the planning and coordination activities specified in section 89A.06 . To the extent possible, the program must incorporate data generated by existing resource monitoring programs.
 
-### Subd. 2. Practices and compliance monitoring.
+### Subd. 2. Implementation monitoring.
 
-The commissioner shall establish a program for monitoring silvicultural practices and application of the timber harvesting and forest management guidelines at statewide, landscape, and site levels. The council shall provide oversight and program direction for the development and implementation of the monitoring program. To the extent possible, the information generated by the monitoring program must be reported in formats consistent with the landscape regions used to accomplish the planning and coordination activities specified in section 89A.06 . The commissioner shall report to the council on the nature and extent of silvicultural practices used, and compliance with the timber harvesting and forest management guidelines.
+The commissioner shall maintain a program for monitoring application of the timber harvesting and forest management guidelines at statewide, landscape, and site levels. The council shall provide oversight and program direction for the implementation of the monitoring program. To the extent possible, the information generated by the monitoring program must be reported in formats consistent with the landscape regions used to accomplish the planning and coordination activities specified in section 89A.06 . The commissioner shall report to the council on the nature and extent of the implementation of the timber harvesting and forest management guidelines.
 
-### Subd. 3. Effectiveness monitoring.
+### Subd. 3. Effectiveness evaluation.
 
-The commissioner, in cooperation with other research and land management organizations, shall evaluate the effectiveness of practices to mitigate impacts of timber harvesting and forest management activities on the state's forest resources. The council shall provide oversight and program direction for the development and implementation of this monitoring program. The commissioner shall report to the council on the effectiveness of these practices.
+The council, in cooperation with research and land management organizations, shall evaluate the effectiveness of practices to mitigate impacts of timber harvesting and forest management activities on the state's forest resources.
 
-### Subd. 4. Other studies and programs.
+### Subd. 4.
 
-The council shall monitor the implementation of other programs, formal studies, and initiatives affecting Minnesota's forest resources.
+[Repealed by amendment, 2014 c 289 s 40 ]
 
 ### Subd. 5. Citizen concerns.
 
-The council shall facilitate the establishment of a process to accept comments from the public on negligent timber harvesting or forest management practices.
+The council shall administer a public concerns registration process to accept comments from the public on timber harvesting or forest management practices.
 
 ### History:
 
-1995 c 220 s 84 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 120 ,121,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108
+1995 c 220 s 84 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 120 ,121,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 289 s 40
 
 ## 89A.08 RESEARCH ADVISORY COMMITTEE.
 
 ### Subdivision 1. Establishment.
 
-The council shall appoint a Forest Resources Research Advisory Committee. Notwithstanding section 15.059 , the council does not expire. The committee must consist of representatives of:
+The council chair shall appoint a Forest Resources Research Advisory Committee and a chair of that committee. The committee must consist of representatives of:
 
-(1) the College of Natural Resources, University of Minnesota;
+(1) the College of Food, Agricultural and Natural Resource Sciences, University of Minnesota;
 
-(2) the Natural Resources Research Institute, University of Minnesota;
+(2) the Natural Resources Research Institute, University of Minnesota, Duluth;
 
 (3) the department;
 
-(4) the North Central Forest Experiment Station, United States Forest Service; and
+(4) the Northern Research Station, United States Department of Agriculture Forest Service; and
 
 (5) other organizations as deemed appropriate by the council.
 
 ### Subd. 2. Purpose.
 
-The purpose of the advisory committee is to foster the identification and undertaking of priority forest resources research activities by encouraging:
+The purpose of the advisory committee is to identify and initiate priority forest resources research activities by encouraging:
 
 (1) collaboration between organizations with responsibilities for conducting forest resources research;
 
-(2) linkages between researchers in different disciplines in conducting forest resources research; and
+(2) linkages between researchers in different disciplines in conducting forest resources research;
 
-(3) interaction and communication between researchers and practitioners in the development and use of forest resources research.
+(3) interaction and communication between researchers and practitioners in the development and use of forest resources research; and
+
+(4) communication with the legislature on funding the council's priority forest resources research activities.
 
 ### Subd. 3. Research assessment.
 
 The advisory committee shall periodically undertake an assessment of strategic directions in forest resources research. The assessment must be based on input provided by administrators, researchers, practitioners, and the general public, and include:
 
-(1) an assessment of the current status of forestry resources research in the state;
+(1) an assessment of the current status of forest resources research in the state;
 
 (2) an identification of important forest resource issues in need of research;
 
@@ -358,17 +358,17 @@ The advisory committee shall report to the council its accomplishments in fulfil
 
 ### History:
 
-1995 c 220 s 85 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2009 c 78 art 6 s 6
+1995 c 220 s 85 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2009 c 78 art 6 s 6 ; 2014 c 286 art 8 s 9 ; 2014 c 289 s 41 -43
 
 ## 89A.09 INTERAGENCY INFORMATION COOPERATIVE.
 
 ### Subdivision 1. Establishment.
 
-The dean of the University of Minnesota, College of Natural Resources, shall be encouraged to coordinate the establishment of an Interagency Information Cooperative. Members of the cooperative must include:
+The dean of the College of Food, Agricultural and Natural Resource Sciences, University of Minnesota, is encouraged to maintain an Interagency Information Cooperative that must include members from:
 
-(1) the University of Minnesota, College of Natural Resources;
+(1) the College of Food, Agricultural and Natural Resource Sciences, University of Minnesota;
 
-(2) the University of Minnesota, Natural Resources Research Institute;
+(2) the Natural Resources Research Institute, University of Minnesota, Duluth;
 
 (3) the department;
 
@@ -376,9 +376,9 @@ The dean of the University of Minnesota, College of Natural Resources, shall be 
 
 (5) the Minnesota Association of County Land Commissioners;
 
-(6) the United States Forest Service; and
+(6) the United States Department of Agriculture Forest Service; and
 
-(7) other organizations as deemed appropriate by the members.
+(7) other organizations as deemed appropriate by the members of the cooperative.
 
 ### Subd. 2. Purpose.
 
@@ -394,32 +394,38 @@ The purposes of the cooperative are to:
 
 (5) promote linkages and integration of forest resources data to other natural resource information;
 
-(6) promote access and use of forest resources data and information systems in decision-making by a variety of public and private organizations;
+(6) promote access and use of forest resources data and information systems in decision-making by a variety of public and private organizations; and
 
-(7) promote expanding the capacity and reliability of forest growth, succession, and other types of ecological models; and
-
-(8) conduct a needs assessment for improving the quality and quantity of information systems.
+(7) promote expanding the capacity and reliability of forest growth, succession, and other types of ecological models.
 
 ### Subd. 3. Report.
 
-The information cooperative shall report to the council its accomplishments in fulfilling the responsibilities identified in this section.
+By November 1 of each even-numbered year, the information cooperative shall report to the council its accomplishments in fulfilling the responsibilities identified in this section.
 
 ### History:
 
-1995 c 220 s 86 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2004 c 241 s 4 ; 2009 c 101 art 2 s 107
+1995 c 220 s 86 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 191 ; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2004 c 241 s 4 ; 2009 c 101 art 2 s 107 ; 2014 c 289 s 44
 
-## 89A.10 CONTINUING EDUCATION; CERTIFICATION.
+## 89A.10 CONTINUING EDUCATION.
 
-It is the policy of the state to encourage timber harvesters and forest resource professionals to establish continuing education programs within their respective professions that promote sustainable forest management. The council shall, where appropriate, facilitate the development of these programs.
-
-### History:
-
-1995 c 220 s 87 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 122 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108
-
-## 89A.11 REPEALER.
-
-Sections 89A.01 ; 89A.02 ; 89A.03 ; 89A.04 ; 89A.05 ; 89A.06 ; 89A.07 ; 89A.08 ; 89A.09 ; 89A.10 ; and 89A.11 , are repealed June 30, 2017.
+It is the policy of the state to encourage timber harvesters and forest resource professionals to maintain continuing education programs within their respective professions that promote sustainable forest management, including the Minnesota Logger Education Program and the University of Minnesota Sustainable Forests Education Cooperative, respectively.
 
 ### History:
 
-2002 c 379 art 1 s 28 ; 2007 c 57 art 1 s 75
+1995 c 220 s 87 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1999 c 231 s 122 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 289 s 45
+
+## 89A.105 IMPLEMENTATION.
+
+Implementation of this chapter is subject to biennial appropriations of the legislature.
+
+### History:
+
+2014 c 289 s 46
+
+## 89A.11 SUNSET.
+
+Sections 89A.01 ; 89A.02 ; 89A.03 ; 89A.04 ; 89A.05 ; 89A.06 ; 89A.07 ; 89A.08 ; 89A.09 ; 89A.10 ; 89A.105 ; and 89A.11 , are repealed June 30, 2021.
+
+### History:
+
+2002 c 379 art 1 s 28 ; 2007 c 57 art 1 s 75 ; 2014 c 289 s 47
