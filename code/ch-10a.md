@@ -172,7 +172,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 5. Associated business.
 
-"Associated business" means an association, corporation, partnership, limited liability company, limited liability partnership, or other organized legal entity from which the individual receives compensation in excess of $50, except for actual and reasonable expenses, in any month as a director, officer, owner, member, partner, employer or employee, or whose securities the individual holds worth $2,500 or more at fair market value.
+"Associated business" means an association, corporation, partnership, limited liability company, limited liability partnership, or other organized legal entity from which the individual receives compensation in excess of $50, except for actual and reasonable expenses, in any month as a director, officer, owner, member, partner, employer or employee, or whose securities the individual holds worth more than $2,500 at fair market value.
 
 ### Subd. 6. Association.
 
@@ -228,7 +228,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 10. Candidate.
 
-"Candidate" means an individual who seeks nomination or election as a state constitutional officer, legislator, or judge. An individual is deemed to seek nomination or election if the individual has taken the action necessary under the law of this state to qualify for nomination or election, has received contributions or made expenditures in excess of $100, or has given implicit or explicit consent for any other person to receive contributions or make expenditures in excess of $100, for the purpose of bringing about the individual's nomination or election. A candidate remains a candidate until the candidate's principal campaign committee is dissolved as provided in section 10A.243 .
+"Candidate" means an individual who seeks nomination or election as a state constitutional officer, legislator, or judge. An individual is deemed to seek nomination or election if the individual has taken the action necessary under the law of this state to qualify for nomination or election, has received contributions or made expenditures in excess of $750, or has given implicit or explicit consent for any other person to receive contributions or make expenditures in excess of $750, for the purpose of bringing about the individual's nomination or election. A candidate remains a candidate until the candidate's principal campaign committee is dissolved as provided in section 10A.243 .
 
 ### Subd. 10a.
 
@@ -392,7 +392,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (15) filing fees;
 
-(16) post-general election thank-you notes or advertisements in the news media;
+(16) post-general election holiday or seasonal cards, thank-you notes, or advertisements in the news media mailed or published prior to the end of the election cycle;
 
 (17) the cost of campaign material purchased to replace defective campaign material, if the defective material is destroyed without being used;
 
@@ -439,6 +439,10 @@ A noncampaign disbursement is considered to be made in the year in which the can
 ### Subd. 32. Population.
 
 "Population" means the population established by the most recent federal census, by a special census taken by the United States Bureau of the Census, by an estimate made by the Metropolitan Council, or by an estimate made by the state demographer under section 4A.02 , whichever has the latest stated date of count or estimate.
+
+### Subd. 32a. Prima facie determination.
+
+A prima facie determination is a determination that a complaint filed under section 10A.02, subdivision 11 , is sufficient to allege a violation of this chapter or of those sections of chapter 211B listed in section 10A.02, subdivision 11 .
 
 ### Subd. 33. Principal.
 
@@ -508,9 +512,11 @@ A noncampaign disbursement is considered to be made in the year in which the can
 
 (26) district court judge, appeals court judge, or Supreme Court justice;
 
-(27) county commissioner; or
+(27) county commissioner;
 
-(28) member of the Greater Minnesota Regional Parks and Trails Commission.
+(28) member of the Greater Minnesota Regional Parks and Trails Commission; or
+
+(29) member of the Destination Medical Center Corporation established in section 469.41 .
 
 ### Subd. 36. State committee.
 
@@ -518,7 +524,7 @@ A noncampaign disbursement is considered to be made in the year in which the can
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -540,7 +546,7 @@ The board must elect from among its members a chair and a vice-chair. Meetings o
 
 ### Subd. 5. Executive director; staff.
 
-The board must appoint an executive director. The executive director is in the unclassified service. The executive director serves as secretary of the board and must keep a record of all proceedings and actions by the board. The board may also employ and prescribe the duties of other permanent or temporary employees in the unclassified service as may be necessary to administer this chapter, subject to appropriation. The executive director and all other employees serve at the pleasure of the board. Expenses of the board must be approved by the chair or another member as the rules of the board may provide and the expenses must then be paid in the same manner as other state expenses are paid.
+The board must appoint an executive director. The executive director is in the unclassified service. The executive director is not an ex officio member of the board. The executive director serves as secretary of the board and must keep a record of all proceedings and actions by the board. The board may also employ and prescribe the duties of other permanent or temporary employees in the unclassified service as may be necessary to administer this chapter, subject to appropriation. The executive director and all other employees serve at the pleasure of the board. Expenses of the board must be approved by the chair or another member as the rules of the board may provide and the expenses must then be paid in the same manner as other state expenses are paid.
 
 ### Subd. 6.
 
@@ -568,17 +574,47 @@ All members and employees of the board are subject to any provisions of law regu
 
 (h) The board may prepare and publish reports it considers appropriate.
 
+(i) The board shall only vote on a matter before the board at a meeting if:
+
+(1) the matter was placed on an agenda distributed to all members of the board at least seven days before the meeting; and
+
+(2) background or other relevant information to the matter was distributed to all members of the board by the executive director or other staff at least seven days before the meeting.
+
+By majority consent of all members of the board, the board may vote on a matter at a meeting that does not satisfy the requirements of this paragraph.
+
 ### Subd. 9. Documents; information.
 
 The executive director must inspect all material filed with the board as promptly as necessary to comply with this chapter, with other provisions of law requiring the filing of a document with the board, and with other provisions of law under the board's jurisdiction pursuant to subdivision 11. The executive director must immediately notify an individual if a written complaint is filed with the board alleging, or it otherwise appears, that a document filed with the board is inaccurate or does not comply with this chapter, or that the individual has failed to file a document required by this chapter or has failed to comply with this chapter or other provisions under the board's jurisdiction pursuant to subdivision 11.
 
 ### Subd. 10. Audits and investigations.
 
-The board may make audits and investigations, impose statutory civil penalties, and issue orders for compliance with respect to the requirements of this chapter and provisions under the board's jurisdiction pursuant to subdivision 11. In all matters relating to its official duties, the board has the power to issue subpoenas and cause them to be served. If a person does not comply with a subpoena, the board may apply to the District Court of Ramsey County for issuance of an order compelling obedience to the subpoena. A person failing to obey the order is punishable by the court as for contempt.
+(a) Within limits of available resources, the board must make audits and investigations with respect to the requirements of this chapter. A final audit report completed under this chapter must contain the name of the primary board employee responsible for conducting the audit. The board may impose statutory civil penalties and issue orders for compliance with respect to the requirements of this chapter and provisions under the board's jurisdiction pursuant to subdivision 11. In all matters relating to its official duties, the board has the power to require testimony under oath, to permit written statements to be given under oath, and to issue subpoenas and cause them to be served. If a person does not comply with a subpoena, the board may apply to the District Court of Ramsey County for issuance of an order compelling obedience to the subpoena. A person failing to obey the order is punishable by the court as for contempt.
+
+(b) The board shall issue rules, using the expedited rulemaking process in section 14.389 , setting forth procedures to be followed for all audits and investigations conducted by the board under this chapter and other provisions under the board's jurisdiction pursuant to subdivision 11. The rules regarding the board's investigative procedure shall set forth:
+
+(1) the process for the board initiating and overseeing an investigation;
+
+(2) when summary proceedings may be available;
+
+(3) dedication of staff resources in taking witness testimony and conducting discovery;
+
+(4) parties' rights and opportunities to be heard by the board; and
+
+(5) board hearings and disposition of complaints, audits, and investigations.
+
+(c) In addition to the notice required under chapter 14, the board shall notify the chairs and ranking minority members of the committees or subcommittees in the senate and house of representatives with primary jurisdiction over elections within seven calendar days of taking the following actions:
+
+(1) publication of a notice of intent to adopt rules or a notice of hearing;
+
+(2) publication of proposed rules in the State Register;
+
+(3) issuance of a statement of need and reasonableness; or
+
+(4) adoption of final rules.
 
 ### Subd. 11. Violations; enforcement.
 
-(a) The board may investigate any alleged violation of this chapter. The board may also investigate an alleged violation of section 211B.04 , 211B.12 , or 211B.15 by or related to a candidate, treasurer, principal campaign committee, political committee, political fund, or party unit, as those terms are defined in this chapter. The board must investigate any violation that is alleged in a written complaint filed with the board and must within 30 days after the filing of the complaint make findings and conclusions as to whether a violation has occurred and must issue an order, except that if the complaint alleges a violation of section 10A.25 or 10A.27 , the board must either enter a conciliation agreement or make public findings and conclusions as to whether a violation has occurred and must issue an order within 60 days after the filing of the complaint. The deadline for action on a written complaint may be extended by majority vote of the board.
+(a) The board may investigate any alleged violation of this chapter. The board may also investigate an alleged violation of section 211B.04 , 211B.12 , or 211B.15 by or related to a candidate, treasurer, principal campaign committee, political committee, political fund, or party unit, as those terms are defined in this chapter. Upon receipt of a written complaint filed with the board, the board shall promptly provide a copy of the complaint to the subject of the complaint and notify the subject that a determination as to whether the complaint states a prima facie violation will be made and that the subject may, within 15 days of the date the board provided notice to the subject, submit a written statement addressing the prima facie determination. The notice must include the definition of a prima facie determination. Within 30 days after the filing of the complaint, the board chair or another board member designated by the chair shall make a determination as to whether the complaint alleges a prima facie violation. If a determination is made that the complaint does not allege a prima facie violation, the complaint shall be dismissed without prejudice and the complainant must be notified of the reasons the complaint did not allege a prima facie violation. If the complainant files a revised complaint regarding the same facts and the same subject, the prima facie determination must be completed by a board member other than the member who made the initial determination and who does not support the same political party as the member who made the initial determination. The chair may order that the prima facie determination for any complaint be made by the full board and must order that the prima facie determination for a complaint being submitted for the third time be made by the full board. If a determination is made that the complaint alleges a prima facie violation, the board shall, within 45 days of the prima facie determination, make findings and conclusions as to whether probable cause exists to believe the alleged violation that warrants a formal investigation has occurred. Any party filing a complaint and any party against whom a complaint is filed must be given an opportunity to be heard by the board prior to the board's determination as to whether probable cause exists to believe a violation that warrants a formal investigation has occurred. Upon a determination by the board that probable cause exists to believe a violation that warrants a formal investigation has occurred, the board must undertake an investigation under subdivision 10 and must issue an order at the conclusion of the investigation, except that if the complaint alleges a violation of section 10A.25 or 10A.27 , the board must either enter a conciliation agreement or make public findings and conclusions as to whether a violation has occurred and must issue an order within 60 days after the filing of the complaint. Prior to making findings and conclusions in an investigation, the board must offer the subject of the complaint an opportunity to answer the allegations of the complaint in writing and to appear before the board to address the matter. The deadline for action on a written complaint may be extended by majority vote of the board.
 
 (b) The board may bring legal actions or negotiate settlements in its own name to recover money raised from contributions subject to the conditions in this paragraph.
 
@@ -600,9 +636,9 @@ The board may make audits and investigations, impose statutory civil penalties, 
 
 (6) If the board prevails in an action brought under this subdivision and the court makes a finding that the misuse of funds was willful, the court may enter judgment in favor of the board and against the person misusing the funds in the amount of the misused funds.
 
-(c) Within a reasonable time after beginning an investigation of an individual or association, the board must notify the individual or association of the fact of the investigation. The board must not make a finding of whether there is probable cause to believe a violation has occurred without notifying the individual or association of the nature of the allegations and affording an opportunity to answer those allegations.
+(c) Within a reasonable time after beginning an investigation of an individual or association, the board must notify the individual or association of the fact of the investigation. The board must not make a finding that a violation has occurred without notifying the individual or association of the nature of the allegations and affording an opportunity to answer those allegations.
 
-(d) A hearing or action of the board concerning a complaint or investigation other than a finding concerning probable cause or a conciliation agreement is confidential. Until the board makes a public finding concerning probable cause or enters a conciliation agreement:
+(d) A hearing before the board or action of the board concerning a complaint or investigation other than findings, conclusions, and orders or a conciliation agreement is confidential. Until the board makes a public finding or enters a conciliation agreement:
 
 (1) a member, employee, or agent of the board must not disclose to an individual information obtained by that member, employee, or agent concerning a complaint or investigation except as required to carry out the investigation or take action in the matter as authorized by this chapter; and
 
@@ -612,11 +648,15 @@ The board may make audits and investigations, impose statutory civil penalties, 
 
 ### Subd. 11a. Data privacy.
 
-If, after making a public finding concerning probable cause or entering a conciliation agreement, the board determines that the record of the investigation contains statements, documents, or other matter that, if disclosed, would unfairly injure the reputation of an innocent individual, the board may:
+If, after making a public finding or entering a conciliation agreement, the board determines that the record of the investigation contains statements, documents, or other matter that, if disclosed, would unfairly injure the reputation of an innocent individual, the board may:
 
 (1) retain the statement, document, or other matter as a private record, as defined in section 13.02, subdivision 12 , for a period of one year, after which it must be destroyed; or
 
 (2) return the statement, document, or other matter to the individual who supplied it to the board.
+
+### Subd. 11b. Data privacy related to electronic reporting system.
+
+The board may develop and maintain systems to enable treasurers to enter and store electronic records online for the purpose of complying with this chapter. Data entered into such systems by treasurers or their authorized agents is not government data under chapter 13 and may not be accessed or used by the board for any purpose without the treasurer's written consent. Data from such systems that has been submitted to the board as a filed report is government data under chapter 13.
 
 ### Subd. 12. Advisory opinions.
 
@@ -644,13 +684,15 @@ Chapter 14 applies to the board. The board may adopt rules to carry out the purp
 
 Notwithstanding section 8.15 , the board must not be assessed the cost of legal services rendered to it by the attorney general's office.
 
-### Subd. 15. Disposition of fees.
+### Subd. 15. Fees and penalties.
 
-The board must deposit all fees and civil penalties collected under this chapter into the general fund in the state treasury.
+(a) Upon written request, certified pursuant to section 10A.025, subdivision 2 , the board must waive that portion of a late filing fee or a civil penalty imposed for the late filing of a report or statement under this chapter for which the requester demonstrates good cause for the late filing or submission.
+
+(b) The board must deposit all fees and civil penalties collected under this chapter into the general fund in the state treasury.
 
 ### History:
 
-1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 134 s 5 ; 1976 c 307 s 5 -8; 1978 c 463 s 19 -27; 1978 c 793 s 36 ; 1981 c 311 s 39 ; 1982 c 424 s 130 ; 1982 c 545 s 24 ; 1986 c 444 ; 1987 c 214 s 1 ; 1989 c 291 art 1 s 1 ; 1990 c 608 art 1 s 6 ; 1991 c 233 s 36 ; 1991 c 349 s 3 -8; 1994 c 377 s 1 ; 1994 c 629 s 5 ; 1997 c 202 art 2 s 63 ; 1999 c 1 s 1 ; 1999 c 220 s 2 ,50; 2002 c 363 s 2 ; 1Sp2003 c 1 art 2 s 19 ; 2013 c 138 art 1 s 11 -15
+1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 134 s 5 ; 1976 c 307 s 5 -8; 1978 c 463 s 19 -27; 1978 c 793 s 36 ; 1981 c 311 s 39 ; 1982 c 424 s 130 ; 1982 c 545 s 24 ; 1986 c 444 ; 1987 c 214 s 1 ; 1989 c 291 art 1 s 1 ; 1990 c 608 art 1 s 6 ; 1991 c 233 s 36 ; 1991 c 349 s 3 -8; 1994 c 377 s 1 ; 1994 c 629 s 5 ; 1997 c 202 art 2 s 63 ; 1999 c 1 s 1 ; 1999 c 220 s 2 ,50; 2002 c 363 s 2 ; 1Sp2003 c 1 art 2 s 19 ; 2013 c 138 art 1 s 11 -15; 2014 c 309 s 4 -10
 
 ## 10A.025 FILING REQUIREMENTS.
 
@@ -688,11 +730,19 @@ Material changes in information previously submitted and corrections to a report
 
 A person who willfully fails to report a material change or correction is subject to a civil penalty imposed by the board of up to $3,000. A willful violation of this subdivision is a gross misdemeanor.
 
-The board must send a notice by certified mail to any individual who fails to file a report required by this subdivision. If the individual fails to file the required report within ten business days after the notice was sent, the board may impose a late filing fee of $5 per day up to $100 starting on the 11th day after the notice was sent. The board must send an additional notice by certified mail to an individual who fails to file a report within 14 days after the first notice was sent by the board that the individual may be subject to a civil penalty for failure to file a report. An individual who fails to file a report required by this subdivision within seven days after the second notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+The board must send a written notice to any individual who fails to file a report required by this subdivision. If the individual fails to file the required report within ten business days after the notice was sent, the board may impose a late filing fee of $25 per day up to $1,000 starting on the 11th day after the notice was sent. The board may send an additional notice by certified mail to an individual who fails to file a report within ten business days after the first notice was sent by the board. The certified notice must state that if the individual does not file the requested report within ten business days after the certified notice was sent, the individual may be subject to a civil penalty for failure to file a report. An individual who fails to file a report required by this subdivision within ten business days after the certified notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+
+### Subd. 5. Reconciliation information; penalty.
+
+An individual or association required to file a report under this chapter must provide information requested by the board to reconcile discrepancies between the report and reports filed by other individuals or associations. The board's request for information must be in writing. If the individual or association fails to provide the requested information within ten business days after the request was sent, the board may impose a late filing fee of $25 per day up to $1,000.
+
+The board may send notice by certified mail to an individual or association that has not timely responded to the board's written request for reconciliation information. The certified notice must state that if the individual or association does not respond to the board's request for information within ten business days after the certified notice was sent, the individual or association may be subject to a civil penalty for failure to provide information to the board. An individual or association that does not provide the requested information within ten business days after the certified notice was sent is subject to a civil penalty imposed by the board of up to $1,000.
+
+A person who willfully fails to cooperate with the board to reconcile a report discrepancy is subject to a civil penalty imposed by the board of up to $3,000.
 
 ### History:
 
-1974 c 470 s 10 ,22,23; 1975 c 271 s 6 ; 1976 c 307 s 20 ; 1978 c 463 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ; 1999 c 220 s 3 ,13,24,26,50; 2002 c 363 s 3 ,4; 1Sp2003 c 1 art 2 s 20 ; 2005 c 156 art 6 s 3 ; 2013 c 138 art 1 s 16 ,17; art 3 s 2
+1974 c 470 s 10 ,22,23; 1975 c 271 s 6 ; 1976 c 307 s 20 ; 1978 c 463 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ; 1999 c 220 s 3 ,13,24,26,50; 2002 c 363 s 3 ,4; 1Sp2003 c 1 art 2 s 20 ; 2005 c 156 art 6 s 3 ; 2013 c 138 art 1 s 16 ,17; art 3 s 2; 2014 c 309 s 11 ,12
 
 ## 10A.027 INFORMATION ON WEB SITE.
 
@@ -798,8 +848,6 @@ If a lobbyist or principal fails to file a report required by this section by th
 
 (d) A principal that must report spending to influence administrative action in cases of rate setting, power plant and powerline siting, and granting of certificates of need under section 216B.243 must report those amounts as provided in this subdivision, except that they must be reported separately and not included in the totals required under paragraphs (b) and (c).
 
-[See Note.]
-
 ### Subd. 7. Financial records.
 
 The board may randomly audit the financial records of lobbyists and principals required to report under this section.
@@ -811,8 +859,6 @@ The board may randomly audit the financial records of lobbyists and principals r
 ### History:
 
 1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3
-
-NOTE: The amendment to subdivision 6 by Laws 2012, chapter 251, section 1, is effective for reports due March 15, 2013, and thereafter. Laws 2012, chapter 251, section 1, the effective date.
 
 ## 10A.05 LOBBYIST REPORT.
 
@@ -950,15 +996,21 @@ Notwithstanding subdivision 1, a public official who is a district court judge, 
 
 ### Subdivision 1. Time for filing.
 
-Except for a candidate for elective office in the judicial branch, an individual must file a statement of economic interest with the board:
+An individual must file a statement of economic interest with the board:
 
 (1) within 60 days of accepting employment as a public official or a local official in a metropolitan governmental unit;
 
-(2) within 14 days after filing an affidavit of candidacy or petition to appear on the ballot for an elective state office or an elective local office in a metropolitan governmental unit;
+(2) within 60 days of assuming office as a district court judge, appeals court judge, Supreme Court justice, or county commissioner;
 
-(3) in the case of a public official requiring the advice and consent of the senate, within 14 days after undertaking the duties of office; or
+(3) within 14 days after filing an affidavit of candidacy or petition to appear on the ballot for an elective state constitutional or legislative office or an elective local office in a metropolitan governmental unit other than county commissioner;
 
-(4) in the case of members of the Minnesota Racing Commission, the director of the Minnesota Racing Commission, chief of security, medical officer, inspector of pari-mutuels, and stewards employed or approved by the commission or persons who fulfill those duties under contract, within 60 days of accepting or assuming duties.
+(4) in the case of a public official requiring the advice and consent of the senate, within 14 days after undertaking the duties of office; or
+
+(5) in the case of members of the Minnesota Racing Commission, the director of the Minnesota Racing Commission, chief of security, medical officer, inspector of pari-mutuels, and stewards employed or approved by the commission or persons who fulfill those duties under contract, within 60 days of accepting or assuming duties.
+
+### Subd. 1a. Exception; retired judges.
+
+Notwithstanding subdivision 1, a retired judge or justice appointed to serve as a judge or justice under section 2.724 is not required to comply with the provisions of this section.
 
 ### Subd. 2. Notice to board.
 
@@ -974,17 +1026,23 @@ The board must notify the presiding officer of the house that will approve or di
 
 ### Subd. 5. Form.
 
-A statement of economic interest required by this section must be on a form prescribed by the board. The individual filing must provide the following information:
+(a) A statement of economic interest required by this section must be on a form prescribed by the board. The individual filing must provide the following information:
 
 (1) name, address, occupation, and principal place of business;
 
 (2) the name of each associated business and the nature of that association;
 
-(3) a listing of all real property within the state, excluding homestead property, in which the individual holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of $50,000 or more;
+(3) a listing of all real property within the state, excluding homestead property, in which the individual holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of more than $50,000;
 
-(4) a listing of all real property within the state in which a partnership of which the individual is a member holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the individual's share of the partnership interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of $50,000 or more. A listing under clause (3) or (4) must indicate the street address and the municipality or the section, township, range and approximate acreage, whichever applies, and the county in which the property is located; and
+(4) a listing of all real property within the state in which a partnership of which the individual is a member holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the individual's share of the partnership interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of more than $50,000. A listing under clause (3) or (4) must indicate the street address and the municipality or the section, township, range and approximate acreage, whichever applies, and the county in which the property is located;
 
-(5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest.
+(5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest;
+
+(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $50 in any month as an employee, if the individual has an ownership interest of 25 percent or more in the business; and
+
+(7) a listing of each principal business or professional activity category from which the individual received compensation of more than $2,500 in the past 12 months as an independent contractor.
+
+(b) The business or professional categories for purposes of paragraph (a), clauses (6) and (7), must be the general topic headings used by the federal Internal Revenue Service for purposes of reporting self-employment income on Schedule C. This paragraph does not require an individual to report any specific code number from that schedule. Any additional principal business or professional activity category may only be adopted if the category is enacted by law.
 
 ### Subd. 6. Supplementary statement.
 
@@ -998,17 +1056,21 @@ A public official required to file a statement under this section must file it w
 
 If an individual fails to file a statement of economic interest required by this section within ten business days after the statement was due, the board may impose a late filing fee of $5 per day, not to exceed $100, commencing on the 11th day after the statement was due. The board must send notice by certified mail to any individual who fails to file a statement within ten business days after the statement was due that the individual may be subject to a civil penalty for failure to file a statement. An individual who fails to file a statement within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board up to $1,000.
 
-### Subd. 8. Failure to file; suspension.
+### Subd. 8.
 
-A public official, except a member of the legislature or a constitutional officer, who is required to file a statement of economic interest and fails to do so by the prescribed deadline must be suspended without pay by the board in the manner prescribed in the contested case procedures in chapter 14.
+[Repealed, 2014 c 309 s 25 ]
 
 ### Subd. 9. Waivers.
 
 Upon written request and for good cause shown, the board may waive the requirement that an official disclose the address of real property that constitutes a secondary residence of the official.
 
+### Subd. 10. Board audits; data classification.
+
+All data related to an audit, including the existence of the audit, are classified as confidential data, as defined in section 13.02 , subdivision 3. A member, employee, or agent of the board must not disclose information obtained by the member, employee, or agent concerning the audit except as required to carry out the audit or take action in the matter. Upon completion of the audit, the board's final audit report is public. The final audit report must contain the name of the individual subject to the audit, a description of any audit findings, a description of any responses provided by the individual who was subject to the audit, and a description of the manner in which any findings were resolved.
+
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16
 
 10A.10 [Renumbered 10A.025, subd 2 ]
 
@@ -1088,7 +1150,7 @@ A political fund may not accept a contribution or make an expenditure or contrib
 
 ### Subd. 5. Dues or membership fees.
 
-An association may, if not prohibited by other law, deposit in its political fund money derived from dues or membership fees. Under section 10A.20 , the treasurer of the fund must disclose the name of any member whose dues, membership fees, and contributions deposited in the political fund together exceed $100 in a year.
+An association may, if not prohibited by other law, deposit in its political fund money derived from dues or membership fees. Under section 10A.20 , the treasurer of the fund must disclose the name of any member whose dues, membership fees, and contributions deposited in the political fund together exceed $200 in a year.
 
 ### Subd. 6. Penalty.
 
@@ -1096,7 +1158,7 @@ A person who knowingly violates this section is subject to a civil penalty impos
 
 ### History:
 
-1974 c 470 s 12 ; 1978 c 463 s 40 -42; 1980 c 587 art 2 s 8 ; 1980 c 607 art 17 s 9 ; 1987 c 214 s 2 ; 1999 c 220 s 15 ,50; 2002 c 363 s 12 ; 2010 c 397 s 4 ,5; 2013 c 138 art 1 s 20 -22
+1974 c 470 s 12 ; 1978 c 463 s 40 -42; 1980 c 587 art 2 s 8 ; 1980 c 607 art 17 s 9 ; 1987 c 214 s 2 ; 1999 c 220 s 15 ,50; 2002 c 363 s 12 ; 2010 c 397 s 4 ,5; 2013 c 138 art 1 s 20 -22; 2014 c 309 s 17
 
 ## 10A.121 INDEPENDENT EXPENDITURE AND BALLOT QUESTION POLITICAL COMMITTEES AND FUNDS.
 
@@ -1340,29 +1402,43 @@ Except as provided in subdivision 1c, a report filed under this section is nonpu
 
 ### Subd. 2. Time for filing.
 
-(a) The reports must be filed with the board on or before January 31 of each year and additional reports must be filed as required and in accordance with paragraphs (b) to (d).
+(a) The reports must be filed with the board on or before January 31 of each year and additional reports must be filed as required and in accordance with paragraphs (b) to (f).
 
-(b) In each year in which the name of a candidate for legislative or district court judicial office is on the ballot, the report of the principal campaign committee must be filed 15 days before a primary and ten days before a general election, seven days before a special primary and a special election, and ten days after a special election cycle.
+(b) In each year in which the name of a candidate for legislative or district court judicial office is on the ballot, the report of the principal campaign committee must be filed 15 days before a primary election and ten days before a general election, seven days before a special primary election and seven days before a special general election, and ten days after a special election cycle.
 
-(c) In each general election year, a political committee, a political fund, a state party committee, a party unit established by all or a part of the party organization within a house of the legislature, and the principal campaign committee of a candidate for constitutional or appellate court judicial office must file reports on the following schedule:
+(c) In each general election year, a political committee, a political fund, a state party committee, and a party unit established by all or a part of the party organization within a house of the legislature must file reports on the following schedule:
 
 (1) a first-quarter report covering the calendar year through March 31, which is due April 14;
 
-(2) in a year in which a primary election is held in August, a report covering the calendar year through May 31, which is due June 14;
+(2) a report covering the calendar year through May 31, which is due June 14;
 
-(3) in a year in which a primary election is held before August, a pre-general-election report covering the calendar year through July 15, which is due July 29;
+(3) a pre-primary-election report due 15 days before a primary election;
 
-(4) a pre-primary-election report due 15 days before a primary election;
+(4) a pre-general-election report due 42 days before the general election; and
 
-(5) a pre-general-election report due 42 days before the general election;
-
-(6) a pre-general-election report due ten days before a general election; and
-
-(7) for a special election, a constitutional office candidate whose name is on the ballot must file reports seven days before a special primary and a special election, and ten days after a special election cycle.
+(5) a pre-general-election report due ten days before a general election.
 
 (d) In each general election year, a party unit not included in paragraph (c) must file reports 15 days before a primary election and ten days before a general election.
 
-(e) Notwithstanding paragraphs (a) to (d), the principal campaign committee of a candidate whose name will not be on the general election ballot is not required to file the report due ten days before a general election or seven days before a special election.
+(e) In each year in which a constitutional office or appellate court judicial seat is on the ballot, the principal campaign committee of a candidate for that office or seat must file reports on the following schedule:
+
+(1) a first-quarter report covering the calendar year through March 31, which is due April 14;
+
+(2) a report covering the calendar year through May 31, which is due June 14;
+
+(3) a pre-primary-election report due 15 days before a primary election;
+
+(4) a pre-general-election report due 42 days before the general election;
+
+(5) a pre-general-election report due ten days before a general election; and
+
+(6) for a special election, a constitutional office candidate whose name is on the ballot must file reports seven days before a special primary election, seven days before a special general election, and ten days after a special election cycle.
+
+(f) Notwithstanding paragraphs (a) to (e):
+
+(1) the principal campaign committee of a candidate who did not file for office is not required to file the report due 15 days before the primary election or the report due seven days before a special primary election; and
+
+(2) the principal campaign committee of a candidate whose name will not be on the general election ballot is not required to file the report due 42 days before the general election, the report due ten days before a general election, or the report due seven days before a special general election.
 
 ### Subd. 3. Contents of report.
 
@@ -1414,7 +1490,7 @@ A report must cover the period from January 1 of the reporting year to seven day
 
 (3) to the principal campaign committee of a candidate for district court judge totaling more than $400; or
 
-(4) to the principal campaign committee of a candidate for constitutional office or for the legislature totaling more than 50 percent of the election cycle contribution limit for the office,
+(4) to the principal campaign committee of a candidate for constitutional office or for the legislature totaling more than 50 percent of the election segment contribution limit for the office,
 
 received between the last day covered in the last report before an election and the election must be reported to the board in the manner provided in paragraph (b).
 
@@ -1492,7 +1568,7 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19
 
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -1543,12 +1619,6 @@ A candidate may terminate the candidate's principal campaign committee for one s
 1986 c 475 s 1 ; 1991 c 199 art 2 s 1 ; 1999 c 220 s 28 ; 2013 c 138 art 1 s 35
 
 10A.242 [Repealed, 2013 c 138 art 1 s 55 ]
-
-NOTE: Subdivision 1 was also amended by Laws 2013, chapter 138, article 4, section 1, to read:
-
-### "Subdivision 1. Dissolution required.
-
-A political committee, political fund, or principal campaign committee must be dissolved within 60 days after receiving notice from the board that the committee or fund has become inactive. The assets of the committee or fund must be spent for the purposes authorized by section 211B.12 and other applicable law or liquidated and deposited in the general account of the state elections campaign account within 60 days after the board notifies the committee or fund that it has become inactive."
 
 ## 10A.243 TERMINATION OF REGISTRATION.
 
@@ -1646,15 +1716,15 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (a) In a segment of an election cycle, the principal campaign committee of the candidate must not make campaign expenditures nor permit approved expenditures to be made on behalf of the candidate that result in aggregate expenditures in excess of the following:
 
-(1) for governor and lieutenant governor, running together, $3,500,000 in the election segment and $1,500,000 in the nonelection segment;
+(1) for governor and lieutenant governor, running together, $3,651,200 in the election segment and $1,564,800 in the nonelection segment;
 
-(2) for attorney general, $600,000 in the election segment and $200,000 in the nonelection segment;
+(2) for attorney general, $626,000 in the election segment and $208,700 in the nonelection segment;
 
-(3) for secretary of state and state auditor, separately, $400,000 in the election segment and $100,000 in the nonelection segment;
+(3) for secretary of state and state auditor, separately, $417,300 in the election segment and $104,400 in the nonelection segment;
 
 (4) for state senator, $90,000 in the election segment and $30,000 in a nonelection segment;
 
-(5) for state representative, $60,000 in the election segment.
+(5) for state representative, $62,600 in the election segment.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -1744,11 +1814,11 @@ The dollar amounts in section 10A.25, subdivision 2 , must be adjusted for gener
 
 ### Subd. 3. Publication of expenditure limit.
 
-By April 15 of each election year the board must publish in the State Register the expenditure limit for each office for that calendar year under section 10A.25 as adjusted by this section. The revisor of statutes must code the adjusted amounts in the next edition of Minnesota Statutes, section 10A.25, subdivision 2 .
+By April 15 of each election year the board must publish on its Web site the expenditure limit for each office for that calendar year under section 10A.25 as adjusted by this section. The revisor of statutes must code the adjusted amounts in the next edition of Minnesota Statutes, section 10A.25, subdivision 2 .
 
 ### History:
 
-1980 c 587 art 3 s 3 ; 1987 c 214 s 7 ; 1988 c 707 s 3 ; 1990 c 608 art 3 s 16 ; 1991 c 349 s 16 ; 1999 c 220 s 31 ,32,50; 2002 c 363 s 25
+1980 c 587 art 3 s 3 ; 1987 c 214 s 7 ; 1988 c 707 s 3 ; 1990 c 608 art 3 s 16 ; 1991 c 349 s 16 ; 1999 c 220 s 31 ,32,50; 2002 c 363 s 25 ; 2014 c 309 s 20
 
 ## 10A.257 CARRYFORWARD.
 
@@ -1982,11 +2052,11 @@ If the board finds that there is reason to believe that excess expenditures have
 
 ### Subd. 4. Civil action.
 
-If the board is unable after a reasonable time to correct by informal methods a matter that constitutes probable cause to believe that excess expenditures have been made or excess contributions accepted contrary to subdivision 1 or 2, the board must make a public finding of probable cause in the matter. After making a public finding, the board must bring an action, or transmit the finding to a county attorney who must bring an action, in the District Court of Ramsey County or, in the case of a legislative candidate, the district court of a county within the legislative district, to collect a civil penalty as imposed by the board under subdivision 1 or 2. All money recovered under this section must be deposited in the general fund of the state treasury.
+If the board is unable after a reasonable time to correct by informal methods a matter where there is reason to believe that excess expenditures have been made or excess contributions accepted contrary to subdivision 1 or 2, the board must make a public finding in the matter. The board may use section 10A.34 to recover fees and penalties or to seek an injunction.
 
 ### History:
 
-1974 c 470 s 28 ; 1975 c 271 s 6 ; 1978 c 463 s 84 ; 1986 c 444 ; 1990 c 608 art 3 s 20 ; 1993 c 318 art 2 s 32 ; 1999 c 220 s 36 ,50; 2002 c 363 s 34 -36; 2005 c 156 art 6 s 8
+1974 c 470 s 28 ; 1975 c 271 s 6 ; 1978 c 463 s 84 ; 1986 c 444 ; 1990 c 608 art 3 s 20 ; 1993 c 318 art 2 s 32 ; 1999 c 220 s 36 ,50; 2002 c 363 s 34 -36; 2005 c 156 art 6 s 8 ; 2014 c 309 s 21
 
 ## 10A.29 CIRCUMVENTION PROHIBITED.
 
@@ -2216,7 +2286,7 @@ Before the first day of filing for office, the board must publish and forward to
 
 ### Subdivision 1. Agreement by candidate.
 
-(a) As a condition of receiving a public subsidy, a candidate must sign and file with the board a written agreement in which the candidate agrees that the candidate will comply with sections 10A.25 ; 10A.27, subdivision 10 ; 10A.31, subdivision 7 , paragraph (c); 10A.324 ; and 10A.38 .
+(a) As a condition of receiving a public subsidy, a candidate must sign and file with the board a written agreement in which the candidate agrees that the candidate will comply with sections 10A.25 ; 10A.27, subdivision 10 ; 10A.324 ; and 10A.38 .
 
 (b) Before the first day of filing for office, the board must forward agreement forms to all filing officers. The board must also provide agreement forms to candidates on request at any time. The candidate must file the agreement with the board at least three weeks before the candidate's state primary. An agreement may not be filed after that date. An agreement once filed may not be rescinded.
 
@@ -2244,7 +2314,7 @@ The forms must provide duplicate copies of the receipt to be attached to the con
 
 ### History:
 
-1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21 ; 2013 c 138 art 3 s 12
+1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21 ; 2013 c 138 art 3 s 12 ; 2014 c 275 art 1 s 2
 
 ## 10A.323 AFFIDAVIT OF CONTRIBUTIONS.
 
