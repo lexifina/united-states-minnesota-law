@@ -26,7 +26,7 @@ Section | Headnote
 
 ## 59C.01 SHORT TITLE.
 
-This chapter may be cited as the Vehicle Protection Product Act.
+This chapter may be cited as the "Vehicle Protection Product Act."
 
 ### History:
 
@@ -260,11 +260,11 @@ The commissioner may conduct examinations of warrantors, administrators, or othe
 
 ### Subd. 2. Enforcement authority.
 
-The commissioner may take action that is necessary or appropriate to enforce the provisions of this chapter and the commissioner's rules and orders and to protect warranty holders in this state. The commissioner has the enforcement authority in chapter 45 available to enforce the provisions of the chapter and the rules adopted pursuant to it.
+The commissioner has the enforcement authority in chapter 45 available to enforce the provisions of the chapter and the rules adopted pursuant to it.
 
 ### History:
 
-2007 c 57 art 3 s 30
+2007 c 57 art 3 s 30 ; 2014 c 222 art 1 s 10
 
 ## 59C.12 APPLICABILITY.
 
