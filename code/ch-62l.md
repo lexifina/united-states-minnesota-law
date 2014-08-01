@@ -380,7 +380,7 @@ For purposes of this section, the following terms have the meanings given:
 
 ### Subd. 2. Qualified associations.
 
-(a) A qualified association, as defined in this section, and health coverage offered by it, to it, or through it, to a small employer in this state must comply with the requirements of this chapter regarding guaranteed issue, guaranteed renewal, preexisting condition limitations, treatment of MCHA enrollees, and the definition of dependent, and with section 62A.65, subdivision 5 , paragraph (b). They must also comply with all other requirements of this chapter not specifically exempted in paragraph (b) or (c).
+(a) A qualified association, as defined in this section, and health coverage offered by it, to it, or through it, to a small employer in this state must comply with the requirements of this chapter regarding guaranteed issue, guaranteed renewal, preexisting condition limitations, treatment of MCHA enrollees, and the definition of dependent, and with section 62A.65, subdivision 5 , paragraph (b). They must also comply with all other requirements of this chapter not specifically exempted in paragraph (b).
 
 (b) A qualified association and a health carrier offering, selling, issuing, or renewing health coverage to, or to cover, a small employer in this state through the qualified association, may, but are not, in connection with that health coverage, required to:
 
@@ -424,7 +424,7 @@ The commissioner may require all associations that are subject to this section t
 
 ### History:
 
-1995 c 234 art 7 s 19 ; 1996 c 305 art 1 s 23 ; 1996 c 446 art 3 s 1 ; 1998 c 397 art 11 s 3 ; 2013 c 84 art 1 s 52 ,53
+1995 c 234 art 7 s 19 ; 1996 c 305 art 1 s 23 ; 1996 c 446 art 3 s 1 ; 1998 c 397 art 11 s 3 ; 2013 c 84 art 1 s 52 ,53; 2014 c 275 art 1 s 7
 
 ## 62L.05 SMALL EMPLOYER PLAN BENEFITS.
 
