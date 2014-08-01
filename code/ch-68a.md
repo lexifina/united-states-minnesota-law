@@ -1,4 +1,4 @@
-### CHAPTER 68A. TITLE INSURANCE COMPANIES
+### CHAPTER 68A. TITLE INSURERS
 
 Section | Headnote
 
@@ -18,7 +18,7 @@ Section | Headnote
 
 ### Subd. 2. Guaranty fund and investment thereof.
 
-Before issuing any policy or other contract of guaranty or insurance, every real estate title insurance company shall set apart and keep separate a guaranty fund of $100,000 or an amount equal to two-fifths of its capital stock whichever is the greater. The guaranty fund shall be invested according to law.
+Before issuing any policy or other contract of guaranty or insurance, every real estate title insurer shall set apart and keep separate a guaranty fund of $100,000 or an amount equal to two-fifths of its capital stock whichever is the greater. The guaranty fund shall be invested according to law.
 
 ### Subd. 3. Deposit of guaranty fund.
 
@@ -38,13 +38,13 @@ An investment in a title plant or plants in an amount equal to the actual cost m
 
 ### History:
 
-1967 c 395 art 9 s 1 ; 1969 c 7 s 29 ; 1969 c 253 s 1 ,2; 1974 c 425 s 9 ; 1986 c 444 ; 1991 c 325 art 21 s 7 ; 2000 c 350 s 11 ,12
+1967 c 395 art 9 s 1 ; 1969 c 7 s 29 ; 1969 c 253 s 1 ,2; 1974 c 425 s 9 ; 1986 c 444 ; 1991 c 325 art 21 s 7 ; 2000 c 350 s 11 ,12; 2014 c 198 art 4 s 9
 
 ## 68A.02 HISTORIC STATUTORY PREMIUM RESERVE.
 
 ### Subdivision 1. 1964-2001 premium reserve.
 
-Upon issuance of each contract of title insurance issued on or after January 1, 1964, through January 1, 2001, by a domestic real estate title insurance company, there shall be reserved initially a sum equal to ten percent of the original premium charged therefor. At the end of each calendar year following the year in which the contract of title insurance is issued, there shall be a reduction in the sum so reserved in the amount of one-twentieth of such sum. On any contract of title insurance issued prior to January 1, 1964, by a domestic real estate title insurance company, a reserve shall be set up on January 1, 1964, and thereafter maintained in such sum as would have been required if the foregoing requirements with respect to title insurance reserves had existed at and after the date of the contract of title insurance. Such sums herein required to be reserved shall at all times and for all purposes be considered and constitute unearned portions of the original premiums on such contracts of title insurance, shall be charged as a reserve liability of the real estate title insurance company in determining its financial condition, and, for the purpose of applying the provisions of section 60A.23, subdivision 4 , shall be deemed to constitute the whole amount of the premiums on the unexpired risks of such real estate title insurance company.
+Upon issuance of each contract of title insurance issued on or after January 1, 1964, through January 1, 2001, by a domestic real estate title insurer, there shall be reserved initially a sum equal to ten percent of the original premium charged therefor. At the end of each calendar year following the year in which the contract of title insurance is issued, there shall be a reduction in the sum so reserved in the amount of one-twentieth of such sum. On any contract of title insurance issued prior to January 1, 1964, by a domestic real estate title insurer, a reserve shall be set up on January 1, 1964, and thereafter maintained in such sum as would have been required if the foregoing requirements with respect to title insurance reserves had existed at and after the date of the contract of title insurance. Such sums herein required to be reserved shall at all times and for all purposes be considered and constitute unearned portions of the original premiums on such contracts of title insurance, shall be charged as a reserve liability of the real estate title insurer in determining its financial condition, and, for the purpose of applying the provisions of section 60A.23, subdivision 4 , shall be deemed to constitute the whole amount of the premiums on the unexpired risks of such real estate title insurer.
 
 ### Subd. 2. 2001-2004 premium reserve.
 
@@ -58,7 +58,7 @@ Upon issuance of each contract of title insurance issued on or after January 1, 
 
 ### History:
 
-1967 c 395 art 9 s 2 ; 2000 c 350 s 13 ; 2004 c 227 s 1
+1967 c 395 art 9 s 2 ; 2000 c 350 s 13 ; 2004 c 227 s 1 ; 2014 c 198 art 4 s 10
 
 ## 68A.03 RESERVES.
 
@@ -120,7 +120,7 @@ Year of addition | Release |
 
 ### Subdivision 1. Direct risk premiums.
 
-For purposes of this chapter, "direct risk premiums" means the charge for title insurance made by a title insurance company or its agents according to the company's rate filing approved by the commissioner of commerce without a deduction for commissions paid to or retained by the agent and is that portion of the fee charged by a title insurance company to an insured or an applicant for insurance for the assumption by the title insurance company of the risk created by the issuance of the title insurance policy. Direct risk premiums of a title insurance company do not include any other charge or fee for abstracting, searching, or examining the title, or for escrow, closing, or other related services.
+For purposes of this chapter, "direct risk premiums" means the charge for title insurance made by a title insurer or its agents according to the insurer's rate filing approved by the commissioner of commerce without a deduction for commissions paid to or retained by the agent and is that portion of the fee charged by a title insurer to an insured or an applicant for insurance for the assumption by the title insurer of the risk created by the issuance of the title insurance policy. Direct risk premiums of a title insurer do not include any other charge or fee for abstracting, searching, or examining the title, or for escrow, closing, or other related services.
 
 ### Subd. 2. Title insurance.
 
@@ -128,4 +128,4 @@ For purposes of this chapter, "title insurance" means insuring owners of real or
 
 ### History:
 
-2004 c 227 s 3 ; 2008 c 347 s 2
+2004 c 227 s 3 ; 2008 c 347 s 2 ; 2014 c 198 art 4 s 11
