@@ -1470,7 +1470,7 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 (2) broker-dealer records required to be maintained under paragraph (1) may be maintained in any form of data storage acceptable under Section 17(a) of the Securities Exchange Act of 1934 (15 U.S.C. Section 78q(a)) if they are readily accessible to the administrator; and
 
-(3) Investment adviser records required to be maintained under paragraph (d)(1) may be maintained in any form of data storage required by rule adopted or order issued under this chapter.
+(3) investment adviser records required to be maintained under paragraph (d)(1) may be maintained in any form of data storage required by rule adopted or order issued under this chapter.
 
 (d) Records and reports of private funds.
 
