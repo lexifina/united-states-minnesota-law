@@ -20,9 +20,9 @@ Section | Headnote
 
 43A.047 | CONTRACTED SERVICES.
 
-43A.05 | POWERS AND RESPONSIBILITIES; PERSONNEL BUREAU.
+43A.05 | POWERS AND RESPONSIBILITIES; PERSONNEL.
 
-43A.06 | POWERS AND RESPONSIBILITIES; LABOR RELATIONS BUREAU.
+43A.06 | POWERS AND RESPONSIBILITIES; LABOR RELATIONS.
 
 43A.07 | CLASSIFIED SERVICE.
 
@@ -90,6 +90,8 @@ Section | Headnote
 
 43A.24 | ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
+43A.241 | INSURANCE CONTRIBUTIONS; FORMER CORRECTIONS EMPLOYEES.
+
 43A.25 | [Repealed, 1989 c 81 s 4 ]
 
 43A.26 | OPTIONAL COVERAGES.
@@ -98,7 +100,7 @@ Section | Headnote
 
 43A.28 | ENROLLMENT.
 
-43A.281 | LIMIT ON TERMINATION OF DEPENDENT COVERAGE.
+43A.281 | MS 2012 [Expired, 2012 c 290 s 66 ]
 
 43A.29 | CONTRIBUTIONS BY STATE.
 
@@ -562,7 +564,7 @@ In order to maximize delivery of services to the public, if layoffs of state emp
 
 1997 c 202 art 2 s 32 ; 1999 c 250 art 1 s 71 ; 1Sp2001 c 10 art 2 s 51 ; 2005 c 136 art 13 s 2
 
-## 43A.05 POWERS AND RESPONSIBILITIES; PERSONNEL BUREAU.
+## 43A.05 POWERS AND RESPONSIBILITIES; PERSONNEL.
 
 ### Subdivision 1. General.
 
@@ -576,7 +578,7 @@ The commissioner shall have the authority to review and comment upon all request
 
 ### Subd. 3. Commissioner's plan.
 
-The commissioner shall periodically develop and establish pursuant to this chapter a commissioner's plan. The commissioner shall submit the plan, before becoming effective, to the legislative coordinating commission for approval.
+The commissioner shall periodically develop and establish pursuant to this chapter a commissioner's plan. The commissioner shall submit the plan, before becoming effective, to the Legislative Coordinating Commission for approval.
 
 ### Subd. 4. Time off in emergencies.
 
@@ -600,7 +602,7 @@ The commissioner of human rights or any state court may use as evidence the resu
 
 1981 c 210 s 5 ; 1982 c 560 s 12 ; 1982 c 634 s 6 ,8; 1983 c 301 s 100 ; 1984 c 462 s 27 ; 1989 c 223 s 1 ; 1994 c 560 art 2 s 10 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 22 ; 1997 c 79 s 11 ,12; 2004 c 207 s 11 ; 2008 c 204 s 11 ,12
 
-## 43A.06 POWERS AND RESPONSIBILITIES; LABOR RELATIONS BUREAU.
+## 43A.06 POWERS AND RESPONSIBILITIES; LABOR RELATIONS.
 
 ### Subdivision 1. General.
 
@@ -1272,7 +1274,7 @@ Expenditures from the account established by subdivision 2 may be made to pay un
 
 (a) In addition to donations under section 43A.181 , a state employee may donate a total of up to 40 hours of accrued vacation leave each fiscal year to the sick leave account of one or more state employees. A state employee may not be paid for more than 80 hours in a payroll period during which the employee uses sick leave credited to the employee's account as a result of a transfer from another state employee's vacation account.
 
-(b) The recipient employee must receive donations, as available, for a life-threatening condition of the employee or spouse or dependent child that prevents the employee from working. A recipient may use program donations retroactively to when all forms of paid leave are exhausted if the employee has sufficient donations to cover the period of retroactivity.
+(b) The recipient employee must receive donations, as available, for a life-threatening condition of the employee or spouse or dependent child that prevents the employee from working. A recipient may use program donations retroactively to when all forms of paid leave are exhausted if the employee has sufficient donations to cover the period of retroactivity. A recipient who receives program donations under this section may use up to 80 hours of program donations after the death of a spouse or dependent child.
 
 (c) An applicant for benefits under this section who receives an unfavorable determination may select a designee to consult with the commissioner or commissioner's designee on the reasons for the determination.
 
@@ -1280,7 +1282,7 @@ Expenditures from the account established by subdivision 2 may be made to pay un
 
 ### History:
 
-1996 c 425 s 6 ; 2009 c 101 art 2 s 61
+1996 c 425 s 6 ; 2009 c 101 art 2 s 61 ; 2014 c 166 s 1
 
 43A.182 [Repealed, 1997 c 97 s 20 ]
 
@@ -1572,7 +1574,7 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 (5) a full-time military or civilian officer or employee in the unclassified service of the Department of Military Affairs whose salary is paid from state funds;
 
-(6) a salaried employee of the Minnesota Historical Society, whether paid from state funds or otherwise, who is not a member of the governing board;
+(6) an employee of the Minnesota Historical Society, whether paid from state funds or otherwise, who is not a member of the governing board;
 
 (7) an employee of the regents of the University of Minnesota;
 
@@ -1590,7 +1592,23 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109
+1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2014 c 174 s 2
+
+## 43A.241 INSURANCE CONTRIBUTIONS; FORMER CORRECTIONS EMPLOYEES.
+
+(a) This section applies to a person who:
+
+(1) was employed by the commissioner of the Department of Corrections at a state institution under control of the commissioner, and in that employment was a member of the general plan of the Minnesota State Retirement System;
+
+(2) was assaulted by an inmate at a state institution under control of the commissioner of the Department of Corrections; and
+
+(3) was determined to be totally and permanently disabled under laws governing the Minnesota State Retirement System.
+
+(b) For a person to whom this section applies, the commissioner of the Department of Corrections must continue to make the employer contribution for hospital, medical, and dental benefits under the State Employee Group Insurance Program after the person terminates state service. If the person had dependent coverage at the time of terminating state service, employer contributions for dependent coverage also must continue under this section. The employer contributions must be in the amount of the employer contribution for active state employees at the time each payment is made. The employer contributions must continue until the person reaches age 65, provided the person makes the required employee contributions, in the amount required of an active state employee, at the time and in the manner specified by the commissioner.
+
+### History:
+
+2014 c 158 s 1
 
 43A.25 [Repealed, 1989 c 81 s 4 ]
 
@@ -1618,9 +1636,11 @@ The following persons, if not otherwise covered by section 43A.24 , may elect co
 
 (3) an officer or employee of the State Agricultural Society, State Horticultural Society, Sibley House Association, Minnesota Humanities Center, Minnesota Area Industry Labor Management Councils, Minnesota International Center, Minnesota Academy of Science, Science Museum of Minnesota, Minnesota Safety Council, state Office of Disabled American Veterans, state Office of the American Legion and its auxiliary, state Office of Veterans of Foreign Wars and its auxiliary, or state Office of the Military Order of the Purple Heart;
 
-(4) a civilian employee of the adjutant general who is paid from federal funds and who is not eligible for benefits from any federal civilian employee group life insurance or health benefits program; and
+(4) a civilian employee of the adjutant general who is paid from federal funds and who is not eligible for benefits from any federal civilian employee group life insurance or health benefits program;
 
-(5) an officer or employee of the State Capitol Credit Union or the Highway Credit Union.
+(5) an officer or employee of the State Capitol Credit Union or the Highway Credit Union; and
+
+(6) an employee of the joint underwriting association pursuant to section 62I.121 or Minnesota FAIR plan pursuant to section 65A.35, subdivision 5 , unless the commissioner determines that making these employees eligible to purchase this coverage would cause the state employee group insurance program to lose its status as a governmental plan or would cause the program to be treated as a multiemployer welfare arrangement.
 
 ### Subd. 3. Retired employees.
 
@@ -1660,7 +1680,7 @@ Upon request of an exclusive representative of state employees listed in section
 
 ### History:
 
-1981 c 210 s 27 ; 1982 c 424 s 5 ; 1982 c 560 s 30 ; 1983 c 247 s 21 ; 1984 c 654 art 2 s 69 ; 1985 c 32 s 1 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 394 s 2 ; 1988 c 667 s 14 ,15; 1989 c 282 art 2 s 2 ; 1990 c 571 s 29 ; 1992 c 488 s 1 ; 1995 c 248 art 10 s 12 ; 1995 c 254 art 1 s 65 ,66; 1997 c 79 s 16 ; 1997 c 97 s 7 ,20; 1999 c 222 art 19 s 1 ; 2009 c 78 art 9 s 8
+1981 c 210 s 27 ; 1982 c 424 s 5 ; 1982 c 560 s 30 ; 1983 c 247 s 21 ; 1984 c 654 art 2 s 69 ; 1985 c 32 s 1 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 394 s 2 ; 1988 c 667 s 14 ,15; 1989 c 282 art 2 s 2 ; 1990 c 571 s 29 ; 1992 c 488 s 1 ; 1995 c 248 art 10 s 12 ; 1995 c 254 art 1 s 65 ,66; 1997 c 79 s 16 ; 1997 c 97 s 7 ,20; 1999 c 222 art 19 s 1 ; 2009 c 78 art 9 s 8 ; 2014 c 184 s 1
 
 ## 43A.28 ENROLLMENT.
 
@@ -1676,23 +1696,7 @@ Data submitted to the commissioner by individuals for the purposes of a dependen
 
 1981 c 210 s 28 ; 2012 c 290 s 65
 
-## 43A.281 LIMIT ON TERMINATION OF DEPENDENT COVERAGE.
-
-(a) The commissioner of management and budget may not terminate the enrollment of a dependent in the state employee group insurance program as a result of a failure to submit documentation required under a dependent eligibility verification audit unless all of the following have occurred:
-
-(1) at least 30 days before the proposed termination of a dependent's coverage, the commissioner has notified the covered plan member by mail of each type of required documentation that has not been submitted;
-
-(2) at least 30 days before the proposed termination of a dependent's coverage, the commissioner has notified the covered plan member of the name, telephone number, and e-mail address of one or more employees of the Department of Management and Budget whom the covered plan member may contact regarding the proposed termination of the dependent's coverage;
-
-(3) at least 30 days before the proposed termination of a dependent's coverage, the commissioner has notified the covered plan member of how the covered plan member may appeal a finding that a dependent is not eligible to continue in the program, and the appeal process has been completed; and
-
-(4) if a covered plan member has demonstrated to the commissioner's satisfaction that it is impractical for the covered plan member to submit required documentation, the commissioner has provided the covered plan member an alternative compliance method that the commissioner has determined is a reasonable manner of proving eligible dependent status, and the covered plan member has not submitted documents required under this alternative method.
-
-(b) This section expires on January 1, 2014.
-
-### History:
-
-2012 c 290 s 66
+43A.281 MS 2012 [Expired, 2012 c 290 s 66 ]
 
 ## 43A.29 CONTRIBUTIONS BY STATE.
 
@@ -1822,17 +1826,15 @@ For the purpose of this section, the terms defined in this subdivision have the 
 
 (d) Exclusive representative. "Exclusive representative" means an exclusive representative as defined in section 179A.03, subdivision 8 .
 
-(e) Labor-Management Committee. "Labor-Management Committee" means the committee established by subdivision 4.
-
-(f) Program. "Program" means the statewide public employees insurance program created by subdivision 3.
+(e) Program. "Program" means the statewide public employees insurance program created by subdivision 3.
 
 ### Subd. 3. Public employee insurance program.
 
-The commissioner shall be the administrator of the public employee insurance program and may determine its funding arrangements. The commissioner shall model the program after the plan established in section 43A.18, subdivision 2 , but may modify that plan, in consultation with the Labor-Management Committee.
+The commissioner shall be the administrator of the public employee insurance program and may determine its funding arrangements. The commissioner shall model the program after the plan established in section 43A.18, subdivision 2 , but may modify that plan.
 
-### Subd. 4. Labor-Management Committee.
+### Subd. 4.
 
-The Labor-Management Committee consists of ten members appointed by the commissioner. The Labor-Management Committee must comprise five members who represent employees, including at least one retired employee, and five members who represent eligible employers. Committee members are eligible for expense reimbursement in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . The commissioner shall consult with the labor-management committee in major decisions that affect the program. The committee shall study issues relating to the insurance program including, but not limited to, flexible benefits, utilization review, quality assessment, and cost efficiency. The committee continues to exist while the program remains in operation.
+[Repealed, 2014 c 286 art 1 s 5 ]
 
 ### Subd. 5. Public employee participation.
 
@@ -1852,7 +1854,7 @@ The Labor-Management Committee consists of ten members appointed by the commissi
 
 (a) By January 1, 1989, the commissioner shall announce the benefits of the program. The program shall include employee hospital, medical, dental, and life insurance for employees and hospital and medical benefits for dependents. Health maintenance organization options and other delivery system options may be provided if they are available, cost-effective, and capable of servicing the number of people covered in the program. Participation in optional coverages may be provided by collective bargaining agreements. For employees not represented by an exclusive representative, the employer may offer the optional coverages to eligible employees and their dependents provided in the program.
 
-(b) The commissioner, with the assistance of the Labor-Management Committee, shall periodically assess whether it is financially feasible for the program to offer or to continue an individual retiree program that has competitive premium rates and benefits. If the commissioner determines it to be feasible to offer an individual retiree program, the commissioner shall announce the applicable benefits, premium rates, and terms of participation. Eligibility to participate in the individual retiree program is governed by subdivision 8, but applies to retirees of eligible employers that do not participate in the program and to those retirees' dependents and surviving spouses.
+(b) The commissioner shall periodically assess whether it is financially feasible for the program to offer or to continue an individual retiree program that has competitive premium rates and benefits. If the commissioner determines it to be feasible to offer an individual retiree program, the commissioner shall announce the applicable benefits, premium rates, and terms of participation. Eligibility to participate in the individual retiree program is governed by subdivision 8, but applies to retirees of eligible employers that do not participate in the program and to those retirees' dependents and surviving spouses.
 
 ### Subd. 6a. Chiropractic services.
 
@@ -1884,11 +1886,15 @@ The insurance trust fund in the state treasury consists of deposits of the premi
 
 ### Subd. 10. Exemption.
 
-The public employee insurance program and, where applicable, the employers participating in it are exempt from chapters 60A, 62A, 62C, 62D, 62E, and 62H, section 471.617 , subdivisions 2 and 3, and the bidding requirements of section 471.6161 .
+The public employee insurance program and, where applicable, the employers participating in it are exempt from chapters 60A, 62A, 62C, 62D, 62E, and 62H, section 471.617 , subdivisions 2 and 3, and the bidding requirements of section 471.6161 . The public employee insurance program must follow the requirements of section 471.6161, subdivision 8 .
+
+### Subd. 11. Proposal from school district; response required.
+
+Upon receipt of a request for a proposal from a school district pursuant to section 471.6161, subdivision 8 , the public employees insurance program shall respond to the request within 60 days.
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14; 2014 c 279 s 1 ,2; 2014 c 286 art 1 s 1 -3
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
@@ -1918,9 +1924,9 @@ The legislature finds that the creation of a statewide program to provide employ
 
 After consulting with the chairs of the senate Governmental Operations and Veterans Committee and the house of representatives Governmental Operations and Veterans Affairs Policy Committee, the commissioner may determine when the program provided under this section is available. When the commissioner makes the program available, the commissioner shall, consistent with the provisions of this section, administer the program and determine its coverage options, funding and premium arrangements, contractual arrangements, and all other matters necessary to administer the program. The commissioner's contracting authority for the program, including authority for competitive bidding and negotiations, is governed by section 43A.23 .
 
-### Subd. 4. Advisory committee.
+### Subd. 4.
 
-After the commissioner consults as required in subdivision 3 and then determines to make the program available, the commissioner shall establish a ten-member advisory committee that includes five members who represent eligible employers and five members who represent eligible individuals. The committee shall advise the commissioner on issues related to administration of the program. The committee is governed by sections 15.014 and 15.059 , and continues to exist while the program remains in operation.
+[Repealed, 2014 c 286 art 1 s 5 ]
 
 ### Subd. 5. Employer eligibility.
 
