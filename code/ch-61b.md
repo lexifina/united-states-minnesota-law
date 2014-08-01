@@ -98,7 +98,7 @@ Section | Headnote
 
 ## 61B.18 CITATION.
 
-Sections 61B.18 to 61B.32 may be cited as the Minnesota Life and Health Insurance Guaranty Association Act.
+Sections 61B.18 to 61B.32 may be cited as the "Minnesota Life and Health Insurance Guaranty Association Act."
 
 ### History:
 
