@@ -154,9 +154,11 @@ If the securities comply with the law, the commissioner shall issue a certificat
 
 The capital stock of a trust company may be reduced with the approval of the commissioner, but not below the minimum amounts in this section. A trust company shall not return assets to the stockholders unless its deposits of authorized securities after the return equal one-fourth of the reduced capital, which in no event may be less than $125,000. The liability of a stockholder or participant upon an existing contract is not affected by the return of assets.
 
-### Subd. 4. Requirements for consolidated companies.
+### Subd. 4. Requirements for consolidated or merged companies.
 
-When two or more trust companies have been or are consolidated under sections 49.34 to 49.41 , or, in the case of a limited liability company, sections 322B.70 to 322B.75 , the capital of the consolidated trust company is considered substituted for the capital of the several trust companies entering into the consolidation, and the aggregate of the securities of these trust companies on deposit with the commissioner of management and budget, according to this section, must be increased or diminished accordingly.
+When two or more trust companies have been or are consolidated under sections 49.34 to 49.41 , or, in the case of a limited liability company that has been or is merged under sections 322B.70 to 322B.75 or 322C.1001 to 322C.1005 and 322C.1015 , the capital of the consolidated or merged trust company is considered substituted for the capital of the several trust companies entering into the consolidation or merger, and the aggregate of the securities of these trust companies on deposit with the commissioner of management and budget, according to this section, must be increased or diminished accordingly.
+
+[See Note.]
 
 ### Subd. 5. Requirements for limited purpose companies.
 
@@ -164,7 +166,9 @@ A company may also be organized, with its principal place of business in the sta
 
 ### History:
 
-1998 c 331 s 16 ; 2003 c 112 art 2 s 50 ; 2007 c 12 s 1 ; 2009 c 101 art 2 s 109
+1998 c 331 s 16 ; 2003 c 112 art 2 s 50 ; 2007 c 12 s 1 ; 2009 c 101 art 2 s 109 ; 2014 c 157 art 2 s 1
+
+NOTE: The amendment to subdivision 4 by Laws 2014, chapter 157, article 2, section 1, is effective August 1, 2015. Laws 2014, chapter 157, article 2, section 31.
 
 ## 48A.04 CERTAIN TRUST COMPANIES MAY ASSUME POWERS OF STATE BANKS.
 
