@@ -1236,11 +1236,13 @@ A producer shall report to the commissioner any administrative action taken agai
 
 ### Subd. 2. Criminal prosecutions.
 
-Within 30 days of the initial pretrial hearing date, a producer shall report to the commissioner any criminal prosecution of the producer taken in any jurisdiction. The report must include a copy of the initial complaint filed, the order resulting from the hearing, and any other relevant legal documents. In addition, a producer shall report to the commissioner within ten days any conviction, guilty plea, or plea of nolo contendere to any felony or gross misdemeanor.
+Within 30 days of the date criminal prosecution begins, a producer shall report to the commissioner any criminal prosecution of the producer taken in any jurisdiction. The report must include a copy of the initial complaint filed, the order resulting from the hearing, and any other relevant legal documents. In addition, a producer shall report to the commissioner within ten days any conviction, guilty plea, or plea of nolo contendere to any felony or gross misdemeanor.
+
+For purposes of this subdivision, the date the criminal prosecution begins is the date the indictment is returned or the date the criminal complaint is filed.
 
 ### History:
 
-2001 c 117 art 1 s 25
+2001 c 117 art 1 s 25 ; 2014 c 198 art 4 s 5
 
 ## 60K.55 FEES.
 
