@@ -308,7 +308,7 @@ The commissioner may, after notice and hearing, issue rules the commissioner dee
 
 Moneys collected pursuant to this provision must be deposited in the state treasury and credited to a special account and are appropriated to the commissioner for the rulemaking purposes authorized by this section.
 
-For the purposes of chapter 62B, any insurer authorized to offer the coverage specified by section 60A.06, subdivision 1 , clause (1) or (4), shall be authorized to sell credit involuntary unemployment insurance pursuant to this chapter.
+For the purposes of this chapter, any insurer authorized to offer the coverage specified by section 60A.06, subdivision 1 , clause (1) or (4), shall be authorized to sell credit involuntary unemployment insurance pursuant to this chapter.
 
 ### History:
 
