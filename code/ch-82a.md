@@ -8,15 +8,15 @@ Section | Headnote
 
 82A.03 | REGISTRATION REQUIREMENT.
 
-82A.04 | APPLICATION FOR REGISTRATION.
+82A.04 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 82A.05 | DISCLOSURE STATEMENT.
 
 82A.06 | EXEMPTIONS.
 
-82A.07 | AMENDMENT OF REGISTRATION.
+82A.07 | [Repealed, 2014 c 222 art 1 s 58 ]
 
-82A.08 | ANNUAL REPORT.
+82A.08 | [Repealed, 2014 c 222 art 1 s 58]
 
 82A.09 | ADVERTISING.
 
@@ -164,99 +164,13 @@ The agreement may be in any form or language that reasonably evidences the foreg
 
 ## 82A.03 REGISTRATION REQUIREMENT.
 
-It is unlawful for any person to offer or sell a membership camping contract in this state unless:
-
-(1) the membership camping contract is registered in accordance with the provisions of this chapter; or
-
-(2) the membership camping contract or the transaction is exempted under section 82A.06 .
+It is unlawful for any person to offer or sell a membership camping contract in this state without meeting the requirements of this chapter.
 
 ### History:
 
-1985 c 129 s 3
+1985 c 129 s 3 ; 2014 c 222 art 1 s 17
 
-## 82A.04 APPLICATION FOR REGISTRATION.
-
-### Subdivision 1. Filing fee.
-
-A filing fee of $500 shall accompany the application for registration of membership camping contracts.
-
-### Subd. 2. Application contents.
-
-The application for registration shall include:
-
-(1) an irrevocable appointment of the commissioner to receive service of any lawful process as required by section 82A.22, subdivision 1 ;
-
-(2) the name of the campground, the membership camping operator's name and the address of its principal place of business, the form, date of organization, and jurisdiction of its organization; and the name and address of each of its offices in this state;
-
-(3) a copy of the membership camping operator's articles of incorporation, partnership agreement, or joint venture agreement as contemplated or currently in effect;
-
-(4) the name, address, and principal occupation for the past five years of the membership camping operator and of each controlling person of the membership camping operator, and the extent and nature of each such person's interest in the membership camping operator as of a specified date within 30 days prior to the filing of the application;
-
-(5) a statement indicating whether or not the membership camping operator, or any of the persons identified in clause (4), within the past ten years has been:
-
-(i) convicted of a felony; or
-
-(ii) enjoined or received any adverse administrative order relating to the sale of securities, land, or campgrounds or based on violations of any consumer protection statutes. If any of the above has occurred, the name of the person involved, the jurisdiction, offense, and date of the offense shall be listed;
-
-(6) a legal description of each campground owned or operated in this state by the membership camping operator which is represented to be available for use by purchasers, and a map or maps showing the location of all campgrounds, wherever located, which are owned or operated by the membership camping operator and represented to be available for use by purchasers, and a statement identifying the existing amenities at each such campground and the planned amenities represented as to be available for use by purchasers in the future at each such campground;
-
-(7) the states or jurisdictions in which an application for registration or similar document has been filed by the membership camping operator pursuant to any statute similar to this chapter regulating membership camping contracts and any adverse order, judgment, or decree entered against the operator in connection with membership camping contracts by any regulatory authority in any jurisdiction or by any court;
-
-(8) a statement of the condition of the title to the campground owned or operated in this state by the membership camping operator and represented to be available for use by purchasers, including all encumbrances, deed restrictions, and covenants applicable thereto with data as to recording, as of a specified date within 30 days prior to the date of application, by a title opinion of a licensed attorney or by a title insurance policy, naming the operator or lender as beneficiaries and issued by an insurance company authorized to do business in this state, or by any evidence of title acceptable to the commissioner;
-
-(9) copies of the instruments by which the membership camping operator's interest in the campgrounds in this state was acquired;
-
-(10) copies of all recorded or unrecorded instruments, known to the membership campground operator, that evidence blanket encumbrances that materially adversely affect the campgrounds in this state;
-
-(11) if there is a blanket encumbrance which materially adversely affects the campgrounds located in this state, a legal description of the encumbrance, and a description of the steps taken to protect purchasers, in accordance with section 82A.14 , clause (1), in case of failure to discharge the lien or encumbrance;
-
-(12) evidence showing compliance with the zoning and other applicable environmental or land use laws, ordinances, and rules affecting the use of the campgrounds located in this state;
-
-(13) a statement of the existing and planned provisions for the following with respect to campgrounds located in this state:
-
-(i) purchasers' access to the campgrounds;
-
-(ii) the availability of sewage disposal facilities and other public utilities, including but not limited to water, electricity, gas, and telephone facilities in the campgrounds;
-
-(iii) the proximity of community fire and police protection;
-
-(iv) a statement of the amenities which will be represented to purchasers as guaranteed to be constructed or installed, whether the operator will be responsible for their cost, installation, and maintenance, and an estimated cost of and schedule for completion of the same; provided that the estimated completion dates need not be more precise than the year in which completion is estimated to occur, and may be extended for the period of any delays caused by or deferred due to the occurrence of events such as acts of God, strikes, and other causes outside the reasonable control of the membership camping operator; and assurance that such amenities will be completed by filing a bond or irrevocable letter of credit, depositing funds in an escrow account, or such other provision as the commissioner may by order allow. The amount of the bond or escrow account shall be reduced monthly in proportion to the amount paid for completion of the amenities during such period. The bond, letter of credit, or escrow account shall be issued or held by a bank or insurance or surety company authorized to do business in this state;
-
-(v) a statement of the amenities to be represented to purchasers as planned for construction and installation, but not guaranteed, whether the operator will be responsible for their costs, installation, and maintenance, and an estimated cost of and schedule for completion of the same; provided that the estimated completion dates need not be more precise than the year in which completion is estimated to occur and may be extended for the period of any delays caused by or deferred due to the occurrence of events such as acts of God, strikes, and other causes outside the reasonable control of the membership camping operator;
-
-(14) the proposed disclosure statement as required by section 82A.05, subdivision 1 , and the proposed separate disclosure, if applicable, as required by section 82A.05, subdivision 6 ;
-
-(15) a financial statement of the membership camping operator as of the end of the membership camping operator's most recent fiscal year, prepared by an independent public accountant and certified by the camping operator; and, if the fiscal year end of the membership camping operator is in excess of 180 days prior to the date of filing the application, a financial statement, which may be unaudited, as of a date within 180 days of the date of application;
-
-(16) a statement of the applicable material permits, other than building permits, not yet obtained but required to be obtained from various federal, state, and local agencies to operate the campground in this state, stating which have been applied for. If any permit has been refused, the reasons for the refusal and the effect the refusal will have on subsequent development of the campgrounds must be disclosed;
-
-(17) a copy of each type of membership camping contract to be sold in this state, the purchase price of each type and, if the price varies, the reason for the variance;
-
-(18) the number of membership camping contracts proposed to be sold at each campground located in this state and a statement describing the method used to determine the number;
-
-(19) rules of general applicability governing use and occupancy of the campgrounds; but not including any rules adopted in response to unique local or immediate needs;
-
-(20) copies of applications for and contracts with any reciprocal program entity in which the membership camping operator is to participate and represents as available for use by purchasers;
-
-(21) information concerning purchase or lease costs, rules, forms, and any fees, other than the initial membership fee and annual dues, which are required for purchaser usage of in-park trailers, recreational vehicles, tents, or other overnight accommodations, provided by or through the membership camping operator, for purchasers as an alternative to using the purchaser's own mobile accommodations; and
-
-(22) any additional information the commissioner reasonably deems appropriate to administer the provisions of this chapter.
-
-### Subd. 3. Signing of application.
-
-The application shall be signed by the membership camping operator, duly authorized signatory, or any person holding a power of attorney for this purpose from the membership camping operator. If the application is signed pursuant to a power of attorney, a copy of the power of attorney shall be included with the application.
-
-### Subd. 4. Effective date.
-
-The registration is effective on the date the commissioner declares by order.
-
-### Subd. 5. Withdrawal of application.
-
-If no activity occurs with respect to an application for a period of 120 days, the commissioner may by order declare the application withdrawn. No part of the filing fee will be returned by the commissioner if a registration application is withdrawn according to this subdivision.
-
-### History:
-
-1985 c 129 s 4 ; 1985 c 248 s 70 ; 1987 c 154 s 4 ; 1988 c 493 s 1 ; 1989 c 252 s 2 ; 1995 c 233 art 2 s 56 ; 2000 c 483 s 45 ,46
+82A.04 [Repealed, 2014 c 222 art 1 s 58 ]
 
 ## 82A.05 DISCLOSURE STATEMENT.
 
@@ -322,7 +236,7 @@ Any disclosure statement which complies with the requirements of any federal law
 
 ### Subd. 6. Separate disclosure.
 
-If the membership camping operator or that person's salespeople represents to a prospective purchaser that the operator plans to construct or install any amenities in the future, but the operator has not guaranteed to do so and has not provided assurances that the amenities will be installed pursuant to section 82A.04, subdivision 2 , clause (13)(iv), the operator shall furnish a separate disclosure to the prospective purchaser. The separate disclosure shall be in 10-point bold type and shall state: NOTICE: PURCHASE THIS MEMBERSHIP CAMPING CONTRACT ONLY ON THE BASIS OF EXISTING AMENITIES. CONSTRUCTION OF PLANNED AMENITIES IS NOT GUARANTEED. CONSTRUCTION MAY BE DEFERRED, REVISED, OR CANCELED FOR A VARIETY OF REASONS. THE PLANNED AMENITIES FOR THIS CAMPGROUND ARE (Insert list of amenities, including estimated year of completion of each). IF THE SALESPERSON DESCRIBES A SIGNIFICANT AMENITY WHICH IS NOT ON THIS LIST, TELEPHONE COLLECT OR TOLL FREE TO (Insert headquarters telephone number) TO VERIFY THE OPERATOR'S PLAN FOR SUCH A FACILITY.
+If the membership camping operator or that person's salespeople represents to a prospective purchaser that the operator plans to construct or install any amenities in the future, but the operator has not guaranteed to do so, the operator shall furnish a separate disclosure to the prospective purchaser. The separate disclosure shall be in 10-point bold type and shall state: NOTICE: PURCHASE THIS MEMBERSHIP CAMPING CONTRACT ONLY ON THE BASIS OF EXISTING AMENITIES. CONSTRUCTION OF PLANNED AMENITIES IS NOT GUARANTEED. CONSTRUCTION MAY BE DEFERRED, REVISED, OR CANCELED FOR A VARIETY OF REASONS. THE PLANNED AMENITIES FOR THIS CAMPGROUND ARE (Insert list of amenities, including estimated year of completion of each). IF THE SALESPERSON DESCRIBES A SIGNIFICANT AMENITY WHICH IS NOT ON THIS LIST, TELEPHONE COLLECT OR TOLL FREE TO (Insert headquarters telephone number) TO VERIFY THE OPERATOR'S PLAN FOR SUCH A FACILITY.
 
 The separate disclosure shall be delivered to each person to whom an offer is made before or concurrently with:
 
@@ -334,7 +248,7 @@ The seller shall obtain a receipt, signed by the person, acknowledging that the 
 
 ### History:
 
-1985 c 129 s 5 ; 1985 c 248 s 70 ; 1986 c 444 ; 1995 c 233 art 2 s 56
+1985 c 129 s 5 ; 1985 c 248 s 70 ; 1986 c 444 ; 1995 c 233 art 2 s 56 ; 2014 c 222 art 2 s 7
 
 ## 82A.06 EXEMPTIONS.
 
@@ -350,9 +264,21 @@ The following transactions are exempt from the provisions of this chapter:
 
 (4) any transaction which the commissioner by rule or order exempts as not being within the purposes of this chapter and the registration of which the commissioner finds is not necessary or appropriate in the public interest or for the protection of purchasers.
 
-### Subd. 2. Partial transactional exemptions.
+### Subd. 2.
 
-The following transactions are exempt from the provisions of sections 82A.03 ; 82A.04 ; 82A.05 ; 82A.07 ; 82A.08 ; 82A.11 , subdivisions 2 and 4; and 82A.14 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
+[Repealed, 2014 c 222 art 1 s 58 ]
+
+[See Note.]
+
+### History:
+
+1985 c 129 s 6 ; 1986 c 444; 2013 c 135 art 1 s 5 ; 2014 c 222 art 2 s 8
+
+NOTE: Subdivision 2 was also amended by Laws 2014, chapter 222, article 2, section 8, to read as follows:
+
+### "Subd. 2. Partial transactional exemptions.
+
+The following transactions are exempt from the provisions of sections 82A.03 ; 82A.05 ; 82A.07 ; 82A.11 , subdivision 4; and 82A.14 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
 
 (1) the offeror has given at least ten days prior written notice to the commissioner of its intention to offer or sell membership camping contracts to residents of this state pursuant to this exemption and paid a fee of $50;
 
@@ -360,23 +286,15 @@ The following transactions are exempt from the provisions of sections 82A.03 ; 8
 
 (3) the offeror has demonstrated that it will deliver a disclosure statement to offerees who are residents of this state which contains substantially the same or greater disclosure as is required by section 82A.05 ; and
 
-(4) the offeror has filed a consent to service of process pursuant to section 82A.22 .
+(4) the offeror has filed a consent to service of process pursuant to section 82A.22 ."
 
-### History:
+82A.07 [Repealed, 2014 c 222 art 1 s 58 ]
 
-1985 c 129 s 6 ; 1986 c 444; 2013 c 135 art 1 s 5
+82A.08 [Repealed, 2014 c 222 art 1 s 58]
 
-## 82A.07 AMENDMENT OF REGISTRATION.
+NOTE: Subdivision 1 was also amended by Laws 2014, chapter 222, article 2, section 9, to read as follows:
 
-A person with a registration in effect, within 30 days after the person becomes aware of, or should have become aware of, the occurrence of any material change in the information on file with the commissioner, including the disclosure statement, which change could adversely affect purchasers, shall notify the commissioner in writing of the change by an application to amend the registration accompanied by a filing fee of $25. If the amendment is approved by the commissioner, it shall become effective upon the issuance by the commissioner of an order approving the amendment. The amendment shall automatically become effective upon the expiration of 15 business days following filing with the commissioner unless the commissioner has prior thereto issued an order denying or approving the amendment.
-
-### History:
-
-1985 c 129 s 7
-
-## 82A.08 ANNUAL REPORT.
-
-### Subdivision 1. Requirement.
+### "Subdivision 1. Requirement.
 
 During the period a registration is effective, the membership camping operator shall file an annual report in a format the commissioner may reasonably prescribe. Every annual report shall be due by the 120th day following the end of the operator's fiscal year, unless extended in writing by the commissioner for good cause. The annual report shall:
 
@@ -386,23 +304,9 @@ During the period a registration is effective, the membership camping operator s
 
 (3) specify any exemption from registration claimed for any sale described in clause (2);
 
-(4) list any changes in the information required to be filed under section 82A.04, subdivision 2 , clause (4);
+(4) include an audited or unaudited financial statement consisting of a balance sheet for the membership camping operator's last fiscal year end and an income statement for the 12 months next preceding the date of the balance sheet, both prepared by an independent certified public accountant; and
 
-(5) include an audited or unaudited financial statement consisting of a balance sheet for the membership camping operator's last fiscal year end and an income statement for the 12 months next preceding the date of the balance sheet, both prepared by an independent certified public accountant; and
-
-(6) provide such other information as the commissioner may by rule or order reasonably require to administer the provisions of this chapter, including but not limited to, audited financial statements.
-
-### Subd. 2. Fee.
-
-Every annual report filed pursuant to this section shall be accompanied by a fee of $500.
-
-### Subd. 3. Cancellation.
-
-Failure to file the annual report shall be cause for cancellation of the registration. Cancellation shall occur ten days after mailing of the notice of cancellation to the operator or registrant. If canceled, the registration may be reinstated immediately following the filing of the report and payment of the appropriate fees.
-
-### History:
-
-1985 c 129 s 8 ; 1999 c 223 art 2 s 12
+(5) provide such other information as the commissioner may by rule or order reasonably require to administer the provisions of this chapter, including but not limited to, audited financial statements."
 
 ## 82A.09 ADVERTISING.
 
@@ -412,7 +316,7 @@ Failure to file the annual report shall be cause for cancellation of the registr
 
 ### Subd. 2. Restrictions.
 
-No person shall publish or cause to be published in this state any advertisement concerning any membership camping contract which is required to be registered pursuant to this chapter, or which is exempt from registration under section 82A.06, subdivision 2 , after the commissioner has found that the advertisement contains any statement that is false or misleading, or omits to make any statement necessary in order to make the statements made, in light of the circumstances under which they were made, not misleading, and has so notified the person by written order. The order may be issued without prior notice or hearing. Up to 30 days after the issuance of the order, the person desiring to use the advertisement may in writing request a hearing on the order. Upon receipt of a written request, the matter shall be set for hearing to commence within 15 days after the receipt unless the person making the request consents to a later date. After the hearing, which shall be conducted in accordance with the provisions of chapter 14, the commissioner shall, by written order, either affirm, modify, or vacate the order.
+No person shall publish or cause to be published in this state any advertisement concerning any membership camping contract after the commissioner has found that the advertisement contains any statement that is false or misleading, or omits to make any statement necessary in order to make the statements made, in light of the circumstances under which they were made, not misleading, and has so notified the person by written order. The order may be issued without prior notice or hearing. Up to 30 days after the issuance of the order, the person desiring to use the advertisement may in writing request a hearing on the order. Upon receipt of a written request, the matter shall be set for hearing to commence within 15 days after the receipt unless the person making the request consents to a later date. After the hearing, which shall be conducted in accordance with the provisions of chapter 14, the commissioner shall, by written order, either affirm, modify, or vacate the order.
 
 ### Subd. 3. Specific prohibitions.
 
@@ -450,15 +354,15 @@ The following devices or sales presentations, and the use of those devices or pr
 
 ### History:
 
-1985 c 129 s 9 ; 1987 c 154 s 5 ; 1988 c 493 s 2
+1985 c 129 s 9 ; 1987 c 154 s 5 ; 1988 c 493 s 2 ; 2014 c 222 art 1 s 18 ; art 2 s 10
 
 ## 82A.10 INSPECTION OF RECORDS.
 
-All records of a membership camping operator and broker and their agents pertaining to the advertising or sale of membership camping contracts in this state shall be maintained by the membership camping operator or broker at that person's principal place of business and shall there be subject to inspection by the commissioner during normal business hours. The commissioner shall be promptly notified of any change of address affecting the location of the records of the membership camping operator or broker and that person's agents.
+All records of a membership camping operator and broker and their agents pertaining to the advertising or sale of membership camping contracts in this state shall be maintained by the membership camping operator or broker at that person's principal place of business and shall there be subject to inspection by the commissioner during normal business hours.
 
 ### History:
 
-1985 c 129 s 10
+1985 c 129 s 10 ; 2014 c 222 art 1 s 19
 
 ## 82A.11 SALES CONTRACT; RESCISSION.
 
@@ -466,9 +370,9 @@ All records of a membership camping operator and broker and their agents pertain
 
 Every membership camping contract shall be in writing.
 
-### Subd. 2. Generally.
+### Subd. 2.
 
-Any membership camping contract not exempt under section 82A.06 , and entered into after January 1, 1986, is voidable at the discretion of the purchaser, for a period of three years from the date of the sale, if the contract was not registered under this chapter at the time of the sale, unless subsequently thereto the contract is registered under this chapter and in connection therewith, the purchaser has received a written offer to repurchase the contract for cash payable on closing of the repurchase, together with interest thereon from the date of the purchase at the legal rate or at the rate charged by the membership camping operator or lender to the purchaser, whichever is higher, and the purchaser has failed to accept the offer in writing within 30 days of its receipt. No offer of repurchase shall be effective unless a duplicate copy thereof has been filed with the commissioner at least 20 days prior to its delivery to the offeree and the commissioner has not objected to the offer within that time. The offer to repurchase shall be in the form and contain the information the commissioner by rule or order prescribes. If the purchaser no longer owns the membership camping contract, the purchaser shall be entitled to maintain an action at law, and the damages shall be the consideration paid for the membership camping contract, together with interest thereon as specified above from the date of acquisition to the date of disposition, plus costs and reasonable attorney's fees, less the value received by the purchaser upon disposition of the membership camping contract.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### Subd. 3. Right of rescission.
 
@@ -512,7 +416,7 @@ All funds received by a broker, membership camping operator, or salesperson in c
 
 ### Subd. 2. Membership camping dues.
 
-A membership camping operator or the operator's salesperson shall deposit all membership dues received in an escrow account in a Minnesota bank, trust company, or savings association, a foreign bank which authorizes the commissioner to examine its records of these deposits upon demand by the commissioner, or an industrial loan and thrift company organized under chapter 53 with deposit liabilities. In any calendar year, total dues to be deposited in the escrow may not exceed an amount approved by the commissioner as reasonably needed for that calendar year's maintenance budget submitted by the operator. The operator may draw funds from the escrow as needed provided that funds are expended for purposes identified by the budget.
+A membership camping operator or the operator's salesperson shall deposit all membership dues received in an escrow account in a Minnesota bank, trust company, or savings association, a foreign bank which authorizes the commissioner to examine its records of these deposits upon demand by the commissioner, or an industrial loan and thrift company organized under chapter 53 with deposit liabilities. The operator may draw funds from the escrow as needed provided that funds are expended for purposes identified by the budget.
 
 ### Subd. 3. Commingling funds.
 
@@ -522,13 +426,13 @@ A broker, membership camping operator, or salesperson shall deposit only funds s
 
 Each broker and membership camping operator shall maintain and retain records of all escrowed funds and escrow accounts.
 
-### Subd. 5. Notice of trust account status.
+### Subd. 5.
 
-The names of the banks and industrial loan and thrift companies and the escrow account numbers used by a broker must be provided to the commissioner at the time of application for the broker's license, and those used by the membership camping operator must be provided to the commissioner at the time of application for registration of the membership camping contract. Every broker or membership camping operator shall immediately report to the commissioner any change of escrow account status including changes in banks and industrial loan and thrift companies, account numbers, or additional accounts in the same or other banks and industrial loan and thrift companies. A broker or membership camping operator shall not close an existing escrow account without giving ten days' written notice to the commissioner.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### History:
 
-1987 c 154 s 7 ; 1995 c 202 art 1 s 25
+1987 c 154 s 7 ; 1995 c 202 art 1 s 25 ; 2014 c 222 art 1 s 20
 
 ## 82A.12 ENFORCEMENT; POWERS OF COMMISSIONER.
 
@@ -546,13 +450,9 @@ The commissioner may issue a cease and desist order and may issue an order denyi
 
 (5) that the financial condition of the membership camping operator materially adversely affects, or would materially adversely affect, the ability of the membership camping operator such that there is a reasonable likelihood that the membership camping operator will not be able to substantially fulfill its obligations under the membership camping contract, and no other financial security or assurance is provided by the membership camping operator to fulfill the obligations;
 
-(6) that the membership camping operator's or registrant's enterprise or method of business with respect to the operation of a campground in this state includes or would include activities which are illegal or not in conformance with applicable statutes, ordinances, or regulations of any governmental entity;
+(6) that the membership camping operator's or registrant's enterprise or method of business with respect to the operation of a campground in this state includes or would include activities which are illegal or not in conformance with applicable statutes, ordinances, or regulations of any governmental entity; and
 
-(7) that the membership camping operator or registrant or any controlling person thereof has made material misrepresentations or concealed material facts in an application for registration;
-
-(8) that any fee required by this chapter to be paid by the operator or registrant has not been paid; and
-
-(9) that the membership camping operator or controlling person, agent, or employee thereof, has failed faithfully to perform any stipulation or agreement made with the commissioner as an inducement to grant any registration, to reinstate any registration, or to permit any disclosure statement; provided, however, that this clause shall not be deemed to require any stipulations or agreements.
+(7) that the membership camping operator or controlling person, agent, or employee thereof, has failed faithfully to perform any stipulation or agreement made with the commissioner.
 
 ### Subd. 2. Hearing on order.
 
@@ -572,13 +472,13 @@ The commissioner may make necessary public or private investigations within or o
 
 ### History:
 
-1985 c 129 s 12 ; 1986 c 444
+1985 c 129 s 12 ; 1986 c 444; 2014 c 222 art 1 s 21
 
 ## 82A.13 PROHIBITED PRACTICES.
 
 ### Subdivision 1. Untrue statements filed in documents.
 
-No person shall make or cause to be made any untrue statement of a material fact in an application or other document filed with the commissioner under this chapter, or omit to state in the application or other document any material fact which is required to be stated therein, or fail to notify the commissioner of any material change as required by section 82A.07 .
+No person shall make or cause to be made any untrue statement of a material fact in an application or other document filed with the commissioner.
 
 ### Subd. 2. Fraud.
 
@@ -592,13 +492,13 @@ No person shall, in connection with the offer or sale of any membership camping 
 
 (4) accept an advance payment for services rendered by an agent in connection with the resale of a membership camping contract.
 
-### Subd. 3. Misrepresentations.
+### Subd. 3.
 
-No person may represent or cause to be represented to any prospective purchaser of a membership camping contract that the filing of any document under this chapter or the registration or exemption from registration of a membership camping contract constitutes a finding by the commissioner that any document filed under this chapter is true, complete, and not misleading, or that the commissioner has passed in any way upon the merits of any membership camping contract, and no person may represent that a membership camping contract is registered or exempted from registration when in fact, such is not the case.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### History:
 
-1985 c 129 s 13 ; 1989 c 252 s 3 ; 2013 c 135 art 1 s 6
+1985 c 129 s 13 ; 1989 c 252 s 3 ; 2013 c 135 art 1 s 6 ; 2014 c 222 art 1 s 22
 
 ## 82A.14 UNFAIR PRACTICES.
 
@@ -610,9 +510,7 @@ No membership camping operator shall:
 
 (ii) a bond or irrevocable letter of credit has been issued, or cash or a certified check in an amount sufficient to cover payment of all amounts secured by the blanket encumbrance has been deposited, in the name of the state for the benefit and protection of purchasers of membership camping contracts and subject to terms as approved by the commissioner. Any interest accruing on amounts held in the account shall be payable, as and when earned, to the membership camping operator. Any bond shall be executed by an insurance company authorized to do business in this state, which has sufficient net worth to satisfy the indebtedness and which has given consent to be sued in this state. Any irrevocable letter of credit shall be issued by a bank or savings association which has sufficient net worth to satisfy the indebtedness and which has given its consent to be sued in this state. The bond, cash, certified check, or irrevocable letter of credit shall be in an amount which is not less than 110 percent of the remaining principal balance of every indebtedness or obligation secured by a blanket encumbrance affecting the campground. The bond or agreement accompanying the cash, certified check, or irrevocable bank letter of credit shall provide for the payment of all amounts secured by the blanket encumbrance, including costs, expenses, and legal fees of the lienholder, if for any reason the blanket encumbrance is enforced. The bond, cash, certified check, or letter of credit may be reduced periodically in proportion to the reductions in the amount secured by the blanket encumbrance; or
 
-(iii) the lender providing the major hypothecation loan to the membership camping operator (the "hypothecation lender"), and having a lien on or security interest in the membership camping operator's interest in the campground, shall have executed and delivered a nondisturbance agreement and recorded the agreement in the real estate records of the county in which the campground is located in this state. Each person holding an interest in a blanket encumbrance superior to the interest held by the hypothecation lender shall have executed, delivered, and recorded an instrument stating that the person shall give the hypothecation lender notice of, and at least 30 days' opportunity to cure, any default under the blanket encumbrance which entitles the person to foreclose upon the campground. The instrument shall state that the notice and opportunity to cure shall be given before the person commences any foreclosure action affecting the campground and in accordance with the instrument. The hypothecation lender shall have guaranteed that it will cure or arrange for the cure of the default. Any holder of a blanket encumbrance inferior to the hypothecation lender who acquires the campground in foreclosure shall take the campground subject to the hypothecation lender's nondisturbance agreement. For purposes of this provision, a "hypothecation lender" is any lender extending a loan or line of credit to a membership camping operator secured by all or substantially all of the contract receivables arising from the membership camping operator's sale of membership camping contracts in this state. For purposes of this provision, "lender" means an insurance company or a federally or state chartered bank, savings association, any other lending institution, the deposits of which are guaranteed or insured, by a federal agency, or any other person which has sufficient net worth to pay the obligations pursuant to this section if there are no reasonable grounds to believe that the lender will not be able to pay these obligations in the future; or
-
-(iv) the operator can provide an alternative plan acceptable to the commissioner;
+(iii) the lender providing the major hypothecation loan to the membership camping operator (the "hypothecation lender"), and having a lien on or security interest in the membership camping operator's interest in the campground, shall have executed and delivered a nondisturbance agreement and recorded the agreement in the real estate records of the county in which the campground is located in this state. Each person holding an interest in a blanket encumbrance superior to the interest held by the hypothecation lender shall have executed, delivered, and recorded an instrument stating that the person shall give the hypothecation lender notice of, and at least 30 days' opportunity to cure, any default under the blanket encumbrance which entitles the person to foreclose upon the campground. The instrument shall state that the notice and opportunity to cure shall be given before the person commences any foreclosure action affecting the campground and in accordance with the instrument. The hypothecation lender shall have guaranteed that it will cure or arrange for the cure of the default. Any holder of a blanket encumbrance inferior to the hypothecation lender who acquires the campground in foreclosure shall take the campground subject to the hypothecation lender's nondisturbance agreement. For purposes of this provision, a "hypothecation lender" is any lender extending a loan or line of credit to a membership camping operator secured by all or substantially all of the contract receivables arising from the membership camping operator's sale of membership camping contracts in this state. For purposes of this provision, "lender" means an insurance company or a federally or state chartered bank, savings association, any other lending institution, the deposits of which are guaranteed or insured, by a federal agency, or any other person which has sufficient net worth to pay the obligations pursuant to this section if there are no reasonable grounds to believe that the lender will not be able to pay these obligations in the future;
 
 (2) sell any campground which is located in this state and available for use by purchasers, unless:
 
@@ -652,7 +550,7 @@ No membership camping operator shall:
 
 ### History:
 
-1985 c 129 s 14 ; 1986 c 444 ; 1995 c 202 art 1 s 25
+1985 c 129 s 14 ; 1986 c 444 ; 1995 c 202 art 1 s 25 ; 2014 c 222 art 1 s 23
 
 ## 82A.15 PRESERVATION OF PURCHASER'S CLAIMS AND DEFENSES.
 
@@ -676,9 +574,9 @@ Whenever the commissioner has reasonable cause to believe that any person has en
 
 Any person who materially or repeatedly violates section 82A.03 , 82A.05 , 82A.09 , 82A.13 , or 82A.14 shall be subject to a fine of not more than $1,000 for each violation provided, however, that the total recovery arising from the same failure to comply, but involving different purchasers, shall be limited to $5,000. A fine authorized by this subdivision may be imposed in a civil action brought by the attorney general on behalf of the state of Minnesota, and shall be deposited into the state treasury.
 
-### Subd. 3. Penalty for unpaid fees.
+### Subd. 3.
 
-Any person who fails to pay the filing fees required by this chapter and continues to sell membership camping contracts, is liable civilly in an action brought by the attorney general on behalf of the commissioner for a penalty in an amount equal to treble the unpaid fees.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### History:
 
@@ -742,21 +640,21 @@ An offer or sale is not made in this state when a publisher circulates or there 
 
 ## 82A.22 SERVICE OF PROCESS.
 
-### Subdivision 1. Consent to service.
+### Subdivision 1.
 
-Every membership camping operator or broker, on whose behalf an application for registration or exemption is filed, shall file with the commissioner, in such form as the commissioner may prescribe, an irrevocable consent appointing the commissioner and the commissioner's successors in office to be the membership camping operator's or broker's attorney to receive service of any lawful process in any noncriminal suit, action, or proceeding against the membership camping operator or broker or a successor, executor, or administrator which arises under this chapter or any rule or order thereunder after the consent has been filed, with the same force and validity as if served personally on the membership camping operator or the operator's successor, executor, or administrator. Service under this section shall be made in compliance with section 45.028, subdivision 2 .
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### Subd. 2. Appointment of commissioner.
 
-When any person, including any nonresident of this state, engages in conduct prohibited or made actionable by this chapter, or any rule or order thereunder, and the person has not filed a consent to service of process under subdivision 1 and personal jurisdiction over this person cannot otherwise be obtained in this state, that conduct shall be considered equivalent to the person's appointment of the commissioner or the commissioner's successor to be the person's attorney to receive service of any lawful process in any noncriminal suit, action, or proceeding against the person which grows out of that conduct and which is brought under this chapter or any rule or order thereunder, with the same force and validity as if served on the person personally. Service under this section shall be made in compliance with section 45.028, subdivision 2 .
+When any person, including any nonresident of this state, engages in conduct prohibited or made actionable by this chapter, or any rule or order thereunder, and personal jurisdiction over this person cannot otherwise be obtained in this state, that conduct shall be considered equivalent to the person's appointment of the commissioner or the commissioner's successor to be the person's attorney to receive service of any lawful process in any noncriminal suit, action, or proceeding against the person which grows out of that conduct and which is brought under this chapter or any rule or order thereunder, with the same force and validity as if served on the person personally. Service under this section shall be made in compliance with section 45.028, subdivision 2 .
 
-### Subd. 3. Continuances.
+### Subd. 3.
 
-When process is served under this section, the court or the commissioner in a proceeding before the commissioner shall order such continuance as may be necessary to afford the defendant or respondent reasonable opportunity to defend.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### History:
 
-1985 c 129 s 22 ; 1986 c 444 ; 1992 c 564 art 2 s 14 ,15
+1985 c 129 s 22 ; 1986 c 444 ; 1992 c 564 art 2 s 14 ,15; 2014 c 222 art 1 s 24
 
 ## 82A.23 WAIVERS VOID.
 
@@ -784,9 +682,9 @@ All applications and other documents filed with the commissioner under this chap
 
 A document is filed when it is received by the commissioner.
 
-### Subd. 5. Register of filing.
+### Subd. 5.
 
-The commissioner shall keep a register of all filings which are or have ever been effective under this chapter and all denial, suspension, revocation, and other orders which have been entered under this chapter. The register shall be open for public inspection.
+[Repealed, 2014 c 222 art 1 s 58 ]
 
 ### Subd. 6. Copies.
 
@@ -802,16 +700,16 @@ Orders of the commissioner shall be served by mailing a copy by certified mail t
 
 ## 82A.25 CRIMINAL PENALTIES.
 
-Any person who willfully violates section 82A.03 by offering or selling unregistered, nonexempt membership camping contracts or section 82A.13 or any order of the commissioner pursuant thereto of which that person has notice, may be fined not more than $5,000 or imprisoned not more than five years or both. Each of the acts specified shall constitute a separate offense and a prosecution or conviction for any one of the offenses shall not bar prosecution or conviction for any other offense.
+Any person who willfully violates section 82A.13 or any order of the commissioner pursuant thereto of which that person has notice, may be fined not more than $5,000 or imprisoned not more than five years or both. Each of the acts specified shall constitute a separate offense and a prosecution or conviction for any one of the offenses shall not bar prosecution or conviction for any other offense.
 
 ### History:
 
-1985 c 129 s 25
+1985 c 129 s 25 ; 2014 c 222 art 1 s 25
 
 ## 82A.26 NONAPPLICABILITY OF CERTAIN LAW.
 
-Membership camping contracts registered pursuant to this chapter are exempt from the provisions of chapter 83. To the extent that licensed salespersons and licensed brokers engage in the offer or sale of membership camping contracts, those brokers and salespersons are exempt from the licensing requirements of chapter 82.
+Membership camping contracts registered pursuant to this chapter are exempt from the provisions of chapter 83. To the extent that salespersons and licensed brokers engage in the offer or sale of membership camping contracts, those brokers and salespersons are exempt from the licensing requirements of chapter 82.
 
 ### History:
 
-1985 c 129 s 26
+1985 c 129 s 26 ; 2014 c 222 art 1 s 26
