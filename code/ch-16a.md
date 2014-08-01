@@ -870,13 +870,9 @@ The commissioner shall obtain from an executive agency any information needed to
 
 The commissioner shall annually report to the Legislative Permanent School Fund Commission and the legislature the amount of the permanent school fund transfer and information about the investment of the permanent school fund provided by the State Board of Investment. The State Board of Investment shall provide information about how they maximized the long-term economic return of the permanent school fund.
 
-[See Note.]
-
 ### History:
 
-1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 2 ; 2012 c 286 art 8 s 1
-
-NOTE: The amendment to subdivision 11 by Laws 2012, chapter 249, section 2, is effective July 1, 2013. Laws 2012, chapter 249, section 12.
+1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 2 ; 2012 c 286 art 8 s 1 ; 2012 c 298 s 7
 
 ## 16A.061 MAY ISSUE COMMEMORATIVE MEDALLIONS.
 
@@ -1198,7 +1194,7 @@ For purposes of this subdivision, paragraphs (b) and (c) apply.
 
 ### Subd. 5. Payment of interest on late payments required.
 
-(a) A state agency shall pay interest to a vendor for undisputed billings when the agency has not paid the billing within 30 days following receipt of the invoice, merchandise, or service whichever is later. A negotiated contract or agreement between a vendor and a state agency which requires an audit by the state agency prior to acceptance and payment of the vendor's invoice shall not be considered past due until 30 days after the completion of the audit by the state agency. Before any interest payment is made, the vendor must invoice the state agency for such interest.
+(a) A state agency shall pay interest to a vendor for undisputed billings when the agency has not paid the billing within 30 days following receipt of the invoice, merchandise, or service whichever is later. A negotiated contract or agreement between a vendor and a state agency which requires an audit by the state agency prior to acceptance and payment of the vendor's invoice shall not be considered past due until 30 days after the completion of the audit by the state agency. Before any interest payment is made, the vendor must invoice the state agency for such interest. For a construction contract utilizing partial payments based on an engineer's estimate or a payment application approved by an architect, an invoice includes an engineer's estimate or a payment application, as applicable, if made in regular intervals that are: (1) as specified in the contract, and (2) no less frequent than once per month.
 
 (b) The rate of interest paid by the agency on undisputed bills not paid within 30 days shall be 1-1/2 percent per month or any part thereof.
 
@@ -1206,7 +1202,7 @@ For purposes of this subdivision, paragraphs (b) and (c) apply.
 
 (d) Any vendor who prevails in a civil action to collect interest penalties from a state agency shall be awarded its costs and disbursements, including attorney's fees, incurred in bringing the actions.
 
-(e) No interest penalties may accrue against an agency that delays payment of a bill due to a disagreement with the vendor; provided, that the dispute must be settled within 30 days after the bill became overdue. Upon the resolution of the dispute, the agency must pay the vendor accrued interest on all proper invoices for which payment was not received within the applicable time limit contained in subdivision 3.
+(e) No interest penalties may accrue against an agency that delays payment of a bill due to a disagreement with the vendor; provided, that the dispute must be settled within 30 days after the bill became overdue. Upon the resolution of the dispute, the agency must pay the vendor accrued interest on all proper invoices for which payment was not received within the applicable time limit contained in subdivision 3. No interest penalties accrue under this section against an agency for claims made by a contractor under a construction contract.
 
 (f) The minimum monthly interest penalty payment that a state agency shall pay a vendor for the unpaid balance for any one overdue bill equal to or in excess of $100 is $10. For unpaid balances of less than $100, the state agency shall pay the actual penalty due to the vendor.
 
@@ -1232,7 +1228,7 @@ Subdivisions 1 to 7 apply to all agency purchases, leases, rentals, and contract
 
 ### History:
 
-1984 c 502 art 14 s 1 ; 1985 c 136 s 1 -4; 1985 c 248 s 68 ; 1992 c 549 art 5 s 1 ; 1994 c 632 art 3 s 24 ,25; 1995 c 241 s 1 ,2; 1996 c 457 s 3 ,4; 1997 c 203 art 9 s 1 ; 2009 c 101 art 2 s 109
+1984 c 502 art 14 s 1 ; 1985 c 136 s 1 -4; 1985 c 248 s 68 ; 1992 c 549 art 5 s 1 ; 1994 c 632 art 3 s 24 ,25; 1995 c 241 s 1 ,2; 1996 c 457 s 3 ,4; 1997 c 203 art 9 s 1 ; 2009 c 101 art 2 s 109 ; 2014 c 287 s 1
 
 ## 16A.1245 PROMPT PAYMENT TO SUBCONTRACTORS.
 
@@ -1274,11 +1270,11 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 (1) the amount of the certified costs incurred by the state for forest management, forest improvement, and road improvement during the fiscal year shall be transferred to the forest management investment account established under section 89.039 ;
 
-(2) the balance of the certified costs incurred by the state during the fiscal year shall be transferred to the general fund; and
+(2) the amount of costs incurred by the Legislative Permanent School Fund Commission under section 127A.30 , and by the school trust lands director under section 127A.353 , shall be transferred to the general fund;
 
-(3) the balance of the receipts shall then be returned prorated to the trust funds in proportion to their respective interests in the lands which produced the receipts.
+(3) the balance of the certified costs incurred by the state during the fiscal year shall be transferred to the general fund; and
 
-[See Note.]
+(4) the balance of the receipts shall then be returned prorated to the trust funds in proportion to their respective interests in the lands which produced the receipts.
 
 ### Subd. 5a. Appropriation from state forest development account.
 
@@ -1312,9 +1308,7 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### History:
 
-( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3
-
-NOTE: The amendment to subdivision 5 by Laws 2012, chapter 249, section 3, is effective July 1, 2013. Laws 2012, chapter 249, section 12.
+( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3 ; 2012 c 298 s 7 ; 2014 c 312 art 13 s 2
 
 ## STATE AGENCIES
 
@@ -1322,7 +1316,7 @@ NOTE: The amendment to subdivision 5 by Laws 2012, chapter 249, section 3, is ef
 
 ### Subdivision 1. Set rates.
 
-The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 14.46 ; 14.53 ; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16C.03, subdivision 11 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
+The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 14.46 ; 14.53 ; 16B.2975 , subdivision 3; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
 
 ### Subd. 2. Immediate needs.
 
@@ -1334,7 +1328,7 @@ The commissioner shall make schedules for repayment to the general fund of the t
 
 ### History:
 
-1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109; 2010 c 382 s 6
+1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109; 2010 c 382 s 6 ; 2014 c 196 art 2 s 15 ; art 3 s 1
 
 ## 16A.127 INDIRECT COSTS.
 
@@ -1466,8 +1460,6 @@ The statewide systems account is a separate account in the special revenue fund.
 
 The commissioner may bill up to $10,000,000 in each fiscal year for statewide systems services provided to state agencies, judicial branch agencies, the University of Minnesota, the Minnesota State Colleges and Universities, and other entities. Each agency shall transfer from agency operating appropriations to the statewide systems account the amount billed by the commissioner. Billing policies and procedures related to statewide systems services must be developed by the commissioner in consultation with the commissioners of management and budget and administration, the University of Minnesota, and the Minnesota State Colleges and Universities.
 
-[See Note.]
-
 ### Subd. 3. Appropriation.
 
 Money transferred into the account is appropriated to the commissioner to pay for statewide systems services.
@@ -1483,8 +1475,6 @@ Money transferred into the account is appropriated to the commissioner to pay fo
 ### History:
 
 1Sp2001 c 10 art 2 s 22 ; 2005 c 156 art 2 s 14 ; 2007 c 148 art 2 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 10 art 3 s 24
-
-NOTE: The amendment to subdivision 2, by Laws 2011, First Special Session chapter 10, article 3, section 24, is effective July 1, 2013. Laws 2011, First Special Session chapter 10, article 3, section 24, the effective date.
 
 ## 16A.129 OTHER COMMISSIONER POWERS.
 
@@ -1752,9 +1742,11 @@ A cash flow account is created in the general fund in the state treasury. Amount
 
 A budget reserve account is created in the general fund in the state treasury. The commissioner of management and budget shall transfer to the budget reserve account on July 1 of each odd-numbered year any amounts specifically appropriated by law to the budget reserve.
 
-### Subd. 1b. Budget reserve increase.
+### Subd. 1b. Budget reserve level.
 
-On July 1, 2003, the commissioner of management and budget shall transfer $300,000,000 to the budget reserve account in the general fund. On July 1, 2004, the commissioner of management and budget shall transfer $296,000,000 to the budget reserve account in the general fund. The amounts necessary for this purpose are appropriated from the general fund.
+(a) The commissioner of management and budget shall calculate the budget reserve level by multiplying the current biennium's general fund nondedicated revenues and the most recent budget reserve percentage under subdivision 8.
+
+(b) If, on the basis of a November forecast of general fund revenues and expenditures, the commissioner of management and budget determines that there will be a positive unrestricted general fund balance at the close of the biennium and that the provisions of subdivision 2, clauses (1), (2), (3), and (4), are satisfied, the commissioner shall transfer to the budget reserve account in the general fund the amount necessary to increase the budget reserve to the budget reserve level determined under paragraph (a). The amount of the transfer authorized in this paragraph shall not exceed 33 percent of the positive unrestricted general fund balance determined in the forecast.
 
 ### Subd. 2. Additional revenues; priority.
 
@@ -1762,13 +1754,11 @@ On July 1, 2003, the commissioner of management and budget shall transfer $300,0
 
 (1) the cash flow account established in subdivision 1 until that account reaches $350,000,000;
 
-(2) the budget reserve account established in subdivision 1a until that account reaches $653,000,000;
+(2) the budget reserve account established in subdivision 1a until that account reaches $810,992,000;
 
-(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
+(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve; and
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount; and
-
-(5) to the state airports fund, the amount necessary to restore the amount transferred from the state airports fund under Laws 2008, chapter 363, article 11, section 3, subdivision 5.
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
@@ -1812,23 +1802,19 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### Subd. 8. Report on budget reserve percentage.
 
-(a) The commissioner of management and budget must periodically review the formula developed as part of the Budget Trends Study Commission authorized by Laws 2007, chapter 148, article 2, section 81, to estimate the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve.
+(a) The commissioner of management and budget shall develop and annually review a methodology for evaluating the adequacy of the budget reserve based on the volatility of Minnesota's general fund tax structure. The review must take into consideration relevant statistical and economic literature. After completing the review, the commissioner may revise the methodology if necessary. The commissioner must use the methodology to annually estimate the percentage of the current biennium's general fund nondedicated revenues recommended as a budget reserve.
 
-(b) The commissioner must annually review the variables and coefficients in the formula used to model the base of the general fund taxes and the mix of taxes that provide revenues to the general fund. If the commissioner determines that the variables and coefficients have changed enough to result in a change in the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve, the commissioner must update the variables and coefficients in the formula to reflect the current base and mix of general fund taxes.
+(b) By January 15 of each year, the commissioner shall report the percentage of the current biennium's general fund nondedicated revenue that is recommended as a budget reserve to the chairs and ranking minority members of the legislative committees with jurisdiction over the Department of Management and Budget. The report must also specify:
 
-(c) Every ten years, the commissioner must review the methodology underlying the formula, taking into consideration relevant economic literature from the past ten years, and determine if the formula remains adequate as a tool for estimating the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve. If the commissioner determines that the methodology underlying the formula is outdated, the commissioner must revise the formula.
+(1) whether the commissioner revised the recommendation as a result of significant changes in the mix of general fund taxes or the base of one or more general fund taxes;
 
-(d) By January 15 of each year, the commissioner must report to the chairs and ranking minority members of the house of representatives Committee on Ways and Means and the senate Committee on Finance, in compliance with sections 3.195 and 3.197 , on the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve. The report must specify:
+(2) whether the commissioner revised the recommendation as a result of a revision to the methodology; and
 
-(1) if the commissioner updated the variables and coefficients in the formula to reflect significant changes to either the base of one or more general fund taxes or to the mix of taxes that provide revenues to the general fund as provided in paragraph (b);
-
-(2) if the commissioner revised the formula after determining the methodology was outdated as provided in paragraph (c); and
-
-(3) if the percentage of the preceding biennium's general fund expenditures and transfers recommended as a budget reserve has changed as a result of an update of or a revision to the formula.
+(3) any additional appropriate information.
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -2058,8 +2044,6 @@ No money shall be carried forward without the approval of the commissioner of ma
 
 Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Except as provided in section 15.76 , any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
 
-[See Note.]
-
 ### Subd. 4. Reinstatement; final lapse.
 
 The commissioner may reinstate a lapsed appropriation within three months of the lapse. A reinstated appropriation lapses again no later than three months after it first lapsed. A payment under a reinstated appropriation may be made only under section 16A.15, subdivision 3 .
@@ -2080,11 +2064,19 @@ Except as otherwise expressly provided by law, subdivisions 1 to 6 apply to ever
 
 Except as provided by law, an appropriation made to the Minnesota Historical Society, if not spent during the first year, may be spent during the second year of a biennium. An unexpended balance remaining at the end of a biennium lapses and shall be returned to the fund from which appropriated. An appropriation made to the society for all or part of a biennium may be spent in either year of the biennium.
 
+### Subd. 9. Disaster assistance.
+
+(a) The commissioner of management and budget must transfer the unexpended and unencumbered balance of a general fund disaster assistance appropriation that expires as provided under this section or as otherwise provided by law to the disaster assistance contingency account in section 12.221, subdivision 6 .
+
+(b) Expired disaster assistance transferred to the disaster assistance contingency account is appropriated as provided under section 12.221, subdivision 6 , regardless of the specific disaster event or purpose for which the expired disaster assistance was originally appropriated.
+
+(c) The commissioner must report each transfer to the chairs of the house of representatives Ways and Means Committee and the senate Finance Committee.
+
+(d) For the purposes of this subdivision, "disaster assistance appropriation" means an appropriation from the general fund to provide cost-share required for federal disaster assistance or to provide other state disaster assistance under chapter 12A or 12B.
+
 ### History:
 
-( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2
-
-NOTE: The amendment to subdivision 3, by Laws 2011, chapter 24, section 2, is effective June 30, 2013. Laws 2011, chapter 24, section 2, the effective date.
+( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2 ; 2014 c 312 art 7 s 10
 
 ## 16A.281 APPROPRIATIONS TO LEGISLATURE.
 
@@ -2604,11 +2596,11 @@ The Board of Regents of the University of Minnesota is requested to establish an
 
 ### Subd. 4. Report on jobs created or retained.
 
-By September 1 of each odd-numbered year, the commissioner must report to legislative committees with jurisdiction over capital investment on the jobs created or retained as a result of capital project funding by the state, whether with state general obligation bond proceeds or other state funding sources, during the previous biennium. Each state agency must provide the commissioner the information necessary, and must require its capital project grantees to provide the information necessary, for the commissioner to make the report. The report must include, but is not limited to, the following information: the number and types of jobs for each project, whether the jobs are new or retained, where the jobs are located, and pay ranges of the jobs. The Board of Regents of the University of Minnesota, the Board of Trustees of the Minnesota State Colleges and Universities, and each state agency receiving an appropriation for a capital project shall collect and provide the information at the time and in the manner required by the commissioner.
+By September 1 of each odd-numbered year, the commissioner must report to legislative committees with jurisdiction over capital investment on the jobs created or retained as a result of capital project funding by the state, whether with state general obligation bond proceeds or other state funding sources, during the previous biennium. Each state agency must provide the commissioner the information necessary, and must require its capital project grantees to provide the information necessary, for the commissioner to make the report. The report must include, but is not limited to, the following information: the number and types of jobs for each project, whether the jobs are new or retained, where the jobs are located, and pay ranges of the jobs. The Board of Regents of the University of Minnesota, the Board of Trustees of the Minnesota State Colleges and Universities, and each state agency receiving an appropriation for a capital project shall collect and provide the information at the time and in the manner required by the commissioner. This subdivision does not apply to Department of Transportation state-aid projects valued less than $5,000,000.
 
 ### History:
 
-2000 c 488 art 12 s 13 ; 2012 c 293 s 28
+2000 c 488 art 12 s 13 ; 2012 c 293 s 28 ; 2014 c 227 art 1 s 1
 
 16A.64 [Repealed, 1984 c 597 s 55 ]
 
@@ -2655,6 +2647,10 @@ State bonds must be sold and issued upon competitive bids in the manner and on t
 ### Subd. 4a.
 
 MS 2012 [Expired, 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 38 ]
+
+### Subd. 4b. Negotiated sales authority.
+
+Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2018, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
 
 ### Subd. 5. Planning maturities.
 
@@ -2732,7 +2728,7 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### History:
 
-1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38; 2012 c 293 s 29 ,30
+1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38; 2012 c 293 s 29 ,30; 2014 c 294 art 2 s 1
 
 ## 16A.642 STATE BONDS: REPORTS; CANCELLATIONS.
 
@@ -2740,19 +2736,21 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 (a) The commissioner of management and budget shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by January 1 of each odd-numbered year on the following:
 
-(1) all laws authorizing the issuance of state bonds or appropriating general fund money for state or local government capital investment projects enacted more than four years before January 1 of that odd-numbered year; the projects authorized to be acquired and constructed for which less than 100 percent of the authorized total cost has been expended, encumbered, or otherwise obligated; the cost of contracts to be let in accordance with existing plans and specifications shall be considered expended for this report; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these projects; and
+(1) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital investment projects enacted more than four years before January 1 of that odd-numbered year; the projects authorized to be acquired and constructed for which less than 100 percent of the authorized total cost has been expended, encumbered, or otherwise obligated; the cost of contracts to be let in accordance with existing plans and specifications shall be considered expended for this report; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these projects; and
 
-(2) all laws authorizing the issuance of state bonds or appropriating general fund money for state or local government capital programs or projects other than those described in clause (1), enacted more than four years before January 1 of that odd-numbered year; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these programs and projects.
+(2) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital programs or projects other than those described in clause (1), enacted more than four years before January 1 of that odd-numbered year; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these programs and projects.
 
 (b) The commissioner shall also report on general fund appropriations for capital projects, bond authorizations or bond proceed balances that may be canceled because projects have been canceled, completed, or otherwise concluded, or because the purposes for which the money was appropriated or bonds were authorized or issued have been canceled, completed, or otherwise concluded. The general fund appropriations, bond authorizations or bond proceed balances that are unencumbered or otherwise not obligated that are reported by the commissioner under this subdivision are canceled, effective July 1 of the year of the report, unless specifically reauthorized by act of the legislature.
 
+(c) The reports required by this subdivision shall only contain bond authorizations supported by a state appropriation and their associated general fund appropriations for projects authorized or amended after December 31, 2013.
+
 ### Subd. 2. Cancellation.
 
-(a) If the commissioner determines that the purposes for which general obligation bonds of the state have been issued or for which general fund monies were appropriated are accomplished or abandoned, after consultation with the affected agencies, and there is a remaining authorization or appropriation for a specific project of $500 or less, the commissioner may cancel the remaining authorization or appropriation for that project.
+(a) If the commissioner determines that the purposes for which general obligation bonds of the state or bonds supported by a state appropriation have been issued or for which general fund monies were appropriated are accomplished or abandoned, after consultation with the affected agencies, and there is a remaining authorization or appropriation for a specific project of $500 or less, the commissioner may cancel the remaining authorization or appropriation for that project. Bonds supported by a state appropriation shall only be canceled if they were authorized or amended after December 31, 2013.
 
 (b) If a premium received on the sale of bonds is credited to the bond proceeds fund, pursuant to section 16A.641, subdivision 7 , paragraph (b), the corresponding bond authorization to which the premium is attributable must be reduced accordingly by the commissioner.
 
-(c) The commissioner must notify the chairs of the senate Finance Committee and the house of representatives Capital Investment Committee of any bond authorizations or general fund appropriations canceled under this subdivision.
+(c) The commissioner must notify the chairs of the senate Finance Committee and the house of representatives Capital Investment Committee of any bond authorizations, including bond authorizations supported by a state appropriation, or general fund appropriations canceled under this subdivision.
 
 ### Subd. 3. Application of unused bond proceeds.
 
@@ -2764,7 +2762,7 @@ All canceled general fund appropriations for capital improvement projects under 
 
 ### History:
 
-1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27
+1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27 ; 2014 c 294 art 2 s 2 ,3
 
 ## 16A.643 ASSESSMENTS IF AGENCY MUST PAY DEBT SERVICE.
 
@@ -3438,9 +3436,7 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 ### Subd. 3. MinnesotaCare federal receipts.
 
-All federal funding received by Minnesota for implementation and administration of MinnesotaCare as a basic health program, as authorized in section 1331 of the Affordable Care Act, Public Law 111-148, as amended by Public Law 111-152, is dedicated to that program and shall be deposited into the health care access fund. Federal funding that is received for implementing and administering MinnesotaCare as a basic health program and deposited in the fund shall be used only for that program to purchase health care coverage for enrollees and reduce enrollee premiums and cost-sharing or provide additional enrollee benefits.
-
-[See Note.]
+All federal funding received by Minnesota for implementation and administration of MinnesotaCare as a basic health program, as authorized in section 1331 of the Affordable Care Act, Public Law 111-148, as amended by Public Law 111-152, is appropriated to the commissioner of human services to be used only for the MinnesotaCare program under chapter 256L. Federal funding that is received for implementing and administering MinnesotaCare as a basic health program shall be used only for that program to purchase health care coverage for enrollees and reduce enrollee premiums and cost-sharing or provide additional enrollee benefits.
 
 ### Subd. 4. MinnesotaCare funding.
 
@@ -3448,9 +3444,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1
-
-NOTE: The amendment to subdivision 3 by Laws 2013, chapter 108, article 1, section 1, is effective January 1, 2015. Laws 2013, chapter 108, article 1, section 1, the effective date.
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1
 
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
