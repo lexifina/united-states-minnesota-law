@@ -38,7 +38,7 @@ Section | Headnote
 
 41A.09 | ETHANOL DEVELOPMENT.
 
-41A.10 | CELLULOSIC BIOFUEL DEVELOPMENT.
+41A.10 | MS 2012 [Expired, 2013 c 114 art 2 s 45 ]
 
 41A.105 | NEXTGEN ENERGY.
 
@@ -538,43 +538,7 @@ MS 2012 [Repealed, 2011 c 14 s 16 ]
 
 1Sp1986 c 1 art 8 s 1 ; 1987 c 390 s 1 ,2; 1988 c 688 art 18 s 1 ; 1989 c 257 s 1 ,2; 1989 c 269 s 37 ; 1989 c 277 art 1 s 2 ; 1989 c 335 art 4 s 106 ; 1991 c 254 art 3 s 21 ; 1991 c 302 s 1 ; 1992 c 513 art 2 s 18 ; 1992 c 575 s 1 ,2; 1993 c 13 art 1 s 52 ; 1993 c 172 s 30 ,31; 1993 c 366 s 2 ; 1994 c 632 art 2 s 15 -17; 1995 c 220 s 45 -48; 1996 c 471 art 5 s 1 ; 1997 c 7 art 5 s 8 ; 1997 c 216 s 57 ; 1998 c 299 s 30 ; 1998 c 401 s 19 ,20; 2000 c 488 art 3 s 11 ; 1Sp2001 c 4 art 6 s 77 ; 2002 c 220 art 9 s 6 ; 2002 c 379 art 1 s 14 ; 2003 c 107 s 26 ; 2003 c 128 art 3 s 37 ,38; 1Sp2003 c 14 art 7 s 1 ; 2004 c 254 s 13 ; 1Sp2005 c 1 art 1 s 69 -72; art 4 s 2; 2008 c 297 art 1 s 20 ; 2008 c 363 art 7 s 5 ; 2009 c 94 art 1 s 82 ; 2011 c 107 s 99
 
-NOTE: Subdivisions 1a, 3a, 4, and 10 are repealed by Laws 2011, chapter 14, section 16, effective June 30, 2013. Laws 2011, chapter 14, section 16, the effective date, as amended by Laws 2011, chapter 107, section 99.
-
-## 41A.10 CELLULOSIC BIOFUEL DEVELOPMENT.
-
-### Subdivision 1. Definitions.
-
-For the purposes of this section and section 103F.518 , the terms defined in this subdivision have the meanings given them.
-
-(a) "Cellulosic biofuel" means transportation fuel derived from cellulosic materials.
-
-(b) "Cellulosic material" means an agricultural or wood feedstock primarily comprised of cellulose, hemicellulose, or lignin or a combination of those ingredients grown on agricultural lands or harvested on timber lands.
-
-(c) "Agricultural land" means land used for horticultural, row, close grown, pasture, and hayland crops; growing nursery stocks; animal feedlots; farm yards; associated building sites; and public and private drainage systems and field roads located on any of that land.
-
-(d) "Cellulosic biofuel facility" means a facility at which cellulosic biofuel is produced.
-
-(e) "Perennial crops" means agriculturally produced plants that have a life cycle of at least three years at the location where the plants are being cultivated.
-
-(f) "Perennial cropping system" means an agricultural production system that utilizes a perennial crop.
-
-(g) "Native species" means a plant species which was present in a defined area of Minnesota prior to European settlement (circa 1850). A defined area may be an ecological classification province. Wild-type varieties therefore are regional or local ecotypes that have not undergone a selection process.
-
-(h) "Diverse native prairie" means a prairie planted from a mix of local Minnesota native prairie species. A selection from all available native prairie species may be made so as to match species appropriate to local site conditions.
-
-(i) "Commissioner" means the commissioner of agriculture.
-
-### Subd. 2. Cellulosic biofuel production goal.
-
-The state cellulosic biofuel production goal is one-quarter of the total amount necessary for biofuel use required under section 239.791, subdivision 1 , by 2015 or when cellulosic biofuel facilities in the state attain a total annual production level of 60,000,000 gallons, whichever is first.
-
-### Subd. 3. Expiration.
-
-This section expires January 1, 2015.
-
-### History:
-
-2007 c 45 art 1 s 46 ; 2012 c 150 art 2 s 1 ; 2013 c 114 art 2 s 44 ,45
+41A.10 MS 2012 [Expired, 2013 c 114 art 2 s 45 ]
 
 ## 41A.105 NEXTGEN ENERGY.
 
