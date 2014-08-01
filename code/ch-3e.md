@@ -30,8 +30,6 @@ This chapter may be cited as the "Uniform Electronic Legal Material Act."
 
 2013 c 7 s 1 ,11
 
-NOTE: This section, as added by Laws 2013, chapter 7, section 1, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
-
 ## 3E.02 DEFINITIONS.
 
 ### Subdivision 1. Scope.
@@ -78,8 +76,6 @@ For the purposes of this chapter, the terms in this section have the meanings gi
 
 2013 c 7 s 2 ,11
 
-NOTE: This section, as added by Laws 2013, chapter 7, section 2, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
-
 ## 3E.03 APPLICABILITY.
 
 This chapter applies to all legal material in an electronic record that is designated as official under section 3E.04 and first published electronically on or after January 1, 2015.
@@ -87,8 +83,6 @@ This chapter applies to all legal material in an electronic record that is desig
 ### History:
 
 2013 c 7 s 3 ,11
-
-NOTE: This section, as added by Laws 2013, chapter 7, section 3, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
 
 ## 3E.04 LEGAL MATERIAL IN OFFICIAL ELECTRONIC RECORD.
 
@@ -108,8 +102,6 @@ An official publisher that publishes legal material in an electronic record and 
 
 2013 c 7 s 4 ,11
 
-NOTE: This section, as added by Laws 2013, chapter 7, section 4, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
-
 ## 3E.05 AUTHENTICATION OF OFFICIAL ELECTRONIC RECORD.
 
 An official publisher of legal material in an electronic record that is designated as official under section 3E.04 shall authenticate the record. To authenticate an electronic record, the publisher shall provide a method for a user to determine that the record received by the user from the publisher is unaltered from the official record published by the publisher.
@@ -117,8 +109,6 @@ An official publisher of legal material in an electronic record that is designat
 ### History:
 
 2013 c 7 s 5 ,11
-
-NOTE: This section, as added by Laws 2013, chapter 7, section 5, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
 
 ## 3E.06 EFFECT OF AUTHENTICATION.
 
@@ -137,8 +127,6 @@ A party contesting the authentication of legal material in an electronic record 
 ### History:
 
 2013 c 7 s 6 ,11
-
-NOTE: This section, as added by Laws 2013, chapter 7, section 6, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
 
 ## 3E.07 PRESERVATION AND SECURITY OF LEGAL MATERIAL IN OFFICIAL ELECTRONIC RECORD.
 
@@ -160,8 +148,6 @@ If legal material is preserved under subdivision 1 in an electronic record, the 
 
 2013 c 7 s 7 ,11
 
-NOTE: This section, as added by Laws 2013, chapter 7, section 7, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
-
 ## 3E.08 PUBLIC ACCESS TO LEGAL MATERIAL IN OFFICIAL ELECTRONIC RECORD.
 
 An official publisher of legal material in an electronic record that is required to be preserved under section 3E.07 shall ensure that the material is reasonably available for use by the public on a permanent basis.
@@ -169,8 +155,6 @@ An official publisher of legal material in an electronic record that is required
 ### History:
 
 2013 c 7 s 8 ,11
-
-NOTE: This section, as added by Laws 2013, chapter 7, section 8, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
 
 ## 3E.09 STANDARDS.
 
@@ -190,8 +174,6 @@ In implementing this chapter, an official publisher of legal material in an elec
 
 2013 c 7 s 9 ,11
 
-NOTE: This section, as added by Laws 2013, chapter 7, section 9, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
-
 ## 3E.10 RELATION TO ELECTRONIC SIGNATURES IN GLOBAL AND NATIONAL COMMERCE ACT.
 
 This chapter modifies, limits, and supersedes the Electronic Signatures in Global and National Commerce Act, United States Code, title 15, section 7001 et seq., but does not modify, limit, or supersede section 101(c) of that act, United States Code, title 15, section 7001(c), or authorize electronic delivery of any of the notices described in section 103(b) of that act, United States Code, title 15, section 7003(b).
@@ -199,5 +181,3 @@ This chapter modifies, limits, and supersedes the Electronic Signatures in Globa
 ### History:
 
 2013 c 7 s 10 ,11
-
-NOTE: This section, as added by Laws 2013, chapter 7, section 10, is effective January 1, 2015. Laws 2013, chapter 7, section 11.
