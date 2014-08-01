@@ -10,7 +10,7 @@ RED LAKE GAME PRESERVE
 
 84A.03 | RED LAKE GAME PRESERVE FUND.
 
-84A.04 | COUNTY AUDITOR TO MAKE LIST OF LANDS.
+84A.04 | [Repealed, 2014 c 290 s 70 ]
 
 84A.05 | [Repealed, 1949 c 498 s 8 ]
 
@@ -18,7 +18,7 @@ RED LAKE GAME PRESERVE
 
 84A.07 | PRESERVE LANDS TO BE HELD BY STATE.
 
-84A.08 | PRESERVE LANDS CLASSIFIED.
+84A.08 | [Repealed, 2014 c 290 s 70 ]
 
 84A.09 | GIFTS RECEIVED.
 
@@ -26,7 +26,7 @@ RED LAKE GAME PRESERVE
 
 84A.101 | RULE VIOLATION; MISDEMEANOR.
 
-84A.11 | WHEN BONDS PAID IN PART BY COUNTIES.
+84A.11 | [Repealed, 2014 c 290 s 70 ]
 
 REFORESTATION AREAS AND PROJECTS, 1931
 
@@ -112,9 +112,9 @@ Beginning at a point where the range line between Ranges 26 and 27 west of the f
 
 ## 84A.02 DEPARTMENT TO MANAGE PRESERVE.
 
-(a) The Department of Natural Resources shall manage and control the Red Lake Game Preserve. The department may adopt and enforce rules for the care, preservation, protection, breeding, propagation, and disposition of all species of wildlife in the preserve. The department may adopt and enforce rules for the regulation, issuance, sale, and revocation of special licenses or special permits for hunting, fishing, camping, and other uses of this area, consistent with sections 84A.01 to 84A.11 . The department may by rule set the terms, conditions, and charges for these licenses and permits.
+(a) The Department of Natural Resources shall manage and control the Red Lake Game Preserve. The department may adopt and enforce rules for the care, preservation, protection, breeding, propagation, and disposition of all species of wildlife in the preserve. The department may adopt and enforce rules for the regulation, issuance, sale, and revocation of special licenses or special permits for hunting, fishing, camping, and other uses of this area, consistent with sections 84A.01 to 84A.101 . The department may by rule set the terms, conditions, and charges for these licenses and permits.
 
-(b) The rules may specify and control the terms under which wildlife may be taken, captured, or killed in the preserve, and under which fur-bearing animals, or animals and fish otherwise having commercial value, may be taken, captured, trapped, killed, sold, and removed from it. These rules may also provide for (1) the afforestation and reforestation of state lands in the preserve, (2) the sale of merchantable timber from these lands when, in the opinion of the department, it can be sold and removed without damage or injury to the further use and development of the land for wildlife and game in the preserve, and (3) the purposes for which the preserve is established by sections 84A.01 to 84A.11 .
+(b) The rules may specify and control the terms under which wildlife may be taken, captured, or killed in the preserve, and under which fur-bearing animals, or animals and fish otherwise having commercial value, may be taken, captured, trapped, killed, sold, and removed from it. These rules may also provide for (1) the afforestation and reforestation of state lands in the preserve, (2) the sale of merchantable timber from these lands when, in the opinion of the department, it can be sold and removed without damage or injury to the further use and development of the land for wildlife and game in the preserve, and (3) the purposes for which the preserve is established by sections 84A.01 to 84A.101 .
 
 (c) The department may provide for the policing of the preserve as necessary for its proper development and use for the purposes specified. The commissioner of natural resources may employ and designate individuals according to section 84.0835 to enforce laws governing the use of the preserve.
 
@@ -122,17 +122,17 @@ Beginning at a point where the range line between Ranges 26 and 27 west of the f
 
 (e) Lands within the preserve are subject to the rules, whether owned by the state or privately, consistent with the rights of the private owners and with applicable state law. The rules may establish areas and zones within the preserve where hunting, fishing, trapping, or camping is prohibited or specially regulated, to protect and propagate particular wildlife in the preserve.
 
-(f) Rules adopted under sections 84A.01 to 84A.11 must be posted on the boundaries of the preserve.
+(f) Rules adopted under sections 84A.01 to 84A.101 must be posted on the boundaries of the preserve.
 
 ### History:
 
-( 5620-2 ) 1929 c 258 s 2 ; 1961 c 560 s 9 ; 1985 c 248 s 70 ; 1986 c 386 art 4 s 16 ; 1987 c 229 art 1 s 1 ; 1991 c 259 s 8 ; 2003 c 128 art 1 s 36 ; 2004 c 260 s 4
+( 5620-2 ) 1929 c 258 s 2 ; 1961 c 560 s 9 ; 1985 c 248 s 70 ; 1986 c 386 art 4 s 16 ; 1987 c 229 art 1 s 1 ; 1991 c 259 s 8 ; 2003 c 128 art 1 s 36 ; 2004 c 260 s 4 ; 2014 c 290 s 69
 
 ## 84A.03 RED LAKE GAME PRESERVE FUND.
 
-The Red Lake Game Preserve fund is created. The following funds must be paid into the state treasury and credited to the fund and are annually appropriated for the purposes of sections 84A.01 to 84A.11 :
+The Red Lake Game Preserve fund is created. The following funds must be paid into the state treasury and credited to the fund and are annually appropriated for the purposes of sections 84A.01 to 84A.101 :
 
-(1) the proceeds of certificates of indebtedness issued under sections 84A.01 to 84A.11 ;
+(1) the proceeds of certificates of indebtedness issued under sections 84A.01 to 84A.101 ;
 
 (2) money received from redemption, as provided in those sections;
 
@@ -146,49 +146,9 @@ The Red Lake Game Preserve fund is created. The following funds must be paid int
 
 ### History:
 
-( 5620-3 ) 1929 c 258 s 3 ; 1965 c 51 s 10 ; 1976 c 2 s 172 ; 1987 c 229 art 1 s 1
+( 5620-3 ) 1929 c 258 s 3 ; 1965 c 51 s 10 ; 1976 c 2 s 172 ; 1987 c 229 art 1 s 1 ; 2014 c 290 s 69
 
-## 84A.04 COUNTY AUDITOR TO MAKE LIST OF LANDS.
-
-### Subdivision 1. 1929 report.
-
-The auditor of each county containing a portion of the preserve shall certify to the commissioner of natural resources a list of the lands within the boundaries of the preserve, except lands within the boundaries of an incorporated city, that have been bid in for the state at the delinquent tax sale held in 1928 for the nonpayment of taxes or special drainage assessments and not redeemed or assigned to an actual purchaser. The certificate must contain:
-
-(1) the legal description of each parcel of lands;
-
-(2) the amount of principal and interest of delinquent drainage assessments, if any, or assessment installments for all years before the date of the report, against each parcel of land; and
-
-(3) the amount of drainage assessments assessed against each parcel of land that have been or are to be extended on the county tax rolls for collection with the taxes for 1927 and later years.
-
-### Subd. 2. Annual reports.
-
-On or before June 15 of each year after the report, the county auditor shall certify to the commissioner of natural resources a supplemental report giving the information contained in the original report covering the lands within the preserve bid in for the state at the annual tax sale of that year and not included in the previous report.
-
-### Subd. 3. Reports of land redemptions.
-
-When redemption is made of any parcel of land within the preserve that has been bid in for the state at any tax sale for taxes levied before April 19, 1929, or when the tax liens on the land are assigned to an actual purchaser, the county auditor shall report the fact to the commissioner of natural resources, and the county treasurer shall send the proceeds of redemption to the commissioner of management and budget.
-
-### Subd. 4. Drainage ditch bonds; reports.
-
-(a) After each distribution of the tax collections on the June and November tax settlements, the county auditor shall certify to the commissioner of natural resources the following information relating to bonds issued to finance or refinance public drainage ditches wholly or partly within the preserve and the collection of assessments levied on account of the ditches:
-
-(1) the amount of principal and interest to become due on the bonds before the next tax settlement and distribution;
-
-(2) the amount of money collected from the drainage assessments and credited to the funds of these ditches; and
-
-(3) the amount of the deficit in the ditch fund of the county chargeable to the ditches.
-
-(b) On approving this certificate, the commissioner of natural resources shall draw a warrant or warrants on the commissioner of management and budget, payable out of the Red Lake Game Preserve fund, for the amount of the deficit in favor of the county.
-
-(c) As to public drainage ditches wholly within the preserve, the amount paid to or for the benefit of the county under paragraph (b) must never exceed the principal and interest of the bonds issued to finance and refinance the ditches outstanding after April 19, 1929, less money on hand in the county ditch fund to the credit of the ditches. The liability shall be reduced, from time to time, by the amount of all payments of assessments extended after April 19, 1929, made by the owners of lands assessed before that date for benefits on account of the ditches.
-
-(d) As to public drainage ditches partly within and partly outside the preserve, the amount paid to or for the benefit of the county must never exceed a certain percentage of bonds issued to finance and refinance the ditches so outstanding, less money on hand in the county ditch fund to the credit of the ditches after April 19, 1929. This percentage must bear the same proportion to the whole amount of the bonds as the original benefits assessed against lands within the preserve bear to the original total benefits assessed to the entire system of ditches. The liability shall be reduced, from time to time, by the payments of all assessments extended after April 19, 1929, made by the owners of lands in the preserve, of assessments for benefits assessed before April 19, 1929, on account of the ditch.
-
-(e) The commissioner of natural resources may provide and prescribe the forms for reports required by sections 84A.01 to 84A.11 and require any additional information from county officials that the commissioner of management and budget finds necessary for the proper administration of sections 84A.01 to 84A.11 .
-
-### History:
-
-( 5620-4 ) 1929 c 258 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1976 c 231 s 21 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
+84A.04 [Repealed, 2014 c 290 s 70 ]
 
 84A.05 [Repealed, 1949 c 498 s 8 ]
 
@@ -196,19 +156,13 @@ When redemption is made of any parcel of land within the preserve that has been 
 
 ## 84A.07 PRESERVE LANDS TO BE HELD BY STATE.
 
-The title to parcels of land within the preserve, except lands within the boundaries of any incorporated city, that are acquired by the state under Laws 1927, chapter 119, as amended, is held by the state, free from the trust in favor of the taxing districts specified in that chapter. Title must be held and used, or disposed of, in accordance with sections 84A.01 to 84A.11 .
+The title to parcels of land within the preserve, except lands within the boundaries of any incorporated city, that are acquired by the state under Laws 1927, chapter 119, as amended, is held by the state, free from the trust in favor of the taxing districts specified in that chapter. Title must be held and used, or disposed of, in accordance with sections 84A.01 to 84A.101 .
 
 ### History:
 
-( 5620-7 ) 1929 c 258 s 7 ; 1973 c 123 art 5 s 7 ; 1976 c 2 s 45 ; 1987 c 229 art 1 s 1
+( 5620-7 ) 1929 c 258 s 7 ; 1973 c 123 art 5 s 7 ; 1976 c 2 s 45 ; 1987 c 229 art 1 s 1 ; 2014 c 290 s 69
 
-## 84A.08 PRESERVE LANDS CLASSIFIED.
-
-On receiving the reports of a county auditor specified in section 84A.04 , the commissioner of natural resources shall certify a copy of the report to the department. The department shall classify the lands as to their suitability for agriculture, afforestation or reforestation, or ownership and use by the state for preserving, propagating, breeding, and hunting of wildlife of the kinds specified in section 84A.01 . After the state acquires title to the lands they may be reclassified. Lands that become the absolute property of the state under sections 84A.01 to 84A.11 and have been classified as suitable for agriculture, and timber from any lands so acquired, may be sold by the state.
-
-### History:
-
-( 5620-8 ) 1929 c 258 s 8 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 1987 c 384 art 1 s 4
+84A.08 [Repealed, 2014 c 290 s 70 ]
 
 ## 84A.09 GIFTS RECEIVED.
 
@@ -220,11 +174,11 @@ The department may receive for the state and acknowledge any gifts, bequests, de
 
 ## 84A.10 EMINENT DOMAIN.
 
-The department has the power of eminent domain in chapter 117. The department may acquire, by eminent domain or by purchase, lands or interests in lands in the preserve that the department considers necessary for state ownership, use, or development for the purposes of sections 84A.01 to 84A.11 . No money shall be used to acquire the lands or interests until the department determines that the money will not be required to meet the requisitions of the counties authorized under section 84A.04 , or for payment of certificates of indebtedness and their interest.
+The department has the power of eminent domain in chapter 117. The department may acquire, by eminent domain or by purchase, lands or interests in lands in the preserve that the department considers necessary for state ownership, use, or development for the purposes of sections 84A.01 to 84A.101 .
 
 ### History:
 
-( 5620-10 ) 1929 c 258 s 10 ; 1987 c 229 art 1 s 1 ; 2006 c 214 s 20
+( 5620-10 ) 1929 c 258 s 10 ; 1987 c 229 art 1 s 1 ; 2006 c 214 s 20 ; 2014 c 290 s 10
 
 ## 84A.101 RULE VIOLATION; MISDEMEANOR.
 
@@ -234,21 +188,7 @@ Any person who, within the limits of the preserve, willfully violates a rule of 
 
 1987 c 229 art 1 s 1
 
-## 84A.11 WHEN BONDS PAID IN PART BY COUNTIES.
-
-A county containing a portion of the preserve may voluntarily assume, in the manner specified in this section, the obligation to pay a portion of the principal and interest of the bonds issued before April 19, 1929, and remaining unpaid at maturity, of any school district or town in the county and wholly or partly within the preserve. The portion must bear the same proportion to the whole of the unpaid principal and interest as the 1928 assessed valuation of lands then acquired by the state under sections 84A.01 to 84A.11 in that school district or town bears to the total 1928 assessed valuation of the school district or town.
-
-This assumption must be evidenced by a resolution of the county board. A copy of the resolution must be certified to the commissioner of management and budget within one year after the passage of sections 84A.01 to 84A.11 .
-
-After that time, if any bonds remain unpaid at maturity, the county board shall, upon demand of the governing body of the school district or town or of a bondholder, provide for the payment of the portion assumed. The county board shall levy general taxes on all the taxable property of the county for that purpose, or shall issue its bonds to raise the sum needed conforming to law respecting the issuance of county refunding bonds. The proceeds of these taxes or bonds must be paid by the county treasurer to the treasurers of the respective school districts or towns.
-
-If a county fails to adopt and certify this resolution, the commissioner of management and budget shall withhold from the payments to be made to the county, under section 84A.04 , a sum equal to that portion of the principal and interest of these outstanding bonds that bears the same proportion to the whole principal and interest as the 1928 assessed valuation of lands acquired by the state within the preserve bears to the total 1928 assessed valuation of the school district or town. The money withheld must be set aside in the state treasury and not paid to the county until the full principal and interest of these school district and town bonds is paid.
-
-If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of management and budget shall issue to the treasurer of the school district or town a warrant for that portion of the past due principal and interest computed as in the case of the county liability authorized to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of these past due bonds and interest.
-
-### History:
-
-( 5620-11 , 5620-12 ) 1929 c 258 s 11 ,12; 1969 c 1129 art 10 s 2; 1973 c 492 s 14 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 9 ; 2009 c 101 art 2 s 109
+84A.11 [Repealed, 2014 c 290 s 70 ]
 
 ## REFORESTATION AREAS AND PROJECTS, 1931
 
@@ -266,7 +206,7 @@ The powers in this section are granted for the purpose of:
 
 ### Subd. 2. County proposal to state.
 
-Under certain conditions, the board of county commissioners of any county may by resolution propose to the state that one or more areas in the county be taken over by the state for afforestation, reforestation, flood control projects, or other state purposes. The projects are to be managed, controlled, and used for the purposes in subdivision 1 on lands to be acquired by the state within the projects, as set forth in sections 84A.20 to 84A.30 . The county board may propose this if (1) the county contains lands suitable for the purposes in subdivision 1, (2) on January 1, 1931, the taxes on more than 35 percent of the taxable land in the county are delinquent, (3) on January 1, 1931, the county's bonded ditch indebtedness, including accrued interest, equals or exceeds nine percent of the assessed valuation of the county, exclusive of money and credits.
+The board of county commissioners of any county may by resolution propose to the state that one or more areas in the county be taken over by the state for afforestation, reforestation, flood control projects, or other state purposes. The projects are to be managed, controlled, and used for the purposes in subdivision 1 on lands to be acquired by the state within the projects, as set forth in sections 84A.20 to 84A.30 . The county board may propose this if the county contains lands suitable for the purposes in subdivision 1.
 
 The area taken over must include lands that have been assessed for all or part of the cost of the establishment and construction of public drainage ditches under state law, and on which the assessments or installments are delinquent. A certified copy of the county board's resolution must be filed with the department and considered and acted upon by the department. If approved by the department, it must then be submitted to, considered, and acted upon by the executive council. If approved by the Executive Council, the proposition must be formally accepted by the governor. Acceptance must be communicated in writing to and filed with the county auditor.
 
@@ -276,7 +216,7 @@ State lands that have been sold as provided by law and for which certificates of
 
 ### History:
 
-( 6452-1 ) 1931 c 407 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1
+( 6452-1 ) 1931 c 407 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2014 c 308 art 9 s 9
 
 ## 84A.21 DEPARTMENT TO MANAGE PROJECTS.
 
@@ -418,15 +358,7 @@ The powers in this section are granted for the purpose of:
 
 ### Subd. 2. County proposal to state.
 
-Under certain conditions, the board of county commissioners of any county may by resolution propose that the state take over part of the tax-delinquent lands in the county. The board may propose this if:
-
-(1) the county contains land suitable for the purposes in subdivision 1;
-
-(2) on January 1, 1933, the taxes on more than 25 percent of the acreage of the lands in a town in the county are delinquent, as shown by its tax books;
-
-(3) on January 1, 1933, the taxes or ditch assessments on more than 50 percent of the acreage of the lands to be taken over are delinquent, as shown by the county's tax books; and
-
-(4) on January 1, 1933, the bonded ditch indebtedness of the county equals or exceeds 15 percent of the assessed value of the county for 1932 as fixed by the Minnesota Tax Commission, exclusive of money and credits.
+The board of county commissioners of any county may by resolution propose that the state take over part of the tax-delinquent lands in the county if the county contains land suitable for the purposes in subdivision 1.
 
 ### Subd. 3. Form.
 
@@ -442,7 +374,7 @@ State school, swamp, indemnity, and institutional lands that are sold as provide
 
 ### History:
 
-( 4031-75 ) 1933 c 402 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1
+( 4031-75 ) 1933 c 402 s 1 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2014 c 308 art 9 s 10
 
 ## 84A.32 DEPARTMENT TO MANAGE PROJECTS.
 
@@ -602,11 +534,11 @@ A person who within the limits of any project established in accordance with sec
 
 ## 84A.50 CERTAIN CERTIFICATES ACCEPTED AND VALIDATED.
 
-Certificates relating to bonds issued to finance or refinance public drainage ditches, the principal and interest of the bonds, the amount of money collected from drainage assessments and credited to ditches, and the amount of the deficit in the ditch fund made by a county auditor under section 84A.04 , 84A.23 , or 84A.33 to the commissioner of management and budget on which payment has been made by the state are accepted as correct and are validated.
+Certificates relating to bonds issued to finance or refinance public drainage ditches, the principal and interest of the bonds, the amount of money collected from drainage assessments and credited to ditches, and the amount of the deficit in the ditch fund made by a county auditor under section 84A.23 or 84A.33 to the commissioner of management and budget on which payment has been made by the state are accepted as correct and are validated.
 
 ### History:
 
-1949 c 498 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109
+1949 c 498 s 1 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2014 c 290 s 11
 
 ## 84A.51 CONSOLIDATED CONSERVATION AREAS ACCOUNT.
 
