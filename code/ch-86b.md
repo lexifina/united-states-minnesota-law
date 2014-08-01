@@ -1,4 +1,4 @@
-### CHAPTER 86B. WATER SAFETY, WATERCRAFT, AND WATERCRAFT TITLING
+### CHAPTER 86B. WATER SAFETY AND WATERCRAFT
 
 Section | Headnote
 
@@ -458,9 +458,9 @@ The commissioner may contract for services to provide training and testing servi
 
 2012 c 272 s 21 ; 2013 c 121 s 24
 
-NOTE: Subdivision 4, as added by Laws 2012, chapter 272, section 21, is effective July 1, 2015. Laws 2012, chapter 272, section 21, the effective date.
-
 NOTE: Subdivision 1a, as added by Laws 2013, chapter 121, section 24, is effective July 1, 2015. Laws 2013, chapter 121, section 24, the effective date.
+
+NOTE: Subdivision 4, as added by Laws 2012, chapter 272, section 21, is effective July 1, 2015. Laws 2012, chapter 272, section 21, the effective date.
 
 ## REGULATION OF SURFACE WATER USE
 
@@ -652,8 +652,6 @@ A watercraft license is not required for:
 
 (10) a watercraft that is covered by a valid license or number issued by a federally recognized Indian tribe in the state under a federally approved licensing or numbering system and that is owned by a member of that tribe.
 
-[See Note.]
-
 ### Subd. 3. Temporary certificate.
 
 A person may operate a watercraft and allow another person to operate a watercraft for which a temporary license certificate has been issued during the period the certificate is valid.
@@ -661,8 +659,6 @@ A person may operate a watercraft and allow another person to operate a watercra
 ### History:
 
 1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12 ; 2013 c 121 s 25
-
-NOTE: The amendment to subdivision 2, adding clause (10), by Laws 2013, chapter 121, section 25, is effective January 1, 2015. Laws 2013, chapter 121, section 25, the effective date.
 
 ## 86B.305 YOUTH OPERATORS.
 
@@ -1616,13 +1612,9 @@ The definitions in this section apply to sections 86B.820 to 86B.920 .
 
 "Secured party" means a secured party as defined in section 336.9-102 (a)(73), having a security interest in a watercraft and includes a lienholder.
 
-[See Note.]
-
 ### Subd. 11. Security agreement.
 
 "Security agreement" has the meaning given it in section 336.9-102 (a)(74).
-
-[See Note.]
 
 ### Subd. 12. Security interest.
 
@@ -1657,8 +1649,6 @@ The definitions in this section apply to sections 86B.820 to 86B.920 .
 ### History:
 
 1989 c 335 art 1 s 222 ; 1990 c 391 art 10 s 3 ; 1993 c 310 s 4 ; 2001 c 185 s 20 ; 2001 c 195 art 2 s 3 ,4; 2004 c 162 art 3 s 5 ; 2011 c 31 art 2 s 1 ,2
-
-NOTE: The amendments to subdivisions 10 and 11 by Laws 2011, chapter 31, article 2, sections 1 and 2, are effective July 1, 2013. Laws 2011, chapter 31, article 1, section 16.
 
 ## 86B.825 CERTIFICATE OF TITLE REQUIRED.
 
