@@ -8,7 +8,7 @@ Section | Headnote
 
 16E.016 | RESPONSIBILITY FOR INFORMATION TECHNOLOGY SERVICES AND EQUIPMENT.
 
-16E.02 | OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
+16E.02 | OFFICE OF MN.IT SERVICES; STRUCTURE AND PERSONNEL.
 
 16E.03 | STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
 
@@ -22,7 +22,7 @@ Section | Headnote
 
 16E.0466 | STATE AGENCY TECHNOLOGY PROJECTS.
 
-16E.0475 | ADVISORY COMMITTEE FOR TECHNOLOGY STANDARDS FOR ACCESSIBILITY AND USABILITY.
+16E.0475 | [Repealed, 2014 c 271 art 4 s 7; 2014 c 286 art 1 s 5 ]
 
 16E.05 | GOVERNMENT INFORMATION ACCESS.
 
@@ -88,17 +88,13 @@ The office may:
 
 (4) enter into contracts with agencies of the federal government, local governmental units, the University of Minnesota and other educational institutions, and private persons and other nongovernmental organizations as necessary to perform its statutory duties;
 
-(5) appoint committees and task forces of not more than two years' duration to assist the office in carrying out its duties;
+(5) sponsor and conduct conferences and studies, collect and disseminate information, and issue reports relating to information and communications technology issues;
 
-(6) sponsor and conduct conferences and studies, collect and disseminate information, and issue reports relating to information and communications technology issues;
+(6) review the technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of information and communications technology infrastructure development potential;
 
-(7) participate in the activities of standards bodies and other appropriate conferences related to information and communications technology issues;
+(7) sponsor, support, and facilitate innovative and collaborative economic and community development and government services projects, including technology initiatives related to culture and the arts, with public and private organizations; and
 
-(8) review the technology infrastructure of regions of the state and cooperate with and make recommendations to the governor, legislature, state agencies, local governments, local technology development agencies, the federal government, private businesses, and individuals for the realization of information and communications technology infrastructure development potential;
-
-(9) sponsor, support, and facilitate innovative and collaborative economic and community development and government services projects, including technology initiatives related to culture and the arts, with public and private organizations; and
-
-(10) review and recommend alternative sourcing strategies for state information and communications systems.
+(8) review and recommend alternative sourcing strategies for state information and communications systems.
 
 ### Subd. 3. Duties.
 
@@ -126,7 +122,7 @@ The office may:
 
 (11) facilitate the cooperative development of and ensure compliance with standards and policies for information and telecommunications technology systems and services, electronic data practices and privacy, and electronic commerce among international, national, state, and local public and private organizations;
 
-(12) eliminate unnecessary duplication of existing information and telecommunications technology systems and services provided by other public and private organizations while building on the existing governmental, educational, business, health care, and economic development infrastructures;
+(12) eliminate unnecessary duplication of existing information and telecommunications technology systems and services provided by state agencies;
 
 (13) identify, sponsor, develop, and execute shared information and telecommunications technology projects and ongoing operations;
 
@@ -142,11 +138,11 @@ The office may:
 
 (e) For any active information and telecommunications technology project with a total expected project cost of more than $10,000,000, the state agency must perform an annual independent audit that conforms to published project audit principles promulgated by the office.
 
-(f) The chief information officer shall report by January 15 of each year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the office regarding projects the office has reviewed under paragraph (a), clause (2). The report must include the reasons for the determinations made in the review of each project and a description of its current status.
+(f) The chief information officer shall report by January 15 of each year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the office regarding projects the office has reviewed under paragraph (a), clause (13). The report must include the reasons for the determinations made in the review of each project and a description of its current status.
 
 ### History:
 
-1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36
+1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36 ; 2014 c 271 art 4 s 1
 
 ## 16E.015 DEFINITIONS.
 
@@ -212,7 +208,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 1Sp2011 c 10 art 4 s 2 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
-## 16E.02 OFFICE OF ENTERPRISE TECHNOLOGY; STRUCTURE AND PERSONNEL.
+## 16E.02 OFFICE OF MN.IT SERVICES; STRUCTURE AND PERSONNEL.
 
 ### Subdivision 1. Office management and structure.
 
@@ -226,13 +222,13 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 The chief information officer reports to the governor. The chief information officer must consult regularly with the commissioners of administration, management and budget, human services, revenue, and other commissioners as designated by the governor, on technology projects, standards, and services as well as management of resources and staff utilization.
 
-### Subd. 2. Intergovernmental participation.
+### Subd. 2.
 
-The chief information officer or the chief information officer's designee shall serve as a member of the Geographic Information Systems Council and the Library Planning Task Force or their respective successor organizations and as a nonvoting member of the Minnesota Health Data Institute.
+[Repealed, 2014 c 271 art 4 s 7 ]
 
-### Subd. 3. Administrative support.
+### Subd. 3.
 
-The commissioner of administration must provide office space and administrative support services to the office. The office must reimburse the commissioner for these services.
+[Repealed, 2014 c 271 art 4 s 7 ]
 
 ### History:
 
@@ -258,7 +254,7 @@ For the purposes of chapter 16E, the following terms have the meanings given the
 
 ### Subd. 2. Chief information officer's responsibility.
 
-The chief information officer shall coordinate the state's information and telecommunications technology systems and services to serve the needs of the state government. The chief information officer shall:
+The chief information officer shall:
 
 (1) design a master plan for information and telecommunications technology systems and services in the state and its political subdivisions and shall report on the plan to the governor and legislature at the beginning of each regular session;
 
@@ -292,9 +288,9 @@ The chief information officer shall establish and, as necessary, update and modi
 
 In consultation with the attorney general and appropriate agency heads, the chief information officer shall develop cyber security policies, guidelines, and standards, and shall install and administer state data security systems on the state's computer facilities consistent with these policies, guidelines, standards, and state law to ensure the integrity of computer-based and other data and to ensure applicable limitations on access to data, consistent with the public's right to know as defined in chapter 13. The chief information officer is responsible for overall security of state agency networks connected to the Internet. Each department or agency head is responsible for the security of the department's or agency's data within the guidelines of established enterprise policy.
 
-### Subd. 8. Joint actions.
+### Subd. 8.
 
-The chief information officer may join with the federal government, other states, local governments, and organizations representing those groups either jointly or severally in the development and implementation of systems analysis, information services, and computerization projects.
+[Repealed, 2014 c 271 art 4 s 7 ]
 
 ### Subd. 9. Accessibility standards.
 
@@ -310,15 +306,15 @@ Exceptions to the standards may be granted by the chief information officer base
 
 ### History:
 
-1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11
+1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2
 
 ## 16E.035 TECHNOLOGY INVENTORY.
 
-The chief information officer must prepare an inventory of technology owned or leased by state agencies. The inventory must include: (1) information on how the technology fits into the state's information technology architecture; and (2) a projected replacement schedule. The chief information officer must report the inventory to the legislative committees with primary jurisdiction over state technology issues by July 1 of each even-numbered year.
+The chief information officer must prepare a financial inventory of technology owned or leased by MN.IT Services. The inventory must include: (1) information on how the technology fits into the state's information technology architecture; and (2) a projected replacement schedule. The chief information officer must report the inventory to the legislative committees with primary jurisdiction over state technology issues by July 1 of each even-numbered year.
 
 ### History:
 
-1Sp2001 c 10 art 2 s 44 ; 2005 c 156 art 5 s 23
+1Sp2001 c 10 art 2 s 44 ; 2005 c 156 art 5 s 23 ; 2014 c 271 art 4 s 3
 
 ## 16E.036 ADVISORY COMMITTEE.
 
@@ -358,23 +354,19 @@ The office shall develop, establish, and enforce policies and standards for stat
 
 ### Subd. 2. Responsibilities.
 
-(a) In addition to other activities prescribed by law, the office shall carry out the duties set out in this subdivision.
+(a) The office shall develop and establish a state information architecture to ensure:
 
-(b) The office shall develop and establish a state information architecture to ensure:
-
-(1) that state agency development and purchase of information and communications systems, equipment, and services is designed to ensure that individual agency information systems complement and do not needlessly duplicate or conflict with the systems of other agencies; and
+(1) that state agency information and communications systems, equipment, and services do not needlessly duplicate or conflict with the systems of other agencies; and
 
 (2) enhanced public access to data can be provided consistent with standards developed under section 16E.05, subdivision 4 .
 
 When state agencies have need for the same or similar public data, the chief information officer, in coordination with the affected agencies, shall manage the most efficient and cost-effective method of producing and storing data for or sharing data between those agencies. The development of this information architecture must include the establishment of standards and guidelines to be followed by state agencies. The office shall ensure compliance with the architecture.
 
-(c) The office shall, in cooperation with state agencies, plan and manage the development and improvement of information systems so that an individual information system reflects and supports the state agency's mission and the state's requirements and functions.
+(b) The office shall review and approve agency requests for funding for the development or purchase of information systems equipment or software before the requests may be included in the governor's budget.
 
-(d) The office shall review and approve agency requests for funding for the development or purchase of information systems equipment or software before the requests may be included in the governor's budget.
+(c) The office shall review and approve agency requests for grant funding that have an information and technology component.
 
-(e) The office shall review and approve agency requests for grant funding that have an information and technology component.
-
-(f) The office shall review major purchases of information systems equipment to:
+(d) The office shall review major purchases of information systems equipment to:
 
 (1) ensure that the equipment follows the standards and guidelines of the state information architecture;
 
@@ -382,7 +374,7 @@ When state agencies have need for the same or similar public data, the chief inf
 
 (3) ensure that the equipment is consistent with other systems in other state agencies so that data can be shared among agencies, unless the office determines that the agency purchasing the equipment has special needs justifying the inconsistency.
 
-(g) The office shall review the operation of information systems by state agencies and ensure that these systems are operated efficiently and securely and continually meet the standards and guidelines established by the office. The standards and guidelines must emphasize uniformity that is cost-effective for the enterprise, that encourages information interchange, open systems environments, and portability of information whenever practicable and consistent with an agency's authority and chapter 13.
+(e) The office shall review the operation of information systems by state agencies and ensure that these systems are operated efficiently and securely and continually meet the standards and guidelines established by the office. The standards and guidelines must emphasize uniformity that is cost-effective for the enterprise, that encourages information interchange, open systems environments, and portability of information whenever practicable and consistent with an agency's authority and chapter 13.
 
 ### Subd. 3. Risk assessment and mitigation.
 
@@ -392,7 +384,7 @@ When state agencies have need for the same or similar public data, the chief inf
 
 ### History:
 
-1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4 ; 2013 c 134 s 23
+1997 c 202 art 3 s 10 ; 1999 c 250 art 1 s 114 ; 2000 c 488 art 12 s 17 ; 2001 c 7 s 11 ; 1Sp2001 c 10 art 2 s 45 ; 2005 c 156 art 5 s 13 ; 2008 c 318 art 1 s 10 ; 2009 c 101 art 2 s 109 ; 2010 c 392 art 1 s 8 ; 1Sp2011 c 10 art 4 s 4 ; 2013 c 134 s 23 ; 2014 c 271 art 4 s 4
 
 ## 16E.0465 TECHNOLOGY APPROVAL.
 
@@ -434,75 +426,7 @@ Every state agency with an information or telecommunications project must consul
 
 2013 c 134 s 30 ; 2013 c 142 art 3 s 23 ,36
 
-## 16E.0475 ADVISORY COMMITTEE FOR TECHNOLOGY STANDARDS FOR ACCESSIBILITY AND USABILITY.
-
-### Subdivision 1. Membership.
-
-(a) The Advisory Committee for Technology Standards for Accessibility and Usability consists of ten members, appointed as follows:
-
-(1) the state chief information officer, or the state chief information officer's designee;
-
-(2) a representative from State Services for the Blind, appointed by the commissioner of employment and economic development;
-
-(3) the commissioner of administration, or the commissioner's designee;
-
-(4) a representative selected by the Minnesota system of technology to achieve results program;
-
-(5) a representative selected by the Commission of Deaf, DeafBlind, and Hard-of-Hearing Minnesotans;
-
-(6) the commissioner of education, or the commissioner's designee;
-
-(7) the commissioner of health, or the commissioner's designee;
-
-(8) the commissioner of human services, or the commissioner's designee;
-
-(9) one representative from the Minnesota judicial system designated by the chief justice; and
-
-(10) one staff member from the legislature, appointed by the chair of the Legislative Coordinating Commission.
-
-(b) The appointing authorities under this subdivision must use their best efforts to ensure that the membership of the advisory committee includes at least one representative who is deaf, hard-of-hearing, or deafblind and at least one representative who is blind.
-
-(c) The advisory committee shall elect a chair from its membership.
-
-### Subd. 2. Duties.
-
-(a) The advisory committee shall:
-
-(1) review processes to be used for the evaluation or certification of accessibility of technology against accessibility standards;
-
-(2) review the exception process and thresholds for any deviation from the accessibility standards;
-
-(3) identify, in consultation with state agencies serving Minnesotans with disabilities, resources for training and technical assistance for state agency staff, including instruction regarding compliance with accessibility standards;
-
-(4) convene customer groups composed of individuals with disabilities to assist in implementation of accessibility standards;
-
-(5) review customer comments about accessibility and usability issues collected by State Services for the Blind;
-
-(6) develop proposals for funding captioning of live videoconferencing, live Webcasts, Web streaming, podcasts, and other emerging technologies;
-
-(7) provide advice and recommendations regarding the technology accessibility program operation and objectives;
-
-(8) review and make recommendations regarding individual agency accessibility plans;
-
-(9) review and make recommendations regarding new or amended accessibility standards and policies;
-
-(10) review and make recommendations regarding assessments of progress in implementing accessibility standards; and
-
-(11) consult with the chief information officer, if the chief information officer determines that any accessibility standard poses an undue burden to the state.
-
-(b) The advisory committee shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over state technology systems by January 15 each year regarding the findings, progress, and recommendations made by the advisory committee under this subdivision. The report shall include any draft legislation necessary to implement the committee's recommendations.
-
-### Subd. 3. Terms, compensation, and removal.
-
-The terms, compensation, and removal of members are governed by section 15.059 .
-
-### Subd. 4. Expiration.
-
-This section expires June 30, 2013.
-
-### History:
-
-1Sp2011 c 2 art 4 s 1
+16E.0475 [Repealed, 2014 c 271 art 4 s 7; 2014 c 286 art 1 s 5 ]
 
 ## 16E.05 GOVERNMENT INFORMATION ACCESS.
 
@@ -510,11 +434,9 @@ This section expires June 30, 2013.
 
 The office, in consultation with interested persons, shall:
 
-(1) coordinate statewide efforts by units of state and local government to plan for and develop a system for providing access to government services;
+(1) coordinate statewide efforts by units of state and local government to plan for and develop a system for providing access to government services; and
 
-(2) make recommendations to facilitate coordination and assistance of demonstration projects; and
-
-(3) explore ways and means to improve citizen and business access to public services, including implementation of technological improvements.
+(2) explore ways and means to improve citizen and business access to public services, including implementation of technological improvements.
 
 ### Subd. 2. Approval of state agency initiatives.
 
@@ -540,7 +462,7 @@ The chief information officer, in consultation with the Information Policy Analy
 
 ### History:
 
-1997 c 202 art 3 s 11 ; 2010 c 392 art 1 s 9
+1997 c 202 art 3 s 11 ; 2010 c 392 art 1 s 9 ; 2014 c 271 art 4 s 5
 
 ## 16E.055 ELECTRONIC GOVERNMENT SERVICES.
 
@@ -762,8 +684,6 @@ An appropriation for a state agency information and telecommunications technolog
 
 1Sp2011 c 10 art 4 s 5 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
 
-NOTE: This section, as added by Laws 2011, First Special Session chapter 10, article 4, section 5, is effective July 1, 2013, and applies to appropriations made on or after that date. Laws 2011, First Special Session chapter 10, article 4, section 5, the effective date.
-
 ## 16E.15 SOFTWARE SALES.
 
 ### Subdivision 1. Authorization.
@@ -868,11 +788,11 @@ Money appropriated for the state information infrastructure and fees for telecom
 
 ### Subd. 8. Exemption.
 
-The state information network is exempt from the five- and ten-year limitation on contracts set by sections 16C.03, subdivision 17 ; 16C.05, subdivision 2 , paragraph (b); 16C.08, subdivision 3 , clause (5); and 16C.09 , clause (6). A contract compliance review must be performed by the office on a five-year basis for any contract that has a total term greater than five years. The review must detail any compliance or performance issues on the part of the contractor.
+The state information network is exempt from the five- and ten-year limitation on contracts set by sections 16C.05, subdivision 2 , paragraph (b); 16C.06, subdivision 3b ; 16C.08, subdivision 3 , clause (5); and 16C.09 , clause (6). A contract compliance review must be performed by the office on a five-year basis for any contract that has a total term greater than five years. The review must detail any compliance or performance issues on the part of the contractor.
 
 ### History:
 
-1989 c 246 s 2 ; 1989 c 335 art 1 s 64 ; 1990 c 594 art 1 s 47 ; 1991 c 345 art 1 s 64 ; 1992 c 514 s 10 -12; 1994 c 634 art 1 s 8 ,9; 1Sp1995 c 3 art 12 s 1 ; 1996 c 398 s 15 ; 1997 c 202 art 3 s 4 ; 1998 c 359 s 9 ; 1998 c 386 art 2 s 14 ; 1998 c 397 art 11 s 3 ; 1998 c 398 art 5 s 55 ; 1999 c 86 art 1 s 10 ; 1999 c 214 art 2 s 1 ; 1999 c 250 art 1 s 61 ; 2001 c 162 s 5 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 41 ,42; 2005 c 156 art 5 s 23 ; 2007 c 100 s 2 -4; 2009 c 101 art 2 s 109 ; 2013 c 134 s 24 ,30; 2013 c 142 art 3 s 36
+1989 c 246 s 2 ; 1989 c 335 art 1 s 64 ; 1990 c 594 art 1 s 47 ; 1991 c 345 art 1 s 64 ; 1992 c 514 s 10 -12; 1994 c 634 art 1 s 8 ,9; 1Sp1995 c 3 art 12 s 1 ; 1996 c 398 s 15 ; 1997 c 202 art 3 s 4 ; 1998 c 359 s 9 ; 1998 c 386 art 2 s 14 ; 1998 c 397 art 11 s 3 ; 1998 c 398 art 5 s 55 ; 1999 c 86 art 1 s 10 ; 1999 c 214 art 2 s 1 ; 1999 c 250 art 1 s 61 ; 2001 c 162 s 5 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 41 ,42; 2005 c 156 art 5 s 23 ; 2007 c 100 s 2 -4; 2009 c 101 art 2 s 109 ; 2013 c 134 s 24 ,30; 2013 c 142 art 3 s 36 ; 2014 c 271 art 4 s 6
 
 ## 16E.19 ADMINISTRATION OF STATE COMPUTER FACILITIES.
 
