@@ -188,7 +188,7 @@ MEDICARE SUPPLEMENT INSURANCE
 
 62A.318 | MEDICARE SELECT POLICIES AND CERTIFICATES.
 
-62A.319 | REPORTING OF MULTIPLE POLICIES.
+62A.319 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 62A.32 | [Repealed, 1989 c 258 s 14 ]
 
@@ -970,8 +970,6 @@ A policy of individual or group health and accident insurance regulated under th
 
 1988 c 571 s 1 ; 1989 c 69 s 1 ; 1994 c 485 s 26 ; 1996 c 465 art 5 s 1 ; 2012 c 247 art 5 s 1 ; 2013 c 84 art 1 s 15
 
-NOTE: The amendment to this section by Laws 2012, chapter 247, article 5, section 1, is effective for policies issued on or after August 1, 2012, and expires June 30, 2013. Laws 2012, chapter 247, article 5, section 1, the effective date.
-
 ## 62A.048 DEPENDENT COVERAGE.
 
 (a) A health plan that covers a Minnesota resident must, if it provides dependent coverage, allow dependent children who do not reside with the participant to be covered on the same basis as if they reside with the participant. Every health plan must provide coverage in accordance with section 518A.41 to dependents covered by a qualified court or administrative order meeting the requirements of section 518A.41 , and enrollment of a child cannot be denied on the basis that the child was born out of wedlock, the child is not claimed as a dependent on a parent's federal income tax return, or the child does not reside with the parent or in the health carrier's service area.
@@ -1484,11 +1482,11 @@ This section applies to all policies of accident and health insurance, group sub
 
 ### Subd. 2. Required coverage.
 
-If a policy, plan, certificate, or contract referred to in subdivision 1 issued or renewed after August 1, 1988, provides coverage for services provided by a private duty nurse or personal care assistant to a ventilator-dependent person in the person's home, it must provide coverage for up to 120 hours of services provided by a private duty nurse or personal care assistant to the ventilator-dependent person during the time the ventilator-dependent person is in a hospital licensed under chapter 144. The personal care assistant or private duty nurse shall perform only the services of communicator or interpreter for the ventilator-dependent patient during a transition period of up to 120 hours to assure adequate training of the hospital staff to communicate with the patient and to understand the unique comfort, safety, and personal care needs of the patient.
+If a policy, plan, certificate, or contract referred to in subdivision 1 issued or renewed after August 1, 1988, provides coverage for services provided by a home care nurse or personal care assistant to a ventilator-dependent person in the person's home, it must provide coverage for up to 120 hours of services provided by a home care nurse or personal care assistant to the ventilator-dependent person during the time the ventilator-dependent person is in a hospital licensed under chapter 144. The personal care assistant or home care nurse shall perform only the services of communicator or interpreter for the ventilator-dependent patient during a transition period of up to 120 hours to assure adequate training of the hospital staff to communicate with the patient and to understand the unique comfort, safety, and personal care needs of the patient.
 
 ### History:
 
-1988 c 656 s 3 ; 1992 c 564 art 1 s 54
+1988 c 656 s 3 ; 1992 c 564 art 1 s 54; 2014 c 291 art 9 s 5
 
 ## 62A.16 SCOPE OF CERTAIN CONTINUATION AND CONVERSION REQUIREMENTS.
 
@@ -3074,23 +3072,7 @@ Medicare select policies and certificates offered by the issuer must provide the
 
 1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12 ; 2011 c 108 s 33
 
-## 62A.319 REPORTING OF MULTIPLE POLICIES.
-
-### Subdivision 1. Annual report.
-
-On or before March 1 of each year, an issuer shall report the following information for every individual resident of this state for which the issuer has in force more than one Medicare supplement policy or certificate:
-
-(1) the policy and certificate number; and
-
-(2) the date of issuance.
-
-### Subd. 2. NAIC report forms.
-
-The items in subdivision 1 must be grouped by individual policyholder and be on the National Association of Insurance Commissioners Reporting Medicare Supplement Policies form.
-
-### History:
-
-1992 c 554 art 1 s 7
+62A.319 [Repealed, 2014 c 222 art 1 s 58 ]
 
 62A.32 [Repealed, 1989 c 258 s 14 ]
 
@@ -4145,8 +4127,6 @@ In cases where the subscriber or insured is liable for costs beyond applicable c
 1993 c 345 art 8 s 3 ; 1997 c 225 art 2 s 5 ; 1999 c 177 s 40
 
 62A.615 [Repealed, 2013 c 84 art 1 s 94 ]
-
-NOTE: This section is repealed effective January 1, 2014. Laws 2013, chapter 84, article 1, section 94.
 
 NOTE: This section was also amended by Laws 2013, chapter 84, article 1, section 25, effective May 25, 2013, to read as follows:
 
