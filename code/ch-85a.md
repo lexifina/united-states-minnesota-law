@@ -68,7 +68,7 @@ The board shall possess the powers and shall be charged with the duties and resp
 
 ### Subd. 2. Zoological Garden.
 
-The board shall acquire, construct, equip, operate and maintain the Minnesota Zoological Garden at a site in Dakota County legally described in Laws 1975, chapter 382, section 12. The Zoological Garden shall consist of adequate facilities and structures for the collection, habitation, preservation, care, exhibition, examination or study of wild and domestic animals, including, but not limited to mammals, birds, fish, amphibians, reptiles, crustaceans and mollusks. The board may provide such lands, buildings and equipment as it deems necessary for parking, transportation, entertainment, education or instruction of the public in connection with such Zoological Garden.
+The board shall acquire, construct, equip, operate and maintain the Minnesota Zoological Garden at a site in Dakota County legally described in Laws 1975, chapter 382, section 12. The Zoological Garden shall consist of adequate facilities and structures for the collection, habitation, preservation, care, exhibition, examination or study of wild and domestic animals, including, but not limited to mammals, birds, fish, amphibians, reptiles, crustaceans and mollusks. The board may provide such lands, buildings and equipment as it deems necessary for parking, transportation, entertainment, education or instruction of the public in connection with such Zoological Garden. The Zoological Garden is an official pollinator bank for the state of Minnesota. For purposes of this subdivision, "pollinator bank" means a program to avert the extinction of pollinator species by cultivating insurance breeding populations.
 
 ### Subd. 3. Research.
 
@@ -156,7 +156,7 @@ The board may contract for supplies, materials, purchase or rental of equipment,
 
 ### History:
 
-1969 c 868 s 2 ; 1969 c 1129 art 10 s 2; 1973 c 207 s 1 ,4; 1974 c 406 s 60 ; 1975 c 382 s 2 ,3; 1977 c 455 s 78 ; 1979 c 333 s 75 ; 1980 c 433 s 1 ; 1985 c 248 s 70 ; 1Sp1985 c 13 s 204 -214; 1987 c 404 s 105 ; 1988 c 629 s 16 ; 1989 c 155 s 6 ; 1989 c 335 art 1 s 73 -78; 1995 c 220 s 70 ; 1996 c 305 art 3 s 7 ; 1997 c 187 art 5 s 11 ; 2Sp1997 c 3 s 13 ; 1998 c 254 art 1 s 20 ; 1998 c 386 art 2 s 27 -30; 1999 c 99 s 11 ; 2000 c 501 s 3 ; 2002 c 220 art 8 s 10 ; 2003 c 128 art 1 s 46 ; 2004 c 284 art 2 s 10 ; 2008 c 194 s 3 ; 2009 c 101 art 2 s 109 ; 2013 c 121 s 20
+1969 c 868 s 2 ; 1969 c 1129 art 10 s 2; 1973 c 207 s 1 ,4; 1974 c 406 s 60 ; 1975 c 382 s 2 ,3; 1977 c 455 s 78 ; 1979 c 333 s 75 ; 1980 c 433 s 1 ; 1985 c 248 s 70 ; 1Sp1985 c 13 s 204 -214; 1987 c 404 s 105 ; 1988 c 629 s 16 ; 1989 c 155 s 6 ; 1989 c 335 art 1 s 73 -78; 1995 c 220 s 70 ; 1996 c 305 art 3 s 7 ; 1997 c 187 art 5 s 11 ; 2Sp1997 c 3 s 13 ; 1998 c 254 art 1 s 20 ; 1998 c 386 art 2 s 27 -30; 1999 c 99 s 11 ; 2000 c 501 s 3 ; 2002 c 220 art 8 s 10 ; 2003 c 128 art 1 s 46 ; 2004 c 284 art 2 s 10 ; 2008 c 194 s 3 ; 2009 c 101 art 2 s 109 ; 2013 c 121 s 20 ; 2014 c 312 art 13 s 17
 
 85A.03 [Repealed, 1Sp1985 c 13 s 376 ]
 
