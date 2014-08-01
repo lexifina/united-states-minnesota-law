@@ -1,4 +1,4 @@
-### CHAPTER 62U. QUALITY OF HEALTH CARE SERVICES; TAX CREDIT
+### CHAPTER 62U. HEALTH CARE PAYMENT AND PRICING REFORM
 
 Section | Headnote
 
@@ -20,7 +20,7 @@ Section | Headnote
 
 62U.08 | ESSENTIAL BENEFIT SET.
 
-62U.09 | HEALTH CARE REFORM REVIEW COUNCIL.
+62U.09 | [Repealed, 2014 c 286 art 7 s 14 ]
 
 62U.10 | HEALTH CARE TRANSFER, SAVINGS, AND REPAYMENT.
 
@@ -246,17 +246,19 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 (3) except for the identifier described in clause (2), the data must not include information that is not included in a health care claim or equivalent encounter information transaction that is required under section 62J.536 .
 
-(b) The commissioner or the commissioner's designee shall only use the data submitted under paragraph (a) to carry out its responsibilities in this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
+(b) The commissioner or the commissioner's designee shall only use the data submitted under paragraph (a) to carry out the commissioner's responsibilities in this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
 
 (c) Data on providers collected under this subdivision are private data on individuals or nonpublic data, as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this subdivision may be derived from nonpublic data. The commissioner or the commissioner's designee shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
 
 (d) The commissioner or the commissioner's designee shall not publish analyses or reports that identify, or could potentially identify, individual patients.
 
+(e) The commissioner shall compile summary information on the data submitted under this subdivision. The commissioner shall work with its vendors to assess the data submitted in terms of compliance with the data submission requirements and the completeness of the data submitted by comparing the data with summary information compiled by the commissioner and with established and emerging data quality standards to ensure data quality.
+
 ### Subd. 5. Pricing data.
 
 (a) Beginning July 1, 2009, and annually on January 1 thereafter, all health plan companies and third-party administrators shall submit data on their contracted prices with health care providers to a private entity designated by the commissioner of health for the purposes of performing the analyses required under this subdivision. The data shall be submitted in the form and manner specified by the commissioner of health.
 
-(b) The commissioner or the commissioner's designee shall only use the data submitted under this subdivision to carry out its responsibilities under this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
+(b) The commissioner or the commissioner's designee shall only use the data submitted under this subdivision to carry out the commissioner's responsibilities under this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
 
 (c) Data collected under this subdivision are nonpublic data as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this section may be derived from nonpublic data. The commissioner shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
 
@@ -286,9 +288,67 @@ For product renewals or for new products that are offered:
 
 (4) health plan companies that issue health plans in the individual market or the small employer market may offer at least one health plan that uses the information developed under subdivisions 3 to 3d to establish financial incentives for consumers to choose higher-quality, lower-cost providers through enrollee cost-sharing or selective provider networks.
 
+### Subd. 10. Suspension.
+
+Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspend the development and implementation of the provider peer grouping system required under this section. This suspension shall continue until the legislature authorizes the commissioner to resume this activity.
+
+### Subd. 11. Restricted uses of the all-payer claims data.
+
+(a) Notwithstanding subdivision 4, paragraph (b), and subdivision 5, paragraph (b), the commissioner or the commissioner's designee shall only use the data submitted under subdivisions 4 and 5 for the following purposes:
+
+(1) to evaluate the performance of the health care home program as authorized under sections 256B.0751, subdivision 6 , and 256B.0752, subdivision 2 ;
+
+(2) to study, in collaboration with the reducing avoidable readmissions effectively (RARE) campaign, hospital readmission trends and rates;
+
+(3) to analyze variations in health care costs, quality, utilization, and illness burden based on geographical areas or populations; and
+
+(4) to evaluate the state innovation model (SIM) testing grant received by the Departments of Health and Human Services, including the analysis of health care cost, quality, and utilization baseline and trend information for targeted populations and communities.
+
+(b) The commissioner may publish the results of the authorized uses identified in paragraph (a) so long as the data released publicly do not contain information or descriptions in which the identity of individual hospitals, clinics, or other providers may be discerned.
+
+(c) Nothing in this subdivision shall be construed to prohibit the commissioner from using the data collected under subdivision 4 to complete the state-based risk adjustment system assessment due to the legislature on October 1, 2015.
+
+(d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2016.
+
+### Subd. 12. All-payer claims database work group.
+
+(a) The commissioner of health shall convene a work group to develop a framework for the expanded use of the all-payer claims database established under this section. The work group shall develop recommendations based on the following questions and other topics as identified by the work group:
+
+(1) what should the parameters be for allowable uses of the all-payer claims data collected under Minnesota Statutes, section 62U.04 , beyond the uses authorized in Minnesota Statutes, section 62U.04, subdivision 11 ;
+
+(2) what type of advisory or governing body should guide the release of data from the all-payer claims database;
+
+(3) what type of funding or fee structure would be needed to support the expanded use of all-payer claims data;
+
+(4) what should the mechanisms be by which the data would be released or accessed, including the necessary information technology infrastructure to support the expanded use of the data under different assumptions related to the number of potential requests and manner of access;
+
+(5) what are the appropriate privacy and security protections needed for the expanded use of the all-payer claims database; and
+
+(6) what additional resources might be needed to support the expanded use of the all-payer claims database, including expected resources related to information technology infrastructure, review of proposals, maintenance of data use agreements, staffing an advisory body, or other new efforts.
+
+(b) The commissioner of health shall appoint the members to the work group as follows:
+
+(1) two members recommended by the Minnesota Medical Association;
+
+(2) two members recommended by the Minnesota Hospital Association;
+
+(3) two members recommended by the Minnesota Council of Health Plans;
+
+(4) one member who is a data practices expert from the Department of Administration;
+
+(5) three members who are academic researchers with expertise in claims database analysis;
+
+(6) two members representing two state agencies determined by the commissioner;
+
+(7) one member representing the Minnesota Health Care Safety Net Coalition; and
+
+(8) three members representing consumers.
+
+(c) The commissioner of health shall submit a report on the recommendations of the work group to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over health and human services, judiciary, and civil law by February 1, 2015. In considering the recommendations provided in the report, the legislature may consider whether the currently authorized uses of the all-payer claims data under this section should continue to be authorized.
+
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -412,55 +472,7 @@ By January 15, 2010, the commissioner shall report the recommendations of the wo
 
 2008 c 358 art 4 s 11
 
-## 62U.09 HEALTH CARE REFORM REVIEW COUNCIL.
-
-### Subdivision 1. Establishment.
-
-The Health Care Reform Review Council is established for the purpose of periodically reviewing the progress of implementation of this chapter and sections 256B.0751 to 256B.0754 .
-
-### Subd. 2. Members.
-
-(a) The Health Care Reform Review Council shall consist of 16 members who are appointed as follows:
-
-(1) two members appointed by the Minnesota Medical Association, at least one of whom must represent rural physicians;
-
-(2) one member appointed by the Minnesota Nurses Association;
-
-(3) two members appointed by the Minnesota Hospital Association, at least one of whom must be a rural hospital administrator;
-
-(4) one member appointed by the Minnesota Academy of Physician Assistants;
-
-(5) one member appointed by the Minnesota Business Partnership;
-
-(6) one member appointed by the Minnesota Chamber of Commerce;
-
-(7) one member appointed by the SEIU Minnesota State Council;
-
-(8) one member appointed by the AFL-CIO;
-
-(9) one member appointed by the Minnesota Council of Health Plans;
-
-(10) one member appointed by the Smart Buy Alliance;
-
-(11) one member appointed by the Minnesota Medical Group Management Association;
-
-(12) one consumer member appointed by AARP Minnesota;
-
-(13) one member appointed by the Minnesota Psychological Association; and
-
-(14) one member appointed by the Minnesota Chiropractic Association.
-
-(b) If a member is no longer able or eligible to participate, a new member shall be appointed by the entity that appointed the outgoing member.
-
-### Subd. 3. Operations of council.
-
-(a) The commissioner of health shall convene the first meeting of the council on or before January 15, 2009, following the initial appointment of the members and the advisory council must meet at least quarterly thereafter.
-
-(b) The council is governed by section 15.059 , except that members shall not receive per diems and the council does not expire.
-
-### History:
-
-2008 c 358 art 4 s 12 ; 2009 c 159 s 5
+62U.09 [Repealed, 2014 c 286 art 7 s 14 ]
 
 ## 62U.10 HEALTH CARE TRANSFER, SAVINGS, AND REPAYMENT.
 
