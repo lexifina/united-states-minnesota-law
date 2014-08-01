@@ -188,9 +188,7 @@ LIFE OR HEALTH SALES QUOTAS
 
 60A.179 | LIFE OR HEALTH INSURANCE SALES QUOTAS FOR EXCLUSIVE AGENTS.
 
-VENDING MACHINE SALES
-
-60A.18 | SALE BY VENDING MACHINES; SCOPE AND REQUIREMENTS.
+60A.18 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 FOREIGN COMPANIES
 
@@ -1492,7 +1490,13 @@ Any contract, agreement, arrangement, or transaction prohibited under sections 6
 
 ### Subd. 3. Declaratory judgment action.
 
-If, prior to payment of death benefits, the insurer believes the policy was initiated by STOLI practices, the insurer may bring a declaratory judgment action seeking a court order declaring the policy void.
+(a) If, prior to payment of death benefits, the insurer believes the policy was initiated by STOLI practices, the insurer may bring a declaratory judgment action seeking a court order declaring the policy void.
+
+(b) A life insurance policy owner, who believes in good faith that the insurer may challenge the policy for lack of insurable interest, may bring a declaratory judgment action seeking a court order declaring the policy valid.
+
+(c) The right of a life insurance policy owner to bring a declaratory judgment action applies only to policies issued in Minnesota prior to the effective date of the Insurable Interest Act and that have a death benefit equal to or greater than $1,000,000. Only the owner of record of a life insurance policy on May 6, 2014, may bring a declaratory judgment action under this section.
+
+[See Note.]
 
 ### Subd. 4. Effect on other law.
 
@@ -1508,7 +1512,9 @@ Sections 60A.078 to 60A.0789 shall not:
 
 ### History:
 
-2009 c 52 s 9
+2009 c 52 s 9 ; 2014 c 198 art 4 s 3
+
+NOTE: The amendment to subdivision 3 by Laws 2014, chapter 198, article 4, section 3, sunsets on December 31, 2016. Laws 2014, chapter 198, article 4, section 3, the effective date.
 
 ## CONTRACTS
 
@@ -2220,7 +2226,7 @@ The failure of any trust agreement to specifically identify the beneficiary, as 
 
 ### Subdivision 1. Domestic companies.
 
-(1) Deposit as security for all policyholders required. No company in this state, other than farmers' mutual, or real estate title insurance companies, shall do business in this state unless it has on deposit with the commissioner, for the protection of both its resident and nonresident policyholders, securities to an amount, the actual market value of which, exclusive of interest, shall never be less than $500,000 or one-half the applicable financial requirement set forth in sections 60A.07 , 66A.32 , and 66A.33 , whichever is less. The securities shall be retained under the control of the commissioner as long as any policies of the depositing company remain in force.
+(1) Deposit as security for all policyholders required. No company in this state, other than farmers' mutual, or real estate title insurers, shall do business in this state unless it has on deposit with the commissioner, for the protection of both its resident and nonresident policyholders, securities to an amount, the actual market value of which, exclusive of interest, shall never be less than $500,000 or one-half the applicable financial requirement set forth in sections 60A.07 , 66A.32 , and 66A.33 , whichever is less. The securities shall be retained under the control of the commissioner as long as any policies of the depositing company remain in force.
 
 (2) Securities defined. For the purpose of this subdivision, the word "securities" means bonds or other obligations of, or bonds or other obligations insured or guaranteed by, the United States, any state of the United States, any municipality of this state, or any agency or instrumentality of the foregoing.
 
@@ -2252,7 +2258,7 @@ The commissioner of commerce shall have the power to make such rules as may be n
 
 ### History:
 
-1967 c 395 art 1 s 10 ; 1969 c 494 s 3 ; 1974 c 425 s 1 -3; 1978 c 465 s 4 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1Sp1985 c 10 s 50 ; 1986 c 444 ; 1986 c 455 s 5 ; 1991 c 325 art 10 s 5 ; 1992 c 540 art 2 s 4 ; 1999 c 177 s 10 ; 2005 c 69 art 2 s 18
+1967 c 395 art 1 s 10 ; 1969 c 494 s 3 ; 1974 c 425 s 1 -3; 1978 c 465 s 4 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1Sp1985 c 10 s 50 ; 1986 c 444 ; 1986 c 455 s 5 ; 1991 c 325 art 10 s 5 ; 1992 c 540 art 2 s 4 ; 1999 c 177 s 10 ; 2005 c 69 art 2 s 18 ; 2014 c 198 art 4 s 4
 
 60A.101 [Repealed, 1988 c 674 s 22 ]
 
@@ -3314,13 +3320,11 @@ To file statement. No fraternal benefit society, nor any social corporation payi
 
 (b) Every insurance company authorized to do business in this state shall notify the commissioner within ten days after receipt of notice of any acquisition by any person, association or corporation of stock or other equity security in said insurer where such transaction, directly or indirectly, either involves five percent or more of any class of any equity security of said insurer, or such acquisition results in ownership of five percent or more of any equity security of said insurer.
 
-(c) All principal management and directors of the company as listed on page one of its annual statement, and any person, association or corporation or any person or persons managing such company under a management contract, who are directly or indirectly the beneficial owners of more than five percent of any class of any equity security of a stock insurer or guaranty fund of a mutual insurer, shall disclose all other interests in excess of five percent which they may have in insurance agencies, other insurance companies, premium finance companies and any other companies whose principal business relates directly to the writing of insurance or the handling of claims, within 30 days following May 21, 1967. Any such interests acquired after May 21, 1967, shall be reported to the commissioner within 30 days after acquisition thereof.
-
-(d) Every company applying for an initial certificate of authority to do business in this state shall file with the application a statement giving the information required in paragraph (c) as to its principal management, directors and affected holders of its equity securities.
+(c) All principal management and directors of the company as listed on page one of its annual statement, and any person, association or corporation or any person or persons managing such company under a management contract, who are directly or indirectly the beneficial owners of more than five percent of any class of any equity security of a stock insurer or guaranty fund of a mutual insurer, shall disclose all other interests in excess of five percent which they may have in insurance agencies, other insurance companies, premium finance companies and any other companies whose principal business relates directly to the writing of insurance or the handling of claims, within 30 days following May 21, 1967. Any such interests acquired after May 21, 1967, shall be reported to the commissioner within 30 days.
 
 ### History:
 
-1967 c 609 s 1 -4; 1Sp1985 c 10 s 51
+1967 c 609 s 1 -4; 1Sp1985 c 10 s 51 ; 2014 c 222 art 1 s 11
 
 ## 60A.135 REPORT; CERTAIN TRANSACTIONS.
 
@@ -4118,47 +4122,7 @@ No insurer shall require an agent who has been licensed as an agent three years 
 
 1996 c 446 art 1 s 6
 
-## VENDING MACHINE SALES
-
-## 60A.18 SALE BY VENDING MACHINES; SCOPE AND REQUIREMENTS.
-
-### Subdivision 1. General requirement.
-
-No insurance shall be offered for sale, issued or sold by or from any vending machine or appliance or any other medium, device or object designed or used for vending purposes, herein called a device, except as provided in this section.
-
-### Subd. 2. Conditions.
-
-Resident insurance agents and solicitors licensed under this section to solicit for and to sell policies of personal travel accident insurance providing benefits for accidental bodily injury or accidental death may also solicit applications for and issue or sell such insurance by means of devices supervised by them and placed in locations for convenience of the traveling public, upon the following conditions only:
-
-(1) that each policy to be sold by or from a device is reasonably suited for sale and issuance through a device, and that use of such device therefor in a particular proposed location would be of material convenience to the traveling public;
-
-(2) that the type of device proposed to be used is reasonably suitable and practical for the purpose;
-
-(3) that reasonable means, as determined by the commissioner, are provided for informing the prospective purchaser of any such policy of the benefits, limitations and exclusions of the policy, the premium rates therefor, the name and address of the agent and the name and home office address of the insuring company;
-
-(4) that such device shall be so constructed and operated that it shall retain, or shall be provided with a suitable place for deposit and safe keeping of, a copy of the application, which shall show the date of the application, name and address of the applicant and the beneficiary, and the amount of insurance;
-
-(5) that no policy of insurance sold by or from a device shall be for a period of time longer than the duration of a specified one-way trip or round trip of not to exceed 180 days;
-
-(6) that such device shall have provided on it or immediately adjacent thereto, in a prominent location, adequate envelopes for use of purchasers in mailing policies vended through such device, or that the policy itself, if designed to permit such procedure, may be mailed without an envelope; provided, however, the commissioner may in writing delivered to the agent modify or waive these requirements;
-
-(7) that each such device shall be supervised, inspected and tested by the agent with such frequency as may reasonably be necessary or as may reasonably be required by the commissioner, and should any device not be in good working condition the agent shall promptly cause a notice to be displayed thereon that the same is out of order, and cause said device to be promptly removed from service until it is in proper working order;
-
-(8) that prompt refund by the agent is provided to each applicant or prospective applicant of money deposited in any defective device and for which no insurance, or a less amount than paid for, is actually received;
-
-(9) in addition to, and without limiting the general powers of the commissioner to regulate and supervise insurance business in this state, the commissioner may establish such other and additional rules for types and locations of devices authorized hereunder, their maintenance and operation and the methods to be used by the agent in the solicitation and sale of insurance by means of such devices as shall be reasonable and necessary.
-
-### Subd. 3. License, application, contents.
-
-The application for a license for each device to be used shall be made by the agent in such form and with such information as shall be prescribed by the commissioner. A fee of $20 for each device shall be paid at the time of making application. Upon approval of the application, the commissioner shall issue to the agent a special vending machine license. The license shall apply to a specific device or to any device of identical type which, after written notice by the agent to the commissioner, is substituted for it. The license shall specify the name and address of the agent, the name and home office address of the insuring company, the name or other identifying information of the policy or policies to be sold, the serial number or other identification of the device and the address, including the location on the premises, where the device is to be in operation; provided, however, that a device for which a license has been issued for operation at a specific address may be transferred to a different address during the license year upon written notice to the commissioner at the time of such transfer. The license for each device shall expire on May 31st of each year, but may be renewed from year to year by the commissioner upon approval of the application by the agent and the furnishing of such information as shall be requested by the commissioner, and the payment of $20 for each license year or part thereof for each device. Proof of the existence of a subsisting license shall be displayed on or about each such device in use in such manner as the commissioner may reasonably require.
-
-### Subd. 4. Suspension or revocation of license.
-
-The license for each device shall be subject to expiration, suspension or revocation coincidentally with that of the agent or the insuring company. The commissioner also may suspend or revoke the license as to any device concerning which the commissioner finds any conditions upon which the device was licensed as referred to in subdivision 2 have been violated, or no longer exist, or that the device is being used or operated by the agent in violation of the laws of this state; provided, that before suspending or revoking a license for a device, the commissioner shall conduct a hearing in the manner prescribed in chapter 72A, and shall make a determination upon the basis of the standards, conditions and requirements of this section.
-
-### History:
-
-1967 c 395 art 1 s 18 ; 1984 c 592 s 37 ; 1985 c 248 s 70 ; 1986 c 444
+60A.18 [Repealed, 2014 c 222 art 1 s 58 ]
 
 ## FOREIGN COMPANIES
 
@@ -4226,7 +4190,7 @@ MS 2010 [Renumbered, 60A.198 subd 8]
 
 ## 60A.195 CITATION.
 
-Sections 60A.195 to 60A.209 shall be known and may be cited as the Minnesota Surplus Lines Insurance Act.
+Sections 60A.195 to 60A.209 shall be known and may be cited as the "Minnesota Surplus Lines Insurance Act."
 
 ### History:
 
@@ -4870,7 +4834,7 @@ If any provision of this section or the application thereof to any person or cir
 
 ### Subd. 6. Citation.
 
-This section may be cited as the Unauthorized Insurers Process Act.
+This section may be cited as the "Unauthorized Insurers Process Act."
 
 ### History:
 
@@ -5488,7 +5452,7 @@ A licensed insurance producer may not issue, in lieu of a certificate, an agent'
 
 ### Subdivision 1. Scope.
 
-For purposes of sections 60A.50 to 60A.592 the terms in subdivisions 2 to 13 have the meanings given them.
+For purposes of sections 60A.50 to 60A.592 , the terms in subdivisions 2 to 13 have the meanings given them.
 
 ### Subd. 2. Adjusted RBC report.
 
@@ -6256,7 +6220,7 @@ All notices by the commissioner to an insurer that may result in regulatory acti
 
 ## 60A.70 TITLE.
 
-Sections 60A.70 to 60A.756 may be cited as the Reinsurance Intermediary Act.
+Sections 60A.70 to 60A.756 may be cited as the "Reinsurance Intermediary Act."
 
 ### History:
 
@@ -7506,7 +7470,7 @@ Any insurer or insurance professional that has reasonable belief that an act of 
 
 ### Subd. 3. Immunity from liability.
 
-If insurers, agents acting on the insurers' behalf, or authorized persons release information in good faith under this section, whether orally or in writing, they are immune from any liability, civil or criminal, for the release or reporting of the information.
+If insurers, insurance support organizations as defined in section 72A.491, subdivision 12 , agents acting on the insurers' behalf, or authorized persons release information in good faith under this section, whether orally or in writing, they are immune from any liability, civil or criminal, for the release or reporting of the information.
 
 ### Subd. 4. Tolling of time periods.
 
@@ -7518,7 +7482,7 @@ The Commerce Fraud Bureau, in cooperation with authorized insurers and insurance
 
 ### History:
 
-1994 c 574 s 2 ; 2002 c 331 s 9 -12; 2013 c 135 art 3 s 22
+1994 c 574 s 2 ; 2002 c 331 s 9 -12; 2013 c 135 art 3 s 22 ; 2014 c 310 s 2
 
 ## 60A.953 ENFORCEMENT; REFUSAL TO COOPERATE WITH AN INVESTIGATION.
 
