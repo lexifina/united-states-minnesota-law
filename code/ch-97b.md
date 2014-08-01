@@ -34,6 +34,8 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.036 | CROSSBOW HUNTING DURING FIREARMS SEASON.
 
+97B.037 | CROSSBOW HUNTING; AGE 60 OR OVER.
+
 97B.041 | POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
 97B.045 | TRANSPORTATION OF FIREARMS.
@@ -42,7 +44,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.055 | DISCHARGING FIREARMS AND BOWS AND ARROWS.
 
-97B.061 | REPORTS AND RECORDS.
+97B.061 | [Repealed, 2014 c 290 s 70 ]
 
 97B.063 | HUNTER SATISFACTION SURVEY.
 
@@ -58,11 +60,13 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.085 | USE OF RADIOS TO TAKE ANIMALS.
 
-97B.086 | POSSESSION OF NIGHT VISION EQUIPMENT.
+97B.086 | POSSESSION OF NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
 
 97B.091 | USE OF MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
-97B.095 | DISTURBING BURROWS AND DENS.
+97B.095 | DISTURBING AND TAKING FROM BURROWS AND DENS.
+
+97B.099 | PROHIBITED HUNTING METHODS.
 
 97B.101 | HUNTING WITH FERRETS PROHIBITED.
 
@@ -154,19 +158,19 @@ SMALL GAME
 
 97B.603 | TAKING SMALL GAME AS A PARTY.
 
-97B.605 | COMMISSIONER MAY RESTRICT TAKING OF CERTAIN SMALL GAME ANIMALS.
+97B.605 | COMMISSIONER MAY RESTRICT TAKING OF SMALL GAME ANIMALS.
 
-97B.611 | SQUIRRELS.
+97B.611 | [Repealed, 2014 c 290 s 70 ]
 
-97B.615 | RABBIT AND HARE SEASON.
+97B.615 | [Repealed, 2014 c 290 s 70 ]
 
 97B.621 | RACCOONS.
 
-97B.625 | BOBCAT.
+97B.625 | [Repealed, 2014 c 290 s 70 ]
 
-97B.631 | FOX.
+97B.631 | [Repealed, 2014 c 290 s 70 ]
 
-97B.635 | FISHER; BADGER; OPOSSUM; AND PINE MARTEN.
+97B.635 | [Repealed, 2014 c 290 s 70 ]
 
 97B.641 | COUGAR, LYNX, AND WOLVERINE.
 
@@ -174,9 +178,11 @@ WOLVES
 
 97B.645 | WOLVES.
 
-97B.646 | WOLF MANAGEMENT PLAN.
+97B.646 | WOLF MANAGEMENT.
 
 97B.647 | TAKING WOLVES.
+
+97B.648 | WOLVES; UNLAWFUL TAKING; PENALTY.
 
 UNPROTECTED MAMMALS AND BIRDS
 
@@ -194,6 +200,8 @@ ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.667 | REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
+97B.668 | CANADA GEESE CAUSING DAMAGE.
+
 97B.671 | PREDATOR CONTROL PROGRAM.
 
 BIRDS
@@ -202,7 +210,7 @@ BIRDS
 
 97B.705 | RESTRICTIONS ON TRAPPING BIRDS.
 
-97B.711 | GAME BIRDS.
+97B.711 | [Repealed, 2014 c 290 s 70 ]
 
 97B.715 | PHEASANTS.
 
@@ -222,7 +230,7 @@ MIGRATORY WATERFOWL
 
 97B.802 | SPECIAL CANADA GOOSE SEASON LICENSE REQUIRED.
 
-97B.803 | MIGRATORY WATERFOWL SEASONS AND LIMITS.
+97B.803 | [Repealed, 2014 c 290 s 70 ]
 
 97B.805 | RESTRICTIONS ON METHOD OF TAKING WATERFOWL ON WATER.
 
@@ -236,13 +244,13 @@ FUR-BEARING ANIMALS, TRAPPING
 
 97B.905 | FUR DEALER'S LICENSES.
 
-97B.911 | MUSKRAT SEASONS.
+97B.911 | [Repealed, 2014 c 290 s 70 ]
 
-97B.915 | MINK SEASONS.
+97B.915 | [Repealed, 2014 c 290 s 70 ]
 
-97B.921 | OTTER SEASONS.
+97B.921 | [Repealed, 2014 c 290 s 70 ]
 
-97B.925 | BEAVER SEASONS.
+97B.925 | [Repealed, 2014 c 290 s 70 ]
 
 97B.926 | PINE MARTEN AND FISHER ZONE.
 
@@ -286,13 +294,17 @@ For purposes of this section, "agricultural land" means land:
 
 Except as provided in subdivisions 5 and 6, a person may not enter agricultural land for outdoor recreation purposes, without first obtaining permission of the owner, occupant, or lessee.
 
-### Subd. 3. Remaining on land prohibited after notice.
+### Subd. 3. Prohibitions after notice.
 
-Except as provided in subdivision 6, a person may not remain on any land for outdoor recreation purposes after being orally told not to do so by the owner, occupant, or lessee.
+Except as provided in subdivision 6, a person may not remain on or return within one year to any land for outdoor recreation purposes after being personally notified not to do so by the owner, occupant, or lessee.
 
 ### Subd. 4. Entering posted land prohibited; signs.
 
-(a) Except as provided in subdivision 6, a person may not enter, for outdoor recreation purposes, any land that is posted under this subdivision without first obtaining permission of the owner, occupant, or lessee.
+(a) Except as provided in subdivision 6, a person may not:
+
+(1) enter, for outdoor recreation purposes, any land that is posted under this subdivision without first obtaining permission of the owner, occupant, or lessee; or
+
+(2) knowingly enter, for outdoor recreation purposes, any land that is posted under this subdivision without first obtaining permission of the owner, occupant, or lessee. A person who violates this clause is subject to the penalty provided in section 97A.315 , subdivision 1, paragraph (b).
 
 (b) The owner, occupant, or lessee of private land, or an authorized manager of public land may prohibit outdoor recreation on the land by posting signs once each year that:
 
@@ -324,13 +336,13 @@ A person on foot may, without permission of the owner, occupant, or lessee, ente
 
 ### Subd. 7. Use of firearms and taking in certain areas.
 
-(a) A person may not take a wild animal with a firearm within 500 feet of a building occupied by a human or livestock without the written permission of the owner, occupant, or lessee:
+(a) Unless otherwise provided by law, a person may not discharge a firearm within 500 feet of a building occupied by a human or livestock without the written permission of the owner, occupant, or lessee:
 
 (1) on another person's private land, if the land is not a licensed shooting preserve; or
 
-(2) on a public right-of-way.
+(2) on a public road right-of-way.
 
-(b) No person may shoot a firearm within 500 feet of a stockade or corral containing livestock without the permission of the owner, occupant, or lessee. For the purposes of this paragraph, a "stockade or corral" means a fenced enclosure for containing livestock that does not enclose an area greater than one acre.
+(b) No person may discharge a firearm within 500 feet of a stockade or corral confining livestock for the purpose of normal livestock holding or sorting operations without the permission of the owner, occupant, or lessee. This paragraph does not apply to persons hunting during an established hunting season on state-owned or local government-owned land that is not a road right-of-way. For the purposes of this paragraph, a "stockade or corral" means a fenced enclosure for confining livestock that does not enclose an area greater than one acre.
 
 (c) A person may not take a wild animal on any land where the person is prohibited from entering by this section.
 
@@ -346,7 +358,7 @@ A person may not:
 
 ### History:
 
-1986 c 386 art 2 s 1 ; 1987 c 149 art 1 s 40 -42; 1996 c 301 s 1 -7; 1Sp2001 c 2 s 117 ; 2012 c 277 art 1 s 49
+1986 c 386 art 2 s 1 ; 1987 c 149 art 1 s 40 -42; 1996 c 301 s 1 -7; 1Sp2001 c 2 s 117 ; 2012 c 277 art 1 s 49 ; 2014 c 290 s 35 -37
 
 ## 97B.002 CIVIL TRESPASS.
 
@@ -494,8 +506,6 @@ The commissioner shall collect a fee, to include a $1 issuing fee for licensing 
 
 1991 c 63 s 1 ; 1999 c 231 s 125 ; 2000 c 341 s 9 ; 2002 c 323 s 6 ; 2003 c 28 art 1 s 14 ; 1Sp2005 c 1 art 2 s 107 ; 2007 c 131 art 1 s 34 ; 2012 c 277 art 2 s 29 ,38
 
-NOTE: The amendment to this section by Laws 2012, chapter 277, article 2, section 29, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
-
 ## 97B.021 POSSESSION OF FIREARMS BY PERSONS UNDER AGE 16.
 
 ### Subdivision 1. Restrictions.
@@ -618,9 +628,11 @@ Except as provided in section 609.66, subdivision 1h , a person may not own or p
 
 (f) A person who knowingly makes a false application or assists another in making a false application for a permit under this subdivision is guilty of a misdemeanor. A physician, certified nurse practitioner, certified physician assistant, ophthalmologist, or optometrist who fraudulently certifies to the commissioner that a person is visually impaired as described in this subdivision is guilty of a misdemeanor.
 
+(g) A permit is not required under this subdivision to use an electronic range finder according to section 97B.081, subdivision 3 , paragraph (c).
+
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -657,6 +669,14 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, b
 ### History:
 
 2007 c 131 art 1 s 38 ; 2008 c 368 art 2 s 41
+
+## 97B.037 CROSSBOW HUNTING; AGE 60 OR OVER.
+
+Notwithstanding section 97B.035, subdivisions 1 and 2, a person age 60 or over may take deer, bear, turkey, or rough fish by crossbow during the respective regular archery seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular archery deer, bear, turkey, or rough fish season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person age 60 or over taking deer, bear, turkey, or rough fish by crossbow under this section must have a valid license to take the respective game.
+
+### History:
+
+2014 c 290 s 39
 
 ## 97B.041 POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
@@ -776,13 +796,7 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44
 
-## 97B.061 REPORTS AND RECORDS.
-
-The commissioner may request a person who has taken game to submit a report to the commissioner on a furnished form, stating the number or kind of each game animal taken during the preceding license year. There is no penalty for failure to comply with a request from the commissioner under this section, and information submitted to the commissioner under this section may not be used as evidence in a prosecution under this chapter, chapter 97A or 97C.
-
-### History:
-
-1986 c 386 art 2 s 13 ; 1987 c 149 art 1 s 44 ; 1Sp1995 c 1 s 28
+97B.061 [Repealed, 2014 c 290 s 70 ]
 
 ## 97B.063 HUNTER SATISFACTION SURVEY.
 
@@ -1014,9 +1028,11 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 (2) carry out outdoor recreation as defined in section 97B.001 that is not related to spotting, locating, or taking a wild animal.
 
+(c) Except as otherwise provided by the game and fish laws, it is not a violation of this section for a person to use an electronic range finder device from one-half hour before sunrise until one-half hour after sunset while lawfully hunting wild animals.
+
 ### History:
 
-1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43
+1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43 ; 2014 c 290 s 40
 
 ## 97B.085 USE OF RADIOS TO TAKE ANIMALS.
 
@@ -1042,9 +1058,9 @@ This section does not prohibit the use of:
 
 1986 c 386 art 2 s 18 ; 1991 c 166 s 1 ; 1992 c 479 s 1 ; 2007 c 131 art 1 s 40 ; 2012 c 277 art 1 s 56
 
-## 97B.086 POSSESSION OF NIGHT VISION EQUIPMENT.
+## 97B.086 POSSESSION OF NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
 
-(a) A person may not possess night vision equipment while taking wild animals or while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to take wild animals.
+(a) A person may not possess night vision or thermal imaging equipment while taking wild animals or while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to take wild animals.
 
 (b) This section does not apply to a firearm that is:
 
@@ -1062,11 +1078,11 @@ This section does not prohibit the use of:
 
 (d) If the motor vehicle under paragraph (b) or (c) does not have a trunk, the firearm or bow must be placed in the rearmost location of the vehicle.
 
-(e) This section does not apply to night vision equipment possessed by peace officers or military personnel while exercising their duties.
+(e) This section does not apply to night vision or thermal imaging equipment possessed by peace officers or military personnel while exercising their duties.
 
 ### History:
 
-2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44
+2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44 ; 2014 c 290 s 41
 
 ## 97B.091 USE OF MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
@@ -1076,13 +1092,37 @@ A person may not use a motor vehicle to intentionally drive, chase, run over, ki
 
 1986 c 386 art 2 s 19
 
-## 97B.095 DISTURBING BURROWS AND DENS.
+## 97B.095 DISTURBING AND TAKING FROM BURROWS AND DENS.
+
+### Subdivision 1. Disturbing burrows or dens.
 
 A person may not disturb the burrow or den of a wild animal between November 1 and April 1 without a permit.
 
+### Subd. 2. Fox dens.
+
+A person may not remove a fox from a den or trap fox within 300 feet of a fox den from April 1 to August 31.
+
+### Subd. 3. Raccoon dens.
+
+A person may not take a raccoon in a den or hollow tree.
+
 ### History:
 
-1986 c 386 art 2 s 20
+1986 c 386 art 2 s 20 ; 2014 c 290 s 42
+
+## 97B.099 PROHIBITED HUNTING METHODS.
+
+### Subdivision 1. Open fire or smoke.
+
+A person may not take a protected wild animal with the aid of an open fire or smoke.
+
+### Subd. 2. Cutting trees.
+
+A person may not take a protected wild animal by cutting down a tree occupied by a protected wild animal.
+
+### History:
+
+2014 c 290 s 43
 
 ## 97B.101 HUNTING WITH FERRETS PROHIBITED.
 
@@ -1162,7 +1202,17 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ### Subdivision 1. Establishment; requirements.
 
-The commissioner may establish criteria, special seasons, and limits for persons who have a physical disability to take big game and small game with firearms and by archery in designated areas. A person hunting under this section who has a physical disability must have a verified statement of the disability by a licensed physician and must be participating in a program for physically disabled hunters sponsored by a nonprofit organization that is permitted under subdivision 2. Notwithstanding section 97B.055, subdivision 3 , the commissioner may authorize hunt participants to shoot from a stationary motor vehicle. A license is not required for a person to assist a physically disabled person hunting during a special season under this section.
+(a) The commissioner may establish criteria, special seasons, and limits for persons who have a physical disability to take big game and small game with firearms and by archery in designated areas. A person hunting under this section who has a physical disability must:
+
+(1) have:
+
+(i) a verified statement of the disability by a licensed physician; or
+
+(ii) a driver's license or Minnesota identification card bearing the applicable designation under section 171.07, subdivision 17 ; and
+
+(2) be participating in a program for physically disabled hunters sponsored by a nonprofit organization that is permitted under subdivision 2.
+
+(b) Notwithstanding section 97B.055, subdivision 3 , the commissioner may authorize hunt participants to shoot from a stationary motor vehicle. A license is not required for a person to assist a person with a physical disability who is hunting during a special season under this section.
 
 ### Subd. 2. Permit for organization; laser sights.
 
@@ -1178,7 +1228,7 @@ The commissioner may establish criteria, special seasons, and limits for persons
 
 ### History:
 
-1991 c 72 s 1 ; 1993 c 269 s 14 ; 2005 c 146 s 30 ; 2009 c 176 art 2 s 45
+1991 c 72 s 1 ; 1993 c 269 s 14 ; 2005 c 146 s 30 ; 2009 c 176 art 2 s 45 ; 2014 c 290 s 44
 
 ## 97B.1115 USE OF MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS BY PHYSICALLY DISABLED.
 
@@ -1542,15 +1592,13 @@ The commissioner of natural resources must adopt an elk management plan that:
 
 (1) recognizes the value and uniqueness of elk;
 
-(2) provides for integrated management of an elk population in harmony with the environment;
+(2) provides for integrated management of an elk population in harmony with the environment; and
 
-(3) affords optimum recreational opportunities; and
-
-(4) restricts elk to nonagricultural land in the state.
+(3) affords optimum recreational opportunities.
 
 ### History:
 
-1987 c 373 s 14
+1987 c 373 s 14 ; 2014 c 290 s 46
 
 ## SMALL GAME
 
@@ -1598,41 +1646,23 @@ A nonresident may take small game, except wolves, by trapping only on land owned
 
 1989 c 153 s 2 ; 1990 c 605 s 6 ; 1996 c 364 s 5 ; 2001 c 206 s 2 ; 2012 c 277 art 1 s 62
 
-## 97B.605 COMMISSIONER MAY RESTRICT TAKING OF CERTAIN SMALL GAME ANIMALS.
+## 97B.605 COMMISSIONER MAY RESTRICT TAKING OF SMALL GAME ANIMALS.
 
-The commissioner may prescribe restrictions on and designate areas where gray and fox squirrels, cottontail and jack rabbits, snowshoe hare, raccoon, bobcat, red fox and gray fox, fisher, pine marten, opossum, wolves, and badger may be taken and possessed.
-
-### History:
-
-1986 c 386 art 2 s 43 ; 1987 c 149 art 1 s 48 ; 1Sp2005 c 1 art 2 s 110 ; 2012 c 277 art 1 s 63
-
-## 97B.611 SQUIRRELS.
-
-### Subdivision 1. Seasons for gray and fox squirrels.
-
-The statewide open season for gray and fox squirrels may be prescribed by the commissioner between October 15 and December 31. The commissioner may prescribe areas with additional open seasons.
-
-### Subd. 2. Fire and smoke prohibited.
-
-A person may not set fire to a tree or use smoke to take squirrels.
+The commissioner may by rule set open seasons for, prescribe limits and restrictions on, and designate areas where small game as defined in section 97A.015 may be taken and possessed.
 
 ### History:
 
-1986 c 386 art 2 s 44
+1986 c 386 art 2 s 43 ; 1987 c 149 art 1 s 48 ; 1Sp2005 c 1 art 2 s 110 ; 2012 c 277 art 1 s 63 ; 2014 c 290 s 47
 
-## 97B.615 RABBIT AND HARE SEASON.
+97B.611 [Repealed, 2014 c 290 s 70 ]
 
-The statewide open season for cottontail, jack rabbits, and snowshoe hare may be prescribed by the commissioner between September 16 and March 1.
-
-### History:
-
-1986 c 386 art 2 s 45
+97B.615 [Repealed, 2014 c 290 s 70 ]
 
 ## 97B.621 RACCOONS.
 
-### Subdivision 1. Season.
+### Subdivision 1.
 
-The statewide open season for raccoon may be set by the commissioner.
+[Repealed, 2014 c 290 s 70 ]
 
 ### Subd. 2. Period for treeing raccoons.
 
@@ -1650,55 +1680,19 @@ To take raccoons between one-half hour after sunset and one-half hour before sun
 
 (4) may not use shotgun shells with larger diameter of shot than No. 4 shot.
 
-### Subd. 4. Prohibited methods of taking.
+### Subd. 4.
 
-A person may not take a raccoon:
-
-(1) in a den or hollow tree;
-
-(2) by cutting down a tree occupied by raccoon; or
-
-(3) by setting fire to a tree or using smoke.
+[Repealed, 2014 c 290 s 70 ]
 
 ### History:
 
 1986 c 386 art 2 s 46 ; 1987 c 81 s 1 ; 1993 c 51 s 1 ; 1993 c 269 s 19 ; 2005 c 146 s 33 ; 2008 c 368 art 2 s 56
 
-## 97B.625 BOBCAT.
+97B.625 [Repealed, 2014 c 290 s 70 ]
 
-### Subdivision 1. Season.
+97B.631 [Repealed, 2014 c 290 s 70 ]
 
-Based upon population estimates, the commissioner may set the open season for bobcat.
-
-### Subd. 2. Use of a snare.
-
-A person may use a snare to take bobcat, as prescribed by the commissioner, without a permit.
-
-### History:
-
-1986 c 386 art 2 s 47 ; 2005 c 146 s 34 ; 1Sp2005 c 1 art 2 s 111
-
-## 97B.631 FOX.
-
-### Subdivision 1. Restrictions on taking.
-
-A person may not remove a fox from a den or trap fox within 300 feet of a fox den from April 1 to August 31.
-
-### Subd. 2. Use of a snare.
-
-A person may use a snare to take fox, as prescribed by the commissioner, without a permit.
-
-### History:
-
-1986 c 386 art 2 s 48 ; 2005 c 146 s 35
-
-## 97B.635 FISHER; BADGER; OPOSSUM; AND PINE MARTEN.
-
-Based upon population estimates, the commissioner may set the open season for fisher, badger, opossum, and pine marten.
-
-### History:
-
-1986 c 386 art 2 s 49 ; 1987 c 149 art 1 s 49
+97B.635 [Repealed, 2014 c 290 s 70 ]
 
 ## 97B.641 COUGAR, LYNX, AND WOLVERINE.
 
@@ -1788,13 +1782,15 @@ Notwithstanding the provisions of this section, a person may not take, harass, b
 
 1986 c 386 art 2 s 51 ; 2000 c 463 s 15 ; 1Sp2011 c 2 art 5 s 51 ; 2012 c 277 art 1 s 64 ,90
 
-## 97B.646 WOLF MANAGEMENT PLAN.
+## 97B.646 WOLF MANAGEMENT.
 
-The commissioner, in consultation with the commissioner of agriculture, shall adopt a wolf management plan that includes goals to ensure the long-term survival of the wolf in Minnesota, to reduce conflicts between wolves and humans, to minimize depredation of livestock and domestic pets, and to manage the ecological impact of wolves on prey species and other predators.
+(a) The commissioner, in consultation with the commissioner of agriculture, shall adopt a wolf management plan that includes goals to ensure the long-term survival of the wolf in Minnesota, to reduce conflicts between wolves and humans, to minimize depredation of livestock and domestic pets, and to manage the ecological impact of wolves on prey species and other predators.
+
+(b) The commissioner shall compile a list that is updated quarterly on known wolf deaths, based on reporting by conservation officers. The list must specify the date and location of each wolf death and must be available on the department Web site.
 
 ### History:
 
-2000 c 463 s 16 ; 2012 c 277 art 1 s 90
+2000 c 463 s 16 ; 2012 c 277 art 1 s 90 ; 2014 c 290 s 48
 
 ## 97B.647 TAKING WOLVES.
 
@@ -1830,6 +1826,14 @@ The commissioner may by rule set an annual quota for the number of wolves that c
 
 2012 c 277 art 1 s 65
 
+## 97B.648 WOLVES; UNLAWFUL TAKING; PENALTY.
+
+A person who unlawfully takes, transports, or possesses a wolf in violation of the game and fish laws, and has one or more prior convictions involving the taking of wolves, is liable for a civil penalty equal to the restitution value for the wolf.
+
+### History:
+
+2014 c 290 s 45
+
 ## UNPROTECTED MAMMALS AND BIRDS
 
 ## 97B.651 UNPROTECTED MAMMALS AND BIRDS.
@@ -1852,7 +1856,7 @@ A person may not export a live coyote out of the state or import a live coyote i
 
 ### Subdivision 1. Owners and occupants may take certain animals.
 
-A person may take mink, squirrel, rabbit, hare, raccoon, bobcat, fox, opossum, muskrat, or beaver on land owned or occupied by the person where the animal is causing damage. The person may take the animal without a license and in any manner except by poison, or artificial lights in the closed season. Raccoons may be taken under this subdivision with artificial lights during open season. A person that kills mink, raccoon, bobcat, fox, opossum, muskrat, or beaver under this subdivision must notify a conservation officer or employee of the Wildlife Division within 24 hours after the animal is killed.
+A person may take mink, squirrel, rabbit, hare, raccoon, bobcat, fox, opossum, muskrat, or beaver on land owned or occupied by the person where the animal is causing damage. The person may take the animal without a license and in any manner except by poison, or artificial lights in the closed season. Raccoons may be taken under this subdivision with artificial lights during open season. A person that kills mink, raccoon, bobcat, fox, opossum, muskrat, or beaver under this subdivision must notify a conservation officer or employee of the Fish and Wildlife Division within 24 hours after the animal is killed.
 
 ### Subd. 2. Special permit for taking protected wild animals.
 
@@ -1860,7 +1864,7 @@ The commissioner may issue special permits under section 97A.401, subdivision 5 
 
 ### History:
 
-1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113
+1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113 ; 2014 c 290 s 49
 
 ## 97B.657 TAKING WILD ANIMALS TO PROTECT PUBLIC SAFETY.
 
@@ -1914,11 +1918,11 @@ If a beaver dam causes a threat to personal safety or a serious threat to damage
 
 (a) Before killing or arranging to kill a beaver under this section, the road authority or local government unit must contact a conservation officer for a special beaver permit. The conservation officer must issue the permit for any beaver subject to this section.
 
-(b) A road authority or local government unit that kills or arranges to have killed a beaver under this section must notify a conservation officer or employee of the Wildlife Division within ten days after the animal is killed.
+(b) A road authority or local government unit that kills or arranges to have killed a beaver under this section must notify a conservation officer or employee of the Fish and Wildlife Division within ten days after the animal is killed.
 
 ### Subd. 4. Local beaver control programs.
 
-A road authority or local government unit may, after consultation with the Wildlife Division, implement a local beaver control program designed to reduce the number of incidents of beaver:
+A road authority or local government unit may, after consultation with the Fish and Wildlife Division, implement a local beaver control program designed to reduce the number of incidents of beaver:
 
 (1) interfering with or damaging a public road; or
 
@@ -1928,7 +1932,15 @@ The local control program may include the offering of a bounty for the lawful ta
 
 ### History:
 
-1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66
+1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51
+
+## 97B.668 CANADA GEESE CAUSING DAMAGE.
+
+Notwithstanding sections 97B.091 and 97B.805, subdivisions 1 and 2, a person or agent of that person on lands and nonpublic waters owned or operated by the person may nonlethally scare, haze, chase, or harass Canada geese that are causing property damage from March 11 to August 31. This section does not apply to public waters as defined under section 103G.005, subdivision 15 , or geese on nests unless a permit is obtained under section 97A.401 .
+
+### History:
+
+2014 c 290 s 52
 
 ## 97B.671 PREDATOR CONTROL PROGRAM.
 
@@ -2010,57 +2022,7 @@ A person who is authorized to take a great horned owl under a federal permit doe
 
 1986 c 386 art 2 s 58 ; 1995 c 188 s 1
 
-## 97B.711 GAME BIRDS.
-
-### Subdivision 1. Seasons for certain upland game birds.
-
-(a) The commissioner may, by rule, prescribe an open season in designated areas between September 16 and January 3 for:
-
-(1) pheasant;
-
-(2) ruffed grouse;
-
-(3) sharp tailed grouse;
-
-(4) Canada spruce grouse;
-
-(5) prairie chicken;
-
-(6) gray partridge;
-
-(7) bobwhite quail; and
-
-(8) turkey.
-
-(b) The commissioner may by rule prescribe an open season for turkey in the spring.
-
-### Subd. 2. Daily and possession limits for certain upland game birds.
-
-(a) A person may not take more than five in one day or possess more than ten of each of the following:
-
-(1) pheasant;
-
-(2) ruffed grouse;
-
-(3) sharp tailed grouse;
-
-(4) Canada spruce grouse;
-
-(5) prairie chicken; and
-
-(6) gray partridge.
-
-(b) A person may not take more than ten in one day or possess more than 15 bobwhite quail.
-
-(c) The commissioner may, by rule, reduce the daily and possession limits established in this subdivision.
-
-### Subd. 3. Restrictions.
-
-The commissioner may by rule prescribe methods and other restrictions for the taking of game birds.
-
-### History:
-
-1986 c 386 art 2 s 59 ; 1991 c 259 s 23 ; 1993 c 231 s 41 ,42; 1994 c 623 art 1 s 35 ,36; 2005 c 146 s 37 ; 2008 c 368 art 2 s 57 ; 2012 c 277 art 1 s 69
+97B.711 [Repealed, 2014 c 290 s 70 ]
 
 ## 97B.715 PHEASANTS.
 
@@ -2076,13 +2038,11 @@ The commissioner may by rule prescribe methods and other restrictions for the ta
 
 (3) resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and
 
-(4) residents and nonresidents hunting on licenses issued under section 97A.475 , subdivision 2, clause (16); or 3, paragraph (a), clause (13).
+(4) residents and nonresidents hunting on licenses issued under section 97A.475 , subdivision 2, clause (18); or 3, paragraph (a), clause (14).
 
-[See Note.]
+### Subd. 2.
 
-### Subd. 2. Daily and possession hen pheasant limits.
-
-A person may not take more than one hen pheasant in one day or possess more than two hen pheasants.
+[Repealed, 2014 c 290 s 70 ]
 
 ### Subd. 3. Hunting hours.
 
@@ -2091,8 +2051,6 @@ A person may not take pheasants between the evening time that the commissioner e
 ### History:
 
 1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99 ; 2012 c 277 art 2 s 30 ,38
-
-NOTE: The amendment to subdivision 1 by Laws 2012, chapter 277, article 2, section 30, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97B.716 PRAIRIE CHICKENS.
 
@@ -2146,7 +2104,7 @@ A person may not guide turkey hunters for compensation.
 
 (a) Migratory game birds may be taken and possessed. A person may not take, buy, sell, possess, transport, or ship migratory game birds in violation of federal law.
 
-(b) The commissioner shall prescribe seasons and limits for migratory birds in accordance with federal law.
+(b) The commissioner shall prescribe seasons, limits, and areas for migratory birds in accordance with federal law.
 
 ### Subd. 2.
 
@@ -2158,7 +2116,7 @@ The commissioner shall prescribe a 124-day open season and restrictions for taki
 
 ### History:
 
-1986 c 386 art 2 s 63 ; 1988 c 588 s 8 ; 1991 c 259 s 20 ; 1Sp1995 c 1 s 30
+1986 c 386 art 2 s 63 ; 1988 c 588 s 8 ; 1991 c 259 s 20 ; 1Sp1995 c 1 s 30 ; 2014 c 290 s 53
 
 ## MIGRATORY WATERFOWL
 
@@ -2168,13 +2126,11 @@ The commissioner shall prescribe a 124-day open season and restrictions for taki
 
 (b) Residents under age 18 or over age 65; resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and persons hunting on their own property are not required to possess a stamp validation under this section.
 
-(c) Residents and nonresidents with licenses issued under section 97A.475 , subdivision 2, clause (16); or 3, paragraph (a), clause (13), are not required to possess a stamp validation under this section.
+(c) Residents and nonresidents with licenses issued under section 97A.475 , subdivision 2, clause (18); or 3, paragraph (a), clause (14), are not required to possess a stamp validation under this section.
 
 ### History:
 
 1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38
-
-NOTE: The amendment to this section by Laws 2012, chapter 277, article 2, section 31, is effective March 1, 2013. Laws 2012, chapter 277, article 2, section 38.
 
 ## 97B.802 SPECIAL CANADA GOOSE SEASON LICENSE REQUIRED.
 
@@ -2184,13 +2140,7 @@ Except as provided in this section, a person required to possess a small game li
 
 1997 c 226 s 34
 
-## 97B.803 MIGRATORY WATERFOWL SEASONS AND LIMITS.
-
-The commissioner shall prescribe seasons, limits, and areas for taking migratory waterfowl in accordance with federal law.
-
-### History:
-
-1991 c 259 s 21 ; 2005 c 146 s 39 ; 1Sp2011 c 2 art 5 s 53
+97B.803 [Repealed, 2014 c 290 s 70 ]
 
 ## 97B.805 RESTRICTIONS ON METHOD OF TAKING WATERFOWL ON WATER.
 
@@ -2310,37 +2260,13 @@ Applicants for a raw fur dealer's license must, at the time of application for t
 
 1986 c 386 art 2 s 68 ; 1989 c 287 s 6 ; 1994 c 623 art 1 s 37
 
-## 97B.911 MUSKRAT SEASONS.
+97B.911 [Repealed, 2014 c 290 s 70 ]
 
-The commissioner may establish open seasons and restrictions for taking muskrat.
+97B.915 [Repealed, 2014 c 290 s 70 ]
 
-### History:
+97B.921 [Repealed, 2014 c 290 s 70 ]
 
-1986 c 386 art 2 s 69 ; 1993 c 269 s 21
-
-## 97B.915 MINK SEASONS.
-
-The commissioner may establish open seasons and restrictions for taking mink.
-
-### History:
-
-1986 c 386 art 2 s 70 ; 1993 c 269 s 22
-
-## 97B.921 OTTER SEASONS.
-
-The commissioner may establish open seasons and restrictions for taking otter.
-
-### History:
-
-1986 c 386 art 2 s 71 ; 1987 c 131 s 2 ; 1987 c 384 art 1 s 13 ; 1993 c 269 s 23
-
-## 97B.925 BEAVER SEASONS.
-
-The commissioner may establish open seasons and restrictions for taking beaver.
-
-### History:
-
-1986 c 386 art 2 s 72 ; 1987 c 384 art 1 s 14 ; 1993 c 269 s 24
+97B.925 [Repealed, 2014 c 290 s 70 ]
 
 ## 97B.926 PINE MARTEN AND FISHER ZONE.
 
