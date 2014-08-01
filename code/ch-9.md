@@ -140,25 +140,25 @@ To the extent that state funds on deposit at the close of a depository's banking
 
 ### Subd. 3. Collateral.
 
-In lieu of the corporate bond required in subdivision 2, a depository may deposit with the commissioner of management and budget collateral to secure state funds that are to be deposited with it. The Executive Council must approve the collateral.
+(a) In lieu of the corporate bond required in subdivision 2, a depository may deposit with the commissioner of management and budget collateral to secure state funds that are to be deposited with it. The Executive Council must approve the collateral.
 
-The Executive Council shall not approve any collateral except:
+(b) The Executive Council shall not approve any collateral except:
 
 (1) bonds and certificates of indebtedness, other than bonds secured by real estate, that are legal investments for savings banks under any law of the state; and
 
 (2) bonds of any insular possession of the United States, of any state, or of any agency of this state, the payment of the principal and interest of which is provided for by other than direct taxation.
 
-The collateral deposited shall be accompanied by an assignment thereof to the state, which assignment shall recite that:
+(c) The collateral deposited shall be accompanied by an assignment thereof to the state, which assignment shall recite that:
 
 (1) the depository will pay all the state funds deposited with it to the commissioner of management and budget, free of exchange or other charge, at any place in this state designated by the commissioner of management and budget; if the deposit is a time deposit it shall be paid, together with interest, only when due; and
 
 (2) in case of default by the depository the state may sell the collateral, or as much of it as is necessary to realize the full amount due from the depository, and pay any surplus to the depository or its assigns.
 
-Upon the direction of the Executive Council, the commissioner of management and budget, on behalf of the state, may reassign in writing to the depository any registered collateral pledged to the state by assignment thereon.
+(d) Upon the direction of the Executive Council, the commissioner of management and budget, on behalf of the state, may reassign in writing to the depository any registered collateral pledged to the state by assignment thereon.
 
-A depository may deposit collateral of less value than the total designation and may, at any time during the period of its designation, deposit additional collateral, withdraw excess collateral, and substitute other collateral for all or part of that on deposit. Approval of the Executive Council is not necessary for the withdrawal of excess collateral.
+(e) A depository may deposit collateral of less value than the total designation and may, at any time during the period of its designation, deposit additional collateral, withdraw excess collateral, and substitute other collateral for all or part of that on deposit. Approval of the Executive Council is not necessary for the withdrawal of excess collateral.
 
-If the depository is not in default the commissioner of management and budget shall pay the interest collected on the deposited collateral to the depository.
+(f) If the depository is not in default the commissioner of management and budget shall pay the interest collected on the deposited collateral to the depository.
 
 ### Subd. 4. Bonds and collateral.
 
