@@ -190,6 +190,10 @@ The definitions in this section apply to this chapter.
 
 "Plant pest" means a biotic agent that causes or may cause harm to plants.
 
+### Subd. 28a. Pollinator lethal insecticide.
+
+"Pollinator lethal insecticide" means an insecticide absorbed by a plant that makes the plant lethal to pollinators. Pollinator lethal insecticide includes, but is not limited to, the neonicotinoid class of insecticides that affect the central nervous system of pollinators and may cause pollinator paralysis or death.
+
 ### Subd. 29. Public nuisance.
 
 "Public nuisance" means:
@@ -220,7 +224,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72; 2012 c 244 art 1 s 11 ,12
+2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72; 2012 c 244 art 1 s 11 ,12; 2014 c 299 s 1
 
 ## 18H.03 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -526,9 +530,11 @@ A person who acts as the representative of a transportation company, private car
 
 (d) Nursery stock collected from the wild state must be inspected and certified prior to sale and at the time of sale must be labeled "Collected from the Wild." The label must remain on each plant or clump of plants while it is offered for sale and during the distribution process. The collected stock may be grown in nursery rows at least two years, after which the plants may be sold without the labeling required by this paragraph.
 
+(e) A person may not label or advertise an annual plant, bedding plant, or other plant, plant material, or nursery stock as beneficial to pollinators if the annual plant, bedding plant, plant material, or nursery stock has been treated with and has a detectable level of systemic insecticide that: (1) has a pollinator protection box on the label; or (2) has a pollinator, bee, or honey bee precautionary statement in the environmental hazards section of the insecticide product label. The commissioner shall enforce this paragraph as provided in chapter 18J.
+
 ### History:
 
-2003 c 128 art 5 s 13 ; 2012 c 244 art 1 s 14
+2003 c 128 art 5 s 13 ; 2012 c 244 art 1 s 14 ; 2014 c 299 s 2
 
 ## 18H.15 VIOLATIONS.
 
