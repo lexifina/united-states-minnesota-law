@@ -52,7 +52,7 @@ When used in sections 80B.01 to 80B.13 , unless the context otherwise requires, 
 
 ### Subd. 6. Offeror.
 
-"Offeror" means a person who makes or in any way participates in making a takeover offer. Offeror does not include any bank or broker-dealer loaning funds to an offeror in the ordinary course of its business, or any bank, broker-dealer, attorney, accountant, consultant, employee, or other person furnishing information or advice to or performing ministerial duties for an offeror, and not otherwise participating in the takeover offer. When two or more persons act as a partnership, limited partnership, syndicate, or other group pursuant to any agreement, arrangement, relationship, understanding, or otherwise (whether or not in writing) for the purpose of acquiring, owning, or voting securities of a target company, all members of the partnership, syndicate, or other group constitute "a person."
+"Offeror" means a person who makes or in any way participates in making a takeover offer. Offeror does not include any bank or broker-dealer loaning funds to an offeror in the ordinary course of its business, or any bank, broker-dealer, attorney, accountant, consultant, employee, or other person furnishing information or advice to or performing ministerial duties for an offeror, and not otherwise participating in the takeover offer. When two or more persons act as a partnership, limited partnership, limited liability company, syndicate, or other group pursuant to any agreement, arrangement, relationship, understanding, or otherwise (whether or not in writing) for the purpose of acquiring, owning, or voting securities of a target company, all members of the partnership, limited liability company, syndicate, or other group constitute "a person."
 
 ### Subd. 7. Offeree.
 
@@ -78,7 +78,7 @@ When used in sections 80B.01 to 80B.13 , unless the context otherwise requires, 
 
 ### History:
 
-1973 c 331 s 1 ; 1974 c 406 s 94 ,95; 1980 c 516 s 2 ; 1984 c 488 s 2 ; 1Sp1985 c 5 s 1 -3; 1986 c 444 ; 1Sp1987 c 1 s 1 ,2
+1973 c 331 s 1 ; 1974 c 406 s 94 ,95; 1980 c 516 s 2 ; 1984 c 488 s 2 ; 1Sp1985 c 5 s 1 -3; 1986 c 444 ; 1Sp1987 c 1 s 1 ,2; 2014 c 170 s 2
 
 80B.02 [Repealed, 1984 c 488 s 19 ]
 
