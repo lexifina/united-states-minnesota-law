@@ -608,6 +608,8 @@ A money transmitter that originates money transfers in this state must allow an 
 
 (f) Except as otherwise provided in this paragraph, data on individuals in the "No Transmit List" and in requests to have names put on or removed from the list are private data on individuals as defined in section 13.02, subdivision 12 . The name of an individual on the "No Transmit List" may be provided to the individual or a person authorized to act on the individual's behalf and shall be provided to a money transmitter through a matching process for the purpose of determining whether it may initiate a money transmission. Data classified under this paragraph may be disclosed to requesting law enforcement agencies for law enforcement purposes or to other government agencies for purposes related to the regulation of money transmissions.
 
+[See Note.]
+
 ### Subd. 4. Suspicious activity report.
 
 Each time a money transmitter requests that the commissioner put the name of an individual on the "No Transmit List" pursuant to subdivision 3, paragraph (b), clause (3), the money transmitter shall also submit a suspicious activity report pursuant to the federal Bank Secrecy Act.
@@ -627,3 +629,5 @@ Upon request of a sender or the authorized delegate of a money transmission, a m
 ### History:
 
 2012 c 234 s 2 ; 2013 c 50 s 2 -6; 2013 c 103 s 1
+
+NOTE: Subdivision 3, as added by Laws 2013, chapter 50, section 2, is effective January 1, 2016, notwithstanding Laws 2013, chapter 50. Laws 2014, chapter 198, article 1, section 10.
