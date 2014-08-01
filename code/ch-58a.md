@@ -1,4 +1,4 @@
-### CHAPTER 58A. INDIVIDUAL MORTGAGE LICENSING
+### CHAPTER 58A. INDIVIDUAL MORTGAGE ORIGINATOR LICENSING
 
 Section | Headnote
 
@@ -486,7 +486,7 @@ The commissioner shall establish a process that allows mortgage loan originators
 
 (ii) order or direct persons subject to this chapter to cease any harmful activities or violations of this chapter, including immediate temporary orders to cease and desist;
 
-(iii) enter immediate temporary orders to cease business under a license or interim license issued pursuant to the authority granted under section 58A.03, subdivision 4 , if the commissioner determines that the license was erroneously granted or the licensee is currently in violation of this chapter; and
+(iii) enter immediate temporary orders to cease business under a license if the commissioner determines that the license was erroneously granted or the licensee is currently in violation of this chapter; and
 
 (iv) order or direct other affirmative action the commissioner considers necessary.
 
@@ -498,7 +498,7 @@ The commissioner shall establish a process that allows mortgage loan originators
 
 ### History:
 
-2010 c 347 art 4 s 13
+2010 c 347 art 4 s 13 ; 2014 c 313 s 1
 
 ## 58A.13 SURETY BOND REQUIRED.
 
