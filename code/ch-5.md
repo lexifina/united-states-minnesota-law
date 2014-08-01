@@ -76,6 +76,10 @@ Section | Headnote
 
 5.38 | AUTHORITY TO ACCEPT FUNDS.
 
+5.39 | PREFILING DOCUMENT REVIEW.
+
+5.41 | STUDY ABROAD PROGRAMS.
+
 ## 5.001 DEFINITIONS.
 
 ### Subdivision 1. Applicability.
@@ -212,8 +216,6 @@ The secretary of state may prepare, compile, edit, and distribute a brief editio
 
 The secretary of state shall charge a fee of $5 for each certificate or certification of a copy or electronically transmitted image of any document filed in the Office of the Secretary of State. The secretary of state shall charge a fee of $3 for a copy or electronically transmitted image of an original business entity filing. The secretary of state shall charge a fee of $3 for a copy or electronically transmitted image of each subsequent business entity filing. The secretary of state shall charge a fee of $3 for a copy or electronically transmitted image of any other document filed with the secretary of state. At the time of filing, the secretary of state may provide at the public counter, without charge, a copy of a filing, ten or fewer pages in length, to the person making the filing.
 
-[See Note.]
-
 ### Subd. 2. Certificate of good standing.
 
 Upon payment of the proper fee, the secretary of state shall issue a certificate of good standing to a person when a business entity is in good standing as defined in section 5.26 .
@@ -229,8 +231,6 @@ Upon payment of the proper fee, the secretary of state shall issue a certificate
 ### History:
 
 3Sp1981 c 2 art 1 s 9 ; 1988 c 682 s 1 ; 1997 c 137 s 1 ; 2000 c 395 s 1 ; 2007 c 148 art 2 s 5 ; 2009 c 101 art 2 s 11
-
-NOTE: The amendment to subdivision 1 by Laws 2009, chapter 101, article 2, section 11, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1. Laws 2009, chapter 101, article 2, section 11, the effective date.
 
 5.13 [Repealed, 1988 c 686 art 5 s 10 ]
 
@@ -573,3 +573,73 @@ The secretary of state may enter into agreements with a local governmental unit 
 ### History:
 
 2013 c 142 art 3 s 8
+
+## 5.39 PREFILING DOCUMENT REVIEW.
+
+### Subdivision 1. Authorization and initiation.
+
+(a) The secretary of state shall conduct a prefiling review of a document proposed for filing on behalf of a business entity if the filing party submits to the secretary of state:
+
+(1) the document to be reviewed and a nonrefundable $250 fee; and
+
+(2) a name reservation form, if the document proposes a name change or requires the use of a name otherwise unregistered at the time the document is submitted under this subdivision.
+
+(b) If the secretary of state determines that the prefiled document meets all applicable statutory requirements, the document shall be returned to the filing party with an approval stamp affixed to the document that includes the approval date.
+
+(c) The fee submitted pursuant to paragraph (a) shall be deposited by the secretary of state in the state treasury and credited to the Uniform Commercial Code account for the purposes in section 336.1-110 .
+
+### Subd. 2. Subsequent filing.
+
+A document approved pursuant to subdivision 1 may be filed with the secretary of state without further substantive review if:
+
+(1) the document submitted for filing is the document submitted for prefiling review and is submitted within six months of its approval date;
+
+(2) the appropriate filing fee is submitted by the filing party with the document being filed; and
+
+(3) neither the applicable statutory requirements nor the status of the business entity has changed since the approval date of the prefiling review.
+
+### History:
+
+2014 c 170 s 1
+
+## 5.41 STUDY ABROAD PROGRAMS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Postsecondary institution" means an institution that meets the eligibility requirements under section 136A.103 to participate in state financial aid programs.
+
+(c) "Program" means a study abroad program offered or approved for credit by a postsecondary institution in which program participants travel outside of the United States in connection with an educational experience.
+
+### Subd. 2. Report.
+
+(a) A postsecondary institution must file by November 1 of each year a report on its programs with the secretary of state. The report must contain the following information from the previous academic year, including summer terms:
+
+(1) deaths of program participants that occurred during program participation as a result of program participation; and
+
+(2) accidents and illnesses that occurred during program participation as a result of program participation and that required hospitalization.
+
+Information reported under clause (1) may be supplemented by a brief explanatory statement.
+
+(b) A postsecondary institution must report to the secretary of state annually by November 1 whether its program complies with health and safety standards set by the Forum on Education Abroad or a similar study abroad program standard setting agency.
+
+### Subd. 3. Secretary of state; publication of program information.
+
+(a) The secretary of state must publish the reports required by subdivision 2 on its Web site in a format that facilitates identifying information related to a particular postsecondary institution.
+
+(b) The secretary of state shall publish on its Web site the best available information by country on sexual assaults and other criminal acts affecting study abroad program participants during program participation. This information shall not be limited to programs subject to this section.
+
+### Subd. 4. Office of Higher Education.
+
+The secretary of state shall provide the information it posts on its Web site under subdivision 3 to the Office of Higher Education, in electronic format, at the time it posts the information. The Office of Higher Education shall post the information on its Web site and may otherwise distribute the information. In materials distributed or posted, the Office of Higher Education must reference this section.
+
+### Subd. 5. Program material.
+
+A postsecondary institution must include in its written materials provided to prospective program participants a link to the secretary of state Web site stating that program health and safety information is available at the Web site.
+
+### History:
+
+2014 c 312 art 1 s 5
+
+NOTE: This section, as added by Laws 2014, chapter 312, article 1, section 5, is effective August 1, 2014, provided that the initial reports under subdivision 2 are due November 1, 2015. Laws 2014, chapter 312, article 1, section 5, the effective date.
