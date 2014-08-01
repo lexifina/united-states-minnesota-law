@@ -48,19 +48,17 @@ ORGANIZATION
 
 16B.12 | [Repealed, 1984 c 544 s 88 ]
 
-RECYCLABILITY AND ENERGY EFFICIENCY
+16B.121 | MS 2012 [Renumbered 16C.0725 ]
 
-16B.121 | PURCHASE OF RECYCLED, REPAIRABLE, AND DURABLE MATERIALS.
-
-16B.122 | PURCHASE AND USE OF PAPER STOCK; PRINTING.
+16B.122 | MS 2012 [Renumbered 16C.073 ]
 
 16B.123 | [Repealed, 1998 c 386 art 1 s 35 ]
 
-16B.124 | CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
+16B.124 | MS 2012 [Renumbered 16C.074 ]
 
 16B.125 | [Repealed, 1991 c 337 s 90 ]
 
-16B.126 | FUNDS FOR ENERGY EFFICIENT BULBS.
+16B.126 | MS 2012 [Renumbered 16C.0745 ]
 
 16B.13 | [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -76,15 +74,13 @@ RECYCLABILITY AND ENERGY EFFICIENCY
 
 16B.17 | [Repealed, 1998 c 386 art 1 s 35 ]
 
-PURCHASES FROM CORRECTIONS INDUSTRIES
-
 16B.171 | [Renumbered 16C.081 ]
 
 16B.175 | [Repealed, 1998 c 386 art 1 s 35 ]
 
 16B.18 | [Repealed, 1998 c 386 art 1 s 35 ]
 
-16B.181 | PURCHASES FROM CORRECTIONS INDUSTRIES.
+16B.181 | MS 2012 [Renumbered 16C.151 ]
 
 16B.185 | [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -128,7 +124,7 @@ MANAGEMENT OF STATE PROPERTY
 
 16B.28 | [Repealed, 1998 c 386 art 1 s 35 ]
 
-SALE OF SURPLUS STATE-OWNED LAND
+SURPLUS STATE-OWNED LAND AND PROPERTY
 
 16B.281 | SALE AND DISPOSITION OF SURPLUS STATE-OWNED LAND.
 
@@ -146,9 +142,15 @@ SALE OF SURPLUS STATE-OWNED LAND
 
 16B.29 | [Repealed, 1998 c 386 art 1 s 35 ]
 
-16B.295 | NOTICE OF DOCUMENTS TO LIBRARIES.
+16B.295 | [Repealed, 2014 c 196 art 1 s 6 ]
 
 16B.296 | TRANSFER OF REAL PROPERTY.
+
+16B.297 | ACQUISITION OF REAL PROPERTY.
+
+16B.2975 | SURPLUS PROPERTY ACQUISITION, DISTRIBUTION, AND DISPOSAL.
+
+16B.298 | SURPLUS PROPERTY.
 
 CAPITAL IMPROVEMENTS
 
@@ -222,7 +224,7 @@ SERVICES TO STATE AGENCIES
 
 16B.467 | [Renumbered 16E.20 ]
 
-16B.47 | MICROGRAPHICS.
+16B.47 | [Repealed, 2014 c 196 art 1 s 6 ]
 
 16B.48 | GENERAL SERVICES REVOLVING FUNDS.
 
@@ -232,7 +234,7 @@ SERVICES TO STATE AGENCIES
 
 16B.4821 | PROVISION OF MATERIALS AND SERVICES TO MNSCU.
 
-16B.483 | INTELLECTUAL PROPERTY.
+16B.483 | MS 2012 [Renumbered 16C.05, subd 2 , para (f)]
 
 16B.485 | INTERFUND LOANS.
 
@@ -352,15 +354,15 @@ GENERAL
 
 16B.92 | [Renumbered 4A.05 ]
 
-NONGOVERNMENTAL PHARMACEUTICAL CONTRACTING ALLIANCE
+16B.93 | [Repealed, 2014 c 196 art 1 s 6 ]
 
-16B.93 | DEFINITIONS.
+16B.94 | [Repealed, 2014 c 196 art 1 s 6 ]
 
-16B.94 | NONGOVERNMENTAL PHARMACEUTICAL CONTRACTING ALLIANCE.
+16B.95 | [Repealed, 2014 c 196 art 1 s 6 ]
 
-16B.95 | STATE CONTRACT PRICE.
+16B.96 | [Repealed, 2014 c 196 art 1 s 6 ]
 
-16B.96 | NONDISCRIMINATION.
+GRANT PROCESS
 
 16B.97 | GRANTS MANAGEMENT.
 
@@ -386,21 +388,21 @@ For purposes of this chapter, the following terms have the meanings given them, 
 
 "Commissioner" means the commissioner of administration.
 
-### Subd. 4. State contract.
+### Subd. 4.
 
-"State contract" means any written instrument or electronic document containing the elements of offer, acceptance and consideration to which a state agency is a party.
+[Repealed, 2014 c 196 art 1 s 6 ]
 
-### Subd. 5. Supplies, materials, and equipment.
+### Subd. 5.
 
-"Supplies," "materials," and "equipment" includes articles and things used by or furnished to an agency, including printing, binding, and publication of books and records, repairs, and improvements.
+[Repealed, 2014 c 196 art 1 s 6 ]
 
 ### Subd. 6. Utility services.
 
-"Utility services" includes telephone, telegraph, postal, electric light, and power service, and all other services required for the maintenance, operation, and upkeep of buildings and offices.
+"Utility services" includes telephone, postal, electric light, and power service, and all other services required for the maintenance, operation, and upkeep of buildings and offices.
 
 ### History:
 
-1984 c 544 s 6 ; 1994 c 632 art 3 s 28 ; 1996 c 398 s 3
+1984 c 544 s 6 ; 1994 c 632 art 3 s 28 ; 1996 c 398 s 3 ; 2014 c 196 art 1 s 1
 
 ## 16B.02 DEPARTMENT OF ADMINISTRATION.
 
@@ -430,7 +432,7 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (1) supervise, control, review, and approve all state contracts and purchasing;
 
-(2) provide agencies with supplies and equipment and operate all central store or supply rooms serving more than one agency;
+(2) provide agencies with supplies and equipment;
 
 (3) investigate and study the management and organization of agencies, and reorganize them when necessary to ensure their effective and efficient operation;
 
@@ -440,7 +442,7 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (6) supervise, control, review, and approve all capital improvements to state buildings and the capitol building and grounds;
 
-(7) provide central duplicating, printing, and mail facilities;
+(7) provide central mail facilities;
 
 (8) oversee publication of official documents and provide for their sale;
 
@@ -448,9 +450,11 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (10) provide rental space within the capitol complex for a private day care center for children of state employees. The commissioner shall contract for services as provided in this chapter;
 
-(11) settle state employee workers' compensation claims; and
+(11) settle state employee workers' compensation claims;
 
-(12) operate a state recycling center.
+(12) purchase, accept, transfer, warehouse, sell, distribute, or dispose of surplus property in accordance with state and federal rules and regulations. The commissioner may charge a fee to cover any expenses incurred in connection with any of these acts; and
+
+(13) provide and manage a central distribution center for federal and state surplus personal property, as defined in section 16B.2975 , and may provide and manage a warehouse facility.
 
 ### Subd. 3. Delegation from governor.
 
@@ -460,23 +464,23 @@ The governor, unless otherwise provided by law, may delegate to the commissioner
 
 It is part of the department's mission that within the department's resources the commissioner shall endeavor to:
 
-(1) prevent the waste or unnecessary spending of public money;
+(1) prevent the waste of public money;
 
-(2) use innovative fiscal and human resource practices to manage the state's resources and operate the department as efficiently as possible;
+(2) use innovative fiscal and human resource practices;
 
-(3) coordinate the department's activities wherever appropriate with the activities of other governmental agencies;
+(3) coordinate the department's activities with other governmental agencies;
 
-(4) use technology where appropriate to increase agency productivity, improve customer service, increase public access to information about government, and increase public participation in the business of government;
+(4) use technology to increase agency productivity, improve customer service, increase public access to information about government, and increase public participation in the business of government;
 
 (5) utilize constructive and cooperative labor-management practices to the extent otherwise required by chapters 43A and 179A;
 
-(6) report to the legislature on the performance of agency operations and the accomplishment of agency goals in the agency's biennial budget according to section 16A.10, subdivision 1 ; and
+(6) report to the legislature the agency's biennial budget according to section 16A.10, subdivision 1 ; and
 
-(7) recommend to the legislature appropriate changes in law necessary to carry out the mission and improve the performance of the department.
+(7) recommend to the legislature changes in law necessary to carry out the mission and improve the performance of the department.
 
 ### History:
 
-1984 c 485 s 1 ; 1984 c 544 s 9 ; 1984 c 655 art 2 s 13 subd 1; 1995 c 248 art 11 s 2 ; 1998 c 359 s 2 ; 1998 c 366 s 26 ; 2005 c 156 art 5 s 3 ; 2007 c 140 art 4 s 1 ; 2008 c 204 s 5 ; 2010 c 215 art 12 s 25
+1984 c 485 s 1 ; 1984 c 544 s 9 ; 1984 c 655 art 2 s 13 subd 1; 1995 c 248 art 11 s 2 ; 1998 c 359 s 2 ; 1998 c 366 s 26 ; 2005 c 156 art 5 s 3 ; 2007 c 140 art 4 s 1 ; 2008 c 204 s 5 ; 2010 c 215 art 12 s 25 ; 2014 c 196 art 1 s 2 ,3; art 2 s 15
 
 ## 16B.05 DELEGATION BY COMMISSIONER.
 
@@ -522,7 +526,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### Subdivision 1. Federal Assistive Technology Act.
 
-(a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the Assistive Technology Act, as provided by Public Law 108-364, as amended. Because the existence of this council is required by federal law, this council does not expire and the expiration date provided in section 15.059, subdivision 5 , does not apply.
+(a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the Assistive Technology Act, as provided by Public Law 108-364, as amended. Because the existence of this council is required by federal law, this council does not expire.
 
 (b) The governor shall appoint the membership of the council as required by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. After the governor has completed the appointments required by this subdivision, the commissioner of administration, or the commissioner's designee, shall convene the first meeting of the council following the appointments. Members shall serve two-year terms commencing July 1 of each odd-numbered year, and receive the compensation specified by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The members of the council shall select their chair at the first meeting following their appointment.
 
@@ -536,7 +540,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### History:
 
-1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1
+1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3
 
 16B.06 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -562,99 +566,17 @@ The Department of Administration is designated as the responsible agency to assi
 
 16B.12 [Repealed, 1984 c 544 s 88 ]
 
-## RECYCLABILITY AND ENERGY EFFICIENCY
+16B.121 MS 2012 [Renumbered 16C.0725 ]
 
-## 16B.121 PURCHASE OF RECYCLED, REPAIRABLE, AND DURABLE MATERIALS.
-
-The commissioner shall take the recycled content and recyclability of commodities to be purchased into consideration in bid specifications. When feasible and when the price of recycled materials does not exceed the price of nonrecycled materials by more than ten percent, the commissioner, and state agencies when purchasing under delegated authority, shall purchase recycled materials. In order to maximize the quantity and quality of recycled materials purchased, the commissioner, and state agencies when purchasing under delegated authority, may also use other appropriate procedures to acquire recycled materials at the most economical cost to the state.
-
-When purchasing commodities and services, the commissioner, and state agencies when purchasing under delegated authority, shall apply and promote the preferred waste management practices listed in section 115A.02 , with special emphasis on reduction of the quantity and toxicity of materials in waste. The commissioner, and state agencies when purchasing under delegated authority, in developing bid specifications, shall consider the extent to which a commodity or product is durable, reusable, or recyclable and marketable through the state resource recovery program and the extent to which the commodity or product contains postconsumer material.
-
-### History:
-
-1Sp1989 c 1 art 18 s 1 ; 1992 c 514 s 3 ; 1992 c 593 art 1 s 1 ; 1993 c 249 s 1
-
-## 16B.122 PURCHASE AND USE OF PAPER STOCK; PRINTING.
-
-### Subdivision 1. Definitions.
-
-The definitions in this subdivision apply to this section.
-
-(a) "Copier paper" means paper purchased for use in copying machines.
-
-(b) "Office paper" means notepads, loose-leaf fillers, tablets, and other paper commonly used in offices.
-
-(c) "Postconsumer material" means a finished material that would normally be discarded as a solid waste, having completed its life cycle as a consumer item.
-
-(d) "Practicable" means capable of being used, consistent with performance, in accordance with applicable specifications, and availability within a reasonable time.
-
-(e) "Printing paper" means paper designed for printing, other than newsprint, such as offset and publication paper.
-
-(f) "Public entity" means the state, an office, agency, or institution of the state, the Metropolitan Council, a metropolitan agency, the Metropolitan Mosquito Control District, the legislature, the courts, a county, a statutory or home rule charter city, a town, a school district, another special taxing district, or any contractor acting pursuant to a contract with a public entity.
-
-(g) "Soy-based ink" means printing ink made from soy oil.
-
-(h) "Uncoated" means not coated with plastic, clay, or other material used to create a glossy finish.
-
-### Subd. 2. Purchases; printing.
-
-(a) Whenever practicable, a public entity shall:
-
-(1) purchase uncoated office paper and printing paper;
-
-(2) purchase recycled content paper with at least ten percent postconsumer material by weight;
-
-(3) purchase paper which has not been dyed with colors, excluding pastel colors;
-
-(4) purchase recycled content paper that is manufactured using little or no chlorine bleach or chlorine derivatives;
-
-(5) use no more than two colored inks, standard or processed, except in formats where they are necessary to convey meaning;
-
-(6) use reusable binding materials or staples and bind documents by methods that do not use glue;
-
-(7) use soy-based inks;
-
-(8) produce reports, publications, and periodicals that are readily recyclable within the state resource recovery program; and
-
-(9) purchase paper which has been made on a paper machine located in Minnesota.
-
-(b) Paragraph (a), clause (1), does not apply to coated paper that is made with at least 50 percent postconsumer material.
-
-(c) A public entity shall print documents on both sides of the paper where commonly accepted publishing practices allow.
-
-(d) Notwithstanding paragraph (a), clause (2), and section 16B.121 , copier paper purchased by a state agency must contain at least ten percent postconsumer material by fiber content.
-
-### Subd. 3. Public entity purchasing.
-
-(a) Notwithstanding section 365.37 , 375.21 , 412.311 , or 473.705 , a public entity may purchase recycled materials when the price of the recycled materials does not exceed the price of nonrecycled materials by more than ten percent. In order to maximize the quantity and quality of recycled materials purchased, a public entity also may use other appropriate procedures to acquire recycled materials at the most economical cost to the public entity.
-
-(b) When purchasing commodities and services, a public entity shall apply and promote the preferred waste management practices listed in section 115A.02 , with special emphasis on reduction of the quantity and toxicity of materials in waste. A public entity, in developing bid specifications, shall consider the extent to which a commodity or product is durable, reusable, or recyclable and marketable through the applicable local or regional recycling program and the extent to which the commodity or product contains postconsumer material. When a project by a public entity involves the replacement of carpeting, the public entity may require all persons who wish to bid on the project to designate a carpet recycling company in their bids.
-
-### History:
-
-1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1
+16B.122 MS 2012 [Renumbered 16C.073 ]
 
 16B.123 [Repealed, 1998 c 386 art 1 s 35 ]
 
-## 16B.124 CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
-
-(a) The state, counties, towns, and home rule charter or statutory cities shall include consideration of environmental impacts in selecting a recycling facility for the recycling of scrap metal.
-
-(b) For the purposes of this section, "recycling facility" has the meaning given in section 115A.03, subdivision 25c .
-
-### History:
-
-1995 c 247 art 1 s 2
+16B.124 MS 2012 [Renumbered 16C.074 ]
 
 16B.125 [Repealed, 1991 c 337 s 90 ]
 
-## 16B.126 FUNDS FOR ENERGY EFFICIENT BULBS.
-
-State agencies in the executive, legislative, and judicial branches that purchase replacement bulbs in accordance with section 326B.106, subdivision 4 , paragraph (j), must use money allocated for utility expenditures for the purchase.
-
-### History:
-
-1991 c 149 s 1 ; 2001 c 7 s 8 ; 2007 c 140 art 4 s 61 ; art 13 s 4
+16B.126 MS 2012 [Renumbered 16C.0745 ]
 
 16B.13 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -670,35 +592,13 @@ State agencies in the executive, legislative, and judicial branches that purchas
 
 16B.17 [Repealed, 1998 c 386 art 1 s 35 ]
 
-## PURCHASES FROM CORRECTIONS INDUSTRIES
-
 16B.171 [Renumbered 16C.081 ]
 
 16B.175 [Repealed, 1998 c 386 art 1 s 35 ]
 
 16B.18 [Repealed, 1998 c 386 art 1 s 35 ]
 
-## 16B.181 PURCHASES FROM CORRECTIONS INDUSTRIES.
-
-### Subdivision 1. Definitions.
-
-As used in this section:
-
-(1) "public entity" or "public entities" includes the state and an agency, department, or institution of the state, any governmental unit as defined in section 471.59 , the state legislative and judicial branches, and state colleges and universities; and
-
-(2) "items" includes articles, products, supplies, and services.
-
-### Subd. 2. Public entities; purchases from corrections industries.
-
-(a) The commissioner of corrections, in consultation with the commissioner of administration, shall prepare updated lists of the items available for purchase from Department of Corrections industries and annually forward a copy of the most recent list to all public entities within the state. A public entity that is supported in whole or in part with funds from the state treasury may purchase items directly from corrections industries. The bid solicitation process is not required for these purchases.
-
-(b) The commissioner of administration shall develop a contract or contracts to enable public entities to purchase items directly from corrections industries. The commissioner of administration shall require that all requests for bids or proposals, for items provided by corrections industries, be forwarded to the commissioner of corrections to enable corrections industries to submit bids. The commissioner of corrections shall consult with the commissioner of administration prior to introducing new products to the state agency market.
-
-(c) No public entity may evade the intent of this section by adopting slight variations in specifications, when Minnesota corrections industry items meet the reasonable needs and specifications of the public entity.
-
-### History:
-
-1995 c 226 art 5 s 1 ; 1996 c 408 art 8 s 1 ; 1998 c 386 art 1 s 2 ; 2001 c 161 s 4 ; 2001 c 210 s 1 ; 2002 c 379 art 1 s 114 ; 2004 c 206 s 52 ; 2007 c 54 art 6 s 2 ; 2007 c 133 art 2 s 2
+16B.181 MS 2012 [Renumbered 16C.151 ]
 
 16B.185 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -804,9 +704,9 @@ An entity in the executive, legislative, or judicial branch may use space under 
 
 (b) A lease-purchase agreement entered into under paragraph (a) must be subject to cancellation by the state for any reason except lease of other non-state-owned land or premises for the same use.
 
-### Subd. 7. Power, heating, and lighting plants.
+### Subd. 7.
 
-The commissioner shall inspect all state power, heating, and lighting plants, make rules governing their operation, and recommend improvements in the plants which will promote their economical and efficient operation.
+[Repealed, 2014 c 196 art 1 s 6 ]
 
 ### Subd. 8. Regional service center.
 
@@ -996,7 +896,7 @@ In entering into contracts for operation of cafeterias in the capitol complex, t
 
 16B.28 [Repealed, 1998 c 386 art 1 s 35 ]
 
-## SALE OF SURPLUS STATE-OWNED LAND
+## SURPLUS STATE-OWNED LAND AND PROPERTY
 
 ## 16B.281 SALE AND DISPOSITION OF SURPLUS STATE-OWNED LAND.
 
@@ -1092,13 +992,7 @@ A portion of the proceeds from the sale equal in amount to the survey, appraisal
 
 16B.29 [Repealed, 1998 c 386 art 1 s 35 ]
 
-## 16B.295 NOTICE OF DOCUMENTS TO LIBRARIES.
-
-The commissioner of administration shall make available to educational institution libraries and public libraries documents the Department of Administration receives, does not need, and would otherwise discard. For purposes of this section, "documents" has the meaning given in section 3.302, subdivision 3 .
-
-### History:
-
-1986 c 320 s 1
+16B.295 [Repealed, 2014 c 196 art 1 s 6 ]
 
 ## 16B.296 TRANSFER OF REAL PROPERTY.
 
@@ -1107,6 +1001,84 @@ Notwithstanding any law to the contrary, real property purchased in whole or in 
 ### History:
 
 2005 c 156 art 2 s 19
+
+## 16B.297 ACQUISITION OF REAL PROPERTY.
+
+### Subdivision 1. Definition.
+
+For the purposes of this section, "agency" means an agency as defined in section 16B.01, subdivision 2 , and the Board of Trustees of the Minnesota State Colleges and Universities, but does not include the Department of Transportation, the Department of Natural Resources, or the Board of Water and Soil Resources.
+
+### Subd. 2. Maximum price.
+
+When an agency is authorized to acquire real property or an interest in real property with public money, the procedure in this section applies. The agency must first prepare a fact sheet providing a legal description of the real property to be acquired and the legal authority for its acquisition. The agency must obtain an appraisal of the real property by a person licensed under chapter 82B as an appraiser for the type of real property being appraised and the appraisal must be done in accordance with the requirements of chapter 82B. The appraiser shall not have an interest directly or indirectly in any of the real property to be appraised. The agency may pay less for the property than the appraised value but must not agree to pay more than ten percent above the appraised value. If the real property is appraised at less than $100,000 by the agency and the seller, the agency may pay more than 110 percent of the agency's appraised value but no more than the seller's appraised value. New appraisals may be made at the discretion of the agency.
+
+### History:
+
+2014 c 304 s 1
+
+## 16B.2975 SURPLUS PROPERTY ACQUISITION, DISTRIBUTION, AND DISPOSAL.
+
+### Subdivision 1. Definitions.
+
+"Governmental unit or nonprofit organization" means a governmental unit as defined in section 471.59, subdivision 1 , an Indian tribal government, and any nonprofit and tax-exempt medical institution, hospital, clinic, health center, school, school system, college, university, or other institution organized and existing for any purpose authorized by federal law to accept surplus federal property.
+
+### Subd. 2. Surplus property.
+
+"Surplus property" means state or federal commodities, equipment, materials, supplies, books, printed matter, buildings, and other personal or real property that is obsolete, unused, not needed for a public purpose, or ineffective for current use. Surplus property does not include products manufactured by or held in inventory by prison industries for sale to the general public in the normal course of its business.
+
+### Subd. 3. Authorization.
+
+(a) The commissioner is the state agency designated to transfer, purchase, accept, sell, or dispose of surplus property for the state and for the benefit of any other governmental unit or nonprofit organization for any purpose authorized by state and federal law and in accordance with state and federal rules and regulations. Any governmental unit or nonprofit organization may designate the commissioner to purchase or accept surplus property for it upon mutually agreeable terms and conditions. The commissioner may acquire, accept, warehouse, and distribute surplus property and charge a fee to cover any expenses incurred in connection with any of these acts.
+
+(b) Federal surplus property that has been transferred to the state for donation to public agencies and nonprofit organizations must be transferred or sold in accordance with the plan developed under paragraph (c). Expenses incurred in connection with the acquisition, warehousing, distribution, and disposal of federal surplus property must be paid from the surplus services revolving fund. Proceeds of sales, minus any expenses, must be deposited in the surplus services revolving fund.
+
+(c) The commissioner shall develop a detailed plan for disposal of donated federal property in conformance with state law and federal regulations. The plan must be submitted to the governor for certification and submission to the federal administrator of general services.
+
+(d) The commissioner, after consultation with one or more nonprofit organizations with an interest in providing housing for homeless veterans and their families, may acquire property from the United States government that is designated by the General Services Administration as surplus property. The commissioner may lease the property to a qualified nonprofit organization that agrees to develop or rehabilitate the property for the purpose of providing suitable housing for veterans and their families. The lease agreement with the nonprofit organization may require that the property be developed for use as housing for homeless and displaced veterans and their families and for veterans and their families who lose their housing.
+
+### Subd. 4. Deposit of receipts.
+
+The surplus services revolving fund is a separate fund in the state treasury. All money resulting from the acquisition, acceptance, warehousing, distribution, and public sale of surplus property, must be deposited in the fund. Money paid into the surplus services revolving fund is appropriated to the commissioner for the purposes of the programs and services referred to in this section.
+
+### Subd. 5. Transfer or sale.
+
+(a) When the state or an agency operating under a legislative appropriation obtains surplus property from the commissioner, the commissioner of management and budget must, at the commissioner's request, transfer the cost of the surplus property, including any expenses of acquiring, accepting, warehousing, and distributing the surplus property, from the appropriation of the agency receiving the surplus property to the surplus services revolving fund. The determination of the commissioner is final as to the cost of the surplus property to the agency receiving the property.
+
+(b) When any governmental unit or nonprofit organization other than an agency receives surplus property from the commissioner, the governmental unit or nonprofit organization must reimburse the surplus services revolving fund for the cost of the property, including the expenses of acquiring, accepting, warehousing, and distributing it, in an amount the commissioner sets. The commissioner may, however, require the governmental unit or nonprofit organization to deposit in advance in the surplus services revolving fund the cost of the surplus property upon mutually agreeable terms and conditions.
+
+(c) The commissioner may transfer or sell state surplus property to any person at public auction, at prepriced sale, or by sealed bid process in accordance with applicable state laws.
+
+### Subd. 6. State surplus property.
+
+The commissioner may do any of the following to dispose of state surplus property:
+
+(1) transfer it to or between state agencies;
+
+(2) transfer it to a governmental unit or nonprofit organization in Minnesota; or
+
+(3) sell it and charge a fee to cover expenses incurred by the commissioner in the disposal of the surplus property.
+
+The proceeds of the sale less the fee must be deposited in an account in a fund other than the general fund and are appropriated to the agency for whose account the sale was made, to be used and expended by that agency to purchase similar state property.
+
+### Subd. 6a. Computers for schools.
+
+The commissioner may transfer state surplus computers to Minnesota Computers for Schools for refurbishing and distribution to any school, school system, college, or university in Minnesota.
+
+### Subd. 7. Gifts.
+
+The commissioner is authorized to solicit and accept donated money and fixed and consumable property for the benefit of the state and any other governmental unit or nonprofit organization for any purpose authorized by state and federal law and in accordance with federal regulations and rules. The gift acceptance procedures of sections 16A.013 to 16A.016 do not apply to this subdivision.
+
+### History:
+
+1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 4 ; 2014 c 196 art 2 s 15
+
+## 16B.298 SURPLUS PROPERTY.
+
+Notwithstanding section 15.054 or 16B.2975 , the commissioner may sell a surplus gun used by a state trooper to the trooper who used the gun in the course of employment. The sale price must be the fair market value of the gun, as determined by the commissioner.
+
+### History:
+
+2005 c 156 art 2 s 26 ; 2014 c 196 art 2 s 15
 
 ## CAPITAL IMPROVEMENTS
 
@@ -1644,13 +1616,13 @@ As used in this section, the following terms have the meanings given them:
 
 ### Subdivision 1. Construction and major remodeling.
 
-(a) The commissioner, or any other recipient to whom an appropriation is made to acquire or better public lands or buildings or other public improvements of a capital nature, must not prepare final plans and specifications for any construction, major remodeling, or land acquisition in anticipation of which the appropriation was made until the agency that will use the project has presented the program plan and cost estimates for all elements necessary to complete the project to the chair of the senate Finance Committee and the chair of the house of representatives Ways and Means Committee and the chairs have made their recommendations, and the chair of the house of representatives Capital Investment Committee is notified. "Construction or major remodeling" means construction of a new building, a substantial addition to an existing building, or a substantial change to the interior configuration of an existing building. The presentation must note any significant changes in the work that will be done, or in its cost, since the appropriation for the project was enacted or from the predesign submittal. The program plans and estimates must be presented for review at least two weeks before a recommendation is needed. The recommendations are advisory only. Failure or refusal to make a recommendation is considered a negative recommendation. The chairs of the senate Finance Committee and the house of representatives Capital Investment and Ways and Means Committees must also be notified whenever there is a substantial change in a construction or major remodeling project, or in its cost.
+(a) The commissioner, or any other recipient to whom an appropriation is made to acquire or better public lands or buildings or other public improvements of a capital nature, must not prepare final plans and specifications for any construction, major remodeling, or land acquisition in anticipation of which the appropriation was made until the agency that will use the project has presented the program plan and cost estimates for all elements necessary to complete the project to the chair of the senate Finance Committee and the chair of the house of representatives Ways and Means Committee and the chairs have made their recommendations, and the chair and ranking minority member of the senate Capital Investment Committee and the chair and ranking minority member of the house of representatives Capital Investment Committee are notified. "Construction or major remodeling" means construction of a new building, a substantial addition to an existing building, or a substantial change to the interior configuration of an existing building. The presentation must note any significant changes in the work that will be done, or in its cost, since the appropriation for the project was enacted or from the predesign submittal. The program plans and estimates must be presented for review at least two weeks before a recommendation is needed. The recommendations are advisory only. Failure or refusal to make a recommendation is considered a negative recommendation. The chairs and ranking minority members of the senate Finance and Capital Investment Committees and the house of representatives Capital Investment and Ways and Means Committees must also be notified whenever there is a substantial change in a construction or major remodeling project, or in its cost.
 
-(b) Capital projects exempt from the requirements of this subdivision include demolition or decommissioning of state assets, hazardous material projects, utility infrastructure projects, environmental testing, parking lots, parking structures, park and ride facilities, bus rapid transit stations, light rail lines, exterior lighting, fencing, highway rest areas, truck stations, storage facilities not consisting primarily of offices or heated work areas, roads, bridges, trails, pathways, campgrounds, athletic fields, dams, floodwater retention systems, water access sites, harbors, sewer separation projects, water and wastewater facilities, port development projects for which the commissioner of transportation has entered into an assistance agreement under section 457A.04 , ice centers, a local government project with a construction cost of less than $1,500,000, or any other capital project with a construction cost of less than $750,000.
+(b) Capital projects exempt from the requirements of this subdivision include demolition or decommissioning of state assets, hazardous material projects, utility infrastructure projects, environmental testing, parking lots, parking structures, park and ride facilities, bus rapid transit stations, light rail lines, passenger rail projects, exterior lighting, fencing, highway rest areas, truck stations, storage facilities not consisting primarily of offices or heated work areas, roads, bridges, trails, pathways, campgrounds, athletic fields, dams, floodwater retention systems, water access sites, harbors, sewer separation projects, water and wastewater facilities, port development projects for which the commissioner of transportation has entered into an assistance agreement under section 457A.04 , ice centers, a local government project with a construction cost of less than $1,500,000, or any other capital project with a construction cost of less than $750,000.
 
 ### Subd. 2. Other projects.
 
-All other capital projects for which a specific appropriation is made must not proceed until the recipient undertaking the project has notified the chairs of the senate Finance Committee and the house of representatives Capital Investment and Ways and Means Committees that the work is ready to begin. Notice is not required for capital projects needed to comply with the Americans with Disabilities Act, for asset preservation projects to which section 16B.307 applies, or for projects funded by an agency's operating budget or by a capital asset preservation and replacement account under section 16A.632 , or a higher education asset preservation and replacement account under section 135A.046 .
+All other capital projects for which a specific appropriation is made must not proceed until the recipient undertaking the project has notified the chairs and ranking minority members of the senate Capital Investment and Finance Committees and the house of representatives Capital Investment and Ways and Means Committees that the work is ready to begin. Notice is not required for capital projects needed to comply with the Americans with Disabilities Act, for asset preservation projects to which section 16B.307 applies, or for projects funded by an agency's operating budget or by a capital asset preservation and replacement account under section 16A.632 , or a higher education asset preservation and replacement account under section 135A.046 .
 
 ### Subd. 3. Predesign requirement.
 
@@ -1660,7 +1632,7 @@ The definitions in paragraphs (a) and (b) apply to this section.
 
 (b) "Design" means the stage in the development of a project during which schematic, design development, and contract documents are produced.
 
-(c) A recipient to whom an appropriation is made for a project subject to review under subdivision 1 or notice under subdivision 2 shall prepare a predesign package and submit it to the commissioner for review and recommendation before proceeding with design activities. The commissioner must complete the review and recommendation within ten working days after receiving it. Failure to review and recommend within the ten days is considered a positive recommendation. The predesign package must be sufficient to define the purpose, scope, cost, and schedule of the project and must demonstrate that the project has been analyzed according to appropriate space needs standards. All predesign, design, and construction projects shall include consideration of the state of Minnesota's correctional industries program, MINNCOR Industries, consistent with section 16B.181, subdivision 2 , paragraph (c), in predesign planning and product specifications.
+(c) A recipient to whom an appropriation is made for a project subject to review under subdivision 1 or notice under subdivision 2 shall prepare a predesign package and submit it to the commissioner for review and recommendation before proceeding with design activities. The commissioner must complete the review and recommendation within ten working days after receiving it. Failure to review and recommend within the ten days is considered a positive recommendation. The predesign package must be sufficient to define the purpose, scope, cost, and schedule of the project and must demonstrate that the project has been analyzed according to appropriate space needs standards. All predesign, design, and construction projects shall include consideration of the state of Minnesota's correctional industries program, MINNCOR Industries, consistent with section 16C.151, subdivision 2 , paragraph (c), in predesign planning and product specifications.
 
 (d) This subdivision does not apply to capital projects for park buildings owned by a local government unit in the metropolitan area defined in section 473.121, subdivision 2 .
 
@@ -1670,7 +1642,7 @@ A recipient to whom a direct appropriation is made for a capital improvement pro
 
 ### Subd. 5. Information technology.
 
-Agency requests for construction and remodeling funds shall include money for cost-effective information technology investments that would enable an agency to reduce its need for office space, provide more of its services electronically, and decentralize its operations. The Office of MN.IT Services must review and approve the information technology portion of construction and major remodeling program plans before the plans are submitted to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee for their recommendations and the chair of the house of representatives Capital Investment Committee is notified as required by subdivision 1.
+Agency requests for construction and remodeling funds shall include money for cost-effective information technology investments that would enable an agency to reduce its need for office space, provide more of its services electronically, and decentralize its operations. The Office of MN.IT Services must review and approve the information technology portion of construction and major remodeling program plans before the plans are submitted to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee for their recommendations and the chair and ranking minority member of the senate Capital Investment Committee and the chair and ranking minority member of the house of representatives Capital Investment Committee are notified as required by subdivision 1.
 
 ### Subd. 6. Information technology review precondition.
 
@@ -1678,7 +1650,7 @@ No state agency or department shall propose and the legislature shall not consid
 
 ### History:
 
-1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
+1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6
 
 ## 16B.34 INMATE LABOR.
 
@@ -1932,13 +1904,7 @@ The legislative auditor may conduct performance evaluations of all systems analy
 
 16B.467 [Renumbered 16E.20 ]
 
-## 16B.47 MICROGRAPHICS.
-
-The commissioner may provide micrographics services and products to meet agency needs. Within available resources, the commissioner may also provide micrographic services to political subdivisions. Agency plans and programs for micrographics must be submitted to and receive the approval of the commissioner prior to implementation. Upon the commissioner's approval, subsidiary or independent microfilm operations may be implemented in other state agencies. The commissioner may direct that copies of official state documents be distributed to official state depositories on microfilm.
-
-### History:
-
-1984 c 544 s 52 ; 1Sp2003 c 1 art 2 s 43
+16B.47 [Repealed, 2014 c 196 art 1 s 6 ]
 
 ## 16B.48 GENERAL SERVICES REVOLVING FUNDS.
 
@@ -1950,23 +1916,19 @@ Fees prescribed under section 16B.51 , for the rendering of the services provide
 
 Money in the state treasury credited to the general services revolving fund and money that is deposited in the fund is appropriated annually to the commissioner for the following purposes:
 
-(1) to operate a central store and equipment service;
+(1) to operate the central mailing service, including purchasing postage and related items and refunding postage deposits;
 
-(2) to operate the central mailing service, including purchasing postage and related items and refunding postage deposits;
+(2) to operate a documents service as prescribed by section 16B.51 ;
 
-(3) to operate a documents service as prescribed by section 16B.51 ;
+(3) to provide services for the maintenance, operation, and upkeep of buildings and grounds managed by the commissioner of administration;
 
-(4) to provide services for the maintenance, operation, and upkeep of buildings and grounds managed by the commissioner of administration;
+(4) to operate a materials handling service, including interagency mail and product delivery, solid waste removal, courier service, equipment rental, and vehicle and equipment maintenance;
 
-(5) to operate a materials handling service, including interagency mail and product delivery, solid waste removal, courier service, equipment rental, and vehicle and equipment maintenance;
+(5) to provide analytical, statistical, and organizational development services to state agencies, local units of government, metropolitan and regional agencies, and school districts;
 
-(6) to provide analytical, statistical, and organizational development services to state agencies, local units of government, metropolitan and regional agencies, and school districts;
+(6) to perform services for any other agency. Money may be expended for this purpose only when directed by the governor. The agency receiving the services shall reimburse the fund for their cost, and the commissioner shall make the appropriate transfers when requested. The term "services" as used in this clause means compensation paid officers and employees of the state government; supplies, materials, equipment, and other articles and things used by or furnished to an agency; and utility services and other services for the maintenance, operation, and upkeep of buildings and offices of the state government; and
 
-(7) to operate a records center and provide micrographics products and services;
-
-(8) to perform services for any other agency. Money may be expended for this purpose only when directed by the governor. The agency receiving the services shall reimburse the fund for their cost, and the commissioner shall make the appropriate transfers when requested. The term "services" as used in this clause means compensation paid officers and employees of the state government; supplies, materials, equipment, and other articles and things used by or furnished to an agency; and utility services and other services for the maintenance, operation, and upkeep of buildings and offices of the state government; and
-
-(9) to operate a state recycling center.
+(7) to operate a state recycling center.
 
 ### Subd. 3.
 
@@ -1982,7 +1944,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 ### History:
 
-1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26
+1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26 ; 2014 c 196 art 1 s 4
 
 ## 16B.481 FEES FOR TRAINING AND MAINTENANCE.
 
@@ -2012,13 +1974,7 @@ The Minnesota State Colleges and Universities shall be a state agency for purpos
 
 1996 c 398 s 17
 
-## 16B.483 INTELLECTUAL PROPERTY.
-
-Before executing a contract or license agreement involving intellectual property developed or acquired by the state, a state agency shall seek review and comment from the attorney general on the terms and conditions of the contract or agreement.
-
-### History:
-
-1994 c 632 art 3 s 33
+16B.483 MS 2012 [Renumbered 16C.05, subd 2 , para (f)]
 
 ## 16B.485 INTERFUND LOANS.
 
@@ -2054,7 +2010,7 @@ The commissioner may, with the approval of the commissioner of management and bu
 
 ### Subdivision 1. Supervision by commissioner.
 
-The commissioner shall supervise and control the making and distribution of all reports and other publications of all kinds issued by the state and state agencies when not otherwise prescribed by law. The commissioner shall also prescribe the manner and form of issuing reports required by sections 8.08 ; 16A.50 ; 35.03 ; 129D.02, subdivision 5 ; 256.01 ; 299C.18 ; and 360.015, subdivision 17 .
+The commissioner shall supervise and control the making and distribution of all reports and other publications of all kinds issued by the state and state agencies when not otherwise prescribed by law. The commissioner shall also prescribe the manner and form of issuing reports required by sections 8.08 ; 16A.50 ; 35.03 ; 129D.02, subdivision 5 ; 256.01 ; and 299C.18 .
 
 ### Subd. 2. Prescribe fees.
 
@@ -2074,7 +2030,7 @@ The commissioner may not adopt rules to prescribe the fees permitted by subdivis
 
 ### History:
 
-1984 c 544 s 56 ; 1984 c 654 art 2 s 45 ,46; 1984 c 655 art 2 s 13 subd 1; 1987 c 365 s 14 ; 1987 c 394 s 1 ; 1994 c 634 art 1 s 14 ,15; 1998 c 254 art 1 s 6 ; 2009 c 101 art 2 s 109
+1984 c 544 s 56 ; 1984 c 654 art 2 s 45 ,46; 1984 c 655 art 2 s 13 subd 1; 1987 c 365 s 14 ; 1987 c 394 s 1 ; 1994 c 634 art 1 s 14 ,15; 1998 c 254 art 1 s 6 ; 2009 c 101 art 2 s 109 ; 2014 c 227 art 2 s 2
 
 16B.52 [Repealed, 2005 c 156 art 2 s 52 ]
 
@@ -2550,85 +2506,15 @@ The commissioner of administration shall review on a regular basis the duties an
 
 16B.92 [Renumbered 4A.05 ]
 
-## NONGOVERNMENTAL PHARMACEUTICAL CONTRACTING ALLIANCE
+16B.93 [Repealed, 2014 c 196 art 1 s 6 ]
 
-## 16B.93 DEFINITIONS.
+16B.94 [Repealed, 2014 c 196 art 1 s 6 ]
 
-### Subdivision 1. Applicability.
+16B.95 [Repealed, 2014 c 196 art 1 s 6 ]
 
-For purposes of sections 16B.93 to 16B.96 , the terms in this section have the meanings given them.
+16B.96 [Repealed, 2014 c 196 art 1 s 6 ]
 
-### Subd. 2. Contractor.
-
-"Contractor" means an individual, business entity, or other private organization that is awarded a contract by the commissioner to negotiate and administer the price contracts for prescription drugs under section 16B.94, subdivision 2 .
-
-### Subd. 3. Nongovernmental Pharmaceutical Contracting Alliance or Nongovernmental Alliance.
-
-"Nongovernmental Pharmaceutical Contracting Alliance" or "Nongovernmental Alliance" means the alliance established and administered by the commissioner under the authority granted in section 16B.94 .
-
-### Subd. 4. Manufacturer.
-
-"Manufacturer" means a manufacturer as defined under section 151.44, paragraph (c) .
-
-### Subd. 5. Prescription drug.
-
-"Prescription drug" means a drug as defined in section 151.44, paragraph (d) .
-
-### Subd. 6. Purchaser.
-
-"Purchaser" means a pharmacy as defined in section 151.01, subdivision 2 , including pharmacies operated by health maintenance organizations and hospitals.
-
-### Subd. 7. Seller.
-
-"Seller" means a person, other than a manufacturer, who sells or distributes drugs to purchasers or other sellers within the state.
-
-### History:
-
-1997 c 202 art 2 s 27
-
-## 16B.94 NONGOVERNMENTAL PHARMACEUTICAL CONTRACTING ALLIANCE.
-
-### Subdivision 1. Establishment and administration.
-
-The commissioner, in consultation with appropriate experts on pharmaceutical pricing, shall establish and administer a Nongovernmental Pharmaceutical Contracting Alliance. The Nongovernmental Alliance shall negotiate contracts for prescription drugs with manufacturers and sellers and shall make the contract prices negotiated available to purchasers. The commissioner shall select the prescription drugs for which price contracts are negotiated. The commissioner shall, to the greatest extent feasible, operate the alliance using the administrative and contracting procedures of the Minnesota Multistate Governmental Contracting Alliance for Pharmaceuticals administered by the commissioner under the authority granted in section 471.59 . The commissioner may negotiate a price differential based on volume purchasing and may also grant multiple awards.
-
-### Subd. 2. Use of contractor.
-
-The commissioner may contract with an individual, business entity, or other private organization to serve as a contractor to negotiate and administer the price contracts for prescription drugs. In developing requirements for the contractor, the commissioner shall consult with appropriate experts on pharmaceutical pricing.
-
-### Subd. 3. Administrative costs.
-
-The commissioner may charge manufacturers and sellers that enter into prescription drug price contracts with the commissioner under subdivision 1 a fee to cover the commissioner's expenses in negotiating and administering the price contracts. The fee established shall have the force and effect of law if the requirements of section 14.386, paragraph (a) , are met. Section 14.386, paragraph (b) , does not apply. Fees collected by the commissioner under this subdivision must be deposited in the state treasury and credited to a special account. Money in the account is appropriated to the commissioner to pay the costs of negotiating and administering price contracts under this section.
-
-### Subd. 4. Expansion to other states.
-
-The commissioner may expand the Nongovernmental Alliance to other states and make the contract prices negotiated available to non-Minnesota purchasers.
-
-### History:
-
-1997 c 202 art 2 s 28
-
-## 16B.95 STATE CONTRACT PRICE.
-
-### Subdivision 1. Manufacturer and seller requirement.
-
-A manufacturer or seller that contracts with the commissioner shall make the contract price negotiated available to all purchasers.
-
-### Subd. 2. Purchaser requirement.
-
-The commissioner shall require purchasers that purchase prescription drugs at the contract price to pass at least 75 percent of the savings resulting from purchases at the negotiated contract price to consumers. The commissioner may require a purchaser that plans to purchase prescription drugs at the contract price negotiated by the commissioner to submit any information regarding prescription drug purchase projections the commissioner determines is necessary for contract price negotiations.
-
-### History:
-
-1997 c 202 art 2 s 29
-
-## 16B.96 NONDISCRIMINATION.
-
-A health plan company, as defined in section 62Q.01 , shall not discriminate against a purchaser for taking advantage of the contract price negotiated by the commissioner.
-
-### History:
-
-1997 c 202 art 2 s 30
+## GRANT PROCESS
 
 ## 16B.97 GRANTS MANAGEMENT.
 
@@ -2730,7 +2616,7 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 (1) the grant has been executed by the head of the agency or a delegate who is party to the grant;
 
-(2) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner; and
+(2) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner except as provided in subdivision 11; and
 
 (3) the grant agreement includes an effective date that references either section 16C.05, subdivision 2 , or 16B.98, subdivisions 5 and 7, as determined by the granting agency.
 
@@ -2764,8 +2650,12 @@ The attorney general may pursue remedies available by law to avoid the obligatio
 
 Notwithstanding any other law, an agency may not require an Indian tribe or band to deny its sovereignty as a requirement or condition of a grant with an agency.
 
+### Subd. 11. Encumbrance exception.
+
+Notwithstanding subdivision 5, paragraph (a), clause (2), or section 16C.05, subdivision 2 , paragraph (a), clause (3), agencies may permit a specifically named, legislatively appropriated, noncompetitive grant recipient to incur eligible expenses based on an agreed upon work plan and budget for up to 60 days prior to an encumbrance being established in the accounting system. For a grant funded in whole or in part with state general obligation bond proceeds, an agency may permit incurring of expenses under this subdivision only with prior approval of the commissioner of management and budget.
+
 ### History:
 
-2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2
+2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2
 
 16B.99 MS 2010 [Renumbered 16E.30 ]
