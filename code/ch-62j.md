@@ -100,7 +100,7 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 
 62J.321 | DATA COLLECTION AND PROCESSING PROCEDURES.
 
-62J.322 | PROVIDER INFORMATION PILOT STUDY.
+62J.322 | [Repealed, 2014 c 192 art 4 s 3 ]
 
 62J.33 | [Repealed, 1995 c 234 art 5 s 24 ]
 
@@ -140,7 +140,7 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 
 62J.49 | AMBULANCE SERVICES FINANCIAL DATA.
 
-HEALTH INFORMATION TECHNOLOGY AND INFRASTRUCTURE ADVISORY COMMITTEE
+HEALTH INFORMATION TECHNOLOGY
 
 62J.495 | ELECTRONIC HEALTH RECORD TECHNOLOGY.
 
@@ -160,7 +160,7 @@ HEALTH CARE INFORMATION EXCHANGE
 
 62J.4982 | ENFORCEMENT AUTHORITY; COMPLIANCE.
 
-HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
+HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT
 
 62J.50 | CITATION AND PURPOSE.
 
@@ -186,7 +186,7 @@ HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
 
 62J.581 | STANDARDS FOR MINNESOTA UNIFORM HEALTH CARE REIMBURSEMENT DOCUMENTS.
 
-62J.59 | IMPLEMENTATION OF NCPDP TELECOMMUNICATIONS STANDARD FOR PHARMACY CLAIMS.
+62J.59 | [Repealed, 2014 c 192 art 1 s 19 ]
 
 62J.60 | MINNESOTA UNIFORM HEALTH CARE IDENTIFICATION CARD.
 
@@ -1162,39 +1162,7 @@ To carry out the duties assigned in sections 62J.301 to 62J.42 , the commissione
 
 1995 c 234 art 5 s 8 ; 1997 c 225 art 2 s 62 ; 1998 c 407 art 2 s 3 ; 1Sp2003 c 14 art 7 s 88 ; 2007 c 147 art 10 s 15
 
-## 62J.322 PROVIDER INFORMATION PILOT STUDY.
-
-The commissioner shall develop a pilot study to collect comparative data from health care providers on opportunities and barriers to the provision of quality, cost-effective health care. The provider information pilot study shall include providers in community integrated service networks, health maintenance organizations, preferred provider organizations, indemnity insurance plans, public programs, and other health plan companies. Health plan companies and group purchasers shall provide to the commissioner providers' names, health plan assignment, and other appropriate data necessary for the commissioner to conduct the study. The provider information pilot study shall examine factors that increase and hinder access to the provision of quality, cost-effective health care. The study may examine:
-
-(1) administrative barriers and facilitators;
-
-(2) time spent obtaining permission for appropriate and necessary treatments;
-
-(3) latitude to order appropriate and necessary tests, pharmaceuticals, and referrals to specialty providers;
-
-(4) assistance available for decreasing administrative and other routine paperwork activities;
-
-(5) continuing education opportunities provided;
-
-(6) access to readily available information on diagnoses, diseases, outcomes, and new technologies;
-
-(7) continuous quality improvement activities;
-
-(8) inclusion in administrative decision making;
-
-(9) access to social services and other services that facilitate continuity of care;
-
-(10) economic incentives and disincentives;
-
-(11) peer review procedures; and
-
-(12) the prerogative to address public health needs.
-
-In selecting additional data for collection, the commissioner shall consider the: (i) statistical validity of the data; (ii) public need for the data; (iii) estimated expense of collecting and reporting the data; and (iv) usefulness of the data to identify barriers and opportunities to improve quality care provision within health plan companies.
-
-### History:
-
-1995 c 234 art 5 s 9 ; 1997 c 225 art 2 s 62
+62J.322 [Repealed, 2014 c 192 art 4 s 3 ]
 
 62J.33 [Repealed, 1995 c 234 art 5 s 24 ]
 
@@ -1344,7 +1312,7 @@ All financial data collected by the Emergency Medical Services Regulatory Board 
 
 1997 c 203 art 2 s 1
 
-## HEALTH INFORMATION TECHNOLOGY AND INFRASTRUCTURE ADVISORY COMMITTEE
+## HEALTH INFORMATION TECHNOLOGY
 
 ## 62J.495 ELECTRONIC HEALTH RECORD TECHNOLOGY.
 
@@ -1390,7 +1358,7 @@ By January 1, 2015, all hospitals and health care providers must have in place a
 
 (c) The commissioner shall prepare and issue an annual report not later than January 30 of each year outlining progress to date in implementing a statewide health information infrastructure and recommending action on policy and necessary resources to continue the promotion of adoption and effective use of health information technology.
 
-(d) Notwithstanding section 15.059 , this subdivision expires June 30, 2015.
+(d) This subdivision expires June 30, 2015.
 
 ### Subd. 3. Interoperable electronic health record requirements.
 
@@ -1510,7 +1478,7 @@ The commissioner is authorized to audit an eligible provider or eligible hospita
 
 ### Subd. 11. Provider appeals.
 
-An eligible provider or eligible hospital who has received notification of an adverse action related to the Minnesota electronic health record incentives program may appeal the action pursuant to subdivision 8.
+An eligible provider or eligible hospital who has received notification of an adverse action related to the Minnesota electronic health record incentives program may appeal the action pursuant to this section.
 
 ### Subd. 12. MEIP appeals.
 
@@ -1570,7 +1538,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -1782,11 +1750,11 @@ For the purposes of this section, the following terms have the meanings given.
 
 (b) By January 1, 2014, the Minnesota Administrative Uniformity Committee shall develop the standard companion guide by which providers and group purchasers will exchange standard drug authorization requests using electronic data interchange standards, if available, with the goal of alignment with standards that are or will potentially be used nationally.
 
-(c) No later than January 1, 2015, drug prior authorization requests must be accessible and submitted by health care providers, and accepted by group purchasers, electronically through secure electronic transmissions. Facsimile shall not be considered electronic transmission.
+(c) No later than January 1, 2016, drug prior authorization requests must be accessible and submitted by health care providers, and accepted by group purchasers, electronically through secure electronic transmissions. Facsimile shall not be considered electronic transmission.
 
 ### History:
 
-2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5; 2012 c 253 art 1 s 1
+2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5; 2012 c 253 art 1 s 1 ; 2014 c 291 art 6 s 1
 
 ## HEALTH CARE INFORMATION EXCHANGE
 
@@ -2158,21 +2126,21 @@ The commissioner shall give reasonable notice in writing to the health informati
 
 2010 c 336 s 8
 
-## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT OF 1994
+## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT
 
 ## 62J.50 CITATION AND PURPOSE.
 
 ### Subdivision 1. Citation.
 
-Sections 62J.50 to 62J.61 may be cited as the Minnesota Health Care Administrative Simplification Act of 1994.
+Sections 62J.50 to 62J.61 may be cited as the Minnesota Health Care Administrative Simplification Act.
 
 ### Subd. 2. Purpose.
 
-The legislature finds that significant savings throughout the health care industry can be accomplished by implementing a set of administrative standards and simplified procedures and by setting forward a plan toward the use of electronic methods of data interchange. The legislature finds that initial steps have been taken at the national level by the federal Health Care Financing Administration in its implementation of nationally accepted electronic transaction sets for its Medicare program. The legislature further recognizes the work done by the Workgroup for Electronic Data Interchange and the American National Standards Institute and its accredited standards committee X12, at the national level, and the Minnesota Administrative Uniformity Committee, a statewide, voluntary, public-private group representing payers, hospitals, state programs, physicians, and other health care providers in their work toward administrative simplification in the health care industry.
+The legislature finds that significant savings throughout the health care industry can be accomplished by implementing a set of administrative standards and simplified procedures and by setting forward a plan toward the use of electronic methods of data interchange. The legislature finds that initial steps have been taken at the national level by the federal Health Care Financing Administration, now known as the Centers for Medicare and Medicaid Services, in its implementation of nationally accepted electronic transaction sets for its Medicare program. The legislature further recognizes the work done by the Workgroup for Electronic Data Interchange and the American National Standards Institute and its accredited standards committee X12, at the national level, and the Minnesota Administrative Uniformity Committee, a statewide, voluntary, public-private group representing payers, hospitals, state programs, physicians, and other health care providers in their work toward administrative simplification in the health care industry.
 
 ### History:
 
-1994 c 625 art 9 s 1
+1994 c 625 art 9 s 1 ; 2014 c 192 art 1 s 1 ,2
 
 ## 62J.51 DEFINITIONS.
 
@@ -2192,21 +2160,21 @@ For purposes of sections 62J.50 to 62J.61 , the following definitions apply.
 
 "Card issuer" means the group purchaser who is responsible for printing and distributing identification cards to members or insureds.
 
-### Subd. 4. Category I industry participants.
+### Subd. 4.
 
-"Category I industry participants" means the following: group purchasers, providers, and other health care organizations doing business in Minnesota including public and private payers; hospitals; claims clearinghouses; third-party administrators; billing service bureaus; value added networks; self-insured plans and employers with more than 100 employees; clinic laboratories; durable medical equipment suppliers with a volume of at least 50,000 claims or encounters per year; and group practices with 20 or more physicians.
+[Repealed by amendment, 2014 c 192 art 1 s 3 ]
 
-### Subd. 5. Category II industry participants.
+### Subd. 5.
 
-"Category II industry participants" means all group purchasers and providers doing business in Minnesota not classified as category I industry participants.
+[Repealed by amendment, 2014 c 192 art 1 s 3 ]
 
 ### Subd. 6. Claim payment/advice transaction set (ANSI ASC X12 835).
 
-"Claim payment/advice transaction set (ANSI ASC X12 835)" means the electronic transaction format developed and approved for implementation in October 1991, and used for electronic remittance advice and electronic funds transfer.
+"Claim payment/advice transaction set (ANSI ASC X12 835)" means the electronic transaction format used for electronic remittance advice and electronic funds transfer as adopted under Code of Federal Regulations, title 45, part 162, subpart P, and any future revisions of the subpart.
 
 ### Subd. 6a. Claim status transaction set (ANSI ASC X12 276/277).
 
-"Claim status transaction set (ANSI ASC X12 276/277)" means the transaction format developed and approved for implementation in December 1993 and used by providers to request and receive information on the status of a health care claim or encounter that has been submitted to a group purchaser.
+"Claim status transaction set (ANSI ASC X12 276/277)" means the electronic transaction format used by providers to request and receive information on the status of a health care claim or encounter that has been submitted to a group purchaser as adopted under Code of Federal Regulations, title 45, part 162, subpart N, and any future revisions of the subpart.
 
 ### Subd. 6b. Claim submission address.
 
@@ -2218,7 +2186,7 @@ For purposes of sections 62J.50 to 62J.61 , the following definitions apply.
 
 ### Subd. 7. Claim submission transaction set (ANSI ASC X12 837).
 
-"Claim submission transaction set (ANSI ASC X12 837)" means the electronic transaction format developed and approved for implementation in October 1992, and used to submit all health care claims information.
+"Claim submission transaction set (ANSI ASC X12 837)" means the electronic transaction format used to submit all health care claims information as adopted under Code of Federal Regulations, title 45, part 162, subpart K, and any future revisions of the subpart.
 
 ### Subd. 8. EDI or electronic data interchange.
 
@@ -2226,11 +2194,11 @@ For purposes of sections 62J.50 to 62J.61 , the following definitions apply.
 
 ### Subd. 9. Eligibility transaction set (ANSI ASC X12 270/271).
 
-"Eligibility transaction set (ANSI ASC X12 270/271)" means the transaction format developed and approved for implementation in February 1993, and used by providers to request and receive coverage information on the member or insured.
+"Eligibility transaction set (ANSI ASC X12 270/271)" means the electronic transaction format used by providers to request and receive coverage information on the member or insured as adopted under Code of Federal Regulations, title 45, part 162, subpart L, and any future revisions of the subpart.
 
 ### Subd. 10. Enrollment transaction set (ANSI ASC X12 834).
 
-"Enrollment transaction set (ANSI ASC X12 834)" means the electronic transaction format developed and approved for implementation in February 1992, and used to transmit enrollment and benefit information from the employer to the payer for the purpose of enrolling in a benefit plan.
+"Enrollment transaction set (ANSI ASC X12 834)" means the electronic transaction format used to transmit enrollment and benefit information from the employer to the payer for the purpose of enrolling in a benefit plan as adopted under Code of Federal Regulations, title 45, part 162, subpart O, and any future revisions of the subpart.
 
 ### Subd. 11. Group purchaser.
 
@@ -2260,15 +2228,15 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 "NCPDP" means the National Council for Prescription Drug Programs, Inc.
 
-### Subd. 14. NCPDP telecommunication standard format 3.2.
+### Subd. 14.
 
-"NCPDP telecommunication standard format 3.2" means the recommended transaction sets for claims transactions adopted by the membership of NCPDP in 1992.
+[Repealed by amendment, 2014 c 192 art 1 s 3 ]
 
-### Subd. 15. NCPDP tape billing and payment format 2.0.
+### Subd. 15.
 
-"NCPDP tape billing and payment format 2.0" means the recommended transaction standards for batch processing claims adopted by the membership of the NCPDP in 1993.
+[Repealed by amendment, 2014 c 192 art 1 s 3 ]
 
-### Subd. 16. Provider.
+### Subd. 16. Provider; health care provider.
 
 "Provider" or "health care provider" has the meaning given in section 62J.03, subdivision 8 .
 
@@ -2292,9 +2260,9 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 "Uniform explanation of benefits document" means the document associated with and explaining the details of a group purchaser's claim adjudication for services rendered, which is sent to a patient.
 
-### Subd. 19b. Uniform remittance advice report.
+### Subd. 19b.
 
-"Uniform remittance advice report" means the document associated with and explaining the details of a group purchaser's claim adjudication for services rendered, which is sent to a provider.
+[Repealed by amendment, 2014 c 192 art 1 s 3 ]
 
 ### Subd. 20. Uniform pharmacy billing form.
 
@@ -2302,17 +2270,17 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### Subd. 21. WEDI.
 
-"WEDI" means the national Workgroup for Electronic Data Interchange report issued in October 1993.
+"WEDI" means the national Workgroup for Electronic Data Interchange.
 
 ### History:
 
-1994 c 625 art 9 s 2 ; 1996 c 440 art 1 s 22 -25; 2000 c 460 s 2 ,3; 2002 c 307 art 2 s 3 ; 2002 c 330 s 19 ; 2005 c 106 s 1 ,2; 2008 c 305 s 1 ,2; 2010 c 243 s 1 ,2
+1994 c 625 art 9 s 2 ; 1996 c 440 art 1 s 22 -25; 2000 c 460 s 2 ,3; 2002 c 307 art 2 s 3 ; 2002 c 330 s 19 ; 2005 c 106 s 1 ,2; 2008 c 305 s 1 ,2; 2010 c 243 s 1 ,2; 2014 c 192 art 1 s 3
 
 ## 62J.52 ESTABLISHMENT OF UNIFORM BILLING FORMS.
 
 ### Subdivision 1. Uniform billing form CMS 1450.
 
-(a) On and after January 1, 1996, all institutional inpatient hospital services, ancillary services, institutionally owned or operated outpatient services rendered by providers in Minnesota, and institutional or noninstitutional home health services that are not being billed using an equivalent electronic billing format, must be billed using the uniform billing form CMS 1450, except as provided in subdivision 5.
+(a) On and after January 1, 1996, all institutional inpatient hospital services, ancillary services, institutionally owned or operated outpatient services rendered by providers in Minnesota, and institutional or noninstitutional home health services that are not being billed using an equivalent electronic billing format, must be billed using the most current version of the uniform billing form CMS 1450.
 
 (b) The instructions and definitions for the use of the uniform billing form CMS 1450 shall be in accordance with the uniform billing form manual specified by the commissioner. In promulgating these instructions, the commissioner may utilize the manual developed by the National Uniform Billing Committee.
 
@@ -2324,7 +2292,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### Subd. 2. Uniform billing form CMS 1500.
 
-(a) On and after January 1, 1996, all noninstitutional health care services rendered by providers in Minnesota except dental or pharmacy providers, that are not currently being billed using an equivalent electronic billing format, must be billed using the health insurance claim form CMS 1500, except as provided in subdivision 5.
+(a) On and after January 1, 1996, all noninstitutional health care services rendered by providers in Minnesota except dental or pharmacy providers, that are not currently being billed using an equivalent electronic billing format, must be billed using the most current version of the health insurance claim form CMS 1500.
 
 (b) The instructions and definitions for the use of the uniform billing form CMS 1500 shall be in accordance with the manual developed by the Administrative Uniformity Committee entitled standards for the use of the CMS 1500 form, dated February 1994, as further defined by the commissioner.
 
@@ -2334,13 +2302,13 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### Subd. 3. Uniform dental billing form.
 
-(a) On and after January 1, 1996, all dental services provided by dental care providers in Minnesota, that are not currently being billed using an equivalent electronic billing format, shall be billed using the American Dental Association uniform dental billing form.
+(a) On and after January 1, 1996, all dental services provided by dental care providers in Minnesota, that are not currently being billed using an equivalent electronic billing format, shall be billed using the most current version of the American Dental Association uniform dental billing form.
 
 (b) The instructions and definitions for the use of the uniform dental billing form shall be in accordance with the manual developed by the Administrative Uniformity Committee dated February 1994, and as amended or further defined by the commissioner.
 
 ### Subd. 4. Uniform pharmacy billing form.
 
-(a) On and after January 1, 1996, all pharmacy services provided by pharmacists in Minnesota that are not currently being billed using an equivalent electronic billing format shall be billed using the NCPDP/universal claim form.
+(a) On and after January 1, 1996, all pharmacy services provided by pharmacists in Minnesota that are not currently being billed using an equivalent electronic billing format shall be billed using the most current version of the NCPDP/universal claim form.
 
 (b) The instructions and definitions for the use of the uniform claim form shall be in accordance with instructions specified by the commissioner of health.
 
@@ -2350,15 +2318,15 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### History:
 
-1994 c 625 art 9 s 3 ; 2000 c 460 s 4 -6; 1Sp2003 c 14 art 7 s 14 ,15; 2005 c 106 s 3 -5; 2007 c 147 art 9 s 6 ,7; 2008 c 305 s 3 -5; 2013 c 125 art 1 s 107
+1994 c 625 art 9 s 3 ; 2000 c 460 s 4 -6; 1Sp2003 c 14 art 7 s 14 ,15; 2005 c 106 s 3 -5; 2007 c 147 art 9 s 6 ,7; 2008 c 305 s 3 -5; 2013 c 125 art 1 s 107 ; 2014 c 192 art 1 s 4
 
 ## 62J.53 ACCEPTANCE OF UNIFORM BILLING FORMS BY GROUP PURCHASERS.
 
-On and after January 1, 1996, all category I and II group purchasers in Minnesota shall accept the uniform billing forms prescribed under section 62J.52 as the only nonelectronic billing forms used for payment processing purposes.
+On and after January 1, 1996, all group purchasers in Minnesota shall accept the uniform billing forms prescribed under section 62J.52 as the only nonelectronic billing forms used for payment processing purposes.
 
 ### History:
 
-1994 c 625 art 9 s 4
+1994 c 625 art 9 s 4 ; 2014 c 192 art 1 s 5
 
 ## 62J.535 UNIFORM BILLING REQUIREMENTS FOR CLAIM TRANSACTIONS.
 
@@ -2366,21 +2334,21 @@ On and after January 1, 1996, all category I and II group purchasers in Minnesot
 
 [Repealed, 2002 c 307 art 2 s 9 ; 2002 c 330 s 35 ]
 
-### Subd. 1a. Electronic claim transactions.
+### Subd. 1a. Additional information associated with a claim.
 
-Group purchasers, including government programs, not defined as covered entities under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections, that voluntarily agree with providers to accept electronic claim transactions, must accept them in the ANSI X12N 837 standard electronic format as established by federal law. Nothing in this section requires acceptance of electronic claim transactions by entities not covered under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections. Notwithstanding the above, nothing in this section or other state law prohibits group purchasers not defined as covered entities under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections, from requiring, as authorized by Minnesota law or rule, additional information associated with a claim submitted by a provider.
+Nothing in this section or other state law prohibits group purchasers not defined as covered entities under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections, from requiring, as authorized by Minnesota law or rule, additional information associated with a claim submitted by a provider.
 
 ### Subd. 1b. Paper claim transactions.
 
 All group purchasers that accept paper claim transactions must accept, and health care providers submitting paper claim transactions must submit, these transactions with use of the applicable medical and nonmedical data code sets specified in the federal electronic claim transaction standards adopted under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections. The paper claim transaction must also be conducted using the uniform billing forms as specified in section 62J.52 and the identifiers specified in section 62J.54 , on and after the compliance date required by law. Notwithstanding the above, nothing in this section or other state law prohibits group purchasers not defined as covered entities under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections, from requiring, as authorized by Minnesota law or rule, additional information associated with a claim submitted by a provider.
 
-### Subd. 2. Compliance.
+### Subd. 2.
 
-Subdivision 1a is effective concurrent with the date of required compliance for covered entities established under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time.
+[Repealed by amendment, 2014 c 192 art 1 s 6 ]
 
 ### History:
 
-1999 c 245 art 2 s 8 ; 2000 c 483 s 16 ; 2000 c 488 art 11 s 1 ; 2002 c 307 art 2 s 4 -6,8; 2002 c 330 s 20 -22,33
+1999 c 245 art 2 s 8 ; 2000 c 483 s 16 ; 2000 c 488 art 11 s 1 ; 2002 c 307 art 2 s 4 -6,8; 2002 c 330 s 20 -22,33; 2014 c 192 art 1 s 6
 
 ## 62J.536 UNIFORM ELECTRONIC TRANSACTIONS AND IMPLEMENTATION GUIDE STANDARDS.
 
@@ -2414,11 +2382,11 @@ Health care providers, health care clearinghouses, and group purchasers may send
 
 ### Subd. 2. Establishing uniform, standard companion guides.
 
-(a) At least 12 months prior to the timelines required in subdivision 1, the commissioner of health shall promulgate rules pursuant to section 62J.61 establishing and requiring group purchasers and health care providers to use the transactions and the uniform, standard companion guides required under subdivision 1, paragraph (e).
+(a) At least 12 months prior to the timelines required in subdivision 1, the commissioner of health shall promulgate rules pursuant to section 62J.61 establishing and requiring group purchasers and health care providers to use the transactions and the uniform, standard companion guides required under subdivision 1, paragraph (f).
 
-(b) The commissioner of health must consult with the Minnesota Administrative Uniformity Committee on the development of the single, uniform companion guides required under subdivision 1, paragraph (e), for each of the transactions in subdivision 1. The single uniform companion guides required under subdivision 1, paragraph (e), must specify uniform billing and coding standards. The commissioner of health shall base the companion guides required under subdivision 1, paragraph (e), billing and coding rules, and standards on the Medicare program, with modifications that the commissioner deems appropriate after consulting the Minnesota Administrative Uniformity Committee.
+(b) The commissioner of health must consult with the Minnesota Administrative Uniformity Committee on the development of the single, uniform companion guides required under subdivision 1, paragraph (f), for each of the transactions in subdivision 1. The single uniform companion guides required under subdivision 1, paragraph (f), must specify uniform billing and coding standards. The commissioner of health shall base the companion guides required under subdivision 1, paragraph (f), billing and coding rules, and standards on the Medicare program, with modifications that the commissioner deems appropriate after consulting the Minnesota Administrative Uniformity Committee.
 
-(c) No group purchaser or health care provider may add to or modify the single, uniform companion guides defined in subdivision 1, paragraph (e), through additional companion guides or other requirements.
+(c) No group purchaser or health care provider may add to or modify the single, uniform companion guides defined in subdivision 1, paragraph (f), through additional companion guides or other requirements.
 
 (d) In promulgating the rules in paragraph (a), the commissioner shall not require data content that is not essential to accomplish the purpose of the transactions in subdivision 1.
 
@@ -2554,55 +2522,49 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 ### History:
 
-2007 c 147 art 15 s 4 ; 2008 c 305 s 6 -8; 2010 c 243 s 3 -5; 2012 c 253 art 1 s 2
+2007 c 147 art 15 s 4 ; 2008 c 305 s 6 -8; 2010 c 243 s 3 -5; 2012 c 253 art 1 s 2 ; 2014 c 192 art 1 s 7
 
 ## 62J.54 IDENTIFICATION AND IMPLEMENTATION OF UNIQUE IDENTIFIERS.
 
 ### Subdivision 1. Unique identification number for health care provider organizations.
 
-(a) Not later than 24 months after the date on which a national provider identifier is made effective under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments), all group purchasers and any health care provider organization that meets the definition of a health care provider under United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall use a national provider identifier to identify health care provider organizations in Minnesota, according to this section, except as provided in paragraph (b).
+(a) All group purchasers and any health care provider organization that meets the definition of a health care provider under United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall use a national provider identifier to identify health care provider organizations in Minnesota, according to this section.
 
-(b) Small health plans, as defined by the federal Secretary of Health and Human Services under United States Code, title 42, section 1320d-4 (1996 and subsequent amendments), shall use a national provider identifier to identify health provider organizations no later than 36 months after the date on which a national provider identifier is made effective under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments).
+(b) The national provider identifier for health care providers as adopted and required in Code of Federal Regulations, title 45, part 162, subpart D, and any future modifications to the subpart shall be used as the unique identification number for health care provider organizations in Minnesota under this section.
 
-(c) The national provider identifier for health care providers established by the federal Secretary of Health and Human Services under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments), shall be used as the unique identification number for health care provider organizations in Minnesota under this section.
+(c) All health care provider organizations in Minnesota that are eligible to obtain a national provider identifier according to United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall obtain a national provider identifier using the process prescribed in Code of Federal Regulations, title 45, part 162, subpart D, and any future modifications to the subpart.
 
-(d) All health care provider organizations in Minnesota that are eligible to obtain a national provider identifier according to United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall obtain a national provider identifier from the federal Secretary of Health and Human Services using the process prescribed by the Secretary.
+(d) Only the national provider identifier shall be used to identify health care provider organizations when submitting and receiving paper and electronic claims and remittance advice notices, and in conjunction with other data collection and reporting functions.
 
-(e) Only the national provider identifier shall be used to identify health care provider organizations when submitting and receiving paper and electronic claims and remittance advice notices, and in conjunction with other data collection and reporting functions.
+(e) Health care provider organizations in Minnesota shall make available their national provider identifier to other health care providers when required to be included in the administrative transactions regulated by United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder.
 
-(f) Health care provider organizations in Minnesota shall make available their national provider identifier to other health care providers when required to be included in the administrative transactions regulated by United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder.
-
-(g) The commissioner of health may contract with the federal Secretary of Health and Human Services or the Secretary's agent to implement this subdivision.
+(f) The commissioner of health may contract with the federal Secretary of Health and Human Services or the Secretary's agent to implement this subdivision.
 
 ### Subd. 2. Unique identification number for individual health care providers.
 
-(a) Not later than 24 months after the date on which a national provider identifier is made effective under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments), all group purchasers in Minnesota and any individual health care provider that meets the definition of a health care provider under United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall use the national provider identifier to identify an individual health care provider in Minnesota, according to this section, except as provided in paragraph (b).
+(a) All group purchasers in Minnesota and any individual health care provider that meets the definition of a health care provider under United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall use the national provider identifier to identify an individual health care provider in Minnesota, according to this section.
 
-(b) Small health plans, as defined by the federal Secretary of Health and Human Services under United States Code, title 42, section 1320d-4 (1996 and subsequent amendments), shall use the national provider identifier to identify an individual health care provider no later than 36 months after the date on which a national provider identifier for health care providers is made effective under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments).
+(b) The national provider identifier for health care providers adopted in Code of Federal Regulations, title 45, part 162, subpart D, and any future modifications to the subpart shall be used as the unique identification number for individual health care providers.
 
-(c) The national provider identifier for health care providers established by the federal Secretary of Health and Human Services under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments), shall be used as the unique identification number for individual health care providers.
+(c) All individual health care providers in Minnesota that are eligible to obtain a national provider identifier according to United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall obtain a national provider identifier using the process prescribed in Code of Federal Regulations, title 45, part 162, subpart D, and any future modifications to the subpart.
 
-(d) All individual health care providers in Minnesota that are eligible to obtain a national provider identifier according to United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder shall obtain a national provider identifier from the federal Secretary of Health and Human Services using the process prescribed by the Secretary.
+(d) Only the national provider identifier shall be used to identify individual health care providers when submitting and receiving paper and electronic claims and remittance advice notices, and in conjunction with other data collection and reporting functions.
 
-(e) Only the national provider identifier shall be used to identify individual health care providers when submitting and receiving paper and electronic claims and remittance advice notices, and in conjunction with other data collection and reporting functions.
+(e) Individual health care providers in Minnesota shall make available their national provider identifier to other health care providers when required to be included in the administrative transactions regulated by United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder.
 
-(f) Individual health care providers in Minnesota shall make available their national provider identifier to other health care providers when required to be included in the administrative transactions regulated by United States Code, title 42, sections 1320d to 1320d-8, as amended, and regulations adopted thereunder.
-
-(g) The commissioner of health may contract with the federal Secretary of Health and Human Services or the Secretary's agent to implement this subdivision.
+(f) The commissioner of health may contract with the federal Secretary of Health and Human Services or the Secretary's agent to implement this subdivision.
 
 ### Subd. 3. Unique identification number for group purchasers.
 
-(a) Not later than 24 months after the date on which a unique health identifier for employers and health plans is adopted or established under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments), all group purchasers and health care providers in Minnesota shall use a unique identification number to identify group purchasers, except as provided in paragraph (b).
+(a) All group purchasers and health care providers in Minnesota shall use a unique identification number to identify group purchasers.
 
-(b) Small health plans, as defined by the federal Secretary of Health and Human Services under United States Code, title 42, section 1320d-4 (1996 and subsequent amendments), shall use a unique identification number to identify group purchasers no later than 36 months after the date on which a unique health identifier for employers and health plans is adopted or established under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments).
+(b) The unique health identifier for group purchasers that are health plans under Code of Federal Regulations, title 45, part 160, subpart A, shall be the Standard Unique Health Identifier for Health Plans as adopted in Code of Federal Regulations, title 45, part 162, subpart E, and any future modifications to the subpart, effective as required by the subpart.
 
-(c) The unique health identifier for health plans and employers adopted or established by the federal Secretary of Health and Human Services under United States Code, title 42, sections 1320d to 1320d-8 (1996 and subsequent amendments), shall be used as the unique identification number for group purchasers.
+(c) Group purchasers that are health plans under Code of Federal Regulations, title 45, part 160, subpart A, shall obtain a unique health identifier using the process prescribed in Code of Federal Regulations, title 45, part 162, subpart E, and any future modifications to the subpart.
 
-(d) Group purchasers shall obtain a unique health identifier from the federal Secretary of Health and Human Services using the process prescribed by the Secretary.
+(d) The unique group purchaser identifier, as described in this section, shall be used for purposes of submitting and receiving claims, and in conjunction with other data collection and reporting functions.
 
-(e) The unique group purchaser identifier, as described in this section, shall be used for purposes of submitting and receiving claims, and in conjunction with other data collection and reporting functions.
-
-(f) The commissioner of health may contract with the federal Secretary of Health and Human Services or the Secretary's agent to implement this subdivision.
+(e) The commissioner of health may contract with the federal Secretary of Health and Human Services or the Secretary's agent to implement this subdivision.
 
 ### Subd. 4. Unique patient identification number.
 
@@ -2630,7 +2592,7 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 ### History:
 
-1994 c 625 art 9 s 5 ; 1995 c 234 art 5 s 17 ; 1996 c 440 art 1 s 26 -28; 1997 c 228 s 2 ; 1Sp1997 c 5 s 16 ; 2005 c 106 s 6 ,7
+1994 c 625 art 9 s 5 ; 1995 c 234 art 5 s 17 ; 1996 c 440 art 1 s 26 -28; 1997 c 228 s 2 ; 1Sp1997 c 5 s 16 ; 2005 c 106 s 6 ,7; 2014 c 192 art 1 s 8 -10
 
 ## 62J.55 PRIVACY OF UNIQUE IDENTIFIERS.
 
@@ -2648,35 +2610,21 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 (a) The legislature finds that there is a need to advance the use of electronic methods of data interchange among all health care participants in the state in order to achieve significant administrative cost savings. The legislature also finds that in order to advance the use of health care electronic data interchange in a cost-effective manner, the state needs to implement electronic data interchange standards that are nationally accepted, widely recognized, and available for immediate use. The legislature intends to set forth a plan for a systematic phase in of uniform health care electronic data interchange standards in all segments of the health care industry.
 
-(b) The commissioner of health, with the advice of the Minnesota Health Data Institute and the Minnesota Administrative Uniformity Committee, shall administer the implementation of and monitor compliance with, electronic data interchange standards of health care participants, according to the plan provided in this section.
-
-(c) The commissioner may grant exemptions to category I and II industry participants from the requirements to implement some or all of the provisions in this section if the commissioner determines that the cost of compliance would place the organization in financial distress, or if the commissioner determines that appropriate technology is not available to the organization.
+(b) The commissioner of health, with the advice of the Minnesota Administrative Uniformity Committee, shall administer the implementation of and monitor compliance with, electronic data interchange standards of health care participants, according to the plan provided in this section.
 
 ### Subd. 2. Identification of core transaction sets.
 
-(a) All category I and II industry participants in Minnesota shall comply with the standards developed by the ANSI ASC X12 for the following core transaction sets, according to the implementation plan outlined for each transaction set.
-
-(1) ANSI ASC X12 835 health care claim payment/advice transaction set.
-
-(2) ANSI ASC X12 837 health care claim transaction set.
-
-(3) ANSI ASC X12 834 health care enrollment transaction set.
-
-(4) ANSI ASC X12 270/271 health care eligibility transaction set.
-
-(5) ANSI ASC X12 276/277 health care claims status request/notification transaction set.
-
-(b) The commissioner, with the advice of the Minnesota Health Data Institute and the Minnesota Administrative Uniformity Committee, and in coordination with federal efforts, may approve the use of new ASC X12 standards, or new versions of existing standards, as they become available, or other nationally recognized standards, where appropriate ASC X12 standards are not available for use. These alternative standards may be used during a transition period while ASC X12 standards are developed.
+The commissioner, with the advice of the Minnesota Administrative Uniformity Committee, and in coordination with federal efforts, may approve the use of new ASC X12 standards, or new versions of existing standards, as they become available, or other nationally recognized standards, where appropriate ASC X12 standards are not available for use. These alternative standards may be used during a transition period while ASC X12 standards are developed.
 
 ### Subd. 3. Implementation guides.
 
 (a) The commissioner, with the advice of the Minnesota Administrative Uniformity Committee, and the Minnesota Center for Health Care Electronic Data Interchange shall review and recommend the use of guides to implement the core transaction sets. Implementation guides must contain the background and technical information required to allow health care participants to implement the transaction set in the most cost-effective way.
 
-(b) The commissioner shall promote the development of implementation guides among health care participants for those business transaction types for which implementation guides are not available, to allow providers and group purchasers to implement electronic data interchange. In promoting the development of these implementation guides, the commissioner shall review the work done by the American Hospital Association through the national Uniform Billing Committee and its state representative organization; the American Medical Association through the Uniform Claim Task Force; the American Dental Association; the National Council of Prescription Drug Programs; and the Workgroup for Electronic Data Interchange.
+(b) The commissioner shall promote the development of implementation guides among health care participants for those business transaction types for which implementation guides are not available, to allow providers and group purchasers to implement electronic data interchange. In promoting the development of these implementation guides, the commissioner shall review the work done by the American Hospital Association through the national Uniform Billing Committee and its state representative organization; the American Medical Association through the National Uniform Claim Committee; the American Dental Association; the National Council of Prescription Drug Programs; and the Workgroup for Electronic Data Interchange.
 
 ### History:
 
-1994 c 625 art 9 s 7 ; 1996 c 440 art 1 s 29
+1994 c 625 art 9 s 7 ; 1996 c 440 art 1 s 29 ; 2014 c 192 art 1 s 11 -13
 
 ## 62J.57 MINNESOTA CENTER FOR HEALTH CARE ELECTRONIC DATA INTERCHANGE.
 
@@ -2702,11 +2650,9 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 ## 62J.581 STANDARDS FOR MINNESOTA UNIFORM HEALTH CARE REIMBURSEMENT DOCUMENTS.
 
-### Subdivision 1. Minnesota uniform remittance advice report.
+### Subdivision 1. Minnesota uniform remittance advice.
 
-(a) All group purchasers shall provide a uniform remittance advice report to health care providers when a claim is adjudicated. The uniform remittance advice report shall comply with the standards prescribed in this section.
-
-(b) Notwithstanding paragraph (a), this section does not apply to group purchasers not included as covered entities under United States Code, title 42, sections 1320d to 1320d-8, as amended from time to time, and the regulations promulgated under those sections.
+All group purchasers shall provide a uniform claim payment/advice transaction to health care providers when a claim is adjudicated. The uniform claim payment/advice transaction shall comply with section 62J.536, subdivision 1b , and rules adopted under section 62J.536 , subdivision 2.
 
 ### Subd. 2. Minnesota uniform explanation of benefits document.
 
@@ -2716,11 +2662,11 @@ The commissioner shall determine the manner, content, timing, frequency, and oth
 
 ### Subd. 3. Scope.
 
-For purposes of sections 62J.50 to 62J.61 , the uniform remittance advice report and the uniform explanation of benefits document format specified in subdivision 4 shall apply to all health care services delivered by a health care provider or health care provider organization in Minnesota, regardless of the location of the payer. Health care services not paid on an individual claims basis, such as capitated payments, are not included in this section. A health plan company is excluded from the requirements in subdivisions 1 and 2 if they comply with section 62A.01 , subdivisions 2 and 3.
+For purposes of sections 62J.50 to 62J.61 , the uniform claim payment/advice transaction and uniform explanation of benefits document format specified in subdivision 4 shall apply to all health care services delivered by a health care provider or health care provider organization in Minnesota, regardless of the location of the payer. Health care services not paid on an individual claims basis, such as capitated payments, are not included in this section. A health plan company is excluded from the requirements in subdivisions 1 and 2 if they comply with section 62A.01 , subdivisions 2 and 3.
 
 ### Subd. 4. Specifications.
 
-The uniform remittance advice report and the uniform explanation of benefits document shall be provided by use of a paper document conforming to the specifications in this section or by use of the ANSI X12N 835 standard electronic format as established under United States Code, title 42, sections 1320d to 1320d-8, and as amended from time to time for the remittance advice. The commissioner, after consulting with the Administrative Uniformity Committee, shall specify the data elements and definitions for the uniform remittance advice report and the uniform explanation of benefits document. The commissioner and the Administrative Uniformity Committee must consult with the Minnesota Dental Association and Delta Dental Plan of Minnesota before requiring under this section the use of a paper document for the uniform explanation of benefits document or the uniform remittance advice report for dental care services.
+The uniform explanation of benefits document shall be provided by use of a paper document conforming to the specifications in this section. The commissioner, after consulting with the Administrative Uniformity Committee, shall specify the data elements and definitions for the uniform explanation of benefits document. The commissioner and the Administrative Uniformity Committee must consult with the Minnesota Dental Association and Delta Dental Plan of Minnesota before requiring under this section the use of a paper document for the uniform explanation of benefits document or the uniform claim payment/advice transaction for dental care services.
 
 ### Subd. 5. Effective date.
 
@@ -2728,17 +2674,9 @@ The requirements in subdivisions 1 and 2 are effective June 30, 2007. The requir
 
 ### History:
 
-2000 c 460 s 7 ; 2002 c 307 art 2 s 7 ; 2002 c 330 s 23 ; 2005 c 106 s 8
+2000 c 460 s 7 ; 2002 c 307 art 2 s 7 ; 2002 c 330 s 23 ; 2005 c 106 s 8 ; 2014 c 192 art 1 s 14 -16
 
-## 62J.59 IMPLEMENTATION OF NCPDP TELECOMMUNICATIONS STANDARD FOR PHARMACY CLAIMS.
-
-(a) All category I and II pharmacies licensed in this state shall use the most recent HIPAA-mandated version of the NCPDP telecommunication standard or the NCPDP batch standard for the electronic submission of claims to group purchasers as appropriate.
-
-(b) All category I and category II group purchasers in this state shall use the most recent HIPAA-mandated version of the NCPDP telecommunication standard or NCPDP batch standard for the electronic NCPDP response transaction to pharmacies as appropriate.
-
-### History:
-
-1994 c 625 art 9 s 10 ; 2008 c 305 s 9
+62J.59 [Repealed, 2014 c 192 art 1 s 19 ]
 
 ## 62J.60 MINNESOTA UNIFORM HEALTH CARE IDENTIFICATION CARD.
 
@@ -2842,7 +2780,7 @@ As part of an annual filing made with the commissioner of health or commerce on 
 
 ### Subdivision 1. Exemption.
 
-The commissioner of health is exempt from chapter 14, including section 14.386 , in implementing sections 62J.50 to 62J.54, subdivision 3 , and 62J.56 to 62J.59 .
+The commissioner of health is exempt from chapter 14, including section 14.386 , in implementing sections 62J.50 to 62J.54, subdivision 3 , and 62J.56 to 62J.581 .
 
 ### Subd. 2. Procedure.
 
@@ -2868,7 +2806,7 @@ The commissioner shall biennially seek comments from affected parties about the 
 
 ### History:
 
-1994 c 625 art 9 s 12 ; 1997 c 187 art 4 s 3 ; 1998 c 254 art 1 s 14
+1994 c 625 art 9 s 12 ; 1997 c 187 art 4 s 3 ; 1998 c 254 art 1 s 14 ; 2014 c 192 art 1 s 17
 
 ## 62J.62 ELECTRONIC BILLING ASSISTANCE.
 
@@ -2936,11 +2874,11 @@ The commissioner of health must report annually to the legislature and the gover
 
 ## 62J.691 PURPOSE.
 
-The legislature finds that medical education and research are important to the health and economic well being of Minnesotans. The legislature further finds that, as a result of competition in the health care marketplace, these teaching and research institutions are facing increased difficulty funding medical education and research. The purpose of sections 62J.692 and 62J.693 is to help offset lost patient care revenue for those teaching institutions affected by increased competition in the health care marketplace and to help ensure the continued excellence of health care research in Minnesota.
+The legislature finds that medical education and research are important to the health and economic well being of Minnesotans. The legislature further finds that, as a result of competition in the health care marketplace, these teaching and research institutions are facing increased difficulty funding medical education and research. The purpose of section 62J.692 is to help offset lost patient care revenue for those teaching institutions affected by increased competition in the health care marketplace and to help ensure the continued excellence of health care research in Minnesota.
 
 ### History:
 
-1999 c 245 art 2 s 9
+1999 c 245 art 2 s 9 ; 2014 c 275 art 1 s 6
 
 ## 62J.692 MEDICAL EDUCATION.
 
