@@ -18,7 +18,7 @@ Section | Headnote
 
 53A.08 | BOND.
 
-53A.081 | ANNUAL REPORT AND INVESTIGATIONS.
+53A.081 | [Repealed, 2014 c 222 art 1 s 58 ]
 
 53A.09 | POWERS; LIMITATIONS; PROHIBITIONS.
 
@@ -114,7 +114,7 @@ The licensee shall notify the commissioner 30 business days in advance of any ch
 
 ## 53A.06 FINE, SUSPENSION, OR REVOCATION OF LICENSE.
 
-(a) The commissioner may suspend or revoke any license under section 45.027 if the commissioner finds that:
+(a) The commissioner may suspend or revoke any license under section 45.027 , including when the commissioner finds that:
 
 (1) the licensee has failed to pay the annual license fee or to maintain in effect the required bond or to comply with any order, decision, or finding of the commissioner under this chapter;
 
@@ -124,15 +124,13 @@ The licensee shall notify the commissioner 30 business days in advance of any ch
 
 (4) any fact or condition exists which, if it had existed at the time of the original or renewal application for the license, would have warranted the commissioner refusing the issuance of the license.
 
-(b) A license may not be revoked until the licensee has had notice of a hearing pursuant to the provisions of chapter 14.
+(b) A licensee may surrender any license by delivery to the commissioner. The surrender does not affect the licensee's civil or criminal liability for acts committed before the surrender, or affect the liability on the bond required by sections 53A.01 to 53A.13 , or entitle the licensee to a return of any part of any license fee.
 
-(c) A licensee may surrender any license by delivery to the commissioner. The surrender does not affect the licensee's civil or criminal liability for acts committed before the surrender, or affect the liability on the bond required by sections 53A.01 to 53A.13 , or entitle the licensee to a return of any part of any license fee.
-
-(d) Before suspension or revocation of the license, the commissioner may fine a licensee for violations of this chapter as authorized under chapter 45.
+(c) Before suspension or revocation of the license, the commissioner may fine a licensee for violations of this chapter as authorized under chapter 45.
 
 ### History:
 
-1989 c 247 s 6
+1989 c 247 s 6 ; 2014 c 222 art 1 s 6
 
 ## 53A.07 FILING OF FEES; UNREASONABLE FEES.
 
@@ -174,27 +172,7 @@ Before a license may be issued to a currency exchange, the applicant shall file 
 
 1989 c 247 s 8 ; 1992 c 504 s 6
 
-## 53A.081 ANNUAL REPORT AND INVESTIGATIONS.
-
-### Subdivision 1. Annual report.
-
-On or before April 30, a licensee shall file an annual report with the commissioner for the previous calendar year. The report must contain information that the commissioner may reasonably require concerning, and for the purpose of examining, the business and operations of each licensed currency exchange.
-
-### Subd. 2. Investigation.
-
-The commissioner may at any time investigate the currency exchange business of any licensee and of every person, partnership, association, and corporation engaged in the business of operating a currency exchange in the manner provided under section 45.027 .
-
-### Subd. 3. Fees and expenses.
-
-The licensee shall pay the costs of an examination or investigation in the manner provided under section 60A.03, subdivision 5 .
-
-### Subd. 4. Classification of data.
-
-Financial information on individuals and businesses that is submitted to the commissioner in the annual report under subdivision 1 are private data on individuals or nonpublic data.
-
-### History:
-
-1992 c 504 s 7 ; 1996 c 439 art 1 s 6 ; 1Sp1997 c 3 s 19 ; 2001 c 208 s 2
+53A.081 [Repealed, 2014 c 222 art 1 s 58 ]
 
 ## 53A.09 POWERS; LIMITATIONS; PROHIBITIONS.
 
