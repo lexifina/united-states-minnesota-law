@@ -130,7 +130,7 @@ MNsure is created as a board under section 15.012 , paragraph (a), to:
 
 (f) Section 3.3005 applies to any federal funds received by MNsure.
 
-(g) MNsure is exempt from the following sections in chapter 16E: 16E.01, subdivision 3 , paragraph (b); 16E.03, subdivisions 3 and 4; 16E.04 , subdivision 1, subdivision 2, paragraph (e), and subdivision 3, paragraph (b); 16E.0465 ; 16E.055 ; 16E.145 ; 16E.15 ; 16E.16 ; 16E.17 ; 16E.18 ; and 16E.22 .
+(g) MNsure is exempt from the following sections in chapter 16E: 16E.01, subdivision 3 , paragraph (b); 16E.03, subdivisions 3 and 4; 16E.04 , subdivision 1, subdivision 2, paragraph (c), and subdivision 3, paragraph (b); 16E.0465 ; 16E.055 ; 16E.145 ; 16E.15 ; 16E.16 ; 16E.17 ; 16E.18 ; and 16E.22 .
 
 (h) A MNsure decision that requires a vote of the board, other than a decision that applies only to hiring of employees or other internal management of MNsure, is an "administrative action" under section 10A.01, subdivision 2 .
 
@@ -286,7 +286,7 @@ A majority of the members of the board constitutes a quorum, and the affirmative
 
 (a) By April 30, 2013, the board, in consultation with the commissioner of commerce, shall establish certification requirements that must be met by insurance producers in order to assist individuals and small employers with purchasing coverage through MNsure. Prior to January 1, 2015, the board may amend the requirements, only if necessary, due to a change in federal rules.
 
-(b) Certification requirements shall not exceed the requirements established under Code of Federal Regulations, title 45, part 155.220 . Certification shall include training on health plans available through MNsure, available tax credits and cost-sharing arrangements, compliance with privacy and security standards, eligibility verification processes, online enrollment tools, and basic information on available public health care programs. Training required for certification under this subdivision shall qualify for continuing education requirements for insurance producers required under chapter 60K, and must comply with course approval requirements under chapter 45.
+(b) Certification requirements shall not exceed the requirements established under Code of Federal Regulations, title 45, part 155.220. Certification shall include training on health plans available through MNsure, available tax credits and cost-sharing arrangements, compliance with privacy and security standards, eligibility verification processes, online enrollment tools, and basic information on available public health care programs. Training required for certification under this subdivision shall qualify for continuing education requirements for insurance producers required under chapter 60K, and must comply with course approval requirements under chapter 45.
 
 (c) Producer compensation shall be established by health carriers that provide health plans through MNsure. The structure of compensation to insurance producers must be similar for health plans sold through MNsure and outside MNsure.
 
