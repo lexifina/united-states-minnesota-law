@@ -396,27 +396,35 @@ A unit shall be administered by the managing agency to which it is assigned by s
 
 ### Subdivision 1. Master plan required.
 
-No construction of new facilities or other development of an authorized unit, other than repairs and maintenance, shall commence until the managing agency has prepared and submitted to the commissioner of natural resources and the commissioner has reviewed, pursuant to this section, a master plan for administration of the unit in conformity with this section. No master plan is required for wildlife management areas that do not have resident managers, for scientific and natural areas, for water access sites, for aquatic management areas, for rest areas, or for boater waysides.
+No construction of new facilities or other development of an authorized unit, other than repairs and maintenance, shall commence until the managing agency has prepared a master plan for administration of the unit in conformity with this section. No master plan is required for wildlife management areas that do not have resident managers, for scientific and natural areas, for water access sites, for aquatic management areas, for rest areas, or for boater waysides.
 
-### Subd. 2. Master plan; preparation and content.
+### Subd. 2. Master plan; preparation and public review.
 
-The managing agency shall supervise preparation of the master plan and shall utilize the professional staffs of any agency of the state when the expertise of the staff of such agency is necessary to adequately prepare the master plan; the master plan shall present the information in a format and detail that is appropriate to the size and complexity of the authorized unit. When the master plan has been completed the managing agency shall announce to the public in a manner reasonably designed to inform interested persons that the master plan is available for public review and in the case of any major unit shall hold at least one public hearing on the plan in the vicinity of the unit. The managing agency shall make the master plan available for review and comment by the public and other state agencies for at least 30 days following the announcement and before submitting the master plan to the commissioner of natural resources. Copies of the plan shall be provided to members of the Outdoor Recreation Advisory Council and to any other person on request.
+The managing agency shall supervise preparation of the master plan and shall utilize the professional staffs of any agency of the state when the expertise of the staff of such agency is necessary to adequately prepare the master plan; the master plan shall present the information in a format and detail that is appropriate to the size and complexity of the authorized unit. When the master plan has been completed the managing agency shall announce to the public in a manner reasonably designed to inform interested persons that the master plan is available for public review and in the case of any major unit shall hold at least one public meeting on the plan in the vicinity of the unit. The managing agency shall make the master plan available for review and comment by the public and other state agencies for at least 15 days prior to the public meeting and shall accept comments on the plan for at least 30 days before approval. The managing agency shall prepare a record of the public meeting and any comments received during the comment period.
 
-### Subd. 3. Master plan; review and approval.
+### Subd. 3. Master plan content.
 
-All master plans required by this section shall be submitted to the commissioner of natural resources for review pursuant to this subdivision. The commissioner of natural resources shall review the master plan to determine whether the plan: (a) provides for administration of the unit in a manner that is consistent with the purposes for which the unit was authorized and with the principles governing the administration of the unit, as specified in section 86A.05 and the statutes relating to each type of unit; (b) recognizes values and resources within the unit that are primarily the responsibility of another managing agency to protect or develop, and provides for their protection or development either through a cooperative agreement with the other managing agency or through designation of the appropriate area as a secondary unit. In reviewing any master plan, the commissioner of natural resources shall consult with other state agencies. Within 60 days after receiving the master plan, the commissioner of natural resources shall notify the managing agency that the plan has been reviewed and forward its recommendations for any changes it might suggest. The managing agency shall review the recommendations and notify the commissioner of natural resources of the disposition made of them. Failure to comment on a master plan within the time specified shall be considered approval of the plan by the commissioner of natural resources. If the commissioner of natural resources feels that the master plan still fails significantly to comply with this subdivision, the commissioner may request review of the master plan by the governor. In that event review shall not be deemed completed until after the master plan has been approved by the governor or 60 days have elapsed without action by the governor to approve or reject the plan, whichever occurs first.
+All master plans required by this section shall:
+
+(1) provide for administration of the unit in a manner that is consistent with the purposes for which the unit was authorized and with the principles governing the administration of the unit, as specified in section 86A.05 and the statutes relating to each type of unit; and
+
+(2) recognize values and resources within the unit that are primarily the responsibility of another managing agency to protect or develop and provide for their protection or development either through a cooperative agreement with the other managing agency or through designation of the appropriate area as a secondary unit.
 
 ### Subd. 4. Development.
 
-Construction of necessary facilities and other development of the unit shall commence as soon as practicable after review of the master plan by the commissioner of natural resources, and the governor if requested, and shall be carried out in conformity with the master plan.
+Construction of necessary facilities and other development of the unit shall commence as soon as practicable and shall be carried out in conformity with the master plan.
 
 ### Subd. 5. Establishment.
 
 When, in the opinion of the managing agency, acquisition and development of the unit are sufficiently complete to permit operation and administration of the unit in substantial conformity with the master plan as approved, the managing agency shall declare the unit established and ready for use.
 
+### Subd. 6. Master plan amendment.
+
+The managing agency shall prepare an amendment to a master plan to address changes proposed for a unit that would vary from the approved master plan. The master plan amendment shall address the impacts of the proposed changes to the natural and cultural resources, interpretive services, recreational opportunities, and administrative activities at the unit. The master plan amendment supersedes the master plan for those areas addressed by the amendment. The managing agency shall hold a public meeting for master plan amendments that constitute a significant change in public use or access to the unit or that may be controversial. Public notice and approval of the master plan amendment shall follow the process described in subdivision 2. Construction of necessary facilities and other development of the unit shall commence as soon as practicable after the master plan amendment is adopted.
+
 ### History:
 
-1975 c 353 s 9 ; 1981 c 356 s 106 -109; 1983 c 289 s 115 subd 1; 1986 c 444 ; 1987 c 312 art 1 s 26 subd 2; 1992 c 566 s 17 ; 1993 c 163 art 1 s 5 -8; 2009 c 176 art 1 s 19 ; 2010 c 361 art 4 s 37
+1975 c 353 s 9 ; 1981 c 356 s 106 -109; 1983 c 289 s 115 subd 1; 1986 c 444 ; 1987 c 312 art 1 s 26 subd 2; 1992 c 566 s 17 ; 1993 c 163 art 1 s 5 -8; 2009 c 176 art 1 s 19 ; 2010 c 361 art 4 s 37 ; 2014 c 289 s 29
 
 ## 86A.10
 
@@ -442,11 +450,11 @@ When, in the opinion of the managing agency, acquisition and development of the 
 
 ## 86A.11 REGISTRY OF UNITS.
 
-The commissioner of natural resources shall compile and maintain a current registry of the name, location, size, and description of all units of the outdoor recreation system under the commissioner's jurisdiction and under the jurisdiction of the Minnesota Historical Society and the commissioner of transportation. The commissioner of natural resources shall publish and distribute the information contained in the registry in a form and manner suitable to assist persons wishing to use these units. The Minnesota Historical Society and the commissioner of transportation shall cooperate with and assist the commissioner of natural resources in preparing and distributing the registry.
+The commissioner of natural resources and the director of the Minnesota Historical Society shall each compile and maintain a current registry of the name, location, size, and description of all units of the outdoor recreation system under their respective jurisdictions, and shall publish and distribute the information contained in the registry in a form and manner suitable to assist persons wishing to use these units.
 
 ### History:
 
-1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444
+1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444; 2014 c 289 s 30
 
 ## 86A.12 NATURAL RESOURCES CAPITAL IMPROVEMENT PROGRAM.
 
