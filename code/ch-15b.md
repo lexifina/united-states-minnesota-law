@@ -1,4 +1,4 @@
-### CHAPTER 15B. CAPITOL AREA ARCHITECTURAL AND PLANNING BOARD
+### CHAPTER 15B. CAPITOL AREA PLANNING AND PRESERVATION
 
 Section | Headnote
 
@@ -330,9 +330,7 @@ The board must not approve a plan for a new public building under section 15B.10
 
 (b) The advisory committee must advise the CAAPB on all architectural and planning matters.
 
-(c) Notwithstanding section 15.059, subdivision 5 , or other law, the authority for appointment of an advisory committee does not expire.
-
-(d) An advisory committee member must not be a contestant in a CAAPB competition.
+(c) An advisory committee member must not be a contestant in a CAAPB competition.
 
 ### Subd. 3. Data classification and use.
 
@@ -354,7 +352,7 @@ The board must not approve a plan for a new public building under section 15B.10
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1971 c 926 s 1 ; 1974 c 580 s 5 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 2001 c 161 s 3 ; 2003 c 17 s 1 , subds 23-25;2; 1Sp2003 c 4 s 2
+Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1971 c 926 s 1 ; 1974 c 580 s 5 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 2001 c 161 s 3 ; 2003 c 17 s 1 , subds 23-25;2; 1Sp2003 c 4 s 2 ; 2014 c 286 art 8 s 2
 
 ## 15B.13 LIGHT RAIL.
 
@@ -722,9 +720,9 @@ The commission may designate an executive secretary and obtain administrative su
 
 (b) By January 15 of each year, the commission shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over the commission regarding the activities and efforts of the commission in the preceding calendar year, including recommendations adopted by the commission, the comprehensive financial plan required under paragraph (a), clause (5), and any proposed draft legislation necessary to implement the recommendations of the commission.
 
-### Subd. 7. Expiration.
+### Subd. 7.
 
-Notwithstanding section 15.059, subdivision 5 , the State Capitol Preservation Commission does not expire.
+[Repealed, 2014 c 286 art 8 s 40 ]
 
 ### History:
 
