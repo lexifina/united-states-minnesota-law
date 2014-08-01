@@ -50,7 +50,7 @@ Section | Headnote
 
 ## 60C.01 CITATION.
 
-This chapter may be cited as the Minnesota Insurance Guaranty Association Act.
+This chapter may be cited as the "Minnesota Insurance Guaranty Association Act."
 
 ### History:
 
