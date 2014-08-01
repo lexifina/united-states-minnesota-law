@@ -66,31 +66,31 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 3. Debt.
 
-"Debt" means an amount owed to the state directly, or through a state agency, on account of a fee, duty, lease, direct loan, loan insured or guaranteed by the state, rent, service, sale of real or personal property, overpayment, fine, assessment, penalty, restitution, damages, interest, tax, bail bond, forfeiture, reimbursement, liability owed, an assignment to the state including assignments under section 256.741 , the Social Security Act, or other state or federal law, recovery of costs incurred by the state, or any other source of indebtedness to the state. Debt also includes amounts owed to individuals as a result of civil, criminal, or administrative action brought by the state or a state agency pursuant to its statutory authority or for which the state or state agency acts in a fiduciary capacity in providing collection services in accordance with the regulations adopted under the Social Security Act at Code of Federal Regulations, title 45, section 302.33. When the commissioner provides collection services pursuant to a debt qualification plan, debt also includes an amount owed to the courts, local government units, Minnesota state colleges and universities governed by the Board of Trustees of the Minnesota State Colleges and Universities, or University of Minnesota.
+"Debt" means an amount owed to the state directly, or through a state agency, on account of a fee, duty, lease, direct loan, loan insured or guaranteed by the state, rent, service, sale of real or personal property, overpayment, fine, assessment, penalty, restitution, damages, interest, tax, bail bond, forfeiture, reimbursement, liability owed, an assignment to the state including assignments under section 256.741 , the Social Security Act, or other state or federal law, recovery of costs incurred by the state, or any other source of indebtedness to the state. Debt also includes amounts owed to individuals as a result of civil, criminal, or administrative action brought by the state or a state agency pursuant to its statutory authority or for which the state or state agency acts in a fiduciary capacity in providing collection services in accordance with the regulations adopted under the Social Security Act at Code of Federal Regulations, title 45, section 302.33. When the commissioner provides collection services to a referring agency, debt also includes an amount owed to the courts, local government units, Minnesota state colleges and universities governed by the Board of Trustees of the Minnesota State Colleges and Universities, or University of Minnesota.
 
 ### Subd. 4. Debtor.
 
 "Debtor" means an individual, corporation, partnership, an unincorporated association, a limited liability company, a trust, an estate, or any other public or private entity, including a state, local, or federal government, or an Indian tribe, that is liable for a debt or against whom there is a claim for a debt.
 
-### Subd. 5. Debt qualification plan.
+### Subd. 5.
 
-"Debt qualification plan" means an agreement entered into between a referring agency and the commissioner that defines the terms and conditions by which the commissioner will provide collection services to the referring agency.
+[Repealed, 2014 c 308 art 9 s 94 ]
 
 ### Subd. 6. Referring agency.
 
-"Referring agency" means a state agency, local government unit, Minnesota state colleges and universities governed by the Board of Trustees of the Minnesota State Colleges and Universities, University of Minnesota, or a court, that has entered into a debt qualification plan with the commissioner to refer debts to the commissioner for collection.
+"Referring agency" means a state agency, local government unit, Minnesota state colleges and universities governed by the Board of Trustees of the Minnesota State Colleges and Universities, University of Minnesota, or a court, that has entered into an agreement with the commissioner to refer debts to the commissioner for collection.
 
 ### Subd. 7. State agency.
 
 "State agency" means a state office, officer, board, commission, bureau, division, department, authority, agency, public corporation, or other unit of state government.
 
-### Subd. 8. Enterprise.
+### Subd. 8.
 
-"Enterprise" means the Minnesota collection enterprise, a separate unit established by the commissioner to carry out the provisions of this chapter.
+[Repealed, 2014 c 308 art 9 s 94 ]
 
 ### History:
 
-1994 c 632 art 3 s 36 ; 1995 c 254 art 5 s 3 ,4; 1996 c 390 s 14 ,15; 1998 c 366 s 29 ; 1999 c 159 s 3 ; 2008 c 366 art 16 s 1 ,2
+1994 c 632 art 3 s 36 ; 1995 c 254 art 5 s 3 ,4; 1996 c 390 s 14 ,15; 1998 c 366 s 29 ; 1999 c 159 s 3 ; 2008 c 366 art 16 s 1 ,2; 2014 c 308 art 9 s 1 ,2
 
 ## 16D.03 SUPERVISION OF STATE DEBT COLLECTION.
 
@@ -114,7 +114,7 @@ State agencies shall report quarterly to the commissioner of management and budg
 
 ### Subdivision 1. Duties.
 
-The commissioner shall provide services to the state and referring agencies to collect debts referred for collection under this chapter. The commissioner is not a collection agency as defined by section 332.31, subdivision 3 , and is not licensed, bonded, or regulated by the commissioner of commerce under sections 332.31 to 332.35 or 332.38 to 332.45 . The commissioner is subject to section 332.37 , except clause (9), (10), (12), or (19). Debts referred to the commissioner for collection under section 256.9792 may in turn be referred by the commissioner to the enterprise. An audited financial statement may not be required as a condition of debt placement with a private agency if the private agency: (1) has errors and omissions coverage under a professional liability policy in an amount of at least $1,000,000; or (2) has a fidelity bond to cover actions of its employees, in an amount of at least $100,000. In cases of debts referred under section 256.9792 , the provisions of this chapter and section 256.9792 apply to the extent they are not in conflict. If they are in conflict, the provisions of section 256.9792 control. For purposes of this chapter, the referring agency for such debts remains the Department of Human Services.
+The commissioner shall provide services to the state and referring agencies to collect debts referred for collection under this chapter. The commissioner is not a collection agency as defined by section 332.31, subdivision 3 , and is not licensed, bonded, or regulated by the commissioner of commerce under sections 332.31 to 332.35 or 332.38 to 332.44 . The commissioner is subject to section 332.37 , except clause (9), (10), (12), or (19). Debts referred to the commissioner for collection under section 256.9792 may in turn be referred by the commissioner to the enterprise. An audited financial statement may not be required as a condition of debt placement with a private agency if the private agency: (1) has errors and omissions coverage under a professional liability policy in an amount of at least $1,000,000; or (2) has a fidelity bond to cover actions of its employees, in an amount of at least $100,000. In cases of debts referred under section 256.9792, the provisions of this chapter and section 256.9792 apply to the extent they are not in conflict. If they are in conflict, the provisions of section 256.9792 control. For purposes of this chapter, the referring agency for such debts remains the Department of Human Services.
 
 ### Subd. 2. Agency participation.
 
@@ -126,15 +126,15 @@ The commissioner shall provide services to the state and referring agencies to c
 
 ### Subd. 3. Services.
 
-The commissioner shall provide collection services for a state agency, and may provide for collection services for a court, in accordance with the terms and conditions of a signed debt qualification plan.
+The commissioner shall provide collection services for a state agency, and may provide collection services for referring agencies other than state agencies.
 
 ### Subd. 4. Authority to contract.
 
-The commissioners of revenue and management and budget may contract with credit bureaus, private collection agencies, and other entities as necessary for the collection of debts. A private collection agency acting under a contract with the commissioner of revenue or management and budget is subject to sections 332.31 to 332.45 , except that the private collection agency may indicate that it is acting under a contract with the state. The commissioner may not delegate the powers provided under section 16D.08 to any nongovernmental entity.
+The commissioner of revenue may contract with credit bureaus, private collection agencies, and other entities as necessary for the collection of debts. A private collection agency acting under a contract with the commissioner of revenue is subject to sections 332.31 to 332.44 , except that the private collection agency may indicate that it is acting under a contract with the state. The commissioner may not delegate the powers provided under section 16D.08 to any nongovernmental entity.
 
 ### History:
 
-1994 c 632 art 3 s 38 ; 1995 c 254 art 5 s 5 ,6; 1996 c 390 s 18 ,19; 1998 c 366 s 30 ,31; 1999 c 250 art 1 s 67 ; 2006 c 260 art 5 s 3 ; 2008 c 154 art 15 s 1 ,2; 2008 c 366 art 16 s 3 ; 2009 c 101 art 2 s 109
+1994 c 632 art 3 s 38 ; 1995 c 254 art 5 s 5 ,6; 1996 c 390 s 18 ,19; 1998 c 366 s 30 ,31; 1999 c 250 art 1 s 67 ; 2006 c 260 art 5 s 3 ; 2008 c 154 art 15 s 1 ,2; 2008 c 366 art 16 s 3 ; 2009 c 101 art 2 s 109 ; 2014 c 222 art 2 s 1 ,2; 2014 c 262 art 5 s 6 ; 2014 c 308 art 9 s 3 ,4
 
 ## 16D.045 STAFF.
 
@@ -196,11 +196,11 @@ The commissioner and the attorney general may not disclose data that is not publ
 
 ## 16D.07 NOTICE TO DEBTOR.
 
-The referring agency shall send notice to the debtor by United States mail or personal delivery at the debtor's last known address at least 20 days before the debt is referred to the commissioner. The notice must state the nature and amount of the debt, identify to whom the debt is owed, and inform the debtor of the remedies available under this chapter.
+The referring agency shall send notice to the debtor by United States mail or personal delivery at the debtor's last known address at least 20 days before the debt is referred to the commissioner. The notice must state the nature and amount of the debt, identify to whom the debt is owed, and inform the debtor of the remedies available under this chapter. The referring agency shall advise the debtor of collection costs imposed under section 16D.11 and of the debtor's right to cancellation of collection costs under section 16D.11, subdivision 3 .
 
 ### History:
 
-1994 c 632 art 3 s 41
+1994 c 632 art 3 s 41 ; 2014 c 308 art 9 s 5
 
 ## 16D.08 COLLECTION DUTIES AND POWERS.
 
@@ -254,11 +254,11 @@ All duties and authority of the case reviewer under subdivisions 1 and 2 are tra
 
 ### Subdivision 1. Imposition.
 
-As determined by the commissioner of management and budget, collection costs shall be added to the debts referred to the commissioner or private collection agency for collection. Collection costs are collectible by the commissioner or private agency from the debtor at the same time and in the same manner as the referred debt. The referring agency shall advise the debtor of collection costs under this section and the debtor's right to cancellation of collection costs under subdivision 3 at the time the agency sends notice to the debtor under section 16D.07 . If the commissioner or private agency collects an amount less than the total due, the payment is applied proportionally to collection costs and the underlying debt unless the commissioner of management and budget has waived this requirement for certain categories of debt pursuant to the department's internal guidelines. Collection costs collected by the commissioner under this subdivision or retained under subdivision 6 shall be deposited in the general fund as nondedicated receipts. Collection costs collected by private agencies are appropriated to the referring agency to pay the collection fees charged by the private agency. Collections of collection costs in excess of collection agency fees must be deposited in the general fund as nondedicated receipts.
+As determined by the commissioner of revenue, collection costs shall be added to the debts referred to the commissioner or private collection agency for collection. Collection costs are collectible by the commissioner or private agency from the debtor at the same time and in the same manner as the referred debt. If the commissioner or private agency collects an amount less than the total due, the payment is applied proportionally to collection costs and the underlying debt unless the commissioner has waived this requirement for certain categories of debt pursuant to the department's internal guidelines. Collection costs collected by the commissioner under this subdivision or retained under subdivision 6 shall be deposited in the general fund as nondedicated receipts. Collections of collection costs in excess of collection agency fees must be deposited in the general fund as nondedicated receipts.
 
-### Subd. 2. Computation.
+### Subd. 2.
 
-At the time a debt is referred, the amount of collection costs is equal to 17 percent of the debt. If, after referral of a debt to a private collection agency, the debtor requests cancellation of collection costs under subdivision 3, the debt must be returned to the commissioner for resolution of the request.
+[Repealed, 2014 c 308 art 9 s 94 ]
 
 ### Subd. 3. Cancellation.
 
@@ -266,7 +266,7 @@ Collection costs imposed under subdivision 1 shall be canceled and subtracted fr
 
 (1) the debtor's household income as defined in section 290A.03, subdivision 5 , excluding the exemption subtractions in subdivision 3, paragraph (3) of that section, for the 12 months preceding the date of referral is less than twice the annual federal poverty guideline under United States Code, title 42, section 9902, subsection (2);
 
-(2) within 60 days after the first contact with the debtor by the enterprise or collection agency, the debtor establishes reasonable cause for the failure to pay the debt prior to referral of the debt to the enterprise;
+(2) within 60 days after the first contact with the debtor by the commissioner or collection agency, the debtor establishes reasonable cause for the failure to pay the debt prior to referral of the debt to the commissioner;
 
 (3) a good faith dispute as to the legitimacy or the amount of the debt is made, and payment is remitted or a payment agreement is entered into within 30 days after resolution of the dispute;
 
@@ -288,11 +288,11 @@ If collection costs are canceled under subdivision 3, an amount equal to the cos
 
 ### Subd. 7. Adjustment of rate.
 
-By June 1 of each year, the commissioner shall determine the rate of collection costs for debts referred to the enterprise during the next fiscal year. The rate is a percentage of the debts in an amount that most nearly equals the costs of the enterprise necessary to process and collect referred debts under this chapter. In no event shall the rate of the collection costs exceed 25 percent of the debt. Determination of the rate of collection costs under this section is not subject to the fee setting requirements of section 16A.1283 .
+By June 1 of each year, the commissioner shall determine the rate of collection costs for debts referred to the commissioner during the next fiscal year. The rate is a percentage of the debts in an amount that most nearly equals the costs of the commissioner necessary to process and collect referred debts under this chapter. In no event shall the rate of the collection costs exceed 25 percent of the debt. Determination of the rate of collection costs under this section is not subject to the fee setting requirements of section 16A.1283 .
 
 ### History:
 
-1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109 ; 2010 c 382 s 9
+1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109 ; 2010 c 382 s 9 ; 2014 c 308 art 9 s 6 -8
 
 ## 16D.12 PAYMENT OF COLLECTION AGENCY FEES.
 
