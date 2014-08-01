@@ -548,7 +548,7 @@ The cost of administering this chapter, including the cost of inspection, must b
 
 ## 31A.31 CITATION.
 
-This chapter may be cited as the Minnesota Meat and Poultry Inspection Act.
+This chapter may be cited as the "Minnesota Meat and Poultry Inspection Act."
 
 ### History:
 
