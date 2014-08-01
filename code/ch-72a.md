@@ -144,7 +144,7 @@ REGULATION OF TRADE PRACTICES
 
 72A.325 | INSURANCE FOR FUNERAL OR BURIAL EXPENSE; FREEDOM OF CHOICE.
 
-72A.327 | HEALTH CLAIMS; RIGHTS OF APPEAL.
+72A.327 | [Repealed, 2014 c 310 s 11 ]
 
 UNAUTHORIZED INSURERS FALSE ADVERTISING PROCESS
 
@@ -216,7 +216,7 @@ CANCELLATION OF POLICIES
 
 72A.52 | NOTICE REQUIREMENTS.
 
-72A.53 | VENDING MACHINE SALES.
+72A.53 | [Repealed, 2014 c 222 art 2 s 41 ]
 
 72A.001 MS 2006 [Renumbered 15.001 ]
 
@@ -1474,9 +1474,9 @@ An insurance producer or, where no insurance producer is involved, the responsib
 
 (1) make a record of any recommendation subject to subdivision 1;
 
-(2) obtain a consumer signed statement documenting a consumer's refusal to provide suitability information, if any; and
+(2) obtain a consumer-signed statement documenting a consumer's refusal to provide suitability information, if any; and
 
-(3) obtain a customer signed statement acknowledging that an annuity transaction is not recommended if a customer decides to enter into an annuity transaction that is not based on the insurance producer's or insurer's recommendation.
+(3) obtain a consumer-signed statement acknowledging that an annuity transaction is not recommended if a consumer decides to enter into an annuity transaction that is not based on the insurance producer's or insurer's recommendation.
 
 ### Subd. 6. Supervision system.
 
@@ -1538,7 +1538,7 @@ An insurance producer or insurer shall not dissuade, or attempt to dissuade, a c
 
 ### History:
 
-2013 c 54 s 3
+2013 c 54 s 3 ; 2014 c 275 art 1 s 12
 
 ## 72A.2033 INSURANCE PRODUCER TRAINING.
 
@@ -1876,25 +1876,7 @@ Nothing in this section constitutes a waiver or exception to the requirements of
 
 1981 c 129 s 1 ; 1987 c 233 s 1 ; 1999 c 100 s 1
 
-## 72A.327 HEALTH CLAIMS; RIGHTS OF APPEAL.
-
-(a) An insured whose claim for medical benefits under chapter 65B is denied because the treatment or services for which the claim is made is claimed to be experimental, investigative, not medically necessary, or otherwise not generally accepted by licensed health care providers and for which the insured has financial responsibility in excess of applicable co-payments and deductibles may appeal the denial to the commissioner.
-
-(b) This section does not apply to claims for health benefits which have been arbitrated under section 65B.525, subdivision 1 .
-
-(c) A three-member panel shall review the denial of the claim and report to the commissioner. The commissioner shall establish a list of qualified individuals who are eligible to serve on the panel. In establishing the list, the commissioner shall consult with representatives of the contributing members as defined in section 65B.01, subdivision 2 , and professional societies. Each panel must include: one person with medical expertise as identified by the contributing members; one person with medical expertise as identified by the professional societies; and one public member. The commissioner, upon initiation of an arbitration, shall select from each list three potential arbitrators and shall notify the issuer and the claimant of the selection. Each party shall strike one of the potential arbitrators and an arbitrator shall be selected by the commissioner from the remaining names of potential arbitrators if more than one potential arbitrator is left. In the event of multiparty arbitration, the commissioner may increase the number of potential arbitrators and divide the strikes so as to afford an equal number of strikes to each adverse interest. If the selected arbitrator is unable or unwilling to serve for any reason, the commissioner may appoint an arbitrator, which will be subject to challenge only for cause. The party that denied the coverage has the burden of proving that the services or treatment are experimental, investigative, not medically necessary, or not generally accepted by licensed health care professionals. In determining whether the burden has been met, the panel may consider expert testimony, medical literature, and any other relevant sources. If the party fails to sustain its burden, the commissioner may order the immediate payment of the claim. All proceedings of the panel and any documents received or developed by the review process are nonpublic.
-
-(d) A person aggrieved by an order under this section may appeal the order. The appeal shall be pursuant to section 65B.525 where appropriate, or to the district court for a trial de novo, in all other cases. In nonemergency situations, if the insurer has an internal grievance or appeal process, the insured must exhaust that process before the external appeal. In no event shall the internal grievance process exceed the time limits described in section 72A.201, subdivision 4a .
-
-(e) If prior authorization is required before services or treatment can be rendered, an appeal of the denial of prior authorization may be made as provided in this section.
-
-(f) The commissioner shall adopt procedural rules for the conduct of appeals.
-
-(g) The permanent rulemaking authority granted in this section is effective June 2, 1989, regardless of the actual effective date of January 1, 1990.
-
-### History:
-
-1989 c 330 s 34
+72A.327 [Repealed, 2014 c 310 s 11 ]
 
 ## UNAUTHORIZED INSURERS FALSE ADVERTISING PROCESS
 
@@ -2604,7 +2586,7 @@ An insurer, insurance agent, or insurance-support organization must not disclose
 
 ### Subd. 2. Prevention of fraud.
 
-Personal or privileged information may be disclosed without a written authorization to another person if the information is limited to that which is reasonably necessary to detect or prevent criminal activity, fraud, material misrepresentation, or material nondisclosure in connection with an insurance transaction, and that person agrees not to disclose the information further without the individual written authorization unless the further disclosure is otherwise permitted by this section if made by an insurer, insurance agent, or insurance-support organization.
+Personal or privileged information may be disclosed without a written authorization to another person if the information is limited to that which is reasonably necessary to detect or prevent criminal activity, fraud, material misrepresentation, or material nondisclosure in connection with an insurance transaction, and that person agrees not to disclose the information further without the individual written authorization unless the further disclosure is otherwise permitted by this section if made by an insurer, insurance agent, or insurance-support organization. Any insurer, insurance agent, or insurance-support organization making such a disclosure is immune from liability under section 60A.952, subdivision 3 .
 
 ### Subd. 3. Health care institutions and professionals.
 
@@ -2666,7 +2648,7 @@ Whenever an insurer, insurance agent, or insurance-support organization disclose
 
 ### History:
 
-1989 c 316 s 14 ; 1990 c 467 s 3 ,4; 2011 c 52 s 6
+1989 c 316 s 14 ; 1990 c 467 s 3 ,4; 2011 c 52 s 6 ; 2014 c 310 s 9
 
 ## 72A.503 PRIVATE REMEDIES.
 
@@ -2750,10 +2732,4 @@ If a policy or contract of insurance covered by this section is sold without com
 
 1977 c 178 s 2 ; 1980 c 354 s 2 ; 1986 c 444 ; 2007 c 104 s 19 ; 2008 c 344 s 48
 
-## 72A.53 VENDING MACHINE SALES.
-
-Sections 72A.51 and 72A.52 shall not apply to insurance sold pursuant to section 60A.18 .
-
-### History:
-
-1977 c 178 s 3
+72A.53 [Repealed, 2014 c 222 art 2 s 41 ]
