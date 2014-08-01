@@ -642,11 +642,11 @@ In approving the premium rates as required in sections 62A.65, subdivision 3 ; a
 
 (c) The association shall offer health maintenance organization contracts in those areas of the state where a health maintenance organization has agreed to make the coverage available and has been selected as a writing carrier.
 
-(d) Notwithstanding the provisions of section 62E.06 and unless those charges are billed by a provider that is part of the association's preferred provider network, the state plan shall exclude coverage of services of a private duty nurse other than on an inpatient basis and any charges for treatment in a hospital or other inpatient facility located outside of the state of Minnesota in which the covered person is receiving treatment for a mental or nervous disorder, unless similar treatment for the mental or nervous disorder is medically necessary, unavailable in Minnesota and provided upon referral by a licensed Minnesota medical practitioner.
+(d) Notwithstanding the provisions of section 62E.06 and unless those charges are billed by a provider that is part of the association's preferred provider network, the state plan shall exclude coverage of services of a home care nurse other than on an inpatient basis and any charges for treatment in a hospital or other inpatient facility located outside of the state of Minnesota in which the covered person is receiving treatment for a mental or nervous disorder, unless similar treatment for the mental or nervous disorder is medically necessary, unavailable in Minnesota and provided upon referral by a licensed Minnesota medical practitioner.
 
 ### History:
 
-1976 c 296 art 1 s 12 ; 1980 c 565 s 1 ; 1Sp1985 c 10 s 64 ; 1991 c 165 s 6 ; 1992 c 554 art 1 s 16 ; 1992 c 564 art 4 s 12 ; 1995 c 96 s 1 ; 1995 c 258 s 41 ; 1998 c 293 s 2 ; 1999 c 130 s 1 ; 2000 c 398 s 5 ; 2003 c 109 s 4 ; 2004 c 268 s 4 ; 2005 c 17 art 1 s 14 ; 2005 c 132 s 13 ; 2007 c 104 s 16 ; 2010 c 363 s 2
+1976 c 296 art 1 s 12 ; 1980 c 565 s 1 ; 1Sp1985 c 10 s 64 ; 1991 c 165 s 6 ; 1992 c 554 art 1 s 16 ; 1992 c 564 art 4 s 12 ; 1995 c 96 s 1 ; 1995 c 258 s 41 ; 1998 c 293 s 2 ; 1999 c 130 s 1 ; 2000 c 398 s 5 ; 2003 c 109 s 4 ; 2004 c 268 s 4 ; 2005 c 17 art 1 s 14 ; 2005 c 132 s 13 ; 2007 c 104 s 16 ; 2010 c 363 s 2 ; 2014 c 291 art 9 s 5
 
 ## 62E.13 ADMINISTRATION OF PLAN.
 
