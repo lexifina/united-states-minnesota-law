@@ -590,11 +590,11 @@ Any policy of automobile insurance, as defined in section 65B.14, subdivision 2 
 
 ## 65B.135 LIMOUSINE INSURANCE.
 
-An insurer who provides insurance for limousines, defined in section 168.002, subdivision 15 , shall provide insurance in a minimum aggregate amount of $300,000 per accident for each limousine covered.
+An insurer who provides insurance for limousines, defined in section 168.002, subdivision 15 , shall provide insurance in a minimum aggregate amount of $1,500,000 per accident for each limousine covered. The insurance coverage may be provided by combining an underlying liability policy with an excess or umbrella policy as long as the minimum aggregate amount is met.
 
 ### History:
 
-1989 c 318 s 3
+1989 c 318 s 3 ; 2014 c 175 s 1
 
 ## 65B.136 MINORS.
 
@@ -1020,7 +1020,13 @@ Except where otherwise indicated, "commissioner" means the commissioner of comme
 
 (1) medical, surgical, x-ray, optical, dental, chiropractic, and rehabilitative services, including prosthetic devices;
 
-(2) prescription drugs;
+(2) prescription drugs, provided that:
+
+(i) prescription drugs filled and dispensed outside of a licensed pharmacy shall be billed at the average wholesale price (AWP), or its equivalent, for that drug on that date as published in Medispan, Redbook, or Gold Standard Drug Database, as identified by its National Drug Code, plus a dispensing fee of $4.18;
+
+(ii) if a prescription drug has been repackaged, the average wholesale price used to determine the maximum reimbursement shall be the average wholesale price for the underlying drug product, as identified by its National Drug Code from the original labeler; and
+
+(iii) compound drugs shall be billed by listing each drug and its National Drug Code number included in the compound and calculating the charge for each drug separately. Reimbursement shall be based on the sum of the fee for each ingredient for which there is an assigned National Drug Code number plus a single dispensing fee of $4.18. Compound drugs shall not be dispensed without first obtaining preauthorization from the reparation obligor;
 
 (3) ambulance and all other transportation expenses incurred in traveling to receive other covered medical expense benefits;
 
@@ -1038,15 +1044,17 @@ Except where otherwise indicated, "commissioner" means the commissioner of comme
 
 ### Subd. 3. Disability and income loss benefits.
 
-Disability and income loss benefits shall provide compensation for 85 percent of the injured person's loss of present and future gross income from inability to work proximately caused by the nonfatal injury subject to a maximum of $250 per week. Loss of income includes the costs incurred by a self-employed person to hire substitute employees to perform tasks which are necessary to maintain the income of the injured person, which are normally performed by the injured person, and which cannot be performed because of the injury.
+(a) Disability and income loss benefits shall provide compensation for 85 percent of the injured person's loss of present and future gross income from inability to work proximately caused by the nonfatal injury subject to a maximum of $500 per week. Loss of income includes the costs incurred by a self-employed person to hire substitute employees to perform tasks which are necessary to maintain the income of the injured person, which are normally performed by the injured person, and which cannot be performed because of the injury.
 
-If the injured person is unemployed at the time of injury and is receiving or is eligible to receive unemployment benefits under chapter 268, but the injured person loses eligibility for those benefits because of inability to work caused by the injury, disability and income loss benefits shall provide compensation for the lost benefits in an amount equal to the unemployment benefits which otherwise would have been payable, subject to a maximum of $250 per week.
+(b) If the injured person is unemployed at the time of injury and is receiving or is eligible to receive unemployment benefits under chapter 268, but the injured person loses eligibility for those benefits because of inability to work caused by the injury, disability and income loss benefits shall provide compensation for the lost benefits in an amount equal to the unemployment benefits which otherwise would have been payable, subject to a maximum of $500 per week.
 
-Compensation under this subdivision shall be reduced by any income from substitute work actually performed by the injured person or by income the injured person would have earned in available appropriate substitute work which the injured person was capable of performing but unreasonably failed to undertake.
+(c) Compensation under this subdivision shall be reduced by any income from substitute work actually performed by the injured person or by income the injured person would have earned in available appropriate substitute work which the injured person was capable of performing but unreasonably failed to undertake.
 
-For the purposes of this section "inability to work" means disability which prevents the injured person from engaging in any substantial gainful occupation or employment on a regular basis, for wage or profit, for which the injured person is or may by training become reasonably qualified. If the injured person returns to employment and is unable by reason of the injury to work continuously, compensation for lost income shall be reduced by the income received while the injured person is actually able to work. The weekly maximums may not be prorated to arrive at a daily maximum, even if the injured person does not incur loss of income for a full week.
+(d) For the purposes of this section "inability to work" means disability which prevents the injured person from engaging in any substantial gainful occupation or employment on a regular basis, for wage or profit, for which the injured person is or may by training become reasonably qualified. If the injured person returns to employment and is unable by reason of the injury to work continuously, compensation for lost income shall be reduced by the income received while the injured person is actually able to work. The weekly maximums may not be prorated to arrive at a daily maximum, even if the injured person does not incur loss of income for a full week.
 
-For the purposes of this section, an injured person who is "unable by reason of the injury to work continuously" includes, but is not limited to, a person who misses time from work, including reasonable travel time, and loses income, vacation, or sick leave benefits, to obtain medical treatment for an injury arising out of the maintenance or use of a motor vehicle.
+(e) For the purposes of this section, an injured person who is "unable by reason of the injury to work continuously" includes, but is not limited to, a person who misses time from work, including reasonable travel time, and loses income, vacation, or sick leave benefits, to obtain medical treatment for an injury arising out of the maintenance or use of a motor vehicle.
+
+[See Note.]
 
 ### Subd. 3a. Disability and income loss benefits election; senior citizens.
 
@@ -1054,7 +1062,9 @@ A plan of reparation security issued to or renewed with a person who has attaine
 
 ### Subd. 4. Funeral and burial expenses.
 
-Funeral and burial benefits shall be reasonable expenses not in excess of $2,000, including expenses for cremation or delivery under the Darlene Luther Revised Uniform Anatomical Gift Act, chapter 525A.
+Funeral and burial benefits shall be reasonable expenses not in excess of $5,000, including expenses for cremation or delivery under the Darlene Luther Revised Uniform Anatomical Gift Act, chapter 525A.
+
+[See Note.]
 
 ### Subd. 5. Replacement service and loss.
 
@@ -1062,11 +1072,13 @@ Replacement service loss benefits shall reimburse all expenses reasonably incurr
 
 ### Subd. 6. Survivors economic loss benefits.
 
-Survivors economic loss benefits, in the event of death occurring within one year of the date of the accident, caused by and arising out of injuries received in the accident, are subject to a maximum of $200 per week and shall cover loss accruing after decedent's death of contributions of money or tangible things of economic value, not including services, that surviving dependents would have received from the decedent for their support during their dependency had the decedent not suffered the injury causing death.
+Survivors economic loss benefits, in the event of death occurring within one year of the date of the accident, caused by and arising out of injuries received in the accident, are subject to a maximum of $500 per week and shall cover loss accruing after decedent's death of contributions of money or tangible things of economic value, not including services, that surviving dependents would have received from the decedent for their support during their dependency had the decedent not suffered the injury causing death.
 
-For the purposes of definition under sections 65B.41 to 65B.71 , the following described persons shall be presumed to be dependents of a deceased person: (a) a wife is dependent on a husband with whom she lives at the time of his death; (b) a husband is dependent on a wife with whom he lives at the time of her death; (c) any child while under the age of 18 years, or while over that age but physically or mentally incapacitated from earning, is dependent on the parent with whom the child is living or from whom the child is receiving support regularly at the time of the death of such parent. Questions of the existence and the extent of dependency shall be questions of fact, considering the support regularly received from the deceased.
+For the purposes of definition under sections 65B.41 to 65B.71 , the following described persons shall be presumed to be dependents of a deceased person: (a) a wife is dependent on a husband with whom she lives at the time of his death; (b) a husband is dependent on a wife with whom he lives at the time of her death; (c) any child while under the age of 18 years, or while over that age but physically or mentally incapacitated from earning, is dependent on the parent with whom the child is living or from whom the child is receiving support regularly at the time of the death of such parent; or (d) an actual dependent who lives with the decedent at the time of the decedent's death. Questions of the existence and the extent of dependency shall be questions of fact, considering the support regularly received from the deceased.
 
 Payments shall be made to the dependent, except that benefits to a dependent who is a child or an incapacitated person may be paid to the dependent's surviving parent or guardian. Payments shall be terminated whenever the recipient ceases to maintain a status which if the decedent were alive would be that of dependency.
+
+[See Note.]
 
 ### Subd. 7. Survivors replacement services loss.
 
@@ -1078,7 +1090,9 @@ Survivors replacement services loss benefits shall reimburse expenses reasonably
 
 ### History:
 
-1974 c 408 s 4 ; 1975 c 18 s 3 -6; 1976 c 2 s 42 ; 1977 c 266 s 1 ; 1978 c 674 s 57 ; 1979 c 221 s 1 ,2; 1983 c 345 s 1 ; 1984 c 602 s 5 ; 1985 c 168 s 6 ,7; 1Sp1985 c 10 s 67 ; 1986 c 444 ; 1989 c 260 s 14 ; 1991 c 202 s 1 ; 1997 c 66 s 80 ; 1999 c 107 s 66 ; 1999 c 134 s 1 ; 1999 c 177 s 67 ; 1987 c 337 s 107 ; 2001 c 124 s 1 ,2; 2002 c 274 s 1 ; 2006 c 255 s 57
+1974 c 408 s 4 ; 1975 c 18 s 3 -6; 1976 c 2 s 42 ; 1977 c 266 s 1 ; 1978 c 674 s 57 ; 1979 c 221 s 1 ,2; 1983 c 345 s 1 ; 1984 c 602 s 5 ; 1985 c 168 s 6 ,7; 1Sp1985 c 10 s 67 ; 1986 c 444 ; 1989 c 260 s 14 ; 1991 c 202 s 1 ; 1997 c 66 s 80 ; 1999 c 107 s 66 ; 1999 c 134 s 1 ; 1999 c 177 s 67 ; 1987 c 337 s 107 ; 2001 c 124 s 1 ,2; 2002 c 274 s 1 ; 2006 c 255 s 57 ; 2014 c 310 s 3 -6
+
+NOTE: The amendments to subdivisions 3, 4, and 6 by Laws 2014, chapter 310, sections 4 to 6, are effective January 1, 2015. Laws 2014, chapter 310, sections 4 to 6, the effective dates.
 
 ## 65B.45 REHABILITATION TREATMENT AND OCCUPATIONAL TRAINING.
 
@@ -1350,7 +1364,7 @@ A vehicle is not rented for the purposes of this subdivision if the rate for the
 
 (f) When a motor vehicle is rented in this state, there must be attached to the rental contract a separate form containing a written notice in at least 10-point bold type, if printed, or in capital letters, if typewritten, which states:
 
-Under Minnesota law, a personal automobile insurance policy must: (1) cover the rental of this motor vehicle against damage to the vehicle and against loss of use of the vehicle; and (2) extend the policy's basic economic loss benefits, residual liability insurance, and uninsured and underinsured motorist coverages to the operation or use of a rented motor vehicle. Therefore, purchase of any collision damage waiver or similar insurance affected in this rental contract is not necessary. In addition, purchase of any additional liability insurance is not necessary if your policy was issued in Minnesota unless you wish to have coverage for liability that exceeds the amount specified in your personal automobile insurance policy.
+"Under Minnesota law, a personal automobile insurance policy must: (1) cover the rental of this motor vehicle against damage to the vehicle and against loss of use of the vehicle; and (2) extend the policy's basic economic loss benefits, residual liability insurance, and uninsured and underinsured motorist coverages to the operation or use of a rented motor vehicle. Therefore, purchase of any collision damage waiver or similar insurance affected in this rental contract is not necessary. In addition, purchase of any additional liability insurance is not necessary if your policy was issued in Minnesota unless you wish to have coverage for liability that exceeds the amount specified in your personal automobile insurance policy."
 
 No collision damage waiver or other insurance offered as part of or in conjunction with a rental of a motor vehicle may be sold unless the person renting the vehicle provides a written acknowledgment that the above consumer protection notice has been read and understood.
 
@@ -1462,7 +1476,7 @@ Nothing in this section shall impair or limit tort liability or limit the damage
 
 ### Subdivision 1. Mandatory submission to binding arbitration.
 
-Except as otherwise provided in section 72A.327 , the Supreme Court and the several courts of general trial jurisdiction of this state shall by rules of court or other constitutionally allowable device, provide for the mandatory submission to binding arbitration of all cases at issue where the claim at the commencement of arbitration is in an amount of $10,000 or less against any insured's reparation obligor for no-fault benefits or comprehensive or collision damage coverage.
+The Supreme Court and the several courts of general trial jurisdiction of this state shall by rules of court or other constitutionally allowable device, provide for the mandatory submission to binding arbitration of all cases at issue where the claim at the commencement of arbitration is in an amount of $10,000 or less against any insured's reparation obligor for no-fault benefits or comprehensive or collision damage coverage.
 
 ### Subd. 2. Agreement of reference.
 
@@ -1470,7 +1484,7 @@ The rules of court may provide that cases which are not at issue, whether or not
 
 ### History:
 
-1975 c 160 s 2 ; 1978 c 674 s 57 ; 1985 c 168 s 13 ; 1987 c 337 s 108 ; 1989 c 260 s 16 ; 1989 c 330 s 26 ; 1991 c 321 s 1
+1975 c 160 s 2 ; 1978 c 674 s 57 ; 1985 c 168 s 13 ; 1987 c 337 s 108 ; 1989 c 260 s 16 ; 1989 c 330 s 26 ; 1991 c 321 s 1 ; 2014 c 310 s 7
 
 ## 65B.53 INDEMNITY; ARBITRATION BETWEEN OBLIGORS; SUBROGATION.
 
@@ -1612,11 +1626,15 @@ Any person receiving benefits under sections 65B.41 to 65B.71 shall participate 
 
 ## 65B.57 ECONOMIC LOSS BENEFITS; EXEMPTIONS FROM LEGAL ATTACHMENT.
 
-All economic loss benefits provided by sections 65B.41 to 65B.71 , whether paid or payable to any claimant shall not be subject to garnishment, sequestration, attachment or execution, or any other legal process which would deny their receipt and use by that person; provided, however, that this section shall not apply to any person who has provided treatment or services, as described in section 65B.44, subdivision 2 , to the victim of a motor vehicle accident.
+(a) All economic loss benefits provided by sections 65B.41 to 65B.71 , whether paid or payable to any claimant shall not be subject to garnishment, sequestration, attachment or execution, or any other legal process which would deny their receipt and use by that person.
+
+(b) This section shall not apply to any person who has provided treatment or services, as described in section 65B.44, subdivision 2 , to the victim of a motor vehicle accident.
+
+(c) Economic loss benefits paid or payable to any claimant, person, or entity who has provided treatment or services under sections 65B.41 to 65B.71 shall not be subject to any legal interest in the payment, whether by contract, lien, or other legal process before a denial of benefits by a reparations obligor.
 
 ### History:
 
-1974 c 408 s 17 ; 1978 c 674 s 57
+1974 c 408 s 17 ; 1978 c 674 s 57 ; 2014 c 310 s 8
 
 ## 65B.58 CONVERTED MOTOR VEHICLES.
 
@@ -1940,6 +1958,10 @@ By January 15 of each year, the commissioner shall report to the governor and th
 
 An Automobile Theft Prevention Advisory Board is established to advise the commissioner on the distribution of grants under this section. The board must consist of seven members appointed by the commissioner and must include representatives of law enforcement, prosecuting agencies, automobile insurers, and the public. The commissioner must annually select a chair from among its members.
 
+[See Note.]
+
 ### History:
 
-2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2
+2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4
+
+NOTE: The Automobile Theft Prevention Advisory Board under section 65B.84, subdivision 4, did not expire on June 30, 2009. Actions taken by that group and public funds spent on behalf of the group are valid. Laws 2014, chapter 286, article 5, section 4.
