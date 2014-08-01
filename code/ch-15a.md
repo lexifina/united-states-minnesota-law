@@ -32,6 +32,8 @@ Section | Headnote
 
 15A.082 | COMPENSATION COUNCIL.
 
+15A.0825 | LEGISLATIVE SALARY COUNCIL.
+
 15A.083 | SALARIES FOR POSITIONS IN THE JUDICIAL BRANCH.
 
 15A.084 | [Repealed, 1974 c 511 s 16 ]
@@ -262,7 +264,7 @@ The salary for a position in this subdivision may not exceed 25 percent of the s
 
 Chair, Metropolitan Airports Commission.
 
-### Subd. 5. Appointing authorities to recommend certain salaries.
+### Subd. 5. Determining individual salaries.
 
 (a) When the governor is the appointing authority, the governor must establish salaries within the salary limits for the positions listed in subdivisions 2 to 4. Before establishing a salary, the governor must consult with the commissioner of management and budget concerning the salary. In establishing the salary, the governor shall consider the criteria established in section 43A.18, subdivision 8 , and the performance of individual incumbents. The performance evaluation must include a review of an incumbent's progress toward attainment of affirmative action goals. The governor shall establish an objective system for quantifying knowledge, abilities, duties, responsibilities, and accountabilities, and in determining recommendations rate each position by this system.
 
@@ -280,17 +282,17 @@ Before the appointing authority's recommended salaries take effect, the recommen
 
 (e) The salary of a newly appointed head of an agency or chair of a metropolitan agency listed in subdivisions 2 to 4 who is appointed by someone other than the governor, may be increased or decreased by the appointing authority from the salary previously set for that position within 30 days of the new appointment after consultation with the commissioner. If the appointing authority increases a salary under this paragraph, the appointing authority shall submit the new salary to the Legislative Coordinating Commission and the full legislature for approval, modification, or rejection under section 3.855, subdivisions 2 and 3 .
 
+(f) Within 30 days of approving a change in a salary for a position in subdivisions 2 to 4, the governor must inform the Legislative Coordinating Commission of the change in salary and its effective date.
+
 ### History:
 
-2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5
-
-NOTE: The amendment to subdivision 3 by Laws 2012, chapter 249, section 1, is effective July 1, 2013. Laws 2012, chapter 249, section 12.
+2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1
 
 ## 15A.082 COMPENSATION COUNCIL.
 
 ### Subdivision 1. Creation.
 
-A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, members of the legislature, justices of the Supreme Court, judges of the Court of Appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
+A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, justices of the Supreme Court, judges of the Court of Appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
 
 [See Note.]
 
@@ -302,7 +304,7 @@ The Compensation Council consists of 16 members: two members appointed by the sp
 
 ### Subd. 3. Submission of recommendations.
 
-(a) By March 15 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, legislators, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for legislators, judges, and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected. The salary recommendations for legislators are subject to additional terms that may be adopted according to section 3.099 , subdivisions 1 and 3.
+(a) By April 15 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
 
 (b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor.
 
@@ -310,7 +312,7 @@ The Compensation Council consists of 16 members: two members appointed by the sp
 
 ### Subd. 4. Criteria.
 
-In making compensation recommendations, the council shall consider the amount of compensation paid in government service and the private sector to persons with similar qualifications, the amount of compensation needed to attract and retain experienced and competent persons, and the ability of the state to pay the recommended compensation. In making recommendations for legislative compensation, the council shall also consider the average length of a legislative session, the amount of work required of legislators during interim periods, and opportunities to earn income from other sources without neglecting legislative duties.
+In making compensation recommendations, the council shall consider the amount of compensation paid in government service and the private sector to persons with similar qualifications, the amount of compensation needed to attract and retain experienced and competent persons, and the ability of the state to pay the recommended compensation.
 
 ### Subd. 4a. Constitutional officers.
 
@@ -326,9 +328,9 @@ Each Compensation Council shall expire upon submission of the recommendations re
 
 ### History:
 
-1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8
+1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6
 
-NOTE: Subdivisions 1, 2, and 3 were also amended by Laws 2013, chapter 124, sections 3, 4, and 5, effective January 1, 2017, if the constitutional amendment in Laws 2013, chapter 124, section 1, is adopted by the people at the 2016 general election. Laws 2013, chapter 124, section 6.
+NOTE: Subdivisions 1, 2, and 3 were also amended by Laws 2013, chapter 124, sections 3, 4, and 5, effective January 1, 2017, if the constitutional amendment in Laws 2013, chapter 124, section 1, as amended by Laws 2014, chapter 282, section 2, is adopted by the people at the 2016 general election. Laws 2013, chapter 124, section 6.
 
 If the constitutional amendment is adopted, the text will read as follows:
 
@@ -345,6 +347,76 @@ The Compensation Council consists of 16 members: eight nonjudges appointed by th
 (a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
 
 (b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor."
+
+## 15A.0825 LEGISLATIVE SALARY COUNCIL.
+
+### Subdivision 1. Membership.
+
+(a) The Legislative Salary Council consists of the following members:
+
+(1) one person, who is not a judge, from each congressional district, appointed by the chief justice of the Supreme Court; and
+
+(2) one person from each congressional district, appointed by the governor.
+
+(b) If Minnesota has an odd number of congressional districts, the governor and the chief justice must each appoint an at-large member, in addition to a member from each congressional district.
+
+(c) One-half of the members appointed by the governor and one-half of the members appointed by the chief justice must belong to the political party that has the most members in the legislature. One-half of the members appointed by the governor and one-half of the members appointed by the chief justice must belong to the political party that has the second most members in the legislature.
+
+(d) None of the members of the council may be:
+
+(1) a current or former legislator, or the spouse of a current legislator;
+
+(2) a current or former lobbyist registered under Minnesota law;
+
+(3) a current employee of the legislature;
+
+(4) a current or former judge; or
+
+(5) a current or former governor, lieutenant governor, attorney general, secretary of state, or state auditor.
+
+### Subd. 2. Initial appointment; convening authority; first meeting.
+
+Appointing authorities must make their initial appointments by January 2, 2017. The governor shall designate one member to convene and chair the first meeting of the council. The first meeting must be before January 15, 2017. At its first meeting, the council must elect a chair from among its members. Members that reside in an even-numbered congressional district serve a first term ending January 15, 2019. Members residing in an odd-numbered congressional district serve a first term ending January 15, 2021.
+
+### Subd. 3. Terms.
+
+(a) Except for initial terms and for the first term following redistricting, a term is four years or until new appointments are made after congressional redistricting as provided in subdivision 4. Members may serve no more than two full terms or portions of two consecutive terms.
+
+(b) If a member ceases to reside in the congressional district that the member resided in at the time of appointment as a result of moving or redistricting, the appointing authority who appointed the member must appoint a replacement who resides in the congressional district to serve the unexpired term.
+
+### Subd. 4. Appointments following redistricting.
+
+Appointing authorities shall make appointments within three months after a congressional redistricting plan is adopted. Members that reside in an even-numbered district shall be appointed to a term of two years following redistricting. Members that reside in an odd-numbered district shall be appointed to a term of four years following redistricting.
+
+### Subd. 5. Removal; vacancies.
+
+Members may be removed only for cause, after notice and a hearing, for missing three consecutive meetings, or as a result of redistricting. The chair of the council or a designee shall inform the appointing authority of a member missing three consecutive meetings. After the second consecutively missed meeting and before the next meeting, the chair or a designee shall notify the member in writing that the member may be removed for missing the next meeting. In the case of a vacancy on the council, the appointing authority shall appoint a person to fill the vacancy for the remainder of the unexpired term.
+
+### Subd. 6. Compensation.
+
+Members shall be compensated under section 15.059 , subdivision 3.
+
+### Subd. 7. Duties.
+
+By March 31 of each odd-numbered year, the council must prescribe salaries for legislators to take effect July 1 of that year. In setting salaries, the council must take into account any other legislative compensation provided to the legislators by the state and the most recent budget forecast. The council must submit a report by March 31 of each odd-numbered year with the prescribed salaries to the governor, the majority and minority leaders of the senate and the house of representatives, the chairs of the committees in the senate and the house of representatives with jurisdiction over the legislature's budget, and the chairs of the committees in the senate and house of representatives with jurisdiction over finance. The report must describe the council's rationale for selecting the prescribed salaries.
+
+### Subd. 8. Chair.
+
+The commission shall elect a chair from among its members.
+
+### Subd. 9. Staffing.
+
+The Legislative Coordinating Commission shall provide administrative and support services for the council.
+
+### Subd. 10. No ex parte communications.
+
+Members may not have any communication with a member of the legislature during the period after the first meeting is convened under subdivision 2 and the date the legislator salaries are submitted under subdivision 7.
+
+### History:
+
+2014 c 282 s 1
+
+NOTE: This section, as added by Laws 2014, chapter 282, section 1, is effective upon adoption of the constitutional amendment proposed under Laws 2013, chapter 124, as amended by Laws 2014, chapter 282, sections 2 and 3. Laws 2014, chapter 282, section 1, the effective date.
 
 ## 15A.083 SALARIES FOR POSITIONS IN THE JUDICIAL BRANCH.
 
