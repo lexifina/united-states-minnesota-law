@@ -1,0 +1,6 @@
+# ARTICLE XI. MAINTENANCE
+
+**599.640 . Purpose.** This article is established to ensure that landmarks, historic districts, conservation districts, and nominated properties under interim protection are properly maintained and protected against deterioration. (2001-Or-029, § 1, 3-2-01; 2014-Or-091, § 19, 10-17-2014)
+
+**599.650 . Duty to maintain.** All landmarks, properties in historic districts, properties in conservation districts, nominated properties under interim protection and historic resources shall be kept in a state of maintenance and repair as required by Title 5 of the Minneapolis Code of Ordinances, Building Code, and Title 12 of the Minneapolis Code of Ordinances, Housing, and with all other applicable regulations. (2001-Or-029, § 1, 3-2-01; 2014-Or-091, § 20, 10-17-2014)
+**599.660. Prevention of deterioration.** No person with a legal or equitable interest in a landmark, property in an historic district, property in a conservation district, or nominated property under interim protection, whether occupied or not, shall permit the property to fall into a serious state of disrepair or to remain in a serious state of disrepair so as to materially impair the integrity of the property or historic district. (2001-0r-029, § 1, 3-2-01; 2014-0r-091, § 21, 10-17-2014)
