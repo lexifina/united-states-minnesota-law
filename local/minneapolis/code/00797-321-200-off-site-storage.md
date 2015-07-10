@@ -1,0 +1,3 @@
+# 321.200. Off-site storage.
+
+Upon written request, the police license inspector may approve an off-site locked and secured storage facility. The licensee shall permit inspection of the facility in accordance with section 321.160. All provisions of this article regarding record keeping and reporting apply to the facility and its contents. Property shall be stored in compliance with all provisions of the city code. The licensee must either own the building in which the business is conducted, and any approved off-site storage facility, or have a lease on the business premises. (98-Or-059, § 1, 6-26-98; 2015-Or-054, § 18, 7-10-15)
