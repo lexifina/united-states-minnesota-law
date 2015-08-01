@@ -112,6 +112,8 @@ Section | Headnote
 
 6.48 | EXAMINATION OF COUNTIES; COST, FEES.
 
+6.481 | COUNTY AUDITS.
+
 6.49 | CITIES OF FIRST CLASS.
 
 6.495 | EXAMINATION OF FIRE AND POLICE RELIEF ASSOCIATIONS.
@@ -368,7 +370,45 @@ The county receiving any examination shall pay to the state auditor enterprise f
 
 ### History:
 
-( 3278 ) 1913 c 555 s 5 ; 1931 c 125 s 1 ; 1931 c 246 s 1 ; 1945 c 392 s 1 ; 1949 c 33 s 3 ; 1951 c 57 s 1 ; 1953 c 593 s 2 ; 1955 c 441 s 1 ; 1969 c 1129 art 10 s 2 ; 1973 c 492 s 14 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1989 c 335 art 4 s 2 ; 2001 c 185 s 1 ; 1Sp2003 c 1 art 2 s 4 ; 2013 c 142 art 3 s 11
+( 3278 ) 1913 c 555 s 5 ; 1931 c 125 s 1 ; 1931 c 246 s 1 ; 1945 c 392 s 1 ; 1949 c 33 s 3 ; 1951 c 57 s 1 ; 1953 c 593 s 2 ; 1955 c 441 s 1 ; 1969 c 1129 art 10 s 2 ; 1973 c 492 s 14 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1989 c 335 art 4 s 2 ; 2001 c 185 s 1 ; 1Sp2003 c 1 art 2 s 4 ; 2013 c 142 art 3 s 11 ; 2015 c 77 art 2 s 88 ; 1Sp2015 c 6 s 3
+
+NOTE: This section is repealed effective August 1, 2016. Laws 2015, chapter 77, article 2, section 88; Laws 2015, First Special Session chapter 6, section 3.
+
+## 6.481 COUNTY AUDITS.
+
+### Subdivision 1. Powers and duties.
+
+All the powers and duties conferred and imposed upon the state auditor shall be exercised and performed by the state auditor in respect to the offices, institutions, public property, and improvements of several counties of the state. The state auditor may visit, without previous notice, each county and examine all accounts and records relating to the receipt and disbursement of the public funds and the custody of the public funds and other property. The state auditor shall prescribe and install systems of accounts and financial reports that shall be uniform, so far as practicable, for the same class of offices.
+
+### Subd. 2. Annual audit required.
+
+A county must have an annual financial audit. A county may choose to have the audit performed by the state auditor, or may choose to have the audit performed by a CPA firm meeting the requirements of section 326A.05 . The state auditor or a CPA firm may accept the records and audit of the Department of Human Services instead of examining county human service funds, if the audit of the Department of Human Services has been made within any period covered by the auditor's audit of other county records.
+
+### Subd. 3. CPA firm audit.
+
+A county audit performed by a CPA firm must meet the standards and be in the form required by the state auditor. The state auditor may require additional information from the CPA firm if the state auditor determines that is in the public interest, but the state auditor must accept the audit unless the state auditor determines it does not meet recognized industry auditing standards or is not in the form required by the state auditor. The state auditor may make additional examinations as the auditor determines to be in the public interest.
+
+### Subd. 4. Audit availability; data.
+
+A copy of the annual audit by the state auditor or by a CPA firm must be available for public inspection in the Office of the State Auditor and in the Office of the County Auditor. If an audit is performed by a CPA firm, data relating to the audit are subject to the same data classifications that apply under section 6.715 . A CPA firm conducting a county audit must provide access to data relating to the audit and is liable for unlawful disclosure of the data as if it were a government entity under chapter 13.
+
+### Subd. 5. Reporting.
+
+If an audit conducted by the state auditor or a CPA firm discloses malfeasance, misfeasance, or nonfeasance, the auditor must report this to the county attorney, who shall institute civil and criminal proceedings as the law and the protection of the public interests requires.
+
+### Subd. 6. Payments to state auditor.
+
+A county audited by the state auditor must pay the state auditor for the costs and expenses of the audit. If the state auditor makes additional examinations of a county whose audit is performed by a CPA firm, the county must pay the auditor for the cost of these examinations. Payments must be deposited in the state auditor enterprise fund.
+
+### Subd. 7. Procedures for change of auditor.
+
+A county that plans to change to or from the state auditor and a CPA firm must notify the state auditor of this change by August 1 of an even-numbered year. Upon this notice, the following calendar year will be the first year's records that will be subject to an audit by the new entity. A county that changes to or from the state auditor must have two annual audits done by the new entity.
+
+### History:
+
+2015 c 77 art 2 s 3
+
+NOTE: This section, as added by Laws 2015, chapter 77, article 2, section 3, is effective August 1, 2016. Laws 2015, chapter 77, article 2, section 3, the effective date.
 
 ## 6.49 CITIES OF FIRST CLASS.
 
