@@ -262,6 +262,8 @@ POSSESSION AND TRANSPORTATION OF WILD ANIMALS
 
 97A.552 | [Repealed, 2012 c 277 art 1 s 91 ]
 
+97A.56 | FERAL SWINE.
+
 97A.001 MS 2006 [Renumbered 15.001 ]
 
 ## GENERAL PROVISIONS
@@ -544,11 +546,9 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "Undressed bird" means:
 
-(1) a bird, excluding ducks, with a fully feathered wing intact;
+(1) a bird, including ducks, with a fully feathered wing intact; or
 
-(2) a duck with a fully feathered wing and head attached; or
-
-(3) a pheasant, Hungarian partridge, or wild turkey with one leg and foot intact.
+(2) a pheasant, Hungarian partridge, or wild turkey with one leg and foot intact.
 
 ### Subd. 50. Undressed fish.
 
@@ -576,7 +576,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### History:
 
-1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90
+1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9
 
 ## 97A.021 CONSTRUCTION.
 
@@ -812,7 +812,7 @@ As used in this subdivision, "conviction" includes a plea of guilty or a forfeit
 
 (b) The commissioner shall restrict wildlife feeding within the modified accredited bovine tuberculosis zone proposed by the Board of Animal Health. In addition to any other penalties provided by law, a person who violates wildlife feeding restrictions required under this paragraph may not obtain a hunting license to take a wild animal for two years after the date of conviction.
 
-(c) The commissioner may prevent or control wildlife disease in a species of wild animal in the state by emergency rule adopted under section 84.027, subdivision 13 .
+(c) The commissioner may prevent or control wildlife disease in a species of wild animal in the state by posting restrictions on public access to active disease areas or by emergency rule adopted under section 84.027, subdivision 13 .
 
 ### Subd. 12. Establishing fees.
 
@@ -824,7 +824,7 @@ Notwithstanding section 16A.1283 , the commissioner may, by written order publis
 
 ### History:
 
-1985 c 248 s 70 ; 1986 c 386 art 1 s 8 ; 1989 c 19 s 1 ; 1991 c 259 s 11 ; 1993 c 231 s 5 ,6; 1993 c 269 s 6 ; 1995 c 233 art 2 s 56 ; 1Sp1995 c 1 s 18 ; 1997 c 226 s 15 ; 1Sp2001 c 2 s 104 ; 2003 c 128 art 1 s 49 ; 2005 c 146 s 8 ; 2006 c 281 art 5 s 1 ; 2007 c 57 art 1 s 79 ; 2008 c 274 s 3 ,4; 2008 c 368 art 2 s 11 ; 2009 c 94 art 1 s 89
+1985 c 248 s 70 ; 1986 c 386 art 1 s 8 ; 1989 c 19 s 1 ; 1991 c 259 s 11 ; 1993 c 231 s 5 ,6; 1993 c 269 s 6 ; 1995 c 233 art 2 s 56 ; 1Sp1995 c 1 s 18 ; 1997 c 226 s 15 ; 1Sp2001 c 2 s 104 ; 2003 c 128 art 1 s 49 ; 2005 c 146 s 8 ; 2006 c 281 art 5 s 1 ; 2007 c 57 art 1 s 79 ; 2008 c 274 s 3 ,4; 2008 c 368 art 2 s 11 ; 2009 c 94 art 1 s 89 ; 1Sp2015 c 4 art 5 s 10
 
 ## 97A.0451 AUTHORITY FOR USE OF EMERGENCY RULES PROCEDURE; EXPIRATION OF AUTHORITY.
 
@@ -1054,7 +1054,7 @@ To reduce yearly fluctuations of the game and fish fund balance and to provide i
 
 (f) The Budgetary Oversight Committee may make recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance for outcome goals from expenditures.
 
-(g) The committees authorized under this subdivision are not advisory councils or committees governed by section 15.059 and are not subject to section 15.059 . Committee members appointed by the commissioner may request reimbursement for mileage expenses in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . Committee members must not receive daily compensation for oversight activities. The Fisheries Oversight Committee, the Wildlife Oversight Committee, and the Budgetary Oversight Committee expire June 30, 2015.
+(g) The committees authorized under this subdivision are not advisory councils or committees governed by section 15.059 and are not subject to section 15.059 . Committee members appointed by the commissioner may request reimbursement for mileage expenses in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . Committee members must not receive daily compensation for oversight activities. The Fisheries Oversight Committee, the Wildlife Oversight Committee, and the Budgetary Oversight Committee expire June 30, 2020.
 
 ### Subd. 5. Pelting fees.
 
@@ -1066,7 +1066,7 @@ Except as provided in section 97A.475 , subdivision 4, revenue from the sale of 
 
 ### History:
 
-1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1 ; 2014 c 286 art 8 s 11 ; 2014 c 290 s 15
+1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1 ; 2014 c 286 art 8 s 11 ; 2014 c 290 s 15 ; 1Sp2015 c 4 art 4 s 69
 
 ## 97A.056 OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
 
@@ -1162,13 +1162,15 @@ The senate and house of representatives chairs of the committees with jurisdicti
 
 ### Subd. 8. Revenues.
 
-When a parcel of land that was previously purchased with outdoor heritage funds is transferred to the state, the owner of the land shall disclose to the council and commissioner of natural resources:
+(a) When a parcel of land that was previously purchased with money from the outdoor heritage fund is transferred to the state, the owner of the land shall disclose to the council and commissioner of natural resources:
 
-(1) all revenues generated from activities on the land from the time the land was purchased with outdoor heritage funds until the land was transferred to the state;
+(1) all revenues generated from activities on the land from the time the land was purchased with money from the outdoor heritage fund until the land was transferred to the state;
 
-(2) all holding costs associated with managing the land between the time of purchase with outdoor heritage funds and the time the land was transferred to the state; and
+(2) all holding costs associated with managing the land between the time of purchase with money from the outdoor heritage fund and the time the land was transferred to the state; and
 
 (3) the total net revenues as determined by subtracting the costs described in clause (2) from the revenues described in clause (1).
+
+(b) The owner of the land shall submit the total net revenues determined under paragraph (a), clause (3), to the state no later than 60 days after the land is transferred to the state.
 
 ### Subd. 9. Lands in public domain.
 
@@ -1184,7 +1186,7 @@ The commissioner of natural resources and the Board of Water and Soil Resources 
 
 (b) When practicable, a direct recipient of an appropriation from the outdoor heritage fund shall prominently display on the recipient's Web site home page the legacy logo required under Laws 2009, chapter 172, article 5, section 10, as amended by Laws 2010, chapter 361, article 3, section 5, accompanied by the phrase "Click here for more information." When a person clicks on the legacy logo image, the Web site must direct the person to a Web page that includes both the contact information that a person may use to obtain additional information, as well as a link to the Legislative Coordinating Commission Web site required under section 3.303, subdivision 10 .
 
-(c) Future eligibility for money from the outdoor heritage fund is contingent upon a state agency or other recipient satisfying all applicable requirements in this section, as well as any additional requirements contained in applicable session law.
+(c) Future eligibility for money from the outdoor heritage fund is contingent upon a state agency or other recipient satisfying all applicable requirements in this section, as well as any additional requirements contained in applicable session law. If the Office of the Legislative Auditor, in the course of an audit or investigation, publicly reports that a recipient of money from the outdoor heritage fund has not complied with the laws, rules, or regulations in this section or other laws applicable to the recipient, the recipient must be listed in an annual report to the legislative committees with jurisdiction over the legacy funds. The list must be publicly available. The legislative auditor shall remove a recipient from the list upon determination that the recipient is in compliance. A recipient on the list is not eligible for future funding from the outdoor heritage fund until the recipient demonstrates compliance to the legislative auditor.
 
 ### Subd. 12. Accomplishment plans.
 
@@ -1290,15 +1292,27 @@ The Lessard-Sams Outdoor Heritage Council may approve the continuation of a proj
 
 (c) Except as provided in paragraph (b), lands acquired by fee with money appropriated from the outdoor heritage fund that are held by a nonstate entity must be open to the public taking of fish and game during the open season, unless otherwise prescribed by the commissioner of natural resources.
 
+### Subd. 20. Donations.
+
+A recipient shall not accept a monetary donation or payment from an owner of land that is acquired in fee in whole or in part with an appropriation from the outdoor heritage fund that exceeds the documented expenses that are directly related to and necessary for activities specified in the accomplishment plan approved by the Lessard-Sams Outdoor Heritage Council, unless expressly approved by the Lessard-Sams Outdoor Heritage Council in the accomplishment plan. This subdivision does not apply to donations that are not connected with the acquisition transaction or bargain sales, as defined by Code of Federal Regulations, title 26, section 1.1011-2, provided that the purchase price reimbursed by the state does not exceed the purchase price paid by the recipient.
+
+[See Note.]
+
+### Subd. 21. Haying and grazing.
+
+Lands acquired with money appropriated from the outdoor heritage fund may not be used for emergency haying and grazing in response to federal or state disaster declarations. Conservation grazing under a management plan that is being implemented prior to the emergency declaration may continue.
+
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3
+
+NOTE: Subdivision 20, as added by Laws 2015, First Special Session chapter 2, article 1, section 5, is effective July 1, 2016. Laws 2015, First Special Session chapter 2, article 1, section 5, the effective date.
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
 ### Subdivision 1. Compliance with federal law.
 
-The commissioner shall take any action necessary to comply with the Federal Aid in Wildlife Restoration Act, United States Code, title 16, sections 669 to 669i, and the Federal Aid in Fish Restoration Act, United States Code, title 16, sections 777 to 777k.
+The commissioner shall take any action necessary to comply with the Federal Aid in Wildlife Restoration Act, United States Code, title 16, sections 669 to 669i, and the Federal Aid in Fish Restoration Act, United States Code, title 16, sections 777 to 777k. Notwithstanding section 16E.145 or any other law to the contrary, an appropriation for an information or telecommunications technology project from the game and fish fund, as established in section 97A.055 , must be made to the commissioner. Any assets acquired with or expenditures made from the game and fish fund must remain under control of the commissioner.
 
 ### Subd. 2. Restriction on license revenue.
 
@@ -1306,7 +1320,7 @@ Money accruing to the state from fees charged for hunting and angling licenses s
 
 ### History:
 
-2002 c 376 s 7
+2002 c 376 s 7 ; 1Sp2015 c 4 art 5 s 11
 
 97A.061 [Repealed, 2013 c 143 art 2 s 36 ]
 
@@ -2732,11 +2746,11 @@ Nothing in this section grants an enforcement officer any greater powers than ot
 
 (2) the person is subject to a lawful arrest and is not arrested because it reasonably appears to the enforcement officer that arrest is unnecessary to prevent further criminal conduct and that there is a substantial likelihood that the person will respond to a notice.
 
-(b) The enforcement officer shall prepare, in quadruplicate, a written notice to appear in court. The notice must be in the form and has the effect of a summons and complaint. The notice must contain the name and address of the person charged, the offense, and the time and the place to appear in court. The court must have jurisdiction within the county where the offense is alleged to have been committed.
+(b) The enforcement officer shall prepare a written or electronic notice to appear in court as provided by Rules of Criminal Procedure and section 169.99 . The notice must be in the form and has the effect of a summons and complaint. The notice must contain the name and address of the person charged and the offense. The notice must contain the time and the place to appear in court or must direct the defendant to contact the court or violations bureau to schedule an appearance.
 
 ### Subd. 2. Release after arrest.
 
-A person arrested for a misdemeanor violation of the game and fish laws; chapter 84, 84D, 103E, or 103G; sections 103F.201 to 103F.221 ; or section 103F.601 or 609.68 may obtain release by signing the written notice prepared by the arresting officer promising to appear in court. The officer shall deliver a copy marked "SUMMONS" to the person arrested. The officer must then release the person from custody.
+A person arrested for a misdemeanor violation of the game and fish laws; chapter 84, 84D, 103E, or 103G; sections 103F.201 to 103F.221 ; or section 103F.601 or 609.68 may obtain release by promising to appear in court. The officer shall deliver a notice to the person arrested. The officer must then release the person from custody.
 
 ### Subd. 3. Court appearance.
 
@@ -2744,7 +2758,7 @@ On or before the court appearance date, the enforcement officer must deliver the
 
 ### History:
 
-1986 c 386 art 1 s 35 ; 1987 c 149 art 1 s 17 ,18; 1990 c 391 art 8 s 24 ,25; 1996 c 385 art 2 s 4 ,5
+1986 c 386 art 1 s 35 ; 1987 c 149 art 1 s 17 ,18; 1990 c 391 art 8 s 24 ,25; 1996 c 385 art 2 s 4 ,5; 1Sp2015 c 4 art 5 s 12 ,13
 
 ## 97A.215 INSPECTIONS.
 
@@ -3004,9 +3018,11 @@ A prosecution under the game and fish laws may not be brought more than three ye
 
 [Repealed, 1987 c 149 art 1 s 54 ]
 
-### Subd. 4. Each violation a separate offense.
+### Subd. 4. Each violation a separate offense; prosecution of aggregated offenses.
 
-Each wild animal unlawfully taken, bought, sold, transported, or possessed is a separate offense. If acquitted, a person may not be prosecuted for a similar offense involving another animal in the same incident.
+(a) Except as allowed in paragraph (b), each wild animal unlawfully taken, bought, sold, transported, or possessed is a separate offense. If acquitted, a person may not be prosecuted for a similar offense involving another animal in the same incident.
+
+(b) In any prosecution that involves two or more offenses committed by the same person within six months in two or more counties, the accused may be prosecuted in any county in which one of the offenses was committed for all of the offenses in aggregate.
 
 ### Subd. 5. Joint and several liability.
 
@@ -3022,7 +3038,7 @@ When two or more people intentionally aid, advise, counsel, conspire with, or ac
 
 ### History:
 
-1986 c 386 art 1 s 44 ; 1987 c 149 art 1 s 20 ; 1993 c 231 s 16 ; 2002 c 270 s 3
+1986 c 386 art 1 s 44 ; 1987 c 149 art 1 s 20 ; 1993 c 231 s 16 ; 2002 c 270 s 3 ; 1Sp2015 c 4 art 5 s 14
 
 ## PENALTIES
 
@@ -3402,9 +3418,9 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 ### Subd. 3. Deer license.
 
-(a) Except as provided in paragraphs (b) and (c), a license to take deer by archery, firearms, or muzzleloader issued after the opening of the related archery, firearms, or muzzleloader deer season, respectively, is not valid until the second day after it is issued.
+(a) Except as provided in paragraphs (b) and (c), a license to take deer by archery, firearms, or muzzleloader issued after the opening of the related archery, firearms, or muzzleloader deer season, respectively, is not valid unless it was issued prior to legal shooting hours on the day of its first use.
 
-(b) The commissioner may issue a license to take additional deer under section 97B.301, subdivision 4 , that is valid immediately upon issuance.
+(b) The commissioner may issue a license to take additional deer under section 97B.301, subdivision 4 , that is not valid unless it was issued prior to legal shooting hours on the day the license is first used.
 
 (c) Paragraph (a) does not apply to deer licenses for discharged military personnel under section 97A.465, subdivision 4 .
 
@@ -3414,7 +3430,7 @@ A license to take wild animals that was lawfully obtained continues to be valid 
 
 ### History:
 
-1986 c 386 art 1 s 55 ; 1992 c 462 s 13 ; 1996 c 410 s 25 ; 1997 c 226 s 19 ,20; 1998 c 252 s 1 ; 2000 c 341 s 3 ; 1Sp2001 c 2 s 107 ; 2007 c 57 art 1 s 85 ; 2007 c 131 art 1 s 24 ; 2012 c 277 art 2 s 3 ,4,38
+1986 c 386 art 1 s 55 ; 1992 c 462 s 13 ; 1996 c 410 s 25 ; 1997 c 226 s 19 ,20; 1998 c 252 s 1 ; 2000 c 341 s 3 ; 1Sp2001 c 2 s 107 ; 2007 c 57 art 1 s 85 ; 2007 c 131 art 1 s 24 ; 2012 c 277 art 2 s 3 ,4,38; 1Sp2015 c 4 art 5 s 15
 
 ## 97A.415 LICENSE RESTRICTIONS.
 
@@ -3550,6 +3566,20 @@ A person may not obtain a license to take any wild animal or take wild animals u
 
 (c) The revocation period under paragraphs (a) and (b) doubles if the conviction is for a deer that is a trophy deer scoring higher than 170 using the scoring method established for wildlife restitution values adopted under section 97A.345 .
 
+### Subd. 3a. License revocation after conviction; firearm suppressor.
+
+(a) A person who is convicted of a violation under paragraph (b) and possessed a firearm with a suppressor may not obtain a hunting license or hunt wild animals for five years from the date of conviction.
+
+(b) The revocation under this subdivision applies to convictions of:
+
+(1) trespass as provided in section 97A.315, subdivision 1 , paragraph (b);
+
+(2) hunting game in closed season;
+
+(3) hunting game more than one-half hour before legal shooting hours or more than one-half hour after legal shooting hours; or
+
+(4) using artificial lights to spot, locate, or take wild animals while in possession of a firearm.
+
 ### Subd. 4. Issuance after intoxication or narcotics conviction.
 
 A person convicted of a violation under section 97B.065 , relating to hunting while intoxicated or using narcotics, may not obtain a license to hunt with a firearm or by archery or hunt with a firearm or by archery under a lifetime license, issued under section 97A.473 or 97A.474 , for five years after conviction.
@@ -3580,7 +3610,7 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 ### History:
 
-1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31
+1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3
 
 ## 97A.425 RECORD AND REPORTING REQUIREMENTS FOR DEALERS, TANNERS, AND TAXIDERMISTS.
 
@@ -3738,7 +3768,7 @@ An application for a turkey license must be on a form provided by the commission
 
 ### Subd. 4. Separate selection of eligible licensees.
 
-(a) The commissioner may conduct a separate selection for up to 20 percent of the turkey licenses to be issued for any area. Only persons who are owners or tenants of and who live on at least 40 acres of land in the area, and their family members, are eligible applicants for turkey licenses for the separate selection. The qualifying land may be noncontiguous. Persons who are unsuccessful in a separate selection must be included in the selection for the remaining licenses. Persons who obtain a license in a separate selection must allow public turkey hunting on their land during that turkey season. A license issued under this subdivision is restricted to the permit area where the qualifying land is located.
+(a) The commissioner may conduct a separate selection for up to 20 percent of the turkey licenses to be issued for any area. Only persons who are owners or tenants of and who live on at least 40 acres of land in the permit area, and their family members who live on the qualifying land, are eligible applicants for turkey licenses for the separate selection. The qualifying land may be noncontiguous. Persons who are unsuccessful in a separate selection must be included in the selection for the remaining licenses. Persons who obtain a license in a separate selection must allow public turkey hunting on their land during that turkey season. A license issued under this subdivision is restricted to the permit area where the qualifying land is located.
 
 (b) The commissioner may by rule establish criteria for determining eligible family members under this subdivision.
 
@@ -3748,7 +3778,7 @@ An application for a turkey license must be on a form provided by the commission
 
 ### History:
 
-1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13; 1Sp2011 c 2 art 5 s 30 ; 2012 c 277 art 1 s 34 ; art 2 s 5,38
+1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13; 1Sp2011 c 2 art 5 s 30 ; 2012 c 277 art 1 s 34 ; art 2 s 5,38; 1Sp2015 c 4 art 5 s 16
 
 ## 97A.438 RELEASE OF WILD TURKEYS; PERMIT REQUIRED.
 
@@ -4044,9 +4074,15 @@ A resident who is discharged from the United States armed forces during, or with
 
 The commissioner may by rule establish criteria, special seasons, and limits for military personnel and veterans to take big game and small game by firearms or archery in designated areas or times. A person hunting under this subdivision must be participating in a hunt sponsored and administered by the Minnesota Department of Military Affairs or the Minnesota Department of Veterans Affairs.
 
+### Subd. 7. Residents of veterans homes.
+
+(a) A resident from a Minnesota veterans home may obtain a firearm or muzzleloader deer license during the season and take antlerless deer without a permit in all areas of the state open during the respective regular firearms or muzzleloader deer seasons in any permit area. This subdivision does not authorize the taking of an antlerless deer by another member of a party under section 97B.301, subdivision 3 , in an area closed to taking antlerless deer or where the number of antlerless deer that may be taken is limited by a quota on the number of permits.
+
+(b) A person may assist a Minnesota veterans home resident during the firearms or muzzleloader deer season without having a deer hunting license, but the person may not shoot a deer.
+
 ### History:
 
-1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32
+1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32 ; 1Sp2015 c 4 art 5 s 17
 
 ## 97A.471 NONRESIDENT COURTESY LICENSES.
 
@@ -4552,9 +4588,9 @@ The fee for a license to tan and dress raw furs to be issued to residents and no
 
 The fee for a game and fur farm license is $16.50.
 
-### Subd. 25. Muskrat farms.
+### Subd. 25.
 
-The fee for a muskrat farm license is $11.
+[Repealed, 1Sp2015 c 4 art 5 s 34 ]
 
 ### Subd. 26. Minnow dealers.
 
@@ -5171,3 +5207,25 @@ The commissioner may, by rule, require persons taking, possessing, and transport
 1986 c 386 art 1 s 81 ; 1987 c 149 art 1 s 39 ; 1993 c 185 s 1 ; 1993 c 231 s 37 ; 1Sp2005 c 1 art 2 s 104 ; 2006 c 281 art 2 s 34
 
 97A.552 [Repealed, 2012 c 277 art 1 s 91 ]
+
+## 97A.56 FERAL SWINE.
+
+### Subdivision 1. Definition.
+
+For purposes of this section, "feral swine" means a member of the genus and species Sus scrofa that lives in the wild.
+
+### Subd. 2. Prohibited actions; penalty.
+
+(a) A person may not possess or release feral swine or swine that were feral during any part of the swine's lifetime or allow feral swine to run at large.
+
+(b) A person may not hunt or trap feral swine, except as authorized by the commissioner for feral swine control or eradication. It is not a violation of this section if a person shoots a feral swine and reports the taking to the commissioner within 24 hours. All swine taken in this manner must be surrendered to the commissioner.
+
+(c) A person who violates this subdivision is guilty of a misdemeanor.
+
+### Subd. 3. Authorized removal of feral swine.
+
+A person authorized under game and fish laws to take feral swine is not liable to the owner for the value of the animals.
+
+### History:
+
+1Sp2015 c 4 art 5 s 18
