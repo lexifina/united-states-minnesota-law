@@ -158,8 +158,6 @@ The capital stock of a trust company may be reduced with the approval of the com
 
 When two or more trust companies have been or are consolidated under sections 49.34 to 49.41 , or, in the case of a limited liability company that has been or is merged under sections 322B.70 to 322B.75 or 322C.1001 to 322C.1005 and 322C.1015 , the capital of the consolidated or merged trust company is considered substituted for the capital of the several trust companies entering into the consolidation or merger, and the aggregate of the securities of these trust companies on deposit with the commissioner of management and budget, according to this section, must be increased or diminished accordingly.
 
-[See Note.]
-
 ### Subd. 5. Requirements for limited purpose companies.
 
 A company may also be organized, with its principal place of business in the state, with a capital of not less than $10,000, to be paid in cash, of which 50 percent must be invested in authorized securities and deposited with the commissioner of management and budget, as provided in this section. The powers and business of the company must be to act as assignee under an assignment for the benefit of creditors, or be appointed and act as a trustee or receiver, as a guardian of the person, conservator of the estate, or personal representative of an estate. The company may accept and perform any other lawful trust over which a state or federal court has jurisdiction. The company, before entering upon the duties of its trust, shall give a surety bond in the sum the court directs, with sufficient surety, conditioned for the faithful performance of its duties. The business of a company is limited to the matters in this subdivision. A company with a capital stock of less than $10,000 shall not use the word "trust" in the title or name of the company.
@@ -167,8 +165,6 @@ A company may also be organized, with its principal place of business in the sta
 ### History:
 
 1998 c 331 s 16 ; 2003 c 112 art 2 s 50 ; 2007 c 12 s 1 ; 2009 c 101 art 2 s 109 ; 2014 c 157 art 2 s 1
-
-NOTE: The amendment to subdivision 4 by Laws 2014, chapter 157, article 2, section 1, is effective August 1, 2015. Laws 2014, chapter 157, article 2, section 31.
 
 ## 48A.04 CERTAIN TRUST COMPANIES MAY ASSUME POWERS OF STATE BANKS.
 
@@ -250,7 +246,7 @@ The judge or court having jurisdiction may direct an executor, administrator, gu
 
 (a) The bank or trust company may, in its discretion, retain and continue an investment and security or securities coming into its possession in a fiduciary capacity.
 
-(b) In the absence of an express prohibition in the trust instrument, the trustee may acquire and retain securities of an open-end or closed-end management company or unit investment trust registered under the federal Investment Company Act of 1940. The fact that the banking institution or an affiliate of the banking institution, is providing services to the investment company or trust as investment advisor, sponsor, broker, distributor, custodian, transfer agent, registrar, or otherwise, and receiving compensation for the services does not preclude the trustee from investing in the securities of that investment company or trust. The banking institution shall disclose to all current income beneficiaries of the trust the rate, formula, and method of the compensation. This paragraph does not alter the degree of care and judgment required of trustees by section 501B.151 .
+(b) In the absence of an express prohibition in the trust instrument, the trustee may acquire and retain securities of an open-end or closed-end management company or unit investment trust registered under the federal Investment Company Act of 1940. The fact that the banking institution or an affiliate of the banking institution, is providing services to the investment company or trust as investment advisor, sponsor, broker, distributor, custodian, transfer agent, registrar, or otherwise, and receiving compensation for the services does not preclude the trustee from investing in the securities of that investment company or trust. The banking institution shall disclose to all current income beneficiaries of the trust the rate, formula, and method of the compensation. This paragraph does not alter the degree of care and judgment required of trustees by section 501C.0901 .
 
 (c) Except as otherwise provided in this subdivision, a bank or trust company shall invest an amount not less than $500 received by it as representative or trustee or by order of the court, not required for the purposes of the trust and not to be accounted for within one year, as provided in this subdivision, in authorized securities then held by it or specially procured by it. Except as may be otherwise provided in the governing will, trust agreement, court order, or other instrument, any amount in any one trust account, may be invested in certificates of deposit or savings accounts in the same bank, or any other bank or banks if the certificates of deposit or savings accounts are fully insured by the Federal Deposit Insurance Corporation and receive the prevailing rate of interest on the certificates or savings accounts.
 
@@ -272,7 +268,7 @@ To the extent not inconsistent with this paragraph, the provisions of paragraph 
 
 ### History:
 
-1998 c 331 s 20
+1998 c 331 s 20 ; 2015 c 5 art 15 s 2
 
 ## 48A.08 INCIDENTAL INVESTMENTS, POWERS, AND LIMITATIONS.
 
