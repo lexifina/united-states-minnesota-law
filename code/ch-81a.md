@@ -132,7 +132,7 @@ The commissioner may issue subpoenas for any material that is relevant to the ad
 
 ### Subdivision 1. General requirement.
 
-Except as otherwise provided in subdivision 2, an individual may not act as an athlete agent in this state without holding a certificate of registration under section 81A.06 or 81A.08 .
+Except as otherwise provided in subdivision 2, an individual may not act as an athlete agent in this state without holding a certificate of registration under section 81A.06 .
 
 ### Subd. 2. Exceptions.
 
@@ -148,7 +148,7 @@ An agency contract resulting from conduct in violation of this section is void, 
 
 ### History:
 
-2002 c 332 s 4
+2002 c 332 s 4 ; 2015 c 21 art 1 s 8
 
 ## 81A.05 REGISTRATION PROCESS.
 
