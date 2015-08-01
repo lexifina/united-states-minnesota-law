@@ -1066,8 +1066,6 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Hipper
 
 2013 c 131 art 2 s 1
 
-NOTE: This section, as added by Laws 2013, chapter 131, article 2, section 1, is effective for the state primary and state general elections conducted in 2014 for terms of office beginning on the first Monday in January 2015, and for all elections held thereafter. Laws 2013, chapter 131, article 2, section 1, the effective date.
-
 2.40 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
 2.40 MS 1961 [Repealed, Ex1966 c 1 s 71 ]
@@ -1189,8 +1187,6 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Hipper
 ### History:
 
 2013 c 131 art 2 s 2
-
-NOTE: This section, as added by Laws 2013, chapter 131, article 2, section 2, is effective for the state primary and state general elections conducted in 2014 for terms of office beginning on the first Monday in January 2015, and for all elections held thereafter. Laws 2013, chapter 131, article 2, section 2, the effective date.
 
 2.50 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
