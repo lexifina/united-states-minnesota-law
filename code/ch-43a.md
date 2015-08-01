@@ -90,7 +90,7 @@ Section | Headnote
 
 43A.24 | ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
-43A.241 | INSURANCE CONTRIBUTIONS; FORMER CORRECTIONS EMPLOYEES.
+43A.241 | INSURANCE CONTRIBUTIONS; FORMER EMPLOYEES.
 
 43A.25 | [Repealed, 1989 c 81 s 4 ]
 
@@ -1594,21 +1594,27 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2014 c 174 s 2
 
-## 43A.241 INSURANCE CONTRIBUTIONS; FORMER CORRECTIONS EMPLOYEES.
+## 43A.241 INSURANCE CONTRIBUTIONS; FORMER EMPLOYEES.
 
 (a) This section applies to a person who:
 
-(1) was employed by the commissioner of the Department of Corrections at a state institution under control of the commissioner, and in that employment was a member of the general plan of the Minnesota State Retirement System;
+(1) was employed by the commissioner of the Department of Corrections or by the Department of Human Services;
 
-(2) was assaulted by an inmate at a state institution under control of the commissioner of the Department of Corrections; and
+(2) was covered by the correctional employee retirement plan under section 352.91 or the general state employees retirement plan of the Minnesota State Retirement System as defined in section 352.021 ;
 
-(3) was determined to be totally and permanently disabled under laws governing the Minnesota State Retirement System.
+(3) while employed under clause (1), was assaulted by:
 
-(b) For a person to whom this section applies, the commissioner of the Department of Corrections must continue to make the employer contribution for hospital, medical, and dental benefits under the State Employee Group Insurance Program after the person terminates state service. If the person had dependent coverage at the time of terminating state service, employer contributions for dependent coverage also must continue under this section. The employer contributions must be in the amount of the employer contribution for active state employees at the time each payment is made. The employer contributions must continue until the person reaches age 65, provided the person makes the required employee contributions, in the amount required of an active state employee, at the time and in the manner specified by the commissioner.
+(i) a person under correctional supervision for a criminal offense; or
+
+(ii) a client or patient at the Minnesota sex offender program, or at a state-operated forensic services program as defined in section 352.91, subdivision 3j , under the control of the commissioner of the Department of Human Services; and
+
+(4) as a direct result of the assault under clause (3), was determined to be totally and permanently physically disabled under laws governing the Minnesota State Retirement System.
+
+(b) For a person to whom this section applies, the commissioner of the Department of Corrections or the commissioner of the Department of Human Services, using existing budget resources, must continue to make the employer contribution for medical and dental benefits under the State Employee Group Insurance Program after the person terminates state service. If the person had dependent coverage at the time of terminating state service, employer contributions for dependent coverage also must continue under this section. The employer contributions must be in the amount of the employer contribution for active state employees at the time each payment is made. The employer contributions must continue until the person reaches age 65, provided the person makes the required employee contributions, in the amount required of an active state employee, at the time and in the manner specified by the commissioner.
 
 ### History:
 
-2014 c 158 s 1
+2014 c 158 s 1 ; 2015 c 65 art 5 s 1 ; 2015 c 71 art 4 s 1
 
 43A.25 [Repealed, 1989 c 81 s 4 ]
 
