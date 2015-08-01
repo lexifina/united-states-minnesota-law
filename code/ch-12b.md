@@ -34,11 +34,15 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 2. Applicant.
 
-"Applicant" means a local government that applies for state disaster assistance under this chapter.
+"Applicant" means a local government or state government agency that applies for state disaster assistance under this chapter.
 
 ### Subd. 3. Commissioner.
 
 "Commissioner" means the commissioner of public safety.
+
+### Subd. 3a. County.
+
+"County" or "county government" means each county in which a governmental unit is located in whole or in part, or a county board of commissioners as defined in chapter 375.
 
 ### Subd. 4. Director.
 
@@ -62,7 +66,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2014 c 312 art 8 s 2
+2014 c 312 art 8 s 2 ; 2015 c 65 art 7 s 2 ,3
 
 ## 12B.25 ELIGIBILITY CRITERIA; CONSIDERATIONS.
 
@@ -70,7 +74,7 @@ The definitions in this section apply to this chapter.
 
 The director, serving as the governor's authorized representative, may enter into grant agreements with eligible applicants to provide state financial assistance made available as a result of a disaster that satisfies all of the following criteria:
 
-(1) the state or applicable local government declares a disaster or emergency during the incident period;
+(1) the state or applicable county government declares a disaster or emergency during the incident period;
 
 (2) damages suffered and eligible costs incurred are the direct result of the disaster;
 
@@ -92,7 +96,7 @@ When evaluating applicant eligibility under subdivision 1, the director must con
 
 ### History:
 
-2014 c 312 art 8 s 3
+2014 c 312 art 8 s 3 ; 2015 c 65 art 7 s 4
 
 ## 12B.30 ELIGIBLE COSTS.
 
@@ -136,9 +140,7 @@ An applicant's share of eligible costs incurred must not be less than 25 percent
 
 (a) The director must develop application materials and may update the materials as needed. Application materials must include instructions and requirements for assistance under this chapter.
 
-(b) An applicant has 30 days from the end of the incident period or the president's official denial of the governor's request for a declaration of a major disaster to provide the director with written notice of intent to apply. The director may deny an application due to a late notice of intent to apply.
-
-(c) Within 60 days after the end of the incident period or the president's official denial of the governor's request for a declaration of a major disaster, the applicant must submit a complete application to the director. A complete application includes the following:
+(b) A county government has 30 days from the end of the incident period or the president's official denial of the governor's request for a declaration of a major disaster to request that the governor declare a state disaster. The director may deny a late request. The county government's request for a state disaster declaration must include:
 
 (1) the cause, location of damage, and incident period;
 
@@ -150,6 +152,8 @@ An applicant's share of eligible costs incurred must not be less than 25 percent
 
 (5) a statement or evidence that the local government has incurred damages equal to or exceeding 50 percent of the federal countywide threshold in effect during the incident period.
 
+(c) An applicant has 60 days from the governor's declaration of a state disaster to submit a complete application for state public disaster assistance to the director.
+
 (d) The director must review the application and supporting documentation for completeness and may return the application with a request for more detailed information. The director may consult with local public officials to ensure the application reflects the extent and magnitude of the damage and to reconcile any differences. The application is not complete until the director receives all requested information.
 
 (e) If the director returns an application with a request for more detailed information or for correction of deficiencies, the applicant must submit all required information within 30 days of the applicant's receipt of the director's request. The applicant's failure to provide the requested information in a timely manner without a reasonable explanation may be cause for denial of the application.
@@ -158,7 +162,7 @@ An applicant's share of eligible costs incurred must not be less than 25 percent
 
 ### History:
 
-2014 c 312 art 8 s 6
+2014 c 312 art 8 s 6 ; 2015 c 65 art 7 s 5
 
 ## 12B.45 CLAIMS PROCESS.
 
