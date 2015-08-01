@@ -478,9 +478,9 @@ Notwithstanding provisions of section 11A.12 , the income of the permanent schoo
 
 ### Subd. 2. Assets.
 
-(a) The assets of the supplemental investment fund consist of the money certified and transmitted to the state board from the participating public retirement plans and funds and from the voluntary statewide lump-sum volunteer firefighter retirement plan under section 353G.08 .
+(a) The assets of the supplemental investment fund consist of the money certified and transmitted to the state board from the participating public retirement plans and funds and from the voluntary statewide volunteer firefighter retirement plan under section 353G.08 .
 
-(b) With the exception of the assets of the voluntary statewide lump-sum volunteer firefighter retirement fund, the assets must be used to purchase investment shares in the investment accounts as specified by the plan or fund. The assets of the voluntary statewide lump-sum volunteer firefighter retirement fund must be invested in the volunteer firefighter account.
+(b) With the exception of the assets of the voluntary statewide volunteer firefighter retirement fund, the assets must be used to purchase investment shares in the investment accounts as specified by the plan or fund. The assets of the voluntary statewide volunteer firefighter retirement fund must be invested in the volunteer firefighter account.
 
 (c) These accounts must be valued at least on a monthly basis but may be valued more frequently as determined by the State Board of Investment.
 
@@ -550,7 +550,7 @@ The state board shall transmit sufficient copies of the prospectus to each publi
 
 ### History:
 
-1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2; 2014 c 296 art 13 s 1 ,2
+1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2; 2014 c 296 art 13 s 1 ,2; 2015 c 68 art 8 s 1
 
 11A.18 [Repealed, 2009 c 169 art 1 s 77 ]
 
