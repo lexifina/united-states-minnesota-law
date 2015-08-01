@@ -228,6 +228,8 @@ SERVICES TO STATE AGENCIES
 
 16B.48 | GENERAL SERVICES REVOLVING FUNDS.
 
+16B.4805 | ACCOMMODATION REIMBURSEMENT.
+
 16B.481 | FEES FOR TRAINING AND MAINTENANCE.
 
 16B.482 | [Repealed, 1998 c 386 art 1 s 35 ]
@@ -728,9 +730,13 @@ For state office space that is leased, purchased, or substantially remodeled aft
 
 When a fluorescent lamp containing mercury is removed from service in a building or premises owned by the state or rented by the state, the commissioner shall ensure that the lamp is recycled if a recycling facility, which has been licensed or permitted by the agency or is operated subject to a compliance agreement with, or other approval by, the commissioner, is available in this state.
 
+### Subd. 12. State band.
+
+The commissioner must provide free rehearsal and storage space in the same building in the Capitol Area to an entity known as the Minnesota State Band, which is a tax-exempt organization under section 501(c)(3) of the Internal Revenue Code.
+
 ### History:
 
-1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109; 2010 c 369 s 1 ; 2010 c 382 s 7
+1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109; 2010 c 369 s 1 ; 2010 c 382 s 7 ; 1Sp2015 c 2 art 5 s 1
 
 ## 16B.2405 CAPITOL BUILDING POWERS AND DUTIES.
 
@@ -1798,7 +1804,7 @@ With the approval of the governor and by agreement of the heads of the departmen
 
 (a) The commissioner may provide administrative support services to small agencies. To promote efficiency and cost-effective use of state resources, and to improve financial controls, the commissioner may require a small agency to receive administrative support services through the Department of Administration or through another agency designated by the commissioner. Services subject to this section include finance, accounting, payroll, purchasing, human resources, and other services designated by the commissioner. The commissioner may determine what constitutes a small agency for purposes of this section. The commissioner, in consultation with the commissioner of management and budget and small agencies, shall evaluate small agencies' needs for administrative support services. If the commissioner provides administrative support services to a small agency, the commissioner must enter into a service level agreement with the agency, specifying the services to be provided and the costs and anticipated outcomes of the services.
 
-(b) The Chicano Latino Affairs Council, the Council on Black Minnesotans, the Council on Asian-Pacific Minnesotans, the Indian Affairs Council, and the Minnesota State Council on Disability must use the services specified in paragraph (a).
+(b) The Minnesota Council on Latino Affairs, the Council for Minnesotans of African Heritage, the Council on Asian-Pacific Minnesotans, the Indian Affairs Council, and the Minnesota State Council on Disability must use the services specified in paragraph (a).
 
 (c) The commissioner of administration may assess agencies for services it provides under this section. The amounts assessed are appropriated to the commissioner.
 
@@ -1806,7 +1812,7 @@ With the approval of the governor and by agreement of the heads of the departmen
 
 ### History:
 
-2012 c 278 art 2 s 7
+2012 c 278 art 2 s 7 ; 2015 c 77 art 2 s 87
 
 ## 16B.38 DISSOLVED OR SUSPENDED AGENCIES.
 
@@ -1945,6 +1951,58 @@ If the general services revolving funds are abolished or liquidated, the total n
 ### History:
 
 1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26 ; 2014 c 196 art 1 s 4
+
+## 16B.4805 ACCOMMODATION REIMBURSEMENT.
+
+### Subdivision 1. Definitions.
+
+"Reasonable accommodation" as used in this section has the meaning given in section 363A.08 . "State agency" as used in this section has the meaning given in section 16A.011, subdivision 12 . "Reasonable accommodations eligible for reimbursement" means:
+
+(1) reasonable accommodations provided to applicants for employment;
+
+(2) reasonable accommodations for employees for services that will need to be provided on a periodic or ongoing basis; or
+
+(3) reasonable accommodations that involve onetime expenses that total more than $1,000 for an employee in a fiscal year.
+
+### Subd. 2. Reimbursement for making reasonable accommodation.
+
+The commissioner of administration shall reimburse state agencies for expenses incurred in making reasonable accommodations eligible for reimbursement for agency employees and applicants for employment to the extent that funds are available in the accommodation account established under subdivision 3 for this purpose.
+
+### Subd. 3. Accommodation account established.
+
+The accommodation account is created as an account in the special revenue fund for reimbursing state agencies for expenses incurred in providing reasonable accommodation eligible for reimbursement for agency employees and applicants for agency employment.
+
+### Subd. 4. Administration costs.
+
+The commissioner may use up to 15 percent of the biennial appropriation for administration of this section.
+
+### Subd. 5. Notification.
+
+By August 1, 2015, or within 30 days of final enactment, whichever is later, and each year thereafter by June 30, the commissioner of administration must notify state agencies that reimbursement for expenses incurred to make reasonable accommodation eligible for reimbursement for agency employees and applicants for agency employment is available under this section.
+
+### Subd. 6. Report.
+
+By January 31 of each year, the commissioner of administration must report to the chairs and ranking minority members of the house of representatives and the senate committees with jurisdiction over state government finance on the use of the central accommodation account during the prior calendar year. The report must include:
+
+(1) the number and type of accommodations requested;
+
+(2) the cost of accommodations requested;
+
+(3) the state agencies from which the requests were made;
+
+(4) the number of requests made for employees and the number of requests for applicants for employment;
+
+(5) the number and type of accommodations that were not provided;
+
+(6) any remaining balance left in the account;
+
+(7) if the account was depleted, the date on which funds were exhausted and the number, type, and cost of accommodations that were not reimbursed to state agencies; and
+
+(8) a description of how the account was promoted to state agencies.
+
+### History:
+
+2015 c 77 art 2 s 8
 
 ## 16B.481 FEES FOR TRAINING AND MAINTENANCE.
 
@@ -2522,7 +2580,7 @@ The commissioner of administration shall review on a regular basis the duties an
 
 (a) A grant agreement is a written instrument or electronic document defining a legal relationship between a granting agency and a grantee when the principal purpose of the relationship is to transfer cash or something of value to the recipient to support a public purpose authorized by law instead of acquiring by professional or technical contract, purchase, lease, or barter property or services for the direct benefit or use of the granting agency.
 
-(b) This section does not apply to capital project grants to political subdivisions as defined by section 16A.86 .
+(b) This section does not apply to general obligation grants as defined by section 16A.695 and capital project grants to political subdivisions as defined by section 16A.86 .
 
 ### Subd. 2. Grants governance.
 
@@ -2574,13 +2632,15 @@ Data maintained by the commissioner that identify a person providing comments to
 
 ### History:
 
-2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9
+2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9 ; 2015 c 77 art 2 s 9
 
 ## 16B.98 GRANTS MANAGEMENT PROCESS.
 
 ### Subdivision 1. Limitation.
 
-As a condition of receiving a grant from an appropriation of state funds, the recipient of the grant must agree to minimize administrative costs. The granting agency is responsible for negotiating appropriate limits to these costs so that the state derives the optimum benefit for grant funding.
+(a) As a condition of receiving a grant from an appropriation of state funds, the recipient of the grant must agree to minimize administrative costs. The granting agency is responsible for negotiating appropriate limits to these costs so that the state derives the optimum benefit for grant funding.
+
+(b) This section does not apply to general obligation grants as defined by section 16A.695 and also capital project grants to political subdivisions as defined by section 16A.86 .
 
 ### Subd. 2. Ethical practices and conflict of interest.
 
@@ -2652,10 +2712,10 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 ### Subd. 11. Encumbrance exception.
 
-Notwithstanding subdivision 5, paragraph (a), clause (2), or section 16C.05, subdivision 2 , paragraph (a), clause (3), agencies may permit a specifically named, legislatively appropriated, noncompetitive grant recipient to incur eligible expenses based on an agreed upon work plan and budget for up to 60 days prior to an encumbrance being established in the accounting system. For a grant funded in whole or in part with state general obligation bond proceeds, an agency may permit incurring of expenses under this subdivision only with prior approval of the commissioner of management and budget.
+Notwithstanding subdivision 5, paragraph (a), clause (2), or section 16C.05, subdivision 2 , paragraph (a), clause (3), agencies may permit a specifically named, legislatively appropriated, noncompetitive grant recipient to incur eligible expenses based on an agreed upon work plan and budget for up to 60 days prior to an encumbrance being established in the accounting system.
 
 ### History:
 
-2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2
+2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11
 
 16B.99 MS 2010 [Renumbered 16E.30 ]
