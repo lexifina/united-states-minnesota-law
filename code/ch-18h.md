@@ -142,9 +142,9 @@ The definitions in this section apply to this chapter.
 
 "Nursery stock" means a plant intended for planting or propagation, including, but not limited to, trees, shrubs, vines, perennials, biennials, grafts, cuttings, and buds that may be sold for propagation, whether cultivated or wild, and all viable parts of these plants. Nursery stock does not include:
 
-(1) field and forage crops;
+(1) field and forage crops or sod;
 
-(2) the seeds of grasses, cereal grains, vegetable crops, and flowers;
+(2) seeds;
 
 (3) vegetable plants, bulbs, or tubers;
 
@@ -214,6 +214,10 @@ The definitions in this section apply to this chapter.
 
 "Sales location" means a fixed location from which certified nursery stock is displayed or distributed.
 
+### Subd. 32a. Sod.
+
+"Sod" means the upper portion of soil that contains the roots of grasses and the living grass plants.
+
 ### Subd. 33. Tree spade.
 
 "Tree spade" means a mechanical device or machinery capable of removing nursery stock, root system, and soil from the planting in one operation.
@@ -222,9 +226,13 @@ The definitions in this section apply to this chapter.
 
 "Tree spade operator" means a person who uses a tree spade to dig, sell, offer for sale, distribute, or transport certified nursery stock.
 
+### Subd. 35. Tropical plant.
+
+"Tropical plant" means a plant that has a United States Department of Agriculture hardiness zone designation of zone 6 or greater, or an annual minimum hardiness temperature of -9 degrees Fahrenheit.
+
 ### History:
 
-2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72; 2012 c 244 art 1 s 11 ,12; 2014 c 299 s 1
+2003 c 128 art 5 s 1 ; 1Sp2005 c 1 art 1 s 41 -46; 2009 c 94 art 1 s 69 -72; 2012 c 244 art 1 s 11 ,12; 2014 c 299 s 1 ; 1Sp2015 c 4 art 2 s 15 -17
 
 ## 18H.03 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -332,7 +340,7 @@ An organization or individual may offer for sale certified nursery stock and be 
 
 ### Subd. 2. Occasional sales.
 
-(a) An individual may offer nursery stock for sale and be exempt from the requirement to obtain a nursery stock dealer certificate if:
+(a) An individual may offer nursery stock for sale and be exempt from the requirement to obtain a nursery stock certificate if:
 
 (1) the gross sales of all nursery stock in a calendar year do not exceed $2,000;
 
@@ -340,13 +348,13 @@ An organization or individual may offer for sale certified nursery stock and be 
 
 (3) all nursery stock purchased or procured for resale or distribution was grown in Minnesota and has been certified by the commissioner; and
 
-(4) conducts sales or distributions of nursery stock on ten or fewer days in a calendar year.
+(4) the individual conducts sales or distributions of nursery stock on ten or fewer days in a calendar year.
 
 (b) The commissioner may prescribe the conditions of the exempt nursery sales under this subdivision and may conduct routine inspections of the nursery stock offered for sale.
 
 ### History:
 
-2003 c 128 art 5 s 5 ; 1Sp2005 c 1 art 1 s 48
+2003 c 128 art 5 s 5 ; 1Sp2005 c 1 art 1 s 48 ; 1Sp2015 c 4 art 2 s 18
 
 ## 18H.07 FEE SCHEDULE.
 
@@ -356,7 +364,7 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 ### Subd. 2. Nursery stock grower certificate.
 
-(a) A nursery stock grower must pay an annual fee based on the area of all acreage on which nursery stock is grown for certification as follows:
+(a) A nursery stock grower must pay an annual fee based on the area of all acreage on which nursery stock is grown as follows:
 
 (1) less than one-half acre, $150;
 
@@ -380,6 +388,8 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 (b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked by December 31 of the current year.
 
+(c) A nursery stock grower found operating without a valid nursery stock grower certificate cannot offer for sale or sell nursery stock until: (1) payment is received by the commissioner for (i) the certificate fee due, and (ii) a penalty equal to the certificate fee owed; and (2) a new certificate is issued to the nursery stock grower by the commissioner.
+
 ### Subd. 3. Nursery stock dealer certificate.
 
 (a) A nursery stock dealer must pay an annual fee based on the dealer's gross sales of certified nursery stock per location during the most recent certificate year. A certificate applicant operating for the first time must pay the minimum fee. The fees per sales location are:
@@ -400,17 +410,19 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 (b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked by December 31 of the current year.
 
+(c) A nursery stock dealer found operating without a valid nursery stock dealer certificate cannot offer for sale or sell nursery stock until: (1) payment is received by the commissioner for (i) the certificate fee due, and (ii) a penalty equal to the certificate fee owed; and (2) a new certificate is issued to the nursery stock dealer by the commissioner.
+
 ### Subd. 4. Reinspection; additional or optional inspection fees.
 
 If a reinspection is required or an additional inspection is needed or requested a fee must be assessed based on mileage and inspection time as follows:
 
 (1) mileage must be charged at the current United States Internal Revenue Service reimbursement rate; and
 
-(2) inspection time must be charged at the rate of $50 per hour, including the driving time to and from the location in addition to the time spent conducting the inspection.
+(2) inspection time must be charged at a rate sufficient to recover all inspection costs, including the driving time to and from the location in addition to the time spent conducting the inspection.
 
 ### History:
 
-2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51; 2009 c 94 art 1 s 73 ,74
+2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51; 2009 c 94 art 1 s 73 ,74; 1Sp2015 c 4 art 2 s 19
 
 ## 18H.08 SMALL LOT INSPECTIONS; VIRUS DISEASE-FREE CERTIFICATION; OTHER SERVICES.
 
@@ -524,17 +536,33 @@ A person who acts as the representative of a transportation company, private car
 
 (a) Plants, plant materials, or nursery stock must not be labeled or advertised with false or misleading information including, but not limited to, scientific name, variety, place of origin, hardiness zone as defined by the United States Department of Agriculture, and growth habit.
 
-(b) All nonhardy nursery stock as designated by the commissioner must be labeled "nonhardy" in Minnesota.
+(b) All nonhardy nursery stock as designated by the commissioner must be labeled correctly for hardiness or be labeled "nonhardy" in Minnesota.
 
 (c) A person may not offer for distribution plants, plant materials, or nursery stock, represented by some specific or special form of notation, including, but not limited to, "free from" or "grown free of," unless the plants are produced under a specific program approved by the commissioner to address the specific plant properties addressed in the special notation claim.
 
 (d) Nursery stock collected from the wild state must be inspected and certified prior to sale and at the time of sale must be labeled "Collected from the Wild." The label must remain on each plant or clump of plants while it is offered for sale and during the distribution process. The collected stock may be grown in nursery rows at least two years, after which the plants may be sold without the labeling required by this paragraph.
 
-(e) A person may not label or advertise an annual plant, bedding plant, or other plant, plant material, or nursery stock as beneficial to pollinators if the annual plant, bedding plant, plant material, or nursery stock has been treated with and has a detectable level of systemic insecticide that: (1) has a pollinator protection box on the label; or (2) has a pollinator, bee, or honey bee precautionary statement in the environmental hazards section of the insecticide product label. The commissioner shall enforce this paragraph as provided in chapter 18J.
+(e) A person selling at retail or providing to an end user may not label or advertise an annual plant, bedding plant, or other plant, plant material, or nursery stock as beneficial to pollinators if the annual plant, bedding plant, plant material, or nursery stock has:
+
+(1) been treated with a systemic insecticide that:
+
+(i) has a pollinator protection box on the label; or
+
+(ii) has a pollinator, bee, or honey bee precautionary statement in the environmental hazards section of the insecticide product label; and
+
+(2) a concentration in its flowers greater than the no observed adverse effect level of a systemic insecticide.
+
+The commissioner shall enforce this paragraph as provided in chapter 18J.
+
+(f) For the purposes of paragraph (e):
+
+(1) "systemic insecticide" means an insecticide that is both absorbed by the plant and translocated through the plant's vascular system; and
+
+(2) "no observed adverse effect level" means the level established by the United States Environmental Protection Agency for acute oral toxicity for adult honeybees.
 
 ### History:
 
-2003 c 128 art 5 s 13 ; 2012 c 244 art 1 s 14 ; 2014 c 299 s 2
+2003 c 128 art 5 s 13 ; 2012 c 244 art 1 s 14 ; 2014 c 299 s 2 ; 2015 c 44 s 12
 
 ## 18H.15 VIOLATIONS.
 
@@ -596,11 +624,11 @@ A political subdivision must not enact an ordinance or resolution that conflicts
 
 ## 18H.17 NURSERY AND PHYTOSANITARY ACCOUNT.
 
-A nursery and phytosanitary account is established in the state treasury. The fees and penalties collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the nursery and phytosanitary account in the agricultural fund. Money in the account, including interest earned, is annually appropriated to the commissioner for the administration and enforcement for this chapter.
+A nursery and phytosanitary account is established in the state treasury. The fees and penalties collected under this chapter and interest attributable to money in the account must be deposited in the state treasury and credited to the nursery and phytosanitary account in the agricultural fund. Money in the account, including interest earned, is annually appropriated to the commissioner for the administration and enforcement for this chapter. The commissioner may spend no more than $20,000 from the account each fiscal year for purposes of section 18H.14 , paragraph (e).
 
 ### History:
 
-2003 c 128 art 5 s 16
+2003 c 128 art 5 s 16 ; 1Sp2015 c 4 art 2 s 20
 
 ## 18H.18 CONSERVATION OF CERTAIN WILDFLOWERS.
 
