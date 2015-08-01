@@ -42,7 +42,7 @@ RECYCLABILITY AND ENERGY EFFICIENCY
 
 16C.074 | CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
 
-16C.0745 | FUNDS FOR ENERGY EFFICIENT BULBS.
+16C.0745 | [Repealed, 2015 c 54 art 5 s 16 ]
 
 16C.075 | E-VERIFY.
 
@@ -128,8 +128,6 @@ RECYCLABILITY AND ENERGY EFFICIENCY
 
 16C.285 | RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
 
-16C.285 | RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
-
 16C.29 | CONTRACT MANAGEMENT AND REVIEW.
 
 16C.30 | [Expired, 2002 c 393 s 40 ]
@@ -143,6 +141,8 @@ RECYCLABILITY AND ENERGY EFFICIENCY
 16C.34 | CONSTRUCTION MANAGER AT RISK.
 
 16C.35 | JOB ORDER CONTRACTING.
+
+16C.36 | REORGANIZATION SERVICES UNDER MASTER CONTRACT.
 
 ## 16C.001 COMMISSIONER'S AUTHORITY; SCOPE.
 
@@ -672,33 +672,29 @@ The definitions in this subdivision apply to this section.
 
 (h) "Uncoated" means not coated with plastic, clay, or other material used to create a glossy finish.
 
-### Subd. 2. Purchases; printing.
+### Subd. 2. Purchases.
 
 (a) Whenever practicable, a public entity shall:
 
-(1) purchase uncoated office paper and printing paper;
+(1) purchase uncoated copy paper, office paper, and printing paper;
 
-(2) purchase recycled content paper with at least ten percent postconsumer material by weight;
+(2) purchase recycled content copy paper with at least 30 percent postconsumer material by weight and purchase printing and office paper with at least ten percent postconsumer material by weight;
 
-(3) purchase paper which has not been dyed with colors, excluding pastel colors;
+(3) purchase copy, office, and printing paper which has not been dyed with colors, excluding pastel colors;
 
-(4) purchase recycled content paper that is manufactured using little or no chlorine bleach or chlorine derivatives;
+(4) purchase recycled content copy, office, and printing paper that is manufactured using little or no chlorine bleach or chlorine derivatives;
 
-(5) use no more than two colored inks, standard or processed, except in formats where they are necessary to convey meaning;
+(5) use reusable binding materials or staples and bind documents by methods that do not use glue;
 
-(6) use reusable binding materials or staples and bind documents by methods that do not use glue;
+(6) use soy-based inks;
 
-(7) use soy-based inks;
+(7) produce reports, publications, and periodicals that are readily recyclable; and
 
-(8) produce reports, publications, and periodicals that are readily recyclable within the state resource recovery program; and
-
-(9) purchase paper which has been made on a paper machine located in Minnesota.
+(8) purchase paper which has been made on a paper machine located in Minnesota.
 
 (b) Paragraph (a), clause (1), does not apply to coated paper that is made with at least 50 percent postconsumer material.
 
 (c) A public entity shall print documents on both sides of the paper where commonly accepted publishing practices allow.
-
-(d) Notwithstanding paragraph (a), clause (2), and section 16C.0725 , copier paper purchased by a state agency must contain at least ten percent postconsumer material by fiber content.
 
 ### Subd. 3. Public entity purchasing.
 
@@ -708,7 +704,7 @@ The definitions in this subdivision apply to this section.
 
 ### History:
 
-1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1 ; 2014 c 196 art 1 s 5
+1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1 ; 2014 c 196 art 1 s 5 ; 1Sp2015 c 4 art 4 s 3
 
 ## 16C.074 CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
 
@@ -720,21 +716,19 @@ The definitions in this subdivision apply to this section.
 
 1995 c 247 art 1 s 2 ; 2014 c 196 art 1 s 5
 
-## 16C.0745 FUNDS FOR ENERGY EFFICIENT BULBS.
-
-State agencies in the executive, legislative, and judicial branches that purchase replacement bulbs in accordance with section 326B.106, subdivision 4 , paragraph (j), must use money allocated for utility expenditures for the purchase.
-
-### History:
-
-1991 c 149 s 1 ; 2001 c 7 s 8 ; 2007 c 140 art 4 s 61 ; art 13 s 4; 2014 c 196 art 1 s 5
+16C.0745 [Repealed, 2015 c 54 art 5 s 16 ]
 
 ## 16C.075 E-VERIFY.
 
-A contract for services valued in excess of $50,000 must require certification from the vendor and any subcontractors that, as of the date services on behalf of the state of Minnesota will be performed, the vendor and all subcontractors have implemented or are in the process of implementing the federal E-Verify program for all newly hired employees in the United States who will perform work on behalf of the state of Minnesota. This section does not apply to contracts entered into by the State Board of Investment.
+A contract for services valued in excess of $50,000 must require certification from the vendor and any subcontractors that, as of the date services on behalf of the state of Minnesota will be performed, the vendor and all subcontractors have implemented or are in the process of implementing the federal E-Verify program for all newly hired employees in the United States who will perform work on behalf of the state of Minnesota. This section does not apply to contracts entered into by the:
+
+(1) State Board of Investment; or
+
+(2) the Office of Higher Education for contracts related to credit reporting services if the office certifies that those services cannot be reasonably obtained if this section applies.
 
 ### History:
 
-1Sp2011 c 10 art 3 s 29
+1Sp2011 c 10 art 3 s 29 ; 2015 c 69 art 2 s 2
 
 ## 16C.08 PROFESSIONAL OR TECHNICAL SERVICES.
 
@@ -1082,7 +1076,7 @@ Each state department must, whenever legally, technically, and economically feas
 
 ### Subd. 2. Report.
 
-(a) The commissioner of administration, in collaboration with the commissioners of the Pollution Control Agency, the Departments of Agriculture, Commerce, Natural Resources, and Transportation, and other state departments, must evaluate the goals and directives established in this section and report their findings to the governor and the appropriate committees of the legislature by February 1 of each odd-numbered year. In the report, the committee must make recommendations for new or adjusted goals, directives, or legislative initiatives, in light of the progress the state has made implementing this section and the availability of new or improved technologies.
+(a) The commissioner of administration, in collaboration with the commissioners of the Pollution Control Agency, the Departments of Agriculture, Commerce, Natural Resources, and Transportation, and other state departments, must evaluate the goals and directives established in this section and report their findings to the governor and the appropriate committees of the legislature by February 1 of each odd-numbered year. In the report, the commissioner must make recommendations for new or adjusted goals, directives, or legislative initiatives, in light of the progress the state has made implementing this section and the availability of new or improved technologies.
 
 (b) The Department of Administration shall implement a fleet reporting and information management system. Each department will use this management system to demonstrate its progress in complying with this section.
 
@@ -1092,7 +1086,7 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### History:
 
-1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3
+1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3; 2015 c 21 art 1 s 6
 
 ## 16C.138 STATE PURCHASING OF ELECTRIC AND PLUG-IN HYBRID ELECTRIC VEHICLES.
 
@@ -1216,7 +1210,7 @@ The following definitions apply to this section.
 
 (h) "Inflation adjustment" means adjusting the operation and maintenance cost-savings baseline annually for inflation.
 
-(i) "Lease purchase agreement" means an agreement obligating the state to make regular lease payments to satisfy the lease costs of the utility cost-savings measures until the final payment, after which time the utility cost-savings measures become the sole property of the state of Minnesota.
+(i) "Project financing" means any type of financing including but not limited to lease, lease purchase, installment agreements, or bonds issued by an entity, other than the state, with authority to issue bonds, obligating the state to make regular payments to satisfy the costs of the utility cost-savings measures until the final payment.
 
 (j) "Qualified provider" means a person or business experienced in the design, implementation, and installation of utility cost-savings measures.
 
@@ -1236,15 +1230,15 @@ The commissioner may enter into a guaranteed energy-savings agreement with a qua
 
 (3) the term of the guaranteed energy-savings agreement shall not exceed 25 years from the date of final installation;
 
-(4) the commissioner finds that the amount it would spend on the utility cost-savings measures recommended in the engineering report will not exceed the amount to be saved in utility operation and maintenance costs over 25 years from the date of implementation of utility cost-savings measures;
+(4) the commissioner finds that the amount the state would spend, less the amount contributed for capital cost avoidance, on the utility cost-savings measures recommended in the engineering report will not exceed the amount to be saved in utility operation and maintenance costs over 25 years from the date of implementation of utility cost-savings measures;
 
-(5) the qualified provider provides a written guarantee that the annual utility, operation, and maintenance cost savings during the term of the guaranteed energy-savings agreement will meet or exceed the annual payments due under a lease purchase agreement. The qualified provider shall reimburse the state for any shortfall of guaranteed utility, operation, and maintenance cost savings; and
+(5) the qualified provider provides a written guarantee that the annual utility, operation, and maintenance cost savings during the term of the guaranteed energy-savings agreement will meet or exceed the annual payments due under the project financing. The qualified provider shall reimburse the state for any shortfall of guaranteed utility, operation, and maintenance cost savings; and
 
 (6) the qualified provider gives a sufficient bond in accordance with section 574.26 to the commissioner for the faithful implementation and installation of the utility cost-savings measures.
 
-### Subd. 3. Lease purchase agreement.
+### Subd. 3. Project financing.
 
-The commissioner may enter into a lease purchase agreement with any party for the implementation of utility cost-savings measures in accordance with the guaranteed energy-savings agreement. The implementation costs of the utility cost-savings measures recommended in the engineering report shall not exceed the amount to be saved in utility and operation and maintenance costs over the term of the lease purchase agreement. The term of the lease purchase agreement shall not exceed 25 years from the date of final installation. The lease is assignable in accordance with terms approved by the commissioner of management and budget.
+The commissioner may enter into project financing with any party for the implementation of utility cost-savings measures in accordance with the guaranteed energy-savings agreement. The term of the project financing shall not exceed 25 years from the date of final installation. The project financing is assignable in accordance with terms approved by the commissioner of management and budget.
 
 ### Subd. 4. Use of capital cost avoidance.
 
@@ -1260,7 +1254,7 @@ For each guaranteed energy-savings agreement entered into, the commissioner of a
 
 ### History:
 
-1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109 ; 2013 c 85 art 13 s 1 ; 2014 c 196 art 2 s 11 ; 2014 c 254 s 1
+1Sp2003 c 8 art 1 s 9 ; 2005 c 156 art 2 s 24 ; 2009 c 101 art 2 s 109 ; 2013 c 85 art 13 s 1 ; 2014 c 196 art 2 s 11 ; 2014 c 254 s 1 ; 2015 c 77 art 2 s 12
 
 ## 16C.145 NONVISUAL TECHNOLOGY ACCESS STANDARDS.
 
@@ -1376,7 +1370,7 @@ The commissioner shall track, by the commodity code for each service area identi
 
 ### Subd. 2. Small business.
 
-The commissioner shall adopt rules defining "small business" for purposes of sections 16C.16 to 16C.21 , 137.31 , 137.35 , 161.321 , and 473.142 . The definition must include only businesses with their principal place of business in Minnesota. The definition must establish different size standards for various types of businesses. In establishing these standards, the commissioner must consider the differences among industries caused by the size of the market for goods or services and the relative size and market share of the competitors operating in those markets.
+The commissioner shall adopt the size standards for "small business" found in Code of Federal Regulations, title 49, section 26.65, for purposes of sections 16C.16 to 16C.21 , 137.31 , 137.35 , 161.321 , and 473.142 , provided that the business has its principal place of business in Minnesota.
 
 ### Subd. 3. Professional or technical procurements.
 
@@ -1407,6 +1401,8 @@ The commissioner shall establish a program for purchasing goods and services fro
 (a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by veterans.
 
 (b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
+
+(c) Before the commissioner certifies that a small business is majority-owned and operated by a veteran, the commissioner of veterans affairs must verify that the owner of the small business is a veteran, as defined in section 197.447 .
 
 ### Subd. 7. Economically disadvantaged areas.
 
@@ -1446,9 +1442,17 @@ All laws and rules pertaining to solicitations, bid evaluations, contract awards
 
 This section does not apply to construction contracts or contracts for professional or technical services under section 16C.08 that are financed in whole or in part with federal funds and that are subject to federal disadvantaged business enterprise regulations.
 
+### Subd. 13. State-funded projects.
+
+(a) Notwithstanding section 16C.001 , this subdivision applies to contracts for state-funded capital improvement projects in excess of $100,000 that are issued by organizations not subject to the small business requirements of this section, including municipalities as defined in section 466.01, subdivision 1 .
+
+(b) Organizations administering contracts described in paragraph (a) shall promote the use of targeted group businesses designated under this section and take steps to remove barriers to equitable participation of targeted group businesses.
+
+(c) Organizations shall cooperate with the commissioner's efforts to monitor and measure compliance with this subdivision in the performance of state-funded contracts.
+
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -1494,13 +1498,25 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 (c) The commissioner may make rules that set time limits and other eligibility limits on business participation in programs under sections 16C.16 to 16C.21 .
 
-(d) Notwithstanding paragraph (c), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business, the principal place of business of which is in Minnesota, is certified if it has been verified by the United States Department of Veterans Affairs as being either a veteran-owned small business or a service-disabled veteran-owned small business, in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74.
+(d) Notwithstanding paragraph (a), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business, the principal place of business of which is in Minnesota, is certified if:
+
+(1) it has been verified by the United States Department of Veterans Affairs as being either a veteran-owned small business or a service-disabled veteran-owned small business, in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74; or
+
+(2) the veteran-owned small business supplies the commissioner with proof that the small business is majority-owned and operated by:
+
+(i) a veteran as defined in section 197.447 ; or
+
+(ii) a veteran with a service-connected disability, as determined at any time by the United States Department of Veterans Affairs.
 
 (e) Until rules are adopted pursuant to paragraph (a) for the purpose of certifying veteran-owned small businesses, the provisions of Minnesota Rules, part 1230.1700 , may be read to include veteran-owned small businesses. In addition to the documentation required in Minnesota Rules, part 1230.1700 , the veteran owner must have been discharged under honorable conditions from active service, as indicated by the veteran owner's most current United States Department of Defense form DD-214.
 
+(f) Notwithstanding paragraph (a), for purposes of sections 16C.16 to 16C.21 , a minority- or woman-owned small business, the principal place of business of which is in Minnesota, is certified if it has been certified by the Minnesota unified certification program under the provisions of Code of Federal Regulations, title 49, part 26.
+
+(g) The commissioner may adopt rules to implement the programs under section 16C.16, subdivisions 4 to 7, using the expedited rulemaking process in section 14.389 .
+
 ### History:
 
-1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4 ; 2014 c 312 art 4 s 8
+1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4 ; 2014 c 312 art 4 s 8 ; 2015 c 77 art 2 s 16
 
 ## 16C.20 CERTIFICATION.
 
@@ -1666,19 +1682,21 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 (b) "Construction contract" means a contract or subcontract of any tier for work on a project.
 
-(c) "Contractor" means a prime contractor or subcontractor, and does not include a material supplier.
+(c) "Contractor" means a prime contractor or subcontractor or motor carrier, and does not include a design professional or a material supplier. A "design professional" is a business or natural person retained to perform services on the project for which licensure is required by section 326.02 . A "material supplier" is a business or natural person that supplies materials, equipment, or supplies to a subcontractor or contractor on a project, including performing delivery or unloading services in connection with the supply of materials, equipment, or supplies; provided, however, that a material supplier does not include a natural person or business that delivers mineral aggregate such as sand, gravel, or stone that is incorporated into the work under the contract by depositing the material substantially in place, directly or through spreaders, from the transporting vehicle.
 
 (d) "Contracting authority" means a state agency, the Minnesota State Colleges and Universities, the University of Minnesota, the Metropolitan Council, the Metropolitan Airports Commission, or a municipality that enters into a construction contract or authorizes or directs entering into a construction contract.
 
-(e) "Municipality" means a county, town, home rule charter or statutory city, school district, housing and redevelopment authority, port authority, economic development authority, sports facilities authority, joint powers board or organization created under section 471.59 or other statute, special district, instrumentality, drainage authority, watershed district, destination medical center corporation, or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.
+(e) "Motor carrier" means a business or natural person providing for-hire transportation of materials, equipment, or supplies for a project.
 
-(f) "Prime contractor" means a vendor that submits a bid or proposal or otherwise responds to a solicitation document of a contracting authority for work on a project or is awarded a construction contract by a contracting authority for work on a project. A prime contractor includes a construction manager for purposes of this section.
+(f) "Municipality" means a county, town, home rule charter or statutory city, school district, housing and redevelopment authority, port authority, economic development authority, sports facilities authority, joint powers board or organization created under section 471.59 or other statute, special district, instrumentality, drainage authority, watershed district, destination medical center corporation, or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.
 
-(g) "Principal" means an owner holding at least a 25 percent ownership interest in a business.
+(g) "Prime contractor" means a vendor that submits a bid or proposal or otherwise responds to a solicitation document of a contracting authority for work on a project or is awarded a construction contract by a contracting authority for work on a project. A prime contractor includes a construction manager for purposes of this section.
 
-(h) "Project" means building, erection, construction, alteration, remodeling, demolition, or repair of buildings, real property, highways, roads, bridges, or other construction work performed pursuant to a construction contract.
+(h) "Principal" means an owner holding at least a 25 percent ownership interest in a business.
 
-(i) "Related entity" means:
+(i) "Project" means building, erection, construction, alteration, remodeling, demolition, or repair of buildings, real property, highways, roads, bridges, or other construction work performed pursuant to a construction contract.
+
+(j) "Related entity" means:
 
 (1) a firm, partnership, corporation, joint venture, or other legal entity substantially under the control of a contractor or vendor;
 
@@ -1690,17 +1708,17 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 (5) a person, firm, partnership, corporation, joint venture, or other legal entity that substantially controls a contractor or vendor.
 
-(j) "Solicitation document" means an invitation to bid, bid specifications, request for proposals, request for qualifications, or other solicitation of contractors for purposes of a construction contract.
+(k) "Solicitation document" means an invitation to bid, bid specifications, request for proposals, request for qualifications, or other solicitation of contractors for purposes of a construction contract.
 
-(k) "Subcontractor" means a vendor that seeks to enter into a subcontract or enters into a subcontract for work on a project.
+(l) "Subcontractor" means a vendor that seeks to enter into a subcontract or enters into a subcontract for work on a project.
 
-(l) "Vendor" means a business, including a construction contractor or a natural person, and includes both if the natural person is engaged in a business.
+(m) "Vendor" means a business, including a construction contractor or a natural person, and includes both if the natural person is engaged in a business.
 
 ### Subd. 2. Responsible contractor required.
 
 (a) A contractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a construction contract as the lowest responsible bidder or the vendor or contractor offering the best value as provided in section 16C.28 , 103D.811 , 103E.505 , 116A.13 , 123B.52 , 160.17 , 160.262 , 161.32 , 161.3206 , 161.3209 , 161.38 , 162.17 , 365.37 , 374.13 , 375.21 , 383C.094 , 412.311 , 429.041 , 458D.21 , 469.015 , 469.068 , 469.101 , 471.345 , 473.4057 , 473.523 , 473.652 , 473.756 , 473J.11 , or any of their successor provisions.
 
-(b) This section applies to publicly owned or financed projects where the contracting authority's construction contract with the prime contractor is estimated to exceed $50,000 and is awarded pursuant to a lowest responsible bidder selection method or a best value selection method. A subcontractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a subcontract on a project regardless of the value of the subcontract.
+(b) This section applies to publicly owned or financed projects where the contracting authority's construction contract with the prime contractor is estimated to exceed $50,000 and is awarded pursuant to a lowest responsible bidder selection method or a best value selection method as provided in paragraph (a). The amount of any tax increment financing must be excluded in determining whether a construction contract exceeds $50,000. A subcontractor or motor carrier must meet the minimum criteria in subdivision 3 to be eligible to be awarded a subcontract on a project regardless of the value of the subcontract.
 
 (c) If only one prime contractor responds to a solicitation document, a contracting authority may award a construction contract to the responding prime contractor even if the minimum criteria in subdivision 3 are not met.
 
@@ -1712,7 +1730,7 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 (i) is in compliance with workers' compensation and unemployment insurance requirements;
 
-(ii) is currently registered with the Department of Revenue and the Department of Employment and Economic Development if it has employees;
+(ii) is in compliance with Department of Revenue and Department of Employment and Economic Development registration requirements if it has employees;
 
 (iii) has a valid federal tax identification number or a valid Social Security number if an individual; and
 
@@ -1720,7 +1738,7 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 (2) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 177.24 , 177.25 , 177.41 to 177.44 , 181.13 , 181.14 , or 181.722 , and has not violated United States Code, title 29, sections 201 to 219, or United States Code, title 40, sections 3141 to 3148. For purposes of this clause, a violation occurs when a contractor or related entity:
 
-(i) repeatedly fails to pay statutorily required wages or penalties on one or more separate projects for a total underpayment of $25,000 or more within the three-year period;
+(i) repeatedly fails to pay statutorily required wages or penalties on one or more separate projects for a total underpayment of $25,000 or more within the three-year period, provided that a failure to pay is "repeated" only if it involves two or more separate and distinct occurrences of underpayment during the three-year period;
 
 (ii) has been issued an order to comply by the commissioner of labor and industry that has become final;
 
@@ -1740,27 +1758,31 @@ Provided that, if the contractor or related entity contests a determination of u
 
 (5) the contractor or related entity has not received a final determination assessing a monetary sanction from the Department of Administration or Transportation for failure to meet targeted group business, disadvantaged business enterprise, or veteran-owned business goals, due to a lack of good faith effort, more than once during the three-year period before submitting the verification;
 
-(6) the contractor or related entity is not currently suspended or debarred by the federal government or the state of Minnesota or any of its departments, commissions, agencies, or political subdivisions; and
+(6) the contractor or related entity is not currently suspended or debarred by the federal government or the state of Minnesota or any of its departments, commissions, agencies, or political subdivisions that have authority to debar a contractor; and
 
-(7) all subcontractors that the contractor intends to use to perform project work have verified to the contractor through a signed statement under oath by an owner or officer that they meet the minimum criteria listed in clauses (1) to (6).
+(7) all subcontractors and motor carriers that the contractor intends to use to perform project work have verified to the contractor through a signed statement under oath by an owner or officer that they meet the minimum criteria listed in clauses (1) to (6).
 
 Any violations, suspensions, revocations, or sanctions, as defined in clauses (2) to (5), occurring prior to July 1, 2014, shall not be considered in determining whether a contractor or related entity meets the minimum criteria.
 
 ### Subd. 4. Verification of compliance.
 
-A contractor responding to a solicitation document of a contracting authority shall submit to the contracting authority a signed statement under oath by an owner or officer verifying compliance with each of the minimum criteria in subdivision 3 at the time that it responds to the solicitation document. A contracting authority may accept a sworn statement as sufficient to demonstrate that a contractor is a responsible contractor and shall not be held liable for awarding a contract in reasonable reliance on that statement. Failure to verify compliance with any one of the minimum criteria or a false statement under oath in a verification of compliance shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project for which the verification was submitted. A false statement under oath verifying compliance with any of the minimum criteria may result in termination of a construction contract that has already been awarded to a prime contractor or subcontractor that submits a false statement. A contracting authority shall not be liable for declining to award a contract or terminating a contract based on a reasonable determination that the contractor failed to verify compliance with the minimum criteria or falsely stated that it meets the minimum criteria.
+A contractor responding to a solicitation document of a contracting authority shall submit to the contracting authority a signed statement under oath by an owner or officer verifying compliance with each of the minimum criteria in subdivision 3, with the exception of clause (7), at the time that it responds to the solicitation document. A contracting authority may accept a signed statement under oath as sufficient to demonstrate that a contractor is a responsible contractor and shall not be held liable for awarding a contract in reasonable reliance on that statement. A prime contractor, subcontractor, or motor carrier that fails to verify compliance with any one of the required minimum criteria or makes a false statement under oath in a verification of compliance shall be ineligible to be awarded a construction contract on the project for which the verification was submitted. A false statement under oath verifying compliance with any of the minimum criteria may result in termination of a construction contract that has already been awarded to a prime contractor or subcontractor or motor carrier that submits a false statement. A contracting authority shall not be liable for declining to award a contract or terminating a contract based on a reasonable determination that the contractor failed to verify compliance with the minimum criteria or falsely stated that it meets the minimum criteria. A verification of compliance need not be notarized. An electronic verification of compliance made and submitted as part of an electronic bid shall be an acceptable verification of compliance under this section, provided that it contains an electronic signature as defined in section 325L.02 , paragraph (h).
 
 ### Subd. 5. Subcontractor verification.
 
-A prime contractor or subcontractor shall include in its verification of compliance under subdivision 4 a list of all of its first-tier subcontractors that it intends to retain for work on the project. If a prime contractor or any subcontractor retains additional subcontractors on the project after submitting its verification of compliance, the prime contractor or subcontractor shall obtain verifications of compliance from each additional subcontractor with which it has a direct contractual relationship and shall submit a supplemental verification confirming compliance with subdivision 3, clause (7), within 14 days of retaining the additional subcontractors. A prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7). A prime contractor and subcontractors shall not be responsible for the false statements of any subcontractor with which they do not have a direct contractual relationship. A prime contractor and subcontractors shall be responsible for false statements by their first-tier subcontractors with which they have a direct contractual relationship only if they accept the verification of compliance with actual knowledge that it contains a false statement.
+A prime contractor or subcontractor shall include in its verification of compliance under subdivision 4 a list of all of its first-tier subcontractors that it intends to retain for work on the project. Prior to execution of a construction contract, and as a condition precedent to the execution of a construction contract, the apparent successful prime contractor shall submit to the contracting authority a supplemental verification under oath confirming compliance with subdivision 3, clause (7). Each contractor or subcontractor shall obtain from all subcontractors with which it will have a direct contractual relationship a signed statement under oath by an owner or officer verifying that they meet all of the minimum criteria in subdivision 3 prior to execution of a construction contract with each subcontractor. If a prime contractor or any subcontractor retains additional subcontractors on the project after submitting its verification of compliance, the prime contractor or subcontractor shall obtain verifications of compliance from each additional subcontractor with which it has a direct contractual relationship and shall submit a supplemental verification confirming compliance with subdivision 3, clause (7), within 14 days of retaining the additional subcontractors. A prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7). A prime contractor and subcontractors shall not be responsible for the false statements of any subcontractor with which they do not have a direct contractual relationship. A prime contractor and subcontractors shall be responsible for false statements by their first-tier subcontractors with which they have a direct contractual relationship only if they accept the verification of compliance with actual knowledge that it contains a false statement.
+
+### Subd. 5a. Motor carrier verification.
+
+A prime contractor or subcontractor shall obtain annually from all motor carriers with which it will have a direct contractual relationship a signed statement under oath by an owner or officer verifying that they meet all of the minimum criteria in subdivision 3 prior to execution of a construction contract with each motor carrier. A prime contractor or subcontractor shall require each such motor carrier to provide it with immediate written notification in the event that the motor carrier no longer meets one or more of the minimum criteria in subdivision 3 after submitting its annual verification. A motor carrier shall be ineligible to perform work on a project covered by this section if it does not meet all the minimum criteria in subdivision 3. Upon request, a prime contractor or subcontractor shall submit to the contracting authority the signed verifications of compliance from all motor carriers providing for-hire transportation of materials, equipment, or supplies for a project.
 
 ### Subd. 6. Additional criteria.
 
-Nothing in this section shall restrict the discretion of a contracting authority to establish additional criteria for defining a responsible contractor.
+Nothing in this section shall restrict the discretion of a contracting authority to establish additional factors for defining contractor responsibility. This subdivision is not an independent grant of authority to a contracting authority to establish additional minimum criteria pursuant to subdivision 3.
 
 ### Subd. 7. Implementation.
 
-The definition of responsible contractor, as defined in subdivision 3, or a statement that the term responsible contractor as used in the solicitation document means a contractor as defined in subdivision 3, shall be included in the solicitation document for all projects covered by this section. The solicitation document for any project shall state that any prime contractor or subcontractor that does not meet the minimum criteria in subdivision 3 or fails to verify that it meets those criteria is not a responsible contractor and is not eligible to be awarded a construction contract for the project or to perform work on the project. The solicitation document shall provide that a false statement under oath verifying compliance with any of the minimum criteria shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project and may result in termination of a contract awarded to a prime contractor or subcontractor that submits a false statement. The solicitation document shall state that a prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7).
+The definition of responsible contractor, as defined in subdivision 3, or a statement that the term responsible contractor as used in the solicitation document means a contractor as defined in subdivision 3, shall be included in the solicitation document for all projects covered by this section. The solicitation document for any project shall state that any prime contractor or subcontractor or motor carrier that does not meet the minimum criteria in subdivision 3 or fails to verify that it meets those criteria is not a responsible contractor and is not eligible to be awarded a construction contract for the project or to perform work on the project. The solicitation document shall provide that a false statement under oath verifying compliance with any of the minimum criteria shall render the prime contractor or subcontractor or motor carrier that makes the false statement ineligible to be awarded a construction contract on the project and may result in termination of a contract awarded to a prime contractor or subcontractor or motor carrier that submits a false statement. The solicitation document shall state that a prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier and motor carriers, pursuant to subdivision 3, clause (7).
 
 ### Subd. 8. Effective date.
 
@@ -1768,119 +1790,7 @@ This section is effective January 1, 2015, and shall apply to all construction c
 
 ### History:
 
-2014 c 253 s 1 ; 2014 c 305 s 31
-
-## 16C.285 RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
-
-### Subdivision 1. Definitions.
-
-(a) For purposes of this section, the terms defined in this subdivision have the meanings given them.
-
-(b) "Construction contract" means a contract or subcontract of any tier for work on a project.
-
-(c) "Contractor" means a prime contractor or subcontractor, and does not include a material supplier.
-
-(d) "Contracting authority" means a state agency, the Minnesota State Colleges and Universities, the University of Minnesota, the Metropolitan Council, the Metropolitan Airports Commission, or a municipality that enters into a construction contract or authorizes or directs entering into a construction contract.
-
-(e) "Municipality" means a county, town, home rule charter or statutory city, school district, housing and redevelopment authority, port authority, economic development authority, sports facilities authority, joint powers board or organization created under section 471.59 or other statute, special district, instrumentality, drainage authority, watershed district, destination medical center corporation, or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.
-
-(f) "Prime contractor" means a vendor that submits a bid or proposal or otherwise responds to a solicitation document of a contracting authority for work on a project or is awarded a construction contract by a contracting authority for work on a project. A prime contractor includes a construction manager for purposes of this section.
-
-(g) "Principal" means an owner holding at least a 25 percent ownership interest in a business.
-
-(h) "Project" means building, erection, construction, alteration, remodeling, demolition, or repair of buildings, real property, highways, roads, bridges, or other construction work performed pursuant to a construction contract.
-
-(i) "Related entity" means:
-
-(1) a firm, partnership, corporation, joint venture, or other legal entity substantially under the control of a contractor or vendor;
-
-(2) a predecessor corporation or other legal entity having one or more of the same principals as the contractor or vendor;
-
-(3) a subsidiary of a contractor or vendor;
-
-(4) one or more principals of a contractor or vendor; and
-
-(5) a person, firm, partnership, corporation, joint venture, or other legal entity that substantially controls a contractor or vendor.
-
-(j) "Solicitation document" means an invitation to bid, bid specifications, request for proposals, request for qualifications, or other solicitation of contractors for purposes of a construction contract.
-
-(k) "Subcontractor" means a vendor that seeks to enter into a subcontract or enters into a subcontract for work on a project.
-
-(l) "Vendor" means a business, including a construction contractor or a natural person, and includes both if the natural person is engaged in a business.
-
-### Subd. 2. Responsible contractor required.
-
-(a) A contractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a construction contract as the lowest responsible bidder or the vendor or contractor offering the best value as provided in section 16C.28 , 103D.811 , 103E.505 , 116A.13 , 123B.52 , 160.17 , 160.262 , 161.32 , 161.3206 , 161.3209 , 161.38 , 162.17 , 365.37 , 374.13 , 375.21 , 383C.094 , 412.311 , 429.041 , 458D.21 , 469.015 , 469.068 , 469.101 , 471.345 , 473.4057 , 473.523 , 473.652 , 473.756 , 473J.11 , or any of their successor provisions.
-
-(b) This section applies to publicly owned or financed projects where the contracting authority's construction contract with the prime contractor is estimated to exceed $50,000 and is awarded pursuant to a lowest responsible bidder selection method or a best value selection method. A subcontractor must meet the minimum criteria in subdivision 3 to be eligible to be awarded a subcontract on a project regardless of the value of the subcontract.
-
-(c) If only one prime contractor responds to a solicitation document, a contracting authority may award a construction contract to the responding prime contractor even if the minimum criteria in subdivision 3 are not met.
-
-### Subd. 3. Minimum criteria.
-
-"Responsible contractor" means a contractor that conforms to the responsibility requirements in the solicitation document for its portion of the work on the project and verifies that it meets the following minimum criteria:
-
-(1) the contractor:
-
-(i) is in compliance with workers' compensation and unemployment insurance requirements;
-
-(ii) is currently registered with the Department of Revenue and the Department of Employment and Economic Development if it has employees;
-
-(iii) has a valid federal tax identification number or a valid Social Security number if an individual; and
-
-(iv) has filed a certificate of authority to transact business in Minnesota with the secretary of state if a foreign corporation or cooperative;
-
-(2) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 177.24 , 177.25 , 177.41 to 177.44 , 181.13 , 181.14 , or 181.722 , and has not violated United States Code, title 29, sections 201 to 219, or United States Code, title 40, sections 3141 to 3148. For purposes of this clause, a violation occurs when a contractor or related entity:
-
-(i) repeatedly fails to pay statutorily required wages or penalties on one or more separate projects for a total underpayment of $25,000 or more within the three-year period;
-
-(ii) has been issued an order to comply by the commissioner of labor and industry that has become final;
-
-(iii) has been issued at least two determination letters within the three-year period by the Department of Transportation finding an underpayment by the contractor or related entity to its own employees;
-
-(iv) has been found by the commissioner of labor and industry to have repeatedly or willfully violated any of the sections referenced in this clause pursuant to section 177.27 ;
-
-(v) has been issued a ruling or findings of underpayment by the administrator of the Wage and Hour Division of the United States Department of Labor that have become final or have been upheld by an administrative law judge or the Administrative Review Board; or
-
-(vi) has been found liable for underpayment of wages or penalties or misrepresenting a construction worker as an independent contractor in an action brought in a court having jurisdiction.
-
-Provided that, if the contractor or related entity contests a determination of underpayment by the Department of Transportation in a contested case proceeding, a violation does not occur until the contested case proceeding has concluded with a determination that the contractor or related entity underpaid wages or penalties;
-
-(3) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 181.723 or chapter 326B. For purposes of this clause, a violation occurs when a contractor or related entity has been issued a final administrative or licensing order;
-
-(4) the contractor or related entity has not, more than twice during the three-year period before submitting the verification, had a certificate of compliance under section 363A.36 revoked or suspended based on the provisions of section 363A.36 , with the revocation or suspension becoming final because it was upheld by the Office of Administrative Hearings or was not appealed to the office;
-
-(5) the contractor or related entity has not received a final determination assessing a monetary sanction from the Department of Administration or Transportation for failure to meet targeted group business, disadvantaged business enterprise, or veteran-owned business goals, due to a lack of good faith effort, more than once during the three-year period before submitting the verification;
-
-(6) the contractor or related entity is not currently suspended or debarred by the federal government or the state of Minnesota or any of its departments, commissions, agencies, or political subdivisions; and
-
-(7) all subcontractors that the contractor intends to use to perform project work have verified to the contractor through a signed statement under oath by an owner or officer that they meet the minimum criteria listed in clauses (1) to (6).
-
-Any violations, suspensions, revocations, or sanctions, as defined in clauses (2) to (5), occurring prior to July 1, 2014, shall not be considered in determining whether a contractor or related entity meets the minimum criteria.
-
-### Subd. 4. Verification of compliance.
-
-A contractor responding to a solicitation document of a contracting authority shall submit to the contracting authority a signed statement under oath by an owner or officer verifying compliance with each of the minimum criteria in subdivision 3 at the time that it responds to the solicitation document. A contracting authority may accept a sworn statement as sufficient to demonstrate that a contractor is a responsible contractor and shall not be held liable for awarding a contract in reasonable reliance on that statement. Failure to verify compliance with any one of the minimum criteria or a false statement under oath in a verification of compliance shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project for which the verification was submitted. A false statement under oath verifying compliance with any of the minimum criteria may result in termination of a construction contract that has already been awarded to a prime contractor or subcontractor that submits a false statement. A contracting authority shall not be liable for declining to award a contract or terminating a contract based on a reasonable determination that the contractor failed to verify compliance with the minimum criteria or falsely stated that it meets the minimum criteria.
-
-### Subd. 5. Subcontractor verification.
-
-A prime contractor or subcontractor shall include in its verification of compliance under subdivision 4 a list of all of its first-tier subcontractors that it intends to retain for work on the project. If a prime contractor or any subcontractor retains additional subcontractors on the project after submitting its verification of compliance, the prime contractor or subcontractor shall obtain verifications of compliance from each additional subcontractor with which it has a direct contractual relationship and shall submit a supplemental verification confirming compliance with subdivision 3, clause (7), within 14 days of retaining the additional subcontractors. A prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7). A prime contractor and subcontractors shall not be responsible for the false statements of any subcontractor with which they do not have a direct contractual relationship. A prime contractor and subcontractors shall be responsible for false statements by their first-tier subcontractors with which they have a direct contractual relationship only if they accept the verification of compliance with actual knowledge that it contains a false statement.
-
-### Subd. 6. Additional criteria.
-
-Nothing in this section shall restrict the discretion of a contracting authority to establish additional criteria for defining a responsible contractor.
-
-### Subd. 7. Implementation.
-
-The definition of responsible contractor, as defined in subdivision 3, or a statement that the term responsible contractor as used in the solicitation document means a contractor as defined in subdivision 3, shall be included in the solicitation document for all projects covered by this section. The solicitation document for any project shall state that any prime contractor or subcontractor that does not meet the minimum criteria in subdivision 3 or fails to verify that it meets those criteria is not a responsible contractor and is not eligible to be awarded a construction contract for the project or to perform work on the project. The solicitation document shall provide that a false statement under oath verifying compliance with any of the minimum criteria shall render the prime contractor or subcontractor that makes the false statement ineligible to be awarded a construction contract on the project and may result in termination of a contract awarded to a prime contractor or subcontractor that submits a false statement. The solicitation document shall state that a prime contractor shall submit to the contracting authority upon request copies of the signed verifications of compliance from all subcontractors of any tier pursuant to subdivision 3, clause (7).
-
-### Subd. 8. Effective date.
-
-This section is effective January 1, 2015, and shall apply to all construction contracts entered into based on solicitation documents issued on or after that date.
-
-### History:
-
-2014 c 253 s 1
+2014 c 253 s 1 ; 2015 c 64 s 1 -8
 
 ## 16C.29 CONTRACT MANAGEMENT AND REVIEW.
 
@@ -2229,3 +2139,17 @@ The commissioner in requesting bidding for projects using job order contracting 
 ### History:
 
 2005 c 78 s 9
+
+## 16C.36 REORGANIZATION SERVICES UNDER MASTER CONTRACT.
+
+The commissioner of administration must make available under a master contract program a list of eligible contractors who can assist state agencies in using data analytics to:
+
+(1) accomplish agency reorganization along service rather than functional lines in order to provide more efficient and effective service; and
+
+(2) bring about internal reorganization of management functions in order to flatten the organizational structure by requiring that decisions are made closer to the service needed, eliminating redundancies, and optimizing the span of control ratios to public and private sector industry benchmarks.
+
+The commissioner of administration must report to the legislature by January 15, 2013, and January 15, 2014, on state agency use of eligible contractors under this section, and on improvements in efficiency and effectiveness, including the contract oversight process, of state services as a result of services provided by contractors.
+
+### History:
+
+2012 c 220 s 1
