@@ -140,7 +140,7 @@ The authority shall provide in the agricultural development bond beginning farme
 
 (6) agree to participate in a farm management program approved by the commissioner of agriculture for at least the first three years of the loan, if an approved program is available within 45 miles from the borrower's residence. The commissioner may waive this requirement for any of the programs administered by the authority if the participant requests a waiver and provides justification; and
 
-(7) agree to file an approved soil and water conservation plan with the Soil Conservation Service office in the county where the land is located.
+(7) agree to file an approved soil and water conservation plan with the Natural Resources Conservation Service office in the county where the land is located.
 
 ### Subd. 3. Eligibility; agricultural business enterprises.
 
@@ -170,7 +170,7 @@ The authority may provide that loans and contracts made under this program may n
 
 ### History:
 
-1991 c 332 s 10 ; 1993 c 342 s 13 ; 2007 c 45 art 1 s 55
+1991 c 332 s 10 ; 1993 c 342 s 13 ; 2007 c 45 art 1 s 55 ; 2015 c 21 art 1 s 109
 
 ## 41C.06 LOAN ALLOCATION.
 
