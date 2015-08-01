@@ -786,6 +786,18 @@ Unless exempted under section 97A.445 , 97A.451 , or 97A.465, subdivision 1 , a 
 
 A person may not take fish without an angling license.
 
+### Subd. 2a. Aquatic invasive species affirmation.
+
+(a) A nonresident license to take fish issued under section 97A.475, subdivision 7 , includes aquatic invasive species affirmation as provided in section 84D.106 .
+
+(b) The aquatic invasive species affirmation portion of the license must be displayed with the signed nonresident license to take fish issued under section 97A.475, subdivision 7. The aquatic invasive species affirmation will be provided at the time of purchase of a new or duplicate nonresident license.
+
+(c) If a license is purchased online, the aquatic invasive species affirmation may be completed electronically as part of the online sales process, and the electronic record of the license sale is sufficient for documenting the affirmation.
+
+(d) Failure to complete the aquatic invasive species affirmation in this subdivision is subject to the penalty prescribed in section 84D.13, subdivision 5 .
+
+[See Note.]
+
 ### Subd. 3. Spearing.
 
 A person may not take fish by spearing from a dark house without a dark house spearing license and an angling license.
@@ -800,7 +812,9 @@ An aquatic farm licensee may take aquatic life under the aquatic farm license an
 
 ### History:
 
-1986 c 386 art 3 s 22 ; 1992 c 566 s 19
+1986 c 386 art 3 s 22 ; 1992 c 566 s 19 ; 1Sp2015 c 4 art 4 s 71
+
+NOTE: Subdivision 2a, as added by Laws 2015, First Special Session chapter 4, article 4, section 71, is effective March 1, 2016. Laws 2015, First Special Session chapter 4, article 4, section 71, the effective date.
 
 ## 97C.303 CONSERVATION ANGLING LICENSE.
 
@@ -1102,6 +1116,18 @@ Except as specifically authorized, a person may not take fish with a spear from 
 
 A person may possess and use a dip net between one hour before sunrise and one hour after sunset from May 1 to the third Sunday in February.
 
+### Subd. 3a. Cast nets for gizzard shad.
+
+(a) Cast nets may be used only to take gizzard shad for use as bait for angling:
+
+(1) from July 1 to November 30; and
+
+(2) from the Mississippi River downstream of St. Anthony Falls and the St. Croix River downstream of the dam at Taylors Falls, including portions described as Minnesota-Wisconsin boundary waters in Minnesota Rules, part 6266.0500 , subpart 1, items A and B, that are listed as infested waters as allowed under section 84D.03 , subdivision 3.
+
+(b) Cast nets used under this subdivision must be monofilament and may not exceed seven feet in diameter, and mesh size must be from three-eighths to five-eighths inch bar measure.
+
+(c) This subdivision expires December 1, 2017. The commissioner must report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over environment and natural resources by March 1, 2018, on the number of permits issued, conservation impacts from the use of cast nets, and recommendations for any necessary changes in statutes or rules.
+
 ### Subd. 4. Exceptions.
 
 Subdivisions 1 to 3 do not apply to:
@@ -1122,7 +1148,7 @@ The commissioner may adopt rules to regulate the use of nets to take fish.
 
 ### History:
 
-1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48
+1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48; 1Sp2015 c 4 art 5 s 28
 
 97C.346 [Repealed, 2013 c 121 s 59 ]
 
@@ -1452,6 +1478,10 @@ A person who takes any of the following invasive carp species must report the ty
 
 (d) A person with a minnow dealer's license may sell minnows at one retail outlet. A minnow dealer must obtain a minnow retailer license for each additional retail outlet operated. A minnow dealer operating a retail outlet under a minnow dealer's license must list the following information for the retail outlet: name of the business; city; state; zip code; and legal description or fire number. The retail outlet name and location may be changed by making application to the commissioner.
 
+(e) A minnow dealer may designate employees as helpers who are authorized to take, buy, sell, and transport minnows on behalf of the minnow dealer. The employees designated as helpers must be listed on the minnow dealer's license, and a copy of the license designating the employee as a helper must be in the helper's possession when acting on behalf of the minnow dealer. The minnow dealer may add and delete helpers listed on the dealer's license within a license year by notifying the commissioner in writing of the change to the license. Employees who are acting under the direction and control of the minnow dealer but who are not designated as helpers may not buy or sell minnows on behalf of the minnow dealer. This paragraph does not apply to employees selling minnows at the retail outlet location under paragraph (d).
+
+[See Note.]
+
 ### Subd. 3. License exemption for minors selling leeches.
 
 A resident under age 18 may take leeches, sell leeches at retail, and transport leeches without a minnow retailer or dealer license.
@@ -1464,7 +1494,9 @@ A resident under age 18 may take leeches, sell leeches at retail, and transport 
 
 ### History:
 
-1986 c 386 art 3 s 46 ; 1990 c 502 s 4 ; 1997 c 216 s 89 ; 2000 c 495 s 42 ,43; 2004 c 255 s 39
+1986 c 386 art 3 s 46 ; 1990 c 502 s 4 ; 1997 c 216 s 89 ; 2000 c 495 s 42 ,43; 2004 c 255 s 39 ; 1Sp2015 c 4 art 5 s 29
+
+NOTE: The amendment to subdivision 2 by Laws 2015, First Special Session chapter 4, article 5, section 29, is effective March 1, 2016. Laws 2015, First Special Session chapter 4, article 5, section 29, the effective date.
 
 ## 97C.502 MINNOWS AND LEECHES; INVASIVE SPECIES TRAINING REQUIRED.
 
@@ -1483,8 +1515,6 @@ A resident under age 18 must annually satisfactorily complete aquatic invasive s
 ### History:
 
 2014 c 290 s 54
-
-NOTE: This section, as added by Laws 2014, chapter 290, section 54, is effective March 1, 2015. Laws 2014, chapter 290, section 54, the effective date.
 
 ## 97C.505 MINNOWS.
 
@@ -1995,8 +2025,6 @@ Subject to the applicable provisions of the game and fish laws, fish taken under
 ### History:
 
 1986 c 386 art 3 s 64 ; 1Sp1995 c 1 s 44 ; 2004 c 243 s 38 ; 2008 c 307 s 20 ; 2014 c 289 s 49 ; 2014 c 290 s 55
-
-NOTE: The amendment to this section by Laws 2014, chapter 290, section 55, is effective March 1, 2015. Laws 2014, chapter 290, section 55, the effective date.
 
 ## 97C.825 LAKE OF THE WOODS AND RAINY LAKE FISHING.
 
