@@ -492,11 +492,11 @@ The plan must address the following:
 
 ### Subd. 4. Review.
 
-Upon receipt of the plan, the commissioner of health shall provide a copy to the local community health boards, and other relevant community organizations within the health maintenance organization's service area. After reviewing the plan, these community groups may submit written comments on the plan to the commissioner of health and may advise the commissioner of the health maintenance organization's effectiveness in assisting to achieve high priority public health goals. The plan may be reviewed by the county boards, or city councils acting as a local board of health in accordance with chapter 145A, within the health maintenance organization's service area to determine whether the plan is consistent with the goals and objectives of the plans required under chapter 145A and whether the plan meets the needs of the community. The county board, or applicable city council, may also review and make recommendations on the availability and accessibility of services provided by the health maintenance organization. The county board, or applicable city council, may submit written comments to the commissioner of health, and may advise the commissioner of the health maintenance organization's effectiveness in assisting to meet the needs and goals as defined under the responsibilities of chapter 145A. Copies of these written comments must be provided to the health maintenance organization. The plan and any comments submitted must be filed with the information clearinghouse to be distributed to the public.
+Upon receipt of the plan, the commissioner of health shall provide a copy to the local community health boards, and other relevant community organizations within the health maintenance organization's service area. After reviewing the plan, these community groups may submit written comments on the plan to the commissioner of health and may advise the commissioner of the health maintenance organization's effectiveness in assisting to achieve high priority public health goals. The plan may be reviewed by the county boards, or city councils acting as a community health board in accordance with chapter 145A, within the health maintenance organization's service area to determine whether the plan is consistent with the goals and objectives of the plans required under chapter 145A and whether the plan meets the needs of the community. The county board, or applicable city council, may also review and make recommendations on the availability and accessibility of services provided by the health maintenance organization. The county board, or applicable city council, may submit written comments to the commissioner of health, and may advise the commissioner of the health maintenance organization's effectiveness in assisting to meet the needs and goals as defined under the responsibilities of chapter 145A. Copies of these written comments must be provided to the health maintenance organization. The plan and any comments submitted must be filed with the information clearinghouse to be distributed to the public.
 
 ### History:
 
-1994 c 625 art 7 s 1 ; 1995 c 234 art 8 s 17 ; 1996 c 451 art 4 s 3 ; 1997 c 225 art 2 s 62 ; 1999 c 245 art 2 s 13 ; 2001 c 171 s 1 ; 2005 c 98 art 3 s 24
+1994 c 625 art 7 s 1 ; 1995 c 234 art 8 s 17 ; 1996 c 451 art 4 s 3 ; 1997 c 225 art 2 s 62 ; 1999 c 245 art 2 s 13 ; 2001 c 171 s 1 ; 2005 c 98 art 3 s 24 ; 2015 c 21 art 1 s 109
 
 62Q.09 [Expired]
 
@@ -1104,7 +1104,7 @@ The legislature finds that the local government public health functions of commu
 
 ### Subd. 2. Report on system development.
 
-The commissioner of health, in consultation with the State Community Health Services Advisory Committee and the commissioner of human services, and representatives of local health departments, county government, a municipal government acting as a local board of health, area Indian health services, health care providers, and citizens concerned about public health, shall coordinate the process for defining implementation and financing responsibilities of the local government core public health functions. The commissioner shall submit recommendations and an initial and final report on local government core public health functions according to the timeline established in subdivision 5.
+The commissioner of health, in consultation with the State Community Health Services Advisory Committee and the commissioner of human services, and representatives of local health departments, county government, a municipal government acting as a community health board, area Indian health services, health care providers, and citizens concerned about public health, shall coordinate the process for defining implementation and financing responsibilities of the local government core public health functions. The commissioner shall submit recommendations and an initial and final report on local government core public health functions according to the timeline established in subdivision 5.
 
 ### Subd. 3. Core public health functions.
 
@@ -1162,7 +1162,7 @@ The recommendations required by subdivision 2 shall include:
 
 ### History:
 
-1994 c 625 art 7 s 3 ; 1995 c 234 art 8 s 19 ,20; 1997 c 225 art 2 s 43
+1994 c 625 art 7 s 3 ; 1995 c 234 art 8 s 19 ,20; 1997 c 225 art 2 s 43 ; 2015 c 21 art 1 s 109
 
 ## 62Q.37 AUDITS CONDUCTED BY INDEPENDENT ORGANIZATION.
 
@@ -1178,7 +1178,7 @@ For purposes of this section, the following terms have the meanings given them.
 
 (b) "Health plan company" means (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; or (iv) a managed care organization operating under chapter 256B, 256D, or 256L.
 
-(c) "Nationally recognized independent organization" means (i) an organization that sets specific national standards governing health care quality assurance processes, utilization review, provider credentialing, marketing, and other topics covered by this chapter and other chapters and audits and provides accreditation to those health plan companies that meet those standards. The American Accreditation Health Care Commission (URAC), the National Committee for Quality Assurance (NCQA), and the Joint Commission on Accreditation of Healthcare Organizations (JCAHO) are, at a minimum, defined as nationally recognized independent organizations; and (ii) the Centers for Medicare and Medicaid Services for purposes of reviews or audits conducted of health plan companies under Part C of Title XVIII of the Social Security Act or under section 1876 of the Social Security Act.
+(c) "Nationally recognized independent organization" means (i) an organization that sets specific national standards governing health care quality assurance processes, utilization review, provider credentialing, marketing, and other topics covered by this chapter and other chapters and audits and provides accreditation to those health plan companies that meet those standards. The American Accreditation Health Care Commission (URAC), the National Committee for Quality Assurance (NCQA), the Joint Commission on Accreditation of Healthcare Organizations (JCAHO), and the Accreditation Association for Ambulatory Health Care (AAAHC) are, at a minimum, defined as nationally recognized independent organizations; and (ii) the Centers for Medicare and Medicaid Services for purposes of reviews or audits conducted of health plan companies under Part C of Title XVIII of the Social Security Act or under section 1876 of the Social Security Act.
 
 (d) "Performance standard" means those standards relating to quality management and improvement, access and availability of service, utilization review, provider selection, provider credentialing, marketing, member rights and responsibilities, complaints, appeals, grievance systems, enrollee information and materials, enrollment and disenrollment, subcontractual relationships and delegation, confidentiality, continuity and coordination of care, assurance of adequate capacity and services, coverage and authorization of services, practice guidelines, health information systems, and financial solvency.
 
@@ -1224,7 +1224,7 @@ Any documents provided to the commissioner related to the audit report that may 
 
 ### History:
 
-2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1
+2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1 ; 2015 c 71 art 8 s 7
 
 62Q.41 [Repealed, 1997 c 225 art 2 s 63 ]
 
@@ -1686,9 +1686,11 @@ For purposes of this section, "emergency medical condition" means a medical cond
 
 As used in this section, "emergency services" means, with respect to an emergency medical condition:
 
-(1) a medical screening examination, as required under section 1867 of the Social Security Act, that is within the capability of the emergency department of a hospital, including ancillary services routinely available to the emergency department to evaluate such emergency medical condition; and
+(1) a medical screening examination, as required under section 1867 of the Social Security Act, that is within the capability of the emergency department of a hospital, including ancillary services routinely available to the emergency department to evaluate such emergency medical condition;
 
-(2) within the capabilities of the staff and facilities available at the hospital, such further medical examination and treatment as are required under section 1867 of the Social Security Act to stabilize the patient.
+(2) within the capabilities of the staff and facilities available at the hospital, such further medical examination and treatment as are required under section 1867 of the Social Security Act to stabilize the patient; and
+
+(3) emergency services as defined in sections 245.462, subdivision 11 , and 245.4871 , subdivision 14.
 
 ### Subd. 4. Stabilize.
 
@@ -1700,7 +1702,7 @@ If emergency services are provided by a nonparticipating provider, with or witho
 
 ### History:
 
-1997 c 237 s 11 ; 2013 c 84 art 1 s 78
+1997 c 237 s 11 ; 2013 c 84 art 1 s 78 ; 2015 c 71 art 2 s 3
 
 ## 62Q.56 CONTINUITY OF CARE.
 
