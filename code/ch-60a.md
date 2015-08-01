@@ -304,6 +304,10 @@ SUBROGATION AGAINST INSURED
 
 60A.41 | SUBROGATION AGAINST INSUREDS PROHIBITED.
 
+DISABILITY INCOME COVERAGE
+
+60A.42 | DISABILITY INCOME COVERAGE; PROHIBITED PROVISION.
+
 RISK-BASED CAPITAL FOR HEALTH ORGANIZATIONS
 
 60A.50 | DEFINITIONS.
@@ -5445,6 +5449,16 @@ A licensed insurance producer may not issue, in lieu of a certificate, an agent'
 ### History:
 
 1989 c 201 s 1 ; 1990 c 399 s 1
+
+## DISABILITY INCOME COVERAGE
+
+## 60A.42 DISABILITY INCOME COVERAGE; PROHIBITED PROVISION.
+
+No policy, contract, certificate, or agreement offered or issued in this state providing for disability income protection coverage may contain a provision purporting to reserve discretion to the insurer to interpret the terms of the contract or provide a standard of review that is inconsistent with the laws of this state, or less favorable to the enrollee when a claim is denied than a preponderance of the evidence standard.
+
+### History:
+
+2015 c 59 s 1
 
 ## RISK-BASED CAPITAL FOR HEALTH ORGANIZATIONS
 
