@@ -100,23 +100,29 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 (5) incorporate measures for primary care, including preventive services, coronary artery and heart disease, diabetes, asthma, depression, and other measures as determined by the commissioner.
 
-(b) The measures shall be reviewed at least annually by the commissioner.
+(b) Effective July 1, 2016, the commissioner shall stratify quality measures by race, ethnicity, preferred language, and country of origin beginning with five measures, and stratifying additional measures to the extent resources are available. On or after January 1, 2018, the commissioner may require measures to be stratified by other sociodemographic factors that according to reliable data are correlated with health disparities and have an impact on performance on quality or cost indicators. New methods of stratifying data under this paragraph must be tested and evaluated through pilot projects prior to adding them to the statewide system. In determining whether to add additional sociodemographic factors and developing the methodology to be used, the commissioner shall consider the reporting burden on providers and determine whether there are alternative sources of data that could be used. The commissioner shall ensure that categories and data collection methods are developed in consultation with those communities impacted by health disparities using culturally appropriate community engagement principles and methods. The commissioner shall implement this paragraph in coordination with the contracting entity retained under subdivision 4, in order to build upon the data stratification methodology that has been developed and tested by the entity. Nothing in this paragraph expands or changes the commissioner's authority to collect, analyze, or report health care data. Any data collected to implement this paragraph must be data that is available or is authorized to be collected under other laws. Nothing in this paragraph grants authority to the commissioner to collect or analyze patient-level or patient-specific data of the patient characteristics identified under this paragraph.
+
+(c) The measures shall be reviewed at least annually by the commissioner.
 
 ### Subd. 2. Quality incentive payments.
 
 (a) By July 1, 2009, the commissioner shall develop a system of quality incentive payments under which providers are eligible for quality-based payments that are in addition to existing payment levels, based upon a comparison of provider performance against specified targets, and improvement over time. The targets must be based upon and consistent with the quality measures established under subdivision 1.
 
-(b) To the extent possible, the payment system must adjust for variations in patient population in order to reduce incentives to health care providers to avoid high-risk patients or populations.
+(b) To the extent possible, the payment system must adjust for variations in patient population in order to reduce incentives to health care providers to avoid high-risk patients or populations, including those with risk factors related to race, ethnicity, language, country of origin, and sociodemographic factors.
 
 (c) The requirements of section 62Q.101 do not apply under this incentive payment system.
 
 ### Subd. 3. Quality transparency.
 
-The commissioner shall establish standards for measuring health outcomes, establish a system for risk adjusting quality measures, and issue annual public reports on provider quality beginning July 1, 2010. By January 1, 2010, physician clinics and hospitals shall submit standardized electronic information on the outcomes and processes associated with patient care to the commissioner or the commissioner's designee. In addition to measures of care processes and outcomes, the report may include other measures designated by the commissioner, including, but not limited to, care infrastructure and patient satisfaction. The commissioner shall ensure that any quality data reporting requirements established under this subdivision are not duplicative of publicly reported, communitywide quality reporting activities currently under way in Minnesota. Nothing in this subdivision is intended to replace or duplicate current privately supported activities related to quality measurement and reporting in Minnesota.
+(a) The commissioner shall establish standards for measuring health outcomes, establish a system for risk adjusting quality measures, and issue annual public reports on provider quality beginning July 1, 2010.
+
+(b) Effective July 1, 2017, the risk adjustment system established under this subdivision shall adjust for patient characteristics identified under subdivision 1, paragraph (b), that are correlated with health disparities and have an impact on performance on cost and quality measures. The risk adjustment method may consist of reporting based on an actual-to-expected comparison that reflects the characteristics of the patient population served by the clinic or hospital. The commissioner shall implement this paragraph in coordination with any contracting entity retained under subdivision 4.
+
+(c) By January 1, 2010, physician clinics and hospitals shall submit standardized electronic information on the outcomes and processes associated with patient care to the commissioner or the commissioner's designee. In addition to measures of care processes and outcomes, the report may include other measures designated by the commissioner, including, but not limited to, care infrastructure and patient satisfaction. The commissioner shall ensure that any quality data reporting requirements established under this subdivision are not duplicative of publicly reported, communitywide quality reporting activities currently under way in Minnesota. Nothing in this subdivision is intended to replace or duplicate current privately supported activities related to quality measurement and reporting in Minnesota.
 
 ### Subd. 4. Contracting.
 
-The commissioner may contract with a private entity or consortium of private entities to complete the tasks in subdivisions 1 to 3. The private entity or consortium must be nonprofit and have governance that includes representatives from the following stakeholder groups: health care providers, health plan companies, consumers, employers or other health care purchasers, and state government. No one stakeholder group shall have a majority of the votes on any issue or hold extraordinary powers not granted to any other governance stakeholder.
+The commissioner may contract with a private entity or consortium of private entities to complete the tasks in subdivisions 1 to 3. The private entity or consortium must be nonprofit and have governance that includes representatives from the following stakeholder groups: health care providers, including providers serving high concentrations of patients and communities impacted by health disparities; health plan companies; consumers, including consumers representing groups who experience health disparities; employers or other health care purchasers; and state government. No one stakeholder group shall have a majority of the votes on any issue or hold extraordinary powers not granted to any other governance stakeholder.
 
 ### Subd. 5. Implementation.
 
@@ -126,7 +132,7 @@ The commissioner may contract with a private entity or consortium of private ent
 
 ### History:
 
-2008 c 358 art 4 s 5 ; 2009 c 101 art 2 s 109
+2008 c 358 art 4 s 5 ; 2009 c 101 art 2 s 109 ; 2015 c 71 art 9 s 4 -7
 
 ## 62U.03 PAYMENT RESTRUCTURING; CARE COORDINATION PAYMENTS.
 
@@ -300,15 +306,29 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (2) to study, in collaboration with the reducing avoidable readmissions effectively (RARE) campaign, hospital readmission trends and rates;
 
-(3) to analyze variations in health care costs, quality, utilization, and illness burden based on geographical areas or populations; and
+(3) to analyze variations in health care costs, quality, utilization, and illness burden based on geographical areas or populations;
 
-(4) to evaluate the state innovation model (SIM) testing grant received by the Departments of Health and Human Services, including the analysis of health care cost, quality, and utilization baseline and trend information for targeted populations and communities.
+(4) to evaluate the state innovation model (SIM) testing grant received by the Departments of Health and Human Services, including the analysis of health care cost, quality, and utilization baseline and trend information for targeted populations and communities; and
+
+(5) to compile one or more public use files of summary data or tables that must:
+
+(i) be available to the public for no or minimal cost by March 1, 2016, and available by Web-based electronic data download by June 30, 2019;
+
+(ii) not identify individual patients, payers, or providers;
+
+(iii) be updated by the commissioner, at least annually, with the most current data available;
+
+(iv) contain clear and conspicuous explanations of the characteristics of the data, such as the dates of the data contained in the files, the absence of costs of care for uninsured patients or nonresidents, and other disclaimers that provide appropriate context; and
+
+(v) not lead to the collection of additional data elements beyond what is authorized under this section as of June 30, 2015.
 
 (b) The commissioner may publish the results of the authorized uses identified in paragraph (a) so long as the data released publicly do not contain information or descriptions in which the identity of individual hospitals, clinics, or other providers may be discerned.
 
 (c) Nothing in this subdivision shall be construed to prohibit the commissioner from using the data collected under subdivision 4 to complete the state-based risk adjustment system assessment due to the legislature on October 1, 2015.
 
 (d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2016.
+
+(e) The commissioner shall consult with the all-payer claims database work group established under subdivision 12 regarding the technical considerations necessary to create the public use files of summary data described in paragraph (a), clause (5).
 
 ### Subd. 12. All-payer claims database work group.
 
@@ -348,7 +368,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -506,9 +526,33 @@ When accumulated savings accruing to state-administered health care programs, as
 
 (c) "State-administered health care program" means medical assistance, MinnesotaCare, general assistance medical care, and the state employee group insurance program.
 
+### Subd. 6. Projected spending baseline.
+
+Beginning February 15, 2016, and each February 15 thereafter, the commissioner of health shall report the projected impact on spending from specified health indicators related to various preventable illnesses and death. The impacts shall be reported over a ten-year time frame using a baseline forecast of private and public health care and long-term care spending for residents of this state, beginning with calendar year 2009 projected estimates of costs, and updated annually for each of the following health indicators:
+
+(1) costs related to rates of obesity, including obesity-related cancers, coronary heart disease, stroke, and arthritis;
+
+(2) costs related to the utilization of tobacco products;
+
+(3) costs related to hypertension;
+
+(4) costs related to diabetes or prediabetes; and
+
+(5) costs related to dementia and chronic disease among an elderly population over 60, including additional long-term care costs.
+
+### Subd. 7. Outcomes reporting; savings determination.
+
+(a) Beginning November 1, 2016, and each November 1 thereafter, the commissioner of health shall determine the actual total private and public health care and long-term care spending for Minnesota residents related to each health indicator projected in subdivision 6 for the most recent calendar year available. The commissioner shall determine the difference between the projected and actual spending for each health indicator and for each year, and determine the savings attributable to changes in these health indicators. The assumptions and research methods used to calculate actual spending must be determined to be appropriate by an independent actuarial consultant. If the actual spending is less than the projected spending, the commissioner, in consultation with the commissioners of human services and management and budget, shall use the proportion of spending for state-administered health care programs to total private and public health care spending for each health indicator for the calendar year two years before the current calendar year to determine the percentage of the calculated aggregate savings amount accruing to state-administered health care programs.
+
+(b) The commissioner may use the data submitted under section 62U.04, subdivisions 4 and 5, to complete the activities required under this section, but may only report publicly on regional data aggregated to granularity of 25,000 lives or greater for this purpose.
+
+### Subd. 8. Transfers.
+
+When accumulated annual savings accruing to state-administered health care programs, as calculated under subdivision 7, meet or exceed $50,000,000 for all health indicators in aggregate statewide, the commissioner of health shall certify that event to the commissioner of management and budget, no later than December 15 of each year. In the next fiscal year following the certification, the commissioner of management and budget shall transfer $50,000,000 from the general fund to the health care access fund. This transfer shall repeat in each fiscal year following subsequent certifications of additional cumulative savings, up to $50,000,000 per year. The amount necessary to make the transfer is appropriated from the general fund to the commissioner of management and budget.
+
 ### History:
 
-2008 c 363 art 17 s 1 ; 2009 c 101 art 2 s 109
+2008 c 363 art 17 s 1 ; 2009 c 101 art 2 s 109 ; 2015 c 71 art 8 s 9 -11
 
 ## 62U.15 ALZHEIMER'S DISEASE; PREVALENCE AND SCREENING MEASURES.
 
