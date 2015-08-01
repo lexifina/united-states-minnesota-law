@@ -198,11 +198,11 @@ The commissioner may take necessary steps to remediate the effects of a disaster
 
 ### Subd. 3. Implementation.
 
-To implement the requirements of this section, the commissioner may cooperate with private health care providers and facilities and community health boards or boards of health as defined in section 145A.02 , provide grants to assist community health boards or boards of health, use volunteer services of individuals qualified to provide public health services, and enter into cooperative or mutual aid agreements to provide public health services.
+To implement the requirements of this section, the commissioner may cooperate with private health care providers and facilities and community health boards as defined in section 145A.02 , provide grants to assist community health boards, use volunteer services of individuals qualified to provide public health services, and enter into cooperative or mutual aid agreements to provide public health services.
 
 ### History:
 
-2008 c 247 s 8 ; 2012 c 187 art 1 s 6
+2008 c 247 s 8 ; 2012 c 187 art 1 s 6 ; 2015 c 21 art 1 s 109
 
 ## 12A.09 HOUSING FINANCE.
 
@@ -314,7 +314,7 @@ For the purposes of this section, criteria, limitations, and repayment requireme
 
 ### Subdivision 1. State cost-share for federal assistance.
 
-State appropriations may be used to pay 100 percent of the nonfederal share for state agencies and local governments under section 12.221 . An appropriation from the bond proceeds fund may be used as cost-share for federal disaster assistance for publicly owned capital improvement projects.
+State appropriations may be used to pay 100 percent of the nonfederal share for state agencies, local governments, and utility cooperatives under section 12.221 . An appropriation from the bond proceeds fund may be used as cost-share for federal disaster assistance for publicly owned capital improvement projects.
 
 ### Subd. 2. Grants for debris removal.
 
@@ -330,7 +330,7 @@ State and federal disaster assistance distributed by the commissioner of public 
 
 ### History:
 
-2008 c 247 s 15 ; 2009 c 93 art 2 s 15 ; 2011 c 67 s 10 ; 2014 c 312 art 7 s 9
+2008 c 247 s 15 ; 2009 c 93 art 2 s 15 ; 2011 c 67 s 10 ; 2014 c 312 art 7 s 9 ; 1Sp2015 c 1 art 3 s 1
 
 ## 12A.16 TRANSPORTATION.
 
