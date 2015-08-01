@@ -430,37 +430,21 @@ The commissioner shall establish a statewide course in preventing the spread of 
 
 A person who is convicted of or subject to a final order for a violation of chapter 84D involving water-related equipment must successfully complete the training course in subdivision 1 before continuing operation or use of water-related equipment.
 
-[See Note.]
+### Subd. 2.
 
-### Subd. 2. Aquatic invasive species trailer decal.
-
-The commissioner shall issue an aquatic invasive species trailer decal for each trailer owned by a person that satisfactorily completes the required course of instruction.
+[Repealed, 1Sp2015 c 4 art 4 s 150 ]
 
 ### Subd. 3. Contracting for services.
 
 The commissioner may contract for services to provide training and testing services under this section.
 
-### Subd. 4. Aquatic invasive species trailer decal display required.
+### Subd. 4.
 
-(a) A person may not transport watercraft or water-related equipment, as defined under section 84D.01 , subdivision 18a, with a trailer unless the person has an aquatic invasive species trailer decal issued under this section. Temporary authorizations valid for seven days can be requested by persons that have not completed the required course of instruction.
-
-(b) Aquatic invasive species trailer decals are valid for three years.
-
-(c) The aquatic invasive species trailer decal must be adhered to the side of the trailer frame tongue near the hitch in a manner that it is readily visible and does not interfere with the display of any registration requirements under section 169.79 .
-
-(d) Aquatic invasive species trailer decals are not transferable.
-
-(e) Violation of this section shall not result in a penalty, but is punishable only by a warning.
-
-[See Note.]
+[Repealed, 1Sp2015 c 4 art 4 s 150 ]
 
 ### History:
 
 2012 c 272 s 21 ; 2013 c 121 s 24
-
-NOTE: Subdivision 1a, as added by Laws 2013, chapter 121, section 24, is effective July 1, 2015. Laws 2013, chapter 121, section 24, the effective date.
-
-NOTE: Subdivision 4, as added by Laws 2012, chapter 272, section 21, is effective July 1, 2015. Laws 2012, chapter 272, section 21, the effective date.
 
 ## REGULATION OF SURFACE WATER USE
 
@@ -480,9 +464,13 @@ The provisions of this chapter and of other applicable laws of this state shall 
 
 A person may access any public waters through public land with a hand-carried nonmotorized watercraft.
 
+### Subd. 4. Construction area restrictions.
+
+The commissioner, after consulting with the governmental units and contractors involved in a construction project, may adopt, by written order, temporary water surface use controls for recreational uses at public construction and maintenance sites that cross or are adjacent to waters of the state for a period of time not to exceed the duration of the construction or maintenance project. Temporary controls adopted under this subdivision are exempt from the rulemaking requirements of chapter 14 and section 14.386 does not apply.
+
 ### History:
 
-1990 c 391 art 9 s 9 ; 1997 c 226 s 11
+1990 c 391 art 9 s 9 ; 1997 c 226 s 11 ; 1Sp2015 c 4 art 5 s 5
 
 ## 86B.205 WATER SURFACE USE ORDINANCE.
 
@@ -724,7 +712,7 @@ When approaching and passing a law enforcement watercraft with its emergency lig
 
 (a) In addition to requirements of other laws relating to watercraft, a person may not operate or permit the operation of a personal watercraft:
 
-(1) without each person on board the personal watercraft wearing a United States Coast Guard approved Type I, II, III, or V personal flotation device;
+(1) without each person on board the personal watercraft wearing a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water skiing;
 
 (2) between one hour before sunset and 9:30 a.m.;
 
@@ -782,7 +770,7 @@ Except in the case of an emergency, a person 13 years of age or over but less th
 
 (1) shall provide a summary of the laws and rules governing the operation of personal watercraft and provide instruction regarding the laws and rules and the safe operation of personal watercraft to each person renting a personal watercraft;
 
-(2) shall provide a United States Coast Guard approved Type I, II, III, or V personal flotation device and any other required safety equipment to all persons who rent a personal watercraft at no additional cost; and
+(2) shall provide a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water skiing and any other required safety equipment to all persons who rent a personal watercraft at no additional cost; and
 
 (3) shall require that a watercraft operator's permit from this state or from the operator's state of residence be shown each time a personal watercraft is rented to any person younger than age 18 and shall record the permit on the form provided by the commissioner.
 
@@ -790,25 +778,33 @@ Except in the case of an emergency, a person 13 years of age or over but less th
 
 ### History:
 
-1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4
+1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4; 1Sp2015 c 4 art 5 s 6 ,7
 
 ## 86B.315 TOWING PERSON ON WATER SKIS OR OTHER DEVICE.
 
 ### Subdivision 1. Observer or mirror required.
 
-A person may not operate a watercraft on waters of this state and tow a person on water skis, an aquaplane, a surfboard, a saucer, or a similar device unless:
+A person may not operate a watercraft on waters of this state and create a wake for a wake surfer or tow a person on water skis, an aquaplane, a surfboard, a saucer, or a similar device unless:
 
 (1) there is another person in the watercraft in addition to the operator who is in a position to continually observe the person being towed; or
 
 (2) the boat is equipped with a mirror providing the operator a wide field of vision to the rear.
 
-### Subd. 2. Night skiing or towing prohibited.
+### Subd. 2. Prohibited night activities.
 
-A person may not be towed or operate a watercraft towing a person on water skis, an aquaplane, a surfboard, a saucer, or another device on waters of this state from one hour after sunset to sunrise of the following day.
+On waters of this state, from one-half hour after sunset to sunrise of the following day, a person may not:
+
+(1) wake surf;
+
+(2) operate a watercraft creating a wake for a wake surfer;
+
+(3) be towed by a watercraft; or
+
+(4) operate a watercraft towing a person on water skis, an aquaplane, a surfboard, a saucer, or another device.
 
 ### History:
 
-1990 c 391 art 9 s 15
+1990 c 391 art 9 s 15 ; 1Sp2015 c 4 art 5 s 8
 
 ## 86B.321 NOISE LIMITS.
 
@@ -1006,7 +1002,13 @@ A person who applies for a watercraft license may be issued a temporary license 
 
 ### Subd. 3. Licensing.
 
-The license agent shall register the watercraft on receiving an application and the license fee. A license and registration sticker with a registration number shall be issued and must be affixed to the watercraft as prescribed by the commissioner of natural resources. The license is not valid unless signed by at least one owner.
+(a) The license agent shall register the watercraft on receiving an application and the license fee. A license and registration sticker with a registration number shall be issued and must be affixed to the watercraft as prescribed by the commissioner of natural resources.
+
+(b) A license includes aquatic invasive species affirmation as provided in section 84D.106 . The aquatic invasive species affirmation portion of the license must be on board or available with the signed license certificate. The aquatic invasive species affirmation will be provided with an application for a new, transfer, duplicate, or renewal watercraft license.
+
+(c) The license is not valid unless signed by at least one owner.
+
+(d) Failure to complete the aquatic invasive species affirmation in this subdivision is subject to the penalty prescribed in section 84D.13, subdivision 5 .
 
 ### Subd. 4. License number.
 
@@ -1068,7 +1070,7 @@ The certificate is not required if the applicant provides a receipt, invoice, or
 
 ### History:
 
-1990 c 391 art 9 s 21 ; 1990 c 559 s 2 ; 1991 c 291 art 8 s 2 ; 1992 c 594 s 9 ; 1993 c 375 art 1 s 2 ; 1994 c 623 art 1 s 19 ; 1Sp1995 c 1 s 14 ; 1999 c 22 s 1 ; 2000 c 418 art 1 s 44 ; 2001 c 185 s 16 -18; 2003 c 28 art 1 s 12 ; 2008 c 357 s 19
+1990 c 391 art 9 s 21 ; 1990 c 559 s 2 ; 1991 c 291 art 8 s 2 ; 1992 c 594 s 9 ; 1993 c 375 art 1 s 2 ; 1994 c 623 art 1 s 19 ; 1Sp1995 c 1 s 14 ; 1999 c 22 s 1 ; 2000 c 418 art 1 s 44 ; 2001 c 185 s 16 -18; 2003 c 28 art 1 s 12 ; 2008 c 357 s 19 ; 1Sp2015 c 4 art 4 s 39
 
 ## 86B.405 DEALER'S LICENSE.
 
@@ -1144,7 +1146,7 @@ The fee to transfer a watercraft license or be issued a duplicate license is $4.
 
 ### Subd. 7. Watercraft surcharge.
 
-A $5 surcharge is placed on each watercraft licensed under subdivisions 1 to 5 for control, public awareness, law enforcement, monitoring, and research of aquatic invasive species such as zebra mussel, purple loosestrife, and Eurasian water milfoil in public waters and public wetlands.
+A $5 surcharge is placed on each watercraft licensed under subdivisions 1 to 5 for control, public awareness, law enforcement, monitoring, and research of aquatic invasive species such as zebra mussel, purple loosestrife, and Eurasian watermilfoil in public waters and public wetlands.
 
 ### Subd. 7a.
 
