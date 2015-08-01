@@ -764,7 +764,7 @@ With respect to any insurer registered under section 60D.19 , and in accordance 
 
 ### Subd. 2. Expenses.
 
-Each registered insurer subject to this section is liable for and shall pay the reasonable expenses of the commissioner's participation in a supervisory college in accordance with subdivision 3, including reasonable travel expenses. For purposes of this section, a supervisory college may be convened as either a temporary or permanent forum for communication and cooperation between the regulators charged with the supervision of the insurer or its affiliates, and the commissioner may establish a regular assessment to the insurer for the payment of these expenses.
+Each registered insurer subject to this section is liable for and shall pay the reasonable expenses of the commissioner's participation in a supervisory college in accordance with subdivision 3, including reasonable travel expenses. For purposes of this section, a supervisory college may be convened as either a temporary or permanent forum for communication and cooperation between the regulators charged with the supervision of the insurer or its affiliates, and the commissioner may establish a regular assessment to the insurer for the payment of these expenses. A registered insurer's liability for expenses under this subdivision is limited to the actual, incurred costs of the commissioner's participation in their supervisory college.
 
 ### Subd. 3. Supervisory college.
 
@@ -772,7 +772,7 @@ In order to assess the business strategy, financial position, legal and regulato
 
 ### History:
 
-2014 c 198 art 5 s 21
+2014 c 198 art 5 s 21 ; 1Sp2015 c 1 art 3 s 10
 
 ## 60D.22 CONFIDENTIALITY.
 
