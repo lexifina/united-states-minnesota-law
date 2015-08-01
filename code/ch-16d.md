@@ -114,7 +114,7 @@ State agencies shall report quarterly to the commissioner of management and budg
 
 ### Subdivision 1. Duties.
 
-The commissioner shall provide services to the state and referring agencies to collect debts referred for collection under this chapter. The commissioner is not a collection agency as defined by section 332.31, subdivision 3 , and is not licensed, bonded, or regulated by the commissioner of commerce under sections 332.31 to 332.35 or 332.38 to 332.44 . The commissioner is subject to section 332.37 , except clause (9), (10), (12), or (19). Debts referred to the commissioner for collection under section 256.9792 may in turn be referred by the commissioner to the enterprise. An audited financial statement may not be required as a condition of debt placement with a private agency if the private agency: (1) has errors and omissions coverage under a professional liability policy in an amount of at least $1,000,000; or (2) has a fidelity bond to cover actions of its employees, in an amount of at least $100,000. In cases of debts referred under section 256.9792, the provisions of this chapter and section 256.9792 apply to the extent they are not in conflict. If they are in conflict, the provisions of section 256.9792 control. For purposes of this chapter, the referring agency for such debts remains the Department of Human Services.
+The commissioner shall provide services to the state and referring agencies to collect debts referred for collection under this chapter. The commissioner is not a collection agency as defined by section 332.31, subdivision 3 , and is not licensed, bonded, or regulated by the commissioner of commerce under sections 332.31 to 332.35 or 332.38 to 332.44 . The commissioner is subject to section 332.37 , except clause (9), (10), (12), or (19). An audited financial statement may not be required as a condition of debt placement with a private agency if the private agency: (1) has errors and omissions coverage under a professional liability policy in an amount of at least $1,000,000; or (2) has a fidelity bond to cover actions of its employees, in an amount of at least $100,000.
 
 ### Subd. 2. Agency participation.
 
@@ -134,7 +134,7 @@ The commissioner of revenue may contract with credit bureaus, private collection
 
 ### History:
 
-1994 c 632 art 3 s 38 ; 1995 c 254 art 5 s 5 ,6; 1996 c 390 s 18 ,19; 1998 c 366 s 30 ,31; 1999 c 250 art 1 s 67 ; 2006 c 260 art 5 s 3 ; 2008 c 154 art 15 s 1 ,2; 2008 c 366 art 16 s 3 ; 2009 c 101 art 2 s 109 ; 2014 c 222 art 2 s 1 ,2; 2014 c 262 art 5 s 6 ; 2014 c 308 art 9 s 3 ,4
+1994 c 632 art 3 s 38 ; 1995 c 254 art 5 s 5 ,6; 1996 c 390 s 18 ,19; 1998 c 366 s 30 ,31; 1999 c 250 art 1 s 67 ; 2006 c 260 art 5 s 3 ; 2008 c 154 art 15 s 1 ,2; 2008 c 366 art 16 s 3 ; 2009 c 101 art 2 s 109 ; 2014 c 222 art 2 s 1 ,2; 2014 c 262 art 5 s 6 ; 2014 c 308 art 9 s 3 ,4; 2015 c 21 art 1 s 7
 
 ## 16D.045 STAFF.
 
