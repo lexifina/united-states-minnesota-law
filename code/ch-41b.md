@@ -46,6 +46,8 @@ Section | Headnote
 
 41B.056 | PILOT AGRICULTURAL MICROLOAN PROGRAM.
 
+41B.057 | FARM OPPORTUNITY LOAN PROGRAM.
+
 41B.06 | RURAL FINANCE AUTHORITY REVOLVING LOAN ACCOUNT.
 
 41B.07 | RULES.
@@ -354,7 +356,7 @@ In addition to the eligibility requirements of subdivision 1, a prospective borr
 
 (7) agree to participate in a farm management program approved by the commissioner of agriculture for at least the first three years of the loan, if an approved program is available within 45 miles from the borrower's residence. The commissioner may waive this requirement for any of the programs administered by the authority if the participant requests a waiver and has either a four-year degree in an agricultural program or certification as an adult farm management instructor; and
 
-(8) agree to file an approved soil and water conservation plan with the Soil Conservation Service office in the county where the land is located.
+(8) agree to file an approved soil and water conservation plan with the Natural Resources Conservation Service office in the county where the land is located.
 
 (b) If a borrower fails to participate under paragraph (a), clause (7), the borrower is subject to penalty as determined by the authority.
 
@@ -368,11 +370,15 @@ In addition to the requirements under subdivision 1, a prospective borrower unde
 
 ### Subd. 6. Application fee.
 
-The authority may impose a reasonable nonrefundable application fee for each application submitted for a beginning farmer loan or a seller-sponsored loan. The application fee is initially $50. The authority may review the fee annually and make adjustments as necessary. The fee must be deposited in the state treasury and credited to an account in the special revenue fund. Money in the account is appropriated to the commissioner for administrative expenses of the beginning farmer and seller-sponsored loan programs.
+The authority may impose a reasonable nonrefundable application fee for each application submitted for a beginning farmer loan or a seller-sponsored loan. The application fee is initially $50. The authority may review the fee annually and make adjustments as necessary. The fee must be deposited in the state treasury and credited to the Rural Finance Authority administrative account established in subdivision 7.
+
+### Subd. 7. Rural Finance Authority administrative account.
+
+There is established in the agricultural fund a Rural Finance Authority administrative account. Money in the account, including interest, is appropriated to the commissioner of agriculture for the administrative expenses of the loan programs administered by the Rural Finance Authority.
 
 ### History:
 
-1986 c 398 art 6 s 3 ; 1986 c 444 ; 1987 c 396 art 1 s 12 ; 1988 c 688 art 10 s 3 ; 1989 c 273 s 4 ,5; 1991 c 332 s 4 ; 1993 c 332 s 1 ,2; 1993 c 342 s 8 ; 1994 c 619 s 6 ; 1995 c 220 s 50 ; 2000 c 477 s 53 ,54; 2000 c 488 art 3 s 12 ,13; 1Sp2001 c 2 s 68 ; 2002 c 373 s 24 ,25; 2004 c 254 s 14 ,15
+1986 c 398 art 6 s 3 ; 1986 c 444 ; 1987 c 396 art 1 s 12 ; 1988 c 688 art 10 s 3 ; 1989 c 273 s 4 ,5; 1991 c 332 s 4 ; 1993 c 332 s 1 ,2; 1993 c 342 s 8 ; 1994 c 619 s 6 ; 1995 c 220 s 50 ; 2000 c 477 s 53 ,54; 2000 c 488 art 3 s 12 ,13; 1Sp2001 c 2 s 68 ; 2002 c 373 s 24 ,25; 2004 c 254 s 14 ,15; 2015 c 21 art 1 s 109 ; 1Sp2015 c 4 art 2 s 62 ,63
 
 41B.035 [Renumbered 41B.025 ]
 
@@ -452,7 +458,7 @@ The authority may establish, develop criteria, and implement a beginning farmer 
 
 ### Subd. 2. State participation.
 
-The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $300,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The state may participate in a new real estate loan with an eligible lender to a beginning farmer to the extent of 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3.
 
@@ -468,7 +474,7 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 ### History:
 
-1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84
+1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84 ; 2015 c 44 s 22
 
 ## 41B.04 LOAN RESTRUCTURING PROGRAM.
 
@@ -514,7 +520,7 @@ The authority shall exercise its best efforts to assure that the program provide
 
 ### Subd. 8. State participation.
 
-With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $400,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
+With respect to loans that are eligible for restructuring under sections 41B.01 to 41B.23 and upon acceptance by the authority, the authority shall enter into a participation agreement or other financial arrangement whereby it shall participate in a restructured loan to the extent of 45 percent of the primary principal or $525,000, whichever is less. The authority's portion of the loan must be protected during the authority's participation by the first mortgage held by the eligible lender to the extent of its participation in the loan.
 
 ### Subd. 9. Restructured loan agreement.
 
@@ -570,11 +576,11 @@ Loans restructured under this section may not be assigned to anyone other than a
 
 ### Subd. 17. Application and origination fee.
 
-The authority may impose a reasonable nonrefundable application fee for each application and an origination fee for each loan issued under the loan restructuring program. The origination fee is 1.5 percent of the authority's participation interest in the loan and the application fee is $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to an account in the special revenue fund. Money in the account is appropriated to the commissioner for administrative expenses of the loan restructuring program.
+The authority may impose a reasonable nonrefundable application fee for each application and an origination fee for each loan issued under the loan restructuring program. The origination fee is 1.5 percent of the authority's participation interest in the loan and the application fee is $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to the Rural Finance Authority administrative account established in section 41B.03 .
 
 ### History:
 
-1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51
+1986 c 398 art 6 s 5 ; 1987 c 396 art 1 s 18 -23,31; 1993 c 342 s 9 ,10; 1994 c 514 s 1 ; 1995 c 220 s 51 ; 2Sp1997 c 2 s 15 ; 2000 c 477 s 56 ; 2000 c 488 art 3 s 15 ; 2004 c 254 s 17 ; 2009 c 94 art 1 s 85 ; 2013 c 114 art 2 s 51 ; 2015 c 44 s 23 ; 1Sp2015 c 4 art 2 s 64
 
 ## 41B.042 SELLER-SPONSORED PROGRAM.
 
@@ -592,11 +598,11 @@ The authority may not participate in seller-sponsored loans if the buyer or sell
 
 ### Subd. 4. Participation limit; interest.
 
-The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $300,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
+The authority may participate in new seller-sponsored loans to the extent of 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the seller's retained portion of the loan.
 
 ### History:
 
-1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86
+1989 c 273 s 7 ; 1992 c 532 s 2 ; 1993 c 332 s 4 ; 2000 c 477 s 57 ; 2000 c 488 art 3 s 16 ; 2004 c 254 s 18 ; 2009 c 94 art 1 s 86 ; 2015 c 44 s 24
 
 ## 41B.043 AGRICULTURAL IMPROVEMENT LOAN PROGRAM.
 
@@ -610,7 +616,7 @@ The authority may establish, adopt rules for, and implement an agricultural impr
 
 ### Subd. 1b. Loan participation.
 
-The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $300,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
+The authority may participate in an agricultural improvement loan with an eligible lender to a farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who is actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different than the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 2. Specifications.
 
@@ -622,7 +628,7 @@ A prospective borrower applying for a loan participation through an eligible len
 
 ### Subd. 3. Application and origination fee.
 
-The authority may impose a reasonable nonrefundable application fee for each application submitted for a participation issued under the agricultural improvement loan program. The application fee is initially $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to an account in the special revenue fund. Money in this account is appropriated to the commissioner for administrative expenses of the agricultural improvement loan program.
+The authority may impose a reasonable nonrefundable application fee for each application submitted for a participation issued under the agricultural improvement loan program. The application fee is initially $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to the Rural Finance Authority administrative account established in section 41B.03 .
 
 ### Subd. 4. Interest rate.
 
@@ -634,7 +640,7 @@ A prospective borrower for an agricultural improvement loan in which the authori
 
 ### History:
 
-1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87
+1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65
 
 ## 41B.044 ETHANOL DEVELOPMENT PROGRAM.
 
@@ -676,15 +682,15 @@ The authority may establish, adopt rules for, and implement a loan program to fi
 
 The authority may participate in a livestock expansion loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $660,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
-Participation is limited to 45 percent of the principal amount of the loan or $400,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
+Participation is limited to 45 percent of the principal amount of the loan or $525,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
 
 ### Subd. 3. Specifications.
 
-No loan may be made to refinance an existing debt. Each loan participation must be secured by a mortgage on real property and such other security as the authority may require.
+Each loan participation must be secured by a mortgage on real property and such other security as the authority may require.
 
 ### Subd. 4. Application and origination fee.
 
-The authority may impose a reasonable nonrefundable application fee for each application for a loan participation and an origination fee for each loan issued under the livestock expansion loan program. The origination fee initially shall be set at 1.5 percent and the application fee at $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to an account in the special revenue fund. Money in this account is appropriated to the commissioner for administrative expenses of the livestock expansion loan program.
+The authority may impose a reasonable nonrefundable application fee for each application for a loan participation and an origination fee for each loan issued under the livestock expansion loan program. The origination fee initially shall be set at 1.5 percent and the application fee at $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to the Rural Finance Authority administrative account established in section 41B.03 .
 
 ### Subd. 5. Interest rate.
 
@@ -692,7 +698,7 @@ The interest rate per annum on the livestock expansion loan participation must b
 
 ### History:
 
-1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88
+1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67
 
 ## 41B.046 VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
@@ -756,7 +762,7 @@ An applicant is eligible for a loan for a farm-generated wind energy production 
 
 (c) Security for stock loans must be the stock purchased, a personal note executed by the borrower, and whatever other security is required by the eligible lender or the authority.
 
-(d) The authority may impose a reasonable nonrefundable application fee for each application for a stock loan. The authority may review the fee annually and make adjustments as necessary. The application fee is initially $50. Application fees received by the authority must be deposited in the revolving loan account established in section 41B.06 .
+(d) The authority may impose a reasonable nonrefundable application fee for each application for a stock loan. The authority may review the fee annually and make adjustments as necessary. The application fee is initially $50. Application fees received by the authority must be deposited in the Rural Finance Authority administrative account established in section 41B.03 .
 
 (e) Stock loans under this program will be made using money in the revolving loan account established in section 41B.06 .
 
@@ -770,7 +776,7 @@ The authority may adopt rules necessary for the administration of the program in
 
 ### History:
 
-1994 c 642 s 4 ; 1995 c 220 s 56 ,57; 1995 c 245 s 2 ,3; 1Sp2001 c 2 s 71 ; 2002 c 373 s 26 ; 2002 c 379 art 1 s 16 ; 2004 c 254 s 22 ; 1Sp2005 c 1 art 1 s 73
+1994 c 642 s 4 ; 1995 c 220 s 56 ,57; 1995 c 245 s 2 ,3; 1Sp2001 c 2 s 71 ; 2002 c 373 s 26 ; 2002 c 379 art 1 s 16 ; 2004 c 254 s 22 ; 1Sp2005 c 1 art 1 s 73 ; 1Sp2015 c 4 art 2 s 68
 
 ## 41B.047 DISASTER RECOVERY LOAN PROGRAM.
 
@@ -778,9 +784,13 @@ The authority may adopt rules necessary for the administration of the program in
 
 The authority shall establish and implement a disaster recovery loan program to help farmers:
 
-(1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock, when damaged by high winds, hail, tornado, or flood; or
+(1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock, when damaged by high winds, hail, tornado, or flood;
 
-(2) purchase watering systems, irrigation systems, and other drought mitigation systems and practices when drought is the cause of the purchase.
+(2) purchase watering systems, irrigation systems, and other drought mitigation systems and practices when drought is the cause of the purchase;
+
+(3) restore farmland; or
+
+(4) replace flocks, make building improvements, or cover the loss of revenue when the replacement, improvements, or loss of revenue is due to the confirmed presence of the highly pathogenic avian influenza in a commercial poultry or game flock located in Minnesota.
 
 ### Subd. 2.
 
@@ -792,23 +802,21 @@ To be eligible for this program, a borrower must:
 
 (1) meet the requirements of section 41B.03, subdivision 1 ;
 
-(2) certify that the damage or loss was sustained within a county that was the subject of a state or federal disaster declaration;
+(2) certify that the damage or loss was (i) sustained within a county that was the subject of a state or federal disaster declaration or (ii) due to the confirmed presence of the highly pathogenic avian influenza in a commercial poultry or game flock located in Minnesota;
 
-(3) demonstrate an ability to repay the loan;
+(3) demonstrate an ability to repay the loan; and
 
-(4) have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $660,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the Consumer Price Index; and
-
-(5) have received at least 50 percent of average annual gross income from farming for the past three years.
+(4) have received at least 50 percent of average annual gross income from farming for the past three years.
 
 ### Subd. 4. Loans.
 
-(a) The authority may participate in a disaster recovery loan with an eligible lender to a farmer who is eligible under subdivision 3. Participation is limited to 45 percent of the principal amount of the loan or $50,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may differ from the interest rates and repayment terms of the lender's retained portion of the loan, but the authority's interest rate must not exceed four percent.
+(a) The authority may participate in a disaster recovery loan with an eligible lender to a farmer who is eligible under subdivision 3. Participation is limited to 45 percent of the principal amount of the loan or $200,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may differ from the interest rates and repayment terms of the lender's retained portion of the loan, but the authority's interest rate must not exceed four percent.
 
 (b) Standards for loan amortization shall be set by the Rural Finance Authority not to exceed ten years.
 
 (c) Security for the disaster recovery loans must be a personal note executed by the borrower and whatever other security is required by the eligible lender or the authority.
 
-(d) The authority may impose a reasonable nonrefundable application fee for a disaster recovery loan. The authority may review the fee annually and make adjustments as necessary. The application fee is initially $50. Application fees received by the authority must be deposited in the revolving loan account established under section 41B.06 .
+(d) The authority may impose a reasonable nonrefundable application fee for a disaster recovery loan. The authority may review the fee annually and make adjustments as necessary. The application fee is initially $50. Application fees received by the authority must be deposited in the Rural Finance Authority administrative account established in section 41B.03 .
 
 (e) Disaster recovery loans under this program will be made using money in the revolving loan account established under section 41B.06 .
 
@@ -816,7 +824,7 @@ To be eligible for this program, a borrower must:
 
 ### History:
 
-1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52
+1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71
 
 ## 41B.048 AGROFORESTRY LOAN PROGRAM.
 
@@ -884,7 +892,7 @@ To be eligible for this program a borrower must:
 
 (f) The authority may prescribe forms and establish an application process for applicants to apply for a loan.
 
-(g) The authority may impose a reasonable, nonrefundable application fee for each application for a loan under this program. The application fee is initially $50. Application fees received by the authority must be deposited in the revolving loan account established under section 41B.06 .
+(g) The authority may impose a reasonable, nonrefundable application fee for each application for a loan under this program. The application fee is initially $50. Application fees received by the authority must be deposited in the Rural Finance Authority administrative account established in section 41B.03 .
 
 (h) Loans under the program must be made using money in the revolving loan account established under section 41B.06 .
 
@@ -904,7 +912,7 @@ The authority may issue revenue bonds to finance the agroforestry loan program i
 
 ### History:
 
-2000 c 488 art 3 s 19 ; 2012 c 244 art 1 s 46
+2000 c 488 art 3 s 19 ; 2012 c 244 art 1 s 46 ; 1Sp2015 c 4 art 2 s 72
 
 ## 41B.049 METHANE DIGESTER LOAN PROGRAM.
 
@@ -940,7 +948,7 @@ Notwithstanding section 41B.03 , to be eligible for a loan under this section a 
 
 (e) No loan proceeds may be used to refinance a debt existing prior to application.
 
-(f) The authority may impose a reasonable nonrefundable application fee for each application for a direct loan or a loan participation. The authority may review the application fees annually and make adjustments as necessary. The application fee is initially set at $100 for a loan under subdivision 1. The fees received by the authority must be deposited in the revolving loan account established in section 41B.06 .
+(f) The authority may impose a reasonable nonrefundable application fee for each application for a direct loan or a loan participation. The authority may review the application fees annually and make adjustments as necessary. The application fee is initially set at $100 for a loan under subdivision 1. The fees received by the authority must be deposited in the Rural Finance Authority administrative account established in section 41B.03 .
 
 ### Subd. 5. Loan criteria.
 
@@ -954,7 +962,7 @@ Notwithstanding section 41B.03 , to be eligible for a loan under this section a 
 
 ### History:
 
-2002 c 373 s 27 ; 1Sp2005 c 1 art 1 s 74 ,75
+2002 c 373 s 27 ; 1Sp2005 c 1 art 1 s 74 ,75; 1Sp2015 c 4 art 2 s 73
 
 41B.05 [Renumbered 41B.036 ]
 
@@ -988,7 +996,7 @@ Notwithstanding section 41B.03 , to be eligible for this program a borrower must
 
 (d) Refinancing of existing debt is not an eligible purpose.
 
-(e) The authority may impose a reasonable, nonrefundable application fee for a livestock equipment loan. The authority may review the fee annually and make adjustments as necessary. The initial application fee is $50. Application fees received by the authority must be deposited in the revolving loan account established in section 41B.06 .
+(e) The authority may impose a reasonable, nonrefundable application fee for a livestock equipment loan. The authority may review the fee annually and make adjustments as necessary. The initial application fee is $50. Application fees received by the authority must be deposited in the Rural Finance Authority administrative account established in section 41B.03 .
 
 (f) Loans under this program must be made using money in the revolving loan account established in section 41B.06 .
 
@@ -1024,7 +1032,7 @@ Money may be used for loans for the acquisition of equipment for animal housing,
 
 ### History:
 
-1Sp2005 c 1 art 1 s 76 ; 2007 c 45 art 1 s 53 ; 2012 c 244 art 1 s 47
+1Sp2005 c 1 art 1 s 76 ; 2007 c 45 art 1 s 53 ; 2012 c 244 art 1 s 47 ; 1Sp2015 c 4 art 2 s 74
 
 ## 41B.056 PILOT AGRICULTURAL MICROLOAN PROGRAM.
 
@@ -1040,7 +1048,7 @@ The authority shall establish and implement a pilot agricultural microloan progr
 
 (c) "Specialty crops" means agricultural crops, such as annuals, flowers, perennials, and other horticultural products, that are intensively cultivated.
 
-(d) "Eligible livestock" means poultry that has been allowed access to the outside, sheep, or goats.
+(d) "Eligible livestock" means beef cattle, dairy cattle, swine, poultry, goats, mules, farmed cervidae, ratitae, bison, sheep, horses, and llamas.
 
 ### Subd. 3. Eligibility.
 
@@ -1082,15 +1090,51 @@ To be eligible for this program a borrower must:
 
 ### History:
 
-2012 c 244 art 1 s 48
+2012 c 244 art 1 s 48 ; 1Sp2015 c 4 art 2 s 75
 
-## 41B.06 RURAL FINANCE AUTHORITY REVOLVING LOAN ACCOUNT.
+## 41B.057 FARM OPPORTUNITY LOAN PROGRAM.
 
-There is established in the rural finance administration fund a Rural Finance Authority revolving loan account that is eligible to receive appropriations and the transfer of loan funds from other programs. All repayments of financial assistance granted from this account, including principal and interest, must be deposited into this account. Interest earned on money in the account accrues to the account, and the money in the account is appropriated to the commissioner of agriculture for purposes of the Rural Finance Authority livestock equipment, methane digester, disaster recovery, value-added agricultural product, agroforestry, and agricultural microloan loan programs, including costs incurred by the authority to establish and administer the programs.
+### Subdivision 1. Establishment.
+
+The authority shall establish a farm opportunity loan program to provide loans that enable farmers to:
+
+(1) add value to crops or livestock produced in Minnesota;
+
+(2) adopt best management practices that emphasize sufficiency and self-sufficiency;
+
+(3) reduce or improve management of agricultural inputs resulting in environmental improvements; or
+
+(4) increase production of on-farm energy.
+
+### Subd. 2. Loan criteria.
+
+(a) The farm opportunity loan program shall provide loans for purchase of new or used equipment and installation of equipment for projects that make environmental improvements and enhance farm profitability. The loan program shall also be used to add value to crops or livestock produced in Minnesota by, but not limited to, initiating or expanding livestock product processing; purchasing equipment to initiate, upgrade, or modernize value-added agricultural businesses; or increasing farmers' processing and aggregating capacity facilitating entry into farm-to-institution and other markets. Eligible loan uses do not include expenses related to seeds, fertilizer, fuel, or other operating expenses.
+
+(b) The authority may impose a reasonable, nonrefundable application fee for a farm opportunity loan. The authority may review the fee annually and make adjustments as necessary. The initial application fee is $50. Application fees received by the authority must be deposited in the Rural Finance Authority administrative account established in section 41B.03 .
+
+(c) Loans may only be made to Minnesota residents engaged in farming. Standards for loan amortization must be set by the Rural Finance Authority and must not exceed ten years.
+
+(d) The borrower must show the ability to repay the loan.
+
+(e) Refinancing of existing debt is not an eligible expense.
+
+(f) Loans under this program must be made using money in the revolving loan account established in section 41B.06 .
+
+### Subd. 3. Loan participation.
+
+The authority may participate in a farm opportunity loan with an eligible lender, as defined in section 41B.02, subdivision 8 , to a farmer or a group of farmers on joint projects who are eligible under subdivision 2, paragraph (c), and who are actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $45,000 per individual, whichever is less. For loans to a group made up of four or more individuals, participation is limited to 45 percent of the principal amount of the loan or $180,000, whichever is less. The interest rate on the loans must not exceed six percent.
 
 ### History:
 
-1Sp2005 c 1 art 1 s 77 ; 2007 c 45 art 1 s 54 ; 2012 c 244 art 1 s 49
+1Sp2015 c 4 art 2 s 76
+
+## 41B.06 RURAL FINANCE AUTHORITY REVOLVING LOAN ACCOUNT.
+
+There is established in the rural finance administration fund a Rural Finance Authority revolving loan account that is eligible to receive appropriations and the transfer of loan funds from other programs. All repayments of financial assistance granted from this account, including principal and interest, must be deposited into this account. Interest earned on money in the account accrues to the account, and the money in the account is appropriated to the commissioner of agriculture for purposes of the Rural Finance Authority livestock equipment, methane digester, disaster recovery, value-added agricultural product, agroforestry, agricultural microloan, and farm opportunity loan programs, including costs incurred by the authority to establish and administer the programs.
+
+### History:
+
+1Sp2005 c 1 art 1 s 77 ; 2007 c 45 art 1 s 54 ; 2012 c 244 art 1 s 49 ; 1Sp2015 c 4 art 2 s 77
 
 ## 41B.07 RULES.
 
