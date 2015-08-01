@@ -312,6 +312,12 @@ INDIVIDUAL MARKET REGULATION
 
 62A.661 | MS 2002 [Expired, 2002 c 378 s1]
 
+62A.67 | SHORT TITLE.
+
+62A.671 | DEFINITIONS.
+
+62A.672 | COVERAGE OF TELEMEDICINE SERVICES.
+
 62A.001 MS 2006 [Renumbered 15.001 ]
 
 ## POLICIES, RATES, AND COVERAGES
@@ -442,6 +448,8 @@ For purposes of this section, "health plan" means a health plan as defined in se
 
 (b) Notwithstanding paragraph (a), a rate filed with respect to a policy of accident and sickness insurance as defined in section 62A.01 by an insurer licensed under chapter 60A, may be used on or after the date of filing with the commissioner. Rates that are not approved or disapproved within the 60-day time period are deemed approved. This paragraph does not apply to Medicare-related coverage as defined in section 62A.3099, subdivision 17 .
 
+(c) For coverage to begin on or after January 1, 2016, and each January 1 thereafter, health plans in the individual and small group markets that are not grandfathered plans to be offered outside MNsure and qualified health plans to be offered inside MNsure must receive rate approval from the commissioner no later than 30 days prior to the beginning of the annual open enrollment period for MNsure. Premium rates for all carriers in the applicable market for the next calendar year must be made available to the public by the commissioner only after all rates for the applicable market are final and approved. Final and approved rates must be publicly released at a uniform time for all individual and small group health plans that are not grandfathered plans to be offered outside MNsure and qualified health plans to be offered inside MNsure, and no later than 30 days prior to the beginning of the annual open enrollment period for MNsure.
+
 ### Subd. 3. Standards for disapproval.
 
 (a) The commissioner shall, within 60 days after the filing of any form or rate, disapprove the form or rate:
@@ -536,7 +544,7 @@ No qualified health plan shall be offered through MNsure until its form and the 
 
 ### History:
 
-1967 c 395 art 3 s 2 ; 1976 c 296 art 2 s 10 ,11; 1977 c 409 s 1 ; 1979 c 207 s 1 ; 1980 c 509 s 18 ; 1982 c 424 s 130 ; 1983 c 247 s 31 ; 1986 c 444 ; 1986 c 455 s 9 ,10; 1992 c 549 art 3 s 3 -7; 1993 c 247 art 3 s 5 ; 1996 c 446 art 1 s 22 ; 2002 c 330 s 8 ; 2002 c 387 s 1 ; 2005 c 17 art 1 s 14 ; 2006 c 255 s 7 ,8; 2013 c 84 art 1 s 12 ; 2013 c 108 art 1 s 67
+1967 c 395 art 3 s 2 ; 1976 c 296 art 2 s 10 ,11; 1977 c 409 s 1 ; 1979 c 207 s 1 ; 1980 c 509 s 18 ; 1982 c 424 s 130 ; 1983 c 247 s 31 ; 1986 c 444 ; 1986 c 455 s 9 ,10; 1992 c 549 art 3 s 3 -7; 1993 c 247 art 3 s 5 ; 1996 c 446 art 1 s 22 ; 2002 c 330 s 8 ; 2002 c 387 s 1 ; 2005 c 17 art 1 s 14 ; 2006 c 255 s 7 ,8; 2013 c 84 art 1 s 12 ; 2013 c 108 art 1 s 67 ; 2015 c 71 art 12 s 1
 
 ## 62A.021 HEALTH CARE POLICY RATES.
 
@@ -920,9 +928,13 @@ For the purpose of this section, "health insurer" includes self-insured plans, g
 
 (e) When a state agency has acquired the rights of an individual eligible for medical programs named in this section and has health benefits coverage through a health insurer, the health insurer shall not impose requirements that are different from requirements applicable to an agent or assignee of any other individual covered.
 
+(f) A health insurer must process a clean claim made by a state agency for covered expenses paid under state medical programs within 90 business days of the claim's submission. A health insurer must process all other claims made by a state agency for covered expenses paid under a state medical program within the timeline set forth in Code of Federal Regulations, title 42, section 447.45(d)(4).
+
+(g) A health insurer may request a refund of a claim paid in error to the Department of Human Services within two years of the date the payment was made to the department. A request for a refund shall not be honored by the department if the health insurer makes the request after the time period has lapsed.
+
 ### History:
 
-1975 c 247 s 1 ; 1979 c 174 s 1 ; 1989 c 282 art 3 s 1 ; 1990 c 426 art 2 s 2 ; 1992 c 549 art 4 s 19 ; 1Sp1993 c 1 art 5 s 1 ; 1995 c 207 art 10 s 1 ; 1997 c 225 art 2 s 62 ; 1999 c 139 art 4 s 2 ; 1999 c 245 art 4 s 1 ; 2004 c 228 art 1 s 75 ; 2006 c 282 art 17 s 1 ; 2010 c 310 art 13 s 1
+1975 c 247 s 1 ; 1979 c 174 s 1 ; 1989 c 282 art 3 s 1 ; 1990 c 426 art 2 s 2 ; 1992 c 549 art 4 s 19 ; 1Sp1993 c 1 art 5 s 1 ; 1995 c 207 art 10 s 1 ; 1997 c 225 art 2 s 62 ; 1999 c 139 art 4 s 2 ; 1999 c 245 art 4 s 1 ; 2004 c 228 art 1 s 75 ; 2006 c 282 art 17 s 1 ; 2010 c 310 art 13 s 1 ; 2015 c 71 art 11 s 1
 
 ## 62A.046 COORDINATION OF BENEFITS.
 
@@ -4357,3 +4369,85 @@ NOTE: Subdivision 6 was also amended by Laws 2013, chapter 84, article 1, sectio
 62A.66 [Expired, 1992 c 549 art 5 s 21 ]
 
 62A.661 MS 2002 [Expired, 2002 c 378 s1]
+
+## 62A.67 SHORT TITLE.
+
+Sections 62A.67 to 62A.672 may be cited as the "Minnesota Telemedicine Act."
+
+### History:
+
+2015 c 71 art 9 s 1
+
+## 62A.671 DEFINITIONS.
+
+### Subdivision 1. Applicability.
+
+For purposes of sections 62A.67 to 62A.672 , the terms defined in this section have the meanings given.
+
+### Subd. 2. Distant site.
+
+"Distant site" means a site at which a licensed health care provider is located while providing health care services or consultations by means of telemedicine.
+
+### Subd. 3. Health care provider.
+
+"Health care provider" has the meaning provided in section 62A.63, subdivision 2 .
+
+### Subd. 4. Health carrier.
+
+"Health carrier" has the meaning provided in section 62A.011, subdivision 2 .
+
+### Subd. 5. Health plan.
+
+"Health plan" means a health plan as defined in section 62A.011, subdivision 3 , and includes dental plans as defined in section 62Q.76, subdivision 3, but does not include dental plans that provide indemnity-based benefits, regardless of expenses incurred and are designed to pay benefits directly to the policyholder.
+
+### Subd. 6. Licensed health care provider.
+
+"Licensed health care provider" means a health care provider who is:
+
+(1) licensed under chapter 147, 147A, 148, 148B, 148E, 148F, 150A, or 153; a mental health professional as defined under section 245.462, subdivision 18 , or 245.4871 , subdivision 27; or vendor of medical care defined in section 256B.02, subdivision 7 ; and
+
+(2) authorized within their respective scope of practice to provide the particular service with no supervision or under general supervision.
+
+### Subd. 7. Originating site.
+
+"Originating site" means a site including, but not limited to, a health care facility at which a patient is located at the time health care services are provided to the patient by means of telemedicine.
+
+### Subd. 8. Store-and-forward technology.
+
+"Store-and-forward technology" means the transmission of a patient's medical information from an originating site to a health care provider at a distant site without the patient being present, or the delivery of telemedicine that does not occur in real time via synchronous transmissions.
+
+### Subd. 9. Telemedicine.
+
+"Telemedicine" means the delivery of health care services or consultations while the patient is at an originating site and the licensed health care provider is at a distant site. A communication between licensed health care providers that consists solely of a telephone conversation, e-mail, or facsimile transmission does not constitute telemedicine consultations or services. A communication between a licensed health care provider and a patient that consists solely of an e-mail or facsimile transmission does not constitute telemedicine consultations or services. Telemedicine may be provided by means of real-time two-way, interactive audio and visual communications, including the application of secure video conferencing or store-and-forward technology to provide or support health care delivery, which facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care.
+
+### History:
+
+2015 c 71 art 9 s 2
+
+## 62A.672 COVERAGE OF TELEMEDICINE SERVICES.
+
+### Subdivision 1. Coverage of telemedicine.
+
+(a) A health plan sold, issued, or renewed by a health carrier for which coverage of benefits begins on or after January 1, 2017, shall include coverage for telemedicine benefits in the same manner as any other benefits covered under the policy, plan, or contract, and shall comply with the regulations of this section.
+
+(b) Nothing in this section shall be construed to:
+
+(1) require a health carrier to provide coverage for services that are not medically necessary;
+
+(2) prohibit a health carrier from establishing criteria that a health care provider must meet to demonstrate the safety or efficacy of delivering a particular service via telemedicine for which the health carrier does not already reimburse other health care providers for delivering via telemedicine, so long as the criteria are not unduly burdensome or unreasonable for the particular service; or
+
+(3) prevent a health carrier from requiring a health care provider to agree to certain documentation or billing practices designed to protect the health carrier or patients from fraudulent claims so long as the practices are not unduly burdensome or unreasonable for the particular service.
+
+### Subd. 2. Parity between telemedicine and in-person services.
+
+A health carrier shall not exclude a service for coverage solely because the service is provided via telemedicine and is not provided through in-person consultation or contact between a licensed health care provider and a patient.
+
+### Subd. 3. Reimbursement for telemedicine services.
+
+(a) A health carrier shall reimburse the distant site licensed health care provider for covered services delivered via telemedicine on the same basis and at the same rate as the health carrier would apply to those services if the services had been delivered in person by the distant site licensed health care provider.
+
+(b) It is not a violation of this subdivision for a health carrier to include a deductible, co-payment, or coinsurance requirement for a health care service provided via telemedicine, provided that the deductible, co-payment, or coinsurance is not in addition to, and does not exceed, the deductible, co-payment, or coinsurance applicable if the same services were provided through in-person contact.
+
+### History:
+
+2015 c 71 art 9 s 3
