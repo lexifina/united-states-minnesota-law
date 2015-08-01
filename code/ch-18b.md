@@ -78,7 +78,7 @@ Section | Headnote
 
 18B.29 | RECIPROCAL LICENSING AND CERTIFICATION AGREEMENTS.
 
-18B.30 | PESTICIDE USE LICENSE REQUIREMENT.
+18B.30 | PESTICIDE USE LICENSE REQUIREMENT; INTERNET SALES PROHIBITED; RESTRICTED USE PESTICIDES.
 
 18B.305 | PESTICIDE EDUCATION AND TRAINING.
 
@@ -324,11 +324,11 @@ MS 2012 [Renumbered subd 4b]
 
 ### Subd. 28. Structural pest.
 
-"Structural pest" means a pest, other than a plant, in, on, under, or near a structure.
+"Structural pest" means an invertebrate pest or commensal rodent in, on, under, or near a structure such as a residential or commercial building.
 
 ### Subd. 29. Structural pest control.
 
-"Structural pest control" means the control of any structural pest through the use of a device, a procedure, or application of pesticides in or around a building or other structures, including trucks, boxcars, ships, aircraft, docks, and fumigation vaults, and the business activity related to use of a device, a procedure, or application of a pesticide.
+"Structural pest control" means the control of any structural pest through the application of pesticides or through other means in or around a building or other structures, including trucks, boxcars, ships, aircraft, docks, and fumigation vaults.
 
 ### Subd. 30. Structural pest control applicator.
 
@@ -358,7 +358,7 @@ MS 2012 [Renumbered subd 4b]
 
 ### History:
 
-1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8
+1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4
 
 ## 18B.02 PREEMPTION OF LOCAL LAW.
 
@@ -424,7 +424,7 @@ The pesticide management plan shall be coordinated and developed with other stat
 
 ### Subdivision 1. Establishment.
 
-A pesticide regulatory account is established in the agricultural fund. Fees, assessments, and penalties collected under this chapter must be deposited in the agricultural fund and credited to the pesticide regulatory account. Money in the account, including interest, is appropriated to the commissioner for the administration and enforcement of this chapter.
+A pesticide regulatory account is established in the agricultural fund. Fees, assessments, and penalties collected under this chapter must be deposited in the agricultural fund and credited to the pesticide regulatory account. Money in the account, including interest, is appropriated to the commissioner for the administration and enforcement of this chapter and up to $20,000 per fiscal year may also be used by the commissioner for purposes of section 18H.14 , paragraph (e).
 
 ### Subd. 2.
 
@@ -432,13 +432,13 @@ A pesticide regulatory account is established in the agricultural fund. Fees, as
 
 ### History:
 
-1987 c 358 s 47 ; 1991 c 199 art 2 s 4 ; 1993 c 172 s 23 ; 1999 c 231 s 38 ; 1Sp2005 c 1 art 1 s 15
+1987 c 358 s 47 ; 1991 c 199 art 2 s 4 ; 1993 c 172 s 23 ; 1999 c 231 s 38 ; 1Sp2005 c 1 art 1 s 15 ; 1Sp2015 c 4 art 2 s 5
 
 ## 18B.055 COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
 
 ### Subdivision 1. Compensation required.
 
-(a) The commissioner of agriculture must compensate a person for an acute pesticide poisoning resulting in the death of bees or loss of bee colonies owned by the person, provided:
+(a) The commissioner must compensate a person for an acute pesticide poisoning resulting in the death of bees or loss of bee colonies owned by the person, provided:
 
 (1) the person who applied the pesticide cannot be determined;
 
@@ -447,6 +447,8 @@ A pesticide regulatory account is established in the agricultural fund. Fees, as
 (3) the person who applied the pesticide did so in a manner inconsistent with the pesticide product's label or labeling.
 
 (b) Except as provided in this section, the bee owner is entitled to the fair market value of the dead bees and bee colonies losses as determined by the commissioner upon recommendation by academic experts and bee keepers. In any fiscal year, a bee owner must not be compensated for a claim that is less than $100 or compensated more than $20,000 for all eligible claims.
+
+(c) To be eligible for compensation under this section, the bee owner must be registered with a commonly utilized pesticide registry program, as designated by the commissioner.
 
 ### Subd. 2. Applicator responsible.
 
@@ -478,7 +480,7 @@ The amount necessary to pay claims under this section, not to exceed $150,000 pe
 
 ### History:
 
-2014 c 312 art 13 s 11
+2014 c 312 art 13 s 11 ; 2015 c 44 s 3
 
 ## 18B.06 RULES.
 
@@ -532,13 +534,13 @@ The commissioner of agriculture shall establish and operate a program to collect
 
 ### Subd. 2a. Disposal site requirement.
 
-(a) For agricultural waste pesticides, the commissioner must designate a place in each county of the state that is available at least every other year for persons to dispose of unused portions of agricultural pesticides. The commissioner shall consult with the person responsible for solid waste management and disposal in each county to determine an appropriate location and to advertise each collection event. The commissioner may provide a collection opportunity in a county more frequently if the commissioner determines that a collection is warranted.
+(a) For agricultural waste pesticides, the commissioner must enter into a contract with a county or group of counties under a joint powers agreement for household hazardous waste disposal or designate a place that is available at least every other year for persons to dispose of unused portions of agricultural pesticides. The commissioner shall consult with the person responsible for solid waste management and disposal in each county not under contract to determine an appropriate location and to advertise each collection event. Additional collection events may be provided if the commissioner determines that additional collections are warranted.
 
-(b) For nonagricultural waste pesticides, the commissioner must provide a disposal opportunity each year in each county or enter into a contract with a group of counties under a joint powers agreement or contract for household hazardous waste disposal.
+(b) For nonagricultural waste pesticides, the commissioner must enter into a contract with a county or group of counties under a joint powers agreement for household hazardous waste disposal or designate a place that is available at least every other year for persons to dispose of unused portions of nonagricultural pesticides.
 
 (c) As provided under subdivision 7, the commissioner may enter into cooperative agreements with local units of government to provide the collections required under paragraph (a) or (b) and shall provide a local unit of government, as part of the cooperative agreement, with funding for reasonable costs incurred including, but not limited to, related supplies, transportation, advertising, and disposal costs as well as reasonable overhead costs.
 
-(d) A person who collects waste pesticide under this section shall, on a form provided or in a method approved by the commissioner, record information on each waste pesticide product collected including, but not limited to, the quantity collected and either the product name and its active ingredient or ingredients or the United States Environmental Protection Agency registration number. The person must submit this information to the commissioner at least annually by January 30.
+(d) A person who collects waste pesticide under this section shall, on a form provided or in a method approved by the commissioner, record the actual or estimated weight of agricultural waste pesticide products collected and submit this information to the commissioner at least annually.
 
 ### Subd. 3. Information; education; report.
 
@@ -564,7 +566,7 @@ The commissioner shall develop the program in this section in consultation and c
 
 ### Subd. 7. Cooperative agreements.
 
-(a) The commissioner may enter into cooperative agreements with state agencies and local units of government for administration of the waste pesticide collection program. The commissioner shall ensure that the program is carried out in all counties. If the commissioner cannot contract with another party to administer the program in a county, the commissioner shall perform collections according to the provisions of this section.
+(a) The commissioner may enter into cooperative agreements with state agencies and local units of government for administration of the waste pesticide collection program. The commissioner shall ensure that the program provides collection opportunities statewide. If the commissioner cannot contract with another party to administer the program in a county, the commissioner shall perform collections according to the provisions of this section.
 
 (b) The commissioner, according to the terms of a cooperative agreement between the commissioner and a local unit of government, may establish limits for unusual types or excessive quantities of waste pesticide offered by pesticide end users to the local unit of government.
 
@@ -592,7 +594,7 @@ The commissioner shall annually collect a waste pesticide program surcharge of $
 
 ### History:
 
-1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5
+1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5; 2015 c 44 s 4 ,5
 
 ## 18B.07 PESTICIDE USE, APPLICATION, AND EQUIPMENT CLEANING.
 
@@ -1128,13 +1130,15 @@ The commissioner may waive all or part of the examination requirements provided 
 
 1987 c 358 s 71
 
-## 18B.30 PESTICIDE USE LICENSE REQUIREMENT.
+## 18B.30 PESTICIDE USE LICENSE REQUIREMENT; INTERNET SALES PROHIBITED; RESTRICTED USE PESTICIDES.
 
-A person may not use a restricted use pesticide without a license or certification required under sections 18B.29 to 18B.35 and the use may only be done under conditions prescribed by the commissioner.
+(a) A person may not use a restricted use pesticide without a license or certification required under sections 18B.29 to 18B.35 and the use may only be done under conditions prescribed by the commissioner.
+
+(b) A person shall not sell any pesticide labeled for restricted use over an Internet Web site to a Minnesota resident who is not a licensed or certified pesticide applicator. A person selling a pesticide labeled for restricted use over an Internet Web site to a Minnesota resident must verify that the purchaser is a licensed or certified pesticide applicator under sections 18B.29 to 18B.35 .
 
 ### History:
 
-1987 c 358 s 72 ; 1997 c 131 s 2
+1987 c 358 s 72 ; 1997 c 131 s 2 ; 2015 c 44 s 6
 
 ## 18B.305 PESTICIDE EDUCATION AND TRAINING.
 
@@ -1332,13 +1336,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 (2) as a sole proprietorship, company, partnership, or corporation unless the person is or employs a licensed master in structural pest control operations.
 
-(b) A structural pest control licensee must have a valid license identification card when applying pesticides for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The license identification card must contain information required by the commissioner.
-
-(c) Notwithstanding the licensing requirements of this subdivision, a person may control the following nuisance or economically damaging wild animals, by trapping, without a structural pest control license:
-
-(1) fur-bearing animals, as defined in section 97A.015 , with a valid trapping license or special permit from the commissioner of natural resources; and
-
-(2) skunks, woodchucks, gophers, porcupines, coyotes, moles, and weasels.
+(b) A structural pest control licensee must have a valid license identification card to purchase a restricted use pesticide or apply pesticides for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The license identification card must contain information required by the commissioner.
 
 ### Subd. 2. Licenses.
 
@@ -1410,7 +1408,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 ### History:
 
-1987 c 358 s 74 ; 1989 c 326 art 5 s 38 ; 1993 c 283 s 1 ; 1994 c 623 art 1 s 8 ; 1996 c 330 s 5 ; 1Sp2005 c 1 art 1 s 20
+1987 c 358 s 74 ; 1989 c 326 art 5 s 38 ; 1993 c 283 s 1 ; 1994 c 623 art 1 s 8 ; 1996 c 330 s 5 ; 1Sp2005 c 1 art 1 s 20 ; 1Sp2015 c 4 art 2 s 6
 
 ## 18B.33 COMMERCIAL APPLICATOR LICENSE.
 
@@ -1418,7 +1416,7 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 (a) A person may not apply a pesticide for hire without a commercial applicator license for the appropriate use categories or a structural pest control license.
 
-(b) A commercial applicator licensee must have a valid license identification card when applying pesticides for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The commissioner shall prescribe the information required on the license identification card.
+(b) A commercial applicator licensee must have a valid license identification card to purchase a restricted use pesticide or apply pesticides for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The commissioner shall prescribe the information required on the license identification card.
 
 ### Subd. 2. Responsibility.
 
@@ -1466,13 +1464,13 @@ A commercial applicator license:
 
 ### History:
 
-1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25
+1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7
 
 ## 18B.34 NONCOMMERCIAL APPLICATOR LICENSE.
 
 ### Subdivision 1. Requirement.
 
-(a) Except for a licensed commercial applicator, certified private applicator, or licensed structural pest control applicator, a person, including a government employee, may not use a restricted use pesticide in performance of official duties without having a noncommercial applicator license for an appropriate use category.
+(a) Except for a licensed commercial applicator, certified private applicator, or licensed structural pest control applicator, a person, including a government employee, may not purchase or use a restricted use pesticide in performance of official duties without having a noncommercial applicator license for an appropriate use category.
 
 (b) A licensee must have a valid license identification card when applying pesticides and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The license identification card must contain information required by the commissioner.
 
@@ -1508,7 +1506,7 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### History:
 
-1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82
+1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8
 
 ## 18B.345 PESTICIDE APPLICATION ON GOLF COURSES.
 
@@ -1616,7 +1614,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (2) time the pesticide application was completed;
 
-(3) brand name of the pesticide, the United States Environmental Protection Agency registration number, and dosage used;
+(3) brand name of the pesticide, the United States Environmental Protection Agency registration number, and rate used;
 
 (4) number of units treated;
 
@@ -1626,17 +1624,19 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (7) name and address of the customer;
 
-(8) name and signature of applicator, name of company, license number of applicator, and address of applicator company; and
+(8) name of applicator, name of company, license number of applicator, and address of applicator company; and
 
 (9) any other information required by the commissioner.
 
 (b) Portions of records not relevant to a specific type of application may be omitted upon approval from the commissioner.
 
-(c) All information for this record requirement must be contained in a single page document for each pesticide application, except a map may be attached to identify treated areas. For the rights-of-way and wood preservative categories, the required record may not exceed five pages. An invoice containing the required information may constitute the required record. The commissioner shall make sample forms available to meet the requirements of this paragraph.
+(c) All information for this record requirement must be contained in a document for each pesticide application, except a map may be attached to identify treated areas. An invoice containing the required information may constitute the required record. The commissioner shall make sample forms available to meet the requirements of this paragraph.
 
-(d) A commercial applicator must give a copy of the record to the customer.
+(d) The record must be completed no later than five days after the application of the pesticide.
 
-(e) Records must be retained by the applicator, company, or authorized agent for five years after the date of treatment.
+(e) A commercial applicator must give a copy of the record to the customer.
+
+(f) Records must be retained by the applicator, company, or authorized agent for five years after the date of treatment.
 
 ### Subd. 3. Structural pest control applicators.
 
@@ -1654,19 +1654,27 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (6) name and address of the customer;
 
-(7) name and signature of structural pest control applicator; name of company and address of applicator or company, applicator's signature, and license number of applicator; and
+(7) name of structural pest control applicator, name of company and address of applicator or company, and license number of applicator; and
 
 (8) any other information required by the commissioner.
 
-(b) All information for this record requirement must be contained in a single-page document for each pesticide application. An invoice containing the required information may constitute the record.
+(b) All information for this record requirement must be contained in a document for each pesticide application. An invoice containing the required information may constitute the record.
 
-(c) Records must be retained for five years after the date of treatment.
+(c) The record must be completed no later than five days after the application of the pesticide.
 
-(d) A copy of the record must be given to a person who ordered the application that is present at the site where the structural pest control application is conducted, placed in a conspicuous location at the site where the structural pest control application is conducted immediately after the application of the pesticides, or delivered to the person who ordered an application or the owner of the site. The commissioner must make sample forms available that meet the requirements of this subdivision.
+(d) Records must be retained for five years after the date of treatment.
+
+(e) A copy of the record must be given to a person who ordered the application that is present at the site where the structural pest control application is conducted, placed in a conspicuous location at the site where the structural pest control application is conducted immediately after the application of the pesticides, or delivered to the person who ordered an application or the owner of the site. The commissioner must make sample forms available that meet the requirements of this subdivision.
 
 ### Subd. 4. Incident response plan.
 
-A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control business must develop and maintain an incident response plan that describes the actions that will be taken to prevent and respond to pesticide incidents. The plan must contain the same information as forms provided by the commissioner. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request.
+A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control company or a person who is required to be permitted to store or produce bulk agricultural chemicals must develop and maintain an incident response plan that describes the actions that will be taken to prevent and respond to agricultural chemical incidents. The plan must include information the commissioner deems necessary to respond to an agricultural chemical emergency incident. The commissioner shall make sample incident response plan forms available. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request. The plan must be:
+
+(1) updated every three years or whenever information on the form becomes out of date, whichever is earlier;
+
+(2) reviewed with employees at least once per calendar year and include documentation of training events; and
+
+(3) made available to local first responders and documented accordingly.
 
 ### Subd. 5. Inspection of records.
 
@@ -1684,7 +1692,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### History:
 
-1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39
+1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9
 
 ## 18B.38 PROTECTION OF TRADE SECRETS.
 
