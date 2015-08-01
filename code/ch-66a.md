@@ -58,7 +58,7 @@ MISCELLANEOUS
 
 66A.215 | SPECIAL PROVISIONS RELATING TO HAIL, TORNADO, AND CYCLONE COMPANIES.
 
-66A.22 | 66A.221 ]
+66A.22 | [Renumbered 66A.221 ]
 
 66A.221 | ORGANIZATION.
 
@@ -134,7 +134,7 @@ For purposes of applying chapter 302A to domestic mutual insurance companies, me
 
 ### Subd. 4. Exceptions.
 
-The following provisions of chapter 302A do not apply to domestic mutual insurance companies: sections 302A.011, subdivisions 2, 6, 6a, 7, 10, 20, 21, 25, 26, 27, 28, 29, 31, 32, and 37 to 59; 302A.105 ; 302A.137 ; 302A.161, subdivision 19 ; 302A.201, subdivision 2 ; 302A.401 to 302A.429 ; 302A.433, subdivisions 1, paragraphs (a), (b), (c), and (e), and 2 ; 302A.437, subdivision 2 ; 302A.443 ; 302A.445 , subdivisions 3 to 6; 302A.449, subdivision 7 ; 302A.453 to 302A.457 ; 302A.461 ; 302A.463 ; 302A.471 to 302A.473 ; 302A.553 ; 302A.601 to 302A.651 ; 302A.671 to 302A.675 ; 302A.681 to 302A.691 ; and 302A.701 to 302A.791 . Those clauses of section 302A.111 that refer to any of the sections previously referenced in this subdivision do not apply to domestic mutual insurance companies. The following sections of chapter 302A are modified in their application to domestic mutual insurance companies in the manner indicated:
+The following provisions of chapter 302A do not apply to domestic mutual insurance companies: sections 302A.011, subdivisions 2, 6, 6a, 7, 10, 20, 21, 25, 26, 27, 28, 29, 31, 32, and 37 to 59; 302A.105 ; 302A.137 ; 302A.161, subdivision 19 ; 302A.201, subdivision 2 ; 302A.401 to 302A.429 ; 302A.433, subdivisions 1, paragraphs (a), (b), (c), and (e), and 2 ; 302A.437, subdivision 2 ; 302A.443 ; 302A.445 , subdivisions 3 to 6; 302A.449, subdivision 7 ; 302A.453 to 302A.457 ; 302A.461 ; 302A.463 ; 302A.471 to 302A.473 ; 302A.553 ; 302A.601 to 302A.651 ; 302A.671 to 302A.675 ; 302A.682 to 302A.691 ; and 302A.701 to 302A.791 . Those clauses of section 302A.111 that refer to any of the sections previously referenced in this subdivision do not apply to domestic mutual insurance companies. The following sections of chapter 302A are modified in their application to domestic mutual insurance companies in the manner indicated:
 
 (1) with regard to section 302A.133 , the articles may be amended pursuant to section 302A.171 by the incorporators or by the board before the issuance of any policies by the company;
 
@@ -154,7 +154,7 @@ The following provisions of chapter 302A do not apply to domestic mutual insuran
 
 ### History:
 
-1967 c 395 art 7 s 2 ; 2005 c 69 art 2 s 12 ,18; 1Sp2005 c 7 s 2 ; 2006 c 204 s 10 ,11; 2008 c 344 s 42
+1967 c 395 art 7 s 2 ; 2005 c 69 art 2 s 12 ,18; 1Sp2005 c 7 s 2 ; 2006 c 204 s 10 ,11; 2008 c 344 s 42 ; 2015 c 39 s 1
 
 ## 66A.03 INCORPORATION.
 
