@@ -108,6 +108,8 @@ Section | Headnote
 
 60K.56 | CONTINUING INSURANCE EDUCATION.
 
+60K.60 | SALE OF SELF-STORAGE INSURANCE.
+
 60K.01 [Repealed, 2001 c 117 art 1 s 28 ]
 
 60K.02 [Repealed, 2001 c 117 art 1 s 28 ]
@@ -218,6 +220,18 @@ Section | Headnote
 
 For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 have the meanings given them. The definitions in section 60A.02 are applicable to terms not defined in this section, unless the language or context clearly indicates that a different meaning is intended.
 
+### Subd. 1a. Agent of record.
+
+"Agent of record" means an insurance producer, as defined in subdivision 6, who enters into an agreement with:
+
+(1) a policyholder who has individual health insurance coverage from an insurance company that the producer represents; or
+
+(2) an applicant for individual health insurance coverage from an insurance company the producer represents.
+
+### Subd. 1b. Agent of record agreement.
+
+"Agent of record agreement" means an agreement documenting the agreement referenced in subdivision 1a, and that is signed by the agent of record and either a policyholder or applicant for individual health insurance coverage.
+
 ### Subd. 2. Business entity.
 
 "Business entity" means a corporation, association, partnership, limited liability company, limited liability partnership, or other legal entity.
@@ -292,7 +306,7 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 ### History:
 
-2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25 ,78; 2010 c 384 s 12
+2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25 ,78; 2010 c 384 s 12 ; 2015 c 58 s 1 ,2
 
 ## 60K.32 LICENSE REQUIRED.
 
@@ -1104,9 +1118,19 @@ A person shall not accept a commission, service fee, brokerage, or other valuabl
 
 (b) An insurer or insurance producer may pay or assign commissions, service fees, brokerages, or other valuable consideration to an insurance agency or to persons who do not sell, solicit, or negotiate insurance in this state, unless the payment would constitute an illegal rebate or otherwise violate section 72A.20, subdivision 10 . A duly licensed producer may pay commissions or assign or direct that commissions be paid to a partnership of which the producer is a member, employee, or agent, or to a corporation of which the agent is an officer, employee, or agent.
 
+### Subd. 4. Qualified health plans.
+
+(a) If a health carrier pays commissions or service fees to licensed producers who are appointed by the health carrier for sale of a qualified health plan, then, within 30 days of receipt of the agent of record agreement, the health carrier must accommodate a policyholder or applicant for coverage by allowing a policyholder or applicant to select or change the agent of record, effective upon the next premium cycle.
+
+(b) The health carrier's standard commission and service fees must be paid to the policyholder's agent of record or the agent's assignee if any premium rate for a qualified health plan has been approved by the commissioner with costs associated with producer commissions included in the filed rate.
+
+(c) A health carrier is prohibited from offering, renewing, or failing to renew qualified health plans based solely on the commission-paying status of the health plan.
+
+(d) Nothing in this subdivision requires a health carrier to pay any commission or service fee with respect to the sale of a qualified health plan, unless the rate for the qualified health plan has been approved by the commissioner with costs associated with producer commissions included in the filed rate.
+
 ### History:
 
-2001 c 117 art 1 s 19 ; 2002 c 379 art 1 s 24
+2001 c 117 art 1 s 19 ; 2002 c 379 art 1 s 24 ; 2015 c 58 s 3
 
 ## 60K.49 APPOINTMENTS.
 
@@ -1329,3 +1353,93 @@ If a person subject to this section fails to complete the minimum education or r
 ### History:
 
 2001 c 117 art 1 s 27 ; 2002 c 330 s 4 -6; 2006 c 204 s 7 ,8; 2009 c 63 s 31,78 ; 2010 c 275 art 1 s 5 ; 2011 c 108 s 31
+
+## 60K.60 SALE OF SELF-STORAGE INSURANCE.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given.
+
+(b) "Occupant" means a person or the person's sublessee, successor, or assignee who is entitled to the use of a leased space or spaces at a self-service storage facility, to the exclusion of others.
+
+(c) "Owner" means the owner or the owner's managing agent of a self-service storage facility.
+
+(d) "Personal property" means movable property that is not affixed to land and includes:
+
+(1) goods, wares, merchandise, household items, and furnishings;
+
+(2) vehicles, motor vehicles, trailers, and semitrailers; and
+
+(3) watercraft and motorized watercraft.
+
+(e) "Self-service storage facility" means any real property that is used for renting or leasing storage space in which the occupants themselves customarily store and remove personal property on a self-service basis.
+
+### Subd. 2. Requirements.
+
+(a) An owner or the owner's employees and agents may offer or sell the kinds of insurance described in this section in connection with and incidental to the rental of space at a self-service storage facility. An owner and the owner's employees and agents are exempt from sections 60K.30 to 60K.56 , with respect to the sale of this insurance.
+
+(b) An owner shall file a written notice in a form prescribed by the commissioner that the owner plans to conduct insurance sales as authorized by this section. The notice must specify all locations in this state at which the owner plans to conduct insurance sales. The owner shall notify the commissioner within 30 days after commencing insurance sales at any additional locations in this state.
+
+(c) An owner shall file the following with the commissioner:
+
+(1) an agreement that the owner assumes all responsibility for the authorized actions of all unlicensed employees and agents who sell on behalf of the owner the insurance coverage described in this section; and
+
+(2) an agreement that the owner and the owner's employees and agents are subject to the sections in chapter 72A and in Minnesota Rules, chapter 2790, regarding the marketing of the insurance coverage described in this section and the conduct of persons involved in the sale of the insurance coverage in the same manner as if they were licensed.
+
+(d) An owner may offer or sell insurance only in connection with and incidental to the rental of space at a self-service storage facility as an individual policy issued to an individual or as a group policy and only with respect to personal property insurance that provides coverage to occupants at the self-service storage facility at which the insurance is transacted, for the loss of or damage to stored personal property that occurs at that facility.
+
+(e) An owner shall not offer or sell insurance under this section unless:
+
+(1) the owner provides to the occupant written notice that:
+
+(i) summarizes the material terms of insurance coverage offered to occupants, including the identity of the insurer, premium amount, benefits, exclusions, and conditions;
+
+(ii) discloses that the policies offered by the owner may provide a duplication of coverage already provided by an occupant's homeowner's insurance policy, renter's insurance policy, vehicle insurance policy, watercraft insurance policy, or other source of property insurance coverage and that no liability coverage is provided by the insurance coverage. This disclosure must be displayed prominently in 12-point type or capital letters and shall read as follows:
+
+[Your renters' or homeowners' policy may provide the insurance you need. Check with your insurance agent to determine if your personal property stored at a location other than your home or business is covered.];
+
+(iii) states that if insurance is required as a condition of rental, the requirement may be satisfied by the occupant purchasing the insurance described in this section or by presenting evidence of other applicable insurance coverage; and
+
+(iv) describes the process for filing a claim;
+
+(2) all costs related to the insurance are stated in writing;
+
+(3) evidence of coverage in a form approved by the insurer is provided to every occupant who purchases the coverage; and
+
+(4) the insurance is provided by an insurer authorized to transact the applicable kinds of insurance in this state.
+
+(f) An employee or agent of an owner may act on behalf of and under the supervision of the owner in matters relating to the sale of insurance under this section. The conduct of an employee or agent of an owner acting within the scope of employment or agency is deemed the conduct of the owner for purposes of this section.
+
+(g) Each owner shall provide a training program, which must be submitted to the commissioner for approval, that gives employees and agents of the owner basic instruction about the provisions of this section, including the kinds of insurance coverage described in this section.
+
+(h) An owner shall not:
+
+(1) offer or sell insurance except in connection with and incidental to the rental of space at a self-service storage facility; or
+
+(2) advertise, represent, or otherwise portray itself or any of its employees or agents as licensed insurers or insurance producers.
+
+(i) Nothing in this section prohibits:
+
+(1) an insurer from paying and an owner from receiving a commission, service fee, or other valuable consideration dependent upon the sale of insurance; or
+
+(2) an owner from paying and its employees or agents from receiving production payments or incentive payments if the payments are not dependent on the sale of insurance.
+
+### Subd. 3. Fees for services.
+
+(a) No person shall charge a fee for any services rendered in connection with the solicitation, negotiation, or servicing of any self-service storage insurance unless the requirements of paragraphs (b) and (c) are met.
+
+(b) Before rendering the services, a written statement shall be provided to the prospective occupant disclosing:
+
+(1) the services for which fees are charged;
+
+(2) the amount of the fees;
+
+(3) that the fees are charged in addition to premiums; and
+
+(4) that premiums include a commission.
+
+(c) The fees charged must be reasonable in relation to the services rendered.
+
+### History:
+
+2015 c 34 s 1
