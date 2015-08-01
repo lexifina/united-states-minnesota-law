@@ -122,6 +122,8 @@ AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION
 
 18C.71 | MINNESOTA AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION PROGRAM.
 
+18C.80 | AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION ACCOUNT.
+
 ## 18C.001 CITATION.
 
 This chapter may be cited as the "Fertilizer, Soil Amendment, and Plant Amendment Law."
@@ -776,17 +778,23 @@ Adulterated products that cannot be reconditioned must be disposed of according 
 
 ### Subdivision 1. Plan required.
 
-A person who stores fertilizers, soil amendment, or plant amendment products in bulk must develop and maintain a contingency plan that describes the storage, handling, disposal, and incident handling practices.
+(a) A person required to be licensed under section 18C.415 , or a person who stores fertilizers, soil amendment, or plant amendment products in bulk, must develop and maintain an incident response plan that describes the actions that will be taken to prevent and respond to agricultural chemical incidents. The plan must include information the commissioner deems necessary to respond to an agricultural chemical emergency incident. The commissioner shall make sample incident response plan forms available. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request. The plan must be:
 
-### Subd. 2. Plan availability.
+(1) updated every three years or whenever information on the form becomes out of date, whichever is earlier;
 
-(a) The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request.
+(2) reviewed with employees at least once per calendar year and include documentation of training events; and
 
-(b) The plan must be available for inspection by the commissioner.
+(3) made available to local first responders and documented accordingly.
+
+(b) A person also required to maintain an incident response plan under section 18B.37 is not required to maintain a separate incident response plan under this subdivision.
+
+### Subd. 2.
+
+[Repealed, 2015 c 44 s 37 ]
 
 ### History:
 
-1989 c 326 art 6 s 17
+1989 c 326 art 6 s 17 ; 2015 c 44 s 10
 
 ## 18C.301 MIXING PESTICIDE WITH FERTILIZER, SOIL AMENDMENT, OR PLANT AMENDMENT.
 
@@ -978,9 +986,21 @@ Application for registration of a specialty fertilizer, a soil amendment, or a p
 
 A registration is effective until January 1 following the date of issuance or approval. A product registration is not transferable from one person to another or from the ownership to whom the registration is issued to another ownership.
 
+### Subd. 5. Discontinuance of specialty fertilizer, soil amendment, and plant amendment registration.
+
+To ensure complete withdrawal from distribution or further use of a specialty fertilizer, soil amendment, or plant amendment, a person who intends to discontinue a specialty fertilizer, soil amendment, and plant amendment registration must:
+
+(1) terminate any further distribution of the specialty fertilizer, soil amendment, or plant amendment within the state;
+
+(2) continue to register the specialty fertilizer, soil amendment, or plant amendment annually for two successive years;
+
+(3) initiate and complete a total recall of the specialty fertilizer, soil amendment, or plant amendment from all distribution in the state within 60 days from the date of notification to the commissioner of intent to discontinue registration; or
+
+(4) submit to the commissioner evidence adequate to document that no distribution of the registered specialty fertilizer, soil amendment, or plant amendment has occurred in the state.
+
 ### History:
 
-1989 c 326 art 6 s 22 ; 2000 c 477 s 18
+1989 c 326 art 6 s 22 ; 2000 c 477 s 18 ; 2015 c 44 s 11
 
 ## 18C.415 FERTILIZER LICENSES.
 
@@ -1082,13 +1102,13 @@ If an application for renewal of a registration under section 18C.411 or a licen
 
 (b) The person licensed under section 18C.415 who distributes a fertilizer to a person not required to be so licensed shall pay the inspection fee to the commissioner, except as exempted under section 18C.421, subdivision 1 , paragraph (b).
 
-(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 30 cents per ton, and until June 30, 2019, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
+(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 39 cents per ton, and until June 30, 2019, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
 
 (d) A registrant or licensee must retain invoices showing proof of fertilizer, plant amendment, or soil amendment distribution amounts and inspection fees paid for a period of three years.
 
 ### History:
 
-1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65
+1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9
 
 ## COMMERCIAL ANIMAL WASTE TECHNICIAN; MANURE APPLICATOR
 
@@ -1594,7 +1614,7 @@ Sections 18C.60 and 18C.61 are enforced by local units of government under their
 
 ### Subd. 2. Powers and duties.
 
-The council must review applications and select projects to receive agricultural fertilizer research and education program grants, as authorized in section 18C.71 . The council must establish a program to provide grants to research, education, and technology transfer projects related to agricultural fertilizer, soil amendments, and plant amendments. For the purpose of this section, "fertilizer" includes soil amendments and plant amendments, but does not include vegetable or animal manures that are not manipulated. The commissioner is responsible for all fiscal and administrative duties in the first year and may use up to eight percent of program revenue to offset costs incurred. No later than October 1, 2007, the commissioner must provide the council with an estimate of the annual costs the commissioner would incur in administering the program.
+The council must review applications and select projects to receive agricultural fertilizer research and education program grants, as authorized in section 18C.71 . The council must establish a program to provide grants to research, education, and technology transfer projects related to agricultural fertilizer, soil amendments, and plant amendments. For the purpose of this section, "fertilizer" includes soil amendments and plant amendments, but does not include vegetable or animal manures that are not manipulated. The commissioner is responsible for all fiscal and administrative duties.
 
 ### Subd. 3. Checkoff fees.
 
@@ -1610,7 +1630,7 @@ This section expires January 8, 2017.
 
 ### History:
 
-2007 c 45 art 1 s 29
+2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10
 
 ## 18C.71 MINNESOTA AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION PROGRAM.
 
@@ -1633,3 +1653,17 @@ This section expires January 8, 2017.
 ### History:
 
 2007 c 45 art 1 s 30
+
+## 18C.80 AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION ACCOUNT.
+
+### Subdivision 1. Account; appropriation.
+
+An agricultural fertilizer research and education account is established in the agricultural fund. Money in the account, including interest earned, is appropriated to the commissioner for grants determined by the Minnesota Agricultural Fertilizer Research and Education Council under section 18C.71 . The commissioner may use up to $80,000 each fiscal year for direct costs incurred to provide fiscal and administrative support to the council as required under section 18C.70 , subdivision 2. The commissioner may also recover associated indirect costs from the account as required under section 16A.127 .
+
+### Subd. 2. Expiration.
+
+This section expires June 30, 2020.
+
+### History:
+
+1Sp2015 c 4 art 2 s 11
