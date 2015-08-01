@@ -48,6 +48,8 @@ Section | Headnote
 
 28A.151 | FARMERS' MARKET OR COMMUNITY EVENT; FOOD PRODUCT SAMPLING AND DEMONSTRATION.
 
+28A.152 | COTTAGE FOODS EXEMPTION.
+
 28A.16 | PERSONS SELLING LIQUOR.
 
 28A.17 | LICENSE RENEWAL.
@@ -210,7 +212,7 @@ Prior to the issuance or renewal of any license herein, the commissioner may cau
 
 ### Subd. 2. Approval of agreements.
 
-An agreement to delegate licensing and inspection of retail food handlers that are grocery or convenience stores to a local board of health must be approved by the commissioner and is subject to subdivision 3.
+An agreement to delegate licensing and inspection of retail food handlers that are grocery or convenience stores to a community health board must be approved by the commissioner and is subject to subdivision 3.
 
 ### Subd. 3. Terms of agreements.
 
@@ -234,7 +236,7 @@ An agreement to delegate licensing and inspection of retail food handlers that a
 
 ### History:
 
-1999 c 231 s 51 ; 1Sp2001 c 2 s 45 ; 2013 c 125 art 1 s 13 ; 2014 c 181 s 6
+1999 c 231 s 51 ; 1Sp2001 c 2 s 45 ; 2013 c 125 art 1 s 13 ; 2014 c 181 s 6 ; 2015 c 21 art 1 s 109
 
 ## 28A.0753 ENFORCEMENT OF LAWS BY COMMISSIONER.
 
@@ -528,33 +530,13 @@ Persons whose principal business is not food handling but who sell only ice manu
 
 A licensed pharmacy selling only food additives, food supplements, canned or prepackaged infant formulae, ice manufactured and packaged by another, or bottled or canned soft drinks and prepackaged candy or nuts at retail.
 
-### Subd. 9. Community event or farmers' market.
+### Subd. 9.
 
-An individual who prepares and sells food that is not potentially hazardous food, as defined in rules adopted under section 31.11 , at a community event or farmers' market with gross receipts of $5,000 or less in a calendar year from the prepared food items. If the food is not prepared in a kitchen that is licensed or inspected, the seller must post a visible sign or placard stating that: "These products are homemade and not subject to state inspection." Prepared foods sold under this subdivision must be labeled to accurately reflect the name and address of the person preparing and selling the foods.
+[Repealed, 1Sp2015 c 4 art 2 s 87 ]
 
-### Subd. 10. Certain home-processed and home-canned foods.
+### Subd. 10.
 
-(a) A person who receives less than $5,000 in gross receipts in a calendar year from the sale of home-processed and home-canned food products and meets the requirements in clauses (1) to (5):
-
-(1) the products are pickles, vegetables, or fruits having an equilibrium pH value of 4.6 or lower;
-
-(2) the products are home-processed and home-canned in Minnesota;
-
-(3) the products are sold or offered for sale at a community or social event or a farmers' market in Minnesota;
-
-(4) the seller displays at the point of sale a clearly legible sign or placard stating: "These canned goods are homemade and not subject to state inspection" unless the products were processed and canned in a kitchen that is licensed or inspected; and
-
-(5) each container of the product sold or offered for sale under this exemption is accurately labeled to provide the name and address of the person who processed and canned the goods and the date on which the goods were processed and canned.
-
-(b) A person who qualifies for an exemption under paragraph (a) is also exempt from the provisions of sections 31.31 and 31.392 .
-
-(c) A person claiming an exemption under this subdivision is urged to:
-
-(1) attend and successfully complete a better process school recognized by the commissioner; and
-
-(2) have the recipe and manufacturing process reviewed by a person knowledgeable in the food canning industry and recognized by the commissioner as a process authority.
-
-(d) The commissioner, in close cooperation with the commissioner of health and the Minnesota Extension Service, shall attempt to maximize the availability of information and technical services and support for persons who wish to home process and home can low acid and acidified food products.
+[Repealed, 1Sp2015 c 4 art 2 s 87 ]
 
 ### History:
 
@@ -611,6 +593,72 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 ### History:
 
 2014 c 163 s 1
+
+## 28A.152 COTTAGE FOODS EXEMPTION.
+
+### Subdivision 1. Licensing provisions applicability.
+
+(a) The licensing provisions of sections 28A.01 to 28A.16 do not apply to the following:
+
+(1) an individual who prepares and sells food that is not potentially hazardous food, as defined in Minnesota Rules, part 4626.0020 , subpart 62, if the following requirements are met:
+
+(i) the prepared food offered for sale under this clause is labeled to accurately reflect the name and address of the individual preparing and selling the food, the date on which the food was prepared, and the ingredients and any possible allergens; and
+
+(ii) the individual displays at the point of sale a clearly legible sign or placard stating: "These products are homemade and not subject to state inspection."; and
+
+(2) an individual who prepares and sells home-processed and home-canned food products if the following requirements are met:
+
+(i) the products are pickles, vegetables, or fruits having an equilibrium pH value of 4.6 or lower;
+
+(ii) the products are home-processed and home-canned in Minnesota;
+
+(iii) the individual displays at the point of sale a clearly legible sign or placard stating: "These canned goods are homemade and not subject to state inspection."; and
+
+(iv) each container of the product sold or offered for sale under this clause is accurately labeled to provide the name and address of the individual who processed and canned the goods, the date on which the goods were processed and canned, and ingredients and any possible allergens.
+
+(b) An individual who qualifies for an exemption under paragraph (a), clause (2), is also exempt from the provisions of sections 31.31 and 31.392 .
+
+### Subd. 2. Direct sales to consumers.
+
+(a) An individual qualifying for an exemption under subdivision 1 may sell the exempt food:
+
+(1) directly to the ultimate consumer;
+
+(2) at a community event or farmers' market; or
+
+(3) directly from the individual's home to the consumer, to the extent allowed by local ordinance.
+
+(b) If an exempt food product will be delivered to the ultimate consumer upon sale of the food product, the individual who prepared the food product must be the person who delivers the food product to the ultimate consumer.
+
+(c) Food products exempt under subdivision 1, paragraph (a), clause (2), may not be sold outside of Minnesota.
+
+(d) Food products exempt under subdivision 1 may be sold over the Internet but must be delivered directly to the ultimate consumer by the individual who prepared the food product. The statement "These products are homemade and not subject to state inspection." must be displayed on the Web site that offers the exempt foods for purchase.
+
+### Subd. 3. Limitation on sales.
+
+An individual selling exempt foods under this section is limited to total sales with gross receipts of $18,000 or less in a calendar year.
+
+### Subd. 4. Registration.
+
+An individual who prepares and sells exempt food under subdivision 1 must register annually with the commissioner. The annual registration fee is $50. An individual with $5,000 or less in annual gross receipts from the sale of exempt food under this section is not required to pay the registration fee.
+
+### Subd. 5. Training.
+
+(a) An individual with gross receipts between $5,000 and $18,000 in a calendar year from the sale of exempt food under this section must complete a safe food handling training course that is approved by the commissioner before registering under subdivision 4. The training shall not exceed eight hours and must be completed every three years while the individual is registered under subdivision 4.
+
+(b) An individual with gross receipts of less than $5,000 in a calendar year from the sale of exempt food under this section must satisfactorily complete an online course and exam as approved by the commissioner before registering under subdivision 4. The commissioner shall offer the online course and exam under this paragraph at no cost to the individual.
+
+### Subd. 6. Local ordinances.
+
+This section does not preempt the application of any business licensing requirement or sanitation, public health, or zoning ordinance of a political subdivision.
+
+### Subd. 7. Account established.
+
+A cottage foods account is created as a separate account in the agricultural fund in the state treasury for depositing money received by the commissioner under this section. Money in the account, including interest, is appropriated to the commissioner for purposes of this section.
+
+### History:
+
+1Sp2015 c 4 art 2 s 53
 
 ## 28A.16 PERSONS SELLING LIQUOR.
 
