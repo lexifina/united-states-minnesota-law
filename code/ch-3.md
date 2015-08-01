@@ -464,15 +464,15 @@ INDIAN AFFAIRS COUNCIL
 
 COUNCIL ON AFFAIRS OF CHICANO/LATINO PEOPLE
 
-3.9223 | COUNCIL ON AFFAIRS OF CHICANO/LATINO PEOPLE.
+3.9223 | [Repealed, 2015 c 77 art 2 s 88 ]
 
 COUNCIL ON BLACK MINNESOTANS
 
-3.9225 | COUNCIL ON BLACK MINNESOTANS.
+3.9225 | [Repealed, 2015 c 77 art 2 s 88 ]
 
 COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
-3.9226 | COUNCIL ON ASIAN-PACIFIC MINNESOTANS.
+3.9226 | Subdivisions renumbered, repealed, or no longer in effect
 
 3.9227 | [Repealed, 1995 c 248 art 2 s 8 ]
 
@@ -529,6 +529,8 @@ LEGISLATIVE AUDITS
 3.972 | AUDITS OF AGENCIES.
 
 3.973 | [Repealed, 1999 c 99 s 24 ]
+
+3.9735 | EVALUATION OF ECONOMIC DEVELOPMENT INCENTIVE PROGRAMS.
 
 3.974 | DISTRIBUTION OF WRITTEN REPORT.
 
@@ -1890,9 +1892,17 @@ The commissioner shall adopt and may amend rules to carry out this section which
 
 By September 1, 1999, the commissioner must develop best management practices to prevent wolf depredation on livestock farms. The commissioner shall periodically update the best management practices when new practices are found by the commissioner to prevent wolf depredation on livestock farms. The commissioner must provide an updated copy of the best management practices for wolf depredation to all livestock owners who are still engaged in livestock farming and have previously submitted livestock claims under this section.
 
+### Subd. 6. Federal reimbursement.
+
+The commissioner must pursue federal reimbursement for any compensation payment issued under this section while:
+
+(1) the United States Fish and Wildlife Service lists the Minnesota population of gray wolves as endangered and threatened wildlife under the federal Endangered Species Act; or
+
+(2) the federal government otherwise prohibits livestock producers from protecting their livestock from wolf depredation.
+
 ### History:
 
-1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1,2 ; 2012 c 277 art 1 s 90
+1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1,2 ; 2012 c 277 art 1 s 90 ; 1Sp2015 c 4 art 2 s 1
 
 ## 3.7371 COMPENSATION FOR CROP OR FENCE DAMAGE CAUSED BY ELK.
 
@@ -2550,7 +2560,7 @@ The commission shall also:
 
 (2) review and approve, reject, or modify a plan for total compensation and terms and conditions of employment for employees in positions identified as being managerial under section 43A.18, subdivision 3 , whose salaries and benefits are not otherwise provided for in law or other plans established under chapter 43A;
 
-(3) review and approve, reject, or modify recommendations for salaries submitted by an appointing authority other than the governor under section 15A.0815, subdivision 5 , covering agency head positions listed in section 15A.0815 ;
+(3) review and approve, reject, or modify recommendations for salaries submitted by the governor or other appointing authority under section 15A.0815, subdivision 5 , covering agency head positions listed in section 15A.0815 ;
 
 (4) review and approve, reject, or modify recommendations for salary range of officials of higher education systems under section 15A.081 , subdivision 7c;
 
@@ -2574,7 +2584,7 @@ The commission shall:
 
 ### History:
 
-1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1
+1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1
 
 3.86 [Repealed, 1983 c 301 s 235 ]
 
@@ -2742,7 +2752,7 @@ The commission must elect a chair and may elect other officers as it determines 
 
 ### Subd. 5. Staff.
 
-Legislative staff must provide administrative and research assistance to the commission.
+Legislative staff must provide administrative and research assistance to the commission. The Legislative Coordinating Commission may, if funding is available, appoint staff to provide research assistance.
 
 ### Subd. 6. Duties.
 
@@ -2760,7 +2770,7 @@ This section expires June 30, 2017.
 
 ### History:
 
-2014 c 193 s 1
+2014 c 193 s 1 ; 2015 c 77 art 2 s 1
 
 ## LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
@@ -3210,199 +3220,47 @@ The governor, the attorney general, and the governor's designated representative
 
 ## COUNCIL ON AFFAIRS OF CHICANO/LATINO PEOPLE
 
-## 3.9223 COUNCIL ON AFFAIRS OF CHICANO/LATINO PEOPLE.
-
-### Subdivision 1. Membership.
-
-The state Council on Affairs of Chicano/Latino People consists of 11 members appointed by the governor, including eight members representing each of the state's congressional districts and three members appointed at large. The demographic composition of the council members must accurately reflect the demographic composition of Minnesota's Chicano/Latino community, including migrant workers, as determined by the state demographer. Membership, terms, compensation, removal of members, and filling of vacancies are as provided in section 15.0575 . Because the council performs functions that are not purely advisory, the council is not subject to the expiration date in section 15.059 . Two members of the house of representatives appointed by the speaker and two members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration shall serve as nonvoting members of the council. The council shall annually elect from its membership a chair and other officers it deems necessary.
-
-### Subd. 2. Chicano/Latino people.
-
-For purposes of subdivisions 3 to 7, the term "Chicano/Latino person" means a person who was born in, or whose ancestors are from, Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Peru, Panama, Paraguay, Puerto Rico, Uruguay, or Venezuela.
-
-### Subd. 3. Duties.
-
-The council shall:
-
-(1) advise the governor and the legislature on the nature of the issues confronting Chicano/Latino people in this state, including the unique problems encountered by Chicano/Latino migrant agricultural workers;
-
-(2) advise the governor and the legislature on statutes or rules necessary to ensure Chicano/Latino people access to benefits and services provided to people in this state;
-
-(3) recommend to the governor and the legislature legislation to improve the economic and social condition of Chicano/Latino people in this state;
-
-(4) serve as a conduit to state government for organizations of Chicano/Latino people in the state;
-
-(5) serve as a referral agency to assist Chicano/Latino people to secure access to state agencies and programs;
-
-(6) serve as a liaison with the federal government, local government units, and private organizations on matters relating to the Chicano/Latino people of this state;
-
-(7) perform or contract for the performance of studies designed to suggest solutions to problems of Chicano/Latino people in the areas of education, employment, human rights, health, housing, social welfare, and other related programs;
-
-(8) implement programs designed to solve problems of Chicano/Latino people when authorized by other statute, rule, or order; and
-
-(9) publicize the accomplishments of Chicano/Latino people and their contributions to this state.
-
-### Subd. 4. Review and recommendation authority.
-
-All applications for the receipt of federal money and proposed rules of a state agency that will have their primary effect on Chicano/Latino people must be submitted to the council for review and recommendation at least 15 days before submission to a federal agency or initial publication in the State Register.
-
-### Subd. 5. Powers.
-
-The council may contract in its own name. Contracts must be approved by a majority of the members of the council and executed by the chair and the executive director. The council may apply for, receive, and expend in its own name grants and gifts of money consistent with the power and duties specified in this section.
-
-The council shall appoint an executive director who is experienced in administrative activities and familiar with the problems and needs of Chicano/Latino people. The council may delegate to the executive director powers and duties under this section that do not require council approval. The executive director and council staff serve in the unclassified service. The executive director may be removed at any time by a majority vote of the entire council. The executive director shall recommend to the council the appropriate staffing necessary to carry out its duties. The commissioner of administration shall provide the council with necessary administrative services.
-
-### Subd. 6. State agency assistance.
-
-Other state agencies shall supply the council upon request with advisory staff services on matters relating to the jurisdiction of the council. The council shall cooperate and coordinate its activities with other state agencies to the highest possible degree.
-
-### Subd. 7. Report.
-
-The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Chicano/Latino people, make recommendations to address issues, and list the specific objectives that the council seeks to attain during the next biennium. The council shall report on outcome measures.
-
-### History:
-
-1978 c 510 s 1 -7; 1981 c 356 s 374 ,375; 1983 c 260 s 2 ; 1983 c 305 s 2 ; 1Sp1985 c 13 s 67 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 3 ; 1988 c 686 art 1 s 33 ; 1988 c 689 art 2 s 2 ; 1991 c 292 art 3 s 3 ; 1996 c 420 s 3 ; 2012 c 278 art 2 s 2
+3.9223 [Repealed, 2015 c 77 art 2 s 88 ]
 
 ## COUNCIL ON BLACK MINNESOTANS
 
-## 3.9225 COUNCIL ON BLACK MINNESOTANS.
-
-### Subdivision 1. Creation.
-
-A state Council on Black Minnesotans consists of 13 members appointed by the governor. The members of the council must be broadly representative of the Black community of the state and include at least five males and at least five females. One member of the council must be a person whose ethnic heritage is from West Africa, and one member of the council must be a person whose ethnic heritage is from East Africa. Membership terms, compensation, removal of members, and filling of vacancies for nonlegislative members are as provided in section 15.0575 . Because the council performs functions that are not purely advisory, the council is not subject to the expiration date in section 15.059 . Two members of the house of representatives appointed by the speaker and two members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration shall serve as nonvoting members of the council. The council shall annually elect from its membership a chair and other officers it deems necessary.
-
-### Subd. 2. Definitions.
-
-For the purpose of this section:
-
-(1) "Black" describes persons who consider themselves as having origin in any of the Black racial groups of Africa;
-
-(2) "East Africa" means the eastern region of the continent of Africa, comprising areas occupied by the countries of Burundi, Kenya, Rwanda, Tanzania, Uganda, and Somalia; and
-
-(3) "West Africa" means the western region of the continent of Africa comprising areas occupied by the countries of Mauritania, Senegal, The Gambia, Guinea-Bissau, Guinea, Sierra Leone, Liberia, Cote d'Ivoire, Ghana, Togo, Benin, Nigeria, Burkina Faso, and those parts of Mali and Niger south of the Sahara.
-
-### Subd. 3. Duties.
-
-The council shall:
-
-(a) advise the governor and the legislature on the nature of the issues confronting Black people in this state;
-
-(b) advise the governor and the legislature on statutes or rules necessary to ensure that Black people have access to benefits and services provided to people in this state;
-
-(c) recommend to the governor and the legislature any revisions in the state's affirmative action program and other steps that are necessary to eliminate underutilization of Blacks in the state's work force;
-
-(d) recommend to the governor and the legislature legislation to improve the economic and social condition of Black people in this state;
-
-(e) serve as a conduit to state government for organizations of Black people in the state;
-
-(f) serve as a referral agency to assist Black people to secure access to state agencies and programs;
-
-(g) serve as a liaison with the federal government, local government units, and private organizations on matters relating to the Black people of this state;
-
-(h) perform or contract for the performance of studies designed to suggest solutions to problems of Black people in the areas of education, employment, human rights, health, housing, social welfare, and other related areas;
-
-(i) implement programs designed to solve problems of Black people when authorized by other statute, rule, or order;
-
-(j) review data provided by the commissioner of human services under section 260C.215, subdivision 5 , and present recommendations on the out-of-home placement of Black children. Recommendations must be presented to the commissioner and the legislature by February 1, 1990; November 1, 1990; and November 1 of each year thereafter; and
-
-(k) publicize the accomplishments of Black people and their contributions to this state.
-
-### Subd. 4. Review of grant applications.
-
-All applications by a state department or agency for the receipt of federal funds which will have their primary effect on Black Minnesotans shall be submitted to the council for review and recommendation at least 30 days before submission to a federal agency.
-
-### Subd. 5. Powers.
-
-(a) The council may contract in its own name, but no money shall be accepted or received as a loan nor indebtedness incurred except as otherwise provided by law. Contracts shall be approved by a majority of the members of the council and executed by the chair and the executive director. The council may apply for, receive, and expend in its own name grants and gifts of money consistent with the power and duties specified in subdivisions 1 to 7.
-
-(b) The council may solicit and accept payments for advertising, use of exhibition space, or commemorative videos or other items in connection with publications, events, media productions, and informational programs that are sponsored by the council. These revenues must be deposited in an account in the special revenue fund and are appropriated to the council to defray costs of publications, events, media productions, or informational programs consistent with the powers and duties specified in subdivisions 1 to 7. The council may not publish advertising or provide exhibition space for any elected official or candidate for elective office. The council must report by January 15 each year to the chairs and ranking minority members of the house of representatives and senate funding divisions with jurisdiction over the council on the amount and source of each payment received under this paragraph in the prior fiscal year.
-
-(c) The council shall appoint an executive director who is experienced in administrative activities and familiar with the problems and needs of Black people. The council may delegate to the executive director powers and duties under subdivisions 1 to 7 which do not require council approval. The executive director serves in the unclassified service and may be removed at any time by the council. The executive director shall recommend to the council, and the council may appoint the appropriate staff necessary to carry out its duties. Staff members serve in the unclassified service. The commissioner of administration shall provide the council with necessary administrative services.
-
-### Subd. 6. State agency assistance.
-
-Other state agencies shall supply the council upon request with advisory staff services on matters relating to the jurisdiction of the council. The council shall cooperate and coordinate its activities with other state agencies to the highest possible degree.
-
-### Subd. 7. Report.
-
-The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Black people, make recommendations to address issues, and list the specific objectives which the council seeks to attain during the next biennium. The council shall report on outcome measures.
-
-### History:
-
-1980 c 614 s 187 ; 1981 c 20 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 4 ; 1988 c 686 art 1 s 34 ; 1988 c 689 art 2 s 3 ; 1991 c 292 art 3 s 4 ; 1992 c 408 s 1 ; 1996 c 420 s 4 ; 1999 c 139 art 4 s 2 ; 2001 c 39 s 1 ,2; 2010 c 392 art 1 s 1 ; 2012 c 278 art 2 s 3
+3.9225 [Repealed, 2015 c 77 art 2 s 88 ]
 
 ## COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
-## 3.9226 COUNCIL ON ASIAN-PACIFIC MINNESOTANS.
+## 3.9226
 
-### Subdivision 1. Membership.
+### Subdivision 1.
 
-The state Council on Asian-Pacific Minnesotans consists of 23 members. Nineteen members are appointed by the governor and must be broadly representative of the Asian-Pacific community of the state. Each Asian-Pacific ethnic community from the area described in subdivision 2 may be represented by no more than one council member. In making appointments, the governor shall consider an appointee's proven dedication and commitment to the Asian-Pacific community and any special skills possessed by the appointee that might be beneficial to the council, including at a minimum experience in public policy, legal affairs, social work, business, management, or economics. Terms, compensation, and filling of vacancies for appointed members are as provided in section 15.0575 . Because the council performs functions that are not purely advisory, the council is not subject to the expiration date in section 15.059 . Two members of the house of representatives appointed under the rules of the house of representatives and two members of the senate appointed under the rules of the senate shall serve as nonvoting members of the council. In making legislative appointments, the speaker of the house and the Subcommittee on Committees of the Committee on Rules and Administration of the senate shall consult with the council in an effort to select appointees knowledgeable and interested in the affairs of the Asian-Pacific community. The council shall annually elect from its membership a chair and other officers it deems necessary. The council shall encourage Asian-Pacific ethnic communities and organizations to designate persons to serve as liaisons with the council. Liaisons may participate in council meetings, but may not vote, and may serve on council committees.
+[Repealed, 2015 c 77 art 2 s 88 ]
 
-The council shall adopt rules to implement designation of Asian-Pacific ethnic communities to be represented with seats on the council.
+### Subd. 2.
 
-### Subd. 2. Definition.
+[Repealed, 2015 c 77 art 2 s 88 ]
 
-For the purpose of this section, the term Asian-Pacific means a person whose ethnic heritage is from any of the countries in Asia east of, and including, Afghanistan, or the Pacific Islands.
+### Subd. 3.
 
-### Subd. 3. Duties.
+[Repealed, 2015 c 77 art 2 s 88 ]
 
-The council shall:
+### Subd. 4.
 
-(1) advise the governor and the legislature on issues confronting Asian-Pacific people in this state, including the unique problems of non-English-speaking immigrants and refugees;
+[Repealed, 2015 c 77 art 2 s 88 ]
 
-(2) advise the governor and the legislature of administrative and legislative changes necessary to ensure that Asian-Pacific people have access to benefits and services provided to people in this state;
+### Subd. 5.
 
-(3) recommend to the governor and the legislature any revisions in the state's affirmative action program and other steps that are necessary to eliminate underutilization of Asian-Pacific people in the state's work force;
+[Repealed, 2015 c 77 art 2 s 88 ]
 
-(4) recommend to the governor and the legislature legislation to improve the economic and social condition of Asian-Pacific people in this state;
+### Subd. 6.
 
-(5) serve as a conduit to state government for organizations of Asian-Pacific people in the state;
+[Repealed, 2015 c 77 art 2 s 88 ]
 
-(6) serve as a referral agency to assist Asian-Pacific people to secure access to state agencies and programs;
+### Subd. 7.
 
-(7) serve as a liaison with the federal government, local government units, and private organizations on matters relating to the Asian-Pacific people of this state;
-
-(8) perform or contract for the performance of studies designed to suggest solutions to the problems of Asian-Pacific people in the areas of education, employment, human rights, health, housing, social welfare, and other related areas;
-
-(9) implement programs designed to solve the problems of Asian-Pacific people when authorized by other law;
-
-(10) publicize the accomplishments of Asian-Pacific people and their contributions to this state;
-
-(11) work with other state and federal agencies and organizations to develop small business opportunities and promote economic development for Asian-Pacific Minnesotans;
-
-(12) supervise development of an Asian-Pacific trade primer, outlining Asian and Pacific customs, cultural traditions, and business practices, including language usage, for use by Minnesota's export community;
-
-(13) cooperate with other state and federal agencies and organizations to develop improved state trade relations with Asian and Pacific countries; and
-
-(14) assist recent immigrants in adaptation into the culture and promote the study of English as a second language.
-
-### Subd. 4. Review of grant applications and budget requests.
-
-State departments and agencies shall consult with the council concerning any application for federal money that will have its primary effect on Asian-Pacific Minnesotans before development of the application. The council shall advise the governor and the commissioner of management and budget concerning any state agency request that will have its primary effect on Asian-Pacific Minnesotans.
-
-### Subd. 5. Powers.
-
-(a) The council may contract in its own name but may not accept or receive a loan or incur indebtedness except as otherwise provided by law. Contracts must be approved by a majority of the members of the council and executed by the chair and the executive director. The council may apply for, receive, and expend in its own name grants and gifts of money consistent with the powers and duties specified in this section.
-
-(b) The council shall appoint an executive director who is experienced in administrative activities and familiar with the problems and needs of Asian-Pacific people. The council may delegate to the executive director powers and duties under this section that do not require council approval. The executive director serves in the unclassified service and may be removed at any time by the council. The executive director shall appoint the appropriate staff necessary to carry out the duties of the council. All staff members serve in the unclassified service. The commissioner of administration shall provide the council with necessary administrative services.
-
-### Subd. 6. State agency assistance.
-
-At its request, state agencies shall supply the council with advisory staff services on matters relating to its jurisdiction. The council shall cooperate and coordinate its activities with other state agencies to the highest possible degree.
-
-### Subd. 7. Report.
-
-The council shall prepare and submit a report to the governor and legislature by November 15 of each year. The report shall summarize the activities of the council since its last report, list receipts and expenditures, identify the major problems and issues confronting Asian-Pacific people, make recommendations to address issues, and list the specific objectives that the council seeks to attain during the next biennium. The council shall report on outcome measures.
+[Repealed, 2015 c 77 art 2 s 88 ]
 
 ### Subd. 8.
 
 [Repealed, 1987 c 404 s 191 ]
-
-### History:
-
-1Sp1985 c 13 s 68 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 629 s 5 ; 1988 c 686 art 1 s 35 ; 1988 c 689 art 2 s 4 ; 1989 c 343 s 1 ; 1991 c 292 art 3 s 5 ; 1992 c 408 s 2 ; 1996 c 420 s 5 -8; 2009 c 101 art 2 s 109 ; 2012 c 278 art 2 s 4
 
 3.9227 [Repealed, 1995 c 248 art 2 s 8 ]
 
@@ -3719,6 +3577,32 @@ Notwithstanding any other law, a state department, board, commission, or other s
 ( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1
 
 3.973 [Repealed, 1999 c 99 s 24 ]
+
+## 3.9735 EVALUATION OF ECONOMIC DEVELOPMENT INCENTIVE PROGRAMS.
+
+### Subdivision 1. Definitions.
+
+For purposes of this section, the terms defined in this section have the meanings given them.
+
+(a) "General incentive" means a state program, statutory provision, or tax expenditure, including tax credits, tax exemptions, tax deductions, grants, or loans, that is intended to encourage businesses to locate, expand, invest, or remain in Minnesota or to hire or retain employees in Minnesota. To be a general incentive, a state program, statutory provision, or tax expenditure must be funded by an appropriation from the general fund, and be available to multiple entities, projects, or associated projects or include eligibility criteria with the intent that it will be available to multiple entities, projects, or associated projects.
+
+(b) "Exclusive incentive" means a state program, statutory provision, tax expenditure, or section of a general incentive, including tax credits, tax exemptions, tax deductions, grants, or loans, that is intended to encourage a single specific entity, project, or associated projects to locate, expand, invest, or remain in Minnesota or to hire or retain employees in Minnesota.
+
+### Subd. 2. Selection of general incentives for review; schedule for evaluation; report.
+
+Annually, the legislative auditor shall submit to the Legislative Audit Commission a list of three to five general incentives proposed for review. In selecting general incentives to include on this list, the legislative auditor may consider what the incentive will cost state and local governments in actual spending and foregone revenue currently or projected into the future, the legislature's need for information about a general incentive that has an upcoming expiration date, and the legislature's need for regular information on the results of all major general incentives. Annually, the Legislative Audit Commission will select at least one general incentive for the legislative auditor's evaluation. The legislative auditor will evaluate the selected general incentive or incentives, prepared according to the evaluation plan established under subdivision 4, and submit a written report to the Legislative Audit Commission.
+
+### Subd. 3. Exclusive incentive schedule.
+
+The legislative auditor's schedule shall ensure that at least once every four years the legislative auditor will complete an analysis of best practices for exclusive incentives.
+
+### Subd. 4. Evaluation plans.
+
+By February 1, 2016, the Legislative Audit Commission shall establish evaluation plans that identify elements that the legislative auditor must include in evaluations of a general incentive and an exclusive incentive. The Legislative Audit Commission may modify the evaluation plans as needed.
+
+### History:
+
+2015 c 77 art 2 s 2
 
 ## 3.974 DISTRIBUTION OF WRITTEN REPORT.
 
