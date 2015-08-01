@@ -238,7 +238,7 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 (c) If the former member of the legislature again becomes a member of the legislature after having taken a refund as provided in paragraph (a), the member is a member of the unclassified employees retirement program of the Minnesota State Retirement System.
 
-(d) However, the member may reinstate the rights and credit for service previously forfeited under this chapter if the member repays all refunds taken, plus interest at an annual rate of 8.5 percent compounded annually from the date on which the refund was taken to the date on which the refund is repaid.
+(d) However, the member may reinstate the rights and credit for service previously forfeited under this chapter if the member repays all refunds taken, plus interest at the rate of 8.5 percent until June 30, 2015, and eight percent thereafter compounded annually from the date on which the refund was taken to the date on which the refund is repaid.
 
 (e) No person may be required to apply for or to accept a refund.
 
@@ -250,7 +250,7 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 ### History:
 
-1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3 ; 2013 c 111 art 2 s 3
+1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3 ; 2013 c 111 art 2 s 3 ; 2015 c 68 art 2 s 1
 
 3A.031 [Repealed, 1989 c 319 art 16 s 8 ]
 
