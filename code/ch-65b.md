@@ -108,6 +108,8 @@ NO-FAULT AUTOMOBILE INSURANCE
 
 65B.47 | PRIORITY OF APPLICABILITY OF SECURITY FOR PAYMENT OF BASIC ECONOMIC LOSS BENEFITS.
 
+65B.472 | TRANSPORTATION NETWORK FINANCIAL RESPONSIBILITY.
+
 65B.48 | REPARATION SECURITY COMPULSORY.
 
 65B.481 | [Repealed, 1989 c 321 s 18 ]
@@ -1042,6 +1044,12 @@ Except where otherwise indicated, "commissioner" means the commissioner of comme
 
 (e) Medical expense benefits for rehabilitative services shall be subject to the provisions of section 65B.45 .
 
+### Subd. 2a. Person convicted of insurance fraud.
+
+(a) A person convicted of insurance fraud under section 609.611 in a case related to this chapter or of employment of runners under section 609.612 may not enforce a contract for payment of services eligible for reimbursement under subdivision 2 against an insured or reparation obligor.
+
+(b) After a period of five years from the date of conviction, a person described in paragraph (a) may apply to district court to extinguish the collateral sanction set forth in paragraph (a), which the court may grant in its reasonable discretion.
+
 ### Subd. 3. Disability and income loss benefits.
 
 (a) Disability and income loss benefits shall provide compensation for 85 percent of the injured person's loss of present and future gross income from inability to work proximately caused by the nonfatal injury subject to a maximum of $500 per week. Loss of income includes the costs incurred by a self-employed person to hire substitute employees to perform tasks which are necessary to maintain the income of the injured person, which are normally performed by the injured person, and which cannot be performed because of the injury.
@@ -1054,8 +1062,6 @@ Except where otherwise indicated, "commissioner" means the commissioner of comme
 
 (e) For the purposes of this section, an injured person who is "unable by reason of the injury to work continuously" includes, but is not limited to, a person who misses time from work, including reasonable travel time, and loses income, vacation, or sick leave benefits, to obtain medical treatment for an injury arising out of the maintenance or use of a motor vehicle.
 
-[See Note.]
-
 ### Subd. 3a. Disability and income loss benefits election; senior citizens.
 
 A plan of reparation security issued to or renewed with a person who has attained the age of 65 or who has attained the age of 60 years and is retired and receiving a pension, must provide disability and income loss benefits under section 65B.44, subdivision 3 , unless the insured elects not to have this coverage. An election by the insured not to have this coverage remains in effect until revoked by the insured. The reparation obligor shall notify a person of the person's rights under this section at the time of the sale or the first renewal of the policy after the insured has attained the age of 60 years and at least annually after that. The rate for any plan for which coverage has been excluded or reduced pursuant to this section must be reduced accordingly. This section does apply to self-insurance.
@@ -1063,8 +1069,6 @@ A plan of reparation security issued to or renewed with a person who has attaine
 ### Subd. 4. Funeral and burial expenses.
 
 Funeral and burial benefits shall be reasonable expenses not in excess of $5,000, including expenses for cremation or delivery under the Darlene Luther Revised Uniform Anatomical Gift Act, chapter 525A.
-
-[See Note.]
 
 ### Subd. 5. Replacement service and loss.
 
@@ -1078,8 +1082,6 @@ For the purposes of definition under sections 65B.41 to 65B.71 , the following d
 
 Payments shall be made to the dependent, except that benefits to a dependent who is a child or an incapacitated person may be paid to the dependent's surviving parent or guardian. Payments shall be terminated whenever the recipient ceases to maintain a status which if the decedent were alive would be that of dependency.
 
-[See Note.]
-
 ### Subd. 7. Survivors replacement services loss.
 
 Survivors replacement services loss benefits shall reimburse expenses reasonably incurred by surviving dependents after the date of the decedent's death in obtaining ordinary and necessary services in lieu of those the deceased would have performed for their benefit had the decedent not suffered the injury causing death, minus expenses of the survivors avoided by reason of the decedent's death. These benefits shall be subject to a maximum of $200 per week.
@@ -1090,9 +1092,7 @@ Survivors replacement services loss benefits shall reimburse expenses reasonably
 
 ### History:
 
-1974 c 408 s 4 ; 1975 c 18 s 3 -6; 1976 c 2 s 42 ; 1977 c 266 s 1 ; 1978 c 674 s 57 ; 1979 c 221 s 1 ,2; 1983 c 345 s 1 ; 1984 c 602 s 5 ; 1985 c 168 s 6 ,7; 1Sp1985 c 10 s 67 ; 1986 c 444 ; 1989 c 260 s 14 ; 1991 c 202 s 1 ; 1997 c 66 s 80 ; 1999 c 107 s 66 ; 1999 c 134 s 1 ; 1999 c 177 s 67 ; 1987 c 337 s 107 ; 2001 c 124 s 1 ,2; 2002 c 274 s 1 ; 2006 c 255 s 57 ; 2014 c 310 s 3 -6
-
-NOTE: The amendments to subdivisions 3, 4, and 6 by Laws 2014, chapter 310, sections 4 to 6, are effective January 1, 2015. Laws 2014, chapter 310, sections 4 to 6, the effective dates.
+1974 c 408 s 4 ; 1975 c 18 s 3 -6; 1976 c 2 s 42 ; 1977 c 266 s 1 ; 1978 c 674 s 57 ; 1979 c 221 s 1 ,2; 1983 c 345 s 1 ; 1984 c 602 s 5 ; 1985 c 168 s 6 ,7; 1Sp1985 c 10 s 67 ; 1986 c 444 ; 1989 c 260 s 14 ; 1991 c 202 s 1 ; 1997 c 66 s 80 ; 1999 c 107 s 66 ; 1999 c 134 s 1 ; 1999 c 177 s 67 ; 1987 c 337 s 107 ; 2001 c 124 s 1 ,2; 2002 c 274 s 1 ; 2006 c 255 s 57 ; 2014 c 310 s 3 -6; 1Sp2015 c 1 art 3 s 11
 
 ## 65B.45 REHABILITATION TREATMENT AND OCCUPATIONAL TRAINING.
 
@@ -1193,6 +1193,122 @@ Unless a policyholder makes a specific election to have two or more policies add
 ### History:
 
 1974 c 408 s 7 ; 1976 c 180 s 1 ; 1976 c 233 s 7 ,8; 1985 c 168 s 8 ; 1986 c 444 ; 1986 c 455 s 50 ; 1990 c 496 s 1 ,2; 1995 c 227 s 1 ; 1996 c 446 art 1 s 58
+
+## 65B.472 TRANSPORTATION NETWORK FINANCIAL RESPONSIBILITY.
+
+### Subdivision 1. Definitions.
+
+(a) Unless a different meaning is expressly made applicable, the terms defined in paragraphs (b) through (g) have the meanings given them for the purposes of this chapter.
+
+(b) A "digital network" means any online-enabled application, software, Web site, or system offered or utilized by a transportation network company that enables the prearrangement of rides with transportation network company drivers.
+
+(c) A "personal vehicle" means a vehicle that is used by a transportation network company driver in connection with providing a prearranged ride and is:
+
+(1) owned, leased, or otherwise authorized for use by the transportation network company driver; and
+
+(2) not a taxicab, limousine, or for-hire vehicle.
+
+(d) A "prearranged ride" means the provision of transportation by a driver to a rider, beginning when a driver accepts a ride requested by a rider through a digital network controlled by a transportation network company, continuing while the driver transports a requesting rider, and ending when the last requesting rider departs from the personal vehicle. A prearranged ride does not include transportation provided using a taxicab, limousine, or other for-hire vehicle.
+
+(e) A "transportation network company" means a corporation, partnership, sole proprietorship, or other entity that is operating in Minnesota that uses a digital network to connect transportation network company riders to transportation network company drivers who provide prearranged rides.
+
+(f) A "transportation network company driver" or "driver" means an individual who:
+
+(1) receives connections to potential riders and related services from a transportation network company in exchange for payment of a fee to the transportation network company; and
+
+(2) uses a personal vehicle to provide a prearranged ride to riders upon connection through a digital network controlled by a transportation network company in return for compensation or payment of a fee.
+
+(g) A "transportation network company rider" or "rider" means an individual or persons who use a transportation network company's digital network to connect with a transportation network driver who provides prearranged rides to the rider in the driver's personal vehicle between points chosen by the rider.
+
+### Subd. 2. Maintenance of transportation network financial responsibility.
+
+(a) A transportation network company driver or transportation network company on the driver's behalf shall maintain primary automobile insurance that recognizes that the driver is a transportation network company driver or otherwise uses a vehicle to transport passengers for compensation and covers the driver:
+
+(1) while the driver is logged on to the transportation network company's digital network; or
+
+(2) while the driver is engaged in a prearranged ride.
+
+(b) The following automobile insurance requirements apply while a participating transportation network company driver is logged on to the transportation network company's digital network and is available to receive transportation requests but is not engaged in a prearranged ride:
+
+(1) primary coverage insuring against loss resulting from liability imposed by law for injury and property damage, including the requirements of section 65B.49, subdivision 3, in the amount of not less than $50,000 because of death or bodily injury to one person in any accident, $100,000 because of death or bodily injury to two or more persons in any accident, and $30,000 for injury to or destruction of property of others in any one accident;
+
+(2) security for the payment of basic economic loss benefits where required by section 65B.44 pursuant to the priority requirements of section 65B.47 . A transportation network company and a transportation network company driver, during the period set forth in this paragraph, are deemed to be in the business of transporting persons for purposes of section 65B.47, subdivision 1 , and the insurance required under this subdivision shall be deemed to cover the vehicle during the period set forth in this paragraph;
+
+(3) primary uninsured motorist coverage and primary underinsured motorist coverage where required by section 65B.49, subdivisions 3a and 4a; and
+
+(4) the coverage requirements of this subdivision may be satisfied by any of the following:
+
+(i) automobile insurance maintained by the transportation network company driver;
+
+(ii) automobile insurance maintained by the transportation network company; or
+
+(iii) any combination of items (i) and (ii).
+
+(c) The following automobile insurance requirements apply while a transportation network company driver is engaged in a prearranged ride:
+
+(1) primary coverage insuring against loss resulting from liability imposed by law for injury and property damage, including the requirements of section 65B.49 , in the amount of not less than $1,500,000 for death, injury, or destruction of property of others;
+
+(2) security for the payment of basic economic loss benefits where required by section 65B.44 pursuant to the priority requirements of section 65B.47 . A transportation network company and a transportation network company driver, during the period set forth in this paragraph, are deemed to be in the business of transporting persons for purposes of section 65B.47, subdivision 1 , and the insurance required under this subdivision shall be deemed to cover the vehicle during the period set forth in this paragraph;
+
+(3) primary uninsured motorist coverage and primary underinsured motorist coverage where required by section 65B.49, subdivisions 3a and 4a; and
+
+(4) the coverage requirements of this subdivision may be satisfied by any of the following:
+
+(i) automobile insurance maintained by the transportation network company driver;
+
+(ii) automobile insurance maintained by the transportation network company; or
+
+(iii) any combination of items (i) and (ii).
+
+(d) If insurance maintained by the driver in paragraph (b) or (c) has lapsed or does not provide the required coverage, insurance maintained by a transportation network company shall provide the coverage required by this subdivision beginning with the first dollar of a claim and have the duty to defend the claim.
+
+(e) Coverage under an automobile insurance policy maintained by the transportation network company shall not be dependent on a personal automobile insurer first denying a claim nor shall a personal automobile insurance policy be required to first deny a claim.
+
+(f) Insurance required by this subdivision must satisfy the requirements of chapter 60A.
+
+(g) Insurance satisfying the requirements of this subdivision shall be deemed to satisfy the financial responsibility requirements under the Minnesota No-Fault Automobile Insurance Act, sections 65B.41 to 65B.71 .
+
+(h) A transportation network company driver shall carry proof of coverage satisfying paragraphs (b) and (c) at all times during the driver's use of a vehicle in connection with a transportation network company's digital network. In the event of an accident, a transportation network company driver shall provide this insurance coverage information to the directly interested parties, automobile insurers, and investigating police officers upon request pursuant to section 65B.482, subdivision 1 . Upon such request, a transportation network company driver shall also disclose to directly interested parties, automobile insurers, and investigating police officers whether the driver was logged on to the transportation network company's digital network or on a prearranged ride at the time of an accident.
+
+### Subd. 3. Disclosure to transportation network company drivers.
+
+The transportation network company shall disclose in writing to transportation network company drivers the following before they are allowed to accept a request for a prearranged ride on the transportation network company's digital network:
+
+(1) the insurance coverage, including the types of coverage and the limits for each coverage, that the transportation network company provides while the transportation network company driver uses a personal vehicle in connection with a transportation network company's digital network;
+
+(2) that the transportation network company driver's own automobile insurance policy might not provide any coverage while the driver is logged on to the transportation network company's digital network and is available to receive transportation requests or is engaged in a prearranged ride depending on its terms; and
+
+(3) that using a vehicle with a lien against the vehicle to provide transportation network services may violate the transportation network driver's contract with the lienholder.
+
+### Subd. 4. Automobile insurance provisions.
+
+(a) Insurers that write automobile insurance in Minnesota may exclude any and all coverage afforded under the owner's insurance policy for any loss or injury that occurs while a driver is logged on to a transportation network company's digital network or while a driver provides a prearranged ride. This right to exclude all coverage may apply to any coverage included in an automobile insurance policy including, but not limited to:
+
+(1) liability coverage for bodily injury and property damage;
+
+(2) uninsured and underinsured motorist coverage;
+
+(3) basic economic loss benefits as defined under section 65B.44 ;
+
+(4) medical payments coverage;
+
+(5) comprehensive physical damage coverage; and
+
+(6) collision physical damage coverage.
+
+These exclusions apply notwithstanding any requirement under the Minnesota No-Fault Automobile Insurance Act, sections 65B.41 to 65B.71 . Nothing in this section implies or requires that a personal automobile insurance policy provide coverage while the driver is logged on to the transportation network company's digital network, while the driver is engaged in a prearranged ride, or while the driver otherwise uses a vehicle to transport passengers for compensation.
+
+Nothing in this section shall be deemed to preclude an insurer from providing coverage for the transportation network company driver's vehicle, if it so chooses to do so by contract or endorsement.
+
+(b) Automobile insurers that exclude coverage as permitted in paragraph (a) shall have no duty to defend or indemnify any claim expressly excluded thereunder. Nothing in this section shall be deemed to invalidate or limit an exclusion contained in a policy, including any policy in use or approved for use in Minnesota prior to May 19, 2015, that excludes coverage for vehicles used to carry persons or property for a charge or available for hire by the public.
+
+(c) An automobile insurer that defends or indemnifies a claim against a driver that is excluded under the terms of its policy as permitted in paragraph (a) shall have a right of contribution against other insurers that provide automobile insurance to the same driver in satisfaction of the coverage requirements of subdivision 2 at the time of loss.
+
+(d) In a claims coverage investigation, transportation network companies and any insurer potentially providing coverage under subdivision 2 shall cooperate to facilitate the exchange of relevant information with directly involved parties and any insurer of the transportation network company driver if applicable, including the precise times that a transportation network company driver logged on and off of the transportation network company's digital network in the 12-hour period immediately preceding and in the 12-hour period immediately following the accident and disclose to one another a clear description of the coverage, exclusions, and limits provided under any automobile insurance maintained under subdivision 2.
+
+### History:
+
+2015 c 48 s 1
 
 ## 65B.48 REPARATION SECURITY COMPULSORY.
 
@@ -1728,7 +1844,7 @@ In addition to the requirements for eligibility contained in section 65B.48 , a 
 
 ### Subd. 2. Indemnification and subrogation rights.
 
-If a claim qualifies for assignment under subdivision 1, the assigned claims bureau or any reparation obligor to whom the claim is assigned shall have the right to seek indemnification from an uninsured tortfeasor. Except as otherwise provided in section 340A.801, subdivision 4 , the reparation obligor to whom the claim is assigned shall further be subrogated to all of the rights of the claimant against any person for economic loss benefits provided by the obligor to whom the claim was assigned.
+If a claim qualifies for assignment under subdivision 1, the assigned claims bureau or any reparation obligor to whom the claim is assigned shall have the right to seek indemnification from an uninsured tortfeasor. Except as otherwise provided in section 340A.801, subdivision 4 , the reparation obligor to whom the claim is assigned shall further be subrogated to all of the rights of the claimant against any person for economic loss benefits provided by the obligor to whom the claim was assigned, including a transportation network company or participating driver required to provide basic economic loss benefits pursuant to section 65B.472 .
 
 ### Subd. 3. Disqualification.
 
@@ -1740,7 +1856,7 @@ Persons, whether or not related by blood or marriage, who dwell and function tog
 
 ### History:
 
-1974 c 408 s 24 ; 1978 c 674 s 57 ; 1979 c 190 s 4 ; 1980 c 539 s 6 ; 1986 c 444 ; 1989 c 58 s 2 ,3; 1990 c 456 s 1 ,2; 1996 c 446 art 1 s 59
+1974 c 408 s 24 ; 1978 c 674 s 57 ; 1979 c 190 s 4 ; 1980 c 539 s 6 ; 1986 c 444 ; 1989 c 58 s 2 ,3; 1990 c 456 s 1 ,2; 1996 c 446 art 1 s 59 ; 2015 c 48 s 2
 
 ## 65B.65 TIME FOR PRESENTING CLAIMS UNDER ASSIGNED CLAIMS PLAN.
 
@@ -1958,10 +2074,6 @@ By January 15 of each year, the commissioner shall report to the governor and th
 
 An Automobile Theft Prevention Advisory Board is established to advise the commissioner on the distribution of grants under this section. The board must consist of seven members appointed by the commissioner and must include representatives of law enforcement, prosecuting agencies, automobile insurers, and the public. The commissioner must annually select a chair from among its members.
 
-[See Note.]
-
 ### History:
 
 2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4
-
-NOTE: The Automobile Theft Prevention Advisory Board under section 65B.84, subdivision 4, did not expire on June 30, 2009. Actions taken by that group and public funds spent on behalf of the group are valid. Laws 2014, chapter 286, article 5, section 4.
