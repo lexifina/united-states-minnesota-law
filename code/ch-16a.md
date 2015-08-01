@@ -386,6 +386,8 @@ IMPROVING STATE SERVICE
 
 16A.965 | STADIUM APPROPRIATION BONDS.
 
+16A.967 | LEWIS AND CLARK APPROPRIATION BONDS.
+
 TOBACCO SETTLEMENT REVENUES
 
 16A.97 | TOBACCO BONDS.
@@ -888,11 +890,11 @@ Money in the account is appropriated to the commissioner of management and budge
 
 ## 16A.065 PREPAY SOFTWARE, SUBSCRIPTIONS, UNITED STATES DOCUMENTS.
 
-Notwithstanding section 16A.41, subdivision 1 , the commissioner may allow an agency to make advance deposits or payments for software or software maintenance services for state-owned or leased electronic data processing equipment, for sole source maintenance agreements where it is not cost-effective to pay in arrears, for exhibit booth space or boat slip rental when required by the renter to guarantee the availability of space, for registration fees where advance payment is required or advance payment discount is provided, and for newspaper, magazine, and other subscription fees customarily paid for in advance. The commissioner may also allow advance deposits by any department with the Library of Congress and federal Supervisor of Documents for items to be purchased from those federal agencies.
+Notwithstanding section 16A.41, subdivision 1 , the commissioner may allow an agency to make advance deposits or payments for software or software maintenance services for state-owned or leased electronic data processing equipment, for information technology hosting services, for sole source maintenance agreements where it is not cost-effective to pay in arrears, for exhibit booth space or boat slip rental when required by the renter to guarantee the availability of space, for registration fees where advance payment is required or advance payment discount is provided, and for newspaper, magazine, and other subscription fees customarily paid for in advance. The commissioner may also allow advance deposits by any department with the Library of Congress and federal Supervisor of Documents for items to be purchased from those federal agencies.
 
 ### History:
 
-1980 c 614 s 54 ; 1984 c 544 s 4 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 54 ; 1985 c 248 s 6 ; 1989 c 271 s 1 ; 1993 c 192 s 49 ; 2006 c 181 s 1
+1980 c 614 s 54 ; 1984 c 544 s 4 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 54 ; 1985 c 248 s 6 ; 1989 c 271 s 1 ; 1993 c 192 s 49 ; 2006 c 181 s 1 ; 2015 c 77 art 2 s 6
 
 16A.07 [Repealed, 1984 c 628 art 2 s 4 ]
 
@@ -1316,7 +1318,7 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### Subdivision 1. Set rates.
 
-The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 14.46 ; 14.53 ; 16B.2975 , subdivision 3; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
+The commissioner shall approve the rates an agency must pay to a revolving fund for services. Funds subject to this subdivision include, but are not limited to, the revolving funds established in sections 14.46 ; 14.53 ; 16B.2975 , subdivision 4; 16B.48 ; 16B.54 ; 16B.58 ; 16B.85 ; 16E.14 ; 43A.55 ; and 176.591 ; and the fund established in section 43A.30 .
 
 ### Subd. 2. Immediate needs.
 
@@ -1328,7 +1330,7 @@ The commissioner shall make schedules for repayment to the general fund of the t
 
 ### History:
 
-1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109; 2010 c 382 s 6 ; 2014 c 196 art 2 s 15 ; art 3 s 1
+1976 c 231 s 5 ; 1977 c 410 s 5 ; 1979 c 333 s 72 ; 1980 c 614 s 55 ; 1984 c 628 art 2 s 1 ; 1987 c 275 s 3 ; 1999 c 250 art 1 s 48 ; 2000 c 488 art 12 s 11 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 45 ,109; 2010 c 382 s 6 ; 2014 c 196 art 2 s 15 ; art 3 s 1; 2015 c 21 art 1 s 5
 
 ## 16A.127 INDIRECT COSTS.
 
@@ -1746,7 +1748,7 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (a) The commissioner of management and budget shall calculate the budget reserve level by multiplying the current biennium's general fund nondedicated revenues and the most recent budget reserve percentage under subdivision 8.
 
-(b) If, on the basis of a November forecast of general fund revenues and expenditures, the commissioner of management and budget determines that there will be a positive unrestricted general fund balance at the close of the biennium and that the provisions of subdivision 2, clauses (1), (2), (3), and (4), are satisfied, the commissioner shall transfer to the budget reserve account in the general fund the amount necessary to increase the budget reserve to the budget reserve level determined under paragraph (a). The amount of the transfer authorized in this paragraph shall not exceed 33 percent of the positive unrestricted general fund balance determined in the forecast.
+(b) If, on the basis of a November forecast of general fund revenues and expenditures, the commissioner of management and budget determines that there will be a positive unrestricted general fund balance at the close of the biennium and that the provisions of subdivision 2, clauses (1), (2), (3), (4), (5), and (6) are satisfied, the commissioner shall transfer to the budget reserve account in the general fund the amount necessary to increase the budget reserve to the budget reserve level determined under paragraph (a). The amount of the transfer authorized in this paragraph shall not exceed 33 percent of the positive unrestricted general fund balance determined in the forecast.
 
 ### Subd. 2. Additional revenues; priority.
 
@@ -1756,9 +1758,13 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (2) the budget reserve account established in subdivision 1a until that account reaches $810,992,000;
 
-(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve; and
+(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount.
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount;
+
+(5) the closed landfill investment fund established in section 115B.421 until $63,215,000 has been transferred into the account. This clause expires after the entire amount of the transfer has been made; and
+
+(6) the metropolitan landfill contingency action trust account established in section 473.845 until $8,100,000 has been transferred into the account. This clause expires after the entire amount of the transfer has been made.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
@@ -1804,7 +1810,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 (a) The commissioner of management and budget shall develop and annually review a methodology for evaluating the adequacy of the budget reserve based on the volatility of Minnesota's general fund tax structure. The review must take into consideration relevant statistical and economic literature. After completing the review, the commissioner may revise the methodology if necessary. The commissioner must use the methodology to annually estimate the percentage of the current biennium's general fund nondedicated revenues recommended as a budget reserve.
 
-(b) By January 15 of each year, the commissioner shall report the percentage of the current biennium's general fund nondedicated revenue that is recommended as a budget reserve to the chairs and ranking minority members of the legislative committees with jurisdiction over the Department of Management and Budget. The report must also specify:
+(b) By September 30 of each year, the commissioner shall report the percentage of the current biennium's general fund nondedicated revenue that is recommended as a budget reserve to the chairs and ranking minority members of the senate Committee on Finance, the house of representatives Committee on Ways and Means, and the senate and house of representatives Committees on Taxes. The report must also specify:
 
 (1) whether the commissioner revised the recommendation as a result of significant changes in the mix of general fund taxes or the base of one or more general fund taxes;
 
@@ -1814,7 +1820,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -3432,8 +3438,6 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
-(c) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund after the transfer required in paragraph (a), effective for the biennium beginning July 1, 2013, the commissioner of management and budget shall transfer $1,000,000 each fiscal year from the health access fund to the medical education and research costs fund established under section 62J.692 , for distribution under section 62J.692, subdivision 4 , paragraph (c).
-
 ### Subd. 3. MinnesotaCare federal receipts.
 
 All federal funding received by Minnesota for implementation and administration of MinnesotaCare as a basic health program, as authorized in section 1331 of the Affordable Care Act, Public Law 111-148, as amended by Public Law 111-152, is appropriated to the commissioner of human services to be used only for the MinnesotaCare program under chapter 256L. Federal funding that is received for implementing and administering MinnesotaCare as a basic health program shall be used only for that program to purchase health care coverage for enrollees and reduce enrollee premiums and cost-sharing or provide additional enrollee benefits.
@@ -3444,7 +3448,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1
 
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
@@ -3462,7 +3466,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ## 16A.727 BACKUP REVENUES; FOOTBALL STADIUM FUNDING.
 
-(a) If the commissioner of management and budget determines that the amount of revenues under section 297E.021, subdivision 2 , for the next fiscal year, plus $20,000,000, will be less than the amounts specified in section 297E.021, subdivision 3 , clause (1), items (i) to (iii), for that fiscal year, the commissioner may implement the revenue options authorized in Laws 2012, chapter 299, article 6; provided that this section does not constitute a pledge of tax revenues as security for the payment of principal and interest on appropriation bonds issued under section 16A.695 . If the commissioner determines to exercise the authority under this section for a fiscal year, the commissioner must implement the revenue options, as necessary, in the following order:
+(a) If the commissioner of management and budget determines that the amount of revenues under section 297E.021, subdivision 2 , for the next fiscal year, plus $20,000,000, will be less than the amounts specified in section 297E.021, subdivision 3 , clause (1), items (i) to (iii), for that fiscal year, the commissioner may implement the revenue options authorized in Laws 2012, chapter 299, article 6; provided that this section does not constitute a pledge of tax revenues as security for the payment of principal and interest on appropriation bonds issued under section 16A.965 . If the commissioner determines to exercise the authority under this section for a fiscal year, the commissioner must implement the revenue options, as necessary, in the following order:
 
 (1) a sports-themed lottery game under section 349A.20 ; and
 
@@ -3478,7 +3482,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-2012 c 299 art 6 s 1 ; 2013 c 125 art 1 s 10 ; 2013 c 143 art 13 s 1
+2012 c 299 art 6 s 1 ; 2013 c 125 art 1 s 10 ; 2013 c 143 art 13 s 1 ; 2015 c 21 art 1 s 109
 
 16A.73 [Repealed, 1984 c 654 art 2 s 155 ]
 
@@ -3985,6 +3989,86 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 ### History:
 
 2012 c 299 art 2 s 1 ; 2013 c 125 art 1 s 11
+
+## 16A.967 LEWIS AND CLARK APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (c);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (c);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (e); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
+
+### Subd. 2. Authorization to issue appropriation bonds.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including, in particular, the financing of the land acquisition, design, engineering, and construction of facilities and infrastructure necessary to complete the next phase of the Lewis and Clark Regional Water System project, including completion of the pipeline to Magnolia, extension of the project to the Lincoln-Pipestone Rural Water System connection near Adrian, and engineering, design, and easement acquisition for the final phase of the project to Worthington. No bonds shall be sold until the commissioner determines that a nonstate match of at least $9,000,000 is committed to this project phase. Grant agreements entered into under this section must provide for reimbursement to the state from any federal money provided for the project, consistent with the Lewis and Clark Regional Water System, Inc., agreement.
+
+(b) The appropriation bonds may be issued and sold only after the commissioner determines that the construction and administration for work done on the project will comply with (1) all federal requirements and regulations associated with the Lewis and Clark Rural Water System Act of 2000, and (2) the cooperative agreement between the United States Department of the Interior and the Lewis and Clark Regional Water System, Inc. Proceeds of the appropriation bonds must be credited to a special appropriation Lewis and Clark bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
+
+(c) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money, not to exceed $19,000,000 net of costs of issuance, for the purposes as provided under paragraph (a), and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under paragraph (e).
+
+(d) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 25 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(e) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+
+(f) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(g) The appropriation bonds are not subject to chapter 16C.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds must bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the special appropriation Lewis and Clark bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds and interest credited to the special appropriation Lewis and Clark bond proceeds fund are appropriated to the commissioner for payment of capital expenses for the purposes provided by subdivision 2, paragraph (a), debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds and payments under any agreements entered into under subdivision 2, paragraph (e), each as permitted by state and federal law, and such proceeds may be granted, loaned, or otherwise provided for the public purposes provided by subdivision 2, paragraph (a).
+
+### Subd. 8. Appropriation for debt service and other purposes.
+
+An amount, up to $1,351,000 needed to pay principal and interest on appropriation bonds issued under this section is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special Lewis and Clark appropriation bond proceeds fund. The appropriation is available beginning in fiscal year 2017 and through fiscal year 2038.
+
+### Subd. 9. Waiver of immunity.
+
+The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
+
+### History:
+
+1Sp2015 c 5 art 3 s 1
 
 ## TOBACCO SETTLEMENT REVENUES
 
