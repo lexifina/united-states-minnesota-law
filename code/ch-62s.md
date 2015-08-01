@@ -1074,7 +1074,7 @@ Home health care coverage may be applied to the nonhome health care benefits pro
 
 (3) has attained the age of 76 as of such date, the policy may, but is not required to, provide some level of inflation protection.
 
-Inflation protection for a long-term care partnership policy may not be less than three percent per year or a rate based on changes in the Consumer Price Index. The commissioner, however, may approve other types of inflation protection that comply with this section and further the goals of the partnership program.
+Inflation protection for a long-term care partnership policy may not be less than one percent per year or a rate based on changes in the Consumer Price Index. The commissioner, however, may approve other types of inflation protection that comply with this section and further the goals of the partnership program.
 
 ### Subd. 2. Group offer.
 
@@ -1112,7 +1112,7 @@ This section does not apply to life insurance policies or riders containing acce
 
 ### History:
 
-1997 c 71 art 1 s 23 ; 2007 c 104 s 17 ; 2008 c 344 s 29
+1997 c 71 art 1 s 23 ; 2007 c 104 s 17 ; 2008 c 344 s 29 ; 2015 c 59 s 2
 
 ## 62S.24 REQUIREMENTS FOR APPLICATION FORMS AND REPLACEMENT COVERAGE.
 
@@ -1242,9 +1242,15 @@ Life insurance policies that accelerate benefits for long-term care shall comply
 
 (c) The commissioner, in cooperation with the commissioner of human services, shall pursue any federal law changes or waivers necessary to allow the implementation of paragraphs (a) and (b).
 
+### Subd. 9. Certain pre-July 1, 2006, policies.
+
+(a) Notwithstanding section 256B.0571, subdivision 6 , a long-term care insurance policy issued before July 1, 2006, that otherwise meets all requirements for partnership policy status shall be qualified as a partnership policy, provided that benefits have not yet been paid out on the policy.
+
+(b) An insured may make written inquiry to the issuer of the long-term care insurance policy as to whether the policy meets the requirements for partnership policy status. The issuer of the policy must reply to the inquiry within 30 days, and if the policy does so qualify, must add a rider, amendment, or disclosure statement to the policy as documentation of the partnership policy status.
+
 ### History:
 
-1997 c 71 art 1 s 24 ; 2006 c 255 s 44 -49; 2006 c 282 art 17 s 10 -15; 2010 c 310 art 4 s 1 ; 2010 c 384 s 25
+1997 c 71 art 1 s 24 ; 2006 c 255 s 44 -49; 2006 c 282 art 17 s 10 -15; 2010 c 310 art 4 s 1 ; 2010 c 384 s 25 ; 2015 c 59 s 3
 
 ## 62S.25 REPORTING REQUIREMENTS.
 
