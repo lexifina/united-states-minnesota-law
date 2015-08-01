@@ -26,6 +26,8 @@ Section | Headnote
 
 5B.12 | AUTHORITY TO ACCEPT FUNDS.
 
+5B.13 | CRIMINAL PENALTY.
+
 ## 5B.01 FINDINGS; PURPOSE.
 
 The legislature finds that individuals attempting to escape from actual or threatened domestic violence, sexual assault, or stalking frequently establish new addresses in order to prevent their assailants or probable assailants from finding them. The purpose of this chapter is to enable state and local agencies to respond to requests for data without disclosing the location of a victim of domestic violence, sexual assault, or stalking; to enable interagency cooperation with the secretary of state in providing address confidentiality for victims of domestic violence, sexual assault, or stalking; and to enable program participants to use an address designated by the secretary of state as a substitute mailing address for all purposes.
@@ -194,11 +196,21 @@ A landlord may provide a program participant's name to a local government entity
 
 ## 5B.11 LEGAL PROCEEDINGS; PROTECTIVE ORDER.
 
-If a program participant is involved in a legal proceeding as a party or witness, the court or other tribunal may issue a protective order to prevent disclosure of information that could reasonably lead to the discovery of the program participant's location.
+If a program participant's address is protected under section 5B.05 , no person or entity shall be compelled to disclose the participant's actual address during the discovery phase of or during a proceeding before a court or other tribunal unless the court or tribunal finds that:
+
+(1) there is a reasonable belief that the address is needed to obtain information or evidence without which the investigation, prosecution, or litigation cannot proceed; and
+
+(2) there is no other practicable way of obtaining the information or evidence.
+
+The court must provide the program participant with notice that address disclosure is sought and an opportunity to present evidence regarding the potential harm to the safety of the program participant if the address is disclosed. In determining whether to compel disclosure, the court must consider whether the potential harm to the safety of the participant is outweighed by the interest in disclosure. In a criminal proceeding, the court must order disclosure of a program participant's address if protecting the address would violate a defendant's constitutional right to confront a witness.
+
+Disclosure of a participant's actual address under this section shall be limited under the terms of the order to ensure that the disclosure and dissemination of the actual address will be no wider than necessary for the purposes of the investigation, prosecution, or litigation.
+
+Nothing in this section prevents the court or other tribunal from issuing a protective order to prevent disclosure of information other than the participant's actual address that could reasonably lead to the discovery of the program participant's location.
 
 ### History:
 
-2011 c 116 art 1 s 1
+2011 c 116 art 1 s 1 ; 2015 c 65 art 3 s 1
 
 ## 5B.12 AUTHORITY TO ACCEPT FUNDS.
 
@@ -207,3 +219,11 @@ Notwithstanding sections 16A.013 to 16A.016 , the secretary of state may accept 
 ### History:
 
 2013 c 142 art 3 s 9
+
+## 5B.13 CRIMINAL PENALTY.
+
+When the performance of any act is prohibited under this chapter as of February 1, 2015, but no criminal or civil penalty is provided, the commission of the act is a misdemeanor.
+
+### History:
+
+2015 c 65 art 6 s 1
