@@ -440,7 +440,7 @@ If the state program includes performance of functions by a municipality or othe
 
 ### Subd. 5. Application to operate inspection service.
 
-A municipality or other subdivision of state government, through the agent of a board of health as authorized under section 145A.04 or other appropriate authority, may apply in writing for designation to operate a state-approved inspection service under supervision of the commissioner. Applications must be filed on forms obtained from the commissioner and include the information the commissioner requires.
+A municipality or other subdivision of state government, through the agent of a community health board as authorized under section 145A.04 or other appropriate authority, may apply in writing for designation to operate a state-approved inspection service under supervision of the commissioner. Applications must be filed on forms obtained from the commissioner and include the information the commissioner requires.
 
 ### Subd. 6. Inspection and designation.
 
@@ -452,7 +452,7 @@ If a municipality or other subdivision of state government performs inspection s
 
 ### History:
 
-1969 c 225 s 21 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 309 s 24 ; 1988 c 469 art 2 s 1 ; 1999 c 231 s 63 ,64; 1Sp2001 c 2 s 55
+1969 c 225 s 21 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 309 s 24 ; 1988 c 469 art 2 s 1 ; 1999 c 231 s 63 ,64; 1Sp2001 c 2 s 55 ; 2015 c 21 art 1 s 109
 
 ## 31A.22 REFUSAL OR WITHDRAWAL OF INSPECTION.
 
