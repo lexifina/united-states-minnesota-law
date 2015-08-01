@@ -1,4 +1,4 @@
-### CHAPTER 41A. AGRICULTURAL RESOURCE LOAN AND ETHANOL DEVELOPMENT
+### CHAPTER 41A. AGRICULTURAL DEVELOPMENT
 
 Section | Headnote
 
@@ -40,11 +40,23 @@ Section | Headnote
 
 41A.10 | MS 2012 [Expired, 2013 c 114 art 2 s 45 ]
 
-41A.105 | NEXTGEN ENERGY.
+41A.105 | [Expired, 2013 c 114 art 2 s 48]
 
 41A.11 | TWENTY-FIVE BY TWENTY-FIVE GOAL.
 
 41A.12 | AGRICULTURAL GROWTH, RESEARCH, AND INNOVATION PROGRAM.
+
+41A.14 | AGRICULTURE RESEARCH, EDUCATION, EXTENSION, AND TECHNOLOGY TRANSFER GRANT PROGRAM.
+
+41A.15 | DEFINITIONS.
+
+41A.16 | ADVANCED BIOFUEL PRODUCTION INCENTIVE.
+
+41A.17 | RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
+
+41A.18 | BIOMASS THERMAL PRODUCTION INCENTIVE.
+
+41A.19 | REPORT; INCENTIVE PROGRAMS.
 
 ## 41A.01 PURPOSE.
 
@@ -540,57 +552,7 @@ MS 2012 [Repealed, 2011 c 14 s 16 ]
 
 41A.10 MS 2012 [Expired, 2013 c 114 art 2 s 45 ]
 
-## 41A.105 NEXTGEN ENERGY.
-
-### Subdivision 1. Purpose.
-
-It is the goal of the state through the Department of Agriculture to research and develop energy sources to displace fossil fuels with renewable technology.
-
-### Subd. 1a. Definitions.
-
-For the purpose of this section:
-
-(1) "biobased content" means a chemical, polymer, monomer, or plastic that is not sold primarily for use as food, feed, or fuel and that has a biobased percentage of at least 51 percent as determined by testing representative samples using American Society for Testing and Materials specification D6866;
-
-(2) "biobased formulated product" means a product that is not sold primarily for use as food, feed, or fuel and that has a biobased content percentage of at least ten percent as determined by testing representative samples using American Society for Testing and Materials specification D6866, or that contains a biobased chemical constituent that displaces a known hazardous or toxic constituent previously used in the product formulation;
-
-(3) "biobutanol facility" means a facility at which biobutanol is produced; and
-
-(4) "biobutanol" means fermentation isobutyl alcohol that is derived from agricultural products, including potatoes, cereal grains, cheese whey, and sugar beets; forest products; or other renewable resources, including residue and waste generated from the production, processing, and marketing of agricultural products, forest products, and other renewable resources.
-
-### Subd. 2. NextGen Energy Board.
-
-There is created a NextGen Energy Board consisting of the commissioners of agriculture, commerce, natural resources, the Pollution Control Agency, and employment and economic development; the chairs of the house of representatives and senate committees with jurisdiction over energy finance; the chairs of the house of representatives and senate committees with jurisdiction over agriculture finance; one member of the second largest political party in the house of representatives, as appointed by the chairs of the house of representatives committees with jurisdiction over agriculture finance and energy finance; one member of the second largest political party in the senate, as appointed by the chairs of the senate committees with jurisdiction over agriculture finance and energy finance; and the executive director of the Agricultural Utilization Research Institute. In addition, the governor shall appoint eight members: two representing statewide agriculture organizations; two representing statewide environment and natural resource conservation organizations; one representing the University of Minnesota; one representing the Minnesota Institute for Sustainable Agriculture; one representing the Minnesota State Colleges and Universities system; and one representing the forest products industry.
-
-### Subd. 3. Duties.
-
-The board shall research and report to the commissioner of agriculture and to the legislature recommendations as to how the state can invest its resources to most efficiently achieve energy independence, agricultural and natural resources sustainability, and rural economic vitality. The board shall:
-
-(1) examine the future of fuels, such as synthetic gases, biobutanol, hydrogen, methanol, biodiesel, and ethanol within Minnesota;
-
-(2) examine the opportunity for biobased content and biobased formulated product production at integrated biorefineries or stand-alone facilities using agricultural and forestry feedstocks;
-
-(3) develop equity grant programs to assist locally owned facilities;
-
-(4) study the proper role of the state in creating financing and investing and providing incentives;
-
-(5) evaluate how state and federal programs, including the Farm Bill, can best work together and leverage resources;
-
-(6) work with other entities and committees to develop a clean energy program; and
-
-(7) report to the legislature before February 1 each year with recommendations as to appropriations and results of past actions and projects.
-
-### Subd. 4. Commissioner's duties.
-
-The commissioner of agriculture shall administer this section.
-
-### Subd. 5. Expiration.
-
-This section expires June 30, 2015.
-
-### History:
-
-2007 c 45 art 1 s 47 ; 2008 c 297 art 1 s 21 ; 2011 c 107 s 3 ; 2013 c 114 art 2 s 46 -48
+41A.105 [Expired, 2013 c 114 art 2 s 48]
 
 ## 41A.11 TWENTY-FIVE BY TWENTY-FIVE GOAL.
 
@@ -620,8 +582,274 @@ Grant projects may continue for up to three years. Multiyear projects must be re
 
 ### Subd. 4. Sunset.
 
-This section expires on June 30, 2015.
+This section expires on June 30, 2025.
 
 ### History:
 
-2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50
+2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50; 2015 c 44 s 21
+
+## 41A.14 AGRICULTURE RESEARCH, EDUCATION, EXTENSION, AND TECHNOLOGY TRANSFER GRANT PROGRAM.
+
+### Subdivision 1. Duties; grants.
+
+The agriculture research, education, extension, and technology transfer grant program is created. The purpose of the grant program is to provide investments that will most efficiently achieve long-term agricultural productivity increases through improved infrastructure, vision, and accountability. The scope and intent of the grants, to the extent possible, shall provide for a long-term base funding that allows the research grantee to continue the functions of the research, education, and extension efforts to a practical conclusion. Priority for grants shall be given to human infrastructure. The commissioner shall provide grants for:
+
+(1) agricultural research and technology transfer needs and recipients including agricultural research and extension at the University of Minnesota, research and outreach centers, the College of Food, Agricultural and Natural Resource Sciences, the Minnesota Agricultural Experiment Station, University of Minnesota Extension Service, the University of Minnesota Veterinary School, the Veterinary Diagnostic Laboratory, the Stakman-Borlaug Center, and the Minnesota Agriculture Fertilizer Research and Education Council;
+
+(2) agriculture rapid response for plant and animal diseases and pests; and
+
+(3) agricultural education including but not limited to the Minnesota Agriculture Education Leadership Council, farm business management, mentoring programs, graduate debt forgiveness, and high school programs.
+
+### Subd. 2. Advisory panel.
+
+In awarding grants under this section, the commissioner must consult with an advisory panel consisting of the following stakeholders:
+
+(1) a representative of the College of Food, Agricultural and Natural Resource Sciences at the University of Minnesota;
+
+(2) a representative of the Minnesota State Colleges and Universities system;
+
+(3) a representative of the Minnesota Farm Bureau;
+
+(4) a representative of the Minnesota Farmers Union;
+
+(5) a person representing agriculture industry statewide;
+
+(6) a representative of each of the state commodity councils organized under section 17.54 and the Minnesota Pork Board;
+
+(7) a person representing an association of primary manufacturers of forest products;
+
+(8) a person representing organic or sustainable agriculture; and
+
+(9) a person representing statewide environment and natural resource conservation organizations.
+
+### Subd. 3. Account.
+
+An agriculture research, education, extension, and technology transfer account is created in the agricultural fund in the state treasury. The account consists of money received in the form of gifts, grants, reimbursement, or appropriations from any source for any of the purposes provided in subdivision 1, and any interest or earnings of the account. Money in the account is appropriated to the commissioner of agriculture for the purposes under subdivision 1.
+
+### History:
+
+1Sp2015 c 4 art 2 s 56
+
+## 41A.15 DEFINITIONS.
+
+### Subdivision 1. Scope.
+
+For the purposes of sections 41A.15 to 41A.18 , the terms defined in this section have the meanings given them.
+
+### Subd. 2. Advanced biofuel.
+
+"Advanced biofuel" has the meaning given in section 239.051, subdivision 1a .
+
+### Subd. 3. Biomass thermal production.
+
+"Biomass thermal production" means the generation of energy for commercial heat or industrial process heat from a cellulosic material or other material composed of forestry or agricultural feedstocks for a new or expanding capacity facility or a facility that is displacing existing use of fossil fuel after July 1, 2015.
+
+### Subd. 4. Cellulosic biomass.
+
+"Cellulosic biomass" means material primarily made up of cellulose, hemicellulose, or lignin, or a combination of those ingredients.
+
+### Subd. 5. Cellulosic sugar.
+
+"Cellulosic sugar" means sugar derived from cellulosic biomass from agricultural or forestry resources.
+
+### Subd. 6. Commissioner.
+
+"Commissioner" means the commissioner of agriculture.
+
+### Subd. 7. Cover crops.
+
+"Cover crops" means grasses, legumes, forbs, or other herbaceous plants that are known to be noninvasive and not listed as a noxious weed in Minnesota and that are either interseeded into living cash crops or planted on agricultural fields during fallow periods for seasonal cover and conservation purposes.
+
+### Subd. 8. MMbtu.
+
+"MMbtu" means 1,000,000 British thermal units.
+
+### Subd. 9. Perennial crops.
+
+"Perennial crops" means agriculturally produced plants that are known to be noninvasive and not listed as a noxious weed in Minnesota and that have a life cycle of at least three years at the location where the plants are being cultivated. Biomass from alfalfa produced in a two-year rotation shall be considered a perennial crop.
+
+### Subd. 10. Renewable chemical.
+
+"Renewable chemical" means a chemical with biobased content as defined in section 41A.105, subdivision 1a .
+
+### History:
+
+1Sp2015 c 4 art 2 s 57
+
+## 41A.16 ADVANCED BIOFUEL PRODUCTION INCENTIVE.
+
+### Subdivision 1. Eligibility.
+
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating above 95,000 MMbtu of annual biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 95,000 MMbtu a year.
+
+(b) No payments shall be made for advanced biofuel production that occurs after June 30, 2035, for those eligible biofuel producers under paragraph (a).
+
+(c) An eligible producer of advanced biofuel shall not transfer the producer's eligibility for payments under this section to an advanced biofuel facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+(e) Renewable chemical production for which payment has been received under section 41A.17 , and biomass thermal production for which payment has been received under section 41A.18 , are not eligible for payment under this section.
+
+### Subd. 2. Payment amounts; limits.
+
+(a) The commissioner shall make payments to eligible producers of advanced biofuel. The amount of the payment for each eligible producer's annual production is $2.1053 per MMbtu for advanced biofuel production from cellulosic biomass, and $1.053 per MMbtu for advanced biofuel production from sugar or starch at a specific location for ten years after the start of production.
+
+(b) Total payments under this section to an eligible biofuel producer in a fiscal year may not exceed the amount necessary for 2,850,000 MMbtu of biofuel production. Total payments under this section to all eligible biofuel producers in a fiscal year may not exceed the amount necessary for 17,100,000 MMbtu of biofuel production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+
+(c) For purposes of this section, an entity that holds a controlling interest in more than one advanced biofuel facility is considered a single eligible producer.
+
+### Subd. 3. Perennial and cover crops required.
+
+To be eligible for payment under this section, a producer that produces advanced biofuel from agricultural cellulosic biomass other than corn kernel fiber or biogas must derive at least the following portions of the producer's total eligible MMbtus from perennial crop or cover crop biomass:
+
+(1) ten percent during the first two years of eligible production;
+
+(2) 30 percent during the third and fourth years of eligible production; and
+
+(3) 50 percent during the fifth through tenth years of eligible production.
+
+### Subd. 4. Cellulosic forestry biomass requirements.
+
+All forestry-derived cellulosic biomass must be produced using Minnesota state biomass harvesting guidelines or the equivalent. All biomass from brushlands must be produced using Minnesota brushland harvesting biomass harvest guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, Sustainable Forestry Initiative, or American Tree Farm System. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent and have a forest stewardship plan.
+
+### Subd. 5. Agricultural cellulosic biomass sourcing plan.
+
+(a) An eligible producer who utilizes agricultural cellulosic biomass must submit a responsible biomass sourcing plan for approval by the commissioner prior to applying for payments under this section. The commissioner shall make the plan publicly available. The plan must:
+
+(1) provide a detailed explanation of how agricultural cellulosic biomass will be produced and managed in a way that preserves soil quality, does not increase soil and nutrient runoff, avoids introduction of harmful invasive species, limits negative impacts on wildlife habitat, and reduces greenhouse gas emissions;
+
+(2) include the producer's approach to verifying that biomass suppliers are following the plan;
+
+(3) discuss how new technologies and practices that are not yet commercially viable may be encouraged and adopted during the life of the facility, and how the producer will encourage continuous improvement during the life of the project;
+
+(4) include specific numeric goals and timelines for making progress;
+
+(5) require agronomic practices that result in a positive Natural Resources Conservation Service Soil Conditioning Index score for acres from which biomass from corn stover will be harvested; and
+
+(6) include biennial soil sampling to verify maintained or increased levels of soil organic matter.
+
+(b) An eligible producer who utilizes agricultural cellulosic biomass and receives payments under this section shall submit an annual report on the producer's responsible biomass sourcing plan to the commissioner by January 15 each year. The report must include data on progress made by the producer in meeting specific goals laid out in the plan. The commissioner shall make the report publicly available. The commissioner shall perform an annual review of submitted reports and may make a determination that the producer is not following the plan based on the reports submitted. The commissioner may take appropriate steps, including reducing or ceasing payments, until the producer is in compliance with the plan.
+
+### Subd. 6. Claims.
+
+(a) By the last day of October, January, April, and July, each eligible biofuel producer shall file a claim for payment for advanced biofuel production during the preceding three calendar months. An eligible biofuel producer that files a claim under this subdivision shall include a statement of the eligible biofuel producer's total advanced biofuel production in Minnesota during the quarter covered by the claim. For each claim and statement of total advanced biofuel production filed under this subdivision, the volume of advanced biofuel production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+
+(b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
+
+### History:
+
+1Sp2015 c 4 art 2 s 58
+
+## 41A.17 RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
+
+### Subdivision 1. Eligibility.
+
+(a) A facility eligible for payment under this program must source at least 80 percent biobased content, as defined in section 41A.105 , subdivision 1a, clause (1), from Minnesota. If a facility is sited 50 miles or less from the state border, biobased content must be sourced from within a 100-mile radius. Biobased content must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin production of 3,000,000 pounds of chemicals annually before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 3,000,000 pounds per year. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
+
+(b) No payments shall be made for renewable chemical production that occurs after June 30, 2035, for those eligible renewable chemical producers under paragraph (a).
+
+(c) An eligible producer of renewable chemicals shall not transfer the producer's eligibility for payments under this section to a renewable chemical facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+(e) Advanced biofuel production for which payment has been received under section 41A.16 , and biomass thermal production for which payment has been received under section 41A.18 , are not eligible for payment under this section.
+
+### Subd. 2. Payment amounts; bonus; limits.
+
+(a) The commissioner shall make payments to eligible producers of renewable chemicals located in the state. The amount of the payment for each producer's annual production is $0.03 per pound of sugar-derived renewable chemical, $0.03 per pound of cellulosic sugar, and $0.06 per pound of cellulosic-derived renewable chemical produced at a specific location for ten years after the start of production.
+
+(b) An eligible facility producing renewable chemicals using agricultural cellulosic biomass is eligible for a 20 percent bonus payment for each MMbtu produced from agricultural biomass that is derived from perennial crop or cover crop biomass.
+
+(c) Total payments under this section to an eligible renewable chemical producer in a fiscal year may not exceed the amount necessary for 99,999,999 pounds of renewable chemical production. Total payments under this section to all eligible renewable chemical producers in a fiscal year may not exceed the amount necessary for 599,999,999 pounds of renewable chemical production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+
+(d) For purposes of this section, an entity that holds a controlling interest in more than one renewable chemical production facility is considered a single eligible producer.
+
+### Subd. 3. Cellulosic biomass requirements.
+
+All forestry-derived cellulosic biomass must be produced using Minnesota state biomass harvesting guidelines or the equivalent. All cellulosic biomass from brushlands must be produced using Minnesota brushland harvesting biomass harvest guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, Sustainable Forestry Initiative, or American Tree Farm System. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent and have a forest stewardship plan.
+
+### Subd. 4. Agricultural cellulosic biomass sourcing plan.
+
+(a) An eligible producer who utilizes agricultural cellulosic biomass must submit a responsible biomass sourcing plan to the commissioner prior to applying for payments under this section. The plan must:
+
+(1) provide a detailed explanation of how agricultural cellulosic biomass will be produced and managed in a way that preserves soil quality, does not increase soil and nutrient runoff, avoids introduction of harmful invasive species, limits negative impacts on wildlife habitat, and reduces greenhouse gas emissions;
+
+(2) include the producer's approach to verifying that biomass suppliers are following the plan;
+
+(3) discuss how new technologies and practices that are not yet commercially viable may be encouraged and adopted during the life of the facility, and how the producer will encourage continuous improvement during the life of the project; and
+
+(4) include specific numeric goals and timelines for making progress.
+
+(b) An eligible producer who utilizes agricultural cellulosic biomass and receives payments under this section shall submit an annual report on the producer's responsible biomass sourcing plan to the commissioner by January 15 each year. The report must include data on progress made by the producer in meeting specific goals laid out in the plan. The commissioner shall make the report publicly available. The commissioner shall perform an annual review of submitted reports and may make a determination that the producer is not following the plan based on the reports submitted. The commissioner may take appropriate steps, including reducing or ceasing payments, until the producer is in compliance with the plan.
+
+### Subd. 5. Claims.
+
+(a) By the last day of October, January, April, and July, each eligible renewable chemical producer shall file a claim for payment for renewable chemical production during the preceding three calendar months. An eligible renewable chemical producer that files a claim under this subdivision shall include a statement of the eligible producer's total renewable chemical production in Minnesota during the quarter covered by the claim. For each claim and statement of total renewable chemical production filed under this paragraph, the volume of renewable chemical production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+
+(b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
+
+### History:
+
+1Sp2015 c 4 art 2 s 59
+
+## 41A.18 BIOMASS THERMAL PRODUCTION INCENTIVE.
+
+### Subdivision 1. Eligibility.
+
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials should be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location by June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 1,000 MMbtu per year.
+
+(b) No payments shall be made for biomass thermal production that occurs after June 30, 2035, for those eligible biomass thermal producers under paragraph (a).
+
+(c) An eligible producer of biomass thermal production shall not transfer the producer's eligibility for payments under this section to a biomass thermal production facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+(e) Biofuel production for which payment has been received under section 41A.16 , and renewable chemical production for which payment has been received under section 41A.17 , are not eligible for payment under this section.
+
+### Subd. 2. Payment amounts; bonus; limits; blending.
+
+(a) The commissioner shall make payments to eligible producers of biomass thermal located in the state. The amount of the payment for each producer's annual production is $5.00 per MMbtu of biomass thermal production produced at a specific location for ten years after the start of production.
+
+(b) An eligible facility producing biomass thermal using agricultural cellulosic biomass is eligible for a 20 percent bonus payment for each MMbtu produced from agricultural biomass that is derived from perennial crop or cover crop biomass.
+
+(c) Total payments under this section to an eligible thermal producer in a fiscal year may not exceed the amount necessary for 30,000 MMbtu of thermal production. Total payments under this section to all eligible thermal producers in a fiscal year may not exceed the amount necessary for 150,000 MMbtu of total thermal production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+
+(d) An eligible facility may blend a cellulosic feedstock with other fuels in the biomass thermal production facility, but only the percentage attributable to cellulosic material is eligible to receive payment.
+
+(e) For purposes of this section, an entity that holds a controlling interest in more than one biomass thermal production facility is considered a single eligible producer.
+
+### Subd. 3. Cellulosic biomass requirements.
+
+All forestry-derived cellulosic biomass must be produced using Minnesota state biomass harvesting guidelines or the equivalent. All biomass from brushland must be produced using Minnesota brushland harvesting biomass guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, the Sustainable Forestry Initiative, or American Tree Farm. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent and have a forest stewardship plan.
+
+### Subd. 4. Agricultural cellulosic biomass sourcing plan.
+
+(a) An eligible producer who utilizes agricultural cellulosic biomass must submit a responsible biomass sourcing plan to the commissioner prior to applying for payments under this section. The plan must:
+
+(1) provide a detailed explanation of how agricultural cellulosic biomass will be produced and managed in a way that preserves soil quality, does not increase soil and nutrient runoff, avoids introduction of harmful invasive species, limits negative impacts on wildlife habitat, and reduces greenhouse gas emissions;
+
+(2) include the producer's approach to verifying that biomass suppliers are following the plan;
+
+(3) discuss how new technologies and practices that are not yet commercially viable may be encouraged and adopted during the life of the facility, and how the producer will encourage continuous improvement during the life of the project; and
+
+(4) include specific numeric goals and timelines for making progress.
+
+(b) An eligible producer who utilizes agricultural cellulosic biomass and receives payments under this section shall submit an annual report on the producer's responsible biomass sourcing plan to the commissioner by January 15 each year. The report must include data on progress made by the producer in meeting specific goals laid out in the plan. The commissioner shall make the report publicly available. The commissioner shall perform an annual review of submitted reports and may make a determination that the producer is not following the plan based on the reports submitted. The commissioner may take appropriate steps, including reducing or ceasing payments, until the producer is in compliance with the plan.
+
+### Subd. 5. Claims.
+
+(a) By the last day of October, January, April, and July, each producer shall file a claim for payment for biomass thermal production during the preceding three calendar months. A producer that files a claim under this subdivision shall include a statement of the producer's total biomass thermal production in Minnesota during the quarter covered by the claim. For each claim and statement of total biomass thermal production filed under this paragraph, the volume of biomass thermal production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+
+(b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment shall be made for each claim filed.
+
+### History:
+
+1Sp2015 c 4 art 2 s 60
+
+## 41A.19 REPORT; INCENTIVE PROGRAMS.
+
+By January 15 each year, the commissioner shall report on the incentive programs under sections 41A.16 , 41A.17 , and 41A.18 to the legislative committees with jurisdiction over environment and agriculture policy and finance. The report shall include information on production and incentive expenditures under the programs.
+
+### History:
+
+1Sp2015 c 4 art 2 s 61
