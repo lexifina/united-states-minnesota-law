@@ -378,7 +378,7 @@ However, after a foreign corporation withdraws from the state, according to sect
 
 ### Subd. 5. Service on dissolved, withdrawn, or revoked business entity.
 
-(a) Process, notice, or demand may be served on a dissolved, withdrawn, or revoked business entity that was governed by chapter 302A, 303, 317A, 321, 322B, or 323 as provided in this subdivision. The court shall determine if service is proper.
+(a) Process, notice, or demand may be served on a dissolved, withdrawn, or revoked business entity that was governed by chapter 302A, 303, 317A, 321, 322B, or 323A as provided in this subdivision. The court shall determine if service is proper.
 
 (b) If a business entity has voluntarily dissolved or has withdrawn its request for authority to transact business in this state, or a court has entered a decree of dissolution or revocation of authority to do business, service must be made according to subdivision 3 or 4, so long as claims are not barred under the provisions of the chapter that governed the business entity.
 
@@ -406,7 +406,7 @@ Nothing in this section limits the right of a person to serve any process, notic
 
 ### History:
 
-1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1
+1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1 ; 2015 c 21 art 1 s 1
 
 ## 5.26 GOOD STANDING.
 
@@ -616,19 +616,25 @@ A document approved pursuant to subdivision 1 may be filed with the secretary of
 
 (a) A postsecondary institution must file by November 1 of each year a report on its programs with the secretary of state. The report must contain the following information from the previous academic year, including summer terms:
 
-(1) deaths of program participants that occurred during program participation as a result of program participation; and
+(1) deaths of program participants that occurred during program participation as a result of program participation;
 
-(2) accidents and illnesses that occurred during program participation as a result of program participation and that required hospitalization.
+(2) accidents and illnesses that occurred during program participation as a result of program participation and that required hospitalization; and
 
-Information reported under clause (1) may be supplemented by a brief explanatory statement.
+(3) country, primary program host, and program type for all incidents reported in clauses (1) and (2).
 
-(b) A postsecondary institution must report to the secretary of state annually by November 1 whether its program complies with health and safety standards set by the Forum on Education Abroad or a similar study abroad program standard setting agency.
+(b) For purposes of paragraph (a), "primary program host" is the institution or organization responsible for or in control of the majority of decisions being made on the program including, but not limited to, student housing, local transportation, and emergency response and support.
+
+(c) Information reported under paragraph (a), clause (1), may be supplemented by a brief explanatory statement.
+
+(d) A postsecondary institution must request, but not mandate, hospitalization and incident disclosure from students upon completion of the program.
+
+(e) A postsecondary institution must report to the secretary of state annually by November 1 whether its program complies with health and safety standards set by the Forum on Education Abroad or a similar study abroad program standard setting agency.
 
 ### Subd. 3. Secretary of state; publication of program information.
 
 (a) The secretary of state must publish the reports required by subdivision 2 on its Web site in a format that facilitates identifying information related to a particular postsecondary institution.
 
-(b) The secretary of state shall publish on its Web site the best available information by country on sexual assaults and other criminal acts affecting study abroad program participants during program participation. This information shall not be limited to programs subject to this section.
+(b) The secretary of state shall publish on its Web site links to the United States Department of State's Consular Information Program which informs the public of conditions abroad that may affect their safety and security. The secretary of state shall also publish links to the publicly available reports on sexual assaults and other criminal acts affecting study abroad program participants during program participation. This information shall not be limited to programs subject to this section.
 
 ### Subd. 4. Office of Higher Education.
 
@@ -640,6 +646,4 @@ A postsecondary institution must include in its written materials provided to pr
 
 ### History:
 
-2014 c 312 art 1 s 5
-
-NOTE: This section, as added by Laws 2014, chapter 312, article 1, section 5, is effective August 1, 2014, provided that the initial reports under subdivision 2 are due November 1, 2015. Laws 2014, chapter 312, article 1, section 5, the effective date.
+2014 c 312 art 1 s 5 ; 2015 c 69 art 3 s 1 ,2
