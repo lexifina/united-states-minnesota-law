@@ -1274,17 +1274,13 @@ The commissioner shall grant an exception to the requirements of this section ac
 
 (c) Beginning for coverage effective on or after January 1, 2015, subdivisions 1 to 4 shall only apply to individual or small group health plans that are grandfathered plans, as defined under section 62A.011, subdivision 1c .
 
-[See Note.]
-
 ### Subd. 5. Provider networks.
 
 The commissioner of health, the commissioner of commerce, and the commissioner of human services shall merge reporting requirements for health maintenance organizations and county-based purchasing plans related to Minnesota Department of Health oversight of network adequacy under this section and the provider network list reported to the Department of Human Services under Minnesota Rules, part 4685.2100 . The commissioners shall work with health maintenance organizations and county-based purchasing plans to ensure that the report merger is done in a manner that simplifies health maintenance organization and county-based purchasing plan reporting processes.
 
 ### History:
 
-1999 c 239 s 2 ; 2012 c 247 art 1 s 27; 2013 c 84 art 2 s 1
-
-NOTE: The amendment to subdivision 4 by Laws 2013, chapter 84, article 2, section 1, is effective for health plans offered, sold, issued, or renewed on or after January 1, 2015. Laws 2013, chapter 84, article 2, section 17.
+1999 c 239 s 2 ; 2012 c 247 art 1 s 27 ; 2013 c 84 art 2 s 1
 
 ## 62D.13 POWERS OF INSURERS AND NONPROFIT HEALTH SERVICE PLANS.
 
