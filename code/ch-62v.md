@@ -12,6 +12,8 @@ Section | Headnote
 
 62V.05 | RESPONSIBILITIES AND POWERS OF MNSURE.
 
+62V.051 | MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
+
 62V.06 | DATA PRACTICES.
 
 62V.07 | FUNDS.
@@ -112,27 +114,13 @@ MNsure is created as a board under section 15.012 , paragraph (a), to:
 
 (b) Board members of MNsure are subject to sections 10A.07 and 10A.09 . Board members and the personnel of MNsure are subject to section 10A.071 .
 
-(c) All meetings of the board shall comply with the open meeting law in chapter 13D, except that:
+(c) All meetings of the board shall comply with the open meeting law in chapter 13D.
 
-(1) meetings, or portions of meetings, regarding compensation negotiations with the director or managerial staff may be closed in the same manner and according to the same procedures identified in section 13D.03 ;
+(d) The board and the Web site are exempt from chapter 60K. Any employee of MNsure who sells, solicits, or negotiates insurance to individuals or small employers must be licensed as an insurance producer under chapter 60K.
 
-(2) meetings regarding contract negotiation strategy may be closed in the same manner and according to the same procedures identified in section 13D.05, subdivision 3 , paragraph (c); and
+(e) Section 3.3005 applies to any federal funds received by MNsure.
 
-(3) meetings, or portions of meetings, regarding not public data described in section 62V.06, subdivision 3 , and regarding trade secret information as defined in section 13.37 , subdivision 1, paragraph (b), are closed to the public, but must otherwise comply with the procedures identified in chapter 13D.
-
-(d) MNsure and provisions specified under this chapter are exempt from:
-
-(1) chapter 14, including section 14.386 , except as specified in section 62V.05 ; and
-
-(2) chapters 16B and 16C, with the exception of sections 16C.08, subdivision 2, paragraph (b), clauses (1) to (8); 16C.086 ; 16C.09 , paragraph (a), clauses (1) and (3), paragraph (b), and paragraph (c); and section 16C.16 . However, MNsure, in consultation with the commissioner of administration, shall implement policies and procedures to establish an open and competitive procurement process for MNsure that, to the extent practicable, conforms to the principles and procedures contained in chapters 16B and 16C. In addition, MNsure may enter into an agreement with the commissioner of administration for other services.
-
-(e) The board and the Web site are exempt from chapter 60K. Any employee of MNsure who sells, solicits, or negotiates insurance to individuals or small employers must be licensed as an insurance producer under chapter 60K.
-
-(f) Section 3.3005 applies to any federal funds received by MNsure.
-
-(g) MNsure is exempt from the following sections in chapter 16E: 16E.01, subdivision 3 , paragraph (b); 16E.03, subdivisions 3 and 4; 16E.04 , subdivision 1, subdivision 2, paragraph (c), and subdivision 3, paragraph (b); 16E.0465 ; 16E.055 ; 16E.145 ; 16E.15 ; 16E.16 ; 16E.17 ; 16E.18 ; and 16E.22 .
-
-(h) A MNsure decision that requires a vote of the board, other than a decision that applies only to hiring of employees or other internal management of MNsure, is an "administrative action" under section 10A.01, subdivision 2 .
+(f) A MNsure decision that requires a vote of the board, other than a decision that applies only to hiring of employees or other internal management of MNsure, is an "administrative action" under section 10A.01, subdivision 2 .
 
 ### Subd. 3. Continued operation of a private marketplace.
 
@@ -144,7 +132,7 @@ MNsure is created as a board under section 15.012 , paragraph (a), to:
 
 ### History:
 
-2013 c 9 s 5 ; 2013 c 108 art 1 s 67
+2013 c 9 s 5 ; 2013 c 108 art 1 s 67 ; 2015 c 71 art 12 s 2
 
 ## 62V.04 GOVERNANCE.
 
@@ -390,41 +378,35 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (d) This subdivision does not apply to appeals of determinations where a state agency hearing is available under section 256.045 .
 
+(e) An appellant aggrieved by an order of MNsure issued in an eligibility appeal, as defined in Minnesota Rules, part 7700.0101 , may appeal the order to the district court of the appellant's county of residence by serving a written copy of a notice of appeal upon MNsure and any other adverse party of record within 30 days after the date MNsure issued the order, the amended order, or order affirming the original order, and by filing the original notice and proof of service with the court administrator of the district court. Service may be made personally or by mail; service by mail is complete upon mailing; no filing fee shall be required by the court administrator in appeals taken pursuant to this subdivision. MNsure shall furnish all parties to the proceedings with a copy of the decision and a transcript of any testimony, evidence, or other supporting papers from the hearing held before the appeals examiner within 45 days after service of the notice of appeal.
+
+(f) Any party aggrieved by the failure of an adverse party to obey an order issued by MNsure may compel performance according to the order in the manner prescribed in sections 586.01 to 586.12 .
+
+(g) Any party may obtain a hearing at a special term of the district court by serving a written notice of the time and place of the hearing at least ten days prior to the date of the hearing. The court may consider the matter in or out of chambers, and shall take no new or additional evidence unless it determines that such evidence is necessary for a more equitable disposition of the appeal.
+
+(h) Any party aggrieved by the order of the district court may appeal the order as in other civil cases. No costs or disbursements shall be taxed against any party nor shall any filing fee or bond be required of any party.
+
+(i) If MNsure or district court orders eligibility for qualified health plan coverage through MNsure, or eligibility for federal advance payment of premium tax credits or cost-sharing reductions contingent upon full payment of respective premiums, the premiums must be paid or provided pending appeal to the district court, Court of Appeals, or Supreme Court. Provision of eligibility by MNsure pending appeal does not render moot MNsure's position in a court of law.
+
 ### Subd. 7. Agreements; consultation.
 
 (a) The board shall:
 
-(1) establish and maintain an agreement with the chief information officer of the Office of MN.IT Services for information technology services that ensures coordination with public health care programs. The board may establish and maintain agreements with the chief information officer of the Office of MN.IT Services for other information technology services, including an agreement that would permit MNsure to administer eligibility for additional health care and public assistance programs under the authority of the commissioner of human services;
+(1) establish and maintain an agreement with the commissioner of human services for cost allocation and services regarding eligibility determinations and enrollment for public health care programs that use a modified adjusted gross income standard to determine program eligibility. The board may establish and maintain an agreement with the commissioner of human services for other services;
 
-(2) establish and maintain an agreement with the commissioner of human services for cost allocation and services regarding eligibility determinations and enrollment for public health care programs that use a modified adjusted gross income standard to determine program eligibility. The board may establish and maintain an agreement with the commissioner of human services for other services;
+(2) establish and maintain an agreement with the commissioners of commerce and health for services regarding enforcement of MNsure certification requirements for health plans and dental plans offered through MNsure. The board may establish and maintain agreements with the commissioners of commerce and health for other services; and
 
-(3) establish and maintain an agreement with the commissioners of commerce and health for services regarding enforcement of MNsure certification requirements for health plans and dental plans offered through MNsure. The board may establish and maintain agreements with the commissioners of commerce and health for other services; and
-
-(4) establish interagency agreements to transfer funds to other state agencies for their costs related to implementing and operating MNsure, excluding medical assistance allocatable costs.
+(3) establish interagency agreements to transfer funds to other state agencies for their costs related to implementing and operating MNsure, excluding medical assistance allocatable costs.
 
 (b) The board shall consult with the commissioners of commerce and health regarding the operations of MNsure.
 
 (c) The board shall consult with Indian tribes and organizations regarding the operation of MNsure.
 
-(d) Beginning March 15, 2014, and each March 15 thereafter, the board shall submit a report to the chairs and ranking minority members of the committees in the senate and house of representatives with primary jurisdiction over commerce, health, and human services on all the agreements entered into with the chief information officer of the Office of MN.IT Services, or the commissioners of human services, health, or commerce in accordance with this subdivision. The report shall include the agency in which the agreement is with; the time period of the agreement; the purpose of the agreement; and a summary of the terms of the agreement. A copy of the agreement must be submitted to the extent practicable.
+(d) Beginning March 15, 2016, and each March 15 thereafter, the board shall submit a report to the chairs and ranking minority members of the committees in the senate and house of representatives with primary jurisdiction over commerce, health, and human services on all the agreements entered into with the chief information officer of the Office of MN.IT Services, or the commissioners of human services, health, or commerce in accordance with this subdivision. The report shall include the agency in which the agreement is with; the time period of the agreement; the purpose of the agreement; and a summary of the terms of the agreement. A copy of the agreement must be submitted to the extent practicable.
 
 ### Subd. 8. Rulemaking.
 
-(a) If the board's policies, procedures, or other statements are rules, as defined in section 14.02, subdivision 4 , the requirements in either paragraph (b) or (c) apply, as applicable.
-
-(b) Effective upon enactment until January 1, 2015:
-
-(1) the board shall publish notice of proposed rules in the State Register after complying with section 14.07, subdivision 2 ;
-
-(2) interested parties have 21 days to comment on the proposed rules. The board must consider comments it receives. After the board has considered all comments and has complied with section 14.07, subdivision 2 , the board shall publish notice of the final rule in the State Register;
-
-(3) if the adopted rules are the same as the proposed rules, the notice shall state that the rules have been adopted as proposed and shall cite the prior publication. If the adopted rules differ from the proposed rules, the portions of the adopted rules that differ from the proposed rules shall be included in the notice of adoption, together with a citation to the prior State Register that contained the notice of the proposed rules; and
-
-(4) rules published in the State Register before January 1, 2014, take effect upon publication of the notice. Rules published in the State Register on and after January 1, 2014, take effect 30 days after publication of the notice.
-
-(c) Beginning January 1, 2015, the board may adopt rules to implement any provisions in this chapter using the expedited rulemaking process in section 14.389 .
-
-(d) The notice of proposed rules required in paragraph (b) must provide information as to where the public may obtain a copy of the rules. The board shall post the proposed rules on the MNsure Web site at the same time the notice is published in the State Register.
+The board may adopt rules to implement any provisions in this chapter using the expedited rulemaking process in section 14.389 .
 
 ### Subd. 9. Dental plans.
 
@@ -438,9 +420,21 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (b) Nothing in this subdivision shall prevent MNsure from providing insurance for its employees.
 
+### Subd. 11. Prohibition on other product lines.
+
+MNsure is prohibited from certifying, selecting, or offering products and policies of coverage that do not meet the definition of health plan or dental plan as provided in section 62V.02 .
+
 ### History:
 
-2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
+2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6
+
+## 62V.051 MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
+
+Notwithstanding any other law or rule to the contrary, for up to six months after the effective date of the qualified health plan, MNsure must permit a qualified health plan policyholder, who has not designated a navigator or an insurance producer, to retroactively appoint a navigator or insurance producer. MNsure must provide notice of the retroactive appointment to the health carrier. The health carrier must retroactively pay commissions to the insurance producer if the producer can demonstrate that they were certified by MNsure at the time of the original enrollment, were appointed by the selected health carrier at the time of the enrollment, and that an agent of record agreement was executed prior to or at the time of the effective date of the policy. MNsure must adopt a standard form of agent of record agreement for purposes of this section.
+
+### History:
+
+2015 c 58 s 4
 
 ## 62V.06 DATA PRACTICES.
 
@@ -598,13 +592,9 @@ Nothing in this chapter infringes on the right of a Minnesota citizen not to par
 
 (c) The first meeting of the committee shall be convened by the chair of the Legislative Coordinating Commission. Members shall elect a chair at the first meeting. The chair must convene at least one meeting annually, and may convene other meetings as deemed necessary.
 
-### Subd. 3. Review of proposed rules.
+### Subd. 3.
 
-(a) Prior to the implementation of rules proposed under section 62V.05, subdivision 8 , paragraph (b), the board shall submit the proposed rules to the committee at the same time the proposed rules are published in the State Register.
-
-(b) When the legislature is in session, the rule may be adopted, but, if within ten days of receipt of the proposed rule a majority of the committee members appointed by the senate and a majority of the committee members appointed by the house of representatives request further review of the proposed rule, the rule shall not be effective until the request has been satisfied and withdrawn, the rule is approved in law, or the regular session of the legislature is adjourned for the year.
-
-(c) If the legislature is not in session, the rule may be adopted, but, if within ten days of receipt of the proposed rule a majority of the committee members appointed by the senate and a majority of the committee members appointed by the house of representatives request further review of the proposed rule, the rule shall not be effective until the request has been satisfied and withdrawn, or February 1, whichever occurs first.
+[Repealed, 2015 c 71 art 12 s 9 ]
 
 ### Subd. 4. Review of costs.
 
