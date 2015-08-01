@@ -346,39 +346,23 @@ All fees and penalties collected under this chapter and interest attributable to
 
 ### Subd. 3. Cooperative agreements.
 
-The commissioner may enter into cooperative agreements with federal and state agencies for administration of the export certification program. An exporter of plants or plant products desiring to originate shipments from Minnesota to a foreign country requiring a phytosanitary certificate or export certificate must submit an application to the commissioner.
+The commissioner may enter into cooperative agreements with federal and state agencies for administration of the export certification program.
 
 ### Subd. 4. Phytosanitary and export certificates.
 
-Application for phytosanitary certificates or export certificates must be made on forms provided or approved by the commissioner. The commissioner shall conduct inspections of plants, plant products, or facilities for persons that have applied for or intend to apply for a phytosanitary certificate or export certificate from the commissioner. Inspections must include one or more of the following as requested or required:
-
-(1) an inspection of the plants or plant products intended for export under a phytosanitary certificate or export certificate;
-
-(2) field inspections of growing plants to determine presence or absence of plant diseases, if necessary;
-
-(3) laboratory diagnosis for presence or absence of plant diseases, if necessary;
-
-(4) observation and evaluation of procedures and facilities utilized in handling plants and plant products, if necessary; and
-
-(5) review of United States Department of Agriculture, Federal Grain Inspection Service Official Export Grain Inspection Certificate logs.
+An exporter of plants or plant products desiring to originate shipments from Minnesota to a foreign country requiring a phytosanitary certificate or export certificate must submit an application to the commissioner. Application for phytosanitary certificates or export certificates must be made on forms provided or approved by the commissioner. The commissioner may conduct inspections of plants, plant products, or facilities for persons that have applied for or intend to apply for a phytosanitary certificate or export certificate from the commissioner.
 
 The commissioner may issue a phytosanitary certificate or export certificate if the plants or plant products satisfactorily meet the requirements of the importing foreign country and the United States Department of Agriculture requirements. The requirements of the destination countries must be met by the applicant.
 
 ### Subd. 5. Certificate fees.
 
-(a) The commissioner shall assess the fees in paragraphs (b) to (f) for the inspection, service, and work performed in carrying out the issuance of a phytosanitary certificate or export certificate. The inspection fee must be based on mileage and inspection time.
+(a) The commissioner shall assess fees sufficient to recover all costs for the inspection, service, and work performed in carrying out the issuance of a phytosanitary certificate or export certificate.
 
-(b) Mileage charge: current United States Internal Revenue Service mileage rate.
+(b) If laboratory analysis or other technical analysis is required to issue a certificate, the commissioner must set and collect the fee to recover this additional cost.
 
-(c) Inspection time: $50 per hour minimum or fee necessary to cover department costs. Inspection time includes the driving time to and from the location in addition to the time spent conducting the inspection.
+(c) The certificate fee is $75 or a fee amount, not to exceed $300, that is sufficient to recover all processing costs for each phytosanitary or export certificate issued in addition to any mileage or inspection time charges that are assessed.
 
-(d) If laboratory analysis or other technical analysis is required to issue a certificate, the commissioner must set and collect the fee to recover this additional cost.
-
-(e) Certificate fee for product value greater than $250: $75 for each phytosanitary or export certificate issued for any single shipment valued at more than $250 in addition to any mileage or inspection time charges that are assessed.
-
-(f) Certificate fee for product value less than $250: $25 for each phytosanitary or export certificate issued for any single shipment valued at less than $250 in addition to any mileage or inspection time charges that are assessed.
-
-(g) For services provided for in subdivision 7 that are goods and services provided for the direct and primary use of a private individual, business, or other entity, the commissioner must set and collect the fees to cover the cost of the services provided.
+(d) For services provided for in subdivision 7 that are goods and services provided for the direct and primary use of a private individual, business, or other entity, the commissioner must set and collect the fees to cover the cost of the services provided.
 
 ### Subd. 6. Certificate denial or cancellation.
 
@@ -406,7 +390,7 @@ The commissioner may deny or cancel the issuance of a phytosanitary or export ce
 
 ### History:
 
-2003 c 128 art 4 s 9 ; 1Sp2005 c 1 art 1 s 29 ,30; 2012 c 244 art 1 s 9 ,10
+2003 c 128 art 4 s 9 ; 1Sp2005 c 1 art 1 s 29 ,30; 2012 c 244 art 1 s 9 ,10; 1Sp2015 c 4 art 2 s 12 -14
 
 ## 18G.11 COOPERATION WITH OTHER JURISDICTIONS.
 
