@@ -200,7 +200,7 @@ ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.667 | REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
-97B.668 | CANADA GEESE CAUSING DAMAGE.
+97B.668 | GAME BIRDS CAUSING DAMAGE.
 
 97B.671 | PREDATOR CONTROL PROGRAM.
 
@@ -217,6 +217,8 @@ BIRDS
 97B.716 | PRAIRIE CHICKENS.
 
 97B.721 | LICENSE REQUIRED TO TAKE TURKEY; TAGGING AND REGISTRATION REQUIREMENTS.
+
+97B.722 | POSSESSION OF FIREARMS; HUNTING TURKEY.
 
 97B.723 | COMMISSIONER MAY LIMIT NUMBER OF TURKEY HUNTERS.
 
@@ -251,6 +253,8 @@ FUR-BEARING ANIMALS, TRAPPING
 97B.921 | [Repealed, 2014 c 290 s 70 ]
 
 97B.925 | [Repealed, 2014 c 290 s 70 ]
+
+97B.9251 | BEAVER SEASON.
 
 97B.926 | PINE MARTEN AND FISHER ZONE.
 
@@ -610,13 +614,13 @@ A person may take small game with a handgun of any caliber in a manner prescribe
 
 A person may not use a firearm with a bore larger than a ten gauge to take a protected wild animal.
 
-### Subd. 4. Silencers prohibited.
+### Subd. 4.
 
-Except as provided in section 609.66, subdivision 1h , a person may not own or possess a silencer for a firearm or a firearm equipped to have a silencer attached.
+[Repealed, 2015 c 65 art 3 s 38 ]
 
 ### Subd. 5. Scopes; visually impaired hunters.
 
-(a) Notwithstanding any other law to the contrary, the commissioner may issue a special permit, without a fee, to use a muzzleloader with a scope to take deer during the muzzleloader season to a person who obtains the required licenses and who has a visual impairment. The scope may not have magnification capabilities.
+(a) Notwithstanding any other law to the contrary, the commissioner may issue a special permit, without a fee, to use a muzzleloader with a scope to take deer during the muzzleloader season to a person who is under age 60, who obtains the required licenses, and who has a visual impairment. The scope may not have magnification capabilities.
 
 (b) The visual impairment must be to the extent that the applicant is unable to identify targets and the rifle sights at the same time without a scope. The visual impairment and specific conditions must be established by medical evidence verified in writing by (1) a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician; (2) a licensed ophthalmologist; or (3) a licensed optometrist. The commissioner may request additional information from the physician if needed to verify the applicant's eligibility for the permit.
 
@@ -630,9 +634,13 @@ Except as provided in section 609.66, subdivision 1h , a person may not own or p
 
 (g) A permit is not required under this subdivision to use an electronic range finder according to section 97B.081, subdivision 3 , paragraph (c).
 
+### Subd. 6. Scopes ; age 60 or over .
+
+A person age 60 or over may use a muzzleloader with a scope to take deer during the muzzleloader season. The scope may have magnification capabilities.
+
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -700,9 +708,11 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person age 60 or over m
 
 (2) a firearm as described in paragraph (a), clauses (2) to (5).
 
+(c) A first violation of paragraph (a) is punishable by a warning.
+
 ### History:
 
-1986 c 386 art 2 s 9 ; 1987 c 149 art 1 s 43 ; 1993 c 269 s 11 ; 1994 c 623 art 1 s 29 ; 2008 c 368 art 2 s 42 ; 1Sp2011 c 2 art 5 s 40
+1986 c 386 art 2 s 9 ; 1987 c 149 art 1 s 43 ; 1993 c 269 s 11 ; 1994 c 623 art 1 s 29 ; 2008 c 368 art 2 s 42 ; 1Sp2011 c 2 art 5 s 40 ; 1Sp2015 c 4 art 5 s 21
 
 ## 97B.045 TRANSPORTATION OF FIREARMS.
 
@@ -800,11 +810,11 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ## 97B.063 HUNTER SATISFACTION SURVEY.
 
-The commissioner shall administer the collection of hunter information related to participation and satisfaction. This may include information on preferences, values, interests, participation rates and patterns, barriers to participation, or other factors. The data shall be collected using established social science methods.
+The commissioner shall annually administer the collection of hunter information related to participation and satisfaction. This may include information on preferences, values, interests, participation rates and patterns, barriers to participation, or other factors. The data shall be collected using established social science methods. The commissioner shall annually submit a summary of the information gathered under this section to the chairs and ranking minority members of the house of representatives and senate committees and divisions with jurisdiction over environment and natural resources no later than January 1 for the preceding fiscal year. The commissioner shall also make the summary information available on the department's Web site.
 
 ### History:
 
-2012 c 277 art 1 s 53
+2012 c 277 art 1 s 53 ; 1Sp2015 c 4 art 5 s 22
 
 ## 97B.065 HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR A CONTROLLED SUBSTANCE.
 
@@ -1030,9 +1040,17 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 (c) Except as otherwise provided by the game and fish laws, it is not a violation of this section for a person to use an electronic range finder device from one-half hour before sunrise until one-half hour after sunset while lawfully hunting wild animals.
 
+(d) It is not a violation of this section for a licensed bear hunter to cast the rays of a handheld artificial light to track or retrieve a wounded or dead bear while possessing a firearm, provided that the person:
+
+(1) has the person's valid bear hunting license in possession;
+
+(2) is on foot; and
+
+(3) is following the blood trail of a bear that was shot during legal shooting hours.
+
 ### History:
 
-1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43 ; 2014 c 290 s 40
+1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43 ; 2014 c 290 s 40 ; 1Sp2015 c 4 art 5 s 23
 
 ## 97B.085 USE OF RADIOS TO TAKE ANIMALS.
 
@@ -1040,9 +1058,9 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 A person may not use radio equipment to take big game or small game.
 
-### Subd. 2. Taking unprotected wild animals; permit required.
+### Subd. 2. Taking unprotected wild animals.
 
-A person may not use radio equipment to take unprotected wild animals without a permit. The commissioner may issue a permit to take unprotected animals with radio equipment. The commissioner shall cancel the permit upon receiving a valid complaint of misconduct regarding the permittee's hunting activities.
+A person may use radio equipment to take unprotected wild animals.
 
 ### Subd. 3. Communication excepted.
 
@@ -1056,7 +1074,7 @@ This section does not prohibit the use of:
 
 ### History:
 
-1986 c 386 art 2 s 18 ; 1991 c 166 s 1 ; 1992 c 479 s 1 ; 2007 c 131 art 1 s 40 ; 2012 c 277 art 1 s 56
+1986 c 386 art 2 s 18 ; 1991 c 166 s 1 ; 1992 c 479 s 1 ; 2007 c 131 art 1 s 40 ; 2012 c 277 art 1 s 56 ; 1Sp2015 c 4 art 5 s 24
 
 ## 97B.086 POSSESSION OF NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
 
@@ -1344,9 +1362,13 @@ A resident or nonresident under the age of 18 may take a deer of either sex exce
 
 [Repealed, 2009 c 176 art 2 s 71 ]
 
+### Subd. 9. Residents age 84 or over may take deer of either sex.
+
+A resident age 84 or over may take a deer of either sex. This subdivision does not authorize the taking of an antlerless deer by another member of a party under subdivision 3.
+
 ### History:
 
-1986 c 386 art 2 s 26 ; 1987 c 35 s 1 ; 1989 c 335 art 1 s 125 ; 1991 c 259 s 23 ; 1993 c 269 s 16 ,17; 1993 c 310 s 6 ; 1994 c 465 art 3 s 67 ; 1995 c 32 s 1 ; 1997 c 226 s 32 ; 2000 c 341 s 10 ; 2000 c 473 s 11 ; 2000 c 495 s 39 ; 2002 c 351 s 17 ; 2004 c 215 s 21 ,22; 2006 c 281 art 2 s 38 ; 2007 c 131 art 1 s 42 ; 2008 c 368 art 2 s 46 -50
+1986 c 386 art 2 s 26 ; 1987 c 35 s 1 ; 1989 c 335 art 1 s 125 ; 1991 c 259 s 23 ; 1993 c 269 s 16 ,17; 1993 c 310 s 6 ; 1994 c 465 art 3 s 67 ; 1995 c 32 s 1 ; 1997 c 226 s 32 ; 2000 c 341 s 10 ; 2000 c 473 s 11 ; 2000 c 495 s 39 ; 2002 c 351 s 17 ; 2004 c 215 s 21 ,22; 2006 c 281 art 2 s 38 ; 2007 c 131 art 1 s 42 ; 2008 c 368 art 2 s 46 -50; 1Sp2015 c 4 art 5 s 25
 
 ## 97B.303 VENISON DONATIONS.
 
@@ -1934,13 +1956,13 @@ The local control program may include the offering of a bounty for the lawful ta
 
 1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51
 
-## 97B.668 CANADA GEESE CAUSING DAMAGE.
+## 97B.668 GAME BIRDS CAUSING DAMAGE.
 
-Notwithstanding sections 97B.091 and 97B.805, subdivisions 1 and 2, a person or agent of that person on lands and nonpublic waters owned or operated by the person may nonlethally scare, haze, chase, or harass Canada geese that are causing property damage from March 11 to August 31. This section does not apply to public waters as defined under section 103G.005, subdivision 15 , or geese on nests unless a permit is obtained under section 97A.401 .
+Notwithstanding sections 97B.091 and 97B.805, subdivisions 1 and 2, a person or agent of that person on lands and nonpublic waters owned or operated by the person may nonlethally scare, haze, chase, or harass game birds that are causing property damage or to protect a disease risk at any time or place that a hunting season for the game birds is not open. This section does not apply to public waters as defined under section 103G.005, subdivision 15 . This section does not apply to migratory waterfowl on nests and other federally protected game birds on nests, except ducks and geese on nests when a permit is obtained under section 97A.401 .
 
 ### History:
 
-2014 c 290 s 52
+2014 c 290 s 52 ; 1Sp2015 c 4 art 4 s 70
 
 ## 97B.671 PREDATOR CONTROL PROGRAM.
 
@@ -2081,6 +2103,16 @@ The commissioner may establish a method, including a drawing, to impartially sel
 ### History:
 
 1986 c 386 art 2 s 61 ; 1991 c 254 art 2 s 35 ; 1993 c 231 s 43 ; 1996 c 364 s 6 ; 1997 c 216 s 86 ; 1Sp2001 c 2 s 118 ; 2004 c 215 s 26 ; 2004 c 255 s 38 ; 2008 c 368 art 2 s 58
+
+## 97B.722 POSSESSION OF FIREARMS; HUNTING TURKEY.
+
+(a) While afield hunting turkeys, licensees may not have in possession or control any firearm or bow and arrow except those defined as legal for taking turkeys in rules adopted by the commissioner.
+
+(b) Paragraph (a) does not apply to a person carrying a handgun in compliance with section 624.714 .
+
+### History:
+
+1Sp2015 c 4 art 5 s 26
 
 ## 97B.723 COMMISSIONER MAY LIMIT NUMBER OF TURKEY HUNTERS.
 
@@ -2267,6 +2299,14 @@ Applicants for a raw fur dealer's license must, at the time of application for t
 97B.921 [Repealed, 2014 c 290 s 70 ]
 
 97B.925 [Repealed, 2014 c 290 s 70 ]
+
+## 97B.9251 BEAVER SEASON.
+
+The commissioner may establish open seasons and restrictions for taking beaver from 9:00 a.m. on the Saturday nearest October 26 in the North Zone and from 9:00 a.m. on the Saturday nearest October 30 in the South Zone. The seasons shall be open until May 15.
+
+### History:
+
+1Sp2015 c 4 art 5 s 27
 
 ## 97B.926 PINE MARTEN AND FISHER ZONE.
 
