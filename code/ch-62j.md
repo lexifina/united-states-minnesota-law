@@ -1318,7 +1318,7 @@ All financial data collected by the Emergency Medical Services Regulatory Board 
 
 ### Subdivision 1. Implementation.
 
-By January 1, 2015, all hospitals and health care providers must have in place an interoperable electronic health records system within their hospital system or clinical practice setting. The commissioner of health, in consultation with the e-Health Advisory Committee, shall develop a statewide plan to meet this goal, including uniform standards to be used for the interoperable system for sharing and synchronizing patient data across systems. The standards must be compatible with federal efforts. The uniform standards must be developed by January 1, 2009, and updated on an ongoing basis. The commissioner shall include an update on standards development as part of an annual report to the legislature.
+By January 1, 2015, all hospitals and health care providers, as defined in section 62J.03, subdivision 8 , must have in place an interoperable electronic health records system within their hospital system or clinical practice setting. The commissioner of health, in consultation with the e-Health Advisory Committee, shall develop a statewide plan to meet this goal, including uniform standards to be used for the interoperable system for sharing and synchronizing patient data across systems. The standards must be compatible with federal efforts. The uniform standards must be developed by January 1, 2009, and updated on an ongoing basis. The commissioner shall include an update on standards development as part of an annual report to the legislature. Individual health care providers in private practice with no other providers and health care providers that do not accept reimbursement from a group purchaser, as defined in section 62J.03, subdivision 6 , are excluded from the requirements of this section.
 
 ### Subd. 1a. Definitions.
 
@@ -1358,7 +1358,7 @@ By January 1, 2015, all hospitals and health care providers must have in place a
 
 (c) The commissioner shall prepare and issue an annual report not later than January 30 of each year outlining progress to date in implementing a statewide health information infrastructure and recommending action on policy and necessary resources to continue the promotion of adoption and effective use of health information technology.
 
-(d) This subdivision expires June 30, 2015.
+(d) This subdivision expires June 30, 2021.
 
 ### Subd. 3. Interoperable electronic health record requirements.
 
@@ -1408,7 +1408,7 @@ To meet the requirements of subdivision 1, hospitals and health care providers m
 
 (1) demonstrating Minnesota's progress on goals established by the Office of the National Coordinator to accelerate the adoption and effective use of health information technology established under the HITECH Act;
 
-(2) assisting the Center for Medicare and Medicaid Services and the Department of Human Services in determining eligibility of health care professionals and hospitals to receive federal incentives for the adoption and effective use of health information technology under the HITECH Act or other federal incentive programs;
+(2) assisting the Centers for Medicare and Medicaid Services and the Department of Human Services in determining eligibility of health care professionals and hospitals to receive federal incentives for the adoption and effective use of health information technology under the HITECH Act or other federal incentive programs;
 
 (3) assisting the Office of the National Coordinator in completing required assessments of the impact of the implementation and effective use of health information technology in achieving goals identified in the national strategic plan, and completing studies required by the HITECH Act;
 
@@ -1538,7 +1538,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -1764,21 +1764,21 @@ For the purposes of this section, the following terms have the meanings given.
 
 The following definitions apply to sections 62J.498 to 62J.4982 :
 
-(a) "Clinical transaction" means any meaningful use transaction that is not covered by section 62J.536 .
+(a) "Clinical data repository" means a real time database that consolidates data from a variety of clinical sources to present a unified view of a single patient and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j). This does not include clinical data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
 
-(b) "Commissioner" means the commissioner of health.
+(b) "Clinical transaction" means any meaningful use transaction or other health information exchange transaction that is not covered by section 62J.536 .
 
-(c) "Direct health information exchange" means the electronic transmission of health-related information through a direct connection between the electronic health record systems of health care providers without the use of a health data intermediary.
+(c) "Commissioner" means the commissioner of health.
 
 (d) "Health care provider" or "provider" means a health care provider or provider as defined in section 62J.03, subdivision 8 .
 
-(e) "Health data intermediary" means an entity that provides the infrastructure to connect computer systems or other electronic devices used by health care providers, laboratories, pharmacies, health plans, third-party administrators, or pharmacy benefit managers to facilitate the secure transmission of health information, including pharmaceutical electronic data intermediaries as defined in section 62J.495 . This does not include health care providers engaged in direct health information exchange.
+(e) "Health data intermediary" means an entity that provides the technical capabilities or related products and services to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291 , subdivision 2, paragraph (j). This includes but is not limited to: health information service providers (HISP), electronic health record vendors, and pharmaceutical electronic data intermediaries as defined in section 62J.495 .
 
 (f) "Health information exchange" means the electronic transmission of health-related information between organizations according to nationally recognized standards.
 
-(g) "Health information exchange service provider" means a health data intermediary or health information organization that has been issued a certificate of authority by the commissioner under section 62J.4981 .
+(g) "Health information exchange service provider" means a health data intermediary or health information organization.
 
-(h) "Health information organization" means an organization that oversees, governs, and facilitates the exchange of health-related information among organizations according to nationally recognized standards.
+(h) "Health information organization" means an organization that oversees, governs, and facilitates health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j), to improve coordination of patient care and the efficiency of health care delivery.
 
 (i) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act as defined in section 62J.495 .
 
@@ -1788,13 +1788,15 @@ The following definitions apply to sections 62J.498 to 62J.4982 :
 
 (2) a participating entity providing administrative, financial, or management services to the health information organization, if the total payment for all services provided by the participating entity exceeds three percent of the gross revenue of the health information organization; and
 
-(3) a participating entity that nominates or appoints 30 percent or more of the board of directors of the health information organization.
+(3) a participating entity that nominates or appoints 30 percent or more of the board of directors or equivalent governing body of the health information organization.
 
-(k) "Meaningful use" means use of certified electronic health record technology that includes e-prescribing, and is connected in a manner that provides for the electronic exchange of health information and used for the submission of clinical quality measures as established by the Center for Medicare and Medicaid Services and the Minnesota Department of Human Services pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+(k) "Master patient index" means an electronic database that holds unique identifiers of patients registered at a care facility and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2, paragraph (j). This does not include data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
 
-(l) "Meaningful use transaction" means an electronic transaction that a health care provider must exchange to receive Medicare or Medicaid incentives or avoid Medicare penalties pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+(l) "Meaningful use" means use of certified electronic health record technology to improve quality, safety, and efficiency and reduce health disparities; engage patients and families; improve care coordination and population and public health; and maintain privacy and security of patient health information as established by the Centers for Medicare and Medicaid Services and the Minnesota Department of Human Services pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
 
-(m) "Participating entity" means any of the following persons, health care providers, companies, or other organizations with which a health information organization or health data intermediary has contracts or other agreements for the provision of health information exchange service providers:
+(m) "Meaningful use transaction" means an electronic transaction that a health care provider must exchange to receive Medicare or Medicaid incentives or avoid Medicare penalties pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+
+(n) "Participating entity" means any of the following persons, health care providers, companies, or other organizations with which a health information organization or health data intermediary has contracts or other agreements for the provision of health information exchange services:
 
 (1) a health care facility licensed under sections 144.50 to 144.56 , a nursing home licensed under sections 144A.02 to 144A.10 , and any other health care facility otherwise licensed under the laws of this state or registered with the commissioner;
 
@@ -1806,17 +1808,11 @@ The following definitions apply to sections 62J.498 to 62J.4982 :
 
 (5) a state agency as defined in section 13.02, subdivision 17 .
 
-(n) "Reciprocal agreement" means an arrangement in which two or more health information exchange service providers agree to share in-kind services and resources to allow for the pass-through of meaningful use transactions.
+(o) "Reciprocal agreement" means an arrangement in which two or more health information exchange service providers agree to share in-kind services and resources to allow for the pass-through of clinical transactions.
 
-(o) "State-certified health data intermediary" means a health data intermediary that:
+(p) "State-certified health data intermediary" means a health data intermediary that has been issued a certificate of authority to operate in Minnesota.
 
-(1) provides a subset of the meaningful use transaction capabilities necessary for hospitals and providers to achieve meaningful use of electronic health records;
-
-(2) is not exclusively engaged in the exchange of meaningful use transactions covered by section 62J.536 ; and
-
-(3) has been issued a certificate of authority to operate in Minnesota.
-
-(p) "State-certified health information organization" means a nonprofit health information organization that provides transaction capabilities necessary to fully support clinical transactions required for meaningful use of electronic health records that has been issued a certificate of authority to operate in Minnesota.
+(q) "State-certified health information organization" means a health information organization that has been issued a certificate of authority to operate in Minnesota.
 
 ### Subd. 2. Health information exchange oversight.
 
@@ -1844,11 +1840,9 @@ The following definitions apply to sections 62J.498 to 62J.4982 :
 
 (b) As part of the application review process for certification under paragraph (a), prior to issuing a certificate of authority, the commissioner shall:
 
-(1) hold public hearings that provide an adequate opportunity for participating entities and consumers to provide feedback and recommendations on the application under consideration. The commissioner shall make all portions of the application classified as public data available to the public at least ten days in advance of the hearing. The applicant shall participate in the hearing by presenting an overview of their application and responding to questions from interested parties;
+(1) make all portions of the application classified as public data available to the public for at least ten days while an application is under consideration. At the request of the commissioner, the applicant shall participate in a public hearing by presenting an overview of their application and responding to questions from interested parties; and
 
-(2) make available all feedback and recommendations gathered at the hearing available to the public prior to issuing a certificate of authority; and
-
-(3) consult with hospitals, physicians, and other professionals eligible to receive meaningful use incentive payments or subject to penalties as established in the HITECH Act, and their respective statewide associations, prior to issuing a certificate of authority.
+(2) consult with hospitals, physicians, and other providers prior to issuing a certificate of authority.
 
 (c) When the commissioner is actively considering a suspension or revocation of a certificate of authority as described in section 62J.4982, subdivision 3 , all investigatory data that are collected, created, or maintained related to the suspension or revocation are classified as confidential data on individuals and as protected nonpublic data in the case of data not on individuals.
 
@@ -1858,53 +1852,49 @@ The following definitions apply to sections 62J.498 to 62J.4982 :
 
 ### History:
 
-2010 c 336 s 6
+2010 c 336 s 6 ; 2015 c 71 art 8 s 2
 
 ## 62J.4981 CERTIFICATE OF AUTHORITY TO PROVIDE HEALTH INFORMATION EXCHANGE SERVICES.
 
 ### Subdivision 1. Authority to require organizations to apply.
 
-The commissioner shall require an entity providing health information exchange services to apply for a certificate of authority under this section. An applicant may continue to operate until the commissioner acts on the application. If the application is denied, the applicant is considered a health information organization whose certificate of authority has been revoked under section 62J.4982, subdivision 2 , paragraph (d).
+The commissioner shall require a health data intermediary or a health information organization to apply for a certificate of authority under this section. An applicant may continue to operate until the commissioner acts on the application. If the application is denied, the applicant is considered a health information exchange service provider whose certificate of authority has been revoked under section 62J.4982, subdivision 2 , paragraph (d).
 
 ### Subd. 2. Certificate of authority for health data intermediaries.
 
-(a) A health data intermediary that provides health information exchange services for the transmission of one or more clinical transactions necessary for hospitals, providers, or eligible professionals to achieve meaningful use must be registered with the state and comply with requirements established in this section.
+(a) A health data intermediary must be certified by the state and comply with requirements established in this section.
 
 (b) Notwithstanding any law to the contrary, any corporation organized to do so may apply to the commissioner for a certificate of authority to establish and operate as a health data intermediary in compliance with this section. No person shall establish or operate a health data intermediary in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health data intermediary contract unless the organization has a certificate of authority or has an application under active consideration under this section.
 
 (c) In issuing the certificate of authority, the commissioner shall determine whether the applicant for the certificate of authority has demonstrated that the applicant meets the following minimum criteria:
 
-(1) interoperate with at least one state-certified health information organization;
+(1) hold reciprocal agreements with at least one state-certified health information organization to access patient data, and for the transmission and receipt of clinical transactions. Reciprocal agreements must meet the requirements established in subdivision 5; and
 
-(2) provide an option for Minnesota entities to connect to their services through at least one state-certified health information organization;
-
-(3) have a record locator service as defined in section 144.291, subdivision 2 , paragraph (i), that is compliant with the requirements of section 144.293, subdivision 8 , when conducting meaningful use transactions; and
-
-(4) hold reciprocal agreements with at least one state-certified health information organization to enable access to record locator services to find patient data, and for the transmission and receipt of meaningful use transactions consistent with the format and content required by national standards established by Centers for Medicare and Medicaid Services. Reciprocal agreements must meet the requirements established in subdivision 5.
+(2) participate in statewide shared health information exchange services as defined by the commissioner to support interoperability between state-certified health information organizations and state-certified health data intermediaries.
 
 ### Subd. 3. Certificate of authority for health information organizations.
 
-(a) A health information organization that provides all electronic capabilities for the transmission of clinical transactions necessary for meaningful use of electronic health records must obtain a certificate of authority from the commissioner and demonstrate compliance with the criteria in paragraph (c).
+(a) A health information organization must obtain a certificate of authority from the commissioner and demonstrate compliance with the criteria in paragraph (c).
 
-(b) Notwithstanding any law to the contrary, a nonprofit corporation organized to do so may apply for a certificate of authority to establish and operate a health information organization under this section. No person shall establish or operate a health information organization in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health information organization or health information contract unless the organization has a certificate of authority under this section.
+(b) Notwithstanding any law to the contrary, an organization may apply for a certificate of authority to establish and operate a health information organization under this section. No person shall establish or operate a health information organization in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health information organization or health information contract unless the organization has a certificate of authority under this section.
 
 (c) In issuing the certificate of authority, the commissioner shall determine whether the applicant for the certificate of authority has demonstrated that the applicant meets the following minimum criteria:
 
-(1) the entity is a legally established, nonprofit organization;
+(1) the entity is a legally established organization;
 
 (2) appropriate insurance, including liability insurance, for the operation of the health information organization is in place and sufficient to protect the interest of the public and participating entities;
 
-(3) strategic and operational plans clearly address how the organization will expand technical capacity of the health information organization to support providers in achieving meaningful use of electronic health records over time;
+(3) strategic and operational plans address governance, technical infrastructure, legal and policy issues, finance, and business operations in regard to how the organization will expand to support providers in achieving health information exchange goals over time;
 
-(4) the entity addresses the parameters to be used with participating entities and other health information organizations for meaningful use transactions, compliance with Minnesota law, and interstate health information exchange in trust agreements;
+(4) the entity addresses the parameters to be used with participating entities and other health information exchange service providers for clinical transactions, compliance with Minnesota law, and interstate health information exchange trust agreements;
 
-(5) the entity's board of directors is composed of members that broadly represent the health information organization's participating entities and consumers;
+(5) the entity's board of directors or equivalent governing body is composed of members that broadly represent the health information organization's participating entities and consumers;
 
-(6) the entity maintains a professional staff responsible to the board of directors with the capacity to ensure accountability to the organization's mission;
+(6) the entity maintains a professional staff responsible to the board of directors or equivalent governing body with the capacity to ensure accountability to the organization's mission;
 
-(7) the organization is compliant with criteria established under the Health Information Exchange Accreditation Program of the Electronic Healthcare Network Accreditation Commission (EHNAC) or equivalent criteria established by the commissioner;
+(7) the organization is compliant with national certification and accreditation programs designated by the commissioner;
 
-(8) the entity maintains a record locator service as defined in section 144.291 , subdivision 2, paragraph (i), that is compliant with the requirements of section 144.293 , subdivision 8, when conducting meaningful use transactions;
+(8) the entity maintains the capability to query for patient information based on national standards. The query capability may utilize a master patient index, clinical data repository, or record locator service as defined in section 144.291 , subdivision 2, paragraph (i). The entity must be compliant with the requirements of section 144.293 , subdivision 8, when conducting clinical transactions;
 
 (9) the organization demonstrates interoperability with all other state-certified health information organizations using nationally recognized standards;
 
@@ -1914,85 +1904,67 @@ The commissioner shall require an entity providing health information exchange s
 
 (d) Health information organizations that have obtained a certificate of authority must:
 
-(1) meet the requirements established for connecting to the Nationwide Health Information Network (NHIN) within the federally mandated timeline or within a time frame established by the commissioner and published in the State Register. If the state timeline for implementation varies from the federal timeline, the State Register notice shall include an explanation for the variation;
+(1) meet the requirements established for connecting to the National eHealth Exchange;
 
 (2) annually submit strategic and operational plans for review by the commissioner that address:
 
-(i) increasing adoption rates to include a sufficient number of participating entities to achieve financial sustainability; and
+(i) progress in achieving objectives included in previously submitted strategic and operational plans across the following domains: business and technical operations, technical infrastructure, legal and policy issues, finance, and organizational governance;
 
-(ii) progress in achieving objectives included in previously submitted strategic and operational plans across the following domains: business and technical operations, technical infrastructure, legal and policy issues, finance, and organizational governance;
+(ii) plans for ensuring the necessary capacity to support clinical transactions;
 
-(3) develop and maintain a business plan that addresses:
+(iii) approach for attaining financial sustainability, including public and private financing strategies, and rate structures;
 
-(i) plans for ensuring the necessary capacity to support meaningful use transactions;
+(iv) rates of adoption, utilization, and transaction volume, and mechanisms to support health information exchange; and
 
-(ii) approach for attaining financial sustainability, including public and private financing strategies, and rate structures;
+(v) an explanation of methods employed to address the needs of community clinics, critical access hospitals, and free clinics in accessing health information exchange services;
 
-(iii) rates of adoption, utilization, and transaction volume, and mechanisms to support health information exchange; and
+(3) enter into reciprocal agreements with all other state-certified health information organizations and state-certified health data intermediaries to enable access to patient data, and for the transmission and receipt of clinical transactions. Reciprocal agreements must meet the requirements in subdivision 5;
 
-(iv) an explanation of methods employed to address the needs of community clinics, critical access hospitals, and free clinics in accessing health information exchange services;
+(4) participate in statewide shared health information exchange services as defined by the commissioner to support interoperability between state-certified health information organizations and state-certified health data intermediaries; and
 
-(4) annually submit a rate plan to the commissioner outlining fee structures for health information exchange services for approval by the commissioner. The commissioner shall approve the rate plan if it:
-
-(i) distributes costs equitably among users of health information services;
-
-(ii) provides predictable costs for participating entities;
-
-(iii) covers all costs associated with conducting the full range of meaningful use clinical transactions, including access to health information retrieved through other state-certified health information exchange service providers; and
-
-(iv) provides for a predictable revenue stream for the health information organization and generates sufficient resources to maintain operating costs and develop technical infrastructure necessary to serve the public interest;
-
-(5) enter into reciprocal agreements with all other state-certified health information organizations to enable access to record locator services to find patient data, and transmission and receipt of meaningful use transactions consistent with the format and content required by national standards established by Centers for Medicare and Medicaid Services. Reciprocal agreements must meet the requirements in subdivision 5; and
-
-(6) comply with additional requirements for the certification or recertification of health information organizations that may be established by the commissioner.
+(5) comply with additional requirements for the certification or recertification of health information organizations that may be established by the commissioner.
 
 ### Subd. 4. Application for certificate of authority for health information exchange service providers.
 
-(a) Each application for a certificate of authority shall be in a form prescribed by the commissioner and verified by an officer or authorized representative of the applicant. Each application shall include the following:
+(a) Each application for a certificate of authority shall be in a form prescribed by the commissioner and verified by an officer or authorized representative of the applicant. Each application shall include the following in addition to information described in the criteria in subdivisions 2 and 3:
 
-(1) a copy of the basic organizational document, if any, of the applicant and of each major participating entity, such as the articles of incorporation, or other applicable documents, and all amendments to it;
+(1) for health information organizations only, a copy of the basic organizational document, if any, of the applicant and of each major participating entity, such as the articles of incorporation, or other applicable documents, and all amendments to it;
 
-(2) a list of the names, addresses, and official positions of the following:
+(2) for health information organizations only, a list of the names, addresses, and official positions of the following:
 
-(i) all members of the board of directors, and the principal officers and, if applicable, shareholders of the applicant organization; and
+(i) all members of the board of directors or equivalent governing body, and the principal officers and, if applicable, shareholders of the applicant organization; and
 
-(ii) all members of the board of directors, and the principal officers of each major participating entity and, if applicable, each shareholder beneficially owning more than ten percent of any voting stock of the major participating entity;
+(ii) all members of the board of directors or equivalent governing body, and the principal officers of each major participating entity and, if applicable, each shareholder beneficially owning more than ten percent of any voting stock of the major participating entity;
 
-(3) the name and address of each participating entity and the agreed-upon duration of each contract or agreement if applicable;
+(3) for health information organizations only, the name and address of each participating entity and the agreed-upon duration of each contract or agreement if applicable;
 
-(4) a copy of each standard agreement or contract intended to bind the participating entities and the health information organization. Contractual provisions shall be consistent with the purposes of this section, in regard to the services to be performed under the standard agreement or contract, the manner in which payment for services is determined, the nature and extent of responsibilities to be retained by the health information organization, and contractual termination provisions;
+(4) a copy of each standard agreement or contract intended to bind the participating entities and the health information exchange service provider. Contractual provisions shall be consistent with the purposes of this section, in regard to the services to be performed under the standard agreement or contract, the manner in which payment for services is determined, the nature and extent of responsibilities to be retained by the health information organization, and contractual termination provisions;
 
-(5) a copy of each contract intended to bind major participating entities and the health information organization. Contract information filed with the commissioner under this section shall be nonpublic as defined in section 13.02, subdivision 9 ;
+(5) a statement generally describing the health information exchange service provider, its health information exchange contracts, facilities, and personnel, including a statement describing the manner in which the applicant proposes to provide participants with comprehensive health information exchange services;
 
-(6) a statement generally describing the health information organization, its health information exchange contracts, facilities, and personnel, including a statement describing the manner in which the applicant proposes to provide participants with comprehensive health information exchange services;
+(6) a statement reasonably describing the geographic area or areas to be served and the type or types of participants to be served;
 
-(7) financial statements showing the applicant's assets, liabilities, and sources of financial support, including a copy of the applicant's most recent certified financial statement;
+(7) a description of the complaint procedures to be used as required under this section;
 
-(8) strategic and operational plans that specifically address how the organization will expand technical capacity of the health information organization to support providers in achieving meaningful use of electronic health records over time, a description of the proposed method of marketing the services, a schedule of proposed charges, and a financial plan that includes a three-year projection of the expenses and income and other sources of future capital;
+(8) a description of the mechanism by which participating entities will have an opportunity to participate in matters of policy and operation;
 
-(9) a statement reasonably describing the geographic area or areas to be served and the type or types of participants to be served;
+(9) a copy of any pertinent agreements between the health information organization and insurers, including liability insurers, demonstrating coverage is in place;
 
-(10) a description of the complaint procedures to be used as required under this section;
+(10) a copy of the conflict of interest policy that applies to all members of the board of directors or equivalent governing body and the principal officers of the health information organization; and
 
-(11) a description of the mechanism by which participating entities will have an opportunity to participate in matters of policy and operation;
+(11) other information as the commissioner may reasonably require to be provided.
 
-(12) a copy of any pertinent agreements between the health information organization and insurers, including liability insurers, demonstrating coverage is in place;
-
-(13) a copy of the conflict of interest policy that applies to all members of the board of directors and the principal officers of the health information organization; and
-
-(14) other information as the commissioner may reasonably require to be provided.
-
-(b) Within 30 days after the receipt of the application for a certificate of authority, the commissioner shall determine whether or not the application submitted meets the requirements for completion in paragraph (a), and notify the applicant of any further information required for the application to be processed.
+(b) Within 45 days after the receipt of the application for a certificate of authority, the commissioner shall determine whether or not the application submitted meets the requirements for completion in paragraph (a), and notify the applicant of any further information required for the application to be processed.
 
 (c) Within 90 days after the receipt of a complete application for a certificate of authority, the commissioner shall issue a certificate of authority to the applicant if the commissioner determines that the applicant meets the minimum criteria requirements of subdivision 2 for health data intermediaries or subdivision 3 for health information organizations. If the commissioner determines that the applicant is not qualified, the commissioner shall notify the applicant and specify the reasons for disqualification.
 
-(d) Upon being granted a certificate of authority to operate as a health information organization, the organization must operate in compliance with the provisions of this section. Noncompliance may result in the imposition of a fine or the suspension or revocation of the certificate of authority according to section 62J.4982 .
+(d) Upon being granted a certificate of authority to operate as a state-certified health information organization or state-certified health data intermediary, the organization must operate in compliance with the provisions of this section. Noncompliance may result in the imposition of a fine or the suspension or revocation of the certificate of authority according to section 62J.4982 .
 
 ### Subd. 5. Reciprocal agreements between health information exchange entities.
 
 (a) Reciprocal agreements between two health information organizations or between a health information organization and a health data intermediary must include a fair and equitable model for charges between the entities that:
 
-(1) does not impede the secure transmission of transactions necessary to achieve meaningful use;
+(1) does not impede the secure transmission of clinical transactions;
 
 (2) does not charge a fee for the exchange of meaningful use transactions transmitted according to nationally recognized standards where no additional value-added service is rendered to the sending or receiving health information organization or health data intermediary either directly or on behalf of the client;
 
@@ -2004,17 +1976,15 @@ The commissioner shall require an entity providing health information exchange s
 
 (c) Reciprocal agreements are subject to review and approval by the commissioner.
 
-(d) Nothing in this section precludes a state-certified health information organization or state-certified health data intermediary from entering into contractual agreements for the provision of value-added services beyond meaningful use.
+(d) Nothing in this section precludes a state-certified health information organization or state-certified health data intermediary from entering into contractual agreements for the provision of value-added services beyond meaningful use transactions.
 
-(e) The commissioner of human services or health, when providing access to data or services through a certified health information organization, must offer the same data or services directly through any certified health information organization at the same pricing, if the health information organization pays for all connection costs to the state data or service. For all external connectivity to the respective agencies through existing or future information exchange implementations, the respective agency shall establish the required connectivity methods as well as protocol standards to be utilized.
+### Subd. 6.
 
-### Subd. 6. State participation in health information exchange.
-
-A state agency that connects to a health information exchange service provider for the purpose of exchanging meaningful use transactions must ensure that the contracted health information exchange service provider has reciprocal agreements in place as required by this section. The reciprocal agreements must provide equal access to information supplied by the agency as necessary for meaningful use by the participating entities of the other health information service providers.
+[Repealed by amendment, 2015 c 71 art 8 s 3 ]
 
 ### History:
 
-2010 c 336 s 7
+2010 c 336 s 7 ; 2015 c 71 art 8 s 3
 
 ## 62J.4982 ENFORCEMENT AUTHORITY; COMPLIANCE.
 
@@ -2102,29 +2072,27 @@ The commissioner shall give reasonable notice in writing to the health informati
 
 ### Subd. 4. Coordination.
 
-(a) The commissioner shall, to the extent possible, seek the advice of the Minnesota e-Health Advisory Committee, in the review and update of criteria for the certification and recertification of health information exchange service providers when implementing sections 62J.498 to 62J.4982 .
-
-(b) By January 1, 2011, the commissioner shall report to the governor and the chairs of the senate and house of representatives committees having jurisdiction over health information policy issues on the status of health information exchange in Minnesota, and provide recommendations on further action necessary to facilitate the secure electronic movement of health information among health providers that will enable Minnesota providers and hospitals to meet meaningful use exchange requirements.
+The commissioner shall, to the extent possible, seek the advice of the Minnesota e-Health Advisory Committee, in the review and update of criteria for the certification and recertification of health information exchange service providers when implementing sections 62J.498 to 62J.4982 .
 
 ### Subd. 5. Fees and monetary penalties.
 
 (a) The commissioner shall assess fees on every health information exchange service provider subject to sections 62J.4981 and 62J.4982 as follows:
 
-(1) filing an application for certificate of authority to operate as a health information organization, $10,500;
+(1) filing an application for certificate of authority to operate as a health information organization, $7,000;
 
 (2) filing an application for certificate of authority to operate as a health data intermediary, $7,000;
 
-(3) annual health information organization certificate fee, $14,000;
+(3) annual health information organization certificate fee, $7,000; and
 
-(4) annual health data intermediary certificate fee, $7,000; and
+(4) annual health data intermediary certificate fee, $7,000.
 
-(5) fees for other filings, as specified by rule.
+(b) Fees collected under this section shall be deposited in the state treasury and credited to the state government special revenue fund.
 
-(b) Administrative monetary penalties imposed under this subdivision shall be credited to an account in the special revenue fund and are appropriated to the commissioner for the purposes of sections 62J.498 to 62J.4982 .
+(c) Administrative monetary penalties imposed under this subdivision shall be credited to an account in the special revenue fund and are appropriated to the commissioner for the purposes of sections 62J.498 to 62J.4982 .
 
 ### History:
 
-2010 c 336 s 8
+2010 c 336 s 8 ; 2015 c 71 art 8 s 4 ,5
 
 ## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT
 
@@ -2944,21 +2912,19 @@ Public program revenue for the distribution formula includes revenue from medica
 
 (b) For funds distributed in fiscal years 2014 and 2015, the distribution formula shall include a supplemental public program volume factor, which is determined by providing a supplemental payment to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. The supplemental public program volume factor shall be equal to ten percent of each training site's grant for funds distributed in fiscal year 2014 and for funds distributed in fiscal year 2015. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment. For fiscal year 2016 and beyond, the distribution of funds shall be based solely on the public program volume factor as described in paragraph (a).
 
-(c) Of available medical education funds, $1,000,000 shall be distributed each year for grants to family medicine residency programs located outside the seven-county metropolitan area, as defined in section 473.121, subdivision 4 , focused on eduction and training of family medicine physicians to serve communities outside the metropolitan area. To be eligible for a grant under this paragraph, a family medicine residency program must demonstrate that over the most recent three calendar years, at least 25 percent of its residents practice in Minnesota communities outside the metropolitan area. Grant funds must be allocated proportionally based on the number of residents per eligible residency program.
+(c) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
 
-(d) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
-
-(e) Funds shall be distributed to the sponsoring institutions indicating the amount to be distributed to each of the sponsor's clinical medical education programs based on the criteria in this subdivision and in accordance with the commissioner's approval letter. Each clinical medical education program must distribute funds allocated under paragraphs (a) and (b) to the training sites as specified in the commissioner's approval letter. Sponsoring institutions, which are accredited through an organization recognized by the Department of Education or the Centers for Medicare and Medicaid Services, may contract directly with training sites to provide clinical training. To ensure the quality of clinical training, those accredited sponsoring institutions must:
+(d) Funds shall be distributed to the sponsoring institutions indicating the amount to be distributed to each of the sponsor's clinical medical education programs based on the criteria in this subdivision and in accordance with the commissioner's approval letter. Each clinical medical education program must distribute funds allocated under paragraphs (a) and (b) to the training sites as specified in the commissioner's approval letter. Sponsoring institutions, which are accredited through an organization recognized by the Department of Education or the Centers for Medicare and Medicaid Services, may contract directly with training sites to provide clinical training. To ensure the quality of clinical training, those accredited sponsoring institutions must:
 
 (1) develop contracts specifying the terms, expectations, and outcomes of the clinical training conducted at sites; and
 
 (2) take necessary action if the contract requirements are not met. Action may include the withholding of payments under this section or the removal of students from the site.
 
-(f) Use of funds is limited to expenses related to clinical training program costs for eligible programs.
+(e) Use of funds is limited to expenses related to clinical training program costs for eligible programs.
 
-(g) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
+(f) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
 
-(h) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
+(g) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
 
 ### Subd. 4a. Alternative distribution.
 
@@ -3042,7 +3008,7 @@ The commissioner may review provider groups included in the definition of a clin
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6
 
 62J.693 [Repealed, 2013 c 108 art 12 s 109 ]
 
