@@ -1,0 +1,22 @@
+# 319.300. Reports to police.
+
+Each licensee shall immediately report to the police department the license number and make of the motor vehicle parking in the lot for a period longer than forty-eight (48) hours after the termination of
+MINNEAPOLIS CODE
+
+the parking agreement. No vehicle shall be reported more than once on any consecutive stay. Every licensee shall notify the police department within twenty-four (24) hours of any claim made by reason of any loss or theft occurring upon the licensed premises. (82-Or-162, § 2, 8-13-82)
+
+**319.310. Prohibited acts.** (a) The licensee of a parking lot shall not permit the repairing except in an emergency, dismantling or wrecking of any motor vehicle or the storage of any junk motor vehicle on the parking lot.
+
+(b) No person shall charge, or offer to charge, a fee for parking on any property other than a validly licensed commercial parking lot.
+
+(c) No licensee of a parking lot, nor an agent or employee of a licensee, shall encourage, knowingly allow or knowingly permit the possession or consumption of intoxicating liquor or 3.2 percent malt liquor, as defined by Minnesota Statutes, Section 340A.101, by any person on the licensed premises except where such possession or consumption has been expressly permitted by license or permit granted under Title 13 or Title 14. This prohibition shall not apply to Class A commercial parking lots located within the area commencing at the centerline of 4th Avenue South and 6th Street South in a southeasterly direction to the centerline of 13th Avenue South; thence northeasterly along the centerline of 13th Avenue South and 6th Street South to the centerline of West River Parkway; thence northwesterly along the centerline of West River Parkway and 13th Avenue South to the centerline of 12th Avenue South; thence southwesterly along the centerline of 12th Avenue South and West River Parkway to the centerline of Washington Avenue South; thence northwesterly along the centerline of Washington Avenue South and 12th Avenue South to the centerline of 5th Avenue South; thence southwesterly along the centerline of 5th Avenue South and Washington Avenue South to the centerline of 3rd Street South; thence northwesterly along the centerline of 3rd Street South and 5th Avenue South to the centerline of 4th Avenue South; thence southwesterly along the centerline of 4th Avenue South and 3rd Street South to the centerline of 6th Street South. All activities shall be limited
+
+to the six (6) hours prior to event start time and three (3) hours after the termination of the event.
+
+(d) Class A commercial parking lots offering special event parking shall not permit, or provide wood burning fires of any kind. Licensees may permit patrons to prepare food on charcoal or propane grills provided that appropriate refuse containers are available and that parking lot litter control measures are enacted. (82-Or-162, § 2, 8-13-82; 82-Or-227, § 1, 11-12-82; 90-Or-029, § 1, 1-26-90; 96-Or-006, § 1, 2-23-96; 96-Or-041, § 1, 5-10-96; 2001-Or-105, § 10, 9-14-01; 2003-Or-113, § 1, 9-12-03; 2004-Or-094, § 1, 8-20-04; 2005-Or-064, § 1, 8-5-05; Ord. No. 2016-041, § 1, 5-27-16)
+
+**319.320. Extensions of time.** No extension of time to comply with any of the requirements of this chapter shall be granted except to a parking lot situated on land scheduled for development in the immediate future. In the case of a parking lot so situated, the city council may grant an extension of time only to comply with the paving requirements of section 319.120, the landscaping requirements of section 319.200, and the provision of section 319.200 regarding the placement of attendant buildings.
+
+A licensee seeking an extension of time shall do so by petition to the licensing official. When a petition has been filed, a hearing shall be scheduled before the standing committee of the city council responsible for licenses. No extension of time shall be granted unless the licensee shows that plans actually exist for the development of the property in the immediate future and that there are particular hardships and practical difficulties in the way of carrying out paving and landscaping without delay.
+
+When an extension of time is granted, it shall be in writing and shall specify the date upon which paving and landscaping improvements must be completed. No extension of time shall be granted for a period longer than twelve (12) months. (82-Or-162, § 2, 8-13-82; 84-Or-148, § 1, 8-10-84; 2001-Or-105, § 11, 9-14-01; 2013-Or-202, § 10, 12-6-13)
