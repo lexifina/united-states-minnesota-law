@@ -312,6 +312,8 @@ INDIVIDUAL MARKET REGULATION
 
 62A.661 | MS 2002 [Expired, 2002 c 378 s1]
 
+TELEMEDICINE COVERAGE
+
 62A.67 | SHORT TITLE.
 
 62A.671 | DEFINITIONS.
@@ -636,7 +638,7 @@ No policy of individual accident and sickness insurance may be delivered or issu
 
 (9) Medical benefits. If the policy contains a provision for medical expense benefits, the term "medical benefits" or similar terms as used therein includes treatments by all licensed practitioners of the healing arts unless, subject to the qualifications contained in clause (10), the policy specifically states the practitioners whose services are covered.
 
-(10) Osteopath, optometrist, chiropractor, or registered nurse services. With respect to any policy of individual accident and sickness insurance issued or entered into subsequent to August 1, 1974, notwithstanding the provisions of the policy, if it contains a provision providing for reimbursement for any service which is in the lawful scope of practice of a duly licensed osteopath, optometrist, chiropractor, or registered nurse meeting the requirements of section 62A.15, subdivision 3a , the person entitled to benefits or person performing services under the policy is entitled to reimbursement on an equal basis for the service, whether the service is performed by a physician, osteopath, optometrist, chiropractor, or registered nurse meeting the requirements of section 62A.15, subdivision 3a , licensed under the laws of this state.
+(10) Osteopathic physician, optometrist, chiropractor, or registered nurse services. With respect to any policy of individual accident and sickness insurance issued or entered into subsequent to August 1, 1974, notwithstanding the provisions of the policy, if it contains a provision providing for reimbursement for any service which is in the lawful scope of practice of a duly licensed osteopathic physician, optometrist, chiropractor, or registered nurse meeting the requirements of section 62A.15, subdivision 3a , the person entitled to benefits or person performing services under the policy is entitled to reimbursement on an equal basis for the service, whether the service is performed by a physician, osteopathic physician, optometrist, chiropractor, or registered nurse meeting the requirements of section 62A.15, subdivision 3a , licensed under the laws of this state.
 
 ### Subd. 2. Delivery of policy to nonresident.
 
@@ -644,7 +646,7 @@ If any policy is issued by an insurer domiciled in this state for delivery to a 
 
 ### History:
 
-1967 c 395 art 3 s 3 ; 1969 c 985 s 1 ; 1974 c 30 s 1 ; 1983 c 221 s 1 ; 2013 c 84 art 1 s 13
+1967 c 395 art 3 s 3 ; 1969 c 985 s 1 ; 1974 c 30 s 1 ; 1983 c 221 s 1 ; 2013 c 84 art 1 s 13 ; 2016 c 119 s 7
 
 ## 62A.04 STANDARD PROVISIONS.
 
@@ -920,9 +922,9 @@ No group or individual policy of accident and sickness insurance issued or renew
 
 For the purpose of this section, "health insurer" includes self-insured plans, group health plans (as defined in section 607(1) of the Employee Retirement Income Security Act of 1974), service benefit plans, managed care organizations, pharmacy benefit managers, or other parties that are by contract legally responsible to pay a claim for a health-care item or service for an individual receiving benefits under paragraph (b).
 
-(b) No plan offered by a health insurer issued or renewed to provide coverage to a Minnesota resident shall contain any provision denying or reducing benefits because services are rendered to a person who is eligible for or receiving medical benefits pursuant to title XIX of the Social Security Act (Medicaid) in this or any other state; chapter 256; 256B; or 256D or services pursuant to section 252.27 ; 256L.01 to 256L.10 ; 260B.331, subdivision 2 ; 260C.331, subdivision 2 ; or 393.07, subdivision 1 or 2. No health insurer providing benefits under plans covered by this section shall use eligibility for medical programs named in this section as an underwriting guideline or reason for nonacceptance of the risk.
+(b) No plan offered by a health insurer issued or renewed to provide coverage to a Minnesota resident shall contain any provision denying or reducing benefits because services are rendered to a person who is eligible for or receiving medical benefits pursuant to title XIX of the Social Security Act (Medicaid) in this or any other state; chapter 256 or 256B; or services pursuant to section 252.27 ; 256L.01 to 256L.10 ; 260B.331, subdivision 2 ; 260C.331, subdivision 2 ; or 393.07, subdivision 1 or 2. No health insurer providing benefits under plans covered by this section shall use eligibility for medical programs named in this section as an underwriting guideline or reason for nonacceptance of the risk.
 
-(c) If payment for covered expenses has been made under state medical programs for health care items or services provided to an individual, and a third party has a legal liability to make payments, the rights of payment and appeal of an adverse coverage decision for the individual, or in the case of a child their responsible relative or caretaker, will be subrogated to the state agency. The state agency may assert its rights under this section within three years of the date the service was rendered. For purposes of this section, "state agency" includes prepaid health plans under contract with the commissioner according to sections 256B.69 , 256D.03, subdivision 4 , paragraph (c), and 256L.12 ; children's mental health collaboratives under section 245.493 ; demonstration projects for persons with disabilities under section 256B.77 ; nursing homes under the alternative payment demonstration project under section 256B.434 ; and county-based purchasing entities under section 256B.692 .
+(c) If payment for covered expenses has been made under state medical programs for health care items or services provided to an individual, and a third party has a legal liability to make payments, the rights of payment and appeal of an adverse coverage decision for the individual, or in the case of a child their responsible relative or caretaker, will be subrogated to the state agency. The state agency may assert its rights under this section within three years of the date the service was rendered. For purposes of this section, "state agency" includes prepaid health plans under contract with the commissioner according to sections 256B.69 and 256L.12 ; children's mental health collaboratives under section 245.493 ; demonstration projects for persons with disabilities under section 256B.77 ; nursing homes under the alternative payment demonstration project under section 256B.434 ; and county-based purchasing entities under section 256B.692 .
 
 (d) Notwithstanding any law to the contrary, when a person covered by a plan offered by a health insurer receives medical benefits according to any statute listed in this section, payment for covered services or notice of denial for services billed by the provider must be issued directly to the provider. If a person was receiving medical benefits through the Department of Human Services at the time a service was provided, the provider must indicate this benefit coverage on any claim forms submitted by the provider to the health insurer for those services. If the commissioner of human services notifies the health insurer that the commissioner has made payments to the provider, payment for benefits or notices of denials issued by the health insurer must be issued directly to the commissioner. Submission by the department to the health insurer of the claim on a Department of Human Services claim form is proper notice and shall be considered proof of payment of the claim to the provider and supersedes any contract requirements of the health insurer relating to the form of submission. Liability to the insured for coverage is satisfied to the extent that payments for those benefits are made by the health insurer to the provider or the commissioner as required by this section.
 
@@ -934,7 +936,7 @@ For the purpose of this section, "health insurer" includes self-insured plans, g
 
 ### History:
 
-1975 c 247 s 1 ; 1979 c 174 s 1 ; 1989 c 282 art 3 s 1 ; 1990 c 426 art 2 s 2 ; 1992 c 549 art 4 s 19 ; 1Sp1993 c 1 art 5 s 1 ; 1995 c 207 art 10 s 1 ; 1997 c 225 art 2 s 62 ; 1999 c 139 art 4 s 2 ; 1999 c 245 art 4 s 1 ; 2004 c 228 art 1 s 75 ; 2006 c 282 art 17 s 1 ; 2010 c 310 art 13 s 1 ; 2015 c 71 art 11 s 1
+1975 c 247 s 1 ; 1979 c 174 s 1 ; 1989 c 282 art 3 s 1 ; 1990 c 426 art 2 s 2 ; 1992 c 549 art 4 s 19 ; 1Sp1993 c 1 art 5 s 1 ; 1995 c 207 art 10 s 1 ; 1997 c 225 art 2 s 62 ; 1999 c 139 art 4 s 2 ; 1999 c 245 art 4 s 1 ; 2004 c 228 art 1 s 75 ; 2006 c 282 art 17 s 1 ; 2010 c 310 art 13 s 1 ; 2015 c 71 art 11 s 1 ; 2016 c 158 art 2 s 7
 
 ## 62A.046 COORDINATION OF BENEFITS.
 
@@ -952,7 +954,7 @@ This section applies to an insurer, a vendor of risk management services regulat
 
 ### Subd. 4. Deductible provision.
 
-Payments made by an enrollee or by the commissioner on behalf of an enrollee in the MinnesotaCare program under sections 256L.01 to 256L.10 , or a person receiving benefits under chapter 256B or 256D, for services that are covered by the policy or plan of health insurance shall, for purposes of the deductible, be treated as if made by the insured.
+Payments made by an enrollee or by the commissioner on behalf of an enrollee in the MinnesotaCare program under sections 256L.01 to 256L.10 , or a person receiving benefits under chapter 256B, for services that are covered by the policy or plan of health insurance shall, for purposes of the deductible, be treated as if made by the insured.
 
 ### Subd. 5. Payment recovery.
 
@@ -968,7 +970,7 @@ If a health carrier is advised by a covered person that all health plans coverin
 
 ### History:
 
-1984 c 538 s 2 ; 1984 c 655 art 2 s 6 subd 1; 1987 c 370 art 2 s 1 ; 1989 c 282 art 3 s 2 ; 1990 c 404 s 1 ; 1992 c 549 art 4 s 19 ; 1995 c 207 art 10 s 2 ; 1995 c 234 art 8 s 56 ; 2005 c 164 s 29 ; 1Sp2005 c 7 s 28 ; 2006 c 280 s 46 ; 2010 c 384 s 15 ,16
+1984 c 538 s 2 ; 1984 c 655 art 2 s 6 subd 1; 1987 c 370 art 2 s 1 ; 1989 c 282 art 3 s 2 ; 1990 c 404 s 1 ; 1992 c 549 art 4 s 19 ; 1995 c 207 art 10 s 2 ; 1995 c 234 art 8 s 56 ; 2005 c 164 s 29 ; 1Sp2005 c 7 s 28 ; 2006 c 280 s 46 ; 2010 c 384 s 15 ,16; 2016 c 158 art 2 s 8
 
 ## 62A.047 CHILDREN'S HEALTH SUPERVISION SERVICES AND PRENATAL CARE SERVICES.
 
@@ -1074,7 +1076,7 @@ Nothing in sections 62A.01 , 62A.02 , 62A.03 , 62A.04 , 62A.05 , 62A.06 , 62A.07
 
 (a) A health plan may not be offered, sold, or issued to a resident of this state, or to cover a resident of this state, unless the health plan complies with subdivision 2.
 
-(b) Health plans providing benefits under health care programs administered by the commissioner of human services are not subject to the limits described in subdivision 2 but are subject to the right of subrogation provisions under section 256B.37 and the lien provisions under section 256.015 ; 256B.042 ; 256D.03, subdivision 8 ; or 256L.03, subdivision 6 .
+(b) Health plans providing benefits under health care programs administered by the commissioner of human services are not subject to the limits described in subdivision 2 but are subject to the right of subrogation provisions under section 256B.37 and the lien provisions under section 256.015 ; 256B.042 ; Minnesota Statutes 2010, 256D.03, subdivision 8 ; or 256L.03, subdivision 6 .
 
 For purposes of this section, "health plan" includes coverage that is excluded under section 62A.011 , subdivision 3, clauses (4), (6), (7), (8), (9), and (10).
 
@@ -1098,7 +1100,7 @@ No addition of, or amendment of, a subrogation, reimbursement, or similar clause
 
 ### History:
 
-1995 c 219 s 1 ; 1Sp2001 c 9 art 2 s 1 ; 2002 c 379 art 1 s 113 ; 2006 c 255 s 10 ; 2011 c 108 s 32
+1995 c 219 s 1 ; 1Sp2001 c 9 art 2 s 1 ; 2002 c 379 art 1 s 113 ; 2006 c 255 s 10 ; 2011 c 108 s 32 ; 2016 c 158 art 2 s 9
 
 ## 62A.096 NOTICE TO INSURER OF SUBROGATION CLAIM REQUIRED.
 
@@ -1568,11 +1570,13 @@ MS 2008 [Expired, 2009 c 33 s 1]
 
 ### Subd. 6. Conversion to individual policy.
 
-An individual policy or contract issued as a conversion policy prior to January 1, 2014, shall be renewable at the option of the individual as long as the individual is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual policy shall apply to the covered person's original age at entry and shall apply equally to all similar conversion policies issued by the insurer.
+(a) An individual policy or contract issued as a conversion policy prior to January 1, 2014, shall be renewable at the option of the individual as long as the individual is not covered under another qualified plan as defined in section 62E.02, subdivision 4 . Any revisions in the table of rate for the individual policy shall apply to the covered person's original age at entry and shall apply equally to all similar conversion policies issued by the insurer.
+
+(b) Notwithstanding paragraph (a), an issuer with five or fewer covered individuals that are not part of the single risk pool, as defined in section 62A.65, subdivision 3b , may nonrenew those conversion policies in accordance with this paragraph. An issuer nonrenewing coverage under this paragraph must notify the commissioner 180 days before the effective date of the nonrenewal, and must provide the commissioner with a complete list of affected policyholders and a copy of the proposed policyholder notice described in this paragraph. The issuer must provide written notice to each policyholder covered under the conversion policy at least 120 days before the effective date of the nonrenewal. This notice must include information on how to obtain individual or family health coverage and contact information for the state agencies regulating health insurance.
 
 ### History:
 
-1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22 ; 2010 c 384 s 17 ; 2013 c 84 art 1 s 19 ,20
+1974 c 101 s 2 ; 1975 c 100 s 1 -3; 1976 c 142 s 2 ,3; 1977 c 409 s 2 ; 1983 c 44 s 1 ,2; 1983 c 263 s 9 ; 1984 c 464 s 7 ; 1Sp1985 c 10 s 60 ; 1986 c 444 ; 1987 c 337 s 50 ; 1988 c 434 s 2 ; 1989 c 330 s 17 ; 1990 c 403 s 1 ; 1992 c 564 art 4 s 6 ; 2001 c 215 s 9 ; 2009 c 33 s 1 ; 2009 c 178 art 1 s 22 ; 2010 c 384 s 17 ; 2013 c 84 art 1 s 19 ,20; 2016 c 155 s 1
 
 ## 62A.18 PROHIBITION AGAINST DISABILITY OFFSETS.
 
@@ -4369,6 +4373,8 @@ NOTE: Subdivision 6 was also amended by Laws 2013, chapter 84, article 1, sectio
 62A.66 [Expired, 1992 c 549 art 5 s 21 ]
 
 62A.661 MS 2002 [Expired, 2002 c 378 s1]
+
+## TELEMEDICINE COVERAGE
 
 ## 62A.67 SHORT TITLE.
 
