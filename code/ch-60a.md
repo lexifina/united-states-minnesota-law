@@ -732,7 +732,7 @@ The commissioner may not be required to divulge any information obtained in the 
 
 ### History:
 
-1967 c 395 art 1 s 3 ; 1969 c 7 s 3 ; 1969 c 399 s 1 ; 1969 c 707 s 1 ; 1969 c 1129 art 4 s 11; 1976 c 2 s 35 ; 1977 c 305 s 17 ; 1978 c 470 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 2 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 20 ; 1986 c 444 ; 1990 c 573 s 19 ; 1991 c 325 art 10 s 2 ; 1992 c 540 art 2 s 1 ; 1992 c 564 art 1 s 14 ; 1994 c 485 s 5 ; 1995 c 214 s 2 ; 2004 c 285 art 4 s 2 ; 2004 c 290 s 21
+1967 c 395 art 1 s 3 ; 1969 c 7 s 3 ; 1969 c 399 s 1 ; 1969 c 707 s 1 ; 1969 c 1129 art 4 s 11 ; 1976 c 2 s 35 ; 1977 c 305 s 17 ; 1978 c 470 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 2 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 20 ; 1986 c 444 ; 1990 c 573 s 19 ; 1991 c 325 art 10 s 2 ; 1992 c 540 art 2 s 1 ; 1992 c 564 art 1 s 14 ; 1994 c 485 s 5 ; 1995 c 214 s 2 ; 2004 c 285 art 4 s 2 ; 2004 c 290 s 21
 
 ## 60A.031 EXAMINATIONS.
 
@@ -1494,13 +1494,7 @@ Any contract, agreement, arrangement, or transaction prohibited under sections 6
 
 ### Subd. 3. Declaratory judgment action.
 
-(a) If, prior to payment of death benefits, the insurer believes the policy was initiated by STOLI practices, the insurer may bring a declaratory judgment action seeking a court order declaring the policy void.
-
-(b) A life insurance policy owner, who believes in good faith that the insurer may challenge the policy for lack of insurable interest, may bring a declaratory judgment action seeking a court order declaring the policy valid.
-
-(c) The right of a life insurance policy owner to bring a declaratory judgment action applies only to policies issued in Minnesota prior to the effective date of the Insurable Interest Act and that have a death benefit equal to or greater than $1,000,000. Only the owner of record of a life insurance policy on May 6, 2014, may bring a declaratory judgment action under this section.
-
-[See Note.]
+If, prior to payment of death benefits, the insurer believes the policy was initiated by STOLI practices, the insurer may bring a declaratory judgment action seeking a court order declaring the policy void.
 
 ### Subd. 4. Effect on other law.
 
@@ -1517,8 +1511,6 @@ Sections 60A.078 to 60A.0789 shall not:
 ### History:
 
 2009 c 52 s 9 ; 2014 c 198 art 4 s 3
-
-NOTE: The amendment to subdivision 3 by Laws 2014, chapter 198, article 4, section 3, sunsets on December 31, 2016. Laws 2014, chapter 198, article 4, section 3, the effective date.
 
 ## CONTRACTS
 
