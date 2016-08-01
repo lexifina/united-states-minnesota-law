@@ -16,6 +16,8 @@ Section | Headnote
 
 84D.07 | REGULATED INVASIVE SPECIES.
 
+84D.075 | NONNATIVE SPECIES, AQUATIC PLANTS, AND AQUATIC MACROPHYTES; PARTS AND LIFE STAGE.
+
 84D.08 | ESCAPE OF NONNATIVE AND INVASIVE SPECIES.
 
 84D.09 | AQUATIC MACROPHYTES.
@@ -50,7 +52,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 ### Subd. 2. Aquatic macrophyte.
 
-"Aquatic macrophyte" means a macroscopic nonwoody plant, either a submerged, floating leafed, floating, or emergent plant that naturally grows in water.
+"Aquatic macrophyte" means macro algae or a macroscopic nonwoody plant, either a submerged, floating leafed, floating, or emergent plant that naturally grows in water.
 
 ### Subd. 2a. Aquatic plant.
 
@@ -138,7 +140,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 ### Subd. 14. Purple loosestrife.
 
-"Purple loosestrife" means Lythrum salicaria, Lythrum virgatum, or combinations thereof.
+"Purple loosestrife" means Lythrum salicaria , Lythrum virgatum , or combinations thereof.
 
 ### Subd. 15. Regulated invasive species.
 
@@ -192,7 +194,7 @@ Service provider does not include a person working under the supervision of an i
 
 ### History:
 
-1996 c 385 art 1 s 1 ; 1999 c 92 s 2 ; 2004 c 243 s 4 -14; 2006 c 281 art 1 s 5 -8; 2011 c 107 s 12 -19; 2012 c 272 s 7 ; 2013 c 121 s 9 ; 2014 c 289 s 15 -20; 2014 c 290 s 12 ; 1Sp2015 c 4 art 4 s 19 -23
+1996 c 385 art 1 s 1 ; 1999 c 92 s 2 ; 2004 c 243 s 4 -14; 2006 c 281 art 1 s 5 -8; 2011 c 107 s 12 -19; 2012 c 272 s 7 ; 2013 c 121 s 9 ; 2014 c 289 s 15 -20; 2014 c 290 s 12 ; 1Sp2015 c 4 art 4 s 19 -23; 2016 c 189 art 3 s 13
 
 ## 84D.02 INVASIVE SPECIES MANAGEMENT PROGRAM FOR AQUATIC PLANTS AND WILD ANIMALS.
 
@@ -392,13 +394,9 @@ A person may not possess, import, purchase, sell, propagate, transport, or intro
 
 (5) when being transported for disposal as part of a harvest or control activity when specifically authorized under a permit issued by the commissioner according to section 103G.615 , when being transported for disposal as specified under a commercial fishing license issued by the commissioner according to section 97A.418 , 97C.801 , 97C.811 , 97C.825 , 97C.831 , or 97C.835 , or when being transported as specified by the commissioner;
 
-(6) when the specimen has been lawfully acquired dead and, in the case of plant species, all seeds are removed or are otherwise secured in a sealed container;
+(6) when being removed from watercraft and equipment, or caught while angling, and immediately returned to the water from which they came; or
 
-(7) in the form of herbaria or other preserved specimens;
-
-(8) when being removed from watercraft and equipment, or caught while angling, and immediately returned to the water from which they came; or
-
-(9) as the commissioner may otherwise prescribe by rule.
+(7) as the commissioner may otherwise prescribe by rule.
 
 ### Subd. 2. Seizure.
 
@@ -406,7 +404,7 @@ Under section 97A.221 , the commissioner may seize or dispose of all specimens o
 
 ### History:
 
-1996 c 385 art 1 s 5 ; 2004 c 243 s 22 ; 2012 c 272 s 9
+1996 c 385 art 1 s 5 ; 2004 c 243 s 22 ; 2012 c 272 s 9 ; 2016 c 189 art 3 s 14
 
 ## 84D.06 UNLISTED NONNATIVE SPECIES.
 
@@ -448,6 +446,14 @@ Except as provided in rules adopted under section 84D.12, subdivision 2 , clause
 
 1996 c 385 art 1 s 7 ; 2004 c 243 s 24
 
+## 84D.075 NONNATIVE SPECIES, AQUATIC PLANTS, AND AQUATIC MACROPHYTES; PARTS AND LIFE STAGE.
+
+A law relating to a nonnative species, aquatic plant, or aquatic macrophyte applies in the same manner to a part of a nonnative species, aquatic plant, or aquatic macrophyte, whether alive or dead, and to any life stage or form.
+
+### History:
+
+2016 c 189 art 3 s 15
+
 ## 84D.08 ESCAPE OF NONNATIVE AND INVASIVE SPECIES.
 
 (a) A person that allows or causes the introduction of an animal that is a prohibited invasive, regulated invasive, or unlisted nonnative species shall, within 24 hours after learning of the introduction, notify the commissioner, a conservation officer, or another person designated by the commissioner. The person shall make every reasonable attempt to recapture or destroy the introduced animal. If the animal is a prohibited invasive species, the person is liable for the actual costs incurred by the department in capturing or controlling, or attempting to capture or control, the animal and its progeny. If the animal is a regulated invasive species, the person is liable for these costs if the introduction was in violation of the person's permit issued under section 84D.11 .
@@ -480,13 +486,15 @@ Unless otherwise prohibited by law, a person may transport aquatic macrophytes:
 
 (6) that are wild rice harvested under section 84.091 ;
 
-(7) in the form of fragments of emergent aquatic macrophytes incidentally transported in or on watercraft or decoys used for waterfowl hunting during the waterfowl season; or
+(7) in the form of fragments of emergent aquatic macrophytes incidentally transported in or on watercraft or decoys used for waterfowl hunting during the waterfowl season;
 
-(8) when removing water-related equipment from waters of the state for purposes of cleaning off aquatic macrophytes before leaving a water access site.
+(8) when removing water-related equipment from waters of the state for purposes of cleaning off aquatic macrophytes before leaving a water-access site; or
+
+(9) when being transported from riparian property to a legal disposal site that is at least 100 feet from any surface water, ditch, or seasonally flooded land, provided the aquatic macrophytes are in a covered commercial vehicle specifically designed and used for hauling trash.
 
 ### History:
 
-1996 c 385 art 1 s 9 ; 1999 c 92 s 6 ; 2004 c 243 s 26 ; 2011 c 107 s 23 ; 2012 c 272 s 10 ; 2013 c 121 s 11
+1996 c 385 art 1 s 9 ; 1999 c 92 s 6 ; 2004 c 243 s 26 ; 2011 c 107 s 23 ; 2012 c 272 s 10 ; 2013 c 121 s 11 ; 2016 c 189 art 3 s 16
 
 ## 84D.10 WATERCRAFT AND WATER-RELATED EQUIPMENT REQUIREMENTS AND PROHIBITIONS.
 
@@ -526,7 +534,7 @@ Unless otherwise prohibited by law, a person may place into the waters of the st
 
 ### Subd. 4. Persons transporting water-related equipment.
 
-(a) When leaving waters of the state a person must drain water-related equipment holding water and live wells and bilges by removing the drain plug before transporting the water-related equipment off the water access site or riparian property.
+(a) When leaving a water of the state, a person must drain water-related equipment holding water and live wells and bilges by removing the drain plug before transporting the water-related equipment. For the purposes of this paragraph, "transporting" includes moving water-related equipment over land between connected or unconnected water bodies, but does not include moving water-related equipment within the immediate area required for loading and preparing the water-related equipment for transport over land.
 
 (b) Drain plugs, bailers, valves, or other devices used to control the draining of water from ballast tanks, bilges, and live wells must be removed or opened while transporting water-related equipment.
 
@@ -544,7 +552,7 @@ Unless otherwise prohibited by law, a person may place into the waters of the st
 
 ### History:
 
-1996 c 385 art 1 s 10 ; 1999 c 92 s 7 ; 2004 c 243 s 27 ,28; 2008 c 368 art 2 s 5 ; 2010 c 361 art 4 s 25 ; 2011 c 107 s 24 -26; 2012 c 272 s 11 ,12; 2013 c 121 s 12 ,13; 2014 c 289 s 23 ,24; 1Sp2015 c 4 art 4 s 25
+1996 c 385 art 1 s 10 ; 1999 c 92 s 7 ; 2004 c 243 s 27 ,28; 2008 c 368 art 2 s 5 ; 2010 c 361 art 4 s 25 ; 2011 c 107 s 24 -26; 2012 c 272 s 11 ,12; 2013 c 121 s 12 ,13; 2014 c 289 s 23 ,24; 1Sp2015 c 4 art 4 s 25 ; 2016 c 189 art 3 s 17
 
 ## 84D.105 INSPECTION OF WATER-RELATED EQUIPMENT.
 
@@ -558,7 +566,7 @@ Compliance with aquatic invasive species inspection requirements is an express c
 
 (b) Inspectors may visually and tactilely inspect watercraft and water-related equipment to determine whether aquatic invasive species, aquatic macrophytes, or water is present. If a person transporting watercraft or water-related equipment refuses to take required corrective actions or fails to comply with an order under section 84D.10 , subdivision 3, an inspector who is not a licensed peace officer shall refer the violation to a conservation officer or other licensed peace officer.
 
-(c) In addition to paragraph (b), a conservation officer or other licensed peace officer may inspect any watercraft or water-related equipment that is stopped at a water access site, any other public location in the state, or a private location where the watercraft or water-related equipment is in plain view, if the officer determines there is reason to believe that aquatic invasive species, aquatic macrophytes, or water is present on the watercraft or water-related equipment.
+(c) In addition to paragraph (b), a conservation officer or other licensed peace officer may inspect any watercraft or water-related equipment that is stopped at a water-access site, any other public location in the state, or a private location where the watercraft or water-related equipment is in plain view, if the officer determines there is reason to believe that aquatic invasive species, aquatic macrophytes, or water is present on the watercraft or water-related equipment.
 
 (d) Conservation officers or other licensed peace officers may utilize check stations in locations, or in proximity to locations, where watercraft or other water-related equipment is placed into or removed from waters of the state. Any check stations shall be operated in a manner that minimizes delays to vehicles, equipment, and their occupants.
 
@@ -600,13 +608,13 @@ Compliance with aquatic invasive species inspection requirements is an express c
 
 (4) adequate enforcement capacity;
 
-(5) measures to address inspections of water-related equipment at public water accesses for commercial entities and private riparian land owners; and
+(5) measures to address inspections of water-related equipment at public water accesses for commercial entities and private riparian landowners; and
 
 (6) other elements as required by the commissioner to ensure statewide consistency, appropriate inspection and decontamination protocols, and protection of the state's resources, public safety, and access to public waters.
 
 (i) A government unit authorized to conduct inspections under this subdivision must submit an annual report to the commissioner summarizing the results and issues related to implementing the inspection program.
 
-(j) The commissioner may waive the plan requirement in paragraph (g) for inspection programs where authorized inspectors are placed directly at one or more water access sites, with no requirement for a person to travel from the water access for inspection or decontamination, and no local ordinance or other regulation requiring a mandatory inspection before placing watercraft or water-related equipment into a water body or after watercraft or water-related equipment are removed from a water body.
+(j) The commissioner may waive the plan requirement in paragraph (g) for inspection programs where authorized inspectors are placed directly at one or more water-access sites, with no requirement for a person to travel from the water access for inspection or decontamination, and no local ordinance or other regulation requiring a mandatory inspection before placing watercraft or water-related equipment into a water body or after watercraft or water-related equipment are removed from a water body.
 
 ### History:
 
@@ -623,8 +631,6 @@ Aquatic invasive species affirmation is required for all:
 ### History:
 
 1Sp2015 c 4 art 4 s 26
-
-NOTE: Clause (2), as added by Laws 2015, First Special Session chapter 4, article 4, section 26, is effective March 1, 2016. Laws 2015, First Special Session chapter 4, article 4, section 26, the effective date.
 
 ## 84D.108 SERVICE PROVIDER PERMIT.
 
@@ -646,6 +652,18 @@ NOTE: Clause (2), as added by Laws 2015, First Special Session chapter 4, articl
 
 (d) A person working for and supervised by a permittee is not required to complete the training under paragraph (c) if the water-related equipment or other water-related structures remain on the riparian property owned or controlled by the permittee and are only removed from and placed into the same water of the state.
 
+### Subd. 2a. Lake Minnetonka pilot study.
+
+(a) The commissioner may issue an additional permit to service providers to return to Lake Minnetonka water-related equipment with zebra mussels attached after the equipment has been seasonally stored, serviced, or repaired. The permit must include verification and documentation requirements and any other conditions the commissioner deems necessary.
+
+(b) Water-related equipment with zebra mussels attached may be returned only to Lake Minnetonka (DNR Division of Waters number 27-0133) by service providers permitted under subdivision 1.
+
+(c) The service provider's place of business must be within the Lake Minnetonka Conservation District as established according to sections 103B.601 to 103B.645 .
+
+(d) A service provider applying for a permit under this subdivision must, if approved for a permit and before the permit is valid, furnish a corporate surety bond in favor of the state for $50,000 payable upon violation of this chapter.
+
+(e) This subdivision expires December 1, 2018.
+
 ### Subd. 3. Standard for issuing.
 
 The commissioner may issue, deny, modify, or revoke a permit as provided in section 84D.11, subdivision 3 .
@@ -656,13 +674,15 @@ Permit decisions may be appealed as provided in section 84D.11 , subdivision 4.
 
 ### History:
 
-2011 c 107 s 28 ; 2012 c 272 s 14 ; 2013 c 114 art 4 s 13
+2011 c 107 s 28 ; 2012 c 272 s 14 ; 2013 c 114 art 4 s 13 ; 2016 c 189 art 3 s 18
 
 ## 84D.11 PERMITS.
 
 ### Subdivision 1. Prohibited invasive species.
 
-The commissioner may issue a permit for the propagation, possession, importation, purchase, or transport of a prohibited invasive species for the purposes of disposal, decontamination, control, research, or education.
+(a) The commissioner may issue a permit for the propagation, possession, importation, purchase, or transport of a prohibited invasive species for the purposes of disposal, decontamination, control, research, or education.
+
+(b) The commissioner may issue a permit as provided under section 84D.108 , subdivision 2a, to a service provider to allow water-related equipment to be placed back into the same body of water after being seasonally stored, serviced, or repaired by the service provider. This paragraph expires December 1, 2018.
 
 ### Subd. 2. Regulated invasive species.
 
@@ -702,7 +722,7 @@ A permit decision may be appealed as a contested case under chapter 14.
 
 ### History:
 
-1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27
+1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19
 
 ## 84D.12 RULES.
 
@@ -766,9 +786,15 @@ After appropriate training, conservation officers, other licensed peace officers
 
 (3) intentionally damages, moves, removes, or sinks a buoy marking, as prescribed by rule, Eurasian watermilfoil;
 
-(4) fails to remove plugs, open valves, and drain water from water-related equipment before leaving waters of the state or when transporting water-related equipment as provided in section 84D.10, subdivision 4 ; or
+(4) fails to remove plugs, open valves, and drain water from water-related equipment before leaving waters of the state or when transporting water-related equipment as provided in section 84D.10, subdivision 4 ;
 
-(5) transports infested water, in violation of rule, off riparian property.
+(5) transports infested water, in violation of rule, off riparian property;
+
+(6) fails to comply with a decontamination order when a decontamination unit is available on site;
+
+(7) fails to complete decontamination of water-related equipment or to remove invasive species from water-related equipment by the date specified on a tagging notice and order; or
+
+(8) fails to complete the aquatic invasive species offender training course required under section 86B.13 .
 
 ### Subd. 5. Civil penalties.
 
@@ -786,9 +812,15 @@ After appropriate training, conservation officers, other licensed peace officers
 
 (6) for failing to have drain plugs or similar devices removed or opened while transporting water-related equipment or for failing to remove plugs, open valves, and drain water from water-related equipment, other than marine sanitary systems, before leaving waters of the state, $100;
 
-(7) for transporting infested water off riparian property without a permit as required by rule, $200; and
+(7) for transporting infested water off riparian property without a permit as required by rule, $200;
 
-(8) for failing to have aquatic invasive species affirmation displayed or available for inspection as provided in sections 86B.401 and 97C.301, subdivision 2a , $25.
+(8) for failing to have aquatic invasive species affirmation displayed or available for inspection as provided in sections 86B.401 and 97C.301, subdivision 2a , $25;
+
+(9) for failing to comply with a decontamination order when a decontamination unit is available on site, $250;
+
+(10) for failing to complete decontamination of water-related equipment or to remove invasive species from water-related equipment by the date specified on a tagging notice and order, $250; and
+
+(11) for failing to complete the aquatic invasive species offender training course required under section 86B.13 , $25.
 
 (b) A civil citation that is issued to a person who has one or more prior convictions or final orders for violations of this chapter is subject to twice the penalty amounts listed in paragraph (a).
 
@@ -810,7 +842,7 @@ A person who is convicted of or subject to a final order for a violation of this
 
 ### History:
 
-1996 c 385 art 1 s 13 ; 2004 c 221 s 15 ; 2004 c 243 s 33 -35; 2007 c 57 art 1 s 36 ; 2008 c 368 art 2 s 6 ; 2010 c 361 art 4 s 26 ; 2011 c 107 s 30 -34; 2012 c 272 s 15 ; 2013 c 121 s 18 ,19; 2014 c 289 s 28 ; 1Sp2015 c 4 art 4 s 30
+1996 c 385 art 1 s 13 ; 2004 c 221 s 15 ; 2004 c 243 s 33 -35; 2007 c 57 art 1 s 36 ; 2008 c 368 art 2 s 6 ; 2010 c 361 art 4 s 26 ; 2011 c 107 s 30 -34; 2012 c 272 s 15 ; 2013 c 121 s 18 ,19; 2014 c 289 s 28 ; 1Sp2015 c 4 art 4 s 30 ; 2016 c 189 art 3 s 20 ,21
 
 ## 84D.14 EXEMPTIONS.
 
