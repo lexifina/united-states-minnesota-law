@@ -132,7 +132,7 @@ The executive director and the board of directors of the Minnesota State Retirem
 
 (a) A former legislator is entitled, upon written application to the director, to receive a retirement allowance monthly, if the person:
 
-(1) has either served at least six full years, without regard to the application of section 3A.10, subdivision 2 , or has served during all or part of four regular sessions as a member of the legislature, which service need not be continuous;
+(1) has either served at least six full years, or has served during all or part of four regular sessions as a member of the legislature, which service need not be continuous;
 
 (2) has attained the normal retirement age;
 
@@ -200,7 +200,7 @@ A retirement allowance under this section is eligible for postretirement adjustm
 
 ### History:
 
-1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1
+1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1 ; 2016 c 158 art 1 s 3
 
 ## 3A.021 OPTIONAL DIVISION OF RETIREMENT ALLOWANCE.
 
