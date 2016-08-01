@@ -40,7 +40,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 4. Livestock.
 
-"Livestock" means live or dead cattle, sheep, swine, horses, mules, farmed cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , ratitae, as defined in section 17.453, subdivision 3 , bison (buffalo), or goats.
+"Livestock" means live or dead cattle, sheep, swine, horses, mules, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , bison (buffalo), or goats.
 
 ### Subd. 5. Livestock products.
 
