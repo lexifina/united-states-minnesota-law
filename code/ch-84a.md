@@ -528,7 +528,7 @@ A person who within the limits of any project established in accordance with sec
 
 ### History:
 
-( 4031-87 ) 1933 c 402 s 13 ; 1969 c 1129 art 10 s 2; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1
+( 4031-87 ) 1933 c 402 s 13 ; 1969 c 1129 art 10 s 2 ; 1985 c 248 s 70 ; 1987 c 229 art 1 s 1
 
 ## FINANCES
 
@@ -578,13 +578,13 @@ If the proceeds are derived from an unorganized township with no levy for road a
 
 ## 84A.52 ACCOUNTS; EXAMINATION, APPROPRIATION, PAYMENT.
 
-As a part of the examination provided for by section 6.48 , of the accounts of the several counties within a game preserve, area, or project established under section 84A.01 , 84A.20 , or 84A.31 , the state auditor shall segregate the audit of the accounts reflecting the receipt and disbursement of money collected or disbursed under this chapter or from the sale of tax-forfeited lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . The auditor shall also include in the reports required by section 6.48 summary statements as of December 31 before the examination that set forth the proportionate amount of principal and interest due from the state to the individual county and any money due the state from the county remaining unpaid under this chapter, or from the sale of any tax-forfeited lands referred to in this section, and other information required by the commissioner of management and budget. On receiving a report, the commissioner of management and budget shall determine the net amount due to the county for the period covered by the report and shall draw a warrant upon the state treasury payable out of the consolidated fund for that amount. It must be paid to and received by the county as payment in full of all amounts due for the period stated on the warrants from the state under any provision of this chapter.
+As a part of the examination provided for by section 6.481 , of the accounts of the several counties within a game preserve, area, or project established under section 84A.01 , 84A.20 , or 84A.31 , the state auditor shall segregate the audit of the accounts reflecting the receipt and disbursement of money collected or disbursed under this chapter or from the sale of tax-forfeited lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . The auditor shall also include in the reports required by section 6.481 summary statements as of December 31 before the examination that set forth the proportionate amount of principal and interest due from the state to the individual county and any money due the state from the county remaining unpaid under this chapter, or from the sale of any tax-forfeited lands referred to in this section, and other information required by the commissioner of management and budget. On receiving a report, the commissioner of management and budget shall determine the net amount due to the county for the period covered by the report and shall draw a warrant upon the state treasury payable out of the consolidated fund for that amount. It must be paid to and received by the county as payment in full of all amounts due for the period stated on the warrants from the state under any provision of this chapter.
 
 Money to pay the warrants is appropriated to the counties entitled to payment from the consolidated fund in the state treasury.
 
 ### History:
 
-1949 c 498 s 3 ; 1959 c 158 s 7 ; 1973 c 492 s 7 ,14; 1Sp1981 c 4 art 1 s 64 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109
+1949 c 498 s 3 ; 1959 c 158 s 7 ; 1973 c 492 s 7 ,14; 1Sp1981 c 4 art 1 s 64 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2015 c 77 art 2 s 87
 
 ## 84A.53 RECEIPTS NOT CREDITED TO CONSOLIDATED ACCOUNT.
 
@@ -674,7 +674,7 @@ Salaries and expenses incurred to carry out this section must be paid from money
 
 ### History:
 
-1949 c 498 s 6 ; 1953 c 654 s 1 ; 1955 c 792 s 1 ; 1969 c 1129 art 10 s 2; 1978 c 674 s 14 ; 1984 c 654 art 2 s 82 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 21 ,106; 1992 c 573 s 3 ; 2003 c 128 art 1 s 39 ; 2004 c 260 s 7
+1949 c 498 s 6 ; 1953 c 654 s 1 ; 1955 c 792 s 1 ; 1969 c 1129 art 10 s 2 ; 1978 c 674 s 14 ; 1984 c 654 art 2 s 82 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 1989 c 335 art 4 s 21 ,106; 1992 c 573 s 3 ; 2003 c 128 art 1 s 39 ; 2004 c 260 s 7
 
 ## 84A.56 CONSOLIDATED CONSERVATION LAND ACQUISITION AND DISPOSITION.
 
