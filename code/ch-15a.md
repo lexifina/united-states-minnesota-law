@@ -222,15 +222,9 @@ Commissioner of natural resources;
 
 Commissioner, Pollution Control Agency;
 
-Executive director, Public Employees Retirement Association;
-
 Commissioner of public safety;
 
 Commissioner of revenue;
-
-Executive director, State Retirement System;
-
-Executive director, Teachers Retirement Association;
 
 Commissioner of employment and economic development;
 
@@ -278,7 +272,7 @@ Chair, Metropolitan Airports Commission.
 
 ### History:
 
-2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1 ; 2015 c 3 s 2 ,3
+2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1 ; 2015 c 3 s 2 ,3; 2016 c 173 s 7
 
 ## 15A.082 COMPENSATION COUNCIL.
 
@@ -286,21 +280,15 @@ Chair, Metropolitan Airports Commission.
 
 A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, justices of the Supreme Court, judges of the Court of Appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
 
-[See Note.]
-
 ### Subd. 2. Membership.
 
-The Compensation Council consists of 16 members: two members appointed by the speaker of the house, who are not members of the legislature; two members appointed by the majority leader of the senate, who are not members of the legislature; one member appointed by the minority leader of the house of representatives, who is not a member of the legislature; one member appointed by the minority leader of the senate, who is not a member of the legislature; two nonjudges appointed by the chief justice of the Supreme Court; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059 , subdivisions 3 and 4. The Legislative Coordinating Commission shall provide the council with administrative and support services.
-
-[See Note.]
+The Compensation Council consists of 16 members: eight nonjudges appointed by the chief justice of the Supreme Court, of whom no more than four may belong to the same political party; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059, subdivisions 3 and 4 . The Legislative Coordinating Commission shall provide the council with administrative and support services.
 
 ### Subd. 3. Submission of recommendations.
 
-(a) By April 15 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
+(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
 
 (b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor.
-
-[See Note.]
 
 ### Subd. 4. Criteria.
 
@@ -321,24 +309,6 @@ Each Compensation Council shall expire upon submission of the recommendations re
 ### History:
 
 1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6
-
-NOTE: Subdivisions 1, 2, and 3 were also amended by Laws 2013, chapter 124, sections 3, 4, and 5, effective January 1, 2017, if the constitutional amendment in Laws 2013, chapter 124, section 1, as amended by Laws 2014, chapter 282, section 2, is adopted by the people at the 2016 general election. Laws 2013, chapter 124, section 6.
-
-If the constitutional amendment is adopted, the text will read as follows:
-
-### "Subdivision 1. Creation.
-
-A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, justices of the Supreme Court, judges of the Court of Appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
-
-### Subd. 2. Membership.
-
-The Compensation Council consists of 16 members: eight nonjudges appointed by the chief justice of the Supreme Court, of whom no more than four may belong to the same political party; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059, subdivisions 3 and 4 . The Legislative Coordinating Commission shall provide the council with administrative and support services.
-
-### Subd. 3. Submission of recommendations.
-
-(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
-
-(b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor."
 
 ## 15A.0825 LEGISLATIVE SALARY COUNCIL.
 
@@ -464,7 +434,7 @@ Ex1971 c 32 s 12 ; 1973 c 564 s 3 ; 1973 c 596 s 2 ; 1973 c 598 s 4 ; 1974 c 355
 
 ## 15A.086 LIMITS ON BONUS PAYMENTS.
 
-Notwithstanding any law to the contrary, an employee of the state lottery or of a public corporation or nonprofit corporation created by law may not receive bonus payments in any year that exceed ten percent of the employee's base salary for that year. For purposes of this section, bonus payments include any combination of merit pay, achievement awards, or any other cash payments in addition to base salary, other than severance pay or overtime or holiday pay. Groups covered by this section include, but are not limited to, the Workers' Compensation Reinsurance Association, the Minnesota Insurance Guaranty Association, the Fair plan, the Joint Underwriters Association, the Minnesota Joint Underwriters Association, the Life and Health Guaranty Association, the Minnesota Comprehensive Health Association, the Minnesota State High School League, Enterprise Minnesota, Inc., Agricultural Utilization Research Institute, Minnesota Project Outreach Corporation, and the State Agricultural Society. This section does not give any entity authority to grant a bonus not otherwise authorized by law.
+Notwithstanding any law to the contrary, an employee of the State Lottery or of a public corporation or nonprofit corporation created by law may not receive bonus payments in any year that exceed ten percent of the employee's base salary for that year. For purposes of this section, bonus payments include any combination of merit pay, achievement awards, or any other cash payments in addition to base salary, other than severance pay or overtime or holiday pay. Groups covered by this section include, but are not limited to, the Workers' Compensation Reinsurance Association, the Minnesota Insurance Guaranty Association, the Fair plan, the Joint Underwriters Association, the Minnesota Joint Underwriters Association, the Life and Health Guaranty Association, the Minnesota Comprehensive Health Association, the Minnesota State High School League, Enterprise Minnesota, Inc., Agricultural Utilization Research Institute, Minnesota Project Outreach Corporation, and the State Agricultural Society. This section does not give any entity authority to grant a bonus not otherwise authorized by law.
 
 ### History:
 
