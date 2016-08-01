@@ -34,7 +34,7 @@ FISHING HABITAT
 
 97C.055 | DEAD FISH REMOVAL.
 
-97C.061 | DRAGGING A WEIGHT OR AN ANCHOR THROUGH VEGETATION.
+97C.061 | DRAGGING WEIGHT OR ANCHOR THROUGH VEGETATION.
 
 97C.065 | POLLUTANTS IN WATERS.
 
@@ -70,9 +70,9 @@ FISHING METHODS
 
 97C.303 | CONSERVATION ANGLING LICENSE.
 
-97C.305 | TROUT AND SALMON STAMP VALIDATION.
+97C.305 | TROUT-AND-SALMON STAMP VALIDATION.
 
-97C.311 | LAKE SUPERIOR FISHING GUIDE LICENSE.
+97C.311 | LAKE SUPERIOR FISHING-GUIDE LICENSE.
 
 97C.315 | ANGLING LINES AND HOOKS.
 
@@ -418,7 +418,7 @@ The commissioner shall remove and dispose of dead fish that accumulate in or upo
 
 1986 c 386 art 3 s 12
 
-## 97C.061 DRAGGING A WEIGHT OR AN ANCHOR THROUGH VEGETATION.
+## 97C.061 DRAGGING WEIGHT OR ANCHOR THROUGH VEGETATION.
 
 A person may not use a motorboat to drag an anchor or other weight through aquatic vegetation, except by commissioner's rule.
 
@@ -602,7 +602,7 @@ Notwithstanding the limits in subdivision 8, the commissioner may allow up to fi
 
 (b) The commissioner may require permit restrictions on the hours that a permitted fishing contest is conducted, including, but not limited to, starting and ending times.
 
-(c) The commissioner may require permit restrictions on the number of parking spaces that may be used on a state-owned public water access site. The commissioner may require proof from permittees that parking restrictions on the permit are communicated to fishing contest participants and enforced.
+(c) The commissioner may require permit restrictions on the number of parking spaces that may be used on a state-owned public water-access site. The commissioner may require proof from permittees that parking restrictions on the permit are communicated to fishing contest participants and enforced.
 
 (d) To prevent undue mortality of released fish, the commissioner may require restrictions for off-site weigh-ins and live releases on a fishing contest permit or may deny permits requesting an off-site weigh-in or live release. The commissioner may allow for live release weigh-ins at public accesses.
 
@@ -790,17 +790,15 @@ A person may not take fish without an angling license.
 
 (a) A nonresident license to take fish issued under section 97A.475, subdivision 7 , includes aquatic invasive species affirmation as provided in section 84D.106 .
 
-(b) The aquatic invasive species affirmation portion of the license must be displayed with the signed nonresident license to take fish issued under section 97A.475, subdivision 7. The aquatic invasive species affirmation will be provided at the time of purchase of a new or duplicate nonresident license.
+(b) The aquatic invasive species affirmation portion of the license must be displayed with the signed nonresident license to take fish issued under section 97A.475, subdivision 7 . The aquatic invasive species affirmation will be provided at the time of purchase of a new or duplicate nonresident license.
 
 (c) If a license is purchased online, the aquatic invasive species affirmation may be completed electronically as part of the online sales process, and the electronic record of the license sale is sufficient for documenting the affirmation.
 
 (d) Failure to complete the aquatic invasive species affirmation in this subdivision is subject to the penalty prescribed in section 84D.13, subdivision 5 .
 
-[See Note.]
-
 ### Subd. 3. Spearing.
 
-A person may not take fish by spearing from a dark house without a dark house spearing license and an angling license.
+A person may not take fish by spearing from a dark house without a dark-house-spearing license and an angling license.
 
 ### Subd. 4. Netting.
 
@@ -813,8 +811,6 @@ An aquatic farm licensee may take aquatic life under the aquatic farm license an
 ### History:
 
 1986 c 386 art 3 s 22 ; 1992 c 566 s 19 ; 1Sp2015 c 4 art 4 s 71
-
-NOTE: Subdivision 2a, as added by Laws 2015, First Special Session chapter 4, article 4, section 71, is effective March 1, 2016. Laws 2015, First Special Session chapter 4, article 4, section 71, the effective date.
 
 ## 97C.303 CONSERVATION ANGLING LICENSE.
 
@@ -834,11 +830,11 @@ The fee for a conservation angling license issued under this section is two-thir
 
 2008 c 368 art 2 s 60
 
-## 97C.305 TROUT AND SALMON STAMP VALIDATION.
+## 97C.305 TROUT-AND-SALMON STAMP VALIDATION.
 
 ### Subdivision 1. Requirement.
 
-Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person over age 18 and under age 65 required to possess an angling license must have a trout and salmon stamp validation to:
+Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person over age 18 and under age 65 required to possess an angling license must have a trout-and-salmon stamp validation to:
 
 (1) take fish by angling in:
 
@@ -852,11 +848,11 @@ Except as provided in subdivision 2 or section 97A.405, subdivision 2 , a person
 
 ### Subd. 2. Exception.
 
-A trout and salmon stamp validation is not required to take fish by angling or to possess trout and salmon if:
+A trout-and-salmon stamp validation is not required to take fish by angling or to possess trout and salmon if:
 
 (1) the person:
 
-(i) possesses a license to take fish by angling for a period of 24 hours or 72 hours from the time of issuance under section 97A.475, subdivision 6 , clause (4) or (5); or 7, paragraph (a), clause (3) or (5), and
+(i) possesses a license to take fish by angling for a period of 24 hours or 72 hours from the time of issuance under section 97A.475, subdivision 6 , clause (4) or (5); or 7, paragraph (a), clause (3) or (5); and
 
 (ii) is taking fish by angling, or the trout or salmon were taken by the person, during the period the license is valid;
 
@@ -868,7 +864,7 @@ A trout and salmon stamp validation is not required to take fish by angling or t
 
 1986 c 386 art 3 s 23 ; 1988 c 437 s 5 ; 1995 c 220 s 90 ; 1Sp1995 c 1 s 34 ; 1996 c 410 s 44 ; 1997 c 216 s 88 ; 1Sp2001 c 2 s 119 ; 2002 c 323 s 16 ; 2012 c 277 art 2 s 32 ,33,38
 
-## 97C.311 LAKE SUPERIOR FISHING GUIDE LICENSE.
+## 97C.311 LAKE SUPERIOR FISHING-GUIDE LICENSE.
 
 ### Subdivision 1. License required.
 
@@ -1044,13 +1040,13 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 For purposes of this section, the following terms have the meanings given:
 
-(1) "Water body" means waters identified by a unique Department of Natural Resources public water identification number; a body of water that has defined boundaries and that has no Department of Natural Resources public water identification number; or a section of stream designated by a Kittle number, lock and dam numbering system, or to the upstream and downstream barrier.
+(1) "Water body" means waters identified by a unique Department of Natural Resources public water identification number; a body of water that has defined boundaries and that has no Department of Natural Resources public water identification number; or a section of stream designated by a Kittle number, lock and dam-numbering system, or to the upstream and downstream barrier.
 
-(2) "Commercial license" means a license issued under section 97A.475 , subdivision 26, 27, 29, or 30.
+(2) "Commercial license" means a license issued under section 97A.475, subdivision 26 , 27, 29, or 30.
 
 ### Subd. 2. Bait restrictions.
 
-Frozen or dead fish on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services; cisco (all Coregonus, including lake herring and tullibee); and smelt (all Osmerus, Spirincus, Hypomesus, and Allosmerus) being used as bait in waters of the state must originate from water bodies certified disease free. Certification for these water bodies is valid for one year from the date of test results.
+Frozen or dead fish on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services; cisco (all Coregonus , including lake herring and tullibee); and smelt (all Osmerus , Spirincus , Hypomesus , and Allosmerus ) being used as bait in waters of the state must originate from water bodies certified disease-free. Certification for these water bodies is valid for one year from the date of test results.
 
 ### Subd. 3. Testing requests.
 
@@ -1276,9 +1272,9 @@ Nonresidents may spear from a fish house or dark house.
 
 ### Subdivision 1. Season.
 
-(a) The regular bow fishing season for residents and nonresidents is from the last Saturday in April to the last Sunday in February at any time of the day.
+(a) The regular bow-fishing season for residents and nonresidents is from the last Saturday in April to the last Sunday in February at any time of the day.
 
-(b) The early bow fishing season for residents and nonresidents is open only south of State Highway 210 from the Monday after the last Sunday in February to the Friday before the last Saturday in April at any time of the day. During the early season, a person may bow fish:
+(b) The early bow-fishing season for residents and nonresidents is open only south of State Highway 210 from the Monday after the last Sunday in February to the Friday before the last Saturday in April at any time of the day. During the early season, a person may bow fish:
 
 (1) only from a boat; and
 
@@ -1296,7 +1292,7 @@ A person may possess bows and arrows for the purposes of bow fishing on or withi
 
 (c) The noise limits in paragraph (a) do not preclude enforcement of other laws relating to motorboat noise.
 
-(d) The noise levels under section 86B.321 apply to persons traveling to and from bow fishing sites from sunset to sunrise.
+(d) The noise levels under section 86B.321 apply to persons traveling to and from bow-fishing sites from sunset to sunrise.
 
 ### Subd. 4. Nighttime structure and campground setback requirements.
 
@@ -1448,11 +1444,11 @@ The commissioner may prescribe, by rule, the method of taking and possessing sal
 
 A person who takes any of the following invasive carp species must report the type of carp taken to the commissioner within seven days of taking:
 
-(1) grass carp (Ctenopharyngodon idella);
+(1) grass carp ( Ctenopharyngodon idella );
 
-(2) bighead carp (Hypophthalmichthys nobilis); or
+(2) bighead carp ( Hypophthalmichthys nobilis ); or
 
-(3) silver carp (Hypophthalmichthys molitrix).
+(3) silver carp ( Hypophthalmichthys molitrix ).
 
 ### History:
 
@@ -1480,8 +1476,6 @@ A person who takes any of the following invasive carp species must report the ty
 
 (e) A minnow dealer may designate employees as helpers who are authorized to take, buy, sell, and transport minnows on behalf of the minnow dealer. The employees designated as helpers must be listed on the minnow dealer's license, and a copy of the license designating the employee as a helper must be in the helper's possession when acting on behalf of the minnow dealer. The minnow dealer may add and delete helpers listed on the dealer's license within a license year by notifying the commissioner in writing of the change to the license. Employees who are acting under the direction and control of the minnow dealer but who are not designated as helpers may not buy or sell minnows on behalf of the minnow dealer. This paragraph does not apply to employees selling minnows at the retail outlet location under paragraph (d).
 
-[See Note.]
-
 ### Subd. 3. License exemption for minors selling leeches.
 
 A resident under age 18 may take leeches, sell leeches at retail, and transport leeches without a minnow retailer or dealer license.
@@ -1495,8 +1489,6 @@ A resident under age 18 may take leeches, sell leeches at retail, and transport 
 ### History:
 
 1986 c 386 art 3 s 46 ; 1990 c 502 s 4 ; 1997 c 216 s 89 ; 2000 c 495 s 42 ,43; 2004 c 255 s 39 ; 1Sp2015 c 4 art 5 s 29
-
-NOTE: The amendment to subdivision 2 by Laws 2015, First Special Session chapter 4, article 5, section 29, is effective March 1, 2016. Laws 2015, First Special Session chapter 4, article 5, section 29, the effective date.
 
 ## 97C.502 MINNOWS AND LEECHES; INVASIVE SPECIES TRAINING REQUIRED.
 
@@ -1562,21 +1554,21 @@ When nets and traps are lawfully set and tended, minnows and incidentally taken 
 
 Except as provided in subdivision 2, a person may not take minnows with a seine longer than 25 feet, and deeper than:
 
-(1) 148 meshes of 1/4 inch bar measure;
+(1) 148 meshes of 1/4-inch bar measure;
 
-(2) 197 meshes of 3/16 inch bar measure; or
+(2) 197 meshes of 3/16-inch bar measure; or
 
-(3) four feet of material of less than 3/16 inch bar measure.
+(3) four feet of material of less than 3/16-inch bar measure.
 
 ### Subd. 2. Licensed minnow dealers.
 
 A minnow dealer may take minnows with a seine that is not longer than 50 feet, and not deeper than:
 
-(1) 222 meshes of 1/4 inch bar measure;
+(1) 222 meshes of 1/4-inch bar measure;
 
-(2) 296 meshes of 3/16 inch bar measure; or
+(2) 296 meshes of 3/16-inch bar measure; or
 
-(3) six feet of material of less than 3/16 inch bar measure.
+(3) six feet of material of less than 3/16-inch bar measure.
 
 ### History:
 
@@ -1896,7 +1888,7 @@ A person must return undersized mussels to the water without injury.
 
 (a) The commissioner shall, by rule, prescribe the open season and open state waters for netting lake whitefish and ciscoes. The commissioner may open specific lakes and waters that are otherwise closed if the commissioner posts notice of the date and time in appropriate public places at least 48 hours before the open season begins.
 
-(b) The commissioner may close specific lakes and waters that are otherwise open under this subdivision if the commissioner posts notice of the closing at a minimum of three sites on the shore of the waters, including all public water access sites. Before closing waters under this paragraph, the commissioner shall determine that the closure is necessary to protect game fish populations.
+(b) The commissioner may close specific lakes and waters that are otherwise open under this subdivision if the commissioner posts notice of the closing at a minimum of three sites on the shore of the waters, including all public water-access sites. Before closing waters under this paragraph, the commissioner shall determine that the closure is necessary to protect game fish populations.
 
 ### Subd. 2. Restrictions.
 
