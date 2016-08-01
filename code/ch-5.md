@@ -92,7 +92,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### Subd. 2. Business entity.
 
-"Business entity" means an organization that is formed under chapter 300, 301, 302A, 303, 308, 308A, 308B, 315, 317, 317A, 319, 319A, 321, 322A, 322B, 323, or 323A and that has filed documents with the secretary of state.
+"Business entity" means an organization that is formed under chapter 300, 301, 302A, 303, 308, 308A, 308B, 315, 317, 317A, 319, 319A, 321, 322A, 322B, 322C, 323, or 323A and that has filed documents with the secretary of state.
 
 ### Subd. 3. Business entity filings.
 
@@ -104,7 +104,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### History:
 
-2009 c 101 art 2 s 9 ; 2011 c 106 s 1 ,2
+2009 c 101 art 2 s 9 ; 2011 c 106 s 1 ,2; 2016 c 135 art 4 s 1
 
 ## 5.002 E-MAIL ADDRESSES.
 
@@ -358,7 +358,7 @@ NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 2, is eff
 
 ### Subdivision 1. Who may be served.
 
-A process, notice, or demand required or permitted by law to be served upon an entity governed by chapter 221, 302A, 303, 317A, 321, 322B, 323A, 330, 540, or 543 may be served on: (1) the registered agent, if any; (2) if no agent has been appointed then on an officer, manager, or general partner of the entity; or (3) if no agent, officer, manager, or general partner can be found at the address on file with the secretary of state, the secretary of state as provided in this section.
+A process, notice, or demand required or permitted by law to be served upon an entity governed by chapter 221, 302A, 303, 317A, 321, 322B, 322C, 323A, 330, 540, or 543 may be served on: (1) the registered agent, if any; (2) if no agent has been appointed then on an officer, manager, or general partner of the entity; or (3) if no agent, officer, manager, or general partner can be found at the address on file with the secretary of state, the secretary of state as provided in this section.
 
 ### Subd. 2. Service on motor carriers and unions, groups, or associations.
 
@@ -366,7 +366,7 @@ When service of process is to be made on the secretary of state according to sec
 
 ### Subd. 3. Service on certain business entities; auctioneers.
 
-When service of process is to be made on the secretary of state for entities governed by chapter 302A, 317A, 321, 322B, 323, 330, or 543, the procedure in this subdivision applies. Service must be made by filing with the secretary of state one copy of the process, notice, or demand along with payment of a $35 fee.
+When service of process is to be made on the secretary of state for entities governed by chapter 302A, 317A, 321, 322B, 322C, 323, 330, or 543, the procedure in this subdivision applies. Service must be made by filing with the secretary of state one copy of the process, notice, or demand along with payment of a $35 fee.
 
 ### Subd. 4. Service on foreign corporation.
 
@@ -378,7 +378,7 @@ However, after a foreign corporation withdraws from the state, according to sect
 
 ### Subd. 5. Service on dissolved, withdrawn, or revoked business entity.
 
-(a) Process, notice, or demand may be served on a dissolved, withdrawn, or revoked business entity that was governed by chapter 302A, 303, 317A, 321, 322B, or 323A as provided in this subdivision. The court shall determine if service is proper.
+(a) Process, notice, or demand may be served on a dissolved, withdrawn, or revoked business entity that was governed by chapter 302A, 303, 317A, 321, 322B, 322C, or 323A as provided in this subdivision. The court shall determine if service is proper.
 
 (b) If a business entity has voluntarily dissolved or has withdrawn its request for authority to transact business in this state, or a court has entered a decree of dissolution or revocation of authority to do business, service must be made according to subdivision 3 or 4, so long as claims are not barred under the provisions of the chapter that governed the business entity.
 
@@ -406,7 +406,7 @@ Nothing in this section limits the right of a person to serve any process, notic
 
 ### History:
 
-1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1 ; 2015 c 21 art 1 s 1
+1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1 ; 2015 c 21 art 1 s 1 ; 2016 c 135 art 4 s 2 -4
 
 ## 5.26 GOOD STANDING.
 
@@ -534,17 +534,17 @@ A business entity formed under the laws of Minnesota may designate a registered 
 
 A business entity may change its registered office, designate or change its registered agent, or state a change in the name of its registered agent, by filing with the secretary of state a statement containing:
 
-(a) the name of the business entity;
+(1) the name of the business entity;
 
-(b) if the address of its registered office is to be changed, the new address of its registered office;
+(2) if the address of its registered office is to be changed, the new address of its registered office;
 
-(c) if its registered agent is to be designated or changed, the name of its new registered agent;
+(3) if its registered agent is to be designated or changed, the name of its new registered agent;
 
-(d) if the name of its registered agent is to be changed, the name of its registered agent as changed;
+(4) if the name of its registered agent is to be changed, the name of its registered agent as changed;
 
-(e) a statement that the address of its registered office and the address of the business office of its registered agent, as changed, will be identical; and
+(5) a statement that the address of its registered office and the address of the business office of its registered agent, as changed, will be identical; and
 
-(f) a statement that the change of registered office or registered agent was authorized by resolution approved by the affirmative vote of a majority of the governing body of the business entity present.
+(6) a statement that the change of registered office or registered agent was authorized by resolution approved by the affirmative vote of a majority of the governing body of the business entity present.
 
 ### Subd. 4. Resignation of agent.
 
