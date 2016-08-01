@@ -98,7 +98,7 @@ The attorney-in-fact shall file with the commissioner of revenue all returns and
 
 ### History:
 
-1967 c 395 art 11 s 4 ; 1969 c 1148 s 20; 1986 c 444 ; 2000 c 394 art 2 s 19 ; 2008 c 154 art 14 s 2
+1967 c 395 art 11 s 4 ; 1969 c 1148 s 20 ; 1986 c 444 ; 2000 c 394 art 2 s 19 ; 2008 c 154 art 14 s 2
 
 ## 71A.05 REPORTS; EXAMINATION.
 
