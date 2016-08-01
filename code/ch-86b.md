@@ -90,6 +90,8 @@ WATERCRAFT EQUIPMENT
 
 86B.531 | FIRE EXTINGUISHERS AND FUEL AREA VENTILATION.
 
+86B.532 | CARBON MONOXIDE DETECTION DEVICE REQUIREMENTS.
+
 86B.535 | MARINE TOILETS.
 
 SCUBA DIVING
@@ -125,6 +127,8 @@ WATERCRAFT TITLING
 86B.835 | DEALER ACQUISITION AND TRANSFER.
 
 86B.840 | TRANSFER BY OWNER.
+
+86B.841 | TRANSFER-ON-DEATH TITLE TO WATERCRAFT.
 
 86B.845 | TEMPORARY WATERCRAFT USE PERMITS.
 
@@ -192,6 +196,20 @@ The definitions in this section apply to this chapter.
 
 (3) having in possession watercraft for the purpose of sale or trade.
 
+### Subd. 4a. Enclosed accommodation compartment.
+
+"Enclosed accommodation compartment" means one contiguous space surrounded by boat structure that contains all of the following:
+
+(1) designated sleeping accommodations;
+
+(2) a galley area with sink; and
+
+(3) a head compartment.
+
+### Subd. 4b. Enclosed occupancy compartment.
+
+"Enclosed occupancy compartment" means one contiguous enclosed space surrounded by boat structure that may be occupied by a person.
+
 ### Subd. 5. Horsepower.
 
 "Horsepower" means the power rating established for a motor by the manufacturer or, if a rating is not established, the power rating established by the commissioner.
@@ -207,6 +225,10 @@ The definitions in this section apply to this chapter.
 ### Subd. 8. License agent.
 
 "License agent" means the commissioner of natural resources, the commissioner of public safety, and deputy registrars of motor vehicles acting under section 168.33 .
+
+### Subd. 8a. Marine carbon monoxide detection system.
+
+"Marine carbon monoxide detection system" means a device or system that meets the requirements of the American Boat and Yacht Council Standard A-24, July, 2015, for carbon monoxide detection systems.
 
 ### Subd. 9. Motorboat.
 
@@ -264,7 +286,7 @@ The definitions in this section apply to this chapter.
 
 "Watercraft" means any contrivance used or designed for navigation on water, except:
 
-(1) a waterfowl boat during the waterfowl hunting seasons;
+(1) a waterfowl boat during the waterfowl-hunting seasons;
 
 (2) a rice boat during the harvest season; or
 
@@ -280,7 +302,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23
+1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23; 2016 c 189 art 3 s 23 -25
 
 ## GENERAL PROVISIONS
 
@@ -630,7 +652,7 @@ A watercraft license is not required for:
 
 (5) a watercraft that has been issued a valid marine document by the United States government;
 
-(6) a waterfowl boat during waterfowl hunting season;
+(6) a waterfowl boat during waterfowl-hunting season;
 
 (7) a rice boat during the harvest season;
 
@@ -1332,6 +1354,40 @@ Inboard motorboats, houseboats, and other motorboats carrying or using fuel or o
 
 1990 c 391 art 9 s 32
 
+## 86B.532 CARBON MONOXIDE DETECTION DEVICE REQUIREMENTS.
+
+### Subdivision 1. Requirements.
+
+(a) No motorboat that has an enclosed accommodation compartment may be operated on any waters of the state unless the motorboat is equipped with a functioning marine carbon monoxide detection system installed according to the manufacturer's instructions.
+
+(b) After May 1, 2017, no new motorboat that has an enclosed accommodation compartment may be sold or offered for sale in Minnesota unless the motorboat is equipped with a new functioning marine carbon monoxide detection system installed according to the manufacturer's instructions.
+
+### Subd. 2. Boating safety courses.
+
+All state-sponsored boating safety courses and all boating safety courses that require state approval by the commissioner must incorporate information about the dangers of being overcome by carbon monoxide poisoning while on or behind a motorboat and how to prevent that poisoning.
+
+### Subd. 3. Carbon monoxide poisoning warning labels.
+
+(a) No gasoline-powered motorboat that has an enclosed occupancy compartment may be operated on any waters of the state unless labels warning of carbon monoxide dangers are affixed in the vicinity of: the aft reboarding/stern area, the steering station, and in or at the entrance to any enclosed occupancy compartment.
+
+(b) For a motorboat sold by a dealer, the dealer must ensure that specified warning labels have been affixed before completion of the transaction.
+
+(c) Warning labels approved by the American Boat and Yacht Council, National Marine Manufacturers Association, or the commissioner satisfy the requirements of this section when installed as specified.
+
+### Subd. 4. License agents; distribution.
+
+The commissioner shall mail the information and labels to all owners of motorboats that are 19 feet and greater in length the first year. The commissioner must also provide license agents with informational brochures and warning labels about the dangers of carbon monoxide poisoning while boating. A license agent must make the brochure and labels available to motorboat owners and make efforts to inform new owners of the requirement. The commissioner shall highlight the new requirements on the watercraft renewal reminder postcard for three consecutive three-year license cycles and in the Minnesota Boating Guide. The brochure must instruct motorboat owners to place the labels according to subdivision 3, and inform motorboat owners of carbon monoxide dangers of gasoline-powered generators.
+
+### Subd. 5. Safety warning.
+
+A first violation of this section shall not result in a penalty, but is punishable only by a safety warning. A second or subsequent violation is a petty misdemeanor.
+
+### History:
+
+2016 c 189 art 3 s 26
+
+NOTE: This section, as added by Laws 2016, chapter 189, article 3, section 26, is effective May 1, 2017. Laws 2016, chapter 189, article 3, section 26, the effective date.
+
 ## 86B.535 MARINE TOILETS.
 
 ### Subdivision 1. Retention device required.
@@ -1670,9 +1726,9 @@ A watercraft is not required to have a certificate of title if the watercraft is
 
 (4) owned by the United States, a state, this state, or a political subdivision;
 
-(5) a waterfowl boat used only during waterfowl hunting season;
+(5) a waterfowl boat used only during waterfowl-hunting season;
 
-(6) a rice boat used only during the wild rice harvesting season;
+(6) a rice boat used only during the wild-rice-harvesting season;
 
 (7) owned by a person, firm, or corporation operating a resort as defined in section 157.15 or a recreational camping area as defined in section 327.14, subdivision 8 , except with respect to a previously titled watercraft; or
 
@@ -1871,6 +1927,34 @@ A dealer selling or exchanging a new titled watercraft, before delivering the wa
 ### History:
 
 1989 c 335 art 1 s 226 ; 1990 c 391 art 10 s 3
+
+## 86B.841 TRANSFER-ON-DEATH TITLE TO WATERCRAFT.
+
+### Subdivision 1. Titled as transfer-on-death.
+
+A natural person who is the owner of a watercraft may have the watercraft titled in transfer-on-death or TOD form by including in the application for the certificate of title a designation of a beneficiary or beneficiaries to whom the watercraft must be transferred on death of the owner or the last survivor of joint owners with rights of survivorship, subject to the rights of secured parties.
+
+### Subd. 2. Designation of beneficiary.
+
+A watercraft is registered in transfer-on-death form by designating on the certificate of title the name of the owner and the names of joint owners with identification of rights of survivorship, followed by the words "transfer-on-death to (name of beneficiary or beneficiaries)." The designation "TOD" may be used instead of "transfer-on-death." A title in transfer-on-death form is not required to be supported by consideration, and the certificate of title in which the designation is made is not required to be delivered to the beneficiary or beneficiaries in order for the designation to be effective.
+
+### Subd. 3. Interest of beneficiary.
+
+The transfer-on-death beneficiary or beneficiaries have no interest in the watercraft until the death of the owner or the last survivor of joint owners with rights of survivorship. A beneficiary designation may be changed at any time by the owner or by all joint owners with rights of survivorship, without the consent of the beneficiary or beneficiaries, by filing an application for a new certificate of title.
+
+### Subd. 4. Vesting of ownership in beneficiary.
+
+Ownership of a watercraft titled in transfer-on-death form vests in the designated beneficiary or beneficiaries on the death of the owner or the last of the joint owners with rights of survivorship, subject to the rights of secured parties. The transfer-on-death beneficiary or beneficiaries who survive the owner may apply for a new certificate of title to the watercraft upon submitting a certified death record of the owner of the watercraft. If no transfer-on-death beneficiary or beneficiaries survive the owner of a watercraft, the watercraft must be included in the probate estate of the deceased owner. A transfer of a watercraft to a transfer-on-death beneficiary or beneficiaries is not a testamentary transfer.
+
+### Subd. 5. Rights of creditors.
+
+(a) This section does not limit the rights of any secured party or creditor of the owner of a watercraft against a transfer-on-death beneficiary or beneficiaries.
+
+(b) The state or a county agency with a claim or lien authorized by section 246.53 , 256B.15 , 261.04 , or 270C.63 , is a creditor for purposes of this subdivision. A claim or lien under those sections continues to apply against the designated beneficiary or beneficiaries after the transfer under this section if other assets of the deceased owner's estate are insufficient to pay the amount of the claim. The claim or lien continues to apply to the watercraft until the designated beneficiary sells or transfers it to a person against whom the claim or lien does not apply and who did not have actual notice or knowledge of the claim or lien.
+
+### History:
+
+2016 c 189 art 3 s 27
 
 ## 86B.845 TEMPORARY WATERCRAFT USE PERMITS.
 
