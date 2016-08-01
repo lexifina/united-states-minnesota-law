@@ -58,6 +58,8 @@ Section | Headnote
 
 41A.19 | REPORT; INCENTIVE PROGRAMS.
 
+41A.20 | SIDING PRODUCTION INCENTIVE.
+
 ## 41A.01 PURPOSE.
 
 Sections 41A.01 to 41A.08 provide for agricultural and economic development in the state. All credit advanced pursuant to loan guaranty commitments is to be secured by subrogation of the state to mortgage security and other security interests granted to the private lender, in proportion to the amount advanced by the state. A board is established to investigate the feasibility of each project, its conformity to public policy and to environmental standards, the qualifications of the owners, operators, and lenders, and the nature and extent of the security, prior to commitment. The board shall also seek to secure financial participation by private persons not supported by the guaranty, to assure that in these respects each project satisfies and will continue to satisfy criteria which are adequate in the judgment of the board.
@@ -570,7 +572,7 @@ The agricultural growth, research, and innovation program is established in orde
 
 ### Subd. 2. Activities authorized.
 
-For the purposes of this program, the commissioner may issue grants, loans, or other forms of financial assistance. Eligible activities include, but are not limited to, grants to livestock producers under the livestock investment grant program under section 17.118 , bioenergy awards made by the NextGen Energy Board under section 41A.105 , cost-share grants for the installation of biofuel blender pumps, and financial assistance to support other rural economic infrastructure activities.
+For the purposes of this program, the commissioner may issue grants, loans, or other forms of financial assistance. Eligible activities include, but are not limited to, grants to livestock producers under the livestock investment grant program under section 17.118 , bioenergy awards, cost-share grants for the installation of biofuel blender pumps, and financial assistance to support other rural economic infrastructure activities.
 
 ### Subd. 3. Oversight.
 
@@ -586,15 +588,27 @@ This section expires on June 30, 2025.
 
 ### History:
 
-2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50; 2015 c 44 s 21
+2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50; 2015 c 44 s 21 ; 2016 c 158 art 1 s 13 ; 2016 c 189 art 2 s 10
 
 ## 41A.14 AGRICULTURE RESEARCH, EDUCATION, EXTENSION, AND TECHNOLOGY TRANSFER GRANT PROGRAM.
 
 ### Subdivision 1. Duties; grants.
 
-The agriculture research, education, extension, and technology transfer grant program is created. The purpose of the grant program is to provide investments that will most efficiently achieve long-term agricultural productivity increases through improved infrastructure, vision, and accountability. The scope and intent of the grants, to the extent possible, shall provide for a long-term base funding that allows the research grantee to continue the functions of the research, education, and extension efforts to a practical conclusion. Priority for grants shall be given to human infrastructure. The commissioner shall provide grants for:
+The agriculture research, education, extension, and technology transfer grant program is created. The purpose of the grant program is to provide investments that will most efficiently achieve long-term agricultural productivity increases through improved infrastructure, vision, and accountability. The scope and intent of the grants, to the extent possible, shall provide for long-term base funding that allows the grantee to continue the functions of the research, education, extension, and technology transfer efforts to a practical conclusion. Priority for grants shall be given to human infrastructure. The commissioner shall provide grants for:
 
-(1) agricultural research and technology transfer needs and recipients including agricultural research and extension at the University of Minnesota, research and outreach centers, the College of Food, Agricultural and Natural Resource Sciences, the Minnesota Agricultural Experiment Station, University of Minnesota Extension Service, the University of Minnesota Veterinary School, the Veterinary Diagnostic Laboratory, the Stakman-Borlaug Center, and the Minnesota Agriculture Fertilizer Research and Education Council;
+(1) agricultural research, extension, and technology transfer needs at the University of Minnesota for use by any of the following:
+
+(i) the College of Food, Agricultural and Natural Resource Sciences;
+
+(ii) the Minnesota Agricultural Experiment Station;
+
+(iii) the University of Minnesota Extension Service;
+
+(iv) the University of Minnesota Veterinary School;
+
+(v) the Veterinary Diagnostic Laboratory; or
+
+(vi) the Stakman-Borlaug Center;
 
 (2) agriculture rapid response for plant and animal diseases and pests; and
 
@@ -602,25 +616,25 @@ The agriculture research, education, extension, and technology transfer grant pr
 
 ### Subd. 2. Advisory panel.
 
-In awarding grants under this section, the commissioner must consult with an advisory panel consisting of the following stakeholders:
+(a) In awarding grants under this section, the commissioner and a representative of the College of Food, Agricultural and Natural Resource Sciences at the University of Minnesota must consult with an advisory panel consisting of the following stakeholders:
 
-(1) a representative of the College of Food, Agricultural and Natural Resource Sciences at the University of Minnesota;
+(1) a representative of the Minnesota State Colleges and Universities system;
 
-(2) a representative of the Minnesota State Colleges and Universities system;
+(2) a representative of the Minnesota Farm Bureau;
 
-(3) a representative of the Minnesota Farm Bureau;
+(3) a representative of the Minnesota Farmers Union;
 
-(4) a representative of the Minnesota Farmers Union;
+(4) a person representing agriculture industry statewide;
 
-(5) a person representing agriculture industry statewide;
+(5) a representative of each of the state commodity councils organized under section 17.54 and the Minnesota Pork Board;
 
-(6) a representative of each of the state commodity councils organized under section 17.54 and the Minnesota Pork Board;
+(6) a person representing an association of primary manufacturers of forest products;
 
-(7) a person representing an association of primary manufacturers of forest products;
+(7) a person representing organic or sustainable agriculture; and
 
-(8) a person representing organic or sustainable agriculture; and
+(8) a person representing statewide environment and natural resource conservation organizations.
 
-(9) a person representing statewide environment and natural resource conservation organizations.
+(b) Members under paragraph (a), clauses (1) to (3) and (5), shall be chosen by their respective organizations.
 
 ### Subd. 3. Account.
 
@@ -628,7 +642,7 @@ An agriculture research, education, extension, and technology transfer account i
 
 ### History:
 
-1Sp2015 c 4 art 2 s 56
+1Sp2015 c 4 art 2 s 56 ; 2016 c 184 s 7 ; 2016 c 189 art 2 s 11
 
 ## 41A.15 DEFINITIONS.
 
@@ -639,6 +653,22 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 ### Subd. 2. Advanced biofuel.
 
 "Advanced biofuel" has the meaning given in section 239.051, subdivision 1a .
+
+### Subd. 2a. Biobased content.
+
+"Biobased content" means a chemical, polymer, monomer, or plastic that is not sold primarily for use as food, feed, or fuel and that has a biobased percentage of at least 51 percent as determined by testing representative samples using American Society for Testing and Materials specification D6866.
+
+### Subd. 2b. Biobased formulated product.
+
+"Biobased formulated product" means a product that is not sold primarily for use as food, feed, or fuel and that has a biobased content percentage of at least ten percent as determined by testing representative samples using American Society for Testing and Materials specification D6866, or that contains a biobased chemical constituent that displaces a known hazardous or toxic constituent previously used in the product formulation.
+
+### Subd. 2c. Biobutanol.
+
+"Biobutanol" means fermentation isobutyl alcohol that is derived from agricultural products, including potatoes, cereal grains, cheese whey, and sugar beets; forest products; or other renewable resources, including residue and waste generated from the production, processing, and marketing of agricultural products, forest products, and other renewable resources.
+
+### Subd. 2d. Biobutanol facility.
+
+"Biobutanol facility" means a facility at which biobutanol is produced.
 
 ### Subd. 3. Biomass thermal production.
 
@@ -668,19 +698,23 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 
 "Perennial crops" means agriculturally produced plants that are known to be noninvasive and not listed as a noxious weed in Minnesota and that have a life cycle of at least three years at the location where the plants are being cultivated. Biomass from alfalfa produced in a two-year rotation shall be considered a perennial crop.
 
+### Subd. 9a. Quarterly.
+
+"Quarterly" means any of the following three-month intervals in a calendar year: January through March, April through June, July through September, or October through December.
+
 ### Subd. 10. Renewable chemical.
 
-"Renewable chemical" means a chemical with biobased content as defined in section 41A.105, subdivision 1a .
+"Renewable chemical" means a chemical with biobased content.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 57
+1Sp2015 c 4 art 2 s 57 ; 2016 c 158 art 1 s 14 ; 2016 c 189 art 2 s 12 -17
 
 ## 41A.16 ADVANCED BIOFUEL PRODUCTION INCENTIVE.
 
 ### Subdivision 1. Eligibility.
 
-(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating above 95,000 MMbtu of annual biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 95,000 MMbtu a year.
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 23,750 MMbtu of biofuel quarterly.
 
 (b) No payments shall be made for advanced biofuel production that occurs after June 30, 2035, for those eligible biofuel producers under paragraph (a).
 
@@ -689,6 +723,8 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 (d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
 
 (e) Renewable chemical production for which payment has been received under section 41A.17 , and biomass thermal production for which payment has been received under section 41A.18 , are not eligible for payment under this section.
+
+(f) Biobutanol is eligible under this section.
 
 ### Subd. 2. Payment amounts; limits.
 
@@ -738,13 +774,13 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### History:
 
-1Sp2015 c 4 art 2 s 58
+1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18
 
 ## 41A.17 RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
 
 ### Subdivision 1. Eligibility.
 
-(a) A facility eligible for payment under this program must source at least 80 percent biobased content, as defined in section 41A.105 , subdivision 1a, clause (1), from Minnesota. If a facility is sited 50 miles or less from the state border, biobased content must be sourced from within a 100-mile radius. Biobased content must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin production of 3,000,000 pounds of chemicals annually before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 3,000,000 pounds per year. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
+(a) A facility eligible for payment under this program must source at least 80 percent biobased content from Minnesota. If a facility is sited 50 miles or less from the state border, biobased content must be sourced from within a 100-mile radius. Biobased content must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin production of 750,000 pounds of chemicals quarterly before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 750,000 pounds of renewable chemicals quarterly. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
 
 (b) No payments shall be made for renewable chemical production that occurs after June 30, 2035, for those eligible renewable chemical producers under paragraph (a).
 
@@ -758,7 +794,7 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 (a) The commissioner shall make payments to eligible producers of renewable chemicals located in the state. The amount of the payment for each producer's annual production is $0.03 per pound of sugar-derived renewable chemical, $0.03 per pound of cellulosic sugar, and $0.06 per pound of cellulosic-derived renewable chemical produced at a specific location for ten years after the start of production.
 
-(b) An eligible facility producing renewable chemicals using agricultural cellulosic biomass is eligible for a 20 percent bonus payment for each MMbtu produced from agricultural biomass that is derived from perennial crop or cover crop biomass.
+(b) An eligible facility producing renewable chemicals using agricultural cellulosic biomass is eligible for a 20 percent bonus payment for each pound produced from agricultural biomass that is derived from perennial crop or cover crop biomass.
 
 (c) Total payments under this section to an eligible renewable chemical producer in a fiscal year may not exceed the amount necessary for 99,999,999 pounds of renewable chemical production. Total payments under this section to all eligible renewable chemical producers in a fiscal year may not exceed the amount necessary for 599,999,999 pounds of renewable chemical production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
 
@@ -790,13 +826,13 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### History:
 
-1Sp2015 c 4 art 2 s 59
+1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20
 
 ## 41A.18 BIOMASS THERMAL PRODUCTION INCENTIVE.
 
 ### Subdivision 1. Eligibility.
 
-(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials should be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location by June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 1,000 MMbtu per year.
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials should be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location by June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 250 MMbtu of biomass thermal quarterly.
 
 (b) No payments shall be made for biomass thermal production that occurs after June 30, 2035, for those eligible biomass thermal producers under paragraph (a).
 
@@ -844,7 +880,7 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### History:
 
-1Sp2015 c 4 art 2 s 60
+1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21
 
 ## 41A.19 REPORT; INCENTIVE PROGRAMS.
 
@@ -853,3 +889,49 @@ By January 15 each year, the commissioner shall report on the incentive programs
 ### History:
 
 1Sp2015 c 4 art 2 s 61
+
+## 41A.20 SIDING PRODUCTION INCENTIVE.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Commissioner" means the commissioner of agriculture.
+
+(c) "Forest resources" means raw wood logs and material primarily made up of cellulose, hemicellulose, or lignin, or a combination of those ingredients.
+
+### Subd. 2. Eligibility.
+
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from forest resources. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating before July 1, 2017. Eligible facilities include existing companies and facilities that are adding siding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible siding production facilities must produce at least 200,000,000 siding square feet on a 3/8 inch nominal basis of siding each year.
+
+(b) No payments shall be made for siding production that occurs after June 30, 2035, for those eligible producers under paragraph (a).
+
+(c) An eligible producer of siding shall not transfer the producer's eligibility for payments under this section to a facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+### Subd. 3. Payment amounts; limits.
+
+(a) The commissioner shall make payments to eligible producers of siding. The amount of the payment for each eligible producer's annual production is $7.50 per 1,000 siding square feet on a 3/8 inch nominal basis of siding produced at a specific location for ten years after the start of production.
+
+(b) Total payments under this section to an eligible siding producer in a fiscal year may not exceed the amount necessary for 400,000,000 siding square feet on a 3/8 inch nominal basis of siding produced. Total payments under this section to all eligible siding producers in a fiscal year may not exceed the amount necessary for 400,000,000 siding square feet on a 3/8 inch nominal basis of siding produced. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+
+(c) For purposes of this section, an entity that holds a controlling interest in more than one siding facility is considered a single eligible producer.
+
+### Subd. 4. Forest resources requirements.
+
+Forest resources that come from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, Sustainable Forestry Initiative, or American Tree Farm System. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training from the Minnesota logger education program or the equivalent, and have a forest stewardship plan.
+
+### Subd. 5. Claims.
+
+(a) By the last day of October, January, April, and July, each eligible siding producer shall file a claim for payment for siding production during the preceding three calendar months. An eligible siding producer that files a claim under this subdivision shall include a statement of the eligible producer's total board feet of siding produced during the quarter covered by the claim. For each claim and statement of total board feet of siding filed under this subdivision, the board feet of siding produced must be examined by a certified public accounting firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+
+(b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
+
+### Subd. 6. Appropriation.
+
+A sum sufficient to make the payments required by this section, not to exceed $3,000,000 in a fiscal year, is annually appropriated from the general fund to the commissioner.
+
+### History:
+
+2016 c 189 art 2 s 22
