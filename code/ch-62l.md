@@ -64,7 +64,7 @@ Section | Headnote
 
 ### Subdivision 1. Popular name.
 
-Sections 62L.01 to 62L.22 may be cited as the Minnesota Small Employer Health Benefit Act.
+Sections 62L.01 to 62L.22 may be cited as the "Minnesota Small Employer Health Benefit Act."
 
 ### Subd. 2. Jurisdiction.
 
@@ -286,7 +286,7 @@ For the purpose of this chapter, a health benefit plan issued to eligible employ
 
 ### Subd. 3. Minimum participation and contribution.
 
-(a) A small employer that has at least 75 percent of its eligible employees who have not waived coverage participating in a health benefit plan and that contributes at least 50 percent toward the cost of coverage of each eligible employee must be guaranteed coverage on a guaranteed issue basis from any health carrier participating in the small employer market. The participation level of eligible employees must be determined at the initial offering of coverage and at the renewal date of coverage. A health carrier must not increase the participation requirements applicable to a small employer at any time after the small employer has been accepted for coverage. For the purposes of this subdivision, waiver of coverage includes only waivers due to: (1) coverage under another group health plan; (2) coverage under Medicare Parts A and B; or (3) coverage under medical assistance under chapter 256B or general assistance medical care under chapter 256D.
+(a) A small employer that has at least 75 percent of its eligible employees who have not waived coverage participating in a health benefit plan and that contributes at least 50 percent toward the cost of coverage of each eligible employee must be guaranteed coverage on a guaranteed issue basis from any health carrier participating in the small employer market. The participation level of eligible employees must be determined at the initial offering of coverage and at the renewal date of coverage. A health carrier must not increase the participation requirements applicable to a small employer at any time after the small employer has been accepted for coverage. For the purposes of this subdivision, waiver of coverage includes only waivers due to: (1) coverage under another group health plan; (2) coverage under Medicare Parts A and B; or (3) coverage under medical assistance under chapter 256B.
 
 (b) If a small employer does not satisfy the contribution or participation requirements under this subdivision, a health carrier may voluntarily issue or renew individual health plans, or a health benefit plan which must fully comply with this chapter. A health carrier that provides a health benefit plan to a small employer that does not meet the contribution or participation requirements of this subdivision must maintain this information in its files for audit by the commissioner. A health carrier may not offer an individual health plan, purchased through an arrangement between the employer and the health carrier, to any employee unless the health carrier also offers the individual health plan, on a guaranteed issue basis, to all other employees of the same employer. An arrangement permitted under section 62L.12 , subdivision 2, paragraph (l), is not an arrangement between the employer and the health carrier for purposes of this paragraph.
 
@@ -330,7 +330,7 @@ Health carriers shall offer coverage to any eligible employee or dependent enrol
 
 ### History:
 
-1992 c 549 art 2 s 3 ; 1993 c 247 art 2 s 6 ,7; 1993 c 345 art 7 s 4 ,5; 1994 c 625 art 10 s 29 -33; 1995 c 234 art 7 s 16 -18; 1995 c 258 s 45 ; 1997 c 175 art 2 s 10 -14; 1999 c 177 s 53 ; 2002 c 330 s 24 ,25; 2006 c 255 s 28 ; 2011 c 108 s 37 ; 2013 c 84 art 1 s 48 -51
+1992 c 549 art 2 s 3 ; 1993 c 247 art 2 s 6 ,7; 1993 c 345 art 7 s 4 ,5; 1994 c 625 art 10 s 29 -33; 1995 c 234 art 7 s 16 -18; 1995 c 258 s 45 ; 1997 c 175 art 2 s 10 -14; 1999 c 177 s 53 ; 2002 c 330 s 24 ,25; 2006 c 255 s 28 ; 2011 c 108 s 37 ; 2013 c 84 art 1 s 48 -51; 2016 c 158 art 2 s 21
 
 ## 62L.04 COMPLIANCE REQUIREMENTS.
 
