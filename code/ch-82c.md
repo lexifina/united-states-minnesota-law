@@ -6,6 +6,8 @@ Section | Headnote
 
 82C.02 | DEFINITIONS.
 
+82C.025 | APPRAISER PANEL; ANNUAL SIZE CALCULATION.
+
 82C.03 | LICENSING.
 
 82C.04 | TERM OF LICENSE.
@@ -34,6 +36,8 @@ Section | Headnote
 
 82C.16 | DENIAL, SUSPENSION, OR REVOCATION OF LICENSES.
 
+82C.17 | REASONABLE AND CUSTOMARY FEES.
+
 ## 82C.01 TITLE.
 
 This chapter shall be known as the Minnesota Appraisal Management Company Licensing and Regulation Act.
@@ -54,17 +58,23 @@ In conformance with the Uniform Standards of Professional Appraisal Practice (US
 
 ### Subd. 3. Appraisal assignment.
 
-"Appraisal assignment" means an engagement for which an appraiser is employed or retained to act, as a disinterested third party in giving an unbiased analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate.
+"Appraisal assignment" means an engagement for which an appraiser is retained to act, as a disinterested third party in giving an unbiased analysis, opinion, or conclusion relating to the nature, quality, value, or utility of named interests in, or aspects of, identified real estate.
+
+### Subd. 3a.
+
+[Renumbered subd 12b]
 
 ### Subd. 4. Appraisal management company.
 
 "Appraisal management company" means a corporation, partnership, sole proprietorship, subsidiary, unit, or other business entity that directly or indirectly performs the following appraisal management services:
 
-(1) administers networks of independent contractors and/or employee appraisers to perform residential real estate appraisal assignments for clients;
+(1) within a given 12-month period, as defined in section 82C.025 , administers a network or networks of more than 15 Minnesota state-licensed or state-certified real estate appraisers or 25 or more state-licensed or state-certified real estate appraisers in two or more states, who are independent contractors to the appraisal management company, as described in section 82C.025 to perform residential real estate appraisal assignments for clients;
 
-(2) receives requests for residential real estate appraisal services from clients and, for a fee paid by the client, enters into an agreement with one or more independent appraisers to perform the real estate appraisal services contained in the request; or
+(2) receives requests for residential real estate appraisal services from clients and, for a fee paid by the client, enters into an agreement with one or more independent contractor appraisers to perform the real estate appraisal services contained in the request; or
 
 (3) serves as a third-party broker of appraisal management services between clients and appraisers.
+
+An "appraisal management company" does not include a department or division of an entity that provides appraisal management services only to that entity.
 
 ### Subd. 5. Appraisal management services.
 
@@ -98,6 +108,10 @@ In conformance with the Uniform Standards of Professional Appraisal Practice (US
 
 "Appraisal review" means the act of developing and communicating an opinion about the quality of another appraiser's work that was performed as part of an appraisal assignment, except that an examination of an appraisal for grammatical, typographical, or other similar errors that do not make a substantive valuation change shall not be an appraisal review.
 
+### Subd. 8a. Appraisal Subcommittee.
+
+"Appraisal Subcommittee" means the Appraisal Subcommittee of the Federal Financial Institutions Examination Council.
+
 ### Subd. 9. Client.
 
 "Client" means any person or entity that contracts with, or otherwise enters into an agreement with, an appraisal management company for the performance of real estate appraisal services or appraisal management services. For purposes of this chapter, the appraisal management company is the party engaging the independent appraiser and can be the appraiser's client. However, this does not preclude an appraisal management company from acting as a duly authorized agent for a lender.
@@ -126,6 +140,14 @@ In conformance with the Uniform Standards of Professional Appraisal Practice (US
 
 "Employee" means an individual who is treated as an employee for purposes of compliance with federal income tax laws.
 
+### Subd. 12a. Federally regulated appraisal management company.
+
+"Federally regulated appraisal management company" means an appraisal management company that is owned and controlled by an insured depository institution, as defined in United States Code, title 12, section 1813, and regulated by the Office of the Comptroller of the Currency, the Board of Governors of the Federal Reserve System, or the Federal Deposit Insurance Corporation.
+
+### Subd. 12b. National Registry.
+
+"National Registry" means the registry of state-registered appraisal management companies and federally regulated appraisal management companies maintained by the Appraisal Subcommittee.
+
 ### Subd. 13. Person.
 
 "Person" means a natural person, firm, partnership, limited liability partnership, corporation, association, limited liability company, or other form of business organization and the officers, directors, employees, or agents of that person.
@@ -136,7 +158,31 @@ In conformance with the Uniform Standards of Professional Appraisal Practice (US
 
 ### History:
 
-2010 c 347 art 6 s 10
+2010 c 347 art 6 s 10 ; 2016 c 156 s 2 -6
+
+## 82C.025 APPRAISER PANEL; ANNUAL SIZE CALCULATION.
+
+(a) For purposes of determining whether, within a 12-month period, an appraisal management company oversees an appraiser panel of more than 15 Minnesota state-licensed or state-certified real property appraisers employed as independent contractors or 25 or more state-certified or state-licensed appraisers employed as independent contractors in two or more states, the provisions in paragraphs (b) through (e) shall apply.
+
+(b) An appraiser is deemed part of the appraisal management company's appraiser panel as of the earliest date on which the appraisal management company:
+
+(1) accepts the appraiser for the appraisal management company's consideration for future appraisal assignments; or
+
+(2) engages the appraiser to perform one or more appraisals on behalf of a client.
+
+(c) An appraiser who is deemed part of the appraisal management company's appraiser panel pursuant to paragraph (b) of this section is deemed to remain on the panel until the date on which the appraisal management company:
+
+(1) sends written notice to the appraiser removing the appraiser from the appraiser panel, with an explanation of its action; or
+
+(2) receives written notice from the appraiser asking to be removed from the appraiser panel or notice of the death or incapacity of the appraiser.
+
+(d) If an appraiser is removed from an appraisal management company's appraiser panel pursuant to paragraph (c) of this section, but the appraisal management company subsequently accepts the appraiser for consideration for future assignments or engages the appraiser at any time during the 12 months after the appraisal management company's removal, the removal will be deemed not to have occurred, and the appraiser will be deemed to have been part of the appraisal management company's appraiser panel without interruption.
+
+(e) The period for purposes of counting appraisers on an appraisal management company's appraiser panel is the 12-month period established with which the appraisal management company is required to register.
+
+### History:
+
+2016 c 156 s 7
 
 ## 82C.03 LICENSING.
 
@@ -449,3 +495,57 @@ If a license lapses, is surrendered, withdrawn, terminated, or otherwise becomes
 ### History:
 
 2010 c 347 art 6 s 24 ; 2013 c 135 art 1 s 8
+
+## 82C.17 REASONABLE AND CUSTOMARY FEES.
+
+### Subdivision 1. Fees.
+
+An appraisal management company shall compensate appraisers with fees that are reasonable and customary for appraisal services performed in the market area of the property being appraised.
+
+### Subd. 2. Evidence.
+
+(a) An appraisal management company can evidence that the fees paid to an appraiser were reasonable and customary through:
+
+(1) objective third-party information, including, but not limited to, government agency fee schedules or academic studies. An academic study used must exclude appraisal assignments ordered by an appraisal management company. The commissioner may establish a fee scheduled for use by an appraisal management company; or
+
+(2) reviewing each of the following factors and making adjustments to recent fees paid for appraisal services performed in the market area:
+
+(i) the type of property appraised;
+
+(ii) the scope of the appraisal work;
+
+(iii) the time in which the appraisal service must be performed;
+
+(iv) appraiser qualifications;
+
+(v) appraiser experience and professional record; and
+
+(vi) appraiser work quality.
+
+(b) The fees paid for a complex appraisal assignment shall reflect the increased time, difficulty, and scope of work required.
+
+(c) An appraisal management company shall maintain written documentation describing and substantiating all methods and information used to determine the customary and reasonable fees required by this section.
+
+### Subd. 3. Reporting.
+
+(a) An appraisal management company shall separately state to the client the following:
+
+(1) the fees paid to an appraiser for appraisal services; and
+
+(2) the fees charged by the appraisal management company for services associated with the management of the appraisal process, including procurement of the appraiser's services.
+
+(b) An appraisal management company shall not prohibit an appraiser who is part of an appraiser panel from recording the fee that the appraiser was paid by the appraisal management company for the appraisal within the appraisal report that is submitted by the appraiser to the appraisal management company.
+
+(c) An appraisal management company shall not include fees for appraisal management services performed by the company in the amount the company reports as charges for the appraisal by the appraiser.
+
+### Subd. 4. Timely payment.
+
+Except in the case of breach of contract or an appraisal that contains one or more documented errors of law, regulation, appraisal standards, or reasonable requirements of the appraisal management company that have not been corrected by an appraiser, an appraisal management company shall pay an independent contractor appraiser for the completion of an appraisal or appraisal review:
+
+(1) within 30 days of the appraiser providing the appraisal report to the appraisal management company or within 30 days of the date the appraisal report is transmitted to the client by an appraisal management company, whichever is sooner; or
+
+(2) in accordance with a payment schedule agreed to in writing by the appraiser and the appraisal management company.
+
+### History:
+
+2016 c 156 s 8
