@@ -56,6 +56,8 @@ Section | Headnote
 
 62D.11 | COMPLAINT SYSTEM.
 
+62D.115 | QUALITY OF CARE COMPLAINTS.
+
 62D.12 | PROHIBITED PRACTICES.
 
 62D.121 | REQUIRED REPLACEMENT COVERAGE.
@@ -306,7 +308,7 @@ Upon receipt of an application for a certificate of authority, the commissioner 
 
 (a) demonstrated the willingness and potential ability to assure that health care services will be provided in such a manner as to enhance and assure both the availability and accessibility of adequate personnel and facilities;
 
-(b) arrangements for an ongoing evaluation of the quality of health care;
+(b) arrangements for an ongoing evaluation of the quality of health care, including a peer review process;
 
 (c) a procedure to develop, compile, evaluate, and report statistics relating to the cost of its operations, the pattern of utilization of its services, the quality, availability and accessibility of its services, and such other matters as may be reasonably required by regulation of the commissioner of health;
 
@@ -336,7 +338,7 @@ Within 90 days after the receipt of the application for a certificate of authori
 
 ### Subd. 3. Use of terms.
 
-Except as provided in section 62D.03, subdivision 2 , no person who has not been issued a certificate of authority shall use the words "health maintenance organization" or the initials "HMO" in its name, contracts or literature. Provided, however, that persons who are operating under a contract with, operating in association with, enrolling enrollees for, or otherwise authorized by a health maintenance organization licensed under sections 62D.01 to 62D.30 to act on its behalf may use the terms "health maintenance organization" or "HMO" for the limited purpose of denoting or explaining their association or relationship with the authorized health maintenance organization. No health maintenance organization which has a minority of enrollees and members elected according to section 62D.06, subdivision 1 , as members of its board of directors shall use the words "consumer controlled" in its name or in any way represent to the public that it is controlled by consumers.
+No person who has not been issued a certificate of authority shall use the words "health maintenance organization" or the initials "HMO" in its name, contracts or literature. Provided, however, that persons who are operating under a contract with, operating in association with, enrolling enrollees for, or otherwise authorized by a health maintenance organization licensed under sections 62D.01 to 62D.30 to act on its behalf may use the terms "health maintenance organization" or "HMO" for the limited purpose of denoting or explaining their association or relationship with the authorized health maintenance organization. No health maintenance organization which has a minority of enrollees and members elected according to section 62D.06, subdivision 1 , as members of its board of directors shall use the words "consumer controlled" in its name or in any way represent to the public that it is controlled by consumers.
 
 ### Subd. 4. Continued compliance.
 
@@ -344,11 +346,11 @@ Upon being granted a certificate of authority to operate as a health maintenance
 
 ### Subd. 5. Participation; government programs.
 
-Health maintenance organizations shall, as a condition of receiving and retaining a certificate of authority, participate in the medical assistance, general assistance medical care, and MinnesotaCare programs. A health maintenance organization is required to submit proposals in good faith that meet the requirements of the request for proposal provided that the requirements can be reasonably met by a health maintenance organization to serve individuals eligible for the above programs in a geographic region of the state if, at the time of publication of a request for proposal, the percentage of recipients in the public programs in the region who are enrolled in the health maintenance organization is less than the health maintenance organization's percentage of the total number of individuals enrolled in health maintenance organizations in the same region. Geographic regions shall be defined by the commissioner of human services in the request for proposals.
+Health maintenance organizations shall, as a condition of receiving and retaining a certificate of authority, participate in the medical assistance and MinnesotaCare programs. A health maintenance organization is required to submit proposals in good faith that meet the requirements of the request for proposal provided that the requirements can be reasonably met by a health maintenance organization to serve individuals eligible for the above programs in a geographic region of the state if, at the time of publication of a request for proposal, the percentage of recipients in the public programs in the region who are enrolled in the health maintenance organization is less than the health maintenance organization's percentage of the total number of individuals enrolled in health maintenance organizations in the same region. Geographic regions shall be defined by the commissioner of human services in the request for proposals.
 
 ### History:
 
-1973 c 670 s 4 ; 1977 c 305 s 45 ; 1984 c 464 s 13 ; 1985 c 248 s 23 ; 1986 c 444 ; 1987 c 130 s 1 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 4 ; 1990 c 538 s 15 ; 1994 c 625 art 8 s 6 ; 1996 c 451 art 5 s 1 ; 1997 c 203 art 4 s 1 ; 1997 c 205 s 4 ; 2004 c 285 art 3 s 3
+1973 c 670 s 4 ; 1977 c 305 s 45 ; 1984 c 464 s 13 ; 1985 c 248 s 23 ; 1986 c 444 ; 1987 c 130 s 1 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 4 ; 1990 c 538 s 15 ; 1994 c 625 art 8 s 6 ; 1996 c 451 art 5 s 1 ; 1997 c 203 art 4 s 1 ; 1997 c 205 s 4 ; 2004 c 285 art 3 s 3 ; 2016 c 158 art 1 s 18 ; art 2 s 10; 2016 c 189 art 20 s 2
 
 ## 62D.041 PROTECTION IN THE EVENT OF INSOLVENCY.
 
@@ -666,17 +668,17 @@ ENROLLEE INFORMATION
 
 ENROLLEE BILL OF RIGHTS
 
-(1) Enrollees have the right to available and accessible services including emergency services, as defined in your contract, 24 hours a day and seven days a week;
+(1) Enrollees have the right to available and accessible services including emergency services, as defined in your contract, 24 hours a day and seven days a week.
 
-(2) Enrollees have the right to be informed of health problems, and to receive information regarding treatment alternatives and risks which is sufficient to assure informed choice;
+(2) Enrollees have the right to be informed of health problems, and to receive information regarding treatment alternatives and risks which is sufficient to assure informed choice.
 
-(3) Enrollees have the right to refuse treatment, and the right to privacy of medical and financial records maintained by the health maintenance organization and its health care providers, in accordance with existing law;
+(3) Enrollees have the right to refuse treatment, and the right to privacy of medical and financial records maintained by the health maintenance organization and its health care providers, in accordance with existing law.
 
-(4) Enrollees have the right to file a complaint with the health maintenance organization and the commissioner of health and the right to initiate a legal proceeding when experiencing a problem with the health maintenance organization or its health care providers;
+(4) Enrollees have the right to file a complaint with the health maintenance organization and the commissioner of health and the right to initiate a legal proceeding when experiencing a problem with the health maintenance organization or its health care providers.
 
-(5) Enrollees have the right to a grace period of 31 days for the payment of each premium for an individual health maintenance contract falling due after the first premium during which period the contract shall continue in force;
+(5) Enrollees have the right to a grace period of 31 days for the payment of each premium for an individual health maintenance contract falling due after the first premium during which period the contract shall continue in force.
 
-(6) Medicare enrollees have the right to voluntarily disenroll from the health maintenance organization and the right not to be requested or encouraged to disenroll except in circumstances specified in federal law; and
+(6) Medicare enrollees have the right to voluntarily disenroll from the health maintenance organization and the right not to be requested or encouraged to disenroll except in circumstances specified in federal law.
 
 (7) Medicare enrollees have the right to a clear description of nursing home and home care benefits covered by the health maintenance organization.
 
@@ -734,9 +736,11 @@ Such report shall be on forms prescribed by the commissioner of health, and shal
 
 (d) a report of the names and addresses of all persons set forth in section 62D.03, subdivision 4 , clause (c), who were associated with the health maintenance organization or the major participating entity during the preceding year, and the amount of wages, expense reimbursements, or other payments to such individuals for services to the health maintenance organization or the major participating entity, as those services relate to the health maintenance organization, including a full disclosure of all financial arrangements during the preceding year required to be disclosed pursuant to section 62D.03, subdivision 4 , clause (d);
 
-(e) a separate report addressing health maintenance contracts sold to individuals covered by Medicare, title XVIII of the Social Security Act, as amended, including the information required under section 62D.30, subdivision 6 ; and
+(e) a separate report addressing health maintenance contracts sold to individuals covered by Medicare, title XVIII of the Social Security Act, as amended, including the information required under section 62D.30, subdivision 6 ;
 
-(f) such other information relating to the performance of the health maintenance organization as is reasonably necessary to enable the commissioner of health to carry out the duties under sections 62D.01 to 62D.30 .
+(f) data on the number of complaints received and the category of each complaint as defined by the commissioner. The categories must include access, communication and behavior, health plan administration, facilities and environment, coordination of care, and technical competence and appropriateness. The commissioner, in consultation with interested stakeholders, shall define complaint categories to be used by each health maintenance organization by July 1, 2017, and the categories must be used by each health maintenance organization beginning calendar year 2018; and
+
+(g) such other information relating to the performance of the health maintenance organization as is reasonably necessary to enable the commissioner of health to carry out the duties under sections 62D.01 to 62D.30 .
 
 ### Subd. 4. Penalty; extension for good cause.
 
@@ -758,7 +762,7 @@ A health maintenance organization shall submit to the commissioner unaudited fin
 
 ### History:
 
-1973 c 670 s 8 ; 1974 c 284 s 2 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 20 -23; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 130 s 2 ; 1987 c 329 s 21 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 4 ,5; 1988 c 612 s 18 ; 1990 c 538 s 19 -21; 2001 c 170 s 1 ; 1Sp2010 c 1 art 20 s 2
+1973 c 670 s 8 ; 1974 c 284 s 2 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 20 -23; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 130 s 2 ; 1987 c 329 s 21 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 4 ,5; 1988 c 612 s 18 ; 1990 c 538 s 19 -21; 2001 c 170 s 1 ; 1Sp2010 c 1 art 20 s 2 ; 2016 c 189 art 20 s 3
 
 ## 62D.09 INFORMATION TO ENROLLEES.
 
@@ -842,11 +846,11 @@ Each health maintenance organization shall issue a membership card to its enroll
 
 (i) the telephone number to call to appeal to or file a complaint with the commissioner of health; or
 
-(ii) for persons enrolled under section 256B.69 , 256B.77 , 256D.03 , or 256L.12 , the telephone number to call to file a complaint with the ombudsperson designated by the commissioner of human services under section 256B.69 or the Office of Ombudsman for Mental Health and Developmental Disabilities under section 256B.77 and the address to appeal to the commissioner of human services. The ombudsperson shall annually provide the commissioner of health with a summary of complaints and actions taken.
+(ii) for persons enrolled under section 256B.69 , 256B.77 , or 256L.12 , the telephone number to call to file a complaint with the ombudsperson designated by the commissioner of human services under section 256B.69 or the Office of Ombudsman for Mental Health and Developmental Disabilities under section 256B.77 and the address to appeal to the commissioner of human services. The ombudsperson shall annually provide the commissioner of health with a summary of complaints and actions taken.
 
 ### History:
 
-1973 c 670 s 9 ; 1984 c 464 s 24 ; 1985 c 248 s 25 ; 1986 c 444 ; 1988 c 434 s 6 ; 1988 c 592 s 3 -5; 1997 c 205 s 8 -10; 1997 c 225 art 2 s 7 ; 2000 c 474 s 1 ; 2005 c 56 s 1
+1973 c 670 s 9 ; 1984 c 464 s 24 ; 1985 c 248 s 25 ; 1986 c 444 ; 1988 c 434 s 6 ; 1988 c 592 s 3 -5; 1997 c 205 s 8 -10; 1997 c 225 art 2 s 7 ; 2000 c 474 s 1 ; 2005 c 56 s 1 ; 2016 c 158 art 2 s 11
 
 ## 62D.095 ENROLLEE COST SHARING.
 
@@ -892,15 +896,15 @@ The provisions of this section shall be applicable to nonprofit prepaid health c
 
 A health plan providing health maintenance services or reimbursement for health care costs to a specified group or groups may limit the open enrollment in each group plan to members of such group or groups, but after it has been in operation 24 months shall have an annual open enrollment period of at least 14 days during which it shall accept all otherwise eligible individuals in the order in which they apply for enrollment in a manner which does not discriminate on the basis of age, sex, race, health, or economic status. The health maintenance organization shall notify potential enrollees of any limitations on the number of new enrollees to be accepted. "Specified groups" may include, but shall not be limited to:
 
-(a) employees of one or more specified employers;
+(1) employees of one or more specified employers;
 
-(b) members of one or more specified labor unions;
+(2) members of one or more specified labor unions;
 
-(c) members of one or more specified associations;
+(3) members of one or more specified associations;
 
-(d) patients of physicians providing services through a health care plan who had previously provided services outside the health care plan; and
+(4) patients of physicians providing services through a health care plan who had previously provided services outside the health care plan; and
 
-(e) members of an existing group insurance policy.
+(5) members of an existing group insurance policy.
 
 ### Subd. 4. Waivers.
 
@@ -1057,6 +1061,50 @@ Within a reasonable time after receiving an enrollee's written or oral communica
 ### History:
 
 1973 c 670 s 11 ; 1974 c 284 s 5 ; 1977 c 305 s 45 ; 1986 c 444 ; 1988 c 434 s 10 ; 1988 c 592 s 6 ,7; 1990 c 538 s 22 -24; 1995 c 234 art 2 s 1 ; 1997 c 205 s 12 -14; 1998 c 407 art 2 s 2 ; 1999 c 239 s 1
+
+## 62D.115 QUALITY OF CARE COMPLAINTS.
+
+### Subdivision 1. Quality of care complaint.
+
+For purposes of this section, "quality of care complaint" means an expressed dissatisfaction regarding health care services resulting in potential or actual harm to an enrollee. Quality of care complaints may include the following, to the extent that they affect the clinical quality of health care services rendered: access; provider and staff competence; clinical appropriateness of care; communications; behavior; facility and environmental considerations; and other factors that could impact the quality of health care services.
+
+### Subd. 2. Quality of care complaint investigation.
+
+(a) Each health maintenance organization shall develop and implement a quality of care complaint investigation process that meets the requirements of this section. The process must include a written policy and procedures for the receipt, investigation, and follow-up of quality of care complaints, that includes the requirements in paragraphs (b) to (h).
+
+(b) A health maintenance organization's definition for quality of care complaints must include the concerns identified in subdivision 1.
+
+(c) A health maintenance organization must include a description of each quality of care complaint level of severity, including:
+
+(1) classification of complaints that warrant peer protection confidentiality as defined by the commissioner in paragraph (h); and
+
+(2) investigation procedures for each level of severity.
+
+(d) Any complaint with an allegation regarding quality of care or service must be investigated by the health maintenance organization. Documentation must show that each allegation has been addressed.
+
+(e) Conclusions of each investigation must be supported with evidence that may include an associated corrective action plan implemented and documented and a formal response from a provider to the health maintenance organization if a formal response was submitted to the health maintenance organization. The record of investigation must include all related documents, correspondence, summaries, discussions, consultation, and conferences held.
+
+(f) A medical director review shall be conducted as part of the investigation process when there is potential for patient harm.
+
+(g) Each quality of care complaint received by a health maintenance organization must be tracked and trended for review by the health maintenance organization according to provider type and the following type of quality of care issue: behavior, facility, environmental, or technical competence.
+
+(h) The commissioner, in consultation with interested stakeholders, shall define complaints that are subject to peer protection confidentiality in accordance with state and federal law by January 1, 2018.
+
+### Subd. 3. Complaint reporting.
+
+Each health maintenance organization shall submit to the commissioner, as part of the company's annual filing, data on the number of complaints and the category as defined by the commissioner as required under section 62D.08, subdivision 3 , paragraph (f).
+
+### Subd. 4. Records.
+
+Each health maintenance organization shall maintain records of all quality of care complaints and their resolution and retain those records for five years. Notwithstanding section 145.64 , information provided to the commissioner according to this subdivision is classified as confidential data on individuals or protected nonpublic data as defined in section 13.02, subdivision 3 or 13.
+
+### Subd. 5. Exception.
+
+This section does not apply to quality of care complaints received by a health maintenance organization from an enrollee who is covered under a public health care program administered by the commissioner of human services under chapter 256B or 256L.
+
+### History:
+
+2016 c 189 art 20 s 4
 
 ## 62D.12 PROHIBITED PRACTICES.
 
