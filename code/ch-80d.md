@@ -44,7 +44,7 @@ Section | Headnote
 
 ## 80D.01 SHORT TITLE.
 
-Sections 80D.01 to 80D.16 may be cited as the Continuing Care Facility Disclosure and Rehabilitation Act.
+Sections 80D.01 to 80D.16 may be cited as the "Continuing Care Facility Disclosure and Rehabilitation Act."
 
 ### History:
 
