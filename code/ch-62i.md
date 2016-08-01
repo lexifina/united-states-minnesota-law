@@ -54,7 +54,7 @@ Section | Headnote
 
 ## 62I.01 CITATION.
 
-Sections 62I.01 to 62I.22 may be cited as the Minnesota Joint Underwriting Association Act.
+Sections 62I.01 to 62I.22 may be cited as the "Minnesota Joint Underwriting Association Act."
 
 ### History:
 
