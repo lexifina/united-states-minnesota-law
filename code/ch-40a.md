@@ -6,7 +6,7 @@ Section | Headnote
 
 40A.02 | DEFINITIONS.
 
-40A.03 | PILOT COUNTY AGRICULTURAL LAND PRESERVATION.
+40A.03 | [Repealed, 2016 c 158 art 1 s 215 ]
 
 40A.04 | STATEWIDE AGRICULTURAL LAND PRESERVATION.
 
@@ -142,33 +142,13 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 1984 c 654 art 3 s 32 ; 1Sp1985 c 13 s 129 -131; 1987 c 358 s 34 ; 1987 c 384 art 3 s 42 ; 1989 c 313 s 1
 
-## 40A.03 PILOT COUNTY AGRICULTURAL LAND PRESERVATION.
-
-### Subdivision 1. Pilot counties; selection.
-
-By January 1, 1985, the commissioner, in consultation with counties and regional development commissions, where they exist, shall select not more than seven counties located outside of the metropolitan area that request to participate in a pilot program for county agricultural land preservation. If possible, counties shall include:
-
-(1) a county that currently has official controls for agricultural land preservation and an adjacent county that does not have official controls;
-
-(2) a county that is experiencing problems with forest land preservation;
-
-(3) a county where a high level of development is likely to occur in the next ten years; and
-
-(4) other counties representing a cross-section of agricultural uses and land management problems in the state.
-
-### Subd. 2. Plans and official controls.
-
-By December 31, 1987, each pilot county selected under subdivision 1 shall submit to the commissioner and to the regional development commission in which it is located, if one exists, a proposed agricultural land preservation plan and proposed official controls implementing the plan. The commissioner, in consultation with the regional development commission, shall review the plan and controls for consistency with the elements in this chapter and shall submit written comments to the county within 90 days of receipt of the proposal. The comments must include a determination of whether the plan and controls are consistent with the elements in this chapter. The commissioner shall notify the county of its determination. If the commissioner determines that the plan and controls are consistent, the county shall adopt the controls within 60 days of completion of the commissioner's review.
-
-### History:
-
-1984 c 654 art 3 s 33 ; 1Sp1985 c 13 s 132 ; 1987 c 396 art 7 s 1
+40A.03 [Repealed, 2016 c 158 art 1 s 215 ]
 
 ## 40A.04 STATEWIDE AGRICULTURAL LAND PRESERVATION.
 
 ### Subdivision 1. Counties.
 
-After January 1, 1987, a county located outside of the metropolitan area may submit to the commissioner and to the regional development commission in which it is located, if one exists, a proposed agricultural land preservation plan and proposed official controls implementing the plan. To the extent practicable, submission of the proposal must coincide with the completion of the county soil survey. The commissioner, in consultation with the regional development commission, shall review the plan and controls for consistency with the elements in this chapter and shall submit written comments to the county within 60 days of receipt of the proposal. The comments must include a determination of whether the plan and controls are consistent with the elements in this chapter. The commissioner shall notify the county of its determination. If the commissioner determines that the plan and controls are consistent, the county shall adopt the controls within 90 days of completion of the commissioner's review. If the commissioner determines that the plan and controls are not consistent, the comments must include the additional elements that must be addressed by the county. The county shall amend its plan and controls to include the additional elements and adopt the amended controls within 120 days of completion of the commissioner's review.
+A county located outside of the metropolitan area may submit to the commissioner and to the regional development commission in which it is located, if one exists, a proposed agricultural land preservation plan and proposed official controls implementing the plan. To the extent practicable, submission of the proposal must coincide with the completion of the county soil survey. The commissioner, in consultation with the regional development commission, shall review the plan and controls for consistency with the elements in this chapter and shall submit written comments to the county within 60 days of receipt of the proposal. The comments must include a determination of whether the plan and controls are consistent with the elements in this chapter. The commissioner shall notify the county of its determination. If the commissioner determines that the plan and controls are consistent, the county shall adopt the controls within 90 days of completion of the commissioner's review. If the commissioner determines that the plan and controls are not consistent, the comments must include the additional elements that must be addressed by the county. The county shall amend its plan and controls to include the additional elements and adopt the amended controls within 120 days of completion of the commissioner's review.
 
 ### Subd. 2. Nonmetropolitan city.
 
@@ -182,7 +162,7 @@ If the city does not elect to be governed by this section, the city may perform 
 
 ### History:
 
-1984 c 654 art 3 s 34 ; 1Sp1985 c 13 s 133 ; 1989 c 313 s 2
+1984 c 654 art 3 s 34 ; 1Sp1985 c 13 s 133 ; 1989 c 313 s 2 ; 2016 c 158 art 1 s 12
 
 ## 40A.05 ELEMENTS OF PLAN AND OFFICIAL CONTROLS.
 
@@ -278,11 +258,11 @@ An owner or owners of land that has been designated for exclusive long-term agri
 
 An eligible person may apply to the county in which the land is located for the creation of an agricultural preserve on forms provided by the commissioner. In case a preserve is located in more than one county, the application must be submitted to the county in which the majority of the land is located. The application shall be executed and acknowledged in the manner required by law to execute and acknowledge a deed and must contain at least the following information and other information the commissioner requires:
 
-(a) Legal description of the area to be designated and parcel identification numbers where designated by the county auditor;
+(1) legal description of the area to be designated and parcel identification numbers where designated by the county auditor;
 
-(b) Name and address of the owner;
+(2) name and address of the owner; and
 
-(c) A statement by the owner covenanting that the land will be kept in exclusive agricultural use and will be used in accordance with the provisions of this chapter that exist on the date of application and providing that the restrictive covenant will be binding on the owner or the owner's successor or assignee, and will run with the land.
+(3) a statement by the owner covenanting that the land will be kept in exclusive agricultural use and will be used in accordance with the provisions of this chapter that exist on the date of application and providing that the restrictive covenant will be binding on the owner or the owner's successor or assignee, and will run with the land.
 
 ### Subd. 2. Review and notice.
 
@@ -322,9 +302,9 @@ The owner may initiate expiration of an agricultural preserve by notifying the c
 
 The county may initiate expiration of the agricultural preserve by notifying the owner by registered mail on a form provided by the commissioner, provided that before notification the following conditions are met:
 
-(a) The agricultural land preservation plan and official controls have been amended so that the land is no longer designated for long-term agricultural use; and
+(1) the agricultural land preservation plan and official controls have been amended so that the land is no longer designated for long-term agricultural use; and
 
-(b) The commissioner has reviewed and approved the amended plan and official controls for consistency with the guidelines contained in this chapter. The notice must describe the property involved and must state the date of expiration.
+(2) the commissioner has reviewed and approved the amended plan and official controls for consistency with the guidelines contained in this chapter. The notice must describe the property involved and must state the date of expiration.
 
 ### Subd. 4. Notice and recording; termination.
 
