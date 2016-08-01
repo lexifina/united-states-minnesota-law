@@ -442,11 +442,11 @@ If the utilization review organization and the claims administrator are separate
 
 (b) No utilization review organization, health plan company, or claims administrator may conduct or require prior authorization of emergency confinement or emergency treatment. The enrollee or the enrollee's authorized representative may be required to notify the health plan company, claims administrator, or utilization review organization as soon after the beginning of the emergency confinement or emergency treatment as reasonably possible.
 
-(c) If prior authorization for a health care service is required, the utilization review organization, health plan company, or claim administrator must allow providers to submit requests for prior authorization of the health care services without unreasonable delay by telephone, facsimile, or voice mail or through an electronic mechanism 24 hours a day, seven days a week. This paragraph does not apply to dental service covered under MinnesotaCare, general assistance medical care, or medical assistance.
+(c) If prior authorization for a health care service is required, the utilization review organization, health plan company, or claim administrator must allow providers to submit requests for prior authorization of the health care services without unreasonable delay by telephone, facsimile, or voice mail or through an electronic mechanism 24 hours a day, seven days a week. This paragraph does not apply to dental service covered under MinnesotaCare or medical assistance.
 
 ### History:
 
-1992 c 574 s 7 ; 1994 c 485 s 65 ; 1995 c 234 art 8 s 12 ; 1999 c 239 s 25 ; 2004 c 246 s 1
+1992 c 574 s 7 ; 1994 c 485 s 65 ; 1995 c 234 art 8 s 12 ; 1999 c 239 s 25 ; 2004 c 246 s 1 ; 2016 c 158 art 2 s 22
 
 ## 62M.072 USE OF EVIDENCE-BASED STANDARDS.
 
