@@ -56,7 +56,7 @@ It is the purpose of sections 72B.01 to 72B.14 to provide high quality service t
 
 ### History:
 
-1971 c 704 s 1 ; 1979 c 141 s 1 ; 1986 c 444; 2010 c 384 s 36
+1971 c 704 s 1 ; 1979 c 141 s 1 ; 1986 c 444 ; 2010 c 384 s 36
 
 ## 72B.02 DEFINITIONS.
 
@@ -436,7 +436,7 @@ The commissioner may summarily suspend or revoke the right of any person adjusti
 
 ### History:
 
-1971 c 704 s 6 ; 1986 c 444; 2009 c 63 s 48,78 ; 2010 c 384 s 39
+1971 c 704 s 6 ; 1986 c 444 ; 2009 c 63 s 48,78 ; 2010 c 384 s 39
 
 72B.07 [Repealed, 1994 c 485 s 66 ]
 
@@ -526,7 +526,7 @@ This section shall not relieve a person from civil liability or from criminal pr
 
 ### History:
 
-1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444; 2009 c 63 s 49 -51,78; 2010 c 384 s 40 ; 2014 c 222 art 1 s 14
+1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444 ; 2009 c 63 s 49 -51,78; 2010 c 384 s 40 ; 2014 c 222 art 1 s 14
 
 72B.09 [Repealed, 1976 c 149 s 63 ]
 
@@ -604,7 +604,7 @@ Any final order of the commissioner shall be subject to judicial review. Any hea
 
 ### History:
 
-1971 c 704 s 10 ; 1979 c 141 s 8 ; 1982 c 424 s 130 ; 1986 c 444; 2013 c 135 art 1 s 2
+1971 c 704 s 10 ; 1979 c 141 s 8 ; 1982 c 424 s 130 ; 1986 c 444 ; 2013 c 135 art 1 s 2
 
 ## 72B.105 RECORDS OF INDEPENDENT ADJUSTERS TO BE RETAINED.
 
