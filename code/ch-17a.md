@@ -80,7 +80,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### Subd. 5. Livestock.
 
-"Livestock" means cattle, sheep, swine, horses intended for slaughter, mules, farmed cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , ratitae, as defined in section 17.453, subdivision 3 , bison (buffalo), and goats.
+"Livestock" means cattle, sheep, swine, horses intended for slaughter, mules, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , bison (buffalo), and goats.
 
 ### Subd. 6. Livestock market agency.
 
@@ -200,7 +200,7 @@ The amount of each livestock market agency bond filed with the commissioner shal
 
 ### Subd. 2. Livestock dealers.
 
-The amount of each livestock dealer bond filed with the commissioner shall be not less than $10,000 or such larger amount as required, based on the commissioner's consideration of the principal's financial statement, the volume of business reported, or any other factor the commissioner deems pertinent for the protection of the public. Each such bond shall contain the condition clause applicable when the principal buys on commission or as a dealer. A livestock dealer's bond shall be executed on a form furnished by the commissioner or in accordance with the Packers and Stockyards Act, 1921, as amended, (United States Code, title 7, section 181 et seq.).
+The amount of each livestock dealer bond filed with the commissioner shall be not less than $10,000 or such larger amount as required, based on the commissioner's consideration of the principal's financial statement, the volume of business reported, or any other factor the commissioner deems pertinent for the protection of the public. Each such bond shall contain the condition clause applicable when the principal buys on commission or as a dealer. A livestock dealer's bond shall be executed on a form furnished by the commissioner or in accordance with the Packers and Stockyards Act, 1921, as amended (United States Code, title 7, section 181 et seq.).
 
 When a bond is executed on a state form furnished by the commissioner, the bond shall be for the protection of both the buyer and the seller named in the transaction when the principal fails to pay when due for livestock purchased or sold for the principal's own account or the account of others and shall be limited to the protection of claimants whose residence or principal place of livestock business is in the state of Minnesota at the time of the transaction. If the bond is filed on a form in accordance with the Packers and Stockyards Act, the bond shall cover claimants regardless of place of residence.
 
