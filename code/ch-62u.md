@@ -74,7 +74,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### Subd. 12. State health care program.
 
-"State health care program" means the medical assistance, MinnesotaCare, and general assistance medical care programs.
+"State health care program" means the medical assistance and MinnesotaCare programs.
 
 ### Subd. 13. Third-party administrator.
 
@@ -82,7 +82,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### History:
 
-2008 c 358 art 4 s 4 ; 2009 c 159 s 4
+2008 c 358 art 4 s 4 ; 2009 c 159 s 4 ; 2016 c 158 art 2 s 30
 
 ## 62U.02 PAYMENT RESTRUCTURING; QUALITY INCENTIVE PAYMENTS.
 
@@ -326,7 +326,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (c) Nothing in this subdivision shall be construed to prohibit the commissioner from using the data collected under subdivision 4 to complete the state-based risk adjustment system assessment due to the legislature on October 1, 2015.
 
-(d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2016.
+(d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2019.
 
 (e) The commissioner shall consult with the all-payer claims database work group established under subdivision 12 regarding the technical considerations necessary to create the public use files of summary data described in paragraph (a), clause (5).
 
@@ -368,7 +368,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -524,7 +524,7 @@ When accumulated savings accruing to state-administered health care programs, as
 
 (b) "Public health care spending" means spending for a state-administered health care program.
 
-(c) "State-administered health care program" means medical assistance, MinnesotaCare, general assistance medical care, and the state employee group insurance program.
+(c) "State-administered health care program" means medical assistance, MinnesotaCare, and the state employee group insurance program.
 
 ### Subd. 6. Projected spending baseline.
 
@@ -552,7 +552,7 @@ When accumulated annual savings accruing to state-administered health care progr
 
 ### History:
 
-2008 c 363 art 17 s 1 ; 2009 c 101 art 2 s 109 ; 2015 c 71 art 8 s 9 -11
+2008 c 363 art 17 s 1 ; 2009 c 101 art 2 s 109 ; 2015 c 71 art 8 s 9 -11; 2016 c 158 art 2 s 31
 
 ## 62U.15 ALZHEIMER'S DISEASE; PREVALENCE AND SCREENING MEASURES.
 
