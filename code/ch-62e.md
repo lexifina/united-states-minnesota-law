@@ -66,7 +66,7 @@ Section | Headnote
 
 ## 62E.01 CITATION.
 
-Sections 62E.01 to 62E.17 may be cited as the Minnesota Comprehensive Health Insurance Act of 1976.
+Sections 62E.01 to 62E.17 may be cited as the "Minnesota Comprehensive Health Insurance Act of 1976."
 
 ### History:
 
@@ -138,7 +138,7 @@ For the purposes of sections 62E.01 to 62E.19 , the terms and phrases defined in
 
 For purposes of eligibility under section 62E.14, subdivision 4c , paragraph (b), this definition is modified as provided in that paragraph.
 
-(b) No individual is eligible for coverage under a qualified or a Medicare supplement plan issued by the association for whom a premium is paid or reimbursed by the medical assistance program or general assistance medical care program as of the first day of any term for which a premium amount is paid or reimbursed.
+(b) No individual is eligible for coverage under a qualified or a Medicare supplement plan issued by the association for whom a premium is paid or reimbursed by the medical assistance program as of the first day of any term for which a premium amount is paid or reimbursed.
 
 ### Subd. 14. Minnesota Comprehensive Health Association or association.
 
@@ -182,7 +182,7 @@ For purposes of eligibility under section 62E.14, subdivision 4c , paragraph (b)
 
 ### History:
 
-1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21 ; 2013 c 84 art 1 s 37
+1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21 ; 2013 c 84 art 1 s 37 ; 2016 c 158 art 2 s 12
 
 ## 62E.03
 
@@ -592,7 +592,7 @@ Any income in excess of the costs incurred by the association in providing reins
 
 ### Subd. 5. Allocation of losses.
 
-Each contributing member of the association shall share the losses due to claims expenses of the comprehensive health insurance plan for plans issued or approved for issuance by the association, and shall share in the operating and administrative expenses incurred or estimated to be incurred by the association incident to the conduct of its affairs. Claims expenses of the state plan which exceed the premium payments allocated to the payment of benefits shall be the liability of the contributing members. Contributing members shall share in the claims expense of the state plan and operating and administrative expenses of the association in an amount equal to the ratio of the contributing member's total accident and health insurance premium, received from or on behalf of Minnesota residents as divided by the total accident and health insurance premium, received by all contributing members from or on behalf of Minnesota residents, as determined by the commissioner. Payments made by the state to a contributing member for medical assistance, MinnesotaCare, or general assistance medical care services according to chapters 256, 256B, and 256D shall be excluded when determining a contributing member's total premium.
+Each contributing member of the association shall share the losses due to claims expenses of the comprehensive health insurance plan for plans issued or approved for issuance by the association, and shall share in the operating and administrative expenses incurred or estimated to be incurred by the association incident to the conduct of its affairs. Claims expenses of the state plan which exceed the premium payments allocated to the payment of benefits shall be the liability of the contributing members. Contributing members shall share in the claims expense of the state plan and operating and administrative expenses of the association in an amount equal to the ratio of the contributing member's total accident and health insurance premium, received from or on behalf of Minnesota residents as divided by the total accident and health insurance premium, received by all contributing members from or on behalf of Minnesota residents, as determined by the commissioner. Payments made by the state to a contributing member for medical assistance or MinnesotaCare services according to chapters 256 and 256B shall be excluded when determining a contributing member's total premium.
 
 ### Subd. 6. Member assessments.
 
@@ -632,7 +632,7 @@ In approving the premium rates as required in sections 62A.65, subdivision 3 ; a
 
 ### History:
 
-1976 c 296 art 1 s 11 ; 1977 c 409 s 17 ; 1979 c 272 s 8 ; 1982 c 426 s 1 ; 1984 c 514 art 2 s 2 ; 1986 c 444 ; 1988 c 434 s 17 ,18; 1991 c 54 s 1 ; 1991 c 264 s 2 ; 1992 c 549 art 3 s 15 ,16; 1992 c 564 art 1 s 36 ; 1993 c 345 art 8 s 5 ; 1997 c 225 art 2 s 8 ; 1999 c 245 art 10 s 1 ; 2002 c 330 s 13 ; 2010 c 363 s 1
+1976 c 296 art 1 s 11 ; 1977 c 409 s 17 ; 1979 c 272 s 8 ; 1982 c 426 s 1 ; 1984 c 514 art 2 s 2 ; 1986 c 444 ; 1988 c 434 s 17 ,18; 1991 c 54 s 1 ; 1991 c 264 s 2 ; 1992 c 549 art 3 s 15 ,16; 1992 c 564 art 1 s 36 ; 1993 c 345 art 8 s 5 ; 1997 c 225 art 2 s 8 ; 1999 c 245 art 10 s 1 ; 2002 c 330 s 13 ; 2010 c 363 s 1 ; 2016 c 158 art 2 s 13
 
 ## 62E.12 MINIMUM BENEFITS OF COMPREHENSIVE HEALTH INSURANCE PLAN.
 
@@ -800,11 +800,11 @@ Coverage in the comprehensive insurance plan is effective on the date of termina
 
 A person may enroll in the comprehensive plan with a waiver of the preexisting condition limitation in subdivision 3, provided that:
 
-(1) the person was formerly enrolled in the medical assistance, general assistance medical care, or MinnesotaCare program;
+(1) the person was formerly enrolled in the medical assistance or MinnesotaCare program;
 
 (2) the person is a Minnesota resident; and
 
-(3) the person submits an application for coverage that is received by the writing carrier no later than 90 days after termination from medical assistance, general assistance medical care, or MinnesotaCare program.
+(3) the person submits an application for coverage that is received by the writing carrier no later than 90 days after termination from medical assistance or MinnesotaCare program.
 
 ### Subd. 4f. Waiver of preexisting conditions; persons covered by a community-based health care coverage program.
 
@@ -844,7 +844,7 @@ The application must include evidence of termination of the existing policy or c
 
 ### History:
 
-1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2 ; 2012 c 247 art 1 s 1 ; 2013 c 108 art 1 s 67
+1976 c 296 art 1 s 14 ; 1977 c 409 s 20 ; 1979 c 272 s 10 ; 1984 c 592 s 48 ; 1986 c 455 s 14 ; 1986 c 458 s 2 ; 1987 c 337 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 19 -21; 1988 c 612 s 29 ,31; 1989 c 258 s 13 ; 1990 c 523 s 3 -5; 1991 c 165 s 8 ; 1991 c 325 art 21 s 6 ; 1992 c 564 art 1 s 37 ; 1997 c 175 art 1 s 2 ,3; 1997 c 203 art 7 s 1 ; 1999 c 177 s 49 ; 2002 c 330 s 14 -16; 2003 c 109 s 7 ; 2006 c 255 s 20 ; 2010 c 384 s 22 ; 2011 c 108 s 34 ,35; 1Sp2011 c 9 art 6 s 2 ; 2012 c 247 art 1 s 1 ; 2013 c 108 art 1 s 67 ; 2016 c 158 art 2 s 14
 
 ## 62E.141 INCLUSION IN EMPLOYER-SPONSORED PLAN.
 
