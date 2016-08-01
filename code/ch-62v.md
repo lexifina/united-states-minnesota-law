@@ -14,6 +14,8 @@ Section | Headnote
 
 62V.051 | MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
 
+62V.055 | MINNESOTA ELIGIBILITY SYSTEM EXECUTIVE STEERING COMMITTEE.
+
 62V.06 | DATA PRACTICES.
 
 62V.07 | FUNDS.
@@ -114,7 +116,7 @@ MNsure is created as a board under section 15.012 , paragraph (a), to:
 
 (b) Board members of MNsure are subject to sections 10A.07 and 10A.09 . Board members and the personnel of MNsure are subject to section 10A.071 .
 
-(c) All meetings of the board shall comply with the open meeting law in chapter 13D.
+(c) All meetings of the board and of the Minnesota Eligibility System Executive Steering Committee established under section 62V.055 shall comply with the open meeting law in chapter 13D.
 
 (d) The board and the Web site are exempt from chapter 60K. Any employee of MNsure who sells, solicits, or negotiates insurance to individuals or small employers must be licensed as an insurance producer under chapter 60K.
 
@@ -132,7 +134,7 @@ MNsure is created as a board under section 15.012 , paragraph (a), to:
 
 ### History:
 
-2013 c 9 s 5 ; 2013 c 108 art 1 s 67 ; 2015 c 71 art 12 s 2
+2013 c 9 s 5 ; 2013 c 108 art 1 s 67 ; 2015 c 71 art 12 s 2 ; 2016 c 163 art 4 s 1
 
 ## 62V.04 GOVERNANCE.
 
@@ -424,9 +426,19 @@ The board may adopt rules to implement any provisions in this chapter using the 
 
 MNsure is prohibited from certifying, selecting, or offering products and policies of coverage that do not meet the definition of health plan or dental plan as provided in section 62V.02 .
 
+### Subd. 12. Reports on interagency agreements and intra-agency transfers.
+
+The MNsure Board shall provide quarterly reports to the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance on:
+
+(1) interagency agreements or service-level agreements and any renewals or extensions of existing interagency or service-level agreements with a state department under section 15.01 , state agency under section 15.012 , or the Office of MN.IT Services, with a value of more than $100,000, or related agreements with the same department or agency with a cumulative value of more than $100,000; and
+
+(2) transfers of appropriations of more than $100,000 between accounts within or between agencies.
+
+The report must include the statutory citation authorizing the agreement, transfer or dollar amount, purpose, and effective date of the agreement, the duration of the agreement, and a copy of the agreement.
+
 ### History:
 
-2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6
+2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2
 
 ## 62V.051 MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
 
@@ -435,6 +447,56 @@ Notwithstanding any other law or rule to the contrary, for up to six months afte
 ### History:
 
 2015 c 58 s 4
+
+## 62V.055 MINNESOTA ELIGIBILITY SYSTEM EXECUTIVE STEERING COMMITTEE.
+
+### Subdivision 1. Definition; Minnesota eligibility system.
+
+For purposes of this section, "Minnesota eligibility system" means the system that supports eligibility determinations using a modified adjusted gross income methodology for medical assistance under section 256B.056, subdivision 1a , paragraph (b), clause (1); MinnesotaCare under chapter 256L; and qualified health plan enrollment under section 62V.05, subdivision 5 , paragraph (c).
+
+### Subd. 2. Establishment; committee membership; costs.
+
+(a) The Minnesota Eligibility System Executive Steering Committee is established to provide recommendations to the MNsure board, the commissioner of human services, and the commissioner of MN.IT services on the governance, administration, and business operations of the Minnesota eligibility system. The steering committee shall be composed of:
+
+(1) two members appointed by the commissioner of human services;
+
+(2) two members appointed by the board;
+
+(3) two members appointed jointly by the Association of Minnesota Counties, the Minnesota Inter-County Association, and the Minnesota Association of County Social Service Administrators. One member appointed under this clause shall represent counties within the seven-county metropolitan area, and one member shall represent counties outside the seven-county metropolitan area; and
+
+(4) two nonvoting members appointed by the commissioner of MN.IT services.
+
+(b) One member appointed by the commissioner of human services and one member appointed by the commissioner of MN.IT services shall serve as co-chairpersons for the steering committee.
+
+(c) Steering committee costs must be paid from the budgets of the Department of Human Services, the Office of MN.IT Services, and MNsure.
+
+### Subd. 3. Duties.
+
+The Minnesota Eligibility System Executive Steering Committee shall provide recommendations on an overall governance structure for the Minnesota eligibility system and the ongoing administration and business operations of the Minnesota eligibility system. The steering committee shall make recommendations on setting system goals and priorities, allocating the system's resources, making major system decisions, and tracking total funding and expenditures for the system from all sources. The steering committee shall also report to the Legislative Oversight Committee on a quarterly basis on Minnesota eligibility system funding and expenditures, including amounts received in the most recent quarter by funding source and expenditures made in the most recent quarter by funding source.
+
+### Subd. 4. Meetings.
+
+(a) All meetings of the steering committee must:
+
+(1) be held in the State Office Building, the Minnesota Senate Building, or when approved by the Legislative Oversight Committee, another public location with the capacity to live stream steering committee meetings; and
+
+(2) whenever possible, be made available on a Web site for live audio or video streaming and be archived on a Web site for playback at a later time.
+
+(b) The steering committee must:
+
+(1) as part of every steering committee meeting, provide the opportunity for oral and written public testimony and comments on steering committee recommendations for the governance, administration, and business operations of the Minnesota eligibility system; and
+
+(2) provide documents under discussion or review by the steering committee to be electronically posted on MNsure's Web site. Documents must be provided and posted prior to the meeting at which the documents are scheduled for review or discussion.
+
+(c) All votes of the steering committee must be recorded, with each member's vote identified.
+
+### Subd. 5. Administrative structure.
+
+The Office of MN.IT Services shall be responsible for the design, build, maintenance, operation, and upgrade of the information technology for the Minnesota eligibility system. In carrying out its duties, the office shall consider recommendations made by the steering committee.
+
+### History:
+
+2016 c 163 art 4 s 2
 
 ## 62V.06 DATA PRACTICES.
 
@@ -600,6 +662,10 @@ Nothing in this chapter infringes on the right of a Minnesota citizen not to par
 
 The board shall submit for review the annual budget of MNsure for the next fiscal year by March 15 of each year, beginning March 15, 2014.
 
+### Subd. 5. Review of Minnesota eligibility system funding and expenditures.
+
+The committee shall review quarterly reports submitted by the Minnesota Eligibility System Executive Steering Committee under section 62V.055, subdivision 3 , regarding Minnesota eligibility system funding and expenditures.
+
 ### History:
 
-2013 c 9 s 13 ; 2013 c 108 art 1 s 67
+2013 c 9 s 13 ; 2013 c 108 art 1 s 67 ; 2016 c 163 art 4 s 3
