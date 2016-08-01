@@ -2,6 +2,8 @@
 
 Section | Headnote
 
+GENERAL PROVISIONS; DUTIES OF BOARD
+
 10A.01 | DEFINITIONS.
 
 10A.02 | CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
@@ -11,6 +13,8 @@ Section | Headnote
 10A.025 | FILING REQUIREMENTS.
 
 10A.027 | INFORMATION ON WEB SITE.
+
+LOBBYIST AND PRINCIPAL REPORTS
 
 10A.03 | LOBBYIST REGISTRATION.
 
@@ -22,6 +26,8 @@ Section | Headnote
 
 10A.065 | Subdivisions renumbered, repealed, or no longer in effect
 
+PUBLIC OFFICIALS
+
 10A.07 | CONFLICTS OF INTEREST.
 
 10A.071 | CERTAIN GIFTS BY LOBBYISTS AND PRINCIPALS PROHIBITED.
@@ -31,6 +37,8 @@ Section | Headnote
 10A.09 | STATEMENTS OF ECONOMIC INTEREST.
 
 10A.10 | [Renumbered 10A.025, subd 2 ]
+
+CAMPAIGN FINANCE; ORGANIZATION AND REPORTING
 
 10A.105 | PRINCIPAL CAMPAIGN COMMITTEE.
 
@@ -76,6 +84,8 @@ Section | Headnote
 
 10A.246 | UNPAID DEBT UPON TERMINATION.
 
+EXPENDITURE LIMITS
+
 10A.25 | SPENDING LIMITS.
 
 10A.255 | ADJUSTMENT BY CONSUMER PRICE INDEX.
@@ -86,15 +96,21 @@ Section | Headnote
 
 10A.265 | [Renumbered 10A.37 ]
 
+CONTRIBUTION LIMITS
+
 10A.27 | CONTRIBUTION LIMITS.
 
 10A.273 | CONTRIBUTIONS AND SOLICITATIONS DURING LEGISLATIVE SESSION.
 
 10A.275 | MULTICANDIDATE POLITICAL PARTY EXPENDITURES.
 
+EXPENDITURES AND CONTRIBUTIONS; PENALTIES
+
 10A.28 | PENALTY FOR EXCEEDING LIMITS.
 
 10A.29 | CIRCUMVENTION PROHIBITED.
+
+PUBLIC SUBSIDY PROGRAM
 
 10A.30 | STATE ELECTIONS CAMPAIGN ACCOUNT.
 
@@ -119,6 +135,8 @@ Section | Headnote
 10A.33 | [Repealed, 1990 c 608 art 3 s 32 ]
 
 10A.335 | [Repealed, 1999 c 220 s 51 ]
+
+MISCELLANEOUS
 
 10A.34 | REMEDIES.
 
@@ -153,6 +171,8 @@ Section | Headnote
 10A.50 | [Repealed, 1999 c 220 s 51 ]
 
 10A.51 | [Repealed, 1999 c 220 s 51 ]
+
+## GENERAL PROVISIONS; DUTIES OF BOARD
 
 ## 10A.01 DEFINITIONS.
 
@@ -618,7 +638,7 @@ The board may develop and maintain systems to enable treasurers to enter and sto
 
 ### Subd. 12. Advisory opinions.
 
-(a) The board may issue and publish advisory opinions on the requirements of this chapter and of those sections listed in section 10A.022, subdivision 3, based upon real or hypothetical situations. An application for an advisory opinion may be made only by a person who is subject to chapter 10A and who wishes to use the opinion to guide the person's own conduct. The board must issue written opinions on all such questions submitted to it within 30 days after receipt of written application, unless a majority of the board agrees to extend the time limit.
+(a) The board may issue and publish advisory opinions on the requirements of this chapter and of those sections listed in section 10A.022, subdivision 3, based upon real or hypothetical situations. An application for an advisory opinion may be made only by a person who is subject to this chapter and who wishes to use the opinion to guide the person's own conduct. The board must issue written opinions on all such questions submitted to it within 30 days after receipt of written application, unless a majority of the board agrees to extend the time limit.
 
 (b) A written advisory opinion issued by the board is binding on the board in a subsequent board proceeding concerning the person making or covered by the request and is a defense in a judicial proceeding that involves the subject matter of the opinion and is brought against the person making or covered by the request unless:
 
@@ -804,6 +824,8 @@ The board must not post on its Web site any canceled checks, bank account number
 
 2006 c 253 s 1
 
+## LOBBYIST AND PRINCIPAL REPORTS
+
 ## 10A.03 LOBBYIST REGISTRATION.
 
 ### Subdivision 1. First registration.
@@ -954,6 +976,8 @@ No person may act as or employ a lobbyist for compensation that is dependent upo
 
 [Repealed, 1999 c 220 s 51 ]
 
+## PUBLIC OFFICIALS
+
 ## 10A.07 CONFLICTS OF INTEREST.
 
 ### Subdivision 1. Disclosure of potential conflicts.
@@ -982,7 +1006,7 @@ Notwithstanding subdivisions 1 and 2, a public official who is a district court 
 
 ### History:
 
-1974 c 470 s 7 ; 1975 c 271 s 6 ; 1978 c 463 s 33 ; 1986 c 444 ; 1990 c 608 art 2 s 1 ; 1974 c 470 s 7 ; 1975 c 271 s 6 ; 1978 c 463 s 33 ; 1986 c 444 ; 1990 c 608 art 2 s 1 ; 1999 c 220 s 50 ; 2013 c 138 art 2 s 2
+1974 c 470 s 7 ; 1975 c 271 s 6 ; 1978 c 463 s 33 ; 1986 c 444 ; 1990 c 608 art 2 s 1 ; 1999 c 220 s 50 ; 2013 c 138 art 2 s 2
 
 ## 10A.071 CERTAIN GIFTS BY LOBBYISTS AND PRINCIPALS PROHIBITED.
 
@@ -1086,7 +1110,7 @@ The board must notify the presiding officer of the house that will approve or di
 
 (3) a listing of all real property within the state, excluding homestead property, in which the individual holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of more than $50,000;
 
-(4) a listing of all real property within the state in which a partnership of which the individual is a member holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the individual's share of the partnership interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of more than $50,000. A listing under clause (3) or (4) must indicate the street address and the municipality or the section, township, range and approximate acreage, whichever applies, and the county in which the property is located;
+(4) a listing of all real property within the state in which a partnership of which the individual is a member holds: (i) a fee simple interest, a mortgage, a contract for deed as buyer or seller, or an option to buy, whether direct or indirect, if the individual's share of the partnership interest is valued in excess of $2,500; or (ii) an option to buy, if the property has a fair market value of more than $50,000. A listing under this clause or clause (3) must indicate the street address and the municipality or the section, township, range and approximate acreage, whichever applies, and the county in which the property is located;
 
 (5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest;
 
@@ -1122,9 +1146,11 @@ Upon written request and for good cause shown, the board may waive the requireme
 
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4
 
 10A.10 [Renumbered 10A.025, subd 2 ]
+
+## CAMPAIGN FINANCE; ORGANIZATION AND REPORTING
 
 ## 10A.105 PRINCIPAL CAMPAIGN COMMITTEE.
 
@@ -1766,6 +1792,8 @@ Termination of a registration with the board does not affect the liability, if a
 
 2013 c 138 art 1 s 39
 
+## EXPENDITURE LIMITS
+
 ## 10A.25 SPENDING LIMITS.
 
 ### Subdivision 1. Limits are voluntary.
@@ -1782,9 +1810,9 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (3) for secretary of state and state auditor, separately, $417,300 in the election segment and $104,400 in the nonelection segment;
 
-(4) for state senator, $90,000 in the election segment and $30,000 in a nonelection segment;
+(4) for state senator, $94,700 in the election segment and $31,600 in a nonelection segment;
 
-(5) for state representative, $62,600 in the election segment.
+(5) for state representative, $63,100 in the election segment.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -1897,6 +1925,8 @@ Postage that is purchased but not used during an election cycle and credit balan
 10A.26 [Repealed, 1978 c 463 s 109 ]
 
 10A.265 [Renumbered 10A.37 ]
+
+## CONTRIBUTION LIMITS
 
 ## 10A.27 CONTRIBUTION LIMITS.
 
@@ -2088,6 +2118,8 @@ Notwithstanding other provisions of this chapter, the following expenditures by 
 
 1978 c 463 s 83 ; 1983 c 216 art 1 s 1 ; 1990 c 608 art 3 s 19 ; 1999 c 220 s 35
 
+## EXPENDITURES AND CONTRIBUTIONS; PENALTIES
+
 ## 10A.28 PENALTY FOR EXCEEDING LIMITS.
 
 ### Subdivision 1. Exceeding expenditure limits.
@@ -2125,6 +2157,8 @@ An individual or association that attempts to circumvent this chapter by redirec
 ### History:
 
 1974 c 470 s 29 ; 1978 c 463 s 85 ; 1999 c 220 s 37 ; 2002 c 363 s 37
+
+## PUBLIC SUBSIDY PROGRAM
 
 ## 10A.30 STATE ELECTIONS CAMPAIGN ACCOUNT.
 
@@ -2447,6 +2481,8 @@ Whether or not a candidate is required under subdivision 1 to return all or a po
 10A.33 [Repealed, 1990 c 608 art 3 s 32 ]
 
 10A.335 [Repealed, 1999 c 220 s 51 ]
+
+## MISCELLANEOUS
 
 ## 10A.34 REMEDIES.
 
