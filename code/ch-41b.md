@@ -1048,7 +1048,7 @@ The authority shall establish and implement a pilot agricultural microloan progr
 
 (c) "Specialty crops" means agricultural crops, such as annuals, flowers, perennials, and other horticultural products, that are intensively cultivated.
 
-(d) "Eligible livestock" means beef cattle, dairy cattle, swine, poultry, goats, mules, farmed cervidae, ratitae, bison, sheep, horses, and llamas.
+(d) "Eligible livestock" means beef cattle, dairy cattle, swine, poultry, goats, mules, farmed Cervidae, Ratitae, bison, sheep, horses, and llamas.
 
 ### Subd. 3. Eligibility.
 
