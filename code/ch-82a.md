@@ -272,7 +272,7 @@ The following transactions are exempt from the provisions of this chapter:
 
 ### History:
 
-1985 c 129 s 6 ; 1986 c 444; 2013 c 135 art 1 s 5 ; 2014 c 222 art 2 s 8
+1985 c 129 s 6 ; 1986 c 444 ; 2013 c 135 art 1 s 5 ; 2014 c 222 art 2 s 8
 
 NOTE: Subdivision 2 was also amended by Laws 2014, chapter 222, article 2, section 8, to read as follows:
 
@@ -472,7 +472,7 @@ The commissioner may make necessary public or private investigations within or o
 
 ### History:
 
-1985 c 129 s 12 ; 1986 c 444; 2014 c 222 art 1 s 21
+1985 c 129 s 12 ; 1986 c 444 ; 2014 c 222 art 1 s 21
 
 ## 82A.13 PROHIBITED PRACTICES.
 
@@ -580,7 +580,7 @@ Any person who materially or repeatedly violates section 82A.03 , 82A.05 , 82A.0
 
 ### History:
 
-1985 c 129 s 18 ; 1986 c 444; 2013 c 135 art 1 s 7
+1985 c 129 s 18 ; 1986 c 444 ; 2013 c 135 art 1 s 7
 
 ## 82A.19 CIVIL LIABILITY.
 
