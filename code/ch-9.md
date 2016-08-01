@@ -244,9 +244,9 @@ No adjustment or settlement of any claim by the Executive Council is final until
 
 The state auditor shall report to the Executive Council the status of:
 
-(1) All claims of the state against the United States for lands patented to the state by the United States under any acts or grants relating to lands; and
+(1) all claims of the state against the United States for lands patented to the state by the United States under any acts or grants relating to lands; and
 
-(2) All claims of the United States against the state for lands alleged to have been wrongfully patented or conveyed to the state by the United States.
+(2) all claims of the United States against the state for lands alleged to have been wrongfully patented or conveyed to the state by the United States.
 
 ### Subd. 4. Auditor's expenses.
 
@@ -272,7 +272,7 @@ The Executive Council may:
 
 (2) grant relief to communities stricken by disease, fire, action of the elements, or extreme economic distress;
 
-(3) prevent the occurrence or spread of any disaster; and
+(3) prevent the occurrence or spread of any disaster;
 
 (4) grant relief to individuals or families adversely affected by a major disaster in conformance with federal disaster relief laws and regulations. Any grants made shall be refunded to the state if the financial assistance needed is received from any other source; and
 
