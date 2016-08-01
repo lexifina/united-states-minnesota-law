@@ -384,7 +384,7 @@ The purpose of risk adjustment is to reduce the effects of risk selection on hea
 
 ### Subd. 5a. Public programs.
 
-(a) A separate risk adjustment system must be developed for state-run public programs, including medical assistance, general assistance medical care, and MinnesotaCare. The system must be developed in accordance with the general risk adjustment methodologies described in this section, must include factors in addition to age and sex adjustment, and may include additional demographic factors, different targeted conditions, and/or different payment amounts for conditions. The risk adjustment system for public programs must attempt to reflect the special needs related to poverty, cultural, or language barriers and other needs of the public program population.
+(a) A separate risk adjustment system must be developed for state-run public programs, including medical assistance and MinnesotaCare. The system must be developed in accordance with the general risk adjustment methodologies described in this section, must include factors in addition to age and sex adjustment, and may include additional demographic factors, different targeted conditions, and/or different payment amounts for conditions. The risk adjustment system for public programs must attempt to reflect the special needs related to poverty, cultural, or language barriers and other needs of the public program population.
 
 (b) The commissioner of human services shall phase in risk adjustment according to the following schedule:
 
@@ -464,7 +464,7 @@ Upon its implementation, all health plan companies, as a condition of licensure,
 
 ### History:
 
-1994 c 625 art 2 s 15 ; 1995 c 234 art 2 s 8 -17; 1996 c 440 art 1 s 33 ; 1996 c 451 art 4 s 2 ; 1997 c 192 s 18 ; 1997 c 225 art 2 s 40 ; 1998 c 254 art 1 s 16 ; 1999 c 245 art 2 s 12 ; 2001 c 161 s 15
+1994 c 625 art 2 s 15 ; 1995 c 234 art 2 s 8 -17; 1996 c 440 art 1 s 33 ; 1996 c 451 art 4 s 2 ; 1997 c 192 s 18 ; 1997 c 225 art 2 s 40 ; 1998 c 254 art 1 s 16 ; 1999 c 245 art 2 s 12 ; 2001 c 161 s 15 ; 2016 c 158 art 2 s 23
 
 62Q.07 [Repealed, 2001 c 170 s 11 ]
 
@@ -538,11 +538,11 @@ A health plan company, or a vendor of risk management services as defined under 
 
 ## 62Q.1055 CHEMICAL DEPENDENCY.
 
-All health plan companies shall use the assessment criteria in Minnesota Rules, parts 9530.6600 to 9530.6660 , when assessing and placing enrollees for chemical dependency treatment.
+All health plan companies shall use the assessment criteria in Minnesota Rules, parts 9530.6600 to 9530.6655 , when assessing and placing enrollees for chemical dependency treatment.
 
 ### History:
 
-1995 c 234 art 2 s 22
+1995 c 234 art 2 s 22 ; 2016 c 158 art 1 s 214
 
 ## 62Q.106 DISPUTE RESOLUTION BY COMMISSIONER.
 
@@ -734,13 +734,9 @@ For purposes of this section,
 
 (i) for individual health plans, that a health plan company shall not decline an application by an individual for any individual health plan offered by that health plan company, including coverage for a dependent of the individual to whom the health plan has been or would be issued; and
 
-(ii) for group health plans, that a health plan company shall not decline an application by a group for any group health plan offered by that health plan company and shall not decline to cover under the group health plan any person eligible for coverage under the group's eligibility requirements, including persons who become eligible after initial issuance of the group health plan;
+(ii) for group health plans, that a health plan company shall not decline an application by a group for any group health plan offered by that health plan company and shall not decline to cover under the group health plan any person eligible for coverage under the group's eligibility requirements, including persons who become eligible after initial issuance of the group health plan; and
 
-(3) "large employer" means an entity that would be a small employer, as defined in section 62L.02, subdivision 26 , except that the entity has more than 50 current employees, based upon the method provided in that subdivision for determining the number of current employees;
-
-(4) "preexisting condition" has the meaning given in section 62L.02, subdivision 23 ; and
-
-(5) "qualifying coverage" has the meaning given in section 62L.02, subdivision 24 .
+(3) "large employer" means an entity that would be a small employer, as defined in section 62L.02, subdivision 26 , except that the entity has more than 50 current employees, based upon the method provided in that subdivision for determining the number of current employees.
 
 ### Subd. 2.
 
@@ -788,7 +784,7 @@ No health plan company shall offer, sell, or issue any health plan that does not
 
 ### History:
 
-1994 c 625 art 6 s 3 ; art 8 s 72; 1995 c 96 s 2 ; 1995 c 234 art 4 s 2 ; 1997 c 175 art 3 s 1 ,2; 1997 c 225 art 2 s 63 ; 2013 c 84 art 1 s 70
+1994 c 625 art 6 s 3 ; art 8 s 72; 1995 c 96 s 2 ; 1995 c 234 art 4 s 2 ; 1997 c 175 art 3 s 1 ,2; 1997 c 225 art 2 s 63 ; 2013 c 84 art 1 s 70 ; 2016 c 158 art 1 s 21
 
 ## 62Q.181 WRITTEN CERTIFICATION OF COVERAGE.
 
@@ -946,7 +942,7 @@ An employer may provide a health plan permitted under this section to its employ
 
 ### Subd. 2a. Definition of health plan company.
 
-For purposes of this section, "health plan company" does not include a health plan company as defined in section 62Q.01 with fewer than 50,000 enrollees, all of whose enrollees are covered under medical assistance, general assistance medical care, or MinnesotaCare.
+For purposes of this section, "health plan company" does not include a health plan company as defined in section 62Q.01 with fewer than 50,000 enrollees, all of whose enrollees are covered under medical assistance or MinnesotaCare.
 
 ### Subd. 3. Health plan company affiliation.
 
@@ -978,7 +974,7 @@ By January 1, 1996, the commissioner shall adopt rules for establishing essentia
 
 ### History:
 
-1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4 ; 2013 c 108 art 12 s 10
+1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4 ; 2013 c 108 art 12 s 10 ; 2016 c 158 art 2 s 24
 
 62Q.21 [Repealed, 1995 c 234 art 2 s 36 ]
 
@@ -1048,7 +1044,7 @@ A community health clinic shall not refuse to renew a prepaid option, except for
 
 ### Subd. 8. Public assistance program eligibility.
 
-A community health clinic may require an individual or family enrolled in the clinic's prepaid option to apply for medical assistance, general assistance medical care, or the MinnesotaCare program. The clinic must assist the individual or family in filing the application for the appropriate public program. If, upon the request of the clinic, an individual or family refuses to apply for these programs, the clinic may disenroll the individual or family from the prepaid option at any time.
+A community health clinic may require an individual or family enrolled in the clinic's prepaid option to apply for medical assistance or the MinnesotaCare program. The clinic must assist the individual or family in filing the application for the appropriate public program. If, upon the request of the clinic, an individual or family refuses to apply for these programs, the clinic may disenroll the individual or family from the prepaid option at any time.
 
 ### Subd. 9. Limitations on enrollment.
 
@@ -1060,7 +1056,7 @@ A community health clinic may require an individual or family enrolled in the cl
 
 ### History:
 
-1997 c 194 s 1
+1997 c 194 s 1 ; 2016 c 158 art 2 s 25
 
 ## 62Q.23 GENERAL SERVICES.
 
@@ -1168,15 +1164,15 @@ The recommendations required by subdivision 2 shall include:
 
 ### Subdivision 1. Applicability.
 
-This section applies only to (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; and (iv) managed care organizations operating under chapter 256B, 256D, or 256L.
+This section applies only to (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; and (iv) managed care organizations operating under chapter 256B or 256L.
 
 ### Subd. 2. Definitions.
 
 For purposes of this section, the following terms have the meanings given them.
 
-(a) "Commissioner" means the commissioner of health for purposes of regulating health maintenance organizations and community integrated service networks, the commissioner of commerce for purposes of regulating nonprofit health service plan corporations, or the commissioner of human services for the purpose of contracting with managed care organizations serving persons enrolled in programs under chapter 256B, 256D, or 256L.
+(a) "Commissioner" means the commissioner of health for purposes of regulating health maintenance organizations and community integrated service networks, the commissioner of commerce for purposes of regulating nonprofit health service plan corporations, or the commissioner of human services for the purpose of contracting with managed care organizations serving persons enrolled in programs under chapter 256B or 256L.
 
-(b) "Health plan company" means (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; or (iv) a managed care organization operating under chapter 256B, 256D, or 256L.
+(b) "Health plan company" means (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; or (iv) a managed care organization operating under chapter 256B or 256L.
 
 (c) "Nationally recognized independent organization" means (i) an organization that sets specific national standards governing health care quality assurance processes, utilization review, provider credentialing, marketing, and other topics covered by this chapter and other chapters and audits and provides accreditation to those health plan companies that meet those standards. The American Accreditation Health Care Commission (URAC), the National Committee for Quality Assurance (NCQA), the Joint Commission on Accreditation of Healthcare Organizations (JCAHO), and the Accreditation Association for Ambulatory Health Care (AAAHC) are, at a minimum, defined as nationally recognized independent organizations; and (ii) the Centers for Medicare and Medicaid Services for purposes of reviews or audits conducted of health plan companies under Part C of Title XVIII of the Social Security Act or under section 1876 of the Social Security Act.
 
@@ -1224,7 +1220,7 @@ Any documents provided to the commissioner related to the audit report that may 
 
 ### History:
 
-2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1 ; 2015 c 71 art 8 s 7
+2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1 ; 2015 c 71 art 8 s 7 ; 2016 c 158 art 2 s 26 ,27
 
 62Q.41 [Repealed, 1997 c 225 art 2 s 63 ]
 
@@ -1298,15 +1294,15 @@ Nothing in this section prohibits a health plan company from providing coverage 
 
 (a) All health plans, as defined in section 62Q.01 , that provide coverage for alcoholism, mental health, or chemical dependency services, must comply with the requirements of this section.
 
-(b) Cost-sharing requirements and benefit or service limitations for outpatient mental health and outpatient chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6660 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for outpatient medical services.
+(b) Cost-sharing requirements and benefit or service limitations for outpatient mental health and outpatient chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6655 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for outpatient medical services.
 
-(c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health and inpatient hospital and residential chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6660 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
+(c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health and inpatient hospital and residential chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6655 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
 
 (d) All health plans must meet the requirements of the federal Mental Health Parity Act of 1996, Public Law 104-204; Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008; the Affordable Care Act; and any amendments to, and federal guidance or regulations issued under, those acts.
 
 ### History:
 
-1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75
+1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75 ; 2016 c 158 art 1 s 22 ,214
 
 ## 62Q.471 EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
 
@@ -2182,7 +2178,7 @@ An adverse determination does not include complaints relating to fraudulent mark
 
 ### Subd. 2. Exception.
 
-(a) This section does not apply to governmental programs except as permitted under paragraph (b). For purposes of this subdivision, "governmental programs" means the prepaid medical assistance program, the MinnesotaCare program, the prepaid general assistance medical care program, the demonstration project for people with disabilities, and the federal Medicare program.
+(a) This section does not apply to governmental programs except as permitted under paragraph (b). For purposes of this subdivision, "governmental programs" means the prepaid medical assistance program, the MinnesotaCare program, the demonstration project for people with disabilities, and the federal Medicare program.
 
 (b) In the course of a recipient's appeal of a medical determination to the commissioner of human services under section 256.045 , the recipient may request an expert medical opinion be arranged by the external review entity under contract to provide independent external reviews under this section. If such a request is made, the cost of the review shall be paid by the commissioner of human services. Any medical opinion obtained under this paragraph shall only be used by a state human services judge as evidence in the recipient's appeal to the commissioner of human services under section 256.045 .
 
@@ -2282,7 +2278,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 ### History:
 
-1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9
+1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28
 
 ## 62Q.731 EXTERNAL REVIEW OF ADVERSE DETERMINATION.
 
@@ -2784,7 +2780,7 @@ To be eligible for the community-based health care coverage program, an individu
 
 (3) not be enrolled in or have currently available health coverage, except for catastrophic health care coverage; and
 
-(4) not be eligible for or enrolled in medical assistance or general assistance medical care, and not be enrolled in MinnesotaCare or Medicare.
+(4) not be eligible for or enrolled in medical assistance, and not be enrolled in MinnesotaCare or Medicare.
 
 ### Subd. 6. Qualifying employers.
 
@@ -2890,7 +2886,7 @@ Each initiative shall submit an annual status report to the commissioner of heal
 
 ### History:
 
-2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1 ; 2012 c 247 art 2 s 1 ; 2013 c 84 art 1 s 88
+2006 c 255 s 35 ; 2007 c 147 art 9 s 10 -13; art 10 s 1; 2010 c 310 art 2 s 1 ; 2012 c 247 art 2 s 1 ; 2013 c 84 art 1 s 88 ; 2016 c 158 art 2 s 29
 
 ## 62Q.81 ESSENTIAL HEALTH BENEFIT PACKAGE REQUIREMENTS.
 
