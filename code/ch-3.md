@@ -288,6 +288,8 @@ SETTLEMENT OF CLAIMS
 
 3.738 | INJURY OR DEATH OF PATIENT OR INMATE.
 
+3.7381 | LOSS, DAMAGE, OR DESTRUCTION OF PROPERTY; STATE INSTITUTIONS; CORRECTIONAL FACILITIES.
+
 3.739 | INJURY OR DEATH OF CONDITIONALLY RELEASED INMATE.
 
 3.7391 | PURPOSE.
@@ -454,7 +456,7 @@ STANDING COMMITTEES OF THE LEGISLATURE
 
 3.921 | STANDING COMMITTEES AS INTERIM STUDY COMMITTEES.
 
-INDIAN AFFAIRS COUNCIL
+INDIAN AFFAIRS
 
 3.922 | INDIAN AFFAIRS COUNCIL.
 
@@ -462,15 +464,9 @@ INDIAN AFFAIRS COUNCIL
 
 3.9222 | [Repealed, 2005 c 156 art 2 s 52 ]
 
-COUNCIL ON AFFAIRS OF CHICANO/LATINO PEOPLE
-
 3.9223 | [Repealed, 2015 c 77 art 2 s 88 ]
 
-COUNCIL ON BLACK MINNESOTANS
-
 3.9225 | [Repealed, 2015 c 77 art 2 s 88 ]
-
-COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
 3.9226 | Subdivisions renumbered, repealed, or no longer in effect
 
@@ -846,7 +842,7 @@ A member of the legislature in addition to the compensation and mileage otherwis
 
 ### History:
 
-1969 c 1139 s 70; 1984 c 648 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1
+1969 c 1139 s 70 ; 1984 c 648 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1
 
 3.102 [Repealed, 1984 c 648 s 2 ]
 
@@ -1120,7 +1116,7 @@ This section applies to a contract for professional or technical services entere
 
 Before entering into a contract for professional or technical services, the contracting entity must determine that:
 
-(1) all provisions of section 16C.16, subdivision 3 , relating to purchases from small businesses, have been verified or complied with;
+(1) no current legislative employee is able and available to perform the services called for by the contract;
 
 (2) the work to be performed under the contract is necessary to the entity's achievement of its responsibilities;
 
@@ -1128,23 +1124,17 @@ Before entering into a contract for professional or technical services, the cont
 
 (4) no current legislative employees will engage in the performance of the contract;
 
-(5) no state agency has previously performed or contracted for the performance of tasks which would be substantially duplicated under the proposed contract;
+(5) the entity will assign personnel to manage the contract; and
 
-(6) the contracting entity has specified a satisfactory method of evaluating and using the results of the work to be performed; and
+(6) the combined contract and amendments will not extend for more than five years.
 
-(7) the combined contract and amendments will not extend for more than five years.
+### Subd. 3. Contracts over $25,000.
 
-### Subd. 3. Contracts over $5,000.
+Before an entity may seek to enter into a professional or technical services contract valued in excess of $25,000, it must determine that:
 
-Before an entity may seek to enter into a professional or technical services contract valued in excess of $5,000, it must determine that:
+(1) reasonable efforts were made to publicize the availability of the contract to the public; and
 
-(1) no current legislative employee is able and available to perform the services called for by the contract;
-
-(2) reasonable efforts were made to publicize the availability of the contract to the public;
-
-(3) the entity has received, reviewed, and accepted a detailed work plan from the contractor for performance under the contract; and
-
-(4) the entity has developed, and fully intends to implement, a written plan providing for: the assignment of personnel to a monitoring and liaison function; the periodic review of interim reports or other indications of past performance; and the ultimate utilization of the final product of the services.
+(2) the entity has established any performance measures or other tools that the entity determines are necessary to evaluate contractor performance.
 
 ### Subd. 4. Renewals.
 
@@ -1152,9 +1142,9 @@ The renewal of a professional or technical service contract must comply with all
 
 ### Subd. 5. Reports.
 
-(a) The house of representatives, the senate, and the Legislative Coordinating Commission shall submit to the Legislative Reference Library a monthly listing of all contracts for professional or technical services executed in the preceding month. The report must identify the parties and the contract amount, duration, and tasks to be performed.
+(a) The house of representatives, the senate, and the Legislative Coordinating Commission shall submit to the Legislative Reference Library by September 1 of each year a listing of all contracts for professional or technical services executed in the preceding fiscal year. The report must identify the parties and the contract amount, duration, and tasks to be performed.
 
-(b) The monthly report must:
+(b) The yearly report must:
 
 (1) be sorted by contracting entity and by contractor;
 
@@ -1182,7 +1172,7 @@ The renewal of a professional or technical service contract must comply with all
 
 ### History:
 
-1995 c 254 art 1 s 35 ; 1997 c 202 art 2 s 4 ; 1998 c 386 art 2 s 1 ,2
+1995 c 254 art 1 s 35 ; 1997 c 202 art 2 s 4 ; 1998 c 386 art 2 s 1 ,2; 2016 c 130 s 1 -3
 
 3.23 [Renumbered 16A.011, subd 14a ]
 
@@ -1290,7 +1280,7 @@ Twenty days after a governor's budget request that includes a request to spend f
 
 ### Subd. 3. State match.
 
-If a request to spend federal money is included in the governor's budget or spending the money is authorized by law but the amount of federal money received requires a state match greater than that included in the budget request or authorized by law, the amount that requires an additional state match may be allotted for expenditure after the requirements of subdivision 5 or 6 are met.
+If a request to spend federal money is included in the governor's budget or spending the money is authorized by law but the amount of federal money that has been awarded and requires a state match greater than the amount that was included in the budget request or authorized by law, the federal funds that have been awarded that require an additional state match may be allotted for expenditure after the requirements of subdivision 5 or 6 are met.
 
 ### Subd. 3a. Change in purpose.
 
@@ -1298,19 +1288,23 @@ If a request to spend federal money is included in a governor's budget request a
 
 ### Subd. 3b. Increase in amount.
 
-If a request to spend federal money is included in a governor's budget request and approved according to subdivision 2 or 5 and the amount of money available increases after the request is made and authorized, the additional amount may be allotted for expenditure after a revised request is submitted according to subdivision 2, or the requirements of subdivision 5 or 6 are met.
+If a request to spend federal money is included in a governor's budget request and approved according to subdivision 2 or 5 and the amount of money awarded increases after the request is made and authorized, the additional amount may be allotted for expenditure after a revised request is submitted according to subdivision 2, or the requirements of subdivision 4, 5, or 6 are met.
 
 ### Subd. 4. Interim procedures; urgencies.
 
-If federal money becomes available to the state for expenditure after the deadline in subdivision 2 or while the legislature is not in session, and the availability of money from that source or for that purpose or in that fiscal year could not reasonably have been anticipated and included in the governor's budget request, and an urgency requires that all or part of the money be allotted before the legislature reconvenes or prior to the end of the 20-day period specified in subdivision 2, it may be allotted to a state agency after the requirements of subdivision 5 are met.
+If federal money is awarded to the state for expenditure after the deadline in subdivision 2 or while the legislature is not in session, and the availability of money from that source or for that purpose or in that fiscal year could not reasonably have been anticipated and included in the governor's budget request, and an urgency requires that all or part of the money be encumbered or expended before the legislature reconvenes or prior to the end of the 20-day period specified in subdivision 2, it may be allotted to a state agency after the requirements of subdivision 5 are met.
 
 ### Subd. 5. Legislative Advisory Commission review.
 
-Federal money that becomes available under subdivision 3, 3a, 3b, or 4 may be allotted after the commissioner of management and budget has submitted the request to the members of the Legislative Advisory Commission for their review and recommendation for further review. If a recommendation is not made within ten days, no further review by the Legislative Advisory Commission is required, and the commissioner shall approve or disapprove the request. If a recommendation by any member is for further review the governor shall submit the request to the Legislative Advisory Commission for its review and recommendation. Failure or refusal of the commission to make a recommendation promptly is a negative recommendation.
+Federal money that is awarded and becomes available under subdivision 3, 3a, 3b, or 4 may be allotted after the commissioner of management and budget has submitted the request to the members of the Legislative Advisory Commission for their review and recommendation for further review. If a recommendation is not made within ten days, no further review by the Legislative Advisory Commission is required, and the commissioner shall approve or disapprove the request. If a recommendation by any member is for further review the governor shall submit the request to the Legislative Advisory Commission for its review and recommendation. Failure or refusal of the commission to make a recommendation promptly is a negative recommendation.
 
 ### Subd. 6. Interim procedures; nonurgencies.
 
-If federal money becomes available to the state for expenditure after the deadline in subdivision 2 or while the legislature is not in session, and subdivision 4 does not apply, a request to expend the federal money may be submitted by the commissioner of management and budget to members of the Legislative Advisory Commission for their review and recommendation. This request must be submitted by October 1 of any year. If any member of the commission makes a negative recommendation or a recommendation for further review on a request by October 20 of the same year, the commissioner shall not approve expenditure of that federal money. If a request to expend federal money submitted under this subdivision receives a negative recommendation or a recommendation for further review, the request may be submitted again under subdivision 2. If the members of the commission make a positive recommendation or no recommendation, the commissioner shall approve or disapprove the request and the federal money may be allotted for expenditure.
+If federal money becomes available to the state for expenditure after the deadline in subdivision 2 or while the legislature is not in session, and subdivision 4 does not apply, a request to expend that federal money may be submitted by the commissioner of management and budget to members of the Legislative Advisory Commission for their review and recommendation. This request must be submitted by the later of October 1 or 100 days before the start of the next legislative session. If any member of the commission makes a negative recommendation or a recommendation for further review on a request during the 20-day period beginning the day the commissioner submits the request, the commissioner shall not approve expenditure of that federal money. If the members of the commission make a positive recommendation or no recommendation, the commissioner may approve the request and the federal money may be allotted for expenditure. The commissioner may submit the request again under subdivision 2 if the request receives a negative recommendation or a recommendation for further review under this subdivision.
+
+### Subd. 6a. Withdrawal of commission recommendation.
+
+A member of the commission, with written notice to the commissioner, may withdraw a negative recommendation or a recommendation for further review within 20 days of making the recommendation. If all negative recommendations and all recommendations for further review have been withdrawn, the commissioner may approve the expenditure of the federal money.
 
 ### Subd. 7. Approvals for both years of biennium.
 
@@ -1320,9 +1314,13 @@ Approval of the spending of federal funds under subdivision 2 is for the full te
 
 A request to spend federal funds submitted under this section must include the name of the federal grant, the federal agency from which the funds are available, a federal identification number, a brief description of the purpose of the grant, the amounts expected by fiscal year, an indication if any state match is required, an indication if there is a maintenance of effort requirement, and the number of full-time equivalent positions needed to implement the grant.
 
+### Subd. 9. Withdrawal of request.
+
+The commissioner of management and budget may, with written notice, withdraw any request to spend federal money under this section. The commissioner of an agency requesting to expend federal money under this section may, with written notice, withdraw any request to spend federal money under this section that was submitted by the commissioner's agency.
+
 ### History:
 
-Ex1979 c 1 s 14 ; 1980 c 614 s 35 ; 1981 c 356 s 250 ; 1984 c 654 art 2 s 31 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 395 s 18 ; 1998 c 366 s 14 ,15; 1999 c 250 art 1 s 35 ; 1Sp2001 c 10 art 2 s 1 -7; 2009 c 101 art 2 s 109 ; 2013 c 134 s 2 -4
+Ex1979 c 1 s 14 ; 1980 c 614 s 35 ; 1981 c 356 s 250 ; 1984 c 654 art 2 s 31 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 395 s 18 ; 1998 c 366 s 14 ,15; 1999 c 250 art 1 s 35 ; 1Sp2001 c 10 art 2 s 1 -7; 2009 c 101 art 2 s 109 ; 2013 c 134 s 2 -4; 2016 c 189 art 13 s 11 -17
 
 3.3006 [Repealed, 2010 c 361 art 1 s 11 ]
 
@@ -1390,7 +1388,7 @@ The commission consists of the majority leader of the senate, the president of t
 
 ### Subd. 3. Chair.
 
-The president of the senate and the speaker of the house shall alternate annually as chair of the commission.
+The chair of the commission alternates between the president of the senate and the speaker of the house of representatives at the start of the regular legislative session in each odd-numbered year.
 
 ### Subd. 4. Reimbursement.
 
@@ -1470,6 +1468,8 @@ Information that could be used to identify, contact, or locate an individual min
 
 (b) As soon as practicable or by January 15 of the applicable fiscal year, whichever comes first, a state agency or other recipient of a direct appropriation from a fund covered under this section shall submit the information required under paragraph (a) and, when applicable, compile and submit the same information for any grant recipient or other subrecipient of funding. All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the Web site as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
 
+If, in addition to providing the information directly to the Web site, an agency submits a formal report to the Legislative Coordinating Commission, the report must be submitted electronically.
+
 (c) The Legislative Coordinating Commission shall be responsible for receiving all ten-year plans and 25-year frameworks for each of the constitutionally dedicated funds. To the extent practicable, staff for the commission shall provide assistance and oversight to these planning efforts and shall coordinate public access to hearings and public meetings for all planning efforts.
 
 ### Subd. 11. Acceptance of gifts and grants.
@@ -1478,7 +1478,7 @@ The commission may accept gifts and grants for purposes related to the duties of
 
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5
 
 ## 3.304
 
@@ -1760,7 +1760,7 @@ Without intent to preclude the courts from finding additional cases where the st
 
 (l) a loss based on the usual care and treatment, or lack of care and treatment, of a person at a state hospital or state corrections facility where reasonable use of available appropriations has been made to provide care;
 
-(m) loss, damage, or destruction of property of a patient or inmate of a state institution;
+(m) loss, damage, or destruction of property of a patient or inmate of a state institution except as provided under section 3.7381 ;
 
 (n) a loss for which recovery is prohibited by section 169A.48, subdivision 2 ;
 
@@ -1854,7 +1854,7 @@ The statute of limitations for all tort claims brought against the state is as p
 
 ### History:
 
-1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 131 s 1 ; 2013 c 134 s 5
+1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 131 s 1 ; 2013 c 134 s 5 ; 2016 c 148 art 3 s 1
 
 ## 3.7365 LEGAL COUNSEL; REIMBURSEMENT.
 
@@ -1946,9 +1946,13 @@ The commissioner shall adopt rules and may amend rules to carry out this section
 
 (5) any other matters determined necessary by the commissioner to carry out this section.
 
+### Subd. 8. Report.
+
+The commissioner must submit a report to the chairs of the house of representatives and senate committees and divisions with jurisdiction over agriculture and environment and natural resources by December 15 each year that details the total amount of damages paid, by elk herd, in the previous two fiscal years.
+
 ### History:
 
-1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1
+1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1 ; 2016 c 184 s 1
 
 ## 3.738 INJURY OR DEATH OF PATIENT OR INMATE.
 
@@ -1968,6 +1972,18 @@ The procedure established by this section is exclusive of all other legal, equit
 
 1977 c 450 s 6 ; 1979 c 260 s 1 ; 1984 c 654 art 5 s 58 ; 1988 c 469 art 1 s 1 ; 1993 c 155 s 1 ; 1999 c 169 s 6 ; 2008 c 297 art 2 s 29
 
+## 3.7381 LOSS, DAMAGE, OR DESTRUCTION OF PROPERTY; STATE INSTITUTIONS; CORRECTIONAL FACILITIES.
+
+(a) The commissioners of human services, veterans affairs, or corrections, as appropriate, shall determine, adjust, and settle, at any time, claims and demands of $7,000 or less arising from negligent loss, damage, or destruction of property of a patient of a state institution under the control of the commissioner of human services or the commissioner of veterans affairs or an inmate of a state correctional facility.
+
+(b) A claim of more than $7,000, or a claim that was not paid by the appropriate department may be presented to, heard, and determined by the appropriate committees of the senate and the house of representatives and, if approved, shall be paid pursuant to legislative claims procedure.
+
+(c) The procedure established by this section is exclusive of all other legal, equitable, and statutory remedies.
+
+### History:
+
+2016 c 148 art 3 s 2
+
 ## 3.739 INJURY OR DEATH OF CONDITIONALLY RELEASED INMATE.
 
 ### Subdivision 1. Permissible claims.
@@ -1984,15 +2000,15 @@ Claims and demands arising out of the circumstances described in this subdivisio
 
 ### Subd. 2. Evaluation and payment of claims.
 
-Claims of $500 or less subject to this section shall be investigated by the state or local agency responsible for supervising the work to determine if the claim is valid and if the loss is covered by the claimant's insurance. The investigating agency shall submit all appropriate claims to the Department of Corrections. Subject to the limitations contained in subdivision 2a, the department shall pay the portion of an approved claim that is not covered by the claimant's insurance. This payment shall be made within a reasonable time. On or before the first day of each legislative session, the department shall submit to the appropriate committees of the senate and the house of representatives a list of the claims paid by it during the preceding calendar year and shall be reimbursed by legislative appropriation for the claims paid. For the purposes of this paragraph, in the case of a juvenile claimant the term "claimant's insurance" includes the insurance of the juvenile's parents if the juvenile is covered by the insurance.
+Claims of $7,000 or less subject to this section shall be investigated by the state or local agency responsible for supervising the work to determine if the claim is valid and if the loss is covered by the claimant's insurance. The investigating agency shall submit all appropriate claims to the Department of Corrections. Subject to the limitations contained in subdivision 2a, the department shall pay the portion of an approved claim that is not covered by the claimant's insurance. This payment shall be made within a reasonable time. On or before the first day of each legislative session, the department shall submit to the appropriate committees of the senate and the house of representatives a list of the claims paid by it during the preceding calendar year and shall be reimbursed by legislative appropriation for the claims paid. For the purposes of this paragraph, in the case of a juvenile claimant the term "claimant's insurance" includes the insurance of the juvenile's parents if the juvenile is covered by the insurance.
 
-A claim in excess of $500, and a claim that was not paid by the department may be presented to, heard, and determined by the appropriate committees of the senate and the house of representatives and, if approved, shall be paid pursuant to legislative claims procedure.
+A claim in excess of $7,000, and a claim that was not paid by the department may be presented to, heard, and determined by the appropriate committees of the senate and the house of representatives and, if approved, shall be paid pursuant to legislative claims procedure.
 
 No juvenile claimant receiving payment under this section may be identified by name either in the list of claimants submitted by the department or in the legislative appropriation.
 
 ### Subd. 2a. Limitations.
 
-Compensation paid under this section is limited to reimbursement for medical expenses and compensation for permanent total disability, permanent partial disability, or death. Reimbursement for medical expenses under this section is limited to the amount which would be payable for the same expenses under the medical assistance program authorized under chapter 256B. No compensation shall be paid under this section for pain and suffering. Payments made under this section shall be reduced by any proceeds received by the claimant or the medical care provider from any insurance policy covering the loss. For the purposes of this section, "insurance policy" does not include the medical assistance program authorized under chapter 256B or the general assistance medical care program authorized under chapter 256D.
+Compensation paid under this section is limited to reimbursement for medical expenses and compensation for permanent total disability, permanent partial disability, or death. Reimbursement for medical expenses under this section is limited to the amount which would be payable for the same expenses under the medical assistance program authorized under chapter 256B. No compensation shall be paid under this section for pain and suffering. Payments made under this section shall be reduced by any proceeds received by the claimant or the medical care provider from any insurance policy covering the loss. For the purposes of this section, "insurance policy" does not include the medical assistance program authorized under chapter 256B.
 
 ### Subd. 3. Exclusive remedy.
 
@@ -2000,7 +2016,7 @@ The procedure established by this section is exclusive of all other legal, equit
 
 ### History:
 
-1979 c 260 s 2 ; 1984 c 513 s 1 -3; 1985 c 242 s 1 -3; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 360 s 7 ,8; 1998 c 367 art 9 s 1 ; 1999 c 126 s 1 ; 1999 c 169 s 7 ; 2000 c 260 s 1
+1979 c 260 s 2 ; 1984 c 513 s 1 -3; 1985 c 242 s 1 -3; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 360 s 7 ,8; 1998 c 367 art 9 s 1 ; 1999 c 126 s 1 ; 1999 c 169 s 7 ; 2000 c 260 s 1 ; 2016 c 148 art 3 s 3 ; 2016 c 158 art 2 s 1
 
 ## 3.7391 PURPOSE.
 
@@ -2208,7 +2224,7 @@ Payments made under section 3.7393 or from the emergency relief fund are intende
 
 (12) the Minnesota unemployment insurance program provided under chapter 268;
 
-(13) coverage offered by the state under medical assistance, general assistance medical care, and MinnesotaCare; and
+(13) coverage offered by the state under medical assistance and MinnesotaCare; and
 
 (14) any other plan providing health, life, disability income, or long-term care coverage.
 
@@ -2234,7 +2250,7 @@ Payments made to survivors under section 3.7393 or from the emergency relief fun
 
 ### History:
 
-2008 c 288 s 5 ; 2008 c 338 s 2 ; 2008 c 370 s 11 ; 2009 c 4 s 4 ; 2009 c 101 art 2 s 109
+2008 c 288 s 5 ; 2008 c 338 s 2 ; 2008 c 370 s 11 ; 2009 c 4 s 4 ; 2009 c 101 art 2 s 109 ; 2016 c 158 art 2 s 2
 
 ## 3.7395 PUBLIC ASSISTANCE.
 
@@ -2292,11 +2308,11 @@ For the purpose of medical assistance and MinnesotaCare, the Department of Human
 
 ## 3.749 LEGISLATIVE CLAIMS; FILING FEE.
 
-A person filing a claim with the joint senate-house of representatives Subcommittee on Claims must pay a filing fee of $5. The money must be deposited by the clerk of the subcommittee in the state treasury and credited to the general fund. A claimant who is successful in obtaining an award from the subcommittee shall be reimbursed for the fee paid.
+A person filing a claim with the joint senate-house of representatives Subcommittee on Claims must pay a filing fee of $8. The money must be deposited by the clerk of the subcommittee in the state treasury and credited to the general fund. A claimant who is successful in obtaining an award from the subcommittee shall be reimbursed for the fee paid.
 
 ### History:
 
-1994 c 620 s 1
+1994 c 620 s 1 ; 2016 c 148 art 3 s 4
 
 3.75 [Repealed, 1969 c 1066 s 19 subd 2]
 
@@ -2576,15 +2592,13 @@ The commission shall:
 
 (2) research and analyze the need for improvements in those statutory sections;
 
-(3) adopt rules consistent with this section relating to the scheduling and conduct of commission business and other organizational and procedural matters;
+(3) adopt rules consistent with this section relating to the scheduling and conduct of commission business and other organizational and procedural matters; and
 
-(4) perform other related functions delegated to it by the legislature; and
-
-(5) adopt changes, as necessary, to the uniform collective bargaining agreement settlement document developed under section 179A.07, subdivision 7 . Any modifications to the form approved by the commission must be submitted to the legislature in the same manner as compensation plans under subdivision 3.
+(4) perform other related functions delegated to it by the legislature.
 
 ### History:
 
-1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1
+1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1
 
 3.86 [Repealed, 1983 c 301 s 235 ]
 
@@ -2884,9 +2898,9 @@ The commission shall provide the public with printed and electronic copies of re
 
 (b) The commission consists of:
 
-(1) ten members of the house of representatives appointed by the speaker of the house, four of whom must be from the minority caucus, and including the chair of the committee with primary jurisdiction over energy policy; the chair or another member of each of the committees with primary jurisdiction over environmental policy, agricultural policy, and transportation policy; and a legislator who is a member of the NextGen Energy Board; and
+(1) ten members of the house of representatives appointed by the speaker of the house, four of whom must be from the minority caucus, and including the chair of the committee with primary jurisdiction over energy policy; the chair or another member of each of the committees with primary jurisdiction over environmental policy, agricultural policy, and transportation policy; and
 
-(2) ten members of the senate to be appointed by the Subcommittee on Committees, four of whom must be from the minority caucus, and including the chair of the committee with primary jurisdiction over energy policy; the chair or another member of each of the committees with primary jurisdiction over environmental policy, agricultural policy, and transportation policy; and a legislator who is a member of the NextGen Energy Board.
+(2) ten members of the senate to be appointed by the Subcommittee on Committees, four of whom must be from the minority caucus, and including the chair of the committee with primary jurisdiction over energy policy; and the chair or another member of each of the committees with primary jurisdiction over environmental policy, agricultural policy, and transportation policy.
 
 (c) The commission may employ full-time and part-time staff, contract for consulting services, and may reimburse the expenses of persons requested to assist it in its duties. The director of the Legislative Coordinating Commission shall assist the commission in administrative matters. The commission shall elect cochairs, one member of the house of representatives and one member of the senate from among the committee and subcommittee chairs named to the commission. The commission members from the house of representatives shall elect the house of representatives cochair, and the commission members from the senate shall elect the senate cochair.
 
@@ -2944,7 +2958,7 @@ A state agency shall reply promptly to a request for data from the commission, s
 
 ### History:
 
-1994 c 641 art 5 s 1 ; 1995 c 4 s 1 ; 1995 c 248 art 2 s 5 ; 1996 c 266 s 1 ; 1997 c 191 art 1 s 6 ,7; 1998 c 380 s 1 ; 1999 c 19 s 1 ; 2000 c 436 s 1 ; 2001 c 212 art 8 s 8 ,9; 1Sp2001 c 4 art 6 s 50 ; 1Sp2003 c 11 art 3 s 6 -9; 2007 c 57 art 2 s 24 -26; 2007 c 136 art 3 s 2 ; 2008 c 296 art 1 s 14,34 ; 2010 c 361 art 5 s 1
+1994 c 641 art 5 s 1 ; 1995 c 4 s 1 ; 1995 c 248 art 2 s 5 ; 1996 c 266 s 1 ; 1997 c 191 art 1 s 6 ,7; 1998 c 380 s 1 ; 1999 c 19 s 1 ; 2000 c 436 s 1 ; 2001 c 212 art 8 s 8 ,9; 1Sp2001 c 4 art 6 s 50 ; 1Sp2003 c 11 art 3 s 6 -9; 2007 c 57 art 2 s 24 -26; 2007 c 136 art 3 s 2 ; 2008 c 296 art 1 s 14,34 ; 2010 c 361 art 5 s 1 ; 2016 c 158 art 1 s 2
 
 ## 3.8852 PLANNING STRATEGY FOR SUSTAINABLE ENERGY FUTURE.
 
@@ -3052,7 +3066,7 @@ The expenses of a committee shall be paid upon the certification to the commissi
 
 1963 c 887 s 1 ; 1973 c 492 s 14 ; 1973 c 720 s 69 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109
 
-## INDIAN AFFAIRS COUNCIL
+## INDIAN AFFAIRS
 
 ## 3.922 INDIAN AFFAIRS COUNCIL.
 
@@ -3218,15 +3232,9 @@ The governor, the attorney general, and the governor's designated representative
 
 3.9222 [Repealed, 2005 c 156 art 2 s 52 ]
 
-## COUNCIL ON AFFAIRS OF CHICANO/LATINO PEOPLE
-
 3.9223 [Repealed, 2015 c 77 art 2 s 88 ]
 
-## COUNCIL ON BLACK MINNESOTANS
-
 3.9225 [Repealed, 2015 c 77 art 2 s 88 ]
-
-## COUNCIL ON ASIAN-PACIFIC MINNESOTANS
 
 ## 3.9226
 
@@ -3644,15 +3652,9 @@ Upon the audit of the financial accounts and affairs of the Minnesota Sports Fac
 
 (c) The legislative auditor shall submit any reports, findings, and recommendations under this subdivision to the legislative commission on data practices.
 
-[See Note.]
-
 ### History:
 
 1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1 ; 2012 c 299 art 1 s 3 ; 2014 c 293 s 1
-
-NOTE: The following language enacted in subdivision 5, paragraph (a), by Laws 2014, chapter 293, section 1, was line item vetoed by the governor:
-
-"Receipts credited to the account are appropriated to the legislative auditor for the purpose of oversight relating to security of data stored and transmitted by state systems."
 
 ## 3.975 DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
