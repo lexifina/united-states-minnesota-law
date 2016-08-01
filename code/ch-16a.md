@@ -764,8 +764,6 @@ The commissioner of management and budget must consult with the chairs of the ho
 
 2009 c 101 art 2 s 43 ,109; 2013 c 134 s 15
 
-NOTE: This section, as added by Laws 2009, chapter 101, article 2, section 43, is effective the day following certification by the commissioner of management and budget that a new statewide accounting and procurement system has been implemented. Laws 2009, chapter 101, article 2, section 43, the effective date.
-
 ## 16A.0561 MAPPED DATA ON EXPENDITURES.
 
 (a) Data on expenditure of money from the funds as specified under sections 3.303, subdivision 10 , and 116P.08 may, if practicable, be made available on the Web in a manner that allows the public to obtain information about a project receiving an appropriation by clicking on a map. To the extent feasible, the map should include or link to information about each project, including, but not limited to, the location, the name of the entity receiving the appropriation, the source of the appropriation, the amount of money received, and a general statement of the purpose of the appropriation.
@@ -1040,6 +1038,10 @@ In addition, the commissioner shall forecast Minnesota personal income for each 
 
 A forecast prepared during the first fiscal year of a biennium must cover that biennium and the next biennium. A forecast prepared during the second fiscal year of a biennium must cover that biennium and the next two bienniums.
 
+### Subd. 1h. Revenue uncertainty information.
+
+The commissioner shall report to the legislature within 14 days of a forecast under subdivision 1 on uncertainty in Minnesota's general fund revenue projections. The report shall present information on: (1) the estimated range of forecast error for revenues; and (2) the data and methods used to construct those measurements.
+
 ### Subd. 2. Local revenue.
 
 In February and November of each year, the commissioner of revenue shall prepare and deliver to the governor and the legislature forecasts of revenue to be received by school districts as a group, counties as a group, and the group of cities and towns that have a population of more than 2,500. The forecasts must assume the continuation of current laws, projections of valuation changes in real property, and reasonable estimates of projected growth in the national and state economies and affected populations. Revenue must be estimated for property taxes, state and federal aids, local sales taxes, if any, and a single projection for all other revenue for each group of affected local governmental units.
@@ -1054,7 +1056,7 @@ In February and November of each year, the commissioner of revenue shall prepare
 
 ### History:
 
-1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109
+1994 c 587 art 7 s 2 ; 1997 c 202 art 2 s 13 ; 1998 c 366 s 22 ; 1999 c 250 art 1 s 46 ; 2000 c 488 art 12 s 9 ; 2002 c 220 art 13 s 1 ,2; 2005 c 156 art 2 s 13 ; 2007 c 148 art 2 s 12 ; 2008 c 154 art 16 s 5 ; 2009 c 101 art 2 s 109 ; 2016 c 189 art 13 s 18
 
 ## 16A.105 DEBT CAPACITY FORECAST.
 
@@ -1182,11 +1184,11 @@ If an invoice is incorrect, defective, or otherwise improper, the agency must no
 
 ### Subd. 4a. Invoice errors; Department of Human Services.
 
-For purposes of Department of Human Services payments to hospitals receiving reimbursement under the medical assistance and general assistance medical care programs, if an invoice is incorrect, defective, or otherwise improper, the Department of Human Services must notify the hospital of all errors, within 30 days of discovery of the errors.
+For purposes of Department of Human Services payments to hospitals receiving reimbursement under the medical assistance program, if an invoice is incorrect, defective, or otherwise improper, the Department of Human Services must notify the hospital of all errors, within 30 days of discovery of the errors.
 
 ### Subd. 4b. Health care payments.
 
-(a) The commissioner of human services must pay or deny a valid vendor obligation for health services under the medical assistance, general assistance medical care, or MinnesotaCare program within 30 days after receipt. A "valid vendor obligation" means a clean claim submitted directly to the commissioner by an eligible health care provider for health services provided to an eligible recipient. A "clean claim" means an original paper or electronic claim with correct data elements, prepared in accordance with the commissioner's published specifications for claim preparation, that does not require an attachment or text information to pay or deny the claim. Adjustment claims, claims with attachments and text information, and claims submitted to the commissioner as the secondary or tertiary payer, that have been prepared in accordance with the commissioner's published specifications, must be adjudicated within 90 days after receipt.
+(a) The commissioner of human services must pay or deny a valid vendor obligation for health services under the medical assistance or MinnesotaCare program within 30 days after receipt. A "valid vendor obligation" means a clean claim submitted directly to the commissioner by an eligible health care provider for health services provided to an eligible recipient. A "clean claim" means an original paper or electronic claim with correct data elements, prepared in accordance with the commissioner's published specifications for claim preparation, that does not require an attachment or text information to pay or deny the claim. Adjustment claims, claims with attachments and text information, and claims submitted to the commissioner as the secondary or tertiary payer, that have been prepared in accordance with the commissioner's published specifications, must be adjudicated within 90 days after receipt.
 
 For purposes of this subdivision, paragraphs (b) and (c) apply.
 
@@ -1230,7 +1232,7 @@ Subdivisions 1 to 7 apply to all agency purchases, leases, rentals, and contract
 
 ### History:
 
-1984 c 502 art 14 s 1 ; 1985 c 136 s 1 -4; 1985 c 248 s 68 ; 1992 c 549 art 5 s 1 ; 1994 c 632 art 3 s 24 ,25; 1995 c 241 s 1 ,2; 1996 c 457 s 3 ,4; 1997 c 203 art 9 s 1 ; 2009 c 101 art 2 s 109 ; 2014 c 287 s 1
+1984 c 502 art 14 s 1 ; 1985 c 136 s 1 -4; 1985 c 248 s 68 ; 1992 c 549 art 5 s 1 ; 1994 c 632 art 3 s 24 ,25; 1995 c 241 s 1 ,2; 1996 c 457 s 3 ,4; 1997 c 203 art 9 s 1 ; 2009 c 101 art 2 s 109 ; 2014 c 287 s 1 ; 2016 c 158 art 2 s 5 ,6
 
 ## 16A.1245 PROMPT PAYMENT TO SUBCONTRACTORS.
 
@@ -1310,7 +1312,7 @@ The appropriation shall be spent according to law and remains available until sp
 
 ### History:
 
-( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3 ; 2012 c 298 s 7 ; 2014 c 312 art 13 s 2
+( 53-18s ) 1939 c 431 art 2 s 20 ; 1953 c 741 s 60 ; 1955 c 714 s 1 ,2; 1957 c 140 s 1 ; 1957 c 852 s 1 -4; 1959 c 344 s 1 -4; 1959 c 667 s 1 ,2; 1961 c 571 s 1 ; 1965 c 901 s 57 subd 6; 1967 c 314 s 1 ; 1967 c 905 s 9 ; 1969 c 399 s 1 ; 1969 c 567 s 3 ; 1969 c 1129 art 3 s 1 ; 1971 c 24 s 2 ; 1973 c 254 s 3 ; 1973 c 492 s 14 ; 1973 c 507 s 45 ; 1974 c 10 s 1 ; 1974 c 224 s 1 ; 1976 c 239 s 10 ; 1982 c 511 s 31 ; 1983 c 301 s 88 ; 1984 c 628 art 2 s 1 ,4; art 6 s 1; 1984 c 654 art 2 s 55 ,56; 1989 c 335 art 4 s 7 ; 1994 c 465 art 3 s 4 ; 1995 c 220 s 26 ; 2003 c 112 art 2 s 50 ; 1Sp2005 c 1 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 3 ; 2012 c 298 s 7 ; 2014 c 312 art 13 s 2
 
 ## STATE AGENCIES
 
@@ -1536,11 +1538,11 @@ An employee shall prepare and send to the commissioner the information and forms
 
 ### Subd. 2. Transit cards.
 
-An employee may direct the commissioner, in writing, to deduct a stated amount from the employee's pay to buy mass transit ridership cards. The commissioner shall deposit the amount in the special account authorized by section 16B.58, subdivision 7 .
+An employee may direct the commissioner, in writing, to deduct a stated amount from the employee's pay to buy mass transit ridership cards.
 
 ### History:
 
-1951 c 678 s 1 ; 1980 c 614 s 56 ; 1984 c 544 s 89 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 60
+1951 c 678 s 1 ; 1980 c 614 s 56 ; 1984 c 544 s 89 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 60 ; 2016 c 158 art 1 s 10
 
 16A.132 [Repealed, 1984 c 628 art 2 s 4 ; 1984 c 654 art 2 s 155 ]
 
@@ -1590,7 +1592,7 @@ When there has been an appropriation for any purpose it shall be unlawful for an
 
 ### History:
 
-( 125-14 ) 1937 c 457 s 36 ; 1979 c 333 s 60 ; 1986 c 444; 2009 c 101 art 2 s 47
+( 125-14 ) 1937 c 457 s 36 ; 1979 c 333 s 60 ; 1986 c 444 ; 2009 c 101 art 2 s 47
 
 ## ACCOUNTING
 
@@ -1756,15 +1758,11 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (1) the cash flow account established in subdivision 1 until that account reaches $350,000,000;
 
-(2) the budget reserve account established in subdivision 1a until that account reaches $810,992,000;
+(2) the budget reserve account established in subdivision 1a until that account reaches $1,596,522,000;
 
-(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
+(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve; and
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount;
-
-(5) the closed landfill investment fund established in section 115B.421 until $63,215,000 has been transferred into the account. This clause expires after the entire amount of the transfer has been made; and
-
-(6) the metropolitan landfill contingency action trust account established in section 473.845 until $8,100,000 has been transferred into the account. This clause expires after the entire amount of the transfer has been made.
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
@@ -1820,7 +1818,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -3246,7 +3244,7 @@ The department shall set aside from a state appropriation available for that pur
 
 ### History:
 
-1969 c 1155 s 11; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1989 c 300 art 1 s 24 ; 1990 c 375 s 3 ; 1990 c 610 art 1 s 40 ; 1991 c 345 art 1 s 57 ; 1993 c 4 s 10 ; 1993 c 192 s 68 ; 1997 c 183 art 3 s 1 ; 1999 c 240 art 1 s 15 ; 2003 c 17 s 2 ; 2009 c 101 art 2 s 109
+1969 c 1155 s 11 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1989 c 300 art 1 s 24 ; 1990 c 375 s 3 ; 1990 c 610 art 1 s 40 ; 1991 c 345 art 1 s 57 ; 1993 c 4 s 10 ; 1993 c 192 s 68 ; 1997 c 183 art 3 s 1 ; 1999 c 240 art 1 s 15 ; 2003 c 17 s 2 ; 2009 c 101 art 2 s 109
 
 ## STATE BOND FINANCED PROPERTY
 
@@ -3434,7 +3432,7 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 ### Subd. 2. Transfers.
 
-(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in any fiscal biennium shall not exceed $96,000,000. The purpose of this transfer is to meet the rate increase required under Laws 2003, First Special Session chapter 14, article 13C, section 2, subdivision 6.
+(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in fiscal year 2016 shall not exceed $48,000,000, the amount in fiscal year 2017 shall not exceed $122,000,000, and the amount in any fiscal biennium thereafter shall not exceed $244,000,000. The purpose of this transfer is to meet the rate increase required under Laws 2003, First Special Session chapter 14, article 13C, section 2, subdivision 6.
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
@@ -3448,7 +3446,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1
 
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
