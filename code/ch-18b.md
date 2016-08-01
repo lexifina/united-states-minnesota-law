@@ -956,7 +956,7 @@ For purposes of training only, the commissioner may enter into agreements with q
 
 (a) For an agricultural pesticide, a registrant shall pay an annual registration application fee for each agricultural pesticide of $350. The fee is due by December 31 preceding the year for which the application for registration is made. The fee is nonrefundable.
 
-(b) For a nonagricultural pesticide, a registrant shall pay a minimum annual registration application fee for each nonagricultural pesticide of $350. The fee is due by December 31 preceding the year for which the application for registration is made. The fee is nonrefundable. The registrant of a nonagricultural pesticide shall pay, in addition to the $350 minimum fee, a fee of 0.5 percent of annual gross sales of the nonagricultural pesticide in the state and the annual gross sales of the nonagricultural pesticide sold into the state for use in this state. No fee is required if the fee due amount based on percent of annual gross sales of a nonagricultural pesticide is less than $10. The registrant shall secure sufficient sales information of nonagricultural pesticides distributed into this state from distributors and dealers, regardless of distributor location, to make a determination. Sales of nonagricultural pesticides in this state and sales of nonagricultural pesticides for use in this state by out-of-state distributors are not exempt and must be included in the registrant's annual report, as required under paragraph (g), and fees shall be paid by the registrant based upon those reported sales. Sales of nonagricultural pesticides in the state for use outside of the state are exempt from the gross sales fee in this paragraph if the registrant properly documents the sale location and distributors. A registrant paying more than the minimum fee shall pay the balance due by March 1 based on the gross sales of the nonagricultural pesticide by the registrant for the preceding calendar year. A pesticide determined by the commissioner to be a sanitizer or disinfectant is exempt from the gross sales fee.
+(b) For a nonagricultural pesticide, a registrant shall pay a minimum annual registration application fee for each nonagricultural pesticide of $350. The fee is due by December 31 preceding the year for which the application for registration is made. The fee is nonrefundable. If the registrant's annual gross sales of the nonagricultural pesticide exceeded $70,000 in the previous calendar year, the registrant shall pay, in addition to the $350 minimum fee, a fee equal to 0.5 percent of that portion of the annual gross sales over $70,000. For purposes of this subdivision, gross sales includes both nonagricultural pesticide sold in the state and nonagricultural pesticide sold into the state for use in this state. No additional fee is required if the fee due amount based on percent of annual gross sales of a nonagricultural pesticide is less than $10. The registrant shall secure sufficient sales information of nonagricultural pesticides distributed into this state from distributors and dealers, regardless of distributor location, to make a determination. Sales of nonagricultural pesticides in this state and sales of nonagricultural pesticides for use in this state by out-of-state distributors are not exempt and must be included in the registrant's annual report, as required under paragraph (g), and fees shall be paid by the registrant based upon those reported sales. Sales of nonagricultural pesticides in the state for use outside of the state are exempt from the gross sales fee in this paragraph if the registrant properly documents the sale location and distributors. A registrant paying more than the minimum fee shall pay the balance due by March 1 based on the gross sales of the nonagricultural pesticide by the registrant for the preceding calendar year. A pesticide determined by the commissioner to be a sanitizer or disinfectant is exempt from the gross sales fee.
 
 (c) For agricultural pesticides, a licensed agricultural pesticide dealer or licensed pesticide dealer shall pay a gross sales fee of 0.55 percent of annual gross sales of the agricultural pesticide in the state and the annual gross sales of the agricultural pesticide sold into the state for use in this state.
 
@@ -1006,7 +1006,7 @@ To ensure complete withdrawal from distribution or further use of a pesticide, a
 
 ### History:
 
-1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32
+1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9
 
 ## 18B.27 PESTICIDE REGISTRATION FOR SPECIAL LOCAL NEEDS.
 
@@ -1514,13 +1514,13 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 (1) a structural pest control applicator; or
 
-(2) a commercial or noncommercial pesticide applicator with appropriate use certification.
+(2) a commercial or noncommercial pesticide applicator.
 
 (b) Pesticides determined by the commissioner to be sanitizers and disinfectants are exempt from the requirements in paragraph (a).
 
 ### History:
 
-1Sp2001 c 2 s 37 ; 2007 c 45 art 1 s 27
+1Sp2001 c 2 s 37 ; 2007 c 45 art 1 s 27 ; 2016 c 184 s 3
 
 ## 18B.346 PESTICIDE APPLICATION ON RAILROAD PROPERTY.
 
