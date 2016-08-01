@@ -22,7 +22,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.0215 | PARENT OR GUARDIAN RESPONSIBILITY; VIOLATION.
 
-97B.022 | APPRENTICE HUNTER VALIDATION.
+97B.022 | APPRENTICE-HUNTER VALIDATION.
 
 97B.025 | HUNTER AND TRAPPER EDUCATION.
 
@@ -48,7 +48,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.063 | HUNTER SATISFACTION SURVEY.
 
-97B.065 | HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR A CONTROLLED SUBSTANCE.
+97B.065 | HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE.
 
 97B.066 | CHEMICAL TESTING.
 
@@ -136,7 +136,7 @@ BEAR
 
 97B.426 | BAITING BEAR; USE OF DRUM.
 
-97B.431 | BEAR HUNTING OUTFITTERS.
+97B.431 | BEAR-HUNTING OUTFITTERS.
 
 MOOSE
 
@@ -154,7 +154,7 @@ ELK
 
 SMALL GAME
 
-97B.601 | SMALL GAME LICENSES.
+97B.601 | SMALL-GAME LICENSES.
 
 97B.603 | TAKING SMALL GAME AS A PARTY.
 
@@ -202,7 +202,7 @@ ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.668 | GAME BIRDS CAUSING DAMAGE.
 
-97B.671 | PREDATOR CONTROL PROGRAM.
+97B.671 | PREDATOR-CONTROL PROGRAM.
 
 BIRDS
 
@@ -228,9 +228,9 @@ BIRDS
 
 MIGRATORY WATERFOWL
 
-97B.801 | MINNESOTA MIGRATORY WATERFOWL STAMP REQUIRED.
+97B.801 | MINNESOTA MIGRATORY-WATERFOWL STAMP REQUIRED.
 
-97B.802 | SPECIAL CANADA GOOSE SEASON LICENSE REQUIRED.
+97B.802 | SPECIAL CANADA-GOOSE SEASON; LICENSE REQUIRED.
 
 97B.803 | [Repealed, 2014 c 290 s 70 ]
 
@@ -498,7 +498,7 @@ The commissioner shall collect a fee, to include a $1 issuing fee for licensing 
 
 (3) a previous hunting license with a valid firearms safety qualification indicator;
 
-(4) an apprentice hunter validation issued under section 97B.022 ; or
+(4) an apprentice-hunter validation issued under section 97B.022 ; or
 
 (5) other evidence indicating that the person has completed in this state or in another state a hunter safety course recognized by the department under a reciprocity agreement or certified by the department as substantially similar.
 
@@ -550,21 +550,21 @@ A parent or guardian of a minor may not knowingly direct, allow, or permit the m
 
 1Sp2011 c 2 art 5 s 37 ; 2013 c 121 s 42
 
-## 97B.022 APPRENTICE HUNTER VALIDATION.
+## 97B.022 APPRENTICE-HUNTER VALIDATION.
 
 ### Subdivision 1. Definition.
 
 For the purpose of this section, "accompanied" means to stay within a distance of another person that permits uninterrupted visual contact and unaided verbal communication.
 
-### Subd. 2. Apprentice hunter validation requirements.
+### Subd. 2. Apprentice-hunter-validation requirements.
 
-(a) A resident or nonresident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice hunter validation. An apprentice hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased.
+(a) A resident or nonresident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice-hunter validation. An apprentice-hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased.
 
-(b) An individual in possession of an apprentice hunter validation may hunt small game, deer, and bear only when accompanied by an adult who has a valid license to hunt the same species of game in Minnesota and whose license was not obtained using an apprentice hunter validation.
+(b) An individual in possession of an apprentice-hunter validation may hunt small game, deer, and bear only when accompanied by an adult who has a valid license to hunt the same species of game in Minnesota and whose license was not obtained using an apprentice-hunter validation.
 
-(c) When an individual in possession of an apprentice hunter validation is hunting turkey or prairie chicken under paragraph (b), the accompanying adult may be licensed for another permit area or time period but must be licensed for the same season as the apprentice hunter. If the accompanying adult is not licensed for the same permit area or time period as the apprentice hunter, the accompanying adult may not shoot or possess a firearm or bow while accompanying the apprentice hunter under this paragraph.
+(c) When an individual in possession of an apprentice-hunter validation is hunting turkey or prairie chicken under paragraph (b), the accompanying adult may be licensed for another permit area or time period but must be licensed for the same season as the apprentice hunter. If the accompanying adult is not licensed for the same permit area or time period as the apprentice hunter, the accompanying adult may not shoot or possess a firearm or bow while accompanying the apprentice hunter under this paragraph.
 
-(d) An apprentice hunter validation holder must obtain all required licenses and stamps.
+(d) An apprentice-hunter-validation holder must obtain all required licenses and stamps.
 
 ### History:
 
@@ -690,7 +690,7 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person age 60 or over m
 
 (a) A person may not possess a firearm or ammunition outdoors during the period beginning the fifth day before the open firearms season and ending the second day after the close of the season within an area where deer may be taken by a firearm, except:
 
-(1) during the open season and in an area where big game may be taken, a firearm and ammunition authorized for taking big game in that area may be used to take big game in that area if the person has a valid big game license in possession;
+(1) during the open season and in an area where big game may be taken, a firearm and ammunition authorized for taking big game in that area may be used to take big game in that area if the person has a valid big-game license in possession;
 
 (2) an unloaded firearm that is in a case or in a closed trunk of a motor vehicle;
 
@@ -736,7 +736,7 @@ The restrictions in subdivision 1 do not apply to a disabled person if:
 
 ### Subd. 3. Exceptions; hunting and shooting ranges.
 
-(a) Notwithstanding provisions to the contrary under this chapter, a person may transport an unloaded, uncased firearm, excluding a pistol as defined in paragraph (b), in a motor vehicle while at a shooting range, as defined under section 87A.01, subdivision 3 , where the person has received permission from the lawful owner or possessor to discharge firearms; lawfully hunting on private or public land; or travelling to or from a site the person intends to hunt lawfully that day or has hunted lawfully that day, unless:
+(a) Notwithstanding provisions to the contrary under this chapter, a person may transport an unloaded, uncased firearm, excluding a pistol as defined in paragraph (b), in a motor vehicle while at a shooting range, as defined under section 87A.01, subdivision 3 , where the person has received permission from the lawful owner or possessor to discharge firearms; lawfully hunting on private or public land; or traveling to or from a site the person intends to hunt lawfully that day or has hunted lawfully that day, unless:
 
 (1) within Anoka, Hennepin, or Ramsey County;
 
@@ -816,7 +816,7 @@ The commissioner shall annually administer the collection of hunter information 
 
 2012 c 277 art 1 s 53 ; 1Sp2015 c 4 art 5 s 22
 
-## 97B.065 HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR A CONTROLLED SUBSTANCE.
+## 97B.065 HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE.
 
 ### Subdivision 1. Acts prohibited.
 
@@ -968,7 +968,7 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 ## 97B.071 BLAZE ORANGE REQUIREMENTS.
 
-(a) Except as provided in rules adopted under paragraph (c), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange. Blaze orange includes a camouflage pattern of at least 50 percent blaze orange within each foot square. This section does not apply to migratory waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
+(a) Except as provided in rules adopted under paragraph (c), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange. Blaze orange includes a camouflage pattern of at least 50 percent blaze orange within each foot square. This section does not apply to migratory-waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
 
 (b) Except as provided in rules adopted under paragraph (c), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
 
@@ -1042,7 +1042,7 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 (d) It is not a violation of this section for a licensed bear hunter to cast the rays of a handheld artificial light to track or retrieve a wounded or dead bear while possessing a firearm, provided that the person:
 
-(1) has the person's valid bear hunting license in possession;
+(1) has the person's valid bear-hunting license in possession;
 
 (2) is on foot; and
 
@@ -1554,11 +1554,11 @@ Notwithstanding section 97B.425 , a private landowner or person authorized by th
 
 1Sp2011 c 2 art 5 s 49
 
-## 97B.431 BEAR HUNTING OUTFITTERS.
+## 97B.431 BEAR-HUNTING OUTFITTERS.
 
-(a) A person may not place bait for bear, or guide hunters to take bear, for compensation without a bear hunting outfitter license. A bear hunting outfitter is not required to have a license to take bear unless the outfitter is attempting to shoot a bear. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses.
+(a) A person may not place bait for bear, or guide hunters to take bear, for compensation without a bear-hunting-outfitter license. A bear-hunting outfitter is not required to have a license to take bear unless the outfitter is attempting to shoot a bear. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses.
 
-(b) The commissioner shall establish a resident master bear hunting outfitter license under which one person serves as the bear hunting outfitter and one other person is eligible to guide and bait bear. Additional persons may be added to the license and are eligible to guide and bait bear under the license, provided the additional fee under section 97A.475 , subdivision 16, is paid for each person added. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses.
+(b) The commissioner shall establish a resident master bear-hunting-outfitter license under which one person serves as the bear-hunting outfitter and one other person is eligible to guide and bait bear. Additional persons may be added to the license and are eligible to guide and bait bear under the license, provided the additional fee under section 97A.475, subdivision 16 , is paid for each person added. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses.
 
 ### History:
 
@@ -1610,7 +1610,7 @@ The commissioner may authorize licensed hunters to take elk that are causing dam
 
 ## 97B.516 ELK MANAGEMENT PLAN.
 
-The commissioner of natural resources must adopt an elk management plan that:
+(a) The commissioner of natural resources must adopt an elk management plan that:
 
 (1) recognizes the value and uniqueness of elk;
 
@@ -1618,41 +1618,45 @@ The commissioner of natural resources must adopt an elk management plan that:
 
 (3) affords optimum recreational opportunities.
 
+(b) Notwithstanding paragraph (a), the commissioner must not manage an elk herd in a manner that would increase the size of the herd, including adoption or implementation of an elk management plan designed to increase an elk herd, unless the commissioner of agriculture verifies that crop and fence damages paid under section 3.7371 and attributed to the herd have not increased for at least two years.
+
+(c) At least 60 days prior to implementing a plan to increase an elk herd, the commissioners of natural resources and agriculture must hold a joint public meeting in the county where the elk herd to be increased is located. At the meeting, the commissioners must present evidence that crop and fence damages have not increased in the prior two years and must detail the practices that will be used to reduce elk conflicts with area landowners.
+
 ### History:
 
-1987 c 373 s 14 ; 2014 c 290 s 46
+1987 c 373 s 14 ; 2014 c 290 s 46 ; 2016 c 184 s 8
 
 ## SMALL GAME
 
-## 97B.601 SMALL GAME LICENSES.
+## 97B.601 SMALL-GAME LICENSES.
 
 ### Subdivision 1. Requirement.
 
-A person may not take small game without a small game license except as provided in subdivision 4.
+A person may not take small game without a small-game license except as provided in subdivision 4.
 
 ### Subd. 2. Trapping small game.
 
-A person may not take small game with traps without a trapping license and a small game license except as provided in subdivision 4.
+A person may not take small game with traps without a trapping license and a small-game license except as provided in subdivision 4.
 
-### Subd. 3. Nonresidents: raccoon or bobcat.
+### Subd. 3. Nonresidents; raccoon or bobcat.
 
-A nonresident may not take raccoon or bobcat by firearms without a separate license to take that animal in addition to a small game license.
+A nonresident may not take raccoon or bobcat by firearms without a separate license to take that animal in addition to a small-game license.
 
 ### Subd. 3a. Nonresidents; trapping small game.
 
-A nonresident may take small game, except wolves, by trapping only on land owned by the nonresident, if the nonresident possesses a trapping license for fur-bearing animals other than wolves and a small game license.
+A nonresident may take small game, except wolves, by trapping only on land owned by the nonresident, if the nonresident possesses a trapping license for fur-bearing animals other than wolves and a small-game license.
 
 ### Subd. 4. Exception to license requirements.
 
-(a) A resident under age 16 may take small game, other than wolves, without a small game license, and a resident under age 13 may trap small game and fur-bearing animals, other than wolves, without a trapping license, as provided in section 97A.451, subdivision 3 .
+(a) A resident under age 16 may take small game, other than wolves, without a small-game license, and a resident under age 13 may trap small game and fur-bearing animals, other than wolves, without a trapping license, as provided in section 97A.451, subdivision 3 .
 
-(b) A person may take small game, other than wolves, without a small game license on land occupied by the person as a principal residence.
+(b) A person may take small game, other than wolves, without a small-game license on land occupied by the person as a principal residence.
 
-(c) An owner or occupant may take certain small game causing damage without a small game or trapping license as provided in section 97B.655 .
+(c) An owner or occupant may take certain small game causing damage without a small-game or trapping license as provided in section 97B.655 .
 
 (d) A person may use dogs to pursue and tree raccoons under section 97B.621, subdivision 2 , during the closed season without a license.
 
-(e) A person may take a wolf, turkey, or prairie chicken without a small game license.
+(e) A person may take a wolf, turkey, or prairie chicken without a small-game license.
 
 ### History:
 
@@ -1818,11 +1822,11 @@ Notwithstanding the provisions of this section, a person may not take, harass, b
 
 ### Subdivision 1. License required.
 
-Except as provided under section 97B.645 or 97B.671 , a person may not take a wolf without a wolf hunting or wolf trapping license.
+Except as provided under section 97B.645 or 97B.671 , a person may not take a wolf without a wolf-hunting or wolf-trapping license.
 
 ### Subd. 2. Open seasons.
 
-Wolves may be taken with legal firearms, with bow and arrow, and by trapping. The open season to take wolves with firearms begins each year on the same day as the opening of the firearms deer hunting season. The commissioner may by rule prescribe the open seasons for wolves according to this subdivision.
+Wolves may be taken with legal firearms, with bow and arrow, and by trapping. The open season to take wolves with firearms begins each year on the same day as the opening of the firearms deer-hunting season. The commissioner may by rule prescribe the open seasons for wolves according to this subdivision.
 
 ### Subd. 3. Open areas.
 
@@ -1838,7 +1842,7 @@ The commissioner may by rule limit the number of persons that may hunt or trap w
 
 ### Subd. 6. Application for license.
 
-An application for a wolf hunting or wolf trapping license must be made in a manner provided by the commissioner and accompanied by a $4 application fee and proof that the applicant holds a current or previous year hunting license. The $4 application fee shall be credited to the wolf management and monitoring account and appropriated to the commissioner to pay for costs associated with conducting the wolf license drawing and wolf management. A person may not make more than one application for each season as prescribed by the commissioner. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+An application for a wolf-hunting or wolf-trapping license must be made in a manner provided by the commissioner and accompanied by a $4 application fee and proof that the applicant holds a current or previous year hunting license. The $4 application fee shall be credited to the wolf management and monitoring account and appropriated to the commissioner to pay for costs associated with conducting the wolf license drawing and wolf management. A person may not make more than one application for each season as prescribed by the commissioner. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
 
 ### Subd. 7. Quotas.
 
@@ -1964,7 +1968,7 @@ Notwithstanding sections 97B.091 and 97B.805, subdivisions 1 and 2, a person or 
 
 2014 c 290 s 52 ; 1Sp2015 c 4 art 4 s 70
 
-## 97B.671 PREDATOR CONTROL PROGRAM.
+## 97B.671 PREDATOR-CONTROL PROGRAM.
 
 ### Subdivision 1. Authorization to take predators.
 
@@ -1976,23 +1980,23 @@ If the commissioner determines that predators are damaging domestic or wild anim
 
 (b) The commissioner may revoke a certification if the predator controller violates a provision of sections 97B.601 to 97B.671 or 97B.901 to 97B.945 or a rule of the commissioner relating to fur-bearing animals.
 
-### Subd. 3. Predator control payments.
+### Subd. 3. Predator-control payments.
 
 The commissioner shall pay a predator controller the amount the commissioner determines by written order published in the State Register for each coyote and fox taken. The commissioner may require the predator controller to submit proof of the taking and a signed statement concerning the predators taken. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### Subd. 4. Wolf control.
 
-(a) The commissioner shall provide a wolf control training program for certified predator controllers participating in wolf control.
+(a) The commissioner shall provide a wolf-control training program for certified predator controllers participating in wolf control.
 
-(b) After the wolf is delisted under the federal Endangered Species Act of 1973, in zone B, as defined under section 97B.645, subdivision 12 , if the commissioner, after considering recommendations from an extension agent or conservation officer, has verified that livestock, domestic animals, or pets were destroyed by a wolf within the previous five years, and if the livestock, domestic animal, or pet owner requests wolf control, the commissioner shall open a predator control area for wolves.
+(b) After the wolf is delisted under the federal Endangered Species Act of 1973, in zone B, as defined under section 97B.645, subdivision 12 , if the commissioner, after considering recommendations from an extension agent or conservation officer, has verified that livestock, domestic animals, or pets were destroyed by a wolf within the previous five years, and if the livestock, domestic animal, or pet owner requests wolf control, the commissioner shall open a predator-control area for wolves.
 
-(c) After the wolf is delisted under the federal Endangered Species Act of 1973, in zone A, as defined under paragraph (g), if the commissioner, after considering recommendations from an extension agent or conservation officer, verifies that livestock, domestic animals, or pets were destroyed by a wolf, and if the livestock, domestic animal, or pet owner requests wolf control, the commissioner shall open a predator control area for wolves for up to 60 days.
+(c) After the wolf is delisted under the federal Endangered Species Act of 1973, in zone A, as defined under paragraph (g), if the commissioner, after considering recommendations from an extension agent or conservation officer, verifies that livestock, domestic animals, or pets were destroyed by a wolf, and if the livestock, domestic animal, or pet owner requests wolf control, the commissioner shall open a predator-control area for wolves for up to 60 days.
 
-(d) A predator control area opened for wolves may not exceed a one-mile radius surrounding the damage site.
+(d) A predator-control area opened for wolves may not exceed a one-mile radius surrounding the damage site.
 
 (e) The commissioner shall pay a certified wolf predator controller the amount the commissioner determines by written order published in the State Register for each wolf taken. The certified wolf predator controller must dispose of unsalvageable remains as directed by the commissioner. All salvageable wolf remains must be surrendered to the commissioner. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
-(f) The commissioner may, in consultation with the commissioner of agriculture, develop a cooperative agreement for wolf control activities with the United States Department of Agriculture. The cooperative agreement activities may include, but not be limited to, wolf control, training for state predator controllers, and control monitoring and record keeping.
+(f) The commissioner may, in consultation with the commissioner of agriculture, develop a cooperative agreement for wolf-control activities with the United States Department of Agriculture. The cooperative agreement activities may include, but not be limited to, wolf control, training for state predator controllers, and control monitoring and record keeping.
 
 (g) For the purposes of this subdivision, "zone A" means that portion of the state lying outside of zone B, as defined under section 97B.645, subdivision 12 .
 
@@ -2050,7 +2054,7 @@ A person who is authorized to take a great horned owl under a federal permit doe
 
 ### Subdivision 1. Stamp required.
 
-(a) Except as provided in paragraph (b) or section 97A.405, subdivision 2 , a person required to possess a small game license may not hunt pheasants without a pheasant stamp validation.
+(a) Except as provided in paragraph (b) or section 97A.405, subdivision 2 , a person required to possess a small-game license may not hunt pheasants without a pheasant stamp validation.
 
 (b) The following persons are exempt from this subdivision:
 
@@ -2060,7 +2064,7 @@ A person who is authorized to take a great horned owl under a federal permit doe
 
 (3) resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and
 
-(4) residents and nonresidents hunting on licenses issued under section 97A.475 , subdivision 2, clause (18); or 3, paragraph (a), clause (14).
+(4) residents and nonresidents hunting on licenses issued under section 97A.475, subdivision 2 , clause (18); or 3, paragraph (a), clause (14).
 
 ### Subd. 2.
 
@@ -2078,13 +2082,13 @@ A person may not take pheasants between the evening time that the commissioner e
 
 ### Subdivision 1. License required.
 
-A person may not take a prairie chicken without a prairie chicken license.
+A person may not take a prairie chicken without a prairie-chicken license.
 
 ### Subd. 2. Tagging and registration.
 
 The commissioner may by rule prescribe requirements for the tagging and registration of prairie chickens.
 
-### Subd. 3. Limited number of prairie chicken hunters.
+### Subd. 3. Limited number of prairie-chicken hunters.
 
 The commissioner may establish a method, including a drawing, to impartially select persons eligible to take prairie chickens in an area. Preference must be given to persons who have previously applied in the general selection but have not been selected.
 
@@ -2096,7 +2100,7 @@ The commissioner may establish a method, including a drawing, to impartially sel
 
 (a) Except as provided in paragraph (b) or section 97A.405, subdivision 2 , a person may not take a turkey without possessing a turkey license.
 
-(b) An unlicensed adult age 18 or older may assist a licensed wild turkey hunter. The unlicensed adult may not shoot or possess a firearm or bow while assisting a hunter under this paragraph and may not charge a fee for the assistance.
+(b) An unlicensed adult age 18 or older may assist a licensed wild-turkey hunter. The unlicensed adult may not shoot or possess a firearm or bow while assisting a hunter under this paragraph and may not charge a fee for the assistance.
 
 (c) The commissioner may by rule prescribe requirements for the tagging and registration of turkeys.
 
@@ -2152,21 +2156,21 @@ The commissioner shall prescribe a 124-day open season and restrictions for taki
 
 ## MIGRATORY WATERFOWL
 
-## 97B.801 MINNESOTA MIGRATORY WATERFOWL STAMP REQUIRED.
+## 97B.801 MINNESOTA MIGRATORY-WATERFOWL STAMP REQUIRED.
 
-(a) Except as provided in this section or section 97A.405, subdivision 2 , a person required to possess a small game license may not take migratory waterfowl without a migratory waterfowl stamp validation.
+(a) Except as provided in this section or section 97A.405, subdivision 2 , a person required to possess a small-game license may not take migratory waterfowl without a migratory-waterfowl stamp validation.
 
 (b) Residents under age 18 or over age 65; resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and persons hunting on their own property are not required to possess a stamp validation under this section.
 
-(c) Residents and nonresidents with licenses issued under section 97A.475 , subdivision 2, clause (18); or 3, paragraph (a), clause (14), are not required to possess a stamp validation under this section.
+(c) Residents and nonresidents with licenses issued under section 97A.475, subdivision 2 , clause (18); or 3, paragraph (a), clause (14), are not required to possess a stamp validation under this section.
 
 ### History:
 
 1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38
 
-## 97B.802 SPECIAL CANADA GOOSE SEASON LICENSE REQUIRED.
+## 97B.802 SPECIAL CANADA-GOOSE SEASON; LICENSE REQUIRED.
 
-Except as provided in this section, a person required to possess a small game license may not take Canada geese during a special season without a valid special season Canada goose license in possession. Residents under age 18 or over age 65 and persons hunting on their own property are not required to possess the license.
+Except as provided in this section, a person required to possess a small-game license may not take Canada geese during a special season without a valid special-season Canada-goose license in possession. Residents under age 18 or over age 65 and persons hunting on their own property are not required to possess the license.
 
 ### History:
 
@@ -2272,21 +2276,21 @@ A person may not set, place, or operate, except as a waterset, a body-gripping o
 
 ### Subdivision 1. License requirement.
 
-(a) A person may not buy or sell raw furs without a fur buying and selling license, except:
+(a) A person may not buy or sell raw furs without a fur-buying-and-selling license, except:
 
-(1) a taxidermist licensed under section 97A.475, subdivision 19 , and a fur manufacturer are not required to have a license to buy raw furs from a person with fur buying and selling licenses; and
+(1) a taxidermist licensed under section 97A.475, subdivision 19 , and a fur manufacturer are not required to have a license to buy raw furs from a person with fur-buying-and-selling licenses; and
 
-(2) a person lawfully entitled to take fur-bearing animals is not required to have a license to sell raw furs to a person with a fur buying and selling license.
+(2) a person lawfully entitled to take fur-bearing animals is not required to have a license to sell raw furs to a person with a fur-buying-and-selling license.
 
-(b) An employee, partner, or officer buying or selling only for a raw fur dealer licensee at an established place of business licensed under section 97A.475, subdivision 21 , clause (a), may obtain a supplemental license under section 97A.475, subdivision 21 , clause (b).
+(b) An employee, partner, or officer buying or selling only for a raw fur dealer licensee at an established place of business licensed under section 97A.475, subdivision 21 , paragraph (a), may obtain a supplemental license under section 97A.475, subdivision 21 , paragraph (b).
 
 ### Subd. 2. Nonresident license.
 
 A nonresident must obtain a license under section 97A.475, subdivision 22 , to buy or sell raw furs within the state, except a license is not required to buy from a person licensed under section 97A.475, subdivision 21 .
 
-### Subd. 3. Bond required for fur buyer license applicants.
+### Subd. 3. Bond required for fur-buyer-license applicants.
 
-Applicants for a raw fur dealer's license must, at the time of application for the license, furnish a corporate surety bond in favor of the state for $1,000 payable upon violation of the game and fish laws.
+Applicants for a raw-fur-dealer's license must, at the time of application for the license, furnish a corporate surety bond in favor of the state for $1,000 payable upon violation of the game and fish laws.
 
 ### History:
 
@@ -2380,7 +2384,7 @@ A person may not set a trap within 50 feet of any water other than temporary sur
 
 ## 97B.951 USE OF SNARES TO TAKE UNPROTECTED MAMMALS.
 
-A snare set for an unprotected mammal may not be left in place after March 31 except as authorized by the commissioner for the predator control program under section 97B.671 .
+A snare set for an unprotected mammal may not be left in place after March 31 except as authorized by the commissioner for the predator-control program under section 97B.671 .
 
 ### History:
 
