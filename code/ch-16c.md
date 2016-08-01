@@ -14,7 +14,7 @@ Section | Headnote
 
 16C.045 | REPORTING OF VIOLATIONS.
 
-16C.046 | WEB SITE; SEARCHABLE DATABASE; STATE CONTRACTS; GRANTS.
+16C.046 | [Repealed, 2009 c 101 art 2 s 110]
 
 16C.05 | CONTRACT MANAGEMENT; VALIDITY AND REVIEW.
 
@@ -440,41 +440,7 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 1Sp2003 c 1 art 2 s 47
 
-## 16C.046 WEB SITE; SEARCHABLE DATABASE; STATE CONTRACTS; GRANTS.
-
-(a) The commissioner of administration must maintain a Web site with a searchable database providing the public with information on state contracts, including grant contracts. The database must include the following information for each state contract valued in excess of $25,000:
-
-(1) the name and address of the entity receiving the contract;
-
-(2) the name of the agency entering into the contract;
-
-(3) whether the contract is:
-
-(i) for goods;
-
-(ii) for professional or technical services;
-
-(iii) for services other than professional and technical services; or
-
-(iv) a grant;
-
-(4) a brief statement of the purpose of the contract or grant;
-
-(5) the amount of the contract or grant and the fund from which this amount will be paid; and
-
-(6) the dollar value of state contracts, other than grants, the entity has received in each fiscal year and the dollar value of state grants the entity has received in each fiscal year.
-
-(b) Required information on a new contract or grant must be entered into the database within 30 days of the time the contract is entered into.
-
-(c) For purposes of this section, a "grant" is a contract between a state agency and a recipient, the primary purpose of which is to transfer cash or a thing of value to the recipient to support a public purpose. Grant does not include payments to units of local government, payments to state employees, or payments made under laws providing for assistance to individuals.
-
-(d) The database must include information on grants and contracts entered into beginning with fiscal year 2008 funds, and must retain that data for ten years.
-
-### History:
-
-2007 c 148 art 2 s 34; 2009 c 101 art 2 s 110
-
-NOTE: The repeal of this section by Laws 2009, chapter 101, article 2, section 110, is effective the day following certification by the commissioner of management and budget that a new statewide accounting and procurement system has been implemented. Laws 2009, chapter 101, article 2, section 110.
+16C.046 [Repealed, 2009 c 101 art 2 s 110]
 
 ## 16C.05 CONTRACT MANAGEMENT; VALIDITY AND REVIEW.
 
@@ -688,9 +654,17 @@ The definitions in this subdivision apply to this section.
 
 (6) use soy-based inks;
 
-(7) produce reports, publications, and periodicals that are readily recyclable; and
+(7) purchase printer or duplication cartridges that:
 
-(8) purchase paper which has been made on a paper machine located in Minnesota.
+(i) have ten percent postconsumer material; or
+
+(ii) are purchased as remanufactured; or
+
+(iii) are backed by a vendor-offered program that will take back the printer cartridges after their useful life, ensure that the cartridge is recycled, and comply with the definition of recycling in section 115A.03, subdivision 25b ;
+
+(8) produce reports, publications, and periodicals that are readily recyclable; and
+
+(9) purchase paper which has been made on a paper machine located in Minnesota.
 
 (b) Paragraph (a), clause (1), does not apply to coated paper that is made with at least 50 percent postconsumer material.
 
@@ -704,7 +678,7 @@ The definitions in this subdivision apply to this section.
 
 ### History:
 
-1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1 ; 2014 c 196 art 1 s 5 ; 1Sp2015 c 4 art 4 s 3
+1Sp1989 c 1 art 18 s 2 ; 1991 c 337 s 3 ; 1992 c 464 art 1 s 7 ; 1992 c 593 art 1 s 2 ; 1993 c 249 s 2 ; 1994 c 465 art 1 s 1 ; 1995 c 247 art 1 s 1 ; 2013 c 85 art 5 s 1 ; 2014 c 196 art 1 s 5 ; 1Sp2015 c 4 art 4 s 3 ; 2016 c 189 art 13 s 20
 
 ## 16C.074 CONSIDERATION OF ENVIRONMENTAL IMPACTS OF METAL RECYCLING FACILITIES.
 
@@ -970,7 +944,7 @@ The solicitation process described in this chapter is not required for acquisiti
 
 ### Subd. 6. Expenditures under specified amounts.
 
-A competitive solicitation process described in this chapter is not required for the acquisition of goods, services, construction, and utilities in an amount of $5,000 or less.
+A competitive solicitation process described in this chapter is not required for the acquisition of goods, services, construction, and utilities in an amount of $5,000 or less or as authorized by section 16C.16, subdivisions 6 , paragraph (b), 6a, paragraph (b), and 7, paragraph (b).
 
 ### Subd. 7. Reverse auction.
 
@@ -980,7 +954,7 @@ A competitive solicitation process described in this chapter is not required for
 
 ### History:
 
-1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9
+1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9 ; 2016 c 189 art 12 s 3
 
 ## 16C.105 COOPERATIVES AUTHORIZED.
 
@@ -1390,27 +1364,39 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 ### Subd. 6. Purchasing methods.
 
-(a) The commissioner may award up to a six percent preference in the amount bid for specified goods or services to small targeted group businesses.
+(a) The commissioner may award up to a six percent preference for specified goods or services to small targeted group businesses.
 
-(b) The commissioner may designate a purchase of goods or services for award only to small businesses or small targeted group businesses if the commissioner determines that at least three small businesses or small targeted group businesses are likely to bid.
+(b) The commissioner may award a contract for goods, services, or construction directly to a small business or small targeted group business without going through a competitive solicitation process up to a total contract award value, including extension options, of $25,000.
 
-(c) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to small businesses or small targeted group businesses. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses or small targeted group businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of small business or small targeted group business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are small businesses or small targeted group businesses.
+(c) The commissioner may designate a purchase of goods or services for award only to small businesses or small targeted group businesses if the commissioner determines that at least three small businesses or small targeted group businesses are likely to respond to a solicitation.
+
+(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to small businesses or small targeted group businesses. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses or small targeted group businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of small business or small targeted group business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are small businesses or small targeted group businesses.
 
 ### Subd. 6a. Veteran-owned small businesses.
 
-(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, in the amount bid on state procurement to certified small businesses that are majority-owned and operated by veterans.
+(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, on state procurement to certified small businesses that are majority-owned and operated by veterans.
 
-(b) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
+(b) The commissioner may award a contract for goods, services, or construction directly to a veteran-owned small business without going through a competitive solicitation process up to a total contract award value, including extension options, of $25,000.
 
-(c) Before the commissioner certifies that a small business is majority-owned and operated by a veteran, the commissioner of veterans affairs must verify that the owner of the small business is a veteran, as defined in section 197.447 .
+(c) The commissioner may designate a purchase of goods or services for award only to a veteran-owned small business if the commissioner determines that at least three veteran-owned small businesses are likely to respond to a solicitation.
+
+(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to a veteran-owned small business. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified veteran-owned small businesses are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of veteran-owned small business subcontractors and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are veteran-owned small businesses.
+
+(e) The purpose of this designation is to facilitate the transition of veterans from military to civilian life, and to help compensate veterans for their sacrifices, including but not limited to their sacrifice of health and time, to the state and nation during their military service, as well as to enhance economic development within Minnesota.
+
+(f) Before the commissioner certifies that a small business is majority-owned and operated by a veteran, the commissioner of veterans affairs must verify that the owner of the small business is a veteran, as defined in section 197.447 .
 
 ### Subd. 7. Economically disadvantaged areas.
 
-(a) Except as otherwise provided in paragraph (b), the commissioner may award up to a six percent preference in the amount bid on state procurement to small businesses located in an economically disadvantaged area.
+(a) The commissioner may award up to a six percent preference on state procurement to small businesses located in an economically disadvantaged area.
 
-(b) The commissioner may award up to a four percent preference in the amount bid on state construction to small businesses located in an economically disadvantaged area.
+(b) The commissioner may award a contract for goods, services, or construction directly to a small business located in an economically disadvantaged area without going through a competitive solicitation process up to a total contract award value, including extension options, of $25,000.
 
-(c) A business is located in an economically disadvantaged area if:
+(c) The commissioner may designate a purchase of goods or services for award only to a small business located in an economically disadvantaged area if the commissioner determines that at least three small businesses located in an economically disadvantaged area are likely to respond to a solicitation.
+
+(d) The commissioner, as a condition of awarding a construction contract or approving a contract for professional or technical services, may set goals that require the prime contractor to subcontract a portion of the contract to a small business located in an economically disadvantaged area. The commissioner must establish a procedure for granting waivers from the subcontracting requirement when qualified small businesses located in an economically disadvantaged area are not reasonably available. The commissioner may establish financial incentives for prime contractors who exceed the goals for use of subcontractors that are small businesses located in an economically disadvantaged area and financial penalties for prime contractors who fail to meet goals under this paragraph. The subcontracting requirements of this paragraph do not apply to prime contractors who are small businesses located in an economically disadvantaged area.
+
+(e) A business is located in an economically disadvantaged area if:
 
 (1) the owner resides in or the business is located in a county in which the median income for married couples is less than 70 percent of the state median income for married couples;
 
@@ -1418,9 +1404,15 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 (3) the business is a certified rehabilitation facility or extended employment provider as described in chapter 268A.
 
-(d) The commissioner may designate one or more areas designated as targeted neighborhoods under section 469.202 or as border city enterprise zones under section 469.166 as economically disadvantaged areas for purposes of this subdivision if the commissioner determines that this designation would further the purposes of this section. If the owner of a small business resides or is employed in a designated area, the small business is eligible for any preference provided under this subdivision.
+(f) The commissioner may designate one or more areas designated as targeted neighborhoods under section 469.202 or as border city enterprise zones under section 469.166 as economically disadvantaged areas for purposes of this subdivision if the commissioner determines that this designation would further the purposes of this section. If the owner of a small business resides or is employed in a designated area, the small business is eligible for any preference provided under this subdivision.
 
-(e) The Department of Revenue shall gather data necessary to make the determinations required by paragraph (c), clause (1), and shall annually certify counties that qualify under paragraph (c), clause (1). An area designated a labor surplus area retains that status for 120 days after certified small businesses in the area are notified of the termination of the designation by the United States Department of Labor.
+(g) The Department of Revenue shall gather data necessary to make the determinations required by paragraph (e), clause (1), and shall annually certify counties that qualify under paragraph (e), clause (1). An area designated a labor surplus area retains that status for 120 days after certified small businesses in the area are notified of the termination of the designation by the United States Department of Labor.
+
+### Subd. 7a. Designated purchases and subcontractor goals.
+
+(a) When designating purchases directly to a business in accordance with this section, the commissioner may also designate a purchase of goods or services directly to any combination of small businesses, small targeted group businesses, veteran-owned small businesses or small businesses located in an economically disadvantaged area if the commissioner determines that at least three businesses in two or more of the disadvantaged business categories are likely to respond.
+
+(b) When establishing subcontractor goals under this section, the commissioner may set goals that require the prime contractor to subcontract a portion of the contract to any combination of a small business, small targeted group business, veteran-owned small business, or small business located in an economically disadvantaged area.
 
 ### Subd. 8. Surety bonds.
 
@@ -1436,7 +1428,7 @@ At least 75 percent of the value of the subcontracts awarded to small businesses
 
 ### Subd. 11. Procurement procedures.
 
-All laws and rules pertaining to solicitations, bid evaluations, contract awards, and other procurement matters apply equally to procurements designated for small businesses or small targeted group businesses. In the event of conflict with other rules, section 16C.15 and rules adopted under it govern, if section 16C.15 applies. If it does not apply, sections 16C.16 to 16C.21 and rules adopted under those sections govern.
+All laws and rules pertaining to solicitations, bid evaluations, contract awards, and other procurement matters apply equally to procurements involving any small business, small targeted group business, veteran-owned business, or small business located in an economically disadvantaged area.
 
 ### Subd. 12. Applicability.
 
@@ -1452,7 +1444,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15; 2016 c 189 art 12 s 4 -8
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
