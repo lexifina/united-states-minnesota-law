@@ -110,7 +110,7 @@ Section | Headnote
 
 6.475 | CITY AND TOWN ACCOUNTING SYSTEM SOFTWARE.
 
-6.48 | EXAMINATION OF COUNTIES; COST, FEES.
+6.48 | 
 
 6.481 | COUNTY AUDITS.
 
@@ -362,17 +362,7 @@ The state auditor shall inquire into the accounting and budgeting systems of all
 
 2013 c 142 art 3 s 10
 
-## 6.48 EXAMINATION OF COUNTIES; COST, FEES.
-
-All the powers and duties conferred and imposed upon the state auditor shall be exercised and performed by the state auditor in respect to the offices, institutions, public property, and improvements of several counties of the state. At least once in each year, if funds and personnel permit, the state auditor may visit, without previous notice, each county and make a thorough examination of all accounts and records relating to the receipt and disbursement of the public funds and the custody of the public funds and other property. If the audit is performed by a private certified public accountant, the state auditor may require additional information from the private certified public accountant as the state auditor deems in the public interest. The state auditor may accept the audit or make additional examinations as the state auditor deems to be in the public interest. The state auditor shall prescribe and install systems of accounts and financial reports that shall be uniform, so far as practicable, for the same class of offices. A copy of the report of such examination shall be filed and be subject to public inspection in the office of the state auditor and another copy in the office of the auditor of the county thus examined. The state auditor may accept the records and audit, or any part thereof, of the Department of Human Services in lieu of examination of the county social welfare funds, if such audit has been made within any period covered by the state auditor's audit of the other records of the county. If any such examination shall disclose malfeasance, misfeasance, or nonfeasance in any office of such county, such report shall be filed with the county attorney of the county, and the county attorney shall institute such civil and criminal proceedings as the law and the protection of the public interests shall require.
-
-The county receiving any examination shall pay to the state auditor enterprise fund the total cost and expenses of such examinations, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor on deeming it advisable may bill counties periodically for services rendered and the officials responsible for approving and paying claims shall cause said bill to be promptly paid. The state auditor enterprise fund shall be credited with all collections made for any such examinations.
-
-### History:
-
-( 3278 ) 1913 c 555 s 5 ; 1931 c 125 s 1 ; 1931 c 246 s 1 ; 1945 c 392 s 1 ; 1949 c 33 s 3 ; 1951 c 57 s 1 ; 1953 c 593 s 2 ; 1955 c 441 s 1 ; 1969 c 1129 art 10 s 2 ; 1973 c 492 s 14 ; 1984 c 654 art 5 s 58 ; 1986 c 444 ; 1989 c 335 art 4 s 2 ; 2001 c 185 s 1 ; 1Sp2003 c 1 art 2 s 4 ; 2013 c 142 art 3 s 11 ; 2015 c 77 art 2 s 88 ; 1Sp2015 c 6 s 3
-
-NOTE: This section is repealed effective August 1, 2016. Laws 2015, chapter 77, article 2, section 88; Laws 2015, First Special Session chapter 6, section 3.
+6.48 [Repealed, 2015 c 77 art 2 s88; 1Sp2015 c 6 s 3]
 
 ## 6.481 COUNTY AUDITS.
 
@@ -407,8 +397,6 @@ A county that plans to change to or from the state auditor and a CPA firm must n
 ### History:
 
 2015 c 77 art 2 s 3
-
-NOTE: This section, as added by Laws 2015, chapter 77, article 2, section 3, is effective August 1, 2016. Laws 2015, chapter 77, article 2, section 3, the effective date.
 
 ## 6.49 CITIES OF FIRST CLASS.
 
@@ -692,7 +680,7 @@ Whenever a public accountant in the course of auditing the books and affairs of 
 
 ### History:
 
-1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 349 art 14 s 1 ; 2008 c 200 s 15 ; 2009 c 86 art 1 s 3 ; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1 ,14; 2013 c 111 art 5 s 3 ,80
+1957 c 631 s 4 ; 1959 c 518 s 6 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1Sp2003 c 1 art 2 s 11 ; 2008 c 200 s 15 ; 2008 c 349 art 14 s 1; 2009 c 86 art 1 s 3; 2010 c 359 art 12 s 1 ; 1Sp2011 c 8 art 8 s 1 ,14; 2013 c 111 art 5 s 3 ,80
 
 ## 6.68 STATE AUDITOR MAY ASSIST PUBLIC ACCOUNTANT IN AUDIT.
 
@@ -778,45 +766,45 @@ If, before releasing a report, the state auditor provides a person with data rel
 
 The report must include for all volunteer firefighters' relief associations directly associated with the municipal fire departments and all volunteer firefighters' relief associations subsidiary to independent nonprofit firefighting corporations, the following:
 
-(1) amount of accrued liability,
+(1) amount of accrued liability;
 
-(2) amount of the assets of the special fund,
+(2) amount of the assets of the special fund;
 
-(3) amount of surplus or unfunded accrued liability,
+(3) amount of surplus or unfunded accrued liability;
 
-(4) funding ratio,
+(4) funding ratio;
 
-(5) amount of annual accruing liability or normal cost,
+(5) amount of annual accruing liability or normal cost;
 
-(6) amount of annual required contribution to amortize the unfunded accrued liability,
+(6) amount of annual required contribution to amortize the unfunded accrued liability;
 
-(7) amount of total required contribution,
+(7) amount of total required contribution;
 
-(8) amount of fire state aid and supplemental fire state aid,
+(8) amount of fire state aid and supplemental fire state aid;
 
-(9) amount of any municipal contributions,
+(9) amount of any municipal contributions;
 
-(10) amount of administrative expenses,
+(10) amount of administrative expenses;
 
-(11) amount of service pension disbursements,
+(11) amount of service pension disbursements;
 
-(12) amount of other retirement benefit disbursements,
+(12) amount of other retirement benefit disbursements;
 
-(13) number of active members,
+(13) number of active members;
 
-(14) number of retired members,
+(14) number of retired members;
 
-(15) number of deferred members,
+(15) number of deferred members;
 
-(16) amount of fidelity bond of secretary and treasurer,
+(16) amount of fidelity bond of secretary and treasurer;
 
-(17) amount of lump sum or monthly service pension accrued per year of service credit,
+(17) amount of lump sum or monthly service pension accrued per year of service credit;
 
-(18) minimum retirement age required for commencement of a service pension,
+(18) minimum retirement age required for commencement of a service pension;
 
-(19) minimum years of active service credit required for commencement of service pension,
+(19) minimum years of active service credit required for commencement of service pension;
 
-(20) minimum years of active membership credit required for commencement of service pension, and
+(20) minimum years of active membership credit required for commencement of service pension; and
 
 (21) type and amount of other retirement benefits.
 
