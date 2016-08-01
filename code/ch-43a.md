@@ -188,7 +188,7 @@ It is the policy of the state to maintain an efficient and effective merit based
 
 It is the policy of this state to provide for equal employment opportunity consistent with chapter 363A by ensuring that all personnel actions be based on the ability to perform the duties and responsibilities assigned to the position without regard to age, race, creed or religion, color, disability, sex, national origin, marital status, status with regard to public assistance, or political affiliation. It is the policy of this state to take affirmative action to eliminate the underutilization of qualified members of protected groups in the civil service, where such action is not in conflict with other provisions of this chapter or chapter 179, in order to correct imbalances and eliminate the present effects of past discrimination.
 
-No contract executed pursuant to chapter 179A shall modify, waive or abridge this section and sections 43A.07 to 43A.13 , 43A.15 , and 43A.17 to 43A.21 , except to the extent expressly permitted in those sections.
+No contract executed pursuant to chapter 179A shall modify, waive or abridge this section and sections 43A.07 to 43A.121 , 43A.15 , and 43A.17 to 43A.21 , except to the extent expressly permitted in those sections.
 
 ### Subd. 3. Equitable compensation relationships.
 
@@ -196,7 +196,7 @@ It is the policy of this state to attempt to establish equitable compensation re
 
 ### History:
 
-1981 c 210 s 1 ; 1982 c 634 s 1 ; 1997 c 79 s 1
+1981 c 210 s 1 ; 1982 c 634 s 1 ; 1997 c 79 s 1 ; 2016 c 158 art 1 s 16
 
 ## 43A.02 DEFINITIONS.
 
@@ -1154,7 +1154,7 @@ This section does not prohibit the commissioner from negotiating a collective ba
 
 The value of other forms of compensation is the annual cost to the political subdivision for the provision of the compensation.
 
-(d) The salary of a medical doctor or doctor of osteopathy occupying a position that the governing body of the political subdivision has determined requires an M.D. or D.O. degree is excluded from the limitation in this subdivision.
+(d) The salary of a medical doctor or doctor of osteopathic medicine occupying a position that the governing body of the political subdivision has determined requires an M.D. or D.O. degree is excluded from the limitation in this subdivision.
 
 (e) The commissioner may increase the limitation in this subdivision for a position that the commissioner has determined requires special expertise necessitating a higher salary to attract or retain a qualified person. The commissioner shall review each proposed increase giving due consideration to salary rates paid to other persons with similar responsibilities in the state and nation. The commissioner may not increase the limitation until the commissioner has presented the proposed increase to the Legislative Coordinating Commission and received the commission's recommendation on it. The recommendation is advisory only. If the commission does not give its recommendation on a proposed increase within 30 days from its receipt of the proposal, the commission is deemed to have made no recommendation. If the commissioner grants or granted an increase under this paragraph, the new limitation must be adjusted beginning in August 2005 and in each subsequent calendar year in January by the percentage increase equal to the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
 
@@ -1176,7 +1176,7 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 ### History:
 
-1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10
+1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10; 2016 c 119 s 7
 
 ## 43A.18 TOTAL COMPENSATION; COLLECTIVE BARGAINING AGREEMENTS; PLANS.
 
@@ -1546,13 +1546,9 @@ The commissioner of management and budget may contract with carriers authorized 
 
 For participants in the state employee group insurance program, the commissioner of management and budget must administer the identical benefit as is required under section 62A.3094 .
 
-[See Note.]
-
 ### History:
 
 1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 1 ; 2013 c 108 art 12 s 2
-
-NOTE: Subdivision 4, as added by Laws 2013, chapter 108, article 12, section 2, is effective January 1, 2016, or the date a collective bargaining agreement or compensation plan that includes changes to this section is approved under Minnesota Statutes, section 3.855, whichever is earlier. Laws 2013, chapter 108, article 12, section 2, the effective date.
 
 ## 43A.24 ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
