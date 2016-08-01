@@ -42,7 +42,7 @@ LAKE SUPERIOR SAFE HARBORS PROGRAM
 
 ## 86A.01 CITATION.
 
-Laws 1975, chapter 353, may be cited as the Outdoor Recreation Act of 1975.
+Laws 1975, chapter 353, may be cited as the "Outdoor Recreation Act of 1975."
 
 ### History:
 
@@ -64,7 +64,7 @@ The legislature further finds that the outdoor recreational needs of the people 
 
 ### Subd. 4. Construction.
 
-Nothing in sections 86A.01 to 86A.11 shall be deemed or construed to abolish, repeal or negate any of the ongoing programs, approved by law, or the authority or activities of the commissioner of natural resources in improving, maintaining and developing fishing, hunting, or other recreational activities conducted upon the public waters and lands of the state or on private lands in cooperation with the owners thereof, except as the uses of the lands or waters may be in express conflict with the provisions of sections 86A.01 to 86A.11 .
+Nothing in sections 86A.01 to 86A.11 shall be deemed or construed to abolish, repeal, or negate any of the ongoing programs, approved by law, or the authority or activities of the commissioner of natural resources in improving, maintaining and developing fishing, hunting, or other recreational activities conducted upon the public waters and lands of the state or on private lands in cooperation with the owners thereof, except as the uses of the lands or waters may be in express conflict with the provisions of sections 86A.01 to 86A.11 .
 
 ### Subd. 5. Legislative determination.
 
@@ -114,7 +114,7 @@ For the purposes of the outdoor recreation system, the terms defined in this sec
 
 ## 86A.04 COMPOSITION OF SYSTEM.
 
-The outdoor recreation system shall consist of all state parks; state recreation areas; state trails established pursuant to sections 84.029, subdivision 2 , 85.015 , 85.0155 , and 85.0156 ; state scientific and natural areas; state wilderness areas; state forests; state wildlife management areas; state aquatic management areas; state water access sites, which include all lands and facilities established by the commissioner of natural resources or the commissioner of transportation to provide public access to water; state wild, scenic, and recreational rivers; state historic sites; state rest areas, which include all facilities established by the commissioner of transportation for the safety, rest, comfort and use of the highway traveler, and shall include all existing facilities designated as rest areas and waysides by the commissioner of transportation; and any other units not listed in this section that are classified under section 86A.05 . Each individual state park, state recreation area, and so forth is called a "unit."
+The outdoor recreation system shall consist of all state parks; state recreation areas; state trails established pursuant to sections 84.029, subdivision 2 , 85.015 , 85.0155 , and 85.0156 ; state scientific and natural areas; state wilderness areas; state forests; state wildlife management areas; state aquatic management areas; state water-access sites, which include all lands and facilities established by the commissioner of natural resources or the commissioner of transportation to provide public access to water; state wild, scenic, and recreational rivers; state historic sites; state rest areas, which include all facilities established by the commissioner of transportation for the safety, rest, comfort and use of the highway traveler, and shall include all existing facilities designated as rest areas and waysides by the commissioner of transportation; and any other units not listed in this section that are classified under section 86A.05 . Each individual state park, state recreation area, and so forth is called a "unit."
 
 ### History:
 
@@ -250,17 +250,17 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (c) State wildlife management areas shall be administered by the commissioner of natural resources in a manner which is consistent with the purposes of this subdivision to perpetuate, and if necessary, reestablish quality wildlife habitat for maximum production of a variety of wildlife species. Public hunting, fishing, trapping, and other uses shall be consistent with the limitations of the resource, including the need to preserve an adequate brood stock and prevent long-term habitat injury or excessive wildlife population reduction or increase. Physical development may provide access to the area, but shall be so developed as to minimize intrusion on the natural environment.
 
-### Subd. 9. State water access site; purpose; resource and site qualifications; administration.
+### Subd. 9. State water-access site; purpose; resource and site qualifications; administration.
 
-(a) A state water access site shall be established to provide public access to rivers and lakes which are suitable for outdoor water recreation and where the access is necessary to permit public use.
+(a) A state water-access site shall be established to provide public access to rivers and lakes which are suitable for outdoor water recreation and where the access is necessary to permit public use.
 
-(b) No unit shall be authorized as a state water access site unless its proposed location substantially satisfies the following criteria:
+(b) No unit shall be authorized as a state water-access site unless its proposed location substantially satisfies the following criteria:
 
 (1) the body of water to which access is being provided and surrounding lands can withstand additional recreational use without undue damage to the environment or undue risks to the health and safety of water users;
 
 (2) public access to the body of water is either nonexistent or inadequate.
 
-(c) State water access sites shall be administered by the commissioner of natural resources or the commissioner of transportation in a manner which is consistent with the purposes of this subdivision to provide public access to water. Access roads, off-road parking areas, refuse containers, sanitary facilities, and facilities for limited picnicking and primitive camping may be provided when the commissioner determines that these activities are justifiable and are compatible with the resource and the natural environment.
+(c) State water-access sites shall be administered by the commissioner of natural resources or the commissioner of transportation in a manner which is consistent with the purposes of this subdivision to provide public access to water. Access roads, off-road parking areas, refuse containers, sanitary facilities, and facilities for limited picnicking and primitive camping may be provided when the commissioner determines that these activities are justifiable and are compatible with the resource and the natural environment.
 
 ### Subd. 10. State wild, scenic, and recreational rivers; purpose; resource and site qualifications; administration; designation.
 
@@ -396,7 +396,7 @@ A unit shall be administered by the managing agency to which it is assigned by s
 
 ### Subdivision 1. Master plan required.
 
-No construction of new facilities or other development of an authorized unit, other than repairs and maintenance, shall commence until the managing agency has prepared a master plan for administration of the unit in conformity with this section. No master plan is required for wildlife management areas that do not have resident managers, for scientific and natural areas, for water access sites, for aquatic management areas, for rest areas, or for boater waysides.
+No construction of new facilities or other development of an authorized unit, other than repairs and maintenance, shall commence until the managing agency has prepared a master plan for administration of the unit in conformity with this section. No master plan is required for wildlife management areas that do not have resident managers, for scientific and natural areas, for water-access sites, for aquatic management areas, for rest areas, or for boater waysides.
 
 ### Subd. 2. Master plan; preparation and public review.
 
@@ -454,7 +454,7 @@ The commissioner of natural resources and the director of the Minnesota Historic
 
 ### History:
 
-1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444; 2014 c 289 s 30
+1975 c 353 s 11 ; 1976 c 166 s 7 ; 1986 c 444 ; 2014 c 289 s 30
 
 ## 86A.12 NATURAL RESOURCES CAPITAL IMPROVEMENT PROGRAM.
 
