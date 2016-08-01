@@ -450,7 +450,7 @@ The company may annul and cancel any policy after giving not less than ten days'
 
 ### History:
 
-1967 c 395 art 8 s 18 ; 1975 c 15 s 15 ,16; 1986 c 444; 2009 c 37 art 3 s 24
+1967 c 395 art 8 s 18 ; 1975 c 15 s 15 ,16; 1986 c 444 ; 2009 c 37 art 3 s 24
 
 67A.19 [Repealed, 2009 c 37 art 3 s 25 ]
 
