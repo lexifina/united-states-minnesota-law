@@ -384,13 +384,15 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 A performance standard, sales objective, or program for measuring dealership performance that may have a material effect on a dealer, including the dealer's right to payment under any incentive or reimbursement program, and the application of the standard or program by a manufacturer, distributor, or factory branch must be fair, reasonable, equitable, and based on accurate information.
 
-A manufacturer, distributor, or factory branch has the burden of proving that the performance standard, sales objective, or program for measuring dealership performance is fair and reasonable under this subdivision; or
+A manufacturer, distributor, or factory branch has the burden of proving that the performance standard, sales objective, or program for measuring dealership performance is fair and reasonable under this subdivision;
 
-(p) unreasonably reduce a dealer's area of sales effectiveness without giving at least 90 days' notice of the proposed reduction. The change may not take effect if the dealer commences a civil action to determine whether there is good cause for the change within the 90 days' notice period. The burden of proof in such an action shall be on the manufacturer or distributor.
+(p) unreasonably reduce a dealer's area of sales effectiveness without giving at least 90 days' notice of the proposed reduction. The change may not take effect if the dealer commences a civil action to determine whether there is good cause for the change within the 90 days' notice period. The burden of proof in such an action shall be on the manufacturer or distributor; or
+
+(q) to charge back, withhold payment, deny vehicle allocation, or take any other adverse action against a dealer when a new vehicle sold by the dealer has been exported to a foreign country, unless the manufacturer, distributor, or factory branch can show that at the time of sale, the customer's information was listed on a known or suspected exporter list made available to the dealer, or the dealer knew or reasonably should have known of the purchaser's intention to export or resell the motor vehicle in violation of the manufacturer's export policy. There is a rebuttable presumption that the dealer did not know or should not have reasonably known that the vehicle would be exported or resold in violation of the manufacturer's export policy if the vehicle is titled and registered in any state of the United States.
 
 ### History:
 
-1981 c 59 s 14 ; 1988 c 611 s 8 ; 1991 c 69 s 6 ; 2000 c 409 s 1 ; 2001 c 62 s 1 ; 2010 c 339 s 3
+1981 c 59 s 14 ; 1988 c 611 s 8 ; 1991 c 69 s 6 ; 2000 c 409 s 1 ; 2001 c 62 s 1 ; 2010 c 339 s 3 ; 2016 c 107 s 1
 
 ## 80E.135 WAIVERS AND MODIFICATIONS PROHIBITED.
 
