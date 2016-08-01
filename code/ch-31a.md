@@ -90,7 +90,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 4. Animals.
 
-"Animals" means cattle, swine, sheep, goats, poultry, farmed cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , ratitae, as defined in section 17.453, subdivision 3 , horses, equines, and other large domesticated animals.
+"Animals" means cattle, swine, sheep, goats, poultry, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , horses, equines, and other large domesticated animals.
 
 ### Subd. 5. Custom processing.
 
@@ -114,9 +114,9 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 10. Meat food product; poultry food product.
 
-"Meat food product" or "poultry food product" means a product usable as human food and made wholly or in part from meat or poultry or a portion of the carcass of cattle, sheep, swine, poultry, farmed cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , ratitae, as defined in section 17.453, subdivision 3 , or goats. "Meat food product" or "poultry food product" does not include products which contain meat, poultry, or other portions of the carcasses of cattle, sheep, swine, farmed cervidae, llamas, ratitae, or goats only in a relatively small proportion or that historically have not been considered by consumers as products of the meat food industry, and which are exempted from definition as a meat food product or poultry food product by the commissioner under the conditions the commissioner prescribes to assure that the meat or other portions of carcasses contained in the products are not adulterated and that the products are not represented as meat food products or poultry food products.
+"Meat food product" or "poultry food product" means a product usable as human food and made wholly or in part from meat or poultry or a portion of the carcass of cattle, sheep, swine, poultry, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , or goats. "Meat food product" or "poultry food product" does not include products which contain meat, poultry, or other portions of the carcasses of cattle, sheep, swine, farmed Cervidae, llamas, Ratitae, or goats only in a relatively small proportion or that historically have not been considered by consumers as products of the meat food industry, and which are exempted from definition as a meat food product or poultry food product by the commissioner under the conditions the commissioner prescribes to assure that the meat or other portions of carcasses contained in the products are not adulterated and that the products are not represented as meat food products or poultry food products.
 
-"Meat food product," as applied to products of equines, has a meaning comparable to that for cattle, sheep, swine, farmed cervidae, llamas, ratitae, and goats.
+"Meat food product," as applied to products of equines, has a meaning comparable to that for cattle, sheep, swine, farmed Cervidae, llamas, Ratitae, and goats.
 
 ### Subd. 11. Usable as human food.
 
