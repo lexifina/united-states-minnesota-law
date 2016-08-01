@@ -420,11 +420,13 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 
 ## 16E.0466 STATE AGENCY TECHNOLOGY PROJECTS.
 
-Every state agency with an information or telecommunications project must consult with the Office of MN.IT Services to determine the information technology cost of the project. Upon agreement between the commissioner of a particular agency and the chief information officer, the agency must transfer the information technology cost portion of the project to the Office of MN.IT Services. Service level agreements must document all project-related transfers under this section. Those agencies specified in section 16E.016 , paragraph (d), are exempt from the requirements of this section.
+(a) Every state agency with an information or telecommunications project must consult with the Office of MN.IT Services to determine the information technology cost of the project. Upon agreement between the commissioner of a particular agency and the chief information officer, the agency must transfer the information technology cost portion of the project to the Office of MN.IT Services. Service level agreements must document all project-related transfers under this section. Those agencies specified in section 16E.016 , paragraph (d), are exempt from the requirements of this section.
+
+(b) Notwithstanding section 16A.28, subdivision 3 , any unexpended operating balance appropriated to a state agency may be transferred to the information and telecommunications technology systems and services account for the information technology cost of a specific project, subject to the review of the Legislative Advisory Commission, under section 16E.21, subdivision 3 .
 
 ### History:
 
-2013 c 134 s 30 ; 2013 c 142 art 3 s 23 ,36
+2013 c 134 s 30 ; 2013 c 142 art 3 s 23 ,36; 2016 c 189 art 13 s 21
 
 16E.0475 [Repealed, 2014 c 271 art 4 s 7; 2014 c 286 art 1 s 5 ]
 
@@ -830,11 +832,25 @@ The information and telecommunications technology systems and services account i
 
 ### Subd. 2. Charges.
 
-Upon agreement of the participating agency, the Office of MN.IT Services may collect a charge for purchases of information and telecommunications technology systems and services by state agencies and other governmental entities through state contracts for purposes described in subdivision 1. Charges collected under this section must be credited to the information and telecommunications technology systems and services account.
+Upon agreement of the participating agency, the Office of MN.IT Services may collect a charge or receive a fund transfer under section 16E.0466 for purchases of information and telecommunications technology systems and services by state agencies and other governmental entities through state contracts for purposes described in subdivision 1. Charges collected under this section must be credited to the information and telecommunications technology systems and services account.
+
+### Subd. 3. Legislative Advisory Commission review.
+
+(a) No funds may be transferred to the information and telecommunications technology systems and services account under subdivision 2 or section 16E.0466 until the commissioner of management and budget has submitted the proposed transfer to the members of the Legislative Advisory Commission for review and recommendation. If the commission makes a positive recommendation or no recommendation, or if the commission has not reviewed the request within 20 days after the date the request to transfer funds was submitted, the commissioner of management and budget may approve the request to transfer the funds. If the commission recommends further review of a request to transfer funds, the commissioner shall provide additional information to the commission. If the commission makes a negative recommendation on the request within ten days of receiving further information, the commissioner shall not approve the fund transfer. If the commission makes a positive recommendation or no recommendation within ten days of receiving further information, the commissioner may approve the fund transfer.
+
+(b) A recommendation of the commission must be made at a meeting of the commission unless a written recommendation is signed by all members entitled to vote on the item as specified in section 3.30, subdivision 2 . A recommendation of the commission must be made by a majority of the commission.
+
+### Subd. 4. Lapse.
+
+Any portion of any receipt credited to the information and telecommunications technology systems and services account from a fund transfer under subdivision 2 that remains unexpended and unencumbered at the close of the fiscal year four years after the funds were received in the account shall lapse to the fund from which the receipt was transferred.
+
+### Subd. 5. Report.
+
+The chief information officer shall report by September 15 of each odd-numbered year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the Office of MN.IT Services regarding the receipts credited to the account. The report must include a description of projects funded through the information and telecommunications technology systems and services account and each project's current status.
 
 ### History:
 
-2006 c 282 art 14 s 9 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36
+2006 c 282 art 14 s 9 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2016 c 189 art 13 s 22 -25
 
 ## 16E.22 STATEWIDE ELECTRONIC LICENSING SYSTEM.
 
