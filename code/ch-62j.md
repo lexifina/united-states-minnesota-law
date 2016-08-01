@@ -1382,9 +1382,17 @@ To meet the requirements of subdivision 1, hospitals and health care providers m
 
 (b) The commissioner, in consultation with the e-Health Advisory Committee, shall work to ensure coordination between state, regional, and national efforts to support and accelerate efforts to effectively use health information technology to improve the quality and coordination of health care and the continuity of patient care among health care providers, to reduce medical errors, to improve population health, to reduce health disparities, and to reduce chronic disease. The commissioner's coordination efforts shall include but not be limited to:
 
-(1) assisting in the development and support of health information technology regional extension centers established under section 3012(c) of the HITECH Act to provide technical assistance and disseminate best practices; and
+(1) assisting in the development and support of health information technology regional extension centers established under section 3012(c) of the HITECH Act to provide technical assistance and disseminate best practices;
 
-(2) providing supplemental information to the best practices gathered by regional centers to ensure that the information is relayed in a meaningful way to the Minnesota health care community.
+(2) providing supplemental information to the best practices gathered by regional centers to ensure that the information is relayed in a meaningful way to the Minnesota health care community;
+
+(3) providing financial and technical support to Minnesota health care providers to encourage implementation of admission, discharge and transfer alerts, and care summary document exchange transactions and to evaluate the impact of health information technology on cost and quality of care. Communications about available financial and technical support shall include clear information about the interoperable health record requirements in subdivision 1, including a separate statement in bold-face type clarifying the exceptions to those requirements;
+
+(4) providing educational resources and technical assistance to health care providers and patients related to state and national privacy, security, and consent laws governing clinical health information, including the requirements in sections 144.291 to 144.298 . In carrying out these activities, the commissioner's technical assistance does not constitute legal advice;
+
+(5) assessing Minnesota's legal, financial, and regulatory framework for health information exchange, including the requirements in sections 144.291 to 144.298 , and making recommendations for modifications that would strengthen the ability of Minnesota health care providers to securely exchange data in compliance with patient preferences and in a way that is efficient and financially sustainable; and
+
+(6) seeking public input on both patient impact and costs associated with requirements related to patient consent for release of health records for the purposes of treatment, payment, and health care operations, as required in section 144.293, subdivision 2. The commissioner shall provide a report to the legislature on the findings of this public input process no later than February 1, 2017.
 
 (c) The commissioner, in consultation with the e-Health Advisory Committee, shall monitor national activity related to health information technology and shall coordinate statewide input on policy development. The commissioner shall coordinate statewide responses to proposed federal health information technology regulations in order to ensure that the needs of the Minnesota health care community are adequately and efficiently addressed in the proposed regulations. The commissioner's responses may include, but are not limited to:
 
@@ -1538,7 +1546,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -1556,7 +1564,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 (4) improve the secure electronic exchange of health information.
 
-(b) Amounts deposited in the account, including any grant funds obtained through federal or other sources, loan repayments, and interest earned on the amounts shall be used only for awarding loans or loan guarantees, as a source of reserve and security for leveraged loans, or for the administration of the account.
+(b) Amounts deposited in the account, including any grant funds obtained through federal or other sources, loan repayments, and interest earned on the amounts shall be used only for awarding loans or loan guarantees, as a source of reserve and security for leveraged loans, for activities authorized in section 62J.495, subdivision 4 , or for the administration of the account.
 
 (c) The commissioner may accept contributions to the account from private sector entities subject to the following provisions:
 
@@ -1573,6 +1581,8 @@ To appeal, the provider shall file with the commissioner a written notice of app
 (e) The commissioner may use funds deposited in the account to guarantee, or purchase insurance for, a local obligation if the guarantee or purchase would improve credit market access or reduce the interest rate applicable to the obligation involved.
 
 (f) The commissioner may use funds deposited in the account as a source of revenue or security for the payment of principal and interest on revenue or general obligation bonds issued by the state if the proceeds of the sale of the bonds will be deposited into the loan fund.
+
+(g) The commissioner shall not award new loans or loan guarantees after July 1, 2016.
 
 ### Subd. 2. Eligibility.
 
@@ -1650,7 +1660,7 @@ Data collected by the commissioner of health on the application to determine eli
 
 ### History:
 
-2007 c 147 art 15 s 3 ; 2009 c 79 art 4 s 2 ; 2009 c 102 s 2 ; 2012 c 247 art 4 s 1
+2007 c 147 art 15 s 3 ; 2009 c 79 art 4 s 2 ; 2009 c 102 s 2 ; 2012 c 247 art 4 s 1 ; 2016 c 189 art 20 s 6
 
 ## ELECTRONIC PRESCRIPTION DRUG PROGRAM
 
@@ -1699,8 +1709,6 @@ For the purposes of this section, the following terms have the meanings given.
 (b) If transactions described in this section are conducted, they must be done electronically using the standards described in this section. Nothing in this section requires providers, group purchasers, prescribers, or dispensers to electronically conduct transactions that are expressly prohibited by other sections or federal law.
 
 (c) Providers, group purchasers, prescribers, and dispensers must use either HL7 messages or the NCPDP SCRIPT Standard to transmit prescriptions or prescription-related information internally when the sender and the recipient are part of the same legal entity. If an entity sends prescriptions outside the entity, it must use the NCPDP SCRIPT Standard or other applicable standards required by this section. Any pharmacy within an entity must be able to receive electronic prescription transmittals from outside the entity using the adopted NCPDP SCRIPT Standard. This exemption does not supersede any Health Insurance Portability and Accountability Act (HIPAA) requirement that may require the use of a HIPAA transaction standard within an organization.
-
-(d) Notwithstanding paragraph (a), any clinic with two or fewer practicing physicians is exempt from this subdivision if the clinic is making a good-faith effort to meet the electronic health records system requirement under section 62J.495 that includes an electronic prescribing component. This paragraph expires January 1, 2015.
 
 ### Subd. 3. Standards for electronic prescribing.
 
@@ -1754,7 +1762,7 @@ For the purposes of this section, the following terms have the meanings given.
 
 ### History:
 
-2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5; 2012 c 253 art 1 s 1 ; 2014 c 291 art 6 s 1
+2008 c 358 art 4 s 3 ; 2009 c 79 art 4 s 3 -6; 2009 c 102 s 3 ,4; 2009 c 173 art 1 s 1 ; 2010 c 336 s 4 ,5; 2012 c 253 art 1 s 1 ; 2014 c 291 art 6 s 1 ; 2016 c 158 art 1 s 19
 
 ## HEALTH CARE INFORMATION EXCHANGE
 
@@ -2684,7 +2692,7 @@ For purposes of this section, "health benefit plan" means a policy, contract, or
 
 ### Subd. 2a. Issuance.
 
-A new Minnesota uniform health care identification card must be issued to individuals upon enrollment. Except for the medical assistance, general assistance medical care, and MinnesotaCare programs, a new card must be issued upon any change in an individual's health care coverage that impacts the content or format of the data included on the card or no later than 24 months after adoption of any change in the NCPDP implementation guide or successor document that affects the content or format of the data included on the card. Anytime that a card is issued upon enrollment or replaced by the medical assistance, general assistance medical care, or MinnesotaCare program, the card must conform to the adopted NCPDP standards in effect and to the implementation guide in use at the time of issuance. Newly issued cards must conform to the adopted NCPDP standards in effect at the time of issuance and to the implementation guide in use at the time of issuance. Stickers or other methodologies may be used to update cards temporarily.
+A new Minnesota uniform health care identification card must be issued to individuals upon enrollment. Except for the medical assistance and MinnesotaCare programs, a new card must be issued upon any change in an individual's health care coverage that impacts the content or format of the data included on the card or no later than 24 months after adoption of any change in the NCPDP implementation guide or successor document that affects the content or format of the data included on the card. Anytime that a card is issued upon enrollment or replaced by the medical assistance or MinnesotaCare program, the card must conform to the adopted NCPDP standards in effect and to the implementation guide in use at the time of issuance. Newly issued cards must conform to the adopted NCPDP standards in effect at the time of issuance and to the implementation guide in use at the time of issuance. Stickers or other methodologies may be used to update cards temporarily.
 
 ### Subd. 3. Human readable data elements.
 
@@ -2728,7 +2736,7 @@ A new Minnesota uniform health care identification card must be issued to indivi
 
 (i) telephone number to call to appeal to or file a complaint with the commissioner of health; or
 
-(ii) for persons enrolled under section 256B.69 , 256D.03 , or 256L.12 , the telephone number to call to file a complaint with the ombudsperson designated by the commissioner of human services under section 256B.69 and the address to appeal to the commissioner of human services. There is no standard label required for this information.
+(ii) for persons enrolled under section 256B.69 or 256L.12 , the telephone number to call to file a complaint with the ombudsperson designated by the commissioner of human services under section 256B.69 and the address to appeal to the commissioner of human services. There is no standard label required for this information.
 
 (d) All human readable data elements not required under paragraphs (a) to (c) are optional and may be used at the issuer's discretion.
 
@@ -2742,7 +2750,7 @@ As part of an annual filing made with the commissioner of health or commerce on 
 
 ### History:
 
-1994 c 625 art 9 s 11 ; 1996 c 440 art 1 s 31 ,32; 1997 c 205 s 17 ; 1997 c 225 art 2 s 62 ; 2000 c 460 s 8 ; 2001 c 110 s 1 ; 2006 c 255 s 22 ,23; 2007 c 147 art 9 s 8 ,9
+1994 c 625 art 9 s 11 ; 1996 c 440 art 1 s 31 ,32; 1997 c 205 s 17 ; 1997 c 225 art 2 s 62 ; 2000 c 460 s 8 ; 2001 c 110 s 1 ; 2006 c 255 s 22 ,23; 2007 c 147 art 9 s 8 ,9; 2016 c 158 art 2 s 15 ,16
 
 ## 62J.61 RULEMAKING; IMPLEMENTATION.
 
@@ -2908,7 +2916,7 @@ For purposes of this section, the following definitions apply:
 
 (a) The commissioner shall annually distribute the available medical education funds to all qualifying applicants based on a public program volume factor, which is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool.
 
-Public program revenue for the distribution formula includes revenue from medical assistance, prepaid medical assistance, general assistance medical care, and prepaid general assistance medical care. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under this paragraph, total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students. Training sites whose training site level grant is less than $5,000, based on the formula described in this paragraph, or that train fewer than 0.1 FTE eligible trainees, are ineligible for funds available under this subdivision. No training sites shall receive a grant per FTE trainee that is in excess of the 95th percentile grant per FTE across all eligible training sites; grants in excess of this amount will be redistributed to other eligible sites based on the formula described in this paragraph.
+Public program revenue for the distribution formula includes revenue from medical assistance and prepaid medical assistance. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under this paragraph, total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students. Training sites whose training site level grant is less than $5,000, based on the formula described in this paragraph, or that train fewer than 0.1 FTE eligible trainees, are ineligible for funds available under this subdivision. No training sites shall receive a grant per FTE trainee that is in excess of the 95th percentile grant per FTE across all eligible training sites; grants in excess of this amount will be redistributed to other eligible sites based on the formula described in this paragraph.
 
 (b) For funds distributed in fiscal years 2014 and 2015, the distribution formula shall include a supplemental public program volume factor, which is determined by providing a supplemental payment to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. The supplemental public program volume factor shall be equal to ten percent of each training site's grant for funds distributed in fiscal year 2014 and for funds distributed in fiscal year 2015. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment. For fiscal year 2016 and beyond, the distribution of funds shall be based solely on the public program volume factor as described in paragraph (a).
 
@@ -3008,7 +3016,7 @@ The commissioner may review provider groups included in the definition of a clin
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6 ; 2016 c 158 art 2 s 17
 
 62J.693 [Repealed, 2013 c 108 art 12 s 109 ]
 
@@ -3038,7 +3046,7 @@ For purposes of sections 62J.70 to 62J.76 , the terms defined in this section ha
 
 (2) a hospital as defined under section 144.696, subdivision 3 ;
 
-(3) an individual or entity that provides health care services under the medical assistance, general assistance medical care, MinnesotaCare, or state employee group insurance program; and
+(3) an individual or entity that provides health care services under the medical assistance, MinnesotaCare, or state employee group insurance program; and
 
 (4) an association, partnership, corporation, limited liability corporation, or other organization of persons or entities described in clause (1) or (2) organized for the purposes of providing, arranging, or administering health care services or treatment.
 
@@ -3054,7 +3062,7 @@ This section does not apply to trade associations, membership associations of he
 
 ### History:
 
-1997 c 237 s 2
+1997 c 237 s 2 ; 2016 c 158 art 2 s 18
 
 ## 62J.701 GOVERNMENTAL PROGRAMS.
 
@@ -3062,15 +3070,15 @@ Beginning January 1, 1999, the provisions in paragraphs (a) to (d) apply.
 
 (a) For purposes of sections 62J.695 to 62J.80 , the requirements and other provisions that apply to health plan companies also apply to governmental programs.
 
-(b) For purposes of this section, "governmental programs" means the medical assistance program, the MinnesotaCare program, the general assistance medical care program, the state employee group insurance program, the public employees insurance program under section 43A.316 , and coverage provided by political subdivisions under section 471.617 .
+(b) For purposes of this section, "governmental programs" means the medical assistance program, the MinnesotaCare program, the state employee group insurance program, the public employees insurance program under section 43A.316 , and coverage provided by political subdivisions under section 471.617 .
 
-(c) Notwithstanding paragraph (a), section 62J.72 does not apply to the fee-for-service programs under medical assistance, MinnesotaCare, and general assistance medical care.
+(c) Notwithstanding paragraph (a), section 62J.72 does not apply to the fee-for-service programs under medical assistance and MinnesotaCare.
 
 (d) If a state commissioner or local unit of government contracts with a health plan company or a third-party administrator, the contract may assign any obligations under paragraph (a) to the health plan company or third-party administrator. Nothing in this paragraph shall be construed to remove or diminish any enforcement responsibilities of the commissioners of health or commerce provided in sections 62J.695 to 62J.80 .
 
 ### History:
 
-1998 c 407 art 2 s 9
+1998 c 407 art 2 s 9 ; 2016 c 158 art 2 s 19
 
 ## 62J.71 PROHIBITED PROVIDER CONTRACTS.
 
@@ -3232,11 +3240,11 @@ A health plan company or health care provider shall not retaliate or take advers
 
 ### Subd. 2. Applicability.
 
-For purposes of this section, "consumer" does not include a medical assistance, MinnesotaCare, or general assistance medical care enrollee, for services covered under those programs.
+For purposes of this section, "consumer" does not include a medical assistance or MinnesotaCare enrollee, for services covered under those programs.
 
 ### History:
 
-2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9 ; 2011 c 108 s 36
+2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9 ; 2011 c 108 s 36 ; 2016 c 158 art 2 s 20
 
 ## 62J.82 HOSPITAL INFORMATION REPORTING DISCLOSURE.
 
