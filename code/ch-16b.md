@@ -1376,17 +1376,17 @@ Beginning January 15, 2009, and each year thereafter, the commissioner of admini
 
 (b) "Made in Minnesota" means the manufacture in this state of:
 
-(i) components of a solar thermal system certified by the Solar Rating and Certification Corporation; or
+(1) components of a solar thermal system certified by the Solar Rating and Certification Corporation; or
 
-(ii) solar photovoltaic modules that:
+(2) solar photovoltaic modules that:
 
-(1) are manufactured at a manufacturing facility in Minnesota that is registered and authorized to manufacture those solar photovoltaic modules by Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency;
+(i) are manufactured at a manufacturing facility in Minnesota that is registered and authorized to manufacture those solar photovoltaic modules by Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency;
 
-(2) bear certification marks from Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency; and
+(ii) bear certification marks from Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency; and
 
-(3) meet the requirements of section 116C.7791, subdivision 3 , paragraph (a), clauses (1), (5), and (6).
+(iii) meet the requirements of section 116C.7791, subdivision 3 , paragraph (a), clauses (1), (5), and (6).
 
-For the purposes of clause (ii), "manufactured" has the meaning given in section 116C.7791, subdivision 1 , paragraph (b), clauses (1) and (2).
+For the purposes of clause (2), "manufactured" has the meaning given in section 116C.7791, subdivision 1 , paragraph (b), clauses (1) and (2).
 
 (c) "Major renovation" means a substantial addition to an existing building, or a substantial change to the interior configuration or the energy system of an existing building.
 
@@ -2294,7 +2294,7 @@ A person, elective or appointed state official, firm, association, or corporatio
 
 ### Subd. 5. Money collected.
 
-Money collected by the commissioner as rents, charges, or fees in connection with and for the use of a parking lot or facility is appropriated to the commissioner for the purpose of operating, maintaining, improving, and replacing parking lots or facilities owned or operated by the state, including providing necessary and suitable uniforms for employees, and to carry out the purposes of this section, except as provided in subdivision 7.
+Money collected by the commissioner as rents, charges, or fees in connection with and for the use of a parking lot or facility is appropriated to the commissioner for the purpose of operating, maintaining, improving, and replacing parking lots or facilities owned or operated by the state, including providing necessary and suitable uniforms for employees, and to carry out the purposes of this section.
 
 ### Subd. 6. Legislative parking resolutions.
 
@@ -2310,7 +2310,7 @@ The provisions of this section do not affect rules of parking adopted by resolut
 
 ### History:
 
-1984 c 544 s 63 ; 1984 c 597 s 30 ; 1984 c 655 art 2 s 13 subd 1; 1986 c 444 ; 1990 c 572 s 9 ; 1992 c 514 s 13 ; 1994 c 628 art 3 s 6 ; 1998 c 359 s 10
+1984 c 544 s 63 ; 1984 c 597 s 30 ; 1984 c 655 art 2 s 13 subd 1; 1986 c 444 ; 1990 c 572 s 9 ; 1992 c 514 s 13 ; 1994 c 628 art 3 s 6 ; 1998 c 359 s 10 ; 2016 c 158 art 1 s 11
 
 ## 16B.581 DISTINCTIVE TAX-EXEMPT LICENSE PLATES.
 
@@ -2528,7 +2528,7 @@ The commissioner of administration shall review on a regular basis the duties an
 
 ### History:
 
-1969 c 1129 art 1 s 1; 1976 c 5 s 1 ; 1977 c 305 s 35 ,36; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 289 s 115 subd 1; 1985 c 248 s 70 ; 1Sp1985 c 10 s 87 ; 1987 c 312 art 1 s 26 subd 2; 1993 c 163 art 1 s 29 ; 1995 c 248 art 11 s 21 ; 1998 c 366 s 68 ; 1999 c 238 art 2 s 69
+1969 c 1129 art 1 s 1 ; 1976 c 5 s 1 ; 1977 c 305 s 35 ,36; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 289 s 115 subd 1; 1985 c 248 s 70 ; 1Sp1985 c 10 s 87 ; 1987 c 312 art 1 s 26 subd 2; 1993 c 163 art 1 s 29 ; 1995 c 248 art 11 s 21 ; 1998 c 366 s 68 ; 1999 c 238 art 2 s 69
 
 ## 16B.88
 
