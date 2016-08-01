@@ -16,6 +16,8 @@ Section | Headnote
 
 62K.07 | INFORMATION DISCLOSURES.
 
+62K.075 | PROVIDER NETWORK NOTIFICATIONS.
+
 62K.08 | MARKETING STANDARDS.
 
 62K.09 | ACCREDITATION STANDARDS.
@@ -195,6 +197,18 @@ The commissioner of commerce shall enforce this section.
 ### History:
 
 2013 c 84 art 2 s 8 ,17; 2013 c 108 art 1 s 67
+
+## 62K.075 PROVIDER NETWORK NOTIFICATIONS.
+
+(a) A health carrier must update the carrier's Web site at least once a month with any changes to the carrier's provider network, including provider changes from in-network status to out-of-network status.
+
+(b) Upon notification from an enrollee, a health carrier must reprocess any claim for services provided by a provider whose status has changed from in-network to out-of-network as an in-network claim if the service was provided after the network change went into effect but before the change was posted as required under paragraph (a) unless the health carrier notified the enrollee of the network change prior to the service being provided. This paragraph does not apply if the health carrier is able to verify that the health carrier's Web site displayed the correct provider network status on the health carrier's Web site at the time the service was provided.
+
+(c) The limitations of section 62Q.56, subdivision 2a , shall apply to payments required by paragraph (b).
+
+### History:
+
+2016 c 179 s 1
 
 ## 62K.08 MARKETING STANDARDS.
 
