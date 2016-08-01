@@ -422,11 +422,11 @@ If the governor declares a disaster in an area of the state, the commissioner of
 
 The commissioner may charge a reinspection fee for each reinspection of a food handler that:
 
-(1) is found with a major violation of requirements in chapter 28, 29, 30, 31, 31A, 32, 33, or 34, or rules adopted under one of those chapters;
+(1) is found with a major violation of requirements in chapter 28, 29, 30, 31, 31A, 32, 33, or 34, or rules adopted under one of those chapters; or
 
-(2) is found with a violation of section 31.02 , 31.161 , or 31.165 , and requires a follow-up inspection after an administrative meeting held pursuant to section 34A.06 ; or
+(2) fails to correct equipment and facility deficiencies as required in rules adopted under chapter 28, 29, 30, 31, 31A, 32, or 34.
 
-(3) fails to correct equipment and facility deficiencies as required in rules adopted under chapter 28, 29, 30, 31, 31A, 32, or 34. The first reinspection of a firm with gross food sales under $1,000,000 must be assessed at $150. The fee for a firm with gross food sales over $1,000,000 is $200. The fee for a subsequent reinspection of a firm for the same violation is 50 percent of their current license fee or $300, whichever is greater. The establishment must be issued written notice of violations with a reasonable date for compliance listed on the notice. An initial inspection relating to a complaint is not a reinspection.
+The first reinspection of a firm with gross food sales under $1,000,000 must be assessed at $150. The fee for a firm with gross food sales over $1,000,000 is $200. The fee for a subsequent reinspection of a firm for the same violation is 50 percent of their current license fee or $300, whichever is greater. The establishment must be issued written notice of violations with a reasonable date for compliance listed on the notice. An initial inspection relating to a complaint is not a reinspection.
 
 ### Subd. 2. Market withdrawal; food safety emergency.
 
@@ -446,7 +446,7 @@ Food handlers may appeal reinspection fees and assessments to the department hea
 
 ### History:
 
-1995 c 220 s 44 ; 1Sp2001 c 2 s 47 ; 2003 c 128 art 3 s 29 ; 2009 c 94 art 1 s 77 ; 2013 c 125 art 1 s 14
+1995 c 220 s 44 ; 1Sp2001 c 2 s 47 ; 2003 c 128 art 3 s 29 ; 2009 c 94 art 1 s 77 ; 2013 c 125 art 1 s 14 ; 2016 c 184 s 4
 
 ## 28A.09 INSPECTION FEES FOR VENDING MACHINES.
 
@@ -454,11 +454,11 @@ Food handlers may appeal reinspection fees and assessments to the department hea
 
 Every food vending machine is subject to an annual state inspection fee of $25 for each nonexempt machine except nut vending machines which are subject to an annual state inspection fee of $10 for each machine, provided that:
 
-(a) Food vending machines may be inspected by either a home rule charter or statutory city, or a county, but not both, and if inspected by a home rule charter or statutory city, or a county they shall not be subject to the state inspection fee, but the home rule charter or statutory city, or the county may impose an inspection or license fee of no more than the state inspection fee. A home rule charter or statutory city or county that does not inspect food vending machines shall not impose a food vending machine inspection or license fee.
+(1) Food vending machines may be inspected by either a home rule charter or statutory city, or a county, but not both, and if inspected by a home rule charter or statutory city, or a county they shall not be subject to the state inspection fee, but the home rule charter or statutory city, or the county may impose an inspection or license fee of no more than the state inspection fee. A home rule charter or statutory city or county that does not inspect food vending machines shall not impose a food vending machine inspection or license fee.
 
-(b) Vending machines dispensing only gum balls, hard candy, unsorted candy, or ice manufactured and packaged by another, and water dispensing machines serviced by a cashier, are exempt from the state inspection fee, but may be inspected by the state. A home rule charter or statutory city may impose by ordinance an inspection or license fee of no more than the state inspection fee for nonexempt machines on the vending machines and water dispensing machines described in this paragraph. A county may impose by ordinance an inspection or license fee of no more than the state inspection fee for nonexempt machines on the vending machines and water dispensing machines described in this paragraph which are not located in a home rule charter or statutory city.
+(2) Vending machines dispensing only gum balls, hard candy, unsorted candy, or ice manufactured and packaged by another, and water dispensing machines serviced by a cashier, are exempt from the state inspection fee, but may be inspected by the state. A home rule charter or statutory city may impose by ordinance an inspection or license fee of no more than the state inspection fee for nonexempt machines on the vending machines and water dispensing machines described in this paragraph. A county may impose by ordinance an inspection or license fee of no more than the state inspection fee for nonexempt machines on the vending machines and water dispensing machines described in this paragraph which are not located in a home rule charter or statutory city.
 
-(c) Vending machines dispensing only bottled or canned soft drinks are exempt from the state, home rule charter or statutory city, and county inspection fees, but may be inspected by the commissioner or the commissioner's designee.
+(3) Vending machines dispensing only bottled or canned soft drinks are exempt from the state, home rule charter or statutory city, and county inspection fees, but may be inspected by the commissioner or the commissioner's designee.
 
 ### Subd. 2. Identification; rules.
 
