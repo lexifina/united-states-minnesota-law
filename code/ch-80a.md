@@ -392,7 +392,7 @@ TRANSITION
 
 ## 80A.40 SECTION 101; SHORT TITLE.
 
-This chapter may be cited as the Minnesota Securities Act.
+This chapter may be cited as the "Minnesota Securities Act."
 
 ### History:
 
