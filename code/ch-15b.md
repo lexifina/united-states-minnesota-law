@@ -58,7 +58,7 @@ The purposes of the Capitol Area Architectural and Planning Board are:
 
 ### History:
 
-1969 c 1150 s 1; 1974 c 580 s 4 ; 1980 c 614 s 47 ; 2003 c 17 s 1 , subd 1;2
+1969 c 1150 s 1 ; 1974 c 580 s 4 ; 1980 c 614 s 47 ; 2003 c 17 s 1 , subd 1;2
 
 ## 15B.02 BOUNDARY OF CAPITOL AREA.
 
@@ -102,7 +102,7 @@ The purposes of the Capitol Area Architectural and Planning Board are:
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1971 c 25 s 9 ; 1971 c 926 s 1 ; 1973 c 501 s 1 ; 1974 c 580 s 5 ; 1Sp1985 c 15 s 31 ; 1989 c 335 art 1 s 57 ; 1994 c 632 art 4 s 18 ; 1995 c 254 art 1 s 42 ; 1999 c 250 art 1 s 44 ; 2003 c 17 s 1 , subd 6;2
+Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1971 c 25 s 9 ; 1971 c 926 s 1 ; 1973 c 501 s 1 ; 1974 c 580 s 5 ; 1Sp1985 c 15 s 31 ; 1989 c 335 art 1 s 57 ; 1994 c 632 art 4 s 18 ; 1995 c 254 art 1 s 42 ; 1999 c 250 art 1 s 44 ; 2003 c 17 s 1 , subd 6;2
 
 ## 15B.03 CAPITOL AREA ARCHITECTURAL AND PLANNING BOARD.
 
@@ -160,7 +160,7 @@ The board may adopt rules under chapter 14, the Administrative Procedure Act, th
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 1-3; 1974 c 580 s 4 -6; 1976 c 134 s 6 ,7; 1980 c 614 s 47 ; 1Sp1981 c 4 art 2 s 2 ; 1983 c 305 s 11 ; 1Sp1985 c 13 s 90 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 2-4,35,36,38,39;2; 2007 c 94 s 1
+Ex1967 c 13 s 13 ; 1969 c 1150 s 1 -3; 1974 c 580 s 4 -6; 1976 c 134 s 6 ,7; 1980 c 614 s 47 ; 1Sp1981 c 4 art 2 s 2 ; 1983 c 305 s 11 ; 1Sp1985 c 13 s 90 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 2-4,35,36,38,39;2; 2007 c 94 s 1
 
 ## 15B.05 COMPREHENSIVE USE PLAN.
 
@@ -216,7 +216,7 @@ The board, as part of its comprehensive plan and adopted zoning rules, must give
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1981 c 356 s 89 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 1995 c 220 s 24 ; 2003 c 17 s 1 , subds 5,14,16,27,28,50;2; 1Sp2003 c 4 s 2
+Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1981 c 356 s 89 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 1995 c 220 s 24 ; 2003 c 17 s 1 , subds 5,14,16,27,28,50;2; 1Sp2003 c 4 s 2
 
 ## 15B.06 ZONING RULES.
 
@@ -248,7 +248,7 @@ The board may move to abate, by injunction, a violation of its zoning rules.
 
 ### History:
 
-1969 c 1150 s 1; 1971 c 926 s 1 ; 1980 c 614 s 48 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 7,8,10,11;2
+1969 c 1150 s 1 ; 1971 c 926 s 1 ; 1980 c 614 s 48 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 7,8,10,11;2
 
 ## 15B.08 CONSTRUCTION PROCESS.
 
@@ -316,7 +316,7 @@ The board may award premiums in a competition and may pay the costs and fees req
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1980 c 614 s 48 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 2003 c 17 s 1 , subds 18-21;2
+Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1980 c 614 s 48 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 2003 c 17 s 1 , subds 18-21;2
 
 ## 15B.11 ADVISORY COMMITTEE ON ARCHITECTURE AND PLANNING.
 
@@ -352,7 +352,7 @@ The board must not approve a plan for a new public building under section 15B.10
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1971 c 926 s 1 ; 1974 c 580 s 5 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 2001 c 161 s 3 ; 2003 c 17 s 1 , subds 23-25;2; 1Sp2003 c 4 s 2 ; 2014 c 286 art 8 s 2
+Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1971 c 926 s 1 ; 1974 c 580 s 5 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 2001 c 161 s 3 ; 2003 c 17 s 1 , subds 23-25;2; 1Sp2003 c 4 s 2 ; 2014 c 286 art 8 s 2
 
 ## 15B.13 LIGHT RAIL.
 
@@ -398,7 +398,7 @@ The commissioner of administration must consult with the board about internal ch
 
 ### History:
 
-1969 c 1150 s 2; 1974 c 580 s 5 ; 1991 c 345 art 1 s 50 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 1997 c 187 art 5 s 7 ; 2003 c 17 s 1, subds 13,15a,29,49;2
+1969 c 1150 s 2 ; 1974 c 580 s 5 ; 1991 c 345 art 1 s 50 ; 1993 c 144 s 1 ; 1993 c 369 s 37 ; 1997 c 187 art 5 s 7 ; 2003 c 17 s 1 , subds 13,15a,29,49;2
 
 ## 15B.155 CAPITOL RESTORATION PROJECT.
 
@@ -520,7 +520,7 @@ The board must consult with and receive advice from the director of the Minnesot
 
 ### History:
 
-1969 c 1150 s 4; 1971 c 25 s 10 ; 1971 c 926 s 2 ; 1982 c 422 s 1 ; 2003 c 17 s 1 , subds 42,44;2
+1969 c 1150 s 4 ; 1971 c 25 s 10 ; 1971 c 926 s 2 ; 1982 c 422 s 1 ; 2003 c 17 s 1 , subds 42,44;2
 
 ## 15B.24 CAPITOL AREA TAX-FORFEITED LANDS.
 
@@ -568,7 +568,7 @@ A conveyance under subdivision 4, paragraph (a), clauses (1) and (2), is subject
 
 ### History:
 
-1969 c 1150 s 4; 1981 c 301 s 5 ; 1982 c 422 s 1 ; 2003 c 17 s 1 , subd 43;2; 2011 c 76 art 1 s 3
+1969 c 1150 s 4 ; 1981 c 301 s 5 ; 1982 c 422 s 1 ; 2003 c 17 s 1 , subd 43;2; 2011 c 76 art 1 s 3
 
 ## 15B.26 CONFLICT OF INTEREST.
 
@@ -590,7 +590,7 @@ A person who has a conflict of interest under subdivision 1 is guilty of a gross
 
 ### History:
 
-1969 c 1150 s 4; 1974 c 580 s 7 ; 2003 c 17 s 1 , subds 45,46;2
+1969 c 1150 s 4 ; 1974 c 580 s 7 ; 2003 c 17 s 1 , subds 45,46;2
 
 ## 15B.28 OUTDOOR ADVERTISING.
 
@@ -624,7 +624,7 @@ A person who violates this section is guilty of a misdemeanor.
 
 ### History:
 
-1969 c 1150 s 5; 1971 c 926 s 3 ; 2003 c 17 s 1 , subds 47,48;2
+1969 c 1150 s 5 ; 1971 c 926 s 3 ; 2003 c 17 s 1 , subds 47,48;2
 
 ## 15B.31 CAPITOL AREA LAND ACQUISITION.
 
@@ -634,7 +634,7 @@ A person who violates this section is guilty of a misdemeanor.
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 2; 1993 c 144 s 1 ; 2003 c 17 s 1 , subd 34;2
+Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subd 34;2
 
 ## 15B.32 STATE CAPITOL PRESERVATION COMMISSION.
 
@@ -712,13 +712,15 @@ The commission may designate an executive secretary and obtain administrative su
 
 (4) shall develop a comprehensive, multiyear, predesign plan for the restoration of the Capitol building, review the plan periodically, and, as appropriate, amend and modify the plan. The predesign plan shall identify appropriate and required functions of the Capitol building; identify and address space requirements for legislative, executive, and judicial branch functions; and identify and address the long-term maintenance and preservation requirements of the Capitol building. In developing the predesign plan, the commission shall take into account the comprehensive plan for the Minnesota State Capitol Area, as amended in 2010, the rules governing zoning and design for the Capitol Area, citizen access, information technology needs, energy efficiency, security, educational programs including public and school tours, and any additional space needs for the efficient operation of state government;
 
-(5) shall develop and implement a comprehensive financial plan to fund the preservation and restoration of the Capitol building;
+(5) shall develop and implement a plan to reopen the Minnesota State Capitol and reintroduce it to the citizens of Minnesota;
 
-(6) shall provide annual reports about the condition of the Capitol building and its needs, as well as all activities related to the restoration of the Capitol building; and
+(6) shall develop and implement a comprehensive financial plan to fund the preservation and restoration of the Capitol building;
 
-(7) may solicit gifts, grants, or donations of any kind from any private or public source to carry out the purposes of this section. All gifts, grants, or donations received by the commission shall be deposited in a State Capitol preservation account established in the special revenue fund. Money in the account is appropriated to the commissioner of administration for the activities of the commission and implementation of the predesign plan under this section.
+(7) shall provide annual reports about the condition of the Capitol building and its needs, as well as all activities related to the restoration of the Capitol building; and
 
-(b) By January 15 of each year, the commission shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over the commission regarding the activities and efforts of the commission in the preceding calendar year, including recommendations adopted by the commission, the comprehensive financial plan required under paragraph (a), clause (5), and any proposed draft legislation necessary to implement the recommendations of the commission.
+(8) may solicit gifts, grants, or donations of any kind from any private or public source to carry out the purposes of this section. For purposes of this section, the commissioner of administration may expend money appropriated by the legislature for these purposes in the same manner as private persons, firms, corporations, and associations make expenditures for these purposes. All gifts, grants, or donations received by the commission shall be deposited in a State Capitol preservation account established in the special revenue fund. Money in the account is appropriated to the commissioner of administration for the activities of clause (5), the commission, and implementation of the predesign plan under this section. The gift acceptance procedures under sections 16A.013 to 16A.016 do not apply to this clause. Appropriations under this clause do not cancel and are available until expended.
+
+(b) By January 15 of each year, the commission shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over the commission regarding the activities and efforts of the commission in the preceding calendar year, including recommendations adopted by the commission, the comprehensive financial plan required under paragraph (a), clause (6), and any proposed draft legislation necessary to implement the recommendations of the commission.
 
 ### Subd. 7.
 
@@ -726,7 +728,7 @@ The commission may designate an executive secretary and obtain administrative su
 
 ### History:
 
-1Sp2011 c 6 art 4 s 3
+1Sp2011 c 6 art 4 s 3 ; 2016 c 84 s 1
 
 ## 15B.34 CAPITOL BUILDING POWERS AND DUTIES.
 
