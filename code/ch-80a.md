@@ -830,19 +830,29 @@ A person establishing an employee benefit plan under the exemption in this claus
 
 ### Subdivision 1. Definitions.
 
-(a) For purposes of this section, the terms defined in paragraphs (b) through (e) have the meanings given them.
+(a) For purposes of this section, the terms defined in paragraphs (b) through (f) have the meanings given them.
 
-(b) "MNvest issuer" means an entity organized under the laws of Minnesota, other than a general partnership, that satisfies the requirements of Code of Federal Regulations, title 17, part 230.147, and the following requirements:
+(b) "MNvest issuer" means an entity, other than a general partnership, that satisfies the requirements of Code of Federal Regulations, title 17, part 230.147A, and the following requirements:
 
-(1) the principal office of the entity is located in Minnesota;
+(1) for purposes of this section only, the MNvest issuer shall at the time of any offers and sales have its principal place of business in Minnesota and be doing business within Minnesota;
 
-(2) as of the last day of the most recent semiannual fiscal period of the entity, at least 80 percent, or other threshold permitted by Code of Federal Regulations, title 17, part 230.147, of the entity's assets were located in Minnesota;
+(i) the MNvest issuer shall be deemed to have its principal place of business in Minnesota if the officers, partners, or managers of the issuer primarily direct, control, and coordinate the activities of the issuer from within Minnesota; and
 
-(3) except in the case of an entity whose gross revenue during the most recent period of 12 full months did not exceed $5,000, the entity derived at least 80 percent, or other threshold permitted by Code of Federal Regulations, title 17, part 230.147, of the entity's gross revenues from the operation of a business in Minnesota during (i) the previous fiscal year, if the MNvest offering begins during the first six months of the entity's fiscal year; or (ii) during the 12 months ending on the last day of the sixth month of the entity's current fiscal year, if the MNvest offering begins following the last day;
+(ii) the MNvest issuer shall be deemed to be doing business within Minnesota if the issuer satisfies at least one of the following requirements:
 
-(4) the entity does not attempt to limit its liability, or the liability of any other person, for fraud or intentional misrepresentation in connection with the offering of its securities in a MNvest offering; and
+(A) the issuer derived at least 80 percent of its consolidated gross revenues from the operation of a business or of real property located in or from the rendering of services within Minnesota. Revenues must be calculated based on the issuer's most recent fiscal year, if the first offer of securities pursuant to this section is made during the first six months of the issuer's current fiscal year, and based on the first six months of the issuer's current fiscal year or during the 12-month fiscal period ending with such six-month period, if the first offer of securities pursuant to this section is made during the last six months of the issuer's current fiscal year;
 
-(5) the entity is not:
+(B) the issuer had, at the end of its most recent semiannual fiscal period prior to an initial offer of securities in any offering or subsequent offering pursuant to this section, at least 80 percent of its assets and those of its subsidiaries on a consolidated basis located within Minnesota;
+
+(C) the issuer intends to use and uses at least 80 percent of the net proceeds to the issuer from sales made pursuant to Code of Federal Regulations, title 17, part 230.147A, in connection with the operation of a business or of real property, the purchase of real property located in, or the rendering of services within Minnesota; or
+
+(D) a majority of the issuer's employees are based in Minnesota;
+
+(2) an issuer that has previously conducted an intrastate offering pursuant to Code of Federal Regulations, title 17, part 230.147A, or Rule 147, part 230.147, may not conduct another intrastate offering pursuant to Code of Federal Regulations, title 17, part 230.147A, in a different state or territory, until the expiration of the time period specified in Code of Federal Regulations, title 17, part 230.147A (e), or Rule 147, section 230.147 (e), calculated on the basis of the date of the last sale in such offering;
+
+(3) the entity does not attempt to limit its liability, or the liability of any other person, for fraud or intentional misrepresentation in connection with the offering of its securities in a MNvest offering; and
+
+(4) the entity is not:
 
 (i) engaged in the business of investing, reinvesting, owning, holding, or trading in securities, except that the entity may hold securities of one class in an entity that is not itself engaged in the business of investing, reinvesting, owning, holding, or trading in securities; or
 
@@ -850,7 +860,7 @@ A person establishing an employee benefit plan under the exemption in this claus
 
 (c) "MNvest offering" means an offer, or an offer and sale, of securities by a MNvest issuer that: (1) is conducted exclusively through a MNvest portal, and (2) satisfies the requirements of this section and other requirements the administrator imposes by rule.
 
-(d) "MNvest portal" means an Internet Web site that is operated by a portal operator for the offer or sale of MNvest offerings under this section or registered securities under section 80A.50 , paragraph (b), and satisfies the requirements of subdivision 6.
+(d) "MNvest portal" means an Internet Web site that is operated by a portal operator for the offer or sale of MNvest offerings under this section or registered securities under section 80A.50 , paragraph (b), or 80A.52 , and satisfies the requirements of subdivision 6.
 
 (e) "Portal operator" means an entity, including an issuer, that:
 
@@ -859,6 +869,8 @@ A person establishing an employee benefit plan under the exemption in this claus
 (2) is a broker-dealer registered under this chapter or otherwise registers with the administrator as a portal operator in accordance with subdivision 7, paragraph (a), and is therefore excluded from broker-dealer registration; and
 
 (3) satisfies such other conditions as the administrator may determine.
+
+(f) "Purchaser" means a person or entity that complies with this section and satisfies other requirements the administrator imposes by rule.
 
 ### Subd. 2. Generally.
 
@@ -870,7 +882,7 @@ A MNvest offering must satisfy the following requirements:
 
 (1) the issuer must be a MNvest issuer on the date that its securities are first offered for sale in the offering and continuously through the closing of the offering;
 
-(2) the offering must meet the requirements of the federal exemption for intrastate offerings in section 3(a)(11) of the Securities Act of 1933, United States Code, title 15, section 77c(a)(11), and Rule 147 adopted under the Securities Act of 1933, Code of Federal Regulations, title 17, part 230.147;
+(2) the offering must meet the requirements of the federal exemption for intrastate offerings in Rule 147A, adopted under the Securities Act of 1933, Code of Federal Regulations, title 17, part 230.147A;
 
 (3) the sale of securities must be conducted exclusively through a MNvest portal;
 
@@ -878,13 +890,33 @@ A MNvest offering must satisfy the following requirements:
 
 (5) in any 12-month period, the MNvest issuer shall not raise more than the aggregate amounts set forth in item (i) or (ii), either in cash or other consideration, in connection with one or more MNvest offerings:
 
-(i) $2,000,000 if the financial statements described in clause (4) have been (A) audited by a certified public accountant firm licensed under chapter 326A using auditing standards issued by either the American Institute of Certified Public Accountants or the Public Company Oversight Board, or (B) reviewed by a certified public accountant firm licensed under chapter 326A using the Statements on Standards for Accounting and Review Services issued by the Accounting and Review Services Committee of the American Institute of Certified Public Accountants; or
+(i) $2,000,000 if the financial statements described in clause (4) have been (A) audited by a certified public accountant firm licensed under chapter 326A using auditing standards issued by either the American Institute of Certified Public Accountants or the Public Company Accounting Oversight Board, or (B) reviewed by a certified public accountant firm licensed under chapter 326A using the Statements on Standards for Accounting and Review Services issued by the Accounting and Review Services Committee of the American Institute of Certified Public Accountants; or
 
 (ii) $1,000,000 if the financial statements described in clause (4) have not been audited or reviewed as described in item (i);
 
-(6) the MNvest issuer must use at least 80 percent of the net proceeds of the offering in connection with the operation of its business within Minnesota;
+(6) offers or sales made in reliance on this section will not be integrated with:
 
-(7) no single purchaser may purchase more than $10,000 in securities of the MNvest issuer under this exemption in connection with a single MNvest offering unless the purchaser is an accredited investor;
+(i) offers or sales of securities made prior to the commencement of offers and sales of securities pursuant to this section; or
+
+(ii) offers or sales made after completion of offers and sales of securities pursuant to this section that are:
+
+(A) registered under the Securities Act of 1933, except as provided in Code of Federal Regulations, part 230.147A, paragraph (h);
+
+(B) exempt from registration under Regulation A, title 17, parts 230.251 to 230.263;
+
+(C) exempt from registration under Rule 701, title 17, part 230.701;
+
+(D) made pursuant to an employee benefit plan;
+
+(E) exempt from registration under Regulation S, title 17, parts 230.901 to 230.905;
+
+(F) exempt from registration under section 4(a)(6) of the Securities Act of 1933, United States Code, title 15, section 77d(a)(6); or
+
+(G) made more than six months after the completion of an offering conducted pursuant to this section.
+
+For purposes of clarity, this section does not permit a MNvest issuer to conduct simultaneous securities offerings;
+
+(7) no single purchaser may purchase more than $10,000 in securities of the MNvest issuer under this exemption in connection with a single MNvest offering unless the purchaser is an accredited investor under Rule 501, adopted under the Securities Act of 1933, Code of Federal Regulations, title 17, part 230.501;
 
 (8) all payments for the purchase of securities must be held in escrow until the aggregate capital deposited into escrow from all purchasers is equal to or greater than the stated minimum offering amount. Purchasers will receive a return of all their subscription funds if the minimum offering amount is not raised by the stipulated expiration date required in subdivision 4, clause (2). The escrow agent must be a bank, regulated trust company, savings bank, savings association, or credit union authorized to do business in Minnesota. Prior to the execution of the escrow agreement between the issuer and the escrow agent, the escrow agent must conduct searches of the issuer, its executive officers, directors, governors, and managers, as provided to the escrow agent by the portal operator, against the Specially Designated Nationals list maintained by the Office of Foreign Assets Control. The escrow agent is only responsible to act at the direction of the party establishing the escrow account and does not have a duty or liability, contractual or otherwise, to an investor or other person except as set forth in the applicable escrow agreement or other contract;
 
@@ -896,9 +928,11 @@ A MNvest offering must satisfy the following requirements:
 
 (i) a notice of claim of exemption from registration, specifying that the MNvest issuer will be conducting an offering in reliance on the exemption under this section;
 
-(ii) a copy of the disclosure document to be provided to prospective purchasers in connection with the offering, as described in subdivision 4; and
+(ii) a copy of the disclosure document to be provided to prospective purchasers in connection with the offering, as described in subdivision 4;
 
 (iii) a filing fee of $300; and
+
+(iv) MNvest offerings otherwise registered pursuant to sections 80A.50 and 80A.52 are excluded from such ten-day wait period; and
 
 (12) the MNvest issuer and the portal operator may engage in solicitation and advertising of the MNvest offering provided that:
 
@@ -908,7 +942,7 @@ A MNvest offering must satisfy the following requirements:
 
 (B) the offering is being made in reliance on the exemption under this section;
 
-(C) the offering is directed only to residents of the state;
+(C) the offering indicates that purchasers may only be residents of the state;
 
 (D) all offers and sales are made through a MNvest portal; and
 
@@ -956,11 +990,17 @@ The MNvest issuer shall require the portal operator to make available to the pro
 
 (10) a statement of the material risks unique to the MNvest issuer and its business plans;
 
-(11) a statement that the securities have not been registered under federal or state securities law and that the securities are subject to limitations on resale; and
+(11) a statement that the securities have not been registered under federal or state securities law and that the securities are subject to limitations on resale;
 
 (12) the following legend must be displayed conspicuously in the disclosure document:
 
-"IN MAKING AN INVESTMENT DECISION, PURCHASERS MUST RELY ON THEIR OWN EXAMINATION OF THE ISSUER AND THE TERMS OF THE OFFERING, INCLUDING THE MERITS AND RISKS INVOLVED. THESE SECURITIES HAVE NOT BEEN RECOMMENDED BY ANY FEDERAL OR STATE SECURITIES COMMISSION OR DIVISION OR OTHER REGULATORY AUTHORITY. FURTHERMORE, THE FOREGOING AUTHORITIES HAVE NOT CONFIRMED THE ACCURACY OR DETERMINED THE ADEQUACY OF THIS DOCUMENT. ANY REPRESENTATION TO THE CONTRARY IS A CRIMINAL OFFENSE. THESE SECURITIES ARE SUBJECT TO RESTRICTIONS ON TRANSFERABILITY AND RESALE AND MAY NOT BE TRANSFERRED OR RESOLD EXCEPT AS PERMITTED BY SUBSECTION (e) OF SEC RULE 147 (CODE OF FEDERAL REGULATIONS, TITLE 17, PART 230.147 (e)) AS PROMULGATED UNDER THE SECURITIES ACT OF 1933, AS AMENDED, AND THE APPLICABLE STATE SECURITIES LAWS, PURSUANT TO REGISTRATION OR EXEMPTION THEREFROM. PURCHASERS SHOULD BE AWARE THAT THEY WILL BE REQUIRED TO BEAR THE FINANCIAL RISKS OF THIS INVESTMENT FOR AN INDEFINITE PERIOD OF TIME."
+"IN MAKING AN INVESTMENT DECISION, PURCHASERS MUST RELY ON THEIR OWN EXAMINATION OF THE ISSUER AND THE TERMS OF THE OFFERING, INCLUDING THE MERITS AND RISKS INVOLVED. THESE SECURITIES HAVE NOT BEEN RECOMMENDED BY ANY FEDERAL OR STATE SECURITIES COMMISSION OR DIVISION OR OTHER REGULATORY AUTHORITY. FURTHERMORE, THE FOREGOING AUTHORITIES HAVE NOT CONFIRMED THE ACCURACY OR DETERMINED THE ADEQUACY OF THIS DOCUMENT. ANY REPRESENTATION TO THE CONTRARY IS A CRIMINAL OFFENSE. THESE SECURITIES ARE SUBJECT TO RESTRICTIONS ON TRANSFERABILITY AND RESALE AND MAY NOT BE TRANSFERRED OR RESOLD EXCEPT AS PERMITTED BY SUBSECTION (e) OF SEC RULE 147A (CODE OF FEDERAL REGULATIONS, TITLE 17, PART 230.147A (e)) AS PROMULGATED UNDER THE SECURITIES ACT OF 1933, AS AMENDED, AND THE APPLICABLE STATE SECURITIES LAWS, PURSUANT TO REGISTRATION OR EXEMPTION THEREFROM. PURCHASERS SHOULD BE AWARE THAT THEY WILL BE REQUIRED TO BEAR THE FINANCIAL RISKS OF THIS INVESTMENT FOR AN INDEFINITE PERIOD OF TIME.
+
+SALES WILL BE MADE ONLY TO RESIDENTS OF MINNESOTA. OFFERS AND SALES OF THESE SECURITIES ARE MADE UNDER AN EXEMPTION FROM FEDERAL REGISTRATION AND HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933. FOR A PERIOD OF SIX MONTHS FROM THE DATE OF THE SALE BY THE ISSUER OF THE SECURITIES, ANY RESALE OF THE SECURITIES (OR THE UNDERLYING SECURITIES IN THE CASE OF CONVERTIBLE SECURITIES) SHALL BE MADE ONLY TO PERSONS RESIDENT WITHIN MINNESOTA. ANY RESALE OF THESE SECURITIES MUST BE REGISTERED OR EXEMPT PURSUANT TO THIS CHAPTER."; and
+
+(13) the following legend must be displayed conspicuously on the certificate or other document, if applicable, evidencing the security stating that:
+
+"OFFERS AND SALES OF THESE SECURITIES WERE MADE UNDER AN EXEMPTION FROM FEDERAL REGISTRATION AND HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933. FOR A PERIOD OF SIX MONTHS FROM THE DATE OF THE SALE BY THE ISSUER OF THESE SECURITIES, ANY RESALE OF THESE SECURITIES (OR THE UNDERLYING SECURITIES IN THE CASE OF CONVERTIBLE SECURITIES) SHALL BE MADE ONLY TO PERSONS RESIDENT WITHIN MINNESOTA. ANY RESALE OF THESE SECURITIES MUST BE REGISTERED OR EXEMPT PURSUANT TO THIS CHAPTER."
 
 ### Subd. 5. Required certification from MNvest offering purchasers.
 
@@ -982,7 +1022,7 @@ A MNvest portal must satisfy the requirements of clauses (1) through (4):
 
 (1) the Web site does not contain the word "MNvest" in its URL address;
 
-(2) the Web site implements steps to limit Web site access to the offer or sale of securities to only Minnesota residents when conducting MNvest offerings; and
+(2) the Web site implements steps to limit Web site access to sale of securities to only Minnesota residents when conducting MNvest offerings; and
 
 (3) MNvest offerings may not be viewed on the MNvest portal by a prospective purchaser until:
 
@@ -1004,7 +1044,7 @@ A MNvest portal must satisfy the requirements of clauses (1) through (4):
 
 (a) An entity, other than a registered broker-dealer, wishing to become a portal operator shall file with the administrator:
 
-(1) form ....... [to be approved by the administrator], including all applicable schedules and supplemental information;
+(1) the Portal Operator Registration Form, including all applicable schedules and supplemental information;
 
 (2) a copy of the articles of incorporation or other documents that indicate the entity's form of organization; and
 
@@ -1062,7 +1102,7 @@ A MNvest portal must satisfy the requirements of clauses (1) through (4):
 
 ### Subd. 9. Bad actor disqualification.
 
-(a) An exemption under this section is not available for a sale if securities in the MNvest issuer; any predecessor of the MNvest issuer; any affiliated issuer; any director, executive officer, other officer participating in the MNvest offering, general partner, or managing member of the MNvest issuer; any beneficial owner of 20 percent or more of the MNvest issuer's outstanding voting equity securities, calculated on the basis of voting power; any promoter connected with the MNvest issuer in any capacity at the time of the sale; any investment manager of an issuer that is a pooled investment fund; any general partner or managing member of any investment manager; or any director, executive officer, or other officer participating in the offering of any investment manager or general partner or managing member of the investment manager:
+(a) An exemption under this section is not available for a sale if securities in the MNvest issuer; any predecessor of the MNvest issuer; any affiliated issuer; any director, governor, executive officer, other officer participating in the MNvest offering, general partner, or managing member of the MNvest issuer; any beneficial owner of 20 percent or more of the MNvest issuer's outstanding voting equity securities, calculated on the basis of voting power; any promoter connected with the MNvest issuer in any capacity at the time of the sale; any investment manager of an issuer that is a pooled investment fund; any general partner or managing member of any investment manager; or any director, governor, executive officer, or other officer participating in the offering of any investment manager or general partner or managing member of the investment manager:
 
 (1) has been convicted, within ten years before the offering, or five years, in the case of MNvest issuers, their predecessors, and affiliated issuers, of any felony or misdemeanor:
 
@@ -1128,9 +1168,23 @@ A MNvest portal must satisfy the requirements of clauses (1) through (4):
 
 (2) under common control with the issuer by a third party that was in control of the affiliated entity at the time of the events.
 
+### Subd. 10. Residence of purchasers.
+
+Sales of securities pursuant to this section must be made only to residents of Minnesota, or who the issuer reasonably believes, at the time of sale, are residents of Minnesota. For purposes of determining the residence of purchasers:
+
+(1) a corporation, partnership, limited liability company, trust, or other form of business organization shall be deemed to be a resident of Minnesota if, at the time of sale to it, it has its principal place of business determined in the same manner as the principal place of business for a MNvest issuer within Minnesota;
+
+(2) individuals shall be deemed to be residents of Minnesota if the individuals have, at the time of sale to them, their principal residence in Minnesota;
+
+(3) a corporation, partnership, trust, or other form of business organization, which is organized for the specific purpose of acquiring securities offered pursuant to this section, shall not be a resident of Minnesota unless all of the beneficial owners of the organization are residents of Minnesota;
+
+(4) obtaining a written representation from purchasers of in-state residency status will not, without more, be sufficient to establish a reasonable belief that the purchasers are in-state residents; and
+
+(5) a trust that is not deemed by the law of the state or territory of its creation to be a separate legal entity is deemed to be a resident of each state or territory in which its trustee is, or trustees are, residents.
+
 ### History:
 
-1Sp2015 c 1 art 3 s 12
+1Sp2015 c 1 art 3 s 12 ; 2017 c 10 s 1
 
 ## 80A.47 SECTION 203; ADDITIONAL EXEMPTIONS AND WAIVERS.
 
@@ -1624,7 +1678,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 ## 80A.61 SECTION 406; REGISTRATION BY BROKER-DEALER, AGENT, FUNDING PORTAL, INVESTMENT ADVISER, AND INVESTMENT ADVISER REPRESENTATIVE.
 
-(a) Application for initial registration by broker-dealer, agent, or investment adviser. A person shall register as a broker-dealer, agent, or investment adviser by filing an application and a consent to service of process complying with section 80A.88, and paying the fee specified in section 80A.65 and any reasonable fees charged by the designee of the administrator for processing the filing. The application must contain:
+(a) Application for initial registration by broker-dealer, agent, investment adviser, or investment adviser representative. A person shall register as a broker-dealer, agent, investment adviser, or investment adviser representative by filing an application and a consent to service of process complying with section 80A.88, and paying the fee specified in section 80A.65 and any reasonable fees charged by the designee of the administrator for processing the filing. The application must contain:
 
 (1) the information or record required for the filing of a uniform application; and
 
@@ -1666,7 +1720,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 ### History:
 
-2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4
+2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4 ; 2017 c 94 art 8 s 6
 
 ## 80A.62 SECTION 407; SUCCESSION AND CHANGE IN REGISTRATION OF BROKER-DEALER OR INVESTMENT ADVISER.
 
@@ -1722,7 +1776,7 @@ Withdrawal of registration by a broker-dealer, agent, or investment adviser beco
 
 ### Subd. 2. Registration application and renewal filing fee.
 
-Every applicant for an initial or renewal registration shall pay a filing fee of $200 in the case of a broker-dealer, $50 in the case of an agent, and $100 in the case of an investment adviser. When an application is denied or withdrawn, the filing fee shall be retained. A registered agent who has terminated employment with one broker-dealer shall, before beginning employment with another broker-dealer, pay a transfer fee of $25.
+Every applicant for an initial or renewal registration shall pay a filing fee of $200 in the case of a broker-dealer, $65 in the case of an agent, $100 in the case of an investment adviser, and $50 in the case of an investment adviser representative. When an application is denied or withdrawn, the filing fee shall be retained. A registered agent who has terminated employment with one broker-dealer shall, before beginning employment with another broker-dealer, pay a transfer fee of $25.
 
 ### Subd. 2a. Federal covered investment adviser filings.
 
@@ -1764,7 +1818,7 @@ No filing for which a fee is required shall be deemed to be filed or given any e
 
 ### History:
 
-2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46
+2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46 ; 2017 c 94 art 8 s 7
 
 ## 80A.66 SECTION 411; POSTREGISTRATION REQUIREMENTS.
 
