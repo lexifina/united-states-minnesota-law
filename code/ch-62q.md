@@ -126,6 +126,8 @@ Section | Headnote
 
 62Q.55 | EMERGENCY SERVICES.
 
+62Q.556 | UNAUTHORIZED PROVIDER SERVICES.
+
 62Q.56 | CONTINUITY OF CARE.
 
 62Q.57 | DESIGNATION OF PRIMARY CARE PROVIDER.
@@ -1062,13 +1064,13 @@ A community health clinic may require an individual or family enrolled in the cl
 
 (a) Health plan companies shall comply with all continuation and conversion of coverage requirements applicable to health maintenance organizations under state or federal law.
 
-(b) Health plan companies shall comply with sections 62A.047 , 62A.27 , and any other coverage required under chapter 62A of newborn infants, dependent children to the limiting age as defined in section 62Q.01 , subdivision 9, disabled dependent children, and adopted children. A health plan company providing dependent coverage shall comply with section 62A.302 .
+(b) Health plan companies shall comply with sections 62A.047 , 62A.27 , and any other coverage required under chapter 62A of newborn infants, dependent children to the limiting age as defined in section 62Q.01 , subdivision 2a, disabled dependent children, and adopted children. A health plan company providing dependent coverage shall comply with section 62A.302 .
 
 (c) Health plan companies shall comply with the equal access requirements of section 62A.15 .
 
 ### History:
 
-1994 c 625 art 4 s 8 ; 2005 c 56 s 1 ; 2013 c 84 art 1 s 72
+1994 c 625 art 4 s 8 ; 2005 c 56 s 1 ; 2013 c 84 art 1 s 72 ; 2017 c 99 s 1
 
 62Q.25 [Repealed, 1997 c 225 art 2 s 63 ]
 
@@ -1700,6 +1702,40 @@ If emergency services are provided by a nonparticipating provider, with or witho
 
 1997 c 237 s 11 ; 2013 c 84 art 1 s 78 ; 2015 c 71 art 2 s 3
 
+## 62Q.556 UNAUTHORIZED PROVIDER SERVICES.
+
+### Subdivision 1. Unauthorized provider services.
+
+(a) Except as provided in paragraph (c), unauthorized provider services occur when an enrollee receives services:
+
+(1) from a nonparticipating provider at a participating hospital or ambulatory surgical center, when the services are rendered:
+
+(i) due to the unavailability of a participating provider;
+
+(ii) by a nonparticipating provider without the enrollee's knowledge; or
+
+(iii) due to the need for unforeseen services arising at the time the services are being rendered; or
+
+(2) from a participating provider that sends a specimen taken from the enrollee in the participating provider's practice setting to a nonparticipating laboratory, pathologist, or other medical testing facility.
+
+(b) Unauthorized provider services do not include emergency services as defined in section 62Q.55, subdivision 3 .
+
+(c) The services described in paragraph (a), clause (2), are not unauthorized provider services if the enrollee gives advance written consent to the provider acknowledging that the use of a provider, or the services to be rendered, may result in costs not covered by the health plan.
+
+### Subd. 2. Prohibition.
+
+(a) An enrollee's financial responsibility for the unauthorized provider services shall be the same cost-sharing requirements, including co-payments, deductibles, coinsurance, coverage restrictions, and coverage limitations, as those applicable to services received by the enrollee from a participating provider. A health plan company must apply any enrollee cost sharing requirements, including co-payments, deductibles, and coinsurance, for unauthorized provider services to the enrollee's annual out-of-pocket limit to the same extent payments to a participating provider would be applied.
+
+(b) A health plan company must attempt to negotiate the reimbursement, less any applicable enrollee cost sharing under paragraph (a), for the unauthorized provider services with the nonparticipating provider. If a health plan company's and nonparticipating provider's attempts to negotiate reimbursement for the health care services do not result in a resolution, the health plan company or provider may elect to refer the matter for binding arbitration, chosen in accordance with paragraph (c). A nondisclosure agreement must be executed by both parties prior to engaging an arbitrator in accordance with this section. The cost of arbitration must be shared equally between the parties.
+
+(c) The commissioner of health, in consultation with the commissioner of the Bureau of Mediation Services, must develop a list of professionals qualified in arbitration, for the purpose of resolving disputes between a health plan company and nonparticipating provider arising from the payment for unauthorized provider services. The commissioner of health shall publish the list on the Department of Health's Web site, and update the list as appropriate.
+
+(d) The arbitrator must consider relevant information, including the health plan company's payments to other nonparticipating providers for the same services, the circumstances and complexity of the particular case, and the usual and customary rate for the service based on information available in a database in a national, independent, not-for-profit corporation, and similar fees received by the provider for the same services from other health plans in which the provider is nonparticipating, in reaching a decision.
+
+### History:
+
+2017 c 2 art 2 s 13 ; 2017 c 13 art 2 s 6
+
 ## 62Q.56 CONTINUITY OF CARE.
 
 ### Subdivision 1. Change in health care provider; general notification.
@@ -1736,7 +1772,7 @@ If emergency services are provided by a nonparticipating provider, with or witho
 
 (v) a disabling or chronic condition that is in an acute phase; or
 
-(2) for the rest of the enrollee's life if a physician certifies that the enrollee has an expected lifetime of 180 days or less.
+(2) for the rest of the enrollee's life if a physician, advanced practice registered nurse, or physician assistant certifies that the enrollee has an expected lifetime of 180 days or less.
 
 For all requests for authorization to receive services under this paragraph, the health plan company must grant the request unless the enrollee does not meet the criteria provided in this paragraph.
 
@@ -1804,7 +1840,7 @@ Information regarding an enrollee's rights under this section must be included i
 
 ### History:
 
-1997 c 237 s 12 ; 1Sp2001 c 9 art 16 s 7 ; 2002 c 379 art 1 s 113
+1997 c 237 s 12 ; 1Sp2001 c 9 art 16 s 7 ; 2002 c 379 art 1 s 113 ; 2017 c 59 s 1
 
 ## 62Q.57 DESIGNATION OF PRIMARY CARE PROVIDER.
 
