@@ -90,7 +90,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 4. Animals.
 
-"Animals" means cattle, swine, sheep, goats, poultry, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , horses, equines, and other large domesticated animals.
+"Animals" means cattle, swine, sheep, goats, poultry, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , horses, equines, and other domesticated animals.
 
 ### Subd. 5. Custom processing.
 
@@ -180,7 +180,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1969 c 225 s 2 ; 1983 c 300 s 17 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1993 c 375 art 9 s 9 ,10; 1999 c 231 s 59 -61; 2000 c 477 s 35 -39; 2006 c 212 art 1 s 22 ; 2012 c 244 art 2 s 16 -19
+1969 c 225 s 2 ; 1983 c 300 s 17 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1993 c 375 art 9 s 9 ,10; 1999 c 231 s 59 -61; 2000 c 477 s 35 -39; 2006 c 212 art 1 s 22 ; 2012 c 244 art 2 s 16 -19; 2017 c 88 art 2 s 55
 
 ## 31A.03 INSPECTION OF LIVE ANIMALS; DISPOSITION OF DEFECTIVE ANIMALS.
 
