@@ -52,7 +52,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.066 | CHEMICAL TESTING.
 
-97B.071 | BLAZE ORANGE REQUIREMENTS.
+97B.071 | CLOTHING REQUIREMENTS; BLAZE ORANGE OR BLAZE PINK.
 
 97B.075 | HUNTING RESTRICTED BETWEEN EVENING AND MORNING.
 
@@ -618,29 +618,17 @@ A person may not use a firearm with a bore larger than a ten gauge to take a pro
 
 [Repealed, 2015 c 65 art 3 s 38 ]
 
-### Subd. 5. Scopes; visually impaired hunters.
+### Subd. 5.
 
-(a) Notwithstanding any other law to the contrary, the commissioner may issue a special permit, without a fee, to use a muzzleloader with a scope to take deer during the muzzleloader season to a person who is under age 60, who obtains the required licenses, and who has a visual impairment. The scope may not have magnification capabilities.
+[Repealed, 2017 c 93 art 2 s 166 ]
 
-(b) The visual impairment must be to the extent that the applicant is unable to identify targets and the rifle sights at the same time without a scope. The visual impairment and specific conditions must be established by medical evidence verified in writing by (1) a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician; (2) a licensed ophthalmologist; or (3) a licensed optometrist. The commissioner may request additional information from the physician if needed to verify the applicant's eligibility for the permit.
+### Subd. 6. Scopes.
 
-(c) A permit issued under this subdivision may be valid for up to five years, based on the permanence of the visual impairment as determined by the licensed physician, ophthalmologist, or optometrist.
-
-(d) The permit must be in the immediate possession of the permittee when hunting under the special permit.
-
-(e) The commissioner may deny, modify, suspend, or revoke a permit issued under this subdivision for cause, including a violation of the game and fish laws or rules.
-
-(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this subdivision is guilty of a misdemeanor. A physician, certified nurse practitioner, certified physician assistant, ophthalmologist, or optometrist who fraudulently certifies to the commissioner that a person is visually impaired as described in this subdivision is guilty of a misdemeanor.
-
-(g) A permit is not required under this subdivision to use an electronic range finder according to section 97B.081, subdivision 3 , paragraph (c).
-
-### Subd. 6. Scopes ; age 60 or over .
-
-A person age 60 or over may use a muzzleloader with a scope to take deer during the muzzleloader season. The scope may have magnification capabilities.
+A person may use a muzzleloader with a scope to take deer during the muzzleloader season. The scope may have magnification capabilities.
 
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20; 2017 c 93 art 2 s 93
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -876,7 +864,9 @@ The state or political subdivision that employs an officer who is authorized und
 
 ### Subdivision 1. Mandatory chemical testing.
 
-A person who takes wild animals with a bow or firearm in this state or on a boundary water of this state is required, subject to the provisions of this section, to take or submit to a test of the person's blood, breath, or urine for the purpose of determining the presence and amount of alcohol or a controlled substance. The test shall be administered at the direction of an officer authorized to make arrests under section 97B.065, subdivision 2 . Taking or submitting to the test is mandatory when requested by an officer who has probable cause to believe the person was hunting in violation of section 97B.065, subdivision 1 , paragraph (a) or (c), and one of the following conditions exists:
+(a) A person who takes wild animals with a bow or firearm in this state or on a boundary water of this state is required, subject to the provisions of this section, to take or submit to a test of the person's blood, breath, or urine for the purpose of determining the presence and amount of alcohol or a controlled substance. The test shall be administered at the direction of an officer authorized to make arrests under section 97B.065, subdivision 2 .
+
+(b) Taking or submitting to a test of the person's breath is mandatory when requested by an officer who has probable cause to believe the person was hunting in violation of section 97B.065, subdivision 1 , paragraph (a) or (c), and one of the following conditions exists:
 
 (1) the person has been lawfully placed under arrest for violating section 97B.065, subdivision 1 , paragraph (a) or (c);
 
@@ -886,15 +876,21 @@ A person who takes wild animals with a bow or firearm in this state or on a boun
 
 (4) the screening test was administered and indicated an alcohol concentration of 0.08 or more.
 
+(c) Taking or submitting to a test of the person's blood or urine is mandatory when requested by a peace officer under the conditions described in paragraph (b) if the officer is acting pursuant to a search warrant under sections 626.04 to 626.18 .
+
+### Subd. 1a. Blood or urine test; search warrant required.
+
+Notwithstanding any contrary provision in this section, a blood or urine test may be conducted only pursuant to a search warrant under sections 626.04 to 626.18 , or a judicially recognized exception to the search warrant requirement. When, under the provisions of this section, a search warrant is required for a blood or urine test, that requirement is met if a judicially recognized exception to the search warrant is applicable.
+
 ### Subd. 2. Penalties; refusal; revocation of hunting privilege.
 
-(a) If a person refuses to take a test required under subdivision 1, none must be given but the officer authorized to make arrests under section 97B.065, subdivision 2 , shall report the refusal to the commissioner of natural resources and to the authority having responsibility for prosecution of misdemeanor offenses for the jurisdiction in which the incident occurred that gave rise to the test demand and refusal.
+(a) If a person refuses to take a test required under subdivision 1, none must be given, but the officer authorized to make arrests under section 97B.065, subdivision 2 , shall report the refusal to the commissioner of natural resources and to the authority having responsibility for prosecution of misdemeanor offenses for the jurisdiction in which the incident occurred that gave rise to the test demand and refusal.
 
-On certification by the officer that probable cause existed to believe the person had been hunting while under the influence of alcohol or a controlled substance, and that the person refused to submit to testing, the commissioner shall impose a civil penalty of $500 and shall prohibit the person from hunting for one year.
+(b) On certification by the officer that probable cause existed to believe the person had been hunting while under the influence of alcohol or a controlled substance, that in the case of a blood or urine test the officer was acting pursuant to a search warrant, and that the person refused to submit to testing, the commissioner shall impose a civil penalty of $500 and shall prohibit the person from hunting for one year.
 
-On behalf of the commissioner, an officer requiring a test or directing the administration of a test shall serve on a person who refused to permit a test immediate notice of intention to prohibit the person from hunting, and to impose the civil penalty set forth in this subdivision. If the officer fails to serve a notice of intent to suspend hunting privileges, the commissioner may notify the person by certified mail to the address on the license of the person. The notice must advise the person of the right to obtain administrative and judicial review as provided in this section. The prohibition imposed by the commissioner takes effect ten days after receipt of the notice. The civil penalty is imposed 30 days after receipt of the notice or upon return of the certified mail to the commissioner, and must be paid within 30 days of imposition.
+(c) On behalf of the commissioner, an officer requiring a test or directing the administration of a test shall serve on a person who refused to permit a test immediate notice of intention to prohibit the person from hunting, and to impose the civil penalty set forth in this subdivision. If the officer fails to serve a notice of intent to suspend hunting privileges, the commissioner may notify the person by certified mail to the address on the license of the person. The notice must advise the person of the right to obtain administrative and judicial review as provided in this section. The prohibition imposed by the commissioner takes effect ten days after receipt of the notice. The civil penalty is imposed 30 days after receipt of the notice or upon return of the certified mail to the commissioner, and must be paid within 30 days of imposition.
 
-(b) A person who hunts during the period the person is prohibited from hunting as provided under paragraph (a) is guilty of a misdemeanor.
+(d) A person who hunts during the period the person is prohibited from hunting as provided under paragraphs (b) and (c) is guilty of a misdemeanor.
 
 ### Subd. 3. Rights and obligations.
 
@@ -904,11 +900,17 @@ At the time a test is requested, the person must be informed that:
 
 (2) if the person refuses to take the test, the person is subject to a civil penalty of $500 and is prohibited for a one-year period from hunting, as provided under subdivision 2; and
 
-(3) that the person has the right to consult with an attorney, but that this right is limited to the extent it cannot unreasonably delay administration of the test or the person will be deemed to have refused the test.
+(3) that, in the case of a breath test, the person has the right to consult with an attorney, but that this right is limited to the extent it cannot unreasonably delay administration of the test or the person will be deemed to have refused the test.
 
-### Subd. 4. Requirement of urine test.
+### Subd. 4. Type of test.
 
-Notwithstanding subdivision 1, if there is probable cause to believe there is impairment by a controlled substance that is not subject to testing by a breath test, a blood or urine test may be required even after a breath test has been administered.
+(a) A peace officer who directs a test pursuant to this section may direct a breath test.
+
+(b) A peace officer, acting pursuant to a search warrant, may direct a blood or urine test as provided in the warrant. If the warrant authorizes either a blood or urine test, the officer may direct whether the test is of blood or urine. If the person to whom the test is directed objects to the test, the officer shall offer the person an alternative test of either blood or urine.
+
+(c) If there is probable cause to believe there is impairment by a controlled substance that is not subject to testing by a breath test, a blood or urine test may be required pursuant to a search warrant even after a breath test has been administered.
+
+(d) Action under this section may be taken against a person who refuses to take a blood test only if an alternative test was offered and action may be taken against a person who refuses to take a urine test only if an alternative test was offered.
 
 ### Subd. 5. Chemical tests.
 
@@ -926,7 +928,7 @@ Chemical tests administered under this section are governed by section 169A.51 .
 
 ### Subd. 8. Judicial review.
 
-(a) Within 30 days following receipt of a notice and order imposing sanctions under this section, a person may petition the court for review. The petition must be filed with the district court administrator in the county where the incident occurred giving rise to the test demand and refusal, together with proof of service of a copy on the commissioner and the prosecuting authority for misdemeanor offenses for the jurisdiction in which the incident occurred. A responsive pleading is not required of the commissioner of natural resources, and court fees may not be charged for the appearance of the representative of the commissioner in the matter.
+(a) Within 60 days following receipt of a notice and order imposing sanctions under this section, a person may petition the court for review. The petition must be filed with the district court administrator in the county where the incident occurred giving rise to the test demand and refusal, together with proof of service of a copy on the commissioner and the prosecuting authority for misdemeanor offenses for the jurisdiction in which the incident occurred. A responsive pleading is not required of the commissioner of natural resources, and court fees may not be charged for the appearance of the representative of the commissioner in the matter.
 
 (b) The petition must be captioned in the name of the person making the petition as petitioner and the commissioner as respondent. The petition must state specifically the grounds upon which the petitioner seeks rescission of the order imposing sanctions.
 
@@ -944,9 +946,11 @@ Chemical tests administered under this section are governed by section 169A.51 .
 
 (2) whether one of the conditions in subdivision 1 existed;
 
-(3) whether the person was informed as prescribed in subdivision 3; and
+(3) if the test involved blood or urine, whether a licensed peace officer applied for a search warrant in accordance with the requirements set forth in sections 626.04 to 626.18 , and, if so, whether a neutral magistrate reviewed the application for the search warrant and determined there was probable cause to believe that the person violated section 97B.065 , and whether the warrant and the process by which it was obtained was valid;
 
-(4) whether the person refused to submit to testing.
+(4) whether the person was informed as prescribed in subdivision 3; and
+
+(5) whether the person refused to submit to testing.
 
 (d) It is an affirmative defense for the petitioner to prove that, at the time of the refusal, the petitioner's refusal to permit the test was based upon reasonable grounds.
 
@@ -964,13 +968,13 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 ### History:
 
-1992 c 570 art 5 s 2 ; 1Sp1997 c 2 s 8 -13; 2000 c 478 art 2 s 7 ; 2002 c 323 s 10 ; 2004 c 283 s 2
+1992 c 570 art 5 s 2 ; 1Sp1997 c 2 s 8 -13; 2000 c 478 art 2 s 7 ; 2002 c 323 s 10 ; 2004 c 283 s 2 ; 2017 c 83 art 3 s 1 -7
 
-## 97B.071 BLAZE ORANGE REQUIREMENTS.
+## 97B.071 CLOTHING REQUIREMENTS; BLAZE ORANGE OR BLAZE PINK.
 
-(a) Except as provided in rules adopted under paragraph (c), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange. Blaze orange includes a camouflage pattern of at least 50 percent blaze orange within each foot square. This section does not apply to migratory-waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
+(a) Except as provided in rules adopted under paragraph (c), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange or blaze pink. Blaze orange or blaze pink includes a camouflage pattern of at least 50 percent blaze orange or blaze pink within each foot square. This section does not apply to migratory-waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
 
-(b) Except as provided in rules adopted under paragraph (c), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
+(b) Except as provided in rules adopted under paragraph (c), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange or blaze pink. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
 
 (c) The commissioner may, by rule, prescribe an alternative color in cases where paragraph (a) or (b) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141.
 
@@ -978,7 +982,7 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 ### History:
 
-1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54
+1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54 ; 2017 c 93 art 2 s 94
 
 ## 97B.075 HUNTING RESTRICTED BETWEEN EVENING AND MORNING.
 
@@ -1496,11 +1500,13 @@ A person otherwise in compliance with this section who is hunting on private or 
 
 (a) The commissioner may limit the number of persons that may hunt bear in an area, if it is necessary to prevent an overharvest or improve the distribution of hunters. The commissioner may establish, by rule, a method, including a drawing, to impartially select the hunters for an area. The commissioner shall give preference to hunters that have previously applied and have not been selected.
 
-(b) A person selected through a drawing must purchase a license by August 1. Any remaining available licenses not purchased shall be issued to any eligible person as prescribed by the commissioner on a first-come, first-served basis beginning three business days after August 1.
+(b) If the commissioner limits the number of persons that may hunt bear in an area under paragraph (a), the commissioner must reserve one permit and give first preference for that permit to a resident of a Minnesota veterans home.
+
+(c) A person selected through a drawing must purchase a license by August 1. Any remaining available licenses not purchased shall be issued to any eligible person as prescribed by the commissioner on a first-come, first-served basis beginning three business days after August 1.
 
 ### History:
 
-1986 c 386 art 2 s 33 ; 1991 c 259 s 23 ; 2008 c 368 art 2 s 53 ; 1Sp2011 c 2 art 5 s 47
+1986 c 386 art 2 s 33 ; 1991 c 259 s 23 ; 2008 c 368 art 2 s 53 ; 1Sp2011 c 2 art 5 s 47 ; 2017 c 93 art 2 s 95
 
 ## 97B.411 BEAR SEASON AND RESTRICTIONS.
 
@@ -1558,11 +1564,11 @@ Notwithstanding section 97B.425 , a private landowner or person authorized by th
 
 (a) A person may not place bait for bear, or guide hunters to take bear, for compensation without a bear-hunting-outfitter license. A bear-hunting outfitter is not required to have a license to take bear unless the outfitter is attempting to shoot a bear. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses.
 
-(b) The commissioner shall establish a resident master bear-hunting-outfitter license under which one person serves as the bear-hunting outfitter and one other person is eligible to guide and bait bear. Additional persons may be added to the license and are eligible to guide and bait bear under the license, provided the additional fee under section 97A.475, subdivision 16 , is paid for each person added. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses.
+(b) The commissioner shall establish a resident master bear-hunting-outfitter license under which one person serves as the bear-hunting outfitter and one other person is eligible to guide and bait bear. Additional persons may be added to the license and are eligible to guide and bait bear under the license, provided the additional fee under section 97A.475, subdivision 16 , is paid for each person added. The commissioner shall adopt rules for qualifications for issuance and administration of the licenses. The commissioner must not require a person to have certification or training in first aid or CPR to be eligible for a license under this section.
 
 ### History:
 
-1986 c 386 art 2 s 38 ; 2008 c 368 art 2 s 55
+1986 c 386 art 2 s 38 ; 2008 c 368 art 2 s 55 ; 2017 c 93 art 2 s 96
 
 ## MOOSE
 
@@ -1618,13 +1624,13 @@ The commissioner may authorize licensed hunters to take elk that are causing dam
 
 (3) affords optimum recreational opportunities.
 
-(b) Notwithstanding paragraph (a), the commissioner must not manage an elk herd in a manner that would increase the size of the herd, including adoption or implementation of an elk management plan designed to increase an elk herd, unless the commissioner of agriculture verifies that crop and fence damages paid under section 3.7371 and attributed to the herd have not increased for at least two years.
+(b) Notwithstanding paragraph (a), the commissioner must not manage an elk herd in Kittson, Roseau, Marshall, or Beltrami Counties in a manner that would increase the size of the herd, including adoption or implementation of an elk management plan designed to increase an elk herd, unless the commissioner of agriculture verifies that crop and fence damages paid under section 3.7371 and attributed to the herd have not increased for at least two years.
 
 (c) At least 60 days prior to implementing a plan to increase an elk herd, the commissioners of natural resources and agriculture must hold a joint public meeting in the county where the elk herd to be increased is located. At the meeting, the commissioners must present evidence that crop and fence damages have not increased in the prior two years and must detail the practices that will be used to reduce elk conflicts with area landowners.
 
 ### History:
 
-1987 c 373 s 14 ; 2014 c 290 s 46 ; 2016 c 184 s 8
+1987 c 373 s 14 ; 2014 c 290 s 46 ; 2016 c 184 s 8 ; 2017 c 93 art 2 s 97
 
 ## SMALL GAME
 
@@ -1882,7 +1888,7 @@ A person may not export a live coyote out of the state or import a live coyote i
 
 ### Subdivision 1. Owners and occupants may take certain animals.
 
-A person may take mink, squirrel, rabbit, hare, raccoon, bobcat, fox, opossum, muskrat, or beaver on land owned or occupied by the person where the animal is causing damage. The person may take the animal without a license and in any manner except by poison, or artificial lights in the closed season. Raccoons may be taken under this subdivision with artificial lights during open season. A person that kills mink, raccoon, bobcat, fox, opossum, muskrat, or beaver under this subdivision must notify a conservation officer or employee of the Fish and Wildlife Division within 24 hours after the animal is killed.
+A person or the person's agent may take bats, snakes, salamanders, lizards, weasel, mink, squirrel, rabbit, hare, raccoon, bobcat, fox, opossum, muskrat, or beaver on land owned or occupied by the person where the animal is causing damage. The person or the person's agent may take the animal without a license and in any manner except by artificial lights in the closed season or by poison. Raccoons may be taken under this subdivision with artificial lights during open season. A person or the person's agent who kills mink, raccoon, bobcat, fox, opossum, muskrat, or beaver under this subdivision must notify a conservation officer or employee of the Fish and Wildlife Division within 24 hours after the animal is killed.
 
 ### Subd. 2. Special permit for taking protected wild animals.
 
@@ -1890,7 +1896,7 @@ The commissioner may issue special permits under section 97A.401, subdivision 5 
 
 ### History:
 
-1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113 ; 2014 c 290 s 49
+1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113 ; 2014 c 290 s 49 ; 2017 c 93 art 2 s 98
 
 ## 97B.657 TAKING WILD ANIMALS TO PROTECT PUBLIC SAFETY.
 
