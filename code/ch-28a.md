@@ -118,9 +118,13 @@ Any vehicle or similar mobile unit from which food is sold shall be considered a
 
 "Vending machine" means a self-service device that, upon insertion of a coin, paper currency, token, card, or key, dispenses unit servings of food in bulk or in packages without the necessity of replenishing the device between each vending operation.
 
+### Subd. 11. Regularly engaged.
+
+"Regularly engaged" means any person who operates a food business over a period of time at uniform, consistent intervals.
+
 ### History:
 
-1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17 ; 2008 c 297 art 1 s 10 ; 2012 c 244 art 2 s 4 -6
+1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17 ; 2008 c 297 art 1 s 10 ; 2012 c 244 art 2 s 4 -6; 2017 c 88 art 2 s 51
 
 ## 28A.04 LICENSE REQUIRED; CUSTOM PROCESSING PERMIT APPLICATIONS; RENEWALS.
 
@@ -154,13 +158,13 @@ All persons required to have a license under section 28A.04 shall be classified 
 
 (b) Wholesale food handlers are persons who sell to others for resale. A person who handles food in job lots (jobbers) is included in this classification.
 
-(c) Wholesale food processors or manufacturers are persons who process or manufacture raw materials and other food ingredients into food items, or who reprocess food items, or who package food for sale to others for resale, or who commercially slaughter animals or poultry. Included herein are persons who can, extract, ferment, distill, pickle, bake, freeze, dry, smoke, grind, mix, stuff, pack, bottle, recondition, or otherwise treat or preserve food for sale to others for resale, cold storage warehouse operators as defined in section 28.01, subdivision 3 , salvage food processors as defined in section 31.495, subdivision 1 , and dairy plants as defined in section 32.01, subdivision 6 .
+(c) Wholesale food processors or manufacturers are persons who process or manufacture raw materials and other food ingredients into food items, or who reprocess food items, or who package food for sale to others for resale, or who commercially slaughter animals or poultry. Included herein are persons who can, extract, ferment, distill, pickle, bake, freeze, dry, smoke, grind, mix, stuff, pack, bottle, recondition, or otherwise treat or preserve food for sale to others for resale, cold storage warehouse operators as defined in section 28.01, subdivision 3 , salvage food processors as defined in section 31.495, subdivision 1 , and dairy plants as defined in section 32D.01 , subdivision 6.
 
 (d) A food broker is a person who buys and sells food and who negotiates between a buyer and a seller of food, but who at no time has custody of the food being bought and sold.
 
 ### History:
 
-1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1 ; 2008 c 297 art 1 s 11 ; 2014 c 181 s 5
+1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1 ; 2008 c 297 art 1 s 11 ; 2014 c 181 s 5 ; 2017 c 88 art 3 s 4
 
 ## 28A.06 EXTENT OF LICENSE.
 
@@ -380,13 +384,19 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
 ## 28A.081 CERTIFICATE FEES.
 
-A fee of $75 for each certificate shall be charged to all food establishments that request certificates issued by the Minnesota Department of Agriculture to facilitate the movement of Minnesota processed and manufactured foods destined for export from the state of Minnesota. Certificates include, but are not limited to, a certificate of free sale, certificate of export, certificate of sanitation, sanitary certificate, certificate of origin and/or free sale, certificate of health and/or free sale, sanitation, and purity, certificate of free trade, certificate of free sale, sanitation, purity, and origin, certificate of health, sanitation, purity, and free sale, and letter of plant certification.
+### Subdivision 1. Fee.
 
-The commissioner shall bill a food establishment within seven days after issuing a certificate to the establishment. The operator of the food establishment must submit payment for a certificate within ten days of the billing date. If a certificate fee payment is not received within 15 days of the billing date, the commissioner may not issue any future certificates until previous fees due are paid in full.
+A fee of $125 for each certificate shall be charged to any person who requests a certificate issued by the Minnesota Department of Agriculture to facilitate the movement of Minnesota processed and manufactured foods destined for export from the state of Minnesota. Certificates include, but are not limited to, a certificate of free sale, certificate of export, certificate of sanitation, sanitary certificate, certificate of origin and/or free sale, certificate of health and/or free sale, sanitation, and purity, certificate of free trade, certificate of free sale, sanitation, purity, and origin, certificate of health, sanitation, purity, and free sale, and letter of plant certification.
+
+The commissioner shall bill the requesting person within seven days after issuing a certificate to the person. The requesting person must submit payment for a certificate within ten days of the billing date. If a certificate fee payment is not received within 15 days of the billing date, the commissioner may not issue any future certificates to the requesting person until previous fees due are paid in full. Fees paid under this section must be deposited in the food certificate account established under subdivision 2 or another account in the agricultural fund if the expenses for the certificate will be paid from that other account.
+
+### Subd. 2. Food certificate account; appropriation.
+
+A food certificate account is established in the agricultural fund. Money in the account, including interest, is appropriated to the commissioner for expenses relating to certifying Minnesota processed and manufactured foods under chapters 28 to 34A or rules adopted under one of those chapters.
 
 ### History:
 
-1999 c 231 s 53
+1999 c 231 s 53 ; 2017 c 88 art 2 s 52
 
 ## 28A.082 FOOD HANDLER PLAN REVIEW FEES.
 
@@ -422,9 +432,9 @@ If the governor declares a disaster in an area of the state, the commissioner of
 
 The commissioner may charge a reinspection fee for each reinspection of a food handler that:
 
-(1) is found with a major violation of requirements in chapter 28, 29, 30, 31, 31A, 32, 33, or 34, or rules adopted under one of those chapters; or
+(1) is found with a major violation of requirements in chapter 28, 29, 30, 31, 31A, 32D, 33, or 34, or rules adopted under one of those chapters; or
 
-(2) fails to correct equipment and facility deficiencies as required in rules adopted under chapter 28, 29, 30, 31, 31A, 32, or 34.
+(2) fails to correct equipment and facility deficiencies as required in rules adopted under chapter 28, 29, 30, 31, 31A, 32D, or 34.
 
 The first reinspection of a firm with gross food sales under $1,000,000 must be assessed at $150. The fee for a firm with gross food sales over $1,000,000 is $200. The fee for a subsequent reinspection of a firm for the same violation is 50 percent of their current license fee or $300, whichever is greater. The establishment must be issued written notice of violations with a reasonable date for compliance listed on the notice. An initial inspection relating to a complaint is not a reinspection.
 
@@ -446,7 +456,7 @@ Food handlers may appeal reinspection fees and assessments to the department hea
 
 ### History:
 
-1995 c 220 s 44 ; 1Sp2001 c 2 s 47 ; 2003 c 128 art 3 s 29 ; 2009 c 94 art 1 s 77 ; 2013 c 125 art 1 s 14 ; 2016 c 184 s 4
+1995 c 220 s 44 ; 1Sp2001 c 2 s 47 ; 2003 c 128 art 3 s 29 ; 2009 c 94 art 1 s 77 ; 2013 c 125 art 1 s 14 ; 2016 c 184 s 4 ; 2017 c 88 art 3 s 5
 
 ## 28A.09 INSPECTION FEES FOR VENDING MACHINES.
 
@@ -622,11 +632,11 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 (a) An individual qualifying for an exemption under subdivision 1 may sell the exempt food:
 
-(1) directly to the ultimate consumer;
+(1) directly to the ultimate consumer at a community event or farmers' market;
 
-(2) at a community event or farmers' market; or
+(2) directly from the individual's home to the ultimate consumer, to the extent allowed by local ordinance; or
 
-(3) directly from the individual's home to the consumer, to the extent allowed by local ordinance.
+(3) through donation to a community event with the purpose of fund-raising for an individual, or fund-raising for an educational, charitable, or religious organization.
 
 (b) If an exempt food product will be delivered to the ultimate consumer upon sale of the food product, the individual who prepared the food product must be the person who delivers the food product to the ultimate consumer.
 
@@ -658,7 +668,7 @@ A cottage foods account is created as a separate account in the agricultural fun
 
 ### History:
 
-1Sp2015 c 4 art 2 s 53
+1Sp2015 c 4 art 2 s 53 ; 2017 c 88 art 2 s 53
 
 ## 28A.16 PERSONS SELLING LIQUOR.
 
@@ -742,8 +752,8 @@ The task force shall:
 
 ### Subd. 6. Expiration.
 
-This section expires June 30, 2017.
+This section expires June 30, 2027.
 
 ### History:
 
-2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4
+2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4 ; 2017 c 88 art 2 s 54
