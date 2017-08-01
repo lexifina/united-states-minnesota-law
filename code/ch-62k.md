@@ -32,7 +32,7 @@ Section | Headnote
 
 62K.14 | LIMITED-SCOPE PEDIATRIC DENTAL PLANS.
 
-62K.15 | ANNUAL OPEN ENROLLMENT PERIODS.
+62K.15 | ANNUAL OPEN ENROLLMENT PERIODS; SPECIAL ENROLLMENT PERIODS.
 
 ## 62K.01 TITLE.
 
@@ -264,6 +264,10 @@ The commissioner of health shall enforce this section.
 
 (b) Health carriers renting provider networks from other entities must submit the rental agreement or contract to the commissioner of health for approval. In reviewing the agreements or contracts, the commissioner shall review the agreement or contract to ensure that the entity contracting with health care providers accepts responsibility to meet the requirements in this section.
 
+### Subd. 1a. Health care provider system access.
+
+For those counties in which a health carrier actively markets an individual health plan, the health carrier must offer, in those same counties, at least one individual health plan with a provider network that includes in-network access to more than a single health care provider system. This subdivision is applicable only for the year in which the health carrier actively markets an individual health plan.
+
 ### Subd. 2. Primary care; mental health services; general hospital services.
 
 The maximum travel distance or time shall be the lesser of 30 miles or 30 minutes to the nearest provider of each of the following services: primary care services, mental health services, and general hospital services.
@@ -298,6 +302,14 @@ A health carrier or preferred provider organization may apply to the commissione
 
 The waiver shall automatically expire after four years. If a renewal of the waiver is sought, the commissioner of health shall take into consideration steps that have been taken to address network adequacy.
 
+### Subd. 5a. Appeal of waiver of network adequacy requirements.
+
+(a) If a health carrier receives a waiver under subdivision 5 applicable to a health plan's provider network, a provider who is in the service area served by the health plan and who is aggrieved by the issuance of the waiver may appeal the commissioner's decision using the contested case procedures in sections 14.57 to 14.62 . A contested case proceeding must be initiated within 60 days after the date on which the commissioner grants a waiver, except that a proceeding regarding a waiver in effect as of January 1, 2017, must be initiated within 60 days after the effective date of this subdivision. The commissioner must provide timely notice of an appeal under this subdivision to the health carrier that received the waiver that is subject to the appeal. After considering the appeal, the administrative law judge must either uphold or nullify the waiver of network adequacy requirements. The prevailing party in the contested case proceeding may seek an award of expenses and fees from the nonprevailing party by applying to the administrative law judge using the procedure in section 15.472 , paragraph (b). The administrative law judge shall award fees and expenses to the prevailing party if the administrative law judge finds that the position of the nonprevailing party was not substantially justified. For purposes of this paragraph, "substantially justified" has the meaning given in section 15.471, subdivision 8 .
+
+(b) The decision of the administrative law judge constitutes the final decision regarding the waiver. A party aggrieved by the administrative law judge's decision may seek judicial review of the decision as provided in chapter 14. If the waiver is nullified and no judicial review is sought, the health carrier must comply with the network adequacy requirements in subdivisions 2, 3, and 4, within 30 days after the deadline for seeking judicial review in section 14.63 .
+
+(c) This subdivision expires December 31, 2018.
+
 ### Subd. 6. Referral centers.
 
 Subdivisions 2 and 3 shall not apply if an enrollee is referred to a referral center for health care services. A referral center is a medical facility that provides highly specialized medical care, including but not limited to organ transplants. A health carrier or preferred provider organization may consider the volume of services provided annually, case mix, and severity adjusted mortality and morbidity rates in designating a referral center.
@@ -312,7 +324,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 11 ,17
+2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1
 
 ## 62K.11 BALANCE BILLING PROHIBITED.
 
@@ -390,14 +402,16 @@ The commissioner of health shall enforce this section.
 
 2013 c 84 art 2 s 15 ,17
 
-## 62K.15 ANNUAL OPEN ENROLLMENT PERIODS.
+## 62K.15 ANNUAL OPEN ENROLLMENT PERIODS; SPECIAL ENROLLMENT PERIODS.
 
 (a) Health carriers offering individual health plans must limit annual enrollment in the individual market to the annual open enrollment periods for MNsure. Nothing in this section limits the application of special or limited open enrollment periods as defined under the Affordable Care Act.
 
 (b) Health carriers offering individual health plans must inform all applicants at the time of application and enrollees at least annually of the open and special enrollment periods as defined under the Affordable Care Act.
 
-(c) The commissioner of commerce shall enforce this section.
+(c) Health carriers offering individual health plans must provide a special enrollment period for enrollment in the individual market by employees of a small employer that offers a qualified small employer health reimbursement arrangement in accordance with United States Code, title 26, section 9831(d). The special enrollment period shall be available only to employees newly hired by a small employer offering a qualified small employer health reimbursement arrangement, and to employees employed by the small employer at the time the small employer initially offers a qualified small employer health reimbursement arrangement. For employees newly hired by the small employer, the special enrollment period shall last for 30 days after the employee's first day of employment. For employees employed by the small employer at the time the small employer initially offers a qualified small employer health reimbursement arrangement, the special enrollment period shall last for 30 days after the date the arrangement is initially offered to employees.
+
+(d) The commissioner of commerce shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 16 ,17; 2013 c 108 art 1 s 67
+2013 c 84 art 2 s 16 ,17; 2013 c 108 art 1 s 67 ; 1Sp2017 c 6 art 13 s 1
