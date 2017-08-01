@@ -248,6 +248,10 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 "Home state" means the District of Columbia and any state or territory of the United States in which an insurance producer maintains the producer's principal place of residence or principal place of business and is licensed to act as an insurance producer.
 
+### Subd. 4a. Individual health plan.
+
+"Individual health plan" means a health plan as defined in section 62A.011, subdivision 4 .
+
 ### Subd. 5. Insurance.
 
 "Insurance" means any of the lines of authority in section 60A.06 .
@@ -306,7 +310,7 @@ For purposes of sections 60K.30 to 60K.56 , the terms in subdivisions 2 to 18 ha
 
 ### History:
 
-2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25 ,78; 2010 c 384 s 12 ; 2015 c 58 s 1 ,2
+2001 c 117 art 1 s 2 ; 2002 c 379 art 1 s 19 ; 2009 c 63 s 25 ,78; 2010 c 384 s 12 ; 2015 c 58 s 1 ,2; 2017 c 23 s 1
 
 ## 60K.32 LICENSE REQUIRED.
 
@@ -1118,19 +1122,19 @@ A person shall not accept a commission, service fee, brokerage, or other valuabl
 
 (b) An insurer or insurance producer may pay or assign commissions, service fees, brokerages, or other valuable consideration to an insurance agency or to persons who do not sell, solicit, or negotiate insurance in this state, unless the payment would constitute an illegal rebate or otherwise violate section 72A.20, subdivision 10 . A duly licensed producer may pay commissions or assign or direct that commissions be paid to a partnership of which the producer is a member, employee, or agent, or to a corporation of which the agent is an officer, employee, or agent.
 
-### Subd. 4. Qualified health plans.
+### Subd. 4. Individual health plans.
 
-(a) If a health carrier pays commissions or service fees to licensed producers who are appointed by the health carrier for sale of a qualified health plan, then, within 30 days of receipt of the agent of record agreement, the health carrier must accommodate a policyholder or applicant for coverage by allowing a policyholder or applicant to select or change the agent of record, effective upon the next premium cycle.
+(a) If a health carrier pays commissions or service fees to licensed producers who are appointed by the health carrier for sale of an individual health plan, then, within 30 days of receipt of the agent of record agreement, the health carrier must accommodate a policyholder or applicant for coverage by allowing a policyholder or applicant to select or change the agent of record, effective upon the next premium cycle.
 
-(b) The health carrier's standard commission and service fees must be paid to the policyholder's agent of record or the agent's assignee if any premium rate for a qualified health plan has been approved by the commissioner with costs associated with producer commissions included in the filed rate.
+(b) The health carrier's standard commission and service fees must be paid to the policyholder's agent of record or the agent's assignee if any premium rate for an individual health plan has been approved by the commissioner with costs associated with producer commissions included in the filed rate.
 
-(c) A health carrier is prohibited from offering, renewing, or failing to renew qualified health plans based solely on the commission-paying status of the health plan.
+(c) A health carrier is prohibited from offering, renewing, or failing to renew individual health plans based solely on the commission-paying status of the health plan.
 
-(d) Nothing in this subdivision requires a health carrier to pay any commission or service fee with respect to the sale of a qualified health plan, unless the rate for the qualified health plan has been approved by the commissioner with costs associated with producer commissions included in the filed rate.
+(d) Nothing in this subdivision requires a health carrier to pay any commission or service fee with respect to the sale of an individual health plan, unless the rate for the individual health plan has been approved by the commissioner with costs associated with producer commissions included in the filed rate.
 
 ### History:
 
-2001 c 117 art 1 s 19 ; 2002 c 379 art 1 s 24 ; 2015 c 58 s 3
+2001 c 117 art 1 s 19 ; 2002 c 379 art 1 s 24 ; 2015 c 58 s 3 ; 2017 c 23 s 2
 
 ## 60K.49 APPOINTMENTS.
 
