@@ -350,11 +350,19 @@ An organization or individual may offer for sale certified nursery stock and be 
 
 (4) the individual conducts sales or distributions of nursery stock on ten or fewer days in a calendar year.
 
-(b) The commissioner may prescribe the conditions of the exempt nursery sales under this subdivision and may conduct routine inspections of the nursery stock offered for sale.
+(b) A municipality may offer certified nursery stock for sale and be exempt from the requirement to obtain a nursery stock certificate if:
+
+(1) all nursery stock offered for sale or distributed is intended for planting by residents of the municipality on public property or public easements within the municipal boundary;
+
+(2) all nursery stock purchased or procured for resale or distribution is grown in Minnesota and has been certified by the commissioner; and
+
+(3) the municipality submits to the commissioner before any sale or distribution of nursery stock a list of all suppliers who provide the municipality with nursery stock.
+
+(c) The commissioner may prescribe the conditions of the exempt nursery sales under this subdivision and may conduct routine inspections of the nursery stock offered for sale.
 
 ### History:
 
-2003 c 128 art 5 s 5 ; 1Sp2005 c 1 art 1 s 48 ; 1Sp2015 c 4 art 2 s 18
+2003 c 128 art 5 s 5 ; 1Sp2005 c 1 art 1 s 48 ; 1Sp2015 c 4 art 2 s 18 ; 2017 c 88 art 2 s 23
 
 ## 18H.07 FEE SCHEDULE.
 
@@ -386,7 +394,7 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 (10) over 500 acres, $1,500 plus $2 for each additional acre.
 
-(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked by December 31 of the current year.
+(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked or electronically date stamped by December 31 of the current year.
 
 (c) A nursery stock grower found operating without a valid nursery stock grower certificate cannot offer for sale or sell nursery stock until: (1) payment is received by the commissioner for (i) the certificate fee due, and (ii) a penalty equal to the certificate fee owed; and (2) a new certificate is issued to the nursery stock grower by the commissioner.
 
@@ -408,7 +416,7 @@ The commissioner shall establish fees sufficient to allow for the administration
 
 (7) gross sales over $200,000, $800.
 
-(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked by December 31 of the current year.
+(b) In addition to the fees in paragraph (a), a penalty of ten percent of the fee due must be charged for each month, or portion thereof, that the fee is delinquent up to a maximum of 30 percent for any application for renewal not postmarked or electronically date stamped by December 31 of the current year.
 
 (c) A nursery stock dealer found operating without a valid nursery stock dealer certificate cannot offer for sale or sell nursery stock until: (1) payment is received by the commissioner for (i) the certificate fee due, and (ii) a penalty equal to the certificate fee owed; and (2) a new certificate is issued to the nursery stock dealer by the commissioner.
 
@@ -422,7 +430,7 @@ If a reinspection is required or an additional inspection is needed or requested
 
 ### History:
 
-2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51; 2009 c 94 art 1 s 73 ,74; 1Sp2015 c 4 art 2 s 19
+2003 c 128 art 5 s 6 ; 1Sp2005 c 1 art 1 s 49 -51; 2009 c 94 art 1 s 73 ,74; 1Sp2015 c 4 art 2 s 19 ; 2017 c 88 art 2 s 24 ,25
 
 ## 18H.08 SMALL LOT INSPECTIONS; VIRUS DISEASE-FREE CERTIFICATION; OTHER SERVICES.
 
