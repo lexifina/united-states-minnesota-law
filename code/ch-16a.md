@@ -1090,7 +1090,7 @@ Part one of the budget, the governor's message, shall include the governor's rec
 
 ### Subd. 3a. Part three: detailed capital budget.
 
-The detailed capital budget must include recommendations for capital projects to be funded during the next six fiscal years and, if applicable, must meet the requirements under section 174.93, subdivision 1a . It must be submitted with projects recommended by the governor and in order of importance among that agency's requests as determined by the agency originating the request.
+The detailed capital budget must include recommendations for capital projects to be funded during the next six fiscal years and, if applicable, must meet the requirements under section 473.4485, subdivision 1a . It must be submitted with projects recommended by the governor and in order of importance among that agency's requests as determined by the agency originating the request.
 
 ### Subd. 3b.
 
@@ -1118,7 +1118,7 @@ The detailed operating budget for each executive branch agency must include prop
 
 ### History:
 
-( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1
+( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1 ; 1Sp2017 c 3 art 3 s 143
 
 ## STATE AGENCIES
 
@@ -1750,7 +1750,7 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (a) The commissioner of management and budget shall calculate the budget reserve level by multiplying the current biennium's general fund nondedicated revenues and the most recent budget reserve percentage under subdivision 8.
 
-(b) If, on the basis of a November forecast of general fund revenues and expenditures, the commissioner of management and budget determines that there will be a positive unrestricted general fund balance at the close of the biennium and that the provisions of subdivision 2, clauses (1), (2), (3), (4), (5), and (6) are satisfied, the commissioner shall transfer to the budget reserve account in the general fund the amount necessary to increase the budget reserve to the budget reserve level determined under paragraph (a). The amount of the transfer authorized in this paragraph shall not exceed 33 percent of the positive unrestricted general fund balance determined in the forecast.
+(b) If, on the basis of a November forecast of general fund revenues and expenditures, the commissioner of management and budget determines that there will be a positive unrestricted general fund balance at the close of the biennium and that the provisions of subdivision 2, paragraph (a), clauses (1), (2), (3), and (4), are satisfied, the commissioner shall transfer to the budget reserve account in the general fund the amount necessary to increase the budget reserve to the budget reserve level determined under paragraph (a). The amount of the transfer authorized in this paragraph shall not exceed 33 percent of the positive unrestricted general fund balance determined in the forecast.
 
 ### Subd. 2. Additional revenues; priority.
 
@@ -1760,13 +1760,17 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (2) the budget reserve account established in subdivision 1a until that account reaches $1,596,522,000;
 
-(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve; and
+(3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount.
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount; and
+
+(5) the clean water fund established in section 114D.50 until $22,000,000 has been transferred into the fund.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
 (c) The commissioner of management and budget shall certify the total dollar amount of the reductions under paragraph (a), clauses (3) and (4), to the commissioner of education. The commissioner of education shall increase the aid payment percentage and reduce the property tax shift percentage by these amounts and apply those reductions to the current fiscal year and thereafter.
+
+(d) Paragraph (a), clause (5), expires after the entire amount of the transfer has been made.
 
 ### Subd. 3. Use.
 
@@ -1818,7 +1822,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -3676,7 +3680,7 @@ All requests for state assistance under this section must include the following 
 
 (7) if the project requires a predesign under section 16B.335 , whether the predesign has been completed at the time the capital project request is submitted, and whether the political subdivision has submitted the project predesign to the commissioner of administration for review and approval; and
 
-(8) if applicable, the information required under section 174.93, subdivision 1a .
+(8) if applicable, the information required under section 473.4485, subdivision 1a .
 
 ### Subd. 4. Funding.
 
@@ -3688,7 +3692,7 @@ All requests for state assistance under this section must include the following 
 
 ### History:
 
-1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 2
+1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 2 ; 1Sp2017 c 3 art 3 s 143
 
 16A.87 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
@@ -3720,7 +3724,9 @@ The metropolitan area transit account is established within the transit assistan
 
 ## 16A.90 EMPLOYEE GAINSHARING SYSTEM.
 
-The commissioner shall establish a program to provide onetime bonus compensation to state employees for efforts made to reduce the costs of operating state government or for ways of providing better or more efficient state services. The commissioner may authorize an executive branch appointing authority to make a onetime award to an employee or group of employees whose suggestion or involvement in a project is determined by the commissioner to have resulted in documented cost-savings to the state. Before authorizing awards under this section, the commissioner shall establish guidelines for the program including but not limited to:
+### Subdivision 1. Commissioner must establish program.
+
+(a) The commissioner shall establish a program to provide onetime bonus compensation to state employees for efforts made to reduce the costs of operating state government or for ways of providing better or more efficient state services. The commissioner may authorize an executive branch appointing authority to make a onetime award to an employee or group of employees whose suggestion or involvement in a project is determined by the commissioner to have resulted in documented cost-savings to the state. Before authorizing awards under this section, the commissioner shall establish guidelines for the program including but not limited to:
 
 (1) the maximum award is ten percent of the documented savings in the first fiscal year in which the savings are realized up to $50,000;
 
@@ -3728,9 +3734,31 @@ The commissioner shall establish a program to provide onetime bonus compensation
 
 (3) employees whose primary job responsibility is to identify cost savings or ways of providing better or more efficient state services are generally not eligible for bonus compensation under this section except in extraordinary circumstances as defined by the commissioner.
 
+(b) The program required by this section must be in addition to any existing monetary or nonmonetary performance-based recognition programs for state employees, including achievement awards, continuous improvement awards, and general employee recognitions.
+
+### Subd. 2. Biannual legislative report.
+
+No later than August 1, 2017, and biannually thereafter, the commissioner must report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over Minnesota Management and Budget on the status of the program required by this section. The report must detail:
+
+(1) the specific program guidelines established by the commissioner as required by subdivision 1, if the guidelines have not been described in a previous report;
+
+(2) any proposed modifications to the established guidelines under consideration by the commissioner, including the reason for the proposed modifications;
+
+(3) the methods used by the commissioner to promote the program to state employees, if the methods have not been described in a previous report;
+
+(4) a summary of the results of the program that includes the following, categorized by agency:
+
+(i) the number of state employees whose suggestions or involvement in a project were considered for possible bonus compensation, and a description of each suggestion or project that was considered;
+
+(ii) the total amount of bonus compensation actually awarded, itemized by each suggestion or project that resulted in an award and the amount awarded for that suggestion or project; and
+
+(iii) the total amount of documented cost-savings that accrued to the agency as a result of each suggestion or project for which bonus compensation was granted; and
+
+(5) any recommendations for legislation that, in the judgment of the commissioner, would improve the effectiveness of the bonus compensation program established by this section or which would otherwise increase opportunities for state employees to actively participate in the development and implementation of strategies for reducing the costs of operating state government or for providing better or more efficient state services.
+
 ### History:
 
-1Sp2011 c 10 art 3 s 25 ; 2012 c 205 s 1
+1Sp2011 c 10 art 3 s 25 ; 2012 c 205 s 1 ; 1Sp2017 c 4 art 2 s 19
 
 ## 16A.93 MINNESOTA PAY-FOR-PERFORMANCE ACT.
 
@@ -3996,11 +4024,11 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 (b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
 
-(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (c);
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivisions 2a and 2b;
 
-(2) proceeds of the sale of obligations described in subdivision 2, paragraph (c);
+(2) proceeds of the sale of obligations described in subdivisions 2a and 2b;
 
-(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (e); and
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
 
 (4) investment earnings on amounts in clauses (1) to (3).
 
@@ -4008,19 +4036,25 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 ### Subd. 2. Authorization to issue appropriation bonds.
 
-(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including, in particular, the financing of the land acquisition, design, engineering, and construction of facilities and infrastructure necessary to complete the next phase of the Lewis and Clark Regional Water System project, including completion of the pipeline to Magnolia, extension of the project to the Lincoln-Pipestone Rural Water System connection near Adrian, and engineering, design, and easement acquisition for the final phase of the project to Worthington. No bonds shall be sold until the commissioner determines that a nonstate match of at least $9,000,000 is committed to this project phase. Grant agreements entered into under this section must provide for reimbursement to the state from any federal money provided for the project, consistent with the Lewis and Clark Regional Water System, Inc., agreement.
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law. Grant agreements entered into under this section must provide for reimbursement to the state from any federal money provided for the project, consistent with the Lewis and Clark Regional Water System, Inc., agreement.
 
 (b) The appropriation bonds may be issued and sold only after the commissioner determines that the construction and administration for work done on the project will comply with (1) all federal requirements and regulations associated with the Lewis and Clark Rural Water System Act of 2000, and (2) the cooperative agreement between the United States Department of the Interior and the Lewis and Clark Regional Water System, Inc. Proceeds of the appropriation bonds must be credited to a special appropriation Lewis and Clark bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
 
-(c) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money, not to exceed $19,000,000 net of costs of issuance, for the purposes as provided under paragraph (a), and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under paragraph (e).
+(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 25 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
 
-(d) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 25 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
 
-(e) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
 
-(f) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+(f) The appropriation bonds are not subject to chapter 16C.
 
-(g) The appropriation bonds are not subject to chapter 16C.
+### Subd. 2a. Project authorization.
+
+Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money to the Public Facilities Authority under subdivision 7, paragraph (a), not to exceed $19,000,000 net of costs of issuance, for the purposes as provided under this subdivision, and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under subdivision 2, paragraph (d). The bonds authorized by this subdivision are for the purposes of financing the land acquisition, design, engineering, and construction of facilities and infrastructure necessary to complete Phase 2 of the Lewis and Clark Regional Water System project, including completion of the pipeline to Magnolia; extension of the project to the Lincoln-Pipestone Rural Water System connection near Adrian; engineering, design, and easement acquisition for the final phase of the project to Worthington; and to begin and proceed with Phase 3, described in subdivision 2b. No bonds shall be sold under this subdivision until the commissioner determines that a nonstate match of at least $9,000,000 is committed to this project phase. Upon certification by the Lewis and Clark Joint Powers Board that the bond sale authorization provided by this subdivision has fully met the needs of Phase 2 of the project, and to the extent there is additional authorization remaining, this authorization is also available for the purposes of and on the same conditions as subdivision 2b.
+
+### Subd. 2b. Additional project authorization.
+
+Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money to the Public Facilities Authority under subdivision 7, paragraph (b), not to exceed $3,500,000 net of costs of issuance, for the purposes as provided under this subdivision, and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under subdivision 2, paragraph (d). The bonds authorized by this subdivision are for the purposes of financing the land acquisition, design, engineering, and construction of facilities and infrastructure necessary to complete Phase 3 of the Lewis and Clark Regional Water System project, including extension of the project from the Lincoln-Pipestone Rural Water System connection near Adrian to Worthington, construction of a reservoir in Nobles County and a meter building in Worthington, and acquisition and installation of a supervisory control and data acquisition (SCADA) system. No bonds shall be sold under this subdivision until the commissioner determines that a nonstate match of at least $9,000,000 is committed to the final phase of the project.
 
 ### Subd. 3. Form; procedure.
 
@@ -4054,11 +4088,23 @@ The appropriation bonds are not public debt of the state, and the full faith, cr
 
 ### Subd. 7. Appropriation of proceeds.
 
-The proceeds of appropriation bonds and interest credited to the special appropriation Lewis and Clark bond proceeds fund are appropriated to the commissioner for payment of capital expenses for the purposes provided by subdivision 2, paragraph (a), debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds and payments under any agreements entered into under subdivision 2, paragraph (e), each as permitted by state and federal law, and such proceeds may be granted, loaned, or otherwise provided for the public purposes provided by subdivision 2, paragraph (a).
+(a) The proceeds of appropriation bonds issued under subdivision 2a and interest credited to the special appropriation Lewis and Clark bond proceeds fund are appropriated as follows:
+
+(1) to the Public Facilities Authority for a grant to the Lewis and Clark Joint Powers Board for payment of capital expenses as specified in subdivision 2a; and
+
+(2) to the commissioner for debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds and payments under any agreements entered into under subdivision 2, paragraph (d), each as permitted by state and federal law.
+
+(b) The proceeds of appropriation bonds issued under subdivision 2b and interest credited to the special appropriation Lewis and Clark bond proceeds fund are appropriated as follows:
+
+(1) to the Public Facilities Authority for a grant to the Lewis and Clark Joint Powers Board for payment of capital expenses as specified in subdivision 2b; and
+
+(2) to the commissioner for debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds, and payments under any agreements entered into under subdivision 2, paragraph (d), each as permitted by state and federal law.
 
 ### Subd. 8. Appropriation for debt service and other purposes.
 
-An amount, up to $1,351,000 needed to pay principal and interest on appropriation bonds issued under this section is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special Lewis and Clark appropriation bond proceeds fund. The appropriation is available beginning in fiscal year 2017 and through fiscal year 2038.
+(a) An amount, up to $1,351,000 needed to pay principal and interest on appropriation bonds issued under subdivision 2a is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special Lewis and Clark appropriation bond proceeds fund. The appropriation is available beginning in fiscal year 2017 and through fiscal year 2038.
+
+(b) An amount up to $265,000 needed to pay principal and interest on appropriation bonds issued under subdivision 2b is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special Lewis and Clark appropriation bond proceeds fund. The appropriation is available beginning in fiscal year 2018 and through fiscal year 2039.
 
 ### Subd. 9. Waiver of immunity.
 
@@ -4066,7 +4112,7 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 ### History:
 
-1Sp2015 c 5 art 3 s 1
+1Sp2015 c 5 art 3 s 1 ; 1Sp2017 c 8 art 2 s 2
 
 ## TOBACCO SETTLEMENT REVENUES
 
