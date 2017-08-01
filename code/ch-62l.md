@@ -126,7 +126,7 @@ The definitions in this section apply to sections 62L.01 to 62L.22 .
 
 ### Subd. 11. Dependent.
 
-"Dependent" means an eligible employee's spouse, dependent child to the limiting age as defined in section 62Q.01, subdivision 9 , dependent child of any age who is disabled and who meets the eligibility criteria in section 62A.14, subdivision 2 , or any other person whom state or federal law requires to be treated as a dependent for purposes of health plans. For the purpose of this definition, a dependent child to the limiting age as defined in section 62Q.01, subdivision 9 , includes a child for whom the employee or the employee's spouse has been appointed legal guardian and an adoptive child as provided in section 62A.27 . A child also means a grandchild as provided in section 62A.042 with continued eligibility of grandchildren as provided in section 62A.302, subdivision 4 .
+"Dependent" means an eligible employee's spouse, dependent child to the limiting age as defined in section 62Q.01, subdivision 2a , dependent child of any age who is disabled and who meets the eligibility criteria in section 62A.14, subdivision 2 , or any other person whom state or federal law requires to be treated as a dependent for purposes of health plans. For the purpose of this definition, a dependent child to the limiting age as defined in section 62Q.01, subdivision 2a , includes a child for whom the employee or the employee's spouse has been appointed legal guardian and an adoptive child as provided in section 62A.27 . A child also means a grandchild as provided in section 62A.042 with continued eligibility of grandchildren as provided in section 62A.302, subdivision 4 .
 
 ### Subd. 11a. Discounted eligible charges.
 
@@ -260,7 +260,7 @@ For the purpose of this chapter, a health benefit plan issued to eligible employ
 
 ### History:
 
-1992 c 549 art 2 s 2 ; 1993 c 47 s 1 ; 1993 c 247 art 2 s 1 -5; 1993 c 345 art 7 s 1 -3; 1994 c 465 art 3 s 61 ; 1994 c 625 art 10 s 16 -28,50; 1995 c 234 art 7 s 12 -15; 1995 c 258 s 44 ; 1997 c 71 art 2 s 7 ; 1997 c 175 art 2 s 1 -9; 1997 c 225 art 2 s 62 ; 1999 c 177 s 52 ; 1999 c 181 s 1 ; 2001 c 7 s 15 ; 2005 c 56 s 1 ; 2006 c 255 s 27 ; 2007 c 147 art 12 s 6 ; 2009 c 178 art 1 s 31 ; 2013 c 84 art 1 s 44 -47; 2013 c 108 art 1 s 67
+1992 c 549 art 2 s 2 ; 1993 c 47 s 1 ; 1993 c 247 art 2 s 1 -5; 1993 c 345 art 7 s 1 -3; 1994 c 465 art 3 s 61 ; 1994 c 625 art 10 s 16 -28,50; 1995 c 234 art 7 s 12 -15; 1995 c 258 s 44 ; 1997 c 71 art 2 s 7 ; 1997 c 175 art 2 s 1 -9; 1997 c 225 art 2 s 62 ; 1999 c 177 s 52 ; 1999 c 181 s 1 ; 2001 c 7 s 15 ; 2005 c 56 s 1 ; 2006 c 255 s 27 ; 2007 c 147 art 12 s 6 ; 2009 c 178 art 1 s 31 ; 2013 c 84 art 1 s 44 -47; 2013 c 108 art 1 s 67 ; 2017 c 99 s 1
 
 ## 62L.03 AVAILABILITY OF COVERAGE.
 
@@ -692,6 +692,8 @@ A health carrier operating in the small employer market shall not knowingly offe
 
 (l) A health carrier may offer, sell, issue, or renew an individual health plan to one or more employees of a small employer if the individual health plan is marketed directly to all employees of the small employer and the small employer does not contribute directly or indirectly to the premiums or facilitate the administration of the individual health plan. The requirement to market an individual health plan to all employees does not require the health carrier to offer or issue an individual health plan to any employee. For purposes of this paragraph, an employer is not contributing to the premiums or facilitating the administration of the individual health plan if the employer does not contribute to the premium and merely collects the premiums from an employee's wages or salary through payroll deductions and submits payment for the premiums of one or more employees in a lump sum to the health carrier. Except for coverage under section 62A.65 , subdivision 5, paragraph (b), at the request of an employee, the health carrier may bill the employer for the premiums payable by the employee, provided that the employer is not liable for payment except from payroll deductions for that purpose. If an employer is submitting payments under this paragraph, the health carrier shall provide a cancellation notice directly to the primary insured at least ten days prior to termination of coverage for nonpayment of premium. Individual coverage under this paragraph may be offered only if the small employer has not provided coverage under section 62L.03 to the employees within the past 12 months.
 
+(m) A health carrier may offer, sell, issue, or renew an individual health plan to one or more employees of a small employer if the small employer, eligible employee, and individual health plan are in compliance with the 21st Century Cures Act, Public Law 114-255, section 18001.
+
 ### Subd. 3. Agent's licensure.
 
 An agent licensed under chapter 60K or section 62C.17 who knowingly and willfully breaks apart a small group for the purpose of selling individual health plans to eligible employees and dependents of a small employer that meets the participation and contribution requirements of section 62L.03, subdivision 3 , is guilty of an unfair trade practice and subject to disciplinary action, including the revocation or suspension of license, under section 60K.43 or 62C.17 . The action must be by order and subject to the notice, hearing, and appeal procedures specified in section 60K.43 . The action of the commissioner is subject to judicial review as provided under chapter 14. This section does not apply to any action performed by an agent that would be permitted for a health carrier under subdivision 2.
@@ -714,7 +716,7 @@ A health carrier shall not condition the offer, sale, issuance, or renewal of a 
 
 ### History:
 
-1992 c 549 art 2 s 12 ; 1993 c 13 art 2 s 1 ; 1994 c 625 art 10 s 47 ; 1995 c 234 art 7 s 21 ; 2001 c 117 art 2 s 11 ; 2004 c 268 s 5 ,6; 2005 c 17 art 1 s 14 ; art 3 s 1; 2006 c 255 s 30 ; 2013 c 84 art 1 s 57
+1992 c 549 art 2 s 12 ; 1993 c 13 art 2 s 1 ; 1994 c 625 art 10 s 47 ; 1995 c 234 art 7 s 21 ; 2001 c 117 art 2 s 11 ; 2004 c 268 s 5 ,6; 2005 c 17 art 1 s 14 ; art 3 s 1; 2006 c 255 s 30 ; 2013 c 84 art 1 s 57 ; 2017 c 2 art 2 s 12
 
 ## 62L.13 REINSURANCE ASSOCIATION.
 
