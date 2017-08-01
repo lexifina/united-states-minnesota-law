@@ -576,7 +576,7 @@ For the purposes of this program, the commissioner may issue grants, loans, or o
 
 ### Subd. 3. Oversight.
 
-The commissioner, in consultation with the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over agriculture finance, must allocate available funds among eligible uses, develop competitive eligibility criteria, and award funds on a needs basis. By February 1 each year, the commissioner shall report to the legislature on the allocation among eligible uses and any financial assistance provided under this section.
+The commissioner must allocate appropriated funds as provided by law, develop competitive eligibility criteria, and award funds on a needs basis. By February 1 each year, the commissioner shall report to the legislature the outcomes achieved under this section.
 
 ### Subd. 3a. Grant awards.
 
@@ -588,7 +588,7 @@ This section expires on June 30, 2025.
 
 ### History:
 
-2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50; 2015 c 44 s 21 ; 2016 c 158 art 1 s 13 ; 2016 c 189 art 2 s 10
+2009 c 94 art 1 s 83 ; 2012 c 244 art 1 s 43 ,44; 2013 c 114 art 2 s 49 ,50; 2015 c 44 s 21 ; 2016 c 158 art 1 s 13 ; 2016 c 189 art 2 s 10 ; 2017 c 88 art 2 s 58
 
 ## 41A.14 AGRICULTURE RESEARCH, EDUCATION, EXTENSION, AND TECHNOLOGY TRANSFER GRANT PROGRAM.
 
@@ -902,7 +902,7 @@ By January 15 each year, the commissioner shall report on the incentive programs
 
 ### Subd. 2. Eligibility.
 
-(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from forest resources. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating before July 1, 2017. Eligible facilities include existing companies and facilities that are adding siding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible siding production facilities must produce at least 200,000,000 siding square feet on a 3/8 inch nominal basis of siding each year.
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from forest resources. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating before July 1, 2019. Eligible facilities include existing companies and facilities that are adding siding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible siding production facilities must produce at least 200,000,000 siding square feet on a 3/8 inch nominal basis of siding each year.
 
 (b) No payments shall be made for siding production that occurs after June 30, 2035, for those eligible producers under paragraph (a).
 
@@ -928,10 +928,10 @@ Forest resources that come from land parcels greater than 160 acres must be cert
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
 
-### Subd. 6. Appropriation.
+### Subd. 6.
 
-A sum sufficient to make the payments required by this section, not to exceed $3,000,000 in a fiscal year, is annually appropriated from the general fund to the commissioner.
+[Repealed, 2017 c 88 art 2 s 93 ]
 
 ### History:
 
-2016 c 189 art 2 s 22
+2016 c 189 art 2 s 22 ; 2017 c 88 art 2 s 59
