@@ -520,7 +520,7 @@ A utilization review organization's decisions must be supported by written clini
 
 ### Subd. 6. Physician consultants.
 
-A utilization review organization must use physician consultants in the appeal process described in section 62M.06, subdivision 3 . The physician consultants must be board certified by the American Board of Medical Specialists or the American Board of Osteopathy.
+A utilization review organization must use physician consultants in the appeal process described in section 62M.06, subdivision 3 . The physician consultants must be board certified by the American Board of Medical Specialists or the American Osteopathic Association.
 
 ### Subd. 7. Training for program staff.
 
@@ -536,7 +536,7 @@ A utilization review organization must have written documentation of an active q
 
 ### History:
 
-1992 c 574 s 9 ; 1993 c 99 s 1 ; 1995 c 234 art 8 s 13 ; 1996 c 305 art 1 s 24 ; 1997 c 140 s 1 ,2; 1999 c 239 s 26 ; 2001 c 137 s 2 -5; 2006 c 255 s 33 ; 2009 c 159 s 2 ; 2010 c 199 s 1
+1992 c 574 s 9 ; 1993 c 99 s 1 ; 1995 c 234 art 8 s 13 ; 1996 c 305 art 1 s 24 ; 1997 c 140 s 1 ,2; 1999 c 239 s 26 ; 2001 c 137 s 2 -5; 2006 c 255 s 33 ; 2009 c 159 s 2 ; 2010 c 199 s 1 ; 2017 c 40 art 1 s 121
 
 ## 62M.10 ACCESSIBILITY AND ON-SITE REVIEW PROCEDURES.
 
