@@ -118,6 +118,10 @@ PROFESSIONAL AND TECHNICAL SERVICES CONTRACTS
 
 3.225 | PROFESSIONAL AND TECHNICAL SERVICE CONTRACTS.
 
+3.226 | CONTRACTS WITH VENDORS WHO DISCRIMINATE AGAINST ISRAEL PROHIBITED.
+
+3.227 | CERTIFICATION OF COMPLIANCE WITH THIS CHAPTER.
+
 3.23 | [Renumbered 16A.011, subd 14a ]
 
 3.24 | [Repealed, 2004 c 284 art 2 s 20 ]
@@ -436,7 +440,11 @@ LEGISLATIVE ENERGY COMMISSION
 
 3.8851 | LEGISLATIVE ENERGY COMMISSION.
 
-3.8852 | PLANNING STRATEGY FOR SUSTAINABLE ENERGY FUTURE.
+3.8852 | [Repealed, 2017 c 94 art 10 s 30 ]
+
+LEGISLATIVE BUDGET OFFICE
+
+3.8853 | LEGISLATIVE BUDGET OFFICE.
 
 LEGISLATIVE WATER COMMISSION
 
@@ -740,23 +748,23 @@ If a private employer fails or refuses to comply with sections 3.082 and 3.083 ,
 
 ### Subdivision 1. Leave of absence without pay.
 
-Subject to this section, any appointed officer or employee of a political subdivision, municipal corporation, or school district of the state or an institution of learning maintained by the state who serves as a legislator or is elected to a full-time city or county office in Minnesota is entitled to a leave of absence from the public office or to employment without pay when on the business of the office, with right of reinstatement as provided in this section.
+Subject to this section, any appointed officer or employee of a political subdivision, municipal corporation, or school district of the state or an institution of learning maintained by the state who serves as a legislator or is elected to a full-time city or county office or to an Indian tribal council in Minnesota is entitled to a leave of absence from the public office or to employment without pay when on the business of the office, with right of reinstatement as provided in this section.
 
 ### Subd. 2. Reinstatement.
 
-Except as provided in this section, upon the completion of the last legislative day in each calendar year, or, in the case of an elected city or county official, on the completion of the final day of the term to which the official was elected, the officer or employee shall be reinstated in the public position held at the time of entry into the legislature or taking city or county office, or be placed in a public position of like seniority, status, and pay if it is available at the same salary which would have been received if the leave had not been taken, upon the following conditions:
+Except as provided in this section, upon the completion of the last legislative day in each calendar year, or, in the case of an elected city, county, or tribal council official, on the completion of the final day of the term to which the official was elected, the officer or employee shall be reinstated in the public position held at the time of entry into the legislature or taking city, county, or tribal council office, or be placed in a public position of like seniority, status, and pay if it is available at the same salary which would have been received if the leave had not been taken, upon the following conditions:
 
 (1) that the position has not been abolished or that its term, if limited, has not expired;
 
-(2) that the legislator makes a written application for reinstatement to the appointing authority within 30 days after the last legislative day in a calendar year or, in the case of an elected city or county official, within 30 days after the expiration of the elected term; and
+(2) that the legislator makes a written application for reinstatement to the appointing authority within 30 days after the last legislative day in a calendar year or, in the case of an elected city, county, or tribal council official, within 30 days after the expiration of the elected term; and
 
 (3) that the request for reinstatement is made not later than ten years after the granting of the leave.
 
-Upon reinstatement, the officer or employee shall have the same rights with respect to accrued and future seniority status, efficiency rating, vacation, insurance benefits, sick leave, and other benefits as if actually employed during the time of the leave. No public employer is required to compensate a reinstated employee or officer for time spent by that employee or officer away from work for the employer and on the business of the state legislature during the period between the first and last legislative day in each calendar year or on the business of an elected city or county office. No officer or employee reinstated shall be removed or discharged within one year after reinstatement except for cause and after notice and hearing, but this does not extend a term of service limited by law.
+Upon reinstatement, the officer or employee shall have the same rights with respect to accrued and future seniority status, efficiency rating, vacation, insurance benefits, sick leave, and other benefits as if actually employed during the time of the leave. No public employer is required to compensate a reinstated employee or officer for time spent by that employee or officer away from work for the employer and on the business of the state legislature during the period between the first and last legislative day in each calendar year or on the business of an elected city, county, or tribal council office. No officer or employee reinstated shall be removed or discharged within one year after reinstatement except for cause and after notice and hearing, but this does not extend a term of service limited by law.
 
 ### Subd. 3. Pension and retirement rights.
 
-A public officer or employee who receives leave of absence under this section or is elected as a state constitutional officer and has rights in a state, municipal, or other public pension, retirement, or relief system shall retain all the rights accrued up to the time of taking leave. Time spent by the employee as a member of the legislature or as an elected city or county official or state constitutional officer shall be calculated in the same manner as if the employee had spent that time in the service of the public employer for the purpose of determining vesting of the employee's rights in the employer's pension, retirement, or relief system. Under no circumstances shall two governmental units pay the employee's share of pension contributions when the employee is on leave of absence to serve in the legislature or as an elected city or county official.
+A public officer or employee who receives leave of absence under this section or is elected as a state constitutional officer and has rights in a state, municipal, or other public pension, retirement, or relief system shall retain all the rights accrued up to the time of taking leave. Time spent by the employee as a member of the legislature or as an elected city, county, or tribal council official or state constitutional officer shall be calculated in the same manner as if the employee had spent that time in the service of the public employer for the purpose of determining vesting of the employee's rights in the employer's pension, retirement, or relief system. Under no circumstances shall two governmental units pay the employee's share of pension contributions when the employee is on leave of absence to serve in the legislature or as an elected city, county, or tribal council official.
 
 ### Subd. 4. Vacancies to be filled temporarily.
 
@@ -772,7 +780,7 @@ Notwithstanding any other law or ordinance or state, municipal, or other public 
 
 ### History:
 
-1974 c 306 s 4 ; 1977 c 140 s 1 -4; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 308 s 1
+1974 c 306 s 4 ; 1977 c 140 s 1 -4; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 308 s 1 ; 2017 c 92 art 1 s 1 -3
 
 ## 3.09 COMPENSATION OF EMPLOYEES.
 
@@ -1174,6 +1182,36 @@ The renewal of a professional or technical service contract must comply with all
 
 1995 c 254 art 1 s 35 ; 1997 c 202 art 2 s 4 ; 1998 c 386 art 2 s 1 ,2; 2016 c 130 s 1 -3
 
+## 3.226 CONTRACTS WITH VENDORS WHO DISCRIMINATE AGAINST ISRAEL PROHIBITED.
+
+### Subdivision 1. Discrimination by vendor.
+
+(a) The legislature may not enter into a contract with a vendor that engages in discrimination against Israel, or against persons or entities doing business in Israel, when making decisions related to the operation of the vendor's business.
+
+(b) For purposes of this section, "discrimination" includes but is not limited to engaging in refusals to deal, terminating business activities, or other actions that are intended to limit commercial relations with Israel, or persons or entities doing business in Israel, when such actions are taken in a manner that in any way discriminates on the basis of nationality or national origin and is not based on a valid business reason.
+
+### Subd. 2. Exemption; legislature may waive.
+
+(a) This section does not apply to contracts with a value of less than $50,000.
+
+(b) The legislature may waive application of this section on a contract if the legislature determines that compliance is not practicable or in the best interests of the state.
+
+### Subd. 3. Relation to existing law.
+
+This section does not prohibit a vendor from engaging in free speech or expression protected under the First Amendment of the United States Constitution or the Constitution of the state of Minnesota.
+
+### History:
+
+2017 c 21 s 1 ; 1Sp2017 c 4 art 2 s 50
+
+## 3.227 CERTIFICATION OF COMPLIANCE WITH THIS CHAPTER.
+
+The legislature shall require that the terms of any contract include a certification of the vendor's compliance with all requirements of this chapter in entering and executing the contract.
+
+### History:
+
+2017 c 21 s 2
+
 3.23 [Renumbered 16A.011, subd 14a ]
 
 3.24 [Repealed, 2004 c 284 art 2 s 20 ]
@@ -1520,7 +1558,9 @@ MS 2012 [Renumbered 3.305, subd 10 ]
 
 (a) "Legislative commission" means a joint commission, committee, or other entity in the legislative branch composed exclusively of members of the senate and the house of representatives.
 
-(b) "Joint offices" means the Revisor of Statutes, Legislative Reference Library, the Office of Legislative Auditor, and any other joint legislative service office.
+(b) "Joint offices" means the Revisor of Statutes, Legislative Reference Library, the Office of Legislative Auditor, the Legislative Budget Office, and any other joint legislative service office.
+
+[See Note.]
 
 ### Subd. 1a. Approval of budgets; compensation.
 
@@ -1564,7 +1604,9 @@ The Legislative Coordinating Commission may call upon any agency or political su
 
 ### History:
 
-1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1
+1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1 ; 1Sp2017 c 4 art 2 s 1
+
+NOTE: The amendment to subdivision 1 by Laws 2017, First Special Session chapter 4, article 2, section 1, is effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, section 1, the effective date.
 
 ## 3.3056 COMMITTEES; TASK FORCES.
 
@@ -1688,7 +1730,7 @@ A legislative commission may appoint legislators to a committee, subcommittee, o
 
 As used in this section and section 3.736 the terms defined in this section have the meanings given them.
 
-(1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Higher Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Iron Range Resources and Rehabilitation Board, the Minnesota Historical Society, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
+(1) "State" includes each of the departments, boards, agencies, commissions, courts, and officers in the executive, legislative, and judicial branches of the state of Minnesota and includes but is not limited to the Housing Finance Agency, the Minnesota Office of Higher Education, the Higher Education Facilities Authority, the Health Technology Advisory Committee, the Armory Building Commission, the Zoological Board, the Department of Iron Range Resources and Rehabilitation, the Minnesota Historical Society, the State Agricultural Society, the University of Minnesota, the Minnesota State Colleges and Universities, state hospitals, and state penal institutions. It does not include a city, town, county, school district, or other local governmental body corporate and politic.
 
 (2) "Employee of the state" means all present or former officers, members, directors, or employees of the state, members of the Minnesota National Guard, members of a bomb disposal unit approved by the commissioner of public safety and employed by a municipality defined in section 466.01 when engaged in the disposal or neutralization of bombs or other similar hazardous explosives, as defined in section 299C.063 , outside the jurisdiction of the municipality but within the state, or persons acting on behalf of the state in an official capacity, temporarily or permanently, with or without compensation. It does not include either an independent contractor except, for purposes of this section and section 3.736 only, a guardian ad litem acting under court appointment, or members of the Minnesota National Guard while engaged in training or duty under United States Code, title 10, or title 32, section 316, 502, 503, 504, or 505, as amended through December 31, 1983. Notwithstanding sections 43A.02 and 611.263 , for purposes of this section and section 3.736 only, "employee of the state" includes a district public defender or assistant district public defender in the Second or Fourth Judicial District, a member of the Health Technology Advisory Committee, and any officer, agent, or employee of the state of Wisconsin performing work for the state of Minnesota pursuant to a joint state initiative.
 
@@ -1718,7 +1760,7 @@ The head of each department or agency, or a designee, acting on behalf of the st
 
 ### History:
 
-1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2 ; 2014 c 174 s 1
+1971 c 962 s 13 ; 1973 c 123 art 5 s 7 ; 1973 c 349 s 2 ; 1974 c 557 s 8 -10; 1975 c 271 s 6 ; 1975 c 321 s 2 ; 1976 c 331 s 30 -32; 1978 c 669 s 1 ; 1983 c 193 s 1 ; 1983 c 258 s 9 ; 1983 c 301 s 58 ; 1984 c 619 s 10 ; 1985 c 166 s 1 ; 1Sp1985 c 13 s 374 ; 1986 c 444 ; 1987 c 7 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 1 ; 1988 c 602 s 1 ; 1988 c 717 s 1 ; 1989 c 335 art 3 s 1 ; 1993 c 146 art 2 s 8 ; 1993 c 345 art 5 s 1 ; 1995 c 212 art 3 s 59 ; 1995 c 226 art 4 s 1 ; 1996 c 395 s 18 ; 1997 c 17 s 3 ; 1998 c 386 art 2 s 3 ; 2005 c 107 art 2 s 60 ; 2007 c 54 art 5 s 2 ; 2009 c 101 art 2 s 2 ; 2014 c 174 s 1 ; 2017 c 94 art 7 s 1
 
 3.735 [Repealed, 1976 c 331 s 42 ]
 
@@ -1752,7 +1794,7 @@ Without intent to preclude the courts from finding additional cases where the st
 
 (h) a loss involving or arising out of the use or operation of a recreational motor vehicle, as defined in section 84.90, subdivision 1 , within the right-of-way of a trunk highway, as defined in section 160.02 , except that the state is liable for conduct that would entitle a trespasser to damages against a private person;
 
-(i) a loss incurred by a user arising from the construction, operation, or maintenance of the outdoor recreation system, as defined in section 86A.04 , or for a loss arising from the construction, operation, maintenance, or administration of grants-in-aid trails as defined in section 85.018 , or for a loss arising from the construction, operation, or maintenance of a water access site created by the Iron Range Resources and Rehabilitation Board, except that the state is liable for conduct that would entitle a trespasser to damages against a private person. For the purposes of this clause, a water access site, as defined in section 86A.04 or created by the Iron Range Resources and Rehabilitation Board, that provides access to an idled, water filled mine pit, also includes the entire water filled area of the pit and, further, includes losses caused by the caving or slumping of the mine pit walls;
+(i) a loss incurred by a user arising from the construction, operation, or maintenance of the outdoor recreation system, as defined in section 86A.04 , or for a loss arising from the construction, operation, maintenance, or administration of grants-in-aid trails as defined in section 85.018 , or for a loss arising from the construction, operation, or maintenance of a water access site created by the Department of Iron Range Resources and Rehabilitation, except that the state is liable for conduct that would entitle a trespasser to damages against a private person. For the purposes of this clause, a water access site, as defined in section 86A.04 or created by the commissioner of Iron Range resources and rehabilitation, that provides access to an idled, water filled mine pit, also includes the entire water filled area of the pit and, further, includes losses caused by the caving or slumping of the mine pit walls;
 
 (j) a loss of benefits or compensation due under a program of public assistance or public welfare, except if state compensation for loss is expressly required by federal law in order for the state to receive federal grants-in-aid;
 
@@ -1854,7 +1896,7 @@ The statute of limitations for all tort claims brought against the state is as p
 
 ### History:
 
-1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 131 s 1 ; 2013 c 134 s 5 ; 2016 c 148 art 3 s 1
+1976 c 331 s 33 ; 1978 c 669 s 2 ,3; 1978 c 793 s 32 ; 1982 c 423 s 1 ; 1983 c 331 s 1 ; 1985 c 84 s 1 ,2; 1985 c 166 s 2 ,3; 1985 c 248 s 70 ; 1Sp1985 c 13 s 64 ; 1Sp1985 c 16 art 1 s 1 ; 1986 c 444 ; 1986 c 455 s 1 ,2; 1987 c 184 s 1 ; 1987 c 373 s 1 ; 1988 c 469 art 1 s 1 ; 1988 c 530 s 2 ; 1989 c 331 s 1 ; 1990 c 594 art 1 s 39 ; 1991 c 313 s 1 ; 1992 c 513 art 4 s 26 ; 1997 c 210 s 1 ; 1997 c 249 s 1 ; 2000 c 373 s 1 ; 2000 c 478 art 2 s 7 ; 2006 c 212 art 1 s 1 ; 2006 c 232 s 1 ; 2007 c 54 art 5 s 3 ; 2008 c 288 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 131 s 1 ; 2013 c 134 s 5 ; 2016 c 148 art 3 s 1 ; 2017 c 94 art 7 s 2
 
 ## 3.7365 LEGAL COUNSEL; REIMBURSEMENT.
 
@@ -1912,11 +1954,13 @@ Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, 
 
 ### Subd. 2. Claim form.
 
-The crop or pasture owner must prepare a claim on forms provided by the commissioner and available at the county extension agent's office. The claim form must be filed with the commissioner.
+The owner must prepare a claim on forms provided by the commissioner and available on the Department of Agriculture's Web site or by request from the commissioner. The claim form must be filed with the commissioner.
 
 ### Subd. 3. Compensation.
 
-The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the county extension agent for the owner's county. Verification of fence damage or destruction by elk may be provided by submitting photographs or other evidence and documentation together with a statement from an independent witness using forms prescribed by the commissioner. The commissioner, upon recommendation of the agent, shall determine whether the crop damage or destruction or damage to or destruction of a fence surrounding a crop or pasture is caused by elk and, if so, the amount of the crop or fence that is damaged or destroyed. In any fiscal year, an owner may not be compensated for a damaged or destroyed crop or fence surrounding a crop or pasture that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed. In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
+(a) The crop owner is entitled to the target price or the market price, whichever is greater, of the damaged or destroyed crop plus adjustments for yield loss determined according to agricultural stabilization and conservation service programs for individual farms, adjusted annually, as determined by the commissioner, upon recommendation of the commissioner's approved agent for the owner's county. Verification of fence damage or destruction by elk may be provided by submitting photographs or other evidence and documentation together with a statement from an independent witness using forms prescribed by the commissioner. The commissioner, upon recommendation of the commissioner's approved agent, shall determine whether the crop damage or destruction or damage to or destruction of a fence surrounding a crop or pasture is caused by elk and, if so, the amount of the crop or fence that is damaged or destroyed. In any fiscal year, an owner may not be compensated for a damaged or destroyed crop or fence surrounding a crop or pasture that is less than $100 in value and may be compensated up to $20,000, as determined under this section, if normal harvest procedures for the area are followed.
+
+(b) In any fiscal year, the commissioner may provide compensation for claims filed under this section up to the amount expressly appropriated for this purpose.
 
 ### Subd. 4. Insurance deduction.
 
@@ -1924,13 +1968,13 @@ Payments authorized by this section must be reduced by amounts received by the o
 
 ### Subd. 5. Decision on claims; opening land to hunting.
 
-If the commissioner finds that the crop or pasture owner has shown that the damage or destruction of the owner's crop or damage to or destruction of a fence surrounding a crop or pasture was caused more probably than not by elk, the commissioner shall pay compensation as provided in this section and the rules of the commissioner. A crop owner who receives compensation under this section may, by written permission, permit hunting on the land at the landowner's discretion.
+If the commissioner finds that the owner has shown that the damage or destruction of the owner's crop or damage to or destruction of a fence surrounding a crop or pasture was caused more probably than not by elk, the commissioner shall pay compensation as provided in this section and the rules of the commissioner. An owner who receives compensation under this section may, by written permission, permit hunting on the land at the landowner's discretion.
 
 ### Subd. 6. Denial of claim; appeal.
 
-(a) If the commissioner denies compensation claimed by a crop or pasture owner under this section, the commissioner shall issue a written decision based upon the available evidence including a statement of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision must be mailed to the crop or pasture owner.
+(a) If the commissioner denies compensation claimed by an owner under this section, the commissioner shall issue a written decision based upon the available evidence including a statement of the facts upon which the decision is based and the conclusions on the material issues of the claim. A copy of the decision must be mailed to the owner.
 
-(b) A decision denying compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but a crop or pasture owner may have the claim reviewed in a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days after the filing.
+(b) A decision denying compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but an owner may have the claim reviewed in a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator shall mail a copy to the commissioner and set a time for hearing within 90 days after the filing.
 
 ### Subd. 7. Rules.
 
@@ -1942,7 +1986,7 @@ The commissioner shall adopt rules and may amend rules to carry out this section
 
 (3) notice requirements by the owner of the damaged or destroyed crop;
 
-(4) compensation rates for fence damage or destruction that shall include a minimum claim of $75.00 per incident and a maximum of $1,800 per claimant per fiscal year; and
+(4) compensation rates for fence damage or destruction that must not exceed $1,800 per claimant per fiscal year; and
 
 (5) any other matters determined necessary by the commissioner to carry out this section.
 
@@ -1952,7 +1996,7 @@ The commissioner must submit a report to the chairs of the house of representati
 
 ### History:
 
-1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1 ; 2016 c 184 s 1
+1987 c 373 s 2 ; 1988 c 469 art 1 s 1 ; 1995 c 33 s 1 ; 2007 c 45 art 1 s 7 ; 2009 c 94 art 1 s 7 ; 1Sp2011 c 2 art 5 s 1 ; 2016 c 184 s 1 ; 2017 c 88 art 2 s 1
 
 ## 3.738 INJURY OR DEATH OF PATIENT OR INMATE.
 
@@ -1990,13 +2034,13 @@ The procedure established by this section is exclusive of all other legal, equit
 
 Claims and demands arising out of the circumstances described in this subdivision shall be presented to, heard, and determined as provided in subdivision 2:
 
-(1) an injury to or death of an inmate of a state, regional, or local correctional facility or county jail who has been conditionally released and ordered to perform compensated or uncompensated work for a state agency, a political subdivision or public corporation of this state, a nonprofit educational, medical, or social service agency, or a private business or individual, as a condition of the release, while performing the work;
+(1) an injury to or death of an inmate of a state, regional, or local correctional facility or county jail while performing compensated or uncompensated work in the community for a state agency, a political subdivision or public corporation of this state, a nonprofit educational, medical, or social service agency, or a private business or individual, while performing the work;
 
-(2) an injury to or death of a person sentenced by a court, granted a suspended sentence by a court, or subject to a court disposition order, and who, under court order, is performing work (a) in restitution, (b) in lieu of or to work off fines or court ordered costs, (c) in lieu of incarceration, or (d) as a term or condition of a sentence, suspended sentence, or disposition order, while performing the work;
+(2) an injury to or death of a person sentenced by a court, granted a suspended sentence by a court, or subject to a court disposition order, and who is performing work (i) in restitution, (ii) in lieu of or to work off fines, court-ordered costs, or other statutorily authorized correctional fees, (iii) in lieu of incarceration, or (iv) as a term or condition of a sentence, suspended sentence, or disposition order, while performing the work;
 
-(3) an injury to or death of a person, who has been diverted from the court system and who is performing work as described in paragraph (1) or (2) under a written agreement signed by the person, and if a juvenile, by a parent or guardian; and
+(3) an injury to or death of a person, who has been diverted from the court system and who is performing work as described in clause (1) or (2) under a written agreement signed by the person, and if a juvenile, by a parent or guardian; and
 
-(4) an injury to or death of any person caused by an individual who was performing work as described in paragraph (1), (2), or (3).
+(4) an injury to or death of any person caused by an individual who was performing work as described in clause (1), (2), or (3).
 
 ### Subd. 2. Evaluation and payment of claims.
 
@@ -2016,7 +2060,7 @@ The procedure established by this section is exclusive of all other legal, equit
 
 ### History:
 
-1979 c 260 s 2 ; 1984 c 513 s 1 -3; 1985 c 242 s 1 -3; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 360 s 7 ,8; 1998 c 367 art 9 s 1 ; 1999 c 126 s 1 ; 1999 c 169 s 7 ; 2000 c 260 s 1 ; 2016 c 148 art 3 s 3 ; 2016 c 158 art 2 s 1
+1979 c 260 s 2 ; 1984 c 513 s 1 -3; 1985 c 242 s 1 -3; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1996 c 360 s 7 ,8; 1998 c 367 art 9 s 1 ; 1999 c 126 s 1 ; 1999 c 169 s 7 ; 2000 c 260 s 1 ; 2016 c 148 art 3 s 3 ; 2016 c 158 art 2 s 1 ; 2017 c 95 art 3 s 1
 
 ## 3.7391 PURPOSE.
 
@@ -2780,11 +2824,11 @@ The commission shall:
 
 ### Subd. 7. Expiration.
 
-This section expires June 30, 2017.
+This section expires June 30, 2019.
 
 ### History:
 
-2014 c 193 s 1 ; 2015 c 77 art 2 s 1
+2014 c 193 s 1 ; 2015 c 77 art 2 s 1 ; 1Sp2017 c 4 art 2 s 2
 
 ## LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
@@ -2898,9 +2942,9 @@ The commission shall provide the public with printed and electronic copies of re
 
 (b) The commission consists of:
 
-(1) ten members of the house of representatives appointed by the speaker of the house, four of whom must be from the minority caucus, and including the chair of the committee with primary jurisdiction over energy policy; the chair or another member of each of the committees with primary jurisdiction over environmental policy, agricultural policy, and transportation policy; and
+(1) nine members of the house of representatives, five of whom are appointed by the speaker of the house and four of whom are appointed by the leader of the minority caucus; and
 
-(2) ten members of the senate to be appointed by the Subcommittee on Committees, four of whom must be from the minority caucus, and including the chair of the committee with primary jurisdiction over energy policy; and the chair or another member of each of the committees with primary jurisdiction over environmental policy, agricultural policy, and transportation policy.
+(2) nine members of the senate, five of whom are appointed by the leader of the majority caucus and four of whom are appointed by the leader of the minority caucus.
 
 (c) The commission may employ full-time and part-time staff, contract for consulting services, and may reimburse the expenses of persons requested to assist it in its duties. The director of the Legislative Coordinating Commission shall assist the commission in administrative matters. The commission shall elect cochairs, one member of the house of representatives and one member of the senate from among the committee and subcommittee chairs named to the commission. The commission members from the house of representatives shall elect the house of representatives cochair, and the commission members from the senate shall elect the senate cochair.
 
@@ -2958,31 +3002,27 @@ A state agency shall reply promptly to a request for data from the commission, s
 
 ### History:
 
-1994 c 641 art 5 s 1 ; 1995 c 4 s 1 ; 1995 c 248 art 2 s 5 ; 1996 c 266 s 1 ; 1997 c 191 art 1 s 6 ,7; 1998 c 380 s 1 ; 1999 c 19 s 1 ; 2000 c 436 s 1 ; 2001 c 212 art 8 s 8 ,9; 1Sp2001 c 4 art 6 s 50 ; 1Sp2003 c 11 art 3 s 6 -9; 2007 c 57 art 2 s 24 -26; 2007 c 136 art 3 s 2 ; 2008 c 296 art 1 s 14,34 ; 2010 c 361 art 5 s 1 ; 2016 c 158 art 1 s 2
+1994 c 641 art 5 s 1 ; 1995 c 4 s 1 ; 1995 c 248 art 2 s 5 ; 1996 c 266 s 1 ; 1997 c 191 art 1 s 6 ,7; 1998 c 380 s 1 ; 1999 c 19 s 1 ; 2000 c 436 s 1 ; 2001 c 212 art 8 s 8 ,9; 1Sp2001 c 4 art 6 s 50 ; 1Sp2003 c 11 art 3 s 6 -9; 2007 c 57 art 2 s 24 -26; 2007 c 136 art 3 s 2 ; 2008 c 296 art 1 s 14,34 ; 2010 c 361 art 5 s 1 ; 2016 c 158 art 1 s 2 ; 2017 c 94 art 10 s 1
 
-## 3.8852 PLANNING STRATEGY FOR SUSTAINABLE ENERGY FUTURE.
+3.8852 [Repealed, 2017 c 94 art 10 s 30 ]
 
-(a) The Legislative Energy Commission, in consultation with the commissioner of commerce and other state agencies, shall develop a framework for the state of Minnesota to transition to a renewable energy economy that ends Minnesota's contribution to greenhouse gases from burning fossil fuels within the next few decades. The framework and strategy should aim to make Minnesota the first state in the nation to use only renewable energy.
+## LEGISLATIVE BUDGET OFFICE
 
-(b) In developing the framework for this transition, the commission must consult with stakeholders, including, but not limited to, representatives from cooperative, municipal, and investor-owned utilities, natural resources and environmental advocacy groups, labor and industry, and technical and scientific experts to examine the challenges and opportunities involved to develop a strategy and timeline to protect the environment and create jobs. The timeline must establish goals and strategies to reach the state's renewable energy standards and prepare for the steps beyond reaching those standards. The Department of Commerce, Division of Energy Resources shall provide technical support.
+## 3.8853 LEGISLATIVE BUDGET OFFICE.
 
-(c) The commission and its stakeholders must consider the following in creating the framework:
+### Subdivision 1. Establishment; duties.
 
-(1) the economic and environmental costs of continued reliance on fossil fuels;
+The Legislative Budget Office is established under control of the Legislative Coordinating Commission to provide the house of representatives and senate with nonpartisan, accurate, and timely information on the fiscal impact of proposed legislation, without regard to political factors.
 
-(2) the creation of jobs and industry in the state that result from moving ahead of other states in transitioning to a sustainable energy economy;
+### Subd. 2. Staff.
 
-(3) the appropriate energy efficiency and renewable energy investments in Minnesota to reduce the economic losses to the Minnesota economy from importation of fossil fuels; and
-
-(4) the new technologies for energy efficiency, storage, transmission, and renewable generation needed to reliably meet the demand for energy.
-
-(d) The framework shall be modified as needed to take advantage of new technological developments to facilitate ending fossil fuel use in power generation, heating and cooling, industry, and transportation.
-
-(e) The commission shall report to the legislative committees and divisions with jurisdiction over energy policy by January 15, 2014, and annually thereafter, on progress toward achieving the framework goals.
+The Legislative Coordinating Commission must appoint a director who may hire staff necessary to do the work of the office. The director serves a term of six years and may not be removed during a term except for cause.
 
 ### History:
 
-2013 c 85 art 12 s 1
+1Sp2017 c 4 art 2 s 3
+
+NOTE: This section, as added by Laws 2017, First Special Session chapter 4, article 2, section 3, is effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, section 3, the effective date.
 
 ## LEGISLATIVE WATER COMMISSION
 
@@ -3506,7 +3546,15 @@ The legislative auditor is the executive secretary of the commission. The legisl
 
 ### Subd. 2. Staff; compensation.
 
-The legislative auditor shall establish a Financial Audits Division and a Program Evaluation Division to fulfill the duties prescribed in this section. Each division may be supervised by a deputy auditor, appointed by the legislative auditor, with the approval of the commission, for a term coterminous with the legislative auditor's term. The deputy auditors may be removed before the expiration of their terms only for cause. The legislative auditor and deputy auditors may each appoint a confidential secretary to serve at pleasure. The salaries and benefits of the legislative auditor, deputy auditors and confidential secretaries shall be determined by the compensation plan approved by the Legislative Coordinating Commission. The deputy auditors may perform and exercise the powers, duties and responsibilities imposed by law on the legislative auditor when authorized by the legislative auditor. The deputy auditors and the confidential secretaries serve in the unclassified civil service, but all other employees of the legislative auditor are in the classified civil service. Compensation for employees of the legislative auditor in the classified service shall be governed by a plan prepared by the legislative auditor and approved by the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 3 . While in office, a person appointed deputy for the Financial Audit Division must hold an active license as a certified public accountant.
+(a) The legislative auditor shall establish a Financial Audits Division and a Program Evaluation Division to fulfill the duties prescribed in this section.
+
+(b) Each division may be supervised by a deputy auditor, appointed by the legislative auditor, with the approval of the commission, for a term coterminous with the legislative auditor's term. The deputy auditors may be removed before the expiration of their terms only for cause. The legislative auditor and deputy auditors may each appoint a confidential secretary to serve at pleasure. The salaries and benefits of the legislative auditor, deputy auditors and confidential secretaries shall be determined by the compensation plan approved by the Legislative Coordinating Commission. The deputy auditors may perform and exercise the powers, duties and responsibilities imposed by law on the legislative auditor when authorized by the legislative auditor.
+
+(c) The legislative auditor must appoint a fiscal oversight officer with duties that include performing the review under section 3.972, subdivision 4 .
+
+(d) The deputy auditors and the confidential secretaries serve in the unclassified civil service, but the fiscal oversight officer and all other employees of the legislative auditor are in the classified civil service. Compensation for employees of the legislative auditor in the classified service shall be governed by a plan prepared by the legislative auditor and approved by the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 3 .
+
+(e) While in office, a person appointed deputy for the Financial Audit Division must hold an active license as a certified public accountant.
 
 ### Subd. 3.
 
@@ -3526,7 +3574,7 @@ The legislature may, by rule, provide to the legislative auditor the testimonial
 
 ### Subd. 6. Financial audits.
 
-The legislative auditor shall audit the financial statements of the state of Minnesota required by section 16A.50 and, as resources permit, Minnesota State Colleges and Universities, the University of Minnesota, state agencies, departments, boards, commissions, offices, courts, and other organizations subject to audit by the legislative auditor, including, but not limited to, the State Agricultural Society, Agricultural Utilization Research Institute, Enterprise Minnesota, Inc., Minnesota Historical Society, ClearWay Minnesota, Minnesota Sports Facilities Authority, Metropolitan Airports Commission, and Metropolitan Mosquito Control District. Financial audits must be conducted according to generally accepted government auditing standards. The legislative auditor shall see that all provisions of law respecting the appropriate and economic use of public funds and other public resources are complied with and may, as part of a financial audit or separately, investigate allegations of noncompliance.
+The legislative auditor shall audit the financial statements of the state of Minnesota required by section 16A.50 and, as resources permit, Minnesota State Colleges and Universities, the University of Minnesota, state agencies, departments, boards, commissions, offices, courts, and other organizations subject to audit by the legislative auditor, including, but not limited to, the State Agricultural Society, Agricultural Utilization Research Institute, Enterprise Minnesota, Inc., Minnesota Historical Society, ClearWay Minnesota, Minnesota Sports Facilities Authority, Metropolitan Council, Metropolitan Airports Commission, and Metropolitan Mosquito Control District. Financial audits must be conducted according to generally accepted government auditing standards. The legislative auditor shall see that all provisions of law respecting the appropriate and economic use of public funds and other public resources are complied with and may, as part of a financial audit or separately, investigate allegations of noncompliance.
 
 ### Subd. 6a. Data security audits.
 
@@ -3546,7 +3594,7 @@ The chief executive, financial, or information officers of an organization subje
 
 ### History:
 
-( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7
+( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5
 
 ## 3.972 AUDITS OF AGENCIES.
 
@@ -3576,13 +3624,51 @@ The legislative auditor shall make a constant audit of all financial affairs of 
 
 (9) ascertain that all financial transactions and operations involving the public funds and property of the state comply with the spirit and purpose of the law, are sound by modern standards of financial management and are for the best protection of the public interest.
 
+### Subd. 2a. Audits of Department of Human Services.
+
+(a) To ensure continuous legislative oversight and accountability, the legislative auditor shall give high priority to auditing the programs, services, and benefits administered by the Department of Human Services. The audits shall determine whether the department offered programs and provided services and benefits only to eligible persons and organizations, and complied with applicable legal requirements.
+
+(b) The legislative auditor shall, based on an assessment of risk and using professional standards to provide a statistically significant sample, no less than three times each year, test a representative sample of persons enrolled in a medical assistance program or MinnesotaCare to determine whether they are eligible to receive benefits under those programs. The legislative auditor shall report the results to the commissioner of human services and recommend corrective actions. The commissioner shall provide a response to the legislative auditor within 20 business days, including corrective actions to be taken to address any problems identified by the legislative auditor and anticipated completion dates. The legislative auditor shall monitor the commissioner's implementation of corrective actions and periodically report the results to the Legislative Audit Commission and the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance. The legislative auditor's reports to the commission and the chairs and ranking minority members must include recommendations for any legislative actions needed to ensure that medical assistance and MinnesotaCare benefits are provided only to eligible persons.
+
+### Subd. 2b. Audits of managed care organizations.
+
+(a) The legislative auditor shall audit each managed care organization that contracts with the commissioner of human services to provide health care services under sections 256B.69 , 256B.692 , and 256L.12 . The legislative auditor shall design the audits to determine if a managed care organization used the public money in compliance with federal and state laws, rules, and in accordance with provisions in the managed care organization's contract with the commissioner of human services. The legislative auditor shall determine the schedule and scope of the audit work and may contract with vendors to assist with the audits. The managed care organization must cooperate with the legislative auditor and must provide the legislative auditor with all data, documents, and other information, regardless of classification, that the legislative auditor requests to conduct an audit. The legislative auditor shall periodically report audit results and recommendations to the Legislative Audit Commission and the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance.
+
+(b) For purposes of this subdivision, a "managed care organization" means a demonstration provider as defined under section 256B.69, subdivision 2 .
+
 ### Subd. 3. Audit contracts.
 
 Notwithstanding any other law, a state department, board, commission, or other state agency shall not negotiate a contract with a public accountant for an audit, except a contract negotiated by the state auditor for an audit of a local government, unless the contract has been reviewed by the legislative auditor. The legislative auditor shall not participate in the selection of the public accountant but shall review and submit written comments on the proposed contract within seven days of its receipt. Upon completion of the audit, the legislative auditor shall be given a copy of the final report.
 
+### Subd. 4. Certain transit financial activity reporting.
+
+(a) The legislative auditor must perform a transit financial activity review of financial information for the Metropolitan Council's Transportation Division and the joint powers board under section 297A.992 . Within 14 days of the end of each fiscal quarter, the legislative auditor must submit the review to the Legislative Audit Commission and the chairs and ranking minority members of the legislative committees with jurisdiction over transportation policy and finance, finance, and ways and means.
+
+(b) At a minimum, each transit financial activity review must include:
+
+(1) a summary of monthly financial statements, including balance sheets and operating statements, that shows income, expenditures, and fund balance;
+
+(2) a list of any obligations and agreements entered into related to transit purposes, whether for capital or operating, including but not limited to bonds, notes, grants, and future funding commitments;
+
+(3) the amount of funds in clause (2) that has been committed;
+
+(4) independent analysis by the fiscal oversight officer of the fiscal viability of revenues and fund balance compared to expenditures, taking into account:
+
+(i) all expenditure commitments;
+
+(ii) cash flow;
+
+(iii) sufficiency of estimated funds; and
+
+(iv) financial solvency of anticipated transit projects; and
+
+(5) a notification concerning whether the requirements under paragraph (c) have been met.
+
+(c) The Metropolitan Council and the joint powers board under section 297A.992 must produce monthly financial statements as necessary for the review under paragraph (b), clause (1), and provide timely information as requested by the legislative auditor.
+
 ### History:
 
-( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1
+( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2
 
 3.973 [Repealed, 1999 c 99 s 24 ]
 
@@ -3724,11 +3810,17 @@ If, before releasing a report, the legislative auditor provides a person with da
 
 ## 3.98 FISCAL NOTES.
 
-### Subdivision 1. Preparation.
+### Subdivision 1. Preparation; duties.
 
-The head or chief administrative officer of each department or agency of the state government, including the Supreme Court, shall prepare a fiscal note at the request of the chair of the standing committee to which a bill has been referred, or the chair of the house of representatives Ways and Means Committee, or the chair of the senate Committee on Finance.
+(a) The head or chief administrative officer of each department or agency of the state government, including the Supreme Court, shall cooperate with the Legislative Budget Office and the Legislative Budget Office must prepare a fiscal note at the request of the chair of the standing committee to which a bill has been referred, or the chair of the house of representatives Ways and Means Committee, or the chair of the senate Committee on Finance.
 
-For purposes of this subdivision, "Supreme Court" includes all agencies, committees, and commissions supervised or appointed by the state Supreme Court or the state court administrator.
+(b) Upon request of the Legislative Budget Office, the head or chief administrative officer of each department or agency of state government, including the Supreme Court, must promptly supply all information necessary for the Legislative Budget Office to prepare an accurate and timely fiscal note.
+
+(c) The Legislative Budget Office may adopt standards and guidelines governing timing of responses to requests for information and governing access to data, consistent with laws governing access to data. Agencies must comply with these standards and guidelines and the Legislative Budget Office must publish them on the office's Web site.
+
+(d) For purposes of this subdivision, "Supreme Court" includes all agencies, committees, and commissions supervised or appointed by the state Supreme Court or the state court administrator.
+
+[See Note.]
 
 ### Subd. 2. Contents.
 
@@ -3754,11 +3846,15 @@ A copy of the fiscal note shall be delivered to the chair of the Ways and Means 
 
 ### Subd. 4. Uniform procedure.
 
-The commissioner of management and budget shall prescribe a uniform procedure to govern the departments and agencies of the state in complying with the requirements of this section.
+The Legislative Budget Office shall prescribe a uniform procedure to govern the departments and agencies of the state in complying with the requirements of this section.
+
+[See Note.]
 
 ### History:
 
-1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2 ; 2009 c 101 art 2 s 109
+1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2 ; 2009 c 101 art 2 s 109 ; 1Sp2017 c 4 art 2 s 7 ,8
+
+NOTE: The amendments to subdivisions 1 and 4 by Laws 2017, First Special Session chapter 4, article 2, sections 7 and 8, are effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, sections 7 and 8, the effective dates.
 
 3.981 [Repealed, 1Sp1989 c 1 art 1 s 13 ]
 
@@ -3840,7 +3936,9 @@ A "political subdivision" is a school district, county, or home rule charter or 
 
 ### Subdivision 1. Local impact notes.
 
-The commissioner of management and budget shall coordinate the development of a local impact note for any proposed legislation introduced after June 30, 1997, upon request of the chair or the ranking minority member of either legislative Tax, Finance, or Ways and Means Committee. Upon receipt of a request to prepare a local impact note, the commissioner must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The commissioner shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The commissioner of management and budget may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the commissioner of management and budget with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the commissioner must provide a copy to the authors of the proposed legislation and to the chair and ranking minority member of each committee to which the proposed legislation is referred.
+The Legislative Budget Office shall coordinate the development of a local impact note for any proposed legislation upon request of the chair or the ranking minority member of either legislative Tax, Finance, or Ways and Means Committee. Upon receipt of a request to prepare a local impact note, the office must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The office shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The office may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the office with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the office must provide a copy to the authors of the proposed legislation and to the chair and ranking minority member of each committee to which the proposed legislation is referred.
+
+[See Note.]
 
 ### Subd. 2. Mandate explanations.
 
@@ -3870,7 +3968,9 @@ Except as specifically provided by this article, nothing in this article restric
 
 ### History:
 
-1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109 ; 2010 c 306 s 1
+1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109 ; 2010 c 306 s 1 ; 1Sp2017 c 4 art 2 s 9
+
+NOTE: The amendment to subdivision 1 by Laws 2017, First Special Session chapter 4, article 2, section 9, is effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, section 9, the effective date.
 
 ## 3.988 EXCEPTIONS TO LOCAL IMPACT NOTES.
 
