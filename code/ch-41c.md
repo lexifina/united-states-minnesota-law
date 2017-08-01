@@ -86,13 +86,13 @@ The definitions in this section apply to this chapter.
 
 "Low or moderate net worth" means:
 
-(1) for an individual, an aggregate net worth of the individual and the individual's spouse and minor children of less than $350,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index; or
+(1) for an individual, an aggregate net worth of the individual and the individual's spouse and minor children of less than $800,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index; or
 
 (2) for a partnership, an aggregate net worth of all partners, including each partner's net capital in the partnership, and each partner's spouse and minor children of less than twice the amount set for an individual in clause (1). However, the aggregate net worth of each partner and that partner's spouse and minor children may not exceed the amount set for an individual in clause (1).
 
 ### History:
 
-1991 c 332 s 7 ; 1992 c 532 s 3 ,4; 1996 c 347 s 1 ; 2004 c 254 s 23
+1991 c 332 s 7 ; 1992 c 532 s 3 ,4; 1996 c 347 s 1 ; 2004 c 254 s 23 ; 2017 c 88 art 2 s 64
 
 ## 41C.03 GUIDING PRINCIPLES.
 
