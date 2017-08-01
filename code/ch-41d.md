@@ -74,9 +74,9 @@ Specific powers and duties of the council are to:
 
 (c) The council may employ an executive director and any other staff to carry out its functions.
 
-### Subd. 4. Expiration.
+### Subd. 4.
 
-This section expires on June 30, 2018.
+[Repealed, 2017 c 88 art 2 s 93 ]
 
 ### History:
 
