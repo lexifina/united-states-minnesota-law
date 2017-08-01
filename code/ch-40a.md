@@ -558,15 +558,17 @@ Land within an agricultural preserve must be maintained for agricultural product
 
 ### Subd. 2. Allowed commercial and industrial operations.
 
-Commercial and industrial operations are not allowed on land within an agricultural preserve except:
+(a) Commercial and industrial operations are not allowed on land within an agricultural preserve except:
 
 (1) small on-farm commercial or industrial operations normally associated with and important to farming in the agricultural preserve area;
 
-(2) storage use of existing farm buildings that does not disrupt the integrity of the agricultural preserve; and
+(2) storage use of existing farm buildings that does not disrupt the integrity of the agricultural preserve;
 
-(3) small commercial use of existing farm buildings for trades not disruptive to the integrity of the agricultural preserve such as a carpentry shop, small scale mechanics shop, and similar activities that a farm operator might conduct.
+(3) small commercial use of existing farm buildings for trades not disruptive to the integrity of the agricultural preserve such as a carpentry shop, small scale mechanics shop, and similar activities that a farm operator might conduct; and
 
-"Existing" in clauses (2) and (3) means existing on August 1, 1989.
+(4) wireless communication installments and related equipment and structure capable of providing technology potentially beneficial to farming activities. A property owner who installs wireless communication equipment does not violate a covenant made prior to January 1, 2018, under section 40A.10, subdivision 1 .
+
+(b) For purposes of paragraph (a), clauses (2) and (3), "existing" means existing on August 1, 1989.
 
 ### Subd. 3. Density restriction after subdivision.
 
@@ -574,7 +576,7 @@ If a separate parcel is created for a residential structure, commercial, or indu
 
 ### History:
 
-1989 c 313 s 6
+1989 c 313 s 6 ; 1Sp2017 c 1 art 2 s 1
 
 ## 40A.19 TRANSFER FROM AGRICULTURAL PROPERTY TAX LAW TREATMENT.
 
