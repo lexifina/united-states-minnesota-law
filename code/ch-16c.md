@@ -18,6 +18,10 @@ Section | Headnote
 
 16C.05 | CONTRACT MANAGEMENT; VALIDITY AND REVIEW.
 
+16C.053 | CONTRACTS WITH VENDORS WHO DISCRIMINATE AGAINST ISRAEL PROHIBITED.
+
+16C.054 | ACCOMMODATION FOR HARD-OF-HEARING IN STATE-FUNDED CAPITAL PROJECTS.
+
 16C.055 | BARTER ARRANGEMENTS LIMITED.
 
 16C.06 | PROCUREMENT REQUIREMENTS.
@@ -496,6 +500,54 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 1994 c 632 art 3 s 33 ; 1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109 ; 2014 c 187 s 3 ; 2014 c 196 art 1 s 5 ; art 2 s 4
 
+## 16C.053 CONTRACTS WITH VENDORS WHO DISCRIMINATE AGAINST ISRAEL PROHIBITED.
+
+### Subdivision 1. Discrimination by vendor.
+
+(a) A state agency may not enter into a contract with a vendor that engages in discrimination against Israel, or against persons or entities doing business in Israel, when making decisions related to the operation of the vendor's business.
+
+(b) For purposes of this section, "discrimination" includes but is not limited to engaging in refusals to deal, terminating business activities, or other actions that are intended to limit commercial relations with Israel, or persons or entities doing business in Israel, when such actions are taken in a manner that in any way discriminates on the basis of nationality or national origin and is not based on a valid business reason.
+
+### Subd. 2. Exemption; commissioner may waive.
+
+(a) This section does not apply to contracts with a value of less than $50,000.
+
+(b) The commissioner may waive application of this section on a contract if the commissioner determines that compliance is not practicable or in the best interests of the state.
+
+### Subd. 3. Relation to existing law.
+
+This section does not prohibit a vendor from engaging in free speech or expression protected under the First Amendment of the United States Constitution or the Constitution of the state of Minnesota.
+
+### History:
+
+2017 c 21 s 3 ; 1Sp2017 c 4 art 2 s 51
+
+## 16C.054 ACCOMMODATION FOR HARD-OF-HEARING IN STATE-FUNDED CAPITAL PROJECTS.
+
+### Subdivision 1. Definition.
+
+For purposes of this section, "public gathering space" means a space that is constructed or renovated as part of the project: (1) that accommodates and is intended to be used for gatherings of 15 or more people; and (2) in which audible communications are integral to a use of the space.
+
+### Subd. 2. Accommodation for hard-of-hearing in state-funded capital projects.
+
+No commissioner or agency head may approve a contract or grant state funds for a capital improvement project to construct or renovate a public gathering space in a building unless:
+
+(1) the project includes equipping the public gathering space, if the public gathering space has or will have a permanent audio-amplification system, with audio-induction loops to provide an electromagnetic signal for hearing aids and cochlear implants; and
+
+(2) the project includes meeting the American National Standards Institute Acoustical Performance Criteria, Design Requirements and Guidelines for Schools on maximum background noise level and reverberation times in the public gathering space.
+
+### Subd. 3. Exemption.
+
+A commissioner or agency head may approve a contract or grant state funds for a capital improvement project to construct or renovate a building that does not meet a requirement of subdivision 2, when the commissioner or agency head determines that meeting that requirement is not feasible, is in conflict with other requirements in law, is in conflict with other project requirements, or that costs outweigh the benefits. The commissioner must consult with the Commission of Deaf, Deafblind, and Hard-of-Hearing Minnesotans before making the determination.
+
+### Subd. 4. Exemption reports.
+
+A commissioner or agency head who determines a contract is exempt under subdivision 3 must report the exemption to the Commission of Deaf, Deafblind, and Hard-of-Hearing Minnesotans within three months of making the determination. The chair of the Commission of Deaf, Deafblind, and Hard-of-Hearing Minnesotans shall submit a report to the chairs and ranking minority members of the committees in the house of representatives and senate with jurisdiction over state contracting by January 30 of even-numbered years beginning in 2020 identifying each exemption reported in the previous two calendar years.
+
+### History:
+
+1Sp2017 c 8 art 2 s 3
+
 ## 16C.055 BARTER ARRANGEMENTS LIMITED.
 
 ### Subdivision 1.
@@ -576,9 +628,13 @@ The preferences provided for under subdivision 7 and sections 16C.0725 and 16C.1
 
 Agencies are encouraged to contract with small targeted group businesses designated under section 16C.16 when entering into contracts that are not subject to competitive bidding procedures.
 
+### Subd. 12. Certification of compliance with this chapter.
+
+The commissioner shall require that the terms of any contract include a certification of the vendor's compliance with all requirements of this chapter in entering and executing the contract.
+
 ### History:
 
-1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 2002 c 254 s 2 ; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51 ; 2013 c 142 art 3 s 17 ; 2014 c 196 art 1 s 5 ; art 2 s 6,15
+1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 2002 c 254 s 2 ; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51 ; 2013 c 142 art 3 s 17 ; 2014 c 196 art 1 s 5 ; art 2 s 6,15; 2017 c 21 s 4
 
 16C.064 MS 2006 [Repealed, 2005 c 156 art 2 s 21 paragraph (e)]
 
