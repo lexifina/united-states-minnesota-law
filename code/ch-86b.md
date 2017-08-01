@@ -44,7 +44,7 @@ WATERCRAFT OPERATION
 
 86B.311 | GENERAL RULES FOR OPERATION.
 
-86B.313 | PERSONAL WATERCRAFT REGULATIONS.
+86B.313 | PERSONAL WATERCRAFT; REGULATIONS.
 
 86B.315 | TOWING PERSON ON WATER SKIS OR OTHER DEVICE.
 
@@ -642,7 +642,7 @@ Except as provided in subdivisions 2 and 3, a person may not operate or give per
 
 A watercraft license is not required for:
 
-(1) a watercraft that is covered by a license or number in full force and effect under federal law or a federally approved licensing or numbering system of another state, and has not been within this state for more than 90 consecutive days, which does not include days that a watercraft is laid up at dock over winter or for repairs at a Lake Superior port or another port in the state;
+(1) a watercraft that is covered by a license or number in full force and effect under federal law or a federally approved licensing or numbering system of another state, or a watercraft that is owned by a person from another state and that state does not require licensing that type of watercraft, and the watercraft has not been within this state for more than 90 consecutive days, which does not include days that a watercraft is laid up at dock over winter or for repairs at a Lake Superior port or another port in the state;
 
 (2) a watercraft from a country other than the United States that has not been within this state for more than 90 consecutive days, which does not include days that a watercraft is laid up at dock over winter or for repairs at a Lake Superior port or another port in the state;
 
@@ -668,7 +668,7 @@ A person may operate a watercraft and allow another person to operate a watercra
 
 ### History:
 
-1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12 ; 2013 c 121 s 25
+1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12 ; 2013 c 121 s 25 ; 2017 c 93 art 2 s 38
 
 ## 86B.305 YOUTH OPERATORS.
 
@@ -728,13 +728,13 @@ When approaching and passing a law enforcement watercraft with its emergency lig
 
 1990 c 391 art 9 s 14 ; 2002 c 323 s 1 ; 2009 c 176 art 1 s 20
 
-## 86B.313 PERSONAL WATERCRAFT REGULATIONS.
+## 86B.313 PERSONAL WATERCRAFT; REGULATIONS.
 
 ### Subdivision 1. General requirements.
 
 (a) In addition to requirements of other laws relating to watercraft, a person may not operate or permit the operation of a personal watercraft:
 
-(1) without each person on board the personal watercraft wearing a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water skiing;
+(1) without each person on board the personal watercraft wearing a wearable personal flotation device that is approved by the United States Coast Guard (USCG) and has a USCG label indicating the flotation device either is approved for or does not prohibit use with personal watercraft;
 
 (2) between one hour before sunset and 9:30 a.m.;
 
@@ -764,7 +764,7 @@ When approaching and passing a law enforcement watercraft with its emergency lig
 
 (8) through emergent or floating vegetation at other than a slow-no wake speed;
 
-(9) in a manner that unreasonably or unnecessarily endangers life, limb, or property, including weaving through congested watercraft traffic, jumping the wake of another watercraft within 150 feet of the other watercraft, or operating the watercraft while facing backwards;
+(9) in a manner that unreasonably or unnecessarily endangers life, limb, or property, including weaving through congested watercraft traffic, jumping the wake of another watercraft within 150 feet of the other watercraft, or operating the watercraft while facing backward;
 
 (10) in any other manner that is not reasonable and prudent; or
 
@@ -800,7 +800,7 @@ Except in the case of an emergency, a person 13 years of age or over but less th
 
 ### History:
 
-1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4; 1Sp2015 c 4 art 5 s 6 ,7
+1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4; 1Sp2015 c 4 art 5 s 6 ,7; 2017 c 93 art 2 s 39
 
 ## 86B.315 TOWING PERSON ON WATER SKIS OR OTHER DEVICE.
 
@@ -878,9 +878,9 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 (b) An owner or other person having charge or control of a motorboat may not knowingly authorize or allow a person, who by reason of a physical or mental disability is incapable of operating the motorboat, to operate the motorboat in operation on the waters of this state.
 
-(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A. In addition to the applicable sanctions under chapter 169A, a person who is convicted of violating section 169A.20 or an ordinance in conformity with it while operating a motorboat, shall be prohibited from operating a motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person operating the motorboat refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or an ordinance in conformity with it, the person shall be prohibited from operating a motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
+(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A. In addition to the applicable sanctions under chapter 169A, a person who is convicted of violating section 169A.20 or an ordinance in conformity with it while operating a motorboat, shall be prohibited from operating a motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person operating the motorboat refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with it, the person shall be prohibited from operating a motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
 
-(d) Administrative and judicial review of the operating privileges prohibition is governed by section 97B.066 , subdivisions 7 to 9, if the person does not have a prior impaired driving conviction or prior license revocation, as defined in section 169A.03 . Otherwise, administrative and judicial review of the prohibition is governed by section 169A.53 .
+(d) Administrative and judicial review of the operating privileges prohibition is governed by section 97B.066 , subdivisions 7 to 9, if the person does not have a prior impaired driving conviction or prior license revocation, as defined in section 169A.03 . Otherwise, administrative and judicial review of the prohibition is governed by section 169A.53 or 171.177 .
 
 (e) The court shall promptly forward to the commissioner and the Department of Public Safety copies of all convictions and criminal and civil sanctions imposed under this section and chapters 169 and 169A relating to motorboats.
 
@@ -922,7 +922,7 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 ### History:
 
-1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22
+1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22 ; 2017 c 83 art 3 s 18
 
 ## 86B.335 TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
 
@@ -1078,11 +1078,23 @@ A new license may not be issued for a watercraft that has previously been issued
 
 [Repealed, 1996 c 385 art 2 s 8 ]
 
-### Subd. 12. Proof of sales tax payment.
+### Subd. 12. Proof of sales tax payment; collection and refund.
 
-A person applying for initial licensing of a watercraft must provide a watercraft purchaser's certificate, showing a complete description of the watercraft, the seller's name and address, the full purchase price of the watercraft, and the trade-in allowance, if any. The certificate must include information showing either (1) that the sales and use tax under chapter 297A was paid or (2) the purchase was exempt from tax under chapter 297A. The commissioner of public safety, in consultation with the commissioner and the commissioner of revenue, shall prescribe the form of the certificate.
+(a) A person applying for initial licensing of a watercraft must provide a receipt, invoice, or other document to prove that:
 
-The certificate is not required if the applicant provides a receipt, invoice, or other document that shows the watercraft was purchased from a retailer maintaining a place of business in this state as defined in section 297A.66, subdivision 1 .
+(1) the sales and use tax under chapter 297A was paid;
+
+(2) the purchase was exempt from tax under chapter 297A; or
+
+(3) the watercraft was purchased from a retailer that is maintaining a place of business in this state as defined in section 297A.66, subdivision 1 , and is a dealer.
+
+(b) The commissioner or authorized deputy registrars, acting as agents of the commissioner of revenue under an agreement between the commissioner and the commissioner of revenue, as provided in section 297A.825 :
+
+(1) must collect use tax from the applicant if the applicant does not provide the proof required under paragraph (a); and
+
+(2) are authorized to issue refunds of use tax paid to them in error.
+
+(c) Section 86B.415, subdivision 11 , does not apply to refunds under this subdivision.
 
 ### Subd. 13. Collector watercraft.
 
@@ -1092,7 +1104,7 @@ The certificate is not required if the applicant provides a receipt, invoice, or
 
 ### History:
 
-1990 c 391 art 9 s 21 ; 1990 c 559 s 2 ; 1991 c 291 art 8 s 2 ; 1992 c 594 s 9 ; 1993 c 375 art 1 s 2 ; 1994 c 623 art 1 s 19 ; 1Sp1995 c 1 s 14 ; 1999 c 22 s 1 ; 2000 c 418 art 1 s 44 ; 2001 c 185 s 16 -18; 2003 c 28 art 1 s 12 ; 2008 c 357 s 19 ; 1Sp2015 c 4 art 4 s 39
+1990 c 391 art 9 s 21 ; 1990 c 559 s 2 ; 1991 c 291 art 8 s 2 ; 1992 c 594 s 9 ; 1993 c 375 art 1 s 2 ; 1994 c 623 art 1 s 19 ; 1Sp1995 c 1 s 14 ; 1999 c 22 s 1 ; 2000 c 418 art 1 s 44 ; 2001 c 185 s 16 -18; 2003 c 28 art 1 s 12 ; 2008 c 357 s 19 ; 1Sp2015 c 4 art 4 s 39 ; 1Sp2017 c 1 art 21 s 3
 
 ## 86B.405 DEALER'S LICENSE.
 
@@ -1386,7 +1398,7 @@ A first violation of this section shall not result in a penalty, but is punishab
 
 2016 c 189 art 3 s 26
 
-NOTE: This section, as added by Laws 2016, chapter 189, article 3, section 26, is effective May 1, 2017. Laws 2016, chapter 189, article 3, section 26, the effective date.
+NOTE: This section, as added by Laws 2016, chapter 189, article 3, section 26, is effective May 1, 2018. Laws 2016, chapter 189, article 3, section 26, the effective date, as amended by Laws 2017, chapter 93, article 2, section 151.
 
 ## 86B.535 MARINE TOILETS.
 
@@ -1468,9 +1480,11 @@ A person may not scuba or skin dive while in possession of a spear from sunset t
 
 (c) If the county sheriff determines that additional outside assistance is necessary on a temporary, nonrecurring basis for the purposes of boat and water safety, the sheriff may request the assistance from the commissioner. The commissioner may allocate emergency funding to the county, provide materials or equipment on a temporary loan basis, or hire temporary personnel.
 
-### Subd. 3. Allocation of funding.
+### Subd. 3. Allocating funding.
 
-(a) The amount of funds to be allocated under subdivisions 1 and 2 and shall be determined by the commissioner on the basis of the following criteria:
+(a) Notwithstanding section 16A.41 , expenditures directly related to each appropriation's purpose made on or after January 1 of the fiscal year in which the grant is made or the date of work plan approval, whichever is later, are eligible for reimbursement unless otherwise provided.
+
+(b) The amount of funds to be allocated under subdivisions 1 and 2 and shall be determined by the commissioner on the basis of the following criteria:
 
 (1) the number of watercraft using the waters wholly or partially within the county;
 
@@ -1484,11 +1498,11 @@ A person may not scuba or skin dive while in possession of a spear from sunset t
 
 (6) any other factor as determined by the commissioner.
 
-(b) The commissioner may require reports from the counties, make appropriate surveys or studies, or utilize local surveys or studies to determine the criteria required in allocation funds.
+(c) The commissioner may require reports from the counties, make appropriate surveys or studies, or utilize local surveys or studies to determine the criteria required in allocation funds.
 
 ### History:
 
-1990 c 391 art 9 s 35
+1990 c 391 art 9 s 35 ; 2017 c 93 art 2 s 40
 
 ## 86B.705 ALLOCATION OF WATER RECREATION ACCOUNT AND FINES AND FORFEITED BAIL MONEY.
 
