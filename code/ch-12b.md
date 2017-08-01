@@ -34,7 +34,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 2. Applicant.
 
-"Applicant" means a local government or state government agency that applies for state disaster assistance under this chapter.
+"Applicant" means a local government, state government agency, or utility cooperative that applies for state disaster assistance under this chapter.
 
 ### Subd. 3. Commissioner.
 
@@ -66,7 +66,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-2014 c 312 art 8 s 2 ; 2015 c 65 art 7 s 2 ,3
+2014 c 312 art 8 s 2 ; 2015 c 65 art 7 s 2 ,3; 2017 c 95 art 3 s 3
 
 ## 12B.25 ELIGIBILITY CRITERIA; CONSIDERATIONS.
 
