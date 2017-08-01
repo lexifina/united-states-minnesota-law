@@ -62,7 +62,7 @@ Directors and officers of the authority are public officials for the purpose of 
 
 ### Subd. 2. Facility design; development and operation.
 
-The authority may enter into management contracts, lease agreements, or both, with a Minnesota nonprofit corporation to design, develop, and operate a facility to further the purposes of this chapter at the site determined by the board and on the terms that the board finds desirable. The board must identify and acquire a site that will accommodate the following facilities and activities:
+The authority may enter into management contracts, lease agreements, or both, with a Minnesota nonprofit corporation to design, develop, and operate a facility to further the purposes of this chapter at the site determined by the board and on the terms that the board finds desirable. The board must identify a site that will accommodate, where practicable, the following facilities and activities:
 
 (1) housing for bred and lactating animals;
 
@@ -102,7 +102,7 @@ The authority must comply with all applicable laws and rules relating to quarant
 
 ### History:
 
-2012 c 244 art 1 s 35
+2012 c 244 art 1 s 35 ; 2017 c 88 art 2 s 56
 
 ## 32C.03 EMPLOYEES.
 
@@ -146,8 +146,8 @@ Reports must be made to the legislature as required by section 3.195 .
 
 ## 32C.06 EXPIRATION.
 
-If by August 1, 2017, the authority board has not identified and acquired a site for a facility, as provided in section 32C.02, subdivision 2 , sections 32C.01 to 32C.05 and this section are repealed on that date. The Department of Agriculture shall notify the revisor of statutes if the repealer under this section becomes effective.
+If by August 1, 2020, the authority board has not identified a site for a facility, as provided in section 32C.02, subdivision 2 , sections 32C.01 to 32C.05 and this section are repealed on that date. The Department of Agriculture shall notify the revisor of statutes if the repealer under this section becomes effective.
 
 ### History:
 
-2012 c 244 art 1 s 39
+2012 c 244 art 1 s 39 ; 2017 c 88 art 2 s 57
