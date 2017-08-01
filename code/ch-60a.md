@@ -12,6 +12,8 @@ Section | Headnote
 
 60A.032 | COMMISSIONER'S ORDERS, REPORT.
 
+60A.033 | SCHEDULING CONFERENCE AND ORDER.
+
 60A.035 | GOVERNMENT CONTROLLED OR OWNED COMPANY PROHIBITED FROM TRANSACTING BUSINESS.
 
 60A.04 | [Repealed, 1969 c 708 s 62 ]
@@ -818,6 +820,22 @@ This section does not require the department to disclose information or records 
 
 (f) All working papers, recorded information, documents and copies thereof produced by, obtained by, or disclosed to the commissioner or any other person in the course of an examination made under this subdivision, or in the course of market analysis, must be given confidential treatment and are not subject to subpoena and may not be made public by the commissioner or any other person, except to the extent provided in paragraph (e). Access may also be granted to the National Association of Insurance Commissioners (NAIC), the Financial Industry Regulatory Authority, and any national securities association registered under the Securities Exchange Act of 1934. The parties must agree in writing prior to receiving the information to provide to it the same confidential treatment as required by this section, unless the prior written consent of the company to which it pertains has been obtained. For purposes of this section, "market analysis" means a process whereby market conduct surveillance personnel collect and analyze information from filed schedules, surveys, required reports, such as the NAIC Market Conduct Annual Statement, or other sources in order to develop a baseline profile of an insurer, to review the operation or activity of an insurer, or to identify patterns or practices of insurers licensed to do business in this state that deviate significantly from the norm or that may pose a potential risk to the insurance consumer.
 
+(g) Information in the possession or control of, or obtained or disclosed to, the commissioner in the course of, or derived from, market analysis, as defined in paragraph (f), by an insurance company is:
+
+(1) subject to confidential treatment as provided under paragraph (f); and
+
+(2) not subject to subpoena or other discovery nor admissible in evidence in a private civil action. Neither the commissioner nor any person who received information while acting under the authority of the commissioner is permitted or required to testify in a private civil action concerning the information. Nothing in this paragraph limits the ability of the commissioner to use the information in furtherance of an action brought by the commissioner.
+
+(h) Requests for information issued by the commissioner to an insurance company in the course of a market analysis, as defined in paragraph (f), must be issued under the commissioner's authority as provided in this section.
+
+(i) Notwithstanding paragraph (h), the commissioner may request information from an insurance company pursuant to the commissioner's authority under section 45.027 , subdivision 1a or 2, if:
+
+(1) the request for information is in connection with an unresolved consumer complaint; or
+
+(2) there is an imminent risk of significant harm to a consumer.
+
+(j) Requests for information from the commissioner to an insurance company under paragraph (i) are not subject to section 60A.033 .
+
 ### Subd. 5. Order; foreign and domestic companies.
 
 Within a reasonable time of receipt of an examination report the commissioner may issue an order to the examinee directing compliance within a time specified in the order or by law with one or more of the following:
@@ -830,7 +848,7 @@ Within a reasonable time of receipt of an examination report the commissioner ma
 
 ### Subd. 6. Penalty.
 
-Notwithstanding section 72A.05 , any person who violates or aids and abets any violation of a written order issued pursuant to this section may be fined not more than $10,000 for each day the violation continues for each violation of the order in an action commenced in Ramsey County by the attorney general on behalf of the state of Minnesota and the money so recovered shall be paid into the general fund.
+Notwithstanding section 72A.05 , any person who violates or aids and abets any violation of a written order issued pursuant to this section may be fined not more than $10,000 for each day the violation continues for each violation of the order and the money so recovered shall be paid into the general fund.
 
 ### Subd. 7. Alternatives to examinations.
 
@@ -870,7 +888,7 @@ The commissioner may promulgate any rules which may be necessary to the administ
 
 ### History:
 
-1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4
+1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4 ; 2017 c 39 s 1 ,2
 
 ## 60A.032 COMMISSIONER'S ORDERS, REPORT.
 
@@ -879,6 +897,110 @@ When, upon receipt of an examination report, the commissioner forwards to the co
 ### History:
 
 1969 c 7 s 1 ; 1986 c 444
+
+## 60A.033 SCHEDULING CONFERENCE AND ORDER.
+
+### Subdivision 1. Scope.
+
+This section applies to examinations limited to market analysis, as defined in section 60A.031, subdivision 4 , paragraph (f).
+
+### Subd. 2. Scheduling conference required.
+
+Within 30 days of issuing an examination order under section 60A.031 , the commissioner must hold a scheduling conference with the insurance company.
+
+### Subd. 3. Exception.
+
+A scheduling conference and order is not required under this section if the insurance company waives its right to a scheduling conference and order.
+
+### Subd. 4. Scheduling conference.
+
+At the scheduling conference, the commissioner must provide the insurance company with the following:
+
+(1) the justification for the examination and the regulatory issues the examination will address;
+
+(2) the information that must be produced by the insurance company and the timing for its production in accordance with the requirements of subdivision 6;
+
+(3) the estimated length of the examination, subject to the requirements of subdivision 9;
+
+(4) whether contract examiners will be used;
+
+(5) a budget for the exam including:
+
+(i) the daily or hourly rates for the examiners that will be involved in the examination;
+
+(ii) the estimated travel, lodging, meal, and other expenses of the examiners; and
+
+(iii) the estimated administrative and supply costs directly associated with the examination; and
+
+(6) an explanation of the invoicing process and the process for resolving billing disputes.
+
+### Subd. 5. Scheduling order.
+
+Within 15 days following the scheduling conference or as otherwise agreed to by the commissioner and the insurance company, the commissioner must issue a scheduling order that includes the information required by subdivision 4, based on the discussion at the scheduling conference. The commissioner and insurance company must follow the terms of the scheduling order. To amend a scheduling order there must be a supplemental scheduling conference that complies with subdivision 4 and a supplemental scheduling order that complies with this subdivision, unless otherwise agreed upon by the commissioner and the insurance company.
+
+### Subd. 6. Production of information.
+
+(a) Any information requested from an insurance company by the commissioner must:
+
+(1) be limited to matters relevant to the issues the examination will address;
+
+(2) provide the insurance company with a reasonable period of time to respond to the request, but not less than 30 days from the receipt of the request; and
+
+(3) be reasonable in relation to the burden or expense of gathering the requested information and the needs of the examination.
+
+(b) In making an information request, the commissioner must consider whether the information being requested is obtainable from some other source that is more convenient, less burdensome, or less expensive for the insurance company.
+
+(c) An insurance company can extend the time period by which a response to an information request from the commissioner is due by up to 30 days upon giving notice of the extension to the commissioner. The commissioner may extend any time period by which information is due relating to an examination.
+
+### Subd. 7. Conduct of an examination.
+
+(a) Unless required to preserve evidence, the commissioner, department, and examiners:
+
+(1) may not appear at an insurance company's place of business unannounced to conduct the examination; or
+
+(2) may not be present at an insurance company's place of business outside of normal hours without the insurance company's written consent.
+
+(b) If a statement is taken by the commissioner from a person under oath, the person must first be informed of the following:
+
+(1) the scope of the proposed statement;
+
+(2) whether the person is the subject of an examination; and
+
+(3) that the person may be represented by legal counsel during the taking of the statement.
+
+(c) If a statement is taken by the commissioner from a person under oath and the statement is recorded, the person must be provided with a transcript or recording of the statement within 30 days of requesting it from the commissioner.
+
+### Subd. 8. Costs.
+
+All bills for examination costs being charged to an insurance company pursuant to subdivision 5 or section 60A.031, subdivision 3 , paragraph (c), must:
+
+(1) be itemized and, with respect to examiner billings, contain activity detail on a quarterly hourly basis by an individual examiner and disclose the applicable hourly billing rates, together with per-charge detail for related travel or other expenses; and
+
+(2) provide a due date no less than 30 days from receipt of the bill.
+
+### Subd. 9. Completion of examination.
+
+An examination under section 60A.031 must not exceed 18 months from the date the commissioner receives the insurance company's first submission pursuant to a scheduling order, unless:
+
+(1) the commissioner determines that there has been a material lack of cooperation by the insurance company;
+
+(2) the examination is a multistate examination; or
+
+(3) the commissioner determines that additional time is necessary to complete the examination and the commissioner notifies the insurance company in writing of the reasons why the examination requires additional time.
+
+### Subd. 10. Hearing; procedure; judicial review.
+
+(a) An insurance company aggrieved by any decision or action of the commissioner under this section as it relates to market analysis may, within 21 days after that decision or action, make a written request to the commissioner for a hearing to determine whether the decision or action complies with the requirements of this section. The commissioner shall hear the party or parties within 21 days after receipt of the request and shall give not less than ten days' written notice of the time and place of the hearing. Within 15 days after the hearing, the commissioner shall affirm, reverse, or modify the previous action and specify the reasons for that decision or action in writing. The effective date of the commissioner's action or decision may be suspended or postponed pending the completion of the hearing before the commissioner.
+
+(b) Nothing contained in this section requires the observance at any hearing of formal rules of pleading or evidence.
+
+(c) An order or decision of the commissioner is a final decision subject to appeal in accordance with chapter 14.
+
+(d) Time used to complete a hearing and appeal under this section must not be counted toward the time frame for completion of an examination under subdivision 9.
+
+### History:
+
+2017 c 39 s 3
 
 ## 60A.035 GOVERNMENT CONTROLLED OR OWNED COMPANY PROHIBITED FROM TRANSACTING BUSINESS.
 
@@ -1624,6 +1746,8 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (4) must provide notice to the public on the Department of Commerce's Web site of the review of the proposed rate, which must include a statement that the public has 30 calendar days to submit written comments to the commissioner on the rate filing subject to review.
 
+(g) Notwithstanding paragraphs (b) and (c), for all proposed premium rates filed with the commissioner for individual health plans, as defined in section 62A.011, subdivision 4 , and small group health plans, as defined in section 62K.03, subdivision 12 , the commissioner must provide public access on the Department of Commerce's Web site to compiled data of the proposed changes to rates, separated by health plan and geographic rating area, within ten business days after the deadline by which health carriers, as defined in section 62A.011 , subdivision 2, must submit proposed rates to the commissioner for approval.
+
 ### Subd. 16. Foreign language policies and advertising.
 
 (a) Insurance policies, endorsements, riders, and any explanatory or advertising material may be issued in a language other than English. In the event of a dispute or complaint regarding the insurance or advertising material, the English language version of the insurance coverage shall control the resolution of the dispute or complaint. Any insurance policy, endorsement, rider, or advertising material required by law to be filed with the commissioner that is prepared in a language other than English must be accompanied by an English language translation certifying that the English version is substantively identical to the filed version.
@@ -1632,7 +1756,7 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 ### History:
 
-1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5 ; 2013 c 84 art 1 s 3 ; 2013 c 130 s 1
+1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5 ; 2013 c 84 art 1 s 3 ; 2013 c 130 s 1 ; 2017 c 2 art 2 s 1
 
 ## AIRCRAFT INSURANCE
 
@@ -4854,7 +4978,7 @@ This section may be cited as the "Unauthorized Insurers Process Act."
 
 (2) For the purpose of preventing the unfair use of information which may have been obtained by such beneficial owner, director, or officer by reason of that person's relationship to such company, any profit realized by that person from any purchase and sale, or any sale and purchase, of any equity security of such company within any period of less than six months, unless such security was acquired in good faith in connection with a debt previously contracted, shall inure to and be recoverable by the company, irrespective of any intention on the part of such beneficial owner, director, or officer in entering into such transaction of holding the security purchased or of not repurchasing the security sold for a period exceeding six months. Suit to recover such profit may be instituted at law or in equity in any court of competent jurisdiction by the company, or by the owner of any security of the company in the name and in behalf of the company if the company shall fail or refuse to bring such suit within 60 days after request or shall fail diligently to prosecute the same thereafter; but no such suit shall be brought more than two years after the date such profit was realized. This clause shall not be construed to cover any transaction where such beneficial owner was not such both at the time of the purchase and sale, or the sale and purchase, of the security involved, or any transaction or transactions which the commissioner of commerce by rules may exempt as not comprehended within the purpose of this clause.
 
-(3) It shall be unlawful for any such beneficial owner, director, or officer, directly or indirectly, to sell any equity security of such company if the person selling the security or that person's principal (a) does not own the security sold, or (b) if owning the security, does not deliver it against such sale within 20 days thereafter, or does not within five days after such sale deposit it in the mails or other usual channels of transportation; but no person shall be deemed to have violated this clause on proving, notwithstanding the exercise of good faith , the inability to make such delivery or deposit within such time, or without causing undue inconvenience or expense.
+(3) It shall be unlawful for any such beneficial owner, director, or officer, directly or indirectly, to sell any equity security of such company if the person selling the security or that person's principal (a) does not own the security sold, or (b) if owning the security, does not deliver it against such sale within 20 days thereafter, or does not within five days after such sale deposit it in the mails or other usual channels of transportation; but no person shall be deemed to have violated this clause on proving, notwithstanding the exercise of good faith, the inability to make such delivery or deposit within such time, or without causing undue inconvenience or expense.
 
 (4) The provisions of clause (2) shall not apply to any purchase and sale, or sale and purchase, and the provisions of clause (3) shall not apply to any sale, of any equity security of a domestic stock insurance company not then or theretofore held by the person in an investment account, by a dealer in the ordinary course of business and incident to the establishment or maintenance by the person of a primary or secondary market, otherwise than on an exchange as defined in the federal Securities Exchange Act of 1934, for such security. The commissioner of commerce may, by such rules as the commissioner deems necessary or appropriate in the public interest, define and prescribe terms and conditions with respect to securities held in an investment account and transactions made in the ordinary course of business and incident to the establishment or maintenance of a primary or secondary market.
 
@@ -4982,21 +5106,11 @@ For purposes of this section, the terms defined in this subdivision have the mea
 
 (1) has a specific attachment point for claims incurred per individual that is lower than $20,000; or
 
-(2) has an aggregate attachment point, for groups of 50 or fewer, that is lower than the greater of:
+(2) has an aggregate attachment point that is lower than 110 percent of expected claims.
 
-(i) $4,000 times the number of group members;
+(b) An insurer shall determine the number of persons in a group, for the purposes of this section, on a consistent basis, at least annually. Where the insurance policy or evidence of coverage applies to a contract period of more than one year, the dollar amounts set forth in paragraph (a), clause (1), must be multiplied by the length of the contract period expressed in years.
 
-(ii) 120 percent of expected claims; or
-
-(iii) $20,000; or
-
-(3) has an aggregate attachment point for groups of 51 or more that is lower than 110 percent of expected claims.
-
-(b) An insurer shall determine the number of persons in a group, for the purposes of this section, on a consistent basis, at least annually. Where the insurance policy or evidence of coverage applies to a contract period of more than one year, the dollar amounts set forth in paragraph (a), clauses (1) and (2), must be multiplied by the length of the contract period expressed in years.
-
-(c) The commissioner may adjust the constant dollar amounts provided in paragraph (a), clauses (1), (2), and (3), on January 1 of any year, based upon changes in the medical component of the Consumer Price Index (CPI). Adjustments must be in increments of $100 and must not be made unless at least that amount of adjustment is required. The commissioner shall publish any change in these dollar amounts at least six months before their effective date.
-
-(d) A policy or evidence of coverage issued by an insurance company or health carrier that provides direct coverage of health care expenses of an individual including a policy or evidence of coverage administered on a group basis is a health plan regardless of whether the policy or evidence of coverage is denominated as stop loss coverage.
+(c) A policy or evidence of coverage issued by an insurance company or health carrier that provides direct coverage of health care expenses of an individual including a policy or evidence of coverage administered on a group basis is a health plan regardless of whether the policy or evidence of coverage is denominated as stop loss coverage.
 
 ### Subd. 3a. Actuarial certification.
 
@@ -5010,15 +5124,19 @@ An insurer shall file with the commissioner annually on or before March 15, an a
 
 ### History:
 
-1995 c 258 s 6 ; 2009 c 178 art 1 s 16
+1995 c 258 s 6 ; 2009 c 178 art 1 s 16 ; 2017 c 2 art 2 s 2
 
 ## 60A.236 STOP LOSS REGULATION; SMALL EMPLOYER COVERAGE.
 
-A contract providing stop loss coverage, issued or renewed to a small employer, as defined in section 62L.02, subdivision 26 , or to a plan sponsored by a small employer, must include a claim settlement period no less favorable to the small employer or plan than coverage of all claims incurred during the contract period regardless of when the claims are paid.
+A contract providing stop loss coverage, issued or renewed to a small employer, as defined in section 62L.02, subdivision 26 , or to a plan sponsored by a small employer, must include a claim settlement period no less favorable to the small employer or plan than the following:
+
+(1) claims incurred during the contract period; and
+
+(2) paid by the plan during the contract period or within three months after expiration of the contract period.
 
 ### History:
 
-1995 c 258 s 7
+1995 c 258 s 7 ; 2017 c 2 art 2 s 3
 
 ## EXEMPTION FOR FRATERNALS
 
@@ -5066,11 +5184,9 @@ The commissioner of commerce shall report public regulatory actions, investigati
 
 An insurance company licensed to transact business in this state is hereby required to notify the commissioner of commerce within ten business days of the happening of any one or more of the following:
 
-(1) the suspension or revocation of its right to transact business in another state;
+(1) the suspension or revocation of its right to transact business in another state; or
 
-(2) the receipt by the insurance company of an order to show why its license should not be suspended or revoked; or
-
-(3) the imposition of a penalty by any other state for any violation of the insurance laws of such other state.
+(2) the receipt by the insurance company of an order to show why its license should not be suspended or revoked.
 
 ### Subd. 2. Penalty.
 
@@ -5078,7 +5194,7 @@ Any insurance company which fails to notify the commissioner of commerce within 
 
 ### History:
 
-1967 c 448 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1991 c 325 art 21 s 1
+1967 c 448 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1991 c 325 art 21 s 1 ; 2017 c 98 s 3
 
 ## DOCUMENTS FILED WITH COMMISSIONER
 
