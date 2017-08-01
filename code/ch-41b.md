@@ -22,6 +22,8 @@ Section | Headnote
 
 41B.039 | BEGINNING FARMER PROGRAM.
 
+41B.0391 | BEGINNING FARMER PROGRAM; TAX CREDITS.
+
 41B.04 | LOAN RESTRUCTURING PROGRAM.
 
 41B.042 | SELLER-SPONSORED PROGRAM.
@@ -336,7 +338,7 @@ In addition to the eligibility requirements of subdivision 1, a prospective borr
 
 (3) demonstrate substantial difficulty in meeting projected annual expenses without restructuring the loan; and
 
-(4) have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $660,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
+(4) have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
 ### Subd. 3. Eligibility for beginning farmer loans.
 
@@ -344,7 +346,7 @@ In addition to the eligibility requirements of subdivision 1, a prospective borr
 
 (1) have sufficient education, training, or experience in the type of farming for which the loan is desired;
 
-(2) have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $350,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index;
+(2) have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $800,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index;
 
 (3) demonstrate a need for the loan;
 
@@ -378,7 +380,7 @@ There is established in the agricultural fund a Rural Finance Authority administ
 
 ### History:
 
-1986 c 398 art 6 s 3 ; 1986 c 444 ; 1987 c 396 art 1 s 12 ; 1988 c 688 art 10 s 3 ; 1989 c 273 s 4 ,5; 1991 c 332 s 4 ; 1993 c 332 s 1 ,2; 1993 c 342 s 8 ; 1994 c 619 s 6 ; 1995 c 220 s 50 ; 2000 c 477 s 53 ,54; 2000 c 488 art 3 s 12 ,13; 1Sp2001 c 2 s 68 ; 2002 c 373 s 24 ,25; 2004 c 254 s 14 ,15; 2015 c 21 art 1 s 109 ; 1Sp2015 c 4 art 2 s 62 ,63
+1986 c 398 art 6 s 3 ; 1986 c 444 ; 1987 c 396 art 1 s 12 ; 1988 c 688 art 10 s 3 ; 1989 c 273 s 4 ,5; 1991 c 332 s 4 ; 1993 c 332 s 1 ,2; 1993 c 342 s 8 ; 1994 c 619 s 6 ; 1995 c 220 s 50 ; 2000 c 477 s 53 ,54; 2000 c 488 art 3 s 12 ,13; 1Sp2001 c 2 s 68 ; 2002 c 373 s 24 ,25; 2004 c 254 s 14 ,15; 2015 c 21 art 1 s 109 ; 1Sp2015 c 4 art 2 s 62 ,63; 2017 c 88 art 2 s 60 ,61
 
 41B.035 [Renumbered 41B.025 ]
 
@@ -475,6 +477,148 @@ The state may participate in a new real estate loan with an eligible lender to a
 ### History:
 
 1987 c 396 art 1 s 17 ; 1988 c 688 art 10 s 4 -6; 1989 c 273 s 6 ; 1992 c 381 s 6 ; 1992 c 532 s 1 ; 1993 c 332 s 3 ; 2000 c 477 s 55 ; 2000 c 488 art 3 s 14 ; 2004 c 254 s 16 ; 2009 c 94 art 1 s 84 ; 2015 c 44 s 22
+
+## 41B.0391 BEGINNING FARMER PROGRAM; TAX CREDITS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Agricultural assets" means agricultural land, livestock, facilities, buildings, and machinery used for farming in Minnesota.
+
+(c) "Beginning farmer" means an individual who:
+
+(1) is a resident of Minnesota;
+
+(2) is seeking entry, or has entered within the last ten years, into farming;
+
+(3) intends to farm land located within the state borders of Minnesota;
+
+(4) is not and whose spouse is not a family member of the owner of the agricultural assets from whom the beginning farmer is seeking to purchase or rent agricultural assets;
+
+(5) is not and whose spouse is not a family member of a partner, member, shareholder, or trustee of the owner of agricultural assets from whom the beginning farmer is seeking to purchase or rent agricultural assets; and
+
+(6) meets the following eligibility requirements as determined by the authority:
+
+(i) has a net worth that does not exceed the limit provided under section 41B.03 , subdivision 3, paragraph (a), clause (2);
+
+(ii) provides the majority of the day-to-day physical labor and management of the farm;
+
+(iii) has, by the judgment of the authority, adequate farming experience or demonstrates knowledge in the type of farming for which the beginning farmer seeks assistance from the authority;
+
+(iv) demonstrates to the authority a profit potential by submitting projected earnings statements;
+
+(v) asserts to the satisfaction of the authority that farming will be a significant source of income for the beginning farmer;
+
+(vi) participates in a financial management program approved by the authority or the commissioner of agriculture;
+
+(vii) agrees to notify the authority if the beginning farmer no longer meets the eligibility requirements within the three-year certification period, in which case the beginning farmer is no longer eligible for credits under this section; and
+
+(viii) has other qualifications as specified by the authority.
+
+(d) "Family member" means a family member within the meaning of the Internal Revenue Code, section 267(c)(4).
+
+(e) "Farm product" means plants and animals useful to humans and includes, but is not limited to, forage and sod crops, oilseeds, grain and feed crops, dairy and dairy products, poultry and poultry products, livestock, fruits, and vegetables.
+
+(f) "Farming" means the active use, management, and operation of real and personal property for the production of a farm product.
+
+(g) "Owner of agricultural assets" means an individual, trust, or pass-through entity that is the owner in fee of agricultural land or has legal title to any other agricultural asset. Owner of agricultural assets does not mean an equipment dealer, livestock dealer defined in section 17A.03, subdivision 7 , or comparable entity that is engaged in the business of selling agricultural assets for profit and that is not engaged in farming as its primary business activity. An owner of agricultural assets approved and certified by the authority under subdivision 4 must notify the authority if the owner no longer meets the definition in this paragraph within the three year certification period and is then no longer eligible for credits under this section.
+
+(h) "Resident" has the meaning given in section 290.01, subdivision 7 .
+
+(i) "Share rent agreement" means a rental agreement in which the principal consideration given to the owner of agricultural assets is a predetermined portion of the production of farm products produced from the rented agricultural assets and which provides for sharing production costs or risk of loss, or both.
+
+### Subd. 2. Tax credit for owners of agricultural assets.
+
+(a) An owner of agricultural assets may take a credit against the tax due under chapter 290 for the sale or rental of agricultural assets to a beginning farmer in the amount allocated by the authority under subdivision 4. An owner of agricultural assets is eligible for allocation of a credit equal to:
+
+(1) five percent of the lesser of the sale price or the fair market value of the agricultural asset, up to a maximum of $32,000;
+
+(2) ten percent of the gross rental income in each of the first, second, and third years of a rental agreement, up to a maximum of $7,000 per year; or
+
+(3) 15 percent of the cash equivalent of the gross rental income in each of the first, second, and third years of a share rent agreement, up to a maximum of $10,000 per year.
+
+(b) A qualifying rental agreement includes cash rent of agricultural assets or a share rent agreement. The agricultural asset must be rented at prevailing community rates as determined by the authority.
+
+(c) The credit may be claimed only after approval and certification by the authority, and is limited to the amount stated on the certificate issued under subdivision 4. An owner of agricultural assets must apply to the authority for certification and allocation of a credit, in a form and manner prescribed by the authority.
+
+(d) An owner of agricultural assets or beginning farmer may terminate a rental agreement, including a share rent agreement, for reasonable cause upon approval of the authority. If a rental agreement is terminated without the fault of the owner of agricultural assets, the tax credits shall not be retroactively disallowed. In determining reasonable cause, the authority must look at which party was at fault in the termination of the agreement. If the authority determines the owner of agricultural assets did not have reasonable cause, the owner of agricultural assets must repay all credits received as a result of the rental agreement to the commissioner of revenue. The repayment is additional income tax for the taxable year in which the authority makes its decision or when a final adjudication under subdivision 5, paragraph (a), is made, whichever is later.
+
+(e) The credit is limited to the liability for tax as computed under chapter 290 for the taxable year. If the amount of the credit determined under this section for any taxable year exceeds this limitation, the excess is a beginning farmer incentive credit carryover according to section 290.06, subdivision 37 .
+
+### Subd. 3. Beginning farmer management tax credit.
+
+(a) A beginning farmer may take a credit against the tax due under chapter 290 for participating in a financial management program approved by the authority. A beginning farmer is eligible for allocation of a credit equal to 100 percent of the amount paid for participating in the program, not to exceed $1,500 per year. The credit is available for up to three years while the farmer is in the program. The authority shall maintain a list of approved financial management programs and establish a procedure for approving equivalent programs that are not on the list.
+
+(b) The credit may be claimed only after approval and certification by the authority.
+
+(c) The credit is limited to the liability for tax as computed under chapter 290 for the taxable year. If the amount of the credit determined under this section for any taxable year exceeds this limitation, the excess is a beginning farmer management credit carryover according to section 290.06, subdivision 38 .
+
+### Subd. 4. Authority duties.
+
+(a) The authority shall:
+
+(1) approve and certify or recertify beginning farmers as eligible for the program under this section;
+
+(2) approve and certify or recertify owners of agricultural assets as eligible for the tax credit under subdivision 2 subject to the allocation limits in paragraph (c);
+
+(3) provide necessary and reasonable assistance and support to beginning farmers for qualification and participation in financial management programs approved by the authority;
+
+(4) refer beginning farmers to agencies and organizations that may provide additional pertinent information and assistance; and
+
+(5) notwithstanding section 41B.211 , the Rural Finance Authority must share information with the commissioner of revenue to the extent necessary to administer provisions under this subdivision and section 290.06, subdivisions 37 and 38. The Rural Finance Authority must annually notify the commissioner of revenue of approval and certification or recertification of beginning farmers and owners of agricultural assets under this section. For credits under subdivision 2, the notification must include the amount of credit approved by the authority and stated on the credit certificate.
+
+(b) The certification of a beginning farmer or an owner of agricultural assets under this section is valid for the year of the certification and the two following years, after which time the beginning farmer or owner of agricultural assets must apply to the authority for recertification.
+
+(c) For credits for owners of agricultural assets allowed under subdivision 2, the authority must not allocate more than $5,000,000 for taxable years beginning after December 31, 2017, and before January 1, 2019, and must not allocate more than $6,000,000 for taxable years beginning after December 31, 2018. The authority must allocate credits on a first-come, first-served basis beginning on January 1 of each year, except that recertifications for the second and third years of credits under subdivision 2, paragraph (a), clauses (1) and (2), have first priority. Any amount authorized but not allocated in any taxable year does not cancel and is added to the allocation for the next taxable year.
+
+### Subd. 5. Appeals of authority determinations.
+
+(a) Any decision of the authority under this section may be challenged as a contested case under chapter 14. The contested case proceeding must be initiated within 60 days of the date of written notification by the office.
+
+(b) If a taxpayer challenges a decision of the authority under this subdivision, upon perfection of the appeal the authority must notify the commissioner of revenue of the challenge within five days.
+
+(c) Nothing in this subdivision affects the commissioner of revenue's authority to audit, review, correct, or adjust returns claiming the credit.
+
+### Subd. 6. Report to legislature.
+
+(a) No later than February 1, 2022, the Rural Finance Authority, in consultation with the commissioner of revenue, must provide a report to the chairs and ranking minority members of the legislative committees having jurisdiction over agriculture, economic development, rural development, and taxes, in compliance with sections 3.195 and 3.197 , on the beginning farmer tax credits under this section issued in tax years beginning after December 31, 2017, and before January 1, 2022.
+
+(b) The report must include background information on beginning farmers in Minnesota and any other information the commissioner and authority find relevant to evaluating the effect of the credits on increasing opportunities for and the number of beginning farmers.
+
+(c) For credits issued under subdivision 2, paragraph (a), clauses (1) to (3), the report must include:
+
+(1) the number and amount of credits issued under each clause;
+
+(2) the geographic distribution of credits issued under each clause;
+
+(3) the type of agricultural assets for which credits were issued under clause (1);
+
+(4) the number and geographic distribution of beginning farmers whose purchase or rental of assets resulted in credits for the seller or owner of the asset;
+
+(5) the number and amount of credits disallowed under subdivision 2, paragraph (d);
+
+(6) data on the number of beginning farmers by geographic region in calendar years 2017 through 2021; and
+
+(7) the number and amount of credit applications that exceeded the allocation available in each year.
+
+(d) For credits issued under subdivision 3, the report must include:
+
+(1) the number and amount of credits issued;
+
+(2) the geographic distribution of credits;
+
+(3) a listing and description of each approved financial management program for which credits were issued; and
+
+(4) a description of the approval procedure for financial management programs not on the list maintained by the authority, as provided in subdivision 3, paragraph (a).
+
+### Subd. 7. Sunset.
+
+This section expires for taxable years beginning after December 31, 2023.
+
+### History:
+
+1Sp2017 c 1 art 1 s 1
 
 ## 41B.04 LOAN RESTRUCTURING PROGRAM.
 
@@ -636,11 +780,11 @@ The interest rate per annum on the agricultural improvement participation must b
 
 ### Subd. 5. Total net worth limit.
 
-A prospective borrower for an agricultural improvement loan in which the authority holds an interest must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $350,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
+A prospective borrower for an agricultural improvement loan in which the authority holds an interest must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $800,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
 ### History:
 
-1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65
+1992 c 602 s 9 ; 1993 c 298 s 2 ; 1995 c 220 s 52 -54; 2Sp1997 c 2 s 16 ; 1998 c 383 s 31 ; 2000 c 477 s 58 ; 2000 c 488 art 3 s 17 ; 1Sp2001 c 2 s 69 ,70; 2004 c 254 s 19 ,20; 2007 c 45 art 1 s 49 -51; 2009 c 94 art 1 s 87 ; 2015 c 44 s 25 ; 1Sp2015 c 4 art 2 s 65 ; 2017 c 88 art 2 s 62
 
 ## 41B.044 ETHANOL DEVELOPMENT PROGRAM.
 
@@ -680,7 +824,7 @@ The authority may establish, adopt rules for, and implement a loan program to fi
 
 ### Subd. 2. Loan participation.
 
-The authority may participate in a livestock expansion loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $660,000 in 2004 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
+The authority may participate in a livestock expansion loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
 Participation is limited to 45 percent of the principal amount of the loan or $525,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
 
@@ -698,7 +842,7 @@ The interest rate per annum on the livestock expansion loan participation must b
 
 ### History:
 
-1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67
+1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63
 
 ## 41B.046 VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
