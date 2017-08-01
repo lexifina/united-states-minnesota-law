@@ -52,6 +52,16 @@ Section | Headnote
 
 62E.20 | [Repealed, 2013 c 84 art 1 s 94 ]
 
+62E.21 | DEFINITIONS.
+
+62E.22 | DUTIES OF COMMISSIONER.
+
+62E.23 | MINNESOTA PREMIUM SECURITY PLAN.
+
+62E.24 | ACCOUNTING, REPORTS, AND AUDITS OF THE ASSOCIATION.
+
+62E.25 | ACCOUNTS.
+
 62E.51 | [Repealed, 1994 c 625 art 10 s 49 ]
 
 62E.52 | [Repealed, 1994 c 625 art 10 s 49 ]
@@ -88,7 +98,7 @@ For the purposes of sections 62E.01 to 62E.19 , the terms and phrases defined in
 
 ### Subd. 3. Health maintenance organization.
 
-"Health maintenance organization" means a nonprofit corporation licensed and operated as provided in chapter 62D.
+"Health maintenance organization" means a corporation licensed and operated as provided in chapter 62D.
 
 ### Subd. 4. Qualified plan.
 
@@ -182,7 +192,7 @@ For purposes of eligibility under section 62E.14, subdivision 4c , paragraph (b)
 
 ### History:
 
-1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21 ; 2013 c 84 art 1 s 37 ; 2016 c 158 art 2 s 12
+1976 c 296 art 1 s 2 ; 1977 c 409 s 4 -7; 1979 c 272 s 1 ,2; 1981 c 318 s 13 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 49 s 41 ; 1986 c 444 ; 1987 c 268 art 2 s 17 ; 1987 c 384 art 2 s 1 ; art 3 s 47; 1988 c 612 s 27 ; 1992 c 549 art 3 s 13 ; 1992 c 564 art 1 s 34 ,54; 1994 c 625 art 8 s 7 -10; art 10 s 50; 1995 c 258 s 40 ; 1997 c 175 art 1 s 1 ; 1997 c 225 art 2 s 62 ; art 6 s 1,2; 1999 c 177 s 44 ; 1999 c 245 art 10 s 10 ; 2007 c 147 art 12 s 2 ; 2010 c 384 s 21 ; 2013 c 84 art 1 s 37 ; 2016 c 158 art 2 s 12 ; 2017 c 2 art 2 s 9
 
 ## 62E.03
 
@@ -238,19 +248,19 @@ No policy of accident and health insurance shall contain any provision denying o
 
 [Repealed, 1995 c 207 art 10 s 25 ]
 
-### Subd. 11. Essential health benefits package.
+### Subd. 11. Affordable Care Act compliant plans.
 
-For individual or small group health plans that include the essential health benefits package and are offered, sold, issued, or renewed on or after January 1, 2014, the requirements of this section do not apply.
+For any policy of accident and health insurance subject to the requirements of the Affordable Care Act, as defined under section 62A.011, subdivision 1a , that is offered, sold, issued, or renewed on or after January 1, 2018, the requirements of this section do not apply.
 
 ### History:
 
-1976 c 296 art 1 s 4 ; 1977 c 409 s 9 ,10; 1979 c 174 s 3 ; 1979 c 272 s 4 ; 1988 c 689 art 2 s 14 ,15; 1988 c 704 s 1 ; 1996 c 305 art 1 s 21 ; 1999 c 139 art 4 s 2 ; 2000 c 483 s 14 ; 2001 c 215 s 18 ; 2013 c 84 art 1 s 38 ,39
+1976 c 296 art 1 s 4 ; 1977 c 409 s 9 ,10; 1979 c 174 s 3 ; 1979 c 272 s 4 ; 1988 c 689 art 2 s 14 ,15; 1988 c 704 s 1 ; 1996 c 305 art 1 s 21 ; 1999 c 139 art 4 s 2 ; 2000 c 483 s 14 ; 2001 c 215 s 18 ; 2013 c 84 art 1 s 38 ,39; 1Sp2017 c 6 art 5 s 5
 
 ## 62E.05 INFORMATION ON QUALIFIED PLANS.
 
 ### Subdivision 1. Certification.
 
-Upon application by an insurer, fraternal, or employer for certification of a plan of health coverage as a qualified plan or a qualified Medicare supplement plan for the purposes of sections 62E.01 to 62E.19 , the commissioner shall make a determination within 90 days as to whether the plan is qualified. All plans of health coverage, except Medicare supplement policies, shall be labeled as "qualified" or "nonqualified" on the front of the policy or contract, or on the schedule page. All qualified plans shall indicate whether they are number one, two, or three coverage plans.
+Upon application by an insurer, fraternal, or employer for certification of a plan of health coverage as a qualified plan or a qualified Medicare supplement plan for the purposes of sections 62E.01 to 62E.19 , the commissioner shall make a determination within 90 days as to whether the plan is qualified. All plans of health coverage, except Medicare supplement policies, shall be labeled as "qualified" or "nonqualified" on the front of the policy or contract, or on the schedule page. All qualified plans shall indicate whether they are number one, two, or three coverage plans. For any policy of accident and health insurance subject to the requirements of the Affordable Care Act, as defined under section 62A.011, subdivision 1a , that is offered, sold, issued, or renewed on or after January 1, 2018, the requirements of this section do not apply.
 
 ### Subd. 2. Annual report.
 
@@ -258,7 +268,7 @@ The state of Minnesota or any of its departments, agencies, programs, instrument
 
 ### History:
 
-1976 c 296 art 1 s 5 ; 1987 c 384 art 2 s 1 ; 1994 c 485 s 34 ; 1995 c 234 art 7 s 8 ; 1996 c 446 art 1 s 41 ; 1999 c 177 s 45 ; 2000 c 398 s 1 ; 2005 c 77 s 2
+1976 c 296 art 1 s 5 ; 1987 c 384 art 2 s 1 ; 1994 c 485 s 34 ; 1995 c 234 art 7 s 8 ; 1996 c 446 art 1 s 41 ; 1999 c 177 s 45 ; 2000 c 398 s 1 ; 2005 c 77 s 2 ; 1Sp2017 c 6 art 5 s 6
 
 ## 62E.06 MINIMUM BENEFITS OF QUALIFIED PLAN.
 
@@ -336,9 +346,13 @@ A plan of health coverage shall be certified as a number one qualified plan if i
 
 A health maintenance organization which provides the services required by chapter 62D shall be deemed to be providing a number three qualified plan.
 
+### Subd. 5. Affordable Care Act compliant plans.
+
+For any policy of accident and health insurance subject to the requirements of the Affordable Care Act, as defined under section 62A.011, subdivision 1a , that is offered, sold, issued, or renewed on or after January 1, 2018, the requirements of this section do not apply.
+
 ### History:
 
-1975 c 359 s 23 ; 1976 c 296 art 1 s 6 ; 1977 c 409 s 11 ; 1979 c 272 s 5 ; 1980 c 496 s 3 ; 1981 c 265 s 2 ; 1Sp1985 c 9 art 2 s 2 ; 1986 c 444 ; 1987 c 202 s 2 ; 1987 c 337 s 66 ; 1988 c 704 s 2 ; 1989 c 330 s 24 ; 2001 c 215 s 19 ; 1Sp2003 c 14 art 7 s 10 ; 2013 c 84 art 1 s 40
+1975 c 359 s 23 ; 1976 c 296 art 1 s 6 ; 1977 c 409 s 11 ; 1979 c 272 s 5 ; 1980 c 496 s 3 ; 1981 c 265 s 2 ; 1Sp1985 c 9 art 2 s 2 ; 1986 c 444 ; 1987 c 202 s 2 ; 1987 c 337 s 66 ; 1988 c 704 s 2 ; 1989 c 330 s 24 ; 2001 c 215 s 19 ; 1Sp2003 c 14 art 7 s 10 ; 2013 c 84 art 1 s 40 ; 1Sp2017 c 6 art 5 s 7
 
 ## 62E.07 QUALIFIED MEDICARE SUPPLEMENT PLAN.
 
@@ -484,7 +498,7 @@ There is established a Comprehensive Health Association to promote the public he
 
 ### Subd. 2. Board of directors; organization.
 
-The board of directors of the association shall be made up of eleven members as follows: six directors selected by contributing members, subject to approval by the commissioner, one of which must be a health actuary; five public directors selected by the commissioner, at least two of whom must be plan enrollees, two of whom are covered under an individual plan subject to assessment under section 62E.11 or group plan offered by an employer subject to assessment under section 62E.11 , and one of whom must be a licensed insurance agent. At least two of the public directors must reside outside of the seven-county metropolitan area. In determining voting rights at members' meetings, each member shall be entitled to vote in person or proxy. The vote shall be a weighted vote based upon the member's cost of self-insurance, accident and health insurance premium, subscriber contract charges, health maintenance contract payment, or community integrated service network payment derived from or on behalf of Minnesota residents in the previous calendar year, as determined by the commissioner. In approving directors of the board, the commissioner shall consider, among other things, whether all types of members are fairly represented. Directors selected by contributing members may be reimbursed from the money of the association for expenses incurred by them as directors, but shall not otherwise be compensated by the association for their services. The costs of conducting meetings of the association and its board of directors shall be borne by members of the association.
+The board of directors of the association shall be made up of 13 members as follows: six directors selected by contributing members, subject to approval by the commissioner, one of which must be a health actuary; two directors selected by the commissioner of human services, one of whom must represent hospitals and one of whom must represent health care providers; five public directors selected by the commissioner, at least two of whom must be enrollees in the individual market and one of whom must be a licensed insurance agent. At least two of the public directors must reside outside of the seven-county metropolitan area. In determining voting rights at members' meetings, each member shall be entitled to vote in person or proxy. In approving directors of the board, the commissioner shall consider, among other things, whether all types of members are fairly represented. Directors selected by contributing members may be reimbursed from the money of the association for expenses incurred by them as directors, but shall not otherwise be compensated by the association for their services.
 
 ### Subd. 2a. Appeals.
 
@@ -562,7 +576,7 @@ The association may establish an enrollee incentive based on enrollee participat
 
 ### History:
 
-1976 c 296 art 1 s 10 ; 1977 c 409 s 14 -16; 1979 c 272 s 7 ; 1981 c 253 s 23 ; 1982 c 424 s 130 ; 1Sp1985 c 10 s 63 ; 1987 c 337 s 67 -69; 1987 c 384 art 2 s 1 ; 1988 c 612 s 28 ; 1990 c 422 s 10 ; 1990 c 523 s 2 ; 1991 c 165 s 3 ,4; 1991 c 264 s 1 ; 1992 c 549 art 3 s 14 ; 1992 c 554 art 1 s 15 ; 1992 c 564 art 1 s 35 ; art 4 s 11; 1993 c 324 s 4 ; 1994 c 426 s 12 ; 1994 c 625 art 8 s 11 -13; art 10 s 50; 1997 c 187 art 5 s 10 ; 1997 c 225 art 2 s 62 ; 2000 c 394 art 2 s 14 ; 2000 c 398 s 3 ; 2004 c 268 s 2 ,3; 2008 c 344 s 13 ; 2013 c 84 art 1 s 42
+1976 c 296 art 1 s 10 ; 1977 c 409 s 14 -16; 1979 c 272 s 7 ; 1981 c 253 s 23 ; 1982 c 424 s 130 ; 1Sp1985 c 10 s 63 ; 1987 c 337 s 67 -69; 1987 c 384 art 2 s 1 ; 1988 c 612 s 28 ; 1990 c 422 s 10 ; 1990 c 523 s 2 ; 1991 c 165 s 3 ,4; 1991 c 264 s 1 ; 1992 c 549 art 3 s 14 ; 1992 c 554 art 1 s 15 ; 1992 c 564 art 1 s 35 ; art 4 s 11; 1993 c 324 s 4 ; 1994 c 426 s 12 ; 1994 c 625 art 8 s 11 -13; art 10 s 50; 1997 c 187 art 5 s 10 ; 1997 c 225 art 2 s 62 ; 2000 c 394 art 2 s 14 ; 2000 c 398 s 3 ; 2004 c 268 s 2 ,3; 2008 c 344 s 13 ; 2013 c 84 art 1 s 42 ; 2017 c 13 art 1 s 1
 
 ## 62E.101 MANAGED CARE DELIVERY METHOD.
 
@@ -941,6 +955,246 @@ Subdivision 1 does not apply to a termination of or failure to implement an empl
 1990 c 523 s 7 ; 1991 c 199 art 1 s 11 ; 1994 c 485 s 35 ; 2004 c 206 s 52
 
 62E.20 [Repealed, 2013 c 84 art 1 s 94 ]
+
+## 62E.21 DEFINITIONS.
+
+### Subdivision 1. Application.
+
+For the purposes of sections 62E.21 to 62E.25 , the terms defined in this section have the meanings given them.
+
+### Subd. 2. Affordable Care Act.
+
+"Affordable Care Act" means the federal act as defined in section 62A.011, subdivision 1a .
+
+### Subd. 3. Attachment point.
+
+"Attachment point" means an amount as provided in section 62E.23, subdivision 2, paragraph (b).
+
+### Subd. 4. Benefit year.
+
+"Benefit year" means the calendar year for which an eligible health carrier provides coverage through an individual health plan.
+
+### Subd. 5. Board.
+
+"Board" means the board of directors of the Minnesota Comprehensive Health Association created under section 62E.10 .
+
+### Subd. 6. Coinsurance rate.
+
+"Coinsurance rate" means the rate as provided in section 62E.23, subdivision 2, paragraph (c).
+
+### Subd. 7. Commissioner.
+
+"Commissioner" means the commissioner of commerce.
+
+### Subd. 8. Eligible health carrier.
+
+"Eligible health carrier" means all of the following that offer individual health plans and incur claims costs for an individual enrollee's covered benefits in the applicable benefit year:
+
+(1) an insurance company licensed under chapter 60A to offer, sell, or issue a policy of accident and sickness insurance as defined in section 62A.01 ;
+
+(2) a nonprofit health service plan corporation operating under chapter 62C; or
+
+(3) a health maintenance organization operating under chapter 62D.
+
+### Subd. 9. Individual health plan.
+
+"Individual health plan" means a health plan as defined in section 62A.011, subdivision 4 , that is not a grandfathered plan as defined in section 62A.011, subdivision 1b .
+
+### Subd. 10. Individual market.
+
+"Individual market" has the meaning given in section 62A.011, subdivision 5 .
+
+### Subd. 11. Minnesota Comprehensive Health Association or association.
+
+"Minnesota Comprehensive Health Association" or "association" has the meaning given in section 62E.02, subdivision 14 .
+
+### Subd. 12. Minnesota premium security plan or plan.
+
+"Minnesota premium security plan" or "plan" means the state-based reinsurance program authorized under section 62E.23 .
+
+### Subd. 13. Payment parameters.
+
+"Payment parameters" means the attachment point, reinsurance cap, and coinsurance rate for the plan.
+
+### Subd. 14. Reinsurance cap.
+
+"Reinsurance cap" means the threshold amount as provided in section 62E.23, subdivision 2, paragraph (d).
+
+### Subd. 15. Reinsurance payments.
+
+"Reinsurance payments" means an amount paid by the association to an eligible health carrier under the plan.
+
+### History:
+
+2017 c 13 art 1 s 2
+
+## 62E.22 DUTIES OF COMMISSIONER.
+
+The commissioner shall require eligible health carriers to calculate the premium amount the eligible health carrier would have charged for the benefit year if the Minnesota premium security plan had not been established. The eligible health carrier must submit this information as part of its rate filing. The commissioner must consider this information as part of the rate review.
+
+### History:
+
+2017 c 13 art 1 s 3
+
+## 62E.23 MINNESOTA PREMIUM SECURITY PLAN.
+
+### Subdivision 1. Administration of plan.
+
+(a) The association is Minnesota's reinsurance entity to administer the state-based reinsurance program referred to as the Minnesota premium security plan.
+
+(b) The association may apply for any available federal funding for the plan. All funds received by or appropriated to the association shall be deposited in the premium security plan account in section 62E.25, subdivision 1. The association shall notify the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services and insurance within ten days of receiving any federal funds.
+
+(c) The association must collect or access data from an eligible health carrier that are necessary to determine reinsurance payments, according to the data requirements under subdivision 5, paragraph (c).
+
+(d) The board must not use any funds allocated to the plan for staff retreats, promotional giveaways, excessive executive compensation, or promotion of federal or state legislative or regulatory changes.
+
+(e) For each applicable benefit year, the association must notify eligible health carriers of reinsurance payments to be made for the applicable benefit year no later than June 30 of the year following the applicable benefit year.
+
+(f) On a quarterly basis during the applicable benefit year, the association must provide each eligible health carrier with the calculation of total reinsurance payment requests.
+
+(g) By August 15 of the year following the applicable benefit year, the association must disburse all applicable reinsurance payments to an eligible health carrier.
+
+### Subd. 2. Payment parameters.
+
+(a) The board must design and adjust the payment parameters to ensure the payment parameters:
+
+(1) will stabilize or reduce premium rates in the individual market;
+
+(2) will increase participation in the individual market;
+
+(3) will improve access to health care providers and services for those in the individual market;
+
+(4) mitigate the impact high-risk individuals have on premium rates in the individual market;
+
+(5) take into account any federal funding available for the plan; and
+
+(6) take into account the total amount available to fund the plan.
+
+(b) The attachment point for the plan is the threshold amount for claims costs incurred by an eligible health carrier for an enrolled individual's covered benefits in a benefit year, beyond which the claims costs for benefits are eligible for reinsurance payments. The attachment point shall be set by the board at $50,000 or more, but not exceeding the reinsurance cap.
+
+(c) The coinsurance rate for the plan is the rate at which the association will reimburse an eligible health carrier for claims incurred for an enrolled individual's covered benefits in a benefit year above the attachment point and below the reinsurance cap. The coinsurance rate shall be set by the board at a rate between 50 and 80 percent.
+
+(d) The reinsurance cap is the threshold amount for claims costs incurred by an eligible health carrier for an enrolled individual's covered benefits, after which the claims costs for benefits are no longer eligible for reinsurance payments. The reinsurance cap shall be set by the board at $250,000 or less.
+
+(e) The board may adjust the payment parameters to the extent necessary to secure federal approval of the state innovation waiver request in Laws 2017, chapter 13, article 1, section 8.
+
+### Subd. 3. Operation.
+
+(a) The board shall propose to the commissioner the payment parameters for the next benefit year by January 15 of the year before the applicable benefit year. The commissioner shall approve or reject the payment parameters no later than 14 days following the board's proposal. If the commissioner fails to approve or reject the payment parameters within 14 days following the board's proposal, the proposed payment parameters are final and effective.
+
+(b) If the amount in the premium security plan account in section 62E.25, subdivision 1, is not anticipated to be adequate to fully fund the approved payment parameters as of July 1 of the year before the applicable benefit year, the board, in consultation with the commissioner and the commissioner of management and budget, shall propose payment parameters within the available appropriations. The commissioner must permit an eligible health carrier to revise an applicable rate filing based on the final payment parameters for the next benefit year.
+
+### Subd. 4. Calculation of reinsurance payments.
+
+(a) Each reinsurance payment must be calculated with respect to an eligible health carrier's incurred claims costs for an individual enrollee's covered benefits in the applicable benefit year. If the claims costs do not exceed the attachment point, the reinsurance payment is $0. If the claims costs exceed the attachment point, the reinsurance payment shall be calculated as the product of the coinsurance rate and the lesser of:
+
+(1) the claims costs minus the attachment point; or
+
+(2) the reinsurance cap minus the attachment point.
+
+(b) The board must ensure that reinsurance payments made to eligible health carriers do not exceed the total amount paid by the eligible health carrier for any eligible claim. "Total amount paid of an eligible claim" means the amount paid by the eligible health carrier based upon the allowed amount less any deductible, coinsurance, or co-payment, as of the time the data are submitted or made accessible under subdivision 5, paragraph (c).
+
+### Subd. 5. Eligible carrier requests for reinsurance payments.
+
+(a) An eligible health carrier may request reinsurance payments from the association when the eligible health carrier meets the requirements of this subdivision and subdivision 4.
+
+(b) An eligible health carrier must make requests for reinsurance payments in accordance with any requirements established by the board.
+
+(c) An eligible health carrier must provide the association with access to the data within the dedicated data environment established by the eligible health carrier under the federal risk adjustment program under United States Code, title 42, section 18063. Eligible health carriers must submit an attestation to the board asserting compliance with the dedicated data environments, data requirements, establishment and usage of masked enrollee identification numbers, and data submission deadlines.
+
+(d) An eligible health carrier must provide the access described in paragraph (c) for the applicable benefit year by April 30 of each year of the year following the end of the applicable benefit year.
+
+(e) An eligible health carrier must maintain documents and records, whether paper, electronic, or in other media, sufficient to substantiate the requests for reinsurance payments made pursuant to this section for a period of at least six years. An eligible health carrier must also make those documents and records available upon request from the commissioner for purposes of verification, investigation, audit, or other review of reinsurance payment requests.
+
+(f) An eligible health carrier may follow the appeals procedure under section 62E.10 , subdivision 2a.
+
+(g) The association may have an eligible health carrier audited to assess the health carrier's compliance with the requirements of this section. The eligible health carrier must ensure that its contractors, subcontractors, or agents cooperate with any audit under this section. If an audit results in a proposed finding of material weakness or significant deficiency with respect to compliance with any requirement of this section, the eligible health carrier may provide a response to the proposed finding within 30 days. Within 30 days of the issuance of a final audit report that includes a finding of material weakness or significant deficiency, the eligible health carrier must:
+
+(1) provide a written corrective action plan to the association for approval;
+
+(2) implement the approved plan; and
+
+(3) provide the association with written documentation of the corrective action once taken.
+
+### Subd. 6. Data.
+
+Government data of the association under this section are private data on individuals, or nonpublic data, as defined under section 13.02, subdivision 9 or 12.
+
+### History:
+
+2017 c 13 art 1 s 4
+
+## 62E.24 ACCOUNTING, REPORTS, AND AUDITS OF THE ASSOCIATION.
+
+### Subdivision 1. Accounting.
+
+The board must keep an accounting for each benefit year of all:
+
+(1) funds appropriated for reinsurance payments and administrative and operational expenses;
+
+(2) requests for reinsurance payments received from eligible health carriers;
+
+(3) reinsurance payments made to eligible health carriers; and
+
+(4) administrative and operational expenses incurred for the plan.
+
+### Subd. 2. Reports.
+
+The board must submit to the commissioner and make available to the public a report summarizing the plan operations for each benefit year by posting the summary on the Minnesota Comprehensive Health Association Web site and making the summary otherwise available by November 1 of the year following the applicable benefit year or 60 calendar days following the final disbursement of reinsurance payments for the applicable benefit year, whichever is later.
+
+### Subd. 3. Legislative auditor.
+
+The Minnesota premium security plan is subject to audit by the legislative auditor. The board must ensure that its contractors, subcontractors, or agents cooperate with the audit.
+
+### Subd. 4. Independent external audit.
+
+(a) The board must engage and cooperate with an independent certified public accountant or CPA firm licensed or permitted under chapter 326A to perform an audit for each benefit year of the plan, in accordance with generally accepted auditing standards. The audit must at a minimum:
+
+(1) assess compliance with the requirements of sections 62E.21 to 62E.25 ; and
+
+(2) identify any material weaknesses or significant deficiencies and address manners in which to correct any such material weaknesses or deficiencies.
+
+(b) The board, after receiving the completed audit, must:
+
+(1) provide the commissioner the results of the audit;
+
+(2) identify to the commissioner any material weakness or significant deficiency identified in the audit and address in writing to the commissioner how the board intends to correct any such material weakness or significant deficiency in compliance with subdivision 5; and
+
+(3) make public the results of the audit, to the extent the audit contains government data that is public, including any material weakness or significant deficiency and how the board intends to correct the material weakness or significant deficiency, by posting the audit results on the Minnesota Comprehensive Health Association Web site and making the audit results otherwise available.
+
+### Subd. 5. Actions on audit findings.
+
+(a) If an audit results in a finding of material weakness or significant deficiency with respect to compliance by the association with any requirement under sections 62E.21 to 62E.25 , the board must:
+
+(1) provide a written corrective action plan to the commissioner for approval within 60 days of the completed audit;
+
+(2) implement the corrective action plan; and
+
+(3) provide the commissioner with written documentation of the corrective actions taken.
+
+(b) By December 1 of each year, the board must submit a report to the standing committees of the legislature having jurisdiction over health and human services and insurance regarding any finding of material weakness or significant deficiency found in an audit.
+
+### History:
+
+2017 c 13 art 1 s 5
+
+## 62E.25 ACCOUNTS.
+
+### Subdivision 1. Premium security plan account.
+
+The premium security plan account is created in the special revenue fund of the state treasury. Funds in the account are appropriated annually to the commissioner of commerce for grants to the Minnesota Comprehensive Health Association for the operational and administrative costs and reinsurance payments relating to the start-up and operation of the Minnesota premium security plan. Notwithstanding section 11A.20 , all investment income and all investment losses attributable to the investment of the premium security plan account shall be credited to the premium security plan account.
+
+### Subd. 2. Deposits.
+
+Except as provided in subdivision 3, funds received by the commissioner of commerce or other state agency pursuant to the state innovation waiver request in Laws 2017, chapter 13, article 1, section 8, shall be deposited in the premium security plan account in subdivision 1.
+
+### Subd. 3. Basic health plan trust account.
+
+Funds received by the commissioner of commerce or other state agency pursuant to the state innovation waiver request in Laws 2017, chapter 13, article 1, section 8, that are attributable to the basic health program shall be deposited in the basic health plan trust account in the federal fund.
+
+### History:
+
+2017 c 13 art 1 s 6
 
 62E.51 [Repealed, 1994 c 625 art 10 s 49 ]
 
