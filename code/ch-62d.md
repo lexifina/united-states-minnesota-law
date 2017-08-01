@@ -44,7 +44,7 @@ Section | Headnote
 
 62D.104 | REQUIRED OUT-OF-AREA CONVERSION.
 
-62D.105 | COVERAGE OF CURRENT SPOUSE AND CHILDREN.
+62D.105 | COVERAGE OF CURRENT SPOUSE, FORMER SPOUSE, AND CHILDREN.
 
 62D.106 | [Repealed, 1995 c 207 art 10 s 25 ]
 
@@ -148,9 +148,7 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 ### Subd. 4. Health maintenance organization.
 
-(a) "Health maintenance organization" means a nonprofit corporation organized under chapter 317A, or a local governmental unit as defined in subdivision 11, controlled and operated as provided in sections 62D.01 to 62D.30 , which provides, either directly or through arrangements with providers or other persons, comprehensive health maintenance services, or arranges for the provision of these services, to enrollees on the basis of a fixed prepaid sum without regard to the frequency or extent of services furnished to any particular enrollee.
-
-(b) [Expired]
+"Health maintenance organization" means a foreign or domestic corporation, or a local governmental unit as defined in subdivision 11, controlled and operated as provided in sections 62D.01 to 62D.30 , which provides, either directly or through arrangements with providers or other persons, comprehensive health maintenance services, or arranges for the provision of these services, to enrollees on the basis of a fixed prepaid sum without regard to the frequency or extent of services furnished to any particular enrollee.
 
 ### Subd. 5. Evidence of coverage.
 
@@ -218,13 +216,13 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 ### History:
 
-1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2
+1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4
 
 ## 62D.03 ESTABLISHMENT OF HEALTH MAINTENANCE ORGANIZATIONS.
 
 ### Subdivision 1. Certificate of authority required.
 
-Notwithstanding any law of this state to the contrary, any nonprofit corporation organized to do so or a local governmental unit may apply to the commissioner of health for a certificate of authority to establish and operate a health maintenance organization in compliance with sections 62D.01 to 62D.30 . No person shall establish or operate a health maintenance organization in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health maintenance organization or health maintenance contract unless the organization has a certificate of authority under sections 62D.01 to 62D.30 .
+Notwithstanding any law of this state to the contrary, any foreign or domestic corporation organized to do so or a local governmental unit may apply to the commissioner of health for a certificate of authority to establish and operate a health maintenance organization in compliance with sections 62D.01 to 62D.30 . No person shall establish or operate a health maintenance organization in this state, nor sell or offer to sell, or solicit offers to purchase or receive advance or periodic consideration in conjunction with a health maintenance organization or health maintenance contract unless the organization has a certificate of authority under sections 62D.01 to 62D.30 .
 
 ### Subd. 2.
 
@@ -298,7 +296,7 @@ Within 120 days of the anniversary of the implementation of each contract, the h
 
 ### History:
 
-1973 c 670 s 3 ; 1977 c 305 s 45 ; 1983 c 205 s 3 ,4; 1984 c 464 s 12 ; 1984 c 641 s 2 ; 1985 c 248 s 21 ,22; 1987 c 384 art 2 s 1 ; 1988 c 612 s 3 ; 1990 c 538 s 14 ; 1997 c 205 s 2 ,3; 2006 c 212 art 3 s 2 ; 2009 c 79 art 5 s 2
+1973 c 670 s 3 ; 1977 c 305 s 45 ; 1983 c 205 s 3 ,4; 1984 c 464 s 12 ; 1984 c 641 s 2 ; 1985 c 248 s 21 ,22; 1987 c 384 art 2 s 1 ; 1988 c 612 s 3 ; 1990 c 538 s 14 ; 1997 c 205 s 2 ,3; 2006 c 212 art 3 s 2 ; 2009 c 79 art 5 s 2 ; 2017 c 2 art 2 s 5
 
 ## 62D.04 ISSUANCE OF CERTIFICATE AUTHORITY.
 
@@ -558,7 +556,7 @@ This section shall not apply to a health maintenance organization which has a ci
 
 ### Subdivision 1. Authority granted.
 
-Any nonprofit corporation or local governmental unit may, upon obtaining a certificate of authority as required in sections 62D.01 to 62D.30 , operate as a health maintenance organization.
+Any corporation or local governmental unit may, upon obtaining a certificate of authority as required in sections 62D.01 to 62D.30 , operate as a health maintenance organization.
 
 ### Subd. 2. Contracts; generally.
 
@@ -592,13 +590,13 @@ Each health maintenance organization authorized to operate under sections 62D.01
 
 ### History:
 
-1973 c 670 s 5 ; 1983 c 205 s 5 ; 1984 c 464 s 15 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 64 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 17 ; 1989 c 282 art 2 s 6 ; 2009 c 79 art 5 s 3
+1973 c 670 s 5 ; 1983 c 205 s 5 ; 1984 c 464 s 15 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 64 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 17 ; 1989 c 282 art 2 s 6 ; 2009 c 79 art 5 s 3 ; 2017 c 2 art 2 s 6
 
 ## 62D.06 GOVERNING BODY.
 
 ### Subdivision 1. Governing body composition; enrollee advisory body.
 
-The governing body of any health maintenance organization which is a nonprofit corporation may include enrollees, providers, or other individuals; provided, however, that after a health maintenance organization which is a nonprofit corporation has been authorized under sections 62D.01 to 62D.30 for one year, at least 40 percent of the governing body shall be composed of enrollees and members elected by the enrollees and members from among the enrollees and members. For purposes of this section, "member" means a consumer who receives health care services through a self-insured contract that is administered by the health maintenance organization or its related third-party administrator. The number of members elected to the governing body shall not exceed the number of enrollees elected to the governing body. An enrollee or member elected to the governing board may not be a person:
+The governing body of any health maintenance organization which is a corporation may include enrollees, providers, or other individuals; provided, however, that after a health maintenance organization which is a corporation has been authorized under sections 62D.01 to 62D.30 for one year, at least 40 percent of the governing body shall be composed of enrollees and members elected by the enrollees and members from among the enrollees and members. For purposes of this section, "member" means a consumer who receives health care services through a self-insured contract that is administered by the health maintenance organization or its related third-party administrator. The number of members elected to the governing body shall not exceed the number of enrollees elected to the governing body. An enrollee or member elected to the governing board may not be a person:
 
 (1) whose occupation involves, or before retirement involved, the administration of health activities or the provision of health services;
 
@@ -614,7 +612,7 @@ The governing body shall establish a mechanism to afford the enrollees an opport
 
 ### History:
 
-1973 c 670 s 6 ; 1974 c 284 s 10 ; 1977 c 305 s 45 ; 1983 c 205 s 6 ; 1987 c 384 art 2 s 1 ; 1988 c 592 s 1 ; 1997 c 205 s 6
+1973 c 670 s 6 ; 1974 c 284 s 10 ; 1977 c 305 s 45 ; 1983 c 205 s 6 ; 1987 c 384 art 2 s 1 ; 1988 c 592 s 1 ; 1997 c 205 s 6 ; 2017 c 2 art 2 s 7
 
 ## 62D.07 EVIDENCE OF COVERAGE; REQUIRED TERMS.
 
@@ -980,11 +978,11 @@ If a health maintenance organization cannot make arrangements for conversion cov
 
 1988 c 434 s 8 ; 1989 c 258 s 9
 
-## 62D.105 COVERAGE OF CURRENT SPOUSE AND CHILDREN.
+## 62D.105 COVERAGE OF CURRENT SPOUSE, FORMER SPOUSE, AND CHILDREN.
 
 ### Subdivision 1. Requirement.
 
-Every health maintenance contract, which in addition to covering the enrollee also provides coverage to the spouse and dependent children of the enrollee shall: (1) permit the spouse and dependent children to elect to continue coverage when the enrollee becomes enrolled for benefits under title XVIII of the Social Security Act (Medicare); and (2) permit the dependent children to continue coverage when they cease to be dependent children under the generally applicable requirement of the plan.
+Every health maintenance contract, which in addition to covering the enrollee also provides coverage to the spouse, dependent children, which is defined as required by section 62A.302 , and former spouse who was covered on the day before the entry of a valid decree of dissolution of marriage, of the enrollee shall: (1) permit the spouse, former spouse, and dependent children to elect to continue coverage when the enrollee becomes enrolled for benefits under title XVIII of the Social Security Act (Medicare); and (2) permit the dependent children to continue coverage when they cease to be dependent children under the generally applicable requirement of the plan.
 
 ### Subd. 2. Continuation privilege.
 
@@ -992,15 +990,15 @@ The coverage described in subdivision 1 may be continued until the earlier of th
 
 (1) the date coverage would otherwise terminate under the contract;
 
-(2) 36 months after continuation by the spouse or dependent was elected; or
+(2) 36 months after continuation by the spouse, former spouse, or dependent was elected; or
 
-(3) the date the spouse or dependent children become covered under another group health plan or Medicare.
+(3) the date the spouse, former spouse, or dependent children become covered under another group health plan or Medicare.
 
 If coverage is provided under a group policy, any required fees for the coverage shall be paid by the enrollee on a monthly basis to the group contract holder for remittance to the health maintenance organization. In no event shall the fee charged exceed 102 percent of the cost to the plan for such coverage for other similarly situated spouse and dependent children to whom subdivision 1 is not applicable, without regard to whether such cost is paid by the employer or employee.
 
 ### History:
 
-1988 c 434 s 9
+1988 c 434 s 9 ; 1Sp2017 c 6 art 5 s 4
 
 62D.106 [Repealed, 1995 c 207 art 10 s 25 ]
 
@@ -1160,9 +1158,9 @@ The rates charged by health maintenance organizations and their representatives 
 
 No health maintenance organization shall discriminate in enrollment policy against any person solely by virtue of status as a recipient of medical assistance or Medicare.
 
-### Subd. 9. Net earnings.
+### Subd. 9.
 
-All net earnings of the health maintenance organization shall be devoted to the nonprofit purposes of the health maintenance organization in providing comprehensive health care. No health maintenance organization shall provide for the payment, whether directly or indirectly, of any part of its net earnings, to any person as a dividend or rebate; provided, however, that health maintenance organizations may make payments to providers or other persons based upon the efficient provision of services or as incentives to provide quality care. The commissioner of health shall, pursuant to sections 62D.01 to 62D.30 , revoke the certificate of authority of any health maintenance organization in violation of this subdivision.
+[Repealed, 2017 c 2 art 2 s 19 ]
 
 ### Subd. 9a. Authorized expenses.
 
@@ -1628,11 +1626,11 @@ Every health maintenance organization shall maintain liabilities estimated in th
 
 No health maintenance organization shall incur or pay for any expense of any nature which is unreasonably high in relation to the value of the service or goods provided. The commissioner of health shall implement and enforce this section by rules adopted under this section.
 
-In an effort to achieve the stated purposes of sections 62D.01 to 62D.30 ; in order to safeguard the underlying nonprofit status of health maintenance organizations; and to ensure that the payment of health maintenance organization money to major participating entities results in a corresponding benefit to the health maintenance organization and its enrollees, when determining whether an organization has incurred an unreasonable expense in relation to a major participating entity, due consideration shall be given to, in addition to any other appropriate factors, whether the officers and trustees of the health maintenance organization have acted with good faith and in the best interests of the health maintenance organization in entering into, and performing under, a contract under which the health maintenance organization has incurred an expense. The commissioner has standing to sue, on behalf of a health maintenance organization, officers or trustees of the health maintenance organization who have breached their fiduciary duty in entering into and performing such contracts.
+In an effort to achieve the stated purposes of sections 62D.01 to 62D.30 and to ensure that the payment of health maintenance organization money to major participating entities results in a corresponding benefit to the health maintenance organization and its enrollees, when determining whether an organization has incurred an unreasonable expense in relation to a major participating entity, due consideration shall be given to, in addition to any other appropriate factors, whether the officers and trustees of the health maintenance organization have acted with good faith and in the best interests of the health maintenance organization in entering into, and performing under, a contract under which the health maintenance organization has incurred an expense. The commissioner has standing to sue, on behalf of a health maintenance organization, officers or trustees of the health maintenance organization who have breached their fiduciary duty in entering into and performing such contracts.
 
 ### History:
 
-1973 c 670 s 19 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 41 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 10 s 62 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 26
+1973 c 670 s 19 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 41 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 10 s 62 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 26 ; 2017 c 2 art 2 s 8
 
 ## 62D.20 RULES.
 
