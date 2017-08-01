@@ -14,6 +14,8 @@ Section | Headnote
 
 18B.05 | PESTICIDE REGULATORY ACCOUNT.
 
+18B.051 | POLLINATOR HABITAT AND RESEARCH ACCOUNT.
+
 18B.055 | COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
 
 18B.06 | RULES.
@@ -74,7 +76,7 @@ Section | Headnote
 
 18B.28 | EXPERIMENTAL USE PESTICIDE PRODUCT REGISTRATION.
 
-18B.285 | EXPERIMENTAL GENETICALLY ENGINEERED PESTICIDE PRODUCT REGISTRATION.
+18B.285 | [Repealed, 2017 c 88 art 2 s 93 ]
 
 18B.29 | RECIPROCAL LICENSING AND CERTIFICATION AGREEMENTS.
 
@@ -190,7 +192,19 @@ MS 2012 [Renumbered subd 4b]
 
 "Environment" means surface water, groundwater, air, land, plants, humans, and animals and their interrelationships.
 
-### Subd. 9a. Fixed location.
+### Subd 9a.
+
+[Renumbered subd 9d]
+
+### Subd. 9b. Experimental use permit.
+
+"Experimental use permit" means a permit issued by the United States Environmental Protection Agency as authorized in Section 5 of the Federal Insecticide, Fungicide, and Rodenticide Act.
+
+### Subd. 9c. Experimental use pesticide product.
+
+"Experimental use pesticide product" means any federally registered or unregistered pesticide whose use is authorized by an experimental use permit issued by the United States Environmental Protection Agency.
+
+### Subd. 9d. Fixed location.
 
 "Fixed location" means all stationary restricted and bulk pesticide facility operations owned or operated by a person located in the same plant location or locality.
 
@@ -198,13 +212,13 @@ MS 2012 [Renumbered subd 4b]
 
 "FIFRA" means the Federal Insecticide, Fungicide, Rodenticide Act, United States Code, title 7, sections 136 to 136y, and regulations under Code of Federal Regulations, title 40, subchapter E, parts 150 to 180.
 
-### Subd. 10a. Genetic engineering.
+### Subd. 10a.
 
-"Genetic engineering" means the modification of the genetic composition of an organism using molecular techniques. This does not include selective breeding, hybridization, or nondirected mutagenesis.
+[Repealed, 2017 c 88 art 2 s 93 ]
 
-### Subd. 10b. Genetically engineered pesticide.
+### Subd. 10b.
 
-"Genetically engineered pesticide" means an organism that has been modified through the use of genetic engineering, intended to prevent, destroy, repel, or mitigate a pest, and an organism that has been modified through the use of genetic engineering, intended for use as a plant regulator, defoliant, or desiccant.
+[Repealed, 2017 c 88 art 2 s 93 ]
 
 ### Subd. 11. Hazardous waste.
 
@@ -290,9 +304,9 @@ MS 2012 [Renumbered subd 4b]
 
 "Registrant" means a person that has registered a pesticide under this chapter.
 
-### Subd. 22a. Release.
+### Subd. 22a.
 
-"Release" means the placement or use of a genetically engineered organism outside a contained laboratory, greenhouse, building, structure, or other similar facility or under other conditions not specifically determined by the commissioner to be adequately contained.
+[Repealed, 2017 c 88 art 2 s 93 ]
 
 ### Subd. 23. Responsible party.
 
@@ -358,7 +372,7 @@ MS 2012 [Renumbered subd 4b]
 
 ### History:
 
-1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4
+1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4; 2017 c 88 art 2 s 9 ,10,92
 
 ## 18B.02 PREEMPTION OF LOCAL LAW.
 
@@ -433,6 +447,20 @@ A pesticide regulatory account is established in the agricultural fund. Fees, as
 ### History:
 
 1987 c 358 s 47 ; 1991 c 199 art 2 s 4 ; 1993 c 172 s 23 ; 1999 c 231 s 38 ; 1Sp2005 c 1 art 1 s 15 ; 1Sp2015 c 4 art 2 s 5
+
+## 18B.051 POLLINATOR HABITAT AND RESEARCH ACCOUNT.
+
+### Subdivision 1. Account established.
+
+A pollinator habitat and research account is established in the agricultural fund. Money in the account, including interest, is appropriated to the Board of Regents of the University of Minnesota for pollinator research and outreach including, but not limited to, science-based best practices and the identification and establishment of habitat beneficial to pollinators.
+
+### Subd. 2. Expiration.
+
+This section expires July 1, 2022.
+
+### History:
+
+2017 c 88 art 2 s 11
 
 ## 18B.055 COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
 
@@ -572,7 +600,7 @@ The commissioner shall develop the program in this section in consultation and c
 
 ### Subd. 8. Waste pesticide program surcharge.
 
-The commissioner shall annually collect a waste pesticide program surcharge of $50 on each pesticide product registered in the state as part of a pesticide product registration application under section 18B.26 , subdivision 3.
+The commissioner shall annually collect a waste pesticide program surcharge of $50 on each agricultural waste pesticide product and $125 on each nonagricultural waste pesticide product registered in the state as part of a pesticide product registration application under section 18B.26 , subdivision 3.
 
 ### Subd. 9. Waste pesticide cooperative agreement account.
 
@@ -594,7 +622,7 @@ The commissioner shall annually collect a waste pesticide program surcharge of $
 
 ### History:
 
-1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5; 2015 c 44 s 4 ,5
+1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5; 2015 c 44 s 4 ,5; 2017 c 88 art 2 s 12
 
 ## 18B.07 PESTICIDE USE, APPLICATION, AND EQUIPMENT CLEANING.
 
@@ -656,7 +684,7 @@ A person may not allow a pesticide, rinsate, or unrinsed pesticide container to 
 
 ### Subd. 5. Use of water supplies for filling application equipment.
 
-(a) A person may not fill pesticide application equipment directly from a public water supply, as defined in section 144.382 , or from public waters, as defined in section 103G.005 , subdivision 15, unless the equipment or water supply is equipped with a backflow prevention device that complies with the Minnesota Plumbing Code under Minnesota Rules, parts 4715.2000 to 4715.2280 .
+(a) A person may not fill pesticide application equipment directly from a public water supply, as defined in section 144.382 , or from public waters, as defined in section 103G.005 , subdivision 15, unless the equipment or water supply is equipped with a backflow prevention device that complies with the Minnesota Plumbing Code under Minnesota Rules, chapter 4714.
 
 (b) Cross connections between a water supply used for filling pesticide application equipment are prohibited.
 
@@ -682,7 +710,7 @@ A person may only dispose of pesticide, rinsate, and pesticide containers in acc
 
 ### History:
 
-1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6 ; 2013 c 114 art 2 s 29 -31
+1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6 ; 2013 c 114 art 2 s 29 -31; 2017 c 40 art 1 s 121
 
 ## 18B.08 CHEMIGATION.
 
@@ -922,7 +950,7 @@ For purposes of training only, the commissioner may enter into agreements with q
 
 ### Subdivision 1. Requirement.
 
-(a) Except as provided in paragraphs (b) to (d), a person may not use or distribute a pesticide in this state unless it is registered with the commissioner. Pesticide registrations expire on December 31 of each year and may be renewed on or before that date for the following calendar year.
+(a) Except as provided in paragraphs (b) to (e), a person may not use or distribute a pesticide in this state unless it is registered with the commissioner. Pesticide registrations expire on December 31 of each year and may be renewed on or before that date for the following calendar year.
 
 (b) Registration is not required if a pesticide is shipped from one plant or warehouse to another plant or warehouse operated by the same person and used solely at the plant or warehouse as an ingredient in the formulation of a pesticide that is registered under this chapter.
 
@@ -930,11 +958,13 @@ For purposes of training only, the commissioner may enter into agreements with q
 
 (d) The commissioner may allow specific pesticide products that are not registered with the commissioner to be distributed in this state for use in another state.
 
-(e) Each pesticide with a unique United States Environmental Protection Agency pesticide registration number or a unique brand name must be registered with the commissioner.
+(e) A substance or mixture of substances being tested only to determine its potential efficacy as a pesticide, or to determine its toxicity or other properties, and not requiring the issuance of an experimental use permit under United States Environmental Protection Agency criteria specified in federal regulations, is not required to be registered.
 
-(f) It is unlawful for a person to distribute or use a pesticide in the state, or to sell into the state for use in the state, any pesticide product that has not been registered by the commissioner and for which the applicable pesticide registration application fee, gross sales fee, or waste pesticide program surcharge is not paid pursuant to subdivisions 3 and 4.
+(f) Each pesticide with a unique United States Environmental Protection Agency pesticide registration number or a unique brand name must be registered with the commissioner.
 
-(g) Every person who sells for use in the state a pesticide product that has been registered by the commissioner shall pay to the commissioner the applicable registration application fees, sales fees, and waste pesticide program surcharges. These sales expressly include all sales made electronically, telephonically, or by any other means that result in a pesticide product being shipped to or used in the state. There is a rebuttable presumption that pesticide products that are sold or distributed in or into the state by any person are sold or distributed for use in the state.
+(g) It is unlawful for a person to distribute or use a pesticide in the state, or to sell into the state for use in the state, any pesticide product that has not been registered by the commissioner and for which the applicable pesticide registration application fee, gross sales fee, or waste pesticide program surcharge is not paid pursuant to subdivisions 3 and 4.
+
+(h) Every person who sells for use in the state a pesticide product that has been registered by the commissioner shall pay to the commissioner the applicable registration application fees, sales fees, and waste pesticide program surcharges. These sales expressly include all sales made electronically, telephonically, or by any other means that result in a pesticide product being shipped to or used in the state. There is a rebuttable presumption that pesticide products that are sold or distributed in or into the state by any person are sold or distributed for use in the state.
 
 ### Subd. 2. Application.
 
@@ -1006,7 +1036,7 @@ To ensure complete withdrawal from distribution or further use of a pesticide, a
 
 ### History:
 
-1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9
+1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13
 
 ## 18B.27 PESTICIDE REGISTRATION FOR SPECIAL LOCAL NEEDS.
 
@@ -1050,7 +1080,7 @@ An application fee for a special local need registration must be accompanied by 
 
 ### Subdivision 1. Requirement.
 
-A person may not use or distribute an experimental use pesticide product in the state until it is registered with the commissioner. Experimental use pesticide product registrations expire on December 31 of each year and may be renewed on or before that date.
+A person may not use or distribute an experimental use pesticide product in the state until it is registered with the commissioner. Experimental use pesticide product registrations expire on December 31 of each year and may be renewed on or before that date. A substance or mixture of substances being tested only to determine its potential efficacy as a pesticide, or to determine its toxicity or other properties, and not requiring the issuance of an experimental use permit under United States Environmental Protection Agency criteria specified in federal regulations, is not required to be registered.
 
 ### Subd. 2. Application review and registration.
 
@@ -1064,11 +1094,11 @@ A person must file an application for experimental use pesticide product registr
 
 (1) the name and address of the applicant;
 
-(2) a federal Environmental Protection Agency approval document;
+(2) a copy of the United States Environmental Protection Agency permit;
 
-(3) the purpose or objectives of the experimental use product;
+(3) a description of the purpose or objectives of the experimental use;
 
-(4) an accepted experimental use pesticide product label;
+(4) a copy of the experimental use pesticide labeling accepted by the United States Environmental Protection Agency;
 
 (5) the name, address, and telephone number of cooperators or participants in this state;
 
@@ -1084,43 +1114,9 @@ A person must file an application for experimental use pesticide product registr
 
 ### History:
 
-1987 c 358 s 70 ; 1990 c 597 s 4
+1987 c 358 s 70 ; 1990 c 597 s 4 ; 2017 c 88 art 2 s 14 ,15
 
-## 18B.285 EXPERIMENTAL GENETICALLY ENGINEERED PESTICIDE PRODUCT REGISTRATION.
-
-### Subdivision 1. Requirement.
-
-(a) A person may not use, distribute, or conduct release experiments with a genetically engineered pesticide in any amount in the state until it is registered under this section or section 18B.26 . Use, distribution, or release of a genetically engineered pesticide must be registered under this section until the commissioner determines by rule or order that the genetically engineered pesticide may be subject to section 18B.26 . Experimental genetically engineered pesticide product registrations expire on December 31 of each year and may be renewed on or before that date.
-
-(b) After reviewing a completed application, the commissioner may issue an experimental genetically engineered pesticide product registration if the commissioner determines that the applicant has adequately demonstrated that the proposed release does not have the potential for unreasonable adverse effects on the environment. The commissioner may prescribe terms and conditions, including, but not limited to, the period for the experimental genetically engineered pesticide product registration, the amount or number of genetically engineered pesticide product to be used, monitoring activities, department inspection schedules, reporting of experiment results, and experiment termination procedures. A person may not violate terms or conditions of a registration issued under this section. After an experimental genetically engineered pesticide product registration is issued, the commissioner may revoke or change the registration at any time if the commissioner finds that its terms or conditions are being violated or are inadequate to avoid unreasonable adverse effects on the environment.
-
-(c) The commissioner may deny issuance of an experimental genetically engineered pesticide product registration if the commissioner determines that the use to be made of the pesticide under the proposed terms and conditions may cause unreasonable adverse effects on the environment.
-
-### Subd. 2. Application.
-
-A person must file an application for experimental genetically engineered pesticide product registration with the commissioner. An application to register an experimental genetically engineered pesticide product must include:
-
-(1) the name and address of the applicant;
-
-(2) any United States Environmental Protection Agency regulatory application or approval document required under federal law or rule;
-
-(3) the purpose or objectives of the product;
-
-(4) an experimental genetically engineered pesticide product use label;
-
-(5) the name, address, and telephone number of cooperators or participants in this state;
-
-(6) the amount of material to be shipped or used in this state; and
-
-(7) other information requested by the commissioner.
-
-### Subd. 3. Application fee.
-
-An application for registration of an experimental genetically engineered pesticide product must be accompanied by a nonrefundable application fee of $125.
-
-### History:
-
-1991 c 250 s 10
+18B.285 [Repealed, 2017 c 88 art 2 s 93 ]
 
 ## 18B.29 RECIPROCAL LICENSING AND CERTIFICATION AGREEMENTS.
 
@@ -1162,9 +1158,11 @@ The commissioner may waive all or part of the examination requirements provided 
 
 (8) pesticide drift;
 
-(9) relevant laws including pesticide labels and labeling and state and federal rules and regulations; and
+(9) relevant laws including pesticide labels and labeling and state and federal rules and regulations;
 
-(10) current science and technology updates.
+(10) current science and technology updates; and
+
+(11) thresholds and guidance to reduce the impacts of insecticide on pollinators.
 
 (b) The commissioner shall appoint educational planning committees which must include representatives of industry and applicators.
 
@@ -1174,7 +1172,7 @@ The commissioner may waive all or part of the examination requirements provided 
 
 ### Subd. 2. Training manual and examination development.
 
-The commissioner, in consultation with University of Minnesota Extension and other higher education institutions, shall continually revise and update pesticide applicator training manuals and examinations. The manuals and examinations must be written to meet or exceed the minimum standards required by the United States Environmental Protection Agency and pertinent state specific information. Questions in the examinations must be determined by the commissioner in consultation with other responsible agencies. Manuals and examinations must include pesticide management practices that discuss prevention of pesticide occurrence in groundwater and surface water of the state.
+The commissioner, in consultation with University of Minnesota Extension and other higher education institutions, shall continually revise and update pesticide applicator training manuals and examinations. The manuals and examinations must be written to meet or exceed the minimum standards required by the United States Environmental Protection Agency and pertinent state specific information. Questions in the examinations must be determined by the commissioner in consultation with other responsible agencies. Manuals and examinations must include pesticide management practices that discuss prevention of pesticide occurrence in groundwater and surface water of the state, and economic thresholds and guidance for insecticide use.
 
 ### Subd. 3.
 
@@ -1182,7 +1180,7 @@ The commissioner, in consultation with University of Minnesota Extension and oth
 
 ### History:
 
-1989 c 326 art 5 s 34 ; 1997 c 192 s 13 ; 2001 c 161 s 8 ; 2013 c 114 art 2 s 33
+1989 c 326 art 5 s 34 ; 1997 c 192 s 13 ; 2001 c 161 s 8 ; 2013 c 114 art 2 s 33 ; 2017 c 88 art 2 s 16
 
 ## 18B.31 PESTICIDE DEALER LICENSE.
 
@@ -1418,6 +1416,8 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 (b) A commercial applicator licensee must have a valid license identification card to purchase a restricted use pesticide or apply pesticides for hire and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The commissioner shall prescribe the information required on the license identification card.
 
+(c) A person licensed under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
+
 ### Subd. 2. Responsibility.
 
 A person required to be licensed under this section who performs pesticide applications for hire or who employs a licensed applicator to perform pesticide application for pro rata compensation is responsible for proper application of the pesticide or device.
@@ -1464,7 +1464,7 @@ A commercial applicator license:
 
 ### History:
 
-1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7
+1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7 ; 2017 c 88 art 2 s 17
 
 ## 18B.34 NONCOMMERCIAL APPLICATOR LICENSE.
 
@@ -1473,6 +1473,8 @@ A commercial applicator license:
 (a) Except for a licensed commercial applicator, certified private applicator, or licensed structural pest control applicator, a person, including a government employee, may not purchase or use a restricted use pesticide in performance of official duties without having a noncommercial applicator license for an appropriate use category.
 
 (b) A licensee must have a valid license identification card when applying pesticides and must display it upon demand by an authorized representative of the commissioner or a law enforcement officer. The license identification card must contain information required by the commissioner.
+
+(c) A person licensed under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
 
 ### Subd. 2. License.
 
@@ -1506,7 +1508,7 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### History:
 
-1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8
+1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8 ; 2017 c 88 art 2 s 18
 
 ## 18B.345 PESTICIDE APPLICATION ON GOLF COURSES.
 
@@ -1578,6 +1580,8 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (b) A person may not purchase a restricted use pesticide without presenting a license card, certified private applicator card, or the card number.
 
+(c) A person certified under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
+
 ### Subd. 2. Certification.
 
 (a) The commissioner shall prescribe certification requirements and provide training that meets or exceeds United States Environmental Protection Agency standards to certify private applicators and provide information relating to changing technology to help ensure a continuing level of competency and ability to use pesticides properly and safely. The training may be done through cooperation with other government agencies and must be a minimum of three hours in duration.
@@ -1594,7 +1598,7 @@ A person may not be required to pay an additional fee for a category or subclass
 
 ### History:
 
-1987 c 358 s 78 ; 1989 c 326 art 5 s 45 ,46; 1993 c 367 s 9 ; 1995 c 95 s 3 ; 1997 c 131 s 3 ; 2001 c 7 s 12 ; 2002 c 373 s 8 ; 2010 c 333 art 1 s 8
+1987 c 358 s 78 ; 1989 c 326 art 5 s 45 ,46; 1993 c 367 s 9 ; 1995 c 95 s 3 ; 1997 c 131 s 3 ; 2001 c 7 s 12 ; 2002 c 373 s 8 ; 2010 c 333 art 1 s 8 ; 2017 c 88 art 2 s 19
 
 ## 18B.37 RECORDS; PLANS; INSPECTIONS.
 
@@ -1666,6 +1670,8 @@ A person may not be required to pay an additional fee for a category or subclass
 
 (e) A copy of the record must be given to a person who ordered the application that is present at the site where the structural pest control application is conducted, placed in a conspicuous location at the site where the structural pest control application is conducted immediately after the application of the pesticides, or delivered to the person who ordered an application or the owner of the site. The commissioner must make sample forms available that meet the requirements of this subdivision.
 
+(f) A structural applicator must post in a conspicuous place inside a renter's apartment where a pesticide application has occurred a list of postapplication precautions contained on the label of the pesticide that was applied in the apartment and any other information required by the commissioner.
+
 ### Subd. 4. Incident response plan.
 
 A pesticide dealer, agricultural pesticide dealer, or a commercial, noncommercial, or structural pest control company or a person who is required to be permitted to store or produce bulk agricultural chemicals must develop and maintain an incident response plan that describes the actions that will be taken to prevent and respond to agricultural chemical incidents. The plan must include information the commissioner deems necessary to respond to an agricultural chemical emergency incident. The commissioner shall make sample incident response plan forms available. The plan must be kept at a principal business site or location within this state and must be submitted to the commissioner upon request. The plan must be:
@@ -1692,7 +1698,7 @@ The commissioner may enter a commercial, noncommercial, or structural pest contr
 
 ### History:
 
-1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9
+1987 c 358 s 79 ; 1989 c 326 art 5 s 47 -50; 1993 c 367 s 10 ; 2003 c 128 art 3 s 27 ; 2009 c 94 art 1 s 61 ; 2010 c 333 art 1 s 9 ; 2013 c 114 art 2 s 39 ; 2015 c 44 s 7 -9; 2017 c 88 art 2 s 20
 
 ## 18B.38 PROTECTION OF TRADE SECRETS.
 
