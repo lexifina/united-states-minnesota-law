@@ -164,6 +164,8 @@ POLICIES, RATES, AND COVERAGES
 
 62A.3094 | COVERAGE FOR AUTISM SPECTRUM DISORDERS.
 
+62A.3095 | PRESCRIPTION EYE DROPS COVERAGE.
+
 MEDICARE SUPPLEMENT INSURANCE
 
 62A.3099 | DEFINITIONS.
@@ -652,7 +654,15 @@ If any policy is issued by an insurer domiciled in this state for delivery to a 
 
 ### Subdivision 1. Reference.
 
-Any reference to "standard provisions" which may appear in other sections and which refer to accident and sickness or accident and health insurance shall hereinafter be construed as referring to accident and sickness policy provisions.
+(a) Any reference to "standard provisions" which may appear in other sections and which refer to accident and sickness or accident and health insurance shall hereinafter be construed as referring to accident and sickness policy provisions.
+
+(b) Notwithstanding paragraph (a), the following do not apply to health plans:
+
+(1) subdivision 2, clauses (5) to (10) and (12);
+
+(2) subdivision 3, clauses (1) and (3) to (7); and
+
+(3) subdivisions 6 and 10.
 
 ### Subd. 2. Required provisions.
 
@@ -836,7 +846,7 @@ A policy of accident and sickness insurance as defined in section 62A.01 may con
 
 ### History:
 
-1967 c 395 art 3 s 4 ; 1975 c 359 s 23 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 642 s 1 ; 1995 c 75 s 1 ; 1999 c 177 s 37 ; 2013 c 84 art 1 s 14 ; 2013 c 108 art 1 s 67
+1967 c 395 art 3 s 4 ; 1975 c 359 s 23 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 642 s 1 ; 1995 c 75 s 1 ; 1999 c 177 s 37 ; 2013 c 84 art 1 s 14 ; 2013 c 108 art 1 s 67 ; 1Sp2017 c 6 art 5 s 1
 
 ## 62A.041 MATERNITY BENEFITS.
 
@@ -1636,7 +1646,7 @@ No policy of accident and health insurance providing coverage of hospital or med
 
 ### Subd. 2a. Continuation privilege.
 
-Every policy described in subdivision 1 shall contain a provision which permits continuation of coverage under the policy for the insured's former spouse and dependent children upon entry of a valid decree of dissolution of marriage. The coverage shall be continued until the earlier of the following dates:
+Every policy described in subdivision 1 shall contain a provision which permits continuation of coverage under the policy for the insured's dependent children, which is defined as required by section 62A.302 , and former spouse, who was covered on the day before the entry of a valid decree of dissolution of marriage. The coverage shall be continued until the earlier of the following dates:
 
 (a) the date the insured's former spouse becomes covered under any other group health plan; or
 
@@ -1644,7 +1654,7 @@ Every policy described in subdivision 1 shall contain a provision which permits 
 
 If the coverage is provided under a group policy, any required premium contributions for the coverage shall be paid by the insured on a monthly basis to the group policyholder for remittance to the insurer. The policy must require the group policyholder to, upon request, provide the insured with written verification from the insurer of the cost of this coverage promptly at the time of eligibility for this coverage and at any time during the continuation period. In no event shall the amount of premium charged exceed 102 percent of the cost to the plan for such period of coverage for other similarly situated spouses and dependent children with respect to whom the marital relationship has not dissolved, without regard to whether such cost is paid by the employer or employee.
 
-Upon request by the insured's former spouse or dependent child, a health carrier must provide the instructions necessary to enable the child or former spouse to elect continuation of coverage.
+Upon request by the insured's former spouse, who was covered on the day before the entry of a valid decree of dissolution, or dependent child, a health carrier must provide the instructions necessary to enable the child or former spouse to elect continuation of coverage.
 
 ### Subd. 2b. Conversion privilege.
 
@@ -1658,7 +1668,7 @@ Subdivisions 2a and 2b apply to every policy of accident and health insurance wh
 
 ### History:
 
-1977 c 186 s 1 ; 1981 c 329 s 1 -3; 1982 c 555 s 7 ,8; 1987 c 337 s 52 ; 1990 c 403 s 2 ; 1992 c 564 art 1 s 31 ; art 4 s 7; 2001 c 215 s 11 ; 2013 c 84 art 1 s 21
+1977 c 186 s 1 ; 1981 c 329 s 1 -3; 1982 c 555 s 7 ,8; 1987 c 337 s 52 ; 1990 c 403 s 2 ; 1992 c 564 art 1 s 31 ; art 4 s 7; 2001 c 215 s 11 ; 2013 c 84 art 1 s 21 ; 1Sp2017 c 6 art 5 s 2
 
 ## 62A.22 REFUSAL TO PROVIDE COVERAGE BECAUSE OF OPTION UNDER WORKERS' COMPENSATION.
 
@@ -2066,9 +2076,11 @@ Coverage described in subdivision 1 that covers prescription drugs must provide 
 
 (e) A health plan company is in compliance with this section if it does not include orally administered anticancer medication in the fourth tier of its pharmacy benefit.
 
+(f) A health plan company that provides coverage under a health plan for cancer chemotherapy treatment must indicate the level of coverage for orally administered anticancer medication within its pharmacy benefit filing with the commissioner.
+
 ### History:
 
-2010 c 326 s 1
+2010 c 326 s 1 ; 1Sp2017 c 6 art 5 s 3
 
 ## 62A.308 HOSPITALIZATION AND ANESTHESIA FOR DENTAL PROCEDURES.
 
@@ -2193,6 +2205,34 @@ This section does not affect benefits available under the medical assistance and
 ### History:
 
 2013 c 108 art 12 s 3
+
+## 62A.3095 PRESCRIPTION EYE DROPS COVERAGE.
+
+### Subdivision 1. Scope of coverage.
+
+This section applies to all health plans, as defined in section 62A.011, subdivision 3 , that provide coverage to Minnesota residents.
+
+### Subd. 2. Required coverage.
+
+(a) Every health plan included in subdivision 1 that provides coverage for prescription eye drops shall not deny coverage for a refill of the prescription eye drops if the refill is requested by the person insured by the health plan, pursuant to paragraph (b), and if the prescribing practitioner indicated on the original prescription that additional quantities are needed and the refill requested by the insured does not exceed the number of additional quantities needed.
+
+(b) Coverage shall only be provided pursuant to paragraph (a) if the insured makes a refill request for:
+
+(1) a 30-day refill supply and the request is made between 21 and 30 days from the later of:
+
+(i) the original date that the prescription was distributed to the insured; or
+
+(ii) the date the most recent refill was distributed to the insured; or
+
+(2) a 90-day refill supply and the request is made between 75 and 90 days from the later of:
+
+(i) the original date that the prescription was distributed to the insured; or
+
+(ii) the date the most recent refill was distributed to the insured.
+
+### History:
+
+2017 c 47 s 1
 
 ## MEDICARE SUPPLEMENT INSURANCE
 
@@ -3884,7 +3924,7 @@ Sections 62A.46 , 62A.48 , and 62A.52 to 62A.56 do not apply to a long-term care
 
 ### Subd. 7. Physician.
 
-"Physician" means a medical practitioner licensed or holding a temporary permit under sections 147.02 , 147.03 , 147.031 , 147.037 , or holding a residency permit under section 147.0391 .
+"Physician" means a medical practitioner licensed or holding a temporary permit under sections 147.02 , 147.03 , 147.037 , or holding a residency permit under section 147.0391 .
 
 ### Subd. 8. Plan of care.
 
@@ -3912,7 +3952,7 @@ Sections 62A.46 , 62A.48 , and 62A.52 to 62A.56 do not apply to a long-term care
 
 ### History:
 
-1986 c 397 s 3 ; 1987 c 337 s 58 ; 1989 c 330 s 18 ; 1990 c 551 s 1 -4; 1993 c 21 s 1 ; 1995 c 258 s 31 ,32; 1996 c 446 art 1 s 36 ; 2005 c 17 art 1 s 14
+1986 c 397 s 3 ; 1987 c 337 s 58 ; 1989 c 330 s 18 ; 1990 c 551 s 1 -4; 1993 c 21 s 1 ; 1995 c 258 s 31 ,32; 1996 c 446 art 1 s 36 ; 2005 c 17 art 1 s 14 ; 2017 c 40 art 1 s 7
 
 ## 62A.48 LONG-TERM CARE POLICIES.
 
