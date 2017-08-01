@@ -738,9 +738,17 @@ Group life insurance offered to a resident of this state under a group life insu
 
 (4) an insurer may exclude or limit the coverage on any person as to whom evidence of individual insurability is not satisfactory to the insurer.
 
+### Subd. 5. Limitation on payment due to furtherance of terrorism.
+
+(a) For purposes of this subdivision, "further terrorism" has the meaning given in section 609.714 .
+
+(b) Notwithstanding section 61A.03, subdivision 1 , paragraph (c), a policy of group life insurance issued for delivery in this state may limit payment to a beneficiary to the amount of premiums that have been paid to the insurer under the policy if the insured's death occurs directly or indirectly as a result of the insured's furtherance of terrorism.
+
+(c) Conviction of a crime in violation of section 609.714 is not necessary for any court of competent jurisdiction to determine by a preponderance of evidence whether a terrorist act has occurred for the purpose of this section.
+
 ### History:
 
-1967 c 395 art 2 s 9 ; 1973 c 439 s 1 ; 1986 c 444 ; 1989 c 330 s 5 ; 1994 c 485 s 21 ; 1995 c 116 s 1 ; 1995 c 171 s 65 ; 1996 c 446 art 1 s 12 ; 1997 c 222 s 6 ; 2010 c 275 art 1 s 6
+1967 c 395 art 2 s 9 ; 1973 c 439 s 1 ; 1986 c 444 ; 1989 c 330 s 5 ; 1994 c 485 s 21 ; 1995 c 116 s 1 ; 1995 c 171 s 65 ; 1996 c 446 art 1 s 12 ; 1997 c 222 s 6 ; 2010 c 275 art 1 s 6 ; 2017 c 22 s 1
 
 ## 61A.091 EMPLOYEE GROUP LIFE INSURANCE PLANS.
 
