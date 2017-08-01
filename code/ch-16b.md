@@ -372,6 +372,8 @@ GRANT PROCESS
 
 16B.99 | MS 2010 [Renumbered 16E.30 ]
 
+16B.991 | TERMINATION OF GRANT.
+
 16B.001 MS 2006 [Renumbered 15.001 ]
 
 ## ORGANIZATION
@@ -530,7 +532,17 @@ The Department of Administration is designated as the responsible agency to assi
 
 (a) The Department of Administration is designated as the lead agency to carry out all the responsibilities under the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The Minnesota Assistive Technology Advisory Council is established to fulfill the responsibilities required by the Assistive Technology Act, as provided by Public Law 108-364, as amended. Because the existence of this council is required by federal law, this council does not expire.
 
-(b) The governor shall appoint the membership of the council as required by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. After the governor has completed the appointments required by this subdivision, the commissioner of administration, or the commissioner's designee, shall convene the first meeting of the council following the appointments. Members shall serve two-year terms commencing July 1 of each odd-numbered year, and receive the compensation specified by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The members of the council shall select their chair at the first meeting following their appointment.
+(b) Except as provided in paragraph (c), the governor shall appoint the membership of the council as required by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. After the governor has completed the appointments required by this subdivision, the commissioner of administration, or the commissioner's designee, shall convene the first meeting of the council following the appointments. Members shall serve two-year terms commencing July 1 of each odd-numbered year, and receive the compensation specified by the Assistive Technology Act of 1998, as provided by Public Law 108-364, as amended. The members of the council shall select their chair at the first meeting following their appointment.
+
+(c) After consulting with the appropriate commissioner, the commissioner of administration shall appoint a representative from:
+
+(1) State Services for the Blind who has assistive technology expertise;
+
+(2) vocational rehabilitation services who has assistive technology expertise;
+
+(3) the Workforce Development Council; and
+
+(4) the Department of Education who has assistive technology expertise.
 
 ### Subd. 2.
 
@@ -542,7 +554,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### History:
 
-1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3
+1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3 ; 1Sp2017 c 4 art 2 s 20
 
 16B.06 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -740,6 +752,8 @@ The commissioner must provide free rehearsal and storage space in the same build
 
 ## 16B.2405 CAPITOL BUILDING POWERS AND DUTIES.
 
+### Subdivision 1. Duties.
+
 The commissioner, upon receipt of funding for these purposes, shall:
 
 (1) maintain and operate the Capitol building and grounds according to section 16B.24 and other applicable law;
@@ -754,9 +768,13 @@ The commissioner, upon receipt of funding for these purposes, shall:
 
 (6) assist the State Capitol Preservation Commission with performance of its duties as needed.
 
+### Subd. 2. Capitol event fees; appropriation.
+
+The commissioner may collect charges or fees from users holding events in the Capitol building. Money collected by the commissioner under this subdivision shall be deposited in a Capitol events dedicated account in the special revenue fund. Money in the dedicated account is appropriated to the commissioner of administration to recover direct costs incurred from holding events in the Capitol building. The commissioner shall report annually by August 1 on the events held in the Capitol building, the amounts collected for those events, and the costs for operating events, to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over finance and policy relating to the commissioner of administration.
+
 ### History:
 
-1Sp2011 c 6 art 4 s 5
+1Sp2011 c 6 art 4 s 5 ; 1Sp2017 c 4 art 2 s 21
 
 ## 16B.241 COORDINATED FACILITY PLANNING.
 
@@ -1374,43 +1392,29 @@ Beginning January 15, 2009, and each year thereafter, the commissioner of admini
 
 (a) For purposes of this section, the following terms have the meanings given.
 
-(b) "Made in Minnesota" means the manufacture in this state of:
+(b) "Major renovation" means a substantial addition to an existing building, or a substantial change to the interior configuration or the energy system of an existing building.
 
-(1) components of a solar thermal system certified by the Solar Rating and Certification Corporation; or
+(c) "Solar energy system" means photovoltaic devices alone or installed in conjunction with a solar thermal system.
 
-(2) solar photovoltaic modules that:
+(d) "Photovoltaic device " has the meaning given in section 216C.06, subdivision 16 .
 
-(i) are manufactured at a manufacturing facility in Minnesota that is registered and authorized to manufacture those solar photovoltaic modules by Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency;
+(e) "Solar thermal system" has the meaning given "qualifying solar thermal project" in section 216B.2411, subdivision 2 , paragraph (e).
 
-(ii) bear certification marks from Underwriters Laboratory, CSA International, Intertek, or an equivalent independent testing agency; and
-
-(iii) meet the requirements of section 116C.7791, subdivision 3 , paragraph (a), clauses (1), (5), and (6).
-
-For the purposes of clause (2), "manufactured" has the meaning given in section 116C.7791, subdivision 1 , paragraph (b), clauses (1) and (2).
-
-(c) "Major renovation" means a substantial addition to an existing building, or a substantial change to the interior configuration or the energy system of an existing building.
-
-(d) "Solar energy system" means solar photovoltaic modules alone or installed in conjunction with a solar thermal system.
-
-(e) "Solar photovoltaic module" has the meaning given in section 116C.7791, subdivision 1 , paragraph (e).
-
-(f) "Solar thermal system" has the meaning given "qualifying solar thermal project" in section 216B.2411, subdivision 2 , paragraph (e).
-
-(g) "State building" means a building whose construction or renovation is paid wholly or in part by the state from the bond proceeds fund.
+(f) "State building" means a building whose construction or renovation is paid wholly or in part by the state from the bond proceeds fund.
 
 ### Subd. 2. Solar energy system.
 
-(a) As provided in paragraphs (b) and (c), a project for the construction or major renovation of a state building, after the completion of a cost-benefit analysis, may include installation of "Made in Minnesota" solar energy systems of 40 kilowatts capacity on, adjacent, or in proximity to the state building.
+(a) As provided in paragraphs (b) and (c), a project for the construction or major renovation of a state building, after the completion of a cost-benefit analysis, may include installation of solar energy systems of up to 300 kilowatts capacity on, adjacent, or in proximity to the state building.
 
-(b) The capacity of a solar system must be less than 40 kilowatts to the extent necessary to match the electrical load of the building or to the extent necessary to keep the costs for the installation below the five percent maximum set by paragraph (c).
+(b) The capacity of a solar energy system must be less than 300 kilowatts to the extent necessary to match the electrical load of the building, or the capacity must be no more than necessary to keep the costs for the installation below the five percent maximum set by paragraph (c).
 
-(c) The cost of the solar system must not exceed five percent of the appropriations from the bond proceeds fund for the construction or renovation of the state building. Purchase and installation of a solar thermal system may account for no more than 25 percent of the cost of a solar system installation.
+(c) The cost of the solar energy system must not exceed five percent of the appropriations from the bond proceeds fund for the construction or renovation of the state building. Purchase and installation of a solar thermal system may account for no more than 25 percent of the cost of a solar energy system installation.
 
 (d) A project subject to this section is ineligible to receive a rebate for the installation of a solar energy system under section 116C.7791 or from any utility.
 
 ### History:
 
-2012 c 293 s 32 ; 2012 c 298 s 6
+2012 c 293 s 32 ; 2012 c 298 s 6 ; 2017 c 94 art 10 s 2
 
 ## 16B.325 SUSTAINABLE BUILDING GUIDELINES.
 
@@ -1966,7 +1970,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 ### Subd. 2. Reimbursement for making reasonable accommodation.
 
-The commissioner of administration shall reimburse state agencies for expenses incurred in making reasonable accommodations eligible for reimbursement for agency employees and applicants for employment to the extent that funds are available in the accommodation account established under subdivision 3 for this purpose.
+The commissioner of administration shall reimburse state agencies for up to 50 percent of the cost of expenses incurred in making reasonable accommodations eligible for reimbursement for agency employees and applicants for employment to the extent that funds are available in the accommodation account established under subdivision 3 for this purpose.
 
 ### Subd. 3. Accommodation account established.
 
@@ -2002,7 +2006,7 @@ By January 31 of each year, the commissioner of administration must report to th
 
 ### History:
 
-2015 c 77 art 2 s 8
+2015 c 77 art 2 s 8 ; 1Sp2017 c 4 art 2 s 22
 
 ## 16B.481 FEES FOR TRAINING AND MAINTENANCE.
 
@@ -2719,3 +2723,11 @@ Notwithstanding subdivision 5, paragraph (a), clause (2), or section 16C.05, sub
 2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11
 
 16B.99 MS 2010 [Renumbered 16E.30 ]
+
+## 16B.991 TERMINATION OF GRANT.
+
+Each grant agreement subject to sections 16B.97 and 16B.98 must provide that the agreement will immediately be terminated if the recipient is convicted of a criminal offense relating to a state grant agreement.
+
+### History:
+
+1Sp2017 c 4 art 2 s 23
