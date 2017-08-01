@@ -54,6 +54,8 @@ CAMPAIGN FINANCE; ORGANIZATION AND REPORTING
 
 10A.15 | CONTRIBUTIONS.
 
+10A.155 | VALUE OF CONTRIBUTIONS OF AUTOMOBILE USE.
+
 10A.16 | EARMARKING CONTRIBUTIONS PROHIBITED.
 
 10A.17 | EXPENDITURES.
@@ -186,7 +188,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 3. Advance of credit.
 
-"Advance of credit" means any money owed for goods provided or services rendered. "Advance of credit" does not mean a loan as defined in subdivision 21.
+"Advance of credit" means any money owed for goods provided or services rendered. "Advance of credit" does not mean a loan as defined in subdivision 20.
 
 ### Subd. 4. Approved expenditure.
 
@@ -274,7 +276,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 12. Depository.
 
-"Depository" means a bank, savings association, or credit union organized under federal or state law and transacting business within this state.
+"Depository" means a bank, savings association, or credit union organized under federal or state law and transacting business within this state. The depositories of a political committee or political fund include any depository in which the committee or fund has a savings, checking, or similar account, or purchases a money market certificate or certificate of deposit.
 
 ### Subd. 13. Donation in kind.
 
@@ -290,7 +292,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 16. Election cycle.
 
-"Election cycle" means the period from January 1 following a general election for an office to December 31 following the next general election for that office, except that "election cycle" for a special election means the period from the date the special election writ is issued to 60 days after the special election is held. For a regular election, the period from January 1 of the year prior to an election year through December 31 of the election year is the "election segment" of the election cycle. Each other two-year segment of an election cycle is a "nonelection segment" of the election cycle. An election cycle that consists of two calendar years has only an election segment. The election segment of a special election cycle includes the entire special election cycle.
+"Election cycle" means the period from January 1 following a general election for an office to December 31 following the next general election for that office, except that "election cycle" for a special election means the period from the date the special election writ is issued to 15 days after the special election is held. For a regular election, the period from January 1 of the year prior to an election year through December 31 of the election year is the "election segment" of the election cycle. Each other two-year segment of an election cycle is a "nonelection segment" of the election cycle. An election cycle that consists of two calendar years has only an election segment. The election segment of a special election cycle includes the entire special election cycle.
 
 ### Subd. 16a. Expressly advocating.
 
@@ -546,7 +548,7 @@ A prima facie determination is a determination that a complaint filed under sect
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -718,7 +720,7 @@ The board may investigate any alleged violation of this chapter. The board may a
 
 Within a reasonable time after beginning an investigation of an individual or association, the board must notify the individual or association of the fact of the investigation. The board must not make a finding that a violation has occurred without notifying the individual or association of the nature of the allegations and affording an opportunity to answer those allegations. After the board has sent notice of the investigation to the individual or association, the individual or association must preserve evidence related to the investigation.
 
-### Subd 5. Data privacy.
+### Subd. 5. Data privacy.
 
 (a) A hearing before the board or action of the board concerning a complaint or investigation other than findings, conclusions, and orders or a conciliation agreement is confidential. Until the board makes a public finding or enters a conciliation agreement:
 
@@ -774,7 +776,19 @@ If a scheduled filing date under this chapter falls on a Saturday, Sunday, or le
 
 ### Subd. 1a. Electronic filing.
 
-A report or statement required to be filed under this chapter may be filed electronically. The board shall adopt rules to regulate electronic filing and to ensure that the electronic filing process is secure.
+(a) A report or statement required to be filed under this chapter may be filed electronically. The board shall adopt rules to regulate electronic filing and to ensure that the electronic filing process is secure.
+
+(b) A document filed by facsimile transmission or electronic filing system has the same force and effect as filing an original paper document.
+
+(c) In order to provide a secure environment for the submission of electronic files, the board must require that a filer use a personal identification code when submitting an electronic file. The board may also request the filer to provide a valid e-mail address in order to receive confirmation and verification messages from the board.
+
+(d) After an electronic file is processed by the board, the information contained in the electronic file becomes the property of the state subject to the terms of the Data Practices Act under chapter 13.
+
+(e) In the case of a filing by facsimile transmission, the filer must retain the original of the filed document and a record of the date and time of the transmission. If an electronic filing system is used to submit an electronic file to the board, the filer must retain as documentation the database and information on which the electronic submission of data is based. The database and records are subject to audit as provided in this chapter.
+
+(f) Within five days of a request by the board, any person filing a document by facsimile transmission or electronic filing system shall refile the document by one of the other filing methods provided in Minnesota Rules, part 4501.0500 , subpart 1.
+
+(g) Technical problems that prevent the successful submission of a facsimile transmission or electronic file do not relieve the filer of the responsibility of meeting the requirements of this chapter. An audit trail that demonstrates that the facsimile transmission or electronic file was successfully submitted in a timely fashion may be used by the board to waive late filing fees.
 
 ### Subd. 2. Penalty for false statements.
 
@@ -814,7 +828,7 @@ A person who willfully fails to cooperate with the board to reconcile a report d
 
 ### History:
 
-1974 c 470 s 10 ,22,23; 1975 c 271 s 6 ; 1976 c 307 s 20 ; 1978 c 463 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ; 1999 c 220 s 3 ,13,24,26,50; 2002 c 363 s 3 ,4; 1Sp2003 c 1 art 2 s 20 ; 2005 c 156 art 6 s 3 ; 2013 c 138 art 1 s 16 ,17; art 3 s 2; 2014 c 309 s 11 ,12
+1974 c 470 s 10 ,22,23; 1975 c 271 s 6 ; 1976 c 307 s 20 ; 1978 c 463 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ; 1999 c 220 s 3 ,13,24,26,50; 2002 c 363 s 3 ,4; 1Sp2003 c 1 art 2 s 20 ; 2005 c 156 art 6 s 3 ; 2013 c 138 art 1 s 16 ,17; art 3 s 2; 2014 c 309 s 11 ,12; 1Sp2017 c 4 art 3 s 3
 
 ## 10A.027 INFORMATION ON WEB SITE.
 
@@ -930,9 +944,25 @@ The board may randomly audit the financial records of lobbyists and principals r
 
 [Repealed by amendment, 1999 c 220 s 5 ]
 
+### Subd. 9. Reporting by multiple lobbyists representing the same entity.
+
+Clauses (1) to (6) apply when a single individual, association, political subdivision, or public higher education system is represented by more than one lobbyist.
+
+(1) The entity must appoint one designated lobbyist to report lobbyist disbursements made by the entity. The designated lobbyist must indicate that status on the periodic reports of lobbyist disbursements.
+
+(2) A reporting lobbyist may consent to report on behalf of one or more other lobbyists for the same entity, in which case, the other lobbyists are persons whose activities the reporting lobbyist must disclose and are subject to the disclosure requirements of subdivision 3. Lobbyist disbursement reports filed by a reporting lobbyist must include the names and registration numbers of the other lobbyists whose activities are included in the report.
+
+(3) Lobbyists whose activities are accounted for by a reporting lobbyist are not required to file lobbyist disbursement reports.
+
+(4) A lobbyist whose lobbying disbursements are provided to the board through a reporting lobbyist must supply all relevant information on disbursements to the reporting lobbyist no later than five days before the prescribed filing date.
+
+(5) The reporting periods and due dates for a reporting lobbyist are those provided in subdivision 2. The late filing provisions in subdivision 5 apply to reports required by this subdivision.
+
+(6) The reporting lobbyist must indicate the names and registration numbers of any lobbyists who did not provide their lobbying disbursements for inclusion in a report. The late filing provisions in subdivision 5 apply to lobbyists who fail to report information to the reporting lobbyist.
+
 ### History:
 
-1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3
+1974 c 470 s 4 ; 1975 c 271 s 6 ; 1976 c 307 s 9 ,10; 1978 c 463 s 30 -32; 1984 c 654 art 2 s 37 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 3 ; 1990 c 608 art 1 s 7 -11; 1993 c 318 art 2 s 5 ; 1994 c 377 s 2 ; 1999 c 220 s 5 ,50; 2002 c 363 s 6 -8; 1Sp2003 c 1 art 2 s 22 -27; 1Sp2003 c 23 s 10 ; 2005 c 10 art 1 s 2 ; 2010 c 327 s 6 ; 2012 c 251 s 1 ; 2013 c 138 art 3 s 3 ; 1Sp2017 c 4 art 3 s 4
 
 ## 10A.05 LOBBYIST REPORT.
 
@@ -1018,6 +1048,8 @@ Notwithstanding subdivisions 1 and 2, a public official who is a district court 
 
 (c) "Official" means a public official, an employee of the legislature, or a local official of a metropolitan governmental unit.
 
+(d) "Plaque" means a decorative item with an inscription recognizing an individual for an accomplishment.
+
 ### Subd. 2. Prohibition.
 
 A lobbyist or principal may not give a gift or request another to give a gift to an official. An official may not accept a gift from a lobbyist or principal.
@@ -1052,7 +1084,7 @@ A lobbyist or principal may not give a gift or request another to give a gift to
 
 ### History:
 
-1994 c 377 s 5 ; 1999 c 220 s 50 ; 2005 c 156 art 6 s 4 ; 2008 c 295 s 3 ; 2010 c 327 s 7 ,8; 2013 c 138 art 1 s 18 ; art 2 s 3
+1994 c 377 s 5 ; 1999 c 220 s 50 ; 2005 c 156 art 6 s 4 ; 2008 c 295 s 3 ; 2010 c 327 s 7 ,8; 2013 c 138 art 1 s 18 ; art 2 s 3; 1Sp2017 c 4 art 3 s 5
 
 ## 10A.08 REPRESENTATION DISCLOSURE.
 
@@ -1114,15 +1146,25 @@ The board must notify the presiding officer of the house that will approve or di
 
 (5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest;
 
-(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $50 in any month as an employee, if the individual has an ownership interest of 25 percent or more in the business; and
+(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $50 in any month as an employee, if the individual has an ownership interest of 25 percent or more in the business;
 
-(7) a listing of each principal business or professional activity category from which the individual received compensation of more than $2,500 in the past 12 months as an independent contractor.
+(7) a listing of each principal business or professional activity category from which the individual received compensation of more than $2,500 in the past 12 months as an independent contractor; and
+
+(8) the full name of each security with a value of more than $2,500 owned in part or in full by the public official at any time during the reporting period.
 
 (b) The business or professional categories for purposes of paragraph (a), clauses (6) and (7), must be the general topic headings used by the federal Internal Revenue Service for purposes of reporting self-employment income on Schedule C. This paragraph does not require an individual to report any specific code number from that schedule. Any additional principal business or professional activity category may only be adopted if the category is enacted by law.
 
+(c) For the purpose of an original statement of economic interest, "compensation in any month" includes only compensation received in the calendar month immediately preceding the date of appointment as a public official or filing as a candidate.
+
+(d) For the purpose of calculating the amount of compensation received from any single source in a single month, the amount shall include the total amount received from the source during the month, whether or not the amount covers compensation for more than one month.
+
 ### Subd. 6. Annual statement.
 
-Each individual who is required to file a statement of economic interest must also file an annual statement by the last Monday in January of each year that the individual remains in office. The annual statement must cover the period through December 31 of the year prior to the year when the statement is due. The annual statement must include the amount of each honorarium in excess of $50 received since the previous statement and the name and address of the source of the honorarium. The board must maintain each annual statement of economic interest submitted by an officeholder in the same file with the statement submitted as a candidate.
+(a) Each individual who is required to file a statement of economic interest must also file an annual statement by the last Monday in January of each year that the individual remains in office. The annual statement must cover the period through December 31 of the year prior to the year when the statement is due. The annual statement must include the amount of each honorarium in excess of $50 received since the previous statement and the name and address of the source of the honorarium. The board must maintain each annual statement of economic interest submitted by an officeholder in the same file with the statement submitted as a candidate.
+
+(b) For the purpose of annual statements of economic interest to be filed, "compensation in any month" includes compensation and honoraria received in any month between the end of the period covered in the preceding statement of economic interest and the end of the current period.
+
+(c) An individual must file the annual statement of economic interest required by this subdivision to cover the period for which the individual served as a public official even though at the time the statement was filed, the individual is no longer holding that office as a public official.
 
 ### Subd. 6a. Place of filing.
 
@@ -1146,7 +1188,7 @@ Upon written request and for good cause shown, the board may waive the requireme
 
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7
 
 10A.10 [Renumbered 10A.025, subd 2 ]
 
@@ -1402,9 +1444,21 @@ An individual violating this section is subject to a civil penalty imposed by th
 
 A contribution made to a candidate by a lobbyist, political committee, political fund, or party unit must show the name of the lobbyist, political committee, political fund, or party unit and the number under which it is registered with the board.
 
+### Subd. 6. Contributions from Hennepin County registered associations.
+
+In lieu of registration with the board, an association registered with the Hennepin County filing officer under sections 383B.041 to 383B.058 that makes contributions of more than $200 to a committee or fund in a calendar year may notify the recipient committee of its registration with Hennepin County, including its registration number, and instruct the recipient committee to include the notice when the recipient committee discloses receipt of the contribution.
+
 ### History:
 
-1974 c 470 s 15 ; 1975 c 271 s 6 ; 1978 c 463 s 47 ; 1988 c 707 s 1 ; 1990 c 603 s 1 ; 1993 c 318 art 2 s 9 ,10; 1999 c 220 s 18 ,50; 2002 c 363 s 15 ; 2013 c 138 art 1 s 26 ,27
+1974 c 470 s 15 ; 1975 c 271 s 6 ; 1978 c 463 s 47 ; 1988 c 707 s 1 ; 1990 c 603 s 1 ; 1993 c 318 art 2 s 9 ,10; 1999 c 220 s 18 ,50; 2002 c 363 s 15 ; 2013 c 138 art 1 s 26 ,27; 1Sp2017 c 4 art 3 s 8
+
+## 10A.155 VALUE OF CONTRIBUTIONS OF AUTOMOBILE USE.
+
+Automobile use provided to a committee by an individual may be valued at the lowest rate used by the state to reimburse its employees for automobile use. Alternatively, the value of the automobile may be calculated as the actual cost of fuel, maintenance, repairs, and insurance directly related to the use of the automobile. An automobile provided by an association must be valued at the fair market value for renting an equivalent automobile.
+
+### History:
+
+1Sp2017 c 4 art 3 s 9
 
 ## 10A.16 EARMARKING CONTRIBUTIONS PROHIBITED.
 
@@ -1480,7 +1534,7 @@ If the position of treasurer of a principal campaign committee, political commit
 
 ### Subd. 1b. Release of reports.
 
-Except as provided in subdivision 1c, a report filed under this section is nonpublic data until 8:00 a.m. on the day following the day the report was due.
+A report filed under this section is nonpublic data until 8:00 a.m. on the day following the day the report was due.
 
 ### Subd. 1c.
 
@@ -1528,7 +1582,7 @@ Except as provided in subdivision 1c, a report filed under this section is nonpu
 
 ### Subd. 3. Contents of report.
 
-(a) The report required by this section must include each of the items listed in paragraphs (b) to (o) that are applicable to the filer. The board shall prescribe forms based on filer type indicating which of those items must be included on the filer's report.
+(a) The report required by this section must include each of the items listed in paragraphs (b) to (q) that are applicable to the filer. The board shall prescribe forms based on filer type indicating which of those items must be included on the filer's report.
 
 (b) The report must disclose the amount of liquid assets on hand at the beginning of the reporting period.
 
@@ -1557,6 +1611,10 @@ Except as provided in subdivision 1c, a report filed under this section is nonpu
 (n) The report must disclose the sum of all noncampaign disbursements made within the year by or on behalf of the reporting entity.
 
 (o) The report must disclose the name and address of a nonprofit corporation that provides administrative assistance to a political committee or political fund as authorized by section 211B.15, subdivision 17 , the type of administrative assistance provided, and the aggregate fair market value of each type of assistance provided to the political committee or political fund during the reporting period.
+
+(p) Legislative, statewide, and judicial candidates, party units, and political committees and funds must itemize contributions that in aggregate within the year exceed $200 for legislative or statewide candidates or more than $500 for ballot questions on reports submitted to the board. The itemization must include the date on which the contribution was received, the individual or association that provided the contribution, and the address of the contributor. Additionally, the itemization for a donation in kind must provide a description of the item or service received. Contributions that are less than the itemization amount must be reported as an aggregate total.
+
+(q) Legislative, statewide, and judicial candidates, party units, political committees and funds, and committees to promote or defeat a ballot question must itemize expenditures and noncampaign disbursements that in aggregate exceed $200 in a calendar year on reports submitted to the board. The itemization must include the date on which the committee made or became obligated to make the expenditure or disbursement, the name and address of the vendor that provided the service or item purchased, and a description of the service or item purchased. Expenditures and noncampaign disbursements must be listed on the report alphabetically by vendor.
 
 ### Subd. 3a.
 
@@ -1654,7 +1712,7 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10
 
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -1818,7 +1876,7 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (c) If a special election cycle occurs during a general election cycle, expenditures by or on behalf of a candidate in the special election do not count as expenditures by or on behalf of the candidate in the general election.
 
-(d) The expenditure limits in this subdivision for an office are increased by ten percent for a candidate who has not previously held the same office, whose name has not previously been on the primary or general election ballot for that office, and who has not in the past ten years raised or spent more than $750 in a run for any other office whose territory now includes a population that is more than one-third of the population in the territory of the new office. In the case of a legislative candidate, the office is that of a member of the house of representatives or senate without regard to any specific district.
+(d) The expenditure limits in this subdivision for an office are increased by ten percent for a candidate who has not previously held the same office, whose name has not previously been on the primary or general election ballot for that office, and who has not in the past ten years raised or spent more than $750 in a run for any other office whose territory now includes a population that is more than one-third of the population in the territory of the new office. Candidates who qualify for first-time candidate status receive a ten percent increase in the campaign expenditure limit in all segments of the applicable election cycle. In the case of a legislative candidate, the office is that of a member of the house of representatives or senate without regard to any specific district.
 
 ### Subd. 2a. Aggregated expenditures.
 
@@ -1886,7 +1944,7 @@ Before the primary election, a candidate's "opponents" are only those who will a
 
 ### History:
 
-1974 c 470 s 25 ; 1975 c 271 s 6 ; 1976 c 307 s 21 -23; 1978 c 463 s 67 -74; 1986 c 444 ; 1987 c 214 s 5 ,6; 1988 c 686 art 1 s 41 ; 1988 c 707 s 2 ; 1990 c 608 art 3 s 11 -15; 1991 c 349 s 13 -15; 1993 c 318 art 2 s 20 -25; 1996 c 459 s 2 ; 1999 c 220 s 30 ,50; 2002 c 363 s 23 ,24; 2013 c 138 art 1 s 40 -42; 2015 c 73 s 13
+1974 c 470 s 25 ; 1975 c 271 s 6 ; 1976 c 307 s 21 -23; 1978 c 463 s 67 -74; 1986 c 444 ; 1987 c 214 s 5 ,6; 1988 c 686 art 1 s 41 ; 1988 c 707 s 2 ; 1990 c 608 art 3 s 11 -15; 1991 c 349 s 13 -15; 1993 c 318 art 2 s 20 -25; 1996 c 459 s 2 ; 1999 c 220 s 30 ,50; 2002 c 363 s 23 ,24; 2013 c 138 art 1 s 40 -42; 2015 c 73 s 13 ; 1Sp2017 c 4 art 3 s 11
 
 NOTE: See section 10A.255, subdivision 3 .
 
@@ -2050,6 +2108,18 @@ An association may, if not prohibited by other law, contribute revenue from the 
 
 The treasurer of a political committee or political fund receiving a statement required under subdivision 15 must file a copy of the statement before the deadline for the committee or fund's next report filed with the board under section 10A.20, subdivision 2 or 5, after receiving the statement.
 
+### Subd. 16a. Return of contributions after merger of governor and lieutenant governor funds.
+
+Funds transferred to the joint committee for candidates for governor and lieutenant governor that result in aggregate contributions in excess of the applicable limits may be returned to the contributor within 90 days of the transfer of funds to the joint committee.
+
+### Subd. 16b. Special election contribution limits.
+
+Election segment contribution limits set forth in this section apply to a special election cycle.
+
+### Subd. 16c. Contribution limits apply independently.
+
+Contribution limits apply independently for election segments, nonelection segments, and special election cycles.
+
 ### Subd. 17. Penalty.
 
 (a) An association that makes a contribution under subdivision 15 and fails to provide the required statement within the time specified is subject to a civil penalty of up to four times the amount of the contribution, but not to exceed $25,000, except when the violation was intentional.
@@ -2060,7 +2130,7 @@ The treasurer of a political committee or political fund receiving a statement r
 
 ### History:
 
-1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15
+1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14
 
 ## 10A.273 CONTRIBUTIONS AND SOLICITATIONS DURING LEGISLATIVE SESSION.
 
@@ -2286,6 +2356,10 @@ Money from a party account not distributed to candidates for state senator or re
 
 If a candidate who is eligible for payment of public subsidy under this section has not filed the report of receipts and expenditures required under section 10A.20 before a primary election, any public subsidy for which that candidate is eligible must be withheld by the board until the candidate complies with the filing requirements of section 10A.20 and the board has sufficient time to review or audit the report. If a candidate who is eligible for public subsidy does not file the report due before the primary election under section 10A.20 by the date that the report of receipts and expenditures filed before the general election is due, that candidate shall not be paid public subsidy for that election.
 
+### Subd. 7b. Failure to repay.
+
+A candidate who fails to repay money required by the agreement cannot be paid additional public subsidy funds during the current or future election cycles until the entirety of the unexpended funds and any associated collection fees are either repaid to the board or discharged by court action.
+
 ### Subd. 8.
 
 [Repealed, 1993 c 318 art 2 s 51 ]
@@ -2316,7 +2390,7 @@ For the purposes of this section, a write-in candidate is a candidate only upon 
 
 ### History:
 
-1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18 ; 2010 c 184 s 1 ; 2010 c 327 s 20 ; 2013 c 138 art 3 s 10 ; art 4 s 3,4
+1974 c 470 s 31 ; 1975 c 271 s 6 ; 1976 c 307 s 26 -33; 1978 c 463 s 87 -95; 1980 c 587 art 3 s 4 -6; 1981 c 343 s 1 ; 1982 c 523 art 5 s 1 ; 1983 c 216 art 1 s 2 ; 1984 c 502 art 2 s 1 ,2; 1984 c 514 art 2 s 1 ; 1985 c 248 s 3 ; 1Sp1985 c 14 art 1 s 1 ,2; 1986 c 444 ; 1987 c 268 art 1 s 1 -3; 1988 c 686 art 1 s 42 ; 1Sp1989 c 1 art 10 s 1 ; 1990 c 480 art 5 s 1 ; 1991 c 199 art 2 s 1 ; 1991 c 349 s 19 ,20; 1992 c 513 art 3 s 20 ; 1993 c 13 art 2 s 1 ; 1993 c 318 art 2 s 33 -36; 1Sp1993 c 3 s 3 ,4; 1996 c 471 art 1 s 1 ; 1997 c 202 art 2 s 63 ; 1999 c 220 s 39 ,50; 2000 c 467 s 1 ; 1Sp2001 c 10 art 18 s 1 ,2; 2002 c 363 s 38 ; 2004 c 277 s 1 ; 2005 c 156 art 6 s 9 ,10; 2009 c 101 art 2 s 18 ; 2010 c 184 s 1 ; 2010 c 327 s 20 ; 2013 c 138 art 3 s 10 ; art 4 s 3,4; 1Sp2017 c 4 art 3 s 15
 
 ## 10A.315 SPECIAL ELECTION SUBSIDY.
 
@@ -2444,9 +2518,11 @@ The forms must provide duplicate copies of the receipt to be attached to the con
 
 (b) A candidate for a vacancy to be filled at a special election for which the filing period does not coincide with the filing period for the general election must accumulate the contributions specified in paragraph (a) and must submit the affidavit required by this section to the board within five days after the close of the filing period for the special election for which the candidate filed.
 
+(c) A candidate or the candidate's treasurer must be able to electronically file the affidavit required under this section in the same manner as other reports required by this chapter. The board must not require the candidate or candidate's treasurer to notarize the affidavit of contribution.
+
 ### History:
 
-1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14 ; 2013 c 138 art 1 s 50
+1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14 ; 2013 c 138 art 1 s 50 ; 1Sp2017 c 4 art 3 s 16
 
 ## 10A.324 RETURN OF PUBLIC SUBSIDY.
 
