@@ -348,7 +348,7 @@ Except for group contracts or certificates, a subscriber's contract or other wri
 
 ### Subd. 5. Disabled dependents.
 
-A subscriber's individual contract or any group contract delivered or issued for delivery in this state and providing that coverage of a dependent child of the subscriber or a dependent child of a covered group member shall terminate upon attainment of a specified limiting age as defined in section 62Q.01 , subdivision 9, shall also provide in substance that attainment of that age shall not terminate coverage while the child is (a) incapable of self-sustaining employment by reason of developmental disability, mental illness or disorder, or physical disability, and (b) chiefly dependent upon the subscriber or employee for support and maintenance, provided proof of incapacity and dependency is furnished by the subscriber within 31 days of attainment of the limiting age as defined in section 62Q.01, subdivision 9 , and subsequently as required by the corporation, but not more frequently than annually after a two-year period following attainment of the age. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this provision.
+A subscriber's individual contract or any group contract delivered or issued for delivery in this state and providing that coverage of a dependent child of the subscriber or a dependent child of a covered group member shall terminate upon attainment of a specified limiting age as defined in section 62Q.01 , subdivision 2a, shall also provide in substance that attainment of that age shall not terminate coverage while the child is (a) incapable of self-sustaining employment by reason of developmental disability, mental illness or disorder, or physical disability, and (b) chiefly dependent upon the subscriber or employee for support and maintenance, provided proof of incapacity and dependency is furnished by the subscriber within 31 days of attainment of the limiting age as defined in section 62Q.01, subdivision 2a , and subsequently as required by the corporation, but not more frequently than annually after a two-year period following attainment of the age. Any notice regarding termination of coverage due to attainment of the limiting age must include information about this provision.
 
 ### Subd. 5a. Maternity benefits.
 
@@ -402,7 +402,7 @@ No subscriber's individual contract or any group contract which provides for cov
 
 ### History:
 
-1971 c 568 s 14 ; 1973 c 303 s 3 ; 1973 c 494 s 5 ; 1973 c 651 s 2 ,3; 1975 c 323 s 3 ; 1976 c 121 s 4 ; 1980 c 589 s 26 ; 1983 c 247 s 32 ; 1986 c 444 ; 1986 c 455 s 13 ; 1995 c 258 s 37 ,38; 1996 c 446 art 1 s 40 ; 2003 c 40 s 3 ; 2004 c 288 art 3 s 4 ; 2005 c 56 s 1 ; 2006 c 255 s 17 ,18; 2013 c 84 art 1 s 32
+1971 c 568 s 14 ; 1973 c 303 s 3 ; 1973 c 494 s 5 ; 1973 c 651 s 2 ,3; 1975 c 323 s 3 ; 1976 c 121 s 4 ; 1980 c 589 s 26 ; 1983 c 247 s 32 ; 1986 c 444 ; 1986 c 455 s 13 ; 1995 c 258 s 37 ,38; 1996 c 446 art 1 s 40 ; 2003 c 40 s 3 ; 2004 c 288 art 3 s 4 ; 2005 c 56 s 1 ; 2006 c 255 s 17 ,18; 2013 c 84 art 1 s 32 ; 2017 c 99 s 1
 
 62C.141 [Repealed, 1995 c 207 art 10 s 25 ]
 
