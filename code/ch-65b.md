@@ -564,7 +564,7 @@ No insurer may change its surcharge plan unless a surcharge disclosure statement
 
 ### Subd. 5. Limitation on chargeable traffic violations.
 
-No traffic violation is chargeable to a driver unless the driver is convicted of, or forfeits bail for, the offense, or the driver's license is revoked pursuant to section 169A.52 . If a surcharge is applied because bail is forfeited and if the driver is later acquitted of the offense, the insurer shall rebate the surcharge. A violation of section 169.685, subdivision 5 is not chargeable.
+No traffic violation is chargeable to a driver unless the driver is convicted of, or forfeits bail for, the offense, or the driver's license is revoked pursuant to section 169A.52 or 171.177 . If a surcharge is applied because bail is forfeited and if the driver is later acquitted of the offense, the insurer shall rebate the surcharge. A violation of section 169.685, subdivision 5 , is not chargeable.
 
 ### Subd. 5a. Surcharge prohibition.
 
@@ -580,7 +580,7 @@ The commissioner may promulgate rules reasonably necessary to carry out and make
 
 ### History:
 
-1982 c 541 s 1 ; 1983 c 261 s 2 ; 1992 c 564 art 1 s 45 ; 1997 c 64 s 1 ; 2000 c 478 art 2 s 7 ; 2009 c 178 art 1 s 35 -37
+1982 c 541 s 1 ; 1983 c 261 s 2 ; 1992 c 564 art 1 s 45 ; 1997 c 64 s 1 ; 2000 c 478 art 2 s 7 ; 2009 c 178 art 1 s 35 -37; 2017 c 83 art 3 s 18
 
 ## 65B.134 COMPREHENSIVE COVERAGE; GLASS BREAKAGE.
 
@@ -2040,7 +2040,7 @@ Whoever violates the provisions of subdivision 1 or 2 is guilty of a misdemeanor
 
 (vii) providing financial support for automobile theft educational and training programs for state and local law enforcement officials, driver and vehicle services exam and inspections staff, and members of the judiciary.
 
-(b) The commissioner may not spend in any fiscal year more than ten percent of the money in the fund for the program's administrative and operating costs. The commissioner is annually appropriated and must distribute the amount of the proceeds credited to the automobile theft prevention special revenue account each year, less the transfer of $1,300,000 each year to the general fund described in section 297I.11, subdivision 2 .
+(b) The commissioner may not spend in any fiscal year more than ten percent of the money in the fund for the program's administrative and operating costs. The commissioner is annually appropriated and must distribute the amount of the proceeds credited to the automobile theft prevention special revenue account each year, less the transfer of $1,300,000 each year to the insurance fraud prevention account described in section 297I.11, subdivision 2 .
 
 (c) At the end of each fiscal year, the commissioner may transfer any unobligated balances in the auto theft prevention account to the insurance fraud prevention account under section 45.0135, subdivision 6 .
 
@@ -2074,6 +2074,10 @@ By January 15 of each year, the commissioner shall report to the governor and th
 
 An Automobile Theft Prevention Advisory Board is established to advise the commissioner on the distribution of grants under this section. The board must consist of seven members appointed by the commissioner and must include representatives of law enforcement, prosecuting agencies, automobile insurers, and the public. The commissioner must annually select a chair from among its members.
 
+### Subd. 5. Definition.
+
+For purposes of this section, "automobile theft" includes automobile-related theft.
+
 ### History:
 
-2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4
+2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4 ; 2017 c 94 art 8 s 4 ; 2017 c 98 s 4
