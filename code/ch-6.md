@@ -204,6 +204,8 @@ Section | Headnote
 
 6.91 | LOCAL PERFORMANCE MEASUREMENT AND REPORTING.
 
+6.92 | LITIGATION EXPENSES; LEGISLATIVE REPORT.
+
 ## 6.01 DUTIES, SEAL.
 
 The state auditor shall superintend and manage the fiscal concerns of the state as required by law. The state auditor may execute in behalf of the state assignments and satisfactions of judgments rendered in its favor. The state auditor shall have a seal bearing the words "Seal of the Auditor of Minnesota" and affix it to all official certificates and conveyances executed by the state auditor.
@@ -376,7 +378,7 @@ A county must have an annual financial audit. A county may choose to have the au
 
 ### Subd. 3. CPA firm audit.
 
-A county audit performed by a CPA firm must meet the standards and be in the form required by the state auditor. The state auditor may require additional information from the CPA firm if the state auditor determines that is in the public interest, but the state auditor must accept the audit unless the state auditor determines it does not meet recognized industry auditing standards or is not in the form required by the state auditor. The state auditor may make additional examinations as the auditor determines to be in the public interest.
+A county audit performed by a CPA firm must meet the standards and be in a form meeting recognized industry auditing standards. The state auditor may require additional information from the CPA firm if the state auditor determines that is in the public interest, but the state auditor must accept the audit unless the state auditor determines the audit or its form does not meet recognized industry auditing standards. The state auditor may make additional examinations as the auditor determines to be in the public interest.
 
 ### Subd. 4. Audit availability; data.
 
@@ -388,7 +390,7 @@ If an audit conducted by the state auditor or a CPA firm discloses malfeasance, 
 
 ### Subd. 6. Payments to state auditor.
 
-A county audited by the state auditor must pay the state auditor for the costs and expenses of the audit. If the state auditor makes additional examinations of a county whose audit is performed by a CPA firm, the county must pay the auditor for the cost of these examinations. Payments must be deposited in the state auditor enterprise fund.
+A county audited by the state auditor must pay the state auditor for the costs and expenses of the audit. If the state auditor makes additional examinations of a county whose audit is performed by a CPA firm, the county must pay the auditor for the cost of these examinations. Payments must be deposited in the general fund.
 
 ### Subd. 7. Procedures for change of auditor.
 
@@ -396,7 +398,7 @@ A county that plans to change to or from the state auditor and a CPA firm must n
 
 ### History:
 
-2015 c 77 art 2 s 3
+2015 c 77 art 2 s 3 ; 1Sp2017 c 4 art 2 s 10 ,11
 
 ## 6.49 CITIES OF FIRST CLASS.
 
@@ -544,7 +546,7 @@ Notwithstanding the provisions of any law to the contrary, any county nursing ho
 
 ### Subd. 2. Billings by state auditor.
 
-Upon the examination of the books, records, accounts, and affairs of any political subdivision, as provided by law, such political subdivision shall be liable to the state for the total cost and expenses of such examination, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor may bill such political subdivision periodically for service rendered and the officials responsible for approving and paying claims are authorized to pay said bill promptly. Said payments shall be without prejudice to any defense against said claims that may exist or be asserted. The state auditor enterprise fund shall be credited with all collections made for any such examinations, including interest payments made pursuant to subdivision 3.
+Upon the examination of the books, records, accounts, and affairs of any political subdivision, as provided by law, such political subdivision shall be liable to the state for the total cost and expenses of such examination, including the salaries paid to the examiners while actually engaged in making such examination. The state auditor may bill such political subdivision periodically for service rendered and the officials responsible for approving and paying claims are authorized to pay said bill promptly. Said payments shall be without prejudice to any defense against said claims that may exist or be asserted. The general fund shall be credited with all collections made for any such examinations, including interest payments made pursuant to subdivision 3.
 
 ### Subd. 3. Payment of interest on late payments required.
 
@@ -558,7 +560,7 @@ Upon the examination of the books, records, accounts, and affairs of any politic
 
 ### History:
 
-( 3286-3 ) 1929 c 259 s 3 ; 1949 c 33 s 5 ; 1951 c 187 s 1 ; 1955 c 870 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1989 c 335 art 4 s 3 ; 1993 c 315 s 2 ; 2013 c 142 art 3 s 12
+( 3286-3 ) 1929 c 259 s 3 ; 1949 c 33 s 5 ; 1951 c 187 s 1 ; 1955 c 870 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1989 c 335 art 4 s 3 ; 1993 c 315 s 2 ; 2013 c 142 art 3 s 12 ; 1Sp2017 c 4 art 2 s 12
 
 ## 6.57 COST OF EXAMINATION, COLLECTION.
 
@@ -572,9 +574,9 @@ On July 1 of each year, the state auditor shall certify all uncollected claims f
 
 ## 6.581 STATE AUDITOR ENTERPRISE FUND.
 
-### Subdivision 1. State auditor enterprise fund.
+### Subdivision 1.
 
-A state auditor enterprise fund is established in the state treasury. All amounts received for the costs and expenses of examinations performed under this chapter shall be credited to the fund. Amounts credited to the fund are annually appropriated to the state auditor to pay the costs and expenses related to the examinations performed, including, but not limited to, salaries, office overhead, equipment, authorized contracts, and other expenses.
+[Repealed, 1Sp2017 c 4 art 2 s 66 ]
 
 ### Subd. 2. Contract with private parties; equipment acquisition.
 
@@ -586,11 +588,11 @@ The state auditor may adjust the schedule of charges for the examinations perfor
 
 ### Subd. 4. Reports to legislature.
 
-At least 30 days before implementing increased charges for examinations, the state auditor must report the proposed increases to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over the budget of the state auditor. By January 15 of each odd-numbered year, the state auditor must report to the chairs and ranking minority members of the legislative committees and divisions with primary jurisdiction over the budget of the state auditor a summary of the state auditor enterprise fund anticipated revenues, and expenditures for the biennium ending June 30 of that year. The report must also include for the biennium the number of full-time equivalents paid by the fund, any audit rate changes stated as a percentage, the number of audit reports issued, and the number of counties audited.
+At least 30 days before implementing increased charges for examinations, the state auditor must report the proposed increases to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over the budget of the state auditor. By January 15 of each odd-numbered year, the state auditor must report to the chairs and ranking minority members of the legislative committees and divisions with primary jurisdiction over the budget of the state auditor a summary of anticipated revenues, and expenditures related to examinations for the biennium ending June 30 of that year. The report must also include for the biennium the number of full-time equivalents, by division, employed by the Office of the State Auditor, any audit rate changes stated as a percentage, the number of audit reports issued, and the number of counties audited.
 
 ### History:
 
-2013 c 142 art 3 s 13
+2013 c 142 art 3 s 13 ; 1Sp2017 c 4 art 2 s 13
 
 ## 6.582 PERSONNEL PLAN.
 
@@ -1085,3 +1087,11 @@ The council expires on January 1, 2020.
 ### History:
 
 2010 c 389 art 2 s 2
+
+## 6.92 LITIGATION EXPENSES; LEGISLATIVE REPORT.
+
+The state auditor must report to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over the Office of the State Auditor by July 1, 2017, and January 1, 2018, and each January 1 thereafter, on the state auditor's expenses in preparing or asserting a civil claim or appeal, or in defending against a civil claim or appeal, related to the proper exercise of the auditor's constitutionally authorized core functions. The report must list each lawsuit the state auditor has brought or is defending, the grounds for each suit, the litigation expenses incurred since the previous report under this section, and the projected expenses to complete the suit.
+
+### History:
+
+1Sp2017 c 4 art 2 s 14
