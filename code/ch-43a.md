@@ -298,7 +298,7 @@ Unless the language or context indicates that a different meaning is intended, t
 
 ### Subd. 22. Executive branch.
 
-"Executive branch" means heads of all agencies of state government, elective or appointive, established by statute or Constitution and all employees of those agency heads who have within their particular field of responsibility statewide jurisdiction and who are not within the legislative or judicial branches of government. The executive branch also includes employees of the Iron Range Resources and Rehabilitation Board. The executive branch does not include agencies with jurisdiction in specifically defined geographical areas, such as regions, counties, cities, towns, municipalities, or school districts, the University of Minnesota, the Public Employees Retirement Association, the Minnesota State Retirement System, the Teachers Retirement Association, the Minnesota Historical Society, and all of their employees, and any other entity which is incorporated, even though it receives state funds.
+"Executive branch" means heads of all agencies of state government, elective or appointive, established by statute or Constitution and all employees of those agency heads who have within their particular field of responsibility statewide jurisdiction and who are not within the legislative or judicial branches of government. The executive branch also includes employees of the Department of Iron Range Resources and Rehabilitation. The executive branch does not include agencies with jurisdiction in specifically defined geographical areas, such as regions, counties, cities, towns, municipalities, or school districts, the University of Minnesota, the Public Employees Retirement Association, the Minnesota State Retirement System, the Teachers Retirement Association, the Minnesota Historical Society, and all of their employees, and any other entity which is incorporated, even though it receives state funds.
 
 ### Subd. 22a. Female-dominated class.
 
@@ -390,7 +390,7 @@ For affirmative action purposes, "protected groups" means females, persons with 
 
 ### History:
 
-1981 c 210 s 2 ; 1982 c 560 s 8 ; 1982 c 634 s 2 -5; 1983 c 247 s 19 ; 1989 c 335 art 3 s 2 ; 1990 c 594 art 2 s 1 ; 1993 c 146 art 2 s 9 ; 1997 c 79 s 2 -6; 1999 c 182 s 2 ,3; 1999 c 216 art 7 s 1 ; 2004 c 207 s 1 -8; 2004 c 287 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1981 c 210 s 2 ; 1982 c 560 s 8 ; 1982 c 634 s 2 -5; 1983 c 247 s 19 ; 1989 c 335 art 3 s 2 ; 1990 c 594 art 2 s 1 ; 1993 c 146 art 2 s 9 ; 1997 c 79 s 2 -6; 1999 c 182 s 2 ,3; 1999 c 216 art 7 s 1 ; 2004 c 207 s 1 -8; 2004 c 287 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2017 c 94 art 7 s 6
 
 43A.03 [Repealed, 2008 c 204 s 43 ]
 
@@ -610,7 +610,7 @@ The commissioner of human rights or any state court may use as evidence the resu
 
 (b) The commissioner shall be the state labor negotiator for purposes of negotiating and administering agreements with exclusive representatives of employees and shall perform any other duties delegated by the commissioner subject to the limitations in paragraph (c).
 
-(c) The Board of Trustees of the Minnesota State Colleges and Universities may exercise the powers under this section for employees included in the units provided in clauses (9), (10), and (11) of section 179A.10, subdivision 2 , except with respect to sections 43A.22 to 43A.31 , which shall continue to be the responsibility of the commissioner. The commissioner shall have the right to review and comment to the Minnesota State Colleges and Universities on the board's final proposals prior to exchange of final positions with the designated bargaining units as well as any requests for interest arbitration. When submitting a proposed collective bargaining agreement to the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 2 , the Board of Trustees must use procedures and assumptions consistent with those used by the commissioner in calculating the costs of the proposed contract. The Legislative Coordinating Commission must, when considering a collective bargaining agreement or arbitration award submitted by the Board of Trustees, evaluate market conditions affecting the employees in the bargaining unit, equity with other bargaining units in the executive branch, and the ability of the trustees and the state to fund the agreement or award.
+(c) The Board of Trustees of the Minnesota State Colleges and Universities may exercise the powers under this section for employees included in the units provided in clauses (9), (10), and (11) of section 179A.10, subdivision 2 , except with respect to sections 43A.22 to 43A.31 , which shall continue to be the responsibility of the commissioner. The commissioner shall have the right to review and comment to the Minnesota State Colleges and Universities on the board's final proposals prior to exchange of final positions with the designated bargaining units as well as any requests for interest arbitration. The legislature encourages the Board of Trustees, in coordination with the commissioner of management and budget and the Board of Regents of the University of Minnesota, to endeavor in collective bargaining negotiations to seek fiscal balance recognizing the ability of the employer to fund the agreements or awards. When submitting a proposed collective bargaining agreement to the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 2 , the Board of Trustees must use procedures and assumptions consistent with those used by the commissioner in calculating the costs of the proposed contract. The Legislative Coordinating Commission must, when considering a collective bargaining agreement or arbitration award submitted by the Board of Trustees, evaluate market conditions affecting the employees in the bargaining unit, equity with other bargaining units in the executive branch, and the ability of the trustees and the state to fund the agreement or award.
 
 ### Subd. 2. Hearings.
 
@@ -642,7 +642,7 @@ The commissioner shall direct investigations and shall have authority to decide 
 
 ### History:
 
-1981 c 210 s 6 ; 1984 c 462 s 27 ; 1987 c 186 s 15 ; 1992 c 582 s 2 ; 1994 c 532 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 23 ; 1997 c 156 s 2 ; 1999 c 182 s 5 ; 2001 c 133 s 1 ; 2008 c 204 s 13 ,14
+1981 c 210 s 6 ; 1984 c 462 s 27 ; 1987 c 186 s 15 ; 1992 c 582 s 2 ; 1994 c 532 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 23 ; 1997 c 156 s 2 ; 1999 c 182 s 5 ; 2001 c 133 s 1 ; 2008 c 204 s 13 ,14; 2017 c 89 art 2 s 1
 
 ## 43A.07 CLASSIFIED SERVICE.
 
@@ -1164,11 +1164,23 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 ### Subd. 11. Severance pay for certain employees.
 
-(a) For purposes of this subdivision, "highly compensated employee" means an employee of the state whose estimated annual compensation is greater than 60 percent of the governor's annual salary, and who is not covered by a collective bargaining agreement negotiated under chapter 179A.
+(a) For purposes of this subdivision, "highly compensated employee" means an employee of the state whose estimated annual compensation is greater than 60 percent of the governor's annual salary, and who is not covered by a collective bargaining agreement negotiated under chapter 179A or a compensation plan authorized under section 43A.18, subdivision 3a .
 
-(b) Severance pay for a highly compensated employee includes benefits or compensation with a quantifiable monetary value, that are provided for an employee upon termination of employment and are not part of the employee's annual wages and benefits and are not specifically excluded by this subdivision. Severance pay does not include payments for accumulated vacation, accumulated sick leave, and accumulated sick leave liquidated to cover the cost of group term insurance. Severance pay for a highly compensated employee does not include payments of periodic contributions by an employer toward premiums for group insurance policies. The severance pay for a highly compensated employee must be excluded from retirement deductions and from any calculations of retirement benefits. Severance pay for a highly compensated employee must be paid in a manner mutually agreeable to the employee and the employee's appointing authority over a period not to exceed five years from retirement or termination of employment. If a retired or terminated employee dies before all or a portion of the severance pay has been disbursed, the balance due must be paid to a named beneficiary or, lacking one, to the deceased's estate. Except as provided in paragraph (c), severance pay provided for a highly compensated employee leaving employment may not exceed an amount equivalent to six months of pay.
+(b) Severance pay for a highly compensated employee includes benefits or compensation with a quantifiable monetary value, that are provided for an employee upon termination of employment and are not part of the employee's annual wages and benefits and are not specifically excluded by this subdivision. Severance pay does not include payments for accumulated vacation, accumulated sick leave, and accumulated sick leave liquidated to cover the cost of group term insurance. Severance pay for a highly compensated employee does not include payments of periodic contributions by an employer toward premiums for group insurance policies. The severance pay for a highly compensated employee must be excluded from retirement deductions and from any calculations of retirement benefits. Severance pay for a highly compensated employee must be paid in a manner mutually agreeable to the employee and the employee's appointing authority over a period not to exceed five years from retirement or termination of employment. If a retired or terminated employee dies before all or a portion of the severance pay has been disbursed, the balance due must be paid to a named beneficiary or, lacking one, to the deceased's estate. Except as provided in paragraph (c), severance pay provided for a highly compensated employee leaving employment may not exceed the lesser of:
 
-(c) Severance pay for a highly compensated employee may exceed an amount equivalent to six months of pay if the severance pay is part of an early retirement incentive offer approved by the state and the same early retirement incentive offer is also made available to all other employees of the appointing authority who meet generally defined criteria relative to age or length of service.
+(1) six months pay; or
+
+(2) the highly compensated employee's regular rate of pay multiplied by 35 percent of the highly compensated employee's accumulated but unused sick leave hours.
+
+(c) Severance pay for a highly compensated employee may exceed the limit prescribed in paragraph (b) if the severance pay is part of an early retirement incentive offer approved by the state and the same early retirement incentive offer is also made available to all other employees of the appointing authority who meet generally defined criteria relative to age or length of service.
+
+(d) An appointing authority may make severance payments to a highly compensated employee, up to the limits prescribed in this subdivision, only if doing so is authorized by a compensation plan under section 43A.18 that governs the employee, provided that the following highly compensated employees are not eligible for severance pay:
+
+(1) a commissioner, deputy commissioner, or assistant commissioner of any state department or agency as listed in section 15.01 or 15.06 , including the state chief information officer; and
+
+(2) any unclassified employee who is also a public official, as defined in section 10A.01 , subdivision 35.
+
+(e) Severance pay shall not be paid to a highly compensated employee who has been employed by the appointing authority for less than six months or who voluntarily terminates employment.
 
 ### Subd. 12.
 
@@ -1176,7 +1188,7 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 ### History:
 
-1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10; 2016 c 119 s 7
+1981 c 210 s 17 ; 1982 c 560 s 26 ; 1983 c 299 s 12 -14; 1984 c 462 s 27 ; 1Sp1985 c 17 s 7 ; 1986 c 444 ; 1988 c 667 s 7 ,8; 1990 c 571 s 20 ,21; 1992 c 505 s 1 ; 1992 c 549 art 5 s 2 ; 1993 c 315 s 5 ,6; 1993 c 345 art 5 s 2 ; 1995 c 248 art 2 s 7 ; 1996 c 425 s 4 ; 1997 c 202 art 2 s 33 ; 2Sp1997 c 3 s 9 ,10; 1998 c 351 s 2 ; 1998 c 366 s 49 ; 1998 c 398 art 5 s 1 ,2; 1999 c 182 s 11 ; 1999 c 221 s 3 ; 1Sp2003 c 1 art 2 s 60 ; 2005 c 169 s 1 ; 2006 c 282 art 16 s 1 ; 2008 c 204 s 16 ; 2010 c 359 art 12 s 4 ; 2013 c 142 art 6 s 9 ,10; 2016 c 119 s 7 ; 1Sp2017 c 4 art 2 s 25
 
 ## 43A.18 TOTAL COMPENSATION; COLLECTIVE BARGAINING AGREEMENTS; PLANS.
 
@@ -1528,7 +1540,7 @@ For purposes of training and development, the commissioner is authorized to appl
 
 (b) All self-insured hospital and medical service products must comply with coverage mandates, data reporting, and consumer protection requirements applicable to the licensed carrier administering the product, had the product been insured, including chapters 62J, 62M, and 62Q. Any self-insured products that limit coverage to a network of providers or provide different levels of coverage between network and nonnetwork providers shall comply with section 62D.123 and geographic access standards for health maintenance organizations adopted by the commissioner of health in rule under chapter 62D.
 
-(c) Notwithstanding paragraph (b), a self-insured hospital and medical product offered under sections 43A.22 to 43A.30 is required to extend dependent coverage to an eligible employee's child to the full extent required under chapters 62A and 62L. Dependent child coverage must, at a minimum, extend to an eligible employee's dependent child to the limiting age as defined in section 62Q.01, subdivision 9 , disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 .
+(c) Notwithstanding paragraph (b), a self-insured hospital and medical product offered under sections 43A.22 to 43A.30 is required to extend dependent coverage to an eligible employee's child to the full extent required under chapters 62A and 62L. Dependent child coverage must, at a minimum, extend to an eligible employee's dependent child to the limiting age as defined in section 62Q.01 , subdivision 2a, disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 .
 
 (d) Beginning January 1, 2010, the health insurance benefit plans offered in the commissioner's plan under section 43A.18, subdivision 2 , and the managerial plan under section 43A.18, subdivision 3 , must include an option for a health plan that is compatible with the definition of a high-deductible health plan in section 223 of the United States Internal Revenue Code.
 
@@ -1548,13 +1560,21 @@ For participants in the state employee group insurance program, the commissioner
 
 ### History:
 
-1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 1 ; 2013 c 108 art 12 s 2
+1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 1 ; 2013 c 108 art 12 s 2 ; 2017 c 99 s 1
 
 ## 43A.24 ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
 ### Subdivision 1. General.
 
 Employees, including persons on layoff from a civil service position, and employees who are employed less than full time, shall be eligible for state paid life insurance and hospital, medical and dental benefits as provided in collective bargaining agreements or plans established pursuant to section 43A.18 .
+
+### Subd. 1a. Opt out.
+
+(a) An individual eligible for state-paid hospital, medical, and dental benefits under this section has the right to decline those benefits, provided the individual declining the benefits can prove health insurance coverage from another source. Any individual declining benefits must do so in writing, signed and dated, on a form provided by the commissioner.
+
+(b) The commissioner must create, and make available in hard copy and online a form for individuals to use in declining state-paid hospital, medical, and dental benefits. The form must, at a minimum, include notice to the declining individual of the next available opportunity and procedure to re-enroll in the benefits.
+
+(c) No later than January 15 of each year, the commissioner of management and budget must provide a report to the chairs and ranking minority members of the legislative committees with jurisdiction over state government finance on the number of employees choosing to opt-out of state employee group insurance coverage under this section. The report must provide itemized statistics, by agency, and include the total amount of savings accrued to each agency resulting from the opt-outs.
 
 ### Subd. 2. Other eligible persons.
 
@@ -1588,7 +1608,7 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2014 c 174 s 2
+1981 c 37 s 2 ; 1981 c 210 s 24 ; 1982 c 522 s 1 ; 1983 c 247 s 20 ; 1986 c 444 ; 1987 c 186 s 8 ; 1988 c 605 s 1 ; 1989 c 81 s 2 ,3; 1989 c 335 art 3 s 3 ; 1990 c 594 art 2 s 2 ; 1993 c 146 art 2 s 10 ; 1995 c 189 s 8 ; 1995 c 248 art 10 s 11 ; 1996 c 277 s 1 ; 1996 c 305 art 1 s 12 ; 1999 c 216 art 7 s 2 ; 2000 c 457 s 5 ; 2003 c 128 art 15 s 2 ; 1Sp2003 c 14 art 7 s 88 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2014 c 174 s 2 ; 1Sp2017 c 4 art 2 s 26
 
 ## 43A.241 INSURANCE CONTRIBUTIONS; FORMER EMPLOYEES.
 
@@ -1884,7 +1904,7 @@ Persons participating under these paragraphs shall make appropriate premium paym
 
 ### Subd. 9. Insurance trust fund.
 
-The insurance trust fund in the state treasury consists of deposits of the premiums received from employers participating in the program and transfers before July 1, 1994, from the excess contributions holding account established by section 353.65, subdivision 7 . All money in the fund is appropriated to the commissioner to pay insurance premiums, approved claims, refunds, administrative costs, and other related service costs. Premiums paid by employers to the fund are exempt from the taxes imposed by chapter 297I. The commissioner shall reserve an amount of money to cover the estimated costs of claims incurred but unpaid. The State Board of Investment shall invest the money according to section 11A.24 . Investment income and losses attributable to the fund must be credited to the fund.
+The insurance trust fund in the state treasury consists of deposits of the premiums received from employers participating in the program and transfers before July 1, 1994, from the excess contributions holding account established by Minnesota Statutes 1995 Supplement, section 353.65, subdivision 7 . All money in the fund is appropriated to the commissioner to pay insurance premiums, approved claims, refunds, administrative costs, and other related service costs. Premiums paid by employers to the fund are exempt from the taxes imposed by chapter 297I. The commissioner shall reserve an amount of money to cover the estimated costs of claims incurred but unpaid. The State Board of Investment shall invest the money according to section 11A.24 . Investment income and losses attributable to the fund must be credited to the fund.
 
 ### Subd. 10. Exemption.
 
@@ -1896,7 +1916,7 @@ Upon receipt of a request for a proposal from a school district pursuant to sect
 
 ### History:
 
-1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14; 2014 c 279 s 1 ,2; 2014 c 286 art 1 s 1 -3
+1987 c 404 s 89 ; 1988 c 605 s 2 ; 1988 c 629 s 13 ; 1988 c 667 s 16 -19; 1989 c 90 s 1 ; 1989 c 319 art 6 s 1 ; 1990 c 571 s 30 -36; 1990 c 589 art 2 s 1 ; 1991 c 128 s 4 ; 1991 c 291 art 9 s 1 ; 1992 c 488 s 2 ; 1992 c 491 s 1 -4; 1994 c 632 art 3 s 46 ; 1995 c 248 art 10 s 13 ; 1Sp1995 c 3 art 13 s 1 ; 1996 c 412 art 13 s 1 ; 1998 c 271 s 1 ; 1998 c 397 art 11 s 3 ; 2000 c 394 art 2 s 2 ; 2001 c 161 s 11 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 12 s 5 ; 1Sp2011 c 8 art 8 s 3 ,14; 2014 c 279 s 1 ,2; 2014 c 286 art 1 s 1 -3; 2017 c 40 art 1 s 6
 
 ## 43A.317 MINNESOTA EMPLOYEES INSURANCE PROGRAM.
 
@@ -1956,17 +1976,17 @@ After consulting with the chairs of the senate Governmental Operations and Veter
 
 (c) Other individuals. An employer may elect to cover under its plan:
 
-(1) the spouse, dependent children to the limiting age as defined in section 62Q.01 , subdivision 9, disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 ;
+(1) the spouse, dependent children to the limiting age as defined in section 62Q.01 , subdivision 2a, disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 ;
 
-(2) a retiree who is eligible to receive a pension or annuity from the employer and a covered retiree's spouse, dependent children to the limiting age as defined in section 62Q.01, subdivision 9 , disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 ;
+(2) a retiree who is eligible to receive a pension or annuity from the employer and a covered retiree's spouse, dependent children to the limiting age as defined in section 62Q.01, subdivision 2a , disabled children to the extent required in sections 62A.14 and 62A.141 , and dependent grandchildren to the extent required in sections 62A.042 and 62A.302 ;
 
-(3) the surviving spouse, dependent children to the limiting age as defined in section 62Q.01, subdivision 9 , disabled children, and dependent grandchildren of a deceased employee or retiree, if the spouse, children, or grandchildren were covered at the time of the death;
+(3) the surviving spouse, dependent children to the limiting age as defined in section 62Q.01, subdivision 2a , disabled children, and dependent grandchildren of a deceased employee or retiree, if the spouse, children, or grandchildren were covered at the time of the death;
 
 (4) a covered employee who becomes disabled, as provided in sections 62A.147 and 62A.148 ; or
 
 (5) any other categories of individuals for whom group coverage is required by state or federal law.
 
-An employer shall determine when it applies to the program the criteria individuals in these categories must meet to be eligible for coverage. An employer may subsequently change the criteria annually, or at other times with approval of the commissioner. The criteria for dependent children to the limiting age as defined in section 62Q.01, subdivision 9, disabled children, and dependent grandchildren may be no more inclusive than the criteria under section 43A.18, subdivision 2 . This paragraph shall not be interpreted as relieving the program from compliance with any federal and state continuation of coverage requirements.
+An employer shall determine when it applies to the program the criteria individuals in these categories must meet to be eligible for coverage. An employer may subsequently change the criteria annually, or at other times with approval of the commissioner. The criteria for dependent children to the limiting age as defined in section 62Q.01, subdivision 2a, disabled children, and dependent grandchildren may be no more inclusive than the criteria under section 43A.18, subdivision 2 . This paragraph shall not be interpreted as relieving the program from compliance with any federal and state continuation of coverage requirements.
 
 (d) Waiver and late entrance. An eligible individual may waive coverage at the time the employer joins the program or when coverage first becomes available. The commissioner may establish a preexisting condition exclusion of not more than 18 months for late entrants as defined in section 62L.02, subdivision 19 .
 
@@ -2020,7 +2040,7 @@ Notwithstanding sections 60K.49 and 72A.07 , the program may use, and pay referr
 
 ### History:
 
-1992 c 549 art 3 s 1 ; 1993 c 13 art 1 s 15 ; 1993 c 247 art 3 s 1 -3; 1993 c 345 art 8 s 1 ; 1994 c 625 art 10 s 1 ,50; 1995 c 234 art 5 s 23 ; 1995 c 248 art 10 s 14 ; 1997 c 225 art 2 s 62 ; 1998 c 366 s 51 ; 1999 c 182 s 15 ,16; 2000 c 394 art 2 s 3 ; 2001 c 117 art 2 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 2
+1992 c 549 art 3 s 1 ; 1993 c 13 art 1 s 15 ; 1993 c 247 art 3 s 1 -3; 1993 c 345 art 8 s 1 ; 1994 c 625 art 10 s 1 ,50; 1995 c 234 art 5 s 23 ; 1995 c 248 art 10 s 14 ; 1997 c 225 art 2 s 62 ; 1998 c 366 s 51 ; 1999 c 182 s 15 ,16; 2000 c 394 art 2 s 3 ; 2001 c 117 art 2 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 2 ; 2017 c 99 s 1
 
 ## 43A.318 PUBLIC EMPLOYEES GROUP LONG-TERM CARE INSURANCE PROGRAM.
 
