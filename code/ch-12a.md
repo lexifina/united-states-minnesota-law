@@ -358,14 +358,6 @@ The commissioner, in consultation with the commissioner of public safety, must d
 
 The requirements of section 174.50, subdivisions 5 to 7, are waived for grants under subdivision 3.
 
-[See Note.]
-
 ### History:
 
 2008 c 247 s 16 ; 2011 c 67 s 11 ; 2014 c 227 art 2 s 1 ; 2014 c 295 s 14
-
-NOTE: Subdivision 5 was also amended by Laws 2014, chapter 227, article 2, section 1, to read as follows:
-
-### "Subd. 5. Waivers authorized.
-
-The requirements of section 174.50, subdivisions 5 , 6, and 7, are waived for grants under subdivision 3."
