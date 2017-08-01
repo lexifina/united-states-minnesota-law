@@ -32,7 +32,7 @@ Section | Headnote
 
 ### Subdivision 1. Applicability.
 
-The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32, and 34 apply to this chapter. The definitions in this section apply to chapter 32.
+The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 34 apply to this chapter. The definitions in this section apply to chapter 32D.
 
 ### Subd. 2. Commissioner.
 
@@ -86,7 +86,7 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32, and 3
 
 ### History:
 
-2012 c 244 art 2 s 23
+2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34
 
 ## 34A.012 EXCLUSIONS.
 
