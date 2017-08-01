@@ -20,6 +20,8 @@ Section | Headnote
 
 82B.071 | RECORDS.
 
+82B.072 | FORMAL COMPLAINTS.
+
 82B.08 | LICENSING REQUIREMENTS.
 
 82B.09 | FEES.
@@ -334,6 +336,14 @@ Licensees shall keep a separate work file for each appraisal assignment, which i
 
 2009 c 178 art 1 s 51
 
+## 82B.072 FORMAL COMPLAINTS.
+
+For the purposes of this chapter, an inquiry alleging noncompliance with this chapter that does not result in a disciplinary action, including any informal disposition of a case or an action pursuant to this chapter or section 45.027 , does not constitute a formal complaint under this chapter or section 45.027 .
+
+### History:
+
+2017 c 37 s 2
+
 ## 82B.08 LICENSING REQUIREMENTS.
 
 ### Subdivision 1. Generally.
@@ -346,7 +356,7 @@ An applicant must be at least 18 years of age when making application.
 
 ### Subd. 2a. Criminal history record check; fingerprints.
 
-(a) An applicant for a license must:
+(a) An applicant for an initial license must:
 
 (1) consent to a criminal history record check;
 
@@ -358,7 +368,7 @@ An applicant must be at least 18 years of age when making application.
 
 (c) The commissioner shall submit the applicant's fingerprints, consent, and the required fee to the superintendent of the Bureau of Criminal Apprehension. The superintendent shall perform a check of the state criminal history repository and is authorized to exchange the applicant's fingerprints with the Federal Bureau of Investigation to obtain the national criminal history record. The superintendent shall return the results of the state and national criminal history records checks to the commissioner.
 
-(d) This subdivision applies to an applicant for an initial license or a renewal license.
+(d) An applicant for a renewal of a license must disclose, in a form acceptable to the commissioner, any crimes involving moral turpitude or that are substantially related to the qualifications, functions, or duties of the profession of real estate appraiser that the applicant has been convicted of or pled guilty or nolo contendere to, as provided in this paragraph. An applicant renewing a license is only required to disclose events that occurred since the license was issued if this is the applicant's first license renewal or, since the license was renewed, if this is a subsequent renewal.
 
 ### Subd. 3. Application for license; contents.
 
@@ -416,7 +426,7 @@ If a license lapses or becomes ineffective due to the licensee's failure to time
 
 ### History:
 
-1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52 ; 2013 c 135 art 3 s 9
+1989 c 341 art 1 s 8 ; 1994 c 632 art 4 s 39 ,40; 2009 c 63 s 63 -66; 2009 c 178 art 1 s 52 ; 2013 c 135 art 3 s 9 ; 2017 c 37 s 3
 
 ## 82B.09 FEES.
 
@@ -1034,9 +1044,23 @@ No person, including a mortgage originator, appraisal management company, real e
 
 If the commissioner finds that any licensee or applicant is no longer in existence or has ceased to do business as a real estate appraiser or is subject to an adjudication of mental incompetence or to the control of a committee, conservator, or guardian, or cannot be located after reasonable search, the commissioner may by order revoke the license or deny the application of that person.
 
+### Subd. 4. Time limitations.
+
+(a) If more than five years have passed from the date on which a licensed real estate appraiser completes a disciplinary action under subdivision 1, then notwithstanding section 13.41 , all investigative data concerning the disciplinary action is private data, as defined in section 13.02, subdivision 12 .
+
+(b) Paragraph (a) does not apply to disciplinary actions:
+
+(1) that resulted in the denial, suspension, revocation, or surrender in lieu of revocation of a license;
+
+(2) due to a violation of section 82B.20, subdivision 2 , clause (4); or
+
+(3) due to a violation of section 82B.03, subdivision 1 .
+
+(c) Nothing in paragraph (a) or (b) shall be construed to prevent the commissioner from fulfilling any requirements pursuant to title XI of the federal Financial Institutions Reform, Recovery, and Enforcement Act of 1989, including any amendments and regulations, or the sharing of any public data under section 13.41 regarding a disciplinary action with any state appraiser certifying and licensing agency.
+
 ### History:
 
-1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10 ; 2009 c 63 s 76 ; 2009 c 178 art 1 s 55
+1989 c 341 art 1 s 20 ; 1992 c 464 art 1 s 10 ; 2009 c 63 s 76 ; 2009 c 178 art 1 s 55 ; 2017 c 37 s 4
 
 ## 82B.201 CRIMINAL PENALTY.
 
@@ -1112,6 +1136,22 @@ A person injured by a violation of the standards, duties, prohibitions, or requi
 
 The remedies provided in this section are cumulative and do not restrict any other right or remedy otherwise available to the borrower.
 
+### Subd. 4. Time limitations.
+
+(a) A private right of action must be commenced the earlier of:
+
+(1) six years from the date the appraisal services giving rise to the cause of action were performed or should have been performed;
+
+(2) six years from the date the appraisal giving rise to the cause of action was completed or should have been completed; or
+
+(3) the expiration of any other applicable statute of limitations.
+
+(b) Paragraph (a), clauses (1) and (2), do not apply when the person alleges that an injury occurred due to:
+
+(1) knowing and intentional fraud; or
+
+(2) knowing and intentional misrepresentation during the performance of an appraisal.
+
 ### History:
 
-2007 c 74 s 6
+2007 c 74 s 6 ; 2017 c 37 s 5
