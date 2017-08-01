@@ -146,6 +146,8 @@ REGULATION OF TRADE PRACTICES
 
 72A.327 | [Repealed, 2014 c 310 s 11 ]
 
+72A.328 | AFFINITY GROUP.
+
 UNAUTHORIZED INSURERS FALSE ADVERTISING PROCESS
 
 72A.33 | PURPOSE OF ACT, CONSTRUCTION.
@@ -1877,6 +1879,28 @@ Nothing in this section constitutes a waiver or exception to the requirements of
 1981 c 129 s 1 ; 1987 c 233 s 1 ; 1999 c 100 s 1
 
 72A.327 [Repealed, 2014 c 310 s 11 ]
+
+## 72A.328 AFFINITY GROUP.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section the following terms have the meanings given.
+
+(b) "Affinity program" means a group of individuals who are members of an entity that offers individuals benefits based on their membership in that entity. Affinity program does not include an entity that obtains group insurance, as defined in section 60A.02, subdivision 28 , or risk retention groups as defined in section 60E.02, subdivision 12 .
+
+(c) "Policy" means an individually underwritten policy of private passenger vehicle insurance, as defined in section 65B.001, subdivision 2 , an individually underwritten policy of homeowner's insurance, as defined in section 65A.27, subdivision 4 , or an individually underwritten policy issued under section 60A.06, subdivision 1 , clause (10).
+
+### Subd. 2. Discount.
+
+An insurance company may offer an individual a discount or other benefit relating to a policy based on the individual's membership in an affinity program if:
+
+(1) the benefit or discount is based on an actuarial justification; and
+
+(2) the insurance company offers the benefit or discount to all members of the affinity program eligible for the discount or benefit.
+
+### History:
+
+2017 c 94 art 8 s 5 ; 2017 c 99 s 11
 
 ## UNAUTHORIZED INSURERS FALSE ADVERTISING PROCESS
 
