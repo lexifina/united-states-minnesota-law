@@ -694,7 +694,7 @@ The State Capitol Preservation Commission consists of 22 members, appointed as f
 
 (a) The governor is the chair of the commission. The lieutenant governor is the vice-chair of the commission and may act as the chair of the commission in the absence of the governor. The governor may designate a staff member to attend commission meetings and vote on the governor's behalf in the absence of the governor.
 
-(b) The commission shall meet at least quarterly and at other times at the call of the chair. Meetings of the commission are subject to chapter 13D.
+(b) The commission shall meet at least annually and at other times at the call of the chair. Meetings of the commission are subject to chapter 13D.
 
 ### Subd. 5. Administrative support.
 
@@ -728,7 +728,7 @@ The commission may designate an executive secretary and obtain administrative su
 
 ### History:
 
-1Sp2011 c 6 art 4 s 3 ; 2016 c 84 s 1
+1Sp2011 c 6 art 4 s 3 ; 2016 c 84 s 1 ; 1Sp2017 c 8 art 2 s 1
 
 ## 15B.34 CAPITOL BUILDING POWERS AND DUTIES.
 
