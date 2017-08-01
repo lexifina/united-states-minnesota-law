@@ -170,9 +170,9 @@ MUSSELS AND CLAMS
 
 97C.701 | TAKING MUSSELS.
 
-97C.705 | MUSSEL SEASONS.
+97C.705 | [Repealed, 2017 c 93 art 2 s 166 ]
 
-97C.711 | UNDERSIZED MUSSELS.
+97C.711 | [Repealed, 2017 c 93 art 2 s 166 ]
 
 NETTING AND COMMERCIAL FISHING
 
@@ -478,13 +478,13 @@ A person may not conduct a fishing contest on waters except as provided in this 
 
 (a) Unless subdivision 3a applies, a person must have a permit from the commissioner to conduct a fishing contest if:
 
-(1) there are more than 25 boats for open water contests, more than 150 participants for ice fishing contests, or more than 100 participants for shore fishing contests;
+(1) there are more than 25 boats for open-water contests, more than 150 participants for ice-fishing contests, or more than 100 participants for shore-fishing contests;
 
 (2) entry fees are more than $25 per person; or
 
 (3) the contest is limited to trout species.
 
-(b) The commissioner shall charge a fee for the permit that recovers the costs of issuing the permit and of monitoring the activities allowed by the permit. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish contest permit fees. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(b) The commissioner shall charge a fee for the permit that recovers the costs of issuing the permit and of monitoring the activities allowed by the permit. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish contest permit fees. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (c) The commissioner may require the applicant to furnish evidence of financial responsibility in the form of a surety bond or bank letter of credit in the amount of $25,000 if entry fees are over $25 per person, or total prizes are valued at more than $25,000, and if the applicant has either:
 
@@ -494,15 +494,17 @@ A person may not conduct a fishing contest on waters except as provided in this 
 
 (d) The permit fee for any individual contest may not exceed the following amounts:
 
-(1) $60 for an open water contest not exceeding 50 boats and without off-site weigh-in;
+(1) $70 for an open-water contest not exceeding 50 boats and without off-site weigh-in;
 
-(2) $200 for an open water contest with more than 50 boats and without off-site weigh-in;
+(2) $225 for an open-water contest with more than 50 boats and without off-site weigh-in;
 
-(3) $250 for an open water contest not exceeding 50 boats with off-site weigh-in;
+(3) $280 for an open-water contest not exceeding 50 boats with off-site weigh-in;
 
-(4) $500 for an open water contest with more than 50 boats with off-site weigh-in; or
+(4) $560 for an open-water contest with more than 50 boats with off-site weigh-in; or
 
-(5) $120 for an ice fishing contest with more than 150 participants.
+(5) $135 for an ice-fishing contest with more than 150 participants.
+
+[See Note.]
 
 ### Subd. 3a. Contests without a permit.
 
@@ -628,7 +630,9 @@ For purposes of this section, the following terms have the meanings given:
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99
+
+NOTE: The amendment to subdivision 3 by Laws 2017, chapter 93, article 2, section 99, is effective March 1, 2018. Laws 2017, chapter 93, article 2, section 99, the effective date.
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -1166,7 +1170,7 @@ All shelters on the ice of state waters, except portable shelters under subdivis
 
 ### Subd. 2. License required.
 
-(a) A person may not leave a dark house, fish house, or shelter unattended on the ice at any time between midnight and one hour before sunrise unless:
+(a) A person may not place a dark house, fish house, or shelter, except a portable shelter, on the ice unless:
 
 (1) the house or shelter is licensed; and
 
@@ -1176,7 +1180,9 @@ All shelters on the ice of state waters, except portable shelters under subdivis
 
 ### Subd. 2a. Portable shelters.
 
-A person using a portable shelter that is not identified under subdivision 1 must remain within 200 feet of the shelter while the shelter is on the ice of state waters.
+(a) A person using a portable shelter that is not identified under subdivision 1 may not leave the portable shelter unattended between midnight and sunrise and must remain within 200 feet of the shelter while the shelter is on the ice of state waters.
+
+(b) If a person leaves the portable shelter unattended any time between midnight and one hour before sunrise or is not within 200 feet of the portable shelter, the portable shelter must be licensed as provided under subdivision 2.
 
 ### Subd. 3. Door must open from outside.
 
@@ -1220,7 +1226,7 @@ A fish house, dark house, or shelter left on the ice overnight must be marked wi
 
 ### History:
 
-1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74
+1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101
 
 ## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN THE BOUNDARY WATERS CANOE AREA.
 
@@ -1398,15 +1404,13 @@ For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, whi
 
 Unless otherwise provided in this chapter, the commissioner shall, by rule, prescribe the limits on the number of each species of fish that may be taken in one day and the number that may be possessed.
 
-### Subd. 2. Walleye; northern pike.
+### Subd. 2. Walleye.
 
-(a) Except as provided in paragraph (b), a person may have no more than one walleye larger than 20 inches and one northern pike larger than 30 inches in possession.
-
-(b) The restrictions in paragraph (a) do not apply to boundary waters.
+A person may have no more than one walleye larger than 20 inches in possession. This subdivision does not apply to boundary waters.
 
 ### History:
 
-1986 c 386 art 3 s 42 ; 1991 c 259 s 23 ; 1993 c 185 s 2 ; 1994 c 523 s 1 ; 2005 c 146 s 47 ; 2008 c 368 art 2 s 68
+1986 c 386 art 3 s 42 ; 1991 c 259 s 23 ; 1993 c 185 s 2 ; 1994 c 523 s 1 ; 2005 c 146 s 47 ; 2008 c 368 art 2 s 68 ; 2017 c 93 art 2 s 102
 
 97C.402 [Repealed, 1988 c 588 s 17 ]
 
@@ -1462,7 +1466,13 @@ A person who takes any of the following invasive carp species must report the ty
 
 (a) A person may not be a minnow retailer without a minnow retailer license except as provided in subdivisions 2, paragraph (d), and 3. A person must purchase a minnow retailer license for each minnow retail outlet operated, except as provided by subdivision 2, paragraph (d).
 
-(b) A minnow retailer must obtain a minnow retailer's vehicle license for each motor vehicle used by the minnow retailer to transport more than 12 dozen minnows to the minnow retailer's place of business, except as provided in subdivision 3. A minnow retailer is not required to obtain a minnow retailer's vehicle license if minnows are being transported by common carrier and information is provided that allows the commissioner to find out the location of the shipment in the state.
+(b) A minnow retailer must obtain a minnow retailer's vehicle license for each motor vehicle used by the minnow retailer to transport more than 12 dozen minnows to the minnow retailer's place of business. A minnow retailer is not required to obtain a minnow retailer's vehicle license:
+
+(1) as provided in subdivision 3;
+
+(2) if the minnow retailer is licensed as a resort under section 157.16 , is transporting minnows purchased from a minnow dealer's place of business directly to the resort, possesses a detailed receipt, including the date and time of purchase, and presents the receipt and minnows for inspection upon request; or
+
+(3) if minnows are being transported by common carrier and information is provided that allows the commissioner to find out the location of the shipment in the state.
 
 ### Subd. 2. Minnow dealers.
 
@@ -1488,7 +1498,7 @@ A resident under age 18 may take leeches, sell leeches at retail, and transport 
 
 ### History:
 
-1986 c 386 art 3 s 46 ; 1990 c 502 s 4 ; 1997 c 216 s 89 ; 2000 c 495 s 42 ,43; 2004 c 255 s 39 ; 1Sp2015 c 4 art 5 s 29
+1986 c 386 art 3 s 46 ; 1990 c 502 s 4 ; 1997 c 216 s 89 ; 2000 c 495 s 42 ,43; 2004 c 255 s 39 ; 1Sp2015 c 4 art 5 s 29 ; 2017 c 93 art 2 s 103
 
 ## 97C.502 MINNOWS AND LEECHES; INVASIVE SPECIES TRAINING REQUIRED.
 
@@ -1802,9 +1812,9 @@ The commissioner may prohibit the taking of turtles from state waters where oper
 
 The commissioner may by rule set size limits and prescribe conditions for the taking, possession, transportation, sale, and purchase of mussels.
 
-### Subd. 1a. Handpicking required.
+### Subd. 1a.
 
-A person may only harvest mussels by handpicking.
+[Repealed, 2017 c 93 art 2 s 166 ]
 
 ### Subd. 2.
 
@@ -1822,37 +1832,21 @@ A person may only harvest mussels by handpicking.
 
 [Repealed, 1993 c 269 s 32 ]
 
-### Subd. 6. Possession, sale, and transportation.
+### Subd. 6.
 
-Mussels and clams may be possessed, bought, sold, and transported in any quantity during the open season and seven days after the season closes.
+[Repealed, 2017 c 93 art 2 s 166 ]
 
-### History:
+### Subd. 7. Harvesting mussel shells.
 
-1986 c 386 art 3 s 57 ; 1993 c 269 s 28 ,29
-
-## 97C.705 MUSSEL SEASONS.
-
-### Subdivision 1. Open seasons.
-
-(a) The open season for taking mussels is from May 16 to the last day of February.
-
-(b) The commissioner may by rule restrict the open season for taking mussels for commercial purposes.
-
-### Subd. 2. Closed areas.
-
-The commissioner may close up to 50 percent of the mussel-producing waters of the state to the taking of mussels.
+Live mussels may not be harvested. A person possessing a valid resident or nonresident angling license or a person not required to have an angling license to take fish may take and possess at any time, for personal use only, not more than 24 whole shells or 48 shell halves of dead freshwater mussels. Mussel shells may be harvested in waters of the state where fish may be taken by angling. Mussel shells must be harvested by hand-picking only and may not be purchased or sold.
 
 ### History:
 
-1986 c 386 art 3 s 58 ; 1993 c 269 s 30
+1986 c 386 art 3 s 57 ; 1993 c 269 s 28 ,29; 2017 c 93 art 2 s 104
 
-## 97C.711 UNDERSIZED MUSSELS.
+97C.705 [Repealed, 2017 c 93 art 2 s 166 ]
 
-A person must return undersized mussels to the water without injury.
-
-### History:
-
-1986 c 386 art 3 s 59 ; 1993 c 269 s 31
+97C.711 [Repealed, 2017 c 93 art 2 s 166 ]
 
 ## NETTING AND COMMERCIAL FISHING
 
