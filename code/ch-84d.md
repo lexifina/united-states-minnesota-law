@@ -296,7 +296,7 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 ### Subd. 3. Bait harvest from infested waters.
 
-(a) Taking wild animals from infested waters for bait or aquatic farm purposes is prohibited, except as provided in paragraph (b), (c), or (d), and section 97C.341 .
+(a) Taking wild animals from infested waters for bait or aquatic farm purposes is prohibited except as provided in paragraph (b), (c), or (d) and section 97C.341 .
 
 (b) In waters that are listed as infested waters, except those listed as infested with prohibited invasive species of fish or certifiable diseases of fish, as defined under section 17.4982, subdivision 6 , taking wild animals may be permitted for:
 
@@ -332,9 +332,11 @@ This paragraph expires December 1, 2017.
 
 (e) Equipment authorized for minnow harvest in a listed infested water by permit issued under paragraph (b) may not be transported to, or used in, any waters other than waters specified in the permit.
 
-### Subd. 4. Commercial fishing and turtle, frog, and crayfish harvesting restrictions in infested and noninfested waters.
+(f) Bait intended for sale may not be held in infested water after taking and before sale, unless authorized under a license or permit according to Minnesota Rules, part 6216.0500 .
 
-(a) All nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in an infested water that is listed because it contains invasive fish, invertebrates, or certifiable diseases, as defined in section 17.4982 , may not be used in any other waters. If a commercial licensee operates in an infested water listed because it contains invasive fish, invertebrates, or certifiable diseases, as defined in section 17.4982 , all nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in waters listed as infested with invasive fish, invertebrates, or certifiable diseases, as defined in section 17.4982 , must be tagged with tags provided by the commissioner, as specified in the commercial licensee's license or permit. This tagging requirement does not apply to commercial fishing equipment used in Lake Superior.
+### Subd. 4. Restrictions in infested and noninfested waters; commercial fishing and turtle, frog, and crayfish harvesting.
+
+(a) All nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in an infested water that is listed because it contains invasive fish, invertebrates, or certifiable diseases, as defined in section 17.4982 , must be tagged with tags provided by the commissioner, as specified in the commercial licensee's license or permit. Tagged gear must not be used in water bodies other than those specified in the license or permit. The permit may authorize department staff to remove tags after the gear is decontaminated. This tagging requirement does not apply to commercial fishing equipment used in Lake Superior.
 
 (b) All nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in an infested water that is listed solely because it contains Eurasian watermilfoil must be dried for a minimum of ten days or frozen for a minimum of two days before they are used in any other waters, except as provided in this paragraph. Commercial licensees must notify the department's regional or area fisheries office or a conservation officer before removing nets or equipment from an infested water listed solely because it contains Eurasian watermilfoil and before resetting those nets or equipment in any other waters. Upon notification, the commissioner may authorize a commercial licensee to move nets or equipment to another water without freezing or drying, if that water is listed as infested solely because it contains Eurasian watermilfoil.
 
@@ -344,13 +346,13 @@ This paragraph expires December 1, 2017.
 
 ### History:
 
-1996 c 385 art 1 s 3 ; 1999 c 92 s 4 ,5; 2004 c 243 s 20 ; 1Sp2005 c 1 art 2 s 48 ; 2007 c 57 art 1 s 33 ; 2008 c 307 s 10 ; 2011 c 107 s 21 ,22; 1Sp2011 c 2 art 5 s 13 ; 2012 c 272 s 8 ; 2012 c 277 art 1 s 11 ; 2013 c 121 s 10 ; 2014 c 289 s 21 ; 1Sp2015 c 4 art 5 s 4
+1996 c 385 art 1 s 3 ; 1999 c 92 s 4 ,5; 2004 c 243 s 20 ; 1Sp2005 c 1 art 2 s 48 ; 2007 c 57 art 1 s 33 ; 2008 c 307 s 10 ; 2011 c 107 s 21 ,22; 1Sp2011 c 2 art 5 s 13 ; 2012 c 272 s 8 ; 2012 c 277 art 1 s 11 ; 2013 c 121 s 10 ; 2014 c 289 s 21 ; 1Sp2015 c 4 art 5 s 4 ; 2017 c 93 art 2 s 21 ,22
 
 ## 84D.04 CLASSIFICATION OF NONNATIVE SPECIES.
 
 ### Subdivision 1. Classes.
 
-The commissioner shall, as provided in this chapter, classify nonnative species of aquatic plants and wild animals according to the following categories:
+The commissioner shall, as provided in this chapter, classify nonnative species of aquatic plants and wild animals, including subspecies, genotypes, cultivars, hybrids, or genera of nonnative species, according to the following categories:
 
 (1) prohibited invasive species, which may not be possessed, imported, purchased, sold, propagated, transported, or introduced except as provided in section 84D.05 ;
 
@@ -376,7 +378,7 @@ The commissioner shall consider the following criteria in classifying a nonnativ
 
 ### History:
 
-1996 c 385 art 1 s 4 ; 2004 c 243 s 21
+1996 c 385 art 1 s 4 ; 2004 c 243 s 21 ; 2017 c 93 art 2 s 23
 
 ## 84D.05 PROHIBITED INVASIVE SPECIES.
 
@@ -394,9 +396,11 @@ A person may not possess, import, purchase, sell, propagate, transport, or intro
 
 (5) when being transported for disposal as part of a harvest or control activity when specifically authorized under a permit issued by the commissioner according to section 103G.615 , when being transported for disposal as specified under a commercial fishing license issued by the commissioner according to section 97A.418 , 97C.801 , 97C.811 , 97C.825 , 97C.831 , or 97C.835 , or when being transported as specified by the commissioner;
 
-(6) when being removed from watercraft and equipment, or caught while angling, and immediately returned to the water from which they came; or
+(6) when being removed from watercraft and equipment, or caught while angling, and immediately returned to the water from which they came;
 
-(7) as the commissioner may otherwise prescribe by rule.
+(7) when being transported from riparian property to a legal disposal site that is at least 100 feet from any surface water, ditch, or seasonally flooded land, provided the prohibited invasive species are in a covered commercial vehicle specifically designed and used for hauling trash; or
+
+(8) as the commissioner may otherwise prescribe by rule.
 
 ### Subd. 2. Seizure.
 
@@ -404,7 +408,7 @@ Under section 97A.221 , the commissioner may seize or dispose of all specimens o
 
 ### History:
 
-1996 c 385 art 1 s 5 ; 2004 c 243 s 22 ; 2012 c 272 s 9 ; 2016 c 189 art 3 s 14
+1996 c 385 art 1 s 5 ; 2004 c 243 s 22 ; 2012 c 272 s 9 ; 2016 c 189 art 3 s 14 ; 2017 c 93 art 2 s 24
 
 ## 84D.06 UNLISTED NONNATIVE SPECIES.
 
@@ -658,11 +662,27 @@ Aquatic invasive species affirmation is required for all:
 
 (b) Water-related equipment with zebra mussels attached may be returned only to Lake Minnetonka (DNR Division of Waters number 27-0133) by service providers permitted under subdivision 1.
 
-(c) The service provider's place of business must be within the Lake Minnetonka Conservation District as established according to sections 103B.601 to 103B.645 .
+(c) The service provider's place of business must be within the Lake Minnetonka Conservation District as established according to sections 103B.601 to 103B.645 or within a municipality immediately bordering the Lake Minnetonka Conservation District's boundaries.
 
-(d) A service provider applying for a permit under this subdivision must, if approved for a permit and before the permit is valid, furnish a corporate surety bond in favor of the state for $50,000 payable upon violation of this chapter.
+(d) A service provider applying for a permit under this subdivision must, if approved for a permit and before the permit is valid, furnish a corporate surety bond in favor of the state for $50,000 payable upon violation of this chapter while the service provider is acting under a permit issued according to this subdivision.
 
-(e) This subdivision expires December 1, 2018.
+(e) This subdivision expires December 1, 2019.
+
+### Subd. 2b. Gull Lake pilot study.
+
+(a) The commissioner may include an additional targeted pilot study to include water-related equipment with zebra mussels attached for the Gull Narrows State Water Access Site, Government Point State Water Access Site, and Gull East State Water Access Site on Gull Lake (DNR Division of Waters number 11-0305) in Cass and Crow Wing Counties using the same authorities, general procedures, and requirements provided for the Lake Minnetonka pilot project in subdivision 2a. Lake service providers participating in the Gull Lake targeted pilot study place of business must be located in Cass or Crow Wing County.
+
+(b) If an additional targeted pilot project for Gull Lake is implemented under this section, the report to the chairs and ranking minority members of the senate and house of representatives committees having jurisdiction over natural resources required under Laws 2016, chapter 189, article 3, section 48, must also include the Gull Lake targeted pilot study recommendations and assessments.
+
+(c) This subdivision expires December 1, 2019.
+
+### Subd. 2c. Cross Lake pilot study.
+
+(a) The commissioner may include an additional targeted pilot study to include water-related equipment with zebra mussels attached for the Cross Lake #1 State Water Access Site on Cross Lake (DNR Division of Waters number 18-0312) in Crow Wing County using the same authorities, general procedures, and requirements provided for the Lake Minnetonka pilot project in subdivision 2a. The place of business of lake service providers participating in the Cross Lake targeted pilot study must be located in Cass or Crow Wing County.
+
+(b) If an additional targeted pilot project for Cross Lake is implemented under this section, the report to the chairs and ranking minority members of the senate and house of representatives committees having jurisdiction over natural resources required under Laws 2016, chapter 189, article 3, section 48, must also include the Cross Lake targeted pilot study recommendations and assessments.
+
+(c) This subdivision expires December 1, 2019.
 
 ### Subd. 3. Standard for issuing.
 
@@ -674,7 +694,7 @@ Permit decisions may be appealed as provided in section 84D.11 , subdivision 4.
 
 ### History:
 
-2011 c 107 s 28 ; 2012 c 272 s 14 ; 2013 c 114 art 4 s 13 ; 2016 c 189 art 3 s 18
+2011 c 107 s 28 ; 2012 c 272 s 14 ; 2013 c 114 art 4 s 13 ; 2016 c 189 art 3 s 18 ; 2017 c 93 art 2 s 25 -27
 
 ## 84D.11 PERMITS.
 
@@ -683,6 +703,10 @@ Permit decisions may be appealed as provided in section 84D.11 , subdivision 4.
 (a) The commissioner may issue a permit for the propagation, possession, importation, purchase, or transport of a prohibited invasive species for the purposes of disposal, decontamination, control, research, or education.
 
 (b) The commissioner may issue a permit as provided under section 84D.108 , subdivision 2a, to a service provider to allow water-related equipment to be placed back into the same body of water after being seasonally stored, serviced, or repaired by the service provider. This paragraph expires December 1, 2018.
+
+### Subd. 1a. Permit for invasive carp.
+
+The commissioner may issue a permit to departmental divisions for tagging bighead, black, grass, or silver carp for research or control. Under the permit, the carp may be released into the water body from which the carp was captured. This subdivision expires December 31, 2021.
 
 ### Subd. 2. Regulated invasive species.
 
@@ -722,7 +746,7 @@ A permit decision may be appealed as a contested case under chapter 14.
 
 ### History:
 
-1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19
+1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19 ; 2017 c 93 art 2 s 28
 
 ## 84D.12 RULES.
 
