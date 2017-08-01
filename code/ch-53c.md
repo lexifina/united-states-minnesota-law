@@ -40,7 +40,7 @@ For the purposes of sections 53C.01 to 53C.14 the terms defined in this section 
 
 ### Subd. 2. Cash sale price.
 
-"Cash sale price" means the price at which the seller would in good faith sell to the buyer, and the buyer would in good faith buy from the seller, the motor vehicle which is the subject matter of the retail installment contract, if such sale were a sale for cash, instead of a retail installment sale. The cash sale price may include any taxes, charges for delivery, servicing, repairing, or improving the motor vehicle, including accessories and their installation, and any other charges agreed upon between the parties. The cash price may not include a documentary fee or document administration fee in excess of $75 for services actually rendered to, for, or on behalf of, the retail buyer in preparing, handling, and processing documents relating to the motor vehicle and the closing of the retail sale. "Documentary fee" and "document administration fee" do not include an optional electronic transfer fee as defined under subdivision 14.
+"Cash sale price" means the price at which the seller would in good faith sell to the buyer, and the buyer would in good faith buy from the seller, the motor vehicle which is the subject matter of the retail installment contract, if such sale were a sale for cash, instead of a retail installment sale. The cash sale price may include any taxes, charges for delivery, servicing, repairing, or improving the motor vehicle, including accessories and their installation, and any other charges agreed upon between the parties. The cash price may include a documentary fee or document administration fee authorized under section 168.27, subdivision 31 .
 
 ### Subd. 3. Commissioner.
 
@@ -124,7 +124,7 @@ Words in the singular include the plural and vice versa.
 
 ### History:
 
-1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13
+1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13 ; 1Sp2017 c 3 art 3 s 1
 
 ## 53C.02 SALES FINANCE COMPANY; LICENSE, FEES, REFUND.
 
