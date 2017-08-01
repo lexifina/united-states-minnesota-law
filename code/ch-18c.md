@@ -528,7 +528,7 @@ A person may not store, handle, distribute, or dispose of a fertilizer, rinsate,
 
 ### Subd. 2. Use of public water supplies for filling equipment.
 
-A person may not fill fertilizer application equipment directly from a public water supply, as defined in section 144.382 , unless the outlet from the public water supply is equipped with a backflow prevention device that complies with Minnesota Rules, parts 4715.2000 to 4715.2280 .
+A person may not fill fertilizer application equipment directly from a public water supply, as defined in section 144.382 , unless the outlet from the public water supply is equipped with a backflow prevention device that complies with Minnesota Rules, chapter 4714.
 
 ### Subd. 3. Use of public waters for filling equipment.
 
@@ -556,7 +556,7 @@ A person may only dispose of fertilizer, rinsate, and fertilizer containers in a
 
 ### History:
 
-1989 c 326 art 6 s 10 ; 1990 c 391 art 10 s 3 ; 2000 c 477 s 13 ,14
+1989 c 326 art 6 s 10 ; 1990 c 391 art 10 s 3 ; 2000 c 477 s 13 ,14; 2017 c 40 art 1 s 121
 
 ## 18C.205 CHEMIGATION.
 
@@ -1626,11 +1626,11 @@ The commissioner's duties under this section and section 18C.71 are not subject 
 
 ### Subd. 5. Expiration.
 
-This section expires January 8, 2017.
+This section expires June 30, 2020.
 
 ### History:
 
-2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10
+2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10 ; 2017 c 88 art 2 s 21
 
 ## 18C.71 MINNESOTA AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION PROGRAM.
 
@@ -1648,11 +1648,11 @@ The program must have an annual audit of financial activities, which the council
 
 ### Subd. 4. Expiration.
 
-This section expires January 8, 2017.
+This section expires June 30, 2020.
 
 ### History:
 
-2007 c 45 art 1 s 30
+2007 c 45 art 1 s 30 ; 2017 c 88 art 2 s 22
 
 ## 18C.80 AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION ACCOUNT.
 
