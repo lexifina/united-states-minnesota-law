@@ -32,7 +32,7 @@ Section | Headnote
 
 3A.115 | RETIREMENT ALLOWANCE APPROPRIATION; POSTRETIREMENT ADJUSTMENT.
 
-3A.12 | COVERAGE BY MORE THAN ONE RETIREMENT SYSTEM OR ASSOCIATION.
+3A.12 | MS 2016 [Repealed, 2018 c 211 art 1 s 11 ]
 
 3A.13 | EXEMPTION FROM PROCESS AND TAXATION; HEALTH PREMIUM DEDUCTION.
 
@@ -172,17 +172,17 @@ The executive director and the board of directors of the Minnesota State Retirem
 
 ### Subd. 4. Deferred annuities augmentation.
 
-(a) The deferred retirement allowance of any former legislator must be augmented as provided herein.
-
-(b) The required reserves applicable to the deferred retirement allowance, determined as of the date the benefit begins to accrue using an appropriate mortality table and an interest assumption of six percent, must be augmented from the first of the month following the termination of active service, or July 1, 1973, whichever is later, to the first day of the month in which the allowance begins to accrue, at the following annually compounded rate or rates:
+The deferred retirement allowance of any former legislator must be augmented as provided herein from the first of the month following the termination of active service, or July 1, 1973, whichever is later, to the effective date of retirement, at the following rate or rates, compounded annually:
 
 (1) five percent until January 1, 1981;
 
-(2) three percent from January 1, 1981, or from the first day of the month following the termination of active service, whichever is later, until January 1 of the year in which the former legislator attains age 55 or until January 1, 2012, whichever is earlier;
+(2) three percent from January 1, 1981, until January 1 of the year in which the former legislator attains age 55 or January 1, 2012, whichever is earlier;
 
-(3) five percent from the period end date under clause (2) until the effective date of retirement or until January 1, 2012, whichever is earlier; and
+(3) five percent from the period end date under clause (2) until the effective date of retirement or January 1, 2012, whichever is earlier;
 
-(4) two percent after December 31, 2011.
+(4) two percent from January 1, 2012, until December 31, 2018; and
+
+(5) after December 31, 2018, the deferred annuity must not be augmented.
 
 ### Subd. 5. Optional annuities.
 
@@ -200,7 +200,7 @@ A retirement allowance under this section is eligible for postretirement adjustm
 
 ### History:
 
-1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1 ; 2016 c 158 art 1 s 3
+1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1 ; 2016 c 158 art 1 s 3 ; 2018 c 211 art 1 s 1
 
 ## 3A.021 OPTIONAL DIVISION OF RETIREMENT ALLOWANCE.
 
@@ -238,9 +238,11 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 (c) If the former member of the legislature again becomes a member of the legislature after having taken a refund as provided in paragraph (a), the member is a member of the unclassified employees retirement program of the Minnesota State Retirement System.
 
-(d) However, the member may reinstate the rights and credit for service previously forfeited under this chapter if the member repays all refunds taken, plus interest at the rate of 8.5 percent until June 30, 2015, and eight percent thereafter compounded annually from the date on which the refund was taken to the date on which the refund is repaid.
+(d) However, the member may reinstate the rights and credit for service previously forfeited under this chapter if the member repays all refunds taken, plus interest at the applicable annual rate or rates specified in section 356.59, subdivision 2 , compounded annually, from the date on which the refund was taken to the date on which the refund is repaid. Repayment must be made as provided in section 352.23 , paragraph (d).
 
-(e) No person may be required to apply for or to accept a refund.
+(e) A member of the legislature who has received a refund from any of the retirement plans specified in section 356.311 , paragraph (b), may repay the refund to the respective plan under such terms and conditions consistent with the law governing the retirement plan if the law governing the plan permits the repayment of refunds. If the total amount to be repaid, including principal and interest exceeds $2,000, repayment may be made in three equal installments over a period of 18 months, with the interest accrued during the period of the repayment added to the final installment.
+
+(f) No person may be required to apply for or to accept a refund.
 
 ### Subd. 3. Legislators retirement fund.
 
@@ -248,9 +250,11 @@ Section 3A.02, subdivision 5 , does not apply to a partial retirement allowance 
 
 (b) The payment of annuities under section 3A.115 , paragraph (b), is appropriated from the legislators retirement fund.
 
+(c) The legislators retirement fund may receive transfers of general fund proceeds.
+
 ### History:
 
-1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3 ; 2013 c 111 art 2 s 3 ; 2015 c 68 art 2 s 1
+1965 c 896 s 3 ; 1969 c 399 s 1 ; 1971 c 928 s 3 ; 1973 c 653 s 4 ; 1974 c 445 s 5 ,6; 1975 c 368 s 6 ; 1978 c 796 s 7 ; 1980 c 614 s 37 ; 1981 c 224 s 274 ; 1983 c 286 s 1 ; 1984 c 564 s 3 ; 1986 c 444 ; 1990 c 570 art 12 s 1 ; 1992 c 598 art 1 s 1 ; 1Sp2001 c 10 art 3 s 1 ; 2004 c 267 art 9 s 1 ; 2006 c 271 art 10 s 18 ,19; 2009 c 169 art 1 s 3 ; 2013 c 111 art 2 s 3 ; 2015 c 68 art 2 s 1 ; 2018 c 211 art 6 s 1 ; art 9 s 1,2
 
 3A.031 [Repealed, 1989 c 319 art 16 s 8 ]
 
@@ -368,25 +372,7 @@ The survivor benefits and the death refunds authorized by this section are appro
 
 1Sp2003 c 1 art 2 s 3 ; 2009 c 169 art 1 s 5 ; 2013 c 111 art 2 s 5
 
-## 3A.12 COVERAGE BY MORE THAN ONE RETIREMENT SYSTEM OR ASSOCIATION.
-
-### Subdivision 1. Entitlement to annuity.
-
-(a) Any legislator who has been a member of a retirement plan listed in paragraph (b) is entitled, when otherwise qualified, to a retirement allowance or annuity from each plan if the total allowable service in all plans or in any two of these plans totals ten or more years.
-
-(b) This section applies to any retirement plan or program administered by the Minnesota State Retirement System, or any retirement plan administered by the Public Employees Retirement Association, including the Public Employees Retirement Association police and fire fund, or the Teachers Retirement Association, or the Minneapolis employees retirement plan, or the State Patrol retirement plan, or any other public employee retirement system in the state of Minnesota having a like provision.
-
-(c) This section does not apply to other retirement plans providing benefits for police or firefighters.
-
-(d) No portion of the allowable service upon which the retirement annuity from one plan is based is again used in the computation for benefits from another plan. The annuity from each plan must be determined by the appropriate provisions of the law, except that the requirement that a person must have a minimum number of years of allowable service in the respective system or association does not apply for the purposes of this section if the combined service in two or more of these plans equals ten or more years. The augmentation of deferred annuities provided in section 3A.02 , subdivision 4, applies to the annuities accruing under this section.
-
-### Subd. 2. Refund repayment.
-
-A former legislator who has received a refund as provided in section 3A.03 , subdivision 2, who is a currently contributing member of a retirement plan specified in subdivision 1, paragraph (b), may repay the refund as provided in section 3A.03, subdivision 2 . A member of the legislature who has received a refund from any of the retirement plans specified in subdivision 1 may repay the refund to the respective plan under such terms and conditions consistent with the law governing the retirement plan if the law governing the plan permits the repayment of refunds. If the total amount to be repaid, including principal and interest exceeds $2,000, repayment maybe made in three equal installments over a period of 18 months, with the interest accrued during the period of the repayment added to the final installment.
-
-### History:
-
-1975 c 368 s 11 ; 1977 c 429 s 63 ; 1981 c 37 s 2 ; 1981 c 224 s 13 ; 1981 c 298 s 11 ; 1986 c 444 ; 2006 c 271 art 10 s 28
+3A.12 MS 2016 [Repealed, 2018 c 211 art 1 s 11 ]
 
 ## 3A.13 EXEMPTION FROM PROCESS AND TAXATION; HEALTH PREMIUM DEDUCTION.
 
