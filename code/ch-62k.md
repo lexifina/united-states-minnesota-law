@@ -90,7 +90,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### Subd. 7. Individual health plan.
 
-"Individual health plan" means an individual health plan as defined in Minnesota Statutes, section 62A.011, subdivision 4 .
+"Individual health plan" means an individual health plan as defined in section 62A.011, subdivision 4 .
 
 ### Subd. 8. Limited-scope pediatric dental plan.
 
@@ -200,9 +200,9 @@ The commissioner of commerce shall enforce this section.
 
 ## 62K.075 PROVIDER NETWORK NOTIFICATIONS.
 
-(a) A health carrier must update the carrier's Web site at least once a month with any changes to the carrier's provider network, including provider changes from in-network status to out-of-network status.
+(a) A health carrier must update the carrier's website at least once a month with any changes to the carrier's provider network, including provider changes from in-network status to out-of-network status.
 
-(b) Upon notification from an enrollee, a health carrier must reprocess any claim for services provided by a provider whose status has changed from in-network to out-of-network as an in-network claim if the service was provided after the network change went into effect but before the change was posted as required under paragraph (a) unless the health carrier notified the enrollee of the network change prior to the service being provided. This paragraph does not apply if the health carrier is able to verify that the health carrier's Web site displayed the correct provider network status on the health carrier's Web site at the time the service was provided.
+(b) Upon notification from an enrollee, a health carrier must reprocess any claim for services provided by a provider whose status has changed from in-network to out-of-network as an in-network claim if the service was provided after the network change went into effect but before the change was posted as required under paragraph (a) unless the health carrier notified the enrollee of the network change prior to the service being provided. This paragraph does not apply if the health carrier is able to verify that the health carrier's website displayed the correct provider network status on the health carrier's website at the time the service was provided.
 
 (c) The limitations of section 62Q.56, subdivision 2a , shall apply to payments required by paragraph (b).
 
@@ -302,13 +302,9 @@ A health carrier or preferred provider organization may apply to the commissione
 
 The waiver shall automatically expire after four years. If a renewal of the waiver is sought, the commissioner of health shall take into consideration steps that have been taken to address network adequacy.
 
-### Subd. 5a. Appeal of waiver of network adequacy requirements.
+### Subd. 5a.
 
-(a) If a health carrier receives a waiver under subdivision 5 applicable to a health plan's provider network, a provider who is in the service area served by the health plan and who is aggrieved by the issuance of the waiver may appeal the commissioner's decision using the contested case procedures in sections 14.57 to 14.62 . A contested case proceeding must be initiated within 60 days after the date on which the commissioner grants a waiver, except that a proceeding regarding a waiver in effect as of January 1, 2017, must be initiated within 60 days after the effective date of this subdivision. The commissioner must provide timely notice of an appeal under this subdivision to the health carrier that received the waiver that is subject to the appeal. After considering the appeal, the administrative law judge must either uphold or nullify the waiver of network adequacy requirements. The prevailing party in the contested case proceeding may seek an award of expenses and fees from the nonprevailing party by applying to the administrative law judge using the procedure in section 15.472 , paragraph (b). The administrative law judge shall award fees and expenses to the prevailing party if the administrative law judge finds that the position of the nonprevailing party was not substantially justified. For purposes of this paragraph, "substantially justified" has the meaning given in section 15.471, subdivision 8 .
-
-(b) The decision of the administrative law judge constitutes the final decision regarding the waiver. A party aggrieved by the administrative law judge's decision may seek judicial review of the decision as provided in chapter 14. If the waiver is nullified and no judicial review is sought, the health carrier must comply with the network adequacy requirements in subdivisions 2, 3, and 4, within 30 days after the deadline for seeking judicial review in section 14.63 .
-
-(c) This subdivision expires December 31, 2018.
+MS 2017 Supp [Expired, 2017 c 2 art 2 s 11]
 
 ### Subd. 6. Referral centers.
 
