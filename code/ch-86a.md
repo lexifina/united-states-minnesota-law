@@ -38,7 +38,7 @@ LAKE SUPERIOR SAFE HARBORS PROGRAM
 
 86A.23 | OPEN FACILITIES; LIABILITY EXEMPTION.
 
-86A.24 | FINANCING OF HARBORS AND FACILITIES.
+86A.24 | FINANCING HARBORS AND FACILITIES.
 
 ## 86A.01 CITATION.
 
@@ -468,9 +468,9 @@ The purpose of the natural resources capital improvement program is to improve t
 
 ### Subd. 3. Program standards.
 
-Article XI, section 5, clause (a), of the Constitution provides that state general obligation bonds may be issued to finance the acquisition or betterment, including preservation, of public land, buildings, and improvements of a capital nature and to provide money to be appropriated or loaned to any agency or political subdivision of the state for those purposes. Article XI, section 5, clause (f), of the Constitution further provides that state general obligation bonds may be issued to finance the promotion of forestation and prevention and abatement of forest fires, including the compulsory clearing and improving of public and private wild lands. In interpreting these provisions and applying them to the purpose of the program established in this section, the following standards are adopted for determining the priority among eligible natural resources projects to be funded under the program:
+Article XI, section 5, clause (a), of the constitution provides that state general obligation bonds may be issued to finance the acquisition or betterment, including preservation, of public land, buildings, and improvements of a capital nature and to provide money to be appropriated or loaned to any agency or political subdivision of the state for those purposes. Article XI, section 5, clause (f), of the constitution further provides that state general obligation bonds may be issued to finance the promotion of forestation and prevention and abatement of forest fires, including the compulsory clearing and improving of public and private wild lands. In interpreting these provisions and applying them to the purpose of the program established in this section, the following standards are adopted for determining the priority among eligible natural resources projects to be funded under the program:
 
-(a) A project will be an expenditure eligible under this program only when it is a capital expenditure on a capital asset owned or to be owned by the state or a political subdivision of the state within the meaning of accepted accounting principles as applied to public expenditures. The legislature assumes that some provisions for the management and conservation of the natural resources of the state constituting acquisition or betterment of land, buildings, or capital improvements within the meaning of the Constitution will be sensitive to timing and circumstances and require discretion of the commissioner based on currently available facts and circumstances, particularly projects related to the mitigation of natural disasters and the acquisition of lands as they become available, and so these projects will be financed more efficiently and economically under the program than by separate appropriations for each project.
+(a) A project will be an expenditure eligible under this program only when it is a capital expenditure on a capital asset owned or to be owned by the state or a political subdivision of the state within the meaning of accepted accounting principles as applied to public expenditures. The legislature assumes that some provisions for the management and conservation of the natural resources of the state constituting acquisition or betterment of land, buildings, or capital improvements within the meaning of the constitution will be sensitive to timing and circumstances and require discretion of the commissioner based on currently available facts and circumstances, particularly projects related to the mitigation of natural disasters and the acquisition of lands as they become available, and so these projects will be financed more efficiently and economically under the program than by separate appropriations for each project.
 
 (b) The commissioner will review potential eligible projects, will make initial allocations among types of eligible projects within each category enumerated in the act making an appropriation for the program, will determine priorities within each category, and will allocate money as specified in the appropriation act and in priority order within each category until the available appropriation for the category has been committed.
 
@@ -582,7 +582,7 @@ Facilities in harbors and connecting waterways established under sections 86A.20
 
 1993 c 333 s 5 ; 1997 c 216 s 69
 
-## 86A.24 FINANCING OF HARBORS AND FACILITIES.
+## 86A.24 FINANCING HARBORS AND FACILITIES.
 
 The commissioner may take actions necessary to:
 
