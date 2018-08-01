@@ -594,7 +594,7 @@ Any person conducting food product sampling or food product demonstrations shall
 
 ### Subd. 5. Food safety and equipment standards.
 
-Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules, parts 4626.1855 , items B to O, Q, and R; and 4626.0330 .
+Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules 2015, part 4626.1855 , items B to O, Q, and R; and Minnesota Rules 2015, part 4626.0330 .
 
 ### Subd. 6. Definition exception.
 
@@ -602,7 +602,7 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 ### History:
 
-2014 c 163 s 1
+2014 c 163 s 1 ; 2018 c 182 art 1 s 4
 
 ## 28A.152 COTTAGE FOODS EXEMPTION.
 
@@ -642,7 +642,7 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 (c) Food products exempt under subdivision 1, paragraph (a), clause (2), may not be sold outside of Minnesota.
 
-(d) Food products exempt under subdivision 1 may be sold over the Internet but must be delivered directly to the ultimate consumer by the individual who prepared the food product. The statement "These products are homemade and not subject to state inspection." must be displayed on the Web site that offers the exempt foods for purchase.
+(d) Food products exempt under subdivision 1 may be sold over the Internet but must be delivered directly to the ultimate consumer by the individual who prepared the food product. The statement "These products are homemade and not subject to state inspection." must be displayed on the website that offers the exempt foods for purchase.
 
 ### Subd. 3. Limitation on sales.
 
