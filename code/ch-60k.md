@@ -716,7 +716,7 @@ For purposes of this section, the following terms have the following meanings:
 
 (1) provide the name, residence address, and other information required by the commissioner for an employee or officer of the vendor that is designated by the applicant as the person responsible for the vendor's compliance with the requirements of this chapter. However, if the vendor derives more than 50 percent of its revenue from the sale of portable electronics insurance, the information noted above must be provided for all officers, directors, and shareholders of record having beneficial ownership of ten percent or more of any class of securities of the vendor registered under the federal securities law; and
 
-(2) contain a statement by the applicant indicating whether it intends to offer portable electronics from more than ten locations in this state. For purposes of this section, a vendor offering coverage to customers through a Web site is deemed to be offering portable electronics insurance coverage from more than ten locations.
+(2) contain a statement by the applicant indicating whether it intends to offer portable electronics from more than ten locations in this state. For purposes of this section, a vendor offering coverage to customers through a website is deemed to be offering portable electronics insurance coverage from more than ten locations.
 
 (c) A vendor, or the supervising entity that is appointed to oversee the vendor's portable electronics insurance program, shall maintain a registry of locations which are authorized to sell or solicit portable electronics insurance coverage in this state. Upon request by the commissioner and within ten days' notice to the vendor or supervising entity, the registry must be made available for inspection by the commissioner.
 
@@ -1322,7 +1322,7 @@ This section applies to all natural persons licensed by this state to sell lines
 
 This section does not apply to persons soliciting or selling solely on behalf of companies organized and operating according to chapter 67A.
 
-### Subd. 4. Powers of the commissioner.
+### Subd. 4. Commissioner; powers.
 
 (a) The commissioner shall make the final determination as to accreditation and assignment of credit hours for courses.
 
