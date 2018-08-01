@@ -28,7 +28,7 @@ GENERAL PROVISIONS
 
 86B.13 | AQUATIC INVASIVE SPECIES PREVENTION PROGRAM.
 
-REGULATION OF SURFACE WATER USE
+REGULATING USE OF SURFACE WATER
 
 86B.201 | STATE LAW AND LOCAL ORDINANCE AUTHORITY.
 
@@ -90,7 +90,7 @@ WATERCRAFT EQUIPMENT
 
 86B.531 | FIRE EXTINGUISHERS AND FUEL AREA VENTILATION.
 
-86B.532 | CARBON MONOXIDE DETECTION DEVICE REQUIREMENTS.
+86B.532 | CARBON MONOXIDE DETECTION; SYSTEM REQUIREMENTS.
 
 86B.535 | MARINE TOILETS.
 
@@ -228,7 +228,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 8a. Marine carbon monoxide detection system.
 
-"Marine carbon monoxide detection system" means a device or system that meets the requirements of the American Boat and Yacht Council Standard A-24, July, 2015, for carbon monoxide detection systems.
+"Marine carbon monoxide detection system" means a device or system for detecting carbon monoxide that is certified by a nationally recognized testing laboratory to conform to current UL Standards for use on recreational boats.
 
 ### Subd. 9. Motorboat.
 
@@ -246,9 +246,9 @@ The definitions in this section apply to this chapter.
 
 "Owner" means a person having a property right or title to a watercraft other than a security interest. Owner includes a person entitled to the use or possession of a watercraft, subject to an interest in another person, reserved or created by agreement that secures payment or performance of an obligation, but owner does not include a lessee under a lease not intended as security.
 
-### Subd. 13. Paddle boat.
+### Subd. 13. Paddleboat.
 
-"Paddle boat" means a nonmotorized watercraft 19 feet in length or less that is propelled solely by a paddle wheel peddled by an operator or passenger.
+"Paddleboat" means a nonmotorized watercraft 19 feet in length or less that is propelled solely by a paddle wheel peddled by an operator or passenger.
 
 ### Subd. 14. Person.
 
@@ -302,7 +302,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23; 2016 c 189 art 3 s 23 -25
+1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23; 2016 c 189 art 3 s 23 -25; 2018 c 115 s 1
 
 ## GENERAL PROVISIONS
 
@@ -468,7 +468,7 @@ The commissioner may contract for services to provide training and testing servi
 
 2012 c 272 s 21 ; 2013 c 121 s 24
 
-## REGULATION OF SURFACE WATER USE
+## REGULATING USE OF SURFACE WATER
 
 ## 86B.201 STATE LAW AND LOCAL ORDINANCE AUTHORITY.
 
@@ -554,7 +554,7 @@ A county board may acquire by purchase, gift, or devise land for public access t
 
 The county board may invite any municipal council or town board or the soil and water conservation district board of supervisors or watershed district board of managers to designate a representative to advise and consult with the county board on water use regulation and improvement.
 
-### Subd. 9. Watercraft use rules for local waters.
+### Subd. 9. Watercraft use; rules for local waters.
 
 (a) On request of a county, city, or town, the commissioner may, after determining it to be in the public interest, establish rules relating to the use of watercraft on waters of this state that border upon or are within, in whole or in part, the territorial boundaries of the governmental unit.
 
@@ -704,11 +704,11 @@ A person may not operate or allow the operation of a watercraft or use a device 
 
 (4) that is loaded with passengers or cargo beyond the watercraft's safe carrying capacity or is equipped with a motor or other propulsion machinery beyond the watercraft's safe power capacity.
 
-### Subd. 2. Obstruction to navigation.
+### Subd. 2. Obstructing navigation.
 
 A person may not operate a watercraft in a manner that obstructs or tends to obstruct normal and ordinary navigation on the waters of this state.
 
-### Subd. 3. Unauthorized mooring prohibited.
+### Subd. 3. Unauthorized mooring.
 
 A person may not moor, attach, or hold in any manner a watercraft to a buoy or any other marking device or guide placed in the waters of this state pursuant to lawful authority. This subdivision does not apply to a mooring buoy.
 
@@ -792,7 +792,7 @@ Except in the case of an emergency, a person 13 years of age or over but less th
 
 (1) shall provide a summary of the laws and rules governing the operation of personal watercraft and provide instruction regarding the laws and rules and the safe operation of personal watercraft to each person renting a personal watercraft;
 
-(2) shall provide a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water skiing and any other required safety equipment to all persons who rent a personal watercraft at no additional cost; and
+(2) shall provide a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water-skiing and any other required safety equipment to all persons who rent a personal watercraft at no additional cost; and
 
 (3) shall require that a watercraft operator's permit from this state or from the operator's state of residence be shown each time a personal watercraft is rented to any person younger than age 18 and shall record the permit on the form provided by the commissioner.
 
@@ -878,11 +878,11 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 (b) An owner or other person having charge or control of a motorboat may not knowingly authorize or allow a person, who by reason of a physical or mental disability is incapable of operating the motorboat, to operate the motorboat in operation on the waters of this state.
 
-(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A. In addition to the applicable sanctions under chapter 169A, a person who is convicted of violating section 169A.20 or an ordinance in conformity with it while operating a motorboat, shall be prohibited from operating a motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person operating the motorboat refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with it, the person shall be prohibited from operating a motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
+(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A . In addition to the applicable sanctions under chapter 169A , a person who is convicted of violating section 169A.20 or an ordinance in conformity with it, shall be prohibited from operating a motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with it, the person shall be prohibited from operating a motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
 
-(d) Administrative and judicial review of the operating privileges prohibition is governed by section 97B.066 , subdivisions 7 to 9, if the person does not have a prior impaired driving conviction or prior license revocation, as defined in section 169A.03 . Otherwise, administrative and judicial review of the prohibition is governed by section 169A.53 or 171.177 .
+(d) Administrative and judicial review of the operating privileges prohibition is governed by section 169A.53 or 171.177 .
 
-(e) The court shall promptly forward to the commissioner and the Department of Public Safety copies of all convictions and criminal and civil sanctions imposed under this section and chapters 169 and 169A relating to motorboats.
+(e) The court shall promptly forward to the commissioner and the Department of Public Safety copies of all convictions and criminal and civil sanctions imposed under: (1) this section; (2) chapter 169 relating to motorboats; (3) chapter 169A ; and (4) section 171.177 .
 
 (f) A person who violates paragraph (a) or (b), or an ordinance in conformity with either of them, is guilty of a misdemeanor.
 
@@ -922,7 +922,7 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 ### History:
 
-1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22 ; 2017 c 83 art 3 s 18
+1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22 ; 2017 c 83 art 3 s 18 ; 2018 c 183 s 2
 
 ## 86B.335 TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
 
@@ -1148,9 +1148,9 @@ The commissioner shall issue distinguishable government watercraft licenses with
 
 (6) for a watercraft less than 17 feet in length, other than a watercraft listed in clauses (1) to (5), the fee is $18.
 
-### Subd. 1a. Canoes, kayaks, sailboards, paddle boards, paddle boats, or rowing shells.
+### Subd. 1a. Canoes, kayaks, sailboards, paddleboards, paddleboats, or rowing shells.
 
-The fee for a watercraft license for a canoe, kayak, sailboard, paddle board, paddle boat, or rowing shell over ten feet in length is $10.50.
+The fee for a watercraft license for a canoe, kayak, sailboard, paddleboard, paddleboat, or rowing shell over ten feet in length is $10.50.
 
 ### Subd. 2. Watercraft over 19 feet.
 
@@ -1238,7 +1238,7 @@ A political subdivision may not require watercraft to be licensed.
 
 (2) require persons on sailboards to wear personal flotation or lifesaving devices or have them readily available.
 
-### Subd. 2. Rented watercraft responsibility for lifesaving devices.
+### Subd. 2. Rented watercraft; responsibility for lifesaving devices.
 
 The owner of a business that rents, leases, or hires out watercraft must provide a personal flotation or lifesaving device of the type required by this section for each person on board the watercraft.
 
@@ -1320,7 +1320,7 @@ A motor may not be used on a motorboat unless it is equipped with an efficient m
 
 A person may not sell or offer for sale a marine engine or motorboat that would exceed the noise limits contained in section 86B.321, subdivision 2 , under a test procedure approved by the commissioner if the motor is maintained according to the manufacturer's specifications.
 
-### Subd. 3. Modification of engine to exceed noise limits prohibited.
+### Subd. 3. Modifying engine to exceed noise limits prohibited.
 
 (a) A person may not modify a marine engine or motorboat in a manner that will amplify or increase the noise emitted by the marine engine or motorboat above the noise limits contained in section 86B.321, subdivision 2 , under a test procedure approved by the commissioner.
 
@@ -1366,19 +1366,25 @@ Inboard motorboats, houseboats, and other motorboats carrying or using fuel or o
 
 1990 c 391 art 9 s 32
 
-## 86B.532 CARBON MONOXIDE DETECTION DEVICE REQUIREMENTS.
+## 86B.532 CARBON MONOXIDE DETECTION; SYSTEM REQUIREMENTS.
 
-### Subdivision 1. Requirements.
+### Subdivision 1. Requirements; installation.
 
-(a) No motorboat that has an enclosed accommodation compartment may be operated on any waters of the state unless the motorboat is equipped with a functioning marine carbon monoxide detection system installed according to the manufacturer's instructions.
+(a) No motorboat used for recreational purposes that has an enclosed accommodation compartment may be operated on any waters of the state unless the motorboat is equipped with a functioning marine carbon monoxide detection system installed according to the manufacturer's instructions and this subdivision.
 
-(b) After May 1, 2017, no new motorboat that has an enclosed accommodation compartment may be sold or offered for sale in Minnesota unless the motorboat is equipped with a new functioning marine carbon monoxide detection system installed according to the manufacturer's instructions.
+(b) No new motorboat used for recreational purposes that has an enclosed accommodation compartment may be sold or offered for sale in Minnesota unless the motorboat is equipped with a new functioning marine carbon monoxide detection system installed according to the manufacturer's instructions and this subdivision.
+
+(c) A marine carbon monoxide detection system must be located:
+
+(1) to monitor the atmosphere of the main cabin of the enclosed accommodation compartment; and
+
+(2) in each sleeping accommodation or within ten feet or 3.048 meters of any designated sleeping accommodations.
 
 ### Subd. 2. Boating safety courses.
 
 All state-sponsored boating safety courses and all boating safety courses that require state approval by the commissioner must incorporate information about the dangers of being overcome by carbon monoxide poisoning while on or behind a motorboat and how to prevent that poisoning.
 
-### Subd. 3. Carbon monoxide poisoning warning labels.
+### Subd. 3. Carbon monoxide poisoning; warning labels.
 
 (a) No gasoline-powered motorboat that has an enclosed occupancy compartment may be operated on any waters of the state unless labels warning of carbon monoxide dangers are affixed in the vicinity of: the aft reboarding/stern area, the steering station, and in or at the entrance to any enclosed occupancy compartment.
 
@@ -1396,9 +1402,7 @@ A first violation of this section shall not result in a penalty, but is punishab
 
 ### History:
 
-2016 c 189 art 3 s 26
-
-NOTE: This section, as added by Laws 2016, chapter 189, article 3, section 26, is effective May 1, 2018. Laws 2016, chapter 189, article 3, section 26, the effective date, as amended by Laws 2017, chapter 93, article 2, section 151.
+2016 c 189 art 3 s 26 ; 2017 c 93 art 2 s 151 ; 2018 c 115 s 2
 
 ## 86B.535 MARINE TOILETS.
 
@@ -1428,7 +1432,7 @@ A watercraft or other marine conveyance on the waters of the state may not be eq
 
 (c) A person shall not place a diver's flag where it will obstruct navigation.
 
-(d) A diver's flag shall measure at least 15 inches horizontally and 12 inches vertically, and both sides shall have a red-colored background bisected diagonally by a three-inch wide white stripe having its upper end adjacent to the flagstaff.
+(d) A diver's flag shall measure at least 15 inches horizontally and 12 inches vertically, and both sides shall have a red-colored background bisected diagonally by a three-inch-wide white stripe having its upper end adjacent to the flagstaff.
 
 (e) A diver's flag shall be displayed in a vertical plane extended from a rigid flagstaff equipped to maintain the upper edge of the flag at least 30 inches above the water surface.
 
@@ -1568,7 +1572,7 @@ The money in the account may be expended only as appropriated by law for the fol
 
 ### Subdivision 1. Authority.
 
-(a) A sheriff or conservation officer may stop, inspect, and detain for a reasonable time a watercraft observed in violation of Minnesota Statutes or rules, and is empowered to issue a summons and complaint for violations of this chapter in the same manner as for violations of game and fish laws.
+(a) A sheriff or conservation officer may stop, inspect, and detain for a reasonable time a watercraft observed in violation of Minnesota statutes or rules, and is empowered to issue a summons and complaint for violations of this chapter in the same manner as for violations of game and fish laws.
 
 (b) As used in this subdivision, "inspect" does not mean the authority to board a watercraft.
 
@@ -2162,13 +2166,13 @@ Paragraphs (a) to (d) apply if an owner creates a security interest in a titled 
 
 ## 86B.890 LICENSED WATERCRAFT PREVIOUSLY PERFECTED.
 
-If a security interest in a previously licensed watercraft is perfected under other applicable Minnesota law on January 1, 1991, the security interest continues perfected:
+(a) If a security interest in a previously licensed watercraft is perfected under other applicable Minnesota law on January 1, 1991, the security interest continues perfected:
 
 (1) until its perfection lapses under the law under which it was perfected or would lapse in the absence of a further filing; or
 
 (2) until a certificate of title for the watercraft is issued and the security interest is perfected under section 86B.880 .
 
-The assignment, release, or satisfaction of a security interest in a previously licensed watercraft is governed by the laws under which it was perfected.
+(b) The assignment, release, or satisfaction of a security interest in a previously licensed watercraft is governed by the laws under which it was perfected.
 
 ### History:
 
