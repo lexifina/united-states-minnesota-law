@@ -584,7 +584,7 @@ We, the undersigned, being the incorporators of the .................... SAVINGS
 
 ### Subd. 2b. Regulation of capital stock associations.
 
-The incorporation, formation, and corporate governance of capital stock associations are governed by chapter 302A, except to the extent the provisions of this chapter conflict with the provisions of chapter 302A, in which case the provisions of this chapter govern.
+The incorporation, formation, and corporate governance of capital stock associations are governed by chapter 302A , except to the extent the provisions of this chapter conflict with the provisions of chapter 302A , in which case the provisions of this chapter govern.
 
 ### Subd. 3. Notice and hearing.
 
@@ -928,7 +928,7 @@ Any vacancy among directors, not so filled by the members, may be filled by a ma
 
 ## 51A.131 DIRECTORS OF CAPITAL STOCK ASSOCIATIONS.
 
-The duties and qualifications required of directors of capital stock associations are governed by chapter 302A.
+The duties and qualifications required of directors of capital stock associations are governed by chapter 302A .
 
 ### History:
 
@@ -1078,7 +1078,7 @@ At the end of each dividend period, after deducting all necessary expenses and l
 
 ### Subdivision 1. Generally.
 
-Every association incorporated pursuant to or operating under the provisions of sections 51A.01 to 51A.57 shall have all the powers enumerated, authorized, and permitted by sections 51A.01 to 51A.57 and such other rights, privileges, and powers as may be incidental to or reasonably necessary or appropriate for the accomplishment of the objects and purposes of the association, and in addition shall have those powers possessed by corporations organized under chapter 302A. Among others, and except as otherwise limited by the provisions of sections 51A.01 to 51A.57 , every association shall have the powers set forth in this section.
+Every association incorporated pursuant to or operating under the provisions of sections 51A.01 to 51A.57 shall have all the powers enumerated, authorized, and permitted by sections 51A.01 to 51A.57 and such other rights, privileges, and powers as may be incidental to or reasonably necessary or appropriate for the accomplishment of the objects and purposes of the association, and in addition shall have those powers possessed by corporations organized under chapter 302A . Among others, and except as otherwise limited by the provisions of sections 51A.01 to 51A.57 , every association shall have the powers set forth in this section.
 
 ### Subd. 2. Existence; seal; bylaws.
 
@@ -1690,7 +1690,7 @@ An association shall pay fees by delivering to the commissioner a check payable 
 
 At the time of filing the application for a certificate of incorporation, the incorporators shall pay a $1,000 filing fee which shall be paid into the state treasury and credited to the general fund, and shall pay to the banking department a $500 investigation fee. If an application is contested, 50 percent of an additional fee equal to the actual costs incurred by the Department of Commerce in approving or disapproving the application, payable to the commissioner of management and budget and credited by the commissioner of management and budget to the general fund, shall be paid by the applicant and 50 percent equally by the intervening parties.
 
-### Subd. 3. Fee for change of location of an established office.
+### Subd. 3. Fee for change of location of established office.
 
 There shall accompany each application to the commissioner for leave to change the location of an established office, a fee of $50 payable to the banking department. In the event of a hearing on the application to change the location of an established office, an additional fee of $1,000 payable to the state treasury and $450 payable to the banking department shall be delivered to the office of the commissioner of commerce prior to the publication of the notice of hearing.
 
