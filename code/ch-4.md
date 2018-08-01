@@ -96,7 +96,7 @@ Section | Headnote
 
 ## 4.01 CUSTODIAN OF STATE PROPERTY.
 
-In addition to the powers and duties prescribed by the Constitution, the governor shall be the custodian of all property of the state not especially entrusted by law to other officers and may take possession thereof without legal process and adopt such measures for its safekeeping as the governor deems proper.
+In addition to the powers and duties prescribed by the constitution, the governor shall be the custodian of all property of the state not especially entrusted by law to other officers and may take possession thereof without legal process and adopt such measures for its safekeeping as the governor deems proper.
 
 ### History:
 
@@ -114,7 +114,7 @@ When the governor convenes the legislature in extra session it shall be done by 
 
 ## 4.034 ENROLLED BILLS.
 
-When the governor signs an enrolled bill to finally enact it into law as provided by the Constitution, the governor shall note on the enrolled bill the date and time of day of signing. The governor shall then file the bill with the secretary of state.
+When the governor signs an enrolled bill to finally enact it into law as provided by the constitution, the governor shall note on the enrolled bill the date and time of day of signing. The governor shall then file the bill with the secretary of state.
 
 When the governor vetoes a bill, the governor shall file a notice with the secretary of state indicating the chapter number of the vetoed bill.
 
@@ -150,7 +150,7 @@ The governor shall appoint and when necessary commission all officers and employ
 
 ### Subd. 2. Delegation to lieutenant governor.
 
-The governor may delegate to the lieutenant governor such powers, duties, responsibilities and functions as are prescribed by law to be performed by the governor, subject to the governor's control, by filing a written order specifying such delegation with the secretary of state; provided, however, that no power, duty, responsibility or function imposed upon the governor by the Constitution shall be delegated by such written order or otherwise.
+The governor may delegate to the lieutenant governor such powers, duties, responsibilities and functions as are prescribed by law to be performed by the governor, subject to the governor's control, by filing a written order specifying such delegation with the secretary of state; provided, however, that no power, duty, responsibility or function imposed upon the governor by the constitution shall be delegated by such written order or otherwise.
 
 ### History:
 
@@ -190,7 +190,7 @@ on candidates for positions within the governor's residence or appointment by th
 
 (c) If the governor transmits to the president of the senate and the speaker of the house a written declaration of an inability to discharge the powers and duties of the office of governor, and until the governor transmits a written declaration to the contrary, the powers and duties of the governor shall be discharged by the lieutenant governor.
 
-(d) The governor may be declared unable to discharge the powers and duties of the office if a declaration is signed by four out of five of the following persons and transmitted to the president of the senate and the speaker of the house: the chief justice of the Supreme Court, the lieutenant governor, the governor's chief of staff, the governor's personal physician, and a member of the governor's cabinet designated in advance by the governor. If no cabinet member has been designated, three out of four shall be sufficient. The lieutenant governor shall then discharge the powers and duties of the office of governor.
+(d) The governor may be declared unable to discharge the powers and duties of the office if a declaration is signed by four out of five of the following persons and transmitted to the president of the senate and the speaker of the house: the chief justice of the supreme court, the lieutenant governor, the governor's chief of staff, the governor's personal physician, and a member of the governor's cabinet designated in advance by the governor. If no cabinet member has been designated, three out of four shall be sufficient. The lieutenant governor shall then discharge the powers and duties of the office of governor.
 
 (e) The declaration remains in effect until the governor transmits to the president of the senate and the speaker of the house a written declaration that no inability exists, unless four out of five of the persons described in paragraph (d), or three out of four if no cabinet member has been designated, sign and transmit to the president of the senate and the speaker of the house within four days of the governor's declaration a declaration that the governor is unable to discharge the powers and duties of the office. In that event, the lieutenant governor shall continue to discharge the duties of the office until the legislature decides the issue, assembling within 48 hours for that purpose if not in session. If the legislature, within 21 days after receipt of the declaration that the governor is unable to discharge the powers and duties of the office or, if the legislature is not in session, within 21 days after being required to assemble, determines by two-thirds vote of both houses that the governor is unable to discharge the powers and duties of the office, the lieutenant governor shall continue to discharge the powers and duties of the office. Otherwise, the governor shall resume the powers and duties of the office.
 
