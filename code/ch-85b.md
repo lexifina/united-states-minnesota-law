@@ -130,7 +130,7 @@ The corporation may establish funds and accounts that it finds convenient. The b
 
 ## 85B.06 ANNUAL REPORT.
 
-The board shall submit a report to the chairs of the senate Jobs, Energy and Community Development and the house of representatives Commerce, Jobs, and Economic Development Policy Committees of the legislature and the governor on the activities of the corporation and its contractors and lessees by February 1 of each year. The report must include at least the following:
+(a) The board shall submit a report to the chairs of the senate Jobs, Energy and Community Development and the house of representatives Commerce, Jobs, and Economic Development Policy Committees of the legislature and the governor on the activities of the corporation and its contractors and lessees by February 1 of each year. The report must include at least the following:
 
 (1) a description of each of the programs that the corporation has provided or undertaken at some time during the previous year;
 
@@ -144,7 +144,7 @@ The board shall submit a report to the chairs of the senate Jobs, Energy and Com
 
 (6) a description of any newly adopted or significant changes to bylaws, policies, rules, or programs created or administered by the corporation during the previous year.
 
-Reports must be made to the legislature as required by section 3.195 .
+(b) Reports must be made to the legislature as required by section 3.195 .
 
 ### History:
 
