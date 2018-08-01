@@ -86,7 +86,7 @@ Section | Headnote
 
 64B.42 | FRATERNAL ACTION LEVEL EVENT.
 
-64B.43 | FRATERNAL AUTHORIZED CONTROL LEVEL EVENT.
+64B.43 | FRATERNAL AUTHORIZED CONTROL LEVEL EVENT; DOMESTIC SOCIETIES.
 
 64B.44 | HEARINGS.
 
@@ -488,7 +488,11 @@ A society shall provide in its laws that if its reserves as to all or any class 
 
 ### Subd. 4a. Notice of extra assessments.
 
-In the event that a society intends to make extra assessments, as provided in subdivision 4, it shall provide notice of the assessments it plans to make to the commissioner, and to the commissioner of its state of domicile if it is a foreign society, at least 90 days before the effective date of the assessments.
+In the event that a society intends to make extra assessments, as provided in subdivision 4, it shall provide notice of the assessments it plans to make to the commissioner, and to the insurance regulator of its state of domicile if it is a foreign society, at least 90 days before the effective date of the assessments.
+
+### Subd. 4b. Disapproval of extra assessments.
+
+Within 60 days of filing, the commissioner may disapprove the extra assessment of a domestic society that has had a fraternal action level event under section 64B.42 , or a fraternal authorized control level event under section 64B.43 , if the commissioner determines that the assessment was not duly adopted, is not in the best interests of the benefit members, or does not materially improve the long-term viability of the society. The commissioner may approve an earlier effective date for the extra assessment.
 
 ### Subd. 5. Certified copy as evidence.
 
@@ -516,7 +520,7 @@ No certificate, contract, or other evidence of coverage entered into, issued, am
 
 ### History:
 
-1985 c 49 s 19 ; 1999 c 139 art 4 s 2 ; 2010 c 275 art 2 s 1
+1985 c 49 s 19 ; 1999 c 139 art 4 s 2 ; 2010 c 275 art 2 s 1 ; 2018 c 175 s 2 ,3
 
 ## 64B.20 NONFORFEITURE BENEFITS, CASH SURRENDER VALUES, CERTIFICATE LOANS, AND OTHER OPTIONS.
 
@@ -986,11 +990,13 @@ The commissioner may retain actuaries and investment experts and other consultan
 
 2010 c 275 art 2 s 4
 
-## 64B.43 FRATERNAL AUTHORIZED CONTROL LEVEL EVENT.
+## 64B.43 FRATERNAL AUTHORIZED CONTROL LEVEL EVENT; DOMESTIC SOCIETIES.
 
-### Subdivision 1. Definition.
+### Subdivision 1. Definitions.
 
-"Fraternal authorized control level event" means any of the following events:
+(a) For purposes of this section, the terms in this subdivision have the meanings given.
+
+(b) "Fraternal authorized control level event" means any of the following events:
 
 (1) the filing of a risk-based capital report by the society that indicates that the society's total adjusted capital is less than its fraternal authorized control level risk-based capital;
 
@@ -1016,6 +1022,10 @@ The commissioner may retain actuaries and investment experts and other consultan
 
 (10) if, pursuant to section 64B.44 , the society challenges a determination by the commissioner under clause (9), the notification by the commissioner to the society that the commissioner has, after a hearing, rejected the challenge.
 
+(c) "Qualifying society" means a fraternal benefit society, whether foreign or domestic, that has the financial strength and administrative capability to accept a transfer of certificates under subdivision 3 and is domiciled in a state accredited by the National Association of Insurance Commissioners.
+
+(d) "Society" means a domestic fraternal benefit society organized and operated under the laws of this state.
+
 ### Subd. 2. Commissioner's duties.
 
 In the event of a fraternal authorized control level event with respect to a society, the commissioner shall:
@@ -1032,11 +1042,43 @@ In the event of a fraternal authorized control level event with respect to a soc
 
 (iv) discontinue its insurance operations; or
 
-(3) take the actions necessary to cause the society to be placed under regulatory control under chapter 60B. In the event the commissioner takes these actions, the fraternal authorized control level event is considered sufficient grounds for the commissioner to take action under chapter 60B, and the commissioner has the rights, powers, and duties with respect to the society set forth in chapter 60B. In the event the commissioner takes actions under this clause pursuant to an adjusted risk-based capital report, the society is entitled to the protections afforded to societies under section 60B.11 pertaining to summary proceedings.
+(3) take the actions necessary to cause the society to be placed under regulatory control under chapter 60B . In the event the commissioner takes these actions, the fraternal authorized control level event is considered sufficient grounds for the commissioner to take action under chapter 60B , and the commissioner has the rights, powers, and duties with respect to the society set forth in chapter 60B . In the event the commissioner takes actions under this clause pursuant to an adjusted risk-based capital report, the society is entitled to the protections afforded to societies under section 60B.11 pertaining to summary proceedings.
+
+### Subd. 3. Plan to transfer members.
+
+(a) Within 45 days of a fraternal authorized control level event with respect to a society, the society shall present to the commissioner a plan to protect the interests of its members. The plan shall include transferring all members, certificates, and related assets and liabilities of the society, together with any other assets and liabilities the society desires to transfer, to another firm, corporation, or organization through merger, consolidation, assumption, or other means. Any transfer shall constitute a novation of the transferring society's certificates effective upon the date of transfer. The commissioner shall review the plan within 45 days of its submission and may approve the plan within that time frame if the plan provides sound financial security for the payment of obligations arising under the certificates of the society and is otherwise in the best interest of the members.
+
+(b) The transfer shall be:
+
+(1) concluded within the time frame established by the commissioner, which shall not exceed 90 days;
+
+(2) approved by the society upon majority vote of its board of directors prior to the submission of the plan to the commissioner; and
+
+(3) effective notwithstanding the provisions of section 64B.14 or any other requirement of statute or rule or the laws of the society requiring another form of notice to members or approval by the supreme governing body.
+
+Any notice to or approval of a transfer required by the laws of the society or statute or rule shall be suspended by this subdivision.
+
+(c) Upon application, the commissioner may approve a transfer under this subdivision to a foreign qualifying society that does not have a certificate of authority to transact insurance in this state. If the commissioner determines that the foreign fraternal benefit society has sufficient financial strength and servicing capabilities to satisfy the obligations arising under the transferring society's certificates, the commissioner may issue an order to authorize the foreign fraternal benefit society to service the certificates resulting from a transfer, including issuing any amendments or revisions requested by the holder of the certificate and to fulfill all obligations arising under the certificate, but not to otherwise transact insurance business in this state.
+
+(d) Upon the effective date of a transfer to an insurer with a certificate of authority to do business in this state and in consideration of that transfer, each member of the society shall be deemed to agree that any terms of a certificate subjecting the certificate to the laws of the society or providing rights or obligations of membership, except to the extent of any outstanding lien not released by the terms of the transfer, shall be null and void and the insurer shall endorse the certificates accordingly.
+
+(e) Upon the effective date of a transfer to a firm, corporation, or organization that is not a fraternal benefit society and in consideration of that transfer, each member of the society shall be deemed to agree that any terms of a certificate subjecting the certificate to the laws of the society or providing rights or obligations of membership, except to the extent of any outstanding lien not released by the terms of the transfer, shall be null and void and the firm, corporation, or organization shall endorse the certificates accordingly.
+
+(f) The board of directors of a society may suspend or modify its qualifications for membership as necessary or appropriate to facilitate a transfer under this subdivision, notwithstanding the laws of the society or any statute or rule to the contrary.
+
+(g) Each society shall amend its laws to permit the transactions contemplated by this subdivision, including suspending any provisions requiring any notice to members or approval of the supreme governing body with respect to the transfer of its certificates if the society has a fraternal authorized control level event and the transfer is approved by the commissioner.
+
+### Subd. 4. Liquidation.
+
+(a) In the event of a fraternal authorized control level event with respect to a society under circumstances the commissioner determines will not be promptly remedied pursuant to the authorization provided in subdivision 3, the commissioner may apply for a verified petition to commence liquidation of the society under section 60B.20 . These circumstances shall be deemed to satisfy grounds to commence a liquidation under section 60B.20 . The commissioner may issue an order declaring the society to be in hazardous financial condition under the standards of section 60G.20, subdivision 1 , clause (15), and initiate proceedings pursuant to this subdivision. Nothing in this subdivision prevents the commissioner from applying for an order to commence the liquidation of a society under any of the grounds in section 60B.20 .
+
+(b) Liquidation proceedings for a society shall be governed by chapter 60B , except to the extent the provisions of chapter 60B are in conflict or inconsistent with any provisions in this chapter.
+
+(c) Liquidation proceedings for a society shall be conducted consistent with the purposes of section 60B.01, subdivision 4 , paragraph (c), in a manner designed to conserve assets and to limit expenses of the liquidation under section 60B.44, subdivision 2 .
 
 ### History:
 
-2010 c 275 art 2 s 5
+2010 c 275 art 2 s 5 ; 2018 c 175 s 4
 
 ## 64B.44 HEARINGS.
 
