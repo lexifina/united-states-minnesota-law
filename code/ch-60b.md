@@ -246,13 +246,15 @@ For the purposes of sections 60B.01 to 60B.61 , the following terms have the mea
 
 "Secured claim" means any claim secured by mortgage, trust deed, pledge, deposit as security, escrow, or otherwise, and any claims against a separate account in connection with a contract on a variable basis, but not including special deposit claims, or claims against general assets. The term also includes claims which have become liens upon specific assets by reason of judicial process, except where they have been invalidated.
 
-### Subd. 15. Insolvency.
+### Subd. 15. Insolvency or insolvent.
 
-"Insolvency" means:
+"Insolvency" or "insolvent" means:
 
 (a) For an insurer organized under sections 67A.01 to 67A.26 , the inability to pay any uncontested debt as it becomes due.
 
-(b) For any other insurer, that it is unable to pay its debts or meet its obligations as they mature or that its assets do not exceed its liabilities plus the greater of (1) any capital and surplus required by law to be constantly maintained, or (2) its authorized and issued capital stock. For purposes of this subdivision, "assets" includes one-half of the maximum total assessment liability of the policyholders of the insurer, and "liabilities" includes reserves required by law. For policies issued on the basis of unlimited assessment liability, the maximum total liability, for purposes of determining solvency only, shall be deemed to be that amount that could be obtained if there were 100 percent collection of an assessment at the rate of ten mills per dollar of insurance written by it and in force.
+(b) For purposes of a liquidation under section 64B.43, subdivision 4 , a fraternal authorized control level event under circumstances the commissioner determines will not be promptly remedied pursuant to the plan submitted under section 64B.43, subdivision 3 , a society's inability to pay its debts or meet its obligations as they mature, or that a society's assets do not exceed its liabilities plus the greater of any surplus required by law to be constantly maintained.
+
+(c) For any other insurer, that it is unable to pay its debts or meet its obligations as they mature or that its assets do not exceed its liabilities plus the greater of (1) any capital and surplus required by law to be constantly maintained, or (2) its authorized and issued capital stock. For purposes of this subdivision, "assets" includes one-half of the maximum total assessment liability of the policyholders of the insurer, and "liabilities" includes reserves required by law. For policies issued on the basis of unlimited assessment liability, the maximum total liability, for purposes of determining solvency only, shall be deemed to be that amount that could be obtained if there were 100 percent collection of an assessment at the rate of ten mills per dollar of insurance written by it and in force.
 
 ### Subd. 16. Fair consideration.
 
@@ -308,7 +310,7 @@ An "affiliate" of, or a person "affiliated" with, a specific person is a person 
 
 ### History:
 
-1969 c 708 s 3 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1990 c 538 s 1 ; 1992 c 564 art 1 s 24 ; 1995 c 234 art 1 s 2 ; 1997 c 225 art 2 s 62 ; 2001 c 7 s 13 ; 2009 c 37 art 3 s 12 ; 2010 c 275 art 1 s 2 ,3
+1969 c 708 s 3 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1990 c 538 s 1 ; 1992 c 564 art 1 s 24 ; 1995 c 234 art 1 s 2 ; 1997 c 225 art 2 s 62 ; 2001 c 7 s 13 ; 2009 c 37 art 3 s 12 ; 2010 c 275 art 1 s 2 ,3; 2018 c 175 s 1
 
 ## 60B.04 JURISDICTION AND VENUE.
 
