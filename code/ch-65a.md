@@ -378,7 +378,7 @@ Any fire insurance company which has not collected the premium on its policy at 
 
 (b) Notwithstanding paragraph (a), on a policy issued by the Minnesota FAIR plan under section 65A.36 , the Minnesota FAIR plan may contest the whole amount set forth in the policy in the case of a total loss. If the Minnesota FAIR plan takes the position that the value of the property was less than the whole amount set forth in the policy, the Minnesota FAIR plan has the burden of proving by clear and convincing evidence that the value was less than that set forth in the policy. If the Minnesota FAIR plan pays less than the whole amount mentioned in the policy for a total loss, pursuant to this paragraph, the Minnesota FAIR plan shall refund to the insured the premium paid attributable to the difference between the whole amount mentioned in the policy and the amount paid for the total loss.
 
-### Subd. 3. Agreement as to amount of loss.
+### Subd. 3. Agreement on amount of loss.
 
 Policies on farm buildings or other structures may, in consideration of a reduction in the premium by the company, include a provision determining the amount of loss in connection with repair or replacement of the insured property.
 
@@ -760,7 +760,7 @@ Any nonrenewal of a homeowner's insurance policy must, at a minimum, comply with
 
 (a) A written notice must be provided to all applicants for homeowners' insurance, at the time the application is submitted, containing the following language in bold print: "THE INSURER MAY ELECT TO CANCEL COVERAGE AT ANY TIME DURING THE FIRST 59 DAYS FOLLOWING ISSUANCE OF THE COVERAGE FOR ANY REASON WHICH IS NOT SPECIFICALLY PROHIBITED BY STATUTE."
 
-(b) If the insurer provides the notice on the insurer's Web site, the insurer or agent may advise the applicant orally or in writing of its availability for review on the insurer's Web site in lieu of providing a written notice, if the insurer advises the applicant of the availability of a written notice upon the applicant's request. The insurer shall provide the notice in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
+(b) If the insurer provides the notice on the insurer's website, the insurer or agent may advise the applicant orally or in writing of its availability for review on the insurer's website in lieu of providing a written notice, if the insurer advises the applicant of the availability of a written notice upon the applicant's request. The insurer shall provide the notice in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
 
 ### History:
 
