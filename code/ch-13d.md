@@ -150,7 +150,7 @@ If telephone or another electronic means is used to conduct a meeting, the entit
 
 ### Subd. 5. Notice.
 
-If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by electronic means, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its Web site at least ten days before any regular meeting as defined in section 13D.04, subdivision 1 .
+If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by electronic means, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its website at least ten days before any regular meeting as defined in section 13D.04, subdivision 1 .
 
 ### History:
 
@@ -304,9 +304,9 @@ For a meeting of an agency, board, commission, or department of the state requir
 
 (1) the notice requirements of this section apply only if a statute governing meetings of the agency, board, or commission does not contain specific reference to the method of providing notice;
 
-(2) all provisions of this section relating to publication are satisfied by publication in the State Register or posting on the Web site of the agency, board, commission, or department; and
+(2) all provisions of this section relating to publication are satisfied by publication in the State Register or posting on the website of the agency, board, commission, or department; and
 
-(3) a schedule of the regular meetings shall be kept on file at the primary offices or posted on the Web site of the agency, board, commission, or department.
+(3) a schedule of the regular meetings shall be kept on file at the primary offices or posted on the website of the agency, board, commission, or department.
 
 ### Subd. 7. Actual notice.
 
@@ -494,6 +494,10 @@ Certain meetings of the Hennepin County Board on behalf of the HMO or Hennepin H
 
 Certain meetings of the Hennepin Healthcare System, Inc. are governed by section 383B.917 .
 
+### Subd. 19. Real Estate Appraisal Advisory Board.
+
+Certain meetings of the Real Estate Appraisal Advisory Board are governed by section 82B.073, subdivision 5 .
+
 ### History:
 
-2012 c 290 s 64 ; 2013 c 9 s 2 ; 2013 c 108 art 1 s 67
+2012 c 290 s 64 ; 2013 c 9 s 2 ; 2013 c 108 art 1 s 67 ; 2018 c 173 s 1
