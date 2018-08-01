@@ -446,6 +446,8 @@ LEGISLATIVE BUDGET OFFICE
 
 3.8853 | LEGISLATIVE BUDGET OFFICE.
 
+3.8854 | LEGISLATIVE BUDGET OFFICE OVERSIGHT COMMISSION.
+
 LEGISLATIVE WATER COMMISSION
 
 3.886 | LEGISLATIVE WATER COMMISSION.
@@ -946,7 +948,7 @@ The member, officer, or attorney may, with the consent of the body of the legisl
 
 ## 3.17 JOURNALS.
 
-A journal of the daily proceedings in each house shall be printed and laid before each member at the beginning of the next day's session. After it has been publicly read and corrected, a copy, kept by the secretary and chief clerk, respectively, and a transcript as approved shall be certified by the secretary or clerk to the printer, who shall print the corrected permanent journal. Executive messages, addresses, reports, communications, and voluminous documents other than amendments to the Constitution or to bills and resolutions and the protests of members submitted under the Constitution, article 4, section 11, shall be omitted from the journals, unless otherwise ordered by vote. Before distributing journals and other publications to members, legislative staff, and others, each house shall notify prospective recipients of the cost of the publications and the availability of the same information on the Internet.
+A journal of the daily proceedings in each house shall be printed and laid before each member at the beginning of the next day's session. After it has been publicly read and corrected, a copy, kept by the secretary and chief clerk, respectively, and a transcript as approved shall be certified by the secretary or clerk to the printer, who shall print the corrected permanent journal. Executive messages, addresses, reports, communications, and voluminous documents other than amendments to the constitution or to bills and resolutions and the protests of members submitted under the constitution, article 4, section 11, shall be omitted from the journals, unless otherwise ordered by vote. Before distributing journals and other publications to members, legislative staff, and others, each house shall notify prospective recipients of the cost of the publications and the availability of the same information on the Internet.
 
 ### History:
 
@@ -1012,7 +1014,7 @@ When a report or publication as defined in section 3.302, subdivision 3 , is sub
 
 ### Subd. 3. Checklist of state documents.
 
-The Legislative Reference Library shall monthly publish on its Web site a checklist of state documents.
+The Legislative Reference Library shall monthly publish on its website a checklist of state documents.
 
 ### Subd. 4. Reports of criminal justice agencies; electronic versions only.
 
@@ -1046,7 +1048,7 @@ A report to the legislature must contain, at the beginning of the report, the co
 
 ## 3.20 FORM OF ACT; SUBMISSION.
 
-Every act for the submission of an amendment to the Constitution shall set forth the section as it will read if the amendment is adopted, with only the other matter necessary to show in what section or article the alteration is proposed. It shall be submitted and voted upon at the next general election as provided by the law relating to general elections. If adopted, the governor shall announce the fact by proclamation.
+Every act for the submission of an amendment to the constitution shall set forth the section as it will read if the amendment is adopted, with only the other matter necessary to show in what section or article the alteration is proposed. It shall be submitted and voted upon at the next general election as provided by the law relating to general elections. If adopted, the governor shall announce the fact by proclamation.
 
 ### History:
 
@@ -1222,7 +1224,7 @@ The legislature shall require that the terms of any contract include a certifica
 
 ## 3.251 COMMISSION ON UNIFORM STATE LAWS.
 
-The Commission on Uniform State Laws consists of four appointed commissioners and any persons who have served as appointed commissioners for 20 or more years. Before the first day of June, each odd-numbered year, the governor, the attorney general, and the chief justice of the Supreme Court shall appoint three persons learned in the law to serve as commissioners for a term of two years, and until their successors are appointed. The fourth appointed commissioner is the revisor of statutes or the revisor's designated assistant. If a vacancy occurs in the commission, the appointing officers shall fill the vacancy for the remainder of the term.
+The Commission on Uniform State Laws consists of four appointed commissioners and any persons who have served as appointed commissioners for 20 or more years. Before the first day of June, each odd-numbered year, the governor, the attorney general, and the chief justice of the supreme court shall appoint three persons learned in the law to serve as commissioners for a term of two years, and until their successors are appointed. The fourth appointed commissioner is the revisor of statutes or the revisor's designated assistant. If a vacancy occurs in the commission, the appointing officers shall fill the vacancy for the remainder of the term.
 
 ### History:
 
@@ -1280,7 +1282,7 @@ The commissioner of management and budget shall return to the appropriate contin
 
 ### Subd. 2. Members; duties.
 
-(a) The majority leader of the senate or a designee, the chair of the senate Committee on Finance, and the chair of the senate Division of Finance responsible for overseeing the items being considered by the commission, the speaker of the house or a designee, the chair of the house of representatives Committee on Ways and Means, and the chair of the appropriate finance committee, or division of the house of representatives committee responsible for overseeing the items being considered by the commissioner, constitute the Legislative Advisory Commission. The division chair of the Finance Committee in the senate and the division chair of the appropriate finance committee or division in the house of representatives shall rotate according to the items being considered by the commission. If any of the members elect not to serve on the commission, the house of which they are members, if in session, shall select some other member for the vacancy. If the legislature is not in session, vacancies in the house of representatives membership of the commission shall be filled by the last speaker of the house or, if the speaker is not available, by the last chair of the house of representatives Rules Committee, and by the last senate Committee on Committees or other appointing authority designated by the senate rules in case of a senate vacancy. The commissioner of management and budget shall be secretary of the commission and keep a permanent record and minutes of its proceedings, which are public records. The commissioner of management and budget shall post to the agency Web site all actions of the commission. Members shall receive traveling and subsistence expenses incurred attending meetings of the commission. The commission shall meet from time to time upon the call of the governor or upon the call of the secretary at the request of two or more of its members. A recommendation of the commission must be made at a meeting of the commission unless a written recommendation is signed by all the members entitled to vote on the item.
+(a) The majority leader of the senate or a designee, the chair of the senate Committee on Finance, and the chair of the senate Division of Finance responsible for overseeing the items being considered by the commission, the speaker of the house or a designee, the chair of the house of representatives Committee on Ways and Means, and the chair of the appropriate finance committee, or division of the house of representatives committee responsible for overseeing the items being considered by the commissioner, constitute the Legislative Advisory Commission. The division chair of the Finance Committee in the senate and the division chair of the appropriate finance committee or division in the house of representatives shall rotate according to the items being considered by the commission. If any of the members elect not to serve on the commission, the house of which they are members, if in session, shall select some other member for the vacancy. If the legislature is not in session, vacancies in the house of representatives membership of the commission shall be filled by the last speaker of the house or, if the speaker is not available, by the last chair of the house of representatives Rules Committee, and by the last senate Committee on Committees or other appointing authority designated by the senate rules in case of a senate vacancy. The commissioner of management and budget shall be secretary of the commission and keep a permanent record and minutes of its proceedings, which are public records. The commissioner of management and budget shall post to the agency website all actions of the commission. Members shall receive traveling and subsistence expenses incurred attending meetings of the commission. The commission shall meet from time to time upon the call of the governor or upon the call of the secretary at the request of two or more of its members. A recommendation of the commission must be made at a meeting of the commission unless a written recommendation is signed by all the members entitled to vote on the item.
 
 (b) The chair alternates between a member of the senate and a member of the house of representatives in January of each odd-numbered year.
 
@@ -1468,7 +1470,7 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2 ]
 
 ### Subd. 10. Constitutionally dedicated funding accountability.
 
-(a) The Legislative Coordinating Commission shall develop and maintain a user-friendly, public-oriented Web site that informs, educates, and demonstrates to the public how the constitutionally dedicated funds in the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and environment and natural resources trust fund are being expended to meet the requirements established for each fund in the state constitution. Information provided on the Web site must include, but is not limited to:
+(a) The Legislative Coordinating Commission shall develop and maintain a user-friendly, public-oriented website that informs, educates, and demonstrates to the public how the constitutionally dedicated funds in the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and environment and natural resources trust fund are being expended to meet the requirements established for each fund in the state constitution. Information provided on the website must include, but is not limited to:
 
 (1) information on all project proposals received by the Outdoor Heritage Council and the Legislative-Citizen Commission on Minnesota Resources;
 
@@ -1476,7 +1478,7 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2 ]
 
 (i) the name of the project and a project description;
 
-(ii) the name, telephone number, members of the board or equivalent governing body, and e-mail address of the funding recipient and, when applicable, the Web site address where the public can directly access detailed information on the recipient's receipt and use of money for the project;
+(ii) the name, telephone number, members of the board or equivalent governing body, and e-mail address of the funding recipient and, when applicable, the website address where the public can directly access detailed information on the recipient's receipt and use of money for the project;
 
 (iii) the amount and source of funding, including the fiscal year of the appropriation;
 
@@ -1492,7 +1494,7 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2 ]
 
 (ix) for pass-through, noncompetitive grants, the entity acting as the fiscal agent or administering agency and a point of contact for additional information; and
 
-(x) for competitive grants, the name and a brief description of the qualifications of all board members or members of an equivalent governing body ultimately responsible for awarding the grants, as well as any grant-making advisory group. In addition, an entity that awards competitive grants, including but not limited to a state agency or any statewide, regional, or local organization, must report whether an employee, decision maker, advisory group member, or other person involved in the grant process disclosed a conflict of interest or potential conflict of interest. If the entity reports that a conflict of interest or potential conflict of interest was disclosed, the entity must provide the Legislative Coordinating Commission with a contact person for additional information and the Legislative Coordinating Commission must post this information on the Web site. An entity that awards competitive grants must obtain and apply the conflict of interest policies developed by the commissioner of administration under section 16B.98, subdivision 3 , unless the entity maintains and applies its own documented conflict of interest policies which are substantially similar to the commissioner of administration's policies;
+(x) for competitive grants, the name and a brief description of the qualifications of all board members or members of an equivalent governing body ultimately responsible for awarding the grants, as well as any grant-making advisory group. In addition, an entity that awards competitive grants, including but not limited to a state agency or any statewide, regional, or local organization, must report whether an employee, decision maker, advisory group member, or other person involved in the grant process disclosed a conflict of interest or potential conflict of interest. If the entity reports that a conflict of interest or potential conflict of interest was disclosed, the entity must provide the Legislative Coordinating Commission with a contact person for additional information and the Legislative Coordinating Commission must post this information on the website. An entity that awards competitive grants must obtain and apply the conflict of interest policies developed by the commissioner of administration under section 16B.98, subdivision 3 , unless the entity maintains and applies its own documented conflict of interest policies which are substantially similar to the commissioner of administration's policies;
 
 (3) actual measured outcomes and evaluation of projects as required under sections 85.53 , subdivision 2; 114D.50, subdivision 4 ; and 129D.17, subdivision 2 ;
 
@@ -1502,11 +1504,11 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2 ]
 
 (6) methods by which members of the public may apply for project funds under any of the constitutionally dedicated funds.
 
-Information that could be used to identify, contact, or locate an individual minor shall be withheld from the information required for the Web site.
+Information that could be used to identify, contact, or locate an individual minor shall be withheld from the information required for the website.
 
-(b) As soon as practicable or by January 15 of the applicable fiscal year, whichever comes first, a state agency or other recipient of a direct appropriation from a fund covered under this section shall submit the information required under paragraph (a) and, when applicable, compile and submit the same information for any grant recipient or other subrecipient of funding. All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the Web site as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
+(b) As soon as practicable or by January 15 of the applicable fiscal year, whichever comes first, a state agency or other recipient of a direct appropriation from a fund covered under this section shall submit the information required under paragraph (a) and, when applicable, compile and submit the same information for any grant recipient or other subrecipient of funding. All information for proposed and funded projects, including the proposed measurable outcomes, must be made available on the website as soon as practicable. Information on the measured outcomes and evaluation must be posted as soon as it becomes available. The costs of these activities shall be paid out of the arts and cultural heritage fund, outdoor heritage fund, clean water fund, parks and trails fund, and the environment and natural resources trust fund proportionately. For purposes of this section, "measurable outcomes" means outcomes, indicators, or other performance measures that may be quantified or otherwise measured in order to measure the effectiveness of a project or program in meeting its intended goal or purpose.
 
-If, in addition to providing the information directly to the Web site, an agency submits a formal report to the Legislative Coordinating Commission, the report must be submitted electronically.
+If, in addition to providing the information directly to the website, an agency submits a formal report to the Legislative Coordinating Commission, the report must be submitted electronically.
 
 (c) The Legislative Coordinating Commission shall be responsible for receiving all ten-year plans and 25-year frameworks for each of the constitutionally dedicated funds. To the extent practicable, staff for the commission shall provide assistance and oversight to these planning efforts and shall coordinate public access to hearings and public meetings for all planning efforts.
 
@@ -1560,8 +1562,6 @@ MS 2012 [Renumbered 3.305, subd 10 ]
 
 (b) "Joint offices" means the Revisor of Statutes, Legislative Reference Library, the Office of Legislative Auditor, the Legislative Budget Office, and any other joint legislative service office.
 
-[See Note.]
-
 ### Subd. 1a. Approval of budgets; compensation.
 
 The budget request of a legislative commission or joint office shall be submitted to the Legislative Coordinating Commission for review and approval before its submission to the appropriate fiscal committees of the senate and the house of representatives. In reviewing the budgets, the Legislative Coordinating Commission shall evaluate and make recommendations on how to improve the efficiency and effectiveness of bicameral support functions and services and on whether there is a continuing need for the various legislative commissions. The executive director of the Legislative Coordinating Commission shall recommend and the commission shall establish the compensation of all employees of any legislative commission or joint office, except classified employees of the Legislative Audit Commission.
@@ -1604,9 +1604,7 @@ The Legislative Coordinating Commission may call upon any agency or political su
 
 ### History:
 
-1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1 ; 1Sp2017 c 4 art 2 s 1
-
-NOTE: The amendment to subdivision 1 by Laws 2017, First Special Session chapter 4, article 2, section 1, is effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, section 1, the effective date.
+1973 c 598 s 2 ; 1974 c 404 s 1 ,2; 1975 c 252 s 2 -5; 1975 c 271 s 6 ; 1978 c 548 s 1 ; 1981 c 356 s 251 ; 1983 c 299 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 513 art 4 s 25 ; 1995 c 248 art 2 s 2 ; 1997 c 187 art 5 s 1 ; 1Sp2017 c 4 art 2 s 1 ; 2018 c 214 art 5 s 10
 
 ## 3.3056 COMMITTEES; TASK FORCES.
 
@@ -1954,7 +1952,7 @@ Notwithstanding section 3.736, subdivision 3 , paragraph (e), or any other law, 
 
 ### Subd. 2. Claim form.
 
-The owner must prepare a claim on forms provided by the commissioner and available on the Department of Agriculture's Web site or by request from the commissioner. The claim form must be filed with the commissioner.
+The owner must prepare a claim on forms provided by the commissioner and available on the Department of Agriculture's website or by request from the commissioner. The claim form must be filed with the commissioner.
 
 ### Subd. 3. Compensation.
 
@@ -2128,7 +2126,7 @@ The definitions in this section apply to sections 3.7391 to 3.7395 .
 
 ### Subdivision 1. Special master panel.
 
-The chief justice of the Supreme Court shall establish a special master panel to consider claims, make offers of settlement, and enter into settlement agreements with survivors on behalf of the state. The panel must be established by June 30, 2008. The panel must consist of three attorneys. Members of the panel must have experience in legal issues involving the settlement of tort claims and the determination of damages. The chief justice shall designate a member of the panel to serve as chair of the panel. The chief justice shall determine the pay and expenses to be received by the panel.
+The chief justice of the supreme court shall establish a special master panel to consider claims, make offers of settlement, and enter into settlement agreements with survivors on behalf of the state. The panel must be established by June 30, 2008. The panel must consist of three attorneys. Members of the panel must have experience in legal issues involving the settlement of tort claims and the determination of damages. The chief justice shall designate a member of the panel to serve as chair of the panel. The chief justice shall determine the pay and expenses to be received by the panel.
 
 ### Subd. 2. Staff.
 
@@ -3012,17 +3010,61 @@ A state agency shall reply promptly to a request for data from the commission, s
 
 ### Subdivision 1. Establishment; duties.
 
-The Legislative Budget Office is established under control of the Legislative Coordinating Commission to provide the house of representatives and senate with nonpartisan, accurate, and timely information on the fiscal impact of proposed legislation, without regard to political factors.
+The Legislative Budget Office is established to provide the house of representatives and senate with nonpartisan, accurate, and timely information on the fiscal impact of proposed legislation, without regard to political factors.
 
-### Subd. 2. Staff.
+### Subd. 2. Director; staff.
 
-The Legislative Coordinating Commission must appoint a director who may hire staff necessary to do the work of the office. The director serves a term of six years and may not be removed during a term except for cause.
+The Legislative Budget Office Oversight Commission must appoint a director and establish the director's duties. The director may hire staff necessary to do the work of the office. The director serves in the unclassified service for a term of six years and may not be removed during a term except for cause after a public hearing.
+
+### Subd. 3. Uniform standards and procedures.
+
+The director of the Legislative Budget Office must adopt uniform standards and procedures governing the timely preparation of fiscal notes as required by this section and section 3.98 . The standards and procedures are not effective until they are approved by the Legislative Budget Office Oversight Commission. Upon approval, the standards and procedures must be published in the State Register and on the office's website.
+
+[See Note.]
+
+### Subd. 4. Access to data; treatment.
+
+Upon request of the director of the Legislative Budget Office, the head or chief administrative officer of each department or agency of state government, including the supreme court, must promptly supply data that are used to prepare a fiscal note, including data that are not public data under section 13.64 or other applicable law, unless there are federal laws or regulations that prohibit the provision of the not public data for this purpose. Not public data supplied under this subdivision may only be used by the Legislative Budget Office to review a department or agency's work in preparing a fiscal note and may not be used or disseminated for any other purpose, including use by or dissemination to a legislator or to any officer, department, agency, or committee within the legislative branch. Violation of this subdivision by the director or other staff of the Legislative Budget Office is cause for removal, suspension without pay, or immediate dismissal at the direction of the oversight commission.
+
+[See Note.]
+
+### Subd. 5. Fiscal note delivery and posting.
+
+The director of the Legislative Budget Office must deliver a completed fiscal note to the legislative committee chair who made the request, and to the chief author of the legislation to which it relates. Within 24 hours of completion of a fiscal note, the director of the Legislative Budget Office must post a completed fiscal note on the office's public website. This subdivision does not apply to an unofficial fiscal note that is not public data under section 13.64, subdivision 3 .
+
+[See Note.]
 
 ### History:
 
-1Sp2017 c 4 art 2 s 3
+1Sp2017 c 4 art 2 s 3 ; 2018 c 214 art 5 s 1 -5
 
-NOTE: This section, as added by Laws 2017, First Special Session chapter 4, article 2, section 3, is effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, section 3, the effective date.
+NOTE: Subdivision 3, as added by Laws 2018, chapter 214, article 5, section 3, is effective September 1, 2019, except that the uniform standards and procedures to be used may be developed and adopted by the oversight commission prior to September 1, 2019. Laws 2018, chapter 214, article 5, section 3, the effective date.
+
+NOTE: Subdivisions 4 and 5, as added by Laws 2018, chapter 214, article 5, sections 4 and 5, are effective September 1, 2019. Laws 2018, chapter 214, article 5, sections 4 and 5, the effective dates.
+
+## 3.8854 LEGISLATIVE BUDGET OFFICE OVERSIGHT COMMISSION.
+
+(a) The Legislative Budget Office Oversight Commission consists of:
+
+(1) two members of the senate appointed by the senate majority leader;
+
+(2) two members of the senate appointed by the senate minority leader;
+
+(3) two members of the house of representatives appointed by the speaker of the house; and
+
+(4) two members of the house of representatives appointed by the minority leader.
+
+The director of the Legislative Budget Office is the executive secretary of the commission. The chief nonpartisan fiscal analyst of the house of representatives, the lead nonpartisan fiscal analyst of the senate, the commissioner of management and budget or a designee, and the legislative auditor are ex-officio, nonvoting members of the commission.
+
+(b) Members serve at the pleasure of the appointing authority, or until they are not members of the legislative body from which they were appointed. Appointing authorities shall fill vacancies on the commission within 30 days of a vacancy being created.
+
+(c) The commission shall meet in January of each odd-numbered year to elect its chair and vice-chair. They shall serve until successors are elected. The chair and vice-chair shall alternate biennially between the senate and the house of representatives. The commission shall meet at the call of the chair. The members shall serve without compensation but may be reimbursed for their reasonable expenses consistent with the rules of the legislature governing expense reimbursement.
+
+(d) The commission shall review the work of the Legislative Budget Office and make recommendations, as the commission determines necessary, to improve the office's ability to fulfill its duties, and shall perform other functions as directed by this section, and sections 3.8853 and 3.98 .
+
+### History:
+
+2018 c 214 art 5 s 6
 
 ## LEGISLATIVE WATER COMMISSION
 
@@ -3042,7 +3084,7 @@ A Legislative Water Commission is established.
 
 (b) Members serve at the pleasure of the appointing authority and continue to serve until their successors are appointed or until a member is no longer a member of the legislative body that appointed the member to the commission. Vacancies shall be filled in the same manner as the original positions. Vacancies occurring on the commission do not affect the authority of the remaining members of the Legislative Water Commission to carry out the function of the commission.
 
-(c) Members shall elect a chair, vice chair, and other officers as determined by the commission. The chair may convene meetings as necessary to conduct the duties prescribed by this section.
+(c) Members shall elect a chair, vice-chair, and other officers as determined by the commission. The chair may convene meetings as necessary to conduct the duties prescribed by this section.
 
 ### Subd. 3. Commission staffing.
 
@@ -3812,13 +3854,9 @@ If, before releasing a report, the legislative auditor provides a person with da
 
 ### Subdivision 1. Preparation; duties.
 
-(a) The head or chief administrative officer of each department or agency of the state government, including the Supreme Court, shall cooperate with the Legislative Budget Office and the Legislative Budget Office must prepare a fiscal note at the request of the chair of the standing committee to which a bill has been referred, or the chair of the house of representatives Ways and Means Committee, or the chair of the senate Committee on Finance.
+(a) The head or chief administrative officer of each department or agency of the state government, including the supreme court, shall prepare a fiscal note consistent with the standards and procedures adopted under section 3.8853 , at the request of the chair of the standing committee to which a bill has been referred, or the chair of the house of representatives Ways and Means Committee, or the chair of the senate Committee on Finance.
 
-(b) Upon request of the Legislative Budget Office, the head or chief administrative officer of each department or agency of state government, including the Supreme Court, must promptly supply all information necessary for the Legislative Budget Office to prepare an accurate and timely fiscal note.
-
-(c) The Legislative Budget Office may adopt standards and guidelines governing timing of responses to requests for information and governing access to data, consistent with laws governing access to data. Agencies must comply with these standards and guidelines and the Legislative Budget Office must publish them on the office's Web site.
-
-(d) For purposes of this subdivision, "Supreme Court" includes all agencies, committees, and commissions supervised or appointed by the state Supreme Court or the state court administrator.
+(b) For purposes of this subdivision, "supreme court" includes all agencies, committees, and commissions supervised or appointed by the state supreme court or the state court administrator.
 
 [See Note.]
 
@@ -3852,9 +3890,13 @@ The Legislative Budget Office shall prescribe a uniform procedure to govern the 
 
 ### History:
 
-1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2 ; 2009 c 101 art 2 s 109 ; 1Sp2017 c 4 art 2 s 7 ,8
+1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2 ; 2009 c 101 art 2 s 109 ; 1Sp2017 c 4 art 2 s 7 ,8; 2018 c 214 art 5 s 7
 
 NOTE: The amendments to subdivisions 1 and 4 by Laws 2017, First Special Session chapter 4, article 2, sections 7 and 8, are effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, sections 7 and 8, the effective dates.
+
+NOTE: The amendment to subdivision 1 by Laws 2018, chapter 214, article 5, section 7, is effective September 1, 2019. Laws 2018, chapter 214, article 5, section 7, the effective date.
+
+NOTE: Subdivision 4 is repealed by Laws 2018, chapter 214, article 5, section 16, effective September 1, 2019. Laws 2018, chapter 214, article 5, section 16.
 
 3.981 [Repealed, 1Sp1989 c 1 art 1 s 13 ]
 
@@ -3968,9 +4010,9 @@ Except as specifically provided by this article, nothing in this article restric
 
 ### History:
 
-1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109 ; 2010 c 306 s 1 ; 1Sp2017 c 4 art 2 s 9
+1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109 ; 2010 c 306 s 1 ; 1Sp2017 c 4 art 2 s 9 ; 2018 c 214 art 5 s 12
 
-NOTE: The amendment to subdivision 1 by Laws 2017, First Special Session chapter 4, article 2, section 9, is effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, section 9, the effective date.
+NOTE: The amendment to subdivision 1 by Laws 2017, First Special Session chapter 4, article 2, section 9, is effective September 1, 2019. Laws 2017, First Special Session chapter 4, article 2, section 9, the effective date, as amended by Laws 2018, chapter 214, article 5, section 12.
 
 ## 3.988 EXCEPTIONS TO LOCAL IMPACT NOTES.
 
@@ -4034,7 +4076,7 @@ In this section:
 
 ### Subd. 2. Compilation of local impact notes.
 
-The commissioner of management and budget shall post to the agency Web site a copy of all local impact notes.
+The commissioner of management and budget shall post to the agency website a copy of all local impact notes.
 
 ### Subd. 3. Certain political subdivisions; report.
 
