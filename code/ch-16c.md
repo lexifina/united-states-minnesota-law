@@ -26,7 +26,7 @@ Section | Headnote
 
 16C.06 | PROCUREMENT REQUIREMENTS.
 
-16C.064 | MS 2006 [Repealed, 2005 c 156 art 2 s 21 paragraph (e)]
+16C.064 | MS 2006 [Repealed, 2005 c 156 art 2 s 21 para (e)]
 
 16C.065 | [Repealed, 2000 c 492 art 1 s 88 ]
 
@@ -538,15 +538,15 @@ No commissioner or agency head may approve a contract or grant state funds for a
 
 ### Subd. 3. Exemption.
 
-A commissioner or agency head may approve a contract or grant state funds for a capital improvement project to construct or renovate a building that does not meet a requirement of subdivision 2, when the commissioner or agency head determines that meeting that requirement is not feasible, is in conflict with other requirements in law, is in conflict with other project requirements, or that costs outweigh the benefits. The commissioner must consult with the Commission of Deaf, Deafblind, and Hard-of-Hearing Minnesotans before making the determination.
+A commissioner or agency head may approve a contract or grant state funds for a capital improvement project to construct or renovate a building that does not meet a requirement of subdivision 2, when the commissioner or agency head determines that meeting that requirement is not feasible, is in conflict with other requirements in law, is in conflict with other project requirements, or that costs outweigh the benefits. The commissioner must consult with the Commission of the Deaf, DeafBlind and Hard of Hearing before making the determination.
 
 ### Subd. 4. Exemption reports.
 
-A commissioner or agency head who determines a contract is exempt under subdivision 3 must report the exemption to the Commission of Deaf, Deafblind, and Hard-of-Hearing Minnesotans within three months of making the determination. The chair of the Commission of Deaf, Deafblind, and Hard-of-Hearing Minnesotans shall submit a report to the chairs and ranking minority members of the committees in the house of representatives and senate with jurisdiction over state contracting by January 30 of even-numbered years beginning in 2020 identifying each exemption reported in the previous two calendar years.
+A commissioner or agency head who determines a contract is exempt under subdivision 3 must report the exemption to the Commission of the Deaf, DeafBlind and Hard of Hearing within three months of making the determination. The chair of the Commission of the Deaf, DeafBlind and Hard of Hearing shall submit a report to the chairs and ranking minority members of the committees in the house of representatives and senate with jurisdiction over state contracting by January 30 of even-numbered years beginning in 2020 identifying each exemption reported in the previous two calendar years.
 
 ### History:
 
-1Sp2017 c 8 art 2 s 3
+1Sp2017 c 8 art 2 s 3 ; 2018 c 121 s 7
 
 ## 16C.055 BARTER ARRANGEMENTS LIMITED.
 
@@ -566,7 +566,7 @@ An agency may not enter into a contract or otherwise agree with a nongovernmenta
 
 ### Subdivision 1. Public notice required over $25,000.
 
-Unless otherwise required by law, public notice of solicitations is required for all purchases for goods and general services, professional and technical services contracts, and construction estimated to be more than $25,000, or $100,000 in the case of the Department of Transportation. To the extent practical, this must include posting on a state Web site. The manner of publication shall be designated by the commissioner. Notice requirements for procurement transactions $25,000 and under shall be determined by the commissioner.
+Unless otherwise required by law, public notice of solicitations is required for all purchases for goods and general services, professional and technical services contracts, and construction estimated to be more than $25,000, or $100,000 in the case of the Department of Transportation. To the extent practical, this must include posting on a state website. The manner of publication shall be designated by the commissioner. Notice requirements for procurement transactions $25,000 and under shall be determined by the commissioner.
 
 ### Subd. 2. Solicitation process.
 
@@ -636,7 +636,7 @@ The commissioner shall require that the terms of any contract include a certific
 
 1998 c 386 art 1 s 7 ; 1Sp2001 c 8 art 2 s 11 ,12; 1Sp2001 c 10 art 2 s 39 ,40; 2002 c 254 s 2 ; 1Sp2003 c 1 art 2 s 50 ; 1Sp2003 c 8 art 2 s 13 ,20; 2005 c 163 s 51 ; 2013 c 142 art 3 s 17 ; 2014 c 196 art 1 s 5 ; art 2 s 6,15; 2017 c 21 s 4
 
-16C.064 MS 2006 [Repealed, 2005 c 156 art 2 s 21 paragraph (e)]
+16C.064 MS 2006 [Repealed, 2005 c 156 art 2 s 21 para (e)]
 
 16C.065 [Repealed, 2000 c 492 art 1 s 88 ]
 
@@ -676,23 +676,23 @@ When purchasing commodities and services, the commissioner, and state agencies w
 
 ### Subdivision 1. Definitions.
 
-The definitions in this subdivision apply to this section.
+(a) The definitions in this subdivision apply to this section.
 
-(a) "Copier paper" means paper purchased for use in copying machines.
+(b) "Copier paper" means paper purchased for use in copying machines.
 
-(b) "Office paper" means notepads, loose-leaf fillers, tablets, and other paper commonly used in offices.
+(c) "Office paper" means notepads, loose-leaf fillers, tablets, and other paper commonly used in offices.
 
-(c) "Postconsumer material" means a finished material that would normally be discarded as a solid waste, having completed its life cycle as a consumer item.
+(d) "Postconsumer material" means a finished material that would normally be discarded as a solid waste, having completed its life cycle as a consumer item.
 
-(d) "Practicable" means capable of being used, consistent with performance, in accordance with applicable specifications, and availability within a reasonable time.
+(e) "Practicable" means capable of being used, consistent with performance, in accordance with applicable specifications, and availability within a reasonable time.
 
-(e) "Printing paper" means paper designed for printing, other than newsprint, such as offset and publication paper.
+(f) "Printing paper" means paper designed for printing, other than newsprint, such as offset and publication paper.
 
-(f) "Public entity" means the state, an office, agency, or institution of the state, the Metropolitan Council, a metropolitan agency, the Metropolitan Mosquito Control District, the legislature, the courts, a county, a statutory or home rule charter city, a town, a school district, another special taxing district, or any contractor acting pursuant to a contract with a public entity.
+(g) "Public entity" means the state, an office, agency, or institution of the state, the Metropolitan Council, a metropolitan agency, the Metropolitan Mosquito Control District, the legislature, the courts, a county, a statutory or home rule charter city, a town, a school district, another special taxing district, or any contractor acting pursuant to a contract with a public entity.
 
-(g) "Soy-based ink" means printing ink made from soy oil.
+(h) "Soy-based ink" means printing ink made from soy oil.
 
-(h) "Uncoated" means not coated with plastic, clay, or other material used to create a glossy finish.
+(i) "Uncoated" means not coated with plastic, clay, or other material used to create a glossy finish.
 
 ### Subd. 2. Purchases.
 
@@ -1102,7 +1102,7 @@ Each state department must, whenever legally, technically, and economically feas
 
 (2) increase its use of renewable transportation fuels, including ethanol, biodiesel, and hydrogen from agricultural products; and
 
-(3) increase its use of Web-based Internet applications and other electronic information technologies to enhance the access to and delivery of government information and services to the public, and reduce the reliance on the department's fleet for the delivery of such information and services.
+(3) increase its use of web-based Internet applications and other electronic information technologies to enhance the access to and delivery of government information and services to the public, and reduce the reliance on the department's fleet for the delivery of such information and services.
 
 ### Subd. 2. Report.
 
@@ -1208,21 +1208,21 @@ Before exercising the authority under this section, the commissioner must develo
 
 ### Subdivision 1. Definitions.
 
-The following definitions apply to this section.
+(a) The following definitions apply to this section.
 
-(a) "Utility" means electricity, natural gas, or other energy resource, water, and wastewater.
+(b) "Utility" means electricity, natural gas, or other energy resource, water, and wastewater.
 
-(b) "Utility cost savings" means the difference between the utility costs after installation of the utility cost-savings measures pursuant to the guaranteed energy-savings agreement and the baseline utility costs after baseline adjustments have been made.
+(c) "Utility cost savings" means the difference between the utility costs after installation of the utility cost-savings measures pursuant to the guaranteed energy-savings agreement and the baseline utility costs after baseline adjustments have been made.
 
-(c) "Baseline" means the preagreement utilities, operations, and maintenance costs.
+(d) "Baseline" means the preagreement utilities, operations, and maintenance costs.
 
-(d) "Utility cost-savings measure" means a measure that produces utility cost savings or operation and maintenance cost savings.
+(e) "Utility cost-savings measure" means a measure that produces utility cost savings or operation and maintenance cost savings.
 
-(e) "Operation and maintenance cost savings" means a measurable difference between operation and maintenance costs after the installation of the utility cost-savings measures pursuant to the guaranteed energy-savings agreement and the baseline operation and maintenance costs after inflation adjustments have been made. Operation and maintenance costs savings shall not include savings from in-house staff labor.
+(f) "Operation and maintenance cost savings" means a measurable difference between operation and maintenance costs after the installation of the utility cost-savings measures pursuant to the guaranteed energy-savings agreement and the baseline operation and maintenance costs after inflation adjustments have been made. Operation and maintenance costs savings shall not include savings from in-house staff labor.
 
-(f) "Guaranteed energy-savings agreement" means an agreement for the installation of one or more utility cost-savings measures that includes the qualified provider's guarantee as required under subdivision 2.
+(g) "Guaranteed energy-savings agreement" means an agreement for the installation of one or more utility cost-savings measures that includes the qualified provider's guarantee as required under subdivision 2.
 
-(g) "Baseline adjustments" means adjusting the utility cost-savings baselines annually for changes in the following variables:
+(h) "Baseline adjustments" means adjusting the utility cost-savings baselines annually for changes in the following variables:
 
 (1) utility rates;
 
@@ -1238,17 +1238,17 @@ The following definitions apply to this section.
 
 (7) amount of equipment or lighting utilized in the facility.
 
-(h) "Inflation adjustment" means adjusting the operation and maintenance cost-savings baseline annually for inflation.
+(i) "Inflation adjustment" means adjusting the operation and maintenance cost-savings baseline annually for inflation.
 
-(i) "Project financing" means any type of financing including but not limited to lease, lease purchase, installment agreements, or bonds issued by an entity, other than the state, with authority to issue bonds, obligating the state to make regular payments to satisfy the costs of the utility cost-savings measures until the final payment.
+(j) "Project financing" means any type of financing including but not limited to lease, lease purchase, installment agreements, or bonds issued by an entity, other than the state, with authority to issue bonds, obligating the state to make regular payments to satisfy the costs of the utility cost-savings measures until the final payment.
 
-(j) "Qualified provider" means a person or business experienced in the design, implementation, and installation of utility cost-savings measures.
+(k) "Qualified provider" means a person or business experienced in the design, implementation, and installation of utility cost-savings measures.
 
-(k) "Engineering report" means a report prepared by a professional engineer licensed by the state of Minnesota summarizing estimates of all costs of installations, modifications, or remodeling, including costs of design, engineering, installation, maintenance, repairs, and estimates of the amounts by which utility and operation and maintenance costs will be reduced.
+(l) "Engineering report" means a report prepared by a professional engineer licensed by the state of Minnesota summarizing estimates of all costs of installations, modifications, or remodeling, including costs of design, engineering, installation, maintenance, repairs, and estimates of the amounts by which utility and operation and maintenance costs will be reduced.
 
-(l) "Capital cost avoidance" means money expended by a state agency to pay for utility cost-savings measures with a guaranteed savings agreement so long as the measures that are being implemented to achieve the utility, operation, and maintenance cost savings are a significant portion of an overall project as determined by the commissioner.
+(m) "Capital cost avoidance" means money expended by a state agency to pay for utility cost-savings measures with a guaranteed savings agreement so long as the measures that are being implemented to achieve the utility, operation, and maintenance cost savings are a significant portion of an overall project as determined by the commissioner.
 
-(m) "Guaranteed energy-savings program guidelines" means policies, procedures, and requirements of guaranteed savings agreements established by the Department of Administration.
+(n) "Guaranteed energy-savings program guidelines" means policies, procedures, and requirements of guaranteed savings agreements established by the Department of Administration.
 
 ### Subd. 2. Guaranteed energy-savings agreement.
 
@@ -1618,7 +1618,7 @@ Standard requirement price contracts for building and construction must be estab
 
 ### Subd. 3. Publication of notice; expenditures over $25,000.
 
-If the amount of an expenditure is estimated to exceed $25,000, bids or proposals must be solicited by public notice in a manner designated by the commissioner. To the extent practical, this must include posting on a state Web site. For expenditures over $50,000, when a solicitation is issued, the commissioner shall solicit sealed responses by posting notices at least seven days before the due date and time. All bids over $50,000 must be sealed when they are received and must be opened in public or electronically at the hour stated in the notice. All proposals responsive to a request for proposals according to section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c), shall be submitted and evaluated in the manner described in the request for proposals, regardless of the dollar amount. All original bids and proposals and all documents pertaining to the award of a contract must be retained and made a part of a permanent file or record and remain open to public inspection.
+If the amount of an expenditure is estimated to exceed $25,000, bids or proposals must be solicited by public notice in a manner designated by the commissioner. To the extent practical, this must include posting on a state website. For expenditures over $50,000, when a solicitation is issued, the commissioner shall solicit sealed responses by posting notices at least seven days before the due date and time. All bids over $50,000 must be sealed when they are received and must be opened in public or electronically at the hour stated in the notice. All proposals responsive to a request for proposals according to section 16C.28, subdivision 1 , paragraph (a), clause (2), and paragraph (c), shall be submitted and evaluated in the manner described in the request for proposals, regardless of the dollar amount. All original bids and proposals and all documents pertaining to the award of a contract must be retained and made a part of a permanent file or record and remain open to public inspection.
 
 ### Subd. 4. Building and construction contracts; $50,000 or less.
 
@@ -1630,7 +1630,7 @@ Contracts must be based on the standard specifications prescribed and enforced b
 
 ### Subd. 6.
 
-MS 2012 [Renumbered 16C.06, subd. 11 ]
+MS 2012 [Renumbered 16C.06, subd 11 ]
 
 ### History:
 
@@ -1986,11 +1986,11 @@ A board member may not participate in the review, discussion, or selection of a 
 
 ### Subd. 5. Design-build qualifications-based selection process.
 
-In a design-build qualifications-based selection process, the following shall apply:
+(a) In a design-build qualifications-based selection process, the following shall apply:
 
-(a)(1) the commissioner shall establish procedures for determining the appropriate content of each request for qualifications, the weighted criteria and subcriteria to be used to evaluate the design-builders, and the procedures for evaluating qualifications in an open, competitive, and objective manner; (2) the criteria and subcriteria shall include, but are not limited to, the proposer's experience as a constructor or primary designer, including capacity of key personnel, technical competence and capability to perform, the past performance of the proposer and its employees, its safety record and compliance with state and federal law, and availability to and familiarity with the project locale; (3) the commissioner may include in the request for qualifications criteria a requirement that the proposer include the overhead and fee that the design-builder proposes to charge for its construction services; and (4) the commissioner shall issue a request for qualifications that includes the information as described in subdivision 3.
+(b)(1) the commissioner shall establish procedures for determining the appropriate content of each request for qualifications, the weighted criteria and subcriteria to be used to evaluate the design-builders, and the procedures for evaluating qualifications in an open, competitive, and objective manner; (2) the criteria and subcriteria shall include, but are not limited to, the proposer's experience as a constructor or primary designer, including capacity of key personnel, technical competence and capability to perform, the past performance of the proposer and its employees, its safety record and compliance with state and federal law, and availability to and familiarity with the project locale; (3) the commissioner may include in the request for qualifications criteria a requirement that the proposer include the overhead and fee that the design-builder proposes to charge for its construction services; and (4) the commissioner shall issue a request for qualifications that includes the information as described in subdivision 3.
 
-(b) After obtaining and evaluating qualifications from each design-builder, in accordance with the weighted criteria and subcriteria and procedures set forth in the request for qualifications, the board shall select a short list of at least three and no more than five proposals. The board must receive at least three proposals from design-builders or the commissioner shall either:
+(c) After obtaining and evaluating qualifications from each design-builder, in accordance with the weighted criteria and subcriteria and procedures set forth in the request for qualifications, the board shall select a short list of at least three and no more than five proposals. The board must receive at least three proposals from design-builders or the commissioner shall either:
 
 (1) solicit new proposals;
 
@@ -1998,33 +1998,33 @@ In a design-build qualifications-based selection process, the following shall ap
 
 (3) request selection of a primary designer pursuant to section 16B.33 , 16C.08 , or 16C.087 and proceed with competitive bidding pursuant to sections 16C.25 to 16C.29 .
 
-(c) The board shall conduct formal interviews with the short list of proposers, but shall not disclose any proprietary or confidential information contained in one proposal to another proposer.
+(d) The board shall conduct formal interviews with the short list of proposers, but shall not disclose any proprietary or confidential information contained in one proposal to another proposer.
 
-(d) The board shall select the design-builder that scores the highest on the evaluation criteria and subcriteria. The commissioner shall make the award to the design-builder who scores the highest score pursuant to the weighted criteria and subcriteria as determined by the board, unless the commissioner rejects all proposals or proceeds pursuant to paragraphs (f) and (g). In the case of the Minnesota State Colleges and Universities, the board shall narrow the selection to the two design-builders that score the highest on the evaluation criteria and subcriteria for recommendation to the respective commissioner, and the commissioner shall make the final selection and shall notify the board of the selection.
+(e) The board shall select the design-builder that scores the highest on the evaluation criteria and subcriteria. The commissioner shall make the award to the design-builder who scores the highest score pursuant to the weighted criteria and subcriteria as determined by the board, unless the commissioner rejects all proposals or proceeds pursuant to paragraphs (g) and (h). In the case of the Minnesota State Colleges and Universities, the board shall narrow the selection to the two design-builders that score the highest on the evaluation criteria and subcriteria for recommendation to the respective commissioner, and the commissioner shall make the final selection and shall notify the board of the selection.
 
-(e) The commissioner shall conduct fee and contract negotiations with the selected design-builder and shall enter into the contract consistent with subdivision 6.
+(f) The commissioner shall conduct fee and contract negotiations with the selected design-builder and shall enter into the contract consistent with subdivision 6.
 
-(f) If the selected design-builder declines the appointment or is unable to reach agreement with the commissioner on the terms of the contract, the commissioner may, within 60 days after the first selection, request the board to make another selection.
+(g) If the selected design-builder declines the appointment or is unable to reach agreement with the commissioner on the terms of the contract, the commissioner may, within 60 days after the first selection, request the board to make another selection.
 
-(g) If the board fails to make a selection and forward its recommendation to the commissioner within 60 days of the request for a second selection, the commissioner may appoint a design-builder without the recommendation of the board.
+(h) If the board fails to make a selection and forward its recommendation to the commissioner within 60 days of the request for a second selection, the commissioner may appoint a design-builder without the recommendation of the board.
 
-(h) If a project for which a design-builder has been selected by the board becomes inactive, lapses, or changes as the result of a project phasing, insufficient appropriations, or other reasons, the commissioner may, if the project is reactivated, retain the same design-builder to complete the project.
+(i) If a project for which a design-builder has been selected by the board becomes inactive, lapses, or changes as the result of a project phasing, insufficient appropriations, or other reasons, the commissioner may, if the project is reactivated, retain the same design-builder to complete the project.
 
 ### Subd. 6. Design-build qualifications-based acceptance by commissioner.
 
-The contract between the commissioner and the design-builder selected under subdivision 5 shall require the following:
+(a) The contract between the commissioner and the design-builder selected under subdivision 5 shall require the following:
 
-(a) The design-builder shall develop design documents of the project for review and approval by the commissioner prior to project bidding.
+(b) The design-builder shall develop design documents of the project for review and approval by the commissioner prior to project bidding.
 
-(b) The design-builder shall competitively bid all trade contract work for the project from a list of qualified firms, subject to availability of such qualified firms for the specific work. The list of qualified firms shall be based upon an open, competitive, and objective prequalification process in which the selection criteria includes, in addition to the proposed price, the firm's experience as a constructor or primary designer, including capacity of key personnel, technical competence, capability to perform, the past performance of the firm and its employees, including its safety record and compliance with state and federal law, availability to and familiarity with the project locale, and other considerations as defined by the design-builder and the commissioner. The design-builder and the commissioner shall jointly determine the composition of the list of qualified firms. The criteria shall not impose unnecessary conditions beyond reasonable requirements to ensure maximum participation of qualified contractors.
+(c) The design-builder shall competitively bid all trade contract work for the project from a list of qualified firms, subject to availability of such qualified firms for the specific work. The list of qualified firms shall be based upon an open, competitive, and objective prequalification process in which the selection criteria includes, in addition to the proposed price, the firm's experience as a constructor or primary designer, including capacity of key personnel, technical competence, capability to perform, the past performance of the firm and its employees, including its safety record and compliance with state and federal law, availability to and familiarity with the project locale, and other considerations as defined by the design-builder and the commissioner. The design-builder and the commissioner shall jointly determine the composition of the list of qualified firms. The criteria shall not impose unnecessary conditions beyond reasonable requirements to ensure maximum participation of qualified contractors.
 
-(c) With the approval of the commissioner, the design-builder may name either or both a mechanical and electrical subcontractor or subcontractors as a named member of the design-builder's team, and if either or both a mechanical and electrical subcontractor or subcontractors is so named, the design-builder is not required to competitively bid the mechanical or electrical trade contract work. A named mechanical or electrical subcontractor member of a design-builder's team shall competitively bid all subcontracted portions of the mechanical or electrical subcontractor's work from a list of qualified firms. Such qualified firms shall be determined as described in paragraph (b). The commissioner and the design-builder shall agree to a list of labor, materials, and equipment that shall be competitively bid.
+(d) With the approval of the commissioner, the design-builder may name either or both a mechanical and electrical subcontractor or subcontractors as a named member of the design-builder's team, and if either or both a mechanical and electrical subcontractor or subcontractors is so named, the design-builder is not required to competitively bid the mechanical or electrical trade contract work. A named mechanical or electrical subcontractor member of a design-builder's team shall competitively bid all subcontracted portions of the mechanical or electrical subcontractor's work from a list of qualified firms. Such qualified firms shall be determined as described in paragraph (c). The commissioner and the design-builder shall agree to a list of labor, materials, and equipment that shall be competitively bid.
 
-(d) With the commissioner's approval or request, team members of the design-builder, including the design-builder, may also submit bids for trade contract work.
+(e) With the commissioner's approval or request, team members of the design-builder, including the design-builder, may also submit bids for trade contract work.
 
-(e) Either or both the mechanical or electrical subcontractor or subcontractors who are named subcontractor members of the design-builder's team shall enter into guaranteed maximum price contracts with the design-builder.
+(f) Either or both the mechanical or electrical subcontractor or subcontractors who are named subcontractor members of the design-builder's team shall enter into guaranteed maximum price contracts with the design-builder.
 
-(f) The design-builder and the commissioner shall enter into a guaranteed maximum price contract.
+(g) The design-builder and the commissioner shall enter into a guaranteed maximum price contract.
 
 ### Subd. 7. Design-build design and price-based proposals.
 
@@ -2118,15 +2118,15 @@ The contract between the commissioner and the design-builder selected under subd
 
 ### Subd. 2. Construction manager at risk selection process.
 
-In a construction manager at risk selection process, the following shall apply:
+(a) In a construction manager at risk selection process, the following shall apply:
 
-(a)(1) Upon receipt of a written request from a user agency for a construction manager at risk for its project, the commissioner shall create a selection committee composed of a minimum of three persons, at least one of whom has construction industry expertise; (2) the selection committee shall establish procedures for determining the appropriate content of each request for qualifications, the weighted criteria and subcriteria to be used to score the proposals of the construction managers at risk, and shall establish procedures for evaluating qualifications in an open, competitive, and objective manner; and (3) the commissioner shall issue a request for qualifications that includes the information as described in subdivision 1.
+(b)(1) Upon receipt of a written request from a user agency for a construction manager at risk for its project, the commissioner shall create a selection committee composed of a minimum of three persons, at least one of whom has construction industry expertise; (2) the selection committee shall establish procedures for determining the appropriate content of each request for qualifications, the weighted criteria and subcriteria to be used to score the proposals of the construction managers at risk, and shall establish procedures for evaluating qualifications in an open, competitive, and objective manner; and (3) the commissioner shall issue a request for qualifications that includes the information as described in subdivision 1.
 
-(b) In accordance with the criteria and procedures set forth in the request for qualifications, the selection committee shall evaluate the construction manager at risk's experience as a constructor, including, but not limited to, capacity of key personnel, technical competence, capability to perform, the past performance of the construction manager at risk and its employees, its safety record and compliance with state and federal law, availability to and familiarity with the project locale, and other appropriate facts submitted by the construction manager at risk in response to the request for qualifications. The commissioner must receive at least three proposals from construction managers or the commissioner may either (1) solicit new proposals; (2) request the selection committee to revise the request for qualifications and thereafter solicit new proposals using the revised request for qualifications; (3) select another allowed procurement method; or (4) reject all proposals.
+(c) In accordance with the criteria and procedures set forth in the request for qualifications, the selection committee shall evaluate the construction manager at risk's experience as a constructor, including, but not limited to, capacity of key personnel, technical competence, capability to perform, the past performance of the construction manager at risk and its employees, its safety record and compliance with state and federal law, availability to and familiarity with the project locale, and other appropriate facts submitted by the construction manager at risk in response to the request for qualifications. The commissioner must receive at least three proposals from construction managers or the commissioner may either (1) solicit new proposals; (2) request the selection committee to revise the request for qualifications and thereafter solicit new proposals using the revised request for qualifications; (3) select another allowed procurement method; or (4) reject all proposals.
 
-(c)(1) The selection committee shall review the proposers' qualifications and create a short list of three to five proposals of construction managers at risk; (2) the commissioner shall issue a request for proposal requiring fee and expense proposals and other information as desired from the short-listed construction managers at risk; (3) the selection committee shall conduct formal interviews with the short-listed construction managers at risk but shall not disclose any proprietary or confidential information contained in one proposal to another proposer; and (4) the selection committee shall recommend the construction manager at risk achieving the highest score on the evaluation criteria as described in subdivision 1, paragraph (b).
+(d)(1) The selection committee shall review the proposers' qualifications and create a short list of three to five proposals of construction managers at risk; (2) the commissioner shall issue a request for proposal requiring fee and expense proposals and other information as desired from the short-listed construction managers at risk; (3) the selection committee shall conduct formal interviews with the short-listed construction managers at risk but shall not disclose any proprietary or confidential information contained in one proposal to another proposer; and (4) the selection committee shall recommend the construction manager at risk achieving the highest score on the evaluation criteria as described in subdivision 1, paragraph (b).
 
-(d) The board shall select the primary designer as described in section 16B.33 or in the case of the commissioner, section 16C.08 or 16C.087 .
+(e) The board shall select the primary designer as described in section 16B.33 or in the case of the commissioner, section 16C.08 or 16C.087 .
 
 ### Subd. 3. Construction manager at risk contract.
 
@@ -2156,7 +2156,7 @@ The commissioner may undertake construction utilizing job order contracting for 
 
 (a) The commissioner is authorized to issue a request for qualifications that includes the criteria that will be used for the projects, provided that these criteria do not unduly restrict competition, nor impose conditions beyond reasonable requirements to ensure maximum participation of all qualified contractors, and does not relate to the collective bargaining status of the contractor.
 
-(b) The request for qualifications must be publicized in a manner designated by the commissioner that ensures open and unrestricted access for any potential responder. To the extent practical, this must include posting on a state Web site. To the extent practical, the commissioner must give notice to representatives of targeted group businesses designated under section 16C.16 .
+(b) The request for qualifications must be publicized in a manner designated by the commissioner that ensures open and unrestricted access for any potential responder. To the extent practical, this must include posting on a state website. To the extent practical, the commissioner must give notice to representatives of targeted group businesses designated under section 16C.16 .
 
 ### Subd. 3. Qualified contractors.
 
