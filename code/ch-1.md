@@ -122,7 +122,7 @@ Section | Headnote
 
 ## 1.01 EXTENT.
 
-The sovereignty and jurisdiction of this state extend to all places within its boundaries as defined in the Constitution and, concurrently, to the waters forming a common boundary between this and adjoining states, subject only to rights of jurisdiction acquired by the United States over places in it.
+The sovereignty and jurisdiction of this state extend to all places within its boundaries as defined in the constitution and, concurrently, to the waters forming a common boundary between this and adjoining states, subject only to rights of jurisdiction acquired by the United States over places in it.
 
 ### History:
 
@@ -152,7 +152,7 @@ Except as otherwise expressly provided, the jurisdiction of the United States ov
 
 ### Subd. 2. Land Exchange Commission may concur.
 
-In any case not otherwise provided for, the consent of the state to the acquisition by the United States of any land or right or interest in land in this state, desired for any authorized national purpose, with concurrent jurisdiction as defined in subdivision 1, may be given by concurrence of a majority of the members of the Land Exchange Commission created by the Constitution of Minnesota, Article XI, Section 10, upon finding that the acquisition and the methods of the acquisition and the exercise of the jurisdiction are consistent with the best interests of the state, if application for the state's consent is made by an authorized officer of the United States, setting forth a description of the property, with a map when necessary for its proper identification, and the authority for, purpose of, and method used or to be used in acquiring it. The commission may specify the method of acquisition as a condition of its consent.
+In any case not otherwise provided for, the consent of the state to the acquisition by the United States of any land or right or interest in land in this state, desired for any authorized national purpose, with concurrent jurisdiction as defined in subdivision 1, may be given by concurrence of a majority of the members of the Land Exchange Commission created by the Constitution of Minnesota, article XI, section 10, upon finding that the acquisition and the methods of the acquisition and the exercise of the jurisdiction are consistent with the best interests of the state, if application for the state's consent is made by an authorized officer of the United States, setting forth a description of the property, with a map when necessary for its proper identification, and the authority for, purpose of, and method used or to be used in acquiring it. The commission may specify the method of acquisition as a condition of its consent.
 
 In case of acquisition by purchase or gift, the state's consent shall be obtained before the execution of any instrument conveying the lands involved or any interest in them to the United States. In case of condemnation, consent shall be obtained before the commencement of a condemnation proceeding.
 
@@ -220,7 +220,7 @@ The jurisdiction ceded to the state under subdivision 1 shall be exercised by th
 
 ## 1.044 UPPER MISSISSIPPI RIVER WILD LIFE AND FISH REFUGE.
 
-Consent of the State of Minnesota is given to the acquisition by the United States by purchase, gift, or lease of the areas of land or water, or both, in this state as the United States deems necessary for the establishment of the Upper Mississippi River Wild Life and Fish Refuge in accordance with and for the purposes of the Act of Congress approved June 7, 1924, entitled "An act to establish the Upper Mississippi River Wild Life and Fish Refuge," reserving to the state full and complete jurisdiction and authority over the areas compatible with their maintenance and control by the United States for the purposes and under the terms of that Act of Congress.
+Consent of the state of Minnesota is given to the acquisition by the United States by purchase, gift, or lease of the areas of land or water, or both, in this state as the United States deems necessary for the establishment of the Upper Mississippi River Wild Life and Fish Refuge in accordance with and for the purposes of the Act of Congress approved June 7, 1924, entitled "An act to establish the Upper Mississippi River Wild Life and Fish Refuge," reserving to the state full and complete jurisdiction and authority over the areas compatible with their maintenance and control by the United States for the purposes and under the terms of that Act of Congress.
 
 ### History:
 
@@ -228,7 +228,7 @@ Consent of the State of Minnesota is given to the acquisition by the United Stat
 
 ## 1.045 STATE, CONSENT TO ACQUISITION OF LANDS.
 
-Consent of the State of Minnesota is given to the acquisition by the United States in any manner authorized by act of Congress of lands lying within the original boundaries of the Chippewa National Forest and the Superior National Forest for any purpose incident to the development or maintenance of those forests, subject to concurrent jurisdiction of the state and the United States as defined in section 1.041 .
+Consent of the state of Minnesota is given to the acquisition by the United States in any manner authorized by act of Congress of lands lying within the original boundaries of the Chippewa National Forest and the Superior National Forest for any purpose incident to the development or maintenance of those forests, subject to concurrent jurisdiction of the state and the United States as defined in section 1.041 .
 
 ### History:
 
@@ -242,7 +242,7 @@ Pursuant to applicable federal and state law under which Minnesota was admitted 
 
 ### Subd. 2. State ownership of and jurisdiction over certain lands.
 
-Pursuant to the Organic Act that created the territory of Minnesota (Act of Congress, March 3, 1849, 9 Stat. ch. 121, section 18), and the Enabling Act that authorized the people of the territory of Minnesota to establish the state of Minnesota (Act of Congress, February 26, 1857, 11 Stat. ch. 60, section 5, first paragraph), federal public domain lands located in sections 16 and 36 in every township at the time of statehood were granted to the state for the use of schools, together with equivalent land located in other sections if section 16 or 36 had been disposed of before statehood. In conformity with the terms of the federal grant, the citizens of Minnesota, by Constitution, article XI, section 8, have dedicated the proceeds from the sale or other disposition of these school grant lands, and the proceeds from the sale or other disposition of lands subsequently received from the United States under swampland grants, to public school purposes. By Constitution, article XI, sections 8 and 10, the disposition of school and swampland grant lands, frequently referred to as trust fund lands, is limited to sale at public auction or exchange. Roughly 100,000 acres of state-owned, mostly trust fund land, is located within that portion of the Superior National Forest that is described as the Boundary Waters Canoe Area Wilderness. Much of this state-owned trust fund land, as well as other state-owned land that is tax-forfeited and is held in trust for local taxing districts, is high-value lakeshore land. The state has not disposed of these lands to the United States and has not ceded jurisdiction over these lands, either expressly or implicitly, to the United States.
+Pursuant to the Organic Act that created the territory of Minnesota (Act of Congress, March 3, 1849, 9 Stat. ch. 121, section 18), and the Enabling Act that authorized the people of the territory of Minnesota to establish the state of Minnesota (Act of Congress, February 26, 1857, 11 Stat. ch. 60, section 5, first paragraph), federal public domain lands located in sections 16 and 36 in every township at the time of statehood were granted to the state for the use of schools, together with equivalent land located in other sections if section 16 or 36 had been disposed of before statehood. In conformity with the terms of the federal grant, the citizens of Minnesota, by constitution, article XI, section 8, have dedicated the proceeds from the sale or other disposition of these school grant lands, and the proceeds from the sale or other disposition of lands subsequently received from the United States under swampland grants, to public school purposes. By constitution, article XI, sections 8 and 10, the disposition of school and swampland grant lands, frequently referred to as trust fund lands, is limited to sale at public auction or exchange. Roughly 100,000 acres of state-owned, mostly trust fund land, is located within that portion of the Superior National Forest that is described as the Boundary Waters Canoe Area Wilderness. Much of this state-owned trust fund land, as well as other state-owned land that is tax-forfeited and is held in trust for local taxing districts, is high-value lakeshore land. The state has not disposed of these lands to the United States and has not ceded jurisdiction over these lands, either expressly or implicitly, to the United States.
 
 ### Subd. 3. Duties of constitutional officers and other state officials.
 
@@ -320,7 +320,7 @@ An employee, former employee, or prospective employee of the state who is aggrie
 
 ## 1.12 FEDERAL FLOWAGE EASEMENTS OVER HIGHWAYS.
 
-When requested by the commissioner of transportation the governor, in behalf of the state, may grant, bargain, sell, and convey to the United States of America any easement for flowage in and upon any easement or fee owned by the State of Minnesota for trunk highway right-of-way purposes when it is required by the United States to aid a public improvement.
+When requested by the commissioner of transportation the governor, in behalf of the state, may grant, bargain, sell, and convey to the United States of America any easement for flowage in and upon any easement or fee owned by the state of Minnesota for trunk highway right-of-way purposes when it is required by the United States to aid a public improvement.
 
 ### History:
 
@@ -402,7 +402,7 @@ The secretary of state shall file a photograph of the state flag. The secretary 
 
 ### Subd. 3. Description.
 
-The design of the flag shall conform substantially to the following description: The staff is surmounted by a bronze eagle with outspread wings; the flag is rectangular in shape and is on a medium blue background with a narrow gold border and a golden fringe. A circular emblem is contained in the center of the blue field. The circular emblem is on a general white background with a yellow border. The word MINNESOTA is inscribed in red lettering on the lower part of the white field. The white emblem background surrounding a center design contains 19 five pointed stars arranged symmetrically in four groups of four stars each and one group of three stars. The latter group is in the upper part of the center circular white emblem. The group of stars at the top in the white emblem consists of three stars of which the uppermost star is the largest and represents the North Star. A center design is contained on the white emblem and is made up of the scenes from the great seal of the state of Minnesota, surrounded by a border of intertwining Cypripedium reginae, the state flower, on a blue field of the same color as the general flag background. The flower border design contains the figures 1819, 1858, 1893.
+The design of the flag shall conform substantially to the following description: The staff is surmounted by a bronze eagle with outspread wings; the flag is rectangular in shape and is on a medium blue background with a narrow gold border and a golden fringe. A circular emblem is contained in the center of the blue field. The circular emblem is on a general white background with a yellow border. The word MINNESOTA is inscribed in red lettering on the lower part of the white field. The white emblem background surrounding a center design contains 19 five pointed stars arranged symmetrically in four groups of four stars each and one group of three stars. The latter group is in the upper part of the center circular white emblem. The group of stars at the top in the white emblem consists of three stars of which the uppermost star is the largest and represents the North Star. A center design is contained on the white emblem and is made up of the scenes from the Great Seal of the State of Minnesota, surrounded by a border of intertwining Cypripedium reginae, the state flower, on a blue field of the same color as the general flag background. The flower border design contains the figures 1819, 1858, 1893.
 
 The coloring is the same on both sides of the flag, but the lettering and the figures appear reversed on one side.
 
@@ -414,11 +414,11 @@ The flag described above is the official flag of the state of Minnesota.
 
 The official state flag shall be flown on the State Capitol grounds at all times between sunrise and sunset.
 
-### Subd. 6. Folding of the state flag for presentation or display.
+### Subd. 6. Folding of state flag for presentation or display.
 
 The following procedures constitute the proper way to fold the Minnesota State Flag for presentation or display. Fold the flag four times lengthwise so that one section displays the three stars of the state crest and the text "L'Etoile du Nord." Fold each side behind the displayed section at a 90-degree angle so that the display section forms a triangle. Take the section ending with the hoist and fold it at a 90-degree angle across the bottom of the display section and then fold the hoist back over so it is aligned with the middle of the display section. Fold the other protruding section directly upwards so that its edge is flush with the display section and then fold it upwards along a 45-degree angle so that a mirror of the display section triangle is formed. Fold the mirror section in half from the point upwards, then fold the remaining portion upwards, tucking it between the display section and the remainder of the flag.
 
-### Subd. 7. Folding of the state flag for storage.
+### Subd. 7. Folding of state flag for storage.
 
 When folding the Minnesota State Flag for storage, the proper procedure is to fold and store the flag in the same manner as the national colors.
 
@@ -848,7 +848,7 @@ This compact shall continue in force and remain binding upon each party state un
 
 ARTICLE IX
 
-It is intended that the provisions of this compact shall be reasonably and liberally construed to effectuate the purposes thereof. The provisions of this compact shall be severable and if any phrase, clause, sentence or provision of this compact is declared to be contrary to the constitution of any party state or of the United States, or in the case of a province, to the British North America Act of 1867 as amended, or the applicability thereof to any state, agency, person or circumstance is held invalid, the constitutionality of the remainder of this compact and the applicability thereof to any state, agency, person or circumstance shall not be affected thereby, provided further that if this compact shall be held contrary to the constitution of the United States, or in the case of a province, to the British North America Act of 1867 as amended, or of any party state, the compact shall remain in full force and effect as to the remaining states and in full force and effect as to the state affected as to all severable matters.
+It is intended that the provisions of this compact shall be reasonably and liberally construed to effectuate the purposes thereof. The provisions of this compact shall be severable and if any phrase, clause, sentence or provision of this compact is declared to be contrary to the constitution of any party state or of the United States, or in the case of a province, to the British North America Act of 1867 as amended, or the applicability thereof to any state, agency, person or circumstance is held invalid, the constitutionality of the remainder of this compact and the applicability thereof to any state, agency, person or circumstance shall not be affected thereby, provided further that if this compact shall be held contrary to the Constitution of the United States, or in the case of a province, to the British North America Act of 1867 as amended, or of any party state, the compact shall remain in full force and effect as to the remaining states and in full force and effect as to the state affected as to all severable matters.
 
 ### History:
 
@@ -894,7 +894,7 @@ When, due to an emergency resulting from the effects of enemy attack, or the ant
 
 ### Subd. 5. Validity of acts of local governments.
 
-While the public business is being conducted at the emergency temporary location, or locations, the governing body and other officers of a political subdivision shall exercise, at the location, or locations, all of the executive, legislative, and judicial powers and functions conferred upon it and its officers by its charter and the laws and Constitution of this state. Acts of the governing body and officers shall be as valid and binding as if performed within the territorial limits of their political subdivision.
+While the public business is being conducted at the emergency temporary location, or locations, the governing body and other officers of a political subdivision shall exercise, at the location, or locations, all of the executive, legislative, and judicial powers and functions conferred upon it and its officers by its charter and the laws and constitution of this state. Acts of the governing body and officers shall be as valid and binding as if performed within the territorial limits of their political subdivision.
 
 ### Subd. 6. Conflicting laws.
 
