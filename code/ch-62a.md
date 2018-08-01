@@ -1086,7 +1086,7 @@ Nothing in sections 62A.01 , 62A.02 , 62A.03 , 62A.04 , 62A.05 , 62A.06 , 62A.07
 
 (a) A health plan may not be offered, sold, or issued to a resident of this state, or to cover a resident of this state, unless the health plan complies with subdivision 2.
 
-(b) Health plans providing benefits under health care programs administered by the commissioner of human services are not subject to the limits described in subdivision 2 but are subject to the right of subrogation provisions under section 256B.37 and the lien provisions under section 256.015 ; 256B.042 ; Minnesota Statutes 2010, 256D.03, subdivision 8 ; or 256L.03, subdivision 6 .
+(b) Health plans providing benefits under health care programs administered by the commissioner of human services are not subject to the limits described in subdivision 2 but are subject to the right of subrogation provisions under section 256B.37 and the lien provisions under section 256.015 ; 256B.042 ; Minnesota Statutes 2010, section 256D.03, subdivision 8 ; or 256L.03, subdivision 6 .
 
 For purposes of this section, "health plan" includes coverage that is excluded under section 62A.011 , subdivision 3, clauses (4), (6), (7), (8), (9), and (10).
 
@@ -4184,10 +4184,6 @@ In cases where the subscriber or insured is liable for costs beyond applicable c
 
 62A.615 [Repealed, 2013 c 84 art 1 s 94 ]
 
-NOTE: This section was also amended by Laws 2013, chapter 84, article 1, section 25, effective May 25, 2013, to read as follows:
-
-No insurer may cancel or rescind a health insurance policy for a preexisting condition of which the application or other information provided by the insured reasonably gave the insurer notice. No insurer may restrict coverage for a preexisting condition of which the application or other information provided by the insured reasonably gave the insurer notice unless the coverage is restricted at the time the policy is issued and the restriction is disclosed in writing to the insured at the time the policy is issued. In addition, no health plan may restrict coverage for a preexisting condition for an individual who is under 19 years of age. This section does not apply to individual health plans that are grandfathered plans."
-
 ## NURSING HOME COVERAGE FOR TERMINALLY ILL
 
 ## 62A.616 COVERAGE FOR NURSING HOME CARE FOR TERMINALLY ILL AND OTHER SERVICES.
@@ -4346,7 +4342,7 @@ No individual health plan may be offered, sold, issued, or renewed to a Minnesot
 
 (2) a listing of and descriptive information, including benefits and premiums, about all individual health plans actively marketed by the health carrier and the availability of the individual health plans for which the individual is qualified.
 
-(b) Paragraph (a), clause (2), may be satisfied by referring individuals to the Health and Human Services Web portal, as defined under the Affordable Care Act.
+(b) Paragraph (a), clause (2), may be satisfied by referring individuals to the Health and Human Services web portal, as defined under the Affordable Care Act.
 
 ### Subd. 3b. Single risk pool.
 
@@ -4367,8 +4363,6 @@ A health carrier shall consider all enrollees in all health plans, other than sh
 ### Subd. 6.
 
 [Repealed, 2013 c 84 art 1 s 94 ]
-
-[See Note.]
 
 ### Subd. 7. Short-term coverage.
 
@@ -4398,15 +4392,7 @@ Notwithstanding the provisions of subdivisions 1 to 7, a health carrier may elec
 
 ### History:
 
-1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20 ; 2013 c 84 art 1 s 26 -31; 2013 c 108 art 1 s 67; 2013 c 144 s 21
-
-NOTE: Subdivision 6 was also amended by Laws 2013, chapter 84, article 1, section 30, to read as follows:
-
-### "Subd. 6. Guaranteed issue required.
-
-(a) Nothing in this section requires a health carrier to initially issue a health plan to a Minnesota resident who is age 19 or older on the date the health plan becomes effective if the effective date is prior to January 1, 2014, except as otherwise expressly provided in subdivision 4 or 5.
-
-(b) Guaranteed issue is required for all health plans, except grandfathered plans, beginning January 1, 2014."
+1992 c 549 art 3 s 12 ; 1993 c 247 art 3 s 6 ; 1993 c 345 art 8 s 4 ; 1994 c 506 s 1 ; 1994 c 625 art 10 s 8 -12; 1995 c 234 art 7 s 4 ,5; 1998 c 407 art 8 s 1 ; 1998 c 408 s 25 ; 1999 c 177 s 41 ; 2001 c 215 s 17 ; 2002 c 330 s 12 ; 1Sp2003 c 14 art 7 s 7 ; 2004 c 268 s 1 ,9; 2006 c 255 s 16 ; 2009 c 159 s 1 ; 2010 c 384 s 20 ; 2013 c 84 art 1 s 26 -31; 2013 c 108 art 1 s 67; 2013 c 144 s 21 ; 2018 c 182 art 1 s 109
 
 62A.651 [Repealed, 2000 c 483 s 55 ]
 
