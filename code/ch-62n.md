@@ -448,7 +448,7 @@ Upon an order of rehabilitation or liquidation, a guaranteeing organization shal
 
 ### Subd. 4. Exceptions to requirements.
 
-When a guaranteeing organization is a governmental entity, subdivision 3 is not applicable. The commissioner may consider factors which provide evidence that the governmental entity is a financially reliable guaranteeing organization. Similarly, when a guaranteeing organization is a Minnesota-licensed health maintenance organization, health service plan corporation, or insurer, subdivision 3, paragraphs (1) and (2), are not applicable.
+When a guaranteeing organization is a governmental entity, subdivision 3 is not applicable. The commissioner may consider factors which provide evidence that the governmental entity is a financially reliable guaranteeing organization. Similarly, when a guaranteeing organization is a Minnesota-licensed health maintenance organization, health service plan corporation, or insurer, subdivision 3, paragraph (a), clauses (1) and (2), are not applicable.
 
 ### Subd. 5. Amounts needed to meet net worth requirements.
 
@@ -556,8 +556,8 @@ To the extent feasible and appropriate, community networks that also operate und
 
 ## 62N.40 CHEMICAL DEPENDENCY SERVICES.
 
-Each community integrated service network regulated under this chapter must ensure that chemically dependent individuals have access to cost-effective treatment options that address the specific needs of individuals. These include, but are not limited to, the need for: treatment that takes into account severity of illness and comorbidities; provision of a continuum of care, including treatment and rehabilitation programs licensed under Minnesota Rules, parts 9530.6405 to 9530.6505 ; the safety of the individual's domestic and community environment; gender appropriate and culturally appropriate programs; and access to appropriate social services.
+Each community integrated service network regulated under this chapter must ensure that chemically dependent individuals have access to cost-effective treatment options that address the specific needs of individuals. These include, but are not limited to, the need for: treatment that takes into account severity of illness and comorbidities; provision of a continuum of care, including treatment and rehabilitation programs licensed under chapter 245G ; the safety of the individual's domestic and community environment; gender appropriate and culturally appropriate programs; and access to appropriate social services.
 
 ### History:
 
-1995 c 234 art 1 s 28 ; 1997 c 225 art 2 s 36 ; 2016 c 158 art 1 s 20
+1995 c 234 art 1 s 28 ; 1997 c 225 art 2 s 36 ; 2016 c 158 art 1 s 20 ; 2018 c 182 art 2 s 1
