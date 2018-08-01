@@ -860,7 +860,7 @@ A person establishing an employee benefit plan under the exemption in this claus
 
 (c) "MNvest offering" means an offer, or an offer and sale, of securities by a MNvest issuer that: (1) is conducted exclusively through a MNvest portal, and (2) satisfies the requirements of this section and other requirements the administrator imposes by rule.
 
-(d) "MNvest portal" means an Internet Web site that is operated by a portal operator for the offer or sale of MNvest offerings under this section or registered securities under section 80A.50 , paragraph (b), or 80A.52 , and satisfies the requirements of subdivision 6.
+(d) "MNvest portal" means an Internet website that is operated by a portal operator for the offer or sale of MNvest offerings under this section or registered securities under section 80A.50 , paragraph (b), or 80A.52 , and satisfies the requirements of subdivision 6.
 
 (e) "Portal operator" means an entity, including an issuer, that:
 
@@ -962,7 +962,7 @@ For purposes of clarity, this section does not permit a MNvest issuer to conduct
 
 (F) the MNvest issuer's logo; and
 
-(G) a link to the MNvest issuer's Web site and the MNvest portal in which the MNvest offering is being made; and
+(G) a link to the MNvest issuer's website and the MNvest portal in which the MNvest offering is being made; and
 
 (iii) the advertisement complies with all applicable state and federal laws.
 
@@ -1020,9 +1020,9 @@ By entering into this transaction with the company, I am affirmatively represent
 
 A MNvest portal must satisfy the requirements of clauses (1) through (4):
 
-(1) the Web site does not contain the word "MNvest" in its URL address;
+(1) the website does not contain the word "MNvest" in its URL address;
 
-(2) the Web site implements steps to limit Web site access to sale of securities to only Minnesota residents when conducting MNvest offerings; and
+(2) the website implements steps to limit website access to sale of securities to only Minnesota residents when conducting MNvest offerings; and
 
 (3) MNvest offerings may not be viewed on the MNvest portal by a prospective purchaser until:
 
@@ -1032,13 +1032,13 @@ A MNvest portal must satisfy the requirements of clauses (1) through (4):
 
 (A) I am a Minnesota resident;
 
-(B) the securities and investment opportunities listed on this Web site involve high-risk, speculative business ventures. If I choose to invest in any securities or investment opportunity listed on this Web site, I may lose all of my investment, and I can afford such a loss;
+(B) the securities and investment opportunities listed on this website involve high-risk, speculative business ventures. If I choose to invest in any securities or investment opportunity listed on this website, I may lose all of my investment, and I can afford such a loss;
 
-(C) the securities and investment opportunities listed on this Web site have not been reviewed or approved by any state or federal securities commission or division or other regulatory authority, and no such person or authority, including this Web site, has confirmed the accuracy or determined the adequacy of any disclosure made to prospective investors relating to any offering; and
+(C) the securities and investment opportunities listed on this website have not been reviewed or approved by any state or federal securities commission or division or other regulatory authority, and no such person or authority, including this website, has confirmed the accuracy or determined the adequacy of any disclosure made to prospective investors relating to any offering; and
 
-(D) if I choose to invest in any securities or investment opportunity listed on this Web site, I understand that the securities I will acquire may be difficult to transfer or sell, that there is no ready market for the sale of such securities, that it may be difficult or impossible for me to sell or otherwise dispose of this investment at any price, and that, accordingly, I may be required to hold this investment indefinitely; and
+(D) if I choose to invest in any securities or investment opportunity listed on this website, I understand that the securities I will acquire may be difficult to transfer or sell, that there is no ready market for the sale of such securities, that it may be difficult or impossible for me to sell or otherwise dispose of this investment at any price, and that, accordingly, I may be required to hold this investment indefinitely; and
 
-(4) the Web site complies with all other rules adopted by the administrator.
+(4) the website complies with all other rules adopted by the administrator.
 
 ### Subd. 7. Portal operator.
 
