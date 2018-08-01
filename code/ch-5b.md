@@ -40,13 +40,13 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 (a) For purposes of this chapter and unless the context clearly requires otherwise, the definitions in this section have the meanings given them.
 
-(b) "Address" means a residential street address, school address, or work address of an individual, as specified on the individual's application to be a program participant under this chapter.
+(b) "Address" means an individual's work address, school address, or residential street address, as specified on the individual's application to be a program participant under this chapter.
 
 (c) "Applicant" means an adult, a parent or guardian acting on behalf of an eligible minor, or a guardian acting on behalf of an incapacitated person, as defined in section 524.5-102.
 
 (d) "Domestic violence" means an act as defined in section 518B.01, subdivision 2, paragraph (a), and includes a threat of such acts committed against an individual in a domestic situation, regardless of whether these acts or threats have been reported to law enforcement officers.
 
-(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (i) that the eligible person is a victim of domestic violence, sexual assault, or stalking, or (ii) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made. An individual must reside in Minnesota in order to be an eligible person. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
+(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (1) that the eligible person is a victim of domestic violence, sexual assault, or stalking, or (2) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made. An individual must reside in Minnesota in order to be an eligible person. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
 
 (f) "Mail" means first class letters and flats delivered via the United States Postal Service, including priority, express, and certified mail, and excluding packages, parcels, periodicals, and catalogues, unless they are clearly identifiable as pharmaceuticals or clearly indicate that they are sent by a state or county government agency.
 
@@ -56,7 +56,7 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 ### History:
 
-2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1 ; 2013 c 76 s 1
+2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1 ; 2013 c 76 s 1 ; 2018 c 109 s 1 ; 2018 c 213 s 8
 
 ## 5B.03 ADDRESS CONFIDENTIALITY PROGRAM.
 
@@ -64,7 +64,7 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 The secretary of state shall certify an eligible person as a program participant when the secretary receives an application that must contain:
 
-(1) the full legal name of the eligible person;
+(1) the full legal name and date of birth of the eligible person;
 
 (2) a statement by the applicant that the applicant has good reason to believe (i) that the eligible person listed on the application is a victim of domestic violence, sexual assault, or stalking, or (ii) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made, and (iii) that the eligible person is not applying for certification as a program participant in order to avoid prosecution for a crime;
 
@@ -78,7 +78,7 @@ The secretary of state shall certify an eligible person as a program participant
 
 (7) a statement whether the eligible person would like information on becoming an ongoing absentee ballot recipient pursuant to section 5B.06;
 
-(8) a statement from the eligible person that gives the secretary of state consent to confirm the eligible person's participation in Safe at Home to a third party who provides the program participant's first and last name and Safe at Home lot number listed on the program participant's card;
+(8) a statement from the eligible person that gives the secretary of state consent to confirm the eligible person's participation in Safe at Home to a third party who provides the program participant's first and last name and date of birth or Safe at Home lot number listed on the program participant's card;
 
 (9) the signature of the applicant, an indicator of the applicant's authority to act on behalf of the eligible person, if appropriate, the name and signature of any individual or representative of any person who assisted in the preparation of the application, and the date on which the application was signed; and
 
@@ -90,15 +90,17 @@ Applications must be filed with the secretary of state and are subject to the pr
 
 ### Subd. 3. Certification.
 
-Upon filing a completed application, the secretary of state shall certify the eligible person as a program participant. Program participants shall be certified for four years following the date of filing unless the certification is canceled, withdrawn or invalidated before that date. The secretary of state shall by rule establish a renewal procedure.
+(a) Upon filing a completed application, the secretary of state shall certify the eligible person as a program participant. Program participants shall be certified for four years following the date of filing unless the certification is canceled, withdrawn or invalidated before that date. The secretary of state shall by rule establish a renewal procedure.
+
+(b) Certification under this subdivision is for the purpose of participation in the confidentiality program established under this chapter only. Certification must not be used as evidence or be considered for any purpose in any civil, criminal, or administrative proceeding related to the behavior or actions giving rise to the application under subdivision 1.
 
 ### Subd. 4. Changes in information.
 
-Program participants or applicants must inform the secretary of state of any changes in the information submitted on the application.
+Program participants or applicants must inform the secretary of state of a change of legal name, address, or telephone number.
 
 ### Subd. 5. Designated address.
 
-The secretary of state must designate a mailing address to which all mail for program participants is to be sent.
+The secretary of state must designate a mailing address to which all mail for program participants is to be sent. Each program participant may have only one designated address.
 
 ### Subd. 6. Attaining age of majority.
 
@@ -106,7 +108,7 @@ An individual who became a program participant as a minor assumes responsibility
 
 ### History:
 
-2006 c 242 s 3 ; 2008 c 227 s 2 ; 2013 c 76 s 2
+2006 c 242 s 3 ; 2008 c 227 s 2 ; 2013 c 76 s 2 ; 2018 c 109 s 2 ; 2018 c 213 s 8
 
 ## 5B.04 CERTIFICATION CANCELLATION.
 
@@ -126,17 +128,17 @@ An individual who became a program participant as a minor assumes responsibility
 
 ## 5B.05 USE OF DESIGNATED ADDRESS.
 
-(a) When a program participant presents the address designated by the secretary of state to any person, that address must be accepted as the address of the program participant. The person may not require the program participant to submit any address that could be used to physically locate the participant either as a substitute or in addition to the designated address, or as a condition of receiving a service or benefit, unless the service or benefit would be impossible to provide without knowledge of the program participant's physical location.
+(a) When a program participant presents the address designated by the secretary of state to any person, that address must be accepted as the address of the program participant. The person may not require the program participant to submit any address that could be used to physically locate the participant either as a substitute or in addition to the designated address, or as a condition of receiving a service or benefit, unless the service or benefit would be impossible to provide without knowledge of the program participant's physical location. Notwithstanding a person's or entity's knowledge of a program participant's physical location, the person or entity must use the program participant's designated address for all mail correspondence with the program participant.
 
 (b) A program participant may use the address designated by the secretary of state as the program participant's work address.
 
 (c) The Office of the Secretary of State shall forward all mail sent to the designated address to the proper program participants.
 
-(d) If a program participant has notified a person in writing, on a form prescribed by the program, that the individual is a program participant and of the requirements of this section, the person must not knowingly disclose the program participant's name, home address, work address, or school address, unless the person to whom the address is disclosed also lives, works, or goes to school at the address disclosed, or the participant has provided written consent to disclosure of the participant's name, home address, work address, or school address for the purpose for which the disclosure will be made. This paragraph does not apply to records of the judicial branch governed by rules adopted by the Supreme Court or government entities governed by section 13.045 .
+(d) If a program participant has notified a person in writing, on a form prescribed by the program, that the individual is a program participant and of the requirements of this section, the person must not knowingly disclose the program participant's name, home address, work address, or school address, unless the person to whom the address is disclosed also lives, works, or goes to school at the address disclosed, or the participant has provided written consent to disclosure of the participant's name, home address, work address, or school address for the purpose for which the disclosure will be made. This paragraph applies to the actions and reports of guardians ad litem, except that guardians ad litem may disclose the program participant's name. This paragraph does not apply to records of the judicial branch governed by rules adopted by the supreme court or government entities governed by section 13.045 .
 
 ### History:
 
-2006 c 242 s 5 ; 2013 c 76 s 4 ; 2014 c 173 s 1
+2006 c 242 s 5 ; 2013 c 76 s 4 ; 2014 c 173 s 1 ; 2018 c 109 s 3 ; 2018 c 213 s 8
 
 ## 5B.06 VOTING BY PROGRAM PARTICIPANT; ABSENTEE BALLOT.
 
@@ -150,7 +152,7 @@ A program participant who is otherwise eligible to vote may register with the se
 
 ### Subdivision 1. Classification of data.
 
-(a) Data collected, created, or maintained by the secretary of state related to applicants, eligible persons, and program participants are private data on individuals as defined by section 13.02, subdivision 12. A consent for release of the address from an applicant, eligible person, or program participant is not effective.
+(a) Except for a program participant's name and designated address, all data collected, created, or maintained by the secretary of state related to applicants, eligible persons, and program participants are private data on individuals as defined by section 13.02, subdivision 12. A consent for release of the address from an applicant, eligible person, or program participant is not effective.
 
 (b) A program participant's name and address maintained by a local government entity in connection with an active investigation or inspection of an alleged health code, building code, fire code, or city ordinance violation allegedly committed by the program participant are private data on individuals as defined in section 13.02 .
 
@@ -162,7 +164,7 @@ A program participant who is otherwise eligible to vote may register with the se
 
 ### History:
 
-2006 c 242 s 7 ; 2008 c 227 s 3 ; 2009 c 105 s 2 ; 2013 c 76 s 5
+2006 c 242 s 7 ; 2008 c 227 s 3 ; 2009 c 105 s 2 ; 2013 c 76 s 5 ; 2018 c 109 s 4 ; 2018 c 213 s 8
 
 ## 5B.08 ADOPTION OF RULES.
 
