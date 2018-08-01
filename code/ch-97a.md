@@ -18,7 +18,7 @@ GENERAL PROVISIONS
 
 97A.031 | WANTON WASTE.
 
-97A.035 | REMOVAL OF SIGNS PROHIBITED.
+97A.035 | REMOVING SIGNS PROHIBITED.
 
 97A.037 | HUNTER, TRAPPER, AND ANGLER HARASSMENT PROHIBITED.
 
@@ -26,27 +26,27 @@ GENERAL PROVISIONS
 
 97A.043 | FISH CONSUMPTION ADVISORIES.
 
-97A.045 | COMMISSIONER, GENERAL POWERS AND DUTIES.
+97A.045 | COMMISSIONER; GENERAL POWERS AND DUTIES.
 
-97A.0451 | AUTHORITY FOR USE OF EMERGENCY RULES PROCEDURE; EXPIRATION OF AUTHORITY.
+97A.0451 | AUTHORITY FOR USING EMERGENCY RULES PROCEDURE; EXPIRATION OF AUTHORITY.
 
 97A.0452 | NOTICE OF PROPOSED ADOPTION OF EMERGENCY RULE.
 
 97A.0453 | NOTICE TO COMMITTEES FOR FEES FIXED BY RULE.
 
-97A.0454 | MODIFICATIONS OF PROPOSED EMERGENCY RULE.
+97A.0454 | MODIFYING PROPOSED EMERGENCY RULE.
 
-97A.0455 | SUBMISSION OF PROPOSED EMERGENCY RULE TO ATTORNEY GENERAL.
+97A.0455 | SUBMITTING PROPOSED EMERGENCY RULE TO ATTORNEY GENERAL.
 
 97A.0456 | EFFECTIVE DATE OF EMERGENCY RULE.
 
-97A.0457 | PUBLICATION OF APPROVAL.
+97A.0457 | PUBLISHING APPROVAL.
 
 97A.0458 | EFFECTIVE PERIOD OF EMERGENCY RULE.
 
-97A.0459 | APPROVAL OF FORM OF EMERGENCY RULE.
+97A.0459 | APPROVING FORM OF EMERGENCY RULE.
 
-97A.051 | PUBLICATION OF RULES AND LAWS.
+97A.051 | PUBLISHING RULES AND LAWS.
 
 97A.052 | PEACE OFFICER TRAINING ACCOUNT.
 
@@ -86,7 +86,7 @@ GENERAL PROVISIONS
 
 97A.111 | [Repealed, 1997 c 226 s 51 ]
 
-97A.115 | ESTABLISHMENT OF SHOOTING PRESERVES.
+97A.115 | SHOOTING PRESERVES.
 
 97A.121 | HUNTING IN PRIVATE SHOOTING PRESERVES.
 
@@ -124,7 +124,7 @@ ENFORCEMENT
 
 97A.201 | ENFORCEMENT.
 
-97A.205 | ENFORCEMENT OFFICER POWERS.
+97A.205 | ENFORCEMENT OFFICER; POWERS.
 
 97A.211 | ARREST PROCEDURES.
 
@@ -144,7 +144,7 @@ ENFORCEMENT
 
 97A.245 | REWARDS.
 
-97A.251 | OBSTRUCTION OF OFFICERS.
+97A.251 | OBSTRUCTING OFFICERS.
 
 97A.255 | PROSECUTIONS.
 
@@ -152,7 +152,7 @@ PENALTIES
 
 97A.301 | GENERAL PENALTY PROVISIONS.
 
-97A.305 | IMPERSONATION OF AN ENFORCEMENT OFFICER.
+97A.305 | IMPERSONATING ENFORCEMENT OFFICER.
 
 97A.311 | LICENSES.
 
@@ -200,9 +200,9 @@ LICENSES AND PERMITS
 
 97A.435 | TURKEY LICENSES; APPLICATION AND ELIGIBILITY.
 
-97A.438 | RELEASE OF WILD TURKEYS; PERMIT REQUIRED.
+97A.438 | RELEASING WILD TURKEYS; PERMIT REQUIRED.
 
-97A.441 | LICENSES TO BE ISSUED WITHOUT FEE.
+97A.441 | LICENSES ISSUED WITHOUT FEE.
 
 97A.445 | EXEMPTIONS FROM LICENSE REQUIREMENT.
 
@@ -228,17 +228,17 @@ LICENSES AND PERMITS
 
 97A.481 | LICENSE APPLICATIONS; PENALTY.
 
-97A.482 | LICENSE APPLICATIONS; COLLECTION OF SOCIAL SECURITY NUMBERS.
+97A.482 | LICENSE APPLICATIONS; COLLECTING SOCIAL SECURITY NUMBERS.
 
 97A.485 | ISSUANCE OF LICENSES.
 
-POSSESSION AND TRANSPORTATION OF WILD ANIMALS
+POSSESSING AND TRANSPORTING WILD ANIMALS
 
 97A.501 | WILD ANIMALS; GENERAL RESTRICTIONS.
 
 97A.502 | DEER KILLED BY MOTOR VEHICLES.
 
-97A.505 | POSSESSION OF WILD ANIMALS.
+97A.505 | POSSESSING WILD ANIMALS.
 
 97A.510 | GAME FOR CONSUMPTION AT FUND-RAISING EVENTS.
 
@@ -248,19 +248,19 @@ POSSESSION AND TRANSPORTATION OF WILD ANIMALS
 
 97A.515 | PELTS, SKINS, AND HIDES TAKEN ON INDIAN RESERVATIONS.
 
-97A.521 | TRANSPORTATION OF WILD ANIMALS; GENERALLY.
+97A.521 | TRANSPORTING WILD ANIMALS; GENERALLY.
 
-97A.525 | TRANSPORTATION OF WILD ANIMALS BY COMMON CARRIER.
+97A.525 | TRANSPORTING WILD ANIMALS BY COMMON CARRIER.
 
-97A.531 | SHIPMENT OF WILD ANIMALS TAKEN IN CANADA.
+97A.531 | SHIPPING WILD ANIMALS TAKEN IN CANADA.
 
-97A.535 | POSSESSION AND TRANSPORTATION OF DEER, BEAR, ELK, AND MOOSE.
+97A.535 | POSSESSING AND TRANSPORTING DEER, BEAR, ELK, AND MOOSE.
 
 97A.541 | [Repealed, 1993 c 269 s 32 ]
 
-97A.545 | TRANSPORTATION OF GAME BIRDS.
+97A.545 | TRANSPORTING GAME BIRDS.
 
-97A.551 | POSSESSION AND TRANSPORTATION OF FISH.
+97A.551 | POSSESSING AND TRANSPORTING FISH.
 
 97A.552 | [Repealed, 2012 c 277 art 1 s 91 ]
 
@@ -658,7 +658,7 @@ Unless expressly allowed, a person may not wantonly waste or destroy a usable pa
 
 1986 c 386 art 1 s 5
 
-## 97A.035 REMOVAL OF SIGNS PROHIBITED.
+## 97A.035 REMOVING SIGNS PROHIBITED.
 
 A person may not remove or deface a Department of Natural Resources sign, without approval of the commissioner.
 
@@ -676,7 +676,7 @@ A person who has the intent to prevent or disrupt another person from taking or 
 
 A person who has the intent to prevent or disrupt a person from lawfully taking the animals may not disturb or engage in an activity that will tend to disturb wild animals.
 
-### Subd. 3. Persons intending to harass hunters, trappers, and anglers may not remain on land.
+### Subd. 3. Prohibition on public lands or without landowner permission.
 
 A person who has intent to violate subdivision 1 or 2 may not enter or remain on public lands, or on private lands without permission of the owner.
 
@@ -720,7 +720,7 @@ An application for a permit must include:
 
 The commissioner shall adopt, under chapter 14, reasonable standards for the care and treatment of captive wildlife for public display purposes, including standards of sanitation.
 
-### Subd. 6. Violation of possession standards.
+### Subd. 6. Violating possession standards.
 
 If a violation is found during an inspection, the commissioner shall give the permittee notice to abate the violation within an adequate time determined by the commissioner. If the violation has not been abated when the time expires, the commissioner may request the attorney general to bring an action to abate the violation.
 
@@ -740,7 +740,7 @@ The commissioner of natural resources, in cooperation with the commissioner of h
 
 2009 c 37 art 1 s 67
 
-## 97A.045 COMMISSIONER, GENERAL POWERS AND DUTIES.
+## 97A.045 COMMISSIONER; GENERAL POWERS AND DUTIES.
 
 ### Subdivision 1. Duties; generally.
 
@@ -822,7 +822,7 @@ As used in this subdivision, "conviction" includes a plea of guilty or a forfeit
 
 ### Subd. 12. Establishing fees.
 
-Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees providing for the use of state wildlife management area or aquatic management area lands for specific purposes, including dog trials, special events, and commercial uses. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees providing for the use of state wildlife management area or aquatic management area lands for specific purposes, including dog trials, special events, and commercial uses. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### Subd. 13.
 
@@ -832,7 +832,7 @@ Notwithstanding section 16A.1283 , the commissioner may, by written order publis
 
 1985 c 248 s 70 ; 1986 c 386 art 1 s 8 ; 1989 c 19 s 1 ; 1991 c 259 s 11 ; 1993 c 231 s 5 ,6; 1993 c 269 s 6 ; 1995 c 233 art 2 s 56 ; 1Sp1995 c 1 s 18 ; 1997 c 226 s 15 ; 1Sp2001 c 2 s 104 ; 2003 c 128 art 1 s 49 ; 2005 c 146 s 8 ; 2006 c 281 art 5 s 1 ; 2007 c 57 art 1 s 79 ; 2008 c 274 s 3 ,4; 2008 c 368 art 2 s 11 ; 2009 c 94 art 1 s 89 ; 1Sp2015 c 4 art 5 s 10 ; 2017 c 93 art 2 s 68
 
-## 97A.0451 AUTHORITY FOR USE OF EMERGENCY RULES PROCEDURE; EXPIRATION OF AUTHORITY.
+## 97A.0451 AUTHORITY FOR USING EMERGENCY RULES PROCEDURE; EXPIRATION OF AUTHORITY.
 
 ### Subdivision 1. When to use emergency rulemaking.
 
@@ -862,7 +862,7 @@ Before the commissioner submits notice to the State Register of intent to adopt 
 
 1995 c 233 art 2 s 42 ; 1996 c 305 art 3 s 8
 
-## 97A.0454 MODIFICATIONS OF PROPOSED EMERGENCY RULE.
+## 97A.0454 MODIFYING PROPOSED EMERGENCY RULE.
 
 The proposed emergency rule may be modified if the modifications are supported by the data and views submitted to the commissioner.
 
@@ -870,7 +870,7 @@ The proposed emergency rule may be modified if the modifications are supported b
 
 1995 c 233 art 2 s 43
 
-## 97A.0455 SUBMISSION OF PROPOSED EMERGENCY RULE TO ATTORNEY GENERAL.
+## 97A.0455 SUBMITTING PROPOSED EMERGENCY RULE TO ATTORNEY GENERAL.
 
 ### Subdivision 1. Submission.
 
@@ -902,7 +902,7 @@ The emergency rule takes effect five working days after approval by the attorney
 
 1995 c 233 art 2 s 45
 
-## 97A.0457 PUBLICATION OF APPROVAL.
+## 97A.0457 PUBLISHING APPROVAL.
 
 As soon as practicable, notice of the attorney general's decision must be published in the State Register and the adopted rule must be published in the manner as provided for adopted rules in section 14.18 .
 
@@ -918,7 +918,7 @@ Emergency rules adopted under sections 97A.0451 to 97A.0459 shall be effective f
 
 1995 c 233 art 2 s 47
 
-## 97A.0459 APPROVAL OF FORM OF EMERGENCY RULE.
+## 97A.0459 APPROVING FORM OF EMERGENCY RULE.
 
 No approved emergency rule shall be filed with the secretary of state or published in the State Register unless the revisor of statutes has certified that the emergency rule's form is approved.
 
@@ -926,7 +926,7 @@ No approved emergency rule shall be filed with the secretary of state or publish
 
 1995 c 233 art 2 s 48
 
-## 97A.051 PUBLICATION OF RULES AND LAWS.
+## 97A.051 PUBLISHING RULES AND LAWS.
 
 ### Subdivision 1.
 
@@ -1126,7 +1126,7 @@ For the purpose of appropriations from the outdoor heritage fund, "recipient" me
 
 ### Subd. 3. Council recommendations.
 
-(a) The council shall make recommendations to the legislature on appropriations of money from the outdoor heritage fund that are consistent with the Constitution and state law and that will achieve the outcomes of existing natural resource plans, including, but not limited to, the Minnesota Statewide Conservation and Preservation Plan, that directly relate to the restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, and that prevent forest fragmentation, encourage forest consolidation, and expand restored native prairie. In making recommendations, the council shall consider a range of options that would best restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife. The council's recommendations shall be submitted no later than January 15 each year. The council shall present its recommendations to the senate and house of representatives committees with jurisdiction over the environment and natural resources budget by February 15 in odd-numbered years, and within the first four weeks of the legislative session in even-numbered years. The council's budget recommendations to the legislature shall be separate from the Department of Natural Resource's budget recommendations.
+(a) The council shall make recommendations to the legislature on appropriations of money from the outdoor heritage fund that are consistent with the constitution and state law and that will achieve the outcomes of existing natural resource plans, including, but not limited to, the Minnesota Statewide Conservation and Preservation Plan, that directly relate to the restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, and that prevent forest fragmentation, encourage forest consolidation, and expand restored native prairie. In making recommendations, the council shall consider a range of options that would best restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife. The council's recommendations shall be submitted no later than January 15 each year. The council shall present its recommendations to the senate and house of representatives committees with jurisdiction over the environment and natural resources budget by February 15 in odd-numbered years, and within the first four weeks of the legislative session in even-numbered years. The council's budget recommendations to the legislature shall be separate from the Department of Natural Resource's budget recommendations.
 
 (b) To encourage and support local conservation efforts, the council shall establish a conservation partners program. Local, regional, state, or national organizations may apply for matching grants for restoration, protection, and enhancement of wetlands, prairies, forests, and habitat for fish, game, and wildlife, prevention of forest fragmentation, encouragement of forest consolidation, and expansion of restored native prairie.
 
@@ -1144,6 +1144,8 @@ For the purpose of appropriations from the outdoor heritage fund, "recipient" me
 
 (i) The council shall develop and submit to the Legislative Coordinating Commission plans for the first ten years of funding, and a framework for 25 years of funding, consistent with statutory and constitutional requirements. The council may use existing plans from other legislative, state, and federal sources, as applicable.
 
+(j) By July 1 each year, the council shall provide counties with a list of project proposals that include potential fee title land acquisitions in the county that is based on that year's funding requests received by the council from nongovernmental organizations.
+
 ### Subd. 4. Conflict of interest.
 
 (a) A council member may not be an advocate for or against a council action or vote on any action that may be a conflict of interest. A conflict of interest must be disclosed as soon as it is discovered. The council shall follow the policies and requirements related to conflicts of interest developed by the Office of Grants Management under section 16B.98 .
@@ -1160,7 +1162,7 @@ For the purpose of appropriations from the outdoor heritage fund, "recipient" me
 
 ### Subd. 6. Audit.
 
-The legislative auditor shall audit the outdoor heritage fund expenditures, including administrative and staffing expenditures, to ensure that the money is spent in compliance with all applicable law and the Constitution.
+The legislative auditor shall audit the outdoor heritage fund expenditures, including administrative and staffing expenditures, to ensure that the money is spent in compliance with all applicable law and the constitution.
 
 ### Subd. 7. Legislative oversight.
 
@@ -1180,9 +1182,9 @@ The commissioner of natural resources and the Board of Water and Soil Resources 
 
 ### Subd. 11. Recipient requirements.
 
-(a) A state agency or other recipient of a direct appropriation from the outdoor heritage fund must compile and submit all information for funded projects or programs, including the proposed measurable outcomes and all other items required under section 3.303, subdivision 10 , to the Legislative Coordinating Commission as soon as practicable or by January 15 of the applicable fiscal year, whichever comes first. The Legislative Coordinating Commission must post submitted information on the Web site required under section 3.303, subdivision 10 , as soon as it becomes available.
+(a) A state agency or other recipient of a direct appropriation from the outdoor heritage fund must compile and submit all information for funded projects or programs, including the proposed measurable outcomes and all other items required under section 3.303, subdivision 10 , to the Legislative Coordinating Commission as soon as practicable or by January 15 of the applicable fiscal year, whichever comes first. The Legislative Coordinating Commission must post submitted information on the website required under section 3.303, subdivision 10 , as soon as it becomes available.
 
-(b) When practicable, a direct recipient of an appropriation from the outdoor heritage fund shall prominently display on the recipient's Web site home page the legacy logo required under Laws 2009, chapter 172, article 5, section 10, as amended by Laws 2010, chapter 361, article 3, section 5, accompanied by the phrase "Click here for more information." When a person clicks on the legacy logo image, the Web site must direct the person to a Web page that includes both the contact information that a person may use to obtain additional information, as well as a link to the Legislative Coordinating Commission Web site required under section 3.303, subdivision 10 .
+(b) When practicable, a direct recipient of an appropriation from the outdoor heritage fund shall prominently display on the recipient's website home page the legacy logo required under Laws 2009, chapter 172, article 5, section 10, as amended by Laws 2010, chapter 361, article 3, section 5, accompanied by the phrase "Click here for more information." When a person clicks on the legacy logo image, the website must direct the person to a web page that includes both the contact information that a person may use to obtain additional information, as well as a link to the Legislative Coordinating Commission website required under section 3.303, subdivision 10 .
 
 (c) Future eligibility for money from the outdoor heritage fund is contingent upon a state agency or other recipient satisfying all applicable requirements in this section, as well as any additional requirements contained in applicable session law. If the Office of the Legislative Auditor, in the course of an audit or investigation, publicly reports that a recipient of money from the outdoor heritage fund has not complied with the laws, rules, or regulations in this section or other laws applicable to the recipient, the recipient must be listed in an annual report to the legislative committees with jurisdiction over the legacy funds. The list must be publicly available. The legislative auditor shall remove a recipient from the list upon determination that the recipient is in compliance. A recipient on the list is not eligible for future funding from the outdoor heritage fund until the recipient demonstrates compliance to the legislative auditor.
 
@@ -1218,15 +1220,17 @@ It is a condition of acceptance of money appropriated from the outdoor heritage 
 
 (d) For new lands acquired, a recipient must prepare a restoration and management plan in compliance with paragraph (c), including identification of sufficient funding for implementation.
 
-(e) To ensure public accountability for the use of public funds, a recipient must provide to the Lessard-Sams Outdoor Heritage Council documentation of the process used to select parcels acquired in fee or as permanent conservation easements and must provide the council with documentation of all related transaction costs, including, but not limited to, appraisals, legal fees, recording fees, commissions, other similar costs, and donations. This information must be provided for all parties involved in the transaction. The recipient must also report to the Lessard-Sams Outdoor Heritage Council any difference between the acquisition amount paid to the seller and the state-certified or state-reviewed appraisal, if a state-certified or state-reviewed appraisal was conducted. The commissioner of natural resources may conduct or require additional appraisals of parcels to be acquired in fee title or as conservation easements. Acquisition data such as appraisals may remain private during negotiations but must ultimately be made public according to chapter 13.
+(e) To ensure public accountability for the use of public funds, a recipient must provide to the Lessard-Sams Outdoor Heritage Council documentation of the process used to select parcels acquired in fee or as permanent conservation easements and must provide the council with documentation of all related transaction costs, including, but not limited to, appraisals, legal fees, recording fees, commissions, other similar costs, and donations. This information must be provided for all parties involved in the transaction. The recipient must also report to the Lessard-Sams Outdoor Heritage Council any difference between the acquisition amount paid to the seller and the state-certified or state-reviewed appraisal, if a state-certified or state-reviewed appraisal was conducted. The commissioner of natural resources may conduct or require additional appraisals of parcels to be acquired in fee title or as conservation easements. Acquisition data such as appraisals may remain private during negotiations but must ultimately be made public according to chapter 13 .
 
-(f) Except as otherwise provided in the appropriation, all restoration and enhancement projects funded with money appropriated from the outdoor heritage fund must be on land permanently protected by a conservation easement or public ownership or in public waters as defined in section 103G.005 , subdivision 15.
+(f) Except as otherwise provided in the appropriation, all restoration and enhancement projects funded with money appropriated from the outdoor heritage fund must be on land permanently protected by a conservation easement or public ownership or in public waters as defined in section 103G.005, subdivision 15 .
 
 (g) To the extent an appropriation is used to acquire an interest in real property, a recipient of an appropriation from the outdoor heritage fund must provide to the Lessard-Sams Outdoor Heritage Council and the commissioner of management and budget an analysis of increased operation and maintenance costs likely to be incurred by public entities as a result of the acquisition and of how the costs are to be paid.
 
 (h) A recipient of money appropriated from the outdoor heritage fund must give consideration to and make timely written contact with Conservation Corps Minnesota for possible use of the corps' services to contract for restoration and enhancement services. A copy of the written contact must be filed with the Lessard-Sams Outdoor Heritage Council within 15 days of execution.
 
 (i) A recipient of money appropriated from the outdoor heritage fund must erect signage according to Laws 2009, chapter 172, article 5, section 10.
+
+(j) At least 30 days before closing on an acquisition of land in fee title with money in whole or in part from the outdoor heritage fund, a nongovernmental organization must notify in writing the county board and town board where the land is located and furnish them a description of the land to be acquired.
 
 ### Subd. 14. Purchase of recycled and recyclable materials.
 
@@ -1322,7 +1326,7 @@ Any state agency or organization requesting a direct appropriation from the outd
 
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -1744,7 +1748,7 @@ The commissioner shall prescribe:
 
 Fox and mink may not be bought or sold for breeding or propagating unless they have been pen-bred for at least two generations.
 
-### Subd. 7. Transportation of live beaver.
+### Subd. 7. Transporting live beaver.
 
 Live beaver may not be transported without a permit from the commissioner.
 
@@ -1770,13 +1774,13 @@ The commissioner may adopt rules for:
 
 97A.111 [Repealed, 1997 c 226 s 51 ]
 
-## 97A.115 ESTABLISHMENT OF SHOOTING PRESERVES.
+## 97A.115 SHOOTING PRESERVES.
 
 ### Subdivision 1. Licenses; rules.
 
 A person may not operate a shooting preserve without a license. The commissioner may issue licenses to operate commercial shooting preserves and private shooting preserves if the commissioner determines that it is in the public interest and that there will not be an adverse effect on wild game bird populations. Private shooting preserves may only be located outside of the pheasant range as determined by the commissioner. The commissioner may adopt rules to implement this section and section 97A.121 .
 
-### Subd. 2. Species available.
+### Subd. 2. Authorized species.
 
 Species that may be released and hunted in a licensed shooting preserve must be specified in the license and are limited to unprotected birds, adult pheasant, and bobwhite quail for private shooting preserves and adult pheasant, bobwhite quail, turkey, mallard duck, black duck, and other species designated by the commissioner for commercial shooting preserves. These game birds must be pen hatched and raised.
 
@@ -1784,11 +1788,11 @@ Species that may be released and hunted in a licensed shooting preserve must be 
 
 A shooting preserve must be at least 40 but not more than 160 contiguous acres for private shooting preserves and at least 100 but not more than 1,000 contiguous acres, including any water area, for commercial shooting preserves.
 
-### Subd. 4. Posting of boundaries.
+### Subd. 4. Posting boundaries.
 
 The boundaries of a shooting preserve must be clearly posted in a manner prescribed by the commissioner.
 
-### Subd. 5. Revocation of license.
+### Subd. 5. License revocation.
 
 The commissioner may revoke a shooting preserve license if the licensee or persons authorized to hunt in the preserve have been convicted of a violation under this section or section 97A.121 . After revocation, a new license may be issued in the discretion of the commissioner.
 
@@ -1812,11 +1816,11 @@ The commissioner may revoke a shooting preserve license if the licensee or perso
 
 (c) The commissioner may restrict the open season after receiving a complaint, holding a public hearing, and finding that the population of wild game birds is in danger by hunting in the preserve.
 
-### Subd. 3. Operator may establish restrictions.
+### Subd. 3. Operator-established restrictions.
 
 A shooting preserve licensee may determine who is allowed to hunt in the preserve. In each preserve the licensee may establish the charge for taking game, the shooting hours, the season, limitations, and restrictions on the age, sex, and number of each species that may be taken by a hunter. These provisions may not conflict with this section or section 97A.115 and may not be less restrictive than any rule.
 
-### Subd. 4. Limits and marking of game birds.
+### Subd. 4. Limits and identification.
 
 Except as provided in subdivision 4a, the commissioner shall prescribe the minimum number of each authorized species that may be released and the percentage of each species that may be taken. The commissioner shall prescribe methods for identifying birds to be released.
 
@@ -2518,7 +2522,7 @@ On any public hunting, game refuge, wildlife management area, aquatic management
 
 Wildlife management areas are open to hunting and fishing unless closed by rule of the commissioner or by posting under subdivision 2.
 
-### Subd. 2. Commissioner may restrict entry to designated areas.
+### Subd. 2. Closing designated areas.
 
 The commissioner may, by posting in accordance with section 97B.001, subdivision 4 , designate areas within wildlife management areas that are closed to entry for the purpose of providing areas where disturbance of wildlife can be minimized. A person may not enter an area posted under this subdivision except as authorized by rule or a permit issued by the commissioner.
 
@@ -2742,7 +2746,7 @@ County attorneys are the primary prosecuting authority for violations under sect
 
 1986 c 386 art 1 s 33 ; 1987 c 149 art 1 s 16 ; 2017 c 93 art 2 s 72 ,73
 
-## 97A.205 ENFORCEMENT OFFICER POWERS.
+## 97A.205 ENFORCEMENT OFFICER; POWERS.
 
 An enforcement officer is authorized to:
 
@@ -2790,7 +2794,7 @@ On or before the court appearance date, the enforcement officer must deliver the
 
 ## 97A.215 INSPECTIONS.
 
-### Subdivision 1. Storage of wild animals.
+### Subdivision 1. Storing wild animals.
 
 (a) When an enforcement officer has probable cause to believe that wild animals possessed or stored in violation of the game and fish laws are present, the enforcement officer may enter and inspect any commercial cold storage warehouse, hotel, restaurant, ice house, locker plant, butcher shop, and other building used to store dressed meat, game, or fish, to determine whether wild animals are kept and stored in compliance with the game and fish laws.
 
@@ -2830,11 +2834,11 @@ An enforcement officer may, at reasonable times:
 
 (c) An enforcement officer must seize nets and equipment unlawfully possessed within ten miles of Lake of the Woods or Rainy Lake.
 
-### Subd. 2. Seizure of commingled shipments.
+### Subd. 2. Seizing commingled shipments.
 
 A whole shipment or parcel is contraband if two or more wild animals are shipped or possessed in the same container, vehicle, or room, or in any way commingled, and any of the animals are contraband. Seizure of any part of a shipment includes the entire shipment.
 
-### Subd. 3. Procedure for confiscation of property seized.
+### Subd. 3. Procedure for confiscating seized property.
 
 The enforcement officer must hold the seized property. The property held may be confiscated when:
 
@@ -2910,7 +2914,7 @@ The appropriate agency and prosecuting authority shall report on forfeitures of 
 
 (c) An enforcement officer may seize all boats and motors with their trailers that are used to take, possess, or transport wild animals when the restitution value of the wild animals exceeds $500.
 
-### Subd. 2. Procedure for confiscation of property seized.
+### Subd. 2. Procedure for confiscating seized property.
 
 The enforcement officer must hold the seized property, subject to the order of the court having jurisdiction where the offense was committed. The property held is confiscated when:
 
@@ -2924,7 +2928,7 @@ The enforcement officer must hold the seized property, subject to the order of t
 
 The commissioner shall file with the court a separate complaint against the property held. The complaint must identify the property, describe its use in the violation, and specify the time and place of the violation. A copy of the complaint must be served upon the defendant or the owner of the property.
 
-### Subd. 4. Release of property after posting bond.
+### Subd. 4. Releasing property after posting bond.
 
 At any time after seizure of the property specified in this section, the property must be returned to the owner or person having the legal right to possession upon execution of a valid bond to the state with a corporate surety. The bond must be approved by a judge of the court of jurisdiction, conditioned to abide by an order and judgment of the court and to pay the full value of the property at the time of seizure. The bond must be for $100 or for a greater amount not more than twice the value of the property seized.
 
@@ -2956,7 +2960,7 @@ The proceeds from the sale after payment of the costs of seizing, towing, keepin
 
 (2) 30 percent of the money or proceeds is considered a cost of forfeiting the property and must be forwarded to the prosecuting authority that handled the forfeiture for deposit as a supplement to its operating fund or similar fund for prosecutorial purposes.
 
-### Subd. 9. Cancellation of security interests.
+### Subd. 9. Security interests canceled.
 
 A sale under this section cancels all liens on and security interests in the property sold.
 
@@ -3010,7 +3014,7 @@ The commissioner may pay rewards for information leading to the conviction of a 
 
 1986 c 386 art 1 s 42 ; 1998 c 401 s 34 ; 2000 c 463 s 22 ; 2012 c 277 art 1 s 90
 
-## 97A.251 OBSTRUCTION OF OFFICERS.
+## 97A.251 OBSTRUCTING OFFICERS.
 
 ### Subdivision 1. Unlawful conduct.
 
@@ -3050,7 +3054,7 @@ A prosecution under the game and fish laws may not be brought more than three ye
 
 [Repealed, 1987 c 149 art 1 s 54 ]
 
-### Subd. 4. Each violation a separate offense; prosecution of aggregated offenses.
+### Subd. 4. Separate offenses; prosecution of aggregated offenses.
 
 (a) Except as allowed in paragraph (b), each wild animal unlawfully taken, bought, sold, transported, or possessed is a separate offense. If acquitted, a person may not be prosecuted for a similar offense involving another animal in the same incident.
 
@@ -3100,7 +3104,7 @@ Unless a different penalty is prescribed, a person convicted of violating a prov
 
 1986 c 386 art 1 s 45 ; 1991 c 259 s 23 ; 2017 c 93 art 2 s 75
 
-## 97A.305 IMPERSONATION OF AN ENFORCEMENT OFFICER.
+## 97A.305 IMPERSONATING ENFORCEMENT OFFICER.
 
 A person that purports to be acting in an official capacity and causes another to be injured or defrauded while falsely impersonating an enforcement officer or other officer acting under authority of the game and fish laws, or falsely claiming to have special authority under those laws, is guilty of a gross misdemeanor.
 
@@ -3110,7 +3114,7 @@ A person that purports to be acting in an official capacity and causes another t
 
 ## 97A.311 LICENSES.
 
-### Subdivision 1. Alteration of a license.
+### Subdivision 1. Altering license.
 
 A person that alters a license in a material manner is guilty of a misdemeanor.
 
@@ -3196,7 +3200,7 @@ Civil penalties under this section may be appealed according to procedures in se
 
 Civil penalties under this section may be enforced according to section 116.072, subdivisions 9 and 10.
 
-### Subd. 4. Payment of penalty.
+### Subd. 4. Paying penalty.
 
 Penalty amounts shall be remitted to the commissioner within 30 days of issuance of the penalty notice and shall be deposited in the game and fish fund.
 
@@ -3338,7 +3342,7 @@ The court administrator shall forward restitution collected under this section t
 
 The commissioner may issue special permits for the activities in this section. A special permit may be issued in the form of a general permit to a governmental subdivision or to the general public to conduct one or more activities under subdivisions 2 to 7.
 
-### Subd. 2. Zoological specimen collecting.
+### Subd. 2. Collecting zoological specimens.
 
 Special permits may be issued without a fee to municipalities, incorporated natural history societies, high schools, colleges, and universities that maintain a zoological collection, to collect specimens of eggs, nests, and wild animals for scientific or exhibition purposes.
 
@@ -3386,8 +3390,6 @@ Unless allowed under the game and fish laws, a person may not take, buy, sell, t
 
 (d) A license issued electronically and not immediately provided to the licensee shall be mailed to the licensee within 30 days of purchase of the license. A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional fee that covers the costs of producing and mailing a pictorial stamp. A pictorial turkey stamp may be purchased for a fee that covers the costs of producing and mailing the pictorial stamp. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees for providing the pictorial stamps. The fees must be set in an amount that does not recover significantly more or less than the cost of producing and mailing the stamps. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
-[See Note.]
-
 ### Subd. 3. Duplicate licenses.
 
 The commissioner shall prescribe rules for issuing duplicate licenses to persons whose licenses are lost or destroyed. A duplicate license may not be issued unless the applicant takes an oath covering the facts of loss or destruction of the license.
@@ -3432,13 +3434,11 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37
 
-NOTE: The amendment to subdivision 2 by Laws 2016, chapter 189, article 3, section 37, is effective January 1, 2018, or on the date the Department of Public Safety implements the Minnesota Licensing and Registration System (MNLARS), whichever occurs first. Laws 2016, chapter 189, article 3, section 37, the effective date.
-
 ## 97A.408 ANATOMICAL GIFT OPTION; EDUCATION.
 
 (a) Applications through the Department of Natural Resources' online sales system for a resident license to hunt or fish that is required under this chapter or chapter 97B must allow the applicant to indicate a desire to make an anatomical gift according to paragraph (b).
 
-(b) The online sales system application must contain statements sufficient to comply with the requirements of the Darlene Luther Revised Uniform Anatomical Gift Act, chapter 525A, so that execution of the application makes the anatomical gift effective for those indicating a desire to make an anatomical gift. The department Web site must provide a link to a federally designated organ procurement organization Web site that contains information describing Minnesota laws regarding anatomical gifts, the need for and benefits of anatomical gifts, and the legal implications of making an anatomical gift, including the law governing revocation of anatomical gifts.
+(b) The online sales system application must contain statements sufficient to comply with the requirements of the Darlene Luther Revised Uniform Anatomical Gift Act, chapter 525A, so that execution of the application makes the anatomical gift effective for those indicating a desire to make an anatomical gift. The department website must provide a link to a federally designated organ procurement organization website that contains information describing Minnesota laws regarding anatomical gifts, the need for and benefits of anatomical gifts, and the legal implications of making an anatomical gift, including the law governing revocation of anatomical gifts.
 
 (c) The commissioner must provide education by distributing information about organ and tissue donation and how to register as a donor. The commissioner must distribute the information through Department of Natural Resources print and digital communications targeting those who hunt and fish. The commissioner must prepare the information in conjunction with a Minnesota organ procurement organization.
 
@@ -3648,7 +3648,7 @@ A person convicted of a violation under section 97B.065 , relating to hunting wh
 
 When a court reports to the commissioner that a person: (1) has failed to appear in court in response to a notice to appear or fails to comply with other orders of the court regarding the appearance or proceedings for a violation of the game and fish laws; or (2) has been convicted of violating a provision of the game and fish laws, has been sentenced to the payment of a fine or had a surcharge levied against them, and refused or failed to comply with that sentence or to pay the fine or surcharge, the commissioner shall suspend the game and fish license and permit privileges of the person until notified by the court that the person has appeared in court under clause (1) or that any fine or surcharge due the court has been paid under clause (2).
 
-### Subd. 5. Commissioner may reinstate certain licenses after conviction.
+### Subd. 5. Commissioner reinstatement.
 
 If the commissioner determines that the public welfare will not be injured, the commissioner may reinstate licenses voided under subdivision 1 and issue licenses to persons ineligible under subdivision 2 or 2a. The commissioner's authority applies only to licenses to:
 
@@ -3840,7 +3840,7 @@ An application for a turkey license must be on a form provided by the commission
 
 1986 c 386 art 1 s 60 ; 1988 c 588 s 4 ; 1991 c 254 art 2 s 29 ; 1991 c 259 s 23 ; 1993 c 231 s 24 ; 2000 c 473 s 2 ; 2000 c 495 s 33 ; 2004 c 215 s 10 ,11; 2005 c 146 s 12 ,13; 1Sp2011 c 2 art 5 s 30 ; 2012 c 277 art 1 s 34 ; art 2 s 5,38; 1Sp2015 c 4 art 5 s 16
 
-## 97A.438 RELEASE OF WILD TURKEYS; PERMIT REQUIRED.
+## 97A.438 RELEASING WILD TURKEYS; PERMIT REQUIRED.
 
 A person may not release a wild turkey or wild-turkey hybrid without a permit from the commissioner.
 
@@ -3848,7 +3848,7 @@ A person may not release a wild turkey or wild-turkey hybrid without a permit fr
 
 1993 c 231 s 25
 
-## 97A.441 LICENSES TO BE ISSUED WITHOUT FEE.
+## 97A.441 LICENSES ISSUED WITHOUT FEE.
 
 ### Subdivision 1. Angling and spearing; disabled residents.
 
@@ -3928,7 +3928,7 @@ There is no fee for a duplicate license if the original license was issued witho
 
 An individual who is providing angling assistance to a disabled resident licensed under subdivision 1, 4, or 5, is not required to possess a license to take fish by angling provided that no lines in addition to those permitted for an individual under section 97C.315 are in the water.
 
-### Subd. 10. Taking wild animals for wildlife disease prevention and control.
+### Subd. 10. Taking wild animals to prevent and control wildlife disease.
 
 The commissioner may issue, without a fee, licenses to take wild animals for the purposes of wildlife disease prevention and control.
 
@@ -3944,7 +3944,7 @@ The commissioner may issue, without a fee, licenses to take wild animals for the
 
 (b) The commissioner may designate and publicize the three-day periods as "Take a Kid Fishing Weekend" for the open water angling season and "Take a Kid Ice Fishing Weekend" for the ice angling season. The commissioner shall announce the date of each three-day weekend at least 30 days in advance of the date it occurs.
 
-### Subd. 1a. Angling in a state park.
+### Subd. 1a. Angling in state parks.
 
 (a) A resident may take fish by angling without an angling license:
 
@@ -4110,7 +4110,7 @@ Notwithstanding section 97A.405, subdivision 5 , the spouse of a resident who is
 
 A nonresident who is in the military and in training at Camp Ripley may obtain a resident license to take fish.
 
-### Subd. 3. Nonresidents stationed in the state.
+### Subd. 3. Nonresidents stationed in state.
 
 The commissioner may issue a resident license to take fish or game to a person in the armed forces of the United States that is stationed in the state. This subdivision does not apply to the taking of moose or elk.
 
@@ -4206,8 +4206,6 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $379.
 
-[See Note.]
-
 ### Subd. 2a. Lifetime spearing license; fee.
 
 (a) A resident lifetime spearing license authorizes a person to take fish by spearing in the state. The license authorizes those activities authorized by the annual resident spearing license.
@@ -4222,8 +4220,6 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $61.
 
-[See Note.]
-
 ### Subd. 2b. Lifetime angling and spearing license; fee.
 
 (a) A resident lifetime angling and spearing license authorizes a person to take fish by angling or spearing in the state. The license authorizes those activities authorized by the annual resident angling and spearing licenses.
@@ -4237,8 +4233,6 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 (3) age 16 to age 50, $678; and
 
 (4) age 51 and over, $439.
-
-[See Note.]
 
 ### Subd. 3. Lifetime small-game-hunting license; fee.
 
@@ -4268,8 +4262,6 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $528.
 
-[See Note.]
-
 ### Subd. 5. Lifetime sporting license; fee.
 
 (a) A resident lifetime sporting license authorizes a person to take fish by angling and hunt and trap small game, other than wolves, in the state. The license authorizes those activities authorized by the annual resident angling and resident small-game-hunting licenses and the resident trapping license for fur-bearing animals other than wolves. The license does not include a trout-and-salmon stamp validation, a turkey stamp validation, a walleye stamp validation, or any other hunting stamps required by law.
@@ -4283,8 +4275,6 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 (3) age 16 to age 50, $927; and
 
 (4) age 51 and over, $603.
-
-[See Note.]
 
 ### Subd. 5a. Lifetime sporting with spearing option license; fee.
 
@@ -4300,13 +4290,9 @@ The commissioner shall not sell or issue in any place outside this state a nonre
 
 (4) age 51 and over, $666.
 
-[See Note.]
-
 ### History:
 
 2000 c 341 s 5 ; 1Sp2001 c 2 s 108 -110; 2002 c 351 s 8 ,9; 2007 c 57 art 1 s 89 ,90; 2008 c 368 art 2 s 27 ,28; 2009 c 176 art 2 s 26 -29; 2012 c 277 art 1 s 39 -41; art 2 s 10-14,38; 2014 c 290 s 27 -30; 2017 c 93 art 2 s 80 -85
-
-NOTE: The amendments to subdivisions 2, 2a, 2b, 4, 5, and 5a by Laws 2017, chapter 93, article 2, sections 80 to 85, are effective March 1, 2018. Laws 2017, chapter 93, article 2, sections 80 to 85, the effective dates.
 
 ## 97A.474 NONRESIDENT LIFETIME LICENSES.
 
@@ -4334,8 +4320,6 @@ NOTE: The amendments to subdivisions 2, 2a, 2b, 4, 5, and 5a by Laws 2017, chapt
 
 (4) age 51 and over, $794.
 
-[See Note.]
-
 ### Subd. 3. Nonresident lifetime small-game-hunting license; fee.
 
 (a) A nonresident lifetime small-game-hunting license authorizes a person to hunt small game in the state. The license authorizes those hunting activities authorized by the annual nonresident small-game-hunting license. The license does not include a turkey stamp validation or any other hunting stamps required by law.
@@ -4354,15 +4338,13 @@ NOTE: The amendments to subdivisions 2, 2a, 2b, 4, 5, and 5a by Laws 2017, chapt
 
 2000 c 341 s 6 ; 1Sp2001 c 2 s 111 ,112; 2008 c 368 art 2 s 29 ; 2012 c 277 art 2 s 15 ,38; 2017 c 93 art 2 s 86
 
-NOTE: The amendment to subdivision 2 by Laws 2017, chapter 93, article 2, section 86, is effective March 1, 2018. Laws 2017, chapter 93, article 2, section 86, the effective date.
-
 ## 97A.4742 LIFETIME FISH AND WILDLIFE TRUST FUND.
 
 ### Subdivision 1. Establishment; purpose.
 
 The lifetime fish and wildlife trust fund is established as a fund in the state treasury. All money received from the issuance of lifetime angling, spearing, angling and spearing, small-game hunting, deer hunting, sporting, and sporting with spearing option licenses and earnings on the fund shall be credited to the lifetime fish and wildlife trust fund.
 
-### Subd. 2. Investment of fund; use of income from fund.
+### Subd. 2. Investment; use.
 
 Money in the lifetime fish and wildlife trust fund shall be invested by the State Investment Board to secure the maximum return consistent with the maintenance of the perpetuity of the fund. The income received and accruing from investments of the fund shall be deposited in the lifetime fish and wildlife trust fund. Each year the commissioner of management and budget shall transfer from the lifetime fish and wildlife trust fund to the game and fish fund an amount equal to the amount that would otherwise have been collected from annual license fees for each lifetime license. Surcharge amounts shall be transferred based on sections 97A.071, subdivision 2 , and 97A.075, subdivision 1 .
 
@@ -4436,8 +4418,6 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (24) for persons age 10, 11, or 12 to take deer by muzzleloader during the muzzleloader season, no fee.
 
-[See Note.]
-
 ### Subd. 3. Nonresident hunting.
 
 (a) Fees for the following licenses, to be issued to nonresidents, are:
@@ -4486,11 +4466,9 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (b) A $5 surcharge shall be added to nonresident hunting licenses issued under paragraph (a), clauses (1) to (6) and (8). An additional commission may not be assessed on this surcharge.
 
-[See Note.]
-
 ### Subd. 3a. Deer license donation and surcharge.
 
-(a) A person may agree to add a donation of $1, $3, or $5 to the fees for annual resident and nonresident licenses to take deer by firearms or archery established under subdivisions 2, clauses (5), (6), (7), (11), and (13), and 3, paragraph (a), clauses (2), (3), (4), and (9).
+(a) A person may agree to add a donation of $1, $3, or $5 to the fees for annual resident and nonresident licenses to take deer by firearms or archery established under subdivisions 2, clauses (5), (6), (7), (13), (14), and (15), and 3, paragraph (a), clauses (2), (3), (4), (10), (11), and (12).
 
 (b) Beginning March 1, 2008, fees for bonus licenses to take deer by firearms or archery established under section 97B.301, subdivision 4 , must be increased by a surcharge of $1.
 
@@ -4498,7 +4476,7 @@ Fees for the following licenses, to be issued to residents only, are:
 
 ### Subd. 4. Small-game surcharge and donation.
 
-(a) Fees for annual licenses to take small game must be increased by a surcharge of $6.50, except licenses under subdivisions 2, clauses (16) and (17); and 3, paragraph (a), clause (13). An additional commission may not be assessed on the surcharge and the following statement must be included in the annual small-game-hunting regulations: "This $6.50 surcharge is being paid by hunters for the acquisition and development of wildlife lands."
+(a) Fees for annual licenses to take small game must be increased by a surcharge of $6.50, except licenses under subdivisions 2, clauses (18) and (19); and 3, paragraph (a), clause (14). An additional commission may not be assessed on the surcharge and the following statement must be included in the annual small-game-hunting regulations: "This $6.50 surcharge is being paid by hunters for the acquisition and development of wildlife lands."
 
 (b) A person may agree to add a donation of $1, $3, or $5 to the fees for annual resident and nonresident licenses to take small game. An additional commission may not be assessed on the donation. The following statement must be included in the annual small-game-hunting regulations: "The small-game license donations are being paid by hunters for administration of the walk-in access program."
 
@@ -4528,8 +4506,6 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (7) for persons age 16 or over and under age 18 to take fish by angling, $5.
 
-[See Note.]
-
 ### Subd. 7. Nonresident fishing.
 
 (a) Fees for the following licenses, to be issued to nonresidents, are:
@@ -4552,8 +4528,6 @@ Fees for the following licenses, to be issued to residents only, are:
 
 (b) A $5 surcharge shall be added to all nonresident fishing licenses, except licenses issued under paragraph (a), clauses (5) and (8). An additional commission may not be assessed on this surcharge.
 
-[See Note.]
-
 ### Subd. 8. Minnesota sporting; supersports.
 
 (a) The commissioner shall issue Minnesota sporting licenses to residents only. The licensee may take fish by angling and small game. The fee for the license is:
@@ -4571,8 +4545,6 @@ Fees for the following licenses, to be issued to residents only, are:
 (c) Revenue for the stamp endorsements under paragraph (b) shall be deposited according to section 97A.075, subdivisions 2 , 3, and 4.
 
 (d) Revenue for the deer license endorsement under paragraph (b) shall be deposited according to section 97A.075, subdivision 1 .
-
-[See Note.]
 
 ### Subd. 9.
 
@@ -4832,13 +4804,9 @@ The fee for a replacement deer or turkey license is $5, except there is no fee f
 
 The application fee for the Camp Ripley archery deer hunt is $14.
 
-[See Note.]
-
 ### History:
 
-1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92
-
-NOTE: The amendments to subdivisions 2, 3, 6, 7, 8, and 45 by Laws 2017, chapter 93, article 2, sections 87 to 92, are effective March 1, 2018. Laws 2017, chapter 93, article 2, sections 87 to 92, the effective dates.
+1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
@@ -4848,7 +4816,7 @@ All information required on a license application form must be furnished. The ap
 
 1986 c 386 art 1 s 69 ; 1987 c 149 art 1 s 33 ; 1989 c 287 s 3
 
-## 97A.482 LICENSE APPLICATIONS; COLLECTION OF SOCIAL SECURITY NUMBERS.
+## 97A.482 LICENSE APPLICATIONS; COLLECTING SOCIAL SECURITY NUMBERS.
 
 (a) All applicants for individual noncommercial game and fish licenses under this chapter and chapters 97B and 97C must include the applicant's Social Security number on the license application. If an applicant does not have a Social Security number, the applicant must certify that the applicant does not have a Social Security number.
 
@@ -4876,7 +4844,7 @@ The commissioner shall issue and sell licenses. The commissioner shall furnish l
 
 The commissioner may appoint federal, state, or local government employees to be agents of the commissioner for the sale of licenses or permits to take additional deer under section 97B.301, subdivision 4 . A bond is not required of a government employee appointed under this subdivision.
 
-### Subd. 3. Appointment of agents.
+### Subd. 3. Appointing agents.
 
 The commissioner may appoint agents of the commissioner to issue and sell licenses. The appointment may be revoked by the commissioner at any time.
 
@@ -4936,7 +4904,7 @@ An agent must promptly deposit and remit all money received from the sale of lic
 
 (g) The commissioner may issue one-day angling licenses in books of ten licenses each to fishing guides operating charter boats upon receipt of payment of all license fees, excluding the issuing fee required under this section. Copies of sold and unsold licenses shall be returned to the commissioner. The commissioner shall refund the charter boat captain for the license fees of all unsold licenses. Copies of sold licenses shall be maintained by the commissioner for one year.
 
-### Subd. 7. Electronic licensing system commission.
+### Subd. 7. Electronic licensing system; commission.
 
 The commissioner shall retain for the operation of the electronic licensing system the commission established under section 84.027, subdivision 15 , and issuing fees collected by the commissioner on all license fees.
 
@@ -4968,7 +4936,7 @@ The commissioner must allow one-day paper fishing licenses to be sold by fishing
 
 1986 c 386 art 1 s 70 ; 1987 c 404 s 132 ; 1988 c 437 s 3 ; 1989 c 287 s 4 ; 1989 c 335 art 1 s 124 ; 1990 c 608 art 7 s 1 ; 1991 c 227 s 1 ; 1991 c 254 art 2 s 33 ; 1991 c 259 s 23 ; 1992 c 462 s 14 ; 1993 c 231 s 28 ,29; 1993 c 310 s 5 ; 1994 c 561 s 21 ,22; 1994 c 623 art 1 s 25 ; 1994 c 632 art 2 s 25 ; 1997 c 226 s 25 -27; 2000 c 463 s 14 ; 1Sp2001 c 2 s 116 ; 2002 c 376 s 9 ; 2003 c 128 art 1 s 74 ; 2004 c 255 s 32 -37; 2005 c 146 s 20 ; 1Sp2005 c 1 art 2 s 102 ,103; 2007 c 57 art 1 s 96 ; 2008 c 368 art 2 s 36 ; 2012 c 277 art 2 s 28 ,38; 2013 c 121 s 41 ; 2014 c 290 s 33
 
-## POSSESSION AND TRANSPORTATION OF WILD ANIMALS
+## POSSESSING AND TRANSPORTING WILD ANIMALS
 
 ## 97A.501 WILD ANIMALS; GENERAL RESTRICTIONS.
 
@@ -5000,13 +4968,13 @@ A person may not take, import, transport, or sell an endangered species of wild 
 
 1987 c 404 s 133 ; 1988 c 437 s 4 ; 1Sp2011 c 2 art 5 s 34 ; 2014 c 290 s 34
 
-## 97A.505 POSSESSION OF WILD ANIMALS.
+## 97A.505 POSSESSING WILD ANIMALS.
 
 ### Subdivision 1.
 
 [Repealed, 1987 c 149 art 1 s 54 ]
 
-### Subd. 2. Possession of unlawful animals brought into state prohibited.
+### Subd. 2. Unlawfully obtained or shipped animals brought into state.
 
 (a) A person may not possess a wild animal that has been unlawfully taken, bought, sold, or possessed outside the state, or unlawfully shipped into the state.
 
@@ -5016,7 +4984,7 @@ A person may not take, import, transport, or sell an endangered species of wild 
 
 [Repealed, 1987 c 149 art 1 s 54 ]
 
-### Subd. 3a. Transportation of animals into state.
+### Subd. 3a. Transporting animals into state.
 
 Wild animals lawfully taken, bought, sold, or possessed outside the state may be brought or shipped into the state unless otherwise provided by law.
 
@@ -5024,11 +4992,11 @@ Wild animals lawfully taken, bought, sold, or possessed outside the state may be
 
 Wild animals taken and tagged in accordance with the Red Lake Band's Conservation Code on the Red Lake Reservation lands in Minnesota north of the 49th parallel shall be considered lawfully taken and possessed under state law.
 
-### Subd. 4. Storage of protected wild animals.
+### Subd. 4. Storing protected wild animals.
 
 A person that stores protected wild animals for others must plainly mark the package, in ink, with the name and address of the owner, the license number of the person taking the animal, and the number and species in the package.
 
-### Subd. 5. License not required for animals acquired by gift.
+### Subd. 5. Animals acquired by gift.
 
 Lawfully taken protected wild animals may be transferred by gift. A person is not required to have a license to possess and transport protected wild animals acquired by gift.
 
@@ -5040,11 +5008,11 @@ Lawfully taken protected wild animals may be transferred by gift. A person is no
 
 This section does not apply to mounted specimens of wild animals, antlers, tanned hides, and dressed furs lawfully taken.
 
-### Subd. 8. Importation of hunter-harvested Cervidae.
+### Subd. 8. Importing hunter-harvested Cervidae.
 
 Importation into Minnesota of hunter-harvested Cervidae carcasses from known chronic wasting disease endemic areas, as determined by the Board of Animal Health, is prohibited except for cut and wrapped meat, quarters or other portions of meat with no part of the spinal column or head attached, antlers, hides, teeth, finished taxidermy mounts, and antlers attached to skull caps that are cleaned of all brain tissue. Hunter-harvested Cervidae carcasses taken from chronic wasting disease endemic areas outside of Minnesota may be transported on a direct route through the state by nonresidents.
 
-### Subd. 9. Possession of live Cervidae.
+### Subd. 9. Possessing live Cervidae.
 
 A person may not possess live Cervidae, except as authorized in sections 17.452 , 35.153 , and 35.155 or 97A.401 .
 
@@ -5096,7 +5064,7 @@ The pelts, skins, and hides of protected wild animals taken on an Indian reserva
 
 1986 c 386 art 1 s 74
 
-## 97A.521 TRANSPORTATION OF WILD ANIMALS; GENERALLY.
+## 97A.521 TRANSPORTING WILD ANIMALS; GENERALLY.
 
 ### Subdivision 1. General authority; residents.
 
@@ -5114,7 +5082,7 @@ A person that transports wild animals in a container must mark or identify the c
 
 During the open season a person may transport a protected wild animal within the state, and to a destination outside the state, if the animal may be lawfully sold and the transportation is not otherwise prohibited.
 
-### Subd. 5. Unlawful wild animals prohibited.
+### Subd. 5. Transporting unlawfully obtained animals.
 
 A person may not transport wild animals taken, bought, sold, or possessed in violation of the game and fish laws.
 
@@ -5122,7 +5090,7 @@ A person may not transport wild animals taken, bought, sold, or possessed in vio
 
 1986 c 386 art 1 s 75 ; 1991 c 259 s 23
 
-## 97A.525 TRANSPORTATION OF WILD ANIMALS BY COMMON CARRIER.
+## 97A.525 TRANSPORTING WILD ANIMALS BY COMMON CARRIER.
 
 ### Subdivision 1. Generally.
 
@@ -5140,11 +5108,11 @@ An employee of a carrier may not transport wild animals as baggage while perform
 
 A person that transports protected wild animals by common carrier, including animals carried in baggage, must attach a statement to each shipment. The statement must include the name, address, and license number of the person shipping the animals, the number and species of the animals in the shipment, and the signature of the licensee.
 
-### Subd. 5. Carrier must be shown shipper's license.
+### Subd. 5. Shipper's license required.
 
 A common carrier may not accept a shipment of big or small game unless the carrier is shown the license of the shipper to take the game.
 
-### Subd. 6. Waybill must specify animals.
+### Subd. 6. Waybill requirements.
 
 The waybill or receipt issued by a common carrier to a shipper must specify the number and species of wild animals being shipped.
 
@@ -5156,7 +5124,7 @@ Wild animals that are transported by common carrier are considered to be in the 
 
 1986 c 386 art 1 s 76 ; 1987 c 373 s 10 ; 2009 c 176 art 2 s 37
 
-## 97A.531 SHIPMENT OF WILD ANIMALS TAKEN IN CANADA.
+## 97A.531 SHIPPING WILD ANIMALS TAKEN IN CANADA.
 
 ### Subdivision 1. Shipping coupons.
 
@@ -5190,7 +5158,7 @@ A person may ship, within or out of the state, wild animals lawfully taken and p
 
 1986 c 386 art 1 s 77 ; 1993 c 269 s 8 ; 1994 c 479 s 1 ; 1994 c 623 art 1 s 27 ; 1995 c 224 s 51 ; 1Sp1995 c 1 s 25
 
-## 97A.535 POSSESSION AND TRANSPORTATION OF DEER, BEAR, ELK, AND MOOSE.
+## 97A.535 POSSESSING AND TRANSPORTING DEER, BEAR, ELK, AND MOOSE.
 
 ### Subdivision 1. Tags required.
 
@@ -5212,7 +5180,7 @@ A person may ship, within or out of the state, wild animals lawfully taken and p
 
 Deer, bear, elk, and moose must be registered as prescribed by the commissioner, in addition to the tag required in subdivision 1.
 
-### Subd. 2a. Quartering of deer allowed.
+### Subd. 2a. Quartering deer allowed.
 
 A deer that has been tagged as required in subdivision 1 may be quartered at the site of the kill. The animal's head must remain attached to one of the quarters. The quarters must be presented together for registration under subdivision 2 and must remain together until the deer is processed for storage.
 
@@ -5220,7 +5188,7 @@ A deer that has been tagged as required in subdivision 1 may be quartered at the
 
 A person may transport deer, bear, one elk, or moose during the open season and the two days following the season, and afterwards as prescribed by the commissioner.
 
-### Subd. 4. Transportation by person other than licensee.
+### Subd. 4. Transporting by person other than licensee.
 
 A person other than the licensee may transport deer, bear, elk, or moose that the licensee has registered as prescribed by the commissioner. A tag must be attached to the animal and marked in ink with the address, license number, signature of the licensee, and the locations from which and to which the animal is being transported.
 
@@ -5234,7 +5202,7 @@ A resident that has a license to take deer, bear, elk, or moose may transport th
 
 97A.541 [Repealed, 1993 c 269 s 32 ]
 
-## 97A.545 TRANSPORTATION OF GAME BIRDS.
+## 97A.545 TRANSPORTING GAME BIRDS.
 
 ### Subdivision 1. Residents shipping by common carrier.
 
@@ -5248,13 +5216,13 @@ A nonresident that ships game birds to the nonresident by common carrier without
 
 A person must obtain a permit from the commissioner to ship game birds to another person within or out of the state. The person must have the licenses required to take the game birds.
 
-### Subd. 4. Game birds taken outside of this state.
+### Subd. 4. Game birds taken outside state.
 
 (a) A person may transport into the state game birds that are lawfully taken and possessed outside of this state.
 
 (b) A resident may ship the game birds by common carrier within the state. A nonresident may ship the game birds out of the state by common carrier. Each shipment must be tagged or sealed by a conservation officer as prescribed by the commissioner.
 
-### Subd. 5. Birds must be in undressed condition; exceptions.
+### Subd. 5. Undressed birds; exceptions.
 
 (a) Except as provided in paragraph (b), a person may ship or otherwise transport game birds in an undressed condition only.
 
@@ -5272,7 +5240,7 @@ A person must obtain a permit from the commissioner to ship game birds to anothe
 
 1986 c 386 art 1 s 80 ; 1987 c 149 art 1 s 38 ; 1987 c 384 art 1 s 11 ; 1993 c 231 s 33 -36; 2004 c 215 s 17 ; 1Sp2011 c 2 art 5 s 36
 
-## 97A.551 POSSESSION AND TRANSPORTATION OF FISH.
+## 97A.551 POSSESSING AND TRANSPORTING FISH.
 
 ### Subdivision 1.
 
@@ -5294,13 +5262,13 @@ A person that has a license to take fish may make three shipments of fish in a l
 
 Walleye and northern pike may be possessed, transported, or shipped in a dressed or undressed condition.
 
-### Subd. 5. Preparation and packing of fish for transportation.
+### Subd. 5. Preparing and packing fish for transporting.
 
 The commissioner may adopt rules for the preparation and packing of fish for transportation.
 
 ### Subd. 6. Tagging and registration.
 
-The commissioner may, by rule, require persons taking, possessing, and transporting certain species of fish to tag the fish with a special fish management tag and may require registration of tagged fish. A person may not possess or transport a fish species taken in the state for which a special fish management tag is required unless a tag is attached to the fish in a manner prescribed by the commissioner. The commissioner shall prescribe the manner of issuance and the type of tag as authorized under section 97C.087 . The tag must be attached to the fish as prescribed by the commissioner immediately upon reducing the fish to possession and must remain attached to the fish until the fish is processed or consumed. Species for which a special fish management tag is required must be transported undressed, except as otherwise prescribed by the commissioner.
+The commissioner may, by rule, require persons taking, possessing, and transporting certain species of fish to tag the fish with a special fish management tag and may require registration of tagged fish. A person may not possess or transport a fish species taken in the state for which a special fish-management tag is required unless a tag is attached to the fish in a manner prescribed by the commissioner. The commissioner shall prescribe the manner of issuance and the type of tag as authorized under section 97C.087 . The tag must be attached to the fish as prescribed by the commissioner immediately upon reducing the fish to possession and must remain attached to the fish until the fish is processed or consumed. Species for which a special fish management tag is required must be transported undressed, except as otherwise prescribed by the commissioner.
 
 ### History:
 
