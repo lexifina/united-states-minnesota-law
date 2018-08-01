@@ -26,7 +26,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.025 | HUNTER AND TRAPPER EDUCATION.
 
-97B.026 | TRAPPER EDUCATION CERTIFICATE REQUIREMENT.
+97B.026 | TRAPPER EDUCATION CERTIFICATE; REQUIREMENT.
 
 97B.031 | USE AND POSSESSION OF FIREARMS.
 
@@ -38,9 +38,9 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.041 | POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
-97B.045 | TRANSPORTATION OF FIREARMS.
+97B.045 | TRANSPORTING FIREARMS.
 
-97B.051 | TRANSPORTATION OF ARCHERY BOWS.
+97B.051 | TRANSPORTING ARCHERY BOWS.
 
 97B.055 | DISCHARGING FIREARMS AND BOWS AND ARROWS.
 
@@ -48,7 +48,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.063 | HUNTER SATISFACTION SURVEY.
 
-97B.065 | HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE.
+97B.065 | HUNTING WHILE UNDER INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE.
 
 97B.066 | CHEMICAL TESTING.
 
@@ -60,9 +60,9 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.085 | USE OF RADIOS TO TAKE ANIMALS.
 
-97B.086 | POSSESSION OF NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
+97B.086 | POSSESSING NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
 
-97B.091 | USE OF MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
+97B.091 | USING MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
 97B.095 | DISTURBING AND TAKING FROM BURROWS AND DENS.
 
@@ -82,7 +82,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.112 | SPECIAL HUNTS.
 
-97B.115 | COMPUTER-ASSISTED REMOTE HUNTING PROHIBITION.
+97B.115 | COMPUTER-ASSISTED REMOTE HUNTING PROHIBITED.
 
 BIG GAME
 
@@ -150,15 +150,15 @@ ELK
 
 97B.515 | TAKING ELK.
 
-97B.516 | ELK MANAGEMENT PLAN.
+97B.516 | PLAN FOR ELK MANAGEMENT.
 
 SMALL GAME
 
 97B.601 | SMALL-GAME LICENSES.
 
-97B.603 | TAKING SMALL GAME AS A PARTY.
+97B.603 | TAKING SMALL GAME BY PARTY.
 
-97B.605 | COMMISSIONER MAY RESTRICT TAKING OF SMALL GAME ANIMALS.
+97B.605 | COMMISSIONER MAY RESTRICT TAKING SMALL GAME ANIMALS.
 
 97B.611 | [Repealed, 2014 c 290 s 70 ]
 
@@ -194,7 +194,7 @@ ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.657 | TAKING WILD ANIMALS TO PROTECT PUBLIC SAFETY.
 
-97B.661 | REMOVAL OF BEAVER FROM STATE LANDS.
+97B.661 | REMOVING BEAVER FROM STATE LANDS.
 
 97B.665 | BEAVER DAMS; THREATS TO SAFETY OR PROPERTY.
 
@@ -218,7 +218,7 @@ BIRDS
 
 97B.721 | LICENSE REQUIRED TO TAKE TURKEY; TAGGING AND REGISTRATION REQUIREMENTS.
 
-97B.722 | POSSESSION OF FIREARMS; HUNTING TURKEY.
+97B.722 | POSSESSING FIREARMS; HUNTING TURKEY.
 
 97B.723 | COMMISSIONER MAY LIMIT NUMBER OF TURKEY HUNTERS.
 
@@ -238,9 +238,9 @@ MIGRATORY WATERFOWL
 
 97B.811 | DECOYS AND BLINDS ON PUBLIC LANDS AND WATERS.
 
-FUR-BEARING ANIMALS, TRAPPING
+FUR-BEARING ANIMALS; TRAPPING
 
-97B.901 | REGISTRATION AND TAGGING OF FUR-BEARING ANIMALS.
+97B.901 | REGISTRATION AND TAGGING FUR-BEARING ANIMALS.
 
 97B.903 | USE OF BODY-GRIPPING TRAPS.
 
@@ -258,7 +258,7 @@ FUR-BEARING ANIMALS, TRAPPING
 
 97B.926 | PINE MARTEN AND FISHER ZONE.
 
-97B.928 | IDENTIFICATION OF TRAPS AND SNARES.
+97B.928 | IDENTIFYING TRAPS AND SNARES.
 
 97B.931 | TENDING TRAPS.
 
@@ -266,7 +266,7 @@ FUR-BEARING ANIMALS, TRAPPING
 
 97B.941 | TAMPERING WITH TRAPS.
 
-97B.945 | SETTING OF TRAPS NEAR WATER RESTRICTED.
+97B.945 | SETTING TRAPS NEAR WATER RESTRICTED.
 
 97B.951 | USE OF SNARES TO TAKE UNPROTECTED MAMMALS.
 
@@ -338,7 +338,7 @@ Except as provided in subdivision 3, a person on foot may, without permission of
 
 A person on foot may, without permission of the owner, occupant, or lessee, enter private land without a firearm to retrieve a hunting dog. After retrieving the dog, the person must immediately leave the premises.
 
-### Subd. 7. Use of firearms and taking in certain areas.
+### Subd. 7. Using firearms and taking in certain areas.
 
 (a) Unless otherwise provided by law, a person may not discharge a firearm within 500 feet of a building occupied by a human or livestock without the written permission of the owner, occupant, or lessee:
 
@@ -350,7 +350,7 @@ A person on foot may, without permission of the owner, occupant, or lessee, ente
 
 (c) A person may not take a wild animal on any land where the person is prohibited from entering by this section.
 
-### Subd. 8. Destruction of property; gate closing.
+### Subd. 8. Destroying property; gate closing.
 
 A person may not:
 
@@ -386,7 +386,7 @@ The citation must impose the following penalty amounts:
 
 Citations may be appealed under the procedures in section 116.072, subdivision 6 , if the person requests a hearing by notifying the commissioner in writing within 15 days after receipt of the citation. If a hearing is not requested within the 15-day period, the citation becomes a final order not subject to further review.
 
-### Subd. 4. Enforcement of field citations.
+### Subd. 4. Enforcing field citations.
 
 Field citations may be enforced under section 116.072 , subdivisions 9 and 10.
 
@@ -394,11 +394,11 @@ Field citations may be enforced under section 116.072 , subdivisions 9 and 10.
 
 The authority to issue field citations is in addition to other remedies available under statutory or common law, except that the state may not seek penalties under any other provision of law for the incident subject to the citation.
 
-### Subd. 6. Payment of penalty.
+### Subd. 6. Paying penalty.
 
 Penalty amounts shall be remitted within 30 days of issuance of the penalty citation to the issuer.
 
-### Subd. 7. Allocation of penalty amounts.
+### Subd. 7. Allocating penalty amounts.
 
 Penalty amounts are deposited to the county or the commissioner for deposit in the game and fish fund depending upon who issues the citation.
 
@@ -416,7 +416,7 @@ A person may not train hunting dogs afield on public lands administered by the c
 
 A person training a dog afield and carrying a firearm may only have blank cartridges and shells in personal possession when the season is not open for any game bird, except as provided in subdivision 3.
 
-### Subd. 3. Permits for organizations and individuals to use game birds and firearms.
+### Subd. 3. Permits to use game birds and live ammunition.
 
 (a) The commissioner may issue special permits, without a fee, to use firearms and live ammunition on domesticated birds or banded game birds from game farms.
 
@@ -530,7 +530,7 @@ The commissioner shall collect a fee, to include a $1 issuing fee for licensing 
 
 A parent or guardian may not knowingly direct, allow, or permit a person under the age of 16 to possess a firearm in violation of this section.
 
-### Subd. 2. Seizure of unlawfully possessed firearms.
+### Subd. 2. Seizing unlawfully possessed firearms.
 
 A law enforcement officer shall seize a firearm used in violation of this section. The officer must tag the seized firearm with the name and address of the person from whom it was taken and give the person a receipt. The firearm shall be placed in the custody of the conservation officer in charge of the area where the seizure was made.
 
@@ -556,7 +556,7 @@ A parent or guardian of a minor may not knowingly direct, allow, or permit the m
 
 For the purpose of this section, "accompanied" means to stay within a distance of another person that permits uninterrupted visual contact and unaided verbal communication.
 
-### Subd. 2. Apprentice-hunter-validation requirements.
+### Subd. 2. Requirements.
 
 (a) A resident or nonresident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice-hunter validation. An apprentice-hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased.
 
@@ -580,7 +580,7 @@ For the purpose of this section, "accompanied" means to stay within a distance o
 
 1986 c 386 art 2 s 6 ; 1996 c 305 art 3 s 9 ; 1999 c 250 art 3 s 8 ; 2000 c 495 s 38 ; 2002 c 351 s 14 ; 2004 c 221 s 42 ; 2005 c 146 s 26 ; 1Sp2005 c 1 art 2 s 108
 
-## 97B.026 TRAPPER EDUCATION CERTIFICATE REQUIREMENT.
+## 97B.026 TRAPPER EDUCATION CERTIFICATE; REQUIREMENT.
 
 A person born after December 31, 1989, and who has not been issued a trapping license in a previous license year, may not obtain a trapping license unless the person has been issued a trapper education certificate under section 97B.025, paragraph (b) .
 
@@ -590,7 +590,7 @@ A person born after December 31, 1989, and who has not been issued a trapping li
 
 ## 97B.031 USE AND POSSESSION OF FIREARMS.
 
-### Subdivision 1. Firearms and ammunition that may be used to take big game and wolves.
+### Subdivision 1. Permissible firearms and ammunition; big game and wolves.
 
 A person may take big game and wolves with a firearm only if:
 
@@ -702,7 +702,7 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person age 60 or over m
 
 1986 c 386 art 2 s 9 ; 1987 c 149 art 1 s 43 ; 1993 c 269 s 11 ; 1994 c 623 art 1 s 29 ; 2008 c 368 art 2 s 42 ; 1Sp2011 c 2 art 5 s 40 ; 1Sp2015 c 4 art 5 s 21
 
-## 97B.045 TRANSPORTATION OF FIREARMS.
+## 97B.045 TRANSPORTING FIREARMS.
 
 ### Subdivision 1. Restrictions.
 
@@ -714,7 +714,7 @@ A person may not transport a firearm in a motor vehicle unless the firearm is:
 
 (3) a handgun carried in compliance with sections 624.714 and 624.715 .
 
-### Subd. 2. Exception for disabled persons.
+### Subd. 2. Exception; disabled persons.
 
 The restrictions in subdivision 1 do not apply to a disabled person if:
 
@@ -746,7 +746,7 @@ Pistol does not include a device firing or ejecting a shot measuring .18 of an i
 
 1986 c 386 art 2 s 10 ; 1993 c 269 s 12 ; 2009 c 176 art 2 s 39 ,40; 1Sp2011 c 2 art 5 s 41
 
-## 97B.051 TRANSPORTATION OF ARCHERY BOWS.
+## 97B.051 TRANSPORTING ARCHERY BOWS.
 
 Except as specified under section 97B.055, subdivision 2 , a person may not transport an archery bow in a motor vehicle unless the bow is not armed with a bolt or arrow.
 
@@ -798,13 +798,13 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ## 97B.063 HUNTER SATISFACTION SURVEY.
 
-The commissioner shall annually administer the collection of hunter information related to participation and satisfaction. This may include information on preferences, values, interests, participation rates and patterns, barriers to participation, or other factors. The data shall be collected using established social science methods. The commissioner shall annually submit a summary of the information gathered under this section to the chairs and ranking minority members of the house of representatives and senate committees and divisions with jurisdiction over environment and natural resources no later than January 1 for the preceding fiscal year. The commissioner shall also make the summary information available on the department's Web site.
+The commissioner shall annually administer the collection of hunter information related to participation and satisfaction. This may include information on preferences, values, interests, participation rates and patterns, barriers to participation, or other factors. The data shall be collected using established social science methods. The commissioner shall annually submit a summary of the information gathered under this section to the chairs and ranking minority members of the house of representatives and senate committees and divisions with jurisdiction over environment and natural resources no later than January 1 for the preceding fiscal year. The commissioner shall also make the summary information available on the department's website.
 
 ### History:
 
 2012 c 277 art 1 s 53 ; 1Sp2015 c 4 art 5 s 22
 
-## 97B.065 HUNTING WHILE UNDER THE INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE.
+## 97B.065 HUNTING WHILE UNDER INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE.
 
 ### Subdivision 1. Acts prohibited.
 
@@ -820,7 +820,7 @@ The commissioner shall annually administer the collection of hunter information 
 
 (5) when the person's alcohol concentration as measured within two hours of the time of taking is 0.08 or more; or
 
-(6) when the person is knowingly under the influence of any chemical compound or combination of chemical compounds that is listed as a hazardous substance in rules adopted under section 182.655 and that affects the nervous system, brain, or muscles of the person so as to substantially impair the person's ability to operate a firearm or bow and arrow.
+(6) when the person is under the influence of an intoxicating substance as defined in section 169A.03, subdivision 11a , and the person knows or has reason to know that the substance has the capacity to cause impairment.
 
 (b) An owner or other person having charge or control of a firearm or bow may not authorize or permit an individual the person knows or has reason to believe is under the influence of alcohol or a controlled substance, as provided under paragraph (a), to possess the firearm or bow in this state or on a boundary water of this state.
 
@@ -858,7 +858,7 @@ The state or political subdivision that employs an officer who is authorized und
 
 ### History:
 
-1986 c 386 art 2 s 14 ; 1987 c 149 art 1 s 45 ; 1992 c 570 art 5 s 1 ; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7 ; 2002 c 323 s 7 -9; 2004 c 283 s 1
+1986 c 386 art 2 s 14 ; 1987 c 149 art 1 s 45 ; 1992 c 570 art 5 s 1 ; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7 ; 2002 c 323 s 7 -9; 2004 c 283 s 1 ; 2018 c 195 art 3 s 1
 
 ## 97B.066 CHEMICAL TESTING.
 
@@ -956,11 +956,11 @@ Chemical tests administered under this section are governed by section 169A.51 .
 
 (e) The court shall order that the prohibition or revocation be either sustained or rescinded and shall either sustain or rescind the civil penalty. The court shall forward a copy of the order to the commissioner.
 
-### Subd. 10. Payment of civil penalty.
+### Subd. 10. Paying civil penalty.
 
 The civil penalty imposed under subdivision 2 must be paid to the political subdivision that represents the commissioner on the petition for judicial review or, in the event that a petition is not filed, to the political subdivision that would have represented the commissioner had a petition been filed. If a person does not pay the civil penalty, the prohibition against hunting is automatically extended until the political subdivision reports to the commissioner in writing that the penalty has been paid.
 
-### Subd. 11. Enforcement of civil penalty.
+### Subd. 11. Enforcing civil penalty.
 
 (a) If a person does not pay the civil penalty imposed under subdivision 2 within 30 days of the date it was imposed, the prosecuting authority representing the commissioner may petition the district court in the county where the incident occurred to file the order imposing the civil penalty as an order of the court.
 
@@ -1058,7 +1058,7 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 ## 97B.085 USE OF RADIOS TO TAKE ANIMALS.
 
-### Subdivision 1. Radio use in taking game prohibited.
+### Subdivision 1. Taking big and small game.
 
 A person may not use radio equipment to take big game or small game.
 
@@ -1080,7 +1080,7 @@ This section does not prohibit the use of:
 
 1986 c 386 art 2 s 18 ; 1991 c 166 s 1 ; 1992 c 479 s 1 ; 2007 c 131 art 1 s 40 ; 2012 c 277 art 1 s 56 ; 1Sp2015 c 4 art 5 s 24
 
-## 97B.086 POSSESSION OF NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
+## 97B.086 POSSESSING NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
 
 (a) A person may not possess night vision or thermal imaging equipment while taking wild animals or while having in possession, either individually or as one of a group of persons, a firearm, bow, or other implement that could be used to take wild animals.
 
@@ -1106,7 +1106,7 @@ This section does not prohibit the use of:
 
 2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44 ; 2014 c 290 s 41
 
-## 97B.091 USE OF MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
+## 97B.091 USING MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
 A person may not use a motor vehicle to intentionally drive, chase, run over, kill, or take a wild animal.
 
@@ -1168,7 +1168,7 @@ A person may take a protected wild animal by falconry under rules prescribed by 
 
 For purposes of this section and section 97B.015, subdivision 6 , "person with developmental disability" means a person who has been diagnosed as having substantial limitations in present functioning, manifested as significantly subaverage intellectual functioning, existing concurrently with demonstrated deficits in adaptive behavior, and who manifests these conditions before the person's 22nd birthday. A person with a related condition means a person who meets the diagnostic definition under section 252.27, subdivision 1a .
 
-### Subd. 2. Obtaining a license.
+### Subd. 2. Obtaining license.
 
 (a) Notwithstanding section 97B.020 , a person with developmental disability may obtain a firearms hunting license with a provisional firearms safety certificate issued under section 97B.015, subdivision 6 .
 
@@ -1190,7 +1190,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ## 97B.106 CROSSBOW PERMITS FOR HUNTING AND FISHING.
 
-### Subdivision 1. Qualifications for crossbow permits.
+### Subdivision 1. Eligibility.
 
 (a) The commissioner may issue a special permit, without a fee, to take big game, small game, or rough fish with a crossbow to a person that is unable to hunt or take rough fish by archery because of a permanent or temporary physical disability. A crossbow permit issued under this section also allows the permittee to use a bow with a mechanical device that draws, releases, or holds the bow at full draw as provided in section 97B.035, subdivision 1 , paragraph (a).
 
@@ -1198,7 +1198,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 (c) The person must obtain the appropriate license.
 
-### Subd. 2. Crossbow equipment and requirements.
+### Subd. 2. Equipment requirements.
 
 (a) A crossbow used for hunting under the provisions of this section must:
 
@@ -1268,7 +1268,7 @@ The commissioner may by rule establish criteria, special seasons, and limits for
 
 1997 c 226 s 30 ; 2013 c 121 s 45
 
-## 97B.115 COMPUTER-ASSISTED REMOTE HUNTING PROHIBITION.
+## 97B.115 COMPUTER-ASSISTED REMOTE HUNTING PROHIBITED.
 
 (a) No person shall operate, provide, sell, use or offer to operate, provide, sell or use any computer software or service that allows a person, not physically present at the site, to remotely control a weapon that could be used to take any wild animal by remote operation, including, but not limited to, weapons or devices set up to fire through the use of the Internet or through a remote control device.
 
@@ -1354,7 +1354,7 @@ The commissioner may, by rule, allow a person to take more than one deer. The co
 
 [Repealed, 1995 c 220 s 141 ; 1Sp1995 c 1 s 48 ]
 
-### Subd. 6. Residents or nonresidents under age 18 may take deer of either sex.
+### Subd. 6. Residents or nonresidents under age 18; taking either-sex deer.
 
 A resident or nonresident under the age of 18 may take a deer of either sex except in those antlerless permit areas and seasons where no antlerless permits are offered. In antlerless permit areas where no antlerless permits are offered, the commissioner may provide a limited number of youth either sex permits to residents or nonresidents under age 18, under the procedures provided in section 97B.305 , and may give preference to residents or nonresidents under the age of 18 that have not previously been selected. This subdivision does not authorize the taking of an antlerless deer by another member of a party under subdivision 3.
 
@@ -1366,7 +1366,7 @@ A resident or nonresident under the age of 18 may take a deer of either sex exce
 
 [Repealed, 2009 c 176 art 2 s 71 ]
 
-### Subd. 9. Residents age 84 or over may take deer of either sex.
+### Subd. 9. Residents age 84 or over; taking either-sex deer.
 
 A resident age 84 or over may take a deer of either sex. This subdivision does not authorize the taking of an antlerless deer by another member of a party under subdivision 3.
 
@@ -1614,7 +1614,7 @@ The commissioner may authorize licensed hunters to take elk that are causing dam
 
 1987 c 373 s 13 ; 1991 c 259 s 23 ; 1Sp2011 c 2 art 5 s 50
 
-## 97B.516 ELK MANAGEMENT PLAN.
+## 97B.516 PLAN FOR ELK MANAGEMENT.
 
 (a) The commissioner of natural resources must adopt an elk management plan that:
 
@@ -1668,7 +1668,7 @@ A nonresident may take small game, except wolves, by trapping only on land owned
 
 1986 c 386 art 2 s 42 ; 1987 c 149 art 1 s 47 ; 1991 c 254 art 2 s 34 ; 2002 c 351 s 18 ; 2004 c 215 s 24 ,25; 1Sp2005 c 1 art 2 s 109 ; 2007 c 57 art 1 s 98 ; 2012 c 277 art 1 s 60 ,61
 
-## 97B.603 TAKING SMALL GAME AS A PARTY.
+## 97B.603 TAKING SMALL GAME BY PARTY.
 
 (a) While two or more persons are taking small game as a party and maintaining unaided visual and vocal contact, a member of the party may take and possess more than one limit of small game, but the total number of small game taken and possessed by the party may not exceed the limit of the number of persons in the party that may take and possess small game.
 
@@ -1678,7 +1678,7 @@ A nonresident may take small game, except wolves, by trapping only on land owned
 
 1989 c 153 s 2 ; 1990 c 605 s 6 ; 1996 c 364 s 5 ; 2001 c 206 s 2 ; 2012 c 277 art 1 s 62
 
-## 97B.605 COMMISSIONER MAY RESTRICT TAKING OF SMALL GAME ANIMALS.
+## 97B.605 COMMISSIONER MAY RESTRICT TAKING SMALL GAME ANIMALS.
 
 The commissioner may by rule set open seasons for, prescribe limits and restrictions on, and designate areas where small game as defined in section 97A.015 may be taken and possessed.
 
@@ -1696,7 +1696,7 @@ The commissioner may by rule set open seasons for, prescribe limits and restrict
 
 [Repealed, 2014 c 290 s 70 ]
 
-### Subd. 2. Period for treeing raccoons.
+### Subd. 2. Treeing raccoons.
 
 Notwithstanding subdivision 1 and section 97B.005, subdivision 1 , a person may use dogs to pursue and tree raccoons without killing or capturing the raccoons during the closed season and a license is not required.
 
@@ -1750,7 +1750,7 @@ Except as provided in this subdivision, a person may not use a dog or horse to t
 
 A person may, at any time and without a permit, take a wolf in defense of the person's own life or the life of another. A person who destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
-### Subd. 4. Harassment of wolves.
+### Subd. 4. Harassing wolves.
 
 To discourage wolves from contact or association with people and domestic animals, a person may, at any time and without a permit, harass a wolf that is within 500 yards of people, buildings, dogs, livestock, or other domestic pets and animals. A wolf may not be purposely attracted, tracked, or searched out for the purpose of harassment. Harassment that results in physical injury to a wolf is prohibited.
 
@@ -1762,7 +1762,7 @@ An owner of livestock, guard animals, or domestic animals, and the owner's agent
 
 An owner of a domestic pet may, at any time and without a permit, shoot or destroy a wolf when the wolf is posing an immediate threat to a domestic pet under the supervision of the owner. A person who destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
-### Subd. 7. Investigation of reported wolf takings.
+### Subd. 7. Investigating reported wolf takings.
 
 (a) In response to a reported wolf taking under subdivision 3, 5, or 6, the commissioner shall:
 
@@ -1818,7 +1818,7 @@ Notwithstanding the provisions of this section, a person may not take, harass, b
 
 (a) The commissioner, in consultation with the commissioner of agriculture, shall adopt a wolf management plan that includes goals to ensure the long-term survival of the wolf in Minnesota, to reduce conflicts between wolves and humans, to minimize depredation of livestock and domestic pets, and to manage the ecological impact of wolves on prey species and other predators.
 
-(b) The commissioner shall compile a list that is updated quarterly on known wolf deaths, based on reporting by conservation officers. The list must specify the date and location of each wolf death and must be available on the department Web site.
+(b) The commissioner shall compile a list that is updated quarterly on known wolf deaths, based on reporting by conservation officers. The list must specify the date and location of each wolf death and must be available on the department website.
 
 ### History:
 
@@ -1906,7 +1906,7 @@ A licensed peace officer may, at any time, take any protected wild animal that i
 
 2009 c 176 art 1 s 22
 
-## 97B.661 REMOVAL OF BEAVER FROM STATE LANDS.
+## 97B.661 REMOVING BEAVER FROM STATE LANDS.
 
 The commissioner may remove beaver at state expense from state land if the county board where the land is located adopts a resolution requesting the removal.
 
@@ -2014,7 +2014,7 @@ The commissioner shall pay a predator controller the amount the commissioner det
 
 ## 97B.701 PROTECTED BIRDS.
 
-### Subdivision 1. Taking of birds, nests, and eggs must be authorized.
+### Subdivision 1. Authorized taking.
 
 Protected birds, their nests, and their eggs may be taken only as authorized under the game and fish laws.
 
@@ -2032,7 +2032,7 @@ A person may not take protected birds:
 
 (5) by using fire.
 
-### Subd. 3. Recapture of released bobwhite quail.
+### Subd. 3. Recapturing released bobwhite quail.
 
 Released bobwhite quail may be recaptured without a license. In Houston, Fillmore, and Winona Counties, this subdivision applies only to birds that are banded or otherwise marked.
 
@@ -2114,7 +2114,7 @@ The commissioner may establish a method, including a drawing, to impartially sel
 
 1986 c 386 art 2 s 61 ; 1991 c 254 art 2 s 35 ; 1993 c 231 s 43 ; 1996 c 364 s 6 ; 1997 c 216 s 86 ; 1Sp2001 c 2 s 118 ; 2004 c 215 s 26 ; 2004 c 255 s 38 ; 2008 c 368 art 2 s 58
 
-## 97B.722 POSSESSION OF FIREARMS; HUNTING TURKEY.
+## 97B.722 POSSESSING FIREARMS; HUNTING TURKEY.
 
 (a) While afield hunting turkeys, licensees may not have in possession or control any firearm or bow and arrow except those defined as legal for taking turkeys in rules adopted by the commissioner.
 
@@ -2186,7 +2186,7 @@ Except as provided in this section, a person required to possess a small-game li
 
 ## 97B.805 RESTRICTIONS ON METHOD OF TAKING WATERFOWL ON WATER.
 
-### Subdivision 1. Hunter must be concealed.
+### Subdivision 1. Taking in open water.
 
 (a) A person may not take migratory waterfowl, coots, or rails in open water unless the person is:
 
@@ -2234,7 +2234,7 @@ During the open season for waterfowl, a person may not leave decoys in public wa
 
 (2) there is not natural vegetation growing in water sufficient to partially conceal a hunter.
 
-### Subd. 4. Decoys that are navigational hazard prohibited.
+### Subd. 4. Navigational hazard prohibited.
 
 A person may not leave decoys in public waters between sunset and one hour before lawful shooting hours if the decoys constitute a navigational hazard.
 
@@ -2250,9 +2250,9 @@ The commissioner may adopt rules for the use of blinds on public lands and publi
 
 1986 c 386 art 2 s 66 ; 1988 c 587 s 2 ; 1988 c 677 s 2 ; 1993 c 231 s 44 ; 2002 c 351 s 20 ; 2005 c 146 s 41 ,42; 2009 c 176 art 2 s 48 ,49
 
-## FUR-BEARING ANIMALS, TRAPPING
+## FUR-BEARING ANIMALS; TRAPPING
 
-## 97B.901 REGISTRATION AND TAGGING OF FUR-BEARING ANIMALS.
+## 97B.901 REGISTRATION AND TAGGING FUR-BEARING ANIMALS.
 
 (a) The commissioner may, by rule, require persons taking, possessing, and transporting fur-bearing animals to tag the animals. The commissioner shall prescribe the manner of issuance and the type of tag, which must show the year of issuance. The commissioner shall issue the tag, without a fee, upon request.
 
@@ -2326,7 +2326,7 @@ Where a combined pine marten and fisher trapping zone exists, the commissioner m
 
 1997 c 226 s 35
 
-## 97B.928 IDENTIFICATION OF TRAPS AND SNARES.
+## 97B.928 IDENTIFYING TRAPS AND SNARES.
 
 ### Subdivision 1. Information required.
 
@@ -2344,7 +2344,7 @@ Where a combined pine marten and fisher trapping zone exists, the commissioner m
 
 (c) Until March 1, 2013, the driver's license number under paragraph (a), clause (1), may be the person's previously issued Minnesota driver's license number.
 
-### Subd. 2. Provisions not to apply.
+### Subd. 2. Applicability.
 
 From April 1 to August 31, the trap identification provisions of subdivision 1 do not apply to traps set for the taking of unprotected wild animals.
 
@@ -2380,7 +2380,7 @@ A person may not remove or tamper with a trap legally set to take fur-bearing an
 
 1986 c 386 art 2 s 75
 
-## 97B.945 SETTING OF TRAPS NEAR WATER RESTRICTED.
+## 97B.945 SETTING TRAPS NEAR WATER RESTRICTED.
 
 A person may not set a trap within 50 feet of any water other than temporary surface water within 30 days before the open season for mink and muskrat without a special permit by the commissioner.
 
