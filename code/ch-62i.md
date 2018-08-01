@@ -80,7 +80,7 @@ Policies and contracts of coverage issued under this section for the purposes of
 
 ### Subd. 5. Accounts.
 
-(a) For the purposes of administration and assessment, and except as otherwise authorized under paragraph (b), the association shall be divided into three separate accounts:
+For the purposes of administration and assessment, the association shall be divided into three separate accounts:
 
 (1) the property and casualty insurance account;
 
@@ -94,7 +94,7 @@ Policies and contracts of coverage issued under this section for the purposes of
 
 ### History:
 
-1986 c 455 s 21 ; 1Sp1986 c 3 art 2 s 43 ; 1987 c 337 s 77 ,78; 1988 c 689 art 2 s 268 ; 1989 c 260 s 7 ; 1994 c 485 s 45 ; 1996 c 446 art 1 s 45 -47; 2003 c 21 s 1 ,2; 2005 c 56 s 1 ; 2017 c 34 s 1
+1986 c 455 s 21 ; 1Sp1986 c 3 art 2 s 43 ; 1987 c 337 s 77 ,78; 1988 c 689 art 2 s 268 ; 1989 c 260 s 7 ; 1994 c 485 s 45 ; 1996 c 446 art 1 s 45 -47; 2003 c 21 s 1 ,2; 2005 c 56 s 1 ; 2017 c 34 s 1 ; 2018 c 182 art 1 s 5
 
 ## 62I.03 DEFINITION.
 
