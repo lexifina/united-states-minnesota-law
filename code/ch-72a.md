@@ -774,7 +774,7 @@ No life or health insurance company doing business in this state shall engage in
 
 ### Subd. 20. Contact with government.
 
-An insurance company may not terminate or otherwise penalize an insurance agent solely because the agent contacted any government department or agency regarding a problem that the agent or an insured may be having with an insurance company. For purposes of this section, "government department or agency" includes the executive, legislative, and judicial branches of government as stated in article III of the Constitution.
+An insurance company may not terminate or otherwise penalize an insurance agent solely because the agent contacted any government department or agency regarding a problem that the agent or an insured may be having with an insurance company. For purposes of this section, "government department or agency" includes the executive, legislative, and judicial branches of government as stated in article III of the constitution.
 
 ### Subd. 21. Prohibited selection or underwriting practice.
 
@@ -914,7 +914,7 @@ In the case of group insurance marketed on a direct response basis without the u
 
 Any health plan under section 62A.011, subdivision 3 , that includes a specific policy limit within its insurance policy, certificate, or subscriber agreement shall calculate the policy limit by using the amount actually paid on behalf of the insured, subscriber, or dependents for services covered under the policy, subscriber agreement, or certificate unless the amount paid is greater than the billed charge. This provision does not permit the application of a specific policy limit within a health plan where the limit is prohibited under the Affordable Care Act as defined in section 62A.011, subdivision 1a .
 
-### Subd. 36. Limitations on the use of credit information.
+### Subd. 36. Limitations on use of credit information.
 
 (a) No insurer or group of affiliated insurers may reject, cancel, or nonrenew a policy of private passenger motor vehicle insurance as defined under section 65B.01 or a policy of homeowner's insurance as defined under section 65A.27 , for any person in whole or in part on the basis of credit information, including a credit reporting product known as a "credit score" or "insurance score," without consideration and inclusion of any other applicable underwriting factor.
 
@@ -952,7 +952,7 @@ Any health plan under section 62A.011, subdivision 3 , that includes a specific 
 
 (2) the group policyholder or the enrollee or both is allowed to withdraw the request at any time;
 
-(3) if the information transmitted electronically contains individually identifiable data, it must be transmitted to a secured mailbox. If the information made available electronically contains individually identifiable data, it must be made available at a password-protected secured Web site;
+(3) if the information transmitted electronically contains individually identifiable data, it must be transmitted to a secured mailbox. If the information made available electronically contains individually identifiable data, it must be made available at a password-protected secured website;
 
 (4) the group policyholder or the enrollee or both is provided a customer service number on the enrollee's member card that may be called to request a written copy of the document; and
 
@@ -1068,7 +1068,7 @@ The following acts by an insurer, an adjuster, a self-insured, or a self-insuran
 
 (ii) for claims submitted under a health policy, the insurer must comply with all of the requirements of section 62Q.75 ;
 
-(iii) for claims submitted under a health policy that are accepted, the insurer must notify the insured or claimant no less than semiannually of the disposition of claims of the insured or claimant. Notwithstanding the requirements of section 72A.20, subdivision 37 , this notification requirement is satisfied if the information related to the acceptance of the claim is made accessible to the insured or claimant on a secured Web site maintained by the insurer. For purposes of this clause, acceptance of a claim means that there is no additional financial liability for the insured or claimant, either because there is a flat co-payment amount specified in the health plan or because there is no co-payment, deductible, or coinsurance owed;
+(iii) for claims submitted under a health policy that are accepted, the insurer must notify the insured or claimant no less than semiannually of the disposition of claims of the insured or claimant. Notwithstanding the requirements of section 72A.20, subdivision 37 , this notification requirement is satisfied if the information related to the acceptance of the claim is made accessible to the insured or claimant on a secured website maintained by the insurer. For purposes of this clause, acceptance of a claim means that there is no additional financial liability for the insured or claimant, either because there is a flat co-payment amount specified in the health plan or because there is no co-payment, deductible, or coinsurance owed;
 
 (4) where evidence of suspected fraud is present, the requirement to disclose their reasons for failure to complete the investigation within the time period set forth in clause (3) need not be specific. The insurer must make this evidence available to the Department of Commerce if requested;
 
@@ -1990,7 +1990,7 @@ If any provision of sections 72A.33 to 72A.39 or the application thereof to any 
 
 ## 72A.39 CITATION.
 
-Sections 72A.33 to 72A.39 may be cited as the Unauthorized Insurers False Advertising Process Act.
+Sections 72A.33 to 72A.39 may be cited as the "Unauthorized Insurers False Advertising Process Act."
 
 ### History:
 
@@ -2206,7 +2206,7 @@ For the purposes of sections 72A.49 to 72A.505 , the following terms have the me
 
 (5) is a past or present claimant; or
 
-(6) derived, derives, or is proposed to derive insurance coverage under an insurance policy or certificate subject to this act.
+(6) derived, derives, or is proposed to derive insurance coverage under an insurance policy or certificate subject to sections 72A.49 to 72A.505 .
 
 ### Subd. 12. Insurance-support organization.
 
