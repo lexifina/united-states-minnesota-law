@@ -2,6 +2,8 @@
 
 Section | Headnote
 
+MINNESOTA AGRICULTURAL AND ECONOMIC DEVELOPMENT BOARD
+
 41A.01 | PURPOSE.
 
 41A.02 | DEFINITIONS; ACTIONS BY THE STATE.
@@ -36,6 +38,8 @@ Section | Headnote
 
 41A.08 | STAFF.
 
+RENEWABLE RESOURCES
+
 41A.09 | ETHANOL DEVELOPMENT.
 
 41A.10 | MS 2012 [Expired, 2013 c 114 art 2 s 45 ]
@@ -44,9 +48,13 @@ Section | Headnote
 
 41A.11 | TWENTY-FIVE BY TWENTY-FIVE GOAL.
 
+AGRICULTURAL DEVELOPMENT PROGRAMS
+
 41A.12 | AGRICULTURAL GROWTH, RESEARCH, AND INNOVATION PROGRAM.
 
 41A.14 | AGRICULTURE RESEARCH, EDUCATION, EXTENSION, AND TECHNOLOGY TRANSFER GRANT PROGRAM.
+
+BIOINCENTIVE PROGRAMS
 
 41A.15 | DEFINITIONS.
 
@@ -58,7 +66,11 @@ Section | Headnote
 
 41A.19 | REPORT; INCENTIVE PROGRAMS.
 
+SIDING PRODUCTION INCENTIVE
+
 41A.20 | SIDING PRODUCTION INCENTIVE.
+
+## MINNESOTA AGRICULTURAL AND ECONOMIC DEVELOPMENT BOARD
 
 ## 41A.01 PURPOSE.
 
@@ -478,6 +490,8 @@ The commissioner shall employ, with the concurrence of the board, an executive d
 
 1Sp1985 c 13 s 163 ; 1987 c 312 art 1 s 26 subd 2; 1987 c 386 art 9 s 17 ; 1Sp2003 c 4 s 1
 
+## RENEWABLE RESOURCES
+
 ## 41A.09 ETHANOL DEVELOPMENT.
 
 ### Subdivision 1.
@@ -564,6 +578,8 @@ It is the goal of the state that no later than January 1, 2025, the state's agri
 
 2007 c 45 art 1 s 48
 
+## AGRICULTURAL DEVELOPMENT PROGRAMS
+
 ## 41A.12 AGRICULTURAL GROWTH, RESEARCH, AND INNOVATION PROGRAM.
 
 ### Subdivision 1. Establishment.
@@ -643,6 +659,8 @@ An agriculture research, education, extension, and technology transfer account i
 ### History:
 
 1Sp2015 c 4 art 2 s 56 ; 2016 c 184 s 7 ; 2016 c 189 art 2 s 11
+
+## BIOINCENTIVE PROGRAMS
 
 ## 41A.15 DEFINITIONS.
 
@@ -889,6 +907,8 @@ By January 15 each year, the commissioner shall report on the incentive programs
 ### History:
 
 1Sp2015 c 4 art 2 s 61
+
+## SIDING PRODUCTION INCENTIVE
 
 ## 41A.20 SIDING PRODUCTION INCENTIVE.
 
