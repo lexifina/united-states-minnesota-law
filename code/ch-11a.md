@@ -186,7 +186,7 @@ The director, at the direction of the state board, shall:
 
 (8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year. The report must be prepared so as to provide the legislature and the people of the state with a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds whose assets are invested by the state board, and the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, money managers, and brokerage organizations and the amount of these commissions or other fees. The report must include an executive summary;
 
-(9) include on the state board's Web site its annual report and an executive summary of its quarterly reports;
+(9) include on the state board's website its annual report and an executive summary of its quarterly reports;
 
 (10) require state officials from any department or agency to produce and provide access to any financial documents the state board deems necessary in the conduct of its investment activities;
 
