@@ -12,7 +12,7 @@ GENERAL PROVISIONS; DUTIES OF BOARD
 
 10A.025 | FILING REQUIREMENTS.
 
-10A.027 | INFORMATION ON WEB SITE.
+10A.027 | INFORMATION ON WEBSITE.
 
 LOBBYIST AND PRINCIPAL REPORTS
 
@@ -54,11 +54,21 @@ CAMPAIGN FINANCE; ORGANIZATION AND REPORTING
 
 10A.15 | CONTRIBUTIONS.
 
-10A.155 | VALUE OF CONTRIBUTIONS OF AUTOMOBILE USE.
+10A.155 | REIMBURSEMENT OF AUTOMOBILE USE.
 
 10A.16 | EARMARKING CONTRIBUTIONS PROHIBITED.
 
 10A.17 | EXPENDITURES.
+
+10A.173 | NONCAMPAIGN DISBURSEMENTS.
+
+10A.175 | COORDINATED AND NONCOORDINATED EXPENDITURES; DEFINITIONS.
+
+10A.176 | COORDINATED EXPENDITURES.
+
+10A.177 | NONCOORDINATED EXPENDITURES.
+
+10A.179 | EXPENDITURES AND NONCAMPAIGN DISBURSEMENTS; GENERAL PROVISIONS.
 
 10A.18 | TIME FOR RENDERING BILLS, CHARGES, OR CLAIMS; PENALTY.
 
@@ -101,6 +111,8 @@ EXPENDITURE LIMITS
 CONTRIBUTION LIMITS
 
 10A.27 | CONTRIBUTION LIMITS.
+
+10A.271 | SALE OF GOODS AND SERVICES FOR FUND-RAISING PURPOSES.
 
 10A.273 | CONTRIBUTIONS AND SOLICITATIONS DURING LEGISLATIVE SESSION.
 
@@ -196,7 +208,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 5. Associated business.
 
-"Associated business" means an association, corporation, partnership, limited liability company, limited liability partnership, or other organized legal entity from which the individual receives compensation in excess of $50, except for actual and reasonable expenses, in any month as a director, officer, owner, member, partner, employer or employee, or whose securities the individual holds worth more than $2,500 at fair market value.
+"Associated business" means an association, corporation, partnership, limited liability company, limited liability partnership, or other organized legal entity from which the individual receives compensation in excess of $250, except for actual and reasonable expenses, in any month as a director, officer, owner, member, partner, employer or employee, or whose securities the individual holds worth more than $10,000 at fair market value.
 
 ### Subd. 6. Association.
 
@@ -384,7 +396,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 26. Noncampaign disbursement.
 
-"Noncampaign disbursement" means a purchase or payment of money or anything of value made, or an advance of credit incurred, or a donation in kind received, by a principal campaign committee for any of the following purposes:
+(a) "Noncampaign disbursement" means a purchase or payment of money or anything of value made, or an advance of credit incurred, or a donation in kind received, by a principal campaign committee for any of the following purposes:
 
 (1) payment for accounting and legal services;
 
@@ -396,7 +408,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (5) payment for food, beverages, and necessary utensils and supplies, entertainment, and facility rental for a fund-raising event;
 
-(6) services for a constituent by a member of the legislature or a constitutional officer in the executive branch, including the costs of preparing and distributing a suggestion or idea solicitation to constituents, performed from the beginning of the term of office to adjournment sine die of the legislature in the election year for the office held, and half the cost of services for a constituent by a member of the legislature or a constitutional officer in the executive branch performed from adjournment sine die to 60 days after adjournment sine die;
+(6) services for a constituent by a member of the legislature or a constitutional officer in the executive branch as provided in section 10A.173, subdivision 1 ;
 
 (7) payment for food and beverages consumed by a candidate or volunteers while they are engaged in campaign activities;
 
@@ -428,13 +440,21 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (21) costs associated with a candidate attending a political party state or national convention in this state;
 
-(22) other purchases or payments specified in board rules or advisory opinions as being for any purpose other than to influence the nomination or election of a candidate or to promote or defeat a ballot question; and
+(22) other purchases or payments specified in board rules or advisory opinions as being for any purpose other than to influence the nomination or election of a candidate or to promote or defeat a ballot question;
 
-(23) costs paid to a third party for processing contributions made by a credit card, debit card, or electronic check.
+(23) costs paid to a third party for processing contributions made by a credit card, debit card, or electronic check;
 
-The board must determine whether an activity involves a noncampaign disbursement within the meaning of this subdivision.
+(24) a contribution to a fund established to support a candidate's participation in a recount of ballots affecting that candidate's election;
 
-A noncampaign disbursement is considered to be made in the year in which the candidate made the purchase of goods or services or incurred an obligation to pay for goods or services.
+(25) costs paid by a candidate's principal campaign committee for a single reception given in honor of the candidate's retirement from public office after the filing period for affidavits of candidacy for that office has closed;
+
+(26) a donation from a terminating principal campaign committee to the state general fund; and
+
+(27) a donation from a terminating principal campaign committee to a county obligated to incur special election expenses due to that candidate's resignation from state office.
+
+(b) The board must determine whether an activity involves a noncampaign disbursement within the meaning of this subdivision.
+
+(c) A noncampaign disbursement is considered to be made in the year in which the candidate made the purchase of goods or services or incurred an obligation to pay for goods or services.
 
 ### Subd. 26a. Person.
 
@@ -486,7 +506,7 @@ A prima facie determination is a determination that a complaint filed under sect
 
 (1) member of the legislature;
 
-(2) individual employed by the legislature as secretary of the senate, legislative auditor, chief clerk of the house of representatives, revisor of statutes, or researcher, legislative analyst, fiscal analyst, or attorney in the Office of Senate Counsel, Research, and Fiscal Analysis, House Research, or the House Fiscal Analysis Department;
+(2) individual employed by the legislature as secretary of the senate, legislative auditor, director of the Legislative Budget Office, chief clerk of the house of representatives, revisor of statutes, or researcher, legislative analyst, fiscal analyst, or attorney in the Office of Senate Counsel, Research and Fiscal Analysis, House Research, or the House Fiscal Analysis Department;
 
 (3) constitutional officer in the executive branch and the officer's chief administrative deputy;
 
@@ -494,9 +514,9 @@ A prima facie determination is a determination that a complaint filed under sect
 
 (5) commissioner, deputy commissioner, or assistant commissioner of any state department or agency as listed in section 15.01 or 15.06 , or the state chief information officer;
 
-(6) member, chief administrative officer, or deputy chief administrative officer of a state board or commission that has either the power to adopt, amend, or repeal rules under chapter 14, or the power to adjudicate contested cases or appeals under chapter 14;
+(6) member, chief administrative officer, or deputy chief administrative officer of a state board or commission that has either the power to adopt, amend, or repeal rules under chapter 14 , or the power to adjudicate contested cases or appeals under chapter 14 ;
 
-(7) individual employed in the executive branch who is authorized to adopt, amend, or repeal rules under chapter 14 or adjudicate contested cases under chapter 14;
+(7) individual employed in the executive branch who is authorized to adopt, amend, or repeal rules under chapter 14 or adjudicate contested cases under chapter 14 ;
 
 (8) executive director of the State Board of Investment;
 
@@ -534,7 +554,7 @@ A prima facie determination is a determination that a complaint filed under sect
 
 (25) member or chief executive of the Minnesota Sports Facilities Authority established in section 473J.07 ;
 
-(26) district court judge, appeals court judge, or Supreme Court justice;
+(26) district court judge, appeals court judge, or supreme court justice;
 
 (27) county commissioner;
 
@@ -542,13 +562,23 @@ A prima facie determination is a determination that a complaint filed under sect
 
 (29) member of the Destination Medical Center Corporation established in section 469.41 .
 
+### Subd. 35a. Securities.
+
+(a) "Securities" means any stock, share, bond, warrant, option, pledge, note, mortgage, annuity, debenture, lease, or commercial paper in any corporation, partnership, trust, or other association.
+
+(b) Securities do not include deposits in a savings account; certificates of deposit; money market certificates; treasury bills; treasury bonds; treasury notes; dividends from securities; shares in a mutual fund; shares in an exchange traded fund; or the underlying holdings owned by an annuity or in a defined benefit pension plan. For beneficiaries of a blind trust, securities do not include the underlying assets owned by the blind trust.
+
+### Subd. 35b. Services for a constituent or constituent services.
+
+"Services for a constituent" or "constituent services" means services performed or provided by an incumbent legislator or constitutional officer for the benefit of one or more residents of the official's district, but does not include gifts, congratulatory advertisements, or charitable contributions.
+
 ### Subd. 36. State committee.
 
 "State committee" means the organization that, by virtue of the bylaws of a political party, is responsible for the day-to-day operation of the political party at the state level.
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -708,13 +738,71 @@ The executive director must inspect all material filed with the board as promptl
 
 ### Subd. 3. Investigation authority; complaint process.
 
-The board may investigate any alleged violation of this chapter. The board may also investigate an alleged violation of section 211B.04 , 211B.12 , or 211B.15 by or related to a candidate, treasurer, principal campaign committee, political committee, political fund, or party unit, as those terms are defined in this chapter.
+(a) The board may investigate any alleged or potential violation of this chapter. The board may also investigate an alleged or potential violation of section 211B.04 , 211B.12 , or 211B.15 by or related to a candidate, treasurer, principal campaign committee, political committee, political fund, or party unit, as those terms are defined in this chapter. The board may only investigate an alleged violation if the board:
 
-(1) Upon receipt of a written complaint filed with the board, the board chair or another board member designated by the chair shall promptly make a determination as to whether the complaint alleges a prima facie violation. If a determination is made that the complaint does not allege a prima facie violation, the complaint shall be dismissed without prejudice and the complainant and the subject of the complaint must be promptly notified of the reasons the complaint did not allege a prima facie violation. The notice to the subject of the complaint must include a copy of the complaint. If the complainant files a revised complaint regarding the same facts and the same subject, the prima facie determination must be completed by a board member other than the member who made the initial determination and who does not support the same political party as the member who made the initial determination. The chair may order that the prima facie determination for any complaint be made by the full board and must order that the prima facie determination for a complaint being submitted for the third time be made by the full board.
+(1) receives a written complaint alleging a violation;
 
-(2) If a determination is made that the complaint alleges a prima facie violation, the board shall, within 45 days of the prima facie determination, make findings and conclusions as to whether probable cause exists to believe the alleged violation that warrants a formal investigation has occurred. Any party filing a complaint and any party against whom a complaint is filed must be given an opportunity to be heard by the board prior to the board's determination as to whether probable cause exists to believe a violation that warrants a formal investigation has occurred.
+(2) discovers a potential violation as a result of an audit conducted by the board; or
 
-(3) Upon a determination by the board that probable cause exists to believe a violation that warrants a formal investigation has occurred, the board must undertake an investigation under subdivision 2 and must issue an order at the conclusion of the investigation, except that if the complaint alleges a violation of section 10A.25 or 10A.27 , the board must either enter a conciliation agreement or make public findings and conclusions as to whether a violation has occurred and must issue an order within 60 days after the probable cause determination has been made. Prior to making findings and conclusions in an investigation, the board must offer the subject of the complaint an opportunity to answer the allegations of the complaint in writing and to appear before the board to address the matter. The deadline for action on a written complaint may be extended by majority vote of the board.
+(3) discovers a potential violation as a result of a staff review.
+
+(b) When the board investigates the allegations made in a written complaint and the investigation reveals other potential violations that were not included in the complaint, the board may investigate the potential violations not alleged in the complaint only after making a determination under paragraph (d) that probable cause exists to believe a violation that warrants a formal investigation has occurred.
+
+(c) Upon receipt of a written complaint filed with the board, the board chair or another board member designated by the chair shall promptly make a determination as to whether the complaint alleges a prima facie violation. If a determination is made that the complaint does not allege a prima facie violation, the complaint shall be dismissed without prejudice and the complainant and the subject of the complaint must be promptly notified of the reasons the complaint did not allege a prima facie violation. The notice to the subject of the complaint must include a copy of the complaint. If the complainant files a revised complaint regarding the same facts and the same subject, the prima facie determination must be completed by a board member other than the member who made the initial determination and who does not support the same political party as the member who made the initial determination. The chair may order that the prima facie determination for any complaint be made by the full board and must order that the prima facie determination for a complaint being submitted for the third time be made by the full board.
+
+(d) If a determination is made that the complaint alleges a prima facie violation, the board shall, within 45 days of the prima facie determination, make findings and conclusions as to whether probable cause exists to believe the alleged violation that warrants a formal investigation has occurred. Any party filing a complaint and any party against whom a complaint is filed must be given an opportunity to be heard by the board prior to the board's determination as to whether probable cause exists to believe a violation that warrants a formal investigation has occurred.
+
+(e) Upon a determination by the board that probable cause exists to believe a violation that warrants a formal investigation has occurred, the board must undertake an investigation under subdivision 2 and must issue an order at the conclusion of the investigation, except that if the complaint alleges a violation of section 10A.25 or 10A.27 , the board must either enter a conciliation agreement or make public findings and conclusions as to whether a violation has occurred and must issue an order within 60 days after the probable cause determination has been made. Prior to making findings and conclusions in an investigation, the board must offer the subject of the complaint an opportunity to answer the allegations of the complaint in writing and to appear before the board to address the matter. The deadline for action on a written complaint may be extended by majority vote of the board.
+
+### Subd. 3a. Matter under staff review resolved by conciliation agreement.
+
+(a) A matter under staff review that is resolved by conciliation agreement must be presented to the board for approval at a meeting closed to the public. The respondent must be given an opportunity to be heard by the board before the board makes a determination regarding the agreement.
+
+(b) The executive director must send notice of the meeting under paragraph (a) to the respondent. The notice must be sent no later than the time that the agreement is provided to the board and must include a copy of the agreement. The notice must include the date of the meeting at which the board will consider the matter and a statement that the respondent has the opportunity to be heard by the board before the board's determination regarding the agreement.
+
+(c) A conciliation agreement to resolve a matter under staff review is final only after the board approves the agreement.
+
+(d) If the board does not approve a conciliation agreement to resolve a matter under staff review, the board must lay the matter over until its next meeting and:
+
+(1) provide guidance and direct the executive director to continue the staff review; or
+
+(2) direct the executive director to prepare the matter for resolution by the board without an agreement pursuant to subdivision 3d.
+
+(e) If an agreement proposed under this subdivision is not approved by the board, any admissions by the respondent and any remedial steps taken or agreed to by the respondent are not evidence of a violation in any subsequent proceeding.
+
+### Subd. 3b. Matter under staff review resolved; no violation.
+
+The executive director must close a matter under staff review when the staff review establishes that no violation of campaign finance laws has occurred. The executive director must report the closure of the matter to the board at a meeting closed to the public and must send notice of the closure to the respondent.
+
+### Subd. 3c. Matter under staff review resolved without formal investigation.
+
+(a) A matter under staff review that is resolved without a formal investigation under subdivision 3d must be submitted to the board for approval at a meeting closed to the public. The respondent must be given an opportunity to be heard by the board before the board makes a determination regarding the staff review.
+
+(b) The executive director must send notice of the meeting under paragraph (a) to the respondent. The notice must be sent no later than the time when the written document resolving the matter is provided to the board and must include a copy of the written document resolving the matter. The notice must include the date of the meeting at which the board will consider the matter and a statement that the respondent has the opportunity to be heard by the board before the board's determination regarding the resolution of staff review.
+
+(c) A written document concluding a matter under staff review without formal investigation is final only after the board approves the document.
+
+(d) If the board does not approve the written document resolving a matter under staff review without a formal investigation, the board must:
+
+(1) provide guidance and direct the executive director to continue the staff review;
+
+(2) initiate a formal investigation of the matter; or
+
+(3) direct the executive director to prepare the matter for resolution by the board under subdivision 3d.
+
+(e) If a written document resolving a staff review without a formal investigation under this subdivision is not approved by the board, any admissions by the respondent and any remedial steps taken or agreed to by the respondent are not evidence of a violation in any subsequent proceeding.
+
+### Subd. 3d. Submission to board.
+
+(a) The executive director must submit the following matters to the board for a determination under this subdivision:
+
+(1) a matter under staff review that is not resolved under subdivision 3a, 3b, or 3c; and
+
+(2) any other matter that the board is to consider for the authorization of a formal investigation, other than a matter arising from a filed complaint.
+
+The submission must be in writing, must describe the potential violation involved, and must include any supporting information. The submission must explain the actions undertaken in any summary proceedings and any points of disagreement preventing resolution of the matter. The respondent must be given an opportunity to be heard by the board before the board makes a determination regarding the submission.
+
+(b) The executive director must send notice of the submission made under paragraph (a) to the respondent. The notice must be sent no later than the time the submission is provided to the board and must include a copy of the submission. The notice must include the date of the meeting at which the board will consider the matter and a statement that the respondent has the opportunity to be heard by the board before the board's determination regarding the submission.
 
 ### Subd. 4. Notice.
 
@@ -766,7 +854,7 @@ A matter that is under the board's jurisdiction pursuant to this section and tha
 
 ### History:
 
-1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 307 s 8 ; 1978 c 463 s 23 -25; 1987 c 214 s 1 ; 1991 c 349 s 5 ,6; 1997 c 202 art 2 s 63 ; 1999 c 220 s 2 ; 2002 c 363 s 2 ; 2013 c 138 art 1 s 11 -13; 2014 c 309 s 6 -8,16; 2015 c 73 s 1 ,5,26
+1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 307 s 8 ; 1978 c 463 s 23 -25; 1987 c 214 s 1 ; 1991 c 349 s 5 ,6; 1997 c 202 art 2 s 63 ; 1999 c 220 s 2 ; 2002 c 363 s 2 ; 2013 c 138 art 1 s 11 -13; 2014 c 309 s 6 -8,16; 2015 c 73 s 1 ,5,26; 2018 c 119 s 5 -9
 
 ## 10A.025 FILING REQUIREMENTS.
 
@@ -789,6 +877,18 @@ If a scheduled filing date under this chapter falls on a Saturday, Sunday, or le
 (f) Within five days of a request by the board, any person filing a document by facsimile transmission or electronic filing system shall refile the document by one of the other filing methods provided in Minnesota Rules, part 4501.0500 , subpart 1.
 
 (g) Technical problems that prevent the successful submission of a facsimile transmission or electronic file do not relieve the filer of the responsibility of meeting the requirements of this chapter. An audit trail that demonstrates that the facsimile transmission or electronic file was successfully submitted in a timely fashion may be used by the board to waive late filing fees.
+
+### Subd. 1b. Completion of filing.
+
+A filing with the board is complete upon:
+
+(1) receipt in the board office of the document being filed, bearing the original signature of the person responsible for filing the document;
+
+(2) receipt of a facsimile transmission of the document, subject to subdivision 1a;
+
+(3) the postmark date of a first class or certified mailing of the document being filed, properly addressed to the board at its current address; or
+
+(4) the successful submission of an electronic file to the board.
 
 ### Subd. 2. Penalty for false statements.
 
@@ -828,11 +928,11 @@ A person who willfully fails to cooperate with the board to reconcile a report d
 
 ### History:
 
-1974 c 470 s 10 ,22,23; 1975 c 271 s 6 ; 1976 c 307 s 20 ; 1978 c 463 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ; 1999 c 220 s 3 ,13,24,26,50; 2002 c 363 s 3 ,4; 1Sp2003 c 1 art 2 s 20 ; 2005 c 156 art 6 s 3 ; 2013 c 138 art 1 s 16 ,17; art 3 s 2; 2014 c 309 s 11 ,12; 1Sp2017 c 4 art 3 s 3
+1974 c 470 s 10 ,22,23; 1975 c 271 s 6 ; 1976 c 307 s 20 ; 1978 c 463 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ; 1999 c 220 s 3 ,13,24,26,50; 2002 c 363 s 3 ,4; 1Sp2003 c 1 art 2 s 20 ; 2005 c 156 art 6 s 3 ; 2013 c 138 art 1 s 16 ,17; art 3 s 2; 2014 c 309 s 11 ,12; 1Sp2017 c 4 art 3 s 3 ; 2018 c 119 s 10
 
-## 10A.027 INFORMATION ON WEB SITE.
+## 10A.027 INFORMATION ON WEBSITE.
 
-The board must not post on its Web site any canceled checks, bank account numbers, credit card account numbers, or Social Security numbers that may be in the board's possession as a result of report or statement filings, complaints, or other proceedings under this chapter.
+The board must not post on its website any canceled checks, bank account numbers, credit card account numbers, or Social Security numbers that may be in the board's possession as a result of report or statement filings, complaints, or other proceedings under this chapter.
 
 ### History:
 
@@ -856,7 +956,7 @@ The board must prescribe a registration form, which must include:
 
 (3) the name and address of each individual, association, political subdivision, or public higher education system, if any, by whom the lobbyist is retained or employed or on whose behalf the lobbyist appears;
 
-(4) the Web site address of each association, political subdivision, or public higher education system identified under clause (3), if the entity maintains a Web site; and
+(4) the website address of each association, political subdivision, or public higher education system identified under clause (3), if the entity maintains a website; and
 
 (5) a general description of the subject or subjects on which the lobbyist expects to lobby.
 
@@ -868,7 +968,7 @@ If a lobbyist fails to file a registration form by the date that the form was du
 
 ### Subd. 4. Publication.
 
-The restrictions of section 10.60 notwithstanding, the board may publish the information required in subdivision 2 on its Web site.
+The restrictions of section 10.60 notwithstanding, the board may publish the information required in subdivision 2 on its website.
 
 ### Subd. 5. Exemptions.
 
@@ -1012,7 +1112,7 @@ No person may act as or employ a lobbyist for compensation that is dependent upo
 
 ### Subdivision 1. Disclosure of potential conflicts.
 
-A public official or a local official elected to or appointed by a metropolitan governmental unit who in the discharge of official duties would be required to take an action or make a decision that would substantially affect the official's financial interests or those of an associated business, unless the effect on the official is no greater than on other members of the official's business classification, profession, or occupation, must take the following actions:
+(a) A public official or a local official elected to or appointed by a metropolitan governmental unit who in the discharge of official duties would be required to take an action or make a decision that would substantially affect the official's financial interests or those of an associated business, unless the effect on the official is no greater than on other members of the official's business classification, profession, or occupation, must take the following actions:
 
 (1) prepare a written statement describing the matter requiring action or decision and the nature of the potential conflict of interest;
 
@@ -1022,9 +1122,17 @@ A public official or a local official elected to or appointed by a metropolitan 
 
 If a potential conflict of interest presents itself and there is insufficient time to comply with clauses (1) to (3), the public or local official must orally inform the superior or the official body of service or committee of the body of the potential conflict.
 
+(b) For purposes of this section, "financial interest" means any ownership or control in an asset that has the potential to produce a monetary return.
+
 ### Subd. 2. Required actions.
 
-If the official is not a member of the legislature or of the governing body of a metropolitan governmental unit, the superior must assign the matter, if possible, to another employee who does not have a potential conflict of interest. If there is no immediate superior, the official must abstain, if possible, in a manner prescribed by the board from influence over the action or decision in question. If the official is a member of the legislature, the house of service may, at the member's request, excuse the member from taking part in the action or decision in question. If the official is not permitted or is otherwise unable to abstain from action in connection with the matter, the official must file a statement describing the potential conflict and the action taken. A public official must file the statement with the board and a local official must file the statement with the governing body of the official's political subdivision. The statement must be filed within a week of the action taken.
+(a) If the official is not a member of the legislature or of the governing body of a metropolitan governmental unit, the superior must assign the matter, if possible, to another employee who does not have a potential conflict of interest.
+
+(b) If there is no immediate superior, the official must abstain, if possible, by assigning the matter to a subordinate for disposition or requesting the appointing authority to designate another to determine the matter. The official shall not chair a meeting, participate in any vote, or offer any motion or discussion on the matter giving rise to the potential conflict of interest.
+
+(c) If the official is a member of the legislature, the house of service may, at the member's request, excuse the member from taking part in the action or decision in question.
+
+(d) If an official is not permitted or is otherwise unable to abstain from action in connection with the matter, the official must file a statement describing the potential conflict and the action taken. A public official must file the statement with the board and a local official must file the statement with the governing body of the official's political subdivision. The statement must be filed within a week of the action taken.
 
 ### Subd. 3. Interest in contract; local officials.
 
@@ -1032,11 +1140,11 @@ This section does not apply to a local official with respect to a matter governe
 
 ### Subd. 4. Exception; judges.
 
-Notwithstanding subdivisions 1 and 2, a public official who is a district court judge, an appeals court judge, or a Supreme Court justice is not required to comply with the provisions of this section.
+Notwithstanding subdivisions 1 and 2, a public official who is a district court judge, an appeals court judge, or a supreme court justice is not required to comply with the provisions of this section.
 
 ### History:
 
-1974 c 470 s 7 ; 1975 c 271 s 6 ; 1978 c 463 s 33 ; 1986 c 444 ; 1990 c 608 art 2 s 1 ; 1999 c 220 s 50 ; 2013 c 138 art 2 s 2
+1974 c 470 s 7 ; 1975 c 271 s 6 ; 1978 c 463 s 33 ; 1986 c 444 ; 1990 c 608 art 2 s 1 ; 1999 c 220 s 50 ; 2013 c 138 art 2 s 2 ; 2018 c 119 s 11 ,12
 
 ## 10A.071 CERTAIN GIFTS BY LOBBYISTS AND PRINCIPALS PROHIBITED.
 
@@ -1090,15 +1198,25 @@ A lobbyist or principal may not give a gift or request another to give a gift to
 
 ### Subdivision 1. Disclosure required.
 
-A public official who represents a client for a fee before an individual, board, commission, or agency that has rulemaking authority in a hearing conducted under chapter 14, must disclose the official's participation in the action to the board within 14 days after the appearance. If the public official fails to disclose the participation by the date that the disclosure was due, the board may impose a late filing fee of $25 per day, not to exceed $1,000, starting on the day after the disclosure was due. The board must send notice by certified mail to a public official who fails to disclose the participation within ten business days after the disclosure was due that the public official may be subject to a civil penalty for failure to disclose the participation. A public official who fails to disclose the participation within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+(a) A public official who represents a client for a fee before an individual, board, commission, or agency that has rulemaking authority in a hearing conducted under chapter 14 , must disclose the official's participation in the action to the board within 14 days after the public official's initial appearance at a hearing. If the public official fails to disclose the participation by the date that the disclosure was due, the board may impose a late filing fee of $25 per day, not to exceed $1,000, starting on the day after the disclosure was due. The board must send notice by certified mail to a public official who fails to disclose the participation within ten business days after the disclosure was due that the public official may be subject to a civil penalty for failure to disclose the participation. A public official who fails to disclose the participation within seven days after the certified mail notice was sent by the board is subject to a civil penalty imposed by the board of up to $1,000.
+
+(b) A public official required to disclose representation under this section shall provide the following information: name, address, and office held; name and address of each client represented at the hearing; the name of the individual, board, commission, or agency conducting the hearing and the date and location of the initial appearance at the hearing; and a general description of the subject or subjects on which the public official represented the client in the hearing.
 
 ### Subd. 2. Exception; judges.
 
-Notwithstanding subdivision 1, a public official who is a district court judge, an appeals court judge, or a Supreme Court justice is not required to comply with the provisions of this section.
+Notwithstanding subdivision 1, a public official who is a district court judge, an appeals court judge, or a supreme court justice is not required to comply with the provisions of this section.
+
+### Subd. 3. Definitions.
+
+(a) For purposes of this section, the definitions have the meanings given.
+
+(b) "Fee" means any compensation or other consideration for services performed or for future services.
+
+(c) "Initial appearance at a hearing" means the first appearance by a public official representing a client for a fee at a hearing on a single subject. Subsequent appearances at continuations of the same hearing are not initial appearances.
 
 ### History:
 
-1974 c 470 s 8 ; 1975 c 271 s 6 ; 1978 c 463 s 34 ; 1982 c 424 s 130 ; 1986 c 444 ; 1999 c 220 s 11 ,50; 2002 c 363 s 9 ; 2005 c 156 art 6 s 5 ; 2010 c 327 s 9 ; 2013 c 138 art 2 s 4 ; 2015 c 73 s 3
+1974 c 470 s 8 ; 1975 c 271 s 6 ; 1978 c 463 s 34 ; 1982 c 424 s 130 ; 1986 c 444 ; 1999 c 220 s 11 ,50; 2002 c 363 s 9 ; 2005 c 156 art 6 s 5 ; 2010 c 327 s 9 ; 2013 c 138 art 2 s 4 ; 2015 c 73 s 3 ; 2018 c 119 s 13 ,14
 
 ## 10A.09 STATEMENTS OF ECONOMIC INTEREST.
 
@@ -1108,7 +1226,7 @@ An individual must file a statement of economic interest with the board:
 
 (1) within 60 days of accepting employment as a public official or a local official in a metropolitan governmental unit;
 
-(2) within 60 days of assuming office as a district court judge, appeals court judge, Supreme Court justice, or county commissioner;
+(2) within 60 days of assuming office as a district court judge, appeals court judge, supreme court justice, or county commissioner;
 
 (3) within 14 days after filing an affidavit of candidacy or petition to appear on the ballot for an elective state constitutional or legislative office or an elective local office in a metropolitan governmental unit other than county commissioner;
 
@@ -1132,7 +1250,7 @@ The board must notify the presiding officer of the house that will approve or di
 
 [Repealed, 1978 c 463 s 109 ]
 
-### Subd. 5. Form.
+### Subd. 5. Form; general requirements.
 
 (a) A statement of economic interest required by this section must be on a form prescribed by the board. The individual filing must provide the following information:
 
@@ -1146,17 +1264,25 @@ The board must notify the presiding officer of the house that will approve or di
 
 (5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest;
 
-(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $50 in any month as an employee, if the individual has an ownership interest of 25 percent or more in the business;
+(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $250 in any month as an employee, if the individual has an ownership interest of 25 percent or more in the business;
 
 (7) a listing of each principal business or professional activity category from which the individual received compensation of more than $2,500 in the past 12 months as an independent contractor; and
 
-(8) the full name of each security with a value of more than $2,500 owned in part or in full by the public official at any time during the reporting period.
+(8) a listing of the full name of each security with a value of more than $10,000 owned in part or in full by the individual, at any time during the reporting period.
 
 (b) The business or professional categories for purposes of paragraph (a), clauses (6) and (7), must be the general topic headings used by the federal Internal Revenue Service for purposes of reporting self-employment income on Schedule C. This paragraph does not require an individual to report any specific code number from that schedule. Any additional principal business or professional activity category may only be adopted if the category is enacted by law.
 
 (c) For the purpose of an original statement of economic interest, "compensation in any month" includes only compensation received in the calendar month immediately preceding the date of appointment as a public official or filing as a candidate.
 
 (d) For the purpose of calculating the amount of compensation received from any single source in a single month, the amount shall include the total amount received from the source during the month, whether or not the amount covers compensation for more than one month.
+
+(e) For the purpose of determining the value of an individual's interest in real property, the value of the property is the market value shown on the property tax statement.
+
+(f) For the purpose of an original statement of economic interest, the individual shall disclose only those real properties owned on the date of appointment as a public official or filing as a candidate.
+
+(g) For the purpose of this section, "date of appointment" means the effective date of appointment to a position.
+
+(h) For the purpose of this section, "accepting employment as a public official" means the effective date of the appointment to the position, as stated in the appointing authority's notice to the board.
 
 ### Subd. 6. Annual statement.
 
@@ -1165,6 +1291,8 @@ The board must notify the presiding officer of the house that will approve or di
 (b) For the purpose of annual statements of economic interest to be filed, "compensation in any month" includes compensation and honoraria received in any month between the end of the period covered in the preceding statement of economic interest and the end of the current period.
 
 (c) An individual must file the annual statement of economic interest required by this subdivision to cover the period for which the individual served as a public official even though at the time the statement was filed, the individual is no longer holding that office as a public official.
+
+(d) For the purpose of an annual statement of economic interest, the individual shall disclose any real property owned at any time between the end of the period covered by the preceding statement of economic interest and through the last day of the month preceding the current filing or the last day of employment, if the individual is no longer a public official.
 
 ### Subd. 6a. Place of filing.
 
@@ -1188,7 +1316,7 @@ Upon written request and for good cause shown, the board may waive the requireme
 
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7; 2018 c 119 s 15 ,16
 
 10A.10 [Renumbered 10A.025, subd 2 ]
 
@@ -1378,7 +1506,7 @@ The treasurer of an independent expenditure or ballot question political committ
 
 The statement of organization must include:
 
-(1) the name, address, and Web site address if the registrant maintains a Web site, of the committee, fund, or party unit;
+(1) the name, address, and website address if the registrant maintains a website, of the committee, fund, or party unit;
 
 (2) the name, address, and e-mail address of the chair of a political committee, principal campaign committee, or party unit;
 
@@ -1420,6 +1548,24 @@ A political committee, political fund, principal campaign committee, or party un
 
 An individual who receives a contribution in excess of $20 for a political committee, political fund, principal campaign committee, or party unit must, on demand of the treasurer, inform the treasurer of the name and, if known, the address of the source of the contribution, the amount of the contribution, and the date it was received.
 
+### Subd. 2a. Time of receipt.
+
+(a) A monetary contribution not made through electronic means is received for reporting and contribution limit purposes when the contribution is physically received by the treasurer, the candidate, or a committee, fund, or party unit worker.
+
+(b) A contribution delivered through the United States mail is received on the date the mail is collected from the delivery point by the treasurer or candidate, or by a committee, fund, or party unit worker.
+
+(c) A monetary contribution made through electronic means is received on the date that the contributor makes the contribution to the contribution processor for the following purposes:
+
+(1) the registration requirements in section 10A.14 ;
+
+(2) the reporting requirements in section 10A.20 ;
+
+(3) the requirements related to contributions during the legislative session in section 10A.273 ; and
+
+(4) the affidavit of contributions requirement in section 10A.323 .
+
+(d) A monetary contribution made through electronic means is received for purposes of the deposit requirements in subdivision 3 on the date that the treasurer or candidate, or the committee, fund, or party unit worker has access to the funds under the terms of the agreement with the contribution processor.
+
 ### Subd. 3. Deposit.
 
 All contributions received by or on behalf of a candidate, principal campaign committee, political committee, political fund, or party unit must be deposited in an account designated "Campaign Fund of ..... (name of candidate, committee, fund, or party unit)." All contributions must be deposited promptly upon receipt and, except for contributions received during the last three days of a reporting period as described in section 10A.20 , must be deposited during the reporting period in which they were received. A contribution received during the last three days of a reporting period must be deposited within 72 hours after receipt and must be reported as received during the reporting period whether or not deposited within that period. A candidate, principal campaign committee, political committee, political fund, or party unit may refuse to accept a contribution. A deposited contribution may be returned to the contributor within 90 days after deposit. A contribution deposited and not returned within 90 days after that deposit must be reported as accepted.
@@ -1448,17 +1594,31 @@ A contribution made to a candidate by a lobbyist, political committee, political
 
 In lieu of registration with the board, an association registered with the Hennepin County filing officer under sections 383B.041 to 383B.058 that makes contributions of more than $200 to a committee or fund in a calendar year may notify the recipient committee of its registration with Hennepin County, including its registration number, and instruct the recipient committee to include the notice when the recipient committee discloses receipt of the contribution.
 
-### History:
+### Subd. 7. Electronic contribution processors.
 
-1974 c 470 s 15 ; 1975 c 271 s 6 ; 1978 c 463 s 47 ; 1988 c 707 s 1 ; 1990 c 603 s 1 ; 1993 c 318 art 2 s 9 ,10; 1999 c 220 s 18 ,50; 2002 c 363 s 15 ; 2013 c 138 art 1 s 26 ,27; 1Sp2017 c 4 art 3 s 8
-
-## 10A.155 VALUE OF CONTRIBUTIONS OF AUTOMOBILE USE.
-
-Automobile use provided to a committee by an individual may be valued at the lowest rate used by the state to reimburse its employees for automobile use. Alternatively, the value of the automobile may be calculated as the actual cost of fuel, maintenance, repairs, and insurance directly related to the use of the automobile. An automobile provided by an association must be valued at the fair market value for renting an equivalent automobile.
+An organization that provides contribution processing and delivery services, when acting in the ordinary course of business by collecting and disbursing contributions to a committee or fund that was designated by the contributor, is not required to register under section 10A.14 or report under section 10A.20 .
 
 ### History:
 
-1Sp2017 c 4 art 3 s 9
+1974 c 470 s 15 ; 1975 c 271 s 6 ; 1978 c 463 s 47 ; 1988 c 707 s 1 ; 1990 c 603 s 1 ; 1993 c 318 art 2 s 9 ,10; 1999 c 220 s 18 ,50; 2002 c 363 s 15 ; 2013 c 138 art 1 s 26 ,27; 1Sp2017 c 4 art 3 s 8 ; 2018 c 119 s 17 ,18
+
+## 10A.155 REIMBURSEMENT OF AUTOMOBILE USE.
+
+(a) Automobile use provided to a committee by an individual who will be reimbursed may be valued at the standard mileage rate set by the Internal Revenue Service for business miles. Alternatively, the value of the automobile may be calculated as the actual cost of fuel, maintenance, repairs, and insurance directly related to the use of the automobile. An automobile provided by an association must be valued at the fair market value for renting an equivalent automobile.
+
+(b) When a committee reimburses mileage expenses, the committee must obtain a mileage log documenting the reimbursable expenses. For each trip, the log must include:
+
+(1) the date of the trip;
+
+(2) the purpose of the trip;
+
+(3) the distance traveled during the trip; and
+
+(4) if the mileage is not being paid at the standard mileage rate set by the Internal Revenue Service for business miles, the actual cost of fuel, maintenance, repairs, and insurance directly related to the use of the automobile.
+
+### History:
+
+1Sp2017 c 4 art 3 s 9 ; 2018 c 119 s 19
 
 ## 10A.16 EARMARKING CONTRIBUTIONS PROHIBITED.
 
@@ -1488,17 +1648,7 @@ A principal campaign committee, political committee, political fund, or party un
 
 ### Subd. 4. Independent expenditures.
 
-(a) Except as provided in paragraphs (b) and (c), an individual, political committee, political fund, principal campaign committee, or party unit that independently solicits or accepts contributions or makes independent expenditures on behalf of a candidate must publicly disclose that the expenditure is an independent expenditure. All written communications with those from whom contributions are independently solicited or accepted or to whom independent expenditures are made on behalf of a candidate must contain a statement in conspicuous type that the activity is an independent expenditure and is not approved by the candidate nor is the candidate responsible for it. Similar language must be included in all oral communications, in conspicuous type on the front page of all literature and advertisements published or posted, and at the end of all broadcast advertisements made by that individual, political committee, political fund, principal campaign committee, or party unit on the candidate's behalf.
-
-(b) Paragraph (a) does not apply to individuals or associations that are not required to register or report under this chapter.
-
-(c) Paragraph (a) does not apply to the following:
-
-(1) bumper stickers, pins, buttons, pens, or similar small items on which the independent expenditure statement cannot be conveniently printed;
-
-(2) skywriting, wearing apparel, or other means of displaying an advertisement of such a nature that the inclusion of the independent expenditure statement would be impracticable; and
-
-(3) online banner ads and similar electronic communications that link directly to an online page that includes the independent expenditure statement.
+An individual, political committee, political fund, principal campaign committee, or party unit that independently solicits or accepts contributions or makes independent expenditures on behalf of a candidate must publicly disclose that the expenditure is an independent expenditure. All written and broadcast communications with those from whom contributions are independently solicited or accepted or to whom independent expenditures are made on behalf of a candidate must contain a statement in substantially the form provided in section 211B.04, subdivision 2 . The statement must be on the front page of all written communications and at the end of all broadcast communications made by that individual, political committee, political fund, principal campaign committee, or party unit on the candidate's behalf.
 
 ### Subd. 5. Penalty.
 
@@ -1506,7 +1656,215 @@ A person who violates subdivision 2 is subject to a civil penalty imposed by the
 
 ### History:
 
-1974 c 470 s 17 ; 1978 c 463 s 49 ; 1986 c 444 ; 1993 c 318 art 2 s 12 ,13; 1999 c 220 s 20 ,50; 2002 c 363 s 17 ,18; 2015 c 73 s 9
+1974 c 470 s 17 ; 1978 c 463 s 49 ; 1986 c 444 ; 1993 c 318 art 2 s 12 ,13; 1999 c 220 s 20 ,50; 2002 c 363 s 17 ,18; 2015 c 73 s 9 ; 2018 c 119 s 20
+
+## 10A.173 NONCAMPAIGN DISBURSEMENTS.
+
+### Subdivision 1. Services for a constituent.
+
+(a) The cost of services for a constituent performed from the beginning of the term of office to adjournment sine die of the legislature in the election year for the office held are noncampaign disbursements. Half of the cost of services for a constituent performed from adjournment sine die to 60 days after adjournment sine die are noncampaign disbursements.
+
+(b) During the periods provided in paragraph (a), a candidate's committee may claim the following expenses as a noncampaign disbursement for services for a constituent under section 10A.01, subdivision 26 , clause (6):
+
+(1) the cost of a charter bus to transport constituents to an educational day held at the State Capitol during a legislative session;
+
+(2) the cost of hiring an intern that is directly attributable to the intern's provision of services for constituents;
+
+(3) the cost of congratulatory letters sent to the office holder's constituents that include information about government services available to the recipient or how the recipient can register to vote;
+
+(4) the cost of food or beverages consumed by a constituent during a meeting with the office holder, in compliance with section 211B.13 ;
+
+(5) the cost of food and beverages consumed by the candidate or volunteers when the candidate or volunteers are distributing communications that qualify as services to a constituent; and
+
+(6) the cost of printing and distributing a review of legislative action and issues to the office holder's constituents if the distribution occurs prior to the sine die adjournment of the legislature.
+
+If the review of legislative action described in clause (6) is distributed after the legislature adjourns sine die, the printing and distribution costs must be prorated between noncampaign disbursements and campaign expenditures as described in paragraph (a), even if the printing occurred prior to adjournment.
+
+(c) A communication prepared as a service for a constituent must include the disclaimer required by section 211B.04 when the communication is disseminated after adjournment sine die of the legislature in the election year for the office held.
+
+### Subd. 2. Food and beverages while campaigning.
+
+A candidate's committee may not claim the cost of food and beverages consumed by the candidate and volunteers when the candidate and volunteers are campaigning outside of the candidate's district, unless the committee intends to terminate and complies with section 10A.27, subdivision 9 , paragraph (b), as noncampaign disbursements under section 10A.01, subdivision 26 , clause (7).
+
+### Subd. 3. Food and beverages; legislative duties.
+
+(a) A candidate's committee may claim the expense of food and beverages consumed by other legislators or legislative staff at a reception or meeting as a noncampaign disbursement under section 10A.01, subdivision 26, clause (8).
+
+(b) Except as provided by paragraph (a), a candidate's committee may not claim the expense of food and beverages consumed by individuals other than the legislator at a reception or meeting as a noncampaign disbursement under section 10A.01, subdivision 26, clause (8).
+
+### Subd. 4. Expenses for serving in public office.
+
+(a) A candidate's committee may claim the following expenses as noncampaign disbursements for expenses for serving in public office under section 10A.01, subdivision 26 , clause (10):
+
+(1) the cost of transportation, lodging, meals, and other expenses necessary to attend meetings and conferences when the reason that the candidate attends the event is to assist the candidate in performing the duties of the office held and the candidate would not attend the event if the candidate were not an office holder;
+
+(2) the cost of traveling to the State Capitol for scheduled legislative committee meetings and regular and special legislative sessions when those costs are not reimbursed by another source; and
+
+(3) the cost of meals for legislative staff while the staff member is engaged in performing legislative work for the candidate.
+
+(b) A candidate's committee may not claim the following expenses as noncampaign disbursements for expenses for serving in public office under section 10A.01, subdivision 26, clause (10):
+
+(1) the cost of membership fees and dues necessary to belong to organizations located in the office holder's district;
+
+(2) costs incurred for transportation, lodging, and other expenses for trips taken outside of the office holder's district for the purpose of relationship building; and
+
+(3) costs incurred for transportation, lodging, and other expenses by an individual accompanying an office holder on a trip unless the office holder is a person with a disability, as defined in section 363A.03, subdivision 12 , and the accompanying individual is providing services that are made necessary by the disability.
+
+Clause (3) does not require a committee to allocate a travel expense between an office holder and an individual accompanying the office holder on a trip when the presence of the accompanying individual does not increase the amount of the expense.
+
+### History:
+
+2018 c 119 s 21
+
+## 10A.175 COORDINATED AND NONCOORDINATED EXPENDITURES; DEFINITIONS.
+
+### Subdivision 1. Scope.
+
+The definitions in subdivisions 2 to 6 apply to sections 10A.175 to 10A.177 .
+
+### Subd. 2. Agent.
+
+"Agent" means a person serving during an election segment as a candidate's chairperson, deputy chairperson, treasurer, deputy treasurer, or any other person whose actions are coordinated.
+
+### Subd. 3. Candidate.
+
+"Candidate" means a candidate as defined in section 10A.01 , subdivision 10, the candidate's principal campaign committee, or the candidate's agent.
+
+### Subd. 4. Consulting services.
+
+"Consulting services" means the following services involving campaign strategy: polling, communications planning and design, advertising, and messaging. Consulting services does not mean printing or mailing campaign material, legal services that do not involve campaign strategy, accounting services, or costs for the use of a medium for communications purposes.
+
+### Subd. 5. Coordinated.
+
+"Coordinated" means with the authorization or expressed or implied consent of, or in cooperation or in concert with, or at the request or suggestion of the candidate. A coordinated expenditure is an approved expenditure under section 10A.01 , subdivision 4.
+
+### Subd. 6. Spender.
+
+"Spender" means an individual, an association, a political committee, a political fund, an independent expenditure political committee, an independent expenditure political fund, or a party unit.
+
+### History:
+
+2018 c 119 s 22
+
+## 10A.176 COORDINATED EXPENDITURES.
+
+### Subdivision 1. Scope.
+
+An expenditure described in this section that expressly advocates for the election of the candidate or the defeat of the candidate's opponent is a coordinated expenditure and is not independent under section 10A.01, subdivision 18 .
+
+### Subd. 2. Fund-raising.
+
+(a) An expenditure is a coordinated expenditure if the expenditure is made on or after January 1 of the year the office will appear on the ballot by a spender for which the candidate, on or after January 1 of the year the office will appear on the ballot, has engaged in fund-raising of money that is not general treasury money, as defined in section 10A.01, subdivision 17c , of the spender.
+
+(b) For purposes of this subdivision, candidate fund-raising includes:
+
+(1) soliciting or collecting money for or to the spender that is not general treasury money; and
+
+(2) appearing for the spender as a speaker at an event raising money that is not general treasury money.
+
+(c) This subdivision does not apply to a candidate's fund-raising on behalf of a party unit.
+
+### Subd. 3. Relationship with spender.
+
+An expenditure is a coordinated expenditure if the expenditure is made on or after January 1 of the year the office will appear on the ballot by a spender that:
+
+(1) is not a party unit; and
+
+(2) is an association, political committee, political fund, independent expenditure political committee, or independent expenditure political fund, in which the candidate was a chairperson, deputy chairperson, treasurer, or deputy treasurer on or after January 1 of the year the office will appear on the ballot.
+
+### Subd. 4. Consulting services.
+
+(a) An expenditure is a coordinated expenditure if the expenditure is made during an election segment for consulting services from a consultant who has also provided consulting services to the candidate or the candidate's opponent during that same election segment.
+
+(b) This subdivision does not apply when the following conditions are met:
+
+(1) the consultant assigns separate personnel to the spender and the candidate;
+
+(2) the consultant has a written policy that describes the measures that the consultant has taken to prohibit the flow of information between the personnel providing services to the spender and the personnel providing services to the candidate;
+
+(3) the written policy has been distributed to all personnel and clients covered by the policy, including the candidate and the spender;
+
+(4) the consultant has implemented the measures described in the written policy; and
+
+(5) no information has been shared between the spender and the personnel that provided services to the spender and the candidate and the personnel providing services to the candidate.
+
+### Subd. 5. Receiving information not publicly available.
+
+An expenditure is a coordinated expenditure if the expenditure is made after the spender receives from the candidate information that is not publicly available regarding the candidate's campaign plans, strategy, or needs.
+
+### Subd. 6. Spender-provided information.
+
+An expenditure is a coordinated expenditure if the expenditure is made when:
+
+(1) the spender provides information to the candidate regarding the expenditure's contents, intended audience, timing, location or mode, volume, or frequency; and
+
+(2) the information is provided to the candidate before the expenditure is communicated to the public.
+
+### Subd. 7. Candidate's participation.
+
+An expenditure is a coordinated expenditure if the expenditure is made with the candidate's participation in the following:
+
+(1) any of the processes required for the creation and development of the expenditure, including budgeting decisions, media design, acquisition of graphics and text, production, and distribution of the final product; or
+
+(2) any decision regarding the content, timing, location, intended audience, volume of distribution, or frequency of the expenditure.
+
+### History:
+
+2018 c 119 s 23
+
+## 10A.177 NONCOORDINATED EXPENDITURES.
+
+Any of the following actions, taken alone, do not establish that an expenditure made by the spender is coordinated with the candidate:
+
+(1) a candidate asks a spender not to make any expenditure to support the candidate or oppose the candidate's opponent;
+
+(2) a candidate provides to a spender names of potential donors, as long as the spender does not state or suggest to the candidate that funds received from use of the donor list will be used for independent expenditures to benefit the candidate;
+
+(3) an expenditure uses a photograph, video, or audio recording obtained from a publicly available source or public event;
+
+(4) an expenditure uses information obtained from a biography, position paper, press release, or similar material about the candidate from a publicly available source or public event;
+
+(5) the spender contributes to the candidate, makes an in-kind donation to the candidate, or endorses the candidate;
+
+(6) an expenditure includes a hyperlink to the candidate's website or social media page;
+
+(7) an expenditure appears in a news story, commentary, or editorial distributed through the facilities of any broadcasting station, newspaper, magazine, or other periodical publication;
+
+(8) the spender discusses the candidate's position on a legislative or policy matter with the candidate. This paragraph includes the sending, completion, and return of a survey conducted by the spender to determine whether to endorse the candidate; or
+
+(9) the spender invites the candidate to appear before the spender's members, employees, or shareholders, including the candidate's participation in the event, unless the event promotes the election of the candidate or the defeat of the candidate's opponent, or the candidate requests or accepts campaign contributions at the event.
+
+### History:
+
+2018 c 119 s 24
+
+## 10A.179 EXPENDITURES AND NONCAMPAIGN DISBURSEMENTS; GENERAL PROVISIONS.
+
+### Subdivision 1. Reimbursements.
+
+(a) When a committee reimburses an individual or association for an expenditure or a noncampaign disbursement, the reimbursement is not required to be itemized on a report of receipts and expenditures unless the total reimbursements and payments made by the committee during the year to that individual or association exceed $200.
+
+(b) When a committee reimburses an individual or association for an expenditure or noncampaign disbursement that requires itemization on a report of receipts and expenditures and chooses under section 10A.20, subdivision 13 , to report the expenditure or noncampaign disbursement as a reimbursement to a third party, the committee must disclose the following information on the report:
+
+(1) the name and address of the individual or association to which reimbursement was made;
+
+(2) the name and address of the vendor supplying the good or service for which reimbursement was made;
+
+(3) the date of the expenditure or noncampaign disbursement for which reimbursement was made;
+
+(4) the date of the reimbursement;
+
+(5) a description of the specific good or service purchased; and
+
+(6) if the reimbursement was for a noncampaign disbursement, the specific noncampaign disbursement category in section 10A.01, subdivision 26 , that is applicable to the good or service for which reimbursement was made.
+
+### Subd. 2. Allocating ongoing expenses.
+
+When an ongoing expense has both a campaign purpose and a purpose listed as a noncampaign disbursement in section 10A.01, subdivision 26, the committee must allocate the cost of the expense between the two purposes according to the proportion of actual use for each purpose.
+
+### History:
+
+2018 c 119 s 25
 
 ## 10A.18 TIME FOR RENDERING BILLS, CHARGES, OR CLAIMS; PENALTY.
 
@@ -1596,7 +1954,7 @@ A report filed under this section is nonpublic data until 8:00 a.m. on the day f
 
 (g) The report must disclose the sum of all receipts of the reporting entity during the reporting period.
 
-(h) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom aggregate expenditures, approved expenditures, independent expenditures, and ballot question expenditures have been made by or on behalf of the reporting entity within the year in excess of $200, together with the amount, date, and purpose of each expenditure and the name and address of, and office sought by, each candidate on whose behalf the expenditure was made, identification of the ballot question that the expenditure was intended to promote or defeat and an indication of whether the expenditure was to promote or to defeat the ballot question, and in the case of independent expenditures made in opposition to a candidate, the candidate's name, address, and office sought. A reporting entity making an expenditure on behalf of more than one candidate for state or legislative office must allocate the expenditure among the candidates on a reasonable cost basis and report the allocation for each candidate.
+(h) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom aggregate expenditures, approved expenditures, independent expenditures, and ballot question expenditures have been made by or on behalf of the reporting entity within the year in excess of $200, together with the amount, date, and purpose of each expenditure, including an explanation of how the expenditure was used, and the name and address of, and office sought by, each candidate on whose behalf the expenditure was made, identification of the ballot question that the expenditure was intended to promote or defeat and an indication of whether the expenditure was to promote or to defeat the ballot question, and in the case of independent expenditures made in opposition to a candidate, the candidate's name, address, and office sought. A reporting entity making an expenditure on behalf of more than one candidate for state or legislative office must allocate the expenditure among the candidates on a reasonable cost basis and report the allocation for each candidate.
 
 (i) The report must disclose the sum of all expenditures made by or on behalf of the reporting entity during the reporting period.
 
@@ -1606,7 +1964,7 @@ A report filed under this section is nonpublic data until 8:00 a.m. on the day f
 
 (l) The report must disclose the sum of all contributions made by the reporting entity during the reporting period.
 
-(m) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom noncampaign disbursements have been made that aggregate in excess of $200 within the year by or on behalf of the reporting entity and the amount, date, and purpose of each noncampaign disbursement.
+(m) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom noncampaign disbursements have been made that aggregate in excess of $200 within the year by or on behalf of the reporting entity and the amount, date, and purpose of each noncampaign disbursement, including an explanation of how the expenditure was used.
 
 (n) The report must disclose the sum of all noncampaign disbursements made within the year by or on behalf of the reporting entity.
 
@@ -1614,7 +1972,7 @@ A report filed under this section is nonpublic data until 8:00 a.m. on the day f
 
 (p) Legislative, statewide, and judicial candidates, party units, and political committees and funds must itemize contributions that in aggregate within the year exceed $200 for legislative or statewide candidates or more than $500 for ballot questions on reports submitted to the board. The itemization must include the date on which the contribution was received, the individual or association that provided the contribution, and the address of the contributor. Additionally, the itemization for a donation in kind must provide a description of the item or service received. Contributions that are less than the itemization amount must be reported as an aggregate total.
 
-(q) Legislative, statewide, and judicial candidates, party units, political committees and funds, and committees to promote or defeat a ballot question must itemize expenditures and noncampaign disbursements that in aggregate exceed $200 in a calendar year on reports submitted to the board. The itemization must include the date on which the committee made or became obligated to make the expenditure or disbursement, the name and address of the vendor that provided the service or item purchased, and a description of the service or item purchased. Expenditures and noncampaign disbursements must be listed on the report alphabetically by vendor.
+(q) Legislative, statewide, and judicial candidates, party units, political committees and funds, and committees to promote or defeat a ballot question must itemize expenditures and noncampaign disbursements that in aggregate exceed $200 in a calendar year on reports submitted to the board. The itemization must include the date on which the committee made or became obligated to make the expenditure or disbursement, the name and address of the vendor that provided the service or item purchased, and a description of the service or item purchased, including an explanation of how the expenditure was used. Expenditures and noncampaign disbursements must be listed on the report alphabetically by vendor.
 
 ### Subd. 3a.
 
@@ -1646,7 +2004,7 @@ received between the last day covered in the last report before an election and 
 
 (c) These loans and contributions must also be reported in the next required report.
 
-(d) This notice requirement does not apply in a primary election to a candidate who is unopposed in the primary, in a primary election to a ballot question political committee or fund, or in a general election to a candidate whose name is not on the general election ballot. The board must post the report on its Web site by the end of the next business day after it is received.
+(d) This notice requirement does not apply in a primary election to a candidate who is unopposed in the primary, in a primary election to a ballot question political committee or fund, or in a general election to a candidate whose name is not on the general election ballot. The board must post the report on its website by the end of the next business day after it is received.
 
 (e) This subdivision does not apply to a ballot question or independent expenditure political committee or fund that has not met the registration threshold of section 10A.14 , subdivision 1a. However, if a contribution that would be subject to this section triggers the registration requirement in section 10A.14, subdivision 1a , then both registration under that section and reporting under this section are required.
 
@@ -1712,7 +2070,7 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26
 
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -1862,15 +2220,15 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (a) In a segment of an election cycle, the principal campaign committee of the candidate must not make campaign expenditures nor permit approved expenditures to be made on behalf of the candidate that result in aggregate expenditures in excess of the following:
 
-(1) for governor and lieutenant governor, running together, $3,651,200 in the election segment and $1,564,800 in the nonelection segment;
+(1) for governor and lieutenant governor, running together, $3,817,700 in the election segment and $1,636,200 in the nonelection segment;
 
-(2) for attorney general, $626,000 in the election segment and $208,700 in the nonelection segment;
+(2) for attorney general, $654,600 in the election segment and $218,300 in the nonelection segment;
 
-(3) for secretary of state and state auditor, separately, $417,300 in the election segment and $104,400 in the nonelection segment;
+(3) for secretary of state and state auditor, separately, $436,400 in the election segment and $109,200 in the nonelection segment;
 
-(4) for state senator, $94,700 in the election segment and $31,600 in a nonelection segment;
+(4) for state senator, $94,700 in the election segment and $32,800 in a nonelection segment;
 
-(5) for state representative, $63,100 in the election segment.
+(5) for state representative, $65,500 in the election segment.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -1888,7 +2246,7 @@ For the purposes of this chapter, a candidate for governor and a candidate for l
 
 ### Subd. 3a. Independent expenditures.
 
-The principal campaign committee of a candidate must not make independent expenditures.
+The principal campaign committee of a candidate must not make independent expenditures. If the principal campaign committee of a candidate makes a contribution to an independent expenditure committee or independent expenditure fund on or after January 1 of the year the candidate's office will appear on the ballot, the independent expenditure committee or independent expenditure fund must not make an independent expenditure for that candidate.
 
 ### Subd. 4.
 
@@ -1944,7 +2302,7 @@ Before the primary election, a candidate's "opponents" are only those who will a
 
 ### History:
 
-1974 c 470 s 25 ; 1975 c 271 s 6 ; 1976 c 307 s 21 -23; 1978 c 463 s 67 -74; 1986 c 444 ; 1987 c 214 s 5 ,6; 1988 c 686 art 1 s 41 ; 1988 c 707 s 2 ; 1990 c 608 art 3 s 11 -15; 1991 c 349 s 13 -15; 1993 c 318 art 2 s 20 -25; 1996 c 459 s 2 ; 1999 c 220 s 30 ,50; 2002 c 363 s 23 ,24; 2013 c 138 art 1 s 40 -42; 2015 c 73 s 13 ; 1Sp2017 c 4 art 3 s 11
+1974 c 470 s 25 ; 1975 c 271 s 6 ; 1976 c 307 s 21 -23; 1978 c 463 s 67 -74; 1986 c 444 ; 1987 c 214 s 5 ,6; 1988 c 686 art 1 s 41 ; 1988 c 707 s 2 ; 1990 c 608 art 3 s 11 -15; 1991 c 349 s 13 -15; 1993 c 318 art 2 s 20 -25; 1996 c 459 s 2 ; 1999 c 220 s 30 ,50; 2002 c 363 s 23 ,24; 2013 c 138 art 1 s 40 -42; 2015 c 73 s 13 ; 1Sp2017 c 4 art 3 s 11 ; 2018 c 119 s 27
 
 NOTE: See section 10A.255, subdivision 3 .
 
@@ -1960,7 +2318,7 @@ The dollar amounts in section 10A.25, subdivision 2 , must be adjusted for gener
 
 ### Subd. 3. Publication of expenditure limit.
 
-By April 15 of each election year the board must publish on its Web site the expenditure limit for each office for that calendar year under section 10A.25 as adjusted by this section. The revisor of statutes must code the adjusted amounts in the next edition of Minnesota Statutes, section 10A.25, subdivision 2 .
+By April 15 of each election year the board must publish on its website the expenditure limit for each office for that calendar year under section 10A.25 as adjusted by this section. The revisor of statutes must code the adjusted amounts in the next edition of Minnesota Statutes, section 10A.25, subdivision 2 .
 
 ### History:
 
@@ -2108,9 +2466,13 @@ An association may, if not prohibited by other law, contribute revenue from the 
 
 The treasurer of a political committee or political fund receiving a statement required under subdivision 15 must file a copy of the statement before the deadline for the committee or fund's next report filed with the board under section 10A.20, subdivision 2 or 5, after receiving the statement.
 
-### Subd. 16a. Return of contributions after merger of governor and lieutenant governor funds.
+### Subd. 16a. Contributions to governor and lieutenant governor; merger.
 
-Funds transferred to the joint committee for candidates for governor and lieutenant governor that result in aggregate contributions in excess of the applicable limits may be returned to the contributor within 90 days of the transfer of funds to the joint committee.
+(a) Prior to the merger of separate principal campaign committees for governor and lieutenant governor, each committee may accept contributions up to the limits set forth in section 10A.27, subdivision 1 , paragraph (a), for governor and lieutenant governor running together.
+
+(b) After the merger of the committees, contributions to either committee from a single source must be aggregated in determining whether the contribution limit for the joint committee has been reached or exceeded. If the limit has been exceeded, contributions must be returned as provided in paragraph (c).
+
+(c) Funds transferred to the joint committee for candidates for governor and lieutenant governor that result in aggregate contributions in excess of the applicable limits may be returned to the contributor within 90 days of the transfer of funds to the joint committee.
 
 ### Subd. 16b. Special election contribution limits.
 
@@ -2130,7 +2492,25 @@ Contribution limits apply independently for election segments, nonelection segme
 
 ### History:
 
-1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14
+1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14; 2018 c 119 s 28
+
+## 10A.271 SALE OF GOODS AND SERVICES FOR FUND-RAISING PURPOSES.
+
+### Subdivision 1. Notice to contributors.
+
+A political committee, political fund, political party unit, or principal campaign committee that raises funds through the sale of goods or services must disclose to potential customers that the proceeds from the purchase are a political contribution and to whom the contribution is made. The notice may be provided verbally at the time of purchase, or through the prominent display of a sign providing the notice in immediate proximity to the point of sale at the location where the goods or services are sold.
+
+### Subd. 2. Exception.
+
+This section does not apply to goods or services sold at fund-raising events that require the purchase of a ticket to attend or at events where the main purpose is to conduct fund-raising.
+
+### Subd. 3. Penalty.
+
+A political committee, political fund, political party unit, or principal campaign committee that knowingly violates this section is subject to a civil penalty imposed by the board of up to $1,000.
+
+### History:
+
+2018 c 119 s 29
 
 ## 10A.273 CONTRIBUTIONS AND SOLICITATIONS DURING LEGISLATIVE SESSION.
 
@@ -2146,7 +2526,7 @@ A political party unit must not solicit or receive at an event hosted by a candi
 
 ### Subd. 3. Definition.
 
-For purposes of this section, a "regular session" includes the entire first day and the entire last day of each annual session. For purposes of this section, regular session does not include a special session or the interim between the two annual sessions of a biennium.
+For purposes of this section, a "regular session" starts at 12:00 a.m., on the first day of each annual session and ends at 11:59 p.m. on the last day of each annual session. For purposes of this section, regular session does not include a special session or the interim between the two annual sessions of a biennium.
 
 ### Subd. 4. Civil penalty.
 
@@ -2158,7 +2538,7 @@ This section does not apply in a legislative special election during the period 
 
 ### History:
 
-1990 c 608 art 3 s 4 ; 1991 c 349 s 9 ,10; 1993 c 318 art 2 s 6 ,7; 1994 c 377 s 3 ,4; 1999 c 220 s 8 -10,50; 2002 c 363 s 31 -33; 2013 c 138 art 3 s 7 ,8; 2015 c 73 s 16 ,17
+1990 c 608 art 3 s 4 ; 1991 c 349 s 9 ,10; 1993 c 318 art 2 s 6 ,7; 1994 c 377 s 3 ,4; 1999 c 220 s 8 -10,50; 2002 c 363 s 31 -33; 2013 c 138 art 3 s 7 ,8; 2015 c 73 s 16 ,17; 2018 c 119 s 30
 
 ## 10A.275 MULTICANDIDATE POLITICAL PARTY EXPENDITURES.
 
@@ -2462,6 +2842,8 @@ Before the first day of filing for office, the board must publish and forward to
 
 (d) Notwithstanding paragraph (b), if a vacancy occurs that will be filled by means of a special election and the filing period does not coincide with the filing period for the general election, a candidate may sign and submit a spending limit agreement not later than the day after the close of the filing period for the special election for which the candidate filed.
 
+(e) Notwithstanding paragraphs (b) and (d), if a vacancy occurs that will be filled by means of a special election called under section 204B.13, subdivision 2 , paragraph (c), a candidate may sign and submit a spending limit agreement not later than eight calendar days after the general election.
+
 ### Subd. 2. How long agreement is effective.
 
 The agreement, insofar as it relates to the expenditure limits in section 10A.25 , as adjusted by section 10A.255 , and the contribution limit in section 10A.27, subdivision 10 , remains effective for candidates until the dissolution of the principal campaign committee of the candidate or the end of the first election cycle completed after the agreement was filed, whichever occurs first.
@@ -2488,7 +2870,7 @@ The forms must provide duplicate copies of the receipt to be attached to the con
 
 ### History:
 
-1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21 ; 2013 c 138 art 3 s 12 ; 2014 c 275 art 1 s 2 ; 2015 c 73 s 18
+1990 c 608 art 3 s 24 ; 1991 c 291 art 6 s 1 ,2; 1993 c 318 art 2 s 39 ,40; 1999 c 220 s 42 ,50; 2002 c 363 s 39 ; 2008 c 295 s 6 ; 2010 c 184 s 3 ; 2010 c 327 s 21 ; 2013 c 138 art 3 s 12 ; 2014 c 275 art 1 s 2 ; 2015 c 73 s 18 ; 2018 c 119 s 31
 
 ## 10A.323 AFFIDAVIT OF CONTRIBUTIONS.
 
@@ -2518,11 +2900,13 @@ The forms must provide duplicate copies of the receipt to be attached to the con
 
 (b) A candidate for a vacancy to be filled at a special election for which the filing period does not coincide with the filing period for the general election must accumulate the contributions specified in paragraph (a) and must submit the affidavit required by this section to the board within five days after the close of the filing period for the special election for which the candidate filed.
 
-(c) A candidate or the candidate's treasurer must be able to electronically file the affidavit required under this section in the same manner as other reports required by this chapter. The board must not require the candidate or candidate's treasurer to notarize the affidavit of contribution.
+(c) Notwithstanding paragraphs (a) and (b), a candidate for a vacancy to be filled at a special election called under section 204B.13, subdivision 2 , paragraph (c), must accumulate the contributions specified in paragraph (a) and must submit the affidavit required by this section to the board within 12 calendar days after the general election.
+
+(d) A candidate or the candidate's treasurer must be able to electronically file the affidavit required under this section in the same manner as other reports required by this chapter. The board must not require the candidate or candidate's treasurer to notarize the affidavit of contribution.
 
 ### History:
 
-1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14 ; 2013 c 138 art 1 s 50 ; 1Sp2017 c 4 art 3 s 16
+1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14 ; 2013 c 138 art 1 s 50 ; 1Sp2017 c 4 art 3 s 16 ; 2018 c 119 s 32
 
 ## 10A.324 RETURN OF PUBLIC SUBSIDY.
 
@@ -2616,7 +3000,7 @@ Nothing in this chapter may be construed to abridge the right of an association 
 
 (b) "Campaign advertisement" means a professionally produced visual or audio recording of two minutes or less produced by the candidate for the purpose of influencing the nomination or election of a candidate.
 
-(c) A campaign advertisement that is disseminated as an advertisement by broadcast or cable television must include closed captioning for deaf and hard-of-hearing viewers, unless the candidate has filed with the board before the advertisement is disseminated a statement setting forth the reasons for not doing so. A campaign advertisement that is disseminated as an advertisement to the public on the candidate's Web site must include closed captioning for deaf and hard-of-hearing viewers, unless the candidate has posted on the Web site a transcript of the spoken content of the advertisement or the candidate has filed with the board before the advertisement is disseminated a statement setting forth the reasons for not doing so. A campaign advertisement must not be disseminated as an advertisement by radio unless the candidate has posted on the candidate's Web site a transcript of the spoken content of the advertisement or the candidate has filed with the board before the advertisement is disseminated a statement setting forth the reasons for not doing so.
+(c) A campaign advertisement that is disseminated as an advertisement by broadcast or cable television must include closed captioning for deaf and hard-of-hearing viewers, unless the candidate has filed with the board before the advertisement is disseminated a statement setting forth the reasons for not doing so. A campaign advertisement that is disseminated as an advertisement to the public on the candidate's website must include closed captioning for deaf and hard-of-hearing viewers, unless the candidate has posted on the website a transcript of the spoken content of the advertisement or the candidate has filed with the board before the advertisement is disseminated a statement setting forth the reasons for not doing so. A campaign advertisement must not be disseminated as an advertisement by radio unless the candidate has posted on the candidate's website a transcript of the spoken content of the advertisement or the candidate has filed with the board before the advertisement is disseminated a statement setting forth the reasons for not doing so.
 
 ### History:
 
