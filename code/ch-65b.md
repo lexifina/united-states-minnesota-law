@@ -552,7 +552,7 @@ For the purposes of this section, the terms defined in this section have the mea
 
 ### Subd. 2. Disclosure to applicants.
 
-Before accepting the initial premium payment, an insurer or its agent shall provide a surcharge disclosure statement to any person who applies for a policy which is effective on or after January 1, 1983. If the insurer provides the surcharge disclosure statement on the insurer's Web site, the insurer or agent may notify the applicant orally or in writing of its availability for review on the insurer's Web site prior to accepting the initial payment, in lieu of providing a disclosure statement to the applicant in writing, if the insurer so notifies the applicant of the availability of a written version of this statement upon the applicant's request. The insurer shall provide the surcharge disclosure statement in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
+Before accepting the initial premium payment, an insurer or its agent shall provide a surcharge disclosure statement to any person who applies for a policy which is effective on or after January 1, 1983. If the insurer provides the surcharge disclosure statement on the insurer's website, the insurer or agent may notify the applicant orally or in writing of its availability for review on the insurer's website prior to accepting the initial payment, in lieu of providing a disclosure statement to the applicant in writing, if the insurer so notifies the applicant of the availability of a written version of this statement upon the applicant's request. The insurer shall provide the surcharge disclosure statement in writing if requested by the applicant. An oral notice shall be presumed delivered if the agent or insurer makes a contemporaneous notation in the applicant's record of the notice having been delivered or if the insurer or agent retains an audio recording of the notification provided to the applicant.
 
 ### Subd. 3.
 
@@ -560,7 +560,7 @@ Before accepting the initial premium payment, an insurer or its agent shall prov
 
 ### Subd. 4. Notification of change.
 
-No insurer may change its surcharge plan unless a surcharge disclosure statement or written Web site notice is mailed or delivered to the named insured before the change is made. A surcharge disclosure statement disclosing a change applicable on the renewal of a policy, may be mailed with an offer to renew the policy. Surcharges cannot be applied to accidents or traffic violations that occurred prior to a change in a surcharge plan except to the extent provided under the prior plan.
+No insurer may change its surcharge plan unless a surcharge disclosure statement or written website notice is mailed or delivered to the named insured before the change is made. A surcharge disclosure statement disclosing a change applicable on the renewal of a policy, may be mailed with an offer to renew the policy. Surcharges cannot be applied to accidents or traffic violations that occurred prior to a change in a surcharge plan except to the extent provided under the prior plan.
 
 ### Subd. 5. Limitation on chargeable traffic violations.
 
@@ -1200,7 +1200,7 @@ Unless a policyholder makes a specific election to have two or more policies add
 
 (a) Unless a different meaning is expressly made applicable, the terms defined in paragraphs (b) through (g) have the meanings given them for the purposes of this chapter.
 
-(b) A "digital network" means any online-enabled application, software, Web site, or system offered or utilized by a transportation network company that enables the prearrangement of rides with transportation network company drivers.
+(b) A "digital network" means any online-enabled application, software, website, or system offered or utilized by a transportation network company that enables the prearrangement of rides with transportation network company drivers.
 
 (c) A "personal vehicle" means a vehicle that is used by a transportation network company driver in connection with providing a prearranged ride and is:
 
@@ -1558,7 +1558,7 @@ In an action described in subdivision 1, no person shall recover damages for non
 
 (3) the amount by which the value of reimbursable medical services or products exceeds the amount of benefit paid, payable, or payable but for an applicable deductible for those services or products if the injured person was charged less than the average reasonable amount charged in this state for similar services or products, minus
 
-(4) the amount of medical expense benefits paid, payable, or payable but for an applicable deductible for diagnostic X-rays and for a procedure or treatment for rehabilitation and not for remedial purposes or a course of rehabilitative occupational training; or
+(4) the amount of medical expense benefits paid, payable, or payable but for an applicable deductible for diagnostic x-rays and for a procedure or treatment for rehabilitation and not for remedial purposes or a course of rehabilitative occupational training; or
 
 (b) the injury results in:
 
@@ -1592,7 +1592,7 @@ Nothing in this section shall impair or limit tort liability or limit the damage
 
 ### Subdivision 1. Mandatory submission to binding arbitration.
 
-The Supreme Court and the several courts of general trial jurisdiction of this state shall by rules of court or other constitutionally allowable device, provide for the mandatory submission to binding arbitration of all cases at issue where the claim at the commencement of arbitration is in an amount of $10,000 or less against any insured's reparation obligor for no-fault benefits or comprehensive or collision damage coverage.
+The supreme court and the several courts of general trial jurisdiction of this state shall by rules of court or other constitutionally allowable device, provide for the mandatory submission to binding arbitration of all cases at issue where the claim at the commencement of arbitration is in an amount of $10,000 or less against any insured's reparation obligor for no-fault benefits or comprehensive or collision damage coverage.
 
 ### Subd. 2. Agreement of reference.
 
@@ -1680,7 +1680,7 @@ A reparation obligor who rejects a claim for benefits shall give to the claimant
 
 (c) This subdivision does not apply to:
 
-(1) advertising that does not involve direct contact with specific prospective patients, in public media such as telephone directories, professional directories, ads in newspapers and other periodicals, radio or television ads, Web sites, billboards, mailed or electronically transmitted communication, or similar media if such advertisements comply with paragraph (d);
+(1) advertising that does not involve direct contact with specific prospective patients, in public media such as telephone directories, professional directories, ads in newspapers and other periodicals, radio or television ads, websites, billboards, mailed or electronically transmitted communication, or similar media if such advertisements comply with paragraph (d);
 
 (2) general marketing practices, other than those described in clause (1), such as giving lectures; participating in special events, trade shows, or meetings of organizations; or making presentations relative to the benefits of a specific medical treatment;
 
