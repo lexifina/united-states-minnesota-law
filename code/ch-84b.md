@@ -8,7 +8,7 @@ Section | Headnote
 
 84B.03 | DONATION OF STATE LANDS.
 
-84B.04 | ACQUISITION OF LANDS OF POLITICAL SUBDIVISIONS.
+84B.04 | ACQUIRING LANDS OF POLITICAL SUBDIVISIONS.
 
 84B.05 | OWNERS OF CERTAIN IMPROVED PROPERTIES MAY FILE CLAIMS.
 
@@ -38,7 +38,7 @@ The legislature finds that the untiring efforts of citizens of the state of Minn
 
 The legislature concurs with the stated purpose of Congress in authorizing the establishment of the park. It is, therefore, the purpose of sections 84B.01 to 84B.10 to preserve, for the inspiration and enjoyment of present and future generations, the outstanding scenery, geologic conditions, and waterway system which constituted a part of the historic route of the voyageurs, who contributed significantly to the opening of the northwestern United States.
 
-### Subd. 3. Public interests served by establishment of the park.
+### Subd. 3. Public interests served by establishment of park.
 
 Sections 84B.01 to 84B.10 are a necessary first step in the establishment of the park and is in furtherance of the provisions of section 101 of the act of Congress authorizing the establishment of the park. The Voyageurs National Park will be the largest park area within the state and will be of especial and immediate benefit to the citizens of the state, due to its accessibility to them, and to the effect it may reasonably be expected to have on the development of tourism and related economic activities. Sections 84B.01 to 84B.10 will, therefore, promote the health and welfare of the citizens of the state of Minnesota.
 
@@ -84,7 +84,7 @@ Lands described in clause (1) shall be donated and conveyed only after $30,000 h
 
 1971 c 852 s 3 ; 1973 c 582 s 3 ; 1976 c 2 s 172 ; 1984 c 654 art 2 s 85 ; 1Sp1985 c 13 s 195
 
-## 84B.04 ACQUISITION OF LANDS OF POLITICAL SUBDIVISIONS.
+## 84B.04 ACQUIRING LANDS OF POLITICAL SUBDIVISIONS.
 
 The commissioner of administration shall acquire, by condemnation or purchase, fee title to lands owned by any political subdivision of the state located within the boundaries of Voyageurs National Park. Upon certification by the commissioner that the lands have been acquired and that any appeal time has expired, the governor shall donate and convey these lands to the United States for the park, in the manner provided in section 84B.03 .
 
