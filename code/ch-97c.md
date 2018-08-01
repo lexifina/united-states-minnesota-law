@@ -16,7 +16,7 @@ FISHING HABITAT
 
 97C.015 | [Repealed, 2005 c 146 s 52 ]
 
-97C.02 | ACQUISITION OF CRITICAL AQUATIC HABITAT.
+97C.02 | ACQUIRING CRITICAL AQUATIC HABITAT.
 
 97C.021 | ANGLING RESTRICTED IN TROUT STREAMS.
 
@@ -28,17 +28,17 @@ FISHING HABITAT
 
 97C.041 | COMMISSIONER MAY REMOVE ROUGH FISH AND CATFISH.
 
-97C.045 | REMOVAL OF ROUGH FISH FROM BOUNDARY WATERS.
+97C.045 | REMOVING ROUGH FISH FROM BOUNDARY WATERS.
 
 97C.051 | SPECIAL PERMITS TO USE PISCICIDES.
 
-97C.055 | DEAD FISH REMOVAL.
+97C.055 | REMOVING DEAD FISH.
 
 97C.061 | DRAGGING WEIGHT OR ANCHOR THROUGH VEGETATION.
 
 97C.065 | POLLUTANTS IN WATERS.
 
-97C.071 | PERMIT REQUIRED FOR STRUCTURE IN PUBLIC WATERS.
+97C.071 | STRUCTURES IN PUBLIC WATERS.
 
 97C.075 | FISH SCREENS IN FLOWING WATERS.
 
@@ -54,7 +54,7 @@ PROPAGATION
 
 97C.201 | STATE FISH STOCKING PROHIBITED WITHOUT PUBLIC ACCESS.
 
-97C.203 | EXCHANGE OF FISH OR WILDLIFE RESOURCES; DISPOSAL OF STATE HATCHERY PRODUCTS.
+97C.203 | EXCHANGING FISH OR WILDLIFE RESOURCES; DISPOSAL OF STATE HATCHERY PRODUCTS.
 
 97C.205 | TRANSPORTING AND STOCKING FISH.
 
@@ -76,13 +76,13 @@ FISHING METHODS
 
 97C.315 | ANGLING LINES AND HOOKS.
 
-97C.317 | FISHING AS A PARTY.
+97C.317 | FISHING BY PARTY.
 
 97C.321 | RESTRICTIONS ON UNATTENDED LINES.
 
 97C.325 | RESTRICTIONS ON TAKING FISH.
 
-97C.327 | MEASUREMENT OF FISH LENGTH.
+97C.327 | MEASURING FISH LENGTH.
 
 97C.331 | SNAGGING FISH PROHIBITED.
 
@@ -90,19 +90,19 @@ FISHING METHODS
 
 97C.341 | CERTAIN AQUATIC LIFE PROHIBITED FOR BAIT.
 
-97C.342 | CERTIFICATION THAT FROZEN OR DEAD FISH BAIT ARE DISEASE FREE.
+97C.342 | DISEASE-FREE CERTIFICATION; FROZEN OR DEAD FISH BAIT.
 
-97C.345 | RESTRICTIONS ON USE AND POSSESSION OF NETS AND SPEARS.
+97C.345 | RESTRICTIONS ON USING AND POSSESSING NETS AND SPEARS.
 
 97C.346 | [Repealed, 2013 c 121 s 59 ]
 
 97C.347 | [Repealed, 1988 c 588 s 17 ]
 
-97C.351 | FISH NETS MUST HAVE TAG ATTACHED.
+97C.351 | FISH NETS; TAGS.
 
 97C.355 | SHELTERS ON ICE; DARK HOUSES AND FISH HOUSES.
 
-97C.361 | RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN THE BOUNDARY WATERS CANOE AREA.
+97C.361 | RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN BOUNDARY WATERS CANOE AREA.
 
 97C.365 | [Repealed, 2007 c 131 art 1 s 96 ]
 
@@ -148,9 +148,9 @@ MINNOWS
 
 97C.515 | IMPORTED MINNOWS.
 
-97C.521 | TRANSPORTATION OF CARP FINGERLINGS PROHIBITED.
+97C.521 | TRANSPORTING CARP FINGERLINGS PROHIBITED.
 
-97C.525 | RESTRICTIONS ON TRANSPORTATION OF MINNOWS.
+97C.525 | RESTRICTIONS ON TRANSPORTING MINNOWS.
 
 AMPHIBIANS
 
@@ -178,13 +178,13 @@ NETTING AND COMMERCIAL FISHING
 
 97C.801 | TAKING ROUGH FISH ON MISSISSIPPI RIVER.
 
-97C.805 | NETTING OF LAKE WHITEFISH AND CISCOES.
+97C.805 | NETTING LAKE WHITEFISH AND CISCOES.
 
 97C.811 | COMMERCIAL FISHING IN INLAND WATERS.
 
 97C.815 | COMMERCIAL FISHING AREAS.
 
-97C.821 | POSSESSION, SALE, AND TRANSPORTATION OF COMMERCIAL FISH.
+97C.821 | POSSESSING, SELLING, AND TRANSPORTING COMMERCIAL FISH.
 
 97C.825 | LAKE OF THE WOODS AND RAINY LAKE FISHING.
 
@@ -194,7 +194,7 @@ NETTING AND COMMERCIAL FISHING
 
 97C.835 | LAKE SUPERIOR COMMERCIAL FISHING.
 
-97C.836 | LAKE SUPERIOR LAKE TROUT EXPANDED ASSESSMENT HARVEST.
+97C.836 | LAKE SUPERIOR LAKE TROUT; EXPANDED ASSESSMENT HARVEST.
 
 97C.841 | APPRENTICE LICENSE.
 
@@ -206,7 +206,7 @@ NETTING AND COMMERCIAL FISHING
 
 97C.855 | UPPER AND LOWER RED LAKE AND NETT LAKE; TRANSPORTATION, SALE, AND DISPOSAL.
 
-97C.861 | FISH VENDOR REQUIREMENTS.
+97C.861 | FISH VENDORS; REQUIREMENTS.
 
 97C.865 | FISH PACKERS.
 
@@ -292,7 +292,7 @@ The combined number of lakes designated for northern pike under sections 97C.001
 
 97C.015 [Repealed, 2005 c 146 s 52 ]
 
-## 97C.02 ACQUISITION OF CRITICAL AQUATIC HABITAT.
+## 97C.02 ACQUIRING CRITICAL AQUATIC HABITAT.
 
 The commissioner shall acquire lands that are critical for fish and other aquatic life and that meet criteria described for aquatic management areas in section 86A.05, subdivision 14 . The lands that are acquired may be developed to manage lakes, rivers, streams, and adjacent wetlands and lands for aquatic life, water quality, intrinsic biological value, public fishing, and other compatible outdoor recreational uses. The land may be acquired by gift, lease, easement, or purchase. The commissioner shall designate land acquired under this subdivision as aquatic management areas for the purposes of the outdoor recreation system.
 
@@ -350,11 +350,11 @@ An area may be posted under this paragraph if necessary to prevent excessive dep
 
 If the commissioner determines that fish are in danger of dying, or if waters will be restored with the use of piscicides, the commissioner may rescue the fish under subdivision 2 or allow taking of the fish under subdivision 3.
 
-### Subd. 2. Rescue of fish.
+### Subd. 2. Rescuing fish.
 
 If the commissioner rescues fish endangered by lack of oxygen in the winter, the fish may be transferred to other waters, sold, or otherwise disposed of.
 
-### Subd. 3. Taking of fish.
+### Subd. 3. Taking fish.
 
 (a) The commissioner may authorize residents to take fish:
 
@@ -378,7 +378,7 @@ The commissioner may take rough fish, lake whitefish, and rainbow smelt with sei
 
 1986 c 386 art 3 s 9 ; 2000 c 495 s 41
 
-## 97C.045 REMOVAL OF ROUGH FISH FROM BOUNDARY WATERS.
+## 97C.045 REMOVING ROUGH FISH FROM BOUNDARY WATERS.
 
 The commissioner may enter into agreements with North Dakota, South Dakota, Wisconsin, and Iowa, relating to the removal of rough fish in boundary waters. The agreements may include:
 
@@ -402,7 +402,7 @@ The commissioner may enter into agreements with North Dakota, South Dakota, Wisc
 
 (b) A permit under this section may be issued to an individual, a group of riparian owners, or a lake improvement association. The permit may only be issued if all riparian owners have consented in writing.
 
-### Subd. 2. Taking of fish.
+### Subd. 2. Taking fish.
 
 The commissioner may set special open seasons, limits, and methods to take fish before the piscicides are applied. The commissioner must post the special provisions at or near the waters.
 
@@ -410,7 +410,7 @@ The commissioner may set special open seasons, limits, and methods to take fish 
 
 1986 c 386 art 3 s 11 ; 1993 c 231 s 48
 
-## 97C.055 DEAD FISH REMOVAL.
+## 97C.055 REMOVING DEAD FISH.
 
 The commissioner shall remove and dispose of dead fish that accumulate in or upon the shores of public waters in quantities that are a public nuisance or are detrimental to game fish.
 
@@ -434,7 +434,7 @@ A person may not dispose of any substance in state waters, or allow any substanc
 
 1986 c 386 art 3 s 14
 
-## 97C.071 PERMIT REQUIRED FOR STRUCTURE IN PUBLIC WATERS.
+## 97C.071 STRUCTURES IN PUBLIC WATERS.
 
 A person may not construct or maintain a dam or other obstruction, except a boat pier, in or over public waters without a permit from the commissioner. The commissioner may establish permit conditions for the construction or modification of a fishway around or over a dam or obstruction.
 
@@ -474,7 +474,7 @@ A person may not conduct a fishing contest on waters except as provided in this 
 
 [Repealed, 1Sp2011 c 2 art 5 s 70 ]
 
-### Subd. 3. Contests requiring a permit.
+### Subd. 3. Contests requiring permit.
 
 (a) Unless subdivision 3a applies, a person must have a permit from the commissioner to conduct a fishing contest if:
 
@@ -504,9 +504,7 @@ A person may not conduct a fishing contest on waters except as provided in this 
 
 (5) $135 for an ice-fishing contest with more than 150 participants.
 
-[See Note.]
-
-### Subd. 3a. Contests without a permit.
+### Subd. 3a. No permit required.
 
 A person may conduct a fishing contest without a permit from the commissioner if:
 
@@ -538,7 +536,7 @@ A person may conduct a fishing contest without a permit from the commissioner if
 
 (d) The commissioner has until November 7 to approve or deny permit applications that are submitted by 4:30 p.m. on the last Friday in September. The commissioner may approve a permit application that is received after 4:30 p.m. on the last Friday in September if approving the application would not result in exceeding the limits in subdivisions 7 and 8.
 
-(e) The commissioner shall develop an online Web-based fishing contest permit application process.
+(e) The commissioner shall develop an online web-based fishing contest permit application process.
 
 ### Subd. 7. Weekend limitations.
 
@@ -550,7 +548,7 @@ A person may conduct a fishing contest without a permit from the commissioner if
 
 ### Subd. 8. Limits on number of fishing contests.
 
-The number of permitted fishing contests allowed each month on a water body shall not exceed the following limits:
+(a) The number of permitted fishing contests allowed each month on a water body shall not exceed the following limits:
 
 (1) Lakes:
 
@@ -582,13 +580,13 @@ St. Croix River | 2 | 1 | 4
 
 Lake St. Croix | 4 | 2 | 8
 
-Contest waters identified in the permit for Mississippi River pools are limited to no more than one lockage upstream and one lockage downstream from the pool where the contest access and weigh-in is located.
+(b) Contest waters identified in the permit for Mississippi River pools are limited to no more than one lockage upstream and one lockage downstream from the pool where the contest access and weigh-in is located.
 
-Contest waters for Lake St. Croix are bounded by the U.S. Highway 10 bridge at Prescott upstream to the Arcola Bar. Contest waters for the St. Croix River are bounded by the Arcola Bar upstream to the Wisconsin state line.
+(c) Contest waters for Lake St. Croix are bounded by the U.S. Highway 10 bridge at Prescott upstream to the Arcola Bar. Contest waters for the St. Croix River are bounded by the Arcola Bar upstream to the Wisconsin state line.
 
-For all other rivers, no more than two contest permits, not to exceed four days combined, may be issued for any continuous segment of a river per month. Of the two contests permitted, only one shall be a large permitted fishing contest. Permits issued by the commissioner shall not exceed 60 continuous river miles.
+(d) For all other rivers, no more than two contest permits, not to exceed four days combined, may be issued for any continuous segment of a river per month. Of the two contests permitted, only one shall be a large permitted fishing contest. Permits issued by the commissioner shall not exceed 60 continuous river miles.
 
-### Subd. 8a. Additional fishing contest permits.
+### Subd. 8a. Additional fishing contests; permits.
 
 Notwithstanding the limits in subdivision 8, the commissioner may allow up to five additional permits each year for fishing contests on bodies of water that are 5,000 acres or more in size. No more than one additional contest may be permitted on one body of water in a single year. For additional fishing contests permitted under this subdivision, the fishing contest permit applicant must demonstrate to the commissioner that the contest will:
 
@@ -632,8 +630,6 @@ For purposes of this section, the following terms have the meanings given:
 
 1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99
 
-NOTE: The amendment to subdivision 3 by Laws 2017, chapter 93, article 2, section 99, is effective March 1, 2018. Laws 2017, chapter 93, article 2, section 99, the effective date.
-
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
 A person may not tag or otherwise mark a live fish for identification without a permit from the commissioner, except for special fish management tags as authorized under section 97A.551 .
@@ -666,7 +662,7 @@ The commissioner and state agencies may only stock fish in waters where there is
 
 1986 c 386 art 3 s 18 ; 1986 c 424 s 2
 
-## 97C.203 EXCHANGE OF FISH OR WILDLIFE RESOURCES; DISPOSAL OF STATE HATCHERY PRODUCTS.
+## 97C.203 EXCHANGING FISH OR WILDLIFE RESOURCES; DISPOSAL OF STATE HATCHERY PRODUCTS.
 
 (a) The commissioner shall dispose of fish hatchery products or exchange fish or wildlife resources only after they have been tested for certifiable diseases. The testing must have been completed within the 12 months preceding the disposal or exchange. Fish or wildlife resources subject to an exchange must have received a disease-free certification for those certifiable diseases not currently documented in Minnesota. Disease certification must be provided prior to accepting the fish or wildlife resource. When the fish or wildlife resource is not certified as disease-free, they may be stocked or transferred only into waters that already contain that disease.
 
@@ -736,11 +732,11 @@ The commissioner and state agencies may only stock fish in waters where there is
 
 A person may not operate a private fish hatchery without a private fish hatchery license. A private fish hatchery is a facility for raising fish, including minnows, for sale, stocking waters, angling, or processing. A private fish hatchery license is valid for five years but must be renewed annually.
 
-### Subd. 2. Rules for operation.
+### Subd. 2. Operating rules.
 
 The commissioner shall prescribe rules that allow a person to maintain and operate a private fish hatchery to raise and dispose of fish. The commissioner shall establish and assess a fee to cover the cost of inspection and disease certification of private hatcheries.
 
-### Subd. 2a. Acquisition of fish.
+### Subd. 2a. Acquiring fish.
 
 (a) A private fish hatchery may not obtain fish outside of the state unless the fish or the source of the fish are approved by the commissioner. The commissioner may apply more stringent requirements to fish or a source of fish from outside the state than are applied to fish and sources of fish from within the state. The commissioner must either approve or deny the acquisition within 30 days after receiving a written request for approval. Minnows acquired must be processed and not released into public waters, except as provided in section 97C.515, subdivision 4 . A request may be for annual acquisition.
 
@@ -750,7 +746,7 @@ The commissioner shall prescribe rules that allow a person to maintain and opera
 
 (2) sell the fish or fish eggs from state fish hatcheries at fair market value.
 
-### Subd. 3. Fishing license not required for persons to take fish.
+### Subd. 3. Angling without license; certificate.
 
 A person may take fish by angling without a fishing license at a licensed private fish hatchery or an artificial pool containing only fish purchased from a private fish hatchery, if the operator of the hatchery or pool furnishes each person catching fish a certificate prescribed by the commissioner. The certificate must state the number and species of the fish caught and other information as prescribed by the commissioner. A person without a fishing license may possess, ship, and transport within the state the fish caught in the same manner as fish taken by a resident with a fishing license.
 
@@ -914,7 +910,7 @@ An angler may not have more than one hook on a line, except:
 
 1986 c 386 art 3 s 25 ; 1991 c 259 s 23 ; 2006 c 281 art 2 s 48
 
-## 97C.317 FISHING AS A PARTY.
+## 97C.317 FISHING BY PARTY.
 
 While two or more persons are taking fish by angling as a party, the total number of fish taken and the total number of fish possessed by the party may not exceed the limit of the number of persons in the party that may take and possess fish by angling. For the purpose of this section, a party means:
 
@@ -968,7 +964,7 @@ A person may use an unattended line to take fish through the ice if:
 
 1986 c 386 art 3 s 27 ; 1994 c 623 art 1 s 39 ; 2007 c 131 art 1 s 47
 
-## 97C.327 MEASUREMENT OF FISH LENGTH.
+## 97C.327 MEASURING FISH LENGTH.
 
 For the purpose of determining compliance with size limits for fish in this chapter or in rules of the commissioner, the length of a fish must be measured from the tip of the nose or jaw, whichever is longer, to the farthest tip of the tail when fully extended.
 
@@ -986,7 +982,7 @@ A person may not:
 
 (2) use a snag line, snag pole, snag hook, or cluster of fish hooks, designed to be placed in or drawn through the water to hook the body of a fish.
 
-### Subd. 2. Prohibition on Lake Superior tributaries.
+### Subd. 2. Lake Superior tributaries.
 
 On tributaries to Lake Superior below the posted boundaries, and on tributaries to Lake Superior with no posted boundaries, a fish that is hooked in any part of the body except in the mouth must be immediately unhooked and returned to the water.
 
@@ -1038,13 +1034,13 @@ On tributaries to Lake Superior below the posted boundaries, and on tributaries 
 
 1986 c 386 art 3 s 30 ; 2008 c 307 s 14 ; 1Sp2011 c 2 art 5 s 61 ; 2012 c 272 s 26 ; 2013 c 121 s 46
 
-## 97C.342 CERTIFICATION THAT FROZEN OR DEAD FISH BAIT ARE DISEASE FREE.
+## 97C.342 DISEASE-FREE CERTIFICATION; FROZEN OR DEAD FISH BAIT.
 
 ### Subdivision 1. Definitions.
 
 For purposes of this section, the following terms have the meanings given:
 
-(1) "Water body" means waters identified by a unique Department of Natural Resources public water identification number; a body of water that has defined boundaries and that has no Department of Natural Resources public water identification number; or a section of stream designated by a Kittle number, lock and dam-numbering system, or to the upstream and downstream barrier.
+(1) "Water body" means waters identified by a unique Department of Natural Resources public water identification number; a body of water that has defined boundaries and that has no Department of Natural Resources public water identification number; or a section of stream designated by a Kittle number, lock and dam numbering system, or to the upstream and downstream barrier.
 
 (2) "Commercial license" means a license issued under section 97A.475, subdivision 26 , 27, 29, or 30.
 
@@ -1058,7 +1054,7 @@ As a part of commercial licensing procedures, a list of water bodies requiring a
 
 ### Subd. 4. Certification fees.
 
-Notwithstanding section 16A.1283 , the commissioner may by written order published in the State Register, establish fees for the services and testing required to issue health certifications for a water body. The fees must be set in an amount that does not recover significantly more or less than the costs of providing services to health-certify a water body. The fees are not subject to the rulemaking provisions of chapter 14 and sections 14.125 and 14.386 do not apply. The services covered under this subdivision include:
+Notwithstanding section 16A.1283 , the commissioner may by written order published in the State Register, establish fees for the services and testing required to issue health certifications for a water body. The fees must be set in an amount that does not recover significantly more or less than the costs of providing services to health certify a water body. The fees are not subject to the rulemaking provisions of chapter 14 and sections 14.125 and 14.386 do not apply. The services covered under this subdivision include:
 
 (1) cost of collecting the species for testing;
 
@@ -1100,9 +1096,9 @@ A person on, or taking wild animals in, waters of the state with frozen or dead 
 
 1Sp2011 c 2 art 5 s 62
 
-## 97C.345 RESTRICTIONS ON USE AND POSSESSION OF NETS AND SPEARS.
+## 97C.345 RESTRICTIONS ON USING AND POSSESSING NETS AND SPEARS.
 
-### Subdivision 1. Period when use prohibited.
+### Subdivision 1. When use prohibited.
 
 Except as specifically authorized, a person may not take fish with a spear from the third Monday in February to the Friday before the last Saturday in April and may not take fish with a fish trap, net, dip net, seine, or other device capable of taking fish from the third Monday in February to April 30.
 
@@ -1116,17 +1112,9 @@ Except as specifically authorized, a person may not take fish with a spear from 
 
 A person may possess and use a dip net between one hour before sunrise and one hour after sunset from May 1 to the third Sunday in February.
 
-### Subd. 3a. Cast nets for gizzard shad.
+### Subd. 3a.
 
-(a) Cast nets may be used only to take gizzard shad for use as bait for angling:
-
-(1) from July 1 to November 30; and
-
-(2) from the Mississippi River downstream of St. Anthony Falls and the St. Croix River downstream of the dam at Taylors Falls, including portions described as Minnesota-Wisconsin boundary waters in Minnesota Rules, part 6266.0500 , subpart 1, items A and B, that are listed as infested waters as allowed under section 84D.03 , subdivision 3.
-
-(b) Cast nets used under this subdivision must be monofilament and may not exceed seven feet in diameter, and mesh size must be from three-eighths to five-eighths inch bar measure.
-
-(c) This subdivision expires December 1, 2017. The commissioner must report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over environment and natural resources by March 1, 2018, on the number of permits issued, conservation impacts from the use of cast nets, and recommendations for any necessary changes in statutes or rules.
+MS 2016 [Expired, 1Sp2015 c 4 art 5 s 28 ]
 
 ### Subd. 4. Exceptions.
 
@@ -1154,7 +1142,7 @@ The commissioner may adopt rules to regulate the use of nets to take fish.
 
 97C.347 [Repealed, 1988 c 588 s 17 ]
 
-## 97C.351 FISH NETS MUST HAVE TAG ATTACHED.
+## 97C.351 FISH NETS; TAGS.
 
 A person may not possess a fish net unless specifically authorized or a tag is attached bearing the name and address of the owner when the net is not in use and the name and address of the operator when the net is in use, as prescribed by the commissioner. This section does not apply to minnow nets, landing nets, dip nets, and nets in stock for sale by dealers.
 
@@ -1170,9 +1158,9 @@ All shelters on the ice of state waters, except portable shelters under subdivis
 
 ### Subd. 2. License required.
 
-(a) A person may not place a dark house, fish house, or shelter, except a portable shelter, on the ice unless:
+(a) A person may not place a dark house, fish house, or shelter, except a portable shelter, on the ice unless the house or shelter:
 
-(1) the house or shelter is licensed; and
+(1) is licensed; and
 
 (2) has the license tag attached to the exterior in a readily visible location, except as provided in this subdivision.
 
@@ -1184,7 +1172,7 @@ All shelters on the ice of state waters, except portable shelters under subdivis
 
 (b) If a person leaves the portable shelter unattended any time between midnight and one hour before sunrise or is not within 200 feet of the portable shelter, the portable shelter must be licensed as provided under subdivision 2.
 
-### Subd. 3. Door must open from outside.
+### Subd. 3. Door requirement.
 
 A person may not use a dark house or fish house unless the door is constructed so that it can be opened from the outside when it is in use.
 
@@ -1192,7 +1180,7 @@ A person may not use a dark house or fish house unless the door is constructed s
 
 A person may not erect a dark house, fish house, or shelter within ten feet of an existing dark house, fish house, or shelter.
 
-### Subd. 5. Burning of structures.
+### Subd. 5. Burning structures.
 
 A person may not burn a structure on the ice of state waters without permission of the commissioner. The commissioner may allow burning only after determining that the structure cannot be removed from the ice by another reasonable manner. The owner must remove the remains of the burned structure from the ice.
 
@@ -1200,7 +1188,7 @@ A person may not burn a structure on the ice of state waters without permission 
 
 [Repealed, 2006 c 281 art 2 s 58 ]
 
-### Subd. 7. Dates and times houses may remain on ice.
+### Subd. 7. Shelters prohibited; dates and times.
 
 (a) A shelter, including a fish house or dark house, may not be on the ice unattended between midnight and one hour before sunrise after:
 
@@ -1216,7 +1204,7 @@ A shelter, including a fish house or dark house, on the ice in violation of this
 
 A fish house, dark house, or shelter left on the ice overnight must be marked with reflective material on each side of the structure. The reflective material must measure a total area of no less than two square inches on each side of the structure.
 
-### Subd. 8. Confiscation of unlawful structures; civil penalty.
+### Subd. 8. Confiscating unlawful structures; civil penalty.
 
 (a) Structures on the ice in violation of this section may be confiscated and disposed of, retained by the division, or sold at the highest price obtainable, in a manner prescribed by the commissioner.
 
@@ -1226,9 +1214,9 @@ A fish house, dark house, or shelter left on the ice overnight must be marked wi
 
 ### History:
 
-1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101
+1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101; 2018 c 182 art 1 s 9
 
-## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN THE BOUNDARY WATERS CANOE AREA.
+## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN BOUNDARY WATERS CANOE AREA.
 
 A person may only use a portable fish house or dark house within the Boundary Waters Canoe Area. The house must be removed from the waters and collapsed or disassembled each night. The house may not remain in the Boundary Waters Canoe Area if the person leaves the Boundary Waters Canoe Area.
 
@@ -1286,7 +1274,7 @@ Nonresidents may spear from a fish house or dark house.
 
 (2) only while on a lake or on the Mississippi, Minnesota, or St. Croix River.
 
-### Subd. 2. Possession of bows and arrows.
+### Subd. 2. Possessing bows and arrows.
 
 A person may possess bows and arrows for the purposes of bow fishing on or within 100 feet of waters at any time from the last Saturday in April to the last Sunday in February and at other times on lakes and rivers south of State Highway 210 as specified in subdivision 1, paragraph (b), subject to local ordinances. A person must take reasonable measures to retrieve arrows and wounded fish.
 
@@ -1300,11 +1288,11 @@ A person may possess bows and arrows for the purposes of bow fishing on or withi
 
 (d) The noise levels under section 86B.321 apply to persons traveling to and from bow-fishing sites from sunset to sunrise.
 
-### Subd. 4. Nighttime structure and campground setback requirements.
+### Subd. 4. Nighttime shooting; restrictions.
 
 A person shall not discharge an arrow while bow fishing within 150 feet of an occupied structure or within 300 feet of a campsite from sunset to sunrise.
 
-### Subd. 5. Prohibition on returning rough fish to waters.
+### Subd. 5. Returning rough fish to waters.
 
 Rough fish taken by bow fishing shall not be returned to the water and rough fish may not be left on the banks of any water of the state.
 
@@ -1322,15 +1310,15 @@ A resident or nonresident may use a rubber powered gun, spring gun, or compresse
 
 ## 97C.385 COMMISSIONER'S AUTHORITY TO REGULATE WINTER FISHING.
 
-### Subdivision 1. Summer angling season to be closed in same proportion.
+### Subdivision 1. Effect on summer angling season.
 
 If the commissioner closes the statutory open season for the spearing of a game fish species in any waters, the commissioner must, in the same rule, close the following statutory open season for angling for the same species in the waters in the same proportion.
 
-### Subd. 2. Summer angling limits must be same as spearing.
+### Subd. 2. Effect on summer angling limits.
 
 If the commissioner reduces the limit of a species of game fish taken by spearing in any waters under section 97A.045, subdivision 2 , the commissioner must reduce the limit for taking of the species by angling in the waters during the following open season for angling.
 
-### Subd. 3. Closing lakes and streams in a county.
+### Subd. 3. Limiting closures by county.
 
 The commissioner may not close the open season for taking game fish through the ice on more than 50 percent of the named lakes or streams of a county under section 97A.045, subdivision 2 .
 
@@ -1400,7 +1388,7 @@ For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, whi
 
 ## 97C.401 LIMITS.
 
-### Subdivision 1. Commissioner authorized to prescribe limits.
+### Subdivision 1. Duty to prescribe limits.
 
 Unless otherwise provided in this chapter, the commissioner shall, by rule, prescribe the limits on the number of each species of fish that may be taken in one day and the number that may be possessed.
 
@@ -1504,7 +1492,7 @@ A resident under age 18 may take leeches, sell leeches at retail, and transport 
 
 ### Subdivision 1. Minnows; invasive species training required.
 
-A minnow dealer, and each person working under the minnow dealer's license, must annually satisfactorily complete aquatic invasive species-related training provided by the commissioner before taking, selling, or transporting for sale minnows within the state.
+A minnow dealer, and each person working under the minnow dealer's license, must annually satisfactorily complete aquatic invasive-species-related training provided by the commissioner before taking, selling, or transporting for sale minnows within the state.
 
 ### Subd. 2. Training certification required.
 
@@ -1512,7 +1500,7 @@ Minnow dealers, and each person working under the minnow dealer's license, must 
 
 ### Subd. 3. Leeches; invasive species training required.
 
-A resident under age 18 must annually satisfactorily complete aquatic invasive species-related training provided by the commissioner before taking, selling, or transporting for sale leeches within the state. A resident under age 18 must have a valid invasive species training certification in possession while taking, selling, or transporting for sale leeches within the state.
+A resident under age 18 must annually satisfactorily complete aquatic invasive-species-related training provided by the commissioner before taking, selling, or transporting for sale leeches within the state. A resident under age 18 must have a valid invasive species training certification in possession while taking, selling, or transporting for sale leeches within the state.
 
 ### History:
 
@@ -1620,7 +1608,7 @@ Live minnows used for feeding fish at a licensed private fish hatchery or aquati
 
 1986 c 386 art 3 s 49 ; 1988 c 588 s 13 ; 1993 c 226 s 17 ,18; 1993 c 269 s 27 ; 2008 c 307 s 17 -19; 2012 c 277 art 1 s 76 -78
 
-## 97C.521 TRANSPORTATION OF CARP FINGERLINGS PROHIBITED.
+## 97C.521 TRANSPORTING CARP FINGERLINGS PROHIBITED.
 
 Except as provided in section 17.4984, subdivision 2 , paragraph (g), a person may not transport live carp fingerlings.
 
@@ -1628,7 +1616,7 @@ Except as provided in section 17.4984, subdivision 2 , paragraph (g), a person m
 
 1986 c 386 art 3 s 50 ; 2000 c 331 s 5
 
-## 97C.525 RESTRICTIONS ON TRANSPORTATION OF MINNOWS.
+## 97C.525 RESTRICTIONS ON TRANSPORTING MINNOWS.
 
 ### Subdivision 1. Applicability.
 
@@ -1768,7 +1756,7 @@ A person does not need a turtle seller's license or an angling license:
 
 [Repealed, 2002 c 351 s 34 ]
 
-### Subd. 5. Interference with commercial or recreational turtle operations.
+### Subd. 5. Interfering with commercial or recreational turtle operations.
 
 A person may not:
 
@@ -1838,7 +1826,7 @@ The commissioner may by rule set size limits and prescribe conditions for the ta
 
 ### Subd. 7. Harvesting mussel shells.
 
-Live mussels may not be harvested. A person possessing a valid resident or nonresident angling license or a person not required to have an angling license to take fish may take and possess at any time, for personal use only, not more than 24 whole shells or 48 shell halves of dead freshwater mussels. Mussel shells may be harvested in waters of the state where fish may be taken by angling. Mussel shells must be harvested by hand-picking only and may not be purchased or sold.
+Live mussels may not be harvested. A person possessing a valid resident or nonresident angling license or a person not required to have an angling license to take fish may take and possess at any time, for personal use only, not more than 24 whole shells or 48 shell halves of dead freshwater mussels. Mussel shells may be harvested in waters of the state where fish may be taken by angling. Mussel shells must be harvested by handpicking only and may not be purchased or sold.
 
 ### History:
 
@@ -1876,7 +1864,7 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 1986 c 386 art 3 s 60 ; 1997 c 216 s 90 ; 1997 c 226 s 41
 
-## 97C.805 NETTING OF LAKE WHITEFISH AND CISCOES.
+## 97C.805 NETTING LAKE WHITEFISH AND CISCOES.
 
 ### Subdivision 1. Open season.
 
@@ -1996,7 +1984,7 @@ The commissioner shall consult with representatives of the Inland Commercial Fis
 
 1986 c 386 art 3 s 63 ; 1991 c 259 s 23 ; 1996 c 410 s 47
 
-## 97C.821 POSSESSION, SALE, AND TRANSPORTATION OF COMMERCIAL FISH.
+## 97C.821 POSSESSING, SELLING, AND TRANSPORTING COMMERCIAL FISH.
 
 ### Subdivision 1. Transporting and holding commercial fish.
 
@@ -2122,11 +2110,11 @@ Pound or trap nets may be used to take lake whitefish, round whitefish, pygmy wh
 
 ### Subd. 4. Gill nets; lake trout and lake whitefish.
 
-Gill nets for taking lake trout and lake whitefish may not be less than 4-1/2 inch extension measure mesh. The commissioner may prescribe rules to limit the total amount of gill net to be licensed for the taking of lake trout and lake whitefish and may limit the amount of net to be operated by each licensee.
+Gill nets for taking lake trout and lake whitefish may not be less than 4-1/2-inch extension measure mesh. The commissioner may prescribe rules to limit the total amount of gill net to be licensed for the taking of lake trout and lake whitefish and may limit the amount of net to be operated by each licensee.
 
 ### Subd. 5. Gill nets; ciscoes.
 
-Gill nets for taking ciscoes and chubs may not be less than 2-1/4 inch extension measure mesh and may not exceed 2-3/4 inch extension measure mesh except that smaller or larger mesh sizes may be used under a permit issued by the commissioner.
+Gill nets for taking ciscoes and chubs may not be less than 2-1/4-inch extension measure mesh and may not exceed 2-3/4-inch extension measure mesh except that smaller or larger mesh sizes may be used under a permit issued by the commissioner.
 
 ### Subd. 6. Maximum amount of gill net in Lake Superior.
 
@@ -2144,7 +2132,7 @@ The commissioner may issue special permits to duly licensed commercial fishing o
 
 1986 c 386 art 3 s 67 ; 1996 c 410 s 48 ,49; 2007 c 131 art 1 s 51 -53
 
-## 97C.836 LAKE SUPERIOR LAKE TROUT EXPANDED ASSESSMENT HARVEST.
+## 97C.836 LAKE SUPERIOR LAKE TROUT; EXPANDED ASSESSMENT HARVEST.
 
 The commissioner shall provide for taking of lake trout by licensed commercial operators in Lake Superior management zones MN-3 and MN-2 for expanded assessment and sale. The commissioner shall authorize expanded assessment taking and sale of lake trout in Lake Superior management zone MN-3 beginning annually in 2007 and zone MN-2 beginning annually in 2010. Total assessment taking and sale may not exceed 3,000 lake trout in zone MN-3 and 2,000 lake trout in zone MN-2 and may be reduced when necessary to protect the lake trout population or to manage the effects of invasive species or fish disease. Taking lake trout for expanded assessment and sale shall be allowed from June 1 to September 30, but may end earlier in the respective zones if the quotas are reached. The quotas must be reassessed at the expiration of the current ten-year Fisheries Management Plan for the Minnesota Waters of Lake Superior dated September 2006.
 
@@ -2154,9 +2142,9 @@ The commissioner shall provide for taking of lake trout by licensed commercial o
 
 ## 97C.841 APPRENTICE LICENSE.
 
-A person with a commercial fishing license may list one person as an apprentice on the license. A person acting as an apprentice for a commercial fishing licensee must have an apprentice license. The commercial fishing licensee or the apprentice listed on the license must be present at all commercial fishing operations including going to and from fishing locations, or in setting or lifting nets, or removing fish from nets. A person possessing an angling license may assist the holder of a master's or apprentice license in going to and from fishing locations, or in setting or lifting nets, or removing fish from nets.
+(a) A person with a commercial fishing license may list one person as an apprentice on the license. A person acting as an apprentice for a commercial fishing licensee must have an apprentice license. The commercial fishing licensee or the apprentice listed on the license must be present at all commercial fishing operations including going to and from fishing locations, or in setting or lifting nets, or removing fish from nets. A person possessing an angling license may assist the holder of a master's or apprentice license in going to and from fishing locations, or in setting or lifting nets, or removing fish from nets.
 
-An apprentice license is transferable to another by the holder of a master's license applying to the commissioner.
+(b) An apprentice license is transferable to another by the holder of a master's license applying to the commissioner.
 
 ### History:
 
@@ -2200,13 +2188,13 @@ The commissioner may, by rule, allow the transportation, sale, and disposal of f
 
 1986 c 386 art 3 s 71 ; 1991 c 259 s 23
 
-## 97C.861 FISH VENDOR REQUIREMENTS.
+## 97C.861 FISH VENDORS; REQUIREMENTS.
 
 ### Subdivision 1. License required.
 
 A person may not sell fish with the use of a motor vehicle without a fish vendor's license.
 
-### Subd. 2. Misrepresentation of fish.
+### Subd. 2. Misrepresenting fish.
 
 (a) A licensed fish vendor or the vendor's employee may not misrepresent a species of fish to be sold. If a licensed fish vendor or employee of the fish vendor is convicted of misrepresenting a species of fish that is sold, the license shall be revoked, and the licensee is not eligible to obtain a fish vendor's license for one year after revocation.
 
