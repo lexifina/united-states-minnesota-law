@@ -174,7 +174,7 @@ The secretary of state shall secure, file, and retain custodial control over a d
 
 ### Subdivision 1. Preparation.
 
-The secretary of state shall prepare, compile, edit, and distribute for use at each regular legislative session, a convenient manual, properly indexed, and containing: The federal and state Constitutions; the acts of Congress relating to the organization of the territory and state; the rules of order and joint rules of the two houses, and lists of their members, committees and employees; the names of all state officials, whether elected or appointed, and of all persons holding office from this state under the national government; the places where the said several officials reside, and the annual compensation of each; and statistical and other information of the kind heretofore published in the legislative manuals.
+The secretary of state shall prepare, compile, edit, and distribute for use at each regular legislative session, a convenient manual, properly indexed, and containing: The federal and state constitutions; the acts of Congress relating to the organization of the territory and state; the rules of order and joint rules of the two houses, and lists of their members, committees and employees; the names of all state officials, whether elected or appointed, and of all persons holding office from this state under the national government; the places where the said several officials reside, and the annual compensation of each; and statistical and other information of the kind heretofore published in the legislative manuals.
 
 ### Subd. 2. Distribution.
 
@@ -190,7 +190,7 @@ The secretary of state shall prepare, compile, edit, and distribute for use at e
 
 (5) two copies each to the Library of Congress, the Minnesota veterans homes, the universities, the high schools, academies, seminaries, and colleges of the state, and the public libraries of the state;
 
-(6) one copy each to other state institutions, the elective state officials, the appointed heads of departments, the officers and employees of the legislature, the justices of the Supreme Court, the judges of the Court of Appeals and the district court, the senators and representatives in Congress from this state, and the county auditors, recorders, and attorneys;
+(6) one copy each to other state institutions, the elective state officials, the appointed heads of departments, the officers and employees of the legislature, the justices of the supreme court, the judges of the court of appeals and the district court, the senators and representatives in Congress from this state, and the county auditors, recorders, and attorneys;
 
 (7) one copy to each school, to be distributed through the superintendent of each school district; and
 
@@ -244,15 +244,15 @@ The secretary of state may impose a surcharge of $20 on each transaction involvi
 
 ## 5.15 ONLINE SIGNATURES, ACKNOWLEDGMENT OR NOTARIZATION ON DOCUMENTS; PENALTIES OF PERJURY.
 
-(a) No document submitted to the Office of the Secretary of State shall be required to be notarized. Signing a document submitted to the secretary of state constitutes "acknowledgment" as defined in section 358.41 , clause (2), and "verification upon oath or affirmation" as defined in section 358.41 , clause (3). A person who signs a document submitted to the secretary of state without authority to sign that document or who signs the document knowing that the document is false in any material respect is subject to the penalties of perjury set forth in section 609.48 .
+(a) No document submitted to the Office of the Secretary of State shall be required to be notarized. Signing a document submitted to the secretary of state constitutes "acknowledgment" as defined in section 358.52, subdivision 2 , and "verification upon oath or affirmation" as defined in section 358.52 , subdivision 3. A person who signs a document submitted to the secretary of state without authority to sign that document or who signs the document knowing that the document is false in any material respect is subject to the penalties of perjury set forth in section 609.48 .
 
 (b) Any document submitted to the Office of the Secretary of State online may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the application that the person is acting as the agent of the person whose signature would be required and that the person has been authorized to sign on behalf of the applicant. The name of the person signing, entered on the online application, constitutes a valid signature by such an agent.
 
-(c) Any document relating to a filing by a business entity or assumed name, or the filing of a document under chapter 270C, 272, 336, or 336A, submitted to the Office of the Secretary of State on paper may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the document that it is acting as the agent of the person whose signature would be required and that it has been authorized to sign on behalf of that person.
+(c) Any document relating to a filing by a business entity or assumed name, or the filing of a document under chapter 270C , 272 , 336 , or 336A , submitted to the Office of the Secretary of State on paper may be signed by any person as agent of any person whose signature is required by law. The signing party must indicate on the document that it is acting as the agent of the person whose signature would be required and that it has been authorized to sign on behalf of that person.
 
 ### History:
 
-1988 c 682 s 2 ; 2009 c 98 s 1 ; 2010 c 250 art 2 s 1 ; 2011 c 76 art 1 s 1
+1988 c 682 s 2 ; 2009 c 98 s 1 ; 2010 c 250 art 2 s 1 ; 2011 c 76 art 1 s 1 ; 2018 c 176 art 2 s 1
 
 ## 5.16 CORRECTION OF DOCUMENTS.
 
@@ -342,7 +342,7 @@ The secretary of state must collect the face amount of the rejected or dishonore
 
 1991 c 205 s 3 ; 1997 c 137 s 2 ; 1999 c 133 s 1 ; 2009 c 98 s 2 ,3
 
-NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 2, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1. Laws 2009, chapter 98, section 2, the effective date.
+NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 2, is effective September 1, 2018. The secretary of state certified on August 2, 2018, that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1.
 
 ## 5.24 SUPPLEMENTAL FILING AND INFORMATION SERVICES.
 
@@ -358,7 +358,7 @@ NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 2, is eff
 
 ### Subdivision 1. Who may be served.
 
-A process, notice, or demand required or permitted by law to be served upon an entity governed by chapter 221, 302A, 303, 317A, 321, 322B, 322C, 323A, 330, 540, or 543 may be served on: (1) the registered agent, if any; (2) if no agent has been appointed then on an officer, manager, or general partner of the entity; or (3) if no agent, officer, manager, or general partner can be found at the address on file with the secretary of state, the secretary of state as provided in this section.
+A process, notice, or demand required or permitted by law to be served upon an entity governed by chapter 221, 302A, 303, 317A, 321, 322C, 323A, 330, 540, or 543 may be served on: (1) the registered agent, if any; (2) if no agent has been appointed then on an officer, manager, or general partner of the entity; or (3) if no agent, officer, manager, or general partner can be found at the address on file with the secretary of state, the secretary of state as provided in this section.
 
 ### Subd. 2. Service on motor carriers and unions, groups, or associations.
 
@@ -366,7 +366,7 @@ When service of process is to be made on the secretary of state according to sec
 
 ### Subd. 3. Service on certain business entities; auctioneers.
 
-When service of process is to be made on the secretary of state for entities governed by chapter 302A, 317A, 321, 322B, 322C, 323, 330, or 543, the procedure in this subdivision applies. Service must be made by filing with the secretary of state one copy of the process, notice, or demand along with payment of a $35 fee.
+When service of process is to be made on the secretary of state for entities governed by chapter 302A, 317A, 321, 322C, 323, 330, or 543, the procedure in this subdivision applies. Service must be made by filing with the secretary of state one copy of the process, notice, or demand along with payment of a $35 fee.
 
 ### Subd. 4. Service on foreign corporation.
 
@@ -378,7 +378,7 @@ However, after a foreign corporation withdraws from the state, according to sect
 
 ### Subd. 5. Service on dissolved, withdrawn, or revoked business entity.
 
-(a) Process, notice, or demand may be served on a dissolved, withdrawn, or revoked business entity that was governed by chapter 302A, 303, 317A, 321, 322B, 322C, or 323A as provided in this subdivision. The court shall determine if service is proper.
+(a) Process, notice, or demand may be served on a dissolved, withdrawn, or revoked business entity that was governed by chapter 302A, 303, 317A, 321, 322C, or 323A as provided in this subdivision. The court shall determine if service is proper.
 
 (b) If a business entity has voluntarily dissolved or has withdrawn its request for authority to transact business in this state, or a court has entered a decree of dissolution or revocation of authority to do business, service must be made according to subdivision 3 or 4, so long as claims are not barred under the provisions of the chapter that governed the business entity.
 
@@ -406,7 +406,7 @@ Nothing in this section limits the right of a person to serve any process, notic
 
 ### History:
 
-1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1 ; 2015 c 21 art 1 s 1 ; 2016 c 135 art 4 s 2 -4
+1995 c 128 art 1 s 1 ; 1997 c 137 s 3 ; 1999 c 133 s 2 -4; 2004 c 199 art 13 s 109 ; 2007 c 13 art 3 s 1 -3; 2012 c 187 art 1 s 1 ; 2014 c 157 art 2 s 29 ; 2015 c 21 art 1 s 1 ; 2016 c 135 art 4 s 2 -4
 
 ## 5.26 GOOD STANDING.
 
@@ -434,7 +434,7 @@ Reinstatement of good standing is controlled by the provisions of the chapter th
 
 1997 c 137 s 4 ; 2009 c 98 s 4
 
-NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 4, is effective 30 days after the secretary of state certifies that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1. Laws 2009, chapter 98, section 4, the effective date.
+NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 4, is effective September 1, 2018. The secretary of state certified on August 2, 2018, that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1.
 
 ## 5.29 GLOBAL FILINGS.
 
@@ -552,11 +552,11 @@ A registered agent of a business entity may resign by filing with the secretary 
 
 ### Subd. 5. Change of business address or name of agent.
 
-If the business address or name of a registered agent changes, the agent shall change the address of the registered office or the name of the registered agent, as the case may be, of each business entity represented by that agent by filing with the secretary of state a statement as required in subdivision 1, except that it need be signed only by the registered agent, need not be responsive to subdivision 3, clause (f), and must state that a copy of the statement has been mailed to each of those business entities or to the legal representative of each of those business entities.
+If the business address or name of a registered agent changes, the agent shall change the address of the registered office or the name of the registered agent, as the case may be, of each business entity represented by that agent by filing with the secretary of state a statement as required in subdivision 1, except that it need be signed only by the registered agent, need not be responsive to subdivision 3, clause (6), and must state that a copy of the statement has been mailed to each of those business entities or to the legal representative of each of those business entities.
 
 ### History:
 
-2010 c 250 art 2 s 5
+2010 c 250 art 2 s 5 ; 2018 c 182 art 1 s 1
 
 ## 5.37 NAMES INCLUDING WORDS: BANK, TRUST, INSURANCE.
 
@@ -632,17 +632,17 @@ A document approved pursuant to subdivision 1 may be filed with the secretary of
 
 ### Subd. 3. Secretary of state; publication of program information.
 
-(a) The secretary of state must publish the reports required by subdivision 2 on its Web site in a format that facilitates identifying information related to a particular postsecondary institution.
+(a) The secretary of state must publish the reports required by subdivision 2 on its website in a format that facilitates identifying information related to a particular postsecondary institution.
 
-(b) The secretary of state shall publish on its Web site links to the United States Department of State's Consular Information Program which informs the public of conditions abroad that may affect their safety and security. The secretary of state shall also publish links to the publicly available reports on sexual assaults and other criminal acts affecting study abroad program participants during program participation. This information shall not be limited to programs subject to this section.
+(b) The secretary of state shall publish on its website links to the United States Department of State's Consular Information Program which informs the public of conditions abroad that may affect their safety and security. The secretary of state shall also publish links to the publicly available reports on sexual assaults and other criminal acts affecting study abroad program participants during program participation. This information shall not be limited to programs subject to this section.
 
 ### Subd. 4. Office of Higher Education.
 
-The secretary of state shall provide the information it posts on its Web site under subdivision 3 to the Office of Higher Education, in electronic format, at the time it posts the information. The Office of Higher Education shall post the information on its Web site and may otherwise distribute the information. In materials distributed or posted, the Office of Higher Education must reference this section.
+The secretary of state shall provide the information it posts on its website under subdivision 3 to the Office of Higher Education, in electronic format, at the time it posts the information. The Office of Higher Education shall post the information on its website and may otherwise distribute the information. In materials distributed or posted, the Office of Higher Education must reference this section.
 
 ### Subd. 5. Program material.
 
-A postsecondary institution must include in its written materials provided to prospective program participants a link to the secretary of state Web site stating that program health and safety information is available at the Web site.
+A postsecondary institution must include in its written materials provided to prospective program participants a link to the secretary of state website stating that program health and safety information is available at the website.
 
 ### History:
 
