@@ -78,19 +78,19 @@ A contract for professional or technical services that is valued at more than $5
 
 ### Subdivision 1. Limitation.
 
-As far as personnel and available appropriations permit, the Revisor's Office shall perform the drafting duties described in subdivisions 2 to 4.
+As far as personnel and available appropriations permit, the revisor's office shall perform the drafting duties described in subdivisions 2 to 4.
 
 ### Subd. 2. Drafting department.
 
-The Revisor's Office shall maintain a drafting department. On request, the office shall draft or help to draft bills, resolutions, and amendments for the governor, members of the legislature, departments or agencies of the state, or special committees or commissions created by the legislature or appointed by the governor to study or revise the laws. The Revisor's Office also has the rule drafting duties described in chapter 14.
+The revisor's office shall maintain a drafting department. On request, the office shall draft or help to draft bills, resolutions, and amendments for the governor, members of the legislature, departments or agencies of the state, or special committees or commissions created by the legislature or appointed by the governor to study or revise the laws. The revisor's office also has the rule drafting duties described in chapter 14.
 
 ### Subd. 3. Requests for drafting services.
 
-The persons or bodies listed in subdivision 2 may submit to the Revisor's Office requests for drafting services. A request must state briefly the policy and purpose of the document to be drafted. Documents must be drafted to conform to the instructions given in the request.
+The persons or bodies listed in subdivision 2 may submit to the revisor's office requests for drafting services. A request must state briefly the policy and purpose of the document to be drafted. Documents must be drafted to conform to the instructions given in the request.
 
 ### Subd. 4. Drafting manual.
 
-The Revisor's Office shall prepare and issue a bill drafting manual containing styles and forms for drafting bills, resolutions, and amendments.
+The revisor's office shall prepare and issue a bill drafting manual containing styles and forms for drafting bills, resolutions, and amendments.
 
 ### History:
 
@@ -118,23 +118,23 @@ A department or agency may not contract with an attorney, consultant, or other p
 
 ### Subdivision 1. Advice concerning effect of bills.
 
-The Revisor's Office shall give members of the legislature advice concerning the legal effect of bills or proposed bills, but only at the request of the members.
+The revisor's office shall give members of the legislature advice concerning the legal effect of bills or proposed bills, but only at the request of the members.
 
 ### Subd. 2. Information gathering.
 
-The Revisor's Office shall gather information about the practical operation and effect of statutes of this and other states.
+The revisor's office shall gather information about the practical operation and effect of statutes of this and other states.
 
 ### Subd. 3. Report to legislature.
 
-The Revisor's Office shall report to the legislature any statutory changes recommended or discussed or statutory deficiencies noted in any opinion of the Supreme Court or the Court of Appeals of Minnesota. The report must be made by November 15 of each even-numbered year. It must treat opinions filed during the two-year period immediately preceding September 30 of the year before the year in which the session is held. It must include any comment necessary to outline clearly the legislative problem reported.
+The revisor's office shall report to the legislature any statutory changes recommended or discussed or statutory deficiencies noted in any opinion of the Supreme Court or the Court of Appeals of Minnesota. The report must be made by November 15 of each even-numbered year. It must treat opinions filed during the two-year period immediately preceding September 30 of the year before the year in which the session is held. It must include any comment necessary to outline clearly the legislative problem reported.
 
 ### Subd. 4. Technical bills.
 
-The Revisor's Office shall prepare and submit to the legislature bills clarifying and correcting the statutes and administrative rules.
+The revisor's office shall prepare and submit to the legislature bills clarifying and correcting the statutes and administrative rules.
 
 ### Subd. 5. Engrossment and enrollment.
 
-The Revisor's Office shall assist in the enrollment and engrossment of bills. Senate bills are to be under the supervision of the secretary of the senate. House of representatives bills are to be under the supervision of the chief clerk of the house of representatives.
+The revisor's office shall assist in the enrollment and engrossment of bills. Senate bills are to be under the supervision of the secretary of the senate. House of representatives bills are to be under the supervision of the chief clerk of the house of representatives.
 
 In preparing an engrossment or enrollment, the revisor may correct misspelled words and other minor clerical errors. No correction of this kind constitutes an alteration or departure from the text as shown in the journals of the senate and house of representatives.
 
@@ -142,7 +142,7 @@ In preparing an enrollment of a bill passed at a legislative session, the reviso
 
 ### Subd. 6. Other services.
 
-The Revisor's Office shall perform other services requested by the legislature or either of its branches.
+The revisor's office shall perform other services requested by the legislature or either of its branches.
 
 ### History:
 
@@ -230,7 +230,7 @@ After each section the revisor shall place a source note indicating the chapter 
 
 ### Subdivision 1. Permanent required contents.
 
-The Revisor's Office shall publish editions of Minnesota Statutes. Minnesota Statutes must contain the Constitution of the United States, the Constitution of Minnesota, all general and permanent statutes in force, an alphabetical index, a table of permanent local laws, rules of the Supreme Court, rules of the district court, rules of other courts, rules applicable to the courts generally, and any other information the revisor considers desirable and practicable.
+The revisor's office shall publish editions of Minnesota Statutes. Minnesota Statutes must contain the Constitution of the United States, the Constitution of Minnesota, all general and permanent statutes in force, an alphabetical index, a table of permanent local laws, rules of the supreme court, rules of the district court, rules of other courts, rules applicable to the courts generally, and any other information the revisor considers desirable and practicable.
 
 ### Subd. 2. Decimal coding system.
 
@@ -242,7 +242,7 @@ The headnotes of the sections of any edition of the Minnesota Statutes printed i
 
 ### Subd. 4. New laws incorporated.
 
-As soon as possible after a session of the legislature has adjourned, the Revisor's Office shall incorporate into the text of Minnesota Statutes the permanent general laws enacted and the amendments made to the statutes at that session and at any extra session of the legislature. The office shall also omit any sections expressly repealed. The office shall assign appropriate chapter and section numbers to these laws and shall arrange them in proper order. After each section the office shall place a source note indicating the chapter and section of the session law from which the section was derived.
+As soon as possible after a session of the legislature has adjourned, the revisor's office shall incorporate into the text of Minnesota Statutes the permanent general laws enacted and the amendments made to the statutes at that session and at any extra session of the legislature. The office shall also omit any sections expressly repealed. The office shall assign appropriate chapter and section numbers to these laws and shall arrange them in proper order. After each section the office shall place a source note indicating the chapter and section of the session law from which the section was derived.
 
 ### Subd. 5. Form and style changes.
 
@@ -254,7 +254,7 @@ The form and style of Minnesota Statutes may be changed as necessary to improve 
 
 ## 3C.09 MINNESOTA STATUTES; SUPPLEMENTATION.
 
-If the Revisor's Office does not publish an edition of Minnesota Statutes in a given year, it may publish a supplement to Minnesota Statutes. The supplement must be identified by the year of publication and to the extent possible must otherwise comply with section 3C.08 .
+If the revisor's office does not publish an edition of Minnesota Statutes in a given year, it may publish a supplement to Minnesota Statutes. The supplement must be identified by the year of publication and to the extent possible must otherwise comply with section 3C.08 .
 
 ### History:
 
@@ -264,7 +264,7 @@ If the Revisor's Office does not publish an edition of Minnesota Statutes in a g
 
 ### Subdivision 1. Editorial powers for statutes.
 
-The Revisor's Office, in preparing printer's copy for editions of statutes, may not alter the sense, meaning, or effect of any legislative act, but may:
+The revisor's office, in preparing printer's copy for editions of statutes, may not alter the sense, meaning, or effect of any legislative act, but may:
 
 (a) renumber sections or subdivisions and parts of sections or subdivisions;
 
@@ -298,11 +298,11 @@ The Revisor's Office, in preparing printer's copy for editions of statutes, may 
 
 ### Subd. 2. Agency rules.
 
-The Revisor's Office may integrate agency rules into Minnesota Statutes, or publish the rules as an adjunct to Minnesota Statutes, or coordinate publication of the rules with Minnesota Statutes.
+The revisor's office may integrate agency rules into Minnesota Statutes, or publish the rules as an adjunct to Minnesota Statutes, or coordinate publication of the rules with Minnesota Statutes.
 
 ### Subd. 3. Negotiated contracts.
 
-The Revisor's Office may negotiate for all or part of the editing, indexing, compiling, and printing of Minnesota Statutes, supplements to Minnesota Statutes, and Laws of Minnesota and contract with a law book publisher for these services. The provisions of chapter 16C as they relate to competitive bidding do not apply to these contracts. No contract may be made until the revisor of statutes has consulted with the Legislative Coordinating Commission. Failure or refusal of the commission to make a recommendation promptly shall be deemed an affirmative recommendation.
+The revisor's office may negotiate for all or part of the editing, indexing, compiling, and printing of Minnesota Statutes, supplements to Minnesota Statutes, and Laws of Minnesota and contract with a law book publisher for these services. The provisions of chapter 16C as they relate to competitive bidding do not apply to these contracts. No contract may be made until the revisor of statutes has consulted with the Legislative Coordinating Commission. Failure or refusal of the commission to make a recommendation promptly shall be deemed an affirmative recommendation.
 
 ### History:
 
@@ -312,15 +312,15 @@ The Revisor's Office may negotiate for all or part of the editing, indexing, com
 
 ### Subdivision 1. Certificate of correctness.
 
-In preparing an edition of Minnesota Statutes, a supplement to Minnesota Statutes, or an edition of Laws of Minnesota, the Revisor's Office shall compare each section in the edition with the original section of the statutes or with the original section in the enrolled act from which the section was derived, together with all amendments of the original section. In one copy of the edition, the revisor shall attach a certificate certifying that this comparison has been made and that all sections appear to be correctly printed. The copy containing the revisor's certificate must be filed in the office of the secretary of state as a public record. All other copies of the edition must contain a printed copy of the certificate.
+In preparing an edition of Minnesota Statutes, a supplement to Minnesota Statutes, or an edition of Laws of Minnesota, the revisor's office shall compare each section in the edition with the original section of the statutes or with the original section in the enrolled act from which the section was derived, together with all amendments of the original section. In one copy of the edition, the revisor shall attach a certificate certifying that this comparison has been made and that all sections appear to be correctly printed. The copy containing the revisor's certificate must be filed in the office of the secretary of state as a public record. All other copies of the edition must contain a printed copy of the certificate.
 
 ### Subd. 2. Pamphlets.
 
-The Revisor's Office shall compose, print, and deliver pamphlets containing parts of Minnesota Statutes, parts of Minnesota Rules, or combinations of parts of the statutes and rules as may be necessary for the use of public officers and departments. The Revisor's Office shall use a standard form for the pamphlets. The cost of composition, printing, and delivery of the pamphlets, together with a reasonable fee for the revisor's services, is to be borne by the office or department requesting them. The printing must be limited to actual needs as shown by experience or other competent proof. Revenue from the revisor's fee must be deposited in the general fund.
+The revisor's office shall compose, print, and deliver pamphlets containing parts of Minnesota Statutes, parts of Minnesota Rules, or combinations of parts of the statutes and rules as may be necessary for the use of public officers and departments. The revisor's office shall use a standard form for the pamphlets. The cost of composition, printing, and delivery of the pamphlets, together with a reasonable fee for the revisor's services, is to be borne by the office or department requesting them. The printing must be limited to actual needs as shown by experience or other competent proof. Revenue from the revisor's fee must be deposited in the general fund.
 
 ### Subd. 3. Slip laws.
 
-In the time before Laws of Minnesota is published each year, the Revisor's Office shall furnish, upon request and without charge, a copy of each law or resolution to a member of the legislature, a legislative staff member, a constitutional officer, a justice of the Supreme Court, or a judge of the Court of Appeals.
+In the time before Laws of Minnesota is published each year, the revisor's office shall furnish, upon request and without charge, a copy of each law or resolution to a member of the legislature, a legislative staff member, a constitutional officer, a justice of the supreme court, or a judge of the court of appeals.
 
 ### History:
 
@@ -336,9 +336,9 @@ The revisor shall determine how many copies of Minnesota Statutes, supplements t
 
 The revisor shall distribute without charge copies of each edition of Minnesota Statutes, supplements to Minnesota Statutes, and Laws of Minnesota to the persons or bodies listed in this subdivision. Before distributing the copies, the revisor shall inform these persons or bodies of the cost of the publication and the availability of statutes and session laws on the Internet, and shall ask whether their work requires the full number of copies authorized by this subdivision. Unless a smaller number is needed, the revisor shall distribute:
 
-(a) 30 copies to the Supreme Court;
+(a) 30 copies to the supreme court;
 
-(b) 30 copies to the Court of Appeals;
+(b) 30 copies to the court of appeals;
 
 (c) one copy to each judge of a district court;
 
