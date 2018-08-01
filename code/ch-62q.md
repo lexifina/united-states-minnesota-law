@@ -60,6 +60,8 @@ Section | Headnote
 
 62Q.181 | WRITTEN CERTIFICATION OF COVERAGE.
 
+62Q.184 | STEP THERAPY OVERRIDE.
+
 62Q.185 | GUARANTEED RENEWABILITY; LARGE EMPLOYER GROUP.
 
 62Q.186 | PROHIBITION ON RESCISSIONS OF HEALTH PLANS.
@@ -164,7 +166,7 @@ COMPLAINT RESOLUTION
 
 62Q.73 | EXTERNAL REVIEW OF ADVERSE DETERMINATIONS.
 
-62Q.731 | EXTERNAL REVIEW OF ADVERSE DETERMINATION.
+62Q.731 | APPEAL FROM ADVERSE DETERMINATION.
 
 MINNESOTA HEALTH PLAN CONTRACTING ACT
 
@@ -628,11 +630,11 @@ No health plan company may restrict the choice of an enrollee as to where the en
 
 ## 62Q.145 ABORTION AND SCOPE OF PRACTICE.
 
-Health plan company policies related to scope of practice for allied independent health providers as defined in section 62Q.095, subdivision 5 , midlevel practitioners as defined in section 144.1501, subdivision 1 , and other nonphysician health care professionals must comply with the requirements governing the performance of abortions in section 145.412, subdivision 1 .
+Health plan company policies related to scope of practice for allied independent health providers, midlevel practitioners as defined in section 144.1501, subdivision 1 , and other nonphysician health care professionals must comply with the requirements governing the performance of abortions in section 145.412, subdivision 1 .
 
 ### History:
 
-1995 c 234 art 2 s 25 ; 1997 c 183 art 2 s 20 ; 1Sp2003 c 14 art 7 s 88
+1995 c 234 art 2 s 25 ; 1997 c 183 art 2 s 20 ; 1Sp2003 c 14 art 7 s 88 ; 2018 c 182 art 1 s 108
 
 ## 62Q.16 MIDMONTH TERMINATION PROHIBITED.
 
@@ -728,7 +730,7 @@ Purchasing pools must register prior to offering coverage, and annually on July 
 
 ### Subdivision 1. Definition.
 
-For purposes of this section,
+For purposes of this section:
 
 (1) "continuous coverage" has the meaning given in section 62L.02, subdivision 9 ;
 
@@ -795,6 +797,64 @@ A health plan company shall provide the written certifications of coverage requi
 ### History:
 
 1997 c 175 art 4 s 3
+
+## 62Q.184 STEP THERAPY OVERRIDE.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the terms in this subdivision have the meanings given them.
+
+(b) "Clinical practice guideline" means a systematically developed statement to assist health care providers and enrollees in making decisions about appropriate health care services for specific clinical circumstances and conditions developed independently of a health plan company, pharmaceutical manufacturer, or any entity with a conflict of interest.
+
+(c) "Clinical review criteria" means the written screening procedures, decision abstracts, clinical protocols, and clinical practice guidelines used by a health plan company to determine the medical necessity and appropriateness of health care services.
+
+(d) "Health plan company" has the meaning given in section 62Q.01, subdivision 4 , but does not include a managed care organization or county-based purchasing plan participating in a public program under chapter 256B or 256L , or an integrated health partnership under section 256B.0755 .
+
+(e) "Step therapy protocol" means a protocol or program that establishes the specific sequence in which prescription drugs for a specified medical condition, including self-administered and physician-administered drugs, are medically appropriate for a particular enrollee and are covered under a health plan.
+
+(f) "Step therapy override" means that the step therapy protocol is overridden in favor of coverage of the selected prescription drug of the prescribing health care provider because at least one of the conditions of subdivision 3, paragraph (a), exists.
+
+### Subd. 2. Establishment of a step therapy protocol.
+
+A health plan company shall consider available recognized evidence-based and peer-reviewed clinical practice guidelines when establishing a step therapy protocol. Upon written request of an enrollee, a health plan company shall provide any clinical review criteria applicable to a specific prescription drug covered by the health plan.
+
+### Subd. 3. Step therapy override process; transparency.
+
+(a) When coverage of a prescription drug for the treatment of a medical condition is restricted for use by a health plan company through the use of a step therapy protocol, enrollees and prescribing health care providers shall have access to a clear, readily accessible, and convenient process to request a step therapy override. The process shall be made easily accessible on the health plan company's website. A health plan company may use its existing medical exceptions process to satisfy this requirement. A health plan company shall grant an override to the step therapy protocol if at least one of the following conditions exist:
+
+(1) the prescription drug required under the step therapy protocol is contraindicated pursuant to the pharmaceutical manufacturer's prescribing information for the drug or, due to a documented adverse event with a previous use or a documented medical condition, including a comorbid condition, is likely to do any of the following:
+
+(i) cause an adverse reaction to the enrollee;
+
+(ii) decrease the ability of the enrollee to achieve or maintain reasonable functional ability in performing daily activities; or
+
+(iii) cause physical or mental harm to the enrollee;
+
+(2) the enrollee has had a trial of the required prescription drug covered by their current or previous health plan, or another prescription drug in the same pharmacologic class or with the same mechanism of action, and was adherent during such trial for a period of time sufficient to allow for a positive treatment outcome, and the prescription drug was discontinued by the enrollee's health care provider due to lack of effectiveness, or an adverse event. This clause does not prohibit a health plan company from requiring an enrollee to try another drug in the same pharmacologic class or with the same mechanism of action if that therapy sequence is supported by the evidence-based and peer-reviewed clinical practice guideline, Food and Drug Administration label, or pharmaceutical manufacturer's prescribing information; or
+
+(3) the enrollee is currently receiving a positive therapeutic outcome on a prescription drug for the medical condition under consideration if, while on their current health plan or the immediately preceding health plan, the enrollee received coverage for the prescription drug and the enrollee's prescribing health care provider gives documentation to the health plan company that the change in prescription drug required by the step therapy protocol is expected to be ineffective or cause harm to the enrollee based on the known characteristics of the specific enrollee and the known characteristics of the required prescription drug.
+
+(b) Upon granting a step therapy override, a health plan company shall authorize coverage for the prescription drug if the prescription drug is a covered prescription drug under the enrollee's health plan.
+
+(c) The enrollee, or the prescribing health care provider if designated by the enrollee, may appeal the denial of a step therapy override by a health plan company using the complaint procedure under sections 62Q.68 to 62Q.73 .
+
+(d) In a denial of an override request and any subsequent appeal, a health plan company's decision must specifically state why the step therapy override request did not meet the condition under paragraph (a) cited by the prescribing health care provider in requesting the step therapy override and information regarding the procedure to request external review of the denial pursuant to section 62Q.73 . A denial of a request for a step therapy override that is upheld on appeal is a final adverse determination for purposes of section 62Q.73 and is eligible for a request for external review by an enrollee pursuant to section 62Q.73 .
+
+(e) A health plan company shall respond to a step therapy override request or an appeal within five days of receipt of a complete request. In cases where exigent circumstances exist, a health plan company shall respond within 72 hours of receipt of a complete request. If a health plan company does not send a response to the enrollee or prescribing health care provider if designated by the enrollee within the time allotted, the override request or appeal is granted and binding on the health plan company.
+
+(f) Step therapy override requests must be accessible to and submitted by health care providers, and accepted by group purchasers electronically through secure electronic transmission, as described under section 62J.497, subdivision 5 .
+
+(g) Nothing in this section prohibits a health plan company from:
+
+(1) requesting relevant documentation from an enrollee's medical record in support of a step therapy override request; or
+
+(2) requiring an enrollee to try a generic equivalent drug pursuant to section 151.21 , or a biosimilar, as defined under United States Code, chapter 42 , section 262(i)(2), prior to providing coverage for the equivalent branded prescription drug.
+
+(h) This section shall not be construed to allow the use of a pharmaceutical sample for the primary purpose of meeting the requirements for a step therapy override.
+
+### History:
+
+2018 c 162 s 1
 
 ## 62Q.185 GUARANTEED RENEWABILITY; LARGE EMPLOYER GROUP.
 
@@ -1086,9 +1146,9 @@ A community health clinic may require an individual or family enrolled in the cl
 
 County board or community health service agencies may establish an office of ombudsperson to provide a system of consumer advocacy for persons receiving health care services through a health plan company. The ombudsperson's functions may include, but are not limited to:
 
-(a) mediation or advocacy on behalf of a person accessing the complaint and appeal procedures to ensure that necessary medical services are provided by the health plan company; and
+(1) mediation or advocacy on behalf of a person accessing the complaint and appeal procedures to ensure that necessary medical services are provided by the health plan company; and
 
-(b) investigation of the quality of services provided to a person and determine the extent to which quality assurance mechanisms are needed or any other system change may be needed.
+(2) investigation of the quality of services provided to a person and determine the extent to which quality assurance mechanisms are needed or any other system change may be needed.
 
 ### History:
 
@@ -1166,19 +1226,19 @@ The recommendations required by subdivision 2 shall include:
 
 ### Subdivision 1. Applicability.
 
-This section applies only to (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; and (iv) managed care organizations operating under chapter 256B or 256L.
+This section applies only to (1) a nonprofit health service plan corporation operating under chapter 62C; (2) a health maintenance organization operating under chapter 62D; (3) a community integrated service network operating under chapter 62N; and (4) managed care organizations operating under chapter 256B or 256L.
 
 ### Subd. 2. Definitions.
 
-For purposes of this section, the following terms have the meanings given them.
+(a) For purposes of this section, the following terms have the meanings given them.
 
-(a) "Commissioner" means the commissioner of health for purposes of regulating health maintenance organizations and community integrated service networks, the commissioner of commerce for purposes of regulating nonprofit health service plan corporations, or the commissioner of human services for the purpose of contracting with managed care organizations serving persons enrolled in programs under chapter 256B or 256L.
+(b) "Commissioner" means the commissioner of health for purposes of regulating health maintenance organizations and community integrated service networks, the commissioner of commerce for purposes of regulating nonprofit health service plan corporations, or the commissioner of human services for the purpose of contracting with managed care organizations serving persons enrolled in programs under chapter 256B or 256L.
 
-(b) "Health plan company" means (i) a nonprofit health service plan corporation operating under chapter 62C; (ii) a health maintenance organization operating under chapter 62D; (iii) a community integrated service network operating under chapter 62N; or (iv) a managed care organization operating under chapter 256B or 256L.
+(c) "Health plan company" means (1) a nonprofit health service plan corporation operating under chapter 62C; (2) a health maintenance organization operating under chapter 62D; (3) a community integrated service network operating under chapter 62N; or (4) a managed care organization operating under chapter 256B or 256L.
 
-(c) "Nationally recognized independent organization" means (i) an organization that sets specific national standards governing health care quality assurance processes, utilization review, provider credentialing, marketing, and other topics covered by this chapter and other chapters and audits and provides accreditation to those health plan companies that meet those standards. The American Accreditation Health Care Commission (URAC), the National Committee for Quality Assurance (NCQA), the Joint Commission on Accreditation of Healthcare Organizations (JCAHO), and the Accreditation Association for Ambulatory Health Care (AAAHC) are, at a minimum, defined as nationally recognized independent organizations; and (ii) the Centers for Medicare and Medicaid Services for purposes of reviews or audits conducted of health plan companies under Part C of Title XVIII of the Social Security Act or under section 1876 of the Social Security Act.
+(d) "Nationally recognized independent organization" means (1) an organization that sets specific national standards governing health care quality assurance processes, utilization review, provider credentialing, marketing, and other topics covered by this chapter and other chapters and audits and provides accreditation to those health plan companies that meet those standards. The American Accreditation Health Care Commission (URAC), the National Committee for Quality Assurance (NCQA), the Joint Commission on Accreditation of Healthcare Organizations (JCAHO), and the Accreditation Association for Ambulatory Health Care (AAAHC) are, at a minimum, defined as nationally recognized independent organizations; and (2) the Centers for Medicare and Medicaid Services for purposes of reviews or audits conducted of health plan companies under Part C of Title XVIII of the Social Security Act or under section 1876 of the Social Security Act.
 
-(d) "Performance standard" means those standards relating to quality management and improvement, access and availability of service, utilization review, provider selection, provider credentialing, marketing, member rights and responsibilities, complaints, appeals, grievance systems, enrollee information and materials, enrollment and disenrollment, subcontractual relationships and delegation, confidentiality, continuity and coordination of care, assurance of adequate capacity and services, coverage and authorization of services, practice guidelines, health information systems, and financial solvency.
+(e) "Performance standard" means those standards relating to quality management and improvement, access and availability of service, utilization review, provider selection, provider credentialing, marketing, member rights and responsibilities, complaints, appeals, grievance systems, enrollee information and materials, enrollment and disenrollment, subcontractual relationships and delegation, confidentiality, continuity and coordination of care, assurance of adequate capacity and services, coverage and authorization of services, practice guidelines, health information systems, and financial solvency.
 
 ### Subd. 3. Audits.
 
@@ -1466,9 +1526,9 @@ This section must not be construed to:
 
 ### Subdivision 1. Definitions.
 
-As used in this section, the following definitions apply:
+(a) As used in this section, the following definitions apply:
 
-(a) "Approved clinical trial" means a phase I, phase II, phase III, or phase IV clinical trial that is conducted in relation to the prevention, detection, or treatment of cancer or a life-threatening condition and is not designed exclusively to test toxicity or disease pathophysiology and must be:
+(b) "Approved clinical trial" means a phase I, phase II, phase III, or phase IV clinical trial that is conducted in relation to the prevention, detection, or treatment of cancer or a life-threatening condition and is not designed exclusively to test toxicity or disease pathophysiology and must be:
 
 (1) conducted under an investigational new drug application reviewed by the United States Food and Drug Administration (FDA);
 
@@ -1488,13 +1548,13 @@ As used in this section, the following definitions apply:
 
 (B) provide an unbiased scientific review by qualified individuals who have no interest in the outcome of the review.
 
-(b) "Qualified individual" means an individual with health plan coverage who is eligible to participate in an approved clinical trial according to the trial protocol for the treatment of cancer or a life-threatening condition because:
+(c) "Qualified individual" means an individual with health plan coverage who is eligible to participate in an approved clinical trial according to the trial protocol for the treatment of cancer or a life-threatening condition because:
 
 (1) the referring health care professional is participating in the trial and has concluded that the individual's participation in the trial would be appropriate; or
 
 (2) the individual provides medical and scientific information establishing that the individual's participation in the trial is appropriate because the individual meets the conditions described in the trial protocol.
 
-(c)(1) "Routine patient costs" includes all items and services covered by the health benefit plan of individual market health insurance coverage when the items or services are typically covered for an enrollee who is not a qualified individual enrolled in an approved clinical trial.
+(d)(1) "Routine patient costs" includes all items and services covered by the health benefit plan of individual market health insurance coverage when the items or services are typically covered for an enrollee who is not a qualified individual enrolled in an approved clinical trial.
 
 (2) Routine patient costs does not include:
 
@@ -1558,7 +1618,7 @@ This section applies to a qualified individual residing in this state who partic
 
 (b) The health plan is not required to provide coverage for a drug if the drug was removed from the health plan's drug formulary for safety reasons.
 
-(c) For drugs covered under this section, no health plan company that has received a certification from the health care provider as described in paragraph (a), may:
+(c) For drugs covered under this section, no health plan company that has received a certification from the health care provider as described in paragraph (a) may:
 
 (1) impose a special deductible, co-payment, coinsurance, or other special payment requirement that the health plan does not apply to drugs that are in the health plan's drug formulary; or
 
@@ -1728,7 +1788,7 @@ If emergency services are provided by a nonparticipating provider, with or witho
 
 (b) A health plan company must attempt to negotiate the reimbursement, less any applicable enrollee cost sharing under paragraph (a), for the unauthorized provider services with the nonparticipating provider. If a health plan company's and nonparticipating provider's attempts to negotiate reimbursement for the health care services do not result in a resolution, the health plan company or provider may elect to refer the matter for binding arbitration, chosen in accordance with paragraph (c). A nondisclosure agreement must be executed by both parties prior to engaging an arbitrator in accordance with this section. The cost of arbitration must be shared equally between the parties.
 
-(c) The commissioner of health, in consultation with the commissioner of the Bureau of Mediation Services, must develop a list of professionals qualified in arbitration, for the purpose of resolving disputes between a health plan company and nonparticipating provider arising from the payment for unauthorized provider services. The commissioner of health shall publish the list on the Department of Health's Web site, and update the list as appropriate.
+(c) The commissioner of health, in consultation with the commissioner of the Bureau of Mediation Services, must develop a list of professionals qualified in arbitration, for the purpose of resolving disputes between a health plan company and nonparticipating provider arising from the payment for unauthorized provider services. The commissioner of health shall publish the list on the Department of Health website, and update the list as appropriate.
 
 (d) The arbitrator must consider relevant information, including the health plan company's payments to other nonparticipating providers for the same services, the circumstances and complexity of the particular case, and the usual and customary rate for the service based on information available in a database in a national, independent, not-for-profit corporation, and similar fees received by the provider for the same services from other health plans in which the provider is nonparticipating, in reaching a decision.
 
@@ -1912,7 +1972,7 @@ Information regarding referral procedures must be included in member contracts o
 
 ## 62Q.645 EFFICIENCY REPORTS AND DISTRIBUTION OF INFORMATION.
 
-(a) The commissioner may use reports submitted by health plan companies, service cooperatives, and the public employee insurance program created in section 43A.316 to compile entity specific administrative efficiency reports; may make these reports available on state agency Web sites, including minnesotahealthinfo.com; and may include information on:
+(a) The commissioner may use reports submitted by health plan companies, service cooperatives, and the public employee insurance program created in section 43A.316 to compile entity specific administrative efficiency reports; may make these reports available on state agency websites, including minnesotahealthinfo.com; and may include information on:
 
 (1) number of covered lives;
 
@@ -1974,9 +2034,9 @@ A health plan company that covers durable medical equipment shall provide enroll
 
 A health plan company that covers durable medical equipment shall disclose the following information:
 
-(a) general descriptions of the coverage for durable medical equipment, level of coverage available, and criteria and procedures for any required prior authorizations; and
+(1) general descriptions of the coverage for durable medical equipment, level of coverage available, and criteria and procedures for any required prior authorizations; and
 
-(b) the address and telephone number of a health plan representative whom an enrollee may contact to obtain specific information verbally, or upon request in writing, about prior authorization including criteria used in making coverage decisions and information on limitations or exclusions for durable medical equipment.
+(2) the address and telephone number of a health plan representative whom an enrollee may contact to obtain specific information verbally, or upon request in writing, about prior authorization including criteria used in making coverage decisions and information on limitations or exclusions for durable medical equipment.
 
 ### History:
 
@@ -2316,7 +2376,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28
 
-## 62Q.731 EXTERNAL REVIEW OF ADVERSE DETERMINATION.
+## 62Q.731 APPEAL FROM ADVERSE DETERMINATION.
 
 ### Subdivision 1. Definitions.
 
@@ -2436,7 +2496,7 @@ Sections 62Q.735 to 62Q.739 and 62Q.74 do not apply to health plan companies who
 
 ### Subd. 5. Fee schedules.
 
-(a) A health plan company shall provide, upon request, any additional fees or fee schedules relevant to the particular provider's practice beyond those provided with the renewal documents for the next contract year to all participating providers, excluding claims paid under the pharmacy benefit. Health plan companies may fulfill the requirements of this section by making the full fee schedules available through a secure Web portal for contracted providers.
+(a) A health plan company shall provide, upon request, any additional fees or fee schedules relevant to the particular provider's practice beyond those provided with the renewal documents for the next contract year to all participating providers, excluding claims paid under the pharmacy benefit. Health plan companies may fulfill the requirements of this section by making the full fee schedules available through a secure web portal for contracted providers.
 
 (b) A dental organization may satisfy paragraph (a) by complying with section 62Q.735, subdivision 1 , paragraph (c).
 
@@ -2646,11 +2706,11 @@ For purposes of sections 62Q.76 to 62Q.79 , the terms defined in this section ha
 
 "Dental organization" means a health insurer licensed under chapter 60A; a health service plan corporation licensed under chapter 62C; a health maintenance organization licensed under chapter 62D; a community integrated service network licensed under chapter 62N; or a third-party administrator that:
 
-(i) provides, either directly or through contracts with providers or other persons, dental care services;
+(1) provides, either directly or through contracts with providers or other persons, dental care services;
 
-(ii) arranges for the provision of these services to enrollees on the basis of a fixed, prepaid sum without regard to the frequency or extent of services furnished to any particular enrollee; or
+(2) arranges for the provision of these services to enrollees on the basis of a fixed, prepaid sum without regard to the frequency or extent of services furnished to any particular enrollee; or
 
-(iii) administers dental plans.
+(3) administers dental plans.
 
 ### Subd. 8. Dental provider contract.
 
@@ -2734,7 +2794,7 @@ An amendment or change in terms of an existing contract between a dental organiz
 
 (a) The provisions contained in section 62Q.77 shall not require a dental organization to disclose information which the dental organization is already obligated to disclose under applicable Minnesota law governing the operation of the dental organization.
 
-(b) Any information a dental organization is required to disclose or communicate under section 62Q.77 to its subscribers, enrollees, participating providers, contracting groups, or dentists may be accomplished by electronic communication including, but not limited to, e-mail, the Internet, Web sites, and employer electronic bulletin boards.
+(b) Any information a dental organization is required to disclose or communicate under section 62Q.77 to its subscribers, enrollees, participating providers, contracting groups, or dentists may be accomplished by electronic communication including, but not limited to, e-mail, the Internet, websites, and employer electronic bulletin boards.
 
 ### History:
 
@@ -2764,21 +2824,21 @@ In establishing performance measurements, the initiative shall use measures that
 
 ### Subd. 2. Definitions.
 
-For purposes of this section, the following definitions apply:
+(a) For purposes of this section, the following definitions apply:
 
-(a) "Community-based" means located in or primarily relating to the community, as determined by the board of a community-based health initiative that is served by the community-based health care coverage program.
+(b) "Community-based" means located in or primarily relating to the community, as determined by the board of a community-based health initiative that is served by the community-based health care coverage program.
 
-(b) "Community-based health care coverage program" or "program" means a program administered by a community-based health initiative that provides health care services through provider members of a community-based health network or combination of networks to eligible individuals and their dependents who are enrolled in the program.
+(c) "Community-based health care coverage program" or "program" means a program administered by a community-based health initiative that provides health care services through provider members of a community-based health network or combination of networks to eligible individuals and their dependents who are enrolled in the program.
 
-(c) "Community-based health initiative" or "initiative" means a nonprofit corporation that is governed by a board that has at least 80 percent of its members residing in the community and includes representatives of the participating network providers and employers, or a county-based purchasing organization as defined in section 256B.692 .
+(d) "Community-based health initiative" or "initiative" means a nonprofit corporation that is governed by a board that has at least 80 percent of its members residing in the community and includes representatives of the participating network providers and employers, or a county-based purchasing organization as defined in section 256B.692 .
 
-(d) "Community-based health network" means a contract-based network of health care providers organized by the community-based health initiative to provide or support the delivery of health care services to enrollees of the community-based health care coverage program on a risk-sharing or nonrisk-sharing basis.
+(e) "Community-based health network" means a contract-based network of health care providers organized by the community-based health initiative to provide or support the delivery of health care services to enrollees of the community-based health care coverage program on a risk-sharing or nonrisk-sharing basis.
 
-(e) "Dependent" means an eligible employee's spouse or child who is under the age of 26 years.
+(f) "Dependent" means an eligible employee's spouse or child who is under the age of 26 years.
 
 ### Subd. 3. Approval.
 
-(a) Prior to the operation of a community-based health care coverage program, a community-based health initiative, defined in subdivision 2, paragraph (c), shall submit to the commissioner of health for approval the community-based health care coverage program developed by the initiative. The commissioner shall ensure that each program meets the requirements described in this section and is actuarially sound based on a review of appropriate records and methods utilized by the community-based health initiative in establishing premium rates for the community-based health care coverage programs.
+(a) Prior to the operation of a community-based health care coverage program, a community-based health initiative, defined in subdivision 2, paragraph (d), shall submit to the commissioner of health for approval the community-based health care coverage program developed by the initiative. The commissioner shall ensure that each program meets the requirements described in this section and is actuarially sound based on a review of appropriate records and methods utilized by the community-based health initiative in establishing premium rates for the community-based health care coverage programs.
 
 (b) Prior to approval, the commissioner shall also ensure that:
 
