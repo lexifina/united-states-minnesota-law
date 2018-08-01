@@ -246,6 +246,8 @@ PATIENT PROTECTION ACT
 
 62J.81 | DISCLOSURE OF PAYMENTS FOR HEALTH CARE SERVICES.
 
+62J.812 | PRIMARY CARE PRICE TRANSPARENCY.
+
 62J.82 | HOSPITAL INFORMATION REPORTING DISCLOSURE.
 
 62J.823 | HOSPITAL PRICING TRANSPARENCY.
@@ -618,11 +620,11 @@ To ensure access to affordable health care services for all Minnesotans it is ne
 
 ### Subd. 2. Definitions.
 
-For purposes of this section, the terms defined in this subdivision have the meanings given.
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given.
 
-(a) "Capital expenditure" means an expenditure which, under generally accepted accounting principles, is not properly chargeable as an expense of operation and maintenance.
+(b) "Capital expenditure" means an expenditure which, under generally accepted accounting principles, is not properly chargeable as an expense of operation and maintenance.
 
-(b) "Health care service" means:
+(c) "Health care service" means:
 
 (1) a service or item that would be covered by the medical assistance program under chapter 256B if provided in accordance with medical assistance requirements to an eligible medical assistance recipient; and
 
@@ -630,7 +632,7 @@ For purposes of this section, the terms defined in this subdivision have the mea
 
 "Health care service" does not include retail, over-the-counter sales of nonprescription drugs and other retail sales of health-related products that are not generally paid for by medical assistance and other third-party coverage.
 
-(c) "Major spending commitment" means an expenditure in excess of $1,000,000 for:
+(d) "Major spending commitment" means an expenditure in excess of $1,000,000 for:
 
 (1) acquisition of a unit of medical equipment;
 
@@ -644,7 +646,7 @@ For purposes of this section, the terms defined in this subdivision have the mea
 
 The cost of acquisition of medical equipment, and the amount of a capital expenditure, is the total cost to the provider regardless of whether the cost is distributed over time through a lease arrangement or other financing or payment mechanism.
 
-(d) "Medical equipment" means fixed and movable equipment that is used by a provider in the provision of a health care service. "Medical equipment" includes, but is not limited to, the following:
+(e) "Medical equipment" means fixed and movable equipment that is used by a provider in the provision of a health care service. "Medical equipment" includes, but is not limited to, the following:
 
 (1) an extracorporeal shock wave lithotripter;
 
@@ -656,7 +658,7 @@ The cost of acquisition of medical equipment, and the amount of a capital expend
 
 (5) emergency and nonemergency medical transportation equipment and vehicles.
 
-(e) "New specialized service" means a specialized health care procedure or treatment regimen offered by a provider that was not previously offered by the provider, including, but not limited to:
+(f) "New specialized service" means a specialized health care procedure or treatment regimen offered by a provider that was not previously offered by the provider, including, but not limited to:
 
 (1) cardiac catheterization services involving high-risk patients as defined in the Guidelines for Coronary Angiography established by the American Heart Association and the American College of Cardiology;
 
@@ -670,7 +672,7 @@ The cost of acquisition of medical equipment, and the amount of a capital expend
 
 (6) any new medical technology for which premarket approval has been granted by the United States Food and Drug Administration, excluding implantable and wearable devices.
 
-(f) "Specialty care" includes but is not limited to cardiac, neurology, orthopedic, obstetrics, mental health, chemical dependency, and emergency services.
+(g) "Specialty care" includes but is not limited to cardiac, neurology, orthopedic, obstetrics, mental health, chemical dependency, and emergency services.
 
 ### Subd. 3. Hospital and nursing home moratoria preserved; nursing homes exempt.
 
@@ -684,17 +686,17 @@ Nothing in this section supersedes or limits the applicability of section 144.55
 
 Each hospital, outpatient surgical center, diagnostic imaging center, and physician clinic shall report annually to the commissioner on all major spending commitments, in the form and manner specified by the commissioner. The report shall include the following information:
 
-(a) a description of major spending commitments made during the previous year, including the total dollar amount of major spending commitments and purpose of the expenditures;
+(1) a description of major spending commitments made during the previous year, including the total dollar amount of major spending commitments and purpose of the expenditures;
 
-(b) the cost of land acquisition, construction of new facilities, and renovation of existing facilities;
+(2) the cost of land acquisition, construction of new facilities, and renovation of existing facilities;
 
-(c) the cost of purchased or leased medical equipment, by type of equipment;
+(3) the cost of purchased or leased medical equipment, by type of equipment;
 
-(d) expenditures by type for specialty care and new specialized services;
+(4) expenditures by type for specialty care and new specialized services;
 
-(e) information on the amount and types of added capacity for diagnostic imaging services, outpatient surgical services, and new specialized services; and
+(5) information on the amount and types of added capacity for diagnostic imaging services, outpatient surgical services, and new specialized services; and
 
-(f) information on investments in electronic medical records systems.
+(6) information on investments in electronic medical records systems.
 
 For hospitals and outpatient surgical centers, this information shall be included in reports to the commissioner that are required under section 144.698 . For diagnostic imaging centers, this information shall be included in reports to the commissioner that are required under section 144.565 . For all other health care providers that are subject to this reporting requirement, reports must be submitted to the commissioner by March 1 each year for the preceding calendar year.
 
@@ -740,9 +742,9 @@ For hospitals and outpatient surgical centers, this information shall be include
 
 ### Subd. 8. Radiation therapy facilities.
 
-This subdivision shall apply only to those major spending commitments that are related to the purchase, construction, or leasing of a radiation therapy facility.
+(a) This subdivision shall apply only to those major spending commitments that are related to the purchase, construction, or leasing of a radiation therapy facility.
 
-(a) The term "provider" shall mean:
+(b) The term "provider" shall mean:
 
 (1) a provider as defined in section 62J.03, subdivision 8 ;
 
@@ -752,13 +754,13 @@ This subdivision shall apply only to those major spending commitments that are r
 
 (4) an organization that manages a person or organization described in clause (1), (2), or (3).
 
-(b) In conducting the retrospective or prospective review, the commissioner shall consider the criteria described in subdivision 5a, paragraph (a), in determining whether the major spending commitment was appropriate. In addition, the commissioner shall consider the following criteria:
+(c) In conducting the retrospective or prospective review, the commissioner shall consider the criteria described in subdivision 5a, paragraph (a), in determining whether the major spending commitment was appropriate. In addition, the commissioner shall consider the following criteria:
 
 (1) the alternatives available to patients in terms of avoiding an unwarranted duplication based on whether additional capacity is needed of services, facilities, or equipment in and around the location of the major spending commitment; and
 
 (2) the best interests of the patients, including conflicts of interest that may be present in influencing the utilization of the services, facility, or equipment relating to the major spending commitment.
 
-(c) In addition to subdivision 6a, paragraph (c), the commissioner has the authority to pursue the following remedies:
+(d) In addition to subdivision 6a, paragraph (c), the commissioner has the authority to pursue the following remedies:
 
 (1) assessment of fines against providers violating subdivision 6a, paragraph (a), of up to triple the amount of the major spending commitment;
 
@@ -766,9 +768,9 @@ This subdivision shall apply only to those major spending commitments that are r
 
 (3) obtaining a court order to invalidate any purchase agreement, management agreement, lease, or other contract relating to the major spending commitment or the conduct of any activity relating to the major spending commitment.
 
-(d) If a provider fails the retrospective review of a major spending commitment that is identified under this subdivision, the prospective review and approval required under subdivision 6a shall be limited to major spending commitments that are identified under this subdivision.
+(e) If a provider fails the retrospective review of a major spending commitment that is identified under this subdivision, the prospective review and approval required under subdivision 6a shall be limited to major spending commitments that are identified under this subdivision.
 
-(e) The provisions of this subdivision do not apply to radiation therapy facilities owned and operated or managed by a hospital licensed under chapter 144.
+(f) The provisions of this subdivision do not apply to radiation therapy facilities owned and operated or managed by a hospital licensed under chapter 144.
 
 ### History:
 
@@ -1004,11 +1006,11 @@ To the extent possible, the commissioner shall coordinate the activities of the 
 
 ### Subdivision 1. Definitions.
 
-For purposes of sections 62J.2930 to 62J.42 , the following definitions apply:
+(a) For purposes of sections 62J.2930 to 62J.42 , the following definitions apply:
 
-(a) "Health outcomes data" means data used in research designed to identify and analyze the outcomes and costs of alternative interventions for a given clinical condition, in order to determine the most appropriate and cost-effective means to prevent, diagnose, treat, or manage the condition, or in order to develop and test methods for reducing inappropriate or unnecessary variations in the type and frequency of interventions.
+(b) "Health outcomes data" means data used in research designed to identify and analyze the outcomes and costs of alternative interventions for a given clinical condition, in order to determine the most appropriate and cost-effective means to prevent, diagnose, treat, or manage the condition, or in order to develop and test methods for reducing inappropriate or unnecessary variations in the type and frequency of interventions.
 
-(b) "Encounter level data" means data related to the utilization of health care services by, and the provision of health care services to individual patients, enrollees, or insureds, including claims data, abstracts of medical records, and data from patient interviews and patient surveys.
+(c) "Encounter level data" means data related to the utilization of health care services by, and the provision of health care services to individual patients, enrollees, or insureds, including claims data, abstracts of medical records, and data from patient interviews and patient surveys.
 
 ### Subd. 2. Statement of purpose.
 
@@ -1362,19 +1364,19 @@ By January 1, 2015, all hospitals and health care providers, as defined in secti
 
 ### Subd. 3. Interoperable electronic health record requirements.
 
-To meet the requirements of subdivision 1, hospitals and health care providers must meet the following criteria when implementing an interoperable electronic health records system within their hospital system or clinical practice setting.
+(a) To meet the requirements of subdivision 1, hospitals and health care providers must meet the following criteria when implementing an interoperable electronic health records system within their hospital system or clinical practice setting.
 
-(a) The electronic health record must be a qualified electronic health record.
+(b) The electronic health record must be a qualified electronic health record.
 
-(b) The electronic health record must be certified by the Office of the National Coordinator pursuant to the HITECH Act. This criterion only applies to hospitals and health care providers if a certified electronic health record product for the provider's particular practice setting is available. This criterion shall be considered met if a hospital or health care provider is using an electronic health records system that has been certified within the last three years, even if a more current version of the system has been certified within the three-year period.
+(c) The electronic health record must be certified by the Office of the National Coordinator pursuant to the HITECH Act. This criterion only applies to hospitals and health care providers if a certified electronic health record product for the provider's particular practice setting is available. This criterion shall be considered met if a hospital or health care provider is using an electronic health records system that has been certified within the last three years, even if a more current version of the system has been certified within the three-year period.
 
-(c) The electronic health record must meet the standards established according to section 3004 of the HITECH Act as applicable.
+(d) The electronic health record must meet the standards established according to section 3004 of the HITECH Act as applicable.
 
-(d) The electronic health record must have the ability to generate information on clinical quality measures and other measures reported under sections 4101, 4102, and 4201 of the HITECH Act.
+(e) The electronic health record must have the ability to generate information on clinical quality measures and other measures reported under sections 4101, 4102, and 4201 of the HITECH Act.
 
-(e) The electronic health record system must be connected to a state-certified health information organization either directly or through a connection facilitated by a state-certified health data intermediary as defined in section 62J.498 .
+(f) The electronic health record system must be connected to a state-certified health information organization either directly or through a connection facilitated by a state-certified health data intermediary as defined in section 62J.498 .
 
-(f) A health care provider who is a prescriber or dispenser of legend drugs must have an electronic health record system that meets the requirements of section 62J.497 .
+(g) A health care provider who is a prescriber or dispenser of legend drugs must have an electronic health record system that meets the requirements of section 62J.497 .
 
 ### Subd. 4. Coordination with national HIT activities.
 
@@ -1450,19 +1452,19 @@ The commissioner of human services shall administer an electronic health record 
 
 ### Subd. 8. Definitions.
 
-For purposes of subdivisions 7 to 11, the following terms have the meanings given.
+(a) For purposes of subdivisions 7 to 11, the following terms have the meanings given.
 
-(a) "Certified electronic health record technology" has the same meaning as defined in Code of Federal Regulations, title 42, part 495.4.
+(b) "Certified electronic health record technology" has the same meaning as defined in Code of Federal Regulations, title 42, part 495.4.
 
-(b) "Commissioner" means the commissioner of the Department of Human Services.
+(c) "Commissioner" means the commissioner of the Department of Human Services.
 
-(c) "National Level Repository" or "NLR" has the same meaning as defined in Code of Federal Regulations, title 42, part 495.
+(d) "National Level Repository" or "NLR" has the same meaning as defined in Code of Federal Regulations, title 42, part 495.
 
-(d) "SMHP" means the state Medicaid health information technology plan.
+(e) "SMHP" means the state Medicaid health information technology plan.
 
-(e) "MEIP" means the Minnesota electronic health record incentive program in this section.
+(f) "MEIP" means the Minnesota electronic health record incentive program in this section.
 
-(f) "Pediatrician" means a physician who is certified by either the American Board of Pediatrics or the American Osteopathic Board of Pediatrics.
+(g) "Pediatrician" means a physician who is certified by either the American Board of Pediatrics or the American Osteopathic Board of Pediatrics.
 
 ### Subd. 9. Registration, application, and payment processing.
 
@@ -1494,11 +1496,11 @@ An eligible provider or eligible hospital who has received notice of an appealab
 
 ### Subd. 13. Definitions.
 
-For purposes of subdivisions 12 to 15, the following terms have the meanings given.
+(a) For purposes of subdivisions 12 to 15, the following terms have the meanings given.
 
-(a) "Provider" means an eligible provider or eligible hospital for purposes of the Minnesota electronic health record incentives program.
+(b) "Provider" means an eligible provider or eligible hospital for purposes of the Minnesota electronic health record incentives program.
 
-(b) "Appealable issue" means one or more of the following issues related to the Minnesota electronic health record incentives program:
+(c) "Appealable issue" means one or more of the following issues related to the Minnesota electronic health record incentives program:
 
 (1) incentive payments;
 
@@ -1624,7 +1626,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 (3) a description of the health care entities and other groups participating in the project;
 
-(4) evidence of financial stability and a demonstrated ability to repay the loan; and
+(4) evidence of financial stability and a demonstrated ability to repay the loan;
 
 (5) a description of how the system to be financed interoperates or plans in the future to interoperate with other health care entities and provider groups located in the same geographical area;
 
@@ -1668,39 +1670,39 @@ Data collected by the commissioner of health on the application to determine eli
 
 ### Subdivision 1. Definitions.
 
-For the purposes of this section, the following terms have the meanings given.
+(a) For the purposes of this section, the following terms have the meanings given.
 
-(a) "Backward compatible" means that the newer version of a data transmission standard would retain, at a minimum, the full functionality of the versions previously adopted, and would permit the successful completion of the applicable transactions with entities that continue to use the older versions.
+(b) "Backward compatible" means that the newer version of a data transmission standard would retain, at a minimum, the full functionality of the versions previously adopted, and would permit the successful completion of the applicable transactions with entities that continue to use the older versions.
 
-(b) "Dispense" or "dispensing" has the meaning given in section 151.01, subdivision 30 . Dispensing does not include the direct administering of a controlled substance to a patient by a licensed health care professional.
+(c) "Dispense" or "dispensing" has the meaning given in section 151.01, subdivision 30 . Dispensing does not include the direct administering of a controlled substance to a patient by a licensed health care professional.
 
-(c) "Dispenser" means a person authorized by law to dispense a controlled substance, pursuant to a valid prescription.
+(d) "Dispenser" means a person authorized by law to dispense a controlled substance, pursuant to a valid prescription.
 
-(d) "Electronic media" has the meaning given under Code of Federal Regulations, title 45, part 160.103 .
+(e) "Electronic media" has the meaning given under Code of Federal Regulations, title 45, part 160.103 .
 
-(e) "E-prescribing" means the transmission using electronic media of prescription or prescription-related information between a prescriber, dispenser, pharmacy benefit manager, or group purchaser, either directly or through an intermediary, including an e-prescribing network. E-prescribing includes, but is not limited to, two-way transmissions between the point of care and the dispenser and two-way transmissions related to eligibility, formulary, and medication history information.
+(f) "E-prescribing" means the transmission using electronic media of prescription or prescription-related information between a prescriber, dispenser, pharmacy benefit manager, or group purchaser, either directly or through an intermediary, including an e-prescribing network. E-prescribing includes, but is not limited to, two-way transmissions between the point of care and the dispenser and two-way transmissions related to eligibility, formulary, and medication history information.
 
-(f) "Electronic prescription drug program" means a program that provides for e-prescribing.
+(g) "Electronic prescription drug program" means a program that provides for e-prescribing.
 
-(g) "Group purchaser" has the meaning given in section 62J.03, subdivision 6 .
+(h) "Group purchaser" has the meaning given in section 62J.03, subdivision 6 .
 
-(h) "HL7 messages" means a standard approved by the standards development organization known as Health Level Seven.
+(i) "HL7 messages" means a standard approved by the standards development organization known as Health Level Seven.
 
-(i) "National Provider Identifier" or "NPI" means the identifier described under Code of Federal Regulations, title 45, part 162.406 .
+(j) "National Provider Identifier" or "NPI" means the identifier described under Code of Federal Regulations, title 45, part 162.406 .
 
-(j) "NCPDP" means the National Council for Prescription Drug Programs, Inc.
+(k) "NCPDP" means the National Council for Prescription Drug Programs, Inc.
 
-(k) "NCPDP Formulary and Benefits Standard" means the National Council for Prescription Drug Programs Formulary and Benefits Standard, Implementation Guide, Version 1, Release 0, October 2005.
+(l) "NCPDP Formulary and Benefits Standard" means the National Council for Prescription Drug Programs Formulary and Benefits Standard, Implementation Guide, Version 1, Release 0, October 2005.
 
-(l) "NCPDP SCRIPT Standard" means the National Council for Prescription Drug Programs Prescriber/Pharmacist Interface SCRIPT Standard, Implementation Guide Version 8, Release 1 (Version 8.1), October 2005, or the most recent standard adopted by the Centers for Medicare and Medicaid Services for e-prescribing under Medicare Part D as required by section 1860D-4(e)(4)(D) of the Social Security Act, and regulations adopted under it. The standards shall be implemented according to the Centers for Medicare and Medicaid Services schedule for compliance. Subsequently released versions of the NCPDP SCRIPT Standard may be used, provided that the new version of the standard is backward compatible to the current version adopted by the Centers for Medicare and Medicaid Services.
+(m) "NCPDP SCRIPT Standard" means the National Council for Prescription Drug Programs Prescriber/Pharmacist Interface SCRIPT Standard, Implementation Guide Version 8, Release 1 (Version 8.1), October 2005, or the most recent standard adopted by the Centers for Medicare and Medicaid Services for e-prescribing under Medicare Part D as required by section 1860D-4(e)(4)(D) of the Social Security Act, and regulations adopted under it. The standards shall be implemented according to the Centers for Medicare and Medicaid Services schedule for compliance. Subsequently released versions of the NCPDP SCRIPT Standard may be used, provided that the new version of the standard is backward compatible to the current version adopted by the Centers for Medicare and Medicaid Services.
 
-(m) "Pharmacy" has the meaning given in section 151.01, subdivision 2 .
+(n) "Pharmacy" has the meaning given in section 151.01, subdivision 2 .
 
-(n) "Prescriber" means a licensed health care practitioner, other than a veterinarian, as defined in section 151.01, subdivision 23 .
+(o) "Prescriber" means a licensed health care practitioner, other than a veterinarian, as defined in section 151.01, subdivision 23 .
 
-(o) "Prescription-related information" means information regarding eligibility for drug benefits, medication history, or related health or drug information.
+(p) "Prescription-related information" means information regarding eligibility for drug benefits, medication history, or related health or drug information.
 
-(p) "Provider" or "health care provider" has the meaning given in section 62J.03 , subdivision 8.
+(q) "Provider" or "health care provider" has the meaning given in section 62J.03 , subdivision 8.
 
 ### Subd. 2. Requirements for electronic prescribing.
 
@@ -1770,27 +1772,27 @@ For the purposes of this section, the following terms have the meanings given.
 
 ### Subdivision 1. Definitions.
 
-The following definitions apply to sections 62J.498 to 62J.4982 :
+(a) The following definitions apply to sections 62J.498 to 62J.4982 :
 
-(a) "Clinical data repository" means a real time database that consolidates data from a variety of clinical sources to present a unified view of a single patient and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j). This does not include clinical data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
+(b) "Clinical data repository" means a real time database that consolidates data from a variety of clinical sources to present a unified view of a single patient and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j). This does not include clinical data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
 
-(b) "Clinical transaction" means any meaningful use transaction or other health information exchange transaction that is not covered by section 62J.536 .
+(c) "Clinical transaction" means any meaningful use transaction or other health information exchange transaction that is not covered by section 62J.536 .
 
-(c) "Commissioner" means the commissioner of health.
+(d) "Commissioner" means the commissioner of health.
 
-(d) "Health care provider" or "provider" means a health care provider or provider as defined in section 62J.03, subdivision 8 .
+(e) "Health care provider" or "provider" means a health care provider or provider as defined in section 62J.03, subdivision 8 .
 
-(e) "Health data intermediary" means an entity that provides the technical capabilities or related products and services to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291 , subdivision 2, paragraph (j). This includes but is not limited to: health information service providers (HISP), electronic health record vendors, and pharmaceutical electronic data intermediaries as defined in section 62J.495 .
+(f) "Health data intermediary" means an entity that provides the technical capabilities or related products and services to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291 , subdivision 2, paragraph (j). This includes but is not limited to: health information service providers (HISP), electronic health record vendors, and pharmaceutical electronic data intermediaries as defined in section 62J.495 .
 
-(f) "Health information exchange" means the electronic transmission of health-related information between organizations according to nationally recognized standards.
+(g) "Health information exchange" means the electronic transmission of health-related information between organizations according to nationally recognized standards.
 
-(g) "Health information exchange service provider" means a health data intermediary or health information organization.
+(h) "Health information exchange service provider" means a health data intermediary or health information organization.
 
-(h) "Health information organization" means an organization that oversees, governs, and facilitates health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j), to improve coordination of patient care and the efficiency of health care delivery.
+(i) "Health information organization" means an organization that oversees, governs, and facilitates health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j), to improve coordination of patient care and the efficiency of health care delivery.
 
-(i) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act as defined in section 62J.495 .
+(j) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act as defined in section 62J.495 .
 
-(j) "Major participating entity" means:
+(k) "Major participating entity" means:
 
 (1) a participating entity that receives compensation for services that is greater than 30 percent of the health information organization's gross annual revenues from the health information exchange service provider;
 
@@ -1798,13 +1800,13 @@ The following definitions apply to sections 62J.498 to 62J.4982 :
 
 (3) a participating entity that nominates or appoints 30 percent or more of the board of directors or equivalent governing body of the health information organization.
 
-(k) "Master patient index" means an electronic database that holds unique identifiers of patients registered at a care facility and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2, paragraph (j). This does not include data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
+(l) "Master patient index" means an electronic database that holds unique identifiers of patients registered at a care facility and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2, paragraph (j). This does not include data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
 
-(l) "Meaningful use" means use of certified electronic health record technology to improve quality, safety, and efficiency and reduce health disparities; engage patients and families; improve care coordination and population and public health; and maintain privacy and security of patient health information as established by the Centers for Medicare and Medicaid Services and the Minnesota Department of Human Services pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+(m) "Meaningful use" means use of certified electronic health record technology to improve quality, safety, and efficiency and reduce health disparities; engage patients and families; improve care coordination and population and public health; and maintain privacy and security of patient health information as established by the Centers for Medicare and Medicaid Services and the Minnesota Department of Human Services pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
 
-(m) "Meaningful use transaction" means an electronic transaction that a health care provider must exchange to receive Medicare or Medicaid incentives or avoid Medicare penalties pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
+(n) "Meaningful use transaction" means an electronic transaction that a health care provider must exchange to receive Medicare or Medicaid incentives or avoid Medicare penalties pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
 
-(n) "Participating entity" means any of the following persons, health care providers, companies, or other organizations with which a health information organization or health data intermediary has contracts or other agreements for the provision of health information exchange services:
+(o) "Participating entity" means any of the following persons, health care providers, companies, or other organizations with which a health information organization or health data intermediary has contracts or other agreements for the provision of health information exchange services:
 
 (1) a health care facility licensed under sections 144.50 to 144.56 , a nursing home licensed under sections 144A.02 to 144A.10 , and any other health care facility otherwise licensed under the laws of this state or registered with the commissioner;
 
@@ -1816,11 +1818,11 @@ The following definitions apply to sections 62J.498 to 62J.4982 :
 
 (5) a state agency as defined in section 13.02, subdivision 17 .
 
-(o) "Reciprocal agreement" means an arrangement in which two or more health information exchange service providers agree to share in-kind services and resources to allow for the pass-through of clinical transactions.
+(p) "Reciprocal agreement" means an arrangement in which two or more health information exchange service providers agree to share in-kind services and resources to allow for the pass-through of clinical transactions.
 
-(p) "State-certified health data intermediary" means a health data intermediary that has been issued a certificate of authority to operate in Minnesota.
+(q) "State-certified health data intermediary" means a health data intermediary that has been issued a certificate of authority to operate in Minnesota.
 
-(q) "State-certified health information organization" means a health information organization that has been issued a certificate of authority to operate in Minnesota.
+(r) "State-certified health information organization" means a health information organization that has been issued a certificate of authority to operate in Minnesota.
 
 ### Subd. 2. Health information exchange oversight.
 
@@ -2108,7 +2110,7 @@ The commissioner shall, to the extent possible, seek the advice of the Minnesota
 
 ### Subdivision 1. Citation.
 
-Sections 62J.50 to 62J.61 may be cited as the Minnesota Health Care Administrative Simplification Act.
+Sections 62J.50 to 62J.61 may be cited as the "Minnesota Health Care Administrative Simplification Act."
 
 ### Subd. 2. Purpose.
 
@@ -2354,7 +2356,7 @@ Health care providers, health care clearinghouses, and group purchasers may send
 
 (g) Notwithstanding any other provisions in sections 62J.50 to 62J.61 , all group purchasers and health care providers must exchange claims and eligibility information electronically using the transactions, companion guides, implementation guides, and timelines required under this subdivision. Group purchasers may not impose any fee on providers or providers' clearinghouses for the use of the transactions prescribed in this subdivision. Health care providers may not impose a fee on group purchasers or group purchasers' clearinghouses for the use of the transactions prescribed in this subdivision. A clearinghouse may not charge a fee solely to receive a standard transaction from a health care provider, a health care provider's clearinghouse, a group purchaser, or a group purchaser's clearinghouse when it is not an agent of the sending entity. A clearinghouse may not charge a fee solely to send a standard transaction to a health care provider, a health care provider's clearinghouse, a group purchaser, or a group purchaser's clearinghouse when it is not an agent of the receiving entity.
 
-(h) Nothing in this subdivision shall prohibit group purchasers and health care providers from using a direct data entry, Web-based methodology for complying with the requirements of this subdivision. Any direct data entry method for conducting the transactions specified in this subdivision must be consistent with the data content component of the single, uniform companion guides required in paragraph (f) and the implementation guides described under Code of Federal Regulations, title 45, part 162.
+(h) Nothing in this subdivision shall prohibit group purchasers and health care providers from using a direct data entry, web-based methodology for complying with the requirements of this subdivision. Any direct data entry method for conducting the transactions specified in this subdivision must be consistent with the data content component of the single, uniform companion guides required in paragraph (f) and the implementation guides described under Code of Federal Regulations, title 45, part 162.
 
 ### Subd. 2. Establishing uniform, standard companion guides.
 
@@ -2368,7 +2370,7 @@ Health care providers, health care clearinghouses, and group purchasers may send
 
 ### Subd. 2a. Group purchasers not covered by HIPAA.
 
-(a) For transactions with group purchasers defined in section 62J.03, subdivision 6 , that are not covered under United States Code, title 42, sections 1320d to 1320d-8, the requirements of this section are modified as follows:
+For transactions with group purchasers defined in section 62J.03, subdivision 6 , that are not covered under United States Code, title 42, sections 1320d to 1320d-8, the requirements of this section are modified as follows:
 
 (1) The group purchasers may be exempt from one or more of the requirements to exchange claims and eligibility information electronically using the transactions, companion guides, implementation guides, and timelines in subdivision 1 if the commissioner of health determines that:
 
@@ -2488,11 +2490,11 @@ Notwithstanding section 62J.03, subdivision 8 , for purposes of this section, "h
 
 (1) require information and data from health care clearinghouses, including information regarding clearinghouse operations and performance, to ensure that requirements of this section and related rules are fulfilled;
 
-(2) require that clearinghouses with Web sites post, maintain, and regularly update on their Web sites point-of-contact information and other information needed by clients, potential clients, and others to obtain answers to questions or to conduct business;
+(2) require that clearinghouses with websites post, maintain, and regularly update on their websites point-of-contact information and other information needed by clients, potential clients, and others to obtain answers to questions or to conduct business;
 
 (3) require that all clearinghouses provide timely, clear, accurate, reliable information to their clients, potential clients, or any interested parties regarding their products or services, pricing, and other business and service information; and
 
-(4) post information from clearinghouses on a Department of Health Web site and make the information broadly available through other means.
+(4) post information from clearinghouses on a Department of Health website and make the information broadly available through other means.
 
 The commissioner shall determine the manner, content, timing, frequency, and other specifications for information to be posted or submitted by health care clearinghouses.
 
@@ -2830,7 +2832,7 @@ The commissioner of health shall establish and administer the Center for Health 
 
 ### Subd. 3. Report.
 
-The commissioner of health must report annually to the legislature and the governor on the operations, activities, and impacts of the center. The report must be posted on the Department of Health Web site and must be available to the public. The report must include a description of the state's efforts to develop and use more common strategies for health care performance measurement and health care purchasing. The report must also include an assessment of the impacts of these efforts, especially in promoting greater transparency of health care costs and quality, and greater accountability for health care results and improvement.
+The commissioner of health must report annually to the legislature and the governor on the operations, activities, and impacts of the center. The report must be posted on the Department of Health website and must be available to the public. The report must include a description of the state's efforts to develop and use more common strategies for health care performance measurement and health care purchasing. The report must also include an assessment of the impacts of these efforts, especially in promoting greater transparency of health care costs and quality, and greater accountability for health care results and improvement.
 
 ### History:
 
@@ -2860,21 +2862,21 @@ The legislature finds that medical education and research are important to the h
 
 ### Subdivision 1. Definitions.
 
-For purposes of this section, the following definitions apply:
+(a) For purposes of this section, the following definitions apply:
 
-(a) "Accredited clinical training" means the clinical training provided by a medical education program that is accredited through an organization recognized by the Department of Education, the Centers for Medicare and Medicaid Services, or another national body who reviews the accrediting organizations for multiple disciplines and whose standards for recognizing accrediting organizations are reviewed and approved by the commissioner of health.
+(b) "Accredited clinical training" means the clinical training provided by a medical education program that is accredited through an organization recognized by the Department of Education, the Centers for Medicare and Medicaid Services, or another national body who reviews the accrediting organizations for multiple disciplines and whose standards for recognizing accrediting organizations are reviewed and approved by the commissioner of health.
 
-(b) "Commissioner" means the commissioner of health.
+(c) "Commissioner" means the commissioner of health.
 
-(c) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
+(d) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
 
-(d) "Sponsoring institution" means a hospital, school, or consortium located in Minnesota that sponsors and maintains primary organizational and financial responsibility for a clinical medical education program in Minnesota and which is accountable to the accrediting body.
+(e) "Sponsoring institution" means a hospital, school, or consortium located in Minnesota that sponsors and maintains primary organizational and financial responsibility for a clinical medical education program in Minnesota and which is accountable to the accrediting body.
 
-(e) "Teaching institution" means a hospital, medical center, clinic, or other organization that conducts a clinical medical education program in Minnesota.
+(f) "Teaching institution" means a hospital, medical center, clinic, or other organization that conducts a clinical medical education program in Minnesota.
 
-(f) "Trainee" means a student or resident involved in a clinical medical education program.
+(g) "Trainee" means a student or resident involved in a clinical medical education program.
 
-(g) "Eligible trainee FTE's" means the number of trainees, as measured by full-time equivalent counts, that are at training sites located in Minnesota with currently active medical assistance enrollment status and a National Provider Identification (NPI) number where training occurs in either an inpatient or ambulatory patient care setting and where the training is funded, in part, by patient care revenues. Training that occurs in nursing facility settings is not eligible for funding under this section.
+(h) "Eligible trainee FTE's" means the number of trainees, as measured by full-time equivalent counts, that are at training sites located in Minnesota with currently active medical assistance enrollment status and a National Provider Identification (NPI) number where training occurs in either an inpatient or ambulatory patient care setting and where the training is funded, in part, by patient care revenues. Training that occurs in nursing facility settings is not eligible for funding under this section.
 
 ### Subd. 2.
 
@@ -3066,15 +3068,15 @@ This section does not apply to trade associations, membership associations of he
 
 ## 62J.701 GOVERNMENTAL PROGRAMS.
 
-Beginning January 1, 1999, the provisions in paragraphs (a) to (d) apply.
+(a) Beginning January 1, 1999, the provisions in paragraphs (b) to (e) apply.
 
-(a) For purposes of sections 62J.695 to 62J.80 , the requirements and other provisions that apply to health plan companies also apply to governmental programs.
+(b) For purposes of sections 62J.695 to 62J.80 , the requirements and other provisions that apply to health plan companies also apply to governmental programs.
 
-(b) For purposes of this section, "governmental programs" means the medical assistance program, the MinnesotaCare program, the state employee group insurance program, the public employees insurance program under section 43A.316 , and coverage provided by political subdivisions under section 471.617 .
+(c) For purposes of this section, "governmental programs" means the medical assistance program, the MinnesotaCare program, the state employee group insurance program, the public employees insurance program under section 43A.316 , and coverage provided by political subdivisions under section 471.617 .
 
-(c) Notwithstanding paragraph (a), section 62J.72 does not apply to the fee-for-service programs under medical assistance and MinnesotaCare.
+(d) Notwithstanding paragraph (b), section 62J.72 does not apply to the fee-for-service programs under medical assistance and MinnesotaCare.
 
-(d) If a state commissioner or local unit of government contracts with a health plan company or a third-party administrator, the contract may assign any obligations under paragraph (a) to the health plan company or third-party administrator. Nothing in this paragraph shall be construed to remove or diminish any enforcement responsibilities of the commissioners of health or commerce provided in sections 62J.695 to 62J.80 .
+(e) If a state commissioner or local unit of government contracts with a health plan company or a third-party administrator, the contract may assign any obligations under paragraph (b) to the health plan company or third-party administrator. Nothing in this paragraph shall be construed to remove or diminish any enforcement responsibilities of the commissioners of health or commerce provided in sections 62J.695 to 62J.80 .
 
 ### History:
 
@@ -3232,25 +3234,59 @@ A health plan company or health care provider shall not retaliate or take advers
 
 ## 62J.81 DISCLOSURE OF PAYMENTS FOR HEALTH CARE SERVICES.
 
-### Subdivision 1. Required disclosure of estimated payment.
+### Subdivision 1. Required disclosure by provider.
 
-(a) A health care provider, as defined in section 62J.03, subdivision 8 , or the provider's designee as agreed to by that designee, shall, at the request of a consumer, and at no cost to the consumer or the consumer's employer, provide that consumer with a good faith estimate of the allowable payment the provider has agreed to accept from the consumer's health plan company for the services specified by the consumer, specifying the amount of the allowable payment due from the health plan company. Health plan companies must allow contracted providers, or their designee, to release this information. If a consumer has no applicable public or private coverage, the health care provider must give the consumer, and at no cost to the consumer, a good faith estimate of the average allowable reimbursement the provider accepts as payment from private third-party payers for the services specified by the consumer and the estimated amount the noncovered consumer will be required to pay. Payment information provided by a provider, or by the provider's designee as agreed to by that designee, to a patient pursuant to this subdivision does not constitute a legally binding estimate of the allowable charge for or cost to the consumer of services.
+(a) A health care provider, as defined in section 62J.03, subdivision 8 , or the provider's designee as agreed to by that designee, shall, at the request of a consumer, and at no cost to the consumer or the consumer's employer, provide that consumer with a good faith estimate of the allowable payment the provider has agreed to accept from the consumer's health plan company for the services specified by the consumer, specifying the amount of the allowable payment due from the health plan company. If a consumer has no applicable public or private coverage, the health care provider must give the consumer, and at no cost to the consumer, a good faith estimate of the average allowable reimbursement the provider accepts as payment from private third-party payers for the services specified by the consumer and the estimated amount the noncovered consumer will be required to pay.
 
-(b) A health plan company, as defined in section 62J.03 , subdivision 10, shall, at the request of an enrollee intending to receive specific health care services or the enrollee's designee, provide that enrollee with a good faith estimate of the allowable amount the health plan company has contracted for with a specified provider within the network as total payment for a health care service specified by the enrollee and the portion of the allowable amount due from the enrollee and the enrollee's out-of-pocket costs. An estimate provided to an enrollee under this paragraph is not a legally binding estimate of the allowable amount or enrollee's out-of-pocket cost.
+(b) In addition to the information required to be disclosed under paragraph (a), a provider must also provide the consumer with information regarding other types of fees or charges that the consumer may be required to pay in conjunction with a visit to the provider, including but not limited to any applicable facility fees.
+
+(c) The information required under this subdivision must be provided to a consumer within ten business days from the day a complete request was received by the health care provider. For purposes of this section, "complete request" includes all the patient and service information the health care provider requires to provide a good faith estimate, including a completed good faith estimate form if required by the health care provider.
+
+(d) Payment information provided by a provider, or by the provider's designee as agreed to by that designee, to a patient pursuant to this subdivision does not constitute a legally binding estimate of the allowable charge for or cost to the consumer of services.
+
+(e) No contract between a health plan company and a provider shall prohibit a provider from disclosing the pricing information required under this subdivision.
+
+### Subd. 1a. Required disclosure by health plan company.
+
+(a) A health plan company, as defined in section 62J.03 , subdivision 10, shall, at the request of an enrollee intending to receive specific health care services or the enrollee's designee, provide that enrollee with a good faith estimate of the allowable amount the health plan company has contracted for with a specified provider within the network as total payment for a health care service specified by the enrollee and the portion of the allowable amount due from the enrollee and the enrollee's out-of-pocket costs. An estimate provided to an enrollee under this paragraph is not a legally binding estimate of the allowable amount or enrollee's out-of-pocket cost.
+
+(b) The information required under this subdivision must be provided by the health plan company to an enrollee within ten business days from the day a complete request was received by the health plan company. For purposes of this section, "complete request" includes all the patient and service information the health plan company requires to provide a good faith estimate, including a completed good faith estimate form if required by the health plan company.
 
 ### Subd. 2. Applicability.
 
-For purposes of this section, "consumer" does not include a medical assistance or MinnesotaCare enrollee, for services covered under those programs.
+(a) For purposes of this section, "consumer" does not include a medical assistance or MinnesotaCare enrollee, for services covered under those programs.
+
+(b) For purposes of this section, a good faith estimate is not:
+
+(1) a guarantee of final costs for services received from a health care provider; or
+
+(2) a final determination of eligibility for coverage of benefits or provider network participation under a health plan.
 
 ### History:
 
-2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9 ; 2011 c 108 s 36 ; 2016 c 158 art 2 s 20
+2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9 ; 2011 c 108 s 36 ; 2016 c 158 art 2 s 20 ; 2018 c 168 s 1
+
+## 62J.812 PRIMARY CARE PRICE TRANSPARENCY.
+
+(a) Each provider shall maintain a list of the services over $25 that correspond with the provider's 25 most frequently billed current procedural terminology (CPT) codes, including the provider's ten most commonly billed evaluation and management codes, and of the ten most frequently billed CPT codes for preventive services. If the provider is associated with a health care system, the health care system may develop the list of services required under this paragraph for the providers within the health care system.
+
+(b) For each service listed in paragraph (a), the provider shall disclose the provider's charge, the average reimbursement rate received for the service from the provider's health plan payers in the commercial insurance market, and, if applicable, the Medicare allowable payment rate and the medical assistance fee-for-service payment rate. For purposes of this paragraph, "provider's charge" means the dollar amount the provider charges to a patient who has received the service and who is not covered by private or public health care coverage.
+
+(c) The list described in this subdivision must be updated annually and must be posted in the provider's reception area of the clinic or office and made available on the provider's website, if the provider maintains a website.
+
+(d) For purposes of this subdivision, "provider" means a primary care provider or clinic that specializes in family medicine, general internal medicine, gynecology, or general pediatrics.
+
+(e) No contract between a health plan company and a provider shall prohibit a provider from disclosing the pricing information required under this section.
+
+### History:
+
+2018 c 168 s 2
 
 ## 62J.82 HOSPITAL INFORMATION REPORTING DISCLOSURE.
 
 ### Subdivision 1. Required information.
 
-The Minnesota Hospital Association shall develop a Web-based system, available to the public free of charge, for reporting the following, for Minnesota residents:
+The Minnesota Hospital Association shall develop a web-based system, available to the public free of charge, for reporting the following, for Minnesota residents:
 
 (1) hospital-specific performance on the measures of care developed under section 256B.072 for acute myocardial infarction, heart failure, and pneumonia;
 
@@ -3258,13 +3294,13 @@ The Minnesota Hospital Association shall develop a Web-based system, available t
 
 (3) charge information, including, but not limited to, number of discharges, average length of stay, average charge, average charge per day, and median charge, for each of the 50 most common inpatient diagnosis-related groups and the 25 most common outpatient surgical procedures as specified by the Minnesota Hospital Association.
 
-### Subd. 2. Web site.
+### Subd. 2. Website.
 
-The Web site must provide information that compares hospital-specific data to hospital statewide data. The Web site must be updated annually. The commissioner shall provide a link to this reporting information on the department's Web site.
+The website must provide information that compares hospital-specific data to hospital statewide data. The website must be updated annually. The commissioner shall provide a link to this reporting information on the department's website.
 
 ### Subd. 3. Enforcement.
 
-The commissioner shall provide a link to this information on the department's Web site. If a hospital does not provide this information to the Minnesota Hospital Association, the commissioner of health may require the hospital to do so in accordance with section 144.55, subdivision 6 .
+The commissioner shall provide a link to this information on the department's website. If a hospital does not provide this information to the Minnesota Hospital Association, the commissioner of health may require the hospital to do so in accordance with section 144.55, subdivision 6 .
 
 ### History:
 
@@ -3274,7 +3310,7 @@ The commissioner shall provide a link to this information on the department's We
 
 ### Subdivision 1. Short title.
 
-This section may be cited as the Hospital Pricing Transparency Act.
+This section may be cited as the "Hospital Pricing Transparency Act."
 
 ### Subd. 2. Definition.
 
