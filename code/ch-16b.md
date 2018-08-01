@@ -540,7 +540,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 (2) vocational rehabilitation services who has assistive technology expertise;
 
-(3) the Workforce Development Council; and
+(3) the Workforce Development Board; and
 
 (4) the Department of Education who has assistive technology expertise.
 
@@ -554,7 +554,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### History:
 
-1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3 ; 1Sp2017 c 4 art 2 s 20
+1998 c 359 s 5 ; 1999 c 250 art 1 s 114 ; 2001 c 162 s 2 ; 2007 c 133 art 2 s 1 ; 2014 c 286 art 8 s 3 ; 1Sp2017 c 4 art 2 s 20 ; 2018 c 182 art 1 s 108
 
 16B.06 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -1146,15 +1146,15 @@ State agencies and other public bodies considering capitol area projects shall c
 
 ### Subdivision 1. Standards.
 
-Article XI, section 5, clause (a), of the Constitution requires that state general obligation bonds be issued to finance only the acquisition or betterment of public land, buildings, and other public improvements of a capital nature. Money appropriated for asset preservation, whether from state bond proceeds or from other revenue, is subject to the following additional limitations:
+(a) Article XI, section 5, clause (a), of the constitution requires that state general obligation bonds be issued to finance only the acquisition or betterment of public land, buildings, and other public improvements of a capital nature. Money appropriated for asset preservation, whether from state bond proceeds or from other revenue, is subject to the following additional limitations:
 
-(a) An appropriation for asset preservation may not be used to acquire new land nor to acquire or construct new buildings, additions to buildings, or major new improvements.
+(b) An appropriation for asset preservation may not be used to acquire new land nor to acquire or construct new buildings, additions to buildings, or major new improvements.
 
-(b) An appropriation for asset preservation may be used only for a capital expenditure on a capital asset previously owned by the state, within the meaning of generally accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The legislature assumes that many projects for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the Constitution and capital expenditures under generally accepted accounting principles, and will be financed more efficiently and economically under this section than by direct appropriations for specific projects.
+(c) An appropriation for asset preservation may be used only for a capital expenditure on a capital asset previously owned by the state, within the meaning of generally accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The legislature assumes that many projects for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the constitution and capital expenditures under generally accepted accounting principles, and will be financed more efficiently and economically under this section than by direct appropriations for specific projects.
 
-(c) Categories of projects considered likely to be most needed and appropriate for asset preservation appropriations are the following:
+(d) Categories of projects considered likely to be most needed and appropriate for asset preservation appropriations are the following:
 
-(1) projects to remove life safety hazards, like building code violations or structural defects. Notwithstanding paragraph (a), a project in this category may include an addition to an existing building if it is a required component of the hazard removal project;
+(1) projects to remove life safety hazards, like building code violations or structural defects. Notwithstanding paragraph (b), a project in this category may include an addition to an existing building if it is a required component of the hazard removal project;
 
 (2) projects to eliminate or contain hazardous substances like asbestos or lead paint;
 
@@ -1162,7 +1162,7 @@ Article XI, section 5, clause (a), of the Constitution requires that state gener
 
 (4) projects to renovate parking structures.
 
-(d) Up to ten percent of an appropriation subject to this section may be used for design costs for projects eligible to be funded under this section in anticipation of future asset preservation appropriations.
+(e) Up to ten percent of an appropriation subject to this section may be used for design costs for projects eligible to be funded under this section in anticipation of future asset preservation appropriations.
 
 ### Subd. 2. Report.
 
@@ -1546,29 +1546,29 @@ The commissioner of administration, in consultation with the commissioner of com
 
 ### Subdivision 1. Definitions.
 
-As used in this section, the following terms have the meanings given them:
+(a) As used in this section, the following terms have the meanings given them:
 
-(a) "Agency" has the meaning given in section 16B.01 .
+(b) "Agency" has the meaning given in section 16B.01 .
 
-(b) "Architect" means an architect or landscape architect registered to practice under sections 326.02 to 326.15 .
+(c) "Architect" means an architect or landscape architect registered to practice under sections 326.02 to 326.15 .
 
-(c) "Board" means the state Designer Selection Board.
+(d) "Board" means the state Designer Selection Board.
 
-(d) "Design-build" means the process of entering into and managing a single contract between the commissioner and the design-builder in which the design-builder agrees to both design and construct a project as specified in the contract at a guaranteed maximum or a fixed price.
+(e) "Design-build" means the process of entering into and managing a single contract between the commissioner and the design-builder in which the design-builder agrees to both design and construct a project as specified in the contract at a guaranteed maximum or a fixed price.
 
-(e) "Design-builder" means a person who proposes to design and construct a project in accordance with the requirements of section 16C.33 .
+(f) "Design-builder" means a person who proposes to design and construct a project in accordance with the requirements of section 16C.33 .
 
-(f) "Designer" means an architect or engineer, or a partnership, association, or corporation comprised primarily of architects or engineers or of both architects and engineers.
+(g) "Designer" means an architect or engineer, or a partnership, association, or corporation comprised primarily of architects or engineers or of both architects and engineers.
 
-(g) "Engineer" means an engineer registered to practice under sections 326.02 to 326.15 .
+(h) "Engineer" means an engineer registered to practice under sections 326.02 to 326.15 .
 
-(h) "Person" includes an individual, corporation, partnership, association, or any other legal entity.
+(i) "Person" includes an individual, corporation, partnership, association, or any other legal entity.
 
-(i) "Primary designer" means the designer who is to have primary design responsibility for a project, and does not include designers who are merely consulted by the user agency and do not have substantial design responsibility, or designers who will or may be employed or consulted by the primary designer.
+(j) "Primary designer" means the designer who is to have primary design responsibility for a project, and does not include designers who are merely consulted by the user agency and do not have substantial design responsibility, or designers who will or may be employed or consulted by the primary designer.
 
-(j) "Project" means an undertaking to construct, erect, or remodel a building by or for the state or an agency.
+(k) "Project" means an undertaking to construct, erect, or remodel a building by or for the state or an agency.
 
-(k) "User agency" means the agency undertaking a specific project. For projects undertaken by the state of Minnesota, "user agency" means the Department of Administration or a state agency with an appropriate delegation to act on behalf of the Department of Administration.
+(l) "User agency" means the agency undertaking a specific project. For projects undertaken by the state of Minnesota, "user agency" means the Department of Administration or a state agency with an appropriate delegation to act on behalf of the Department of Administration.
 
 ### Subd. 2. Organization of board.
 
@@ -1628,7 +1628,7 @@ As used in this section, the following terms have the meanings given them:
 
 (a) The commissioner, or any other recipient to whom an appropriation is made to acquire or better public lands or buildings or other public improvements of a capital nature, must not prepare final plans and specifications for any construction, major remodeling, or land acquisition in anticipation of which the appropriation was made until the agency that will use the project has presented the program plan and cost estimates for all elements necessary to complete the project to the chair of the senate Finance Committee and the chair of the house of representatives Ways and Means Committee and the chairs have made their recommendations, and the chair and ranking minority member of the senate Capital Investment Committee and the chair and ranking minority member of the house of representatives Capital Investment Committee are notified. "Construction or major remodeling" means construction of a new building, a substantial addition to an existing building, or a substantial change to the interior configuration of an existing building. The presentation must note any significant changes in the work that will be done, or in its cost, since the appropriation for the project was enacted or from the predesign submittal. The program plans and estimates must be presented for review at least two weeks before a recommendation is needed. The recommendations are advisory only. Failure or refusal to make a recommendation is considered a negative recommendation. The chairs and ranking minority members of the senate Finance and Capital Investment Committees and the house of representatives Capital Investment and Ways and Means Committees must also be notified whenever there is a substantial change in a construction or major remodeling project, or in its cost.
 
-(b) Capital projects exempt from the requirements of this subdivision include demolition or decommissioning of state assets, hazardous material projects, utility infrastructure projects, environmental testing, parking lots, parking structures, park and ride facilities, bus rapid transit stations, light rail lines, passenger rail projects, exterior lighting, fencing, highway rest areas, truck stations, storage facilities not consisting primarily of offices or heated work areas, roads, bridges, trails, pathways, campgrounds, athletic fields, dams, floodwater retention systems, water access sites, harbors, sewer separation projects, water and wastewater facilities, port development projects for which the commissioner of transportation has entered into an assistance agreement under section 457A.04 , ice centers, a local government project with a construction cost of less than $1,500,000, or any other capital project with a construction cost of less than $750,000.
+(b) Capital projects exempt from the requirements of this subdivision include demolition or decommissioning of state assets, hazardous material projects, utility infrastructure projects, environmental testing, parking lots, parking structures, park and ride facilities, bus rapid transit stations, light rail lines, passenger rail projects, freight rail projects, exterior lighting, fencing, highway rest areas, truck stations, storage facilities not consisting primarily of offices or heated work areas, roads, bridges, trails, pathways, campgrounds, athletic fields, dams, floodwater retention systems, water access sites, harbors, sewer separation projects, water and wastewater facilities, port development projects for which the commissioner of transportation has entered into an assistance agreement under section 457A.04 , ice centers, a local government project with a construction cost of less than $1,500,000, or any other capital project with a construction cost of less than $750,000.
 
 ### Subd. 2. Other projects.
 
@@ -1660,7 +1660,7 @@ No state agency or department shall propose and the legislature shall not consid
 
 ### History:
 
-1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6
+1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6; 2018 c 214 art 2 s 5
 
 ## 16B.34 INMATE LABOR.
 
@@ -1684,6 +1684,10 @@ Notwithstanding subdivision 1, no part of a state appropriation may be used to a
 
 A prohibition on using state appropriations to pay for art in correctional facilities does not apply to art produced through programming in correctional facilities.
 
+### Subd. 1c. PFA excluded.
+
+Notwithstanding subdivision 1, an appropriation to the Public Facilities Authority and project financing provided by the authority from the appropriation may not include an amount to acquire works of art.
+
 ### Subd. 2. Exempt buildings.
 
 A building for which the appropriation is less than $500,000 for construction or alteration or a building for which the commissioner of administration has determined that this section is inappropriate is exempt from the requirements of this section.
@@ -1702,7 +1706,7 @@ Sections 574.26 to 574.32 do not apply to this section.
 
 ### History:
 
-1984 c 544 s 40 ; 1996 c 398 s 11 ; 1997 c 202 art 2 s 25 ; 1999 c 126 s 2 ; 1999 c 216 art 4 s 1 ; 1Sp2003 c 1 art 2 s 40 ; 2007 c 148 art 2 s 21
+1984 c 544 s 40 ; 1996 c 398 s 11 ; 1997 c 202 art 2 s 25 ; 1999 c 126 s 2 ; 1999 c 216 art 4 s 1 ; 1Sp2003 c 1 art 2 s 40 ; 2007 c 148 art 2 s 21 ; 2018 c 214 art 2 s 6
 
 ## 16B.355 COOPERATIVE LOCAL FACILITIES GRANTS.
 
@@ -1756,7 +1760,7 @@ The commissioner, in consultation with the commissioner of management and budget
 
 ### Subd. 6. Geographic distribution.
 
-At least one-half the money provided as grants each fiscal biennium must be for projects located outside the seven-county metropolitan area, as defined in section 473.121, subdivision 2 .
+At least one-half of the money provided as grants each fiscal biennium must be for projects located outside the seven-county metropolitan area, as defined in section 473.121, subdivision 2 .
 
 ### History:
 
@@ -2132,7 +2136,7 @@ The commissioner shall manage a central motor pool of passenger motor vehicles a
 
 ### Subd. 2. Vehicles.
 
-(a) The commissioner may direct an agency to make a transfer of a passenger motor vehicle or truck currently assigned to it. The transfer must be made to the commissioner for use in the central motor pool. The commissioner shall reimburse an agency whose motor vehicles have been paid for with funds dedicated by the Constitution for a special purpose and which are assigned to the central motor pool. The amount of reimbursement for a motor vehicle is its average wholesale price as determined from the midwest edition of the National Automobile Dealers Association official used car guide.
+(a) The commissioner may direct an agency to make a transfer of a passenger motor vehicle or truck currently assigned to it. The transfer must be made to the commissioner for use in the central motor pool. The commissioner shall reimburse an agency whose motor vehicles have been paid for with funds dedicated by the constitution for a special purpose and which are assigned to the central motor pool. The amount of reimbursement for a motor vehicle is its average wholesale price as determined from the midwest edition of the National Automobile Dealers Association official used car guide.
 
 (b) To the extent that funds are available for the purpose, the commissioner may purchase or otherwise acquire additional passenger motor vehicles and trucks necessary for the central motor pool. The title to all motor vehicles assigned to or purchased or acquired for the central motor pool is in the name of the Department of Administration.
 
