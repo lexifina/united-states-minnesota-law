@@ -86,9 +86,9 @@ For the purposes of this chapter, the following terms have the meanings given.
 
 "Small group market" means the market for health insurance coverage offered to small employers as defined in section 62L.02, subdivision 26 .
 
-### Subd. 13. Web site.
+### Subd. 13. Website.
 
-"Web site" means a site maintained on the World Wide Web by MNsure that allows for access to information and services provided by MNsure.
+"Website" means a site maintained on the World Wide Web by MNsure that allows for access to information and services provided by MNsure.
 
 ### History:
 
@@ -118,7 +118,7 @@ MNsure is created as a board under section 15.012 , paragraph (a), to:
 
 (c) All meetings of the board and of the Minnesota Eligibility System Executive Steering Committee established under section 62V.055 shall comply with the open meeting law in chapter 13D.
 
-(d) The board and the Web site are exempt from chapter 60K. Any employee of MNsure who sells, solicits, or negotiates insurance to individuals or small employers must be licensed as an insurance producer under chapter 60K.
+(d) The board and the website are exempt from chapter 60K. Any employee of MNsure who sells, solicits, or negotiates insurance to individuals or small employers must be licensed as an insurance producer under chapter 60K.
 
 (e) Section 3.3005 applies to any federal funds received by MNsure.
 
@@ -288,7 +288,7 @@ A majority of the members of the board constitutes a quorum, and the affirmative
 
 (2) that the producer may be receiving compensation from a health carrier for enrolling the individual or small employer into a particular health plan; and
 
-(3) that information on all qualified health plans offered through MNsure is available through the MNsure Web site.
+(3) that information on all qualified health plans offered through MNsure is available through the MNsure website.
 
 For purposes of this paragraph, "solicitation" means any contact by a producer, or any person acting on behalf of a producer made for the purpose of selling or attempting to sell coverage through MNsure. If the first solicitation is made by telephone, the disclosures required under this paragraph need not be made in writing, but the fact that disclosure has been made must be acknowledged on the application.
 
@@ -388,7 +388,7 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (h) Any party aggrieved by the order of the district court may appeal the order as in other civil cases. No costs or disbursements shall be taxed against any party nor shall any filing fee or bond be required of any party.
 
-(i) If MNsure or district court orders eligibility for qualified health plan coverage through MNsure, or eligibility for federal advance payment of premium tax credits or cost-sharing reductions contingent upon full payment of respective premiums, the premiums must be paid or provided pending appeal to the district court, Court of Appeals, or Supreme Court. Provision of eligibility by MNsure pending appeal does not render moot MNsure's position in a court of law.
+(i) If MNsure or district court orders eligibility for qualified health plan coverage through MNsure, or eligibility for federal advance payment of premium tax credits or cost-sharing reductions contingent upon full payment of respective premiums, the premiums must be paid or provided pending appeal to the district court, court of appeals, or supreme court. Provision of eligibility by MNsure pending appeal does not render moot MNsure's position in a court of law.
 
 ### Subd. 7. Agreements; consultation.
 
@@ -480,13 +480,13 @@ The Minnesota Eligibility System Executive Steering Committee shall provide reco
 
 (1) be held in the State Office Building, the Minnesota Senate Building, or when approved by the Legislative Oversight Committee, another public location with the capacity to live stream steering committee meetings; and
 
-(2) whenever possible, be made available on a Web site for live audio or video streaming and be archived on a Web site for playback at a later time.
+(2) whenever possible, be made available on a website for live audio or video streaming and be archived on a website for playback at a later time.
 
 (b) The steering committee must:
 
 (1) as part of every steering committee meeting, provide the opportunity for oral and written public testimony and comments on steering committee recommendations for the governance, administration, and business operations of the Minnesota eligibility system; and
 
-(2) provide documents under discussion or review by the steering committee to be electronically posted on MNsure's Web site. Documents must be provided and posted prior to the meeting at which the documents are scheduled for review or discussion.
+(2) provide documents under discussion or review by the steering committee to be electronically posted on MNsure's website. Documents must be provided and posted prior to the meeting at which the documents are scheduled for review or discussion.
 
 (c) All votes of the steering committee must be recorded, with each member's vote identified.
 
@@ -532,7 +532,7 @@ The following data collected, created, or maintained by MNsure are classified as
 
 (b) Data created or maintained by a government entity as part of the evaluation of an application are protected nonpublic data, as defined in section 13.02, subdivision 13 , until a final determination as to certification is made and all rights of appeal have been exhausted. Upon a final determination and exhaustion of all rights of appeal, these data are public, with the exception of trade secret data as defined in section 13.37 and data subject to attorney-client privilege or other protection as provided in section 13.393 .
 
-(c) If an application is denied, the public data must include the criteria used by the board to evaluate the application and the specific reasons for the denial, and these data must be published on the MNsure Web site.
+(c) If an application is denied, the public data must include the criteria used by the board to evaluate the application and the specific reasons for the denial, and these data must be published on the MNsure website.
 
 ### Subd. 5. Data sharing.
 
@@ -614,7 +614,7 @@ MNsure shall not collect information that indicates whether or not an individual
 
 (a) MNsure shall submit a report to the legislature by January 15, 2015, and each January 15 thereafter, on: (1) the performance of MNsure operations; (2) meeting MNsure responsibilities; (3) an accounting of MNsure budget activities; (4) practices and procedures that have been implemented to ensure compliance with data practices laws, and a description of any violations of data practices laws or procedures; and (5) the effectiveness of the outreach and implementation activities of MNsure in reducing the rate of uninsurance.
 
-(b) MNsure must publish its administrative and operational costs on a Web site to educate consumers on those costs. The information published must include: (1) the amount of premiums and federal premium subsidies collected; (2) the amount and source of revenue received under section 62V.05, subdivision 1, paragraph (b), clause (3); (3) the amount and source of any other fees collected for purposes of supporting operations; and (4) any misuse of funds as identified in accordance with section 3.975 . The Web site must be updated at least annually.
+(b) MNsure must publish its administrative and operational costs on a website to educate consumers on those costs. The information published must include: (1) the amount of premiums and federal premium subsidies collected; (2) the amount and source of revenue received under section 62V.05, subdivision 1, paragraph (b), clause (3); (3) the amount and source of any other fees collected for purposes of supporting operations; and (4) any misuse of funds as identified in accordance with section 3.975 . The website must be updated at least annually.
 
 ### History:
 
