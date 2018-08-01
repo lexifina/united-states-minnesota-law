@@ -1538,7 +1538,7 @@ The property of the authority and its income and operation shall be exempt from 
 
 ## 41B.21 CERTAIN ACTIONS.
 
-Any action brought by any person with respect to the rights or powers of the authority or calling into question the validity or enforceability of bonds or obligations authorized by sections 41B.01 to 41B.23 is a remedial case of which the Supreme Court has original jurisdiction pursuant to article VI, section 2 of the Constitution. The action may be commenced solely by service upon the state auditor, the commissioner of agriculture, or the executive director of the authority and by filing of the summons and complaint with the Supreme Court. Upon filing of an answer to the complaint, the court shall order a hearing which must be held not later than 30 days from the date of filing of the answer. At the hearing, the court shall establish an expedited schedule for the action.
+Any action brought by any person with respect to the rights or powers of the authority or calling into question the validity or enforceability of bonds or obligations authorized by sections 41B.01 to 41B.23 is a remedial case of which the supreme court has original jurisdiction pursuant to article VI, section 2 of the constitution. The action may be commenced solely by service upon the state auditor, the commissioner of agriculture, or the executive director of the authority and by filing of the summons and complaint with the supreme court. Upon filing of an answer to the complaint, the court shall order a hearing which must be held not later than 30 days from the date of filing of the answer. At the hearing, the court shall establish an expedited schedule for the action.
 
 ### History:
 
@@ -1568,7 +1568,7 @@ Sections 41B.01 to 41B.23 are necessary for the welfare of the state of Minnesot
 
 ## 41B.23 SEVERABILITY; ACTIONS.
 
-Each of the provisions of sections 41B.01 to 41B.23 , and each application thereof to particular circumstances, is severable. If any provision or application is found to be unconstitutional and void, it is the intention that the remaining provisions and applications shall be valid and enforceable to the full extent possible under section 645.20 . The Supreme Court shall have original jurisdiction, pursuant to article VI, section 2 of the Constitution, in all cases seeking a remedy based upon an issue raised as to the validity of any such provision or application.
+Each of the provisions of sections 41B.01 to 41B.23 , and each application thereof to particular circumstances, is severable. If any provision or application is found to be unconstitutional and void, it is the intention that the remaining provisions and applications shall be valid and enforceable to the full extent possible under section 645.20 . The supreme court shall have original jurisdiction, pursuant to article VI, section 2 of the constitution, in all cases seeking a remedy based upon an issue raised as to the validity of any such provision or application.
 
 ### History:
 
