@@ -192,7 +192,7 @@ The governor or other appropriate appointing authority shall set the salary rate
 
 ### Subd. 2. Group I salary limits.
 
-The salary for a position listed in this subdivision shall not exceed 133 percent of the salary of the governor. This limit must be adjusted annually on January 1. The new limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all urban consumers from October of the second prior year to October of the immediately prior year. The commissioner of management and budget must publish the limit on the department's Web site. This subdivision applies to the following positions:
+The salary for a position listed in this subdivision shall not exceed 133 percent of the salary of the governor. This limit must be adjusted annually on January 1. The new limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all urban consumers from October of the second prior year to October of the immediately prior year. The commissioner of management and budget must publish the limit on the department's website. This subdivision applies to the following positions:
 
 Commissioner of administration;
 
@@ -234,7 +234,7 @@ Commissioner of veterans affairs.
 
 ### Subd. 3. Group II salary limits.
 
-The salary for a position listed in this subdivision shall not exceed 120 percent of the salary of the governor. This limit must be adjusted annually on January 1. The new limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all urban consumers from October of the second prior year to October of the immediately prior year. The commissioner of management and budget must publish the limit on the department's Web site. This subdivision applies to the following positions:
+The salary for a position listed in this subdivision shall not exceed 120 percent of the salary of the governor. This limit must be adjusted annually on January 1. The new limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all urban consumers from October of the second prior year to October of the immediately prior year. The commissioner of management and budget must publish the limit on the department's website. This subdivision applies to the following positions:
 
 Executive director of Gambling Control Board;
 
@@ -278,15 +278,15 @@ Chair, Metropolitan Airports Commission.
 
 ### Subdivision 1. Creation.
 
-A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, justices of the Supreme Court, judges of the Court of Appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
+A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, justices of the supreme court, judges of the court of appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
 
 ### Subd. 2. Membership.
 
-The Compensation Council consists of 16 members: eight nonjudges appointed by the chief justice of the Supreme Court, of whom no more than four may belong to the same political party; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059, subdivisions 3 and 4 . The Legislative Coordinating Commission shall provide the council with administrative and support services.
+The Compensation Council consists of 16 members: eight nonjudges appointed by the chief justice of the supreme court, of whom no more than four may belong to the same political party; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059, subdivisions 3 and 4 . The Legislative Coordinating Commission shall provide the council with administrative and support services.
 
 ### Subd. 3. Submission of recommendations.
 
-(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the Supreme Court, and judges of the Court of Appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
+(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the supreme court, and judges of the court of appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
 
 (b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor.
 
@@ -316,7 +316,7 @@ Each Compensation Council shall expire upon submission of the recommendations re
 
 (a) The Legislative Salary Council consists of the following members:
 
-(1) one person, who is not a judge, from each congressional district, appointed by the chief justice of the Supreme Court; and
+(1) one person, who is not a judge, from each congressional district, appointed by the chief justice of the supreme court; and
 
 (2) one person from each congressional district, appointed by the governor.
 
@@ -420,11 +420,11 @@ The salary of the chief administrative law judge is 98.52 percent of the salary 
 
 ### Subd. 7. Workers' Compensation Court of Appeals and compensation judges.
 
-Salaries of judges of the Workers' Compensation Court of Appeals are 98.52 percent of the salary for district court judges. The salary of the chief judge of the Workers' Compensation Court of Appeals is 98.52 percent of the salary for a chief district court judge. Salaries of compensation judges are 98.52 percent of the salary of district court judges.
+Salaries of judges of the Workers' Compensation Court of Appeals are 105 percent of the salary for workers' compensation judges of the Office of Administrative Hearings. The salary of the chief judge of the Workers' Compensation Court of Appeals is 107 percent of the salary for workers' compensation judges of the Office of Administrative Hearings. Salaries of compensation judges are 98.52 percent of the salary of district court judges.
 
 ### History:
 
-Ex1971 c 32 s 12 ; 1973 c 564 s 3 ; 1973 c 596 s 2 ; 1973 c 598 s 4 ; 1974 c 355 s 35 ; 1975 c 381 s 1 ; 1976 c 2 s 2 ; 1976 c 134 s 78 ; 1977 c 35 s 13 ; 1977 c 307 s 1 ,29; 1977 c 432 s 46 ; 1978 c 674 s 4 ; 1978 c 793 s 40 ,41; 1979 c 332 art 2 s 2 -4; 1980 c 614 s 49 ; 1981 c 224 s 16 ; 1981 c 346 s 7 ; 1983 c 299 s 9 -11; 1983 c 301 s 66 ,236; 1984 c 640 s 32 ; 1984 c 654 art 2 s 43 ; 1986 c 444 ; 1986 c 464 s 1 ; 1987 c 404 s 75 ; 1988 c 667 s 3 ; 1990 c 571 s 3 -5; 1992 c 567 art 3 s 1 ; 1993 c 122 s 1 ; 1994 c 560 art 2 s 9 ; 2Sp1997 c 3 s 6 -8; 1998 c 366 s 89 ; 1998 c 390 art 5 s 1 -3; 1Sp2001 c 9 art 18 s 8 ; 2002 c 379 art 1 s 113 ; 2007 c 54 art 5 s 4 ; 1Sp2017 c 4 art 2 s 17 ,18
+Ex1971 c 32 s 12 ; 1973 c 564 s 3 ; 1973 c 596 s 2 ; 1973 c 598 s 4 ; 1974 c 355 s 35 ; 1975 c 381 s 1 ; 1976 c 2 s 2 ; 1976 c 134 s 78 ; 1977 c 35 s 13 ; 1977 c 307 s 1 ,29; 1977 c 432 s 46 ; 1978 c 674 s 4 ; 1978 c 793 s 40 ,41; 1979 c 332 art 2 s 2 -4; 1980 c 614 s 49 ; 1981 c 224 s 16 ; 1981 c 346 s 7 ; 1983 c 299 s 9 -11; 1983 c 301 s 66 ,236; 1984 c 640 s 32 ; 1984 c 654 art 2 s 43 ; 1986 c 444 ; 1986 c 464 s 1 ; 1987 c 404 s 75 ; 1988 c 667 s 3 ; 1990 c 571 s 3 -5; 1992 c 567 art 3 s 1 ; 1993 c 122 s 1 ; 1994 c 560 art 2 s 9 ; 2Sp1997 c 3 s 6 -8; 1998 c 366 s 89 ; 1998 c 390 art 5 s 1 -3; 1Sp2001 c 9 art 18 s 8 ; 2002 c 379 art 1 s 113 ; 2007 c 54 art 5 s 4 ; 1Sp2017 c 4 art 2 s 17 ,18; 2018 c 185 art 1 s 1
 
 15A.084 [Repealed, 1974 c 511 s 16 ]
 
