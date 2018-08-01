@@ -62,7 +62,7 @@ Section | Headnote
 
 16E.21 | INFORMATION AND TELECOMMUNICATIONS ACCOUNT.
 
-16E.22 | STATEWIDE ELECTRONIC LICENSING SYSTEM.
+16E.22 | MS 2016 [Expired, L 2009 c 101 art 2 s 59]
 
 16E.30 | GEOSPATIAL INFORMATION OFFICE.
 
@@ -128,7 +128,7 @@ The office may:
 
 (14) ensure overall security of the state's information and technology systems and services; and
 
-(15) manage and direct compliance with accessibility standards for informational technology, including hardware, software, Web sites, online forms, and online surveys.
+(15) manage and direct compliance with accessibility standards for informational technology, including hardware, software, websites, online forms, and online surveys.
 
 (b) The chief information officer, in consultation with the commissioner of management and budget, must determine when it is cost-effective for agencies to develop and use shared information and telecommunications technology systems and services for the delivery of electronic government services. The chief information officer may require agencies to use shared information and telecommunications technology systems and services. The chief information officer shall establish reimbursement rates in cooperation with the commissioner of management and budget to be billed to agencies and other governmental entities sufficient to cover the actual development, operating, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
 
@@ -216,7 +216,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 (b) The chief information officer may appoint other employees of the office. The staff of the office must include individuals knowledgeable in information and telecommunications technology systems and services and individuals with specialized training in information security and accessibility.
 
-(c) The chief information officer may appoint a Webmaster responsible for the supervision and development of state Web sites under the control of the office. The Webmaster, if appointed, shall ensure that these Web sites are maintained in an easily accessible format that is consistent throughout state government and are consistent with the accessibility standards developed under section 16E.03, subdivision 9 . The Webmaster, if appointed, shall provide assistance and guidance consistent with the requirements of this paragraph to other state agencies for the maintenance of other Web sites not under the direct control of the office.
+(c) The chief information officer may appoint a webmaster responsible for the supervision and development of state websites under the control of the office. The webmaster, if appointed, shall ensure that these websites are maintained in an easily accessible format that is consistent throughout state government and are consistent with the accessibility standards developed under section 16E.03, subdivision 9 . The webmaster, if appointed, shall provide assistance and guidance consistent with the requirements of this paragraph to other state agencies for the maintenance of other websites not under the direct control of the office.
 
 ### Subd. 1a. Accountability.
 
@@ -238,19 +238,19 @@ The chief information officer reports to the governor. The chief information off
 
 ### Subdivision 1. Definitions.
 
-For the purposes of chapter 16E, the following terms have the meanings given them.
+(a) For the purposes of this chapter, the following terms have the meanings given them.
 
-(a) "Information and telecommunications technology systems and services" means all computing and telecommunications hardware and software, the activities undertaken to secure that hardware and software, and the activities undertaken to acquire, transport, process, analyze, store, and disseminate information electronically. "Information and telecommunications technology systems and services" includes all proposed expenditures for computing and telecommunications hardware and software, security for that hardware and software, and related consulting or other professional services.
+(b) "Information and telecommunications technology systems and services" means all computing and telecommunications hardware and software, the activities undertaken to secure that hardware and software, and the activities undertaken to acquire, transport, process, analyze, store, and disseminate information electronically. "Information and telecommunications technology systems and services" includes all proposed expenditures for computing and telecommunications hardware and software, security for that hardware and software, and related consulting or other professional services.
 
-(b) "Information and telecommunications technology project" means an effort to acquire or produce information and telecommunications technology systems and services.
+(c) "Information and telecommunications technology project" means an effort to acquire or produce information and telecommunications technology systems and services.
 
-(c) "Telecommunications" means voice, video, and data electronic transmissions transported by wire, wireless, fiber-optic, radio, or other available transport technology.
+(d) "Telecommunications" means voice, video, and data electronic transmissions transported by wire, wireless, fiber-optic, radio, or other available transport technology.
 
-(d) "Cyber security" means the protection of data and systems in networks connected to the Internet.
+(e) "Cyber security" means the protection of data and systems in networks connected to the Internet.
 
-(e) "State agency" means an agency in the executive branch of state government and includes the Minnesota Office of Higher Education, but does not include the Minnesota State Colleges and Universities unless specifically provided elsewhere in this chapter.
+(f) "State agency" means an agency in the executive branch of state government and includes the Minnesota Office of Higher Education, but does not include the Minnesota State Colleges and Universities unless specifically provided elsewhere in this chapter.
 
-(f) "Total expected project cost" includes direct staff costs, all supplemental contract staff and vendor costs, and costs of hardware and software development or purchase. Breaking a project into several phases does not affect the cost threshold, which must be computed based on the full cost of all phases.
+(g) "Total expected project cost" includes direct staff costs, all supplemental contract staff and vendor costs, and costs of hardware and software development or purchase. Breaking a project into several phases does not affect the cost threshold, which must be computed based on the full cost of all phases.
 
 ### Subd. 2. Chief information officer's responsibility.
 
@@ -534,7 +534,7 @@ The legislature determines that the greatest possible access to certain governme
 
 (2) legislative and rulemaking information, including an electronic version of the State Register, public information newsletters, bill text and summaries, bill status information, rule status information, meeting schedules, and the text of statutes and rules;
 
-(3) Supreme Court and Court of Appeals opinions and general judicial information;
+(3) supreme court and court of appeals opinions and general judicial information;
 
 (4) opinions of the attorney general;
 
@@ -868,51 +868,7 @@ The chief information officer shall report by September 15 of each odd-numbered 
 
 2006 c 282 art 14 s 9 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2016 c 189 art 13 s 22 -25
 
-## 16E.22 STATEWIDE ELECTRONIC LICENSING SYSTEM.
-
-### Subdivision 1. Account established; appropriation.
-
-The statewide electronic licensing account is created in the special revenue fund. Receipts and transfers credited to the account are appropriated to the state chief information officer for completion of the Minnesota electronic licensing system, for transferring licensing agencies to the system, and for operation and maintenance of the system during the completion and transfer period.
-
-### Subd. 2. Requirements.
-
-The transfer of an existing electronic licensing system to the Minnesota electronic licensing system may not reduce the critical functionality provided by the existing system.
-
-### Subd. 3. Temporary licensing surcharge.
-
-(a) Except as provided in this subdivision, executive branch state agencies shall collect a temporary surcharge of ten percent of the licensing fee, but no less than $5 and no more than $150 on each business, commercial, professional, or occupational license that:
-
-(1) requires a fee; and
-
-(2) will be transferred to the Minnesota electronic licensing system, as determined by the state chief information officer.
-
-The surcharge applies to initial license applications and license renewals. Each agency that issues a license subject to this subdivision shall collect the surcharge for the license for up to six years between July 1, 2009, and June 30, 2015, as directed by the state chief information officer. Receipts from the surcharge shall be deposited in the statewide licensing account established in subdivision 1.
-
-(b) An agency may transfer an amount equivalent to the surcharge imposed under this section from existing license accounts to the statewide electronic licensing system account in lieu of collecting the surcharge required under this section. If a transfer is made under this subdivision or under section 45.24 , the temporary surcharge required under paragraph (a) does not apply to the relevant license. Transfers received under this paragraph shall be deposited in the statewide licensing account established in subdivision 1.
-
-(c) In lieu of collecting the surcharge imposed in paragraph (a), during each fiscal year beginning July 1, 2009, and ending June 30, 2015, one or more health-related boards established in chapter 214 may transfer funds from the health occupations licensing account in the state government special revenue fund to the statewide electronic licensing system account to meet the requirements under paragraph (b). If the commissioner of management and budget determines that the balance of the health occupations licensing account established in section 214.06, subdivision 1a , is insufficient to make transfers under paragraph (b), then the temporary surcharge required under paragraph (a) must be applied to the relevant licenses.
-
-(d) Department of Commerce licensees who are paying for an existing electronic licensing database system under section 45.24 must not be required to pay the surcharge under this section.
-
-### Subd. 4. Contract authority.
-
-The state chief information officer may enter into a risk-share or phased agreement with a vendor to complete the Minnesota electronic licensing system and to transfer licensing agencies to the system, provided that the payment for the vendor's services under the agreement is limited to the revenue from the surcharge enacted under subdivision 3, after payment of state operating and maintenance costs. The agreement must clearly indicate that the state chief information officer may only expend amounts actually collected from the surcharge, after state operations and maintenance costs have been paid, in payment for the vendor's services and that the vendor assumes this risk when performing work under the contract. This section does not require the state chief information officer to pay the vendor the entire amount of the surcharge revenue that remains after payment of state operations and maintenance costs. Before entering into a contract under this subdivision, the state chief information officer must consult with the commissioner of management and budget regarding the implementation of the surcharge and the terms of the contract.
-
-### Subd. 5. Unused funds.
-
-Money remaining in the statewide electronic licensing account after payment of all costs of completing the Minnesota electronic licensing system, transferring licensing agencies to the system, and operating and maintaining the system during the completion and transfer period is appropriated to the state chief information officer for the costs of operating and maintaining the Minnesota electronic licensing system after the system has been completed.
-
-### Subd. 6. Priority.
-
-To the extent possible, in completing the Minnesota electronic licensing system, the state chief information officer must give priority to licenses that are not issued electronically. Licenses regulated by a health board under chapter 214 must not be transferred to the Minnesota electronic licensing system before July 1, 2011.
-
-### Subd. 7. Expiration.
-
-This section expires on June 30, 2017.
-
-### History:
-
-2009 c 101 art 2 s 59 ,109
+16E.22 MS 2016 [Expired, L 2009 c 101 art 2 s 59]
 
 ## 16E.30 GEOSPATIAL INFORMATION OFFICE.
 
@@ -942,7 +898,7 @@ The office must:
 
 (7) work to avoid or eliminate unnecessary duplication of existing GIS technology services and systems, including services provided by other public and private organizations while building on existing governmental infrastructures;
 
-(8) promote and coordinate consolidated geospatial technology, data, and services and shared geospatial Web services for state and local governments; and
+(8) promote and coordinate consolidated geospatial technology, data, and services and shared geospatial web services for state and local governments; and
 
 (9) promote and coordinate geospatial technology training, technical guidance, and project support for state and local governments.
 
