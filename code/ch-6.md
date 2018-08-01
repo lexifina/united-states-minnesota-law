@@ -902,7 +902,7 @@ The state auditor shall conduct best practices reviews that examine the procedur
 
 ## 6.79 STATE MANDATES.
 
-A county, town, school district, or statutory or home rule charter city may file a written resolution with the state auditor objecting to a state mandate or making recommendations for reforming a state mandate. The state auditor must list on the state auditor's Web site a list of all state mandates cited in a resolution under this section, and the name of the unit of local government citing the mandate.
+A county, town, school district, or statutory or home rule charter city may file a written resolution with the state auditor objecting to a state mandate or making recommendations for reforming a state mandate. The state auditor must list on the state auditor's website a list of all state mandates cited in a resolution under this section, and the name of the unit of local government citing the mandate.
 
 ### History:
 
@@ -912,11 +912,9 @@ A county, town, school district, or statutory or home rule charter city may file
 
 ### Subdivision 1. Generally.
 
-(a) Except as provided in paragraph (b), a local government unit may request the state auditor to grant a waiver from one or more administrative rules or a temporary, limited exemption from enforcement of state procedural laws governing delivery of services by the local government unit. Two or more local government units may submit a joint application for a waiver or exemption under this section if they propose to cooperate in providing a service or program that is subject to the rule or law. Before submitting an application to the state auditor, the governing body of the local government unit must approve, in concept, the proposed waiver or exemption at a meeting required to be public under chapter 13D. A local government unit or two or more units acting jointly may apply for a waiver or exemption on behalf of a nonprofit organization providing services to clients whose costs are paid by the unit or units. A waiver or exemption granted to a nonprofit organization under this section applies to services provided to all the organization's clients.
+(a) A local government unit may request the state auditor to grant a waiver from one or more administrative rules or a temporary, limited exemption from enforcement of state procedural laws governing delivery of services by the local government unit. Two or more local government units may submit a joint application for a waiver or exemption under this section if they propose to cooperate in providing a service or program that is subject to the rule or law. Before submitting an application to the state auditor, the governing body of the local government unit must approve, in concept, the proposed waiver or exemption at a meeting required to be public under chapter 13D . A local government unit or two or more units acting jointly may apply for a waiver or exemption on behalf of a nonprofit organization providing services to clients whose costs are paid by the unit or units. A waiver or exemption granted to a nonprofit organization under this section applies to services provided to all the organization's clients.
 
-(b) A school district that is granted a variance from rules of the commissioner of education under section 122A.163 , need not apply for a waiver of those rules under this section. A school district may not seek a waiver of rules under this section if the commissioner of education has authority to grant a variance to the rules under section 122A.163 . This paragraph does not preclude a school district from being included in a cooperative effort with another local government unit under this section.
-
-(c) Before petitioning the state auditor's office for an exemption from an administrative rule, the petitioner must have requested and been denied such an exemption from the appropriate agency pursuant to sections 14.055 and 14.056 .
+(b) Before petitioning the state auditor's office for an exemption from an administrative rule, the petitioner must have requested and been denied such an exemption from the appropriate agency pursuant to sections 14.055 and 14.056 .
 
 ### Subd. 2. Application.
 
@@ -992,7 +990,7 @@ If a local government unit, through a cooperative program under this section, ga
 
 ### History:
 
-2005 c 156 art 2 s 4
+2005 c 156 art 2 s 4 ; 2018 c 182 art 1 s 2
 
 6.81 [Repealed, 2014 c 286 art 1 s 5 ]
 
@@ -1020,7 +1018,7 @@ Appointees to the council under clauses (2) to (4) serve terms of four years, ex
 
 ### Subd. 2. Duties.
 
-(a) By February 15, 2011, the council shall develop a standard set of approximately ten performance measures for counties and ten performance measures for cities that will aid residents, taxpayers, and state and local elected officials in determining the efficacy of counties and cities in providing services, and measure residents' opinions of those services. In developing its measures, the council must solicit input from private citizens. Counties and cities that elect to participate in the standard measures system shall report their results to the state auditor under section 6.91 , who shall compile the results and make them available to all interested parties by publishing them on the auditor's Web site and report them to the legislative tax committees. Each year after the initial designation of performance measures, the council shall evaluate the usefulness of the standard set of performance measures and may revise the set by adding or removing measures as it deems appropriate.
+(a) By February 15, 2011, the council shall develop a standard set of approximately ten performance measures for counties and ten performance measures for cities that will aid residents, taxpayers, and state and local elected officials in determining the efficacy of counties and cities in providing services, and measure residents' opinions of those services. In developing its measures, the council must solicit input from private citizens. Counties and cities that elect to participate in the standard measures system shall report their results to the state auditor under section 6.91 , who shall compile the results and make them available to all interested parties by publishing them on the auditor's website and report them to the legislative tax committees. Each year after the initial designation of performance measures, the council shall evaluate the usefulness of the standard set of performance measures and may revise the set by adding or removing measures as it deems appropriate.
 
 (b) By February 15, 2012, the council shall develop minimum standards for comprehensive performance measurement systems, which may vary by size and type of governing jurisdiction.
 
@@ -1042,7 +1040,7 @@ Appointees to the council under clauses (2) to (4) serve terms of four years, ex
 
 (d) Council members shall share and rotate responsibilities for administrative support of the council.
 
-(e) Chapter 13D does not apply to meetings of the council. Meetings of the council must be open to the public and the council must provide notice of a meeting on the state auditor's Web site at least seven days before the meeting. A meeting of the council occurs when a quorum is present.
+(e) Chapter 13D does not apply to meetings of the council. Meetings of the council must be open to the public and the council must provide notice of a meeting on the state auditor's website at least seven days before the meeting. A meeting of the council occurs when a quorum is present.
 
 (f) The council must meet at least two times prior to the initial release of the standard set of measurements. After the initial set has been developed, the council must meet a minimum of once per year.
 
@@ -1058,7 +1056,7 @@ The council expires on January 1, 2020.
 
 ### Subdivision 1. Reports of local performance measures.
 
-(a) A county or city that elects to participate in the standard measures program must report its results to its citizens annually through publication, direct mailing, posting on the jurisdiction's Web site, or through a public hearing at which the budget and levy will be discussed and public input allowed.
+(a) A county or city that elects to participate in the standard measures program must report its results to its citizens annually through publication, direct mailing, posting on the jurisdiction's website, or through a public hearing at which the budget and levy will be discussed and public input allowed.
 
 (b) Each year, jurisdictions participating in the local performance measurement and improvement program must file a report with the state auditor by July 1, in a form prescribed by the auditor. All reports must include a declaration that the jurisdiction has complied with, or will have complied with by the end of the year, the requirement in paragraph (a). For jurisdictions participating in the standard measures program, the report shall consist of the jurisdiction's results for the standard set of performance measures under section 6.90, subdivision 2 , paragraph (a). In 2012, jurisdictions participating in the comprehensive performance measurement program must submit a resolution approved by its local governing body indicating that it either has implemented or is in the process of implementing a local performance measurement system that meets the minimum standards specified by the council under section 6.90, subdivision 2 , paragraph (b). In 2013 and thereafter, jurisdictions participating in the comprehensive performance measurement program must submit a statement approved by its local governing body affirming that it has implemented a local performance measurement system that meets the minimum standards specified by the council under section 6.90, subdivision 2 , paragraph (b).
 
