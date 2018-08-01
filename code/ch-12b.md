@@ -194,7 +194,7 @@ The director must close out an applicant's disaster assistance application after
 
 ### Subd. 5. Reporting payments.
 
-The director must post on the division Web site a list of the recipients and amounts of the payments made under this chapter.
+The director must post on the division website a list of the recipients and amounts of the payments made under this chapter.
 
 ### History:
 
