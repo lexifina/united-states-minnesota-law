@@ -44,6 +44,8 @@ Section | Headnote
 
 15B.34 | CAPITOL BUILDING POWERS AND DUTIES.
 
+15B.36 | CAPITOL ART EXHIBIT ADVISORY COMMITTEE.
+
 ## 15B.01 PURPOSES OF THE BOARD.
 
 The purposes of the Capitol Area Architectural and Planning Board are:
@@ -408,7 +410,7 @@ The commissioner shall consult and collaborate with representatives designated b
 
 ### Subd. 2. Changes to space allocation.
 
-No changes shall be made to the current amount and location of space in the Capitol building for the house of representatives, senate, Supreme Court, and constitutional officers, unless approved as follows:
+No changes shall be made to the current amount and location of space in the Capitol building for the house of representatives, senate, supreme court, and constitutional officers, unless approved as follows:
 
 (1) for space currently allocated to the house of representatives, by the chief clerk of the house of representatives;
 
@@ -468,7 +470,7 @@ The board and the city of St. Paul must cooperate to ensure that the area adjace
 
 The city of St. Paul must advise the board.
 
-### Subd. 3. Historical Society to consult.
+### Subd. 3. State Historical Society to consult.
 
 The board must consult with and receive advice from the director of the Minnesota State Historical Society on the historic fidelity of plans for the Capitol.
 
@@ -640,7 +642,7 @@ Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subd 34;2
 
 ### Subdivision 1. Definitions.
 
-(a) As used in this section, the terms defined in this subdivision have the following meanings.
+(a) As used in this section and section 15B.36 , the terms defined in this subdivision have the following meanings.
 
 (b) "Commission" means the State Capitol Preservation Commission created under this section.
 
@@ -652,7 +654,7 @@ Ex1967 c 13 s 13 ; 1969 c 1150 s 2 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subd 34;2
 
 ### Subd. 2. Membership.
 
-The State Capitol Preservation Commission consists of 22 members, appointed as follows:
+The State Capitol Preservation Commission consists of 24 members, appointed as follows:
 
 (1) the governor;
 
@@ -660,27 +662,31 @@ The State Capitol Preservation Commission consists of 22 members, appointed as f
 
 (3) the attorney general;
 
-(4) the chief justice of the Supreme Court, or the chief justice's designee, who shall be a member of the Supreme Court;
+(4) the chief justice of the supreme court, or the chief justice's designee, who shall be a member of the supreme court;
 
 (5) the majority leader of the senate or the majority leader's designee, who shall be a member of the senate;
 
-(6) the speaker of the house or the speaker's designee, who shall be a member of the house of representatives;
+(6) the minority leader of the senate or the minority leader's designee, who shall be a member of the senate;
 
-(7) two members of the senate, including one member from the majority party appointed by the majority leader and one member from the minority party appointed by the minority leader;
+(7) the speaker of the house or the speaker's designee, who shall be a member of the house of representatives;
 
-(8) two members of the house of representatives, including one member appointed by the speaker of the house and one member from the minority party appointed by the minority leader;
+(8) the minority leader of the house of representatives or the minority leader's designee, who shall be a member of the house of representatives;
 
-(9) the chair and ranking minority member of the house of representatives committee with jurisdiction over capital investment and the chair and ranking minority member of the senate committee with jurisdiction over capital investment;
+(9) two members of the senate, including one member from the majority party appointed by the majority leader and one member from the minority party appointed by the minority leader;
 
-(10) the commissioner of administration or the commissioner's designee;
+(10) two members of the house of representatives, including one member appointed by the speaker of the house and one member from the minority party appointed by the minority leader;
 
-(11) the commissioner of public safety or the commissioner's designee;
+(11) the chair and ranking minority member of the house of representatives committee with jurisdiction over capital investment and the chair and ranking minority member of the senate committee with jurisdiction over capital investment;
 
-(12) the executive director of the Minnesota Historical Society or the executive director's designee;
+(12) the commissioner of administration or the commissioner's designee;
 
-(13) the executive secretary of the Capitol Area Architectural and Planning Board; and
+(13) the commissioner of public safety or the commissioner's designee;
 
-(14) four public members appointed by the governor.
+(14) the executive director of the Minnesota Historical Society or the executive director's designee;
+
+(15) the executive secretary of the Capitol Area Architectural and Planning Board; and
+
+(16) four public members appointed by the governor.
 
 ### Subd. 3. Terms and compensation.
 
@@ -688,39 +694,39 @@ The State Capitol Preservation Commission consists of 22 members, appointed as f
 
 (b) Public members of the commission shall serve two-year terms. The public members may not serve for more than three consecutive terms.
 
-(c) The removal of members and filling of vacancies on the commission are as provided in section 15.059 . Public members may receive compensation and expenses as provided under section 15.059, subdivision 3 .
+(c) The removal of members and filling of vacancies on the commission are as provided in section 15.059 .
 
 ### Subd. 4. Officers and meetings.
 
 (a) The governor is the chair of the commission. The lieutenant governor is the vice-chair of the commission and may act as the chair of the commission in the absence of the governor. The governor may designate a staff member to attend commission meetings and vote on the governor's behalf in the absence of the governor.
 
-(b) The commission shall meet at least annually and at other times at the call of the chair. Meetings of the commission are subject to chapter 13D.
+(b) The commission shall meet at least annually and at other times at the call of the chair. Meetings of the commission are subject to chapter 13D .
 
 ### Subd. 5. Administrative support.
 
-The commission may designate an executive secretary and obtain administrative support through a contract with a state agency or other means.
+The commissioner of administration shall provide administrative support to the commission.
 
 ### Subd. 6. Duties.
 
 (a) The commission:
 
-(1) shall exercise ongoing coordination of the restoration, protection, risk management, and preservation of the Capitol building;
+(1) shall exercise ongoing coordination of the protection, risk management, and preservation of the Capitol building;
 
 (2) shall consult with and advise the commissioner of administration, the board, and the Minnesota Historical Society regarding their applicable statutory responsibilities for and in the Capitol building;
 
-(3) may assist in the selection of an architectural firm to assist in the preparation of the predesign plan for the restoration of the Capitol building;
+(3) shall develop a comprehensive, multiyear maintenance and preservation plan for the Capitol building, review the plan periodically, and, as appropriate, amend and modify the plan. The plan shall identify and address the long-term maintenance and preservation requirements of the Capitol building and shall take into account the recommendations of the long-range strategic plan under section 16B.24 ;
 
-(4) shall develop a comprehensive, multiyear, predesign plan for the restoration of the Capitol building, review the plan periodically, and, as appropriate, amend and modify the plan. The predesign plan shall identify appropriate and required functions of the Capitol building; identify and address space requirements for legislative, executive, and judicial branch functions; and identify and address the long-term maintenance and preservation requirements of the Capitol building. In developing the predesign plan, the commission shall take into account the comprehensive plan for the Minnesota State Capitol Area, as amended in 2010, the rules governing zoning and design for the Capitol Area, citizen access, information technology needs, energy efficiency, security, educational programs including public and school tours, and any additional space needs for the efficient operation of state government;
+(4) shall develop and implement a plan to ensure a welcoming and accessible Minnesota State Capitol for all Minnesotans and visitors;
 
-(5) shall develop and implement a plan to reopen the Minnesota State Capitol and reintroduce it to the citizens of Minnesota;
+(5) shall develop and implement a comprehensive financial plan to fund the ongoing preservation of the Capitol building;
 
-(6) shall develop and implement a comprehensive financial plan to fund the preservation and restoration of the Capitol building;
+(6) shall provide annual reports about the condition of the Capitol building and its needs, as well as all activities related to the preservation of the Capitol building;
 
-(7) shall provide annual reports about the condition of the Capitol building and its needs, as well as all activities related to the restoration of the Capitol building; and
+(7) may solicit gifts, grants, or donations of any kind from any private or public source to carry out the purposes of this section. For purposes of this section, the commissioner of administration may expend money appropriated by the legislature for these purposes in the same manner as private persons, firms, corporations, and associations make expenditures for these purposes. All gifts, grants, or donations received by the commission shall be deposited in a State Capitol preservation account established in the special revenue fund. Money in the account is appropriated to the commissioner of administration for the activities of clause (4), the commission, and implementation of the predesign plan under this section. Appropriations under this clause do not cancel and are available until expended; and
 
-(8) may solicit gifts, grants, or donations of any kind from any private or public source to carry out the purposes of this section. For purposes of this section, the commissioner of administration may expend money appropriated by the legislature for these purposes in the same manner as private persons, firms, corporations, and associations make expenditures for these purposes. All gifts, grants, or donations received by the commission shall be deposited in a State Capitol preservation account established in the special revenue fund. Money in the account is appropriated to the commissioner of administration for the activities of clause (5), the commission, and implementation of the predesign plan under this section. The gift acceptance procedures under sections 16A.013 to 16A.016 do not apply to this clause. Appropriations under this clause do not cancel and are available until expended.
+(8) shall approve a program of art exhibits to encourage public visits to the Capitol and to be displayed in a space in the Capitol building that is listed in section 15B.36, subdivision 1, before an exhibit that is part of the program can be displayed for two weeks or longer. When considering recommendations made under section 15B.36 , the commission must approve or reject recommended exhibits as a whole and may not approve or reject individual pieces within a recommended exhibit. The approved program must address the proposed schedule, how it addresses adopted themes for art in the Capitol, and the type or types of artwork.
 
-(b) By January 15 of each year, the commission shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over the commission regarding the activities and efforts of the commission in the preceding calendar year, including recommendations adopted by the commission, the comprehensive financial plan required under paragraph (a), clause (6), and any proposed draft legislation necessary to implement the recommendations of the commission.
+(b) By January 15 of each year, the commission shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over state government operations, capital investment, finance, ways and means, and legacy finance regarding the maintenance and preservation needs of the Capitol building, including recommendations adopted by the commission, the comprehensive financial plan required under paragraph (a), clause (5), and any proposed draft legislation necessary to implement the recommendations of the commission.
 
 ### Subd. 7.
 
@@ -728,7 +734,7 @@ The commission may designate an executive secretary and obtain administrative su
 
 ### History:
 
-1Sp2011 c 6 art 4 s 3 ; 2016 c 84 s 1 ; 1Sp2017 c 8 art 2 s 1
+1Sp2011 c 6 art 4 s 3 ; 2016 c 84 s 1 ; 1Sp2017 c 8 art 2 s 1 ; 2018 c 214 art 2 s 1
 
 ## 15B.34 CAPITOL BUILDING POWERS AND DUTIES.
 
@@ -745,3 +751,73 @@ The board shall:
 ### History:
 
 1Sp2011 c 6 art 4 s 4
+
+## 15B.36 CAPITOL ART EXHIBIT ADVISORY COMMITTEE.
+
+### Subdivision 1. Application.
+
+This section applies to art exhibits in the following spaces within the State Capitol: third floor east wing, the egress lobbies added as part of the Capitol restoration completed in 2017, the tunnels connecting legislative office buildings to the Capitol, room 104A of the Capitol, and the entire Capitol basement, excluding the historic Rathskeller, Governor's Dining Room, and Justices' Dining Room. Historic paintings located in Room 317A remain subject to section 138.68 . The speaker of the house, president of the senate, and chief justice of the Minnesota Supreme Court may request the advisory committee to provide recommendations on art in their respective hearing rooms and other tenant spaces.
+
+### Subd. 2. Creation, duties.
+
+(a) The Capitol Art Exhibit Advisory Committee is established to advise and make recommendations to the State Capitol Preservation Commission regarding art exhibits to be displayed in State Capitol spaces listed in subdivision 1. To develop these recommendations, the committee shall:
+
+(1) receive proposals from a broad diversity of Minnesota artists, art organizations, and other individuals and evaluate the extent to which proposals meet the criteria in paragraph (b); and
+
+(2) prepare a list of recommended art exhibits for consideration by the commission, including information on the availability of the exhibits, a summary of how the recommended exhibits meet the criteria in paragraph (b) and reflect Minnesota history not covered by previous art exhibits, and the estimated costs and logistical needs for recommended exhibits.
+
+(b) Art exhibits displayed in the State Capitol should tell Minnesota stories and engage people to:
+
+(1) reflect on Minnesota history;
+
+(2) understand Minnesota government;
+
+(3) recognize the contributions of Minnesota's diverse peoples;
+
+(4) inspire citizen engagement; and
+
+(5) appreciate the varied landscapes of Minnesota.
+
+(c) The commissioner of administration shall provide administrative support for the art exhibits approved by the commission under section 15B.32, subdivision 6 , paragraph (a), clause (8).
+
+(d) A preference shall be given for recommended art exhibits for artists currently living in Minnesota or living in Minnesota at the time portrayed. The selection process should ensure that a wide range of artists have a chance to be considered and that, over time, the art reflects the contributions of artists of various demographic backgrounds, including age, disability, gender, and racial and ethnic identity.
+
+### Subd. 3. Membership.
+
+(a) The advisory committee consists of members of the public appointed as follows:
+
+(1) five appointed by the governor;
+
+(2) two appointed by the majority leader of the senate and two appointed by the minority leader of the senate; and
+
+(3) two appointed by the speaker of the house and two appointed by the minority leader of the house of representatives.
+
+(b) To the extent practicable, the appointing authorities shall appoint individuals with knowledge or experience in art, Minnesota history, or Native American history, so that the advisory committee reflects the demographic and geographic diversity of the state. The public members appointed by the governor must be appointed using the public appointments process under section 15.0597 .
+
+(c) The State Arts Board, the Minnesota Historical Society, the Capitol Area Architectural and Planning Board, and the commissioner of administration shall each appoint one individual to serve ex-officio on the advisory committee as a nonvoting member.
+
+(d) The advisory committee may meet as frequently as needed to complete its work and shall annually, or when requested by the commissioner, provide the commission with a list of recommended exhibits of works of art by Minnesota artists for possible display in the State Capitol.
+
+### Subd. 4. Terms; removal; vacancies; compensation.
+
+Except as otherwise provided in this section, terms, removal, vacancies, and compensation are as provided in section 15.059 . Terms of advisory committee members begin the first Tuesday after the first Monday in January and are for four years.
+
+### Subd. 5. Chair.
+
+The committee shall elect a chair from among its members. The committee may elect other officers as it deems necessary.
+
+### Subd. 6. Open meetings.
+
+Committee meetings are subject to chapter 13D .
+
+### Subd. 7. Conflict of interest.
+
+A member of the committee may not participate in the discussion of or vote on a decision of the committee relating to an organization in which the member has either a direct or indirect financial interest.
+
+### Subd. 8. Gifts; grants; donations.
+
+The committee may accept gifts and grants, which are accepted on behalf of the state and constitute donations to the state. Funds received under this paragraph are appropriated to the commissioner of administration for purposes of the committee.
+
+### History:
+
+2018 c 214 art 2 s 2
