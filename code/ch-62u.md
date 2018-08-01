@@ -68,6 +68,10 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 "Provider" or "health care provider" means a health care provider as defined in section 62J.03, subdivision 8 .
 
+### Subd. 10a. Self-insurer.
+
+"Self-insurer" has the meaning given in section 62E.02 , subdivision 21.
+
 ### Subd. 11. Service agreement.
 
 "Service agreement" means an agreement, contract, or other arrangement between a health plan company and a provider under which the provider agrees that when health services are provided for an enrollee, the provider shall not make a direct charge against the enrollee for those services or parts of services that are covered by the enrollee's contract, but shall look to the health plan company for the payment for covered services, to the extent they are covered.
@@ -82,7 +86,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### History:
 
-2008 c 358 art 4 s 4 ; 2009 c 159 s 4 ; 2016 c 158 art 2 s 30
+2008 c 358 art 4 s 4 ; 2009 c 159 s 4 ; 2016 c 158 art 2 s 30 ; 2018 c 180 s 1
 
 ## 62U.02 PAYMENT RESTRUCTURING; QUALITY INCENTIVE PAYMENTS.
 
@@ -272,6 +276,10 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 (c) Data collected under this subdivision are nonpublic data as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this section may be derived from nonpublic data. The commissioner shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
 
+### Subd. 5a. Self-insurers.
+
+The commissioner shall not require a self-insurer governed by the federal Employee Retirement Income Security Act of 1974 (ERISA) to comply with this section.
+
 ### Subd. 6. Contracting.
 
 The commissioner may contract with a private entity or consortium of entities to develop the standards. The private entity or consortium must be nonprofit and have governance that includes representatives from the following stakeholder groups: health care providers, health plan companies, hospitals, consumers, employers or other health care purchasers, and state government. The entity or consortium must ensure that the representatives of stakeholder groups in the aggregate reflect all geographic areas of the state. No one stakeholder group shall have a majority of the votes on any issue or hold extraordinary powers not granted to any other governance stakeholder.
@@ -316,7 +324,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (5) to compile one or more public use files of summary data or tables that must:
 
-(i) be available to the public for no or minimal cost by March 1, 2016, and available by Web-based electronic data download by June 30, 2019;
+(i) be available to the public for no or minimal cost by March 1, 2016, and available by web-based electronic data download by June 30, 2019;
 
 (ii) not identify individual patients, payers, or providers;
 
@@ -330,7 +338,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (c) Nothing in this subdivision shall be construed to prohibit the commissioner from using the data collected under subdivision 4 to complete the state-based risk adjustment system assessment due to the legislature on October 1, 2015.
 
-(d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2019.
+(d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2023.
 
 (e) The commissioner shall consult with the all-payer claims database work group established under subdivision 12 regarding the technical considerations necessary to create the public use files of summary data described in paragraph (a), clause (5).
 
@@ -338,7 +346,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (a) The commissioner of health shall convene a work group to develop a framework for the expanded use of the all-payer claims database established under this section. The work group shall develop recommendations based on the following questions and other topics as identified by the work group:
 
-(1) what should the parameters be for allowable uses of the all-payer claims data collected under Minnesota Statutes, section 62U.04 , beyond the uses authorized in Minnesota Statutes, section 62U.04, subdivision 11 ;
+(1) what should the parameters be for allowable uses of the all-payer claims data collected under this section, beyond the uses authorized in subdivision 11;
 
 (2) what type of advisory or governing body should guide the release of data from the all-payer claims database;
 
@@ -372,7 +380,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -422,15 +430,15 @@ For purposes of this chapter, the commissioner may use the expedited rulemaking 
 
 ### Subdivision 1. Definitions.
 
-For purposes of this section, the following terms have the meanings given them.
+(a) For purposes of this section, the following terms have the meanings given them.
 
-(a) "Employee" means an employee currently on an employer's payroll other than a retiree or disabled former employee.
+(b) "Employee" means an employee currently on an employer's payroll other than a retiree or disabled former employee.
 
-(b) "Employer" means a person, firm, corporation, partnership, association, business trust, or other entity employing one or more persons, including a political subdivision of the state, filing payroll tax information on the employed person or persons.
+(c) "Employer" means a person, firm, corporation, partnership, association, business trust, or other entity employing one or more persons, including a political subdivision of the state, filing payroll tax information on the employed person or persons.
 
-(c) "Section 125 Plan" means a cafeteria or premium-only plan under section 125 of the Internal Revenue Code that allows employees to pay for health coverage premiums with pretax dollars.
+(d) "Section 125 Plan" means a cafeteria or premium-only plan under section 125 of the Internal Revenue Code that allows employees to pay for health coverage premiums with pretax dollars.
 
-(d) "Small employer" means an employer with two to 50 employees.
+(e) "Small employer" means an employer with two to 50 employees.
 
 ### Subd. 2. Section 125 Plan requirement.
 
@@ -442,7 +450,7 @@ For purposes of this section, the following terms have the meanings given them.
 
 (3) employers that have no employees who are eligible to participate in a Section 125 Plan.
 
-(b) Notwithstanding paragraph (a), an employer may opt out of the requirement to establish a Section 125 Plan by sending a form to the commissioner of commerce. The commissioner of commerce shall create a check-box form for employers to opt out. The form must contain a check box indicating the employer is choosing to opt out and a check box indicating that the employer certifies they have received education and information on the advantages of Section 125 Plans. The commissioner of commerce shall make the form available through their Web site by April 1, 2009.
+(b) Notwithstanding paragraph (a), an employer may opt out of the requirement to establish a Section 125 Plan by sending a form to the commissioner of commerce. The commissioner of commerce shall create a check-box form for employers to opt out. The form must contain a check box indicating the employer is choosing to opt out and a check box indicating that the employer certifies they have received education and information on the advantages of Section 125 Plans. The commissioner of commerce shall make the form available through their website by April 1, 2009.
 
 ### Subd. 3. Employer requirements.
 
