@@ -112,9 +112,25 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 "Reimbursement insurance policy" means a policy of insurance issued to a provider to either provide reimbursement to the provider under the terms of the insured service contracts issued or sold by the provider or, in the event of the provider's nonperformance, to pay on behalf of the provider all covered contractual obligations incurred by the provider under the terms of the insured service contracts issued or sold by the provider.
 
+### Subd. 10a. Road hazard.
+
+"Road hazard" means a danger encountered while driving a motor vehicle including, but not limited to, potholes, rocks, weed debris, metal parts, glass, plastic, curbs, or composite scraps.
+
 ### Subd. 11. Service contract.
 
-"Service contract" means a contract or agreement for a separately stated consideration for a specific duration to perform the repair, replacement, or maintenance of property or indemnification for repair, replacement, or maintenance, for the operational or structural failure due to a defect in materials, workmanship, or normal wear and tear, with or without additional provisions for incidental payment of indemnity under limited circumstances, including without limitation, towing, rental, emergency road service, and road hazard protection. Service contracts may provide for the repair, replacement, or maintenance of property for damage resulting from power surges and accidental damage from handling.
+"Service contract" means a contract or agreement for a separately stated consideration for a specific duration to perform:
+
+(1) the repair, replacement, or maintenance of property or indemnification for repair, replacement, or maintenance, for the operational or structural failure due to a defect in materials, workmanship, or normal wear and tear, with or without additional provisions for incidental payment of indemnity under limited circumstances, including without limitation, towing, rental, emergency road service, and road hazard protection. Service contracts may provide for the repair, replacement, or maintenance of property for damage resulting from power surges and accidental damage from handling;
+
+(2) the repair or replacement of tires or wheels on a motor vehicle damaged as a result of coming into contact with a road hazard;
+
+(3) the removal of dents on a motor vehicle that can be repaired using the process of paintless dent removal without affecting the existing paint finish or replacing vehicle body panels, sanding, bonding, or painting;
+
+(4) the repair of chips or cracks in a motor vehicle windshield or the replacement of a motor vehicle windshield as a result of damage caused by a road hazard;
+
+(5) the replacement of a motor vehicle key or key fob in the event that the key or key fob becomes inoperable or is lost or stolen; or
+
+(6) other services as approved by the commissioner.
 
 ### Subd. 12. Service contract holder or contract holder.
 
@@ -126,7 +142,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### History:
 
-1Sp2005 c 1 art 5 s 2 ; 2008 c 344 s 3 ,4
+1Sp2005 c 1 art 5 s 2 ; 2008 c 344 s 3 ,4; 2018 c 112 s 1 ,2
 
 ## 59B.03 REQUIREMENTS FOR TRANSACTING BUSINESS.
 
