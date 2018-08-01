@@ -194,19 +194,19 @@ A claims administrator that contracts directly with providers for the provision 
 
 ### Subd. 2. Information upon which utilization review is conducted.
 
-If the utilization review organization is conducting routine prospective and concurrent utilization review, utilization review organizations must collect only the information necessary to certify the admission, procedure of treatment, and length of stay.
+(a) If the utilization review organization is conducting routine prospective and concurrent utilization review, utilization review organizations must collect only the information necessary to certify the admission, procedure of treatment, and length of stay.
 
-(a) Utilization review organizations may request, but may not require providers to supply numerically encoded diagnoses or procedures as part of the certification process.
+(b) Utilization review organizations may request, but may not require providers to supply numerically encoded diagnoses or procedures as part of the certification process.
 
-(b) Utilization review organizations must not routinely request copies of medical records for all patients reviewed. In performing prospective and concurrent review, copies of the pertinent portion of the medical record should be required only when a difficulty develops in certifying the medical necessity or appropriateness of the admission or extension of stay.
+(c) Utilization review organizations must not routinely request copies of medical records for all patients reviewed. In performing prospective and concurrent review, copies of the pertinent portion of the medical record should be required only when a difficulty develops in certifying the medical necessity or appropriateness of the admission or extension of stay.
 
-(c) Utilization review organizations may request copies of medical records retrospectively for a number of purposes, including auditing the services provided, quality assurance review, ensuring compliance with the terms of either the health benefit plan or the provider contract, and compliance with utilization review activities. Except for reviewing medical records associated with an appeal or with an investigation or audit of data discrepancies, providers must be reimbursed for the reasonable costs of duplicating records requested by the utilization review organization for retrospective review unless otherwise provided under the terms of the provider contract.
+(d) Utilization review organizations may request copies of medical records retrospectively for a number of purposes, including auditing the services provided, quality assurance review, ensuring compliance with the terms of either the health benefit plan or the provider contract, and compliance with utilization review activities. Except for reviewing medical records associated with an appeal or with an investigation or audit of data discrepancies, providers must be reimbursed for the reasonable costs of duplicating records requested by the utilization review organization for retrospective review unless otherwise provided under the terms of the provider contract.
 
 ### Subd. 3. Data elements.
 
-Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of certification a utilization review organization must limit its data requirements to the following elements:
+(a) Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of certification a utilization review organization must limit its data requirements to the following elements:
 
-(a) Patient information that includes the following:
+(b) Patient information that includes the following:
 
 (1) name;
 
@@ -222,7 +222,7 @@ Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of cert
 
 (7) plan identification number.
 
-(b) Enrollee information that includes the following:
+(c) Enrollee information that includes the following:
 
 (1) name;
 
@@ -240,7 +240,7 @@ Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of cert
 
 (8) availability of other coverage.
 
-(c) Attending health care professional information that includes the following:
+(d) Attending health care professional information that includes the following:
 
 (1) name;
 
@@ -254,7 +254,7 @@ Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of cert
 
 (6) tax identification number or other identification number.
 
-(d) Diagnosis and treatment information that includes the following:
+(e) Diagnosis and treatment information that includes the following:
 
 (1) primary diagnosis with associated ICD or DSM coding, if available;
 
@@ -274,13 +274,13 @@ Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of cert
 
 (9) proposed length of stay.
 
-(e) Clinical information that includes the following:
+(f) Clinical information that includes the following:
 
 (1) support and documentation of appropriateness and level of service proposed; and
 
 (2) identification of contact person for detailed clinical information.
 
-(f) Facility information that includes the following:
+(g) Facility information that includes the following:
 
 (1) type;
 
@@ -294,7 +294,7 @@ Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of cert
 
 (6) tax identification number or other identification number.
 
-(g) Concurrent or continued stay review information that includes the following:
+(h) Concurrent or continued stay review information that includes the following:
 
 (1) additional days, services, or procedures proposed;
 
@@ -302,7 +302,7 @@ Except as otherwise provided in sections 62M.01 to 62M.16 , for purposes of cert
 
 (3) diagnosis status.
 
-(h) For admissions to facilities other than acute medical or surgical hospitals, additional information that includes the following:
+(i) For admissions to facilities other than acute medical or surgical hospitals, additional information that includes the following:
 
 (1) history of present illness;
 
@@ -396,17 +396,17 @@ If the utilization review organization and the claims administrator are separate
 
 ### Subd. 3. Standard appeal.
 
-The utilization review organization must establish procedures for appeals to be made either in writing or by telephone.
+(a) The utilization review organization must establish procedures for appeals to be made either in writing or by telephone.
 
-(a) A utilization review organization shall notify in writing the enrollee, attending health care professional, and claims administrator of its determination on the appeal within 30 days upon receipt of the notice of appeal. If the utilization review organization cannot make a determination within 30 days due to circumstances outside the control of the utilization review organization, the utilization review organization may take up to 14 additional days to notify the enrollee, attending health care professional, and claims administrator of its determination. If the utilization review organization takes any additional days beyond the initial 30-day period to make its determination, it must inform the enrollee, attending health care professional, and claims administrator, in advance, of the extension and the reasons for the extension.
+(b) A utilization review organization shall notify in writing the enrollee, attending health care professional, and claims administrator of its determination on the appeal within 30 days upon receipt of the notice of appeal. If the utilization review organization cannot make a determination within 30 days due to circumstances outside the control of the utilization review organization, the utilization review organization may take up to 14 additional days to notify the enrollee, attending health care professional, and claims administrator of its determination. If the utilization review organization takes any additional days beyond the initial 30-day period to make its determination, it must inform the enrollee, attending health care professional, and claims administrator, in advance, of the extension and the reasons for the extension.
 
-(b) The documentation required by the utilization review organization may include copies of part or all of the medical record and a written statement from the attending health care professional.
+(c) The documentation required by the utilization review organization may include copies of part or all of the medical record and a written statement from the attending health care professional.
 
-(c) Prior to upholding the initial determination not to certify for clinical reasons, the utilization review organization shall conduct a review of the documentation by a physician who did not make the initial determination not to certify.
+(d) Prior to upholding the initial determination not to certify for clinical reasons, the utilization review organization shall conduct a review of the documentation by a physician who did not make the initial determination not to certify.
 
-(d) The process established by a utilization review organization may include defining a period within which an appeal must be filed to be considered. The time period must be communicated to the enrollee and attending health care professional when the initial determination is made.
+(e) The process established by a utilization review organization may include defining a period within which an appeal must be filed to be considered. The time period must be communicated to the enrollee and attending health care professional when the initial determination is made.
 
-(e) An attending health care professional or enrollee who has been unsuccessful in an attempt to reverse a determination not to certify shall, consistent with section 72A.285 , be provided the following:
+(f) An attending health care professional or enrollee who has been unsuccessful in an attempt to reverse a determination not to certify shall, consistent with section 72A.285 , be provided the following:
 
 (1) a complete summary of the review findings;
 
@@ -414,9 +414,9 @@ The utilization review organization must establish procedures for appeals to be 
 
 (3) the relationship between the enrollee's diagnosis and the review criteria used as the basis for the decision, including the specific rationale for the reviewer's decision.
 
-(f) In cases of appeal to reverse a determination not to certify for clinical reasons, the utilization review organization must ensure that a physician of the utilization review organization's choice in the same or a similar specialty as typically manages the medical condition, procedure, or treatment under discussion is reasonably available to review the case.
+(g) In cases of appeal to reverse a determination not to certify for clinical reasons, the utilization review organization must ensure that a physician of the utilization review organization's choice in the same or a similar specialty as typically manages the medical condition, procedure, or treatment under discussion is reasonably available to review the case.
 
-(g) If the initial determination is not reversed on appeal, the utilization review organization must include in its notification the right to submit the appeal to the external review process described in section 62Q.73 and the procedure for initiating the external process.
+(h) If the initial determination is not reversed on appeal, the utilization review organization must include in its notification the right to submit the appeal to the external review process described in section 62Q.73 and the procedure for initiating the external process.
 
 ### Subd. 4. Notification to claims administrator.
 
