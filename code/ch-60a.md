@@ -86,6 +86,8 @@ FINANCIAL REGULATION
 
 60A.092 | REINSURANCE CREDIT ALLOWED A DOMESTIC CEDING INSURER.
 
+60A.0921 | CREDIT FOR REINSURANCE; CERTIFIED REINSURERS.
+
 60A.093 | REDUCTION FROM LIABILITY FOR REINSURANCE CEDED BY A DOMESTIC INSURER; COLLATERAL REQUIREMENTS.
 
 60A.094 | RULES.
@@ -1118,7 +1120,7 @@ Insurance corporations may be authorized to transact in any state or territory i
 
 ### Subd. 2. Other lines.
 
-Any insurance corporation or association heretofore or hereafter licensed to transact within the state any of the kinds or classes of insurance specifically authorized under the laws of this state may, when authorized by its charter, transact within and without the state any lines of insurance germane to its charter powers and not specifically provided for under the laws of this state when these lines, or combinations of lines, of insurance are not in violation of the Constitution or the laws of the state and, in the opinion of the commissioner, not contrary to public policy, provided the company or association shall first obtain authority of the commissioner and meet capital or surplus and other solvency and policy form requirements as the commissioner shall prescribe. These additional hazards may be insured against by attachment to, or in extension of, any policy which the company may be authorized to issue under the laws of this state. This subdivision shall apply to companies operating upon the stock or mutual plan, reciprocal or interinsurance exchanges.
+Any insurance corporation or association heretofore or hereafter licensed to transact within the state any of the kinds or classes of insurance specifically authorized under the laws of this state may, when authorized by its charter, transact within and without the state any lines of insurance germane to its charter powers and not specifically provided for under the laws of this state when these lines, or combinations of lines, of insurance are not in violation of the constitution or the laws of the state and, in the opinion of the commissioner, not contrary to public policy, provided the company or association shall first obtain authority of the commissioner and meet capital or surplus and other solvency and policy form requirements as the commissioner shall prescribe. These additional hazards may be insured against by attachment to, or in extension of, any policy which the company may be authorized to issue under the laws of this state. This subdivision shall apply to companies operating upon the stock or mutual plan, reciprocal or interinsurance exchanges.
 
 ### Subd. 3. Limitation on combination policies.
 
@@ -1648,7 +1650,7 @@ Every company, domestic or foreign, shall conduct its business, display all sign
 
 ### Subd. 3. Renewal; new policy.
 
-Any insurance policy terminating by its provisions at a specified expiration date or limited as to term by any statute and not otherwise renewable may be renewed or extended at the option of the insurer, at the premium rate then required therefor, for a specific additional period or periods by a certificate, and without requiring the issuance of a new policy. The insurer must also post the current policy form on its Web site, or must inform the policyholder annually in writing that a copy of the current policy form is available on request.
+Any insurance policy terminating by its provisions at a specified expiration date or limited as to term by any statute and not otherwise renewable may be renewed or extended at the option of the insurer, at the premium rate then required therefor, for a specific additional period or periods by a certificate, and without requiring the issuance of a new policy. The insurer must also post the current policy form on its website, or must inform the policyholder annually in writing that a copy of the current policy form is available on request.
 
 ### Subd. 4. Contracts; application of Minnesota law; prohibitions.
 
@@ -1742,11 +1744,11 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (2) may acknowledge that the corresponding rate filing is pending review;
 
-(3) must provide public access from the Department of Commerce's Web site to parts I and II of the Preliminary Justifications of the rate increases subject to review; and
+(3) must provide public access from the Department of Commerce's website to parts I and II of the Preliminary Justifications of the rate increases subject to review; and
 
-(4) must provide notice to the public on the Department of Commerce's Web site of the review of the proposed rate, which must include a statement that the public has 30 calendar days to submit written comments to the commissioner on the rate filing subject to review.
+(4) must provide notice to the public on the Department of Commerce's website of the review of the proposed rate, which must include a statement that the public has 30 calendar days to submit written comments to the commissioner on the rate filing subject to review.
 
-(g) Notwithstanding paragraphs (b) and (c), for all proposed premium rates filed with the commissioner for individual health plans, as defined in section 62A.011, subdivision 4 , and small group health plans, as defined in section 62K.03, subdivision 12 , the commissioner must provide public access on the Department of Commerce's Web site to compiled data of the proposed changes to rates, separated by health plan and geographic rating area, within ten business days after the deadline by which health carriers, as defined in section 62A.011 , subdivision 2, must submit proposed rates to the commissioner for approval.
+(g) Notwithstanding paragraphs (b) and (c), for all proposed premium rates filed with the commissioner for individual health plans, as defined in section 62A.011, subdivision 4 , and small group health plans, as defined in section 62K.03, subdivision 12 , the commissioner must provide public access on the Department of Commerce's website to compiled data of the proposed changes to rates, separated by health plan and geographic rating area, within ten business days after the deadline by which health carriers, as defined in section 62A.011 , subdivision 2, must submit proposed rates to the commissioner for approval.
 
 ### Subd. 16. Foreign language policies and advertising.
 
@@ -1996,27 +1998,25 @@ Reinsurance is ceded to an assuming insurer if the assuming insurer is licensed 
 
 ### Subd. 3. Accredited assuming insurer.
 
-(a) Reinsurance is ceded to an assuming insurer if the assuming insurer is accredited as a reinsurer in this state. An accredited reinsurer is one which:
+Reinsurance is ceded to an assuming insurer if the assuming insurer is accredited by the commissioner as a reinsurer in this state. In order to be eligible for accreditation, a reinsurer must:
 
-(1) files with the commissioner evidence of its submission to this state's jurisdiction;
+(1) file with the commissioner evidence of its submission to this state's jurisdiction;
 
-(2) submits to this state's authority to examine its books and records;
+(2) submit to this state's authority to examine its books and records;
 
-(3) is licensed to transact insurance or reinsurance in at least one state, or in the case of a United States branch of an alien assuming insurer is entered through and licensed to transact insurance or reinsurance in at least one state;
+(3) be licensed to transact insurance or reinsurance in at least one state, or in the case of a United States branch of an alien assuming insurer is entered through and licensed to transact insurance or reinsurance in at least one state;
 
-(4) files annually with the commissioner a copy of its annual statement filed with the insurance department of its state of domicile, a copy of its most recent audited financial statement, and a filing fee of $225; and
+(4) file annually with the commissioner a copy of its annual statement filed with the insurance department of its state of domicile, a copy of its most recent audited financial statement, and a filing fee of $225; and
 
-(5)(i) maintains a surplus as regards policyholders in an amount not less than $20,000,000 and whose accreditation has not been denied by the commissioner within 90 days of its submission, or maintains a surplus as regards policyholders in an amount less than $20,000,000 and whose accreditation has been approved by the commissioner; or
+(5)(i) demonstrate to the satisfaction of the commissioner that it has adequate financial capacity to meet its reinsurance obligations and is otherwise qualified to assume reinsurance from domestic insurers. An assuming insurer meets this requirement at the time of its application if it maintains a surplus as regards to policyholders in an amount not less than $20,000,000 and its accreditation has not been denied by the commissioner within 90 days after submission of its application; or
 
 (ii) maintains a surplus as regards policyholders in an amount not less than $50,000,000 for long-tail casualty reinsurers. For purposes of this section, "long-tail casualty reinsurance" means insurance for medical or legal malpractice, pollution liability, directors and officers liability, and products liability. The commissioner may determine that an assuming insurer that maintains a surplus as regards policyholders in an amount not less than $20,000,000 is accredited as a reinsurer if there is no detriment to policyholders and the interest of the public, and to not allow accrediting would be a hardship or detriment to the reinsurer. The commissioner shall report to the legislature on any determination to allow accrediting to a long-term casualty reinsurer maintaining a surplus in an amount less than $50,000,000.
 
 Clause (5) does not apply to reinsurance ceded and assumed pursuant to pooling arrangements among insurers in the same holding company system.
 
-(b) No credit shall be allowed or continue to be allowed a domestic ceding insurer if the assuming insurer's accreditation has been revoked by the commissioner after receipt of a cease and desist order pursuant to section 45.027, subdivision 5 .
-
 ### Subd. 4. Similar state standards.
 
-Reinsurance is ceded to an assuming insurer if the assuming insurer is domiciled and licensed in, or in the case of a United States branch of an alien assuming insurer is entered through, a state which employs standards regarding credit for reinsurance substantially similar to those applicable under this chapter and the assuming insurer or United States branch of an alien assuming insurer (1) maintains a surplus as regards policyholders in an amount not less than $20,000,000 or maintains a surplus as regards policyholders in an amount not less than $50,000,000 for long-tail casualty reinsurers as provided under subdivision 3, paragraph (a), clause (5), and (2) submits to the authority of this state to examine its books and records.
+Reinsurance is ceded to an assuming insurer if the assuming insurer is domiciled and licensed in, or in the case of a United States branch of an alien assuming insurer is entered through, a state which employs standards regarding credit for reinsurance substantially similar to those applicable under this chapter and the assuming insurer or United States branch of an alien assuming insurer (1) maintains a surplus as regards policyholders in an amount not less than $20,000,000 or maintains a surplus as regards policyholders in an amount not less than $50,000,000 for long-tail casualty reinsurers as provided under subdivision 3, clause (5), and (2) submits to the authority of this state to examine its books and records.
 
 Clause (1) does not apply to reinsurance ceded and assumed pursuant to pooling arrangements among insurers in the same holding company system.
 
@@ -2026,7 +2026,9 @@ The reinsurance is ceded to an assuming insurer if the assuming insurer maintain
 
 ### Subd. 6. Single assuming insurer; trust fund requirements.
 
-In the case of a single assuming insurer, the trust shall consist of a trusteed account representing the assuming insurer's liabilities attributable to business written in the United States and, in addition, a trusteed surplus of not less than $20,000,000 or an additional amount as the commissioner considers necessary. The assuming insurer shall maintain its surplus as regards policyholders in an amount not less than $50,000,000 for long-tail casualty reinsurers as provided under subdivision 3, paragraph (a), clause (5).
+(a) In the case of a single assuming insurer, the trust shall consist of a trusteed account representing the assuming insurer's liabilities attributable to business written in the United States and, in addition, a trusteed surplus of not less than $20,000,000 or an additional amount as the commissioner considers necessary, except as provided in paragraph (b). The assuming insurer shall maintain its surplus as regards policyholders in an amount not less than $50,000,000 for long-tail casualty reinsurers as provided under subdivision 3, clause (5).
+
+(b) After the assuming insurer has permanently discontinued underwriting new business secured by the trust for at least three years, the commissioner may authorize a reduction in the required trusteed surplus, but only after a finding, based on an assessment of the risk, that the new required surplus level is adequate for the protection of United States ceding insurers, policyholders, and claimants in light of reasonably foreseeable adverse loss development. The risk assessment may involve an actuarial review, including an independent analysis of reserves and cash flows, and shall consider all material risk factors, including when applicable, the lines of business involved, the stability of the incurred loss estimates, and the effect of the surplus requirements on the assuming insurer's liquidity or solvency. The minimum required trusteed surplus may not be reduced to an amount less than 30 percent of the assuming insurer's liabilities attributable to reinsurance ceded by United States ceding insurers covered by the trust.
 
 ### Subd. 7. Underwriters group; trust fund requirements.
 
@@ -2038,7 +2040,7 @@ A group of incorporated insurers under common administration must:
 
 (1) comply with the filing requirements specified in subdivision 7;
 
-(2) be under the supervision of the Department of Trade and Industry of the United Kingdom;
+(2) be under the supervision of the Department for International Trade of the United Kingdom;
 
 (3) submit to this state's authority to examine its books and records;
 
@@ -2058,27 +2060,299 @@ Each member of the group shall make available to the commissioner an annual cert
 
 (b) No later than February 28 of each year the trustees of the trust shall report to the commissioner in writing setting forth the balance of the trust and listing the trust's investments at the preceding year end and shall certify the date of termination of the trust, if so planned, or certify that the trust shall not expire prior to the next following December 31.
 
-### Subd. 10. Other jurisdictions.
+### Subd. 10. Certification of assuming insurers in qualifying jurisdictions.
 
-The reinsurance is ceded to an assuming insurer not meeting the requirements of subdivision 2, 3, 4, or 5, but only with respect to the insurance of risks located in jurisdictions where the reinsurance is required by applicable law or regulation of that jurisdiction.
+(a) Reinsurance is ceded to an assuming insurer if the assuming insurer has been certified by the commissioner as a reinsurer in this state and secures its obligations according to this subdivision.
+
+(b) To be eligible for certification, the assuming insurer must:
+
+(1) be domiciled and licensed to transact insurance or reinsurance in a qualified jurisdiction, as determined by the commissioner under paragraph (d);
+
+(2) maintain minimum capital and surplus, or its equivalent, in an amount to be determined by the commissioner;
+
+(3) maintain financial strength ratings from two or more rating agencies acceptable to the commissioner;
+
+(4) agree to submit to the jurisdiction of this state, appoint the commissioner as its agent for service of process in this state, and agree to provide security for 100 percent of the assuming insurer's liabilities attributable to reinsurance ceded by United States ceding insurers if it resists enforcement of a final United States judgment;
+
+(5) agree to meet filing requirements as determined by the commissioner, both with respect to an initial application for certification and on an ongoing basis; and
+
+(6) satisfy any other requirements for certification as determined by the commissioner.
+
+(c) An association, including incorporated and individual unincorporated underwriters, may be a certified reinsurer. In addition to satisfying the requirements of paragraph (b), an association must:
+
+(1) satisfy its minimum capital and surplus requirements through the capital and surplus equivalents net of liabilities of the association and its members, which includes a joint central fund that may be applied to an unsatisfied obligation of the association or any of its members, in an amount determined by the commissioner to provide adequate protection;
+
+(2) ensure the incorporated members of the association are not engaged in a business other than underwriting as a member of the association and are subject to the same level of regulation and solvency control by the association's domiciliary regulator as are the unincorporated members; and
+
+(3) within 90 days after its financial statements are due to be filed with the association's domiciliary regulator, provide to the commissioner an annual certification by the association's domiciliary regulator of the solvency of each underwriter member, or if a certification is unavailable, financial statements, prepared by independent public accountants, of each underwriter member of the association.
+
+(d) The commissioner shall create and publish a list of qualified jurisdictions under which an assuming insurer licensed and domiciled in the jurisdiction is eligible to be considered by the commissioner to become a certified reinsurer.
+
+(e) To determine whether the domiciliary jurisdiction of a non-United States assuming insurer is eligible to be recognized as a qualified jurisdiction, the commissioner shall evaluate the appropriateness and effectiveness of the reinsurance supervisory system of the jurisdiction, both initially and on an ongoing basis, and consider the rights, benefits, and extent of reciprocal recognition afforded by the non-United States jurisdiction to reinsurers licensed and domiciled in the United States. A qualified jurisdiction must agree to share information and cooperate with the commissioner with respect to all certified reinsurers domiciled within that jurisdiction. A jurisdiction may not be recognized as a qualified jurisdiction if the commissioner determines that the jurisdiction does not adequately and promptly enforce final United States judgments and arbitration awards. Additional factors may be considered at the discretion of the commissioner.
+
+(f) A list of qualified jurisdictions must be published through the National Association of Insurance Commissioners (NAIC) committee process. The commissioner shall consider the list in determining qualified jurisdictions. If the commissioner approves a jurisdiction as qualified that does not appear on the list of qualified jurisdictions, the commissioner shall provide thoroughly documented justification.
+
+(g) United States jurisdictions that meet the requirement for accreditation under the NAIC financial standards and accreditation program must be recognized as qualified jurisdictions.
+
+(h) If a certified reinsurer's domiciliary jurisdiction ceases to be a qualified jurisdiction, the commissioner may suspend the reinsurer's certification indefinitely, in lieu of revocation.
+
+(i) The commissioner shall assign a rating to each certified reinsurer, giving due consideration to the financial strength ratings that have been assigned by rating agencies acceptable to the commissioner. The commissioner shall publish a list of all certified reinsurers and their ratings.
+
+(j) A certified reinsurer covered by paragraphs (k) to (o) shall secure obligations assumed from United States ceding insurers at a level consistent with its rating determined under section 60A.0921, subdivision 1 , paragraph (d).
+
+(k) In order for a domestic ceding insurer to qualify for full financial statement credit for reinsurance ceded to a certified reinsurer, the certified reinsurer must maintain security in a form acceptable to the commissioner and consistent with section 60A.093 , or in a multibeneficiary trust according to subdivisions 5 to 9, except as otherwise provided in this subdivision.
+
+(l) If a certified reinsurer maintains a trust to fully secure its obligations subject to subdivisions 5 to 9, and chooses to secure its obligations incurred as a certified reinsurer in the form of a multibeneficiary trust, the certified reinsurer shall maintain separate trust accounts for its obligations incurred under reinsurance agreements issued or renewed as a certified reinsurer with reduced security as permitted by this subdivision or comparable laws of other United States jurisdictions and for its obligations subject to subdivisions 5 to 9. It is a condition to the grant of certification under this subdivision that the certified reinsurer shall have bound itself, by the language of the trust and agreement with the commissioner, to fund, upon termination of a trust account, any deficiency of any other trust account out of the remaining surplus of each trust.
+
+(m) The minimum trusteed surplus requirements provided in subdivisions 5 to 9 are not applicable with respect to a multibeneficiary trust maintained by a certified reinsurer for the purpose of securing obligations incurred under this subdivision, except that the trust shall maintain a minimum trusteed surplus of $10,000,000.
+
+(n) With respect to obligations incurred by a certified reinsurer under this subdivision, if the security is insufficient, the commissioner shall reduce the allowable credit by an amount proportionate to the deficiency. The commissioner may impose further reductions in allowable credit upon finding that there is a material risk that the certified reinsurer's obligations will not be paid in full when due.
+
+(o) For purposes of this subdivision, a certified reinsurer whose certification has been terminated for any reason must be treated as a certified reinsurer required to secure 100 percent of its obligations. As used in this subdivision, "terminated" means revocation, suspension, voluntary surrender, or inactive status. If the commissioner continues to assign a higher rating as permitted by other provisions of this section, the requirements of this paragraph do not apply to a certified reinsurer in inactive status or to a reinsurer whose certification has been suspended.
+
+(p) If an applicant for certification has been certified as a reinsurer in an NAIC-accredited jurisdiction, the commissioner may defer to that jurisdiction's certification and the rating assigned by that jurisdiction. The assuming insurer is considered to be a certified reinsurer in this state.
+
+(q) A certified reinsurer that ceases to assume new business in this state may request to maintain its certification in inactive status in order to continue to qualify for a reduction in security for its in-force business. An inactive certified reinsurer shall continue to comply with this subdivision, and the commissioner shall assign a rating that takes into account, if relevant, the reasons why the reinsurer is not assuming new business.
+
+(r) Credit for reinsurance under this section applies only to a reinsurance contract entered into or renewed on or after the effective date of the certification of the assuming insurer.
+
+### Subd. 10a. Other jurisdictions.
+
+The reinsurance is ceded and credit allowed to an assuming insurer not meeting the requirements of subdivision 2, 3, 4, 5, or 10, but only with respect to the insurance of risks located in jurisdictions where the reinsurance is required by applicable law or regulation of that jurisdiction.
 
 ### Subd. 11. Reinsurance agreement requirements.
 
-(a) If the assuming insurer is not licensed or accredited to transact insurance or reinsurance in this state, the credit authorized under subdivisions 4 and 5 shall not be allowed unless the assuming insurer agrees in the reinsurance agreements:
+(a) If the assuming insurer is not licensed, certified, or accredited to transact insurance or reinsurance in this state, the credit authorized under subdivisions 4 to 9 shall not be allowed unless the assuming insurer agrees in the reinsurance agreements:
 
-(1) that in the event of the failure of the assuming insurer to perform its obligations under the terms of the reinsurance agreement, the assuming insurer shall submit to the jurisdiction of any court of competent jurisdiction in any state of the United States, comply with all requirements necessary to give the court jurisdiction, and abide by the final decision of the court or of any appellate court in the event of an appeal; and
+(1) that in the event of the failure of the assuming insurer to perform its obligations under the terms of the reinsurance agreement, the assuming insurer shall submit to the jurisdiction of any court of competent jurisdiction in any state of the United States, comply with all requirements necessary to give the court jurisdiction, and abide by the final decision of the court or of any appellate court in the event of an appeal;
 
-(2) to designate the commissioner or a designated attorney as its true and lawful attorney upon whom may be served any lawful process in any action, suit, or proceeding instituted by or on behalf of the ceding company.
+(2) to designate the commissioner or a designated attorney as its true and lawful attorney upon whom may be served any lawful process in any action, suit, or proceeding instituted by or on behalf of the ceding insurer; and
+
+(3) that the credit risk for an intermediary is carried by the assuming insurer.
 
 (b) Paragraph (a) is not intended to conflict with or override the obligation of the parties to a reinsurance agreement to arbitrate their disputes, if an obligation to do so is created in the agreement.
 
-(c) Credit will not be granted, nor an asset or a reduction from liability allowed, to a ceding insurer for reinsurance effected with assuming insurers meeting the requirements of subdivision 2, 3, 4, 5, 6, or 7, unless the reinsurance contract provides that in the event of the insolvency of the ceding insurer, the reinsurance will be payable under the contract without diminution because of that insolvency.
+(c) Credit will not be granted, nor an asset or a reduction from liability allowed, to a ceding insurer for reinsurance effected with assuming insurers meeting the requirements of subdivision 2, 3, 4, 5, 6, 7, or 10, unless the reinsurance contract provides that in the event of the insolvency of the ceding insurer, the reinsurance will be payable under the contract without diminution because of that insolvency.
 
-Payments by the reinsurer must be made directly to the ceding insurer or its receiver, except where the contract of insurance or reinsurance specifically provides for another payee for the reinsurance in the event of insolvency of the ceding insurer according to the applicable requirements of statutes, rules, or orders of the domiciliary state of the ceding insurer.
+Payments by the reinsurer must be made directly to its receiver or successor, except where the contract of insurance or reinsurance specifically provides for another payee for the reinsurance in the event of insolvency of the ceding insurer according to the applicable requirements of statutes, rules, or orders of the domiciliary state of the ceding insurer.
+
+### Subd. 12. Concentration risk.
+
+(a) A ceding insurer shall take steps to manage its reinsurance recoverables proportionate to its own book of business. A domestic ceding insurer shall notify the commissioner within 30 days after reinsurance recoverables from a single assuming insurer, or group of affiliated assuming insurers, exceeds 50 percent of the domestic ceding insurer's last reported surplus to policyholders, or after it is determined that reinsurance recoverables from a single assuming insurer, or group of affiliated assuming insurers, is likely to exceed this limit. The notification must demonstrate that the exposure is safely managed by the domestic ceding insurer.
+
+(b) A ceding insurer shall take steps to diversify its reinsurance program. A domestic ceding insurer shall notify the commissioner within 30 days after ceding to any single assuming insurer, or group of affiliated assuming insurers, more than 20 percent of the ceding insurer's gross written premium in the prior calendar year, or after it has determined that the reinsurance ceded to any single assuming insurer, or group of affiliated assuming insurers, is likely to exceed this limit. The notification must demonstrate that the exposure is safely managed by the domestic ceding insurer.
+
+### Subd. 13. Suspension or revocation by commissioner.
+
+(a) If an accredited or certified reinsurer ceases to meet the requirements for accreditation or certification, the commissioner may suspend or revoke the reinsurer's accreditation or certification.
+
+(b) The commissioner must give the reinsurer notice and opportunity for hearing. The suspension or revocation may not take effect until after the commissioner's order on hearing, unless:
+
+(1) the reinsurer waives its right to a hearing;
+
+(2) the commissioner's order is based on regulatory action by the reinsurer's domiciliary jurisdiction or the voluntary surrender or termination of the reinsurer's eligibility to transact insurance or reinsurance business in its domiciliary jurisdiction or in the primary certifying state of the reinsurer under subdivision 10, paragraph (p); or
+
+(3) the commissioner finds that an emergency requires immediate action and a court of competent jurisdiction has not stayed the commissioner's action.
+
+(c) While a reinsurer's accreditation or certification is suspended, no reinsurance contract issued or renewed after the effective date of the suspension qualifies for credit, except to the extent that the reinsurer's obligations under the contract are secured in accordance with section 60A.093 . If a reinsurer's accreditation or certification is revoked, no credit for reinsurance may be granted after the effective date of the revocation, except to the extent that the reinsurer's obligations under the contract are secured in accordance with subdivision 10, paragraphs (j) to (o), or section 60A.093 .
 
 ### History:
 
-1991 c 325 art 1 s 12 ; 1992 c 540 art 2 s 3 ; 1994 c 426 s 1 ; 1999 c 177 s 8 ,9; 2009 c 79 art 5 s 1
+1991 c 325 art 1 s 12 ; 1992 c 540 art 2 s 3 ; 1994 c 426 s 1 ; 1999 c 177 s 8 ,9; 2009 c 79 art 5 s 1 ; 2018 c 125 s 2
+
+## 60A.0921 CREDIT FOR REINSURANCE; CERTIFIED REINSURERS.
+
+### Subdivision 1. Certified reinsurers; credit allowed.
+
+(a) Credit for reinsurance shall be allowed from a domestic ceding insurer to an assuming insurer that has been certified as a reinsurer in this state at all times for which statutory financial statement credit for reinsurance is claimed under this section. The credit allowed shall be based upon the security held by or on behalf of the ceding insurer in accordance with a rating assigned to the certified reinsurer by the commissioner. The security shall be in a form consistent with sections 60A.092, subdivision 10 , and 60A.093 . The amount of security required in order for full credit to be allowed shall correspond with the following requirements:
+
+Ratings | Security Required
+
+Secure - 1 | 0%
+
+Secure - 2 | 10%
+
+Secure - 3 | 20%
+
+Secure - 4 | 50%
+
+Secure - 5 | 75%
+
+Vulnerable - 6 | 100%
+
+(b) Affiliated reinsurance transactions shall receive the same opportunity for reduced security requirements as all other reinsurance transactions.
+
+(c) The commissioner shall require the certified reinsurer to post 100 percent, for the benefit of the ceding insurer or its estate, security upon the entry of an order of rehabilitation, liquidation, or conservation against the ceding insurer.
+
+(d) In order to facilitate the prompt payment of claims, a certified reinsurer shall not be required to post security for catastrophe recoverables for a period of one year from the date of the first instance of a liability reserve entry by the ceding company as a result of a loss from a catastrophic occurrence as recognized by the commissioner. The one-year deferral period is contingent upon the certified reinsurer continuing to pay claims in a timely manner. Reinsurance recoverables for only the following lines of business as reported on the National Association of Insurance Commissioners (NAIC) annual financial statement related specifically to the catastrophic occurrence will be included in the deferral:
+
+(1) Line 1: Fire;
+
+(2) Line 2: Allied Lines;
+
+(3) Line 3: Farmowners multiple peril;
+
+(4) Line 4: Homeowners multiple peril;
+
+(5) Line 5: Commercial multiple peril;
+
+(6) Line 9: Inland Marine;
+
+(7) Line 12: Earthquake;
+
+(8) Line 21: Auto physical damage.
+
+(e) Credit for reinsurance under this section shall apply only to reinsurance contracts entered into or renewed on or after the effective date of the certification of the assuming insurer. Any reinsurance contract entered into prior to the effective date of the certification of the assuming insurer that is subsequently amended after the effective date of the certification of the assuming insurer, or a new reinsurance contract, covering any risk for which collateral was provided previously, shall only be subject to this section with respect to losses incurred and reserves reported from and after the effective date of the amendment or new contract.
+
+(f) Nothing in this section prohibits the parties to a reinsurance agreement from agreeing to provisions establishing security requirements that exceed the minimum security requirements established for certified reinsurers under this section.
+
+### Subd. 2. Certification procedure.
+
+(a) The commissioner shall post notice on the department's website promptly upon receipt of any application for certification, including instructions on how members of the public may respond to the application. The commissioner may not take final action on the application until at least 30 days after posting the notice.
+
+(b) The commissioner shall issue written notice to an assuming insurer that has applied and been approved as a certified reinsurer. The notice must include the rating assigned the certified reinsurer in accordance with subdivision 1. The commissioner shall publish a list of all certified reinsurers and their ratings.
+
+(c) In order to be eligible for certification, the assuming insurer must:
+
+(1) be domiciled and licensed to transact insurance or reinsurance in a qualified jurisdiction, as determined by the commissioner under subdivision 3;
+
+(2) maintain capital and surplus, or its equivalent, of no less than $250,000,000 calculated in accordance with paragraph (d), clause (8). This requirement may also be satisfied by an association including incorporated and individual unincorporated underwriters having minimum capital and surplus equivalents net of liabilities of at least $250,000,000 and a central fund containing a balance of at least $250,000,000;
+
+(3) maintain financial strength ratings from two or more rating agencies acceptable to the commissioner. These ratings shall be based on interactive communication between the rating agency and the assuming insurer and shall not be based solely on publicly available information. These financial strength ratings shall be one factor used by the commissioner in determining the rating that is assigned to the assuming insurer. Acceptable rating agencies include the following:
+
+(i) Standard & Poor's;
+
+(ii) Moody's Investors Service;
+
+(iii) Fitch Ratings;
+
+(iv) A.M. Best Company; or
+
+(v) any other nationally recognized statistical rating organization; and
+
+(4) ensure that the certified reinsurer complies with any other requirements reasonably imposed by the commissioner.
+
+(d) Each certified reinsurer shall be rated on a legal entity basis, with due consideration being given to the group rating where appropriate, except that an association including incorporated and individual unincorporated underwriters that has been approved to do business as a single certified reinsurer may be evaluated on the basis of its group rating. Factors that may be considered as part of the evaluation process include, but are not limited to:
+
+(1) certified reinsurer's financial strength rating from an acceptable rating agency. The maximum rating that a certified reinsurer may be assigned will correspond to its financial strength rating as outlined in the table below. The commissioner shall use the lowest financial strength rating received from an approved rating agency in establishing the maximum rating of a certified reinsurer. A failure to obtain or maintain at least two financial strength ratings from acceptable rating agencies will result in loss of eligibility for certification;
+
+Ratings | Best | S&P | Moody's | Fitch
+
+Secure - 1 | A++ | AAA | Aaa | AAA
+
+Secure - 2 | A+ | AA+, AA, AA- | Aa1, Aa2, Aa3 | AA+, AA, AA-
+
+Secure - 3 | A | A+, A | A1, A2 | A+, A
+
+Secure - 4 | A- | A- | A3 | A-
+
+Secure - 5 | B++, B- | BBB+, BBB, BBB- | Baa1, Baa2, Baa3 | BBB+, BBB, BBB-
+
+Vulnerable - 6 | B, B-C++, C+, C, C-, D, E, F | BB+, BB, BB-, B+, B, B-, CCC, CC, C, D, R | Ba1, Ba2, Ba3, B1, B2, B3, Caa, Ca, C | BB+, BB, BB-, B+, B, B-, CCC+, CC, CCC-, DD
+
+(2) the business practices of the certified reinsurer in dealing with its ceding insurers, including its record of compliance with reinsurance contractual terms and obligations;
+
+(3) for certified reinsurers domiciled in the United States, a review of the most recent applicable NAIC annual statement;
+
+(4) for certified reinsurers not domiciled in the United States, a review annually of such forms as may be required by the commissioner;
+
+(5) the reputation of the certified reinsurer for prompt payment of claims under reinsurance agreements, based on an analysis of ceding insurers' reporting of overdue reinsurance recoverables, including the proportion of obligations that are more than 90 days past due or are in dispute, with specific attention given to obligations payable to companies that are in administrative supervision or receivership;
+
+(6) regulatory actions against the certified reinsurer;
+
+(7) the report of the independent auditor on the financial statements of the insurance enterprise, on the basis described in clause (8);
+
+(8) for certified reinsurers not domiciled in the United States, audited financial statements (audited United States GAAP basis if available, audited IFRS basis statements are allowed, but must include an audited footnote reconciling equity and net income to a United States GAAP basis, or, with permission of the commissioner, audited IFRS statements with reconciliation to United States GAAP certified by an officer of the company). Upon the initial application for certification, the commissioner will consider audited financial statements for the last three years filed with its non-United States jurisdiction supervisor;
+
+(9) the liquidation priority of obligations to a ceding insurer in the certified reinsurer's domiciliary jurisdiction in the context of an insolvency proceeding;
+
+(10) a certified reinsurer's participation in any solvent scheme of arrangement, or similar procedure, which involves United States ceding insurers. The commissioner must receive prior notice from a certified reinsurer that proposes participation by the certified reinsurer in a solvent scheme of arrangement; and
+
+(11) other information as determined by the commissioner.
+
+(e) Based on the analysis conducted under paragraph (d), clause (5), of a certified reinsurer's reputation for prompt payment of claims, the commissioner may make appropriate adjustments in the security the certified reinsurer is required to post to protect its liabilities to United States ceding insurers, provided that the commissioner shall, at a minimum, increase the security the certified reinsurer is required to post by one rating level under paragraph (d), clause (1), if the commissioner finds that:
+
+(1) more than 15 percent of the certified reinsurer's ceding insurance clients have overdue reinsurance recoverables on paid losses of 90 days or more which are not in dispute and which exceed $100,000 for each cedent; or
+
+(2) the aggregate amount of reinsurance recoverables on paid losses which are not in dispute that are overdue by 90 days or more exceeds $50,000,000.
+
+(f) The assuming insurer must submit such forms as required by the commissioner as evidence of its submission to the jurisdiction of this state, appoint the commissioner as an agent for service of process in this state, and agree to provide security for 100 percent of the assuming insurer's liabilities attributable to reinsurance ceded by United States ceding insurers if it resists enforcement of a final United States judgment. The commissioner shall not certify an assuming insurer that is domiciled in a jurisdiction that the commissioner has determined does not adequately and promptly enforce final United States judgments or arbitration awards.
+
+(g) The certified reinsurer must agree to meet filing requirements as determined by the commissioner, both with respect to an initial application for certification and on an ongoing basis. All data submitted by certified reinsurers to the commissioner is nonpublic under section 13.02, subdivision 9 . The certified reinsurer must file with the commissioner:
+
+(1) a notification within ten days of any regulatory actions taken against the certified reinsurer, any change in the provisions of its domiciliary license, or any change in rating by an approved rating agency, including a statement describing such changes and the reasons therefore;
+
+(2) an annual report regarding reinsurance assumed, in a form determined by the commissioner;
+
+(3) an annual report of the independent auditor on the financial statements of the insurance enterprise, on the basis described in clause (4);
+
+(4) an annual audited financial statement, regulatory filings, and actuarial opinion filed with the certified reinsurer's supervisor. Upon the initial certification, audited financial statements for the last three years filed with the certified reinsurer's supervisor;
+
+(5) at least annually, an updated list of all disputed and overdue reinsurance claims regarding reinsurance assumed from United States domestic ceding insurers;
+
+(6) a certification from the certified reinsurer's domestic regulator that the certified reinsurer is in good standing and maintains capital in excess of the jurisdiction's highest regulatory action level; and
+
+(7) any other relevant information as determined by the commissioner.
+
+### Subd. 3. Change in rating or revocation of certification.
+
+(a) In the case of a downgrade by a rating agency or other disqualifying circumstance, the commissioner shall upon written notice assign a new rating to the certified reinsurer in accordance with the requirements of subdivision 2, paragraph (d).
+
+(b) The commissioner may suspend, revoke, or otherwise modify a certified reinsurer's certification at any time if the certified reinsurer fails to meet its obligations or security requirements under this section, or if other financial or operating results of the certified reinsurer, or documented significant delays in payment by the certified reinsurer, lead the commissioner to reconsider the certified reinsurer's ability or willingness to meet its contractual obligations.
+
+(c) If the rating of a certified reinsurer is upgraded by the commissioner, the certified reinsurer may meet the security requirements applicable to its new rating on a prospective basis, but the commissioner shall require the certified reinsurer to post security under the previously applicable security requirements as to all contracts in force on or before the effective date of the upgraded rating. If the rating of a certified reinsurer is downgraded by the commissioner, the commissioner shall require the certified reinsurer to meet the security requirements applicable to its new rating for all business it has assumed as a certified reinsurer.
+
+(d) Upon revocation of the certification of a certified reinsurer by the commissioner, the assuming insurer shall be required to post security in accordance with section 60A.093 in order for the ceding insurer to continue to take credit for reinsurance ceded to the assuming insurer. If funds continue to be held in trust in accordance with section 60A.092 , the commissioner may allow additional credit equal to the ceding insurer's pro rata share of such funds, discounted to reflect the risk of uncollectibility and anticipated expenses of trust administration. Notwithstanding the change of a certified reinsurer's rating or revocation of its certification, a domestic insurer that has ceded reinsurance to that certified reinsurer may not be denied credit for reinsurance for a period of three months for all reinsurance ceded to that certified reinsurer, unless the reinsurance is found by the commissioner to be at high risk of uncollectibility.
+
+### Subd. 4. Qualified jurisdictions.
+
+(a) If, upon conducting an evaluation under this section with respect to the reinsurance supervisory system of any non-United States assuming insurer, the commissioner determines that the jurisdiction qualifies to be recognized as a qualified jurisdiction, the commissioner shall publish notice and evidence of such recognition in an appropriate manner. The commissioner may establish a procedure to withdraw recognition of those jurisdictions that are no longer qualified.
+
+(b) In order to determine whether the domiciliary jurisdiction of a non-United States assuming insurer is eligible to be recognized as a qualified jurisdiction, the commissioner shall evaluate the reinsurance supervisory system of the non-United States jurisdiction, both initially and on an ongoing basis, and consider the rights, benefits, and the extent of reciprocal recognition afforded by the non-United States jurisdiction to reinsurers licensed and domiciled in the United States. The commissioner shall determine the appropriate approach for evaluating the qualifications of such jurisdictions, and create and publish a list of jurisdictions whose reinsurers may be approved by the commissioner as eligible for certification. A qualified jurisdiction must agree to share information and cooperate with the commissioner with respect to all certified reinsurers domiciled within that jurisdiction. Additional factors to be considered in determining whether to recognize a qualified jurisdiction, in the discretion of the commissioner, include but are not limited to:
+
+(1) the framework under which the assuming insurer is regulated;
+
+(2) the structure and authority of the domiciliary regulator with regard to solvency regulation requirements and financial surveillance;
+
+(3) the substance of financial and operating standards for assuming insurers in the domiciliary jurisdiction;
+
+(4) the form and substance of financial reports required to be filed or made publicly available by reinsurers in the domiciliary jurisdiction and the accounting principles used;
+
+(5) the domiciliary regulator's willingness to cooperate with United States regulators in general and the commissioner in particular;
+
+(6) the history of performance by assuming insurers in the domiciliary jurisdiction;
+
+(7) any documented evidence of substantial problems with the enforcement of final United States judgments in the domiciliary jurisdiction. A jurisdiction will not be considered to be a qualified jurisdiction if the commissioner has determined that it does not adequately and promptly enforce final United States judgments or arbitration awards;
+
+(8) any relevant international standards or guidance with respect to mutual recognition of reinsurance supervision adopted by the International Association of Insurance Supervisors or a successor organization; and
+
+(9) other matters as determined by the commissioner.
+
+(c) A list of qualified jurisdictions shall be published through the NAIC committee process. The commissioner shall consider this list in determining qualified jurisdictions. If the commissioner approves a jurisdiction as qualified that does not appear on the list of qualified jurisdictions, the commissioner shall provide thoroughly documented justification with respect to the criteria provided under paragraph (b).
+
+(d) United States jurisdictions that meet the requirements for accreditation under the NAIC financial standards and accreditation program shall be recognized as qualified jurisdictions.
+
+### Subd. 5. Recognition of certification issued by an NAIC-accredited jurisdiction.
+
+(a) If an applicant for certification has been certified as a reinsurer in an NAIC-accredited jurisdiction, the commissioner may defer to that jurisdiction's certification, and to the rating assigned by that jurisdiction, if the assuming insurer submits information in the form required by the commissioner. The assuming insurer shall be considered to be a certified reinsurer in this state.
+
+(b) Any change in the certified reinsurer's status or rating in the other jurisdiction shall apply automatically in this state as of the date it takes effect in the other jurisdiction. The certified reinsurer shall notify the commissioner of any change in its status or rating within ten days after receiving notice of the change.
+
+(c) The commissioner may withdraw recognition of the other jurisdiction's rating at any time and assign a new rating in accordance with subdivision 2, paragraph (d).
+
+(d) The commissioner may withdraw recognition of the other jurisdiction's certification at any time, with written notice to the certified reinsurer. Unless the commissioner suspends or revokes the certified reinsurer's certification in accordance with subdivision 3, the certified reinsurer's certification shall remain in good standing in this state for a period of three months, which shall be extended if additional time is necessary to consider the assuming insurer's application for certification in this state.
+
+### Subd. 6. Mandatory funding clause.
+
+In addition to the requirements of section 60A.092 , subdivision 11, reinsurance contracts entered into or renewed under this section must include a requirement that the certified reinsurer provide and maintain security in an amount sufficient to avoid the imposition of any financial statement penalty on the ceding insurer under this section for reinsurance ceded to the certified reinsurer.
+
+### Subd. 7. Commissioner requirement.
+
+The commissioner must comply with all reporting and notification requirements that may be established by the NAIC with respect to certified reinsurers and qualified jurisdictions.
+
+### History:
+
+2018 c 125 s 3
 
 ## 60A.093 REDUCTION FROM LIABILITY FOR REINSURANCE CEDED BY A DOMESTIC INSURER; COLLATERAL REQUIREMENTS.
 
@@ -2088,9 +2362,9 @@ A reduction from liability for reinsurance ceded by a domestic insurer to an ass
 
 (1) cash;
 
-(2) securities listed by the Securities Valuation Office of the National Association of Insurance Commissioners and qualifying as admitted assets and, with the exception of United States treasury notes, readily marketable over a national exchange or NASDAQ with maturity dates within one year; or
+(2) securities listed by the Securities Valuation Office of the National Association of Insurance Commissioners, including those deemed exempt from filing as defined by the Purposes and Procedures Manual of the Securities Valuation Office, and qualifying as admitted assets and, with the exception of United States treasury notes, readily marketable over a national exchange or NASDAQ with maturity dates within one year; or
 
-(3) clean, irrevocable, unconditional letters of credit issued or confirmed by a qualified United States financial institution no later than December 31 in respect of the year for which filing is being made, and in the possession of the ceding company on or before the filing date of its annual statement. The financial institution must meet the standards of financial condition and standing considered necessary and appropriate to regulate the quality of financial institutions as determined by either the commissioner or the Securities Valuation Office of the National Association of Insurance Commissioners, and the financial institution's letters of credit must be acceptable to the commissioner.
+(3) clean, irrevocable, unconditional letters of credit issued or confirmed by a qualified United States financial institution no later than December 31 in respect of the year for which filing is being made, and in the possession of, or in trust for, the ceding insurer on or before the filing date of its annual statement.
 
 ### Subd. 2. Letters of credit continued acceptance.
 
@@ -2100,7 +2374,7 @@ The letter of credit of an institution failing the standards of subdivision 1, c
 
 ### History:
 
-1991 c 325 art 1 s 13 ; 1995 c 214 s 4
+1991 c 325 art 1 s 13 ; 1995 c 214 s 4 ; 2018 c 125 s 4
 
 ## 60A.094 RULES.
 
@@ -2144,21 +2418,23 @@ The term of the letter of credit must be for at least one year and must contain 
 
 ### Subd. 6. Governing law.
 
-The letter of credit must state whether it is subject to and governed by the laws of this state or the Uniform Customs and Practice for Documentary Credits of the International Chamber of Commerce (Publication 400), and that all drafts drawn under it shall be presentable at an office in the United States of a qualified United States financial institution.
+The letter of credit must state whether it is subject to and governed by the laws of this state or the Uniform Customs and Practice for Documentary Credits of the International Chamber of Commerce (Publication 600) (UCP 600) or International Standby Practices of the International Chamber of Commerce Publication 590 (ISP98), or any successor publication, and that all drafts drawn under it shall be presentable at an office in the United States of a qualified United States financial institution.
 
 ### Subd. 7. Extensions.
 
-If the letter of credit is made subject to the Uniform Customs and Practice for Documentary Credits of the International Chamber of Commerce (Publication 400), then the letter of credit must specifically address and make provision for an extension of time to draw against the letter of credit in the event that one or more of the occurrences specified in Article 19 of Publication 400 occur.
+If the letter of credit is made subject to the Uniform Customs and Practice for Documentary Credits of the International Chamber of Commerce (Publication 600), or any successor publication, then the letter of credit must specifically address and make provision for an extension of time to draw against the letter of credit in the event that one or more of the occurrences specified in Article 36 of Publication 600, or any other successor publication, occur.
 
-### Subd. 8. Issuance or confirmation.
+### Subd. 8.
 
-The letter of credit must be issued or confirmed by a qualified United States financial institution authorized to issue letters of credit under section 60A.093 .
+MS 2016 [Repealed by amendment, 2018 c 125 s 5 ]
+
+[See Note.]
 
 ### Subd. 9. Additional requirements.
 
-If the letter of credit is issued by a qualified United States financial institution authorized to issue letters of credit, other than a qualified United States financial institution as described in subdivision 8, then the following additional requirements must be met:
+If the letter of credit is issued by a financial institution authorized to issue letters of credit, other than a qualified United States financial institution as described in section 60A.093 , then the following additional requirements must be met:
 
-(1) the issuing qualified United States financial institution shall formally designate the confirming qualified United States financial institution as its agent for the receipt and payment of the drafts; and
+(1) the issuing financial institution shall formally designate the confirming qualified United States financial institution as its agent for the receipt and payment of the drafts; and
 
 (2) the "evergreen clause" must provide for no less than 30 days' notice before the expiration date or nonrenewal.
 
@@ -2184,13 +2460,17 @@ If the letter of credit is issued by a qualified United States financial institu
 
 A letter of credit may not be used to reduce any liability for reinsurance ceded to an unauthorized assuming insurer in financial statements required to be filed with the commissioner unless an acceptable letter of credit with the filing ceding insurer as beneficiary has been issued on or before the date of filing of the financial statement. Further, the reduction for the letter of credit may be up to the amount available under the letter of credit but no greater than the specific obligation under the reinsurance agreement which the letter of credit was intended to secure.
 
-### Subd. 12. Existing documents.
+### Subd. 12.
 
-Notwithstanding the effective date of this section (August 1, 1994), any letter of credit or underlying reinsurance agreement in existence prior to August 1, 1994, will continue to be acceptable until December 31, 1995, at which time the agreements will have to be in full compliance with this section for the letter of credit to be acceptable; provided however that the letter of credit or underlying reinsurance agreement has been in compliance with laws or regulations in existence immediately preceding August 1, 1994.
+MS 2016 [Repealed by amendment, 2018 c 125 s 5 ]
+
+[See Note.]
 
 ### History:
 
-1994 c 426 s 2
+1994 c 426 s 2 ; 2018 c 125 s 5
+
+NOTE: The repeal of subdivisions 8 and 12 are effective January 1, 2019.
 
 ## 60A.097 QUALIFYING TRUST AGREEMENTS.
 
@@ -2216,13 +2496,15 @@ As used in this section, the following terms have the meanings given:
 
 (4) reserves for allocated reinsured loss expenses and unearned premiums.
 
+"Obligations" excludes liabilities that are otherwise secured by acceptable means.
+
 ### Subd. 3. Required conditions.
 
 (a) The trust agreement must be entered into between the beneficiary, the grantor, and a trustee which must be a qualified United States financial institution as defined in section 60A.091 .
 
 (b) The trust agreement must create a trust account into which assets must be deposited.
 
-(c) All assets in the trust account must be held by the trustee at the trustee's office in the United States, except that a bank may apply for the commissioner's permission to use a foreign branch office of the bank as trustee for trust agreements established pursuant to this section. If the commissioner approves the use of the foreign branch office as trustee, then its use must be approved by the beneficiary in writing and the trust agreement must provide that the written notice described in paragraph (d), clause (1), must also be presentable, as a matter of legal right, at the trustee's principal office in the United States.
+(c) All assets in the trust account must be held by the trustee at the trustee's office in the United States.
 
 (d) The trust agreement must provide that:
 
@@ -2266,7 +2548,9 @@ As used in this section, the following terms have the meanings given:
 
 (3) where the ceding insurer has received notification of termination of the trust account and where the assuming insurer's entire obligations under the specific reinsurance agreement remain unliquidated and undischarged ten days before the termination date, to withdraw amounts equal to the obligations and deposit those amounts in a separate account, in the name of the ceding insurer in any qualified United States financial institution as defined in section 60A.091 apart from its general assets, in trust for the uses and purposes specified in paragraphs (1) and (2) that remain executory after the withdrawal and for any period after the termination date.
 
-(l) The reinsurance agreement entered into in conjunction with the trust agreement may, but need not, contain the provisions required by subdivision 5, paragraph (a), clause (2), so long as these required conditions are included in the trust agreement.
+(l) Assets in the trust account must meet the requirements of section 60A.093, subdivision 1 . The trust agreement must stipulate that assets deposited in the trust account shall be valued according to their current fair market value. The agreement may further specify the types of investments to be deposited. If the reinsurance agreement covers life, annuities, or accident and health risks, then the provisions required by this paragraph must be included in the reinsurance agreement.
+
+(m) A letter of credit may be a trust asset if the trust agreement, deed of trust, or other binding agreement, as approved by the commissioner, provides that if the letter of trust expires without being renewed or replaced, the trustee must immediately draw down the full amount of the letter of credit and hold the proceeds in trust for the beneficiary.
 
 ### Subd. 4. Permitted conditions.
 
@@ -2286,13 +2570,11 @@ As used in this section, the following terms have the meanings given:
 
 (1) require the assuming insurer to enter into a trust agreement and to establish a trust account for the benefit of the ceding insurer, and specifying what the agreement is to cover;
 
-(2) stipulate that assets deposited in the trust account must be valued according to their current fair market value and must consist only of United States legal tender, certificates of deposit issued by a United States bank and payable in United States legal tender, and investments of the types permitted by state insurance law or any combination of the above, if the investments are issued by an institution that is not the parent, subsidiary or affiliate of either the grantor or the beneficiary. The reinsurance agreement may further specify the types of investments to be deposited. Where a trust agreement is entered into in conjunction with a reinsurance agreement covering risks other than life, annuities, and accident and health, then the trust agreement may contain the provisions in this paragraph in lieu of including these provisions in the reinsurance agreement;
+(2) require the assuming insurer, before depositing assets with the trustee, to execute assignments or endorsements in blank, or to transfer legal title to the trustee of all shares, obligations or any other assets requiring assignments, in order that the ceding insurer, or the trustee upon the direction of the ceding insurer, may whenever necessary negotiate these assets without consent or signature from the assuming insurer or any other entity;
 
-(3) require the assuming insurer, before depositing assets with the trustee, to execute assignments or endorsements in blank, or to transfer legal title to the trustee of all shares, obligations or any other assets requiring assignments, in order that the ceding insurer, or the trustee upon the direction of the ceding insurer, may whenever necessary negotiate these assets without consent or signature from the assuming insurer or any other entity;
+(3) require that all settlements of account between the ceding insurer and the assuming insurer be made in cash or its equivalent; and
 
-(4) require that all settlements of account between the ceding insurer and the assuming insurer be made in cash or its equivalent; and
-
-(5) stipulate that the assuming insurer and the ceding insurer agree that the assets in the trust account, established pursuant to the provisions of the reinsurance agreement, may be withdrawn by the ceding insurer at any time, notwithstanding any other provisions in the reinsurance agreement, and must be utilized and applied by the ceding insurer or its successors in interest by operation of law, including without limitation any liquidator, rehabilitator, receiver or conservator of the company, without diminution because of insolvency on the part of the ceding insurer or the assuming insurer, only for the following purposes:
+(4) stipulate that the assuming insurer and the ceding insurer agree that the assets in the trust account, established pursuant to the provisions of the reinsurance agreement, may be withdrawn by the ceding insurer at any time, notwithstanding any other provisions in the reinsurance agreement, and must be utilized and applied by the ceding insurer or its successors in interest by operation of law, including without limitation any liquidator, rehabilitator, receiver or conservator of the company, without diminution because of insolvency on the part of the ceding insurer or the assuming insurer, only for the following purposes:
 
 (i) to reimburse the ceding insurer for the assuming insurer's share of premiums returned to the owners of policies reinsured under the reinsurance agreement because of cancellations of the policies;
 
@@ -2306,15 +2588,15 @@ As used in this section, the following terms have the meanings given:
 
 (1) give the assuming insurer the right to seek approval from the ceding insurer to withdraw from the trust account all or any part of the trust assets and transfer those assets to the assuming insurer, and provide that the ceding insurer shall not unreasonably or arbitrarily withhold its approval, provided:
 
-(i) the assuming insurer shall, at the time of withdrawal, replace the withdrawn assets with other qualified assets having a market value equal to the market value of the assets withdrawn so as to maintain at all times the deposit in the required amount; or
+(i) the assuming insurer shall, at the time of withdrawal, replace the withdrawn assets with other qualified assets having a current fair market value equal to the market value of the assets withdrawn so as to maintain at all times the deposit in the required amount; or
 
-(ii) after withdrawal and transfer, the market value of the trust account is no less than 102 percent of the required amount;
+(ii) after withdrawal and transfer, the current fair market value of the trust account is no less than 102 percent of the required amount;
 
 (2) provide for:
 
-(i) the return of any amount withdrawn in excess of the actual amounts required for paragraph (a), clause (5), items (i), (ii), and (iii), or in the case of paragraph (a), clause (5), item (iv), any amounts that are subsequently determined not to be due; and
+(i) the return of any amount withdrawn in excess of the actual amounts required for paragraph (a), clause (4), items (i), (ii), and (iii), or in the case of paragraph (a), clause (4), item (iv), any amounts that are subsequently determined not to be due; and
 
-(ii) interest payments, at a rate not in excess of the prime rate of interest, on the amounts held pursuant to paragraph (a), clause (5), item (iii); and
+(ii) interest payments, at a rate not in excess of the prime rate of interest, on the amounts; and
 
 (3) permit the award by any arbitration panel or court of competent jurisdiction of:
 
@@ -2330,9 +2612,11 @@ As used in this section, the following terms have the meanings given:
 
 A trust agreement may be used to reduce any liability for reinsurance ceded to an unauthorized assuming insurer in financial statements required to be filed with the commissioner when established on or before the date of filing of the financial statement of the ceding insurer. Further, the reduction for the existence of an acceptable trust account may be up to the current fair market value of acceptable assets available to be withdrawn from the trust account at that time, but the reduction must be no greater than the specific obligations under the reinsurance agreement that the trust account was established to secure.
 
-### Subd. 7. Existing agreements.
+### Subd. 7.
 
-Notwithstanding the effective date of this section (August 1, 1994), any trust agreement or underlying reinsurance agreement in existence prior to August 1, 1994, will continue to be acceptable until December 31, 1995, at which time the agreements will have to be in full compliance with this section for the trust agreement to be acceptable; provided however that the trust agreement or underlying reinsurance agreement has been in compliance with laws or regulations in existence immediately preceding August 1, 1994.
+MS 2016 [Repealed by amendment, 2018 c 125 s 6 ]
+
+[See Note.]
 
 ### Subd. 8. Effect of failure to identify beneficiary.
 
@@ -2340,7 +2624,9 @@ The failure of any trust agreement to specifically identify the beneficiary, as 
 
 ### History:
 
-1994 c 426 s 3
+1994 c 426 s 3 ; 2018 c 125 s 6
+
+NOTE: The repeal of subdivision 7 is effective January 1, 2019.
 
 ## 60A.10 DEPOSITS FOR PROTECTION OF POLICYHOLDERS.
 
@@ -3560,7 +3846,7 @@ In this section, the following words have the meanings given them:
 
 (i) delivery to an e-mail address at which a party has consented to receive notices or documents; or
 
-(ii) posting on an electronic network or Web site accessible via the Internet, mobile application, computer, mobile device, tablet, or other electronic device, together with separate notice of posting, which must be provided by electronic mail to the address at which the party has consented to receive notice or by any other delivery method that has been consented to by the party; and
+(ii) posting on an electronic network or website accessible via the Internet, mobile application, computer, mobile device, tablet, or other electronic device, together with separate notice of posting, which must be provided by electronic mail to the address at which the party has consented to receive notice or by any other delivery method that has been consented to by the party; and
 
 (2) "party" means a recipient of a notice or document required as part of an insurance transaction including, but not limited to, an applicant, an insured, a policyholder, or an annuity contract holder.
 
@@ -3642,7 +3928,7 @@ If the consent of a party to receive certain notices or documents in an electron
 
 ### Subd. 10. Property and casualty policies and endorsements.
 
-Notwithstanding any other provisions of this section and of section 60A.08, subdivision 3 , standard property and casualty insurance policies and endorsements that do not contain personally identifiable information may be mailed, delivered, or posted on the insurer's Web site. If the insurer elects to post insurance policies and endorsements on its Web site in lieu of mailing or delivering them to the insured, it must comply with all of the following conditions:
+Notwithstanding any other provisions of this section and of section 60A.08, subdivision 3 , standard property and casualty insurance policies and endorsements that do not contain personally identifiable information may be mailed, delivered, or posted on the insurer's website. If the insurer elects to post insurance policies and endorsements on its website in lieu of mailing or delivering them to the insured, it must comply with all of the following conditions:
 
 (1) the policy and endorsements must be accessible and remain that way for as long as the policy is in force;
 
@@ -3690,7 +3976,7 @@ This section does not apply to:
 
 In addition to the fees and charges provided for examinations, the following fees must be paid to the commissioner for deposit in the general fund:
 
-(a) by township mutual fire insurance companies;
+(a) by township mutual fire insurance companies:
 
 (1) for filing certificate of incorporation $25 and amendments thereto, $10;
 
@@ -3700,7 +3986,7 @@ In addition to the fees and charges provided for examinations, the following fee
 
 (4) for filing bylaws $25 and amendments thereto, $10;
 
-(b) by other domestic and foreign companies including fraternals and reciprocal exchanges;
+(b) by other domestic and foreign companies including fraternals and reciprocal exchanges:
 
 (1) for filing an application for an initial certification of authority to be admitted to transact business in this state, $1,500;
 
@@ -6424,7 +6710,7 @@ No person, firm, association, or corporation shall act as an RB in this state if
 
 ### Subd. 2. Reinsurance intermediary-manager requirements.
 
-No person, firm, association, or corporation shall act as a RM:
+No person, firm, association, or corporation shall act as an RM:
 
 (1) for a reinsurer domiciled in this state, unless the RM is a licensed producer in this state;
 
@@ -6468,7 +6754,7 @@ Licensed attorneys at law of this state when acting in their professional capaci
 
 ## 60A.715 REQUIRED CONTRACT PROVISIONS; REINSURANCE INTERMEDIARY-BROKERS.
 
-Transactions between a RB and the insurer it represents in this capacity shall only be entered into pursuant to a written authorization, specifying the responsibilities of each party. The authorization must, at a minimum, provide that:
+Transactions between an RB and the insurer it represents in this capacity shall only be entered into pursuant to a written authorization, specifying the responsibilities of each party. The authorization must, at a minimum, provide that:
 
 (1) the insurer may terminate the RB's authority at any time;
 
@@ -8308,7 +8594,7 @@ An advertisement shall not use any combination of words, symbols, or physical ma
 
 ### Subd. 11. State licensure.
 
-An advertisement may state that a viatical settlement licensee is licensed in the state where the advertisement appears, provided it does not exaggerate that fact or suggest or imply that a competing viatical settlement licensee may not be so licensed. The advertisement may ask the audience to consult the licensee's Web site or contact the Department of Commerce to find out if the state requires licensing and, if so, whether the viatical settlement provider, viatical settlement broker, or viatical settlement investment agent is licensed.
+An advertisement may state that a viatical settlement licensee is licensed in the state where the advertisement appears, provided it does not exaggerate that fact or suggest or imply that a competing viatical settlement licensee may not be so licensed. The advertisement may ask the audience to consult the licensee's website or contact the Department of Commerce to find out if the state requires licensing and, if so, whether the viatical settlement provider, viatical settlement broker, or viatical settlement investment agent is licensed.
 
 ### Subd. 12. Government entity endorsement.
 
