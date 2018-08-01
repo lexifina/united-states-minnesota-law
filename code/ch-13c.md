@@ -20,6 +20,8 @@ Section | Headnote
 
 13C.04 | ENFORCEMENT; REMEDIES.
 
+13C.10 | PROTECTED PERSONS SECURITY FREEZE.
+
 ## 13C.001 DEFINITIONS.
 
 ### Subdivision 1. Scope.
@@ -168,19 +170,15 @@ This section does not prohibit a consumer reporting agency from furnishing to a 
 
 ### Subd. 8. Fees.
 
-(a) A consumer reporting agency may charge a fee of $5 for placing, temporarily lifting, or removing a security freeze unless:
+(a) A consumer reporting agency may not charge a fee for placing, temporarily lifting, or removing a security freeze.
 
-(1) the consumer is a victim of identity theft as defined in subdivision 1, paragraph (c); and
-
-(2) the consumer provides the consumer reporting agency with a valid copy of a police report or a police case number documenting the identity theft.
-
-(b) In addition to the charge, if any, permitted under paragraph (a), a consumer may be charged no more than $5 if the consumer fails to retain the original personal identification number given to the consumer by the agency, but the consumer may not be charged for a onetime reissue of the same or a new personal identification number. The consumer may be charged no more than $5 for subsequent instances of loss of the personal identification number.
+(b) A consumer may be charged no more than $5 if the consumer fails to retain the original personal identification number given to the consumer by the agency, but the consumer may not be charged for a onetime reissue of the same or a new personal identification number. The consumer may be charged no more than $5 for subsequent instances of loss of the personal identification number.
 
 (c) A consumer who makes a written request by mail may pay any fee charged pursuant to this subdivision by check, money order, or credit card. A consumer who makes a request by telephone or other electronic media may pay any fee charged pursuant to this subdivision by credit card.
 
 ### History:
 
-2006 c 233 s 2 ; 2008 c 211 s 1
+2006 c 233 s 2 ; 2008 c 211 s 1 ; 2018 c 158 s 1
 
 ## 13C.017 SECURITY FREEZE; CHANGES TO INFORMATION; WRITTEN CONFIRMATION REQUIRED.
 
@@ -251,3 +249,147 @@ This chapter may be enforced by the attorney general or the county attorney purs
 ### History:
 
 1993 c 292 s 5
+
+## 13C.10 PROTECTED PERSONS SECURITY FREEZE.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the terms defined in paragraphs (b) through (g) have the meanings given.
+
+(b) "Protected person" means an individual who is under the age of 16 at the time a request for the placement of a security freeze is made.
+
+(c) "Record" means a compilation of information that:
+
+(1) identifies a protected person;
+
+(2) is created by a consumer reporting agency solely for the purpose of complying with this section; and
+
+(3) may not be created or used to consider the protected person's credit worthiness, credit standing, credit capacity, character, general reputation, personal characteristics, or mode of living for any purpose listed in United States Code, title 15, section 1681(b).
+
+(d) "Representative" means a person who provides to a consumer reporting agency sufficient proof of authority to act on behalf of a protected person.
+
+(e) "Security freeze for a protected person" means:
+
+(1) if a consumer reporting agency does not have a file pertaining to a protected person, a restriction that:
+
+(i) is placed on the protected person's record in accordance with this section; and
+
+(ii) prohibits the consumer reporting agency from releasing the protected person's record except as provided in this section; or
+
+(2) if a consumer reporting agency has a file pertaining to the protected person, a restriction that:
+
+(i) is placed on the protected person's consumer report in accordance with this section; and
+
+(ii) prohibits the consumer reporting agency from releasing the protected person's consumer report or any information derived from the protected person's consumer report except as provided in this section.
+
+(f) "Sufficient proof of authority" means documentation that shows a representative has authority to act on behalf of a protected person. Sufficient proof of authority includes:
+
+(1) an order issued by a court of law;
+
+(2) a lawfully executed and valid power of attorney; or
+
+(3) a written, notarized statement signed by a representative that expressly describes the authority of the representative to act on behalf of a protected person.
+
+(g) "Sufficient proof of identification" means information or documentation that identifies a protected person or a representative of a protected person. Sufficient proof of identification includes:
+
+(1) a Social Security number or a copy of a Social Security card issued by the Social Security Administration;
+
+(2) a certified or official copy of a birth certificate issued by the entity authorized to issue the birth certificate;
+
+(3) a copy of a driver's license, an identification card, or any other government-issued identification; or
+
+(4) a copy of a bill, including a bill for telephone, sewer, septic tank, water, electric, oil, or natural gas services, that shows a name and home address.
+
+### Subd. 2. Security freeze for protected persons.
+
+In general:
+
+(1) a consumer reporting agency shall place a security freeze for a protected person if:
+
+(i) the consumer reporting agency receives a request from the protected person's representative for the placement of the security freeze under this section; and
+
+(ii) the protected person's representative:
+
+(A) submits the request to the consumer reporting agency at the address or other point of contact and in the manner specified by the consumer reporting agency;
+
+(B) provides to the consumer reporting agency sufficient proof of identification of the protected person and the representative; and
+
+(C) provides to the consumer reporting agency sufficient proof of authority to act on behalf of the protected person; and
+
+(2) if a consumer reporting agency does not have a file pertaining to a protected person when the consumer reporting agency receives a request under clause (1), the consumer reporting agency shall create a record for the protected person.
+
+### Subd. 3. Timing.
+
+Within 30 days after receiving a request, a consumer reporting agency shall place a security freeze for the protected person, provided that if the consumer reporting agency has a file pertaining to the protected person when a request is received, the consumer reporting agency shall place a security freeze within three business days after receiving the request.
+
+### Subd. 4. Release of consumer report prohibited.
+
+Unless a security freeze for a protected person is removed in accordance with subdivision 6 or 9, a consumer reporting agency may not release the protected person's consumer report, any information derived from the protected person's consumer report, or any record created for the protected person.
+
+### Subd. 5. Period of security freeze for a protected person.
+
+A security freeze for a protected person placed under subdivision 2 remains in effect until:
+
+(1) the protected person or the protected person's representative requests the consumer reporting agency to remove the security freeze for a protected person in accordance with subdivision 6; or
+
+(2) the security freeze for a protected person is removed in accordance with subdivision 9.
+
+### Subd. 6. Removal of security freeze for a protected person.
+
+If a protected person or a protected person's representative wishes to remove a security freeze for a protected person, the protected person or the protected person's representative shall:
+
+(1) submit a request for the removal of the security freeze to the consumer reporting agency at the address or other point of contact and in the manner specified by the consumer reporting agency;
+
+(2) provide to the consumer reporting agency:
+
+(i) in the case of a request by the protected person:
+
+(A) proof that the sufficient proof of authority for the protected person's representative to act on behalf of the protected person is no longer valid; and
+
+(B) sufficient proof of identification of the protected person; or
+
+(ii) in the case of a request by the representative of a protected person:
+
+(A) sufficient proof of identification of the protected person and the representative; and
+
+(B) sufficient proof of authority to act on behalf of the protected person.
+
+### Subd. 7. Removal of security freeze; timing.
+
+Within 30 days after receiving a request that meets the requirements of subdivision 6, the consumer reporting agency shall remove the security freeze for the protected person.
+
+### Subd. 8. Fees.
+
+A consumer reporting agency may not charge a fee for placement or removal of a security freeze for a protected person.
+
+### Subd. 9. Effect of material misrepresentation of fact.
+
+A consumer reporting agency may remove a security freeze for a protected person or delete a record of a protected person if the security freeze was placed or the record was created based on a material misrepresentation of fact by the protected person or the protected person's representative.
+
+### Subd. 10. Remedy for violation of section.
+
+A consumer reporting agency's sole liability is for actual damages as a result of a violation of this section.
+
+### Subd. 11. Exceptions.
+
+This section does not apply to:
+
+(1) a person or entity described in section 13C.016, subdivision 6 , clause (3), (5), (6), or (7);
+
+(2) a person or entity described in sections 13C.018 to 13C.019 ; or
+
+(3) a person or entity that maintains a database used solely for the following:
+
+(i) criminal record information;
+
+(ii) personal loss history information;
+
+(iii) fraud prevention or detection;
+
+(iv) employment screening; or
+
+(v) tenant screening.
+
+### History:
+
+2018 c 158 s 2
