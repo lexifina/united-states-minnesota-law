@@ -190,7 +190,7 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 (4) any person or organization providing administrative, financial, or management services to the health maintenance organization if the total payment for all services exceeds three percent of the gross revenues of the health maintenance organization.
 
-"Participating entity" does not include (a) another health maintenance organization with which a health maintenance organization has made contractual arrangements or (b) any entity with which a health maintenance organization has contracted primarily in order to purchase or lease equipment or space or (c) employees of the health maintenance organization or (d) employees of any participating entity identified in clause (3).
+"Participating entity" does not include (i) another health maintenance organization with which a health maintenance organization has made contractual arrangements or (ii) any entity with which a health maintenance organization has contracted primarily in order to purchase or lease equipment or space or (iii) employees of the health maintenance organization or (iv) employees of any participating entity identified in clause (3).
 
 ### Subd. 13. Major participating entity.
 
@@ -374,9 +374,9 @@ Each health maintenance organization shall deposit with any organization or trus
 
 By December 31, 1989, an organization that has received a certificate of authority on or before April 25, 1988, shall have on deposit an amount equal to the larger of:
 
-(a) 33 percent of its uncovered expenditures in the preceding calendar year; or
+(1) 33 percent of its uncovered expenditures in the preceding calendar year; or
 
-(b) $500,000.
+(2) $500,000.
 
 By April 1 of each subsequent year, an organization shall deposit an amount equal to the difference between the amount on deposit and 33 percent of its uncovered expenditures in the preceding calendar year.
 
@@ -628,21 +628,21 @@ No evidence of coverage or contract, or amendment thereto shall be issued or del
 
 Contracts and evidences of coverage shall contain:
 
-(a) no provisions or statements which are unjust, unfair, inequitable, misleading, deceptive, or which are untrue, misleading, or deceptive as defined in section 62D.12, subdivision 1 ;
+(1) no provisions or statements which are unjust, unfair, inequitable, misleading, deceptive, or which are untrue, misleading, or deceptive as defined in section 62D.12, subdivision 1 ;
 
-(b) a clear, concise and complete statement of:
+(2) a clear, concise and complete statement of:
 
-(1) the health care services and the insurance or other benefits, if any, to which the enrollee is entitled under the health maintenance contract;
+(i) the health care services and the insurance or other benefits, if any, to which the enrollee is entitled under the health maintenance contract;
 
-(2) any exclusions or limitations on the services, kind of services, benefits, or kind of benefits, to be provided, including any deductible or co-payment feature and requirements for referrals, prior authorizations, and second opinions;
+(ii) any exclusions or limitations on the services, kind of services, benefits, or kind of benefits, to be provided, including any deductible or co-payment feature and requirements for referrals, prior authorizations, and second opinions;
 
-(3) where and in what manner information is available as to how services, including emergency and out of area services, may be obtained;
+(iii) where and in what manner information is available as to how services, including emergency and out of area services, may be obtained;
 
-(4) the total amount of payment and co-payment, if any, for health care services and the indemnity or service benefits, if any, which the enrollee is obligated to pay with respect to individual contracts, or an indication whether the plan is contributory or noncontributory with respect to group certificates; and
+(iv) the total amount of payment and co-payment, if any, for health care services and the indemnity or service benefits, if any, which the enrollee is obligated to pay with respect to individual contracts, or an indication whether the plan is contributory or noncontributory with respect to group certificates; and
 
-(5) a description of the health maintenance organization's method for resolving enrollee complaints and a statement identifying the commissioner as an external source with whom complaints may be registered; and
+(v) a description of the health maintenance organization's method for resolving enrollee complaints and a statement identifying the commissioner as an external source with whom complaints may be registered; and
 
-(c) on the cover page of the evidence of coverage and contract, a clear and complete statement of enrollees' rights. The statement must be in bold print and captioned "Important Enrollee Information and Enrollee Bill of Rights" and must include but not be limited to the following provisions in the following language or in substantially similar language approved in advance by the commissioner, except that paragraph (8) does not apply to prepaid health plans providing coverage for programs administered by the commissioner of human services:
+(3) on the cover page of the evidence of coverage and contract, a clear and complete statement of enrollees' rights. The statement must be in bold print and captioned "Important Enrollee Information and Enrollee Bill of Rights" and must include but not be limited to the following provisions in the following language or in substantially similar language approved in advance by the commissioner, except that paragraph (8) does not apply to prepaid health plans providing coverage for programs administered by the commissioner of human services:
 
 ENROLLEE INFORMATION
 
@@ -766,7 +766,7 @@ A health maintenance organization shall submit to the commissioner unaudited fin
 
 ### Subdivision 1. Marketing requirements.
 
-(a) Any written marketing materials which may be directed toward potential enrollees and which include a detailed description of benefits provided by the health maintenance organization shall include a statement of enrollee information and rights as described in section 62D.07, subdivision 3 , paragraphs (b) and (c). Prior to any oral marketing presentation, the agent marketing the plan must inform the potential enrollees that any complaints concerning the material presented should be directed to the health maintenance organization, the commissioner of health, or, if applicable, the employer.
+(a) Any written marketing materials which may be directed toward potential enrollees and which include a detailed description of benefits provided by the health maintenance organization shall include a statement of enrollee information and rights as described in section 62D.07, subdivision 3 , clauses (2) and (3). Prior to any oral marketing presentation, the agent marketing the plan must inform the potential enrollees that any complaints concerning the material presented should be directed to the health maintenance organization, the commissioner of health, or, if applicable, the employer.
 
 (b) Detailed marketing materials must affirmatively disclose all exclusions and limitations in the organization's services or kinds of services offered to the contracting party, including but not limited to the following types of exclusions and limitations:
 
@@ -784,7 +784,7 @@ A health maintenance organization shall submit to the commissioner unaudited fin
 
 ### Subd. 2. Information upon application.
 
-The application for coverage by the health maintenance organization shall be accompanied by the statement of consumer information and rights as described in section 62D.07, subdivision 3 , paragraph (c).
+The application for coverage by the health maintenance organization shall be accompanied by the statement of consumer information and rights as described in section 62D.07, subdivision 3 , clause (3).
 
 ### Subd. 3. Annual report to enrollees.
 
@@ -796,7 +796,7 @@ Every health maintenance organization or its representative shall annually, befo
 
 (3) the current evidence of coverage, or amendments thereto; and
 
-(4) a statement of enrollee information and rights as described in section 62D.07, subdivision 3 , paragraph (c).
+(4) a statement of enrollee information and rights as described in section 62D.07, subdivision 3 , clause (3).
 
 Under clause (3), a health maintenance organization may annually alternate between providing enrollees with amendments and providing current evidence of coverage.
 
@@ -828,7 +828,7 @@ Any list of providers issued by the health maintenance organization shall includ
 
 ### Subd. 7. Requests for information.
 
-Every health maintenance organization shall provide the information described in section 62D.07, subdivision 3 , paragraphs (b) and (c), to enrollees or their representatives on request, within a reasonable time. Information on how to obtain referrals, prior authorization, or second opinion shall be given to the enrollee or an enrollee's representative in person or by telephone within one business day following the day the health maintenance organization or its representative receives the request for information.
+Every health maintenance organization shall provide the information described in section 62D.07, subdivision 3 , clauses (2) and (3), to enrollees or their representatives on request, within a reasonable time. Information on how to obtain referrals, prior authorization, or second opinion shall be given to the enrollee or an enrollee's representative in person or by telephone within one business day following the day the health maintenance organization or its representative receives the request for information.
 
 ### Subd. 8. Membership cards; summary of complaints.
 
@@ -906,7 +906,7 @@ A health plan providing health maintenance services or reimbursement for health 
 
 ### Subd. 4. Waivers.
 
-A health plan may apply to the commissioner of health for a waiver of the requirements of this section or for authorization to impose such underwriting restrictions upon open enrollment as are necessary (a) to preserve its financial stability, (b) to prevent excessive adverse selection by prospective enrollees, or (c) to avoid unreasonably high or unmarketable charges for enrollee coverage for health care services. The commissioner of health upon a showing of good cause, shall approve or upon failure to show good cause shall deny such application within 30 days of the receipt thereof from the health plan. The commissioner of health may, in accordance with chapter 14, promulgate rules to implement this section.
+A health plan may apply to the commissioner of health for a waiver of the requirements of this section or for authorization to impose such underwriting restrictions upon open enrollment as are necessary (1) to preserve its financial stability, (2) to prevent excessive adverse selection by prospective enrollees, or (3) to avoid unreasonably high or unmarketable charges for enrollee coverage for health care services. The commissioner of health upon a showing of good cause, shall approve or upon failure to show good cause shall deny such application within 30 days of the receipt thereof from the health plan. The commissioner of health may, in accordance with chapter 14, promulgate rules to implement this section.
 
 ### Subd. 5. Application fee.
 
@@ -934,9 +934,9 @@ Every health maintenance contract, as described in subdivision 1 shall contain a
 
 Every health maintenance contract as described in subdivision 1 shall contain a provision which permits continuation of coverage under the contract for the enrollee's former spouse and children upon entry of a valid decree of dissolution of marriage. The coverage shall be continued until the earlier of the following dates:
 
-(a) the date the enrollee's former spouse becomes covered under another group plan or Medicare; or
+(1) the date the enrollee's former spouse becomes covered under another group plan or Medicare; or
 
-(b) the date coverage would otherwise terminate under the health maintenance contract.
+(2) the date coverage would otherwise terminate under the health maintenance contract.
 
 If coverage is provided under a group policy, any required premium contributions for the coverage shall be paid by the enrollee on a monthly basis to the group contract holder to be paid to the health maintenance organization. The contract must require the group contract holder to, upon request, provide the enrollee with written verification from the insurer of the cost of this coverage promptly at the time of eligibility for this coverage and at any time during the continuation period. In no event shall the fee charged exceed 102 percent of the cost to the plan for the period of coverage for other similarly situated spouses and dependent children when the marital relationship has not dissolved, regardless of whether the cost is paid by the employer or employee.
 
@@ -1090,7 +1090,7 @@ For purposes of this section, "quality of care complaint" means an expressed dis
 
 ### Subd. 3. Complaint reporting.
 
-Each health maintenance organization shall submit to the commissioner, as part of the company's annual filing, data on the number of complaints and the category as defined by the commissioner as required under section 62D.08, subdivision 3 , paragraph (f).
+Each health maintenance organization shall submit to the commissioner, as part of the company's annual filing, data on the number of complaints and the category as defined by the commissioner as required under section 62D.08, subdivision 3 , clause (f).
 
 ### Subd. 4. Records.
 
@@ -1116,7 +1116,7 @@ Notwithstanding subdivision 1, nothing in sections 62A.049 , 62A.60 , and 72A.20
 
 ### Subd. 2. Coverage cancellation; nonrenewal.
 
-No health maintenance organization may cancel or fail to renew the coverage of an enrollee except for (a) failure to pay the charge for health care coverage; (b) termination of the health care plan; (c) termination of the group plan; (d) enrollee moving out of the area served, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (e) enrollee moving out of an eligible group, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (f) failure to make co-payments required by the health care plan; (g) fraud or misrepresentation by the enrollee with respect to eligibility for coverage or any other material fact; or (h) other reasons established in rules promulgated by the commissioner of health.
+No health maintenance organization may cancel or fail to renew the coverage of an enrollee except for (1) failure to pay the charge for health care coverage; (2) termination of the health care plan; (3) termination of the group plan; (4) enrollee moving out of the area served, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (5) enrollee moving out of an eligible group, subject to section 62A.17 , subdivisions 1 and 6, and section 62D.104 ; (6) failure to make co-payments required by the health care plan; (7) fraud or misrepresentation by the enrollee with respect to eligibility for coverage or any other material fact; or (8) other reasons established in rules promulgated by the commissioner of health.
 
 ### Subd. 2a. Cancellation or nonrenewal notice.
 
@@ -1130,9 +1130,9 @@ No health maintenance organization may use in its name, contracts, or literature
 
 No health maintenance contract or evidence of coverage shall provide for the reimbursement of an enrollee other than through a policy of insurance, except as stated in this subdivision:
 
-(a) the health maintenance organization may refund payments made by or on behalf of an enrollee;
+(1) the health maintenance organization may refund payments made by or on behalf of an enrollee;
 
-(b) the health maintenance organization may make direct payments to enrollees or providers for obligations incurred for nonelective emergency or out-of-area services received.
+(2) the health maintenance organization may make direct payments to enrollees or providers for obligations incurred for nonelective emergency or out-of-area services received.
 
 ### Subd. 5. Recourse limited.
 
@@ -1168,7 +1168,7 @@ Authorized expenses of a health maintenance organization shall include:
 
 (1) cash rebates to enrollees, or to persons who have made payments on behalf of enrollees;
 
-(2) direct payments to enrollees or providers as provided in subdivision 4, clause (b);
+(2) direct payments to enrollees or providers as provided in subdivision 4, clause (2);
 
 (3) free or reduced cost health service to enrollees;
 
@@ -1350,13 +1350,13 @@ The commissioner will notify the organization and any involved participating ent
 
 In order to accomplish the duties under this section with respect to the dealings of the participating entities with the health maintenance organization, the commissioner of health shall have the right to:
 
-(a) inspect or otherwise evaluate the quality, appropriateness, and timeliness of services performed;
+(1) inspect or otherwise evaluate the quality, appropriateness, and timeliness of services performed;
 
-(b) audit and inspect any books and records of a health maintenance organization and a participating entity which pertain to services performed and determinations of amounts payable under such contract;
+(2) audit and inspect any books and records of a health maintenance organization and a participating entity which pertain to services performed and determinations of amounts payable under such contract;
 
-(c) require persons or organizations under examination to be deposed and to answer interrogatories, regardless of whether an administrative hearing or other civil proceeding has been or will be initiated; and
+(3) require persons or organizations under examination to be deposed and to answer interrogatories, regardless of whether an administrative hearing or other civil proceeding has been or will be initiated; and
 
-(d) employ site visits, public hearings, or any other procedures considered appropriate to obtain the information necessary to determine the issues.
+(4) employ site visits, public hearings, or any other procedures considered appropriate to obtain the information necessary to determine the issues.
 
 ### Subd. 4.
 
@@ -1420,23 +1420,23 @@ No provision in a contract for a benefit plan under chapter 43A shall authorize 
 
 The commissioner of health may suspend or revoke any certificate of authority issued to a health maintenance organization under sections 62D.01 to 62D.30 if the commissioner finds that:
 
-(a) the health maintenance organization is operating significantly in contravention of its basic organizational document, its health maintenance contract, or in a manner contrary to that described in and reasonably inferred from any other information submitted under section 62D.03 , unless amendments to such submissions have been filed with and approved by the commissioner of health;
+(1) the health maintenance organization is operating significantly in contravention of its basic organizational document, its health maintenance contract, or in a manner contrary to that described in and reasonably inferred from any other information submitted under section 62D.03 , unless amendments to such submissions have been filed with and approved by the commissioner of health;
 
-(b) the health maintenance organization issues evidences of coverage which do not comply with the requirements of section 62D.07 ;
+(2) the health maintenance organization issues evidences of coverage which do not comply with the requirements of section 62D.07 ;
 
-(c) the health maintenance organization is unable to fulfill its obligations to furnish comprehensive health maintenance services as required under its health maintenance contract;
+(3) the health maintenance organization is unable to fulfill its obligations to furnish comprehensive health maintenance services as required under its health maintenance contract;
 
-(d) the health maintenance organization is no longer financially responsible and may reasonably be expected to be unable to meet its obligations to enrollees or prospective enrollees;
+(4) the health maintenance organization is no longer financially responsible and may reasonably be expected to be unable to meet its obligations to enrollees or prospective enrollees;
 
-(e) the health maintenance organization has failed to implement a mechanism affording the enrollees an opportunity to participate in matters of policy and operation under section 62D.06 ;
+(5) the health maintenance organization has failed to implement a mechanism affording the enrollees an opportunity to participate in matters of policy and operation under section 62D.06 ;
 
-(f) the health maintenance organization has failed to implement the complaint system required by section 62D.11 in a manner designed to reasonably resolve valid complaints;
+(6) the health maintenance organization has failed to implement the complaint system required by section 62D.11 in a manner designed to reasonably resolve valid complaints;
 
-(g) the health maintenance organization, or any person acting with its sanction, has advertised or merchandised its services in an untrue, misrepresentative, misleading, deceptive, or unfair manner;
+(7) the health maintenance organization, or any person acting with its sanction, has advertised or merchandised its services in an untrue, misrepresentative, misleading, deceptive, or unfair manner;
 
-(h) the continued operation of the health maintenance organization would be hazardous to its enrollees; or
+(8) the continued operation of the health maintenance organization would be hazardous to its enrollees; or
 
-(i) the health maintenance organization has otherwise failed to substantially comply with sections 62D.01 to 62D.30 or with any other statute or administrative rule applicable to health maintenance organizations, or has submitted false information in any report required hereunder.
+(9) the health maintenance organization has otherwise failed to substantially comply with sections 62D.01 to 62D.30 or with any other statute or administrative rule applicable to health maintenance organizations, or has submitted false information in any report required hereunder.
 
 ### Subd. 2. Procedure.
 
@@ -1650,13 +1650,13 @@ The commissioner shall adopt rules that address the issue of appropriate prior a
 
 Every health maintenance organization subject to sections 62D.01 to 62D.30 shall pay to the commissioner of health fees as prescribed by the commissioner of health pursuant to section 144.122 for the following:
 
-(a) filing an application for a certificate of authority;
+(1) filing an application for a certificate of authority;
 
-(b) filing an amendment to a certificate of authority;
+(2) filing an amendment to a certificate of authority;
 
-(c) filing each annual report; and
+(3) filing each annual report; and
 
-(d) other filings, as specified by rule.
+(4) other filings, as specified by rule.
 
 ### History:
 
@@ -1748,13 +1748,13 @@ The commissioner of health, in carrying out the obligations under sections 62D.0
 
 The commissioner of health may establish demonstration projects to allow health maintenance organizations to extend coverage to:
 
-(a) individuals enrolled in Part A or Part B, or both, of the Medicare program, Title XVIII of the Social Security Act, United States Code, title 42, section 1395 et seq.;
+(1) individuals enrolled in Part A or Part B, or both, of the Medicare program, Title XVIII of the Social Security Act, United States Code, title 42, section 1395 et seq.;
 
-(b) groups of fewer than 50 employees where each group is covered by a single group health policy;
+(2) groups of fewer than 50 employees where each group is covered by a single group health policy;
 
-(c) individuals who are not eligible for enrollment in any group health maintenance contracts; and
+(3) individuals who are not eligible for enrollment in any group health maintenance contracts; and
 
-(d) low income population groups.
+(4) low income population groups.
 
 For purposes of this section, the commissioner of health may waive compliance with minimum benefits pursuant to sections 62A.151 and 62D.02, subdivision 7 , full financial risk pursuant to section 62D.04, subdivision 1 , clause (f), open enrollment pursuant to section 62D.10 , and to applicable rules if there is reasonable evidence that the rules prohibit the operation of the demonstration project. The commissioner shall provide for public comment before any statute or rule is waived.
 
@@ -1766,19 +1766,19 @@ A demonstration project must provide health benefits equal to or exceeding the l
 
 A health maintenance organization electing to participate in a demonstration project shall apply to the commissioner for approval on a form developed by the commissioner. The application shall include at least the following:
 
-(a) a statement identifying the population that the project is designed to serve;
+(1) a statement identifying the population that the project is designed to serve;
 
-(b) a description of the proposed project including a statement projecting a schedule of costs and benefits for the enrollee;
+(2) a description of the proposed project including a statement projecting a schedule of costs and benefits for the enrollee;
 
-(c) reference to the sections of Minnesota Statutes and Department of Health rules for which waiver is requested;
+(3) reference to the sections of Minnesota Statutes and Department of Health rules for which waiver is requested;
 
-(d) evidence that application of the requirements of applicable Minnesota Statutes and Department of Health rules would, unless waived, prohibit the operation of the demonstration project;
+(4) evidence that application of the requirements of applicable Minnesota Statutes and Department of Health rules would, unless waived, prohibit the operation of the demonstration project;
 
-(e) evidence that another arrangement is available for assumption of full financial risk if full financial risk is waived under subdivision 1;
+(5) evidence that another arrangement is available for assumption of full financial risk if full financial risk is waived under subdivision 1;
 
-(f) an estimate of the number of years needed to adequately demonstrate the project's effects; and
+(6) an estimate of the number of years needed to adequately demonstrate the project's effects; and
 
-(g) other information the commissioner may reasonably require.
+(7) other information the commissioner may reasonably require.
 
 ### Subd. 4. Consideration of application.
 
