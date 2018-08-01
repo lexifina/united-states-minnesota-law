@@ -1140,7 +1140,7 @@ The board must keep an accounting for each benefit year of all:
 
 ### Subd. 2. Reports.
 
-The board must submit to the commissioner and make available to the public a report summarizing the plan operations for each benefit year by posting the summary on the Minnesota Comprehensive Health Association Web site and making the summary otherwise available by November 1 of the year following the applicable benefit year or 60 calendar days following the final disbursement of reinsurance payments for the applicable benefit year, whichever is later.
+The board must submit to the commissioner and make available to the public a report summarizing the plan operations for each benefit year by posting the summary on the Minnesota Comprehensive Health Association website and making the summary otherwise available by November 1 of the year following the applicable benefit year or 60 calendar days following the final disbursement of reinsurance payments for the applicable benefit year, whichever is later.
 
 ### Subd. 3. Legislative auditor.
 
@@ -1160,7 +1160,7 @@ The Minnesota premium security plan is subject to audit by the legislative audit
 
 (2) identify to the commissioner any material weakness or significant deficiency identified in the audit and address in writing to the commissioner how the board intends to correct any such material weakness or significant deficiency in compliance with subdivision 5; and
 
-(3) make public the results of the audit, to the extent the audit contains government data that is public, including any material weakness or significant deficiency and how the board intends to correct the material weakness or significant deficiency, by posting the audit results on the Minnesota Comprehensive Health Association Web site and making the audit results otherwise available.
+(3) make public the results of the audit, to the extent the audit contains government data that is public, including any material weakness or significant deficiency and how the board intends to correct the material weakness or significant deficiency, by posting the audit results on the Minnesota Comprehensive Health Association website and making the audit results otherwise available.
 
 ### Subd. 5. Actions on audit findings.
 
