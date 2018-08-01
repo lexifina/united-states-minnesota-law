@@ -40,7 +40,7 @@ Section | Headnote
 
 ## 82C.01 TITLE.
 
-This chapter shall be known as the Minnesota Appraisal Management Company Licensing and Regulation Act.
+This chapter shall be known as the "Minnesota Appraisal Management Company Licensing and Regulation Act."
 
 ### History:
 
