@@ -30,7 +30,7 @@ COMMISSIONER'S DUTIES; AUTHORITY
 
 16A.055 | COMMISSIONER'S DUTIES.
 
-16A.056 | WEB SITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
+16A.056 | WEBSITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
 
 16A.0561 | MAPPED DATA ON EXPENDITURES.
 
@@ -388,6 +388,8 @@ IMPROVING STATE SERVICE
 
 16A.967 | LEWIS AND CLARK APPROPRIATION BONDS.
 
+16A.969 | ENVIRONMENT AND NATURAL RESOURCES TRUST FUND APPROPRIATION BONDS.
+
 TOBACCO SETTLEMENT REVENUES
 
 16A.97 | TOBACCO BONDS.
@@ -458,7 +460,7 @@ Except when otherwise modified, "agency" includes an office, department, board, 
 
 ### Subd. 8. Constitution.
 
-"Constitution" means the state Constitution.
+"Constitution" means the state constitution.
 
 ### Subd. 9. Department.
 
@@ -674,11 +676,11 @@ It is part of the department's mission that within the department's resources th
 
 ( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1 ; 2009 c 101 art 2 s 41 ,42
 
-## 16A.056 WEB SITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
+## 16A.056 WEBSITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
 
 ### Subdivision 1. Web database requirement.
 
-The commissioner, in consultation with the commissioners of administration and revenue and the legislative auditor, must maintain a Web site with a searchable database providing the public with information on state contracts, state appropriations, state expenditures, state tax expenditures, and state entities that are the subject of audits. The Web site must not include information that is not public data, as defined in section 13.02, subdivision 8a . For each data field identified in subdivisions 2 to 6, the searchable database must allow a user of the Web site to:
+The commissioner, in consultation with the commissioners of administration and revenue and the legislative auditor, must maintain a website with a searchable database providing the public with information on state contracts, state appropriations, state expenditures, state tax expenditures, and state entities that are the subject of audits. The website must not include information that is not public data, as defined in section 13.02, subdivision 8a . For each data field identified in subdivisions 2 to 6, the searchable database must allow a user of the website to:
 
 (1) perform a search using that field;
 
@@ -692,7 +694,7 @@ The searchable database may accommodate grouping and aggregating by allowing the
 
 ### Subd. 2. Contracts.
 
-(a) The searchable database on the Web site must include at least the following data fields on state contracts:
+(a) The searchable database on the website must include at least the following data fields on state contracts:
 
 (1) the name of the entity receiving the contract;
 
@@ -714,7 +716,7 @@ The searchable database may accommodate grouping and aggregating by allowing the
 
 ### Subd. 3. Appropriations.
 
-The searchable database on the Web site must include at least the following data fields on state appropriations:
+The searchable database on the website must include at least the following data fields on state appropriations:
 
 (1) the agency receiving the appropriation, or the name of the nonstate entity receiving state money;
 
@@ -730,7 +732,7 @@ The searchable database on the Web site must include at least the following data
 
 ### Subd. 4. State expenditures.
 
-The searchable database on the Web site must include at least the following data fields on state expenditures:
+The searchable database on the website must include at least the following data fields on state expenditures:
 
 (1) the name of the agency or nonstate entity making the expenditure;
 
@@ -746,11 +748,11 @@ The searchable database on the Web site must include at least the following data
 
 ### Subd. 5. Tax expenditures.
 
-The Web site must include a searchable database of state tax expenditures. For each fiscal year, the database must include data fields showing the estimated impact on state revenues of each tax expenditure item listed in the report prepared under section 270C.11 .
+The website must include a searchable database of state tax expenditures. For each fiscal year, the database must include data fields showing the estimated impact on state revenues of each tax expenditure item listed in the report prepared under section 270C.11 .
 
 ### Subd. 6. Audits.
 
-The Web site required by this section must include a link to a Web site containing the findings and results from the audits completed by the legislative auditor that have been released to the public.
+The website required by this section must include a link to a website containing the findings and results from the audits completed by the legislative auditor that have been released to the public.
 
 ### Subd. 7. Retention of data.
 
@@ -766,9 +768,9 @@ The commissioner of management and budget must consult with the chairs of the ho
 
 ## 16A.0561 MAPPED DATA ON EXPENDITURES.
 
-(a) Data on expenditure of money from the funds as specified under sections 3.303, subdivision 10 , and 116P.08 may, if practicable, be made available on the Web in a manner that allows the public to obtain information about a project receiving an appropriation by clicking on a map. To the extent feasible, the map should include or link to information about each project, including, but not limited to, the location, the name of the entity receiving the appropriation, the source of the appropriation, the amount of money received, and a general statement of the purpose of the appropriation.
+(a) Data on expenditure of money from the funds as specified under sections 3.303, subdivision 10 , and 116P.08 may, if practicable, be made available on the web in a manner that allows the public to obtain information about a project receiving an appropriation by clicking on a map. To the extent feasible, the map should include or link to information about each project, including, but not limited to, the location, the name of the entity receiving the appropriation, the source of the appropriation, the amount of money received, and a general statement of the purpose of the appropriation.
 
-(b) If requested, the Legislative Coordinating Commission may, to the extent practicable, provide relevant executive branch agencies with public geospatial data that it receives for its Web site required under section 3.303, subdivision 10 . The commissioner may make this information available to the public in a similar manner as information provided under paragraph (a).
+(b) If requested, the Legislative Coordinating Commission may, to the extent practicable, provide relevant executive branch agencies with public geospatial data that it receives for its website required under section 3.303, subdivision 10 . The commissioner may make this information available to the public in a similar manner as information provided under paragraph (a).
 
 (c) In creating plans for public expenditures from all geographically locatable or project based appropriations, prospective budget and project planning should consider geographic and data reporting that would facilitate the goals of this section.
 
@@ -1160,11 +1162,11 @@ For purposes of budgetary reporting, position counts must be expressed as full-t
 
 ### Subdivision 1. Definitions.
 
-For the purposes of this section, the following terms have the meanings here given them.
+(a) For the purposes of this section, the following terms have the meanings here given them.
 
-(a) "Commissioner" means the commissioner of management and budget.
+(b) "Commissioner" means the commissioner of management and budget.
 
-(b) "State agency" has the meaning assigned to it in section 16B.01 .
+(c) "State agency" has the meaning assigned to it in section 16B.01 .
 
 ### Subd. 1a. State agencies are vendors.
 
@@ -1264,7 +1266,7 @@ Each state agency contract must require the prime contractor to pay any subcontr
 
 ### Subd. 5. Forest trust lands.
 
-(a) The term "state forest trust fund lands" as used in this subdivision, means public land in trust under the Constitution set apart as "forest lands under the authority of the commissioner" of natural resources as defined by section 89.001, subdivision 13 .
+(a) The term "state forest trust fund lands" as used in this subdivision, means public land in trust under the constitution set apart as "forest lands under the authority of the commissioner" of natural resources as defined by section 89.001, subdivision 13 .
 
 (b) The commissioner of management and budget shall credit the revenue from the forest trust fund lands to the forest suspense account. The account must specify the trust funds interested in the lands and the respective receipts of the lands.
 
@@ -1616,7 +1618,9 @@ The allotment and encumbrance system does not apply to:
 
 (1) appropriations for the courts or the legislature;
 
-(2) payment of unemployment benefits.
+(2) payment of unemployment benefits; and
+
+(3) transactions within the defined contribution funds administered by the Minnesota State Retirement System.
 
 ### Subd. 2b. Impractical allotments.
 
@@ -1640,7 +1644,7 @@ After approval, the commissioner may modify a spending plan for cause. An agency
 
 ### History:
 
-1976 c 166 s 7 ; 1976 c 231 s 8 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 61 ; 1994 c 488 s 8 ; 1999 c 107 s 66 ; 2000 c 343 s 4 ; 2003 c 112 art 1 s 8
+1976 c 166 s 7 ; 1976 c 231 s 8 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 61 ; 1994 c 488 s 8 ; 1999 c 107 s 66 ; 2000 c 343 s 4 ; 2003 c 112 art 1 s 8 ; 2018 c 211 art 9 s 3
 
 ## 16A.15 ACCOUNTING SYSTEM; ALLOTMENT AND ENCUMBRANCE.
 
@@ -1878,7 +1882,7 @@ The commissioner may require an employee making a voluntary deduction and the re
 
 ### Subd. 6. Branch payrolls.
 
-The commissioner shall prepare the payroll for the executive branch. Upon request of the Rules Committee of the senate or house of representatives or the Supreme Court, as appropriate, the commissioner shall prepare the payrolls of the legislative and judicial branches in a similar way.
+The commissioner shall prepare the payroll for the executive branch. Upon request of the Rules Committee of the senate or house of representatives or the supreme court, as appropriate, the commissioner shall prepare the payrolls of the legislative and judicial branches in a similar way.
 
 ### Subd. 7. Certify hours.
 
@@ -1962,7 +1966,7 @@ The commissioner shall, in the public interest, control the amount and manner of
 
 ### Subd. 2. Daily record.
 
-Each day the commissioner shall maintain a record on the department's Web site of all depositories holding noninterest bearing state deposits in excess of $100,000.
+Each day the commissioner shall maintain a record on the department's website of all depositories holding noninterest bearing state deposits in excess of $100,000.
 
 ### Subd. 3. Competitive bids.
 
@@ -2068,7 +2072,7 @@ On October 15 all allotments and encumbrances for the last fiscal year shall be 
 
 Except as otherwise expressly provided by law, subdivisions 1 to 6 apply to every appropriation of a stated sum for a specified purpose or purposes heretofore or hereafter made, but do not, unless expressly provided by law, apply to any fund or balance of a fund derived wholly or partly from special taxes, fees, earnings, fines, federal grants, or other sources that are by law appropriated for special purposes by standing, continuing, or revolving appropriations.
 
-### Subd. 8. Historical Society.
+### Subd. 8. Historical society.
 
 Except as provided by law, an appropriation made to the Minnesota Historical Society, if not spent during the first year, may be spent during the second year of a biennium. An unexpended balance remaining at the end of a biennium lapses and shall be returned to the fund from which appropriated. An appropriation made to the society for all or part of a biennium may be spent in either year of the biennium.
 
@@ -2362,7 +2366,7 @@ When a law creates a fund or account in the treasury into which are deposited ce
 
 ### Subd. 2. Exception.
 
-Subdivision 1 does not apply to a fund created by the Constitution or to a fund required to be created in the treasury by federal law.
+Subdivision 1 does not apply to a fund created by the constitution or to a fund required to be created in the treasury by federal law.
 
 ### Subd. 3. Commissioner to manage funds and accounts.
 
@@ -2488,7 +2492,7 @@ The commissioner or the head of a state agency designated by the commissioner is
 
 ## 16A.60 COST TO COLLECT HIGHWAY TAXES TO GENERAL FUND.
 
-The commissioner, when authorized from time to time by law, shall transfer money from the highway user tax distribution fund to the general fund. The transfer is to reimburse the general fund for the cost of collecting the taxes mentioned in the Constitution, article XIV.
+The commissioner, when authorized from time to time by law, shall transfer money from the highway user tax distribution fund to the general fund. The transfer is to reimburse the general fund for the cost of collecting the taxes mentioned in the constitution, article XIV.
 
 ### History:
 
@@ -2536,7 +2540,7 @@ Ex1967 c 48 s 97 ; 1969 c 399 s 4 ; 1984 c 628 art 2 s 1
 
 ## 16A.631 BOND PROCEEDS FUND.
 
-The bond proceeds fund is established to receive the proceeds of state bonds issued under the Constitution, article XI, section 5, clause (a). The commissioner shall establish in the fund accounts having titles that reflect the state purpose or program for which the bond proceeds are appropriated and authorized to be expended.
+The bond proceeds fund is established to receive the proceeds of state bonds issued under the constitution, article XI, section 5, clause (a). The commissioner shall establish in the fund accounts having titles that reflect the state purpose or program for which the bond proceeds are appropriated and authorized to be expended.
 
 ### History:
 
@@ -2550,15 +2554,15 @@ A capital asset preservation and replacement account is established in the state
 
 ### Subd. 2. Standards.
 
-Article XI, section 5, clause (a), of the Constitution states general obligation bonds may be issued to finance only the acquisition or betterment of state land, buildings, and improvements of a capital nature. In interpreting this and applying it to the purposes of the program contemplated in this section, the following standards are adopted for the disbursement of money from the capital asset preservation and replacement account:
+(a) Article XI, section 5, clause (a), of the constitution states general obligation bonds may be issued to finance only the acquisition or betterment of state land, buildings, and improvements of a capital nature. In interpreting this and applying it to the purposes of the program contemplated in this section, the following standards are adopted for the disbursement of money from the capital asset preservation and replacement account:
 
-(a) No new land, buildings, or major new improvements will be acquired. These projects, including all capital expenditures required to permit their effective use for the intended purpose on completion, will be estimated and provided for individually through a direct appropriation for each project.
+(b) No new land, buildings, or major new improvements will be acquired. These projects, including all capital expenditures required to permit their effective use for the intended purpose on completion, will be estimated and provided for individually through a direct appropriation for each project.
 
-(b) An expenditure will be made from the account only when it is a capital expenditure on a capital asset previously owned by the state, within the meaning of accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The commissioner shall also furnish each revision of the list. The legislature assumes that many provisions for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the Constitution and capital expenditures under correct accounting principles, and will be financed more efficiently and economically under the program than by direct appropriations for specific projects. However, the purpose of the program is to accumulate data showing how additional costs may be saved by appropriating money from the general fund for preservation measures, the necessity of which is predictable over short periods.
+(c) An expenditure will be made from the account only when it is a capital expenditure on a capital asset previously owned by the state, within the meaning of accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The commissioner shall also furnish each revision of the list. The legislature assumes that many provisions for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the constitution and capital expenditures under correct accounting principles, and will be financed more efficiently and economically under the program than by direct appropriations for specific projects. However, the purpose of the program is to accumulate data showing how additional costs may be saved by appropriating money from the general fund for preservation measures, the necessity of which is predictable over short periods.
 
-(c) The commissioner of administration will furnish instructions to agencies to apply for funding of capital expenditures for preservation and replacement from the account, will review applications, will make initial allocations among types of eligible projects enumerated below, will determine priorities, and will allocate money in priority order until the available appropriation has been committed.
+(d) The commissioner of administration will furnish instructions to agencies to apply for funding of capital expenditures for preservation and replacement from the account, will review applications, will make initial allocations among types of eligible projects enumerated below, will determine priorities, and will allocate money in priority order until the available appropriation has been committed.
 
-(d) Categories of projects considered likely to be most needed and appropriate for financing are the following:
+(e) Categories of projects considered likely to be most needed and appropriate for financing are the following:
 
 (1) unanticipated emergencies of all kinds, for which a relatively small amount should be initially reserved, replaced from money allocated to low-priority projects, if possible, as emergencies occur, and used for stabilization rather than replacement if the cost would exhaust the account and should be specially appropriated;
 
@@ -2572,13 +2576,13 @@ Article XI, section 5, clause (a), of the Constitution states general obligation
 
 ### Subd. 3. Criteria for priority.
 
-Criteria can be stated only in general terms, as it is the purpose of the program to improve the allocation of limited amounts of borrowed money by enlisting the engineering expertise of the Department of Administration and the closer knowledge and experience of this and all other agencies in determining relative needs as they develop. The following criteria must be considered:
+(a) Criteria can be stated only in general terms, as it is the purpose of the program to improve the allocation of limited amounts of borrowed money by enlisting the engineering expertise of the Department of Administration and the closer knowledge and experience of this and all other agencies in determining relative needs as they develop. The following criteria must be considered:
 
-(a) Urgency in ensuring the safety of use of existing buildings is the first criterion to be applied. It will require judgments, for example, about the useful life of electric and mechanical systems and roofs, in relation to the remaining useful life of each building, and about the presence of hazardous substances and structural defects in the light of present building regulations.
+(b) Urgency in ensuring the safety of use of existing buildings is the first criterion to be applied. It will require judgments, for example, about the useful life of electric and mechanical systems and roofs, in relation to the remaining useful life of each building, and about the presence of hazardous substances and structural defects in the light of present building regulations.
 
-(b) Economy is also to be determined and may even reinforce a decision based on the first criterion, if the project would forestall a larger future capital expenditure or would reduce operating expense.
+(c) Economy is also to be determined and may even reinforce a decision based on the first criterion, if the project would forestall a larger future capital expenditure or would reduce operating expense.
 
-(c) Absolute cost must also be considered. It may be too high to warrant funding except by an additional appropriation, or so high as to warrant a recommendation to abandon or to replace the building. It may be so low as to permit payment out of an agency's operating budget.
+(d) Absolute cost must also be considered. It may be too high to warrant funding except by an additional appropriation, or so high as to warrant a recommendation to abandon or to replace the building. It may be so low as to permit payment out of an agency's operating budget.
 
 ### Subd. 4. Report.
 
@@ -2616,7 +2620,7 @@ By September 1 of each odd-numbered year, the commissioner must report to legisl
 
 ### Subdivision 1. Authority.
 
-When authorized by a law enacted in accordance with the Constitution, article XI, sections 5 and 7, the commissioner shall sell and issue general obligation bonds of the state evidencing public debt incurred for any purpose stated in those sections. The full faith, credit, and taxing powers of the state are irrevocably pledged for the prompt and full payment of the bonds and interest. The decision of the commissioner on when to sell bonds must be based on the funding needs of the capital projects, the timing of the bond issue to achieve favorable interest rates, managing cash flow requirements for debt service, other state debt management considerations, and legal factors.
+When authorized by a law enacted in accordance with the constitution, article XI, sections 5 and 7, the commissioner shall sell and issue general obligation bonds of the state evidencing public debt incurred for any purpose stated in those sections. The full faith, credit, and taxing powers of the state are irrevocably pledged for the prompt and full payment of the bonds and interest. The decision of the commissioner on when to sell bonds must be based on the funding needs of the capital projects, the timing of the bond issue to achieve favorable interest rates, managing cash flow requirements for debt service, other state debt management considerations, and legal factors.
 
 ### Subd. 2. Report.
 
@@ -2674,11 +2678,11 @@ The bonds may be issued with or without regard to whether the interest to be pai
 
 (a) Proceeds of bonds issued under each law must be credited by the commissioner to a special fund, as provided in this subdivision. For the purpose of this subdivision, "proceeds of bonds" means and includes the principal amount of the bonds and any premium and accrued interest received on the sale of the bonds.
 
-(b) Accrued interest received on sale of the bonds must be credited to the state bond fund created by the Constitution, article XI, section 7. Any premium received on the sale of the bonds on or prior to December 1, 2012, must be credited to the state bond fund. Any premium received on the sale of the bonds, except for refunding bonds, after December 1, 2012, must be credited to either the bond proceeds fund where it is used to reduce the par amount of the bonds issued or the state bond fund or used to reduce the par amount of the bond issue at the time of sale. Any premium received on the sale of the refunding bonds, after December 1, 2012, must be used or credited in accordance with paragraph (f).
+(b) Accrued interest received on sale of the bonds must be credited to the state bond fund created by the constitution, article XI, section 7. Any premium received on the sale of the bonds on or prior to December 1, 2012, must be credited to the state bond fund. Any premium received on the sale of the bonds, except for refunding bonds, after December 1, 2012, must be credited to either the bond proceeds fund where it is used to reduce the par amount of the bonds issued or the state bond fund or used to reduce the par amount of the bond issue at the time of sale. Any premium received on the sale of the refunding bonds, after December 1, 2012, must be used or credited in accordance with paragraph (f).
 
-(c) Except as otherwise provided by law, proceeds of state bonds issued under the Constitution, article XI, section 5, clause (a), must be credited to the bond proceeds fund established by section 16A.631 .
+(c) Except as otherwise provided by law, proceeds of state bonds issued under the constitution, article XI, section 5, clause (a), must be credited to the bond proceeds fund established by section 16A.631 .
 
-(d) Proceeds of state highway bonds must be credited to the trunk highway fund under the Constitution, article XIV, section 6.
+(d) Proceeds of state highway bonds must be credited to the trunk highway fund under the constitution, article XIV, section 6.
 
 (e) Proceeds of bonds issued for programs of grants or loans to political subdivisions must be credited to special accounts in the bond proceeds fund or to special funds established by laws stating the purposes of the grants or loans, and the standards and criteria under which an executive agency is authorized to make them.
 
@@ -2710,7 +2714,7 @@ These funds must be used in accordance with the legislative authorization to sel
 
 (1) state building bonds, and for other state bonds issued for each program of grants to political subdivisions for a particular class of capital expenditures, to record debt service payments and receipts of amounts appropriated from the general fund under subdivision 10;
 
-(2) state highway bonds, to record debt service payments, receipts of amounts appropriated for debt service from the trunk highway fund pursuant to the Constitution, article XIV, section 6, and additional receipts, if any, of amounts appropriated from the general fund under subdivision 10;
+(2) state highway bonds, to record debt service payments, receipts of amounts appropriated for debt service from the trunk highway fund pursuant to the constitution, article XIV, section 6, and additional receipts, if any, of amounts appropriated from the general fund under subdivision 10;
 
 (3) state bonds issued for each capital loan and for each program of capital loans to agencies or political subdivisions, to record debt service payments, receipts of loan repayments appropriated for debt service or reimbursement of debt service by the law authorizing the loan or program, and any additional receipts of amounts appropriated from the general fund under subdivision 10; and
 
@@ -2720,11 +2724,11 @@ These funds must be used in accordance with the legislative authorization to sel
 
 ### Subd. 10. Appropriation from general fund.
 
-There is annually appropriated to the state bond fund from the general fund the amount that, added to the amount in the state bond fund on November 1 each year for state bonds issued by January 1, 1985, and the amount that added to the amount in the state bond fund on December 1 each year for state bonds issued after January 1, 1985, is needed to pay the principal of and interest on all state bonds due and to become due through July 1 in the second ensuing year. The money appropriated must be available in the state bond fund each year before the tax otherwise required by the Constitution, article XI, section 7, is levied.
+There is annually appropriated to the state bond fund from the general fund the amount that, added to the amount in the state bond fund on November 1 each year for state bonds issued by January 1, 1985, and the amount that added to the amount in the state bond fund on December 1 each year for state bonds issued after January 1, 1985, is needed to pay the principal of and interest on all state bonds due and to become due through July 1 in the second ensuing year. The money appropriated must be available in the state bond fund each year before the tax otherwise required by the constitution, article XI, section 7, is levied.
 
 ### Subd. 11. Constitutional tax levy.
 
-Under the Constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the state bond fund, to pay all principal and interest on state bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limitation of rate or amount. However, the amount of money appropriated from other sources as provided in subdivision 10, and actually received and on hand prior to the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the state bond fund.
+Under the constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the state bond fund, to pay all principal and interest on state bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limitation of rate or amount. However, the amount of money appropriated from other sources as provided in subdivision 10, and actually received and on hand prior to the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the state bond fund.
 
 ### Subd. 12. Supplemental appropriation from general fund.
 
@@ -2742,11 +2746,11 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### Subdivision 1. Reports.
 
-(a) The commissioner of management and budget shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by January 1 of each odd-numbered year on the following:
+(a) The commissioner of management and budget shall report to the chairs of the senate Committee on Finance and the house of representatives Committees on Ways and Means and Capital Investment by January 1 of each year on the following:
 
-(1) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital investment projects enacted more than four years before January 1 of that odd-numbered year; the projects authorized to be acquired and constructed for which less than 100 percent of the authorized total cost has been expended, encumbered, or otherwise obligated; the cost of contracts to be let in accordance with existing plans and specifications shall be considered expended for this report; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these projects; and
+(1) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital investment projects enacted more than four years before January 1 of that year; the projects authorized to be acquired and constructed for which less than 100 percent of the authorized total cost has been expended, encumbered, or otherwise obligated; the cost of contracts to be let in accordance with existing plans and specifications shall be considered expended for this report; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these projects; and
 
-(2) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital programs or projects other than those described in clause (1), enacted more than four years before January 1 of that odd-numbered year; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these programs and projects.
+(2) all laws authorizing the issuance of state bonds, bonds supported by a state appropriation, or appropriating general fund money for state or local government capital programs or projects other than those described in clause (1), enacted more than four years before January 1 of that year; and the amount of general fund money appropriated but not spent or otherwise obligated, and the amount of bonds not issued and bond proceeds held but not previously expended, encumbered, or otherwise obligated for these programs and projects.
 
 (b) The commissioner shall also report on general fund appropriations for capital projects, bond authorizations or bond proceed balances that may be canceled because projects have been canceled, completed, or otherwise concluded, or because the purposes for which the money was appropriated or bonds were authorized or issued have been canceled, completed, or otherwise concluded. The general fund appropriations, bond authorizations or bond proceed balances that are unencumbered or otherwise not obligated that are reported by the commissioner under this subdivision are canceled, effective July 1 of the year of the report, unless specifically reauthorized by act of the legislature.
 
@@ -2770,7 +2774,7 @@ All canceled general fund appropriations for capital improvement projects under 
 
 ### History:
 
-1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27 ; 2014 c 294 art 2 s 2 ,3
+1Sp1995 c 2 art 1 s 16 ; 1997 c 202 art 2 s 20 ,21; 2000 c 492 art 1 s 29 ; 2003 c 112 art 1 s 13 ; 1Sp2003 c 1 art 2 s 38 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 12 s 27 ; 2014 c 294 art 2 s 2 ,3; 2018 c 214 art 2 s 3
 
 ## 16A.643 ASSESSMENTS IF AGENCY MUST PAY DEBT SERVICE.
 
@@ -2832,13 +2836,13 @@ When authorized by law to issue state general obligation bonds, the commissioner
 
 ### Subd. 2. Definitions.
 
-For purposes of this section and section 16A.645 , the following terms have the meanings given them.
+(a) For purposes of this section and section 16A.645 , the following terms have the meanings given them.
 
-(a) "Compounded maturity" means the amount of principal and interest payable at maturity on zero coupon bonds.
+(b) "Compounded maturity" means the amount of principal and interest payable at maturity on zero coupon bonds.
 
-(b) "Serial maturity bonds" means bonds maturing on a specified day in two or more consecutive years and bearing interest at a specified rate payable periodically to maturity or prior redemption.
+(c) "Serial maturity bonds" means bonds maturing on a specified day in two or more consecutive years and bearing interest at a specified rate payable periodically to maturity or prior redemption.
 
-(c) "Zero coupon bonds" means bonds in a stated principal amount, maturing on a specified date or dates, and bearing interest that accrues and compounds to and is payable only at maturity or upon prior redemption of the bonds.
+(d) "Zero coupon bonds" means bonds in a stated principal amount, maturing on a specified date or dates, and bearing interest that accrues and compounds to and is payable only at maturity or upon prior redemption of the bonds.
 
 ### Subd. 3. Method of sale; principal amount.
 
@@ -2916,7 +2920,7 @@ Tax credit bonds and interest subsidy bonds must be sold at a price not less tha
 
 ### Subdivision 1. Authority; reduction of tax and appropriation for refunded bonds.
 
-The commissioner may, with the approval by resolution of the Executive Council, issue state bonds in accordance with section 16A.641 to refund any outstanding state bonds and interest on them. The proceeds of refunding bonds shall be credited to the account established within the state bond fund for the bonds to be refunded, and shall be credited only against the appropriations in section 16A.641 , subdivisions 9 and 10 and the tax required by the Constitution with respect to the refunded bonds and interest.
+The commissioner may, with the approval by resolution of the Executive Council, issue state bonds in accordance with section 16A.641 to refund any outstanding state bonds and interest on them. The proceeds of refunding bonds shall be credited to the account established within the state bond fund for the bonds to be refunded, and shall be credited only against the appropriations in section 16A.641 , subdivisions 9 and 10 and the tax required by the constitution with respect to the refunded bonds and interest.
 
 ### Subd. 2. Special provisions for sale and issuance.
 
@@ -2934,7 +2938,7 @@ The money needed to carry out this section is appropriated annually.
 
 ### Subdivision 1. Authority.
 
-When authorized by law enacted in accordance with the Constitution, article XI, sections 5 and 7, the commissioner may by order sell and issue general obligation special tax bonds of the state evidencing public debt incurred for any purpose stated in the law. The bonds are payable primarily from the proceeds of special taxes appropriated to special tax bond debt service accounts established in subdivision 3 and other money on hand in that fund from time to time; however, the bonds are general obligations of the state, and the full faith and credit of the state are pledged for their payment.
+When authorized by law enacted in accordance with the constitution, article XI, sections 5 and 7, the commissioner may by order sell and issue general obligation special tax bonds of the state evidencing public debt incurred for any purpose stated in the law. The bonds are payable primarily from the proceeds of special taxes appropriated to special tax bond debt service accounts established in subdivision 3 and other money on hand in that fund from time to time; however, the bonds are general obligations of the state, and the full faith and credit of the state are pledged for their payment.
 
 ### Subd. 2. Manner of issuance; maturities.
 
@@ -2952,7 +2956,7 @@ There is annually appropriated to the general obligation special tax bond debt s
 
 ### Subd. 5. Constitutional tax levy.
 
-Under the Constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the general obligation special tax bond debt service accounts, to pay all principal and interest on the bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limit as to rate or amount. However, the amount of money appropriated from other sources as provided in subdivisions 3 and 4, and actually received and on hand before the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the appropriate general obligation special tax bond debt service account.
+Under the constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the general obligation special tax bond debt service accounts, to pay all principal and interest on the bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limit as to rate or amount. However, the amount of money appropriated from other sources as provided in subdivisions 3 and 4, and actually received and on hand before the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the appropriate general obligation special tax bond debt service account.
 
 ### Subd. 6.
 
@@ -2974,7 +2978,7 @@ The infrastructure development fund is created as an account in the state treasu
 
 ### Subd. 2. Bonds authorized.
 
-When authorized by law enacted in accordance with the Constitution, article XI, sections 5 and 7, the commissioner may by order sell and issue bonds of the state evidencing public debt incurred for any purpose stated in the law. The bonds are general obligations of the state, and the full faith and credit of the state are pledged for their payment.
+When authorized by law enacted in accordance with the constitution, article XI, sections 5 and 7, the commissioner may by order sell and issue bonds of the state evidencing public debt incurred for any purpose stated in the law. The bonds are general obligations of the state, and the full faith and credit of the state are pledged for their payment.
 
 ### Subd. 3. Manner of issuance; maturities.
 
@@ -2996,7 +3000,7 @@ There is annually appropriated from the general fund for transfer to the infrast
 
 ### Subd. 7. Constitutional tax levy.
 
-Under the Constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the infrastructure development bond debt service account, to pay all principal and interest on the bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limit as to rate or amount. However, the amount of money appropriated from other sources as provided in subdivisions 4, 5, and 6, and actually received and on hand before the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the infrastructure development bond debt service account.
+Under the constitution, article XI, section 7, the state auditor must levy each year on all taxable property within the state a tax sufficient, with the amount then on hand in the infrastructure development bond debt service account, to pay all principal and interest on the bonds due and to become due to and including July 1 in the second ensuing year. The tax is not subject to limit as to rate or amount. However, the amount of money appropriated from other sources as provided in subdivisions 4, 5, and 6, and actually received and on hand before the levy in any year, reduces the amount of the tax otherwise required to be levied. The proceeds of the tax must be credited to the infrastructure development bond debt service account.
 
 ### Subd. 8. Application and appropriation of proceeds.
 
@@ -3016,7 +3020,7 @@ The proceeds of the bonds must be deposited and spent as provided in this subdiv
 
 ### Subdivision 1. Authority; advisory recommendation.
 
-To ensure that cash is available when needed to pay warrants drawn on the general fund under appropriations and allotments, the commissioner may (1) issue certificates of indebtedness in anticipation of the collection of taxes levied for and other revenues appropriated to the general fund for expenditure during each biennium; and (2) issue additional certificates to refund outstanding certificates and interest on them, under the Constitution, article XI, section 6.
+To ensure that cash is available when needed to pay warrants drawn on the general fund under appropriations and allotments, the commissioner may (1) issue certificates of indebtedness in anticipation of the collection of taxes levied for and other revenues appropriated to the general fund for expenditure during each biennium; and (2) issue additional certificates to refund outstanding certificates and interest on them, under the constitution, article XI, section 6.
 
 ### Subd. 2. Advisory recommendation.
 
@@ -3026,7 +3030,7 @@ Before certificates are initially sold by any of the methods authorized in subdi
 
 As used in this section, the terms defined in this subdivision have the meanings given them:
 
-(a) "General fund" means all cash and investments from time to time received and held in the treasury, except proceeds of state bonds and amounts received and held in special or dedicated funds created by the Constitution, or by or pursuant to federal laws or regulations, or by bond or trust instruments, pension contracts, or other agreements of the state or its agencies with private persons, entered into under state law.
+(a) "General fund" means all cash and investments from time to time received and held in the treasury, except proceeds of state bonds and amounts received and held in special or dedicated funds created by the constitution, or by or pursuant to federal laws or regulations, or by bond or trust instruments, pension contracts, or other agreements of the state or its agencies with private persons, entered into under state law.
 
 (b) "Maximum current cash flow requirement" means the commissioner's written estimate of the largest of the amounts by which, on a particular designated date in each month of the term for which certificates are to be issued, the sum of (1) the warrants then outstanding against the general fund plus (2) an amount equal to five percent of the actual working capital expenditures from the general fund in the preceding fiscal year, will exceed the amount of cash or cash equivalent assets held in the general fund, excluding the proceeds of the certificates to be issued.
 
@@ -3056,17 +3060,17 @@ The commissioner may establish by order with the approval of the attorney genera
 
 ### Subd. 6. Sale.
 
-Certificates of indebtedness may be sold in any of the ways listed in paragraphs (a) to (e).
+(a) Certificates of indebtedness may be sold in any of the ways listed in paragraphs (b) to (f).
 
-(a) The commissioner may advertise for competitive bids.
+(b) The commissioner may advertise for competitive bids.
 
-(b) The commissioner may negotiate contracts with suitable banks in or out of state to establish lines of credit, for an agreed compensation. The contracts must provide that the commissioner may issue certificates of indebtedness up to a maximum outstanding amount within an agreed period, bearing interest at a fixed or variable rate. The certificates must be subject to redemption at par plus accrued interest at any time at the commissioner's option.
+(c) The commissioner may negotiate contracts with suitable banks in or out of state to establish lines of credit, for an agreed compensation. The contracts must provide that the commissioner may issue certificates of indebtedness up to a maximum outstanding amount within an agreed period, bearing interest at a fixed or variable rate. The certificates must be subject to redemption at par plus accrued interest at any time at the commissioner's option.
 
-(c) The commissioner may negotiate contracts with firms of underwriters that will purchase or act as agents in the placement of certificates of indebtedness issued within an agreed period, up to a maximum amount outstanding. The certificates may be sold to the underwriters or investors (1) at an agreed discount with the interest included in the face amount payable at maturity, or (2) bearing interest at a stated interest rate on the face amount, payable on one or more dates. For the further security of these certificates the commissioner may negotiate agreements for lines of credit under paragraph (b) to pay the certificates with interest to maturity, if necessary, by the issuance of new certificates under the lines of credit.
+(d) The commissioner may negotiate contracts with firms of underwriters that will purchase or act as agents in the placement of certificates of indebtedness issued within an agreed period, up to a maximum amount outstanding. The certificates may be sold to the underwriters or investors (1) at an agreed discount with the interest included in the face amount payable at maturity, or (2) bearing interest at a stated interest rate on the face amount, payable on one or more dates. For the further security of these certificates the commissioner may negotiate agreements for lines of credit under paragraph (c) to pay the certificates with interest to maturity, if necessary, by the issuance of new certificates under the lines of credit.
 
-(d) The commissioner may make contracts for agreed fees with suitable banks in or out of state to authenticate, issue, pay principal and interest on, cancel, and otherwise deal as fiscal agents of the state with certificates of indebtedness issued under paragraph (a), (b), or (c).
+(e) The commissioner may make contracts for agreed fees with suitable banks in or out of state to authenticate, issue, pay principal and interest on, cancel, and otherwise deal as fiscal agents of the state with certificates of indebtedness issued under paragraph (b), (c), or (d).
 
-(e) The commissioner may sell certificates of indebtedness to the State Board of Investment without advertising for bids. The board must determine that the terms are not less favorable than those available at the time for the purchase of direct obligations of the federal government or its agencies, of comparable maturities. The board may purchase the certificates with any money under its control except money in a pension fund.
+(f) The commissioner may sell certificates of indebtedness to the State Board of Investment without advertising for bids. The board must determine that the terms are not less favorable than those available at the time for the purchase of direct obligations of the federal government or its agencies, of comparable maturities. The board may purchase the certificates with any money under its control except money in a pension fund.
 
 ### Subd. 6a. Fiscal agent bank.
 
@@ -3088,7 +3092,7 @@ The amounts needed for the purposes in this subdivision are appropriated and mus
 
 ### Subd. 9. Priority of certificate payments; covenants.
 
-(a) The proceeds of certificates of indebtedness issued in whole or in part to refund outstanding certificates and interest as authorized in the Constitution are available only for that purpose until the refunded certificates and interest are paid.
+(a) The proceeds of certificates of indebtedness issued in whole or in part to refund outstanding certificates and interest as authorized in the constitution are available only for that purpose until the refunded certificates and interest are paid.
 
 (b) The commissioner may covenant by order, on behalf of the state, for the security of the holders of any certificates, to segregate cash and cash equivalent assets in a special account within the general fund in the amounts and at the times in advance of the due dates that the commissioner determines to be advisable for marketing the certificates, and to act under section 16A.152, subdivision 4 , to perform the covenant. The amount in the account is available only to pay the principal of and interest and premium, if any, on the certificates referred to in the order.
 
@@ -3106,7 +3110,7 @@ If cash and cash equivalent assets in the general fund in excess of the amount o
 
 (3) all interest accrued on the certificates referred to in clauses (1) and (2);
 
-the state auditor shall levy upon all taxable property in the state the tax required by the Constitution, article XI, section 6, collectible in the next calendar year and sufficient to pay all amounts described in clauses (1), (2), and (3) on or before December 1 in the collection year with interest to the date or dates of payment.
+the state auditor shall levy upon all taxable property in the state the tax required by the constitution, article XI, section 6, collectible in the next calendar year and sufficient to pay all amounts described in clauses (1), (2), and (3) on or before December 1 in the collection year with interest to the date or dates of payment.
 
 ### History:
 
@@ -3516,13 +3520,13 @@ Specific appropriations that are made to match federal appropriations shall be c
 
 ### Subdivision 1. Definitions.
 
-The following definitions apply to this section.
+(a) The following definitions apply to this section.
 
-(a) "Technology system project" means the development, acquisition, installation, and implementation of a technology system that is essential to state operations and is expected to have a long useful life.
+(b) "Technology system project" means the development, acquisition, installation, and implementation of a technology system that is essential to state operations and is expected to have a long useful life.
 
-(b) "Lease-purchase agreement" means an agreement for the lease and installment purchase of a technology system project, or a portion of the project, between the commissioner, on behalf of the state, and a vendor or a third-party financing source.
+(c) "Lease-purchase agreement" means an agreement for the lease and installment purchase of a technology system project, or a portion of the project, between the commissioner, on behalf of the state, and a vendor or a third-party financing source.
 
-(c) "Technology development lease-purchase guidelines" means policies, procedures, and requirements established by the commissioner for technology system projects that are financed pursuant to a lease-purchase agreement.
+(d) "Technology development lease-purchase guidelines" means policies, procedures, and requirements established by the commissioner for technology system projects that are financed pursuant to a lease-purchase agreement.
 
 ### Subd. 2. Lease-purchase financing.
 
@@ -3684,15 +3688,15 @@ All requests for state assistance under this section must include the following 
 
 ### Subd. 4. Funding.
 
-(a) The state share of a project covered by this section must be no more than half the total cost of the project, including predesign, design, construction, furnishings, and equipment, except as provided in paragraph (b). This subdivision does not apply to a project proposed by a school district or other school organization.
+(a) The state share of a project covered by this section must be no more than half the total cost of the project, including predesign, design, construction, furnishings, and equipment, except as provided in paragraph (b) or (c). This subdivision does not apply to a project proposed by a school district or other school organization.
 
 (b) The state share may be more than half the total cost of a project if the project is deemed needed as a result of a disaster or to prevent a disaster or is located in a political subdivision with a very low average net tax capacity.
 
-(c) Nothing in this section prevents the governor from recommending, or the legislature from considering or funding, projects that do not meet the deadline in subdivision 2 or the criteria in this subdivision or subdivision 3 when the governor or the legislature determines that there is a compelling reason for the recommendation or funding.
+(c) Nothing in this section prevents the governor from recommending, or the legislature from considering or funding, projects that do not meet the deadline in subdivision 2 or a state share that is greater than half the total cost of the project when the governor or the legislature determines that there is a compelling reason for the recommendation or funding.
 
 ### History:
 
-1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 2 ; 1Sp2017 c 3 art 3 s 143
+1999 c 192 s 1 ; 2002 c 393 s 35 ; 2006 c 258 s 28 ,29; 2009 c 93 art 1 s 23 ,24; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 2 ; 1Sp2017 c 3 art 3 s 143 ; 2018 c 214 art 2 s 4
 
 16A.87 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
@@ -4004,7 +4008,7 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 (j) If the judgment validates appropriation bonds, the judgment is forever conclusive as to all matters adjudicated and as against all parties affected and all others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected in any way by issuing the bonds, and the validity of appropriation bonds or of any revenues pledged for the payment of the bonds, or of the proceedings authorizing the issuance of the bonds, including any remedies provided for their collection, shall never be called in question in any court by any person or party.
 
-(k)(1) Appropriation bonds, when validated under this section, shall have stamped or written on the bonds, by the proper officers of the state issuing them, a statement in substantially the following form: "This appropriation bond is one of a series of appropriation bonds which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ……. , ....... (year)".
+(k)(1) Appropriation bonds, when validated under this section, shall have stamped or written on the bonds, by the proper officers of the state issuing them, a statement in substantially the following form: "This appropriation bond is one of a series of appropriation bonds which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ....... , ....... (year)".
 
 (2) A certified copy of the judgment or decree shall be received as evidence in any court in this state.
 
@@ -4113,6 +4117,82 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 ### History:
 
 1Sp2015 c 5 art 3 s 1 ; 1Sp2017 c 8 art 2 s 2
+
+## 16A.969 ENVIRONMENT AND NATURAL RESOURCES TRUST FUND APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law from the environment and natural resources trust fund in any biennium for debt service due with respect to obligations described in subdivision 2;
+
+(2) proceeds of the sale of obligations described in subdivision 2;
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
+
+(d) "Environment and natural resources trust fund" or "trust fund" means the fund established under the Minnesota Constitution, article XI, section 14, and governed by that section and chapter 116P .
+
+### Subd. 2. Authorization to issue appropriation bonds; accounts.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes and in amounts as provided by law. This authorization meets the public purposes established by the Minnesota Constitution, article XI, section 14, and chapter 116P and shall be a supplement to the traditional sources of funding for environment and natural resources activities.
+
+(b) The special appropriation trust fund bond proceeds fund is established in the state treasury. Proceeds of the appropriation bonds issued and sold must be credited to the special appropriation trust fund bond proceeds fund. A bond payments account is established in the special appropriation trust fund bond proceeds fund. All income from investment of the bond proceeds, as estimated by the commissioner, must be deposited into the account and is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
+
+(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 20 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(f) The appropriation bonds are not subject to chapter 16C .
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds must bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the trust fund or, if applicable, the special appropriation trust fund bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation for debt service and other purposes.
+
+Notwithstanding section 116P.05, subdivision 2 , paragraph (b), the amount needed to pay principal and interest on appropriation bonds issued under this section and as authorized by other law is appropriated each fiscal year from legally available amounts in the environment and natural resources trust fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special appropriation trust fund bond proceeds fund. Investment income earned on proceeds of the appropriation bonds issued under this section shall be deposited in the bond payments account and is appropriated to the commissioner.
+
+### Subd. 8. Waiver of immunity.
+
+The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
+
+### History:
+
+2018 c 214 art 6 s 1
 
 ## TOBACCO SETTLEMENT REVENUES
 
