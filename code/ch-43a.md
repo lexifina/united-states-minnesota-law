@@ -222,7 +222,7 @@ Unless the language or context indicates that a different meaning is intended, t
 
 ### Subd. 5. Appointing authority.
 
-"Appointing authority" means a person or group of persons empowered by the Constitution, statute, or executive order to employ persons in or to make appointments to positions in the civil service.
+"Appointing authority" means a person or group of persons empowered by the constitution, statute, or executive order to employ persons in or to make appointments to positions in the civil service.
 
 ### Subd. 6. Appointment.
 
@@ -298,7 +298,7 @@ Unless the language or context indicates that a different meaning is intended, t
 
 ### Subd. 22. Executive branch.
 
-"Executive branch" means heads of all agencies of state government, elective or appointive, established by statute or Constitution and all employees of those agency heads who have within their particular field of responsibility statewide jurisdiction and who are not within the legislative or judicial branches of government. The executive branch also includes employees of the Department of Iron Range Resources and Rehabilitation. The executive branch does not include agencies with jurisdiction in specifically defined geographical areas, such as regions, counties, cities, towns, municipalities, or school districts, the University of Minnesota, the Public Employees Retirement Association, the Minnesota State Retirement System, the Teachers Retirement Association, the Minnesota Historical Society, and all of their employees, and any other entity which is incorporated, even though it receives state funds.
+"Executive branch" means heads of all agencies of state government, elective or appointive, established by statute or constitution and all employees of those agency heads who have within their particular field of responsibility statewide jurisdiction and who are not within the legislative or judicial branches of government. The executive branch also includes employees of the Department of Iron Range Resources and Rehabilitation. The executive branch does not include agencies with jurisdiction in specifically defined geographical areas, such as regions, counties, cities, towns, municipalities, or school districts, the University of Minnesota, the Public Employees Retirement Association, the Minnesota State Retirement System, the Teachers Retirement Association, the Minnesota Historical Society, and all of their employees, and any other entity which is incorporated, even though it receives state funds.
 
 ### Subd. 22a. Female-dominated class.
 
@@ -322,7 +322,7 @@ Unless the language or context indicates that a different meaning is intended, t
 
 ### Subd. 25. Judicial branch.
 
-"Judicial branch" means all judges of the appellate courts, all employees of the appellate courts, including commissions, boards, and committees established by the Supreme Court, the Board of Law Examiners, the law library, the Office of the State Public Defender, district public defenders and their employees, all judges of all courts of law, district court referees, judicial officers, court reporters, law clerks, district administration employees under section 484.68 , court administrator or employee of the court in a judicial district under section 480.181, subdivision 1 , paragraph (b), guardian ad litem program employees, and other agencies placed in the judicial branch by law. Judicial branch does not include district administration or public defenders or their employees in the Second and Fourth Judicial Districts, court administrators not under section 480.181, subdivision 1 , paragraph (b), or their staff under chapter 485, or other employees within the court system whose salaries are paid by the county, other than employees who remain on the county payroll under section 480.181, subdivision 2 .
+"Judicial branch" means all judges of the appellate courts, all employees of the appellate courts, including commissions, boards, and committees established by the supreme court, the Board of Law Examiners, the law library, the Office of the State Public Defender, district public defenders and their employees, all judges of all courts of law, district court referees, judicial officers, court reporters, law clerks, district administration employees under section 484.68 , court administrator or employee of the court in a judicial district under section 480.181, subdivision 1 , paragraph (b), guardian ad litem program employees, and other agencies placed in the judicial branch by law. Judicial branch does not include district administration or public defenders or their employees in the Second and Fourth Judicial Districts, court administrators not under section 480.181, subdivision 1 , paragraph (b), or their staff under chapter 485, or other employees within the court system whose salaries are paid by the county, other than employees who remain on the county payroll under section 480.181, subdivision 2 .
 
 ### Subd. 26. Layoff list.
 
@@ -1246,19 +1246,19 @@ Members of the Minnesota National Guard shall receive the pay and allowances pre
 
 In preparing management negotiating positions for compensation which is established pursuant to subdivision 1, and in establishing, recommending and approving total compensation for any position within the plans covered in subdivisions 2, 3 and 4, the commissioner shall assure that:
 
-(a) Compensation for positions in the classified and the unclassified service compare reasonably to one another;
+(a) compensation for positions in the classified and the unclassified service compare reasonably to one another;
 
-(b) Compensation for state positions bears reasonable relationship to compensation for similar positions outside state service;
+(b) compensation for state positions bears reasonable relationship to compensation for similar positions outside state service;
 
-(c) Compensation for management positions bears reasonable relationship to compensation of represented employees managed;
+(c) compensation for management positions bears reasonable relationship to compensation of represented employees managed;
 
-(d) Compensation for positions within the classified service bears reasonable relationships among related job classes and among various levels within the same occupation; and
+(d) compensation for positions within the classified service bears reasonable relationships among related job classes and among various levels within the same occupation; and
 
-(e) Compensations bear reasonable relationships to one another within the meaning of this subdivision if compensation for positions which require comparable skill, effort, responsibility, and working conditions is comparable and if compensation for positions which require differing skill, effort, responsibility, and working conditions is proportional to the skill, effort, responsibility, and working conditions required.
+(e) compensations bear reasonable relationships to one another within the meaning of this subdivision if compensation for positions which require comparable skill, effort, responsibility, and working conditions is comparable and if compensation for positions which require differing skill, effort, responsibility, and working conditions is proportional to the skill, effort, responsibility, and working conditions required.
 
-### Subd. 9. Summary information on Web site.
+### Subd. 9. Summary information on website.
 
-Before the commissioner submits a proposed collective bargaining agreement, arbitration award, or compensation plan to the Legislative Coordinating Commission for review under section 3.855 , the commissioner must post on a state Web site a summary of the proposed agreement, award, or plan. The summary must include the amount of and nature of proposed changes in employee compensation, the estimated cost to the state of proposed changes in employee compensation, and a description of proposed significant changes in policy. After approval of an agreement, award, or plan by the Legislative Coordinating Commission, the commissioner must provide a link from the commissioner's summary to the full text of the agreement, award, or plan. The summary must remain on the Web site at least until the full legislature has approved the agreement, award, or plan. This section also applies to agreements, awards, and plans covering employees of the Minnesota State Colleges and Universities and to compensation plans that must be submitted to the Legislative Coordinating Commission by other executive appointing authorities. The Minnesota State Colleges and Universities and other executive appointing authorities must submit information to the commissioner, at a time and in a manner specified by the commissioner, so the commissioner can post information relating to these appointing authorities on the Web as required by this section.
+Before the commissioner submits a proposed collective bargaining agreement, arbitration award, or compensation plan to the Legislative Coordinating Commission for review under section 3.855 , the commissioner must post on a state website a summary of the proposed agreement, award, or plan. The summary must include the amount of and nature of proposed changes in employee compensation, the estimated cost to the state of proposed changes in employee compensation, and a description of proposed significant changes in policy. After approval of an agreement, award, or plan by the Legislative Coordinating Commission, the commissioner must provide a link from the commissioner's summary to the full text of the agreement, award, or plan. The summary must remain on the website at least until the full legislature has approved the agreement, award, or plan. This section also applies to agreements, awards, and plans covering employees of the Minnesota State Colleges and Universities and to compensation plans that must be submitted to the Legislative Coordinating Commission by other executive appointing authorities. The Minnesota State Colleges and Universities and other executive appointing authorities must submit information to the commissioner, at a time and in a manner specified by the commissioner, so the commissioner can post information relating to these appointing authorities on the web as required by this section.
 
 ### History:
 
@@ -1340,7 +1340,7 @@ The agency head must continue the employee's enrollment in health and dental cov
 
 ### Subd. 4. Notice.
 
-The agency head must periodically inform in writing all agency personnel who are or may be members of the reserve component of the United States armed forces or any other nonmilitary reserve component of the uniformed services of the United States of the benefits provided under this section and of the procedures relevant to securing those benefits, including, but not limited to, any procedures regarding the continuation and discontinuation of any optional deductions. It will suffice to meet this requirement if the agency head posts the information on the agency Web site in a highly recognizable manner that can be easily found and understood by the employees to whom it might apply.
+The agency head must periodically inform in writing all agency personnel who are or may be members of the reserve component of the United States armed forces or any other nonmilitary reserve component of the uniformed services of the United States of the benefits provided under this section and of the procedures relevant to securing those benefits, including, but not limited to, any procedures regarding the continuation and discontinuation of any optional deductions. It will suffice to meet this requirement if the agency head posts the information on the agency website in a highly recognizable manner that can be easily found and understood by the employees to whom it might apply.
 
 Upon being ordered to active service, the employee must notify the agency head of that order in a timely manner and must provide to the agency head the name of and contact information for the employee's designated attorney-in-fact under a power of attorney. Prior to the commencement of the employee's authorized leave from state employment, the agency head must ensure the agency's receipt of that information and immediately convey that information to the commissioner of management and budget, including any subsequent change in that designation by the employee. When communicating with the employee during the person's leave, the agency head and the commissioner of management and budget must immediately provide a copy of the communication to the employee's designated attorney-in-fact. Those officials must also honor requests for information or other appropriate directives from that designee on behalf of the employee during the employee's leave.
 
@@ -1688,7 +1688,7 @@ The following persons, if not otherwise covered by section 43A.24 , may elect co
 
 (a) Retired judges or former legislators may elect to purchase coverage for themselves or their dependents at their own expense as provided in paragraphs (b) and (c).
 
-(b) A retired judge of the state Supreme Court, the Court of Appeals, a district court, a county court, a county municipal court, or a probate court may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (3). The commissioner shall notify judges no later than the effective date of their retirement of their right to exercise the option provided in this subdivision. A retired judge must notify the commissioner or designee of the commissioner within 30 days after the effective date of retirement if the judge intends to exercise the option.
+(b) A retired judge of the state supreme court, the court of appeals, a district court, a county court, a county municipal court, or a probate court may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (3). The commissioner shall notify judges no later than the effective date of their retirement of their right to exercise the option provided in this subdivision. A retired judge must notify the commissioner or designee of the commissioner within 30 days after the effective date of retirement if the judge intends to exercise the option.
 
 (c) A former member of the legislature may elect to purchase coverage provided persons listed in section 43A.24, subdivision 2 , clause (1).
 
@@ -2178,11 +2178,11 @@ For purposes of this section, just cause includes, but is not limited to, consis
 
 In an arbitration or hearing proceeding involving discipline of an employee for allegedly abusing a resident of a state hospital or a state nursing home, "abuse" includes but is not limited to:
 
-(1) Conduct which constitutes abuse under policies or procedures adopted by state hospitals or state nursing homes; or
+(1) conduct which constitutes abuse under policies or procedures adopted by state hospitals or state nursing homes; or
 
-(2) Any act which constitutes a violation under sections 609.221 to 609.235 , 609.322 , 609.342 , 609.343 , 609.344 , or 609.345 ; or
+(2) any act which constitutes a violation under sections 609.221 to 609.235 , 609.322 , 609.342 , 609.343 , 609.344 , or 609.345 ; or
 
-(3) The intentional and nontherapeutic infliction of physical pain or injury, or any persistent course of conduct intended to produce mental or emotional distress.
+(3) the intentional and nontherapeutic infliction of physical pain or injury, or any persistent course of conduct intended to produce mental or emotional distress.
 
 ### Subd. 3. Procedures.
 
