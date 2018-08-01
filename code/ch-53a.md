@@ -88,7 +88,7 @@ A licensee may not contract with another person or business entity to manage the
 
 (a) Within 30 days after the receipt of a complete application, the commissioner shall deny the application or submit the application to the governing body of the local unit of government in which the applicant is located or is proposing to be located. The commissioner may not approve the application without the concurrence of the governing body. The governing body shall give published notice of its intention to consider the issue and shall solicit testimony from interested persons, including those in the community in which the applicant is located or is proposing to be located. If the governing body has not approved or disapproved the issue within 60 days of receipt of the application, concurrence is presumed. The commissioner must approve or disapprove the application within 30 days from receiving the decision of the governing body. The governing body shall have the sole responsibility for its decision. The state shall have no responsibility for that decision.
 
-(b) If the application is denied, the commissioner shall send by mail notice of the denial and the reason for the denial to the applicant at the address contained in the application. If an application is denied, the applicant may, within 30 days of receiving the notice of a denial, request a contested case hearing pursuant to chapter 14; provided that if the denial is based upon the refusal of the governing body to concur the governing body must afford the applicant a hearing. The applicant shall have no right to the hearing provided for in this section if the denial is based upon the governing body's refusal to concur but shall have a hearing before the governing body.
+(b) If the application is denied, the commissioner shall send by mail notice of the denial and the reason for the denial to the applicant at the address contained in the application. If an application is denied, the applicant may, within 30 days of receiving the notice of a denial, request a contested case hearing pursuant to chapter 14 ; provided that if the denial is based upon the refusal of the governing body to concur the governing body must afford the applicant a hearing. The applicant shall have no right to the hearing provided for in this section if the denial is based upon the governing body's refusal to concur but shall have a hearing before the governing body.
 
 (c) This section applies to initial applications and renewal applications.
 
@@ -106,7 +106,7 @@ If a licensee proposes to change the name or location of any or all of its curre
 
 ### Subd. 2. Ownership.
 
-The licensee shall notify the commissioner 30 business days in advance of any change in ownership of the currency exchange. The commissioner may revoke the currency exchange license if the new ownership would have resulted in a denial of the initial license under the provisions of chapter 53A.
+The licensee shall notify the commissioner 30 business days in advance of any change in ownership of the currency exchange. The commissioner may revoke the currency exchange license if the new ownership would have resulted in a denial of the initial license under the provisions of this chapter.
 
 ### History:
 
@@ -118,7 +118,7 @@ The licensee shall notify the commissioner 30 business days in advance of any ch
 
 (1) the licensee has failed to pay the annual license fee or to maintain in effect the required bond or to comply with any order, decision, or finding of the commissioner under this chapter;
 
-(2) the licensee, or any officer or director of a corporate licensee, has violated any provision of this chapter or any rule or order of the commissioner under this chapter or chapter 45;
+(2) the licensee, or any officer or director of a corporate licensee, has violated any provision of this chapter or any rule or order of the commissioner under this chapter or chapter 45 ;
 
 (3) the licensee, or any officer or director of a corporate licensee, has violated any other law which would indicate that the person is untrustworthy or not qualified to operate a currency exchange; or
 
@@ -126,7 +126,7 @@ The licensee shall notify the commissioner 30 business days in advance of any ch
 
 (b) A licensee may surrender any license by delivery to the commissioner. The surrender does not affect the licensee's civil or criminal liability for acts committed before the surrender, or affect the liability on the bond required by sections 53A.01 to 53A.13 , or entitle the licensee to a return of any part of any license fee.
 
-(c) Before suspension or revocation of the license, the commissioner may fine a licensee for violations of this chapter as authorized under chapter 45.
+(c) Before suspension or revocation of the license, the commissioner may fine a licensee for violations of this chapter as authorized under chapter 45 .
 
 ### History:
 
