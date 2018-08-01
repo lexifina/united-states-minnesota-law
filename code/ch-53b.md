@@ -418,7 +418,7 @@ Records may be maintained at a location other than within this state if they are
 
 ## 53B.16 CONFIDENTIALITY OF DATA SUBMITTED TO THE COMMISSIONER.
 
-Data or other information obtained by the commissioner under this chapter, whether as a result of the license application or renewal process or examinations, is subject to chapter 13.
+Data or other information obtained by the commissioner under this chapter, whether as a result of the license application or renewal process or examinations, is subject to chapter 13 .
 
 ### History:
 
@@ -526,7 +526,7 @@ A licensee's responsibility to any person for a money transmission conducted on 
 
 ## 53B.23 HEARINGS; PROCEDURES.
 
-The provisions of the Minnesota Administrative Procedure Act, chapter 14, apply to any hearing under this chapter.
+The provisions of the Minnesota Administrative Procedure Act, chapter 14 , apply to any hearing under this chapter.
 
 ### History:
 
