@@ -484,7 +484,7 @@ In the event a person applies a pesticide in a manner inconsistent with the pest
 
 ### Subd. 3. Claim form.
 
-The bee owner must file a claim on forms provided by the commissioner and available on the Department of Agriculture's Web site.
+The bee owner must file a claim on forms provided by the commissioner and available on the Department of Agriculture's website.
 
 ### Subd. 4. Determination.
 
@@ -658,7 +658,7 @@ Pesticides must be applied in accordance with the product label or labeling and 
 
 (2) the pesticide is among the least toxic available for control of the target pest; and
 
-(3) notification to residents in the area to be treated is provided at least 24 hours before application through direct notification, posting daily on the treating organization's Web site, if any, and by sending a broadcast e-mail to those persons who request notification of such, of those areas to be treated by adult mosquito control techniques during the next calendar day. For control operations related to human disease, notice under this paragraph may be given less than 24 hours in advance.
+(3) notification to residents in the area to be treated is provided at least 24 hours before application through direct notification, posting daily on the treating organization's website, if any, and by sending a broadcast e-mail to those persons who request notification of such, of those areas to be treated by adult mosquito control techniques during the next calendar day. For control operations related to human disease, notice under this paragraph may be given less than 24 hours in advance.
 
 (e) For pesticide applications under paragraph (c), clauses (3) and (4), the following conditions apply:
 
@@ -1130,7 +1130,7 @@ The commissioner may waive all or part of the examination requirements provided 
 
 (a) A person may not use a restricted use pesticide without a license or certification required under sections 18B.29 to 18B.35 and the use may only be done under conditions prescribed by the commissioner.
 
-(b) A person shall not sell any pesticide labeled for restricted use over an Internet Web site to a Minnesota resident who is not a licensed or certified pesticide applicator. A person selling a pesticide labeled for restricted use over an Internet Web site to a Minnesota resident must verify that the purchaser is a licensed or certified pesticide applicator under sections 18B.29 to 18B.35 .
+(b) A person shall not sell any pesticide labeled for restricted use over an Internet website to a Minnesota resident who is not a licensed or certified pesticide applicator. A person selling a pesticide labeled for restricted use over an Internet website to a Minnesota resident must verify that the purchaser is a licensed or certified pesticide applicator under sections 18B.29 to 18B.35 .
 
 ### History:
 
@@ -1278,7 +1278,7 @@ A person licensed as an agricultural pesticide dealer, or a person licensed as a
 
 (a) Sales invoices for agricultural pesticides sold in or into this state by a licensed agricultural pesticide dealer or a pesticide dealer under this section must show the percent of gross sales fee rate assessed and the gross sales fee paid under section 18B.26, subdivision 3 , paragraph (c).
 
-(b) A licensed agricultural pesticide dealer or a pesticide dealer may request an exemption from paragraph (a). The request for exemption must be in writing to the commissioner and must include verifiable information to justify that compliance with paragraph (a) is an extreme business hardship for the licensed agricultural pesticide dealer or pesticide dealer. The commissioner may approve or reject a request for exemption based upon review of the submitted information. An approved exemption under this paragraph is valid for one calendar year. The commissioner must maintain a list of those licensed agricultural pesticide dealers or pesticide dealers that have been granted an exemption on the department's Web site.
+(b) A licensed agricultural pesticide dealer or a pesticide dealer may request an exemption from paragraph (a). The request for exemption must be in writing to the commissioner and must include verifiable information to justify that compliance with paragraph (a) is an extreme business hardship for the licensed agricultural pesticide dealer or pesticide dealer. The commissioner may approve or reject a request for exemption based upon review of the submitted information. An approved exemption under this paragraph is valid for one calendar year. The commissioner must maintain a list of those licensed agricultural pesticide dealers or pesticide dealers that have been granted an exemption on the department's website.
 
 (c) A licensed agricultural pesticide dealer or a pesticide dealer issued an exemption under paragraph (b) must include the following statement on each sales invoice for any sale of an agricultural pesticide: "Minnesota Department of Agriculture Annual Gross Sales Fees of 0.55% have been Assessed and Paid on the Sale of an Agricultural Pesticide."
 
