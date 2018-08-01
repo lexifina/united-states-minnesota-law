@@ -296,7 +296,7 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 ### Subd. 3. Bait harvest from infested waters.
 
-(a) Taking wild animals from infested waters for bait or aquatic farm purposes is prohibited except as provided in paragraph (b), (c), or (d) and section 97C.341 .
+(a) Taking wild animals from infested waters for bait or aquatic farm purposes is prohibited except as provided in paragraph (b) or (c) and section 97C.341 .
 
 (b) In waters that are listed as infested waters, except those listed as infested with prohibited invasive species of fish or certifiable diseases of fish, as defined under section 17.4982, subdivision 6 , taking wild animals may be permitted for:
 
@@ -318,21 +318,9 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 (6) all species listed under this paragraph shall be included in the person's daily limit as established in rules, if applicable.
 
-(d) In the Mississippi River downstream of St. Anthony Falls and the St. Croix River downstream of the dam at Taylors Falls, including portions described as Minnesota-Wisconsin boundary waters in Minnesota Rules, part 6266.0500 , subpart 1, items A and B, the harvest of gizzard shad by cast net for noncommercial personal use as bait for angling, as provided in a permit issued under section 84D.11 , is allowed as follows:
+(d) Equipment authorized for minnow harvest in a listed infested water by permit issued under paragraph (b) may not be transported to, or used in, any waters other than waters specified in the permit.
 
-(1) nontarget species must immediately be returned to the water;
-
-(2) gizzard shad taken under this paragraph must be used on the same body of water where caught and while still on that water body. Where the river is divided by barriers such as dams, the gizzard shad must be caught and used on the same section of the river;
-
-(3) gizzard shad taken under this paragraph may not be transported off the water body; and
-
-(4) gizzard shad harvested under this paragraph may only be used in accordance with this section.
-
-This paragraph expires December 1, 2017.
-
-(e) Equipment authorized for minnow harvest in a listed infested water by permit issued under paragraph (b) may not be transported to, or used in, any waters other than waters specified in the permit.
-
-(f) Bait intended for sale may not be held in infested water after taking and before sale, unless authorized under a license or permit according to Minnesota Rules, part 6216.0500 .
+(e) Bait intended for sale may not be held in infested water after taking and before sale unless authorized under a license or permit according to Minnesota Rules, part 6216.0500 .
 
 ### Subd. 4. Restrictions in infested and noninfested waters; commercial fishing and turtle, frog, and crayfish harvesting.
 
@@ -346,7 +334,7 @@ This paragraph expires December 1, 2017.
 
 ### History:
 
-1996 c 385 art 1 s 3 ; 1999 c 92 s 4 ,5; 2004 c 243 s 20 ; 1Sp2005 c 1 art 2 s 48 ; 2007 c 57 art 1 s 33 ; 2008 c 307 s 10 ; 2011 c 107 s 21 ,22; 1Sp2011 c 2 art 5 s 13 ; 2012 c 272 s 8 ; 2012 c 277 art 1 s 11 ; 2013 c 121 s 10 ; 2014 c 289 s 21 ; 1Sp2015 c 4 art 5 s 4 ; 2017 c 93 art 2 s 21 ,22
+1996 c 385 art 1 s 3 ; 1999 c 92 s 4 ,5; 2004 c 243 s 20 ; 1Sp2005 c 1 art 2 s 48 ; 2007 c 57 art 1 s 33 ; 2008 c 307 s 10 ; 2011 c 107 s 21 ,22; 1Sp2011 c 2 art 5 s 13 ; 2012 c 272 s 8 ; 2012 c 277 art 1 s 11 ; 2013 c 121 s 10 ; 2014 c 289 s 21 ; 1Sp2015 c 4 art 5 s 4 ; 2017 c 93 art 2 s 21 ,22; 2018 c 182 art 1 s 6
 
 ## 84D.04 CLASSIFICATION OF NONNATIVE SPECIES.
 
