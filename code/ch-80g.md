@@ -52,7 +52,7 @@ For purposes of this chapter, the following terms have the meanings given to the
 
 (3) a person who is properly registered pursuant to chapter 80A, or the federal Securities Exchange Act of 1934 and rules promulgated thereunder as a securities broker dealer or broker dealer agent;
 
-(4) an auctioneer who auctions bullion products on behalf of an owner, if the auctioneer does not take title or ownership of the bullion products, or the operator of an Internet Web site that allows users to offer the sale of bullion products through that Web site, does not set the price, is not the seller of record, and does not take possession of any bullion products to be offered;
+(4) an auctioneer who auctions bullion products on behalf of an owner, if the auctioneer does not take title or ownership of the bullion products, or the operator of an Internet website that allows users to offer the sale of bullion products through that website, does not set the price, is not the seller of record, and does not take possession of any bullion products to be offered;
 
 (5) a person who engages only in transactions at no more than 12 trade shows per year in this state where the consumer is present and the transaction is made at the trade show; or
 
@@ -100,7 +100,7 @@ The application and renewal forms shall include the following information, as ap
 
 (2) if a dealer is doing business under any name other than the dealer's legal name, documentation that the assumed name has been properly filed with the secretary of state or appropriate government office;
 
-(3) the dealer's primary telephone number, e-mail address, and Web site domain name used or intended to be used by the dealer and its dealer representatives to buy, sell, solicit, market, or deliver to consumers bullion products or investments in bullion products;
+(3) the dealer's primary telephone number, e-mail address, and website domain name used or intended to be used by the dealer and its dealer representatives to buy, sell, solicit, market, or deliver to consumers bullion products or investments in bullion products;
 
 (4) the disclosure of all criminal convictions by any court, including military courts, within the last ten years, except those relating to misdemeanor traffic citations and misdemeanor convictions involving driving under the influence, driving while intoxicated, driving without a license, reckless driving, or driving with a suspended or revoked license, and juvenile offenses, for the dealer and each officer and owner of the dealer and for each of its dealer representatives;
 
@@ -112,7 +112,7 @@ The application and renewal forms shall include the following information, as ap
 
 ### Subd. 4. Notice of change in registration information.
 
-A dealer must provide the commissioner written notice of a change in the dealer's name, assumed names, doing business as names, business addresses, including all business addresses at which it or its dealer representatives conduct business, owners, e-mail addresses, Web site domain names, or primary telephone number used by it or its dealer representatives to buy, sell, solicit, or market to consumers bullion products or investments in bullion products no later than 30 days after the change occurs.
+A dealer must provide the commissioner written notice of a change in the dealer's name, assumed names, doing business as names, business addresses, including all business addresses at which it or its dealer representatives conduct business, owners, e-mail addresses, website domain names, or primary telephone number used by it or its dealer representatives to buy, sell, solicit, or market to consumers bullion products or investments in bullion products no later than 30 days after the change occurs.
 
 ### Subd. 5. Registration fee.
 
