@@ -24,7 +24,7 @@ Section | Headnote
 
 58A.10 | AUTHORITY TO REQUIRE LICENSE.
 
-58A.11 | NATIONWIDE MORTGAGE LICENSING SYSTEM AND REGISTRY INFORMATION CHALLENGE PROCESS.
+58A.11 | NATIONWIDE MULTISTATE LICENSING SYSTEM AND REGISTRY INFORMATION CHALLENGE PROCESS.
 
 58A.12 | ENFORCEMENT AUTHORITIES, VIOLATIONS, AND PENALTIES.
 
@@ -38,7 +38,7 @@ Section | Headnote
 
 58A.17 | MORTGAGE CALL REPORTS.
 
-58A.18 | REPORT TO NATIONWIDE MORTGAGE LICENSING SYSTEM AND REGISTRY.
+58A.18 | REPORT TO NATIONWIDE MULTISTATE LICENSING SYSTEM AND REGISTRY.
 
 58A.20 | UNIQUE IDENTIFIER SHOWN.
 
@@ -76,7 +76,7 @@ For purposes of this chapter, the definitions in subdivisions 2 to 15 have the m
 
 ### Subd. 6. Loan processor or underwriter.
 
-"Loan processor or underwriter" means an individual who performs clerical or support duties as an employee at the direction of and subject to the supervision and instruction of a person licensed or exempt from licensing under chapter 58. For purposes of this subdivision, the term "clerical or support duties" may include after the receipt of an application:
+"Loan processor or underwriter" means an individual who performs clerical or support duties as an employee at the direction of and subject to the supervision and instruction of a person licensed or exempt from licensing under chapter 58 . For purposes of this subdivision, the term "clerical or support duties" may include after the receipt of an application:
 
 (1) the receipt, collection, distribution, and analysis of information common for the processing or underwriting of a residential mortgage loan; and
 
@@ -100,9 +100,9 @@ For purposes of this chapter, the definitions in subdivisions 2 to 15 have the m
 
 (5) does not include a person who merely assists, without advising, the consumer in locating or understanding a loan application, and does not do anything that would be considered to be acting as a mortgage loan originator under federal or state laws. This clause is subject to final approval by the United States Department of Housing and Urban Development, and is severable to the extent that the department determines that it is not compliant with federal law.
 
-### Subd. 8. Nationwide Mortgage Licensing System and Registry.
+### Subd. 8. Nationwide Multistate Licensing System and Registry.
 
-"Nationwide Mortgage Licensing System and Registry" means a mortgage licensing system developed and maintained by the Conference of State Bank Supervisors and the American Association of Residential Mortgage Regulators for the licensing and registration of licensed mortgage loan originators.
+"Nationwide Multistate Licensing System and Registry" means a mortgage licensing system developed and maintained by the Conference of State Bank Supervisors and the American Association of Residential Mortgage Regulators for the licensing and registration of licensed mortgage loan originators.
 
 ### Subd. 9. Nontraditional mortgage product.
 
@@ -152,7 +152,7 @@ This subdivision is subject to final approval by the United States Department of
 
 (iii) an institution regulated by the Farm Credit Administration; and
 
-(2) is registered with, and maintains a unique identifier through, the Nationwide Mortgage Licensing System and Registry.
+(2) is registered with, and maintains a unique identifier through, the Nationwide Multistate Licensing System and Registry.
 
 ### Subd. 13. Residential mortgage loan.
 
@@ -168,17 +168,17 @@ This subdivision is subject to final approval by the United States Department of
 
 ### Subd. 15. Unique identifier.
 
-"Unique identifier" means a number or other identifier assigned by protocols established by the Nationwide Mortgage Licensing System and Registry.
+"Unique identifier" means a number or other identifier assigned by protocols established by the Nationwide Multistate Licensing System and Registry.
 
 ### History:
 
-2010 c 347 art 4 s 2
+2010 c 347 art 4 s 2 ; 2018 c 104 s 3
 
 ## 58A.03 LICENSE AND REGISTRATION REQUIRED.
 
 ### Subdivision 1. Generally.
 
-An individual, unless specifically exempted from this chapter under subdivision 2, shall not engage in the business of a mortgage loan originator with respect to a dwelling located in this state without first obtaining and maintaining a license under this chapter. An individual may not engage in the mortgage loan business unless the individual is employed and supervised by an entity which is either licensed or exempt from licensing under chapter 58. A licensed mortgage loan originator must register with and maintain a valid unique identifier issued by the Nationwide Mortgage Licensing System and Registry.
+An individual, unless specifically exempted from this chapter under subdivision 2, shall not engage in the business of a mortgage loan originator with respect to a dwelling located in this state without first obtaining and maintaining a license under this chapter. An individual may not engage in the mortgage loan business unless the individual is employed and supervised by an entity which is either licensed or exempt from licensing under chapter 58. A licensed mortgage loan originator must register with and maintain a valid unique identifier issued by the Nationwide Multistate Licensing System and Registry.
 
 ### Subd. 2. Exemptions.
 
@@ -196,11 +196,11 @@ The following are exempt from this chapter:
 
 ### Subd. 3. Independent contractor loan processors or underwriters.
 
-A loan processor or underwriter who is an independent contractor may not engage in the activities of a loan processor or underwriter unless the independent contractor loan processor or underwriter obtains and maintains a license under subdivision 1. An independent contractor loan processor or underwriter licensed as a mortgage loan originator must have and maintain a valid unique identifier issued by the Nationwide Mortgage Licensing System and Registry.
+A loan processor or underwriter who is an independent contractor may not engage in the activities of a loan processor or underwriter unless the independent contractor loan processor or underwriter obtains and maintains a license under subdivision 1. An independent contractor loan processor or underwriter licensed as a mortgage loan originator must have and maintain a valid unique identifier issued by the Nationwide Multistate Licensing System and Registry.
 
 ### History:
 
-2010 c 347 art 4 s 3
+2010 c 347 art 4 s 3 ; 2018 c 104 s 3
 
 ## 58A.04 STATE LICENSE AND REGISTRATION APPLICATION AND ISSUANCE.
 
@@ -210,19 +210,19 @@ An applicant for a license shall apply in a form as prescribed by the commission
 
 ### Subd. 2. Commissioner may establish relationships or contracts.
 
-In order to fulfill the purposes of this chapter, the commissioner is authorized to establish relationships or contracts with the Nationwide Mortgage Licensing System and Registry or other entities designated by the Nationwide Mortgage Licensing System and Registry to collect and maintain records and process transaction fees or other fees related to licensees or other persons subject to this chapter.
+In order to fulfill the purposes of this chapter, the commissioner is authorized to establish relationships or contracts with the Nationwide Multistate Licensing System and Registry or other entities designated by the Nationwide Multistate Licensing System and Registry to collect and maintain records and process transaction fees or other fees related to licensees or other persons subject to this chapter.
 
 ### Subd. 3. Waive or modify requirements.
 
-For the purpose of participating in the Nationwide Mortgage Licensing System and Registry, the commissioner is authorized to waive or modify, in whole or in part, by rule or order, any or all of the requirements of this chapter and to establish new requirements as reasonably necessary to participate in the Nationwide Mortgage Licensing System and Registry.
+For the purpose of participating in the Nationwide Multistate Licensing System and Registry, the commissioner is authorized to waive or modify, in whole or in part, by rule or order, any or all of the requirements of this chapter and to establish new requirements as reasonably necessary to participate in the Nationwide Multistate Licensing System and Registry.
 
 ### Subd. 4. Background checks.
 
-In connection with an application for licensing as a mortgage loan originator, the applicant shall, at a minimum, furnish to the Nationwide Mortgage Licensing System and Registry information concerning the applicant's identity, including:
+In connection with an application for licensing as a mortgage loan originator, the applicant shall, at a minimum, furnish to the Nationwide Multistate Licensing System and Registry information concerning the applicant's identity, including:
 
 (1) fingerprints for submission to the Federal Bureau of Investigation, and a governmental agency or entity authorized to receive the information for a state, national, and international criminal history background check; and
 
-(2) personal history and experience in a form prescribed by the Nationwide Mortgage Licensing System and Registry, including the submission of authorization for the Nationwide Mortgage Licensing System and Registry and the commissioner to obtain:
+(2) personal history and experience in a form prescribed by the Nationwide Multistate Licensing System and Registry, including the submission of authorization for the Nationwide Multistate Licensing System and Registry and the commissioner to obtain:
 
 (i) an independent credit report obtained from a consumer reporting agency described in United States Code, title 15, section 1681a(p); and
 
@@ -230,15 +230,15 @@ In connection with an application for licensing as a mortgage loan originator, t
 
 ### Subd. 5. Agent for purposes of requesting and distributing criminal information.
 
-For the purposes of this section and in order to reduce the points of contact which the Federal Bureau of Investigation may have to maintain for purposes of subdivision 4, clauses (1) and (2), the commissioner may use the Nationwide Mortgage Licensing System and Registry as a channeling agent for requesting information from and distributing information to the Department of Justice or any governmental agency.
+For the purposes of this section and in order to reduce the points of contact which the Federal Bureau of Investigation may have to maintain for purposes of subdivision 4, clauses (1) and (2), the commissioner may use the Nationwide Multistate Licensing System and Registry as a channeling agent for requesting information from and distributing information to the Department of Justice or any governmental agency.
 
 ### Subd. 6. Agent for purposes of requesting and distributing noncriminal information.
 
-For the purposes of this section and in order to reduce the points of contact which the commissioner may have to maintain for purposes of subdivision 4, clause (2), the commissioner may use the Nationwide Mortgage Licensing System and Registry as a channeling agent for requesting and distributing information to and from any source so directed by the commissioner.
+For the purposes of this section and in order to reduce the points of contact which the commissioner may have to maintain for purposes of subdivision 4, clause (2), the commissioner may use the Nationwide Multistate Licensing System and Registry as a channeling agent for requesting and distributing information to and from any source so directed by the commissioner.
 
 ### History:
 
-2010 c 347 art 4 s 4
+2010 c 347 art 4 s 4 ; 2018 c 104 s 3
 
 ## 58A.045 TERM OF LICENSE AND FEES.
 
@@ -306,19 +306,19 @@ In order to meet the prelicensing education requirement referred to in section 5
 
 ### Subd. 2. Approved educational courses.
 
-For purposes of subdivision 1, prelicensing education courses must be reviewed and approved by the Nationwide Mortgage Licensing System and Registry based upon reasonable standards. Review and approval of a prelicensing education course must include review and approval of the course provider.
+For purposes of subdivision 1, prelicensing education courses must be reviewed and approved by the Nationwide Multistate Licensing System and Registry based upon reasonable standards. Review and approval of a prelicensing education course must include review and approval of the course provider.
 
 ### Subd. 3. Approval of employer and affiliate educational courses.
 
-Nothing in this section precludes a prelicensing education course, as approved by the Nationwide Mortgage Licensing System and Registry, that is provided by the employer of the applicant or an entity that is affiliated with the applicant by an agency contract, or any subsidiary or affiliate of the employer or entity.
+Nothing in this section precludes a prelicensing education course, as approved by the Nationwide Multistate Licensing System and Registry, that is provided by the employer of the applicant or an entity that is affiliated with the applicant by an agency contract, or any subsidiary or affiliate of the employer or entity.
 
 ### Subd. 4. Venue of education.
 
-Prelicensing education may be offered in a classroom, online, or by any other means approved by the Nationwide Mortgage Licensing System and Registry.
+Prelicensing education may be offered in a classroom, online, or by any other means approved by the Nationwide Multistate Licensing System and Registry.
 
 ### Subd. 5. Reciprocity of education.
 
-The prelicensing education requirements approved by the Nationwide Mortgage Licensing System and Registry in subdivision 1 for a state must be accepted as credit toward completion of prelicensing education requirements in Minnesota.
+The prelicensing education requirements approved by the Nationwide Multistate Licensing System and Registry in subdivision 1 for a state must be accepted as credit toward completion of prelicensing education requirements in Minnesota.
 
 ### Subd. 6. Relicensing education requirements.
 
@@ -326,13 +326,13 @@ A person previously licensed under this chapter after July 31, 2010, applying to
 
 ### History:
 
-2010 c 347 art 4 s 7
+2010 c 347 art 4 s 7 ; 2018 c 104 s 3
 
 ## 58A.07 TESTING OF LOAN ORIGINATORS.
 
 ### Subdivision 1. Generally.
 
-In order to meet the written test requirement referred to in section 58A.05 , clause (5), an individual shall pass, in accordance with the standards established under this section, a qualified written test developed by the Nationwide Mortgage Licensing System and Registry and administered by a test provider approved by the Nationwide Mortgage Licensing System and Registry based upon reasonable standards.
+In order to meet the written test requirement referred to in section 58A.05 , clause (5), an individual shall pass, in accordance with the standards established under this section, a qualified written test developed by the Nationwide Multistate Licensing System and Registry (NMLSR) and designated as the NMLSR's National Test Component with Uniform State Content for Mortgage Loan Originator Licensing and administered by a test provider approved by the NMLSR based upon reasonable standards.
 
 ### Subd. 2. Qualified test.
 
@@ -348,7 +348,7 @@ A written test must not be treated as a qualified written test for purposes of s
 
 ### Subd. 3. Testing location.
 
-Nothing in this section prohibits a test provider approved by the Nationwide Mortgage Licensing System and Registry from providing a test at the location of the employer of the applicant or the location of a subsidiary or affiliate of the employer of the applicant, or the location of an entity with which the applicant holds an exclusive arrangement to conduct the business of a mortgage loan originator.
+Nothing in this section prohibits a test provider approved by the Nationwide Multistate Licensing System and Registry from providing a test at the location of the employer of the applicant or the location of a subsidiary or affiliate of the employer of the applicant, or the location of an entity with which the applicant holds an exclusive arrangement to conduct the business of a mortgage loan originator.
 
 ### Subd. 4. Minimum competence.
 
@@ -362,7 +362,7 @@ Nothing in this section prohibits a test provider approved by the Nationwide Mor
 
 ### History:
 
-2010 c 347 art 4 s 8
+2010 c 347 art 4 s 8 ; 2018 c 104 s 1 ,3
 
 ## 58A.08 STANDARDS FOR LICENSE RENEWAL.
 
@@ -378,11 +378,11 @@ The minimum standards for license renewal for a mortgage loan originator include
 
 ### Subd. 2. Failure to satisfy minimum standards of license renewal.
 
-The license of a mortgage loan originator failing to satisfy the minimum standards for license renewal expires. The commissioner may adopt procedures for the reinstatement of expired licenses consistent with the standards established by the Nationwide Mortgage Licensing System and Registry.
+The license of a mortgage loan originator failing to satisfy the minimum standards for license renewal expires. The commissioner may adopt procedures for the reinstatement of expired licenses consistent with the standards established by the Nationwide Multistate Licensing System and Registry.
 
 ### History:
 
-2010 c 347 art 4 s 9
+2010 c 347 art 4 s 9 ; 2018 c 104 s 3
 
 ## 58A.09 CONTINUING EDUCATION FOR MORTGAGE LOAN ORIGINATORS.
 
@@ -392,21 +392,23 @@ In order to meet the annual continuing education requirements referred to in sec
 
 (1) three hours of federal law and regulations;
 
-(2) two hours of ethics, which includes instruction on fraud, consumer protection, and fair lending issues; and
+(2) two hours of ethics, which includes instruction on fraud, consumer protection, and fair lending issues;
 
-(3) two hours of training related to lending standards for the nontraditional mortgage product marketplace.
+(3) two hours of training related to lending standards for the nontraditional mortgage product marketplace; and
+
+(4) one hour of Minnesota state law and rules.
 
 ### Subd. 2. Approved educational courses.
 
-For purposes of subdivision 1, continuing education courses must be reviewed and approved by the Nationwide Mortgage Licensing System and Registry based upon reasonable standards. Review and approval of a continuing education course must include review and approval of the course provider.
+For purposes of subdivision 1, continuing education courses must be reviewed and approved by the Nationwide Multistate Licensing System and Registry based upon reasonable standards. Review and approval of a continuing education course must include review and approval of the course provider.
 
 ### Subd. 3. Approval of employer and affiliate educational courses.
 
-Nothing in this section precludes an education course, as approved by the Nationwide Mortgage Licensing System and Registry, that is provided by the employer of the mortgage loan originator or an entity that is affiliated with the mortgage loan originator by an agency contract, or a subsidiary or affiliate of the employer or entity.
+Nothing in this section precludes an education course, as approved by the Nationwide Multistate Licensing System and Registry, that is provided by the employer of the mortgage loan originator or an entity that is affiliated with the mortgage loan originator by an agency contract, or a subsidiary or affiliate of the employer or entity.
 
 ### Subd. 4. Venue of education.
 
-Continuing education may be offered either in a classroom, online, or by other means approved by the Nationwide Mortgage Licensing System and Registry.
+Continuing education may be offered either in a classroom, online, or by other means approved by the Nationwide Multistate Licensing System and Registry.
 
 ### Subd. 5. Calculation of continuing education credits.
 
@@ -422,7 +424,7 @@ A licensed mortgage loan originator who is an approved instructor of an approved
 
 ### Subd. 7. Reciprocity of education.
 
-A person having successfully completed the education requirements approved by the Nationwide Mortgage Licensing System and Registry in subdivision 1 for a state must be accepted as credit toward completion of continuing education requirements in Minnesota.
+A person having successfully completed the education requirements approved by the Nationwide Multistate Licensing System and Registry in subdivision 1 for a state must be accepted as credit toward completion of continuing education requirements in Minnesota.
 
 ### Subd. 8. Lapse in license.
 
@@ -434,11 +436,11 @@ A person meeting the requirements of section 58A.08 , subdivision 1, clauses (1)
 
 ### History:
 
-2010 c 347 art 4 s 10
+2010 c 347 art 4 s 10 ; 2018 c 104 s 2 ,3
 
 ## 58A.10 AUTHORITY TO REQUIRE LICENSE.
 
-In addition to any other duties imposed upon the commissioner by law, the commissioner shall require mortgage loan originators to be licensed and registered through the Nationwide Mortgage Licensing System and Registry. In order to carry out this requirement, the commissioner may participate in the Nationwide Mortgage Licensing System and Registry. For this purpose, the commissioner may establish by rule or order requirements as necessary, including but not limited to:
+In addition to any other duties imposed upon the commissioner by law, the commissioner shall require mortgage loan originators to be licensed and registered through the Nationwide Multistate Licensing System and Registry. In order to carry out this requirement, the commissioner may participate in the Nationwide Multistate Licensing System and Registry. For this purpose, the commissioner may establish by rule or order requirements as necessary, including but not limited to:
 
 (1) background checks for:
 
@@ -448,25 +450,25 @@ In addition to any other duties imposed upon the commissioner by law, the commis
 
 (iii) credit history; or
 
-(iv) other information as determined necessary by the Nationwide Mortgage Licensing System and Registry;
+(iv) other information as determined necessary by the Nationwide Multistate Licensing System and Registry;
 
-(2) the payment of fees to apply for or renew licenses through the Nationwide Mortgage Licensing System and Registry;
+(2) the payment of fees to apply for or renew licenses through the Nationwide Multistate Licensing System and Registry;
 
 (3) the setting or resetting as necessary of renewal or reporting dates; and
 
-(4) requirements for amending or surrendering a license or other activities the commissioner considers necessary for participation in the Nationwide Mortgage Licensing System and Registry.
+(4) requirements for amending or surrendering a license or other activities the commissioner considers necessary for participation in the Nationwide Multistate Licensing System and Registry.
 
 ### History:
 
-2010 c 347 art 4 s 11
+2010 c 347 art 4 s 11 ; 2018 c 104 s 3
 
-## 58A.11 NATIONWIDE MORTGAGE LICENSING SYSTEM AND REGISTRY INFORMATION CHALLENGE PROCESS.
+## 58A.11 NATIONWIDE MULTISTATE LICENSING SYSTEM AND REGISTRY INFORMATION CHALLENGE PROCESS.
 
-The commissioner shall establish a process that allows mortgage loan originators to challenge information entered into the Nationwide Mortgage Licensing System and Registry by the commissioner.
+The commissioner shall establish a process that allows mortgage loan originators to challenge information entered into the Nationwide Multistate Licensing System and Registry by the commissioner.
 
 ### History:
 
-2010 c 347 art 4 s 12
+2010 c 347 art 4 s 12 ; 2018 c 104 s 3
 
 ## 58A.12 ENFORCEMENT AUTHORITIES, VIOLATIONS, AND PENALTIES.
 
@@ -530,7 +532,7 @@ Immediately upon recovery upon any action on the bond the licensee shall file a 
 
 ### Subdivision 1. Protections.
 
-Except as otherwise provided in Public Law 110-289, section 1512, the requirements under chapter 13 or any federal law regarding the privacy or confidentiality of any information or material provided to the Nationwide Mortgage Licensing System and Registry, and any privilege arising under federal or state law, including the rules of any federal or state court, with respect to the information or material, continue to apply to the information or material after the information or material has been disclosed to the Nationwide Mortgage Licensing System and Registry. The information and material may be shared with all state and federal regulatory officials with mortgage industry oversight authority without the loss of privilege or the loss of confidentiality protections provided by chapter 13 or federal law.
+Except as otherwise provided in Public Law 110-289, section 1512, the requirements under chapter 13 or any federal law regarding the privacy or confidentiality of any information or material provided to the Nationwide Multistate Licensing System and Registry, and any privilege arising under federal or state law, including the rules of any federal or state court, with respect to the information or material, continue to apply to the information or material after the information or material has been disclosed to the Nationwide Multistate Licensing System and Registry. The information and material may be shared with all state and federal regulatory officials with mortgage industry oversight authority without the loss of privilege or the loss of confidentiality protections provided by chapter 13 or federal law.
 
 ### Subd. 2. Agreements and sharing arrangements.
 
@@ -542,7 +544,7 @@ Information or material that is subject to a privilege or confidentiality under 
 
 (1) disclosure under any federal or state law governing the disclosure to the public of information held by an officer or an agency of the federal government or the respective state; or
 
-(2) subpoena or discovery, or admission into evidence, in any private civil action or administrative process, unless with respect to any privilege held by the Nationwide Mortgage Licensing System and Registry with respect to the information or material, the person to whom the information or material pertains waives, in whole or in part, in the discretion of the person, that privilege.
+(2) subpoena or discovery, or admission into evidence, in any private civil action or administrative process, unless with respect to any privilege held by the Nationwide Multistate Licensing System and Registry with respect to the information or material, the person to whom the information or material pertains waives, in whole or in part, in the discretion of the person, that privilege.
 
 ### Subd. 4. Coordination with Minnesota Government Data Practices Act.
 
@@ -550,11 +552,11 @@ Chapter 13 relating to the disclosure of confidential supervisory information or
 
 ### Subd. 5. Public access to information.
 
-This section does not apply with respect to the information or material relating to the employment history of, and publicly adjudicated disciplinary and enforcement actions against, mortgage loan originators that are included in the Nationwide Mortgage Licensing System and Registry for access by the public.
+This section does not apply with respect to the information or material relating to the employment history of, and publicly adjudicated disciplinary and enforcement actions against, mortgage loan originators that are included in the Nationwide Multistate Licensing System and Registry for access by the public.
 
 ### History:
 
-2010 c 347 art 4 s 15
+2010 c 347 art 4 s 15 ; 2018 c 104 s 3
 
 ## 58A.15 INVESTIGATION AND EXAMINATION AUTHORITY.
 
@@ -644,7 +646,7 @@ It is a violation of this chapter for a person or individual subject to this cha
 
 (9) make, in any manner, any false or deceptive statement or representation including, with regard to the rates, points, or other financing terms or conditions for a residential mortgage loan; or engage in bait-and-switch advertising;
 
-(10) negligently make a false statement or knowingly and willfully make an omission of material fact in connection with any information or reports filed with a governmental agency or the Nationwide Mortgage Licensing System and Registry or in connection with an investigation conducted by the commissioner or another governmental agency;
+(10) negligently make a false statement or knowingly and willfully make an omission of material fact in connection with any information or reports filed with a governmental agency or the Nationwide Multistate Licensing System and Registry or in connection with an investigation conducted by the commissioner or another governmental agency;
 
 (11) make a payment, threat, or promise, directly or indirectly, to a person for the purposes of influencing the independent judgment of the person in connection with a residential mortgage loan, or make a payment threat or promise, directly or indirectly, to an appraiser of a property, for the purposes of influencing the independent judgment of the appraiser with respect to the value of the property;
 
@@ -660,27 +662,27 @@ An individual engaging solely in loan processor or underwriter activities shall 
 
 ### History:
 
-2010 c 347 art 4 s 17
+2010 c 347 art 4 s 17 ; 2018 c 104 s 3
 
 ## 58A.17 MORTGAGE CALL REPORTS.
 
-A mortgage licensee shall submit to the Nationwide Mortgage Licensing System and Registry reports of condition, which must be in the form and contain the information the Nationwide Mortgage Licensing System and Registry requires.
+A mortgage licensee shall submit to the Nationwide Multistate Licensing System and Registry reports of condition, which must be in the form and contain the information the Nationwide Multistate Licensing System and Registry requires.
 
 ### History:
 
-2010 c 347 art 4 s 18
+2010 c 347 art 4 s 18 ; 2018 c 104 s 3
 
-## 58A.18 REPORT TO NATIONWIDE MORTGAGE LICENSING SYSTEM AND REGISTRY.
+## 58A.18 REPORT TO NATIONWIDE MULTISTATE LICENSING SYSTEM AND REGISTRY.
 
-The commissioner shall regularly report violations of this chapter, as well as enforcement actions and other relevant information, to the Nationwide Mortgage Licensing System and Registry subject to the provisions contained in section 58A.14 .
+The commissioner shall regularly report violations of this chapter, as well as enforcement actions and other relevant information, to the Nationwide Multistate Licensing System and Registry subject to the provisions contained in section 58A.14 .
 
 ### History:
 
-2010 c 347 art 4 s 19
+2010 c 347 art 4 s 19 ; 2018 c 104 s 3
 
 ## 58A.20 UNIQUE IDENTIFIER SHOWN.
 
-The unique identifier of any person originating a residential mortgage loan shall be clearly shown on all residential mortgage loan application forms, solicitations, or advertisements, including business cards or Web sites, and any other documents as established by rule or order of the commissioner.
+The unique identifier of any person originating a residential mortgage loan shall be clearly shown on all residential mortgage loan application forms, solicitations, or advertisements, including business cards or websites, and any other documents as established by rule or order of the commissioner.
 
 ### History:
 
