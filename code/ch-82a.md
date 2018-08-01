@@ -268,45 +268,13 @@ The following transactions are exempt from the provisions of this chapter:
 
 [Repealed, 2014 c 222 art 1 s 58 ]
 
-[See Note.]
-
 ### History:
 
-1985 c 129 s 6 ; 1986 c 444 ; 2013 c 135 art 1 s 5 ; 2014 c 222 art 2 s 8
-
-NOTE: Subdivision 2 was also amended by Laws 2014, chapter 222, article 2, section 8, to read as follows:
-
-### "Subd. 2. Partial transactional exemptions.
-
-The following transactions are exempt from the provisions of sections 82A.03 ; 82A.05 ; 82A.07 ; 82A.11 , subdivision 4; and 82A.14 : any sale which is made to a person who is not then physically present in this state, and any offer which invites an offeree to attend a sales presentation in another state if:
-
-(1) the offeror has given at least ten days prior written notice to the commissioner of its intention to offer or sell membership camping contracts to residents of this state pursuant to this exemption and paid a fee of $50;
-
-(2) the offeror has demonstrated that the sales presentation will be made, and the sale will be consummated, in a state which specifically regulates the offer and sale of membership camping contracts;
-
-(3) the offeror has demonstrated that it will deliver a disclosure statement to offerees who are residents of this state which contains substantially the same or greater disclosure as is required by section 82A.05 ; and
-
-(4) the offeror has filed a consent to service of process pursuant to section 82A.22 ."
+1985 c 129 s 6 ; 1986 c 444 ; 2013 c 135 art 1 s 5 ; 2014 c 222 art 2 s 8 ; 2018 c 182 art 1 s 109
 
 82A.07 [Repealed, 2014 c 222 art 1 s 58 ]
 
 82A.08 [Repealed, 2014 c 222 art 1 s 58]
-
-NOTE: Subdivision 1 was also amended by Laws 2014, chapter 222, article 2, section 9, to read as follows:
-
-### "Subdivision 1. Requirement.
-
-During the period a registration is effective, the membership camping operator shall file an annual report in a format the commissioner may reasonably prescribe. Every annual report shall be due by the 120th day following the end of the operator's fiscal year, unless extended in writing by the commissioner for good cause. The annual report shall:
-
-(1) specify the aggregate number of membership camping contracts sold in this state pursuant to the registration or any amendment thereof;
-
-(2) specify the number of membership camping contracts and aggregate dollar amount of all sales of membership camping contracts in this state by the membership camping operator since the date the registration became effective, or since the last annual report was filed with the commissioner, whatever date is later;
-
-(3) specify any exemption from registration claimed for any sale described in clause (2);
-
-(4) include an audited or unaudited financial statement consisting of a balance sheet for the membership camping operator's last fiscal year end and an income statement for the 12 months next preceding the date of the balance sheet, both prepared by an independent certified public accountant; and
-
-(5) provide such other information as the commissioner may by rule or order reasonably require to administer the provisions of this chapter, including but not limited to, audited financial statements."
 
 ## 82A.09 ADVERTISING.
 
@@ -670,7 +638,7 @@ Any condition, stipulation, or provision purporting to bind any person acquiring
 
 This chapter shall be administered by the commissioner of commerce.
 
-### Subd. 2. Responsibilities of department.
+### Subd. 2. Department responsibilities.
 
 It is unlawful for the commissioner or any of the commissioner's officers or employees to use for personal benefit any information which is filed with or obtained by the commissioner and which is not generally available to the public. Nothing in this chapter authorizes the commissioner or any of the commissioner's officers or employees to disclose any confidential information except among themselves or to other administrators or regulatory authorities, or when necessary or appropriate in a proceeding or investigation under this chapter. No provision of this chapter either creates any privilege or derogates from any privilege which exists at common law or otherwise when documentary or other evidence is sought under a subpoena directed to the commissioner or any of the commissioner's officers or employees.
 
