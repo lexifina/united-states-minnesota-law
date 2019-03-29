@@ -1,0 +1,7 @@
+# ARTICLE I. GENERALLY
+
+**440.10. Prohibited conduct without permit.** No person shall use Riverfront Plaza, Cedar-Riverside Plaza, Loring Greenway or any other plaza-like area owned by the City of Minneapolis except for Peavey Plaza for any concert, exhibition, commercial venture, organized play or picnic activities, or for any similar purposes without first obtaining a permit from the city council under this chapter. (76-Or-131, § 1, 8-13-76; 83-Or-253, § 1, 10-14-83; Ord. No. 2019-016, § 1, 3-29-19)
+
+**440.20. Permit applications.** Any applicant for a permit under this chapter shall file an application, on forms provided by the director of public works, who shall review the application and make whatever investigation he or she deems necessary. Among other factors the director of public works should consider in making a recommendation is whether liability insurance should be required, and if so, how much, and whether a bond should be required, and if so, how much. The director of public works shall then make a determination as to whether to issue a permit and as to what conditions, if any, should attach to the permit. In the event the director of public works determines that a permit shall not be issued, the director of public works shall report back to the city council, which shall then make its own determination. (76-Or-131, § 1, 8-13-76; Pet No. 250548, § 10, 10-13-89; 92-Or-005, § 1, 1-10-92; Ord. No. 2017-066, § 10, 11-3-17)
+
+**440.30—440.40. Reserved.**
