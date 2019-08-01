@@ -428,13 +428,13 @@ Copies of the written report of the state auditor on the financial condition and
 
 The state auditor shall file with the commissioner of revenue a financial compliance report certifying for each relief association:
 
-(1) the completion of the annual financial report required under section 69.051 and the auditing or certification of those financial reports under subdivision 1; and
+(1) the completion of the annual financial report required under section 424A.014 and the auditing or certification of those financial reports under subdivision 1; and
 
 (2) the receipt of any actuarial valuations required under section 424A.093 or Laws 2013, chapter 111, article 5, sections 31 to 42.
 
 ### History:
 
-1986 c 359 s 2 ; 2013 c 111 art 5 s 1 ,2,80
+1986 c 359 s 2 ; 2013 c 111 art 5 s 1 ,2,80; 1Sp2019 c 6 art 22 s 1
 
 ## 6.496 VOLUNTEER FIREFIGHTER RELIEF ASSOCIATIONS; STATE BOARD OF INVESTMENT OPTIONS.
 
