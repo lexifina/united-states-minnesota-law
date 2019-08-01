@@ -284,7 +284,7 @@ When redemption is made of any parcel of the land within a project that has been
 
 (3) the amount of the deficit in the ditch fund of the county chargeable to the ditches.
 
-(b) On approving the certificate, the commissioner of management and budget shall draw a warrant, payable out of the fund pertaining to the project, for the amount of the deficit in favor of the county.
+(b) On approving the certificate, the commissioner of management and budget shall issue a payment, payable out of the fund pertaining to the project, for the amount of the deficit in favor of the county.
 
 (c) As to public drainage ditches wholly within a project, the amount of money paid to or for the benefit of the county under paragraph (b) must never exceed the principal and interest of the bonds issued to finance or refinance the ditches outstanding at the time of the passage and approval of sections 84A.20 to 84A.30 , less money on hand in the county ditch fund to the credit of the ditches. The liabilities must be reduced from time to time by the amount of all payments of assessments after April 25, 1931, made by the owners of lands assessed before that date for benefits on account of the ditches.
 
@@ -294,7 +294,7 @@ When redemption is made of any parcel of the land within a project that has been
 
 ### History:
 
-( 6452-4 ) 1931 c 407 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 10 ,50; 2009 c 101 art 2 s 109
+( 6452-4 ) 1931 c 407 s 4 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 10 ,50; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 15
 
 84A.24 [Repealed, 1949 c 498 s 8 ]
 
@@ -442,7 +442,7 @@ When the delinquent drainage assessment installment on any parcel of land includ
 
 (3) the amount of the deficit in the ditch fund of the county chargeable to the ditches.
 
-(b) On approving this certificate of the county auditor, the commissioner of management and budget shall draw a warrant, payable out of the fund provided for in sections 84A.31 to 84A.42 , and send it to the county treasurer of the county. These funds must be credited to the proper ditch of the county and placed in the ditch bond fund of the county, which is created, and used only to pay the ditch bonded indebtedness of the county assumed by the state under sections 84A.31 to 84A.42 . The total amount of warrants drawn must not exceed in any one year the total amount of the deficit provided for under this section.
+(b) On approving this certificate of the county auditor, the commissioner of management and budget shall issue a payment, payable out of the fund provided for in sections 84A.31 to 84A.42 , and send it to the county treasurer of the county. These funds must be credited to the proper ditch of the county and placed in the ditch bond fund of the county, which is created, and used only to pay the ditch bonded indebtedness of the county assumed by the state under sections 84A.31 to 84A.42 . The total amount of payments issued must not exceed in any one year the total amount of the deficit provided for under this section.
 
 (c) The state is subrogated to all title, right, interest, or lien of the county in or on the lands so certified within these projects.
 
@@ -456,7 +456,7 @@ The commissioner of management and budget may provide and prescribe forms for re
 
 ### History:
 
-( 4031-79 ) 1933 c 402 s 5 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 11 ,50; 2009 c 101 art 2 s 109
+( 4031-79 ) 1933 c 402 s 5 ; 1973 c 123 art 5 s 7 ; 1973 c 492 s 14 ; 1986 c 444 ; 1987 c 229 art 1 s 1 ; 2003 c 112 art 2 s 11 ,50; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 16
 
 84A.34 [Repealed, 1949 c 498 s 8 ]
 
@@ -502,11 +502,11 @@ The department has the power of eminent domain in chapter 117. The department ma
 
 (c) If a county fails to adopt and certify the resolution, the commissioner of management and budget shall withhold from the payments to be made to the county under section 84A.32 a sum equal to that portion of the principal and interest of the outstanding bonds that bears the same proportion to the whole of the bonds as the above determined net tax capacity of lands acquired by the state within the project bears to the total net tax capacity for the same year of the school district or town. Money withheld from the county must be set aside in the state treasury and not paid to the county until the full principal and interest of the school district and town bonds have been paid.
 
-(d) If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of management and budget shall issue to the treasurer of the school district or town a warrant for that portion of the past due principal and interest computed as in the case of the county's liability authorized in this section to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of past-due bonds and interest.
+(d) If any bonds remain unpaid at maturity, upon the demand of the governing body of the school district or town, or a bondholder, the commissioner of management and budget shall issue to the treasurer of the school district or town a payment for that portion of the past due principal and interest computed as in the case of the county's liability authorized in this section to be voluntarily assumed. Money received by a school district or town under this section must be applied to the payment of past-due bonds and interest.
 
 ### History:
 
-( 4031-86 ) 1933 c 402 s 12 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 1988 c 719 art 5 s 84 ; 1989 c 329 art 13 s 20 ; 2003 c 112 art 2 s 12 ; 2009 c 101 art 2 s 109
+( 4031-86 ) 1933 c 402 s 12 ; 1973 c 492 s 14 ; 1987 c 229 art 1 s 1 ; 1988 c 719 art 5 s 84 ; 1989 c 329 art 13 s 20 ; 2003 c 112 art 2 s 12 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 40
 
 ## 84A.41 DEFINITIONS.
 
@@ -578,13 +578,13 @@ If the proceeds are derived from an unorganized township with no levy for road a
 
 ## 84A.52 ACCOUNTS; EXAMINATION, APPROPRIATION, PAYMENT.
 
-(a) As a part of the examination provided for by section 6.481 , of the accounts of the several counties within a game preserve, area, or project established under section 84A.01 , 84A.20 , or 84A.31 , the state auditor shall segregate the audit of the accounts reflecting the receipt and disbursement of money collected or disbursed under this chapter or from the sale of tax-forfeited lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . The auditor shall also include in the reports required by section 6.481 summary statements as of December 31 before the examination that set forth the proportionate amount of principal and interest due from the state to the individual county and any money due the state from the county remaining unpaid under this chapter, or from the sale of any tax-forfeited lands referred to in this section, and other information required by the commissioner of management and budget. On receiving a report, the commissioner of management and budget shall determine the net amount due to the county for the period covered by the report and shall draw a warrant upon the state treasury payable out of the consolidated fund for that amount. It must be paid to and received by the county as payment in full of all amounts due for the period stated on the warrants from the state under any provision of this chapter.
+(a) As a part of the examination provided for by section 6.481 , of the accounts of the several counties within a game preserve, area, or project established under section 84A.01 , 84A.20 , or 84A.31 , the state auditor shall segregate the audit of the accounts reflecting the receipt and disbursement of money collected or disbursed under this chapter or from the sale of tax-forfeited lands held by the state under section 84A.07 , 84A.26 , or 84A.36 . The auditor shall also include in the reports required by section 6.481 summary statements as of December 31 before the examination that set forth the proportionate amount of principal and interest due from the state to the individual county and any money due the state from the county remaining unpaid under this chapter, or from the sale of any tax-forfeited lands referred to in this section, and other information required by the commissioner of management and budget. On receiving a report, the commissioner of management and budget shall determine the net amount due to the county for the period covered by the report and shall issue a payment upon the state treasury payable out of the consolidated fund for that amount. It must be paid to and received by the county as payment in full of all amounts due for the period stated on the payments from the state under any provision of this chapter.
 
-(b) Money to pay the warrants is appropriated to the counties entitled to payment from the consolidated fund in the state treasury.
+(b) Money to make the payments is appropriated to the counties entitled to payment from the consolidated fund in the state treasury.
 
 ### History:
 
-1949 c 498 s 3 ; 1959 c 158 s 7 ; 1973 c 492 s 7 ,14; 1Sp1981 c 4 art 1 s 64 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2015 c 77 art 2 s 87
+1949 c 498 s 3 ; 1959 c 158 s 7 ; 1973 c 492 s 7 ,14; 1Sp1981 c 4 art 1 s 64 ; 1987 c 229 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2015 c 77 art 2 s 87 ; 1Sp2019 c 10 art 3 s 17
 
 ## 84A.53 RECEIPTS NOT CREDITED TO CONSOLIDATED ACCOUNT.
 
