@@ -24,6 +24,8 @@ Section | Headnote
 
 62K.10 | GEOGRAPHIC ACCESSIBILITY; PROVIDER NETWORK ADEQUACY.
 
+62K.105 | NETWORK ADEQUACY COMPLAINTS.
+
 62K.11 | BALANCE BILLING PROHIBITED.
 
 62K.12 | QUALITY ASSURANCE AND IMPROVEMENT.
@@ -170,6 +172,8 @@ The commissioner of commerce shall enforce this section.
 
 ## 62K.07 INFORMATION DISCLOSURES.
 
+### Subdivision 1. Generally.
+
 (a) A health carrier offering individual or small group health plans must submit the following information in a format determined by the commissioner of commerce:
 
 (1) claims payment policies and practices;
@@ -192,15 +196,37 @@ The commissioner of commerce shall enforce this section.
 
 (c) Except for qualified health plans sold on MNsure, information reported under paragraph (a), clauses (3) and (4), is nonpublic data as defined under section 13.02, subdivision 9 . Information reported under paragraph (a), clauses (1) through (8), must be reported by MNsure for qualified health plans sold through MNsure.
 
-(d) The commissioner of commerce shall enforce this section.
+### Subd. 2. Prescription drug costs.
+
+(a) Each health carrier that offers a prescription drug benefit in its individual health plans or small group health plans shall include in the applicable rate filing required under section 62A.02 the following information about covered prescription drugs:
+
+(1) the 25 most frequently prescribed drugs in the previous plan year;
+
+(2) the 25 most costly prescription drugs as a portion of the individual health plan's or small group health plan's total annual expenditures in the previous plan year;
+
+(3) the 25 prescription drugs that have caused the greatest increase in total individual health plan or small group health plan spending in the previous plan year;
+
+(4) the projected impact of the cost of prescription drugs on premium rates;
+
+(5) if any health plan offered by the health carrier requires enrollees to pay cost-sharing on any covered prescription drugs including deductibles, co-payments, or coinsurance in an amount that is greater than the amount the enrollee's health plan would pay for the drug absent the applicable enrollee cost-sharing and after accounting for any rebate amount; and
+
+(6) if the health carrier prohibits third-party payments including manufacturer drug discounts or coupons that cover all or a portion of an enrollee's cost-sharing requirements including deductibles, co-payments, or coinsurance from applying toward the enrollee's cost-sharing obligations under the enrollee's health plan.
+
+(b) The commissioner of commerce, in consultation with the commissioner of health, shall release a summary of the information reported in paragraph (a) at the same time as the information required under section 62A.02, subdivision 2 , paragraph (c).
+
+### Subd. 3. Enforcement.
+
+The commissioner of commerce shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 8 ,17; 2013 c 108 art 1 s 67
+2013 c 84 art 2 s 8 ,17; 2013 c 108 art 1 s 67 ; 1Sp2019 c 9 art 8 s 8
+
+NOTE: The amendment to this section by Laws 2019, First Special Session chapter 9, article 8, section 8, is effective for individual health plans and small group health plans offered, issued, sold, or renewed on or after January 1, 2021. Laws 2019, First Special Session chapter 9, article 8, section 8, the effective date.
 
 ## 62K.075 PROVIDER NETWORK NOTIFICATIONS.
 
-(a) A health carrier must update the carrier's website at least once a month with any changes to the carrier's provider network, including provider changes from in-network status to out-of-network status.
+(a) A health carrier must provide on the carrier's website the provider network for each product offered by the carrier, and must update the carrier's website at least once a month with any changes to the carrier's provider network, including provider changes from in-network status to out-of-network status. A health carrier must also provide on the carrier's website, for each product offered by the carrier, a list of the current waivers of the requirements in section 62K.10, subdivision 2 or 3, in a format that is easily accessed and searchable by enrollees and prospective enrollees.
 
 (b) Upon notification from an enrollee, a health carrier must reprocess any claim for services provided by a provider whose status has changed from in-network to out-of-network as an in-network claim if the service was provided after the network change went into effect but before the change was posted as required under paragraph (a) unless the health carrier notified the enrollee of the network change prior to the service being provided. This paragraph does not apply if the health carrier is able to verify that the health carrier's website displayed the correct provider network status on the health carrier's website at the time the service was provided.
 
@@ -208,7 +234,7 @@ The commissioner of commerce shall enforce this section.
 
 ### History:
 
-2016 c 179 s 1
+2016 c 179 s 1 ; 1Sp2019 c 9 art 8 s 9
 
 ## 62K.08 MARKETING STANDARDS.
 
@@ -294,13 +320,25 @@ Each designated provider network must include a sufficient number and type of pr
 
 ### Subd. 5. Waiver.
 
-A health carrier or preferred provider organization may apply to the commissioner of health for a waiver of the requirements in subdivision 2 or 3 if it is unable to meet the statutory requirements. A waiver application must be submitted on a form provided by the commissioner and must:
+(a) A health carrier may apply to the commissioner of health for a waiver of the requirements in subdivision 2 or 3 if it is unable to meet the statutory requirements. A waiver application must be submitted on a form provided by the commissioner, must be accompanied by an application fee of $500 for each application to waive the requirements in subdivision 2 or 3 for one or more provider types per county, and must:
 
 (1) demonstrate with specific data that the requirement of subdivision 2 or 3 is not feasible in a particular service area or part of a service area; and
 
-(2) include information as to the steps that were and will be taken to address the network inadequacy.
+(2) include specific information as to the steps that were and will be taken to address the network inadequacy, and, for steps that will be taken prospectively to address network inadequacy, the time frame within which those steps will be taken.
 
-The waiver shall automatically expire after four years. If a renewal of the waiver is sought, the commissioner of health shall take into consideration steps that have been taken to address network adequacy.
+(b) The commissioner shall establish guidelines for evaluating waiver applications, standards governing approval or denial of a waiver application, and standards for steps that health carriers must take to address the network inadequacy and allow the health carrier to meet network adequacy requirements within a reasonable time period. The commissioner shall review each waiver application using these guidelines and standards and shall approve a waiver application only if:
+
+(1) the standards for approval established by the commissioner are satisfied; and
+
+(2) the steps that were and will be taken to address the network inadequacy and the time frame for taking these steps satisfy the standards established by the commissioner.
+
+(c) If, in its waiver application, a health carrier demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health carrier is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telemedicine, as defined in section 62A.671, subdivision 9 .
+
+(d) The waiver shall automatically expire after one year. Upon or prior to expiration of a waiver, a health carrier unable to meet the requirements in subdivision 2 or 3 must submit a new waiver application under paragraph (a) and must also submit evidence of steps the carrier took to address the network inadequacy. When the commissioner reviews a waiver application for a network adequacy requirement which has been waived for the carrier for the most recent one-year period, the commissioner shall also examine the steps the carrier took during that one-year period to address network inadequacy, and shall only approve a subsequent waiver application that satisfies the requirements in paragraph (b), demonstrates that the carrier took the steps it proposed to address network inadequacy, and explains why the carrier continues to be unable to satisfy the requirements in subdivision 2 or 3.
+
+(e) Application fees collected under this subdivision shall be deposited in the state government special revenue fund in the state treasury.
+
+[See Note.]
 
 ### Subd. 5a.
 
@@ -320,7 +358,17 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1
+2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10
+
+NOTE: The amendment to subdivision 5 by Laws 2019, First Special Session chapter 9, article 8, section 10, is effective January 1, 2020, for health plans sold, issued, or renewed on or after January 1, 2021. Laws 2019, First Special Session chapter 9, article 8, section 10, the effective date.
+
+## 62K.105 NETWORK ADEQUACY COMPLAINTS.
+
+The commissioner of health shall establish a clear, easily accessible process for accepting complaints from enrollees regarding health carrier compliance with section 62K.10 , subdivision 2, 3, or 4. Using this process, an enrollee may file a complaint with the commissioner that a health carrier is not in compliance with the requirements of section 62K.10, subdivision 2 , 3, or 4. The commissioner of health shall investigate all complaints received under this section.
+
+### History:
+
+1Sp2019 c 9 art 8 s 11
 
 ## 62K.11 BALANCE BILLING PROHIBITED.
 
