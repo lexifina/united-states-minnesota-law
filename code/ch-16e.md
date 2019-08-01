@@ -12,6 +12,8 @@ Section | Headnote
 
 16E.03 | STATE INFORMATION AND COMMUNICATIONS SYSTEMS.
 
+16E.031 | USER ACCEPTANCE TESTING.
+
 16E.035 | TECHNOLOGY INVENTORY.
 
 16E.036 | ADVISORY COMMITTEE.
@@ -252,6 +254,8 @@ The chief information officer reports to the governor. The chief information off
 
 (g) "Total expected project cost" includes direct staff costs, all supplemental contract staff and vendor costs, and costs of hardware and software development or purchase. Breaking a project into several phases does not affect the cost threshold, which must be computed based on the full cost of all phases.
 
+(h) "Cloud computing" has the meaning described by the National Institute of Standards and Technology of the United States Department of Commerce in special publication 800-145, September 2011.
+
 ### Subd. 2. Chief information officer's responsibility.
 
 The chief information officer shall:
@@ -276,6 +280,10 @@ A state agency may not undertake an information and telecommunications technolog
 
 The chief information officer shall establish and, as necessary, update and modify procedures to evaluate information and communications projects proposed by state agencies. The evaluation procedure must assess the necessity, design and plan for development, ability to meet user requirements, accessibility, feasibility, and flexibility of the proposed data processing device or system, its relationship to other state data processing devices or systems, and its costs and benefits when considered by itself and when compared with other options.
 
+### Subd. 4a. Cloud computing services.
+
+The project evaluation procedure required by subdivision 4 must include a review of cloud computing service options, including any security benefits and cost savings associated with purchasing those service options from a cloud computing service provider.
+
 ### Subd. 5. Report to legislature.
 
 The chief information officer shall submit to the legislature, at the same time as the governor's budget required by section 16A.11 , a concise narrative explanation of any information and communication technology project that involves collaboration between state agencies and an explanation of how the budget requests of the several agencies collaborating on the project relate to each other.
@@ -298,15 +306,49 @@ In consultation with the attorney general and appropriate agency heads, the chie
 
 (b) The chief information officer shall require state agencies to adhere to the standards developed under this subdivision unless an exception is approved pursuant to subdivision 10. Except as provided in paragraph (c), the standards developed under this section must incorporate section 508 of the Rehabilitation Act, United States Code, title 29, section 794d, as amended by the Workforce Investment Act of 1998, Public Law 105-220, August 7, 1998, and the Web Content Accessibility Guidelines, 2.0. The chief information officer must review subsequent revisions to section 508 of the Rehabilitation Act and to the Web Content Accessibility Guidelines and may incorporate the revisions in the accessibility standards.
 
-(c) If the chief information officer, in consultation with the advisory committee established under Laws 2009, chapter 131, section 12, determines that any standard developed under this subdivision poses an undue burden to the state, the chief information officer may modify the burdensome standard, provided written findings and rationale are made explaining the deviation.
+(c) If the chief information officer determines that any standard developed under this subdivision poses an undue burden to the state, the chief information officer may modify the burdensome standard, provided written findings and rationale are made explaining the deviation.
 
 ### Subd. 10. Exceptions to accessibility standards.
 
-Exceptions to the standards may be granted by the chief information officer based upon a request by an agency made in accordance with the thresholds and process established under Laws 2009, chapter 131, section 12, subdivision 2.
+Exceptions to the standards may be granted by the chief information officer based upon a request by an agency.
+
+### Subd. 11. Technical support to legislature.
+
+The chief information officer, or a designee, must provide technical support to assist the legislature to comply with accessibility standards under section 3.199, subdivision 2 . Support under this subdivision must include:
+
+(1) clarifying the requirements of the accessibility standards;
+
+(2) providing templates for common software applications used in developing documents used by the legislature;
+
+(3) assisting the development of training for staff to comply with the accessibility standards and assisting in providing the training; and
+
+(4) assisting the development of technical applications that enable legislative documents to be fully accessible.
+
+The chief information officer must provide these services at no cost to the legislature.
 
 ### History:
 
-1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2
+1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2 ; 2019 c 50 art 1 s 11 ,12; 1Sp2019 c 10 art 5 s 2 -4
+
+## 16E.031 USER ACCEPTANCE TESTING.
+
+### Subdivision 1. Applicability.
+
+As used in this section:
+
+(1) "primary user" means an employee or agent of a state agency or local unit of government who uses an information technology business software application to perform an official function; and
+
+(2) "local unit of government" does not include a school district.
+
+### Subd. 2. User acceptance testing.
+
+(a) A state agency implementing a new information technology business software application or new business software application functionality that significantly impacts the operations of a primary user must provide opportunities for user acceptance testing, unless the testing is deemed not feasible or necessary by the relevant agency commissioner, in consultation with the chief information officer and representatives of the primary user.
+
+(b) The requirements in paragraph (a) do not apply to routine software upgrades or application changes that are primarily intended to comply with federal law, rules, or regulations.
+
+### History:
+
+2019 c 62 s 1
 
 ## 16E.035 TECHNOLOGY INVENTORY.
 
