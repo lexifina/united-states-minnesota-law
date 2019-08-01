@@ -670,15 +670,15 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 
 ### Subd. 2. Advanced biofuel.
 
-"Advanced biofuel" has the meaning given in section 239.051, subdivision 1a .
+"Advanced biofuel" means a renewable fuel, other than ethanol derived from corn starch, that has lifecycle greenhouse gas emissions that are at least 50 percent less than baseline lifecycle greenhouse gas emissions.
 
-### Subd. 2a. Biobased content.
+### Subd. 2a.
 
-"Biobased content" means a chemical, polymer, monomer, or plastic that is not sold primarily for use as food, feed, or fuel and that has a biobased percentage of at least 51 percent as determined by testing representative samples using American Society for Testing and Materials specification D6866.
+MS 2018 [Repealed, 1Sp2019 c 1 art 3 s 13 ]
 
-### Subd. 2b. Biobased formulated product.
+### Subd. 2b.
 
-"Biobased formulated product" means a product that is not sold primarily for use as food, feed, or fuel and that has a biobased content percentage of at least ten percent as determined by testing representative samples using American Society for Testing and Materials specification D6866, or that contains a biobased chemical constituent that displaces a known hazardous or toxic constituent previously used in the product formulation.
+MS 2018 [Repealed, 1Sp2019 c 1 art 3 s 13 ]
 
 ### Subd. 2c. Biobutanol.
 
@@ -687,6 +687,10 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 ### Subd. 2d. Biobutanol facility.
 
 "Biobutanol facility" means a facility at which biobutanol is produced.
+
+### Subd. 2e. Biomass.
+
+"Biomass" means any organic matter that is available on a renewable or recurring basis, including agricultural crops and trees, wood and wood waste and residues, plants including aquatic plants, grasses, residues, fibers, animal waste, and the organic portion of solid wastes.
 
 ### Subd. 3. Biomass thermal production.
 
@@ -722,17 +726,17 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 
 ### Subd. 10. Renewable chemical.
 
-"Renewable chemical" means a chemical with biobased content.
+"Renewable chemical" means a chemical, polymer, monomer, plastic, or composite material that is entirely produced from biomass.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 57 ; 2016 c 158 art 1 s 14 ; 2016 c 189 art 2 s 12 -17
+1Sp2015 c 4 art 2 s 57 ; 2016 c 158 art 1 s 14 ; 2016 c 189 art 2 s 12 -17; 1Sp2019 c 1 art 3 s 1 -3
 
 ## 41A.16 ADVANCED BIOFUEL PRODUCTION INCENTIVE.
 
 ### Subdivision 1. Eligibility.
 
-(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 23,750 MMbtu of biofuel quarterly.
+(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used to produce an advanced biofuel, except that, if a facility is sited 50 miles or less from the state border, biomass used to produce an advanced biofuel may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility or from within Minnesota. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly advanced biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 1,500 MMbtu of advanced biofuel quarterly.
 
 (b) No payments shall be made for advanced biofuel production that occurs after June 30, 2035, for those eligible biofuel producers under paragraph (a).
 
@@ -746,9 +750,9 @@ For the purposes of sections 41A.15 to 41A.18 , the terms defined in this sectio
 
 ### Subd. 2. Payment amounts; limits.
 
-(a) The commissioner shall make payments to eligible producers of advanced biofuel. The amount of the payment for each eligible producer's annual production is $2.1053 per MMbtu for advanced biofuel production from cellulosic biomass, and $1.053 per MMbtu for advanced biofuel production from sugar or starch at a specific location for ten years after the start of production.
+(a) The commissioner shall make payments to eligible producers of advanced biofuel. The amount of the payment for each eligible producer's annual production is $2.1053 per MMbtu for advanced biofuel production from cellulosic biomass, and $1.053 per MMbtu for advanced biofuel production from sugar, starch, oil, or animal fat at a specific location for ten years after the start of production.
 
-(b) Total payments under this section to an eligible biofuel producer in a fiscal year may not exceed the amount necessary for 2,850,000 MMbtu of biofuel production. Total payments under this section to all eligible biofuel producers in a fiscal year may not exceed the amount necessary for 17,100,000 MMbtu of biofuel production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+(b) Total payments under this section to an eligible biofuel producer in a fiscal year may not exceed the amount necessary for 2,850,000 MMbtu of biofuel production. Total payments under this section to all eligible biofuel producers in a fiscal year may not exceed the amount necessary for 17,100,000 MMbtu of biofuel production. If the total amount for which all producers are eligible in a quarter exceeds the amount available for payments, the commissioner shall make the payments on a pro rata basis.
 
 (c) For purposes of this section, an entity that holds a controlling interest in more than one advanced biofuel facility is considered a single eligible producer.
 
@@ -764,7 +768,7 @@ To be eligible for payment under this section, a producer that produces advanced
 
 ### Subd. 4. Cellulosic forestry biomass requirements.
 
-All forestry-derived cellulosic biomass must be produced using Minnesota state biomass harvesting guidelines or the equivalent. All biomass from brushlands must be produced using Minnesota brushland harvesting biomass harvest guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, Sustainable Forestry Initiative, or American Tree Farm System. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent and have a forest stewardship plan.
+All forestry-derived cellulosic biomass used for advanced biofuel production must be produced using Minnesota forest biomass harvesting guidelines or the equivalent. All cellulosic biomass from brushlands must be produced using Minnesota brushland biomass harvesting guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, the Sustainable Forestry Initiative, or the American Tree Farm System. Uncertified land from parcels of 160 acres or less, tribal lands, and federal land must have a forest management plan, as defined in section 290C.02, subdivision 7 , or the equivalent, and be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent.
 
 ### Subd. 5. Agricultural cellulosic biomass sourcing plan.
 
@@ -792,13 +796,13 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### History:
 
-1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18
+1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6
 
 ## 41A.17 RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
 
 ### Subdivision 1. Eligibility.
 
-(a) A facility eligible for payment under this program must source at least 80 percent biobased content from Minnesota. If a facility is sited 50 miles or less from the state border, biobased content must be sourced from within a 100-mile radius. Biobased content must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin production of 750,000 pounds of chemicals quarterly before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 750,000 pounds of renewable chemicals quarterly. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
+(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used to produce a renewable chemical, except that, if a facility is sited 50 miles or less from the state border, biomass used to produce a renewable chemical may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility or from within Minnesota. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin production of 250,000 pounds of chemicals quarterly before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 250,000 pounds of renewable chemicals quarterly. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
 
 (b) No payments shall be made for renewable chemical production that occurs after June 30, 2035, for those eligible renewable chemical producers under paragraph (a).
 
@@ -810,17 +814,19 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### Subd. 2. Payment amounts; bonus; limits.
 
-(a) The commissioner shall make payments to eligible producers of renewable chemicals located in the state. The amount of the payment for each producer's annual production is $0.03 per pound of sugar-derived renewable chemical, $0.03 per pound of cellulosic sugar, and $0.06 per pound of cellulosic-derived renewable chemical produced at a specific location for ten years after the start of production.
+(a) The commissioner shall make payments to eligible producers of renewable chemicals located in the state. The amount of the payment for each producer's annual production is $0.03 per pound of sugar-derived renewable chemical, $0.03 per pound of cellulosic sugar, starch, oil, or animal fat, and $0.06 per pound of cellulosic-derived renewable chemical produced at a specific location for ten years after the start of production.
 
 (b) An eligible facility producing renewable chemicals using agricultural cellulosic biomass is eligible for a 20 percent bonus payment for each pound produced from agricultural biomass that is derived from perennial crop or cover crop biomass.
 
-(c) Total payments under this section to an eligible renewable chemical producer in a fiscal year may not exceed the amount necessary for 99,999,999 pounds of renewable chemical production. Total payments under this section to all eligible renewable chemical producers in a fiscal year may not exceed the amount necessary for 599,999,999 pounds of renewable chemical production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+(c) Total payments under this section to an eligible renewable chemical producer in a fiscal year may not exceed the amount necessary for 99,999,999 pounds of renewable chemical production. Total payments under this section to all eligible renewable chemical producers in a fiscal year may not exceed the amount necessary for 599,999,999 pounds of renewable chemical production. If the total amount for which all producers are eligible in a quarter exceeds the amount available for payments, the commissioner shall make the payments on a pro rata basis.
 
-(d) For purposes of this section, an entity that holds a controlling interest in more than one renewable chemical production facility is considered a single eligible producer.
+(d) An eligible facility may blend renewable chemicals with other chemicals that are not renewable chemicals, but only the percentage attributable to renewable chemicals in the blended product is eligible to receive payment.
 
-### Subd. 3. Cellulosic biomass requirements.
+(e) For purposes of this section, an entity that holds a controlling interest in more than one renewable chemical production facility is considered a single eligible producer.
 
-All forestry-derived cellulosic biomass must be produced using Minnesota state biomass harvesting guidelines or the equivalent. All cellulosic biomass from brushlands must be produced using Minnesota brushland harvesting biomass harvest guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, Sustainable Forestry Initiative, or American Tree Farm System. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent and have a forest stewardship plan.
+### Subd. 3. Cellulosic forestry biomass requirements.
+
+All forestry-derived cellulosic biomass used for renewable chemical production must be produced using Minnesota forest biomass harvesting guidelines or the equivalent. All cellulosic biomass from brushlands must be produced using Minnesota brushland biomass harvesting guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, the Sustainable Forestry Initiative, or the American Tree Farm System. Uncertified land from parcels of 160 acres or less, tribal lands, and federal land must have a forest management plan, as defined in section 290C.02, subdivision 7 , or the equivalent, and be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent.
 
 ### Subd. 4. Agricultural cellulosic biomass sourcing plan.
 
@@ -844,13 +850,13 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### History:
 
-1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20
+1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20; 1Sp2019 c 1 art 3 s 7 -9
 
 ## 41A.18 BIOMASS THERMAL PRODUCTION INCENTIVE.
 
 ### Subdivision 1. Eligibility.
 
-(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials should be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location by June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 250 MMbtu of biomass thermal quarterly.
+(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used for biomass thermal production, except that, if a facility is sited 50 miles or less from the state border, biomass used for biomass thermal production may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility, or from within Minnesota. Biomass must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location by June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 250 MMbtu of biomass thermal quarterly.
 
 (b) No payments shall be made for biomass thermal production that occurs after June 30, 2035, for those eligible biomass thermal producers under paragraph (a).
 
@@ -866,15 +872,17 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 (b) An eligible facility producing biomass thermal using agricultural cellulosic biomass is eligible for a 20 percent bonus payment for each MMbtu produced from agricultural biomass that is derived from perennial crop or cover crop biomass.
 
-(c) Total payments under this section to an eligible thermal producer in a fiscal year may not exceed the amount necessary for 30,000 MMbtu of thermal production. Total payments under this section to all eligible thermal producers in a fiscal year may not exceed the amount necessary for 150,000 MMbtu of total thermal production. The commissioner shall award payments on a first-come, first-served basis within the limits of available funding.
+(c) Total payments under this section to an eligible thermal producer in a fiscal year may not exceed the amount necessary for 30,000 MMbtu of thermal production. Total payments under this section to all eligible thermal producers in a fiscal year may not exceed the amount necessary for 150,000 MMbtu of total thermal production. If the total amount for which all producers are eligible in a quarter exceeds the amount available for payments, the commissioner shall make the payments on a pro rata basis.
 
-(d) An eligible facility may blend a cellulosic feedstock with other fuels in the biomass thermal production facility, but only the percentage attributable to cellulosic material is eligible to receive payment.
+(d) An eligible facility may blend a cellulosic feedstock with other fuels in the biomass thermal production facility, but only the percentage attributable to biomass meeting the cellulosic forestry biomass requirements or agricultural cellulosic biomass sourcing plan is eligible to receive payment.
 
-(e) For purposes of this section, an entity that holds a controlling interest in more than one biomass thermal production facility is considered a single eligible producer.
+(e) When a facility is eligible due to adding production capacity or retrofitting existing capacity, the entire amount of biomass meeting the cellulosic forestry biomass requirements or agricultural cellulosic biomass sourcing plan is assumed to have been used for the biomass thermal production from the added or retrofitted production capacity.
 
-### Subd. 3. Cellulosic biomass requirements.
+(f) For purposes of this section, an entity that holds a controlling interest in more than one biomass thermal production facility is considered a single eligible producer.
 
-All forestry-derived cellulosic biomass must be produced using Minnesota state biomass harvesting guidelines or the equivalent. All biomass from brushland must be produced using Minnesota brushland harvesting biomass guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, the Sustainable Forestry Initiative, or American Tree Farm. Uncertified land from parcels of 160 acres or less and federal land must be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent and have a forest stewardship plan.
+### Subd. 3. Cellulosic forestry biomass requirements.
+
+All forestry-derived cellulosic biomass used for biomass thermal production must be produced using Minnesota forest biomass harvesting guidelines or the equivalent. All cellulosic biomass from brushlands must be produced using Minnesota brushland biomass harvesting guidelines or the equivalent. Forestry-derived cellulosic biomass that comes from land parcels greater than 160 acres must be certified by the Forest Stewardship Council, the Sustainable Forestry Initiative, or the American Tree Farm System. Uncertified land from parcels of 160 acres or less, tribal lands, and federal land must have a forest management plan, as defined in section 290C.02, subdivision 7 , or the equivalent and be harvested by a logger who has completed training for biomass harvesting from the Minnesota logger education program or the equivalent.
 
 ### Subd. 4. Agricultural cellulosic biomass sourcing plan.
 
@@ -898,7 +906,7 @@ All forestry-derived cellulosic biomass must be produced using Minnesota state b
 
 ### History:
 
-1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21
+1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21 ; 1Sp2019 c 1 art 3 s 10 -12
 
 ## 41A.19 REPORT; INCENTIVE PROGRAMS.
 
