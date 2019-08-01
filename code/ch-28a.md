@@ -138,9 +138,11 @@ Any vehicle or similar mobile unit from which food is sold shall be considered a
 
 (2) a license issued for a temporary food concession stand must have a license issuance and renewal date consistent with appropriate statutory provisions.
 
-A license for a food broker or for a food processor or manufacturer shall be issued for the period January 1 to December 31 following and shall be renewed thereafter by the licensee on or before January 1 of each year, except that a license for a wholesale food processor or manufacturer operating only at the state fair shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 of each year. A penalty for a late renewal shall be assessed in accordance with section 28A.08 .
+(c) A custom exempt food handler license shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 each year. The custom exempt food handler license is for businesses that only conduct custom exempt operations and mark all products as "Not For Sale." Food handlers that conduct retail exempt operations or other operations other than custom exempt processing or slaughter are not eligible for this license.
 
-(c) A person applying for a new license up to 14 calendar days before the effective date of the new license period under paragraph (b) must be issued a license for the 14 days and the next license year as a single license and pay a single license fee as if the 14 days were part of the upcoming license period.
+(d) A license for a food broker or for a food processor or manufacturer shall be issued for the period January 1 to December 31 following and shall be renewed thereafter by the licensee on or before January 1 of each year, except that a license for a wholesale food processor or manufacturer operating only at the state fair shall be issued for the period July 1 to June 30 following and shall be renewed thereafter by the licensee on or before July 1 of each year. A penalty for a late renewal shall be assessed in accordance with section 28A.08 .
+
+(e) A person applying for a new license up to 14 calendar days before the effective date of the new license period under paragraph (b) must be issued a license for the 14 days and the next license year as a single license and pay a single license fee as if the 14 days were part of the upcoming license period.
 
 ### Subd. 2. Custom processing permit.
 
@@ -148,7 +150,7 @@ In addition to the license requirements set forth in subdivision 1, every custom
 
 ### History:
 
-1971 c 339 s 4 ; 1975 c 412 s 10 ; 1977 c 160 s 2 ; 1996 c 407 s 18 ; 1999 c 59 s 1 ; 1Sp2001 c 2 s 43 ; 2007 c 45 art 1 s 36
+1971 c 339 s 4 ; 1975 c 412 s 10 ; 1977 c 160 s 2 ; 1996 c 407 s 18 ; 1999 c 59 s 1 ; 1Sp2001 c 2 s 43 ; 2007 c 45 art 1 s 36 ; 2019 c 38 s 9
 
 ## 28A.05 CLASSIFICATION.
 
@@ -160,11 +162,13 @@ All persons required to have a license under section 28A.04 shall be classified 
 
 (c) Wholesale food processors or manufacturers are persons who process or manufacture raw materials and other food ingredients into food items, or who reprocess food items, or who package food for sale to others for resale, or who commercially slaughter animals or poultry. Included herein are persons who can, extract, ferment, distill, pickle, bake, freeze, dry, smoke, grind, mix, stuff, pack, bottle, recondition, or otherwise treat or preserve food for sale to others for resale, cold storage warehouse operators as defined in section 28.01, subdivision 3 , salvage food processors as defined in section 31.495, subdivision 1 , and dairy plants as defined in section 32D.01 , subdivision 6.
 
-(d) A food broker is a person who buys and sells food and who negotiates between a buyer and a seller of food, but who at no time has custody of the food being bought and sold.
+(d) Custom exempt food handlers are persons who only conduct custom exempt processing as defined in section 31A.02, subdivision 5 . A retail or wholesale transaction may not take place in a facility operated by a person with a custom exempt food handler license.
+
+(e) A food broker is a person who buys and sells food and who negotiates between a buyer and a seller of food, but who at no time has custody of the food being bought and sold.
 
 ### History:
 
-1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1 ; 2008 c 297 art 1 s 11 ; 2014 c 181 s 5 ; 2017 c 88 art 3 s 4
+1971 c 339 s 5 ; 1974 c 2 s 1 ; 1975 c 412 s 11 ; 1986 c 375 s 1 ; 1986 c 444 ; 1991 c 52 s 1 ; 2008 c 297 art 1 s 11 ; 2014 c 181 s 5 ; 2017 c 88 art 3 s 4 ; 2019 c 38 s 10
 
 ## 28A.06 EXTENT OF LICENSE.
 
@@ -194,21 +198,21 @@ Prior to the issuance or renewal of any license herein, the commissioner may cau
 
 ## 28A.075 DELEGATION TO LOCAL BOARD OF HEALTH.
 
-(a) At the request of a local board of health that licensed and inspected grocery and convenience stores on January 1, 1999, the commissioner must enter into agreements before January 1, 2001, with local boards of health to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At the request of a local board of health that licensed and inspected part of any grocery or convenience store on January 1, 1999, the commissioner must enter into agreements before July 1, 2001, with local boards of health to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At any time thereafter, the commissioner may enter into an agreement with a local board of health that licensed and inspected all or part of any grocery or convenience store on January 1, 1999, to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. Retail grocery or convenience stores inspected under the state meat inspection program of chapter 31A are exempt from delegation.
+(a) At the request of a local board of health that licensed and inspected grocery and convenience stores on January 1, 1999, the commissioner must enter into agreements before January 1, 2001, with local boards of health to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At the request of a local board of health that licensed and inspected part of any grocery or convenience store on January 1, 1999, the commissioner must enter into agreements before July 1, 2001, with local boards of health to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At any time thereafter, the commissioner may enter into an agreement with a local board of health that licensed and inspected all or part of any grocery or convenience store on January 1, 1999, to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers such as grocery or convenience stores. Retail food handlers inspected under the state meat inspection program of chapter 31A are exempt from delegation.
 
-(b) A local board of health must adopt an ordinance consistent with the Minnesota Food Code, Minnesota Rules, chapter 4626, for all of its jurisdiction to regulate grocery and convenience stores and the ordinance (Food Code) must not be in conflict with standards set in law or rule.
+(b) A local board of health must adopt an ordinance consistent with the Minnesota Food Code, Minnesota Rules, chapter 4626, for all of its jurisdiction to regulate retail food handlers and the ordinance (Food Code) must not be in conflict with standards set in law or rule.
 
 (c) A fee to recover the estimated costs of enforcement of this chapter must be established by ordinance and must be fair, reasonable, and proportionate to the actual cost of the licensing and inspection services. The fee must only be maintained and used for the estimated costs of enforcing this chapter.
 
 ### History:
 
-1991 c 52 s 2 ; 1999 c 231 s 50 ; 2000 c 477 s 26 ; 1Sp2001 c 2 s 44
+1991 c 52 s 2 ; 1999 c 231 s 50 ; 2000 c 477 s 26 ; 1Sp2001 c 2 s 44 ; 2019 c 38 s 11
 
 ## 28A.0752 DELEGATION OF POWERS AND DUTIES.
 
 ### Subdivision 1. Agreements to perform duties of commissioner.
 
-(a) Agreements to delegate licensing and inspection duties pertaining to retail grocery or convenience stores shall include licensing, inspection, reporting, and enforcement duties authorized under sections 17.04 , 29.21 , 29.23 , 29.235 , 29.236 , 29.237 , 29.24 , 29.25 , 29.26 , 29.27 , and 30.49 , appropriate sections of the Minnesota Food Law, chapters 31 and 34A, and applicable Minnesota food rules.
+(a) Agreements to delegate licensing and inspection duties pertaining to retail food handlers shall include licensing, inspection, reporting, and enforcement duties authorized under sections 17.04 , 29.21 , 29.23 , 29.235 , 29.236 , 29.237 , 29.24 , 29.25 , 29.26 , 29.27 , and 30.49 , appropriate sections of the Minnesota Food Law, chapters 31 and 34A, and applicable Minnesota food rules.
 
 (b) Agreements are subject to subdivision 3.
 
@@ -216,7 +220,7 @@ Prior to the issuance or renewal of any license herein, the commissioner may cau
 
 ### Subd. 2. Approval of agreements.
 
-An agreement to delegate licensing and inspection of retail food handlers that are grocery or convenience stores to a community health board must be approved by the commissioner and is subject to subdivision 3.
+An agreement to delegate licensing and inspection of retail food handlers to a community health board must be approved by the commissioner and is subject to subdivision 3.
 
 ### Subd. 3. Terms of agreements.
 
@@ -240,7 +244,7 @@ An agreement to delegate licensing and inspection of retail food handlers that a
 
 ### History:
 
-1999 c 231 s 51 ; 1Sp2001 c 2 s 45 ; 2013 c 125 art 1 s 13 ; 2014 c 181 s 6 ; 2015 c 21 art 1 s 109
+1999 c 231 s 51 ; 1Sp2001 c 2 s 45 ; 2013 c 125 art 1 s 13 ; 2014 c 181 s 6 ; 2015 c 21 art 1 s 109 ; 2019 c 38 s 12 ,13
 
 ## 28A.0753 ENFORCEMENT OF LAWS BY COMMISSIONER.
 
@@ -276,7 +280,7 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
  | Type of food handler |  | License Fee Effective July 1, 2003 | Late Renewal | No License
 
-1. | Retail food handler |  |  |  | 
+1. | Retail food handler or custom exempt food handler |  |  |  | 
 
  | (a) Having gross sales of only prepackaged nonperishable food of less than $15,000 for the immediately previous license or fiscal year and filing a statement with the commissioner |  | $ 50 | $ 17 | $ 33
 
@@ -358,7 +362,7 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
  | (e) Having $5,000,001 to $10,000,000 gross sales or service for the immediately previous license or fiscal year |  | $521 | $172 | $344
 
- | (f) Having over $10,000,001 gross sales or service for the immediately previous license or fiscal year |  | $765 | $252 | $505
+ | (f) Having $10,000,001 to $15,000,000 gross sales or service for the immediately previous license or fiscal year |  | $765 | $252 | $505
 
  | (g) Having $15,000,001 to $20,000,000 gross sales or service for the immediately previous license or fiscal year |  | $893 | $295 | $589
 
@@ -380,7 +384,7 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
 ### History:
 
-1971 c 339 s 8 ; 1975 c 412 s 12 ; 1977 c 114 s 2 ; 1981 c 356 s 266 ; 1983 c 293 s 53 ; 1987 c 396 art 11 s 4 ; 1991 c 254 art 3 s 15 ; 1992 c 513 art 2 s 17 ; 1995 c 220 s 43 ; 1996 c 407 s 19 ; 1997 c 216 s 53 ; 1999 c 59 s 2 ; 1999 c 231 s 52 ; 2003 c 128 art 3 s 28 ; 2008 c 297 art 1 s 12 ; 2014 c 181 s 7
+1971 c 339 s 8 ; 1975 c 412 s 12 ; 1977 c 114 s 2 ; 1981 c 356 s 266 ; 1983 c 293 s 53 ; 1987 c 396 art 11 s 4 ; 1991 c 254 art 3 s 15 ; 1992 c 513 art 2 s 17 ; 1995 c 220 s 43 ; 1996 c 407 s 19 ; 1997 c 216 s 53 ; 1999 c 59 s 2 ; 1999 c 231 s 52 ; 2003 c 128 art 3 s 28 ; 2008 c 297 art 1 s 12 ; 2014 c 181 s 7 ; 2019 c 38 s 14 ; 2019 c 50 art 1 s 13
 
 ## 28A.081 CERTIFICATE FEES.
 
@@ -594,7 +598,7 @@ Any person conducting food product sampling or food product demonstrations shall
 
 ### Subd. 5. Food safety and equipment standards.
 
-Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules 2015, part 4626.1855 , items B to O, Q, and R; and Minnesota Rules 2015, part 4626.0330 .
+Any person conducting food product sampling or food product demonstrations shall meet the same food safety and equipment standards that are required of a special event food stand in Minnesota Rules, parts 4626.1855 , items B to O, Q, and R; and 4626.0330 .
 
 ### Subd. 6. Definition exception.
 
@@ -602,7 +606,7 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 ### History:
 
-2014 c 163 s 1 ; 2018 c 182 art 1 s 4
+2014 c 163 s 1 ; 2018 c 182 art 1 s 4 ; 2019 c 50 art 1 s 14
 
 ## 28A.152 COTTAGE FOODS EXEMPTION.
 
@@ -672,11 +676,13 @@ A cottage foods account is created as a separate account in the agricultural fun
 
 ## 28A.16 PERSONS SELLING LIQUOR.
 
-The provisions of the Minnesota consolidated food licensing law, sections 28A.01 to 28A.16 and acts amendatory thereto, shall not apply to persons licensed to sell 3.2 percent malt liquor "on-sale" as provided in section 340A.403 , or to persons licensed to sell intoxicating liquors "on-sale" or "off-sale" as provided in sections 340A.404 to 340A.407 , provided that these persons sell only ice manufactured and packaged by another, or bottled or canned soft drinks and prepacked candy at retail.
+(a) The provisions of the Minnesota consolidated food licensing law, sections 28A.01 to 28A.16 and acts amendatory thereto, shall not apply to persons licensed to sell 3.2 percent malt liquor "on-sale" as provided in section 340A.403 , or to persons licensed to sell intoxicating liquors "on-sale" or "off-sale" as provided in sections 340A.404 to 340A.407 , provided that these persons sell only ice manufactured and packaged by another, or bottled or canned soft drinks and prepacked candy at retail.
+
+(b) When an exclusive liquor store is not exempt under paragraph (a), the commissioner must exclude all gross sales of off-sale alcoholic beverages when determining the applicable license fee under section 28A.08, subdivision 3 . For purposes of this paragraph, "exclusive liquor store" and "alcoholic beverage" have the meanings given in section 340A.101 .
 
 ### History:
 
-1971 c 339 s 16 ; 1974 c 2 s 5 ; 1985 c 305 art 12 s 5 ; 1Sp1985 c 16 art 2 s 26 ; 1991 c 249 s 31 ; 1996 c 407 s 24
+1971 c 339 s 16 ; 1974 c 2 s 5 ; 1985 c 305 art 12 s 5 ; 1Sp1985 c 16 art 2 s 26 ; 1991 c 249 s 31 ; 1996 c 407 s 24 ; 1Sp2019 c 1 art 2 s 12
 
 ## 28A.17 LICENSE RENEWAL.
 
