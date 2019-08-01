@@ -240,7 +240,7 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 (g) An adjuster is subject to sections 72A.17 to 72A.32 .
 
-(h) The adjuster must inform the commissioner by any means acceptable of any change in resident or business addresses for the home state or in legal name within 30 days of the change.
+(h) The adjuster must inform the commissioner by any means acceptable of any change in resident or business addresses for the home state or in legal name within ten days of the change.
 
 (i) The license must contain the licensee's name, address, and personal identification number; the dates of issuance and expiration; and any other information the commissioner deems necessary.
 
@@ -252,7 +252,7 @@ No insurer, agent, or other representative of an insurer nor any adjuster shall 
 
 ### History:
 
-1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2 ; 2014 c 222 art 1 s 12
+1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2 ; 2014 c 222 art 1 s 12 ; 2019 c 59 s 3
 
 72B.04 [Repealed, 2009 c 63 s 77,78; 2010 c 384 s 104 ]
 
