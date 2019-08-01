@@ -1432,7 +1432,7 @@ Effective July 1, 1959, the state is divided into ten judicial districts compose
 
 6. Carlton, St. Louis, Lake, and Cook; 15 judges;
 
-7. Benton, Douglas, Mille Lacs, Morrison, Otter Tail, Stearns, Todd, Clay, Becker, and Wadena; 29 judges; and permanent chambers shall be maintained in Moorhead, Fergus Falls, Little Falls, and St. Cloud;
+7. Benton, Douglas, Mille Lacs, Morrison, Otter Tail, Stearns, Todd, Clay, Becker, and Wadena; 30 judges; and permanent chambers shall be maintained in Moorhead, Fergus Falls, Little Falls, and St. Cloud;
 
 8. Chippewa, Kandiyohi, Lac qui Parle, Meeker, Renville, Swift, Yellow Medicine, Big Stone, Grant, Pope, Stevens, Traverse, and Wilkin; 11 judges; and permanent chambers shall be maintained in Morris, Montevideo, and Willmar;
 
@@ -1464,7 +1464,7 @@ The complement for the law clerk and court reporter assigned exclusively to a ju
 
 ### History:
 
-( 11 , 12 ) RL s 7 ; 1907 c 146 s 1 ; 1909 c 11 s 1 ; 1909 c 126 s 12 ,13; 1911 c 193 s 1 ,2; 1911 c 205 s 1 ; 1913 c 150 s 1 ; 1913 c 320 s 1 ; 1915 c 16 s 1 ; 1917 c 484 s 1 ; 1917 c 490 s 1 ; 1917 c 494 s 1 ; 1921 c 329 s 1 ; 1923 c 199 s 1 ; 1923 c 222 s 1 ; 1923 c 387 s 1 ; 1925 c 75 s 1 -4; 1931 c 104 s 1 ; 1951 c 698 s 1 -3; 1953 c 584 s 1 -3; 1953 c 687 s 1 ; 1953 c 694 s 1 -3; 1955 c 483 s 1 ; Ex1957 c 14 s 1 ,2; 1959 c 701 s 1 ; Ex1961 c 61 s 1 ; 1963 c 860 s 1 ; 1965 c 737 s 1 ; 1967 c 182 s 1 ; 1967 c 840 s 1 ; Ex1967 c 22 s 1 ; 1971 c 392 s 1 ; Ex1971 c 7 s 3 ; Ex1971 c 32 s 21 ; 1977 c 432 s 1 ; 1982 c 398 s 1 ,2; 1Sp1985 c 13 s 57 ,58; 1987 c 404 s 59 ; 1990 c 594 art 1 s 38 ; 1991 c 146 s 1 ; 1991 c 345 art 1 s 36 ,37; 1994 c 636 art 8 s 1 ; 1995 c 226 art 6 s 1 ,2; 1999 c 216 art 6 s 1 ; 1Sp2001 c 8 art 5 s 1 ; 2005 c 136 art 14 s 1 ; 2007 c 54 art 5 s 1 ; 2009 c 83 art 2 s 1 ,2; 2017 c 95 art 2 s 1
+( 11 , 12 ) RL s 7 ; 1907 c 146 s 1 ; 1909 c 11 s 1 ; 1909 c 126 s 12 ,13; 1911 c 193 s 1 ,2; 1911 c 205 s 1 ; 1913 c 150 s 1 ; 1913 c 320 s 1 ; 1915 c 16 s 1 ; 1917 c 484 s 1 ; 1917 c 490 s 1 ; 1917 c 494 s 1 ; 1921 c 329 s 1 ; 1923 c 199 s 1 ; 1923 c 222 s 1 ; 1923 c 387 s 1 ; 1925 c 75 s 1 -4; 1931 c 104 s 1 ; 1951 c 698 s 1 -3; 1953 c 584 s 1 -3; 1953 c 687 s 1 ; 1953 c 694 s 1 -3; 1955 c 483 s 1 ; Ex1957 c 14 s 1 ,2; 1959 c 701 s 1 ; Ex1961 c 61 s 1 ; 1963 c 860 s 1 ; 1965 c 737 s 1 ; 1967 c 182 s 1 ; 1967 c 840 s 1 ; Ex1967 c 22 s 1 ; 1971 c 392 s 1 ; Ex1971 c 7 s 3 ; Ex1971 c 32 s 21 ; 1977 c 432 s 1 ; 1982 c 398 s 1 ,2; 1Sp1985 c 13 s 57 ,58; 1987 c 404 s 59 ; 1990 c 594 art 1 s 38 ; 1991 c 146 s 1 ; 1991 c 345 art 1 s 36 ,37; 1994 c 636 art 8 s 1 ; 1995 c 226 art 6 s 1 ,2; 1999 c 216 art 6 s 1 ; 1Sp2001 c 8 art 5 s 1 ; 2005 c 136 art 14 s 1 ; 2007 c 54 art 5 s 1 ; 2009 c 83 art 2 s 1 ,2; 2017 c 95 art 2 s 1 ; 1Sp2019 c 5 art 2 s 1
 
 2.723 [Expired]
 
