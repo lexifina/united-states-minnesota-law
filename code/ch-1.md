@@ -52,6 +52,8 @@ Section | Headnote
 
 1.146 | STATE FISH.
 
+1.1465 | STATE BEE.
+
 1.147 | STATE GEMSTONE.
 
 1.1475 | STATE FRUIT.
@@ -483,6 +485,20 @@ A photograph of the walleye shall be preserved in the Office of the Secretary of
 ### History:
 
 1965 c 576 s 1 ,2; 1984 c 628 art 1 s 1
+
+## 1.1465 STATE BEE.
+
+### Subdivision 1. Rusty patched bumble bee.
+
+The rusty patched bumble bee, Bombus affinis , is the official bee of the state of Minnesota.
+
+### Subd. 2. Photograph.
+
+A photograph of the rusty patched bumble bee must be preserved in the Office of the Secretary of State.
+
+### History:
+
+1Sp2019 c 4 art 3 s 1
 
 ## 1.147 STATE GEMSTONE.
 
