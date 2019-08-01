@@ -772,7 +772,7 @@ The executive director must inspect all material filed with the board as promptl
 
 ### Subd. 3b. Matter under staff review resolved; no violation.
 
-The executive director must close a matter under staff review when the staff review establishes that no violation of campaign finance laws has occurred. The executive director must report the closure of the matter to the board at a meeting closed to the public and must send notice of the closure to the respondent.
+The executive director must close a matter under staff review when the staff review establishes that no violation of campaign finance laws has occurred. The executive director must report the closure of the matter to the board at a meeting closed to the public and send notice of the closure to the respondent.
 
 ### Subd. 3c. Matter under staff review resolved without formal investigation.
 
@@ -854,7 +854,7 @@ A matter that is under the board's jurisdiction pursuant to this section and tha
 
 ### History:
 
-1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 307 s 8 ; 1978 c 463 s 23 -25; 1987 c 214 s 1 ; 1991 c 349 s 5 ,6; 1997 c 202 art 2 s 63 ; 1999 c 220 s 2 ; 2002 c 363 s 2 ; 2013 c 138 art 1 s 11 -13; 2014 c 309 s 6 -8,16; 2015 c 73 s 1 ,5,26; 2018 c 119 s 5 -9
+1974 c 470 s 2 ; 1975 c 271 s 6 ; 1976 c 307 s 8 ; 1978 c 463 s 23 -25; 1987 c 214 s 1 ; 1991 c 349 s 5 ,6; 1997 c 202 art 2 s 63 ; 1999 c 220 s 2 ; 2002 c 363 s 2 ; 2013 c 138 art 1 s 11 -13; 2014 c 309 s 6 -8,16; 2015 c 73 s 1 ,5,26; 2018 c 119 s 5 -9; 2019 c 50 art 1 s 2
 
 ## 10A.025 FILING REQUIREMENTS.
 
@@ -1208,7 +1208,7 @@ Notwithstanding subdivision 1, a public official who is a district court judge, 
 
 ### Subd. 3. Definitions.
 
-(a) For purposes of this section, the definitions have the meanings given.
+(a) For purposes of this section, the following definitions have the meanings given.
 
 (b) "Fee" means any compensation or other consideration for services performed or for future services.
 
@@ -1216,7 +1216,7 @@ Notwithstanding subdivision 1, a public official who is a district court judge, 
 
 ### History:
 
-1974 c 470 s 8 ; 1975 c 271 s 6 ; 1978 c 463 s 34 ; 1982 c 424 s 130 ; 1986 c 444 ; 1999 c 220 s 11 ,50; 2002 c 363 s 9 ; 2005 c 156 art 6 s 5 ; 2010 c 327 s 9 ; 2013 c 138 art 2 s 4 ; 2015 c 73 s 3 ; 2018 c 119 s 13 ,14
+1974 c 470 s 8 ; 1975 c 271 s 6 ; 1978 c 463 s 34 ; 1982 c 424 s 130 ; 1986 c 444 ; 1999 c 220 s 11 ,50; 2002 c 363 s 9 ; 2005 c 156 art 6 s 5 ; 2010 c 327 s 9 ; 2013 c 138 art 2 s 4 ; 2015 c 73 s 3 ; 2018 c 119 s 13 ,14; 2019 c 50 art 1 s 3
 
 ## 10A.09 STATEMENTS OF ECONOMIC INTEREST.
 
@@ -1662,9 +1662,9 @@ A person who violates subdivision 2 is subject to a civil penalty imposed by the
 
 ### Subdivision 1. Services for a constituent.
 
-(a) The cost of services for a constituent performed from the beginning of the term of office to adjournment sine die of the legislature in the election year for the office held are noncampaign disbursements. Half of the cost of services for a constituent performed from adjournment sine die to 60 days after adjournment sine die are noncampaign disbursements.
+(a) The cost of services for a constituent performed from the beginning of the term of office to adjournment sine die of the legislature in the election year for the office held are noncampaign disbursements. One-half of the cost of services for a constituent performed from adjournment sine die to 60 days after adjournment sine die are noncampaign disbursements.
 
-(b) During the periods provided in paragraph (a), a candidate's committee may claim the following expenses as a noncampaign disbursement for services for a constituent under section 10A.01, subdivision 26 , clause (6):
+(b) During the periods provided in paragraph (a), a candidate's committee may claim the following expenses as a noncampaign disbursement for services for a constituent under section 10A.01, subdivision 26 , paragraph (a), clause (6):
 
 (1) the cost of a charter bus to transport constituents to an educational day held at the State Capitol during a legislative session;
 
@@ -1684,17 +1684,17 @@ If the review of legislative action described in clause (6) is distributed after
 
 ### Subd. 2. Food and beverages while campaigning.
 
-A candidate's committee may not claim the cost of food and beverages consumed by the candidate and volunteers when the candidate and volunteers are campaigning outside of the candidate's district, unless the committee intends to terminate and complies with section 10A.27, subdivision 9 , paragraph (b), as noncampaign disbursements under section 10A.01, subdivision 26 , clause (7).
+A candidate's committee may not claim the cost of food and beverages consumed by the candidate and volunteers when the candidate and volunteers are campaigning outside of the candidate's district, unless the committee intends to terminate and complies with section 10A.27, subdivision 9 , paragraph (b), as noncampaign disbursements under section 10A.01, subdivision 26 , paragraph (a), clause (7).
 
 ### Subd. 3. Food and beverages; legislative duties.
 
-(a) A candidate's committee may claim the expense of food and beverages consumed by other legislators or legislative staff at a reception or meeting as a noncampaign disbursement under section 10A.01, subdivision 26, clause (8).
+(a) A candidate's committee may claim the expense of food and beverages consumed by other legislators or legislative staff at a reception or meeting as a noncampaign disbursement under section 10A.01, subdivision 26, paragraph (a), clause (8).
 
-(b) Except as provided by paragraph (a), a candidate's committee may not claim the expense of food and beverages consumed by individuals other than the legislator at a reception or meeting as a noncampaign disbursement under section 10A.01, subdivision 26, clause (8).
+(b) Except as provided by paragraph (a), a candidate's committee may not claim the expense of food and beverages consumed by individuals other than the legislator at a reception or meeting as a noncampaign disbursement under section 10A.01, subdivision 26, paragraph (a), clause (8).
 
 ### Subd. 4. Expenses for serving in public office.
 
-(a) A candidate's committee may claim the following expenses as noncampaign disbursements for expenses for serving in public office under section 10A.01, subdivision 26 , clause (10):
+(a) A candidate's committee may claim the following expenses as noncampaign disbursements for expenses for serving in public office under section 10A.01, subdivision 26 , paragraph (a), clause (10):
 
 (1) the cost of transportation, lodging, meals, and other expenses necessary to attend meetings and conferences when the reason that the candidate attends the event is to assist the candidate in performing the duties of the office held and the candidate would not attend the event if the candidate were not an office holder;
 
@@ -1702,7 +1702,7 @@ A candidate's committee may not claim the cost of food and beverages consumed by
 
 (3) the cost of meals for legislative staff while the staff member is engaged in performing legislative work for the candidate.
 
-(b) A candidate's committee may not claim the following expenses as noncampaign disbursements for expenses for serving in public office under section 10A.01, subdivision 26, clause (10):
+(b) A candidate's committee may not claim the following expenses as noncampaign disbursements for expenses for serving in public office under section 10A.01, subdivision 26, paragraph (a), clause (10):
 
 (1) the cost of membership fees and dues necessary to belong to organizations located in the office holder's district;
 
@@ -1714,7 +1714,7 @@ Clause (3) does not require a committee to allocate a travel expense between an 
 
 ### History:
 
-2018 c 119 s 21
+2018 c 119 s 21 ; 2019 c 50 art 1 s 4
 
 ## 10A.175 COORDINATED AND NONCOORDINATED EXPENDITURES; DEFINITIONS.
 
@@ -1830,13 +1830,13 @@ Any of the following actions, taken alone, do not establish that an expenditure 
 
 (7) an expenditure appears in a news story, commentary, or editorial distributed through the facilities of any broadcasting station, newspaper, magazine, or other periodical publication;
 
-(8) the spender discusses the candidate's position on a legislative or policy matter with the candidate. This paragraph includes the sending, completion, and return of a survey conducted by the spender to determine whether to endorse the candidate; or
+(8) the spender discusses the candidate's position on a legislative or policy matter with the candidate. This clause includes the sending, completion, and return of a survey conducted by the spender to determine whether to endorse the candidate; or
 
 (9) the spender invites the candidate to appear before the spender's members, employees, or shareholders, including the candidate's participation in the event, unless the event promotes the election of the candidate or the defeat of the candidate's opponent, or the candidate requests or accepts campaign contributions at the event.
 
 ### History:
 
-2018 c 119 s 24
+2018 c 119 s 24 ; 2019 c 50 art 1 s 5
 
 ## 10A.179 EXPENDITURES AND NONCAMPAIGN DISBURSEMENTS; GENERAL PROVISIONS.
 
