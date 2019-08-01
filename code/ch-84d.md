@@ -322,9 +322,19 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 (e) Bait intended for sale may not be held in infested water after taking and before sale unless authorized under a license or permit according to Minnesota Rules, part 6216.0500 .
 
+(f) In the Minnesota River downstream of Granite Falls, the Mississippi River downstream of St. Anthony Falls, and the St. Croix River downstream of the dam at Taylors Falls, including portions described as Minnesota-Wisconsin boundary waters in Minnesota Rules, part 6266.0500 , subpart 1, items A and B, harvesting gizzard shad by cast net for noncommercial personal use as bait for angling, as provided in a permit issued under section 84D.11 , is allowed as follows:
+
+(1) nontarget species must immediately be returned to the water;
+
+(2) gizzard shad taken under this paragraph must be used on the same body of water where caught and while still on that water body. Where the river is divided by barriers such as dams, the gizzard shad must be caught and used on the same section of the river;
+
+(3) gizzard shad taken under this paragraph may not be transported off the water body; and
+
+(4) gizzard shad harvested under this paragraph may only be used in accordance with this section.
+
 ### Subd. 4. Restrictions in infested and noninfested waters; commercial fishing and turtle, frog, and crayfish harvesting.
 
-(a) All nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in an infested water that is listed because it contains invasive fish, invertebrates, or certifiable diseases, as defined in section 17.4982 , must be tagged with tags provided by the commissioner, as specified in the commercial licensee's license or permit. Tagged gear must not be used in water bodies other than those specified in the license or permit. The permit may authorize department staff to remove tags after the gear is decontaminated. This tagging requirement does not apply to commercial fishing equipment used in Lake Superior.
+(a) All nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in an infested water that is listed because it contains invasive fish, invertebrates, aquatic plants or aquatic macrophytes other than Eurasian watermilfoil, or certifiable diseases, as defined in section 17.4982 , must be tagged with tags provided by the commissioner, as specified in the commercial licensee's license or permit. Tagged gear must not be used in water bodies other than those specified in the license or permit. The license or permit may authorize department staff to remove tags from gear that has been decontaminated according to a protocol specified by the commissioner if use of the decontaminated gear in other water bodies does not pose an unreasonable risk of harm to natural resources or the use of natural resources in the state. This tagging requirement does not apply to commercial fishing equipment used in Lake Superior.
 
 (b) All nets, traps, buoys, anchors, stakes, and lines used for commercial fishing or turtle, frog, or crayfish harvesting in an infested water that is listed solely because it contains Eurasian watermilfoil must be dried for a minimum of ten days or frozen for a minimum of two days before they are used in any other waters, except as provided in this paragraph. Commercial licensees must notify the department's regional or area fisheries office or a conservation officer before removing nets or equipment from an infested water listed solely because it contains Eurasian watermilfoil and before resetting those nets or equipment in any other waters. Upon notification, the commissioner may authorize a commercial licensee to move nets or equipment to another water without freezing or drying, if that water is listed as infested solely because it contains Eurasian watermilfoil.
 
@@ -334,7 +344,7 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 ### History:
 
-1996 c 385 art 1 s 3 ; 1999 c 92 s 4 ,5; 2004 c 243 s 20 ; 1Sp2005 c 1 art 2 s 48 ; 2007 c 57 art 1 s 33 ; 2008 c 307 s 10 ; 2011 c 107 s 21 ,22; 1Sp2011 c 2 art 5 s 13 ; 2012 c 272 s 8 ; 2012 c 277 art 1 s 11 ; 2013 c 121 s 10 ; 2014 c 289 s 21 ; 1Sp2015 c 4 art 5 s 4 ; 2017 c 93 art 2 s 21 ,22; 2018 c 182 art 1 s 6
+1996 c 385 art 1 s 3 ; 1999 c 92 s 4 ,5; 2004 c 243 s 20 ; 1Sp2005 c 1 art 2 s 48 ; 2007 c 57 art 1 s 33 ; 2008 c 307 s 10 ; 2011 c 107 s 21 ,22; 1Sp2011 c 2 art 5 s 13 ; 2012 c 272 s 8 ; 2012 c 277 art 1 s 11 ; 2013 c 121 s 10 ; 2014 c 289 s 21 ; 1Sp2015 c 4 art 5 s 4 ; 2017 c 93 art 2 s 21 ,22; 2018 c 182 art 1 s 6 ; 1Sp2019 c 4 art 3 s 24 ,25
 
 ## 84D.04 CLASSIFICATION OF NONNATIVE SPECIES.
 
@@ -648,7 +658,7 @@ Aquatic invasive species affirmation is required for all:
 
 (a) The commissioner may issue an additional permit to service providers to return to Lake Minnetonka water-related equipment with zebra mussels attached after the equipment has been seasonally stored, serviced, or repaired. The permit must include verification and documentation requirements and any other conditions the commissioner deems necessary.
 
-(b) Water-related equipment with zebra mussels attached may be returned only to Lake Minnetonka (DNR Division of Waters number 27-0133) by service providers permitted under subdivision 1.
+(b) Water-related equipment with zebra mussels attached may be returned only to Lake Minnetonka (DNR Division of Ecological and Water Resources number 27-0133) by service providers permitted under subdivision 1.
 
 (c) The service provider's place of business must be within the Lake Minnetonka Conservation District as established according to sections 103B.601 to 103B.645 or within a municipality immediately bordering the Lake Minnetonka Conservation District's boundaries.
 
@@ -658,7 +668,7 @@ Aquatic invasive species affirmation is required for all:
 
 ### Subd. 2b. Gull Lake pilot study.
 
-(a) The commissioner may include an additional targeted pilot study to include water-related equipment with zebra mussels attached for the Gull Narrows State Water Access Site, Government Point State Water Access Site, and Gull East State Water Access Site on Gull Lake (DNR Division of Waters number 11-0305) in Cass and Crow Wing Counties using the same authorities, general procedures, and requirements provided for the Lake Minnetonka pilot project in subdivision 2a. Lake service providers participating in the Gull Lake targeted pilot study place of business must be located in Cass or Crow Wing County.
+(a) The commissioner may include an additional targeted pilot study to include water-related equipment with zebra mussels attached for water access sites on Gull Lake (DNR Division of Ecological and Water Resources number 11-0305) in Cass and Crow Wing Counties using the same authorities, general procedures, and requirements provided for the Lake Minnetonka pilot project in subdivision 2a. Lake service providers participating in the Gull Lake targeted pilot study place of business must be located in Cass or Crow Wing County.
 
 (b) If an additional targeted pilot project for Gull Lake is implemented under this section, the report to the chairs and ranking minority members of the senate and house of representatives committees having jurisdiction over natural resources required under Laws 2016, chapter 189, article 3, section 48, must also include the Gull Lake targeted pilot study recommendations and assessments.
 
@@ -666,7 +676,7 @@ Aquatic invasive species affirmation is required for all:
 
 ### Subd. 2c. Cross Lake pilot study.
 
-(a) The commissioner may include an additional targeted pilot study to include water-related equipment with zebra mussels attached for the Cross Lake #1 State Water Access Site on Cross Lake (DNR Division of Waters number 18-0312) in Crow Wing County using the same authorities, general procedures, and requirements provided for the Lake Minnetonka pilot project in subdivision 2a. The place of business of lake service providers participating in the Cross Lake targeted pilot study must be located in Cass or Crow Wing County.
+(a) The commissioner may include an additional targeted pilot study to include water-related equipment with zebra mussels attached for water access sites on Cross Lake (DNR Division of Ecological and Water Resources number 18-0312) in Crow Wing County using the same authorities, general procedures, and requirements provided for the Lake Minnetonka pilot project in subdivision 2a. The place of business of lake service providers participating in the Cross Lake targeted pilot study must be located in Cass or Crow Wing County.
 
 (b) If an additional targeted pilot project for Cross Lake is implemented under this section, the report to the chairs and ranking minority members of the senate and house of representatives committees having jurisdiction over natural resources required under Laws 2016, chapter 189, article 3, section 48, must also include the Cross Lake targeted pilot study recommendations and assessments.
 
@@ -682,15 +692,13 @@ Permit decisions may be appealed as provided in section 84D.11 , subdivision 4.
 
 ### History:
 
-2011 c 107 s 28 ; 2012 c 272 s 14 ; 2013 c 114 art 4 s 13 ; 2016 c 189 art 3 s 18 ; 2017 c 93 art 2 s 25 -27
+2011 c 107 s 28 ; 2012 c 272 s 14 ; 2013 c 114 art 4 s 13 ; 2016 c 189 art 3 s 18 ; 2017 c 93 art 2 s 25 -27; 2019 c 50 art 1 s 129 ; 1Sp2019 c 4 art 3 s 26 ,27
 
 ## 84D.11 PERMITS.
 
 ### Subdivision 1. Prohibited invasive species.
 
-(a) The commissioner may issue a permit for the propagation, possession, importation, purchase, or transport of a prohibited invasive species for the purposes of disposal, decontamination, control, research, or education.
-
-(b) The commissioner may issue a permit as provided under section 84D.108 , subdivision 2a, to a service provider to allow water-related equipment to be placed back into the same body of water after being seasonally stored, serviced, or repaired by the service provider. This paragraph expires December 1, 2018.
+The commissioner may issue a permit for the propagation, possession, importation, purchase, or transport of a prohibited invasive species for the purposes of disposal, decontamination, control, research, or education.
 
 ### Subd. 1a. Permit for invasive carp.
 
@@ -734,7 +742,7 @@ A permit decision may be appealed as a contested case under chapter 14.
 
 ### History:
 
-1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19 ; 2017 c 93 art 2 s 28
+1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19 ; 2017 c 93 art 2 s 28 ; 2019 c 50 art 1 s 19
 
 ## 84D.12 RULES.
 
@@ -860,13 +868,13 @@ A person who is convicted of or subject to a final order for a violation of this
 
 This chapter does not apply to:
 
-(1) pathogens and terrestrial arthropods regulated under sections 18G.01 to 18G.15 ; or
+(1) pathogens and terrestrial arthropods regulated under sections 18G.01 to 18G.14 ; or
 
 (2) mammals and birds defined by statute as livestock.
 
 ### History:
 
-1996 c 385 art 1 s 14 ; 2003 c 128 art 1 s 41 ; 2004 c 243 s 36 ; 2007 c 57 art 1 s 37
+1996 c 385 art 1 s 14 ; 2003 c 128 art 1 s 41 ; 2004 c 243 s 36 ; 2007 c 57 art 1 s 37 ; 2019 c 50 art 1 s 20
 
 ## 84D.15 INVASIVE SPECIES ACCOUNT.
 
@@ -876,7 +884,7 @@ The invasive species account is created in the state treasury in the natural res
 
 ### Subd. 2. Receipts.
 
-Money received from surcharges on watercraft licenses under section 86B.415, subdivision 7 , civil penalties under section 84D.13 , and service provider permits under section 84D.108 , shall be deposited in the invasive species account. Each year, the commissioner of management and budget shall transfer from the game and fish fund to the invasive species account, the annual surcharge collected on nonresident fishing licenses under section 97A.475, subdivision 7 , paragraph (b). Each fiscal year, the commissioner of management and budget shall transfer $750,000 from the water recreation account under section 86B.706 to the invasive species account.
+Money received from surcharges on watercraft licenses under section 86B.415, subdivision 7 , civil penalties under section 84D.13 , and service provider permits under section 84D.108 , must be deposited in the invasive species account. Each year, the commissioner of management and budget must transfer from the game and fish fund to the invasive species account, the annual surcharge collected on nonresident fishing licenses under section 97A.475, subdivision 7 , paragraph (b). Each fiscal year, the commissioner of management and budget shall transfer $375,000 from the water recreation account under section 86B.706 to the invasive species account.
 
 ### Subd. 3. Use of money in account.
 
@@ -884,4 +892,4 @@ Money credited to the invasive species account in subdivision 2 shall be used fo
 
 ### History:
 
-2007 c 57 art 1 s 38 ; 2009 c 37 art 1 s 19 ; 2009 c 101 art 2 s 109 ; 2011 c 107 s 35 ; 1Sp2011 c 2 art 4 s 3 ; 1Sp2015 c 4 art 4 s 31
+2007 c 57 art 1 s 38 ; 2009 c 37 art 1 s 19 ; 2009 c 101 art 2 s 109 ; 2011 c 107 s 35 ; 1Sp2011 c 2 art 4 s 3 ; 1Sp2015 c 4 art 4 s 31 ; 1Sp2019 c 4 art 3 s 28
