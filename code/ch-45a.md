@@ -56,7 +56,7 @@ For purposes of this chapter, the terms in this section have the meanings given 
 
 ### Subd. 7. Investment adviser.
 
-"Investment adviser" has the meaning given in section 80A.41 .
+"Investment adviser" has the meaning given in section 80A.41 (16), except for section 80A.41 (16)(E). Investment adviser includes a federal covered investment adviser, as defined under section 80A.41 (7).
 
 ### Subd. 8. Lead investigative agency.
 
@@ -64,7 +64,7 @@ For purposes of this chapter, the terms in this section have the meanings given 
 
 ### History:
 
-2018 c 161 s 1
+2018 c 161 s 1 ; 2019 c 59 s 1
 
 ## 45A.02 GOVERNMENTAL DISCLOSURES.
 
