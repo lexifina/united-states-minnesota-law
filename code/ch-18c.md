@@ -1102,13 +1102,13 @@ If an application for renewal of a registration under section 18C.411 or a licen
 
 (b) The person licensed under section 18C.415 who distributes a fertilizer to a person not required to be so licensed shall pay the inspection fee to the commissioner, except as exempted under section 18C.421, subdivision 1 , paragraph (b).
 
-(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 39 cents per ton, and until June 30, 2019, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
+(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 39 cents per ton, and until June 30, 2024, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
 
 (d) A registrant or licensee must retain invoices showing proof of fertilizer, plant amendment, or soil amendment distribution amounts and inspection fees paid for a period of three years.
 
 ### History:
 
-1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9
+1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9 ; 1Sp2019 c 1 art 2 s 4
 
 ## COMMERCIAL ANIMAL WASTE TECHNICIAN; MANURE APPLICATOR
 
@@ -1626,17 +1626,17 @@ The commissioner's duties under this section and section 18C.71 are not subject 
 
 ### Subd. 5. Expiration.
 
-This section expires June 30, 2020.
+This section expires June 30, 2025.
 
 ### History:
 
-2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10 ; 2017 c 88 art 2 s 21
+2007 c 45 art 1 s 29 ; 1Sp2015 c 4 art 2 s 10 ; 2017 c 88 art 2 s 21 ; 1Sp2019 c 1 art 2 s 5
 
 ## 18C.71 MINNESOTA AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION PROGRAM.
 
 ### Subdivision 1. Eligible projects.
 
-Eligible project activities include research, education, and technology transfer related to the production and application of fertilizer, soil amendments, and other plant amendments. Chosen projects must contain a component of outreach that achieves a timely dissemination of findings and their applicability to the production agricultural community.
+Eligible project activities include research, education, and technology transfer related to the production and application of fertilizer, soil amendments, and other plant amendments. Chosen projects must contain a component of outreach that achieves a timely dissemination of findings and their applicability to the production agricultural community or metropolitan fertilizer users.
 
 ### Subd. 2. Awarding grants.
 
@@ -1648,11 +1648,11 @@ The program must have an annual audit of financial activities, which the council
 
 ### Subd. 4. Expiration.
 
-This section expires June 30, 2020.
+This section expires June 30, 2025.
 
 ### History:
 
-2007 c 45 art 1 s 30 ; 2017 c 88 art 2 s 22
+2007 c 45 art 1 s 30 ; 2017 c 88 art 2 s 22 ; 1Sp2019 c 1 art 2 s 6 ,7
 
 ## 18C.80 AGRICULTURAL FERTILIZER RESEARCH AND EDUCATION ACCOUNT.
 
@@ -1662,8 +1662,8 @@ An agricultural fertilizer research and education account is established in the 
 
 ### Subd. 2. Expiration.
 
-This section expires June 30, 2020.
+This section expires June 30, 2025.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 11
+1Sp2015 c 4 art 2 s 11 ; 1Sp2019 c 1 art 2 s 8
