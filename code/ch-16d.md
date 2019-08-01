@@ -222,7 +222,9 @@ The commissioner shall take all reasonable and cost-effective actions to collect
 
 ### Subdivision 1. Generally.
 
-When a debt is determined by a state agency to be uncollectible, the debt may be written off by the state agency from the state agency's financial accounting records and no longer recognized as an account receivable for financial reporting purposes. A debt is considered to be uncollectible when (1) all reasonable collection efforts have been exhausted, (2) the cost of further collection action will exceed the amount recoverable, (3) the debt is legally without merit or cannot be substantiated by evidence, (4) the debtor cannot be located, (5) the available assets or income, current or anticipated, that may be available for payment of the debt are insufficient, (6) the debt has been discharged in bankruptcy, (7) the applicable statute of limitations for collection of the debt has expired, or (8) it is not in the public interest to pursue collection of the debt. The determination of the uncollectibility of a debt must be reported by the state agency along with the basis for that decision as part of its quarterly reports to the commissioner of management and budget. Determining that the debt is uncollectible does not cancel the legal obligation of the debtor to pay the debt.
+(a) When a debt is determined by a state agency to be uncollectible, the debt may be written off by the state agency from the state agency's financial accounting records and no longer recognized as an account receivable for financial reporting purposes. A debt is considered to be uncollectible when (1) all reasonable collection efforts have been exhausted, (2) the cost of further collection action will exceed the amount recoverable, (3) the debt is legally without merit or cannot be substantiated by evidence, (4) the debtor cannot be located, (5) the available assets or income, current or anticipated, that may be available for payment of the debt are insufficient, (6) the debt has been discharged in bankruptcy, (7) the applicable statute of limitations for collection of the debt has expired, or (8) it is not in the public interest to pursue collection of the debt.
+
+(b) Uncollectible debt must be reported by the state agency as part of its quarterly reports to the commissioner of management and budget. The basis for the determination of the uncollectibility of the debt must be maintained by the state agency. If an uncollectible debt equals or exceeds $100,000, the agency shall notify the chairs and ranking minority members of the legislative committees with jurisdiction over the state agency's budget at the time the debt is determined to be uncollectible. The information reported shall contain the entity associated with the uncollected debt, the amount of the debt, the revenue type, the reason the debt is considered uncollectible, and the duration the debt has been outstanding. The commissioner of management and budget shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over Minnesota Management and Budget an annual summary of the number and dollar amount of debts determined to be uncollectible during the previous fiscal year by October 31 of each year. Determining that the debt is uncollectible does not cancel the legal obligation of the debtor to pay the debt.
 
 ### Subd. 2.
 
@@ -230,7 +232,7 @@ When a debt is determined by a state agency to be uncollectible, the debt may be
 
 ### History:
 
-1994 c 632 art 3 s 43 ; 1996 c 390 s 22 ; 1999 c 243 art 2 s 1 ; 2000 c 490 art 13 s 3 ; 2003 c 112 art 1 s 14 ; 2009 c 101 art 2 s 109
+1994 c 632 art 3 s 43 ; 1996 c 390 s 22 ; 1999 c 243 art 2 s 1 ; 2000 c 490 art 13 s 3 ; 2003 c 112 art 1 s 14 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 12
 
 ## 16D.10 CASE REVIEWER.
 
@@ -264,7 +266,7 @@ As determined by the commissioner of revenue, collection costs shall be added to
 
 Collection costs imposed under subdivision 1 shall be canceled and subtracted from the amount due if:
 
-(1) the debtor's household income as defined in section 290A.03, subdivision 5 , excluding the exemption subtractions in subdivision 3, paragraph (3) of that section, for the 12 months preceding the date of referral is less than twice the annual federal poverty guideline under United States Code, title 42, section 9902, subsection (2);
+(1) the debtor's household income as defined in section 290A.03, subdivision 5 , excluding the exemption subtractions in subdivision 3, paragraph (c), of that section, for the 12 months preceding the date of referral is less than twice the annual federal poverty guideline under United States Code, title 42, section 9902, subsection (2);
 
 (2) within 60 days after the first contact with the debtor by the commissioner or collection agency, the debtor establishes reasonable cause for the failure to pay the debt prior to referral of the debt to the commissioner;
 
@@ -292,7 +294,7 @@ By June 1 of each year, the commissioner shall determine the rate of collection 
 
 ### History:
 
-1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109 ; 2010 c 382 s 9 ; 2014 c 308 art 9 s 6 -8
+1995 c 254 art 5 s 9 ; 1996 c 390 s 23 ,24; 1997 c 187 art 3 s 3 ; 1998 c 366 s 35 ; 2002 c 379 art 1 s 9 ; 2005 c 151 art 2 s 17 ; 2008 c 154 art 15 s 3 ,4; 2009 c 101 art 2 s 109 ; 2010 c 382 s 9 ; 2014 c 308 art 9 s 6 -8; 2019 c 50 art 1 s 10
 
 ## 16D.12 PAYMENT OF COLLECTION AGENCY FEES.
 
