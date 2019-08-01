@@ -256,7 +256,7 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 (1) the data must be de-identified data as described under the Code of Federal Regulations, title 45, section 164.514;
 
-(2) the data for each encounter must include an identifier for the patient's health care home if the patient has selected a health care home; and
+(2) the data for each encounter must include an identifier for the patient's health care home if the patient has selected a health care home and, for claims incurred on or after January 1, 2019, data deemed necessary by the commissioner to uniquely identify claims in the individual health insurance market; and
 
 (3) except for the identifier described in clause (2), the data must not include information that is not included in a health care claim or equivalent encounter information transaction that is required under section 62J.536 .
 
@@ -380,7 +380,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
