@@ -106,7 +106,7 @@ No proof of specific intent to defraud is required, but in no case is a person w
 
 ## 15C.02 LIABILITY FOR CERTAIN ACTS.
 
-(a) A person who commits any act described in clauses (1) to (7) is liable to the state or the political subdivision for a civil penalty of not less than $5,500 and not more than $11,000 per false or fraudulent claim, plus three times the amount of damages that the state or the political subdivision sustains because of the act of that person, except as otherwise provided in paragraph (b):
+(a) A person who commits any act described in clauses (1) to (7) is liable to the state or the political subdivision for a civil penalty in the amounts set forth in the federal False Claims Act, United States Code, title 31, section 3729, and as modified by the federal Civil Penalties Inflation Adjustment Act Improvements Act of 2015, plus three times the amount of damages that the state or the political subdivision sustains because of the act of that person, except as otherwise provided in paragraph (b):
 
 (1) knowingly presents, or causes to be presented, a false or fraudulent claim for payment or approval;
 
@@ -136,7 +136,7 @@ No proof of specific intent to defraud is required, but in no case is a person w
 
 ### History:
 
-2009 c 101 art 2 s 25 ; 2013 c 16 s 2
+2009 c 101 art 2 s 25 ; 2013 c 16 s 2 ; 1Sp2019 c 9 art 2 s 5
 
 ## 15C.03 EXCLUSION.
 
