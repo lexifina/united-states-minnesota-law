@@ -72,13 +72,13 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.105 | HUNTING BY FALCONRY.
 
-97B.1055 | HUNTING BY PERSONS WITH DEVELOPMENTAL DISABILITY.
+97B.1055 | HUNTING BY PERSONS WITH A PERMANENT PHYSICAL OR DEVELOPMENTAL DISABILITY.
 
 97B.106 | CROSSBOW PERMITS FOR HUNTING AND FISHING.
 
 97B.111 | SPECIAL FIREARM HUNTING SEASONS FOR PHYSICALLY DISABLED.
 
-97B.1115 | USE OF MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS BY PHYSICALLY DISABLED.
+97B.1115 | USING MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS; PERSON WITH PHYSICAL DISABILITY.
 
 97B.112 | SPECIAL HUNTS.
 
@@ -88,7 +88,9 @@ BIG GAME
 
 97B.201 | NO OPEN SEASON FOR CARIBOU OR ANTELOPE.
 
-97B.205 | USE OF DOGS AND HORSES TO TAKE BIG GAME PROHIBITED.
+97B.205 | USING DOGS AND HORSES TO TAKE BIG GAME PROHIBITED.
+
+97B.207 | USING DOGS TO LOCATE WOUNDED DEER OR BEAR.
 
 97B.211 | HUNTING BIG GAME BY ARCHERY.
 
@@ -198,7 +200,7 @@ ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.665 | BEAVER DAMS; THREATS TO SAFETY OR PROPERTY.
 
-97B.667 | REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
+97B.667 | REMOVING BEAVERS, BEAVER DAMS, AND LODGES; ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
 97B.668 | GAME BIRDS CAUSING DAMAGE.
 
@@ -436,7 +438,7 @@ A person training a dog afield and carrying a firearm may only have blank cartri
 
 ## 97B.011 DOGS PURSUING BIG GAME.
 
-A person who observes a dog wounding, killing, or pursuing in a manner that endangers big game may kill the dog:
+(a) A person who observes a dog wounding, killing, or pursuing in a manner that endangers big game may kill the dog:
 
 (1) at any time, if the person is a peace officer or conservation officer; or
 
@@ -444,9 +446,11 @@ A person who observes a dog wounding, killing, or pursuing in a manner that enda
 
 The officer or person is not liable for damages for killing the dog.
 
+(b) Paragraph (a) does not apply to a dog used in compliance with section 97B.207 .
+
 ### History:
 
-1986 c 386 art 2 s 3 ; 1994 c 575 s 1
+1986 c 386 art 2 s 3 ; 1994 c 575 s 1 ; 1Sp2019 c 4 art 3 s 54
 
 ## 97B.015 FIREARMS SAFETY AND WILDLIFE IDENTIFICATION COURSE.
 
@@ -476,9 +480,9 @@ The commissioner shall issue a firearms safety certificate to a person that sati
 
 Notwithstanding subdivision 5, a person who has successfully completed basic training in the United States armed forces is exempt from the range and shooting exercise portion of the required course of instruction for the firearms safety certificate. The commissioner may require written proof of the person's military training, as deemed appropriate for implementing this subdivision. The commissioner shall publicly announce this exemption from the range and shooting exercise requirement and the availability of the department's online, remote study option for adults seeking firearms safety certification. Military personnel are not exempt from any other requirement of this section for obtaining a firearms safety certificate.
 
-### Subd. 6. Provisional certificate for persons with developmental disability.
+### Subd. 6. Provisional certificate for persons with permanent physical or developmental disability.
 
-Upon the recommendation of a course instructor, the commissioner may issue a provisional firearms safety certificate to a person who satisfactorily completes the classroom portion of the firearms safety course but is unable to pass the written or an alternate format exam portion of the course because of developmental disability as defined in section 97B.1055, subdivision 1 . The certificate is valid only when used according to section 97B.1055 .
+Upon the recommendation of a course instructor, the commissioner may issue a provisional firearms safety certificate to a person who satisfactorily completes the classroom portion of the firearms safety course but is unable to pass the written or an alternate format exam portion of the course because of a permanent physical disability or developmental disability as defined in section 97B.1055, subdivision 1 . The certificate is valid only when used according to section 97B.1055 .
 
 ### Subd. 7. Fee for duplicate certificate.
 
@@ -486,7 +490,7 @@ The commissioner shall collect a fee, to include a $1 issuing fee for licensing 
 
 ### History:
 
-1986 c 386 art 2 s 4 ; 1989 c 45 s 1 ; 2000 c 473 s 6 ; 2000 c 495 s 36 ,37; 2004 c 215 s 18 ; 2004 c 221 s 41 ; 2005 c 56 s 1 ; 2005 c 146 s 23 -25; 1Sp2005 c 1 art 2 s 106 ; 2007 c 131 art 1 s 33 ; 2008 c 368 art 2 s 38
+1986 c 386 art 2 s 4 ; 1989 c 45 s 1 ; 2000 c 473 s 6 ; 2000 c 495 s 36 ,37; 2004 c 215 s 18 ; 2004 c 221 s 41 ; 2005 c 56 s 1 ; 2005 c 146 s 23 -25; 1Sp2005 c 1 art 2 s 106 ; 2007 c 131 art 1 s 33 ; 2008 c 368 art 2 s 38 ; 1Sp2019 c 4 art 3 s 55
 
 ## 97B.020 FIREARMS SAFETY CERTIFICATE REQUIRED.
 
@@ -1044,17 +1048,25 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 (c) Except as otherwise provided by the game and fish laws, it is not a violation of this section for a person to use an electronic range finder device from one-half hour before sunrise until one-half hour after sunset while lawfully hunting wild animals.
 
-(d) It is not a violation of this section for a licensed bear hunter to cast the rays of a handheld artificial light to track or retrieve a wounded or dead bear while possessing a firearm, provided that the person:
+(d) It is not a violation of this section for a licensed bear hunter to cast the rays of a handheld artificial light to track or retrieve a wounded or dead bear while possessing a firearm:
 
-(1) has the person's valid bear-hunting license in possession;
+(1) if the person:
 
-(2) is on foot; and
+(i) has the person's valid bear-hunting license in possession;
 
-(3) is following the blood trail of a bear that was shot during legal shooting hours.
+(ii) is on foot; and
+
+(iii) is following the blood trail of a bear that was shot during legal shooting hours; or
+
+(2) as provided in section 97B.207 .
+
+(e) It is not a violation of this section for a licensed deer hunter to cast the rays of a handheld artificial light to track or retrieve a wounded deer as provided in section 97B.207 .
+
+(f) For purposes of this subdivision, "handheld artificial light" means an artificial light that is carried in the hand or attached to the person.
 
 ### History:
 
-1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43 ; 2014 c 290 s 40 ; 1Sp2015 c 4 art 5 s 23
+1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43 ; 2014 c 290 s 40 ; 1Sp2015 c 4 art 5 s 23 ; 1Sp2019 c 4 art 3 s 56
 
 ## 97B.085 USE OF RADIOS TO TAKE ANIMALS.
 
@@ -1100,11 +1112,15 @@ This section does not prohibit the use of:
 
 (d) If the motor vehicle under paragraph (b) or (c) does not have a trunk, the firearm or bow must be placed in the rearmost location of the vehicle.
 
-(e) This section does not apply to night vision or thermal imaging equipment possessed by peace officers or military personnel while exercising their duties.
+(e) This section does not apply to night vision or thermal imaging equipment possessed by:
+
+(1) peace officers or military personnel while exercising their duties; or
+
+(2) a person taking coyote or fox as provided under section 97B.075 and rules adopted under section 97B.605 .
 
 ### History:
 
-2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44 ; 2014 c 290 s 41
+2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44 ; 2014 c 290 s 41 ; 1Sp2019 c 4 art 3 s 57
 
 ## 97B.091 USING MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
@@ -1162,31 +1178,35 @@ A person may take a protected wild animal by falconry under rules prescribed by 
 
 1986 c 386 art 2 s 22
 
-## 97B.1055 HUNTING BY PERSONS WITH DEVELOPMENTAL DISABILITY.
+## 97B.1055 HUNTING BY PERSONS WITH A PERMANENT PHYSICAL OR DEVELOPMENTAL DISABILITY.
 
 ### Subdivision 1. Definitions.
 
-For purposes of this section and section 97B.015, subdivision 6 , "person with developmental disability" means a person who has been diagnosed as having substantial limitations in present functioning, manifested as significantly subaverage intellectual functioning, existing concurrently with demonstrated deficits in adaptive behavior, and who manifests these conditions before the person's 22nd birthday. A person with a related condition means a person who meets the diagnostic definition under section 252.27, subdivision 1a .
+For purposes of this section and section 97B.015, subdivision 6 :
+
+(1) "developmental disability" means a diagnosis of having substantial limitations in present functioning, manifested as significantly subaverage intellectual functioning, existing concurrently with demonstrated deficits in adaptive behavior, when these conditions manifest before the person's 22nd birthday; and
+
+(2) "permanent physical disability" means a physical disability that prevents a person from being able to navigate natural terrain or hold a firearm for a required field component for the firearms safety training program under section 97B.020 .
 
 ### Subd. 2. Obtaining license.
 
-(a) Notwithstanding section 97B.020 , a person with developmental disability may obtain a firearms hunting license with a provisional firearms safety certificate issued under section 97B.015, subdivision 6 .
+(a) Notwithstanding section 97B.020 , a person with a permanent physical disability or developmental disability may obtain a firearms hunting license with a provisional firearms safety certificate issued under section 97B.015, subdivision 6 .
 
-(b) Any person accompanying or assisting a person with developmental disability under this section must possess a valid firearms safety certificate issued by the commissioner.
+(b) Any person accompanying or assisting a person with a permanent physical disability or developmental disability under this section must possess a valid firearms safety certificate issued by the commissioner.
 
 ### Subd. 3. Assistance required.
 
-A person who obtains a firearms hunting license under subdivision 2 must be accompanied and assisted by a parent, guardian, or other adult person designated by a parent or guardian when hunting. A person who is not hunting but is solely accompanying and assisting a person with developmental disability need not obtain a hunting license.
+A person who obtains a firearms hunting license under subdivision 2 must be accompanied and assisted by a parent, guardian, or other adult person designated by a parent or guardian when hunting. A person who is not hunting but is solely accompanying and assisting a person with a permanent physical disability or developmental disability need not obtain a hunting license.
 
 ### Subd. 4. Prohibited activities.
 
 (a) This section does not entitle a person to possess a firearm if the person is otherwise prohibited from possessing a firearm under state or federal law or a court order.
 
-(b) No person shall knowingly authorize or permit a person, who by reason of developmental disability is incapable of safely possessing a firearm, to possess a firearm to hunt in the state or on any boundary water of the state.
+(b) No person shall knowingly authorize or permit a person who by reason of a permanent physical disability or developmental disability is incapable of safely possessing a firearm to possess a firearm to hunt in the state or on any boundary water of the state.
 
 ### History:
 
-2000 c 473 s 10 ; 2005 c 56 s 1
+2000 c 473 s 10 ; 2005 c 56 s 1 ; 1Sp2019 c 4 art 3 s 58
 
 ## 97B.106 CROSSBOW PERMITS FOR HUNTING AND FISHING.
 
@@ -1206,11 +1226,9 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 (2) deliver at least 42 foot-pounds of energy at a distance of ten feet;
 
-(3) have a stock at least 30 inches long;
+(3) have a working safety; and
 
-(4) have a working safety; and
-
-(5) be used with arrows or bolts at least ten inches long.
+(4) be used with arrows or bolts at least ten inches long.
 
 (b) An arrow or bolt used to take big game or turkey under the provisions of this section must meet the legal arrowhead requirements in section 97B.211, subdivision 2 .
 
@@ -1218,7 +1236,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ### History:
 
-1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44
+1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44 ; 1Sp2019 c 4 art 3 s 59
 
 ## 97B.111 SPECIAL FIREARM HUNTING SEASONS FOR PHYSICALLY DISABLED.
 
@@ -1252,13 +1270,15 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 1991 c 72 s 1 ; 1993 c 269 s 14 ; 2005 c 146 s 30 ; 2009 c 176 art 2 s 45 ; 2014 c 290 s 44
 
-## 97B.1115 USE OF MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS BY PHYSICALLY DISABLED.
+## 97B.1115 USING MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS; PERSON WITH PHYSICAL DISABILITY.
 
-Notwithstanding sections 97B.035, subdivision 1 , 97B.321 , and 97B.701 , subdivision 2, the commissioner may authorize a physically disabled hunter who has a verified statement of the disability from a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician to use a swivel or otherwise mounted firearm or bow or any electronic or mechanical device to discharge a firearm or bow as long as the participant is physically present at the site.
+(a) Notwithstanding sections 97B.035, subdivision 1 , 97B.321 , and 97B.701 , subdivision 2, the commissioner may issue a special permit to take big game and small game, without a fee, to a person with a physical disability who has a verified statement of the disability from a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician to use a swivel or otherwise mounted firearm or bow or any electronic or mechanical device to discharge a firearm or bow as long as the participant is physically present at the site.
+
+(b) A person using mechanical or electronic assistance under this section may be assisted by another person. The person assisting may take a wounded animal shot by the person using mechanical or electronic assistance under this section if the person with the disability is physically incapable of doing so. The person assisting must be licensed to take the animal.
 
 ### History:
 
-2012 c 277 art 1 s 57
+2012 c 277 art 1 s 57 ; 1Sp2019 c 4 art 3 s 60
 
 ## 97B.112 SPECIAL HUNTS.
 
@@ -1288,13 +1308,45 @@ There may not be an open season on caribou or antelope.
 
 1986 c 386 art 2 s 23 ; 1987 c 373 s 12
 
-## 97B.205 USE OF DOGS AND HORSES TO TAKE BIG GAME PROHIBITED.
+## 97B.205 USING DOGS AND HORSES TO TAKE BIG GAME PROHIBITED.
 
-A person may not use a dog or horse to take big game.
+A person may not use a dog or horse to take big game, except as provided under section 97B.207 .
 
 ### History:
 
-1986 c 386 art 2 s 24
+1986 c 386 art 2 s 24 ; 1Sp2019 c 4 art 3 s 61
+
+## 97B.207 USING DOGS TO LOCATE WOUNDED DEER OR BEAR.
+
+### Subdivision 1. Using dogs allowed.
+
+A person may use a dog to locate and retrieve a wounded deer or bear only as provided in this section.
+
+### Subd. 2. Requirements for hunters and handlers.
+
+(a) A person attempting to locate and retrieve a wounded deer or bear using a dog must have a valid license to take the deer or bear and have the license in possession. If the person is a dog handler that does not have a valid hunting license, the person must be accompanied by a licensed hunter with the license in possession.
+
+(b) The licensed hunter, and any accompanying dog handler, must be on foot and must wear blaze orange or blaze pink as provided in section 97B.071 , paragraph (a).
+
+(c) Any light used must be a handheld artificial light, as defined under section 97B.081 , subdivision 3, paragraph (f).
+
+### Subd. 3. Requirements for dogs.
+
+(a) A dog used to locate a wounded deer or bear must be accompanied by a licensed hunter and any dog handler until the wounded deer or bear is located. The dog must be leashed and the licensed hunter or dog handler must be in physical control of the leash at all times. The leash must not exceed 30 feet in length.
+
+(b) The dog owner's information, including the owner's name and telephone number, must be on the dog while the dog is used to locate a wounded deer or bear under this section.
+
+(c) The licensed hunter and any accompanying dog handler are jointly and severally responsible for a dog under this section. A violation of this subdivision is a misdemeanor under section 97A.301, subdivision 1 , and section 97A.421 applies.
+
+### Subd. 4. Additional requirements.
+
+(a) The trespass provisions in section 97B.001 apply to activities under this section, including all requirements to gain permission to enter private or public property.
+
+(b) Activities under this section may occur during legal shooting hours or outside legal shooting hours of the open season for the location and species. Any activity occurring under this section outside the open season for the location and species must be reported to the local conservation officer before locating or retrieving the wounded deer or bear.
+
+### History:
+
+1Sp2019 c 4 art 3 s 62
 
 ## 97B.211 HUNTING BIG GAME BY ARCHERY.
 
@@ -1554,11 +1606,29 @@ Notwithstanding section 609.68 , a person may place bait to take bear and must d
 
 ## 97B.426 BAITING BEAR; USE OF DRUM.
 
-Notwithstanding section 97B.425 , a private landowner or person authorized by the private landowner may use a drum to bait bear on the person's private land. The drum must be securely chained or cabled to a tree so that it cannot be moved from the site by a bear and the drum may not include a mechanical device for dispensing feed. The drum must be marked as provided in section 97B.425 . For purposes of this section, "drum" means a 30 gallon or larger drum.
+(a) Notwithstanding section 97B.425 , clauses (4) and (5):
+
+(1) a private landowner or person authorized by the private landowner may use a drum to bait bear on the person's private land; and
+
+(2) a resident may use a drum to bait bear on public land after paying a $5 drum surcharge.
+
+(b) The drum must be securely chained or cabled to a tree so that it cannot be moved from the site by a bear and the drum may not include a mechanical device for dispensing feed. The drum must be part of a registered bait station and marked as provided in section 97B.425 . For a drum placed on public land under paragraph (a), clause (2), the drum also must:
+
+(1) be permanently marked with the information required in this paragraph;
+
+(2) include the global positioning system information on the location of the drum as part of the registration of the bait station under section 97B.425 ;
+
+(3) not be placed on public land before the date allowed for placing bait under rules prescribed by the commissioner; and
+
+(4) be removed within seven days after the end of each bear hunting season.
+
+(c) For purposes of this section, "drum" means a 30 gallon or larger drum.
+
+(d) A person who violates paragraph (b) is guilty of a petty misdemeanor.
 
 ### History:
 
-1Sp2011 c 2 art 5 s 49
+1Sp2011 c 2 art 5 s 49 ; 1Sp2019 c 4 art 3 s 63
 
 ## 97B.431 BEAR-HUNTING OUTFITTERS.
 
@@ -1698,7 +1768,7 @@ The commissioner may by rule set open seasons for, prescribe limits and restrict
 
 ### Subd. 2. Treeing raccoons.
 
-Notwithstanding subdivision 1 and section 97B.005, subdivision 1 , a person may use dogs to pursue and tree raccoons without killing or capturing the raccoons during the closed season and a license is not required.
+Notwithstanding section 97B.005, subdivision 1 , a person may use dogs to pursue and tree raccoons without killing or capturing the raccoons during the closed season and a license is not required.
 
 ### Subd. 3. Nighttime hunting restrictions.
 
@@ -1718,7 +1788,7 @@ To take raccoons between one-half hour after sunset and one-half hour before sun
 
 ### History:
 
-1986 c 386 art 2 s 46 ; 1987 c 81 s 1 ; 1993 c 51 s 1 ; 1993 c 269 s 19 ; 2005 c 146 s 33 ; 2008 c 368 art 2 s 56
+1986 c 386 art 2 s 46 ; 1987 c 81 s 1 ; 1993 c 51 s 1 ; 1993 c 269 s 19 ; 2005 c 146 s 33 ; 2008 c 368 art 2 s 56 ; 2019 c 50 art 1 s 22
 
 97B.625 [Repealed, 2014 c 290 s 70 ]
 
@@ -1888,15 +1958,21 @@ A person may not export a live coyote out of the state or import a live coyote i
 
 ### Subdivision 1. Owners and occupants may take certain animals.
 
-A person or the person's agent may take bats, snakes, salamanders, lizards, weasel, mink, squirrel, rabbit, hare, raccoon, bobcat, fox, opossum, muskrat, or beaver on land owned or occupied by the person where the animal is causing damage. The person or the person's agent may take the animal without a license and in any manner except by artificial lights in the closed season or by poison. Raccoons may be taken under this subdivision with artificial lights during open season. A person or the person's agent who kills mink, raccoon, bobcat, fox, opossum, muskrat, or beaver under this subdivision must notify a conservation officer or employee of the Fish and Wildlife Division within 24 hours after the animal is killed.
+(a) A person or the person's agent may take bats, snakes, salamanders, lizards, weasel, mink, squirrel, rabbit, hare, raccoon, bobcat, fox, opossum, muskrat, or beaver on land owned or occupied by the person where the animal is causing damage. The person or the person's agent may take the animal without a license and in any manner except by artificial lights in the closed season or by poison. Raccoons may be taken under this subdivision with artificial lights during open season.
+
+(b) Any traps used under this subdivision must be tagged as required under section 97B.928 if placed by an agent of the landowner or occupant.
+
+(c) A person or the person's agent who kills mink, raccoon, bobcat, fox, opossum, muskrat, or beaver under this subdivision must notify a conservation officer or employee of the Fish and Wildlife Division within 24 hours after the animal is killed.
 
 ### Subd. 2. Special permit for taking protected wild animals.
 
-The commissioner may issue special permits under section 97A.401, subdivision 5 , to take protected wild animals that are damaging property or to remove or destroy their dens, nests, houses, or dams.
+(a) The commissioner may issue special permits under section 97A.401, subdivision 5 , to take protected wild animals that are damaging property or to remove or destroy their dens, nests, or houses.
+
+(b) Removing or destroying a beaver dam associated with beavers causing damage must be according to section 97B.665 .
 
 ### History:
 
-1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113 ; 2014 c 290 s 49 ; 2017 c 93 art 2 s 98
+1986 c 386 art 2 s 53 ; 1987 c 149 art 1 s 50 ; 1989 c 287 s 5 ; 1997 c 226 s 33 ; 2002 c 323 s 12 ; 2005 c 146 s 36 ; 1Sp2005 c 1 art 2 s 113 ; 2014 c 290 s 49 ; 2017 c 93 art 2 s 98 ; 1Sp2019 c 4 art 3 s 64
 
 ## 97B.657 TAKING WILD ANIMALS TO PROTECT PUBLIC SAFETY.
 
@@ -1920,15 +1996,35 @@ The commissioner may remove beaver at state expense from state land if the count
 
 [Repealed, 2010 c 361 art 4 s 83 ]
 
+### Subd. 1a. Removing beaver dams; agreement by landowner.
+
+(a) Except as provided in paragraph (b), a beaver dam that is causing damage to property may be removed or destroyed by a person or the person's agent from property that is owned, occupied, or otherwise managed by the person.
+
+(b) A person or a person's agent may not remove or destroy a beaver dam under this subdivision when a permit is required under section 103G.245 if removing or destroying the dam would change or diminish the historical water levels, course, current, or cross section of public waters.
+
+(c) A person or a person's agent may not remove or destroy a beaver dam under this subdivision if the dam is on public property or another person's private property unless the person obtains the approval or permission of the landowner of the property where the beaver dam is located.
+
+(d) If unable to obtain the approval or permission of the landowner under paragraph (c), a person may petition to district court for relief as provided in subdivision 2.
+
+(e) For purposes of this subdivision:
+
+(1) "landowner" means:
+
+(i) the owner, lessee, or occupant of private property; or
+
+(ii) an authorized manager of public property; and
+
+(2) "person" includes a governmental entity in addition to the entities described under section 97A.015, subdivision 35 .
+
 ### Subd. 2. Petition to district court.
 
 If a beaver dam causes a threat to personal safety or a serious threat to damage property, a person may petition the district court for relief. The court may order the owners of private property where beaver dams are located to take action to reduce the threat. A permit is not required for an action ordered by the court. The action may include destruction or alteration of beaver dams and removal of beaver. This subdivision does not apply to state parks, state game refuges, and federal game refuges.
 
 ### History:
 
-1986 c 386 art 2 s 55 ; 2010 c 361 art 4 s 47
+1986 c 386 art 2 s 55 ; 2010 c 361 art 4 s 47 ; 1Sp2019 c 4 art 3 s 65
 
-## 97B.667 REMOVAL OF BEAVERS, BEAVER DAMS, AND LODGES BY ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
+## 97B.667 REMOVING BEAVERS, BEAVER DAMS, AND LODGES; ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
 ### Subdivision 1. Road authorities.
 
@@ -1938,33 +2034,43 @@ If a beaver dam causes a threat to personal safety or a serious threat to damage
 
 (c) The road authority may arrange to have killed any beaver associated with the lodge by trapping through a third-party contract or under subdivision 4.
 
-### Subd. 2. Local government units.
+### Subd. 2. Government units.
 
-(a) Local government units may, as provided in this section, kill or arrange to have killed beaver that are causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the local government unit. Removal or destruction of any associated beaver lodge is subject to section 97A.401, subdivision 5 .
+(a) Government units may, as provided in this section, kill or arrange to have killed beaver that are causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the government unit. Removing or destroying any associated beaver lodge is subject to section 97A.401, subdivision 5 , and removing or destroying any associated beaver dam is subject to section 97B.665 .
 
-(b) The local government unit may kill beaver associated with the lodge or damage in any manner, except by poison or artificial lights.
+(b) The government unit may kill beaver associated with the lodge or damage in any manner, except by poison or artificial lights.
 
-(c) The local government unit may arrange to have killed any beaver associated with the lodge or damage by trapping through a third-party contract or under subdivision 4.
+(c) The government unit may arrange to have killed any beaver associated with the lodge or damage by trapping through a third-party contract or under subdivision 4.
 
 ### Subd. 3. Permits and notice; requirements.
 
-(a) Before killing or arranging to kill a beaver under this section, the road authority or local government unit must contact a conservation officer for a special beaver permit. The conservation officer must issue the permit for any beaver subject to this section.
+(a) Before killing or arranging to kill a beaver under this section, the road authority or government unit must contact a conservation officer for a special beaver permit if the beaver will be killed within two weeks before or after the trapping season for beaver, and the conservation officer must issue the permit for any beaver subject to this section. A permit is not required:
 
-(b) A road authority or local government unit that kills or arranges to have killed a beaver under this section must notify a conservation officer or employee of the Fish and Wildlife Division within ten days after the animal is killed.
+(1) for a licensed trapper during the open trapping season for beaver; or
 
-### Subd. 4. Local beaver control programs.
+(2) when the trapping season for beaver is closed and it is not within two weeks before or after the trapping season for beaver.
 
-A road authority or local government unit may, after consultation with the Fish and Wildlife Division, implement a local beaver control program designed to reduce the number of incidents of beaver:
+(b) A road authority or government unit that kills or arranges to have killed a beaver under this section must notify a conservation officer or employee of the Fish and Wildlife Division within ten days after the animal is killed.
+
+(c) Unless otherwise directed by a conservation officer, the road authority, local government unit, or their agent may dispose of or retain beaver killed under this section.
+
+### Subd. 4. Beaver control programs.
+
+A road authority or government unit may, after consultation with the Fish and Wildlife Division, implement a beaver control program designed to reduce the number of incidents of beaver:
 
 (1) interfering with or damaging a public road; or
 
-(2) causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the local government unit.
+(2) causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the government unit.
 
-The local control program may include the offering of a bounty for the lawful taking of beaver.
+The control program may include offering a bounty to lawfully take beaver.
+
+### Subd. 5. Tagging requirements for traps.
+
+Traps used under subdivision 1 or 2 must be identified with tags provided by the local unit of government that include the name and telephone number of the government unit. Traps used for trapping under a third-party contract must be tagged with the contractor's information as provided in section 97B.928 .
 
 ### History:
 
-1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51
+1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51; 1Sp2019 c 4 art 3 s 66 -69
 
 ## 97B.668 GAME BIRDS CAUSING DAMAGE.
 
@@ -2116,13 +2222,19 @@ The commissioner may establish a method, including a drawing, to impartially sel
 
 ## 97B.722 POSSESSING FIREARMS; HUNTING TURKEY.
 
-(a) While afield hunting turkeys, licensees may not have in possession or control any firearm or bow and arrow except those defined as legal for taking turkeys in rules adopted by the commissioner.
+(a) While afield hunting turkeys, licensees may not have in possession or control:
+
+(1) any firearm that is not a legal firearm as defined in paragraph (c); or
+
+(2) any bow and arrow except those defined as legal for taking turkeys in rules adopted by the commissioner.
 
 (b) Paragraph (a) does not apply to a person carrying a handgun in compliance with section 624.714 .
 
+(c) For hunting turkeys, "legal firearm" means a shotgun or muzzleloading shotgun 10 gauge or smaller using fine shot size No. 4 or smaller diameter shot.
+
 ### History:
 
-1Sp2015 c 4 art 5 s 26
+1Sp2015 c 4 art 5 s 26 ; 1Sp2019 c 4 art 3 s 70
 
 ## 97B.723 COMMISSIONER MAY LIMIT NUMBER OF TURKEY HUNTERS.
 
