@@ -32,7 +32,7 @@ Section | Headnote
 
 41B.044 | ETHANOL DEVELOPMENT PROGRAM.
 
-41B.045 | LIVESTOCK EXPANSION LOAN PROGRAM.
+41B.045 | LIVESTOCK EXPANSION AND MODERNIZATION LOAN PROGRAM.
 
 41B.046 | VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
@@ -186,9 +186,9 @@ MS 1986 [Renumbered subd 15]
 
 "Farm" means a family farm as defined in section 500.24 , located in Minnesota.
 
-### Subd. 10a. Livestock expansion.
+### Subd. 10a. Livestock expansion and modernization.
 
-"Livestock expansion" means improvements to a livestock operation, including the purchase and construction or installation of improvements to land, buildings, and other permanent structures, including equipment incorporated in or permanently affixed to the land, buildings, or structures, which are useful for and intended to be used for the purpose of raising livestock.
+"Livestock expansion and modernization" means the purchase of a livestock farm or improvements to a livestock operation, including the purchase and construction or installation of improvements to land, buildings, and other permanent structures, including equipment incorporated in or permanently affixed to the land, buildings, or structures, which are useful for and intended to be used for the purpose of raising livestock.
 
 ### Subd. 11.
 
@@ -256,7 +256,7 @@ MS 1986 [Repealed, 1987 c 396 art 1 s 32 ]
 
 ### History:
 
-1986 c 398 art 6 s 2 ; 1Sp1986 c 3 art 2 s 45 ; 1987 c 396 art 1 s 4 -11,31; 1988 c 688 art 10 s 2 ; 1989 c 273 s 1 -3; 1992 c 602 s 8 ; 1993 c 298 s 1 ; 1993 c 342 s 1 -7; 1994 c 619 s 5 ; 1995 c 202 art 1 s 25 ; 1995 c 220 s 49 ; 1995 c 245 s 1
+1986 c 398 art 6 s 2 ; 1Sp1986 c 3 art 2 s 45 ; 1987 c 396 art 1 s 4 -11,31; 1988 c 688 art 10 s 2 ; 1989 c 273 s 1 -3; 1992 c 602 s 8 ; 1993 c 298 s 1 ; 1993 c 342 s 1 -7; 1994 c 619 s 5 ; 1995 c 202 art 1 s 25 ; 1995 c 220 s 49 ; 1995 c 245 s 1 ; 2019 c 38 s 21 ; 1Sp2019 c 1 art 2 s 13
 
 ## 41B.025 RURAL FINANCE AUTHORITY.
 
@@ -356,7 +356,7 @@ In addition to the eligibility requirements of subdivision 1, a prospective borr
 
 (6) certify that farming will be the principal occupation of the borrower;
 
-(7) agree to participate in a farm management program approved by the commissioner of agriculture for at least the first three years of the loan, if an approved program is available within 45 miles from the borrower's residence. The commissioner may waive this requirement for any of the programs administered by the authority if the participant requests a waiver and has either a four-year degree in an agricultural program or certification as an adult farm management instructor; and
+(7) agree to participate in a farm management program approved by the commissioner of agriculture for at least the first three years of the loan, if an approved program is available within 45 miles from the borrower's residence. The authority may waive this requirement for any of the programs administered by the authority if the participant requests a waiver and has a four-year degree in an agricultural program or related field, reasonable agricultural job-related experience, or certification as an adult farm management instructor; and
 
 (8) agree to file an approved soil and water conservation plan with the Natural Resources Conservation Service office in the county where the land is located.
 
@@ -380,7 +380,7 @@ There is established in the agricultural fund a Rural Finance Authority administ
 
 ### History:
 
-1986 c 398 art 6 s 3 ; 1986 c 444 ; 1987 c 396 art 1 s 12 ; 1988 c 688 art 10 s 3 ; 1989 c 273 s 4 ,5; 1991 c 332 s 4 ; 1993 c 332 s 1 ,2; 1993 c 342 s 8 ; 1994 c 619 s 6 ; 1995 c 220 s 50 ; 2000 c 477 s 53 ,54; 2000 c 488 art 3 s 12 ,13; 1Sp2001 c 2 s 68 ; 2002 c 373 s 24 ,25; 2004 c 254 s 14 ,15; 2015 c 21 art 1 s 109 ; 1Sp2015 c 4 art 2 s 62 ,63; 2017 c 88 art 2 s 60 ,61
+1986 c 398 art 6 s 3 ; 1986 c 444 ; 1987 c 396 art 1 s 12 ; 1988 c 688 art 10 s 3 ; 1989 c 273 s 4 ,5; 1991 c 332 s 4 ; 1993 c 332 s 1 ,2; 1993 c 342 s 8 ; 1994 c 619 s 6 ; 1995 c 220 s 50 ; 2000 c 477 s 53 ,54; 2000 c 488 art 3 s 12 ,13; 1Sp2001 c 2 s 68 ; 2002 c 373 s 24 ,25; 2004 c 254 s 14 ,15; 2015 c 21 art 1 s 109 ; 1Sp2015 c 4 art 2 s 62 ,63; 2017 c 88 art 2 s 60 ,61; 2019 c 38 s 22
 
 41B.035 [Renumbered 41B.025 ]
 
@@ -510,11 +510,13 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 (v) asserts to the satisfaction of the authority that farming will be a significant source of income for the beginning farmer;
 
-(vi) participates in a financial management program approved by the authority or the commissioner of agriculture;
+(vi) is enrolled in or has completed within ten years of their first year of farming a financial management program approved by the authority or the commissioner of agriculture;
 
 (vii) agrees to notify the authority if the beginning farmer no longer meets the eligibility requirements within the three-year certification period, in which case the beginning farmer is no longer eligible for credits under this section; and
 
 (viii) has other qualifications as specified by the authority.
+
+The authority may waive the requirement in item (vi) if the participant requests a waiver and has a four-year degree in an agricultural program or related field, reasonable agricultural job-related experience, or certification as an adult farm management instructor.
 
 (d) "Family member" means a family member within the meaning of the Internal Revenue Code, section 267(c)(4).
 
@@ -618,7 +620,7 @@ This section expires for taxable years beginning after December 31, 2023.
 
 ### History:
 
-1Sp2017 c 1 art 1 s 1
+1Sp2017 c 1 art 1 s 1 ; 2019 c 38 s 23
 
 ## 41B.04 LOAN RESTRUCTURING PROGRAM.
 
@@ -816,15 +818,15 @@ The requirements in this subdivision apply to the ethanol production facility lo
 
 1993 c 342 s 11 ; 1994 c 642 s 3 ; 1999 c 231 s 82
 
-## 41B.045 LIVESTOCK EXPANSION LOAN PROGRAM.
+## 41B.045 LIVESTOCK EXPANSION AND MODERNIZATION LOAN PROGRAM.
 
 ### Subdivision 1. Establishment.
 
-The authority may establish, adopt rules for, and implement a loan program to finance livestock expansions in the state.
+The authority may establish, adopt rules for, and implement a loan program to finance livestock expansions and modernizations in the state.
 
 ### Subd. 2. Loan participation.
 
-The authority may participate in a livestock expansion loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
+The authority may participate in a livestock expansion and modernization loan with an eligible lender to a livestock farmer who meets the requirements of section 41B.03, subdivision 1 , clauses (1) and (2), and who are actively engaged in a livestock operation. A prospective borrower must have a total net worth, including assets and liabilities of the borrower's spouse and dependents, of less than $1,700,000 in 2017 and an amount in subsequent years which is adjusted for inflation by multiplying that amount by the cumulative inflation rate as determined by the United States All-Items Consumer Price Index.
 
 Participation is limited to 45 percent of the principal amount of the loan or $525,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may be different from the interest rates and repayment terms of the lender's retained portion of the loan.
 
@@ -834,15 +836,15 @@ Each loan participation must be secured by a mortgage on real property and such 
 
 ### Subd. 4. Application and origination fee.
 
-The authority may impose a reasonable nonrefundable application fee for each application for a loan participation and an origination fee for each loan issued under the livestock expansion loan program. The origination fee initially shall be set at 1.5 percent and the application fee at $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to the Rural Finance Authority administrative account established in section 41B.03 .
+The authority may impose a reasonable nonrefundable application fee for each application for a loan participation and an origination fee for each loan issued under the livestock expansion and modernization loan program. The origination fee initially shall be set at 1.5 percent and the application fee at $50. The authority may review the fees annually and make adjustments as necessary. The fees must be deposited in the state treasury and credited to the Rural Finance Authority administrative account established in section 41B.03 .
 
 ### Subd. 5. Interest rate.
 
-The interest rate per annum on the livestock expansion loan participation must be at the rate of interest determined by the authority to be necessary to provide for the timely payment of principal and interest when due on bonds or other obligations of the authority issued under this chapter, to provide financing for loan participations made under the livestock expansion loan program, and to provide for reasonable and necessary costs of issuing, carrying, administering, and securing the bonds or notes and to pay the costs incurred and to be incurred by the authority in the implementation of the livestock expansion loan program.
+The interest rate per annum on the livestock expansion and modernization loan participation must be at the rate of interest determined by the authority to be necessary to provide for the timely payment of principal and interest when due on bonds or other obligations of the authority issued under this chapter, to provide financing for loan participations made under the livestock expansion and modernization loan program, and to provide for reasonable and necessary costs of issuing, carrying, administering, and securing the bonds or notes and to pay the costs incurred and to be incurred by the authority in the implementation of the livestock expansion and modernization loan program.
 
 ### History:
 
-1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63
+1994 c 619 s 7 ; 1995 c 220 s 55 ; 2000 c 477 s 59 ; 2000 c 488 art 3 s 18 ; 2002 c 379 art 1 s 15 ; 2004 c 254 s 21 ; 2009 c 94 art 1 s 88 ; 2015 c 44 s 26 ; 1Sp2015 c 4 art 2 s 66 ,67; 2017 c 88 art 2 s 63 ; 1Sp2019 c 1 art 2 s 14
 
 ## 41B.046 VALUE-ADDED AGRICULTURAL PRODUCT LOAN PROGRAM.
 
@@ -928,7 +930,7 @@ The authority may adopt rules necessary for the administration of the program in
 
 The authority shall establish and implement a disaster recovery loan program to help farmers:
 
-(1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock, when damaged by high winds, hail, tornado, or flood;
+(1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock, when damaged by high winds, hail, tornado, or flood, or the weight of snow, sleet, or ice;
 
 (2) purchase watering systems, irrigation systems, and other drought mitigation systems and practices when drought is the cause of the purchase;
 
@@ -946,7 +948,7 @@ To be eligible for this program, a borrower must:
 
 (1) meet the requirements of section 41B.03, subdivision 1 ;
 
-(2) certify that the damage or loss was (i) sustained within a county that was the subject of a state or federal disaster declaration or (ii) due to the confirmed presence of the highly pathogenic avian influenza in a commercial poultry or game flock located in Minnesota;
+(2) certify that the damage or loss was (i) sustained within a county that was the subject of a state or federal disaster declaration; (ii) due to the confirmed presence of the highly pathogenic avian influenza in a commercial poultry or game flock located in Minnesota; or (iii) due to an emergency as determined by the authority;
 
 (3) demonstrate an ability to repay the loan; and
 
@@ -968,7 +970,7 @@ To be eligible for this program, a borrower must:
 
 ### History:
 
-1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71
+1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2
 
 ## 41B.048 AGROFORESTRY LOAN PROGRAM.
 
@@ -1062,7 +1064,7 @@ The authority may issue revenue bonds to finance the agroforestry loan program i
 
 ### Subdivision 1. Establishment.
 
-The authority shall establish and implement a methane digester loan program to help finance the purchase of necessary equipment and the construction of a system that will utilize manure to produce electricity.
+The authority shall establish and implement a methane digester loan program to help finance the purchase of necessary equipment and the construction or improvement of a system that utilizes manure to produce electricity.
 
 ### Subd. 2. Deposit of repayments.
 
@@ -1102,11 +1104,11 @@ Notwithstanding section 41B.03 , to be eligible for a loan under this section a 
 
 (c) Loans under this program may be used as a match for federal loans or grants.
 
-(d) A borrower who has previously received a loan under subdivision 1 is prohibited from receiving another methane digester loan under subdivision 1.
+(d) A borrower who has previously received a loan under subdivision 1 may receive another methane digester loan under subdivision 1 if the previous loan has been repaid in full.
 
 ### History:
 
-2002 c 373 s 27 ; 1Sp2005 c 1 art 1 s 74 ,75; 1Sp2015 c 4 art 2 s 73
+2002 c 373 s 27 ; 1Sp2005 c 1 art 1 s 74 ,75; 1Sp2015 c 4 art 2 s 73 ; 2019 c 38 s 24 ,25
 
 41B.05 [Renumbered 41B.036 ]
 
@@ -1132,7 +1134,7 @@ Notwithstanding section 41B.03 , to be eligible for this program a borrower must
 
 ### Subd. 3. Loans.
 
-(a) The authority may participate in a livestock equipment loan equal to 90 percent of the purchased equipment value with an eligible lender to a farmer who is eligible under subdivision 2. Participation is limited to 45 percent of the principal amount of the loan or $40,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may differ from the interest rates and repayment terms of the lender's retained portion of the loan, but the authority's interest rate must not exceed three percent. The authority may review the interest annually and make adjustments as necessary.
+(a) The authority may participate in a livestock equipment loan equal to 90 percent of the purchased equipment value with an eligible lender to a farmer who is eligible under subdivision 2. Participation is limited to 45 percent of the principal amount of the loan or $100,000, whichever is less. The interest rates and repayment terms of the authority's participation interest may differ from the interest rates and repayment terms of the lender's retained portion of the loan, but the authority's interest rate must not exceed three percent. The authority may review the interest annually and make adjustments as necessary.
 
 (b) Standards for loan amortization must be set by the Rural Finance Authority and must not exceed ten years.
 
@@ -1156,7 +1158,7 @@ Money may be used for loans for the acquisition of equipment for animal housing,
 
 (4) milking parlors;
 
-(5) milking equipment;
+(5) milking equipment, including robotic equipment;
 
 (6) scales;
 
@@ -1176,7 +1178,7 @@ Money may be used for loans for the acquisition of equipment for animal housing,
 
 ### History:
 
-1Sp2005 c 1 art 1 s 76 ; 2007 c 45 art 1 s 53 ; 2012 c 244 art 1 s 47 ; 1Sp2015 c 4 art 2 s 74
+1Sp2005 c 1 art 1 s 76 ; 2007 c 45 art 1 s 53 ; 2012 c 244 art 1 s 47 ; 1Sp2015 c 4 art 2 s 74 ; 2019 c 38 s 26 ; 1Sp2019 c 1 art 2 s 15
 
 ## 41B.056 PILOT AGRICULTURAL MICROLOAN PROGRAM.
 
@@ -1266,11 +1268,11 @@ The authority shall establish a farm opportunity loan program to provide loans t
 
 ### Subd. 3. Loan participation.
 
-The authority may participate in a farm opportunity loan with an eligible lender, as defined in section 41B.02, subdivision 8 , to a farmer or a group of farmers on joint projects who are eligible under subdivision 2, paragraph (c), and who are actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $45,000 per individual, whichever is less. For loans to a group made up of four or more individuals, participation is limited to 45 percent of the principal amount of the loan or $180,000, whichever is less. The interest rate on the loans must not exceed six percent.
+The authority may participate in a farm opportunity loan with an eligible lender, as defined in section 41B.02, subdivision 8 , to a farmer or a group of farmers on joint projects who are eligible under subdivision 2, paragraph (c), and who are actively engaged in farming. Participation is limited to 45 percent of the principal amount of the loan or $100,000 per individual, whichever is less. For loans to a group made up of four or more individuals, participation is limited to 45 percent of the principal amount of the loan or $250,000, whichever is less. The interest rate on the loans must not exceed six percent.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 76
+1Sp2015 c 4 art 2 s 76 ; 2019 c 38 s 27
 
 ## 41B.06 RURAL FINANCE AUTHORITY REVOLVING LOAN ACCOUNT.
 
