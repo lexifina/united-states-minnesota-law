@@ -40,7 +40,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 3. Industrial hemp.
 
-"Industrial hemp" means the plant Cannabis sativa L. and any part of the plant, whether growing or not, with a delta-9 tetrahydrocannabinol concentration of not more than 0.3 percent on a dry weight basis. Industrial hemp is not marijuana as defined in section 152.01, subdivision 9 .
+"Industrial hemp" means the plant Cannabis sativa L. and any part of the plant, whether growing or not, including the plant's seeds, and all the plant's derivatives, extracts, cannabinoids, isomers, acids, salts, and salts of isomers, whether growing or not, with a delta-9 tetrahydrocannabinol concentration of not more than 0.3 percent on a dry weight basis. Industrial hemp is not marijuana as defined in section 152.01, subdivision 9 .
 
 ### Subd. 4. Marijuana.
 
@@ -48,15 +48,21 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 39
+1Sp2015 c 4 art 2 s 39 ; 1Sp2019 c 1 art 2 s 10
 
 ## 18K.03 AGRICULTURAL CROP; POSSESSION AUTHORIZED.
 
-Industrial hemp is an agricultural crop in this state. A person may possess, transport, process, sell, or buy industrial hemp that is grown pursuant to this chapter.
+### Subdivision 1. Industrial hemp.
+
+Industrial hemp is an agricultural crop in this state. A person may possess, transport, process, sell, or buy industrial hemp that is grown pursuant to this chapter or lawfully grown in another state.
+
+### Subd. 2. Sale to medical cannabis manufacturers.
+
+A licensee under this chapter may sell hemp products derived from industrial hemp grown in this state to medical cannabis manufacturers as authorized under sections 152.22 to 152.37 .
 
 ### History:
 
-1Sp2015 c 4 art 2 s 40
+1Sp2015 c 4 art 2 s 40 ; 1Sp2019 c 1 art 2 s 11 ; 1Sp2019 c 9 art 11 s 1
 
 ## 18K.04 LICENSING.
 
@@ -113,8 +119,6 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 ### History:
 
 1Sp2015 c 4 art 2 s 43
-
-NOTE: This section as added by Laws 2015, First Special Session chapter 4, article 2, section 43, is effective the day after the federal government authorizes the commercial production of industrial hemp. Laws 2015, First Special Session chapter 4, article 2, section 43, the effective date.
 
 ## 18K.07 FEES.
 
