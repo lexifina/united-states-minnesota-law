@@ -46,6 +46,8 @@ ENFORCEMENT
 
 18D.331 | CRIMINAL PENALTIES.
 
+18D.40 | ENHANCED PENALTIES; OUTDOOR RECREATION LANDS.
+
 ## 18D.01 DEFINITIONS.
 
 ### Subdivision 1. Definitions in chapters 18B, 18C, and 18F apply.
@@ -547,3 +549,11 @@ A person who knowingly disposes of an agricultural chemical in violation of this
 ### History:
 
 1989 c 326 art 7 s 14 ; 1991 c 250 s 25 -27; 1991 c 347 art 3 s 1 ; 2000 c 477 s 21
+
+## 18D.40 ENHANCED PENALTIES; OUTDOOR RECREATION LANDS.
+
+Notwithstanding limitations placed on administrative or civil penalty amounts under sections 18D.315 and 18D.325 , a person who applies a pesticide resulting in damage to adjacent property that is part of the state outdoor recreation system may be subject to a monetary penalty equal to twice the amount that the commissioner would otherwise assess for a comparable violation.
+
+### History:
+
+1Sp2019 c 1 art 2 s 9
