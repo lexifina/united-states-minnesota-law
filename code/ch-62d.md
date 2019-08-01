@@ -186,7 +186,7 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 (2) a health care professional licensed under health-related licensing boards, as defined in section 214.01, subdivision 2 , and any other health care professional otherwise licensed under the laws of this state or registered with the commissioner of health;
 
-(3) a group, professional corporation, or other organization which provides the services of individuals or entities identified in (2), including but not limited to a medical clinic, a medical group, a home health care agency, an urgent care center, and an emergent care center;
+(3) a group, professional corporation, or other organization which provides the services of individuals or entities identified in clause (2), including but not limited to a medical clinic, a medical group, a home health care agency, an urgent care center, and an emergent care center;
 
 (4) any person or organization providing administrative, financial, or management services to the health maintenance organization if the total payment for all services exceeds three percent of the gross revenues of the health maintenance organization.
 
@@ -216,7 +216,7 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 ### History:
 
-1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4
+1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4 ; 2019 c 50 art 1 s 17
 
 ## 62D.03 ESTABLISHMENT OF HEALTH MAINTENANCE ORGANIZATIONS.
 
@@ -1158,6 +1158,10 @@ The rates charged by health maintenance organizations and their representatives 
 
 No health maintenance organization shall discriminate in enrollment policy against any person solely by virtue of status as a recipient of medical assistance or Medicare.
 
+### Subd. 8a. Net earnings.
+
+All net earnings of a nonprofit health maintenance organization must be devoted to the nonprofit purposes of the health maintenance organization in providing comprehensive health care. A nonprofit health maintenance organization must not provide for the payment, whether directly or indirectly, of any part of its net earnings to any person for a purpose other than providing comprehensive health care, except that the health maintenance organization may make payments to providers or other persons based on the efficient provision of services or as incentives to provide quality care. The commissioner of health shall, pursuant to this chapter, revoke the certificate of authority of any nonprofit health maintenance organization in violation of this subdivision.
+
 ### Subd. 9.
 
 [Repealed, 2017 c 2 art 2 s 19 ]
@@ -1220,7 +1224,7 @@ A health maintenance organization may not deny or limit coverage of a service wh
 
 ### History:
 
-1973 c 670 s 12 ; 1974 c 284 s 8 ,9; 1975 c 323 s 4 ; 1976 c 296 art 1 s 18 ; 1977 c 305 s 45 ; 1980 c 614 s 74 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 30 -36; 1984 c 641 s 5 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 11 ,12; 1988 c 592 s 8 ,9; 1988 c 612 s 19 ,20; 1989 c 330 s 23 ; 1993 c 345 art 5 s 6 ; 1994 c 485 s 65 ; 1994 c 625 art 10 s 13 ; 1995 c 75 s 2 ; 1996 c 305 art 1 s 20 ; 1997 c 205 s 15 ; 1999 c 177 s 43
+1973 c 670 s 12 ; 1974 c 284 s 8 ,9; 1975 c 323 s 4 ; 1976 c 296 art 1 s 18 ; 1977 c 305 s 45 ; 1980 c 614 s 74 ; 1983 c 289 s 114 subd 1; 1984 c 464 s 30 -36; 1984 c 641 s 5 ; 1984 c 655 art 1 s 92 ; 1985 c 248 s 70 ; 1987 c 384 art 2 s 1 ; 1988 c 434 s 11 ,12; 1988 c 592 s 8 ,9; 1988 c 612 s 19 ,20; 1989 c 330 s 23 ; 1993 c 345 art 5 s 6 ; 1994 c 485 s 65 ; 1994 c 625 art 10 s 13 ; 1995 c 75 s 2 ; 1996 c 305 art 1 s 20 ; 1997 c 205 s 15 ; 1999 c 177 s 43 ; 1Sp2019 c 9 art 8 s 3
 
 ## 62D.121 REQUIRED REPLACEMENT COVERAGE.
 
@@ -1304,9 +1308,27 @@ Within the health maintenance organization's service area, the maximum travel di
 
 Within a health maintenance organization's service area, the maximum travel distance or time shall be the lesser of 60 miles or 60 minutes to the nearest provider of specialty physician services, ancillary services, specialized hospital services, and all other health services not listed in subdivision 1. The health maintenance organization must designate which method is used.
 
-### Subd. 3. Exception.
+### Subd. 3. Waiver.
 
-The commissioner shall grant an exception to the requirements of this section according to Minnesota Rules, part 4685.1010 , subpart 4, if the health maintenance organization can demonstrate with specific data that the requirement of subdivision 1 or 2 is not feasible in a particular service area or part of a service area.
+(a) A health maintenance organization may apply to the commissioner of health for a waiver of the requirements in subdivision 1 or 2 if it is unable to meet those requirements. A waiver application must be submitted on a form provided by the commissioner, must be accompanied by an application fee of $500 per county per year, for each application to waive the requirements in subdivision 1 or 2 for one or more provider types in that county, and must:
+
+(1) demonstrate with specific data that the requirements of subdivision 1 or 2 are not feasible in a particular service area or part of a service area; and
+
+(2) include specific information as to the steps that were and will be taken to address network inadequacy, and, for steps that will be taken prospectively to address network inadequacy, the time frame within which those steps will be taken.
+
+(b) Using the guidelines and standards established under section 62K.10, subdivision 5 , paragraph (b), the commissioner shall review each waiver request and shall approve a waiver only if:
+
+(1) the standards for approval established by the commissioner are satisfied; and
+
+(2) the steps that were and will be taken to address the network inadequacy and the time frame for implementing these steps satisfy the standards established by the commissioner.
+
+(c) If, in its waiver application, a health maintenance organization demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health maintenance organization is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telemedicine, as defined in section 62A.671, subdivision 9 .
+
+(d) A waiver shall automatically expire after three years. Upon or prior to expiration of a waiver, a health maintenance organization unable to meet the requirements in subdivision 1 or 2 must submit a new waiver application under paragraph (a) and must also submit evidence of steps the organization took to address the network inadequacy. When the commissioner reviews a waiver application for a network adequacy requirement which has been waived for the organization for the most recent three-year period, the commissioner shall also examine the steps the organization took during that three-year period to address network inadequacy, and shall only approve a subsequent waiver application if it satisfies the requirements in paragraph (b), demonstrates that the organization took the steps it proposed to address network inadequacy, and explains why the organization continues to be unable to satisfy the requirements in subdivision 1 or 2.
+
+(e) Application fees collected under this subdivision shall be deposited in the state government special revenue fund in the state treasury.
+
+[See Note.]
 
 ### Subd. 4. Application.
 
@@ -1324,9 +1346,15 @@ The commissioner shall grant an exception to the requirements of this section ac
 
 The commissioner of health, the commissioner of commerce, and the commissioner of human services shall merge reporting requirements for health maintenance organizations and county-based purchasing plans related to Minnesota Department of Health oversight of network adequacy under this section and the provider network list reported to the Department of Human Services under Minnesota Rules, part 4685.2100 . The commissioners shall work with health maintenance organizations and county-based purchasing plans to ensure that the report merger is done in a manner that simplifies health maintenance organization and county-based purchasing plan reporting processes.
 
+### Subd. 6. Provider network notifications.
+
+A health maintenance organization must provide on the organization's website the provider network for each product offered by the organization, and must update the organization's website at least once a month with any changes to the organization's provider network, including provider changes from in-network status to out-of-network status. A health maintenance organization must also provide on the organization's website, for each product offered by the organization, a list of the current waivers of the requirements in subdivision 1 or 2, in a format that is easily accessed and searchable by enrollees and prospective enrollees.
+
 ### History:
 
-1999 c 239 s 2 ; 2012 c 247 art 1 s 27 ; 2013 c 84 art 2 s 1
+1999 c 239 s 2 ; 2012 c 247 art 1 s 27 ; 2013 c 84 art 2 s 1 ; 1Sp2019 c 9 art 8 s 4 ,5
+
+NOTE: The amendment to subdivision 3 by Laws 2019, First Special Session chapter 9, article 8, section 4, is effective January 1, 2020, for health plans sold, issued, or renewed on or after January 1, 2021. Laws 2019, First Special Session chapter 9, article 8, section 4, the effective date.
 
 ## 62D.13 POWERS OF INSURERS AND NONPROFIT HEALTH SERVICE PLANS.
 
