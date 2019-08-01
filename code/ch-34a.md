@@ -376,11 +376,11 @@ If the governor declares an emergency order under section 12.31 and if the commi
 
 ### Subd. 7. Emergency powers.
 
-After an emergency declaration issued under chapter 12, chapter 35, or the federal Stafford Act, the commissioner may restrict the movement of food if the commissioner has probable cause to believe that the movement of food may: threaten the agricultural economy; transport a dangerous, infectious, or communicable disease; or threaten the health of animals. The commissioner may provide for the issuance of permits to allow for the continued movement of food upon meeting the disease control measures established by the commissioner.
+After an emergency declaration issued under chapter 12, chapter 35, or the federal Stafford Act, the commissioner may restrict the movement of food if the commissioner has probable cause to believe that the movement of food may: threaten the agricultural economy; transport a dangerous, infectious, or communicable disease; or threaten the health of animals. The commissioner may provide for the issuance of permits to allow for the continued movement of food upon meeting the control measures established by the commissioner.
 
 ### History:
 
-2012 c 244 art 2 s 34 ; 2015 c 44 s 20
+2012 c 244 art 2 s 34 ; 2015 c 44 s 20 ; 2019 c 38 s 20
 
 ## 34A.12 POWERS OF THE COMMISSIONER.
 
