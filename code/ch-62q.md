@@ -62,6 +62,8 @@ Section | Headnote
 
 62Q.184 | STEP THERAPY OVERRIDE.
 
+62Q.1841 | PROHIBITION ON USE OF STEP THERAPY FOR METASTATIC CANCER.
+
 62Q.185 | GUARANTEED RENEWABILITY; LARGE EMPLOYER GROUP.
 
 62Q.186 | PROHIBITION ON RESCISSIONS OF HEALTH PLANS.
@@ -104,6 +106,8 @@ Section | Headnote
 
 62Q.471 | EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
 
+62Q.48 | COST-SHARING IN PRESCRIPTION INSULIN DRUGS.
+
 62Q.49 | ENROLLEE COST SHARING; NEGOTIATED PROVIDER PAYMENTS.
 
 62Q.50 | PROSTATE CANCER SCREENING.
@@ -117,6 +121,8 @@ Section | Headnote
 62Q.526 | COVERAGE FOR PARTICIPATION IN APPROVED CLINICAL TRIALS.
 
 62Q.527 | NONFORMULARY ANTIPSYCHOTIC DRUGS; REQUIRED COVERAGE.
+
+62Q.528 | DRUG COVERAGE IN EMERGENCY SITUATIONS.
 
 62Q.53 | MENTAL HEALTH COVERAGE; MEDICALLY NECESSARY CARE.
 
@@ -308,13 +314,49 @@ MS 2012 [Renumbered subd 2b]
 
 "Medicare-related coverage" means a policy, contract, or certificate issued as a supplement to Medicare, regulated under sections 62A.3099 to 62A.44 , including Medicare select coverage; policies, contracts, or certificates that supplement Medicare issued by health maintenance organizations; or policies, contracts, or certificates governed by sections 1833 (known as "cost" or "HCPP" contracts), 1851 to 1859 (Medicare Advantage), 1860D (Medicare Part D), or 1876 (known as "TEFRA" or "risk" contracts) of the federal Social Security Act, United States Code, title 42, section 1395, et seq., as amended; or Section 4001 of the Balanced Budget Act of 1997 (BBA)(Public Law 105-33), Sections 1851 to 1859 of the Social Security Act establishing Part C of the Medicare program, known as the "Medicare Advantage program."
 
+### Subd 6a. Nonquantitative treatment limitations or NQTLs.
+
+"Nonquantitative treatment limitations" or "NQTLs" means processes, strategies, or evidentiary standards, or other factors that are not expressed numerically, but otherwise limit the scope or duration of benefits for treatment. NQTLs include but are not limited to:
+
+(1) medical management standards limiting or excluding benefits based on (i) medical necessity or medical appropriateness, or (ii) whether the treatment is experimental or investigative;
+
+(2) formulary design for prescription drugs;
+
+(3) health plans with multiple network tiers;
+
+(4) criteria and parameters for provider inclusion in provider networks, including credentialing standards and reimbursement rates;
+
+(5) health plan methods for determining usual, customary, and reasonable charges;
+
+(6) fail-first or step therapy protocols;
+
+(7) exclusions based on failure to complete a course of treatment;
+
+(8) restrictions based on geographic location, facility type, provider specialty, and other criteria that limit the scope or duration of benefits for services provided under the health plan;
+
+(9) in-network and out-of-network geographic limitations;
+
+(10) standards for providing access to out-of-network providers;
+
+(11) limitations on inpatient services for situations where the enrollee is a threat to self or others;
+
+(12) exclusions for court-ordered and involuntary holds;
+
+(13) experimental treatment limitations;
+
+(14) service coding;
+
+(15) exclusions for services provided by clinical social workers; and
+
+(16) provider reimbursement rates, including rates of reimbursement for mental health and substance use disorder services in primary care.
+
 ### Subd. 7. Primary care provider.
 
 "Primary care provider" means a health care professional who specializes in the practice of family medicine, general internal medicine, obstetrics and gynecology, or general pediatrics and is a licensed physician, a licensed and certified advanced practice registered nurse, or a licensed physician assistant.
 
 ### History:
 
-1994 c 625 art 2 s 14 ; 1995 c 234 art 2 s 2 -6; art 3 s 5; 1997 c 225 art 2 s 37 -39,62; 1998 c 254 art 1 s 15 ; 2001 c 215 s 26 ; 2004 c 268 s 7 ; 2005 c 17 art 1 s 14 ; art 3 s 2; 2013 c 84 art 1 s 60 -67
+1994 c 625 art 2 s 14 ; 1995 c 234 art 2 s 2 -6; art 3 s 5; 1997 c 225 art 2 s 37 -39,62; 1998 c 254 art 1 s 15 ; 2001 c 215 s 26 ; 2004 c 268 s 7 ; 2005 c 17 art 1 s 14 ; art 3 s 2; 2013 c 84 art 1 s 60 -67; 1Sp2019 c 9 art 8 s 12
 
 ## 62Q.02 APPLICABILITY OF CHAPTER.
 
@@ -804,11 +846,11 @@ A health plan company shall provide the written certifications of coverage requi
 
 (a) For the purposes of this section, the terms in this subdivision have the meanings given them.
 
-(b) "Clinical practice guideline" means a systematically developed statement to assist health care providers and enrollees in making decisions about appropriate health care services for specific clinical circumstances and conditions developed independently of a health plan company, pharmaceutical manufacturer, or any entity with a conflict of interest.
+(b) "Clinical practice guideline" means a systematically developed statement to assist health care providers and enrollees in making decisions about appropriate health care services for specific clinical circumstances and conditions developed independently of a health plan company, pharmaceutical manufacturer, or any entity with a conflict of interest. A clinical practice guideline also includes a preferred drug list developed in accordance with section 256B.0625 .
 
 (c) "Clinical review criteria" means the written screening procedures, decision abstracts, clinical protocols, and clinical practice guidelines used by a health plan company to determine the medical necessity and appropriateness of health care services.
 
-(d) "Health plan company" has the meaning given in section 62Q.01, subdivision 4 , but does not include a managed care organization or county-based purchasing plan participating in a public program under chapter 256B or 256L , or an integrated health partnership under section 256B.0755 .
+(d) "Health plan company" has the meaning given in section 62Q.01, subdivision 4 , but also includes a county-based purchasing plan participating in a public program under chapter 256B or 256L and an integrated health partnership under section 256B.0755 .
 
 (e) "Step therapy protocol" means a protocol or program that establishes the specific sequence in which prescription drugs for a specified medical condition, including self-administered and physician-administered drugs, are medically appropriate for a particular enrollee and are covered under a health plan.
 
@@ -830,13 +872,15 @@ A health plan company shall consider available recognized evidence-based and pee
 
 (iii) cause physical or mental harm to the enrollee;
 
-(2) the enrollee has had a trial of the required prescription drug covered by their current or previous health plan, or another prescription drug in the same pharmacologic class or with the same mechanism of action, and was adherent during such trial for a period of time sufficient to allow for a positive treatment outcome, and the prescription drug was discontinued by the enrollee's health care provider due to lack of effectiveness, or an adverse event. This clause does not prohibit a health plan company from requiring an enrollee to try another drug in the same pharmacologic class or with the same mechanism of action if that therapy sequence is supported by the evidence-based and peer-reviewed clinical practice guideline, Food and Drug Administration label, or pharmaceutical manufacturer's prescribing information; or
+(2) the enrollee has had a trial of the required prescription drug covered by their current or previous health plan, or another prescription drug in the same pharmacologic class or with the same mechanism of action, and was adherent during such trial for a period of time sufficient to allow for a positive treatment outcome, and the prescription drug was discontinued by the enrollee's health care provider due to lack of effectiveness, or an adverse event. This clause does not prohibit a health plan company from requiring an enrollee to try another drug in the same pharmacologic class or with the same mechanism of action if that therapy sequence is supported by the evidence-based and peer-reviewed clinical practice guideline, Food and Drug Administration label, or pharmaceutical manufacturer's prescribing information. This clause does not apply to the commissioner of human services or a managed care plan, county-based purchasing plan, or integrated health partnership administering a pharmacy benefit under chapter 256B or 256L;
 
-(3) the enrollee is currently receiving a positive therapeutic outcome on a prescription drug for the medical condition under consideration if, while on their current health plan or the immediately preceding health plan, the enrollee received coverage for the prescription drug and the enrollee's prescribing health care provider gives documentation to the health plan company that the change in prescription drug required by the step therapy protocol is expected to be ineffective or cause harm to the enrollee based on the known characteristics of the specific enrollee and the known characteristics of the required prescription drug.
+(3) for the fee-for-service system administered by the commissioner of human services, or a managed care plan, county-based purchasing plan, or integrated health partnership administering a pharmacy benefit under chapter 256B or 256L, the enrollee has had a trial of the required prescription drug covered by their current or previous health plan, or a drug in the same pharmacological class with the same mechanism of action, and was adherent during such trial for a period of time sufficient to allow for a positive treatment outcome, and the prescription drug was discontinued by the enrollee's health care provider due to lack of effectiveness, or an adverse event, or the prescriber submits an evidence-based and peer-reviewed clinical practice guideline supporting the use of the requested drug over the required prescription drug. This clause does not prohibit a managed care plan, county-based purchasing plan, or integrated health partnership from requiring an enrollee to try another drug in the same pharmacologic class with the same mechanism of action if that therapy sequence is supported by the evidence-based and peer-reviewed clinical practice guideline, Food and Drug Administration label, or pharmaceutical manufacturer's prescribing information; or
+
+(4) the enrollee is currently receiving a positive therapeutic outcome on a prescription drug for the medical condition under consideration if, while on their current health plan or the immediately preceding health plan, the enrollee received coverage for the prescription drug and the enrollee's prescribing health care provider gives documentation to the health plan company that the change in prescription drug required by the step therapy protocol is expected to be ineffective or cause harm to the enrollee based on the known characteristics of the specific enrollee and the known characteristics of the required prescription drug.
 
 (b) Upon granting a step therapy override, a health plan company shall authorize coverage for the prescription drug if the prescription drug is a covered prescription drug under the enrollee's health plan.
 
-(c) The enrollee, or the prescribing health care provider if designated by the enrollee, may appeal the denial of a step therapy override by a health plan company using the complaint procedure under sections 62Q.68 to 62Q.73 .
+(c) The enrollee, or the prescribing health care provider if designated by the enrollee, may appeal the denial of a step therapy override by a health plan company using the complaint procedure under sections 62Q.68 to 62Q.73 or 256.045 .
 
 (d) In a denial of an override request and any subsequent appeal, a health plan company's decision must specifically state why the step therapy override request did not meet the condition under paragraph (a) cited by the prescribing health care provider in requesting the step therapy override and information regarding the procedure to request external review of the denial pursuant to section 62Q.73 . A denial of a request for a step therapy override that is upheld on appeal is a final adverse determination for purposes of section 62Q.73 and is eligible for a request for external review by an enrollee pursuant to section 62Q.73 .
 
@@ -854,7 +898,31 @@ A health plan company shall consider available recognized evidence-based and pee
 
 ### History:
 
-2018 c 162 s 1
+2018 c 162 s 1 ; 1Sp2019 c 9 art 7 s 3 ,4
+
+## 62Q.1841 PROHIBITION ON USE OF STEP THERAPY FOR METASTATIC CANCER.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following definitions apply.
+
+(b) "Health plan" has the meaning given in section 62Q.01, subdivision 3 . Health plan includes health coverage provided by a county-based purchasing plan participating in a public program under chapter 256B or 256L or an integrated health partnership under section 256B.0755 .
+
+(c) "Stage four advanced metastatic cancer" means cancer that has spread from the primary or original site of the cancer to nearby tissues, lymph nodes, or other parts of the body.
+
+(d) "Step therapy protocol" has the meaning given in section 62Q.184, subdivision 1 .
+
+### Subd. 2. Prohibition on use of step therapy protocols.
+
+A health plan that provides coverage for the treatment of stage four advanced metastatic cancer or associated conditions must not limit or exclude coverage for a drug approved by the United States Food and Drug Administration that is on the health plan's prescription drug formulary by mandating that an enrollee with stage four advanced metastatic cancer or associated conditions follow a step therapy protocol if the use of the approved drug is consistent with:
+
+(1) a United States Food and Drug Administration-approved indication; and
+
+(2) a clinical practice guideline published by the National Comprehensive Care Network.
+
+### History:
+
+1Sp2019 c 9 art 8 s 13
 
 ## 62Q.185 GUARANTEED RENEWABILITY; LARGE EMPLOYER GROUP.
 
@@ -1360,11 +1428,29 @@ Nothing in this section prohibits a health plan company from providing coverage 
 
 (c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health and inpatient hospital and residential chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6655 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
 
-(d) All health plans must meet the requirements of the federal Mental Health Parity Act of 1996, Public Law 104-204; Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008; the Affordable Care Act; and any amendments to, and federal guidance or regulations issued under, those acts.
+(d) A health plan company must not impose an NQTL with respect to mental health and substance use disorders in any classification of benefits unless, under the terms of the health plan as written and in operation, any processes, strategies, evidentiary standards, or other factors used in applying the NQTL to mental health and substance use disorders in the classification are comparable to, and are applied no more stringently than, the processes, strategies, evidentiary standards, or other factors used in applying the NQTL with respect to medical and surgical benefits in the same classification.
+
+(e) All health plans must meet the requirements of the federal Mental Health Parity Act of 1996, Public Law 104-204; Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008; the Affordable Care Act; and any amendments to, and federal guidance or regulations issued under, those acts.
+
+(f) The commissioner may require information from health plan companies to confirm that mental health parity is being implemented by the health plan company. Information required may include comparisons between mental health and substance use disorder treatment and other medical conditions, including a comparison of prior authorization requirements, drug formulary design, claim denials, rehabilitation services, and other information the commissioner deems appropriate.
+
+(g) Regardless of the health care provider's professional license, if the service provided is consistent with the provider's scope of practice and the health plan company's credentialing and contracting provisions, mental health therapy visits and medication maintenance visits shall be considered primary care visits for the purpose of applying any enrollee cost-sharing requirements imposed under the enrollee's health plan.
+
+(h) By June 1 of each year, beginning June 1, 2021, the commissioner of commerce, in consultation with the commissioner of health, shall submit a report on compliance and oversight to the chairs and ranking minority members of the legislative committees with jurisdiction over health and commerce. The report must:
+
+(1) describe the commissioner's process for reviewing health plan company compliance with United States Code, title 42, section 18031(j), any federal regulations or guidance relating to compliance and oversight, and compliance with this section and section 62Q.53 ;
+
+(2) identify any enforcement actions taken by either commissioner during the preceding 12-month period regarding compliance with parity for mental health and substance use disorders benefits under state and federal law, summarizing the results of any market conduct examinations. The summary must include: (i) the number of formal enforcement actions taken; (ii) the benefit classifications examined in each enforcement action; and (iii) the subject matter of each enforcement action, including quantitative and nonquantitative treatment limitations;
+
+(3) detail any corrective action taken by either commissioner to ensure health plan company compliance with this section, section 62Q.53 , and United States Code, title 42, section 18031(j); and
+
+(4) describe the information provided by either commissioner to the public about alcoholism, mental health, or chemical dependency parity protections under state and federal law.
+
+The report must be written in nontechnical, readily understandable language and must be made available to the public by, among other means as the commissioners find appropriate, posting the report on department websites. Individually identifiable information must be excluded from the report, consistent with state and federal privacy protections.
 
 ### History:
 
-1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75 ; 2016 c 158 art 1 s 22 ,214
+1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75 ; 2016 c 158 art 1 s 22 ,214; 1Sp2019 c 9 art 8 s 14
 
 ## 62Q.471 EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
 
@@ -1375,6 +1461,34 @@ Nothing in this section prohibits a health plan company from providing coverage 
 ### History:
 
 1Sp2001 c 9 art 9 s 1 ; 2002 c 379 art 1 s 113 ; 2005 c 132 s 16 ; 2014 c 275 art 1 s 9
+
+## 62Q.48 COST-SHARING IN PRESCRIPTION INSULIN DRUGS.
+
+### Subdivision 1. Scope of coverage.
+
+This section applies to all health plans issued or renewed to a Minnesota resident.
+
+### Subd. 2. Definitions.
+
+(a) For the purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Cost-sharing" means a deductible payment, co-payment, or coinsurance amount imposed on an enrollee for a covered prescription drug in accordance with the terms and conditions of the enrollee's health plan.
+
+(c) "Legend drug" has the same meaning as in section 151.01, subdivision 17 .
+
+(d) "Prescription insulin drug" means a legend drug that contains insulin and is used to treat diabetes.
+
+(e) "Net price" means the health plan company's cost for a prescription insulin drug, including any rebates or discounts received by or accrued directly or indirectly to the health plan company from a drug manufacturer or pharmacy benefit manager.
+
+### Subd. 3. Cost-sharing limits.
+
+(a) A health plan that imposes a cost-sharing requirement on the coverage of a prescription insulin drug shall limit the total amount of cost-sharing that an enrollee is required to pay at point of sale, including deductible payments and the cost-sharing amounts charged once the deductible is met at an amount that does not exceed the net price of the prescription insulin drug.
+
+(b) Nothing in this section shall prevent a health plan company from imposing a cost-sharing requirement that is less than the amount specified in paragraph (a).
+
+### History:
+
+1Sp2019 c 9 art 8 s 15
 
 ## 62Q.49 ENROLLEE COST SHARING; NEGOTIATED PROVIDER PAYMENTS.
 
@@ -1655,6 +1769,14 @@ A health plan company must promptly grant an exception to the health plan's drug
 ### History:
 
 1Sp2001 c 9 art 9 s 2 ; 2002 c 379 art 1 s 113
+
+## 62Q.528 DRUG COVERAGE IN EMERGENCY SITUATIONS.
+
+A health plan that provides prescription drug coverage must provide coverage for a prescription drug dispensed by a pharmacist under section 151.211, subdivision 3 , under the terms of coverage that would apply had the prescription drug been dispensed according to a prescription.
+
+### History:
+
+1Sp2019 c 9 art 9 s 2
 
 ## 62Q.53 MENTAL HEALTH COVERAGE; MEDICALLY NECESSARY CARE.
 
