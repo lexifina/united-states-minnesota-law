@@ -148,6 +148,8 @@ FINANCIAL REGULATION
 
 60A.139 | ELECTRONIC NOTICES AND DOCUMENTS.
 
+60A.1391 | CORPORATE GOVERNANCE ANNUAL DISCLOSURE.
+
 FEES
 
 60A.14 | FEES.
@@ -2428,8 +2430,6 @@ If the letter of credit is made subject to the Uniform Customs and Practice for 
 
 MS 2016 [Repealed by amendment, 2018 c 125 s 5 ]
 
-[See Note.]
-
 ### Subd. 9. Additional requirements.
 
 If the letter of credit is issued by a financial institution authorized to issue letters of credit, other than a qualified United States financial institution as described in section 60A.093 , then the following additional requirements must be met:
@@ -2464,13 +2464,9 @@ A letter of credit may not be used to reduce any liability for reinsurance ceded
 
 MS 2016 [Repealed by amendment, 2018 c 125 s 5 ]
 
-[See Note.]
-
 ### History:
 
 1994 c 426 s 2 ; 2018 c 125 s 5
-
-NOTE: The repeal of subdivisions 8 and 12 are effective January 1, 2019.
 
 ## 60A.097 QUALIFYING TRUST AGREEMENTS.
 
@@ -2616,8 +2612,6 @@ A trust agreement may be used to reduce any liability for reinsurance ceded to a
 
 MS 2016 [Repealed by amendment, 2018 c 125 s 6 ]
 
-[See Note.]
-
 ### Subd. 8. Effect of failure to identify beneficiary.
 
 The failure of any trust agreement to specifically identify the beneficiary, as defined in subdivision 2, paragraph (a), must not be construed to affect any actions or rights which the commissioner may take or possess pursuant to the laws of this state.
@@ -2625,8 +2619,6 @@ The failure of any trust agreement to specifically identify the beneficiary, as 
 ### History:
 
 1994 c 426 s 3 ; 2018 c 125 s 6
-
-NOTE: The repeal of subdivision 7 is effective January 1, 2019.
 
 ## 60A.10 DEPOSITS FOR PROTECTION OF POLICYHOLDERS.
 
@@ -2760,7 +2752,7 @@ The following terms have the meanings assigned in this subdivision for purposes 
 
 (o) "Obligations" include bonds, notes, debentures, transportation equipment certificates, repurchase agreements, bank certificates of deposit, time deposits, bankers' acceptances, and other obligations for the payment of money not in default as to payments of principal and interest on the date of investment, whether constituting general obligations of the issuer or payable only out of certain revenues or certain funds pledged or otherwise dedicated for payment. Leases are considered obligations if the lease is assigned for the benefit of the company and is nonterminable by the lessee or lessees thereunder upon foreclosure of any lien upon the leased property, and rental payments are sufficient to amortize the investment over the primary lease term;
 
-(p) "Qualified assets" means the sum of (1) all investments qualified in accordance with this section other than investments in affiliates and subsidiaries, (2) investments in obligations of affiliates as defined in section 60D.15, subdivision 2 , secured by real or personal property sufficient to qualify the investment under subdivision 19 or 23, (3) qualified investments in subsidiaries, as defined in section 60D.15, subdivision 9 , on a consolidated basis with the insurance company without allowance for goodwill or other intangible value, and (4) cash on hand and on deposit, agent's balances or uncollected premiums not due more than 90 days, assets held pursuant to section 60A.12, subdivision 2 , investment income due and accrued, funds due or on deposit or recoverable on loss payments under contracts of reinsurance entered into pursuant to section 60A.09 , premium bills and notes receivable, federal income taxes recoverable, and equities and deposits in pools and associations;
+(p) "Qualified assets" means the sum of (1) all investments qualified in accordance with this section other than investments in affiliates and subsidiaries, (2) investments in obligations of affiliates as defined in section 60D.15, subdivision 2 , secured by real or personal property sufficient to qualify the investment under subdivision 19 or 23, (3) qualified investments in subsidiaries, as defined in section 60D.15, subdivision 9 , on a consolidated basis with the insurance company without allowance for goodwill or other intangible value, and (4) cash on hand and on deposit, agent's balances or uncollected premiums not due more than 90 days, investment income due and accrued, funds due or on deposit or recoverable on loss payments under contracts of reinsurance entered into pursuant to section 60A.09 , premium bills and notes receivable, federal income taxes recoverable, and equities and deposits in pools and associations;
 
 (q) "Qualified net earnings" means that the net earnings of the issuer after elimination of extraordinary nonrecurring items of income and expense and before income taxes and fixed charges over the five immediately preceding completed fiscal years, or its period of existence if less than five years, has averaged not less than 1-1/4 times its average annual fixed charges applicable to the period;
 
@@ -2992,7 +2984,7 @@ An insurer engaging in replication transactions shall include all replicated inv
 
 ### History:
 
-1967 c 395 art 1 s 11 ; 1969 c 7 s 14 -16; 1969 c 494 s 5 -11; 1974 c 64 s 4 ,5; 1978 c 465 s 5 ; 1981 c 211 s 9 -26,42; 1Sp1981 c 4 art 4 s 6 ,7; 1982 c 424 s 10 ,11; 1982 c 622 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 340 s 1 -8; 1984 c 382 s 3 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 16 art 2 s 17 ; 1986 c 444 ; 1987 c 189 s 1 ,2; 1991 c 325 art 8 s 1 -17; art 10 s 6; 1992 c 540 art 2 s 5 ,6; 1993 c 13 art 2 s 1 ; 1993 c 299 s 1 ; 1994 c 425 s 2 ; 1995 c 214 s 5 ,6; 1996 c 446 art 2 s 5 ; 2000 c 350 s 1 ; 2001 c 131 s 1 ,2; 2001 c 215 s 3 ; 2008 c 240 s 6
+1967 c 395 art 1 s 11 ; 1969 c 7 s 14 -16; 1969 c 494 s 5 -11; 1974 c 64 s 4 ,5; 1978 c 465 s 5 ; 1981 c 211 s 9 -26,42; 1Sp1981 c 4 art 4 s 6 ,7; 1982 c 424 s 10 ,11; 1982 c 622 s 1 ; 1983 c 289 s 114 subd 1; 1983 c 340 s 1 -8; 1984 c 382 s 3 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 16 art 2 s 17 ; 1986 c 444 ; 1987 c 189 s 1 ,2; 1991 c 325 art 8 s 1 -17; art 10 s 6; 1992 c 540 art 2 s 5 ,6; 1993 c 13 art 2 s 1 ; 1993 c 299 s 1 ; 1994 c 425 s 2 ; 1995 c 214 s 5 ,6; 1996 c 446 art 2 s 5 ; 2000 c 350 s 1 ; 2001 c 131 s 1 ,2; 2001 c 215 s 3 ; 2008 c 240 s 6 ; 2019 c 50 art 1 s 16
 
 60A.111 [Repealed, 2001 c 215 s 41 ]
 
@@ -3316,13 +3308,19 @@ The definitions in this subdivision apply to this section.
 
 (a) "Accountant" and "independent public accountant" mean an independent certified public accountant or accounting firm in good standing with the American Institute of Certified Public Accountants and in all states in which the accountant or firm is licensed or is required to be licensed to practice. For Canadian and British companies, the term means a Canadian-chartered or British-chartered accountant.
 
-(b) "Audit committee" means a committee or equivalent body established by the board of directors of an entity for the purpose of overseeing the accounting and financial reporting processes of an insurer or group of insurers, and audits of financial statements of the insurer or group of insurers. The audit committee of any entity that controls a group of insurers may be deemed to be the audit committee for one or more of these controlled insurers solely for the purposes of this section at the election of the controlling person under subdivision 15, paragraph (e). If an audit committee is not designated by the insurer, the insurer's entire board of directors constitutes the audit committee.
+(b) "Affiliate" or "affiliated" means a person that directly or indirectly through one or more intermediaries controls, is controlled by, or is under common control with a person.
 
-(c) "Indemnification" means an agreement of indemnity or a release from liability where the intent or effect is to shift or limit in any manner the potential liability of the person or firm for failure to adhere to applicable auditing or professional standards, whether or not resulting in part from knowing of other misrepresentations made by the insurer or its representatives.
+(c) "Audit committee" means a committee or equivalent body established by the board of directors of an entity for the purpose of overseeing the accounting and financial reporting processes of an insurer or group of insurers, the internal audit function of an insurer or group of insurers, if applicable, and external audits of financial statements of the insurer or group of insurers. The audit committee of any entity that controls a group of insurers may be deemed to be the audit committee for one or more of these controlled insurers solely for the purposes of this section at the election of the controlling person under subdivision 15, paragraph (e). If an audit committee is not designated by the insurer, the insurer's entire board of directors constitutes the audit committee.
 
-(d) "Independent board member" has the same meaning as described in subdivision 15, paragraph (c).
+(d) "Audited financial report" means the report described in subdivision 4.
 
-(e) "Internal control over financial reporting" means a process effected by an entity's board of directors, management, and other personnel designed to provide reasonable assurance regarding the reliability of the financial statements, for example, those items specified in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c), and includes those policies and procedures that:
+(e) "Indemnification" means an agreement of indemnity or a release from liability where the intent or effect is to shift or limit in any manner the potential liability of the person or firm for failure to adhere to applicable auditing or professional standards, whether or not resulting in part from knowing of other misrepresentations made by the insurer or its representatives.
+
+(f) "Independent board member" has the same meaning as described in subdivision 15, paragraph (c).
+
+(g) "Internal audit function" means a person or persons that provide independent, objective and reasonable assurance designed to add value and improve an organization's operations and accomplish its objectives by bringing a systematic, disciplined approach to evaluate and improve the effectiveness of risk management, control, and governance processes.
+
+(h) "Internal control over financial reporting" means a process effected by an entity's board of directors, management, and other personnel designed to provide reasonable assurance regarding the reliability of the financial statements, for example, those items specified in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c), and includes those policies and procedures that:
 
 (1) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of assets;
 
@@ -3330,13 +3328,13 @@ The definitions in this subdivision apply to this section.
 
 (3) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of assets that could have a material effect on the financial statements, for example, those items specified in subdivision 4, paragraphs (a), clauses (2) to (6), (b), and (c).
 
-(f) "SEC" means the United States Securities and Exchange Commission.
+(i) "SEC" means the United States Securities and Exchange Commission.
 
-(g) "Section 404" means Section 404 of the Sarbanes-Oxley Act of 2002 and the SEC's rules and regulations promulgated under it.
+(j) "Section 404" means Section 404 of the Sarbanes-Oxley Act of 2002 and the SEC's rules and regulations promulgated under it.
 
-(h) "Section 404 report" means management's report on "internal control over financial reporting" as defined by the SEC and the related attestation report of the independent certified public accountant as described in paragraph (a).
+(k) "Section 404 report" means management's report on "internal control over financial reporting" as defined by the SEC and the related attestation report of the independent certified public accountant as described in paragraph (a).
 
-(i) "SOX compliant entity" means an entity that either is required to be compliant with, or voluntarily is compliant with, all of the following provisions of the Sarbanes-Oxley Act of 2002: (i) the preapproval requirements of Section 201 (section 10A(i) of the Securities Exchange Act of 1934); (ii) the audit committee independence requirements of Section 301 (section 10A(m)(3) of the Securities Exchange Act of 1934); and (iii) the internal control over financial reporting requirements of Section 404 (Item 308 of SEC Regulation S-K).
+(l) "SOX compliant entity" means an entity that either is required to be compliant with, or voluntarily is compliant with, all of the following provisions of the Sarbanes-Oxley Act of 2002: (i) the preapproval requirements of Section 201 (section 10A(i) of the Securities Exchange Act of 1934); (ii) the audit committee independence requirements of Section 301 (section 10A(m)(3) of the Securities Exchange Act of 1934); and (iii) the internal control over financial reporting requirements of Section 404 (Item 308 of SEC Regulation S-K).
 
 ### Subd. 2. Filing requirements.
 
@@ -3480,15 +3478,17 @@ Work papers are the records kept by the independent certified public accountant 
 
 (a) The audit committee must be directly responsible for the appointment, compensation, and oversight of the work of any accountant including resolution of disagreements between management and the accountant regarding financial reporting for the purpose of preparing or issuing the audited financial report or related work pursuant to this section. Each accountant shall report directly to the audit committee.
 
-(b) Each member of the audit committee must be a member of the board of directors of the insurer or a member of the board of directors of an entity elected pursuant to paragraph (e) and subdivision 1, paragraph (b).
+(b) The audit committee of an insurer or group of insurers is responsible for overseeing the insurer's internal audit function and granting the person or persons performing the function suitable authority and resources to fulfill their responsibilities if required by subdivision 15a.
 
-(c) In order to be considered independent for purposes of this section, a member of the audit committee may not, other than in his or her capacity as a member of the audit committee, the board of directors, or any other board committee, accept any consulting, advisory, or other compensatory fee from the entity or be an affiliated person of the entity or any subsidiary of the entity. However, if law requires board participation by otherwise nonindependent members, that law shall prevail and such members may participate in the audit committee and be designated as independent for audit committee purposes, unless they are an officer or employee of the insurer or one of its affiliates.
+(c) Each member of the audit committee must be a member of the board of directors of the insurer or a member of the board of directors of an entity elected pursuant to paragraph (f) and subdivision 1, paragraph (c).
 
-(d) If a member of the audit committee ceases to be independent for reasons outside the member's reasonable control, that person, with notice by the responsible entity to the state, may remain an audit committee member of the responsible entity until the earlier of the next annual meeting of the responsible entity or one year from the occurrence of the event that caused the member to be no longer independent.
+(d) In order to be considered independent for purposes of this section, a member of the audit committee may not, other than in his or her capacity as a member of the audit committee, the board of directors, or any other board committee, accept any consulting, advisory, or other compensatory fee from the entity or be an affiliated person of the entity or any subsidiary of the entity. However, if law requires board participation by otherwise nonindependent members, that law shall prevail and such members may participate in the audit committee and be designated as independent for audit committee purposes, unless they are an officer or employee of the insurer or one of its affiliates.
 
-(e) To exercise the election of the controlling person to designate the audit committee for purposes of this section, the ultimate controlling person shall provide written notice to the commissioners of the affected insurers. Notification must be made timely before the issuance of the statutory audit report and include a description of the basis for the election. The election can be changed through notice to the commissioner by the insurer, which shall include a description of the basis for the change. The election remains in effect for perpetuity, until rescinded.
+(e) If a member of the audit committee ceases to be independent for reasons outside the member's reasonable control, that person, with notice by the responsible entity to the state, may remain an audit committee member of the responsible entity until the earlier of the next annual meeting of the responsible entity or one year from the occurrence of the event that caused the member to be no longer independent.
 
-(f) The audit committee shall require the accountant that performs for an insurer any audit required by this section to timely report to the audit committee in accordance with the requirements of SAS No. 114, The Auditor's Communication with Those Charged with Governance, or its replacement, including:
+(f) To exercise the election of the controlling person to designate the audit committee for purposes of this section, the ultimate controlling person shall provide written notice to the commissioners of the affected insurers. Notification must be made timely before the issuance of the statutory audit report and include a description of the basis for the election. The election can be changed through notice to the commissioner by the insurer, which shall include a description of the basis for the change. The election remains in effect for perpetuity, until rescinded.
+
+(g) The audit committee shall require the accountant that performs for an insurer any audit required by this section to timely report to the audit committee in accordance with the requirements of SAS No. 114, The Auditor's Communication with Those Charged with Governance, or its replacement, including:
 
 (1) all significant accounting policies and material permitted practices;
 
@@ -3496,9 +3496,9 @@ Work papers are the records kept by the independent certified public accountant 
 
 (3) other material written communications between the accountant and the management of the insurer, such as any management letter or schedule of unadjusted differences.
 
-(g) If an insurer is a member of an insurance holding company system, the reports required by paragraph (f) may be provided to the audit committee on an aggregate basis for insurers in the holding company system, provided that any substantial differences among insurers in the system are identified to the audit committee.
+(h) If an insurer is a member of an insurance holding company system, the reports required by paragraph (g) may be provided to the audit committee on an aggregate basis for insurers in the holding company system, provided that any substantial differences among insurers in the system are identified to the audit committee.
 
-(h) The proportion of independent audit committee members shall meet or exceed the following criteria:
+(i) The proportion of independent audit committee members shall meet or exceed the following criteria:
 
 (1) for companies with prior calendar year direct written and assumed premiums $0 to $300,000,000, no minimum requirements;
 
@@ -3506,9 +3506,25 @@ Work papers are the records kept by the independent certified public accountant 
 
 (3) for companies with prior calendar year direct written and assumed premiums over $500,000,000, 75 percent or more must be independent.
 
-(i) An insurer with direct written and assumed premium, excluding premiums reinsured with the Federal Crop Insurance Corporation and Federal Flood Program, less than $500,000,000 may make application to the commissioner for a waiver from the requirements of this subdivision based upon hardship. The insurer shall file, with its annual statement filing, the approval for relief from this subdivision with the states that it is licensed in or doing business in and the NAIC. If the nondomestic state accepts electronic filing with the NAIC, the insurer shall file the approval in an electronic format acceptable to the NAIC.
+(j) An insurer with direct written and assumed premium, excluding premiums reinsured with the Federal Crop Insurance Corporation and Federal Flood Program, less than $500,000,000 may make application to the commissioner for a waiver from the requirements of this subdivision based upon hardship. The insurer shall file, with its annual statement filing, the approval for relief from this subdivision with the states that it is licensed in or doing business in and the NAIC. If the nondomestic state accepts electronic filing with the NAIC, the insurer shall file the approval in an electronic format acceptable to the NAIC.
 
 This subdivision does not apply to foreign or alien insurers licensed in this state or an insurer that is a SOX compliant entity or a direct or indirect wholly owned subsidiary of a SOX compliant entity.
+
+### Subd. 15a. Internal audit function requirements.
+
+(a) An insurer is exempt from the requirements of this subdivision if:
+
+(1) the insurer has annual direct written and unaffiliated assumed premium, including international direct and assumed premium but excluding premiums reinsured with the Federal Crop Insurance Corporation and Federal Flood Program, less than $500,000,000; and
+
+(2) if the insurer is a member of a group of insurers, the group has annual direct written and unaffiliated assumed premium including international direct and assumed premium, but excluding premiums reinsured with the Federal Crop Insurance Corporation and Federal Flood Program, less than $1,000,000,000.
+
+(b) The insurer or group of insurers shall establish an internal audit function providing independent, objective, and reasonable assurance to the audit committee and insurer management regarding the insurer's governance, risk management, and internal controls. This assurance shall be provided by performing general and specific audits, reviews, and tests and by employing other techniques deemed necessary to protect assets, evaluate control effectiveness and efficiency, and evaluate compliance with policies and regulations.
+
+(c) In order to ensure that internal auditors remain objective, the internal audit function must be organizationally independent. Specifically, the internal audit function will not defer ultimate judgment on audit matters to others, and shall appoint an individual to head the internal audit function who will have direct and unrestricted access to the board of directors. Organizational independence does not preclude dual-reporting relationships.
+
+(d) The head of the internal audit function shall report to the audit committee regularly, but no less than annually, on the periodic audit plan, factors that may adversely impact the internal audit function's independence or effectiveness, material findings from completed audits and the appropriateness of corrective actions implemented by management as a result of audit findings.
+
+(e) If an insurer is a member of an insurance holding company system or included in a group of insurers, the insurer may satisfy the internal audit function requirements set forth in this section at the ultimate controlling parent level, an intermediate holding company level or the individual legal entity level.
 
 ### Subd. 16. Conduct of insurer in connection with the preparation of required reports and documents.
 
@@ -3576,6 +3592,8 @@ may file its or its parent's Section 404 report and an addendum in satisfaction 
 
 (b) This section applies to all insurers, unless otherwise indicated, required to file an annual audit by subdivision 2, except insurers having less than $1,000,000 of direct written premiums in this state in any calendar year and fewer than 1,000 policyholders or certificate holders of directly written policies nationwide at the end of the calendar year, are exempt from this section for that year, unless the commissioner makes a specific finding that compliance is necessary for the commissioner to carry out statutory responsibilities, except that insurers having assumed premiums from reinsurance contracts or treaties of $1,000,000 or more are not exempt.
 
+(c) If an insurer or group of insurers that is exempt from the subdivision 15a requirements no longer qualifies for that exemption, it shall have one year after the year the threshold is exceeded to comply with the requirements.
+
 ### Subd. 19. Canadian and British companies.
 
 (a) In the case of Canadian and British insurers, the annual audited financial report means the annual statement of total business on the form filed by these companies with their domiciliary supervision authority and duly audited by an independent chartered accountant.
@@ -3604,7 +3622,7 @@ An annual statement, report, or document related to the business of insurance mu
 
 ### History:
 
-2009 c 37 art 3 s 11
+2009 c 37 art 3 s 11 ; 2019 c 26 art 1 s 1 -4
 
 ## 60A.1295 ACTUARIAL OPINION OF RESERVES AND SUPPORTING DOCUMENTATION.
 
@@ -3967,6 +3985,182 @@ This section does not apply to:
 ### History:
 
 2013 c 130 s 2
+
+## 60A.1391 CORPORATE GOVERNANCE ANNUAL DISCLOSURE.
+
+### Subdivision 1. Scope.
+
+(a) Nothing in this section shall be construed to prescribe or impose corporate governance standards and internal procedure beyond that which is required under applicable state corporate law. Nothing in this section shall be construed to limit the commissioner's authority, or the rights or obligations of third parties.
+
+(b) The requirements of this section apply to all insurers domiciled in this state.
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Commissioner" means the commissioner of commerce.
+
+(c) "Corporate Governance Annual Disclosure (CGAD)" means a confidential report filed by the insurer or insurance group according to this section.
+
+(d) "Insurance group" means those insurers and affiliates included within an insurance holding company system as defined in section 60D.15, subdivision 5 .
+
+(e) "Insurer" has the meaning given in section 60A.705, subdivision 4 , except that it does not include agencies, authorities, or instrumentalities of the United States, its possessions and territories, the Commonwealth of Puerto Rico, the District of Columbia, or a state or political subdivision of a state.
+
+(f) "ORSA summary report" means the report filed under section 60D.54 .
+
+(g) "Senior management" means any corporate officer responsible for reporting information to the board of directors at regular intervals or providing this information to shareholders or regulators and shall include, for example and without limitation, the Chief Executive Officer (CEO), Chief Financial Officer (CFO), Chief Operations Officer (COO), Chief Procurement Officer (CPO), Chief Legal Officer (CLO), Chief Information Officer (CIO), Chief Technology Officer (CTO), Chief Revenue Officer (CRO), Chief Visionary Officer (CVO), or any other "C" level executive.
+
+### Subd. 3. Disclosure and filing requirements.
+
+(a) An insurer, or the insurance group of which the insurer is a member, shall, no later than June 1 of each calendar year, submit to the commissioner a Corporate Governance Annual Disclosure (CGAD) that contains the information described in subdivision 4. Notwithstanding any request from the commissioner made pursuant to paragraph (c), if the insurer is a member of an insurance group, the insurer shall submit the report required by this section to the commissioner of the lead state for the insurance group, in accordance with the laws of the lead state, as determined by the procedures outlined in the most recent Financial Analysis Handbook adopted by the NAIC.
+
+(b) The CGAD must include a signature of the insurer or insurance group's chief executive officer or corporate secretary attesting to the best of that individual's belief and knowledge that the insurer has implemented the corporate governance practices and that a copy of the disclosure has been provided to the insurer's or the insurance group's board of directors or the appropriate committee thereof.
+
+(c) An insurer not required to submit a CGAD under this section shall do so upon the commissioner's request.
+
+(d) For purposes of completing the CGAD, the insurer or insurance group may provide information regarding corporate governance at the ultimate controlling parent level, an intermediate holding company level, or the individual legal entity level, depending upon how the insurer or insurance group has structured its system of corporate governance. The insurer or insurance group is encouraged to make the CGAD disclosures at the level at which the insurer's or insurance group's risk appetite is determined, or at which the earnings, capital, liquidity, operations, and reputation of the insurer are overseen collectively and at which the supervision of those factors are coordinated and exercised, or the level at which legal liability for failure of general corporate governance duties would be placed. If the insurer or insurance group determines the level of reporting based on these criteria, it shall indicate which of the three criteria was used to determine the level of reporting and explain any subsequent changes in level of reporting.
+
+(e) The review of the CGAD and any additional requests for information shall be made through the lead state as determined by the procedures within the most recent Financial Analysis Handbook referenced in paragraph (a). If the CGAD is completed at the insurance group level, then it must be filed with the lead state of the group as determined by the procedures outlined in the most recent Financial Analysis Handbook adopted by the NAIC. In these instances, a copy of the CGAD must also be provided to the chief regulatory official of any state in which the insurance group has a domestic insurer, upon request.
+
+(f) Insurers providing information substantially similar to the information required under this section in other documents provided to the commissioner, including proxy statements filed in conjunction with Form B requirements, or other state or federal filings provided to this department shall not be required to duplicate that information in the CGAD, but shall be required to clearly cross-reference the location of the relevant information within the CGAD and attach the referenced document in which the information is included if not already filed with or available to the regulator.
+
+(g) Each year following the initial filing of the CGAD, the insurer or insurance group shall file an amended version of the previously filed CGAD indicating where changes have been made. If no changes were made in the information or activities reported by the insurer or insurance group, the filing should so state.
+
+### Subd. 4. Contents of Corporate Governance Annual Disclosure.
+
+(a) The insurer or insurance group shall have discretion regarding the appropriate format for providing the information required by this section, provided the CGAD shall contain the material information necessary to permit the commissioner to gain an understanding of the insurer's or group's corporate governance structure, policies, and practices. The commissioner may request additional information deemed material and necessary to provide the commissioner with a clear understanding of the corporate governance policies, the reporting or information system, or controls implementing those policies. Documentation and supporting information shall be maintained and made available upon examination or upon request of the commissioner.
+
+(b) The insurer or insurance group shall be as descriptive as possible in completing the CGAD, with inclusion of attachments or example documents that are used in the governance process, as these may provide a means to demonstrate the strengths of their governance framework and practices.
+
+(c) The CGAD shall describe the insurer's or insurance group's corporate governance framework and structure including consideration of the following:
+
+(1) the board and various committees thereof ultimately responsible for overseeing the insurer or insurance group and the level(s) at which that oversight occurs (e.g., ultimate control level, intermediate holding company, legal entity, etc.). The insurer or insurance group shall describe and discuss the rationale for the current board size and structure; and
+
+(2) the duties of the board and each of its significant committees and how they are governed (e.g., bylaws, charters, informal mandates, etc.), as well as how the board's leadership is structured, including a discussion of the roles of Chief Executive Officer and Chairman of the Board within the organization.
+
+(d) The insurer or insurance group shall describe the policies and practices of the most senior governing entity and significant committees thereof, including a discussion of the following factors:
+
+(1) how the qualifications, expertise, and experience of each board member meet the needs of the insurer or insurance group;
+
+(2) how an appropriate amount of independence is maintained on the board and its significant committees;
+
+(3) the number of meetings held by the board and its significant committees over the past year as well as the information on director attendance;
+
+(4) how the insurer or insurance group identifies, nominates, and elects members to the board and its committees. The discussion should include, for example:
+
+(i) whether the nomination committee is in place to identify and select individuals for consideration;
+
+(ii) whether term limits are placed on directors;
+
+(iii) how the election and reelection processes function; and
+
+(iv) whether a board diversity policy is in place and if so, how it functions; and
+
+(5) the processes in place for the board to evaluate its performance and the performance of its committees, as well as any recent measures taken to improve performance, including any board or committee training programs that have been put in place.
+
+(e) The insurer or insurance group shall describe the policies and practices for directing senior management, including a description of the following factors:
+
+(1) any processes or practices (i.e., sustainability standards) to determine whether officers and key persons in control functions have the appropriate background, experience, and integrity to fulfill their prospective roles, including:
+
+(i) identification of the specific positions for which suitability standards have been developed and a description of the standards employed; and
+
+(ii) any changes in an officer's or key person's suitability as outlined by the insurer's or insurance group's standards and procedures to monitor and evaluate such changes;
+
+(2) the insurer's or insurance group's code of business conduct and ethics, the discussion of which considers, for example:
+
+(i) compliance with laws, rules, and regulations; and
+
+(ii) proactive reporting of any illegal or unethical behavior;
+
+(3) the insurer's or insurance group's processes for performance evaluation, compensation, and corrective action to ensure effective senior management throughout the organization, including a description of the general objectives of significant compensation programs and what the programs are designed to reward. The description shall include sufficient detail to allow the commissioner to understand how the organization ensures that compensation programs do not encourage or reward excessive risk taking. Elements to be discussed may include, for example:
+
+(i) the board's role in overseeing management compensation programs and practices;
+
+(ii) the various elements of compensation awarded in the insurer's or insurance group's compensation programs and how the insurer or insurance group determines and calculates the amount of each element of compensation paid;
+
+(iii) how compensation programs are related to both company and individual performance over time;
+
+(iv) whether compensation programs include risk adjustments and how those adjustments are incorporated into the programs for employees at different levels;
+
+(v) any clawback provisions built into the programs to recover awards or payments if the performance measures upon which they are based are restated or otherwise adjusted; and
+
+(vi) any other factors relevant in understanding how the insurer or insurance group monitors its compensation policies to determine whether its risk management objectives are met by incentivizing its employees; and
+
+(4) the insurer's or insurance group's plans for CEO and senior management succession.
+
+(f) The insurer or insurance group shall describe the processes by which the board, its committees, and senior management ensure an appropriate amount of oversight to the critical risk areas impacting the insurer's business activities, including a discussion of:
+
+(1) how oversight and management responsibilities are delegated between the board, its committees, and senior management;
+
+(2) how the board is kept informed of the insurer's strategic plans, the associated risks, and steps that senior management is taking to monitor and manage those risks; and
+
+(3) how reporting responsibilities are organized for each critical risk area. The description should allow the commissioner to understand the frequency at which information on each critical risk area is reported to and reviewed by senior management and the board. This description may include, for example, the following critical risk areas of the insurer:
+
+(i) risk management processes (an ORSA Summary Report filer may refer to its ORSA Summary Report pursuant to the Risk Management and Own Risk and Solvency Assessment Model Act);
+
+(ii) actuarial function;
+
+(iii) investment decision-making processes;
+
+(iv) reinsurance decision-making processes;
+
+(v) business strategy and finance decision-making processes;
+
+(vi) compliance function;
+
+(vii) financial reporting and internal auditing; and
+
+(viii) market conduct decision-making processes.
+
+### Subd. 5. Confidentiality.
+
+(a) Documents, materials, or other information, including the CGAD, in the possession or control of the department that are obtained by, created by, or disclosed to the commissioner or any other person under this section are recognized by this state as being confidential, protected nonpublic, and containing trade secrets. Those documents, materials, or other information are classified as confidential, protected nonpublic, or both, are not subject to subpoena, and are not subject to discovery or admissible in evidence in any private civil action. However, the commissioner may use the documents, materials, or other information in the furtherance of a regulatory or legal action brought as a part of the commissioner's official duties. The commissioner shall not otherwise make the documents, materials, or other information public without the prior written consent of the insurer. Nothing in this section shall be construed to require written consent of the insurer before the commissioner may share or receive confidential documents, materials, or other CGAD-related information pursuant to paragraph (c) below to assist in the performance of the commissioner's regular duties.
+
+(b) Neither the commissioner nor any person who received documents, materials, or other CGAD-related information, through examination or otherwise, while acting under the authority of the commissioner, or with whom the documents, materials, or other information are shared pursuant to this section are permitted or required to testify in any private civil action concerning documents, materials, or information subject to this subdivision that are classified as confidential, protected nonpublic, or both.
+
+(c) In order to assist in the performance of the commissioner's regulatory duties, the commissioner:
+
+(1) may, upon request, share documents, materials, or other CGAD-related information, including the confidential, protected nonpublic, and privileged documents, materials, or information subject to this subdivision including trade secret information or documents, with other state, federal, and international financial regulatory agencies, including members of any supervisory college as defined in section 60D.215 , with the NAIC, and with third-party consultants pursuant to subdivision 7, provided that the recipient agrees in writing to maintain the confidentiality and privileged status of the CGAD-related documents, material, or other information and has verified in writing the legal authority to maintain confidentiality; and
+
+(2) may receive documents, materials, or other CGAD-related information, including otherwise confidential, protected nonpublic, and privileged documents, materials, or information including trade secret information or documents, from regulatory officials of other state, federal, and international financial regulatory agencies, including members of any supervisory college as defined in section 60D.215 and from the NAIC, and shall maintain as confidential, protected nonpublic, or privileged any documents, materials, or information received with notice or the understanding that it is confidential, protected nonpublic, or privileged under the laws of the jurisdiction that is the source of the document, material, or information.
+
+(d) The sharing of information and documents by the commissioner pursuant to this section shall not constitute a delegation of regulatory authority or rulemaking, and the commissioner is solely responsible for the administration, execution, and enforcement of the provisions of this section.
+
+(e) No waiver of any applicable privilege or claim of confidentiality in the documents, trade-secret materials, or other CGAD-related information shall occur as a result of disclosure of such CGAD-related information or documents to the commissioner under this subdivision or as a result of sharing as authorized under this section.
+
+### Subd. 6. NAIC and third-party consultants.
+
+(a) The commissioner may retain, at the insurer's expense, third-party consultants, including attorneys, actuaries, accountants, and other experts not otherwise a part of the commissioner's staff as may be reasonably necessary to assist the commissioner in reviewing the CGAD and related information or the insurer's compliance with this section.
+
+(b) Any person retained under paragraph (a) shall be under the direction and control of the commissioner and shall act in a purely advisory capacity.
+
+(c) The NAIC and third-party consultants shall be subject to the same confidentiality standards and requirements as the commissioner.
+
+(d) As part of the retention process, a third-party consultant shall verify to the commissioner, with notice to the insurer, that it is free of a conflict of interest and that it has internal procedures in place to monitor compliance with a conflict and to comply with the confidentiality standards and requirements of this section.
+
+(e) A written agreement with the NAIC or a third-party consultant governing sharing and use of information provided pursuant to this section shall contain the following provisions and expressly require the written consent of the insurer prior to making public information provided under this section:
+
+(1) specific procedures and protocols for maintaining the confidentiality and security of CGAD-related information shared with the NAIC or a third-party consultant pursuant to this section;
+
+(2) procedures and protocols for sharing by the NAIC only with other state regulators from states in which the insurance group has domiciled insurers. The agreement shall provide that the recipient agrees in writing to maintain the confidentiality and privileged status of the CGAD-related documents, materials, or other information and has verified in writing the legal authority to maintain confidentiality;
+
+(3) a provision specifying that ownership of the CGAD-related information shared with the NAIC or a third-party consultant remains with the department and the NAIC's or third-party consultant's use of the information is subject to the direction of the commissioner;
+
+(4) a provision that prohibits the NAIC or a third-party consultant from storing the information shared pursuant to this section in a permanent database after the underlying analysis is completed;
+
+(5) a provision requiring the NAIC or third-party consultant to provide prompt notice to the commissioner and to the insurer or insurance group regarding any subpoena, request for disclosure, or request for production of the insurer's CGAD-related information; and
+
+(6) a requirement that the NAIC or a third-party consultant to consent to intervention by an insurer in any judicial or administrative action in which the NAIC or a third-party consultant may be required to disclose confidential information about the insurer shared with the NAIC or a third-party consultant pursuant to this section.
+
+### Subd. 7. Sanctions.
+
+Any insurer failing, without just cause, to timely file the CGAD as required in this section shall be required to pay a penalty of $1,000 for each day's delay, to be recovered by the commissioner and to be paid into the general fund of this state. The commissioner may reduce the penalty if the insurer demonstrates to the commissioner that the imposition of the penalty would constitute a financial hardship to the insurer.
+
+### History:
+
+2019 c 26 art 4 s 1
+
+NOTE: This section is effective January 1, 2020. The first CGAD filings must occur in 2020. Laws 2019, chapter 26, article 4, section 1, the effective date.
 
 ## FEES
 
@@ -5952,13 +6146,17 @@ A health organization's RBC must be determined in accordance with the formula se
 
 (4) all other business risks and such other relevant risks as are set forth in the RBC instructions.
 
+### Subd. 2a. Excess of capital.
+
+An excess of capital (net worth) over the amount produced by the risk-based capital requirements contained in sections 60A.50 to 60A.592 and the formulas, schedules, and instructions referenced in sections 60A.50 to 60A.592 is desirable in the business of health insurance.
+
 ### Subd. 3. Adjusted report.
 
 If a domestic health organization files an RBC report that in the judgment of the commissioner is inaccurate, then the commissioner shall adjust the RBC report to correct the inaccuracy and shall notify the health organization of the adjustment. The notice must contain a statement of the reason for the adjustment. An RBC report as so adjusted is referred to as an "adjusted RBC report."
 
 ### History:
 
-2004 c 285 art 1 s 2
+2004 c 285 art 1 s 2 ; 2019 c 26 art 3 s 1
 
 ## 60A.52 COMPANY ACTION LEVEL EVENT.
 
@@ -5966,7 +6164,7 @@ If a domestic health organization files an RBC report that in the judgment of th
 
 "Company action level event" means the following events:
 
-(1) the filing of an RBC report by a health organization that indicates that the health organization's total adjusted capital is greater than or equal to its regulatory action level RBC but less than its company action level RBC;
+(1) the filing of an RBC report by a health organization that indicates that the health organization's total adjusted capital is greater than or equal to its regulatory action level RBC but less than its company action level RBC. If a health organization has total adjusted capital greater than or equal to its company action level RBC but less than the product of its authorized control level RBC multiplied by three, and triggers the trend test determined in accordance with the trend test calculation included in the health RBC instructions;
 
 (2) notification by the commissioner to the health organization of an adjusted RBC report that indicates an event in clause (1), provided the health organization does not challenge the adjusted RBC report under section 60A.56 ; or
 
@@ -6020,7 +6218,7 @@ Every domestic health organization that files an RBC plan or revised RBC plan wi
 
 ### History:
 
-2004 c 285 art 1 s 3
+2004 c 285 art 1 s 3 ; 2019 c 26 art 3 s 2
 
 ## 60A.53 REGULATORY ACTION LEVEL EVENT.
 
