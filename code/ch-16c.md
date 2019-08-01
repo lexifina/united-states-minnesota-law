@@ -130,6 +130,8 @@ RECYCLABILITY AND ENERGY EFFICIENCY
 
 16C.28 | CONTRACTS; AWARD.
 
+16C.281 | ORIGINAL JURISDICTION OF PUBLIC PROCUREMENT ACTIONS.
+
 16C.285 | RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
 
 16C.29 | CONTRACT MANAGEMENT AND REVIEW.
@@ -556,11 +558,11 @@ A commissioner or agency head who determines a contract is exempt under subdivis
 
 ### Subd. 2. Restriction.
 
-An agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery or private aquaculture businesses involved in state stocking contracts.
+An agency may not enter into a contract or otherwise agree with a nongovernmental entity to receive total nonmonetary consideration valued at more than $100,000 annually in exchange for the agency providing nonmonetary consideration, unless such an agreement is specifically authorized by law. This subdivision does not apply to the State Lottery, optical fiber owned by the state as of July 1, 2019, or private aquaculture businesses involved in state stocking contracts.
 
 ### History:
 
-1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5 ; 1Sp2011 c 2 art 5 s 2 ; 2014 c 196 art 2 s 5
+1Sp2001 c 10 art 2 s 38 ; 2010 c 392 art 1 s 5 ; 1Sp2011 c 2 art 5 s 2 ; 2014 c 196 art 2 s 5 ; 1Sp2019 c 10 art 2 s 9
 
 ## 16C.06 PROCUREMENT REQUIREMENTS.
 
@@ -1722,6 +1724,30 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 2002 c 254 s 4 ; 2005 c 78 s 5 ; 2005 c 156 art 2 s 29 ; 2007 c 148 art 3 s 8 ; 2009 c 78 art 5 s 1 ; 2014 c 196 art 2 s 14
 
+## 16C.281 ORIGINAL JURISDICTION OF PUBLIC PROCUREMENT ACTIONS.
+
+### Subdivision 1. Original jurisdiction.
+
+(a) Original jurisdiction is granted to the district court over any action seeking legal, equitable, or declaratory relief arising under or based upon the alleged violation of any law governing public procurement requirements, public procurement procedures, or the award of any public contract.
+
+(b) The grant of original jurisdiction under paragraph (a) applies regardless of whether a public entity involved or implicated in the action is alleged to have acted, or may be held to have acted, in a judicial or quasi-judicial capacity.
+
+(c) The grant of original jurisdiction under paragraph (a) does not: (1) alter the standard of review to be applied by a district court; (2) alter the standard of review applied by an appellate court; (3) affect section 471.345, subdivision 14 ; (4) affect the available remedies, including, but not limited to, the availability or nonavailability of attorney fees awards and bid preparation costs; or (5) affect the procedural or administrative steps, if any, set out by statute, rule, or procurement procedure, that a party must comply with prior to initiating any such action.
+
+### Subd. 2. Timing for filing.
+
+(a) A procurement process participant must file an action prior to the date when the procurement contract at issue is fully executed unless:
+
+(1) the party demonstrates that it acted diligently in seeking access to information the party reasonably deemed necessary to review prior to bringing an action; and
+
+(2) the procurement process participant has not been afforded (i) reasonable access to information necessary to prepare the action for filing, or (ii) a reasonable opportunity to bring the action and seek appropriate relief from the court before the public procurement contract is fully executed. Reasonable access to necessary information and a reasonable opportunity to seek relief includes receipt of data described under section 13.591, subdivision 3 or 4, at least 15 days prior to full execution of the procurement contract.
+
+(b) This subdivision does not apply to matters alleging: (1) fraud or misrepresentation, or (2) acts following contract execution that would have been improper or illegal prior to contract execution.
+
+### History:
+
+2019 c 21 s 1
+
 ## 16C.285 RESPONSIBLE CONTRACTOR REQUIREMENT DEFINED.
 
 ### Subdivision 1. Definitions.
@@ -1784,7 +1810,7 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 (iv) has filed a certificate of authority to transact business in Minnesota with the secretary of state if a foreign corporation or cooperative;
 
-(2) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 177.24 , 177.25 , 177.41 to 177.44 , 181.13 , 181.14 , or 181.722 , and has not violated United States Code, title 29, sections 201 to 219, or United States Code, title 40, sections 3141 to 3148. For purposes of this clause, a violation occurs when a contractor or related entity:
+(2) the contractor or related entity is in compliance with and, during the three-year period before submitting the verification, has not violated section 177.24 , 177.25 , 177.41 to 177.44 , 181.03 , 181.101 , 181.13 , 181.14 , or 181.722 , and has not violated United States Code, title 29, sections 201 to 219, or United States Code, title 40, sections 3141 to 3148. For purposes of this clause, a violation occurs when a contractor or related entity:
 
 (i) repeatedly fails to pay statutorily required wages or penalties on one or more separate projects for a total underpayment of $25,000 or more within the three-year period, provided that a failure to pay is "repeated" only if it involves two or more separate and distinct occurrences of underpayment during the three-year period;
 
@@ -1794,9 +1820,11 @@ When prevailing wage laws apply, an agency shall not be liable for costs under s
 
 (iv) has been found by the commissioner of labor and industry to have repeatedly or willfully violated any of the sections referenced in this clause pursuant to section 177.27 ;
 
-(v) has been issued a ruling or findings of underpayment by the administrator of the Wage and Hour Division of the United States Department of Labor that have become final or have been upheld by an administrative law judge or the Administrative Review Board; or
+(v) has been issued a ruling or findings of underpayment by the administrator of the Wage and Hour Division of the United States Department of Labor that have become final or have been upheld by an administrative law judge or the Administrative Review Board;
 
-(vi) has been found liable for underpayment of wages or penalties or misrepresenting a construction worker as an independent contractor in an action brought in a court having jurisdiction.
+(vi) has been found liable for underpayment of wages or penalties or misrepresenting a construction worker as an independent contractor in an action brought in a court having jurisdiction; or
+
+(vii) has been convicted of a violation of section 609.52, subdivision 2 , clause (19).
 
 Provided that, if the contractor or related entity contests a determination of underpayment by the Department of Transportation in a contested case proceeding, a violation does not occur until the contested case proceeding has concluded with a determination that the contractor or related entity underpaid wages or penalties;
 
@@ -1838,7 +1866,7 @@ This section is effective January 1, 2015, and shall apply to all construction c
 
 ### History:
 
-2014 c 253 s 1 ; 2015 c 64 s 1 -8
+2014 c 253 s 1 ; 2015 c 64 s 1 -8; 1Sp2019 c 7 art 3 s 1
 
 ## 16C.29 CONTRACT MANAGEMENT AND REVIEW.
 
