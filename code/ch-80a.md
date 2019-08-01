@@ -1814,11 +1814,11 @@ When the administrator deems it necessary to incur any expense in connection wit
 
 ### Subd. 9. Generally.
 
-No filing for which a fee is required shall be deemed to be filed or given any effect until the proper fee is paid. All fees and charges collected by the administrator shall be covered into the state treasury. When any person is entitled to a refund under this section, the administrator shall certify to the commissioner of management and budget the amount of the fee to be refunded to the applicant, and the commissioner of management and budget shall issue a warrant in payment thereof out of the fund to which such fee was credited in the manner provided by law. There is hereby appropriated to the person entitled to such refunds from the fund in the state treasury to which such fees were credited an amount to make such refunds and payments.
+No filing for which a fee is required shall be deemed to be filed or given any effect until the proper fee is paid. All fees and charges collected by the administrator shall be covered into the state treasury. When any person is entitled to a refund under this section, the administrator shall certify to the commissioner of management and budget the amount of the fee to be refunded to the applicant, and the commissioner of management and budget shall issue a payment thereof out of the fund to which such fee was credited in the manner provided by law. There is hereby appropriated to the person entitled to such refunds from the fund in the state treasury to which such fees were credited an amount to make such refunds and payments.
 
 ### History:
 
-2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46 ; 2017 c 94 art 8 s 7
+2006 c 196 art 1 s 25 ,52; 2007 c 57 art 3 s 35 ; 2008 c 256 s 12 ,13; 2008 c 363 art 6 s 5 ; 2009 c 101 art 2 s 109 ; 2010 c 384 s 46 ; 2017 c 94 art 8 s 7 ; 1Sp2019 c 10 art 3 s 14
 
 ## 80A.66 SECTION 411; POSTREGISTRATION REQUIREMENTS.
 
@@ -2288,7 +2288,7 @@ A purchaser, seller, or recipient of investment advice may not maintain an actio
 
 (b) Nonpublic records. The following records are not public records and are not available for public examination under subsection (a):
 
-(1) a record obtained by the administrator in connection with an audit or inspection under section 80A.66(d) or an investigation under section 80A.79;
+(1) a record obtained by the administrator in connection with an audit or inspection under section 80A.66 (e) or an investigation under section 80A.79;
 
 (2) a part of a record filed in connection with a registration statement under sections 80A.49 and 80A.51 through 80A.53 or a record under section 80A.66(d) that contains trade secrets or confidential information if the person filing the registration statement or report has asserted a claim of confidentiality or privilege that is authorized by law;
 
@@ -2306,11 +2306,11 @@ A purchaser, seller, or recipient of investment advice may not maintain an actio
 
 (7) a record furnished to the administrator by a portal operator under section 80A.461, subdivision 7 , paragraph (e).
 
-(c) Administrator discretion to disclose. If disclosure is for the purpose of a civil, administrative, or criminal investigation, action, or proceeding or to a person specified in section 80A.85(a), the administrator may disclose a record obtained in connection with an audit or inspection under section 80A.66(d) or a record obtained in connection with an investigation under section 80A.79.
+(c) Administrator discretion to disclose. If disclosure is for the purpose of a civil, administrative, or criminal investigation, action, or proceeding or to a person specified in section 80A.85(a), the administrator may disclose a record obtained in connection with an audit or inspection under section 80A.66 (e) or a record obtained in connection with an investigation under section 80A.79.
 
 ### History:
 
-2006 c 196 art 1 s 44 ,52; 1Sp2015 c 1 art 3 s 13
+2006 c 196 art 1 s 44 ,52; 1Sp2015 c 1 art 3 s 13 ; 2019 c 59 s 4
 
 ## 80A.85 SECTION 608; UNIFORMITY AND COOPERATION WITH OTHER AGENCIES.
 
