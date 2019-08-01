@@ -48,9 +48,9 @@ Each of the terms defined in this section, for the purposes of this chapter has 
 
 ### Subd. 1a. Actuarial equivalent.
 
-(a) "Actuarial equivalent" means the condition of one allowance or benefit having an equal actuarial present value to another allowance or benefit, determined by the actuary retained under section 356.214 as of a given date at a specified age with each actuarial present value based on the mortality table applicable for the plan and approved under section 356.215, subdivision 18 , and using the applicable preretirement or postretirement interest rate assumption specified in section 356.215, subdivision 8 .
+(a) "Actuarial equivalent" means the condition of one allowance or benefit having an equal actuarial present value to another allowance or benefit, determined by the actuary retained under section 356.214 as of a given date at a specified age with each actuarial present value based on the mortality table applicable for the plan and approved under section 356.215, subdivision 18 , and using the applicable investment return assumption specified in section 356.215, subdivision 8 .
 
-(b) For purposes of computing a joint and survivor annuity, the postretirement interest rate assumption specified in section 356.461 must be used, rather than the postretirement interest rate specified in section 356.215, subdivision 8 .
+(b) For purposes of computing a joint and survivor annuity, the investment return assumption specified in section 356.461 must be used, rather than the investment return specified in section 356.215, subdivision 8 .
 
 ### Subd. 1b. Average monthly salary.
 
@@ -116,7 +116,7 @@ Each of the terms defined in this section, for the purposes of this chapter has 
 
 ### History:
 
-1965 c 896 s 1 ; 1974 c 445 s 1 ; 1975 c 368 s 1 ,2; 1978 c 796 s 1 ,2; 1981 c 224 s 2 ,3,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; art 16 s 1,2; 1995 c 186 s 1 ; 2006 c 271 art 10 s 1 -11; 2014 c 296 art 4 s 1
+1965 c 896 s 1 ; 1974 c 445 s 1 ; 1975 c 368 s 1 ,2; 1978 c 796 s 1 ,2; 1981 c 224 s 2 ,3,274; 1986 c 444 ; 1989 c 319 art 11 s 13 ; art 16 s 1,2; 1995 c 186 s 1 ; 2006 c 271 art 10 s 1 -11; 2014 c 296 art 4 s 1 ; 1Sp2019 c 8 art 8 s 23
 
 ## 3A.011 ADMINISTRATION OF PLANS.
 
@@ -140,7 +140,7 @@ The executive director and the board of directors of the Minnesota State Retirem
 
 (4) has made all contributions provided for in section 3A.03 , has made payments for past service under subdivision 2, or has made payments in lieu of contributions under Minnesota Statutes 1992, section 3A.031 , before July 1, 1994.
 
-(b) Unless the former legislator has legislative service before January 1, 1979, the retirement allowance is an amount equal to 2-1/2 percent per year of service of that member's average monthly salary and adjusted for that person on an actuarial equivalent basis to reflect the change in the postretirement interest rate actuarial assumption under section 356.215 , subdivision 8, from five percent to six percent. The adjustment must be calculated by or, alternatively, the adjustment procedure must be specified by, the actuary retained under section 356.214 . The purpose of this adjustment is to ensure that the total amount of benefits that the actuary predicts an individual member will receive over the member's lifetime under this paragraph will be the same as the total amount of benefits the actuary predicts the individual member would receive over the member's lifetime under the law in effect before enactment of this paragraph. If the former legislator has legislative service before January 1, 1979, the person's benefit must include the additional benefit amount in effect on January 1, 1979, and adjusted as otherwise provided in this paragraph.
+(b) Unless the former legislator has legislative service before January 1, 1979, the retirement allowance is an amount equal to 2-1/2 percent per year of service of that member's average monthly salary and adjusted for that person on an actuarial equivalent basis to reflect the change in the investment return actuarial assumption under section 356.215 , subdivision 8, from five percent to six percent. The adjustment must be calculated by or, alternatively, the adjustment procedure must be specified by, the actuary retained under section 356.214 . The purpose of this adjustment is to ensure that the total amount of benefits that the actuary predicts an individual member will receive over the member's lifetime under this paragraph will be the same as the total amount of benefits the actuary predicts the individual member would receive over the member's lifetime under the law in effect before enactment of this paragraph. If the former legislator has legislative service before January 1, 1979, the person's benefit must include the additional benefit amount in effect on January 1, 1979, and adjusted as otherwise provided in this paragraph.
 
 (c) The retirement allowance accrues following the receipt by the director of a retirement application on a form prescribed by the director, but not before the normal retirement age, except as specified in subdivision 1b. The annuity is payable for the remainder of the former legislator's life, if the former legislator is not serving as a member of the legislature or as a constitutional officer as defined in section 3A.01 , subdivision 1c. The annuity does not begin to accrue before the person's retirement as a legislator. No annuity payment may be made retroactive for more than 180 days before the date that the annuity application is filed with the director.
 
@@ -198,9 +198,13 @@ The deferred retirement allowance of any former legislator must be augmented as 
 
 A retirement allowance under this section is eligible for postretirement adjustments under section 356.415 .
 
+### Subd. 7. Application procedure.
+
+The application for a benefit or refund made under this chapter must comply with section 352.115, subdivision 7a .
+
 ### History:
 
-1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1 ; 2016 c 158 art 1 s 3 ; 2018 c 211 art 1 s 1
+1965 c 896 s 2 ; 1967 c 877 s 1 , 2 ; 1969 c 155 s 1 ; 1969 c 399 s 1 ; 1969 c 1115 s 1 ; 1971 c 928 s 1 , 2 ; 1973 c 653 s 1 -3; 1974 c 445 s 2 -4; 1975 c 368 s 3 -5; 1977 c 35 s 12 ; 1978 c 796 s 3 -6; 1980 c 607 art 14 s 45 subd 2; 1981 c 224 s 4 ; 1986 c 444 ; 1989 c 319 art 16 s 3 -5; 1993 c 307 art 1 s 1 ; art 2 s 1 ; 1994 c 528 art 1 s 1 ; 1995 c 186 s 2 ; 1995 c 262 art 8 s 1 ; 1997 c 233 art 1 s 3 , 4 ; 1999 c 222 art 9 s 1 ; 2002 c 392 art 11 s 52 ; 2006 c 271 art 10 s 13 -17; art 12 s 1 ; 2007 c 134 art 2 s 1 ; art 11 s 2 ; 2009 c 169 art 1 s 1 , 2 ; 2010 c 359 art 1 s 1 ; 2016 c 158 art 1 s 3 ; 2018 c 211 art 1 s 1 ; 1Sp2019 c 8 art 1 s 1 ; art 8 s 23
 
 ## 3A.021 OPTIONAL DIVISION OF RETIREMENT ALLOWANCE.
 
