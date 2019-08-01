@@ -356,11 +356,21 @@ For any policy of accident and health insurance subject to the requirements of t
 
 ## 62E.07 QUALIFIED MEDICARE SUPPLEMENT PLAN.
 
-Any plan which provides benefits may be certified as a qualified Medicare supplement plan if the plan is designed to supplement Medicare and provides coverage of 100 percent of the deductibles required under Medicare and 80 percent of the charges for covered services described in section 62E.06, subdivision 1 , which charges are not paid by Medicare. The coverage shall include a limitation of $1,000 per person on total annual out-of-pocket expenses for the covered services.
+(a) Any plan which provides benefits may be certified as a qualified Medicare supplement plan if the plan is designed to supplement Medicare and provides coverage of 100 percent of the deductibles required under Medicare, with exclusion under paragraph (b) for any part of the Medicare Part B deductible, and 80 percent of the charges for covered services described in section 62E.06, subdivision 1 , which charges are not paid by Medicare. The coverage shall include a limitation of $1,000 per person on total annual out-of-pocket expenses for the covered services.
+
+(b) Any plan sold or issued to a newly eligible individual, as defined in section 62A.3099 , subdivision 18a, that provides benefits may be certified as a qualified Medicare supplemental plan if the plan is designed to supplement Medicare and provides coverage of 100 percent of the deductibles, with the exception of coverage of:
+
+(1) 100 percent or any portion of the Medicare Part B deductible; and
+
+(2) 80 percent of the charges for covered services, as provided under section 62E.06 , subdivision 6, that are charges not paid by Medicare.
+
+The coverage must include a $1,000 per person limitation on total annual out-of-pocket expenses for the covered services.
 
 ### History:
 
-1976 c 296 art 1 s 7 ; 1989 c 258 s 12 ; 1992 c 554 art 1 s 14
+1976 c 296 art 1 s 7 ; 1989 c 258 s 12 ; 1992 c 554 art 1 s 14 ; 2019 c 26 art 5 s 12
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 12, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62E.08 STATE PLAN PREMIUM.
 
@@ -1084,6 +1094,14 @@ The commissioner shall require eligible health carriers to calculate the premium
 
 (b) If the amount in the premium security plan account in section 62E.25, subdivision 1, is not anticipated to be adequate to fully fund the approved payment parameters as of July 1 of the year before the applicable benefit year, the board, in consultation with the commissioner and the commissioner of management and budget, shall propose payment parameters within the available appropriations. The commissioner must permit an eligible health carrier to revise an applicable rate filing based on the final payment parameters for the next benefit year.
 
+(c) Notwithstanding paragraph (a), the payment parameters for benefit year 2020 are:
+
+(1) an attachment point of $50,000;
+
+(2) a coinsurance rate of 80 percent; and
+
+(3) a reinsurance cap of $250,000.
+
 ### Subd. 4. Calculation of reinsurance payments.
 
 (a) Each reinsurance payment must be calculated with respect to an eligible health carrier's incurred claims costs for an individual enrollee's covered benefits in the applicable benefit year. If the claims costs do not exceed the attachment point, the reinsurance payment is $0. If the claims costs exceed the attachment point, the reinsurance payment shall be calculated as the product of the coinsurance rate and the lesser of:
@@ -1122,7 +1140,7 @@ Government data of the association under this section are private data on indivi
 
 ### History:
 
-2017 c 13 art 1 s 4
+2017 c 13 art 1 s 4 ; 1Sp2019 c 9 art 8 s 6
 
 ## 62E.24 ACCOUNTING, REPORTS, AND AUDITS OF THE ASSOCIATION.
 
@@ -1140,7 +1158,23 @@ The board must keep an accounting for each benefit year of all:
 
 ### Subd. 2. Reports.
 
-The board must submit to the commissioner and make available to the public a report summarizing the plan operations for each benefit year by posting the summary on the Minnesota Comprehensive Health Association website and making the summary otherwise available by November 1 of the year following the applicable benefit year or 60 calendar days following the final disbursement of reinsurance payments for the applicable benefit year, whichever is later.
+(a) The board must submit to the commissioner and to the chairs and ranking minority members of the legislative committees with jurisdiction over commerce and health and make available to the public quarterly reports on plan operations and an annual report summarizing the plan operations for each benefit year. All reports must be made public by posting the report on the Minnesota Comprehensive Health Association website. The annual summary must be made available by November 1 of the year following the applicable benefit year or 60 calendar days following the final disbursement of reinsurance payments for the applicable benefit year, whichever is later.
+
+(b) The reports must include information about:
+
+(1) the reinsurance parameters used;
+
+(2) the metal levels affected;
+
+(3) the number of claims payments estimated and submitted for payment per products offered on-exchange and off-exchange and per eligible health carrier;
+
+(4) the estimated reinsurance payments by plan type based on carrier-submitted templates;
+
+(5) funds appropriated for reinsurance payments and administrative and operational expenses for each year, including the federal and state contributions received, investment income, and any other revenue or funds received;
+
+(6) the total amount of reinsurance payments made to each eligible health carrier; and
+
+(7) administrative and operational expenses incurred for the plan, including the total amount incurred and as a percentage of the plan's operational budget.
 
 ### Subd. 3. Legislative auditor.
 
@@ -1176,7 +1210,7 @@ The Minnesota premium security plan is subject to audit by the legislative audit
 
 ### History:
 
-2017 c 13 art 1 s 5
+2017 c 13 art 1 s 5 ; 1Sp2019 c 9 art 8 s 7
 
 ## 62E.25 ACCOUNTS.
 
