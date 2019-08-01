@@ -640,7 +640,7 @@ Pesticides must be applied in accordance with the product label or labeling and 
 
 (3) that will cause unreasonable adverse effects on the environment.
 
-(b) A person may not direct a pesticide onto property beyond the boundaries of the target site. A person may not apply a pesticide resulting in damage to adjacent property.
+(b) A person may not direct a pesticide onto property beyond the boundaries of the target site. A person may not apply a pesticide resulting in damage to adjacent property. A person who applies a pesticide resulting in damage to adjacent property that is part of the state outdoor recreation system is subject to enhanced monetary penalties as provided in section 18D.40 .
 
 (c) A person may not directly apply a pesticide on a human by overspray or target site spray, except when:
 
@@ -710,7 +710,7 @@ A person may only dispose of pesticide, rinsate, and pesticide containers in acc
 
 ### History:
 
-1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6 ; 2013 c 114 art 2 s 29 -31; 2017 c 40 art 1 s 121
+1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6 ; 2013 c 114 art 2 s 29 -31; 2017 c 40 art 1 s 121 ; 1Sp2019 c 1 art 2 s 3
 
 ## 18B.08 CHEMIGATION.
 
@@ -1500,15 +1500,17 @@ A person must apply to the commissioner for a noncommercial applicator license o
 
 ### Subd. 5. Fees.
 
-(a) A person initially applying for or renewing a noncommercial applicator license must pay a nonrefundable application fee of $50, except an applicant who is a government or Conservation Corps Minnesota employee who uses pesticides in the course of performing official duties must pay a nonrefundable application fee of $10.
+(a) Except as provided under paragraph (b), a person initially applying for or renewing a noncommercial applicator license must pay a nonrefundable application fee of $50.
 
-(b) A license renewal application received after March 1 in the year for which the license is to be issued is subject to a penalty fee of 50 percent of the application fee. The penalty fee must be paid before the renewal license may be issued.
+(b) A government employee, a contractor providing rest area custodial services for the commissioner of transportation, or a Conservation Corps Minnesota employee is eligible for a reduced fee of $10 if the employee or contractor uses pesticides in the course of performing official duties.
 
-(c) An application for a duplicate noncommercial applicator license must be accompanied by a nonrefundable application fee of $10.
+(c) A license renewal application received after March 1 in the year for which the license is to be issued is subject to a penalty fee of 50 percent of the application fee. The penalty fee must be paid before the renewal license may be issued.
+
+(d) An application for a duplicate noncommercial applicator license must be accompanied by a nonrefundable application fee of $10.
 
 ### History:
 
-1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8 ; 2017 c 88 art 2 s 18
+1987 c 358 s 76 ; 1989 c 326 art 5 s 42 -44; 1993 c 283 s 4 ,5; 1996 c 330 s 7 ; 1Sp2005 c 1 art 1 s 22 ; 2007 c 45 art 1 s 26 ; 2010 c 361 art 4 s 82 ; 1Sp2015 c 4 art 2 s 8 ; 2017 c 88 art 2 s 18 ; 2019 c 38 s 6
 
 ## 18B.345 PESTICIDE APPLICATION ON GOLF COURSES.
 
