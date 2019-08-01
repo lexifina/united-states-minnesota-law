@@ -252,6 +252,8 @@ PATIENT PROTECTION ACT
 
 62J.823 | HOSPITAL PRICING TRANSPARENCY.
 
+62J.824 | FACILITY FEE DISCLOSURE.
+
 62J.83 | REDUCED PAYMENT AMOUNTS PERMITTED.
 
 ## 62J.01 FINDINGS.
@@ -816,6 +818,8 @@ The commissioner of health shall adopt rules restricting financial relationships
 
 (4) the limited-time free supply or samples are provided by a physician or pharmacist, as provided by the federal Prescription Drug Marketing Act.
 
+For purposes of this paragraph, "prescription drug" includes prescription drugs that are administered through infusion, and related services and supplies.
+
 (c) No benefit, reward, remuneration, or incentive for continued product use may be provided to an individual or an individual's family by a pharmaceutical manufacturer, medical supply or device manufacturer, or pharmacy benefit manager, except that this prohibition does not apply to:
 
 (1) activities permitted under paragraph (b);
@@ -842,7 +846,7 @@ The commissioner may audit the referral patterns of providers that qualify for e
 
 ### History:
 
-1992 c 549 art 1 s 12 ; 1993 c 247 art 1 s 17 ; 1993 c 345 art 6 s 13 ; 1994 c 625 art 8 s 23 ; 1997 c 225 art 2 s 62 ; 1Sp2003 c 14 art 7 s 12 ; 2004 c 280 s 1 ; 2004 c 288 art 6 s 7
+1992 c 549 art 1 s 12 ; 1993 c 247 art 1 s 17 ; 1993 c 345 art 6 s 13 ; 1994 c 625 art 8 s 23 ; 1997 c 225 art 2 s 62 ; 1Sp2003 c 14 art 7 s 12 ; 2004 c 280 s 1 ; 2004 c 288 art 6 s 7 ; 1Sp2019 c 9 art 9 s 1
 
 ## 62J.25 MANDATORY MEDICARE ASSIGNMENT.
 
@@ -1320,7 +1324,7 @@ All financial data collected by the Emergency Medical Services Regulatory Board 
 
 ### Subdivision 1. Implementation.
 
-By January 1, 2015, all hospitals and health care providers, as defined in section 62J.03, subdivision 8 , must have in place an interoperable electronic health records system within their hospital system or clinical practice setting. The commissioner of health, in consultation with the e-Health Advisory Committee, shall develop a statewide plan to meet this goal, including uniform standards to be used for the interoperable system for sharing and synchronizing patient data across systems. The standards must be compatible with federal efforts. The uniform standards must be developed by January 1, 2009, and updated on an ongoing basis. The commissioner shall include an update on standards development as part of an annual report to the legislature. Individual health care providers in private practice with no other providers and health care providers that do not accept reimbursement from a group purchaser, as defined in section 62J.03, subdivision 6 , are excluded from the requirements of this section.
+The commissioner of health, in consultation with the e-Health Advisory Committee, shall develop uniform standards to be used for the interoperable electronic health records system for sharing and synchronizing patient data across systems. The standards must be compatible with federal efforts. The uniform standards must be developed by January 1, 2009, and updated on an ongoing basis. The commissioner shall include an update on standards development as part of an annual report to the legislature. Individual health care providers in private practice with no other providers and health care providers that do not accept reimbursement from a group purchaser, as defined in section 62J.03, subdivision 6 , are excluded from the requirements of this section.
 
 ### Subd. 1a. Definitions.
 
@@ -1364,7 +1368,7 @@ By January 1, 2015, all hospitals and health care providers, as defined in secti
 
 ### Subd. 3. Interoperable electronic health record requirements.
 
-(a) To meet the requirements of subdivision 1, hospitals and health care providers must meet the following criteria when implementing an interoperable electronic health records system within their hospital system or clinical practice setting.
+(a) Hospitals and health care providers must meet the following criteria when implementing an interoperable electronic health records system within their hospital system or clinical practice setting.
 
 (b) The electronic health record must be a qualified electronic health record.
 
@@ -1548,7 +1552,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5 ; 1Sp2019 c 9 art 11 s 2 ,3
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -3347,6 +3351,24 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 ### History:
 
 2006 c 255 s 25
+
+## 62J.824 FACILITY FEE DISCLOSURE.
+
+(a) Prior to the delivery of nonemergency services, a provider-based clinic that charges a facility fee shall provide notice to any patient stating that the clinic is part of a hospital and the patient may receive a separate charge or billing for the facility component, which may result in a higher out-of-pocket expense.
+
+(b) Each health care facility must post prominently in locations easily accessible to and visible by patients, including on its website, a statement that the provider-based clinic is part of a hospital and the patient may receive a separate charge or billing for the facility, which may result in a higher out-of-pocket expense.
+
+(c) This section does not apply to laboratory services, imaging services, or other ancillary health services that are provided by staff who are not employed by the health care facility or clinic.
+
+(d) For purposes of this section:
+
+(1) "facility fee" means any separate charge or billing by a provider-based clinic in addition to a professional fee for physicians' services that is intended to cover building, electronic medical records systems, billing, and other administrative and operational expenses; and
+
+(2) "provider-based clinic" means the site of an off-campus clinic or provider office, located at least 250 yards from the main hospital buildings or as determined by the Centers for Medicare and Medicaid Services, that is owned by a hospital licensed under chapter 144 or a health system that operates one or more hospitals licensed under chapter 144, and is primarily engaged in providing diagnostic and therapeutic care, including medical history, physical examinations, assessment of health status, and treatment monitoring. This definition does not include clinics that are exclusively providing laboratory, x-ray, testing, therapy, pharmacy, or educational services and does not include facilities designated as rural health clinics.
+
+### History:
+
+2019 c 7 s 1
 
 ## 62J.83 REDUCED PAYMENT AMOUNTS PERMITTED.
 
