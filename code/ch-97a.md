@@ -398,7 +398,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 25. Game fish.
 
-"Game fish" means walleye, sauger, yellow perch, channel catfish, flathead catfish; members of the pike family, Esocidae, including muskellunge and northern pike; members of the sunfish family, Centrarchidae, including largemouth bass, smallmouth bass, sunfish, rock bass, white crappie, black crappie, members of the temperate bass family, Percichthyidae, including white bass and yellow bass; members of the salmon and trout subfamily, Salmoninae, including Atlantic salmon, chinook salmon, coho salmon, pink salmon, kokanee salmon, lake trout, brook trout, brown trout, rainbow (steelhead) trout, and splake; members of the paddlefish family, Polyodontidae; members of the sturgeon family, Acipenseridae, including lake sturgeon, and shovelnose sturgeon. "Game fish" includes hybrids of game fish.
+"Game fish" means fish from the following families and species: Acipenseridae (lake sturgeon and shovelnose sturgeon), Anguillidae (American eel), Centrarchidae (black crappie; largemouth bass; rock bass; smallmouth bass; white crappie; and sunfishes, including bluegill, green sunfish, longear sunfish, orangespotted sunfish, pumpkinseed, and warmouth), Esocidae (muskellunge and northern pike), Gadidae (burbot), Ictaluridae (blue catfish, channel catfish, and flathead catfish), Moronidae (white bass and yellow bass), Percidae (sauger, walleye, and yellow perch), Polyodontidae (paddlefish), and Salmonidae (Atlantic salmon, brook trout, brown trout, chinook salmon, cisco (tullibee), coho salmon, kokanee salmon, lake trout, lake whitefish, pink salmon, and rainbow trout). Game fish includes hybrids of game fish.
 
 ### Subd. 25a. Guardian.
 
@@ -522,7 +522,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 43. Rough fish.
 
-"Rough fish" means carp, buffalo, sucker, sheepshead, bowfin, burbot, cisco, gar, goldeye, and bullhead, except for any fish species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134.
+"Rough fish" means carp, buffalo, sucker, sheepshead, bowfin, gar, goldeye, and bullhead, except for any fish species listed as endangered, threatened, or of special concern in Minnesota Rules, chapter 6134.
 
 ### Subd. 44. Sale.
 
@@ -582,7 +582,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### History:
 
-1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9 ; 2017 c 93 art 2 s 62 -67
+1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9 ; 2017 c 93 art 2 s 62 -67; 1Sp2019 c 4 art 3 s 44 ,45
 
 ## 97A.021 CONSTRUCTION.
 
@@ -934,11 +934,11 @@ No approved emergency rule shall be filed with the secretary of state or publish
 
 ### Subd. 2. Summary of fish and game laws.
 
-(a) The commissioner shall prepare a summary of the hunting and fishing laws and rules and deliver a sufficient supply to license vendors to furnish one copy to each person obtaining a hunting, fishing, or trapping license.
+(a) The commissioner shall prepare a summary of the hunting and fishing laws and rules and deliver a sufficient supply to license vendors.
 
 (b) At the beginning of the summary, under the heading "Trespass," the commissioner shall summarize the trespass provisions under sections 97B.001 to 97B.945 , state that conservation officers and peace officers must enforce the trespass laws, and state the penalties for trespassing.
 
-(c) In the summary the commissioner shall, under the heading "Duty to Render Aid," summarize the requirements under section 609.662 and state the penalties for failure to render aid to a person injured by gunshot.
+(c) In the summary, the commissioner shall, under the heading "Duty to Render Aid," summarize the requirements under section 609.662 and state the penalties for failure to render aid to a person injured by gunshot.
 
 ### Subd. 3.
 
@@ -950,7 +950,7 @@ When a rule is effective, it has the force and effect of law. Violation of a rul
 
 ### History:
 
-1986 c 386 art 1 s 9 ; 1989 c 155 s 3 ; 1991 c 243 s 1 ; 1991 c 259 s 12 -14,23; 1994 c 585 s 1 ; 2009 c 176 art 2 s 11
+1986 c 386 art 1 s 9 ; 1989 c 155 s 3 ; 1991 c 243 s 1 ; 1991 c 259 s 12 -14,23; 1994 c 585 s 1 ; 2009 c 176 art 2 s 11 ; 1Sp2019 c 4 art 3 s 46
 
 ## 97A.052 PEACE OFFICER TRAINING ACCOUNT.
 
@@ -988,7 +988,7 @@ The commissioner of management and budget shall credit to the game and fish fund
 
 (6) contributions to the division; and
 
-(7) revenue credited to the game and fish fund under section 297A.94, paragraph (e) , clause (1).
+(7) revenue credited to the game and fish fund under section 297A.94, paragraph (h), clause (1).
 
 ### Subd. 2a. Federal aid disposition.
 
@@ -1060,7 +1060,7 @@ To reduce yearly fluctuations of the game and fish fund balance and to provide i
 
 (f) The Budgetary Oversight Committee may make recommendations to the commissioner and to the senate and house of representatives committees with jurisdiction over natural resources finance for outcome goals from expenditures.
 
-(g) The committees authorized under this subdivision are not advisory councils or committees governed by section 15.059 and are not subject to section 15.059 . Committee members appointed by the commissioner may request reimbursement for mileage expenses in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . Committee members must not receive daily compensation for oversight activities. The Fisheries Oversight Committee, the Wildlife Oversight Committee, and the Budgetary Oversight Committee expire June 30, 2020.
+(g) The committees authorized under this subdivision are not advisory councils or committees governed by section 15.059 and are not subject to section 15.059 . Committee members appointed by the commissioner may request reimbursement for mileage expenses in the same manner and amount as authorized by the commissioner's plan adopted under section 43A.18, subdivision 2 . Committee members must not receive daily compensation for oversight activities. The Fisheries Oversight Committee, the Wildlife Oversight Committee, and the Budgetary Oversight Committee expire June 30, 2025.
 
 ### Subd. 5. Pelting fees.
 
@@ -1072,7 +1072,7 @@ Except as provided in section 97A.475 , subdivision 4, revenue from the sale of 
 
 ### History:
 
-1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1 ; 2014 c 286 art 8 s 11 ; 2014 c 290 s 15 ; 1Sp2015 c 4 art 4 s 69 ; 2017 c 93 art 2 s 69
+1986 c 386 art 1 s 10 ; 1987 c 149 art 1 s 7 ; 1989 c 335 art 1 s 85 ; 1993 c 172 s 51 ,52; 1993 c 231 s 7 ; 1994 c 561 s 2 ,3; 1996 c 364 s 1 ,2; 2000 c 418 art 1 s 44 ; 2000 c 463 s 2 ,3; 2000 c 488 art 3 s 26 ; 1Sp2001 c 2 s 105 ; 2002 c 376 s 6 ; 2003 c 112 art 2 s 50 ; 2004 c 228 art 1 s 21 ; 2004 c 255 s 27 ; 1Sp2005 c 1 art 2 s 95 ; 2006 c 281 art 2 s 17 ; 2007 c 57 art 1 s 80 ; 2008 c 357 s 24 ; 2008 c 368 art 2 s 12 ,13; 2009 c 101 art 2 s 109 ; 2011 c 107 s 49 ; 1Sp2011 c 2 art 4 s 10 ; 2012 c 277 art 2 s 1 ; 2014 c 286 art 8 s 11 ; 2014 c 290 s 15 ; 1Sp2015 c 4 art 4 s 69 ; 2017 c 93 art 2 s 69 ; 2019 c 50 art 1 s 21 ; 1Sp2019 c 4 art 3 s 47
 
 ## 97A.056 OUTDOOR HERITAGE FUND; LESSARD-SAMS OUTDOOR HERITAGE COUNCIL.
 
@@ -1428,13 +1428,19 @@ The wildlife acquisition account may be used for developing, preserving, restori
 
 (a) For purposes of this subdivision, "deer license" means a license issued under section 97A.475, subdivisions 2, clauses (5), (6), (7), (13), (14), and (15); 3, paragraph (a), clauses (2), (3), (4), (10), (11), and (12); and 8, paragraph (b), and licenses issued under section 97B.301, subdivision 4 .
 
-(b) $2 from each annual deer license and $2 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer management account and is appropriated to the commissioner for deer habitat improvement or deer management programs.
+(b) The deer management account is established as an account in the game and fish fund and may be used only for deer habitat improvement or deer management programs, including a computerized licensing system. The following amounts must be credited to the deer management account:
 
-(c) $1 from each annual deer license and each bear license and $1 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , shall be credited to the deer and bear management account and is appropriated to the commissioner for deer- and bear-management programs, including a computerized licensing system.
+(1) $16 from each annual deer license issued under section 97A.475, subdivisions 2 , clauses (5), (6), and (7); 3, paragraph (a), clauses (2), (3), and (4); and 8, paragraph (b);
+
+(2) $2 from each annual deer license issued under sections 97A.475, subdivisions 2 , clauses (13), (14), and (15); and 3, paragraph (a), clauses (10), (11), and (12); and 97B.301 , subdivision 4; and
+
+(3) $16 annually from the lifetime fish and wildlife trust fund, established under section 97A.4742 , for each license issued to a person 18 years of age or older under section 97A.473, subdivision 4 , and $2 annually from the lifetime fish and wildlife trust fund for each license issued to a person under 18 years of age.
+
+(c) $1 from each annual deer license and each bear license and $1 annually from the lifetime fish and wildlife trust fund, established in section 97A.4742 , for each license issued under section 97A.473, subdivision 4 , must be credited to the deer and bear management account and is appropriated to the commissioner for deer- and bear-management programs, including a computerized licensing system.
 
 (d) Fifty cents from each deer license is credited to the emergency deer feeding and wild Cervidae health-management account and is appropriated for emergency deer feeding and wild Cervidae health management. Money appropriated for emergency deer feeding and wild Cervidae health management is available until expended.
 
-When the unencumbered balance in the appropriation for emergency deer feeding and wild Cervidae health management exceeds $2,500,000 at the end of a fiscal year, the unencumbered balance in excess of $2,500,000 is canceled and available for deer- and bear-management programs and computerized licensing.
+(e) When the unencumbered balance in the appropriation for emergency deer feeding and wild Cervidae health management exceeds $2,500,000 at the end of a fiscal year, the unencumbered balance over $2,500,000 is canceled and is available for deer- and bear-management programs and computerized licensing.
 
 [See Note.]
 
@@ -1522,7 +1528,7 @@ Revenue from walleye stamps must be credited to the walleye stamp account and is
 
 ### History:
 
-1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38; 2016 c 189 art 3 s 36 ; 2017 c 40 art 1 s 9 ; 2017 c 93 art 2 s 70
+1986 c 386 art 1 s 14 ; 1987 c 149 art 1 s 9 ; 1991 c 254 art 2 s 24 ; 1993 c 172 s 54 ; 1994 c 561 s 10 -12; 1996 c 294 s 1 ; 1996 c 364 s 3 ; 1997 c 216 s 80 ; 1997 c 226 s 16 ; 1999 c 249 s 11 ; 2000 c 341 s 2 ; 2002 c 376 s 8 ; 2003 c 128 art 1 s 51 -53; 1Sp2005 c 1 art 2 s 97 ; 2006 c 281 art 2 s 19 ; 2008 c 368 art 2 s 15 -18; 2009 c 37 art 1 s 33 ; 2009 c 176 art 2 s 12 ,13; 1Sp2011 c 2 art 4 s 12 ; art 5 s 21; 2012 c 277 art 1 s 22 ,23; art 2 s 2,38; 2016 c 189 art 3 s 36 ; 2017 c 40 art 1 s 9 ; 2017 c 93 art 2 s 70 ; 1Sp2019 c 4 art 3 s 48
 
 NOTE: The amendment to subdivision 1 by Laws 2017, chapter 93, article 2, section 70, is effective July 1 of the year following the year the wolf is delisted under the federal Endangered Species Act. Laws 2017, chapter 93, article 2, section 70, the effective date.
 
@@ -3190,7 +3196,9 @@ The commissioner may correct a license or license type and refund the difference
 
 ### Subdivision 1. Owner responsibility; penalty amount.
 
-The owner of a dog that pursues but does not kill or mortally wound a big game animal is subject to a civil penalty of $100 for each violation. The owner of a dog that kills or mortally wounds a big game animal is subject to a civil penalty of $500 for each violation.
+(a) The owner of a dog that pursues but does not kill or mortally wound a big game animal is subject to a civil penalty of $100 for each violation. The owner of a dog that kills or mortally wounds a big game animal is subject to a civil penalty of $500 for each violation.
+
+(b) Paragraph (a) does not apply to a person using a dog in compliance with section 97B.207 .
 
 ### Subd. 2. Appeals.
 
@@ -3206,7 +3214,7 @@ Penalty amounts shall be remitted to the commissioner within 30 days of issuance
 
 ### History:
 
-1986 c 386 art 1 s 49 ; 2006 c 281 art 2 s 27 ; 2009 c 176 art 1 s 21 ; 1Sp2011 c 2 art 5 s 24
+1986 c 386 art 1 s 49 ; 2006 c 281 art 2 s 27 ; 2009 c 176 art 1 s 21 ; 1Sp2011 c 2 art 5 s 24 ; 1Sp2019 c 4 art 3 s 49
 
 ## 97A.325 PENALTIES FOR UNLAWFULLY BUYING OR SELLING WILD ANIMALS.
 
@@ -3430,9 +3438,13 @@ To obtain a resident license, a resident 21 years of age or older must:
 
 (3) present evidence showing proof of residency in cases when clause (1) or (2) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141.
 
+### Subd. 6. Application deadline.
+
+When an application deadline is specified, including an application deadline for determining the fee based on age for a lifetime license, an application must be received no later than 4:30 p.m. on the day of the deadline or, if mailed, an application must be postmarked on or before the deadline date.
+
 ### History:
 
-1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37
+1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37 ; 1Sp2019 c 4 art 3 s 50
 
 ## 97A.408 ANATOMICAL GIFT OPTION; EDUCATION.
 
@@ -3776,17 +3788,17 @@ An application for an elk license must be on a form provided by the commissioner
 
 ### Subd. 4. Discretionary separate selection; eligibility.
 
-(a) The commissioner may conduct a separate selection for up to 20 percent of the elk licenses to be issued for an area. Only owners of, and tenants living on, at least 160 acres of agricultural or grazing land in the area, and their family members, are eligible for the separate selection. Persons that are unsuccessful in a separate selection must be included in the selection for the remaining licenses. Persons who obtain an elk license in a separate selection must allow public elk hunting on their land during the elk season for which the license is valid.
+(a) The commissioner may conduct a separate selection for up to 20 percent of the elk licenses to be issued for an area. Only owners of, and tenants living on, at least 160 acres of agricultural or grazing land in the area, and their family members, are eligible for the separate selection. Persons that are unsuccessful in a separate selection must be included in the selection for the remaining licenses. Persons who obtain an elk license in a separate selection may sell their license to any Minnesota resident eligible to hunt big game for no more than the original cost of the license.
 
 (b) The commissioner may by rule establish criteria for determining eligible family members under this subdivision.
 
 ### Subd. 5. Mandatory separate selection.
 
-The commissioner must conduct a separate selection for 20 percent of the elk licenses to be issued each year. Only individuals who have applied at least ten times for an elk license and who have never received a license are eligible for this separate selection.
+The commissioner must conduct a separate selection for 20 percent of the elk licenses to be issued each year. Only individuals who have applied at least ten times for an elk license and who have never received a license are eligible for this separate selection. A person who is unsuccessful in a separate selection under this subdivision must be included in the selection for the remaining licenses.
 
 ### History:
 
-1987 c 373 s 5 ; 1991 c 259 s 23 ; 1993 c 231 s 22 ,23; 2008 c 368 art 2 s 22 ; 1Sp2011 c 2 art 5 s 29 ; 2012 c 277 art 1 s 33
+1987 c 373 s 5 ; 1991 c 259 s 23 ; 1993 c 231 s 22 ,23; 2008 c 368 art 2 s 22 ; 1Sp2011 c 2 art 5 s 29 ; 2012 c 277 art 1 s 33 ; 1Sp2019 c 4 art 3 s 51 ,52
 
 ## 97A.434 PRAIRIE-CHICKEN LICENSES.
 
@@ -5010,7 +5022,7 @@ This section does not apply to mounted specimens of wild animals, antlers, tanne
 
 ### Subd. 8. Importing hunter-harvested Cervidae.
 
-Importation into Minnesota of hunter-harvested Cervidae carcasses from known chronic wasting disease endemic areas, as determined by the Board of Animal Health, is prohibited except for cut and wrapped meat, quarters or other portions of meat with no part of the spinal column or head attached, antlers, hides, teeth, finished taxidermy mounts, and antlers attached to skull caps that are cleaned of all brain tissue. Hunter-harvested Cervidae carcasses taken from chronic wasting disease endemic areas outside of Minnesota may be transported on a direct route through the state by nonresidents.
+Importing hunter-harvested Cervidae carcasses into Minnesota is prohibited except for cut and wrapped meat, quarters or other portions of meat with no part of the spinal column or head attached, antlers, hides, teeth, finished taxidermy mounts, and antlers attached to skull caps that are cleaned of all brain tissue. Hunter-harvested Cervidae carcasses taken outside of Minnesota may be transported on a direct route through the state by nonresidents.
 
 ### Subd. 9. Possessing live Cervidae.
 
@@ -5018,7 +5030,7 @@ A person may not possess live Cervidae, except as authorized in sections 17.452 
 
 ### History:
 
-1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31 ; 1Sp2011 c 2 art 5 s 35
+1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31 ; 1Sp2011 c 2 art 5 s 35 ; 1Sp2019 c 4 art 3 s 53
 
 ## 97A.510 GAME FOR CONSUMPTION AT FUND-RAISING EVENTS.
 
