@@ -1116,6 +1116,12 @@ A person may possess and use a dip net between one hour before sunrise and one h
 
 MS 2016 [Expired, 1Sp2015 c 4 art 5 s 28 ]
 
+### Subd. 3b. Cast nets for gizzard shad.
+
+(a) Cast nets may be used only to take gizzard shad for use as bait for angling from July 1 to November 30 as allowed under section 84D.03 , subdivision 3.
+
+(b) Cast nets used under this subdivision must be monofilament and may not exceed five feet in radius. Mesh size must be from three-eighths-inch to five-eighths-inch bar measure. A person may use up to two cast nets at one time.
+
 ### Subd. 4. Exceptions.
 
 Subdivisions 1 to 3 do not apply to:
@@ -1136,7 +1142,7 @@ The commissioner may adopt rules to regulate the use of nets to take fish.
 
 ### History:
 
-1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48; 1Sp2015 c 4 art 5 s 28
+1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48; 1Sp2015 c 4 art 5 s 28 ; 1Sp2019 c 4 art 3 s 71
 
 97C.346 [Repealed, 2013 c 121 s 59 ]
 
@@ -1334,7 +1340,7 @@ A person may not buy or sell fish taken from the waters of this state, except:
 
 (1) minnows;
 
-(2) rough fish excluding ciscoes;
+(2) rough fish;
 
 (3) smelt taken from Lake Superior and rivers and streams that flow into Lake Superior;
 
@@ -1354,7 +1360,7 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 ### History:
 
-1986 c 386 art 3 s 40 ; 1987 c 318 s 8 ; 1992 c 566 s 21 ; 1993 c 231 s 59 ; 2008 c 307 s 15
+1986 c 386 art 3 s 40 ; 1987 c 318 s 8 ; 1992 c 566 s 21 ; 1993 c 231 s 59 ; 2008 c 307 s 15 ; 1Sp2019 c 4 art 3 s 72
 
 97C.392 [Never effective, 2004 c 215 s 29 ; 2004 c 255 s 51 ]
 
@@ -1380,11 +1386,11 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 ### Subd. 2. Continuous season for certain species.
 
-For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, white bass, lake whitefish, and rough fish, the open season is continuous.
+For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, white bass, yellow bass, burbot, cisco (tullibee), lake whitefish, and rough fish, the open season is continuous.
 
 ### History:
 
-1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75
+1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73
 
 ## 97C.401 LIMITS.
 
@@ -1516,7 +1522,7 @@ A resident under age 18 must annually satisfactorily complete aquatic invasive-s
 
 ### Subd. 2. Continuous open season.
 
-The open season for taking minnows is continuous, except as provided in subdivisions 3 and 4.
+The open season for taking minnows is continuous, except as provided in subdivision 3.
 
 ### Subd. 3. Closing waters.
 
@@ -1544,7 +1550,7 @@ When nets and traps are lawfully set and tended, minnows and incidentally taken 
 
 ### History:
 
-1986 c 386 art 3 s 47 ; 1992 c 566 s 22 ; 1993 c 231 s 61 ; 1997 c 226 s 40 ; 2002 c 270 s 8 ; 2008 c 307 s 16
+1986 c 386 art 3 s 47 ; 1992 c 566 s 22 ; 1993 c 231 s 61 ; 1997 c 226 s 40 ; 2002 c 270 s 8 ; 2008 c 307 s 16 ; 2019 c 50 art 1 s 23
 
 ## 97C.511 MINNOW SEINES.
 
@@ -1970,7 +1976,9 @@ The commissioner shall specify inland commercial fishing areas, taking into acco
 
 ### Subd. 2. Assignment.
 
-The commissioner shall assign licensed inland commercial fishing operators to commercial fishing areas and each operator shall be obligated to fish in the area that the commissioner has assigned to them. The commissioner's assignment shall be valid as long as the assigned operator continues to purchase a license, continues to provide an adequate removal effort in a good and professional manner, and is not convicted of two or more violations of laws or rules governing inland commercial fishing operations during any one license period. In the operator assignment, the commissioner shall consider the proximity of the operator to the area, the type and quantity of fish gear and equipment possessed, knowledge of the affected waters, and general ability to perform the work well.
+(a) The commissioner shall assign licensed inland commercial fishing operators to commercial fishing areas and each operator is obligated to fish in the area that the commissioner has assigned to them. The commissioner's assignment is valid as long as the assigned operator continues to purchase a license, continues to provide an adequate removal effort in a good and professional manner, and is not convicted of two or more violations of laws or rules governing inland commercial fishing operations during any one license period. In the operator assignment, the commissioner shall consider the proximity of the operator to the area, the type and quantity of fish gear and equipment possessed, knowledge of the affected waters, and general ability to perform the work well.
+
+(b) Area assignments must not restrict permits and contracts that the commissioner issues to governmental subdivisions and their subcontractors for invasive species control.
 
 ### Subd. 3. Unused areas.
 
@@ -1982,7 +1990,7 @@ The commissioner shall consult with representatives of the Inland Commercial Fis
 
 ### History:
 
-1986 c 386 art 3 s 63 ; 1991 c 259 s 23 ; 1996 c 410 s 47
+1986 c 386 art 3 s 63 ; 1991 c 259 s 23 ; 1996 c 410 s 47 ; 1Sp2019 c 4 art 3 s 74
 
 ## 97C.821 POSSESSING, SELLING, AND TRANSPORTING COMMERCIAL FISH.
 
