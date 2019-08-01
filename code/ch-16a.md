@@ -388,7 +388,9 @@ IMPROVING STATE SERVICE
 
 16A.967 | LEWIS AND CLARK APPROPRIATION BONDS.
 
-16A.969 | ENVIRONMENT AND NATURAL RESOURCES TRUST FUND APPROPRIATION BONDS.
+16A.968 | DULUTH REGIONAL EXCHANGE DISTRICT APPROPRIATION BONDS.
+
+16A.969 | MS 2018 [Repealed, 2019 c 2 art 1 s 9 ]
 
 TOBACCO SETTLEMENT REVENUES
 
@@ -636,7 +638,7 @@ The commissioner may make rules on the powers, duties, and responsibilities give
 
 ### Subd. 1a. Additional duties.
 
-The commissioner may assist state agencies by providing analytical, statistical, and organizational development services to state agencies in order to assist the agency to achieve the agency's mission and to operate efficiently and effectively.
+The commissioner may assist state agencies by providing analytical, statistical, program evaluation using experimental or quasi-experimental design, and organizational development services to state agencies in order to assist the agency to achieve the agency's mission and to operate efficiently and effectively. For purposes of this section, "experimental design" means a method of evaluating the impact of a service that uses random assignment to assign participants into groups that respectively receive the studied service and those that receive service as usual, so that any difference in outcomes found at the end of the evaluation can be attributed to the studied service; and "quasi-experimental design" means a method of evaluating the impact of a service that uses strategies other than random assignment to establish statistically similar groups that respectively receive the service and those that receive service as usual, so that any difference in outcomes found at the end of the evaluation can be attributed to the studied service.
 
 ### Subd. 2. Accounting system required.
 
@@ -674,7 +676,7 @@ It is part of the department's mission that within the department's resources th
 
 ### History:
 
-( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1 ; 2009 c 101 art 2 s 41 ,42
+( 80-2 ) 1939 c 431 art 3 s 1 ; 1955 c 863 s 15 ; 1973 c 492 s 3 ; 1976 c 231 s 3 ; 1979 c 314 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 95 ; 1989 c 351 s 14 ; 1993 c 192 s 47 ; 1995 c 248 art 11 s 1 ; 1996 c 457 s 2 ; 1998 c 366 s 20 ; 2000 c 461 art 1 s 2 ; 2006 c 271 art 3 s 47 ; 2008 c 204 s 4 ; 2008 c 349 art 10 s 1 ; 2009 c 101 art 2 s 41 ,42; 1Sp2019 c 9 art 2 s 6
 
 ## 16A.056 WEBSITE WITH SEARCHABLE DATABASE ON STATE EXPENDITURES.
 
@@ -890,11 +892,11 @@ Money in the account is appropriated to the commissioner of management and budge
 
 ## 16A.065 PREPAY SOFTWARE, SUBSCRIPTIONS, UNITED STATES DOCUMENTS.
 
-Notwithstanding section 16A.41, subdivision 1 , the commissioner may allow an agency to make advance deposits or payments for software or software maintenance services for state-owned or leased electronic data processing equipment, for information technology hosting services, for sole source maintenance agreements where it is not cost-effective to pay in arrears, for exhibit booth space or boat slip rental when required by the renter to guarantee the availability of space, for registration fees where advance payment is required or advance payment discount is provided, and for newspaper, magazine, and other subscription fees customarily paid for in advance. The commissioner may also allow advance deposits by any department with the Library of Congress and federal Supervisor of Documents for items to be purchased from those federal agencies.
+Notwithstanding section 16A.41, subdivision 1 , the commissioner may allow an agency to make advance deposits or payments for software or software maintenance services for state-owned or leased electronic data processing equipment, for information technology hosting services, for sole source maintenance agreements where it is not cost-effective to pay in arrears, for exhibit booth space or boat slip rental when required by the renter to guarantee the availability of space, for registration fees where advance payment is required or advance payment discount is provided, for newspaper, magazine, and other subscription fees, and other costs where advance payment discount is provided or are customarily paid for in advance. The commissioner may also allow advance deposits by any department with the Library of Congress and federal Supervisor of Documents for items to be purchased from those federal agencies.
 
 ### History:
 
-1980 c 614 s 54 ; 1984 c 544 s 4 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 54 ; 1985 c 248 s 6 ; 1989 c 271 s 1 ; 1993 c 192 s 49 ; 2006 c 181 s 1 ; 2015 c 77 art 2 s 6
+1980 c 614 s 54 ; 1984 c 544 s 4 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 54 ; 1985 c 248 s 6 ; 1989 c 271 s 1 ; 1993 c 192 s 49 ; 2006 c 181 s 1 ; 2015 c 77 art 2 s 6 ; 1Sp2019 c 10 art 3 s 3
 
 16A.07 [Repealed, 1984 c 628 art 2 s 4 ]
 
@@ -1512,7 +1514,7 @@ The commissioner may cooperate with and act as agent for the United States of Am
 
 ### Subd. 2a. Procedure.
 
-The commissioner shall see that the deduction for the withheld tax is made from an employee's pay on the payroll abstract. The commissioner shall approve one warrant payable to the commissioner for the total amount deducted on the abstract. Deductions from the pay of an employee paid direct by an agency shall be made by the employee's payroll authority. A later deduction must correct an error made on an earlier deduction. The paying authority shall see that a warrant or check for the deductions is promptly sent to the commissioner. The commissioner shall deposit the amount of the warrant or check to the credit of the proper federal authority or other person authorized by federal law to receive it.
+The commissioner shall see that the deduction for the withheld tax is made from an employee's pay on the payroll abstract. The commissioner shall approve one payment to the commissioner for the total amount deducted on the abstract. Deductions from the pay of an employee paid direct by an agency shall be made by the employee's payroll authority. A later deduction must correct an error made on an earlier deduction. The paying authority shall see that a payment for the deductions is promptly sent to the commissioner. The commissioner shall deposit the amount of the payment to the credit of the proper federal authority or other person authorized by federal law to receive it.
 
 ### Subd. 2b. Appropriation.
 
@@ -1528,7 +1530,7 @@ An employee shall prepare and send to the commissioner the information and forms
 
 ### History:
 
-1943 c 1 s 1 -4; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 58 ,59; 1986 c 444 ; 2003 s 112 art 2 s 26; 2009 c 101 art 2 s 109
+1943 c 1 s 1 -4; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 58 ,59; 1986 c 444 ; 2003 s 112 art 2 s 26; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 4
 
 ## EMPLOYEES
 
@@ -1572,11 +1574,11 @@ With the written consent of an employee, an agency head shall deduct from the em
 
 ## 16A.134 CHARITABLE ORGANIZATIONS PAYROLL DEDUCTIONS.
 
-An employee's contribution to a registered combined charitable organization defined in section 43A.50 may be deducted from the employee's pay. On the employee's written request, the commissioner shall deduct a requested amount from the pay of the employee for each pay period. The commissioner shall issue a warrant in that amount to the specified organization.
+An employee's contribution to a registered combined charitable organization defined in section 43A.50 may be deducted from the employee's pay. On the employee's written request, the commissioner shall deduct a requested amount from the pay of the employee for each pay period. The commissioner shall issue a payment in that amount to the specified organization.
 
 ### History:
 
-1965 c 766 s 1 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 3 ; 2007 c 101 s 1
+1965 c 766 s 1 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 3 ; 2007 c 101 s 1 ; 1Sp2019 c 10 art 3 s 40
 
 ## 16A.138 OFFICIALS NOT TO EXCEED APPROPRIATION.
 
@@ -1670,7 +1672,7 @@ The commissioner shall keep an accounting system in the department's office show
 
 ### Subd. 3. Allotment and encumbrance.
 
-(a) A payment may not be made without prior obligation. An obligation may not be incurred against any fund, allotment, or appropriation unless the commissioner has certified a sufficient unencumbered balance or the accounting system shows sufficient allotment or encumbrance balance in the fund, allotment, or appropriation to meet it. The commissioner shall determine when the accounting system may be used to incur obligations without the commissioner's certification of a sufficient unencumbered balance. An expenditure or obligation authorized or incurred in violation of this chapter is invalid and ineligible for payment until made valid. A payment made in violation of this chapter is illegal. An employee authorizing or making the payment, or taking part in it, and a person receiving any part of the payment, are jointly and severally liable to the state for the amount paid or received. If an employee knowingly incurs an obligation or authorizes or makes an expenditure in violation of this chapter or takes part in the violation, the violation is just cause for the employee's removal by the appointing authority or by the governor if an appointing authority other than the governor fails to do so. In the latter case, the governor shall give notice of the violation and an opportunity to be heard on it to the employee and to the appointing authority. A claim presented against an appropriation without prior allotment or encumbrance may be made valid on investigation, review, and approval by the agency head in accordance with the commissioner's policy, if the services, materials, or supplies to be paid for were actually furnished in good faith without collusion and without intent to defraud. The commissioner may then draw a warrant to pay the claim just as properly allotted and encumbered claims are paid.
+(a) A payment may not be made without prior obligation. An obligation may not be incurred against any fund, allotment, or appropriation unless the commissioner has certified a sufficient unencumbered balance or the accounting system shows sufficient allotment or encumbrance balance in the fund, allotment, or appropriation to meet it. The commissioner shall determine when the accounting system may be used to incur obligations without the commissioner's certification of a sufficient unencumbered balance. An expenditure or obligation authorized or incurred in violation of this chapter is invalid and ineligible for payment until made valid. A payment made in violation of this chapter is illegal. An employee authorizing or making the payment, or taking part in it, and a person receiving any part of the payment, are jointly and severally liable to the state for the amount paid or received. If an employee knowingly incurs an obligation or authorizes or makes an expenditure in violation of this chapter or takes part in the violation, the violation is just cause for the employee's removal by the appointing authority or by the governor if an appointing authority other than the governor fails to do so. In the latter case, the governor shall give notice of the violation and an opportunity to be heard on it to the employee and to the appointing authority. A claim presented against an appropriation without prior allotment or encumbrance may be made valid on investigation, review, and approval by the agency head in accordance with the commissioner's policy, if the services, materials, or supplies to be paid for were actually furnished in good faith without collusion and without intent to defraud. The commissioner may then pay the claim just as properly allotted and encumbered claims are paid.
 
 (b) The commissioner may approve payment for materials and supplies in excess of the obligation amount when increases are authorized by section 16C.03, subdivision 3 .
 
@@ -1694,7 +1696,7 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 ### History:
 
-1973 c 492 s 23 -26; 1976 c 231 s 10 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 544 s 89 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2; 1Sp1986 c 1 art 5 s 1 ,2; 1987 c 268 art 18 s 1 ,2; 1988 c 719 art 13 s 1 ; 1Sp1989 c 1 art 15 s 1 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1992 c 514 s 1 ; 1993 c 192 s 58 -60,111; 1993 c 375 art 17 s 1 ; 1994 c 632 art 3 s 27 ; 1997 c 202 art 2 s 19 ; 1998 c 386 art 2 s 12
+1973 c 492 s 23 -26; 1976 c 231 s 10 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 544 s 89 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2; 1Sp1986 c 1 art 5 s 1 ,2; 1987 c 268 art 18 s 1 ,2; 1988 c 719 art 13 s 1 ; 1Sp1989 c 1 art 15 s 1 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1992 c 514 s 1 ; 1993 c 192 s 58 -60,111; 1993 c 375 art 17 s 1 ; 1994 c 632 art 3 s 27 ; 1997 c 202 art 2 s 19 ; 1998 c 386 art 2 s 12 ; 1Sp2019 c 10 art 3 s 5
 
 ## 16A.151 PROCEEDS OF LITIGATION OR SETTLEMENT.
 
@@ -1718,6 +1720,8 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (e) Tobacco settlement revenues as defined in section 16A.98, subdivision 1 , paragraph (t), may be deposited as provided in section 16A.98, subdivision 12 .
 
+(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, against one or more opioid manufacturers or opioid wholesale drug distributors related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in a separate account in the state treasury and the commissioner shall notify the chairs and ranking minority members of the Finance Committee in the senate and the Ways and Means Committee in the house of representatives that an account has been created. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys. If the licensing fees under section 151.065, subdivision 1 , clause (16), and subdivision 3, clause (14), are reduced and the registration fee under section 151.066, subdivision 3, is repealed in accordance with section 256.043 , subdivision 4, then the commissioner shall transfer from the separate account created in this paragraph to the opiate epidemic response account under section 256.043 an amount that ensures that $20,940,000 each fiscal year is available for distribution in accordance with section 256.043, subdivisions 2 and 3.
+
 ### Subd. 3. Definitions.
 
 For purposes of this section:
@@ -1738,7 +1742,7 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -1874,7 +1878,7 @@ Subdivision 4 applies to salaries of state officers and employees payable in equ
 
 ### Subd. 5. Payroll duties.
 
-When the department prepares the payroll for an agency, the commissioner assumes the agency head's duties to make authorized or required deductions from, or employer contributions on, the pay of the agency's employees and to prepare and issue the necessary warrants.
+When the department prepares the payroll for an agency, the commissioner assumes the agency head's duties to make authorized or required deductions from, or employer contributions on, the pay of the agency's employees and to prepare and issue the necessary payments.
 
 ### Subd. 5a. Voluntary deductions.
 
@@ -1916,7 +1920,7 @@ Notwithstanding section 177.23 , the commissioner may require direct deposit for
 
 ### History:
 
-1957 c 414 s 1 ; 1961 c 222 s 1 ,2; 1969 c 281 s 1 ; 1971 c 803 s 1 ,2; Ex1971 c 32 s 19 ; 1973 c 435 s 1 ; 1973 c 492 s 14 ; 1976 c 231 s 12 -17; 1977 c 340 s 1 ; 1977 c 410 s 6 ; 1980 c 617 s 47 ; 1981 c 210 s 49 ; 1984 c 628 art 2 s 1 ; 2003 c 112 art 1 s 9 ; 1Sp2003 c 1 art 2 s 35 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1957 c 414 s 1 ; 1961 c 222 s 1 ,2; 1969 c 281 s 1 ; 1971 c 803 s 1 ,2; Ex1971 c 32 s 19 ; 1973 c 435 s 1 ; 1973 c 492 s 14 ; 1976 c 231 s 12 -17; 1977 c 340 s 1 ; 1977 c 410 s 6 ; 1980 c 617 s 47 ; 1981 c 210 s 49 ; 1984 c 628 art 2 s 1 ; 2003 c 112 art 1 s 9 ; 1Sp2003 c 1 art 2 s 35 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 40
 
 ## 16A.18 ACCOUNTING, PAYROLL FOR COURTS, LEGISLATURE.
 
@@ -2002,13 +2006,13 @@ If designated treasurer of any public corporation by any statute of this state, 
 
 The commissioner of management and budget shall not be liable for the safekeeping of money deposited by the commissioner of management and budget which are secured by a corporate surety bond or a pledge of collateral securities as herein provided.
 
-### Subd. 3. Section 7.19 to apply.
+### Subd. 3. Section 16A.271 to apply.
 
-The provisions of Minnesota Statutes 1941, section 7.19 , shall apply to deposits of securities made pursuant to this section.
+The provisions of section 16A.271 shall apply to deposits of securities made pursuant to this section.
 
 ### History:
 
-1945 c 298 s 1 -3; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109
+1945 c 298 s 1 -3; 1986 c 444 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 6
 
 ## 16A.273 INDUCEMENTS TO MAKE DEPOSITS.
 
@@ -2054,7 +2058,7 @@ No money shall be carried forward without the approval of the commissioner of ma
 
 ### Subd. 3. Lapse.
 
-Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Except as provided in section 15.76 , any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
+Any portion of any appropriation not carried forward and remaining unexpended and unencumbered at the close of a fiscal year lapses to the fund from which it was originally appropriated. Any appropriation amounts not carried forward and remaining unexpended and unencumbered at the close of a biennium lapse to the fund from which the appropriation was made.
 
 ### Subd. 4. Reinstatement; final lapse.
 
@@ -2088,7 +2092,7 @@ Except as provided by law, an appropriation made to the Minnesota Historical Soc
 
 ### History:
 
-( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2 ; 2014 c 312 art 7 s 10
+( 53-18p ) 1939 c 431 art 2 s 17 ; 1969 c 399 s 1 ; 1973 c 720 s 77 ; 1976 c 231 s 19 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1984 c 654 art 2 s 62 ; 1993 c 192 s 64 ; 1993 c 369 s 39 ; 1995 c 254 art 1 s 48 ,49; 1996 c 463 s 29 ; 2002 c 374 art 7 s 6 ; 2009 c 101 art 2 s 109 ; 2011 c 24 s 2 ; 2014 c 312 art 7 s 10 ; 2019 c 50 art 1 s 9
 
 ## 16A.281 APPROPRIATIONS TO LEGISLATURE.
 
@@ -2146,13 +2150,13 @@ The commissioner may, if required by the federal government or by agreement with
 
 ## 16A.40 WARRANTS AND ELECTRONIC FUND TRANSFERS.
 
-Money must not be paid out of the state treasury except upon the warrant of the commissioner or an electronic fund transfer approved by the commissioner. Warrants must be drawn on printed blanks that are in numerical order. The commissioner shall enter, in numerical order in a warrant register, the number, amount, date, and payee for every warrant issued.
+Money must not be paid out of the state treasury except upon the warrant of the commissioner or an electronic fund transfer approved by the commissioner. Warrants must be drawn on printed blanks that are in numerical order. The commissioner shall enter, in numerical order in a payment register, the number, amount, date, and payee for every payment issued.
 
 The commissioner may require payees to supply their bank routing information to enable the payments to be made through an electronic fund transfer.
 
 ### History:
 
-( 67 ) RL s 35 ; 1917 c 480 s 1 ; 1955 c 863 s 3 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 105 ; 1995 c 254 art 1 s 50 ; 2002 c 220 art 10 s 29 ; 2003 c 112 art 1 s 10 ; 1Sp2003 c 1 art 2 s 36
+( 67 ) RL s 35 ; 1917 c 480 s 1 ; 1955 c 863 s 3 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 105 ; 1995 c 254 art 1 s 50 ; 2002 c 220 art 10 s 29 ; 2003 c 112 art 1 s 10 ; 1Sp2003 c 1 art 2 s 36 ; 1Sp2019 c 10 art 3 s 7
 
 ## 16A.41 CLAIMS AGAINST STATE.
 
@@ -2188,7 +2192,7 @@ The commissioner shall prescribe the form of a claim.
 
 ### Subd. 2. Approval.
 
-If the claim is approved, the commissioner shall complete and sign a warrant in the amount of the claim.
+If the claim is approved, the commissioner shall issue a payment in the amount of the claim.
 
 ### Subd. 3.
 
@@ -2196,11 +2200,15 @@ If the claim is approved, the commissioner shall complete and sign a warrant in 
 
 ### Subd. 4. Register.
 
-The commissioner shall enter a warrant in the warrant register as if it were a cash payment.
+The commissioner shall enter a payment in the payment register as if it were a cash payment.
+
+### Subd. 5. Invalid claims.
+
+If the commissioner determines that a claim is invalid after issuing a warrant, the commissioner may void an unpaid warrant. The commissioner is not liable to any holder who took the void warrant for value.
 
 ### History:
 
-( 69 ) 1905 c 96 s 1 ; 1909 c 120 s 2 ; 1909 c 169 s 1 ; 1917 c 480 s 3 ; 1955 c 863 s 5 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 106
+( 69 ) 1905 c 96 s 1 ; 1909 c 120 s 2 ; 1909 c 169 s 1 ; 1917 c 480 s 3 ; 1955 c 863 s 5 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 106 ; 1Sp2019 c 10 art 3 s 8 ,9,40
 
 ## 16A.43 WARRANT A RECEIPT.
 
@@ -2458,11 +2466,11 @@ Except as provided in section 16A.671, subdivision 3 , the term "general fund" a
 
 ## 16A.56 COMMISSIONER'S RECEIPT AND CLAIM DUTIES.
 
-The commissioner or a designee shall examine every receipt and claim, and if proper, approve them, name the account to be charged or credited, and issue warrants to pay claims.
+The commissioner or a designee shall examine every receipt and claim, and if proper, approve them, name the account to be charged or credited, and issue payments to pay claims.
 
 ### History:
 
-( 80-3 ) 1939 c 431 art 3 s 2 ; 1955 c 863 s 16 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1
+( 80-3 ) 1939 c 431 art 3 s 2 ; 1955 c 863 s 16 ; 1973 c 492 s 14 ; 1984 c 628 art 2 s 1 ; 1Sp2019 c 10 art 3 s 40
 
 ## 16A.57 APPROPRIATION, ALLOTMENT, AND WARRANT NEEDED.
 
@@ -3020,7 +3028,7 @@ The proceeds of the bonds must be deposited and spent as provided in this subdiv
 
 ### Subdivision 1. Authority; advisory recommendation.
 
-To ensure that cash is available when needed to pay warrants drawn on the general fund under appropriations and allotments, the commissioner may (1) issue certificates of indebtedness in anticipation of the collection of taxes levied for and other revenues appropriated to the general fund for expenditure during each biennium; and (2) issue additional certificates to refund outstanding certificates and interest on them, under the constitution, article XI, section 6.
+To ensure that cash is available when needed to make payments drawn on the general fund under appropriations and allotments, the commissioner may (1) issue certificates of indebtedness in anticipation of the collection of taxes levied for and other revenues appropriated to the general fund for expenditure during each biennium; and (2) issue additional certificates to refund outstanding certificates and interest on them, under the constitution, article XI, section 6.
 
 ### Subd. 2. Advisory recommendation.
 
@@ -3114,7 +3122,7 @@ the state auditor shall levy upon all taxable property in the state the tax requ
 
 ### History:
 
-2Sp1981 c 1 s 5 ; 3Sp1981 c 2 art 7 s 2 -5; 1982 c 424 s 130 ; 1982 c 639 s 28 ; 1Sp1982 c 3 s 2 ,3; 1984 c 597 s 37 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1993 c 192 s 111 ; 1997 c 187 art 4 s 2 ; 2000 c 492 art 1 s 33 ,34; 2005 c 20 art 1 s 30
+2Sp1981 c 1 s 5 ; 3Sp1981 c 2 art 7 s 2 -5; 1982 c 424 s 130 ; 1982 c 639 s 28 ; 1Sp1982 c 3 s 2 ,3; 1984 c 597 s 37 ; 1984 c 628 art 2 s 1 ; art 6 s 1; 1993 c 192 s 111 ; 1997 c 187 art 4 s 2 ; 2000 c 492 art 1 s 33 ,34; 2005 c 20 art 1 s 30 ; 1Sp2019 c 10 art 3 s 10
 
 ## 16A.672 BONDS AND CERTIFICATES OF INDEBTEDNESS.
 
@@ -3440,7 +3448,7 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 ### Subd. 2. Transfers.
 
-(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in fiscal year 2016 shall not exceed $48,000,000, the amount in fiscal year 2017 shall not exceed $122,000,000, and the amount in any fiscal biennium thereafter shall not exceed $244,000,000. The purpose of this transfer is to meet the rate increase required under Laws 2003, First Special Session chapter 14, article 13C, section 2, subdivision 6.
+(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in fiscal year 2016 shall not exceed $48,000,000, the amount in fiscal year 2017 shall not exceed $122,000,000, and the amount in any fiscal biennium thereafter shall not exceed $244,000,000. The purpose of this transfer is to meet the rate increase required under section 256B.04, subdivision 25 .
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
@@ -3454,7 +3462,7 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1 ; 1Sp2019 c 9 art 7 s 2
 
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
@@ -4118,57 +4126,61 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 1Sp2015 c 5 art 3 s 1 ; 1Sp2017 c 8 art 2 s 2
 
-## 16A.969 ENVIRONMENT AND NATURAL RESOURCES TRUST FUND APPROPRIATION BONDS.
+## 16A.968 DULUTH REGIONAL EXCHANGE DISTRICT APPROPRIATION BONDS.
 
 ### Subdivision 1. Definitions.
 
-(a) The definitions in this subdivision apply to this section.
+(a) The definitions in this subdivision and in section 469.50 apply to this section.
 
 (b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
 
-(1) money appropriated by law from the environment and natural resources trust fund in any biennium for debt service due with respect to obligations described in subdivision 2;
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 3;
 
-(2) proceeds of the sale of obligations described in subdivision 2;
+(2) proceeds of the sale of obligations described in subdivision 3;
 
 (3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
 
 (4) investment earnings on amounts in clauses (1) to (3).
 
-(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds, and the fees, charges, and expenses related to the bonds.
 
-(d) "Environment and natural resources trust fund" or "trust fund" means the fund established under the Minnesota Constitution, article XI, section 14, and governed by that section and chapter 116P .
+### Subd. 2. Authorization to issue appropriation bonds.
 
-### Subd. 2. Authorization to issue appropriation bonds; accounts.
+(a) Subject to the limitations of this subdivision, and upon request by the governing body of the city of Duluth as provided in section 469.54, subdivision 3 , paragraph (f), the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law.
 
-(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes and in amounts as provided by law. This authorization meets the public purposes established by the Minnesota Constitution, article XI, section 14, and chapter 116P and shall be a supplement to the traditional sources of funding for environment and natural resources activities.
+(b) Proceeds of the appropriation bonds must be credited to a special appropriation Duluth regional exchange district bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
 
-(b) The special appropriation trust fund bond proceeds fund is established in the state treasury. Proceeds of the appropriation bonds issued and sold must be credited to the special appropriation trust fund bond proceeds fund. A bond payments account is established in the special appropriation trust fund bond proceeds fund. All income from investment of the bond proceeds, as estimated by the commissioner, must be deposited into the account and is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
+(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 25 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
 
-(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 20 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+(d) At the time of or in anticipation of issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
 
-(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds or a separate document authorized by the order or resolution.
 
-(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+(f) The appropriation bonds are not subject to chapter 16C.
 
-(f) The appropriation bonds are not subject to chapter 16C .
+### Subd. 3. Appropriation bonds authorization.
 
-### Subd. 3. Form; procedure.
+(a) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds to the commissioner of employment and economic development under subdivision 8, not to exceed $97,720,000 net of costs of issuance, for the purposes as provided under this subdivision, and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under subdivision 2, paragraph (d).
 
-(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+(b) The bonds authorized by this subdivision are for the purposes of financing public infrastructure projects authorized and approved by the city of Duluth under sections 469.50 to 469.54 . No bonds shall be sold under this subdivision until: (1) there has been a request pursuant to subdivision 2, paragraph (a); and (2) for any parking structure the requirements in section 469.54, subdivisions 2 and 3, paragraph (a), have been met. Upon certification of the required qualified expenditures under section 469.54, subdivision 3 , paragraph (a), by a medical business entity, bonds may be sold for a parking structure or structures benefiting that medical business entity, notwithstanding the status of certified qualified expenditures for another medical business entity.
 
-(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+### Subd. 4. Form; procedure.
 
-(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 7.
+
+(c) Appropriation bonds may be sold at either public or private sale upon terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
 
 (d) Appropriation bonds must bear interest at a fixed or variable rate.
 
 (e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
 
-### Subd. 4. Refunding bonds.
+### Subd. 5. Refunding bonds.
 
-The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the trust fund or, if applicable, the special appropriation trust fund bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, in the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds pending use may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the special appropriation Duluth regional exchange district bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
 
-### Subd. 5. Appropriation bonds as legal investments.
+### Subd. 6. Appropriation bonds as legal investments.
 
 Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
 
@@ -4178,21 +4190,31 @@ Any of the following entities may legally invest any sinking funds, money, or ot
 
 (3) personal representatives, guardians, trustees, and other fiduciaries.
 
-### Subd. 6. No full faith and credit; state not required to make appropriations.
+### Subd. 7. No full faith and credit; state not required to make appropriations.
 
 The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
 
-### Subd. 7. Appropriation for debt service and other purposes.
+### Subd. 8. Appropriation of proceeds.
 
-Notwithstanding section 116P.05, subdivision 2 , paragraph (b), the amount needed to pay principal and interest on appropriation bonds issued under this section and as authorized by other law is appropriated each fiscal year from legally available amounts in the environment and natural resources trust fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special appropriation trust fund bond proceeds fund. Investment income earned on proceeds of the appropriation bonds issued under this section shall be deposited in the bond payments account and is appropriated to the commissioner.
+The proceeds of appropriation bonds issued under subdivision 3 and interest credited to the special appropriation Duluth regional exchange district bond proceeds fund are appropriated as follows:
 
-### Subd. 8. Waiver of immunity.
+(1) to the commissioner of employment and economic development for a grant or grants to the city of Duluth for public infrastructure projects as specified in subdivision 3, upon other terms and conditions that the commissioner of employment and economic development in the commissioner's sole discretion determines are warranted, with the agreement being exempt from sections 16B.97 to 16B.991 ; and
+
+(2) to the commissioner for accrued and capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds, and payments under any agreements entered into under subdivision 2, paragraph (d), each as permitted by state and federal law.
+
+### Subd. 9. Appropriation for debt service and other purposes.
+
+An amount up to $8,100,000 needed to pay principal and interest on appropriation bonds issued under subdivision 3 is appropriated each fiscal year from the general fund to the commissioner, subject to the city of Duluth's entitlement to receive appropriation support payments under section 469.54, subdivision 3 , and further subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise as provided in subdivision 7, for deposit into the bond payments account established for this purpose in the special Duluth regional exchange district bond proceeds fund. The appropriation is available beginning in fiscal year 2022 and through fiscal year 2055.
+
+### Subd. 10. Waiver of immunity.
 
 The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
 
 ### History:
 
-2018 c 214 art 6 s 1
+1Sp2019 c 6 art 10 s 1
+
+16A.969 MS 2018 [Repealed, 2019 c 2 art 1 s 9 ]
 
 ## TOBACCO SETTLEMENT REVENUES
 
