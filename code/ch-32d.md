@@ -400,9 +400,15 @@ If milk is received or collected from a dairy farm more than two hours after the
 
 A dairy plant is not required to reject milk shipments in response to a violation of subdivisions 2 to 9 unless the commissioner suspends or revokes the dairy plant permit or milk producer's Grade A permit or manufacturing grade certification.
 
+### Subd. 11. Milk storage requirement.
+
+(a) A milk hauler must not pick up milk from a farm that has a bulk tank that is not in proper working order.
+
+(b) Milk must not be stored for longer than 72 hours at a farm before the milk is picked up by a milk hauler for transport to a plant. The commissioner or an agent of the commissioner may waive the 72-hour time limit in the case of hardship, emergency, or natural disaster.
+
 ### History:
 
-2017 c 88 art 3 s 18
+2017 c 88 art 3 s 18 ; 2019 c 38 s 17
 
 ## 32D.14 OFFICIAL PRODUCER SAMPLES.
 
@@ -594,11 +600,11 @@ No milk or fluid milk products shall be sold, offered or exposed for sale, or he
 
 (a) Pasteurized milk or fluid milk products offered or exposed for sale or held in possession for sale shall be labeled or otherwise designated as pasteurized milk or pasteurized fluid milk products, and in the case of fluid milk products the label shall also state the name of the specific product.
 
-(b) Milk and dairy products must be labeled with the plant number where the product was produced, or if produced in a state where official plant numbers are not assigned, the name of the manufacturer and the address of the plant where it was manufactured.
+(b) Milk and dairy products must be labeled (1) with the plant number where the product was produced; or (2) if produced in a state where official plant numbers are not assigned, with the name and address of the manufacturer or distributor.
 
 ### History:
 
-2017 c 88 art 3 s 25
+2017 c 88 art 3 s 25 ; 2019 c 38 s 18
 
 ## 32D.21 COOLING AFTER PASTEURIZATION.
 
@@ -610,11 +616,13 @@ Immediately following pasteurization, all milk and fluid milk products shall be 
 
 ## 32D.22 MANUFACTURE OF CHEESE; REQUIREMENTS IN PROCESS.
 
-No person, firm, or corporation shall manufacture, transport, sell, offer, or expose for sale or have in possession with intent to sell at retail to a consumer any cheese that has not been (1) manufactured from milk or milk products that have been pasteurized; (2) subjected to a heat treatment equivalent to pasteurization during the process of manufacturing or processing; or (3) subjected to an aging process where it has been kept for at least 60 days after manufacture at a temperature no lower than 35 degrees Fahrenheit.
+(a) No person, firm, or corporation shall manufacture, transport, sell, offer, or expose for sale or have in possession with intent to sell at retail to a consumer any cheese that has not been (1) manufactured from milk or milk products that have been pasteurized; (2) subjected to a heat treatment equivalent to pasteurization during the process of manufacturing or processing; or (3) subjected to an aging process where it has been kept for at least 60 days after manufacture at a temperature no lower than 35 degrees Fahrenheit.
+
+(b) Any cheese described in paragraph (a), clause (3), that has been made from unpasteurized milk must be labeled with a statement that the cheese has been aged for 60 days or more.
 
 ### History:
 
-2017 c 88 art 3 s 27
+2017 c 88 art 3 s 27 ; 2019 c 38 s 19
 
 ## 32D.23 RECOMBINANT BOVINE GROWTH HORMONE LABELING.
 
