@@ -100,6 +100,8 @@ LEGISLATURE
 
 3.198 | [Repealed, 1Sp1995 c 3 art 9 s 42 ]
 
+3.199 | ACCESSIBILITY IN THE LEGISLATURE'S INFORMATION TECHNOLOGY.
+
 AMENDMENTS TO CONSTITUTION
 
 3.20 | FORM OF ACT; SUBMISSION.
@@ -432,6 +434,8 @@ LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
 
 3.8843 | LEGISLATIVE COMMISSION ON DATA PRACTICES.
 
+3.8845 | LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
+
 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
 3.885 | LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY.
@@ -536,7 +540,7 @@ LEGISLATIVE AUDITS
 
 3.973 | [Repealed, 1999 c 99 s 24 ]
 
-3.9735 | EVALUATION OF ECONOMIC DEVELOPMENT INCENTIVE PROGRAMS.
+3.9735 | MS 2018 [Repealed, 1Sp2019 c 10 art 2 s 27 ]
 
 3.974 | DISTRIBUTION OF WRITTEN REPORT.
 
@@ -1043,6 +1047,42 @@ A report to the legislature must contain, at the beginning of the report, the co
 1994 c 559 s 1
 
 3.198 [Repealed, 1Sp1995 c 3 art 9 s 42 ]
+
+## 3.199 ACCESSIBILITY IN THE LEGISLATURE'S INFORMATION TECHNOLOGY.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following term has the meaning given.
+
+(b) "Responsible authority" means:
+
+(1) for the house of representatives, the chief clerk of the house;
+
+(2) for the senate, the secretary of the senate;
+
+(3) for the Office of the Revisor of Statutes, the revisor of statutes;
+
+(4) for the Office of the Legislative Auditor, the legislative auditor;
+
+(5) for the Legislative Reference Library, the library director;
+
+(6) for the Legislative Budget Office, the director of the Legislative Budget Office; and
+
+(7) for any entity administered by the legislative branch not listed in clauses (1) to (6), the director of the Legislative Coordinating Commission.
+
+### Subd. 2. Accessibility standards; compliance.
+
+The senate, the house of representatives, and joint legislative offices and commissions must comply with accessibility standards adopted for state agencies by the chief information officer under section 16E.03, subdivision 9, for technology, software, and hardware procurement, unless the responsible authority for a legislative body or office has approved an exception for a standard for that body or office.
+
+### Subd. 3. Not subject to MN.IT authority.
+
+The chief information officer is not authorized to manage or direct compliance of the legislature with accessibility standards.
+
+### History:
+
+1Sp2019 c 10 art 5 s 1
+
+NOTE: This section, as added by Laws 2019, First Special Session chapter 10, article 5, section 1, is effective October 1, 2024. Laws 2019, First Special Session chapter 10, article 5, section 1, the effective date.
 
 ## AMENDMENTS TO CONSTITUTION
 
@@ -2536,13 +2576,11 @@ The commission shall make a continuing study and investigation of retirement ben
 
 (c) considering all aspects of pension planning and operation and making recommendations designed to establish and maintain sound pension policy for all funds;
 
-(d) filing a report at least biennially to each session of the legislature;
+(d) analyzing each item of proposed pension and retirement legislation, including amendments to each, with particular reference to analysis of their cost, actuarial soundness, and adherence to sound pension policy, and reporting its findings to the legislature;
 
-(e) analyzing each item of proposed pension and retirement legislation, including amendments to each, with particular reference to analysis of their cost, actuarial soundness, and adherence to sound pension policy, and reporting its findings to the legislature;
+(e) creating and maintaining a library for reference concerning pension and retirement matters, including information about laws and systems in other states; and
 
-(f) creating and maintaining a library for reference concerning pension and retirement matters, including information about laws and systems in other states; and
-
-(g) studying, analyzing, and preparing reports in regard to subjects certified to the commission for study.
+(f) studying, analyzing, and preparing reports in regard to subjects certified to the commission for study.
 
 ### Subd. 3. Membership.
 
@@ -2586,7 +2624,7 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 ### History:
 
-1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4
+1967 c 549 s 1 -6; 1969 c 399 s 1 ; 1971 c 818 s 1 ,2; 1974 c 406 s 53 ; 1975 c 271 s 6 ; 1981 c 224 s 1 ; 1984 c 564 s 1 ,2; 1Sp1985 c 7 s 1 ,2,35; 1Sp1985 c 13 s 65 ; 1986 c 359 s 1 ; 1986 c 444 ; 1987 c 259 s 1 ; 1987 c 404 s 62 ; 1988 c 469 art 1 s 1 ; 1991 c 269 art 3 s 1 ; 1995 c 248 art 2 s 3 ; 1995 c 254 art 1 s 36 ; 1997 c 202 art 2 s 5 ; 1997 c 233 art 1 s 1 ,2; 1998 c 390 art 8 s 1 ; 1999 c 222 art 2 s 1 ,2; art 4 s 1; art 20 s 1; 2000 c 461 art 1 s 1 ; 2001 c 7 s 1 ; 1Sp2001 c 10 art 2 s 8 ; 2003 c 2 art 1 s 1 ; 2007 c 134 art 11 s 1 ; 1Sp2011 c 10 art 3 s 1 ; 2013 c 111 art 2 s 1 ; art 5 s 80; 2013 c 142 art 3 s 3 ,4; 1Sp2019 c 8 art 8 s 1
 
 ## EMPLOYEE RELATIONS
 
@@ -2638,9 +2676,21 @@ The commission shall:
 
 (4) perform other related functions delegated to it by the legislature.
 
+### Subd. 5. Information required.
+
+The commissioner of management and budget must submit to the Legislative Coordinating Commission the following information with the submission of a collective bargaining agreement or compensation plan under subdivisions 2 and 3:
+
+(1) for each agency and for each proposed agreement or plan, a comparison of biennial compensation costs under the current agreement or plan to the projected biennial compensation costs under the proposed agreement or plan, paid with funds appropriated from the general fund;
+
+(2) for each agency and for each proposed agreement or plan, a comparison of biennial compensation costs under the current agreement or plan to the projected biennial compensation costs under the proposed agreement or plan, paid with funds appropriated from each fund other than the general fund;
+
+(3) for each agency and for each proposed agreement or plan, an identification of the amount of the additional biennial compensation costs that are attributable to salary and wages and to the cost of nonsalary and nonwage benefits; and
+
+(4) for each agency, for clauses (1) to (3), the impact of the aggregate of all agreements and plans being submitted to the commission.
+
 ### History:
 
-1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1
+1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1 ; 1Sp2019 c 10 art 2 s 1
 
 3.86 [Repealed, 1983 c 301 s 235 ]
 
@@ -2827,6 +2877,58 @@ This section expires June 30, 2019.
 ### History:
 
 2014 c 193 s 1 ; 2015 c 77 art 2 s 1 ; 1Sp2017 c 4 art 2 s 2
+
+## 3.8845 LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
+
+### Subdivision 1. Membership.
+
+(a) The Legislative Commission on Housing Affordability consists of:
+
+(1) two senators appointed by the senate majority leader;
+
+(2) two senators appointed by the senate minority leader;
+
+(3) two representatives appointed by the speaker of the house; and
+
+(4) two representatives appointed by the minority leader of the house of representatives.
+
+(b) Each appointing authority must make appointments by January 31 of the regular legislative session in the odd-numbered year.
+
+### Subd. 2. Meetings.
+
+The ranking senator from the majority party appointed to the commission must convene the first meeting of a biennium by February 15 in the odd-numbered year.
+
+### Subd. 3. Terms; vacancies.
+
+Members of the commission serve for terms beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term.
+
+### Subd. 4. Officers.
+
+The commission must elect a chair and may elect other officers as it determines are necessary at the first meeting of the commission in an odd-numbered year. The chair alternates between a member of the senate and a member of the house of representatives at the start of the regular legislative session in each odd-numbered year.
+
+### Subd. 5. Staff.
+
+The Legislative Coordinating Commission must provide administrative and research assistance to the commission.
+
+### Subd. 6. Duties.
+
+The commission shall:
+
+(1) define housing affordability and study issues relating to housing affordability and the construction, preservation, and rehabilitation of owner-occupied and rental housing, including subsidized housing, existing and future government regulations impacting housing affordability, market forces impacting housing affordability, and access to homeownership;
+
+(2) review and provide the legislature with research and analysis of emerging issues affecting housing affordability and homeownership access, including but not limited to construction work force, innovation, building practices, and building material costs;
+
+(3) review and provide the legislature with research and analysis of policies to reduce the homeownership equity gap; and
+
+(4) review and make recommendations on legislative and rulemaking proposals positively impacting personal housing affordability, access to homeownership, and other related barriers to homeownership, especially with regard to first-time homebuyers and economically disadvantaged buyers and renters.
+
+### Subd. 7. Expiration.
+
+This section expires June 30, 2023.
+
+### History:
+
+1Sp2019 c 10 art 2 s 2
 
 ## LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
 
@@ -3020,27 +3122,17 @@ The Legislative Budget Office Oversight Commission must appoint a director and e
 
 The director of the Legislative Budget Office must adopt uniform standards and procedures governing the timely preparation of fiscal notes as required by this section and section 3.98 . The standards and procedures are not effective until they are approved by the Legislative Budget Office Oversight Commission. Upon approval, the standards and procedures must be published in the State Register and on the office's website.
 
-[See Note.]
-
 ### Subd. 4. Access to data; treatment.
 
 Upon request of the director of the Legislative Budget Office, the head or chief administrative officer of each department or agency of state government, including the supreme court, must promptly supply data that are used to prepare a fiscal note, including data that are not public data under section 13.64 or other applicable law, unless there are federal laws or regulations that prohibit the provision of the not public data for this purpose. Not public data supplied under this subdivision may only be used by the Legislative Budget Office to review a department or agency's work in preparing a fiscal note and may not be used or disseminated for any other purpose, including use by or dissemination to a legislator or to any officer, department, agency, or committee within the legislative branch. Violation of this subdivision by the director or other staff of the Legislative Budget Office is cause for removal, suspension without pay, or immediate dismissal at the direction of the oversight commission.
-
-[See Note.]
 
 ### Subd. 5. Fiscal note delivery and posting.
 
 The director of the Legislative Budget Office must deliver a completed fiscal note to the legislative committee chair who made the request, and to the chief author of the legislation to which it relates. Within 24 hours of completion of a fiscal note, the director of the Legislative Budget Office must post a completed fiscal note on the office's public website. This subdivision does not apply to an unofficial fiscal note that is not public data under section 13.64, subdivision 3 .
 
-[See Note.]
-
 ### History:
 
 1Sp2017 c 4 art 2 s 3 ; 2018 c 214 art 5 s 1 -5
-
-NOTE: Subdivision 3, as added by Laws 2018, chapter 214, article 5, section 3, is effective September 1, 2019, except that the uniform standards and procedures to be used may be developed and adopted by the oversight commission prior to September 1, 2019. Laws 2018, chapter 214, article 5, section 3, the effective date.
-
-NOTE: Subdivisions 4 and 5, as added by Laws 2018, chapter 214, article 5, sections 4 and 5, are effective September 1, 2019. Laws 2018, chapter 214, article 5, sections 4 and 5, the effective dates.
 
 ## 3.8854 LEGISLATIVE BUDGET OFFICE OVERSIGHT COMMISSION.
 
@@ -3528,9 +3620,7 @@ The commission shall meet in January of each odd-numbered year to elect its chai
 
 ### Subd. 3a. Evaluation topics.
 
-(a) The commission shall periodically select topics for the legislative auditor to evaluate. Topics may include any agency, program, or activity established by law to achieve a state purpose, or any topic that affects the operation of state government, but the commission shall give primary consideration to topics that are likely, upon examination, to produce recommendations for cost savings, increased productivity, or the elimination of duplication among public agencies. Legislators and legislative committees may suggest topics for evaluation, but the legislative auditor shall only conduct evaluations approved by the commission.
-
-(b) The commission is requested to direct the auditor, in response to a suggestion from an individual legislator of an evaluation topic, to estimate the scope of the proposed evaluation and the time required to complete it. The estimate must be reported to the legislator who submitted the suggestion and to the commission. The commission must determine within 60 days of receiving the estimate whether to proceed with the suggested evaluation and must convey its decision to the legislator along with the reasons for its decision.
+The commission shall periodically select topics for the legislative auditor to evaluate. Topics may include any agency, program, or activity established by law to achieve a state purpose, or any topic that affects the operation of state government. The commission shall give primary consideration to topics that are likely, upon examination, to produce recommendations for cost savings, increased productivity, or the elimination of duplication among public agencies. The commission shall also give consideration to programs and statutory provisions that authorize grants, tax incentives, and other inducements for economic development. Legislators and legislative committees may suggest topics for evaluation, but the legislative auditor shall only conduct evaluations approved by the commission.
 
 ### Subd. 3b. Review of financial management and internal controls.
 
@@ -3578,7 +3668,7 @@ The commission shall review legislative auditor reports and make recommendations
 
 ### History:
 
-1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 1 ,23; 1Sp2001 c 10 art 2 s 10 ; 2006 c 262 s 1 ; 2007 c 13 art 1 s 1 ; 2009 c 101 art 2 s 3
+1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 1 ,23; 1Sp2001 c 10 art 2 s 10 ; 2006 c 262 s 1 ; 2007 c 13 art 1 s 1 ; 2009 c 101 art 2 s 3 ; 1Sp2019 c 10 art 2 s 3
 
 ## 3.971 LEGISLATIVE AUDITOR.
 
@@ -3632,11 +3722,11 @@ The legislative auditor shall conduct program evaluations to determine the degre
 
 ### Subd. 9. Obligation to notify the legislative auditor.
 
-The chief executive, financial, or information officers of an organization subject to audit under this section must promptly notify the legislative auditor when the officer obtains information indicating that public money or other public resources may have been used for an unlawful purpose, or when the officer obtains information indicating that government data classified by chapter 13 as not public may have been accessed or used unlawfully. As necessary, the legislative auditor shall coordinate an investigation of the allegation with appropriate law enforcement officials.
+The chief executive, financial, or information officers of an organization subject to audit under this section must promptly notify the legislative auditor when the officer obtains information indicating that public money or other public resources may have been used for an unlawful purpose, or when the officer obtains information indicating that government data classified by chapter 13 as not public may have been accessed by or provided to a person without lawful authorization. As necessary, the legislative auditor shall coordinate an investigation of the allegation with appropriate law enforcement officials.
 
 ### History:
 
-( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5
+( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5; 1Sp2019 c 10 art 2 s 4
 
 ## 3.972 AUDITS OF AGENCIES.
 
@@ -3678,67 +3768,29 @@ The legislative auditor shall make a constant audit of all financial affairs of 
 
 (b) For purposes of this subdivision, a "managed care organization" means a demonstration provider as defined under section 256B.69, subdivision 2 .
 
+### Subd. 2c. Audits of the Department of Transportation.
+
+The legislative auditor must audit, as resources permit, the programs and services administered by the Department of Transportation.
+
+### Subd. 2d. Audits of the Department of Public Safety.
+
+The legislative auditor must audit, as resources permit, the programs and services administered by the Department of Public Safety.
+
 ### Subd. 3. Audit contracts.
 
 Notwithstanding any other law, a state department, board, commission, or other state agency shall not negotiate a contract with a public accountant for an audit, except a contract negotiated by the state auditor for an audit of a local government, unless the contract has been reviewed by the legislative auditor. The legislative auditor shall not participate in the selection of the public accountant but shall review and submit written comments on the proposed contract within seven days of its receipt. Upon completion of the audit, the legislative auditor shall be given a copy of the final report.
 
-### Subd. 4. Certain transit financial activity reporting.
+### Subd. 4.
 
-(a) The legislative auditor must perform a transit financial activity review of financial information for the Metropolitan Council's Transportation Division and the joint powers board under section 297A.992 . Within 14 days of the end of each fiscal quarter, the legislative auditor must submit the review to the Legislative Audit Commission and the chairs and ranking minority members of the legislative committees with jurisdiction over transportation policy and finance, finance, and ways and means.
-
-(b) At a minimum, each transit financial activity review must include:
-
-(1) a summary of monthly financial statements, including balance sheets and operating statements, that shows income, expenditures, and fund balance;
-
-(2) a list of any obligations and agreements entered into related to transit purposes, whether for capital or operating, including but not limited to bonds, notes, grants, and future funding commitments;
-
-(3) the amount of funds in clause (2) that has been committed;
-
-(4) independent analysis by the fiscal oversight officer of the fiscal viability of revenues and fund balance compared to expenditures, taking into account:
-
-(i) all expenditure commitments;
-
-(ii) cash flow;
-
-(iii) sufficiency of estimated funds; and
-
-(iv) financial solvency of anticipated transit projects; and
-
-(5) a notification concerning whether the requirements under paragraph (c) have been met.
-
-(c) The Metropolitan Council and the joint powers board under section 297A.992 must produce monthly financial statements as necessary for the review under paragraph (b), clause (1), and provide timely information as requested by the legislative auditor.
+MS 2018 [Repealed, 1Sp2019 c 3 art 3 s 140 ]
 
 ### History:
 
-( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2
+( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2; 1Sp2019 c 3 art 3 s 1 ,2
 
 3.973 [Repealed, 1999 c 99 s 24 ]
 
-## 3.9735 EVALUATION OF ECONOMIC DEVELOPMENT INCENTIVE PROGRAMS.
-
-### Subdivision 1. Definitions.
-
-For purposes of this section, the terms defined in this section have the meanings given them.
-
-(a) "General incentive" means a state program, statutory provision, or tax expenditure, including tax credits, tax exemptions, tax deductions, grants, or loans, that is intended to encourage businesses to locate, expand, invest, or remain in Minnesota or to hire or retain employees in Minnesota. To be a general incentive, a state program, statutory provision, or tax expenditure must be funded by an appropriation from the general fund, and be available to multiple entities, projects, or associated projects or include eligibility criteria with the intent that it will be available to multiple entities, projects, or associated projects.
-
-(b) "Exclusive incentive" means a state program, statutory provision, tax expenditure, or section of a general incentive, including tax credits, tax exemptions, tax deductions, grants, or loans, that is intended to encourage a single specific entity, project, or associated projects to locate, expand, invest, or remain in Minnesota or to hire or retain employees in Minnesota.
-
-### Subd. 2. Selection of general incentives for review; schedule for evaluation; report.
-
-Annually, the legislative auditor shall submit to the Legislative Audit Commission a list of three to five general incentives proposed for review. In selecting general incentives to include on this list, the legislative auditor may consider what the incentive will cost state and local governments in actual spending and foregone revenue currently or projected into the future, the legislature's need for information about a general incentive that has an upcoming expiration date, and the legislature's need for regular information on the results of all major general incentives. Annually, the Legislative Audit Commission will select at least one general incentive for the legislative auditor's evaluation. The legislative auditor will evaluate the selected general incentive or incentives, prepared according to the evaluation plan established under subdivision 4, and submit a written report to the Legislative Audit Commission.
-
-### Subd. 3. Exclusive incentive schedule.
-
-The legislative auditor's schedule shall ensure that at least once every four years the legislative auditor will complete an analysis of best practices for exclusive incentives.
-
-### Subd. 4. Evaluation plans.
-
-By February 1, 2016, the Legislative Audit Commission shall establish evaluation plans that identify elements that the legislative auditor must include in evaluations of a general incentive and an exclusive incentive. The Legislative Audit Commission may modify the evaluation plans as needed.
-
-### History:
-
-2015 c 77 art 2 s 2
+3.9735 MS 2018 [Repealed, 1Sp2019 c 10 art 2 s 27 ]
 
 ## 3.974 DISTRIBUTION OF WRITTEN REPORT.
 
@@ -3858,8 +3910,6 @@ If, before releasing a report, the legislative auditor provides a person with da
 
 (b) For purposes of this subdivision, "supreme court" includes all agencies, committees, and commissions supervised or appointed by the state supreme court or the state court administrator.
 
-[See Note.]
-
 ### Subd. 2. Contents.
 
 (a) The fiscal note, where possible, shall:
@@ -3882,21 +3932,13 @@ If, before releasing a report, the legislative auditor provides a person with da
 
 A copy of the fiscal note shall be delivered to the chair of the Ways and Means Committee of the house of representatives, the chair of the Finance Committee of the senate, the chair of the standing committee to which the bill has been referred, to the chief author of the bill and to the commissioner of management and budget.
 
-### Subd. 4. Uniform procedure.
+### Subd. 4.
 
-The Legislative Budget Office shall prescribe a uniform procedure to govern the departments and agencies of the state in complying with the requirements of this section.
-
-[See Note.]
+MS 2018 [Repealed, 2018 c 214 art 5 s 16 ]
 
 ### History:
 
 1974 c 355 s 34 ; 1978 c 793 s 33 ,34; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1991 c 292 art 8 s 1 ; 1993 c 4 s 6 ; 1Sp2001 c 10 art 2 s 12 ; 2004 c 284 art 2 s 2 ; 2009 c 101 art 2 s 109 ; 1Sp2017 c 4 art 2 s 7 ,8; 2018 c 214 art 5 s 7
-
-NOTE: The amendments to subdivisions 1 and 4 by Laws 2017, First Special Session chapter 4, article 2, sections 7 and 8, are effective January 8, 2019. Laws 2017, First Special Session chapter 4, article 2, sections 7 and 8, the effective dates.
-
-NOTE: The amendment to subdivision 1 by Laws 2018, chapter 214, article 5, section 7, is effective September 1, 2019. Laws 2018, chapter 214, article 5, section 7, the effective date.
-
-NOTE: Subdivision 4 is repealed by Laws 2018, chapter 214, article 5, section 16, effective September 1, 2019. Laws 2018, chapter 214, article 5, section 16.
 
 3.981 [Repealed, 1Sp1989 c 1 art 1 s 13 ]
 
@@ -3980,8 +4022,6 @@ A "political subdivision" is a school district, county, or home rule charter or 
 
 The Legislative Budget Office shall coordinate the development of a local impact note for any proposed legislation upon request of the chair or the ranking minority member of either legislative Tax, Finance, or Ways and Means Committee. Upon receipt of a request to prepare a local impact note, the office must notify the authors of the proposed legislation that the request has been made. The local impact note must be made available to the public upon request. If the action is among the exceptions listed in section 3.988 , a local impact note need not be requested nor prepared. The office shall make a reasonable and timely estimate of the local fiscal impact on each type of political subdivision that would result from the proposed legislation. The office may require any political subdivision or the commissioner of an administrative agency of the state to supply in a timely manner any information determined to be necessary to determine local fiscal impact. The political subdivision, its representative association, or commissioner shall convey the requested information to the office with a signed statement to the effect that the information is accurate and complete to the best of its ability. The political subdivision, its representative association, or commissioner, when requested, shall update its determination of local fiscal impact based on actual cost or revenue figures, improved estimates, or both. Upon completion of the note, the office must provide a copy to the authors of the proposed legislation and to the chair and ranking minority member of each committee to which the proposed legislation is referred.
 
-[See Note.]
-
 ### Subd. 2. Mandate explanations.
 
 Before a committee hearing on a bill that seeks to impose program or financial mandates on political subdivisions, the chair or ranking minority member of the committee may request that the author must provide the committee with a note that gives appropriate responses to the following guidelines. The note must state and list:
@@ -4011,8 +4051,6 @@ Except as specifically provided by this article, nothing in this article restric
 ### History:
 
 1997 c 231 art 11 s 2 ; 1998 c 300 art 3 s 1 ; 1998 c 389 art 16 s 3 ,4; 1999 c 243 art 16 s 2 ; 2008 c 154 art 16 s 1 ; 2009 c 101 art 2 s 109 ; 2010 c 306 s 1 ; 1Sp2017 c 4 art 2 s 9 ; 2018 c 214 art 5 s 12
-
-NOTE: The amendment to subdivision 1 by Laws 2017, First Special Session chapter 4, article 2, section 9, is effective September 1, 2019. Laws 2017, First Special Session chapter 4, article 2, section 9, the effective date, as amended by Laws 2018, chapter 214, article 5, section 12.
 
 ## 3.988 EXCEPTIONS TO LOCAL IMPACT NOTES.
 
