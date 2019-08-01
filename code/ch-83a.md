@@ -140,8 +140,8 @@ In determining the name of a body of water, the county board may not, if possibl
 
 ### Subd. 2. Director to check name duplication.
 
-The auditor of the county where a petition is filed must mail a copy of the petition with a copy of the notice of hearing on the petition to the director of the Division of Waters of the Department of Natural Resources. The director must compare the names suggested in the petition with the names of other bodies of water within the state and report findings and recommendations back to the auditor before the date of the hearing.
+The auditor of the county where a petition is filed must mail a copy of the petition with a copy of the notice of hearing on the petition to the director of the Division of Ecological and Water Resources of the Department of Natural Resources. The director must compare the names suggested in the petition with the names of other bodies of water within the state and report findings and recommendations back to the auditor before the date of the hearing.
 
 ### History:
 
-1990 c 391 art 8 s 9
+1990 c 391 art 8 s 9 ; 2019 c 50 art 1 s 129
