@@ -166,6 +166,8 @@ POLICIES, RATES, AND COVERAGES
 
 62A.3095 | PRESCRIPTION EYE DROPS COVERAGE.
 
+62A.3097 | PEDIATRIC AUTOIMMUNE NEUROPSYCHIATRIC DISORDERS ASSOCIATED WITH STREPTOCOCCAL INFECTIONS (PANDAS) AND PEDIATRIC ACUTE-ONSET NEUROPSYCHIATRIC SYNDROME (PANS) TREATMENT; COVERAGE.
+
 MEDICARE SUPPLEMENT INSURANCE
 
 62A.3099 | DEFINITIONS.
@@ -1922,9 +1924,29 @@ For purposes of subdivision 2:
 
 (4) other proven ovarian cancer screening tests currently being evaluated by the federal Food and Drug Administration or by the National Cancer Institute.
 
+### Subd. 4. Mammograms.
+
+(a) For purposes of subdivision 2, coverage for a preventive mammogram screening (1) includes digital breast tomosynthesis for enrollees at risk for breast cancer, and (2) is covered as a preventive item or service, as described under section 62Q.46 .
+
+(b) For purposes of this subdivision, "digital breast tomosynthesis" means a radiologic procedure that involves the acquisition of projection images over the stationary breast to produce cross-sectional digital three-dimensional images of the breast. "At risk for breast cancer" means:
+
+(1) having a family history with one or more first- or second-degree relatives with breast cancer;
+
+(2) testing positive for BRCA1 or BRCA2 mutations;
+
+(3) having heterogeneously dense breasts or extremely dense breasts based on the Breast Imaging Reporting and Data System established by the American College of Radiology; or
+
+(4) having a previous diagnosis of breast cancer.
+
+(c) This subdivision does not apply to coverage provided through a public health care program under chapter 256B or 256L.
+
+(d) Nothing in this subdivision limits the coverage of digital breast tomosynthesis in a policy, plan, certificate, or contract referred to in subdivision 1 that is in effect prior to January 1, 2020.
+
+(e) Nothing in this subdivision prohibits a policy, plan, certificate, or contract referred to in subdivision 1 from covering digital breast tomosynthesis for an enrollee who is not at risk for breast cancer.
+
 ### History:
 
-1988 c 441 s 2 ; 1988 c 642 s 5 ; 1992 c 564 art 1 s 32 ,54; 1994 c 465 art 3 s 11 ; 2004 c 288 art 6 s 2 ,3; 2007 c 66 s 1 ; 2008 c 344 s 11
+1988 c 441 s 2 ; 1988 c 642 s 5 ; 1992 c 564 art 1 s 32 ,54; 1994 c 465 art 3 s 11 ; 2004 c 288 art 6 s 2 ,3; 2007 c 66 s 1 ; 2008 c 344 s 11 ; 1Sp2019 c 9 art 8 s 1
 
 62A.301 [Repealed, 2007 c 147 art 12 s 16 ]
 
@@ -2234,6 +2256,32 @@ This section applies to all health plans, as defined in section 62A.011, subdivi
 
 2017 c 47 s 1
 
+## 62A.3097 PEDIATRIC AUTOIMMUNE NEUROPSYCHIATRIC DISORDERS ASSOCIATED WITH STREPTOCOCCAL INFECTIONS (PANDAS) AND PEDIATRIC ACUTE-ONSET NEUROPSYCHIATRIC SYNDROME (PANS) TREATMENT; COVERAGE.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Pediatric acute-onset neuropsychiatric syndrome" means a class of acute-onset obsessive compulsive or tic disorders or other behavioral changes presenting in children and adolescents that are not otherwise explained by another known neurologic or medical disorder.
+
+(c) "Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections" means a condition in which a streptococcal infection in a child or adolescent causes the abrupt onset of clinically significant obsessions, compulsions, tics, or other neuropsychiatric symptoms or behavioral changes, or a relapsing and remitting course of symptom severity.
+
+### Subd. 2. Scope of coverage.
+
+This section applies to all health plans that provide coverage to Minnesota residents.
+
+### Subd. 3. Required coverage.
+
+Every health plan included in subdivision 2 must provide coverage for treatment for pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS) and for treatment for pediatric acute-onset neuropsychiatric syndrome (PANS). Treatments that must be covered under this section must be recommended by the insured's licensed health care professional and include but are not limited to antibiotics, medication and behavioral therapies to manage neuropsychiatric symptoms, plasma exchange, and immunoglobulin.
+
+### Subd. 4. Reimbursement.
+
+The commissioner of commerce shall reimburse health carriers for coverage under this section. Reimbursement is available only for coverage that would not have been provided by the health carrier without the requirements of this section. Each fiscal year an amount necessary to make payments to health carriers to defray the cost of providing coverage under this section is appropriated to the commissioner of commerce. Health carriers shall report to the commissioner quantified costs attributable to the additional benefit under this section in a format developed by the commissioner. The commissioner shall evaluate submissions and make payments to health carriers as provided in Code of Federal Regulations, title 45, section 155.170.
+
+### History:
+
+1Sp2019 c 9 art 8 s 2
+
 ## MEDICARE SUPPLEMENT INSURANCE
 
 ## 62A.3099 DEFINITIONS.
@@ -2338,6 +2386,16 @@ The definitions provided in this section apply to sections 62A.3099 to 62A.44 .
 
 "Medicare supplement policy or certificate" means a group or individual policy of accident and sickness insurance or a subscriber contract of hospital and medical service associations or health maintenance organizations, other than those policies or certificates covered by section 1876 of the federal Social Security Act, United States Code, title 42, section 1395, et seq., or an issued policy under a demonstration project specified under amendments to the federal Social Security Act, which is advertised, marketed, or designed primarily as a supplement to reimbursements under Medicare for the hospital, medical, or surgical expenses of persons eligible for Medicare or as a supplement to Medicare Advantage plans established under Medicare Part C. "Medicare supplement policy" does not include Medicare Advantage plans established under Medicare Part C, outpatient prescription drug plans established under Medicare Part D, any health care prepayment plan that provides benefits under an agreement under section 1833(a)(1)(A) of the Social Security Act, or any policy issued to an employer or employers or to the trustee of a fund established by an employer where only employees or retirees, and dependents of employees or retirees, are eligible for coverage, or any policy issued to a labor union or similar employee organization.
 
+### Subd. 18a. Newly eligible individual.
+
+"Newly eligible individual" means an individual who is eligible for Medicare on or after January 1, 2020, because the individual:
+
+(1) has attained age 65 on or after January 2020; or
+
+(2) although under age 65, is entitled to or deemed eligible for benefits under Medicare Part A by reason of disability or otherwise.
+
+[See Note.]
+
 ### Subd. 19. Outpatient prescription drug.
 
 "Outpatient prescription drug" means a prescription drug prescribed or administered under circumstances that qualify for coverage under Medicare Part D and not under Medicare Part A or Part B.
@@ -2364,13 +2422,17 @@ The definition may be further modified to exclude sicknesses or diseases for whi
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23 ; 2010 c 384 s 18 ,19
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23 ; 2010 c 384 s 18 ,19; 2019 c 26 art 5 s 1
+
+NOTE: The coverage requirements provided by subdivision 18a, as added by Laws 2019, chapter 26, article 5, section 1, apply to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.31 MEDICARE SUPPLEMENT BENEFITS; MINIMUM STANDARDS.
 
 ### Subdivision 1. Policy requirements.
 
-No individual or group policy, certificate, subscriber contract issued by a health service plan corporation regulated under chapter 62C, or other evidence of accident and health insurance the effect or purpose of which is to supplement Medicare coverage, including to supplement coverage under Medicare Advantage plans established under Medicare Part C, issued or delivered in this state or offered to a resident of this state shall be sold or issued to an individual covered by Medicare unless the requirements in subdivisions 1a to 1u are met.
+No individual or group policy, certificate, subscriber contract issued by a health service plan corporation regulated under chapter 62C, or other evidence of accident and health insurance the effect or purpose of which is to supplement Medicare coverage, including to supplement coverage under Medicare Advantage plans established under Medicare Part C, issued or delivered in this state or offered to a resident of this state shall be sold or issued to an individual covered by Medicare unless the requirements in subdivisions 1a to 1v are met.
+
+[See Note.]
 
 ### Subd. 1a. Minimum coverage.
 
@@ -2634,6 +2696,12 @@ Each policy or contract issued without prescription drug coverage by any insurer
 
 (h) An individual's rights under this subdivision are in addition to, and do not modify or limit, the individual's rights under subdivision 1h.
 
+### Subd. 1v. Medicare Part B deductible.
+
+A Medicare supplemental policy or certificate must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
+[See Note.]
+
 ### Subd. 2. General coverage.
 
 For a policy to meet the requirements of this section and section 62A.3099 it must contain (1) a designation specifying whether the policy is an extended basic Medicare supplement plan or a basic Medicare supplement plan, (2) a caption stating that the commissioner has established two categories of Medicare supplement insurance and minimum standards for each, with the extended basic Medicare supplement being the most comprehensive and the basic Medicare supplement being the least comprehensive, and (3) the policy must provide the coverage prescribed in sections 62A.315 and 62A.316 .
@@ -2736,11 +2804,15 @@ This subdivision applies to all policies with policy years beginning on or after
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25; 2019 c 26 art 5 s 2 ,3
+
+NOTE: The amendment to subdivision 1 by Laws 2019, chapter 26, article 5, section 2, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+
+NOTE: The coverage requirements provided by subdivision 1v, as added by Laws 2019, chapter 26, article 5, section 3, apply to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.315 EXTENDED BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
-The extended basic Medicare supplement plan must have a level of coverage so that it will be certified as a qualified plan pursuant to section 62E.07 , and will provide:
+(a) The extended basic Medicare supplement plan must have a level of coverage so that it will be certified as a qualified plan pursuant to section 62E.07 , and will provide:
 
 (1) coverage for all of the Medicare Part A inpatient hospital deductible and coinsurance amounts, and 100 percent of all Medicare Part A eligible expenses for hospitalization not covered by Medicare;
 
@@ -2766,9 +2838,13 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 (9) coverage for cost sharing for Medicare Part A or B home health care services and medical supplies.
 
+(b) An extended basic Medicare supplement plan must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
 ### History:
 
-1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26 ,70
+1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26 ,70; 2019 c 26 art 5 s 4
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 4, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.316 BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -2808,13 +2884,17 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 Reimbursement shall be for the actual charges up to 100 percent of the Medicare-approved amount for each service, as if Medicare were to cover the service as identified in American Medical Association current procedural terminology (AMA CPT) codes, to a maximum of $120 annually under this benefit. This benefit shall not include payment for a procedure covered by Medicare.
 
+(c) A basic Medicare supplement plan must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
 ### History:
 
-1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27 ,70
+1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27 ,70; 2019 c 26 art 5 s 5
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 5, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.3161 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT COVERAGE.
 
-The Medicare supplement plan with 50 percent coverage must have a level of coverage that will provide:
+(a) The Medicare supplement plan with 50 percent coverage must have a level of coverage that will provide:
 
 (1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
 
@@ -2832,13 +2912,17 @@ The Medicare supplement plan with 50 percent coverage must have a level of cover
 
 (8) coverage of 100 percent of all cost sharing under Medicare Parts A and B for the balance of the calendar year after the individual has reached the out-of-pocket limitation on annual expenditures under Medicare Parts A and B of $4,000 in 2006, indexed each year by the appropriate inflation adjustment by the secretary of the United States Department of Health and Human Services.
 
+(b) A Medicare supplement plan with 50 percent coverage must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
 ### History:
 
-2006 c 255 s 14
+2006 c 255 s 14 ; 2019 c 26 art 5 s 6
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 6, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.3162 MEDICARE SUPPLEMENT PLAN WITH 75 PERCENT COVERAGE.
 
-The basic Medicare supplement plan with 75 percent coverage must have a level of coverage that will provide:
+(a) The basic Medicare supplement plan with 75 percent coverage must have a level of coverage that will provide:
 
 (1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
 
@@ -2856,13 +2940,17 @@ The basic Medicare supplement plan with 75 percent coverage must have a level of
 
 (8) coverage of 100 percent of all cost sharing under Medicare Parts A and B for the balance of the calendar year after the individual has reached the out-of-pocket limitation on annual expenditures under Medicare Parts A and B of $2,000 in 2006, indexed each year by the appropriate inflation adjustment by the Secretary of the United States Department of Health and Human Services.
 
+(b) A Medicare supplement plan with 75 percent coverage must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
 ### History:
 
-2006 c 255 s 15
+2006 c 255 s 15 ; 2019 c 26 art 5 s 7
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 7, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.3163 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT PART A DEDUCTIBLE COVERAGE.
 
-The Medicare supplement plan with 50 percent Medicare Part A deductible coverage must have a level of coverage that will provide:
+(a) The Medicare supplement plan with 50 percent Medicare Part A deductible coverage must have a level of coverage that will provide:
 
 (1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
 
@@ -2882,13 +2970,17 @@ The Medicare supplement plan with 50 percent Medicare Part A deductible coverage
 
 (9) coverage for 100 percent of the Medicare Part A or B home health care services and medical supplies after the policyholder pays the Medicare Part B deductible.
 
+(b) A Medicare supplement plan with 50 percent Part A deductible coverage must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
 ### History:
 
-2009 c 178 art 1 s 28 ,70
+2009 c 178 art 1 s 28 ,70; 2019 c 26 art 5 s 8
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 8, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.3164 MEDICARE SUPPLEMENT PLAN WITH $20 AND $50 CO-PAYMENT MEDICARE PART B COVERAGE.
 
-The Medicare supplement plan with $20 and $50 co-payment Medicare Part B coverage must have a level of coverage that will provide:
+(a) The Medicare supplement plan with $20 and $50 co-payment Medicare Part B coverage must have a level of coverage that will provide:
 
 (1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
 
@@ -2908,13 +3000,17 @@ The Medicare supplement plan with $20 and $50 co-payment Medicare Part B coverag
 
 (9) coverage for Medicare Part A or B home health care services and medical supplies after the policyholder pays the Medicare Part B deductible.
 
+(b) A Medicare supplement plan with $20 and $50 co-payment Medicare Part B coverage must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual. No portion of the co-payment referenced in this paragraph may be applied to a Medicare Part B deductible.
+
 ### History:
 
-2009 c 178 art 1 s 29 ,70
+2009 c 178 art 1 s 29 ,70; 2019 c 26 art 5 s 9
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 9, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.3165 MEDICARE SUPPLEMENT PLAN WITH HIGH DEDUCTIBLE COVERAGE.
 
-The Medicare supplement plan will pay 100 percent coverage upon payment of the annual high deductible. The annual deductible shall consist of out-of-pocket expenses, other than premiums, for services covered. This plan must have a level of coverage that will provide:
+(a) The Medicare supplement plan will pay 100 percent coverage upon payment of the annual high deductible. The annual deductible shall consist of out-of-pocket expenses, other than premiums, for services covered. This plan must have a level of coverage that will provide:
 
 (1) 100 percent of Medicare Part A hospitalization coinsurance plus coverage for 365 days after Medicare benefits end;
 
@@ -2936,9 +3032,13 @@ The Medicare supplement plan will pay 100 percent coverage upon payment of the a
 
 (10) the basis for the deductible shall be $1,860 and shall be adjusted annually from 2010 by the secretary of the United States Department of Health and Human Services to reflect the change in the Consumer Price Index for all urban consumers for the 12-month period ending with August of the preceding year, and rounded to the nearest multiple of $10.
 
+(b) A Medicare supplement plan with high deductible coverage must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
 ### History:
 
-2009 c 178 art 1 s 30 ,70
+2009 c 178 art 1 s 30 ,70; 2019 c 26 art 5 s 10
+
+NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 10, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 ## 62A.317 STANDARDS FOR CLAIMS PAYMENT.
 
@@ -3122,11 +3222,17 @@ Medicare select policies and certificates under this section shall be regulated 
 
 ### Subd. 17. Types of plans.
 
-Medicare select policies and certificates offered by the issuer must provide the coverages specified in sections 62A.315 to 62A.3165 . Before a Medicare select policy or certificate is sold or issued in this state, the applicant must be provided with an explanation of coverage for each of the coverages specified in sections 62A.315 to 62A.3165 and must be provided with the opportunity of purchasing such coverage if offered by the issuer. The basic plan may also include any of the optional benefit riders authorized by section 62A.316 . Preventive care provided by Medicare select policies or certificates must be provided as set forth in section 62A.315 or 62A.316 , except that the benefits are as defined in chapter 62D.
+(a) Medicare select policies and certificates offered by the issuer must provide the coverages specified in sections 62A.315 to 62A.3165 . Before a Medicare select policy or certificate is sold or issued in this state, the applicant must be provided with an explanation of coverage for each of the coverages specified in sections 62A.315 to 62A.3165 and must be provided with the opportunity of purchasing such coverage if offered by the issuer. The basic plan may also include any of the optional benefit riders authorized by section 62A.316 . Preventive care provided by Medicare select policies or certificates must be provided as set forth in section 62A.315 or 62A.316 , except that the benefits are as defined in chapter 62D.
+
+(b) Medicare select policies and certificates must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
+
+[See Note.]
 
 ### History:
 
-1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12 ; 2011 c 108 s 33
+1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12 ; 2011 c 108 s 33 ; 2019 c 26 art 5 s 11
+
+NOTE: The amendment to subdivision 17 by Laws 2019, chapter 26, article 5, section 11, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
 
 62A.319 [Repealed, 2014 c 222 art 1 s 58 ]
 
