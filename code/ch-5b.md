@@ -30,11 +30,11 @@ Section | Headnote
 
 ## 5B.01 FINDINGS; PURPOSE.
 
-The legislature finds that individuals attempting to escape from actual or threatened domestic violence, sexual assault, or stalking frequently establish new addresses in order to prevent their assailants or probable assailants from finding them. The purpose of this chapter is to enable state and local agencies to respond to requests for data without disclosing the location of a victim of domestic violence, sexual assault, or stalking; to enable interagency cooperation with the secretary of state in providing address confidentiality for victims of domestic violence, sexual assault, or stalking; and to enable program participants to use an address designated by the secretary of state as a substitute mailing address for all purposes.
+The legislature finds that individuals attempting to escape from actual or threatened domestic violence, sexual assault, or harassment or stalking frequently establish new addresses in order to prevent their assailants or probable assailants from finding them. The purpose of this chapter is to enable state and local agencies to respond to requests for data without disclosing the location of a victim of domestic violence, sexual assault, or harassment or stalking; to enable interagency cooperation with the secretary of state in providing address confidentiality for victims of domestic violence, sexual assault, or harassment or stalking; and to enable program participants to use an address designated by the secretary of state as a substitute mailing address for all purposes.
 
 ### History:
 
-2006 c 242 s 1
+2006 c 242 s 1 ; 1Sp2019 c 5 art 2 s 29
 
 ## 5B.02 DEFINITIONS.
 
@@ -46,17 +46,17 @@ The legislature finds that individuals attempting to escape from actual or threa
 
 (d) "Domestic violence" means an act as defined in section 518B.01, subdivision 2, paragraph (a), and includes a threat of such acts committed against an individual in a domestic situation, regardless of whether these acts or threats have been reported to law enforcement officers.
 
-(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (1) that the eligible person is a victim of domestic violence, sexual assault, or stalking, or (2) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made. An individual must reside in Minnesota in order to be an eligible person. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
+(e) "Eligible person" means an adult, a minor, or an incapacitated person, as defined in section 524.5-102 for whom there is good reason to believe (1) that the eligible person is a victim of domestic violence, sexual assault, or harassment or stalking, or (2) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made. An individual must reside in Minnesota in order to be an eligible person. A person registered or required to register as a predatory offender under section 243.166 or 243.167 , or the law of another jurisdiction, is not an eligible person.
 
 (f) "Mail" means first class letters and flats delivered via the United States Postal Service, including priority, express, and certified mail, and excluding packages, parcels, periodicals, and catalogues, unless they are clearly identifiable as pharmaceuticals or clearly indicate that they are sent by a state or county government agency.
 
 (g) "Program participant" means an individual certified as a program participant under section 5B.03.
 
-(h) "Stalking" means acts criminalized under section 609.749 and includes a threat of such acts committed against an individual, regardless of whether these acts or threats have been reported to law enforcement officers.
+(h) "Harassment" or "stalking" means acts criminalized under section 609.749 and includes a threat of such acts committed against an individual, regardless of whether these acts or threats have been reported to law enforcement officers.
 
 ### History:
 
-2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1 ; 2013 c 76 s 1 ; 2018 c 109 s 1 ; 2018 c 213 s 8
+2006 c 242 s 2 ; 2008 c 227 s 1 ; 2009 c 105 s 1 ; 2013 c 76 s 1 ; 2018 c 109 s 1 ; 2018 c 213 s 8 ; 1Sp2019 c 5 art 2 s 29
 
 ## 5B.03 ADDRESS CONFIDENTIALITY PROGRAM.
 
@@ -66,13 +66,13 @@ The secretary of state shall certify an eligible person as a program participant
 
 (1) the full legal name and date of birth of the eligible person;
 
-(2) a statement by the applicant that the applicant has good reason to believe (i) that the eligible person listed on the application is a victim of domestic violence, sexual assault, or stalking, or (ii) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made, and (iii) that the eligible person is not applying for certification as a program participant in order to avoid prosecution for a crime;
+(2) a statement by the applicant that the applicant has good reason to believe (i) that the eligible person listed on the application is a victim of domestic violence, sexual assault, or harassment or stalking, or (ii) that the eligible person fears for the person's safety, the safety of another person who resides in the same household, or the safety of persons on whose behalf the application is made, and (iii) that the eligible person is not applying for certification as a program participant in order to avoid prosecution for a crime;
 
 (3) a designation of the secretary of state as agent for purposes of service of process and for the purpose of receipt of mail;
 
 (4) the phone number or numbers where the applicant or eligible person can be called by the secretary of state;
 
-(5) the physical residential address of the eligible person, disclosure of which will increase the risk of domestic violence, sexual assault, or stalking;
+(5) the physical residential address of the eligible person, disclosure of which will increase the risk of domestic violence, sexual assault, or harassment or stalking;
 
 (6) if mail cannot be delivered to the residential address of the eligible person, the address to which mail should be sent;
 
@@ -108,7 +108,7 @@ An individual who became a program participant as a minor assumes responsibility
 
 ### History:
 
-2006 c 242 s 3 ; 2008 c 227 s 2 ; 2013 c 76 s 2 ; 2018 c 109 s 2 ; 2018 c 213 s 8
+2006 c 242 s 3 ; 2008 c 227 s 2 ; 2013 c 76 s 2 ; 2018 c 109 s 2 ; 2018 c 213 s 8 ; 1Sp2019 c 5 art 2 s 29
 
 ## 5B.04 CERTIFICATION CANCELLATION.
 
