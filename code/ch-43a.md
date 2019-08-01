@@ -828,6 +828,18 @@ The commissioner shall establish and maintain a database of applicants for state
 
 The term of eligibility on layoff lists shall be as provided in the collective bargaining agreement or plan established under section 43A.18 , under which the layoff list was established. The term of eligibility for all other applicants shall be determined by the commissioner but shall not be less than six months.
 
+### Subd. 2c. Managerial positions.
+
+(a) The commissioner, and any applicable appointing authority, must ensure that all hiring for classified positions identified as managerial under section 43A.18, subdivision 3 , is conducted through a fair and open process where all candidates who meet the minimum qualifications for the position are considered. For classified management positions filled through a competitive selection process, under no circumstances may:
+
+(1) the job requirements be altered to fit a particular candidate prior to the posting of a position; or
+
+(2) internal documents identify a particular candidate as the future holder of a position prior to their official hiring.
+
+(b) Notice of a vacant position subject to this section must be posted, and applications must be accepted, for a period of no fewer than 21 days before the position is filled. Upon request of an appointing authority, the commissioner may waive the requirements of this paragraph. Notice of a waiver must be published in the State Register no more than 14 days after the waiver is granted. The notice must describe the reason for the waiver.
+
+(c) This subdivision does not apply to positions subject to more specific appointment procedures under section 43A.15 or other applicable law, and does not restrict the authority of the commissioner to limit or remove an applicant from consideration under subdivision 6a or 6b.
+
 ### Subd. 3. Facilities furnished for selection procedures.
 
 The authorities having control of public buildings in political subdivisions of the state and school districts, upon written request of the commissioner, shall furnish convenient facilities for the administration of selection procedures. Upon such request, it shall be the duty of state and local authorities and employees, as it is consistent with their other duties, to aid in carrying out the provisions of this section. Campuses of the Minnesota State Colleges and Universities may charge the commissioner for actual costs incurred in providing facilities for selection procedures, provided that the costs were incurred due solely to the selection procedure.
@@ -880,7 +892,7 @@ Upon request, the commissioner or appointing authority shall provide selection p
 
 ### History:
 
-1981 c 210 s 10 ; 1983 c 39 s 1 ; 1984 c 544 s 80 ; 1984 c 642 s 1 ; 1985 c 11 s 4 ; 1Sp1985 c 13 s 167 ; 1986 c 444 ; 1987 c 232 s 2 ; 1990 c 571 s 10 ,11; 1995 c 248 art 10 s 4 ; 1996 c 398 s 24 ; 2004 c 207 s 12 ; 2005 c 144 s 1
+1981 c 210 s 10 ; 1983 c 39 s 1 ; 1984 c 544 s 80 ; 1984 c 642 s 1 ; 1985 c 11 s 4 ; 1Sp1985 c 13 s 167 ; 1986 c 444 ; 1987 c 232 s 2 ; 1990 c 571 s 10 ,11; 1995 c 248 art 10 s 4 ; 1996 c 398 s 24 ; 2004 c 207 s 12 ; 2005 c 144 s 1 ; 1Sp2019 c 10 art 2 s 10
 
 ## 43A.11 VETERAN'S PREFERENCE.
 
@@ -1062,9 +1074,9 @@ The commissioner may authorize the administration of a qualifying selection proc
 
 ### Subd. 14. On-the-job demonstration process and appointment.
 
-The commissioner shall establish qualifying procedures for applicants whose disabilities are of such a severe nature that the applicants are unable to demonstrate their abilities in the selection process. The qualifying procedures must consist of up to 700 hours on-the-job trial work experience for which the disabled person has the option of being paid or unpaid. Up to three persons with severe disabilities and their job coach may be allowed to demonstrate their job competence as a unit through the on-the-job trial work experience selection procedure. This on-the-job demonstration process must be limited to applicants for whom there is no reasonable accommodation in the selection process.
+(a) The commissioner shall establish qualifying procedures for applicants whose disabilities are of such a significant nature that the applicants are unable to demonstrate their abilities in the selection process. The qualifying procedures must consist of up to 700 hours on-the-job trial work experience. Up to three persons with significant disabilities and their job coach may be allowed to demonstrate their job competence as a unit through the on-the-job trial work experience selection procedure. This on-the-job demonstration process must be limited to applicants for whom there is no reasonable accommodation in the selection process.
 
-The commissioner may authorize the probationary appointment of an applicant based on the request of the appointing authority that documents that the applicant has successfully demonstrated qualifications for the position through completion of an on-the-job trial work experience. The implementation of this subdivision may not be deemed a violation of chapter 43A or 363A.
+(b) The commissioner may authorize the probationary appointment of an applicant based on the request of the appointing authority that documents that the applicant has successfully demonstrated qualifications for the position through completion of an on-the-job trial work experience. The implementation of this subdivision may not be deemed a violation of chapter 43A or 363A.
 
 ### Subd. 15. Reinstatement.
 
@@ -1072,7 +1084,7 @@ An appointing authority may directly reinstate a person who is a former permanen
 
 ### History:
 
-1981 c 210 s 15 ; 1982 c 560 s 24 ,25; 1Sp1985 c 13 s 168 ; 1988 c 667 s 6 ; 1990 c 571 s 19 ; 1995 c 248 art 10 s 6 ; 1999 c 182 s 9 ,10; 2004 c 207 s 18 -24; 2005 c 144 s 2
+1981 c 210 s 15 ; 1982 c 560 s 24 ,25; 1Sp1985 c 13 s 168 ; 1988 c 667 s 6 ; 1990 c 571 s 19 ; 1995 c 248 art 10 s 6 ; 1999 c 182 s 9 ,10; 2004 c 207 s 18 -24; 2005 c 144 s 2 ; 1Sp2019 c 10 art 2 s 11
 
 ## 43A.16 PROBATIONARY PERIODS.
 
@@ -1356,8 +1368,6 @@ This section does not apply to a judge, legislator, or constitutional officer of
 
 2003 c 123 s 1 ; 2005 c 35 s 1 ; 2006 c 273 s 1 ; 2008 c 204 s 17 -19; 2009 c 101 art 2 s 109
 
-NOTE: This section applies to state employees serving in active military service on or after May 29, 2003. Laws 2005, chapter 35, section 1.
-
 ## 43A.184 SICK LEAVE FOR VETERANS WITH SERVICE-RELATED DISABILITIES.
 
 On a form prescribed by the commissioner, a state employee who is a veteran with a service-related disability may apply to the employee's appointing authority for additional sick leave to receive treatment for the disability, as provided in this section. The employee must qualify as a veteran under section 197.447 , and have a sick leave balance that is insufficient to receive treatment for the disability. If the appointing authority approves the request, the appointing authority shall authorize up to 40 hours of sick leave for the employee in the current fiscal year. The appointing authority may approve sick leave for an employee under this section one time in each fiscal year.
@@ -1446,13 +1456,15 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (b) The agency plan must include a plan for the provision of reasonable accommodation in the hiring and promotion of qualified disabled persons. The reasonable accommodation plan must consist of at least the following:
 
-(1) procedures for compliance with sections 363A.08 to 363A.19 , and 363A.28, subdivision 10 , and, where appropriate, regulations implementing United States Code, title 29, section 794, as amended through December 31, 1984, which is section 504 of the Rehabilitation Act of 1973, as amended and the Americans with Disabilities Act, United States Code, title 42, sections 101 to 108, 201 to 231, 241 to 246, 401, 402, and 501 to 514;
+(1) procedures for compliance with sections 16E.03, subdivision 9 , 363A.08 to 363A.19 , and 363A.28, subdivision 10 , and, where appropriate, regulations implementing United States Code, title 29, section 794, as amended through December 31, 1984, which is section 504 of the Rehabilitation Act of 1973, as amended and the Americans with Disabilities Act, United States Code, title 42, sections 101 to 108, 201 to 231, 241 to 246, 401, 402, and 501 to 514;
 
-(2) methods and procedures for providing reasonable accommodation for disabled job applicants, current employees, and employees seeking promotion; and
+(2) methods and procedures for providing reasonable accommodation for disabled job applicants, current employees, and employees seeking promotion;
 
-(3) provisions for funding reasonable accommodations.
+(3) provisions for funding reasonable accommodations; and
 
-(c) The agency plan must be prepared by the agency head with the assistance of the agency affirmative action officer and the director of diversity and equal employment opportunity. The Council on Disability shall provide assistance with the agency reasonable accommodation plan.
+(4) the number of requests made, the number of requests approved, and the number of requests reimbursed from the state accommodation account under section 16B.4805 .
+
+(c) The agency plan must be prepared by the agency head with the assistance of the agency affirmative action officer and the director of diversity and equal employment opportunity. The agency may consult with the Council on Disability, vocational rehabilitation services, state services for the blind, and other disability experts to review and make recommendations on recruitment and retention of people with disabilities.
 
 (d) The agency plan must identify any positions in the agency that can be used for supported employment as defined in section 268A.01, subdivision 13 , of persons with severe disabilities. The agency shall report this information to the commissioner. An agency that hires more than one supported worker in the identified positions must receive recognition for each supported worker toward meeting the agency's affirmative action goals and objectives.
 
@@ -1464,7 +1476,7 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (b) By March 1 of each odd-numbered year, the commissioner shall submit a report on affirmative action progress of each agency and the state as a whole to the governor and to the Finance Committee of the senate, the Ways and Means Committee of the house of representatives, the Governmental Operations Committees of both houses of the legislature, and the Legislative Coordinating Commission. The report must include noncompetitive appointments made under section 43A.08, subdivision 2a , or 43A.15 , subdivisions 3 to 7, 10, and 12, and cover each agency's rate of compliance with affirmative action requirements.
 
-(c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive and noncompetitive appointments according to criteria issued by the Department of Management and Budget. "Missed opportunity" includes failure to justify a nonaffirmative action hire. An agency must have 25 percent or less missed opportunities in competitive appointments and 25 percent or less missed opportunities in appointments made under sections 43A.08, subdivisions 1, clauses (9) , (11), and (16); and 2a; and 43A.15, subdivisions 3 , 10, 12, and 13. In addition, an agency shall:
+(c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive appointments and noncompetitive appointments made under section 43A.08, subdivisions 1 , clauses (9), (11), and (16), and 2a; and section 43A.15, subdivisions 3, 10, 12, and 13, according to criteria issued by the Department of Management and Budget. In addition, an agency shall:
 
 (1) demonstrate a good faith effort to recruit protected group members by following an active recruitment plan;
 
@@ -1480,9 +1492,11 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (g) The commissioner shall establish a program to recognize an agency that has made significant and measurable progress in implementing an affirmative action plan.
 
+(h) The commissioner must maintain and make available, on an annual basis, summary data as defined in section 13.02, subdivision 19 , on the percentage of members of each protected group as defined in section 43A.02, subdivision 33 , that were hired in the executive branch in each of the federal Equal Employment Opportunity (EEO) occupational categories applicable to state employment. Nothing in this provision, however, shall require any person to disclose their protected group status, nor shall it require the commissioner or any appointing authority to determine the protected group status of any person.
+
 ### History:
 
-1Sp1985 c 13 s 172 ; 1987 c 186 s 7 ; 1987 c 354 s 8 ; 1988 c 667 s 11 ; 1990 c 571 s 26 ,27; 1992 c 513 art 9 s 2 ; 1995 c 248 art 10 s 8 -10; 1996 c 305 art 1 s 11 ; 2004 c 207 s 26 ; 2007 c 35 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1Sp1985 c 13 s 172 ; 1987 c 186 s 7 ; 1987 c 354 s 8 ; 1988 c 667 s 11 ; 1990 c 571 s 26 ,27; 1992 c 513 art 9 s 2 ; 1995 c 248 art 10 s 8 -10; 1996 c 305 art 1 s 11 ; 2004 c 207 s 26 ; 2007 c 35 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 2 s 12 ,13
 
 43A.192 [Repealed, 1990 c 426 art 1 s 12 ]
 
@@ -1738,7 +1752,7 @@ Each agency shall pay the amounts from accounts and funds from which the agency 
 
 ### Subd. 2. Payroll deduction.
 
-If an eligible person who is on any payroll of the state or an eligible person's dependents is enrolled for any of the optional coverages made available by the commissioner pursuant to section 43A.26 the commissioner of management and budget, upon the person's written order, shall deduct from the salary or wages of the person those amounts required from time to time to maintain the optional coverages in force, and issue a warrant therefor to the appropriate carrier.
+If an eligible person who is on any payroll of the state or an eligible person's dependents is enrolled for any of the optional coverages made available by the commissioner pursuant to section 43A.26 the commissioner of management and budget, upon the person's written order, shall deduct from the salary or wages of the person those amounts required from time to time to maintain the optional coverages in force, and issue a payment therefor to the appropriate carrier.
 
 ### Subd. 3.
 
@@ -1758,7 +1772,7 @@ The commissioner shall maintain a contingency reserve within the employee insura
 
 ### History:
 
-1981 c 210 s 30 ; 1984 c 654 art 2 s 68 ; 1Sp1985 c 13 s 174 ,175; 1986 c 444 ; 1987 c 186 s 9 ; 1997 c 79 s 17 ; 1997 c 97 s 8 ,9; 1998 c 366 s 50 ; 1999 c 250 art 1 s 75 ,114; 2004 c 143 s 1 ; 2008 c 204 s 21 ,22; 2009 c 101 art 2 s 109
+1981 c 210 s 30 ; 1984 c 654 art 2 s 68 ; 1Sp1985 c 13 s 174 ,175; 1986 c 444 ; 1987 c 186 s 9 ; 1997 c 79 s 17 ; 1997 c 97 s 8 ,9; 1998 c 366 s 50 ; 1999 c 250 art 1 s 75 ,114; 2004 c 143 s 1 ; 2008 c 204 s 21 ,22; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 40
 
 ## 43A.31 ADMINISTRATION.
 
@@ -2528,13 +2542,13 @@ The commissioner may use FICA savings generated from the dependent care and medi
 
 ## 43A.49 VOLUNTARY UNPAID LEAVE OF ABSENCE.
 
-(a) Appointing authorities in state government may allow each employee to take unpaid leaves of absence for up to 1,040 hours in each two-year period beginning July 1 of each odd-numbered year. Each appointing authority approving such a leave shall allow the employee to continue accruing vacation and sick leave, be eligible for paid holidays and insurance benefits, accrue seniority, and accrue service credit and credited salary in retirement plans as if the employee had actually been employed during the time of leave. An employee covered by the unclassified plan may voluntarily make the employee contributions to the unclassified plan during the leave of absence. If the employee makes these contributions, the appointing authority must make the employer contribution. If the leave of absence is for one full pay period or longer, any holiday pay shall be included in the first payroll warrant after return from the leave of absence. The appointing authority shall attempt to grant requests for the unpaid leaves of absence consistent with the need to continue efficient operation of the agency. However, each appointing authority shall retain discretion to grant or refuse to grant requests for leaves of absence and to schedule and cancel leaves, subject to the applicable provisions of collective bargaining agreements and compensation plans.
+(a) Appointing authorities in state government may allow each employee to take unpaid leaves of absence for up to 1,040 hours in each two-year period beginning July 1 of each odd-numbered year. Each appointing authority approving such a leave shall allow the employee to continue accruing vacation and sick leave, be eligible for paid holidays and insurance benefits, accrue seniority, and accrue service credit and credited salary in retirement plans as if the employee had actually been employed during the time of leave. An employee covered by the unclassified plan may voluntarily make the employee contributions to the unclassified plan during the leave of absence. If the employee makes these contributions, the appointing authority must make the employer contribution. If the leave of absence is for one full pay period or longer, any holiday pay shall be included in the first payroll payment after return from the leave of absence. The appointing authority shall attempt to grant requests for the unpaid leaves of absence consistent with the need to continue efficient operation of the agency. However, each appointing authority shall retain discretion to grant or refuse to grant requests for leaves of absence and to schedule and cancel leaves, subject to the applicable provisions of collective bargaining agreements and compensation plans.
 
 (b) To receive eligible service credit and credited salary in a defined benefit plan, the member shall pay an amount equal to the applicable employee contribution rates. If an employee pays the employee contribution for the period of the leave under this section, the appointing authority must pay the employer contribution. The appointing authority may, at its discretion, pay the employee contributions. Contributions must be made in a time and manner prescribed by the executive director of the applicable retirement system.
 
 ### History:
 
-1Sp2003 c 1 art 2 s 130 ; 2007 c 35 s 3 ; 2009 c 101 art 2 s 64
+1Sp2003 c 1 art 2 s 130 ; 2007 c 35 s 3 ; 2009 c 101 art 2 s 64 ; 1Sp2019 c 10 art 3 s 40
 
 ## 43A.50 STATE EMPLOYEE COMBINED CHARITIES CAMPAIGN REGISTRATION.
 
