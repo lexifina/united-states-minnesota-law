@@ -878,7 +878,7 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 (b) An owner or other person having charge or control of a motorboat may not knowingly authorize or allow a person, who by reason of a physical or mental disability is incapable of operating the motorboat, to operate the motorboat in operation on the waters of this state.
 
-(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A . In addition to the applicable sanctions under chapter 169A , a person who is convicted of violating section 169A.20 or an ordinance in conformity with it, shall be prohibited from operating a motorboat on the waters of this state for a period of 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with it, the person shall be prohibited from operating a motorboat for a period of one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
+(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A . In addition to the applicable sanctions under chapter 169A , a person who is convicted of violating section 169A.20 or an ordinance in conformity with it, or who fails a test lawfully administered under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with any of these sections, is prohibited from operating a motorboat on the waters of this state for 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with any of these sections, the person is prohibited from operating a motorboat for one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
 
 (d) Administrative and judicial review of the operating privileges prohibition is governed by section 169A.53 or 171.177 .
 
@@ -922,7 +922,7 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 ### History:
 
-1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22 ; 2017 c 83 art 3 s 18 ; 2018 c 183 s 2
+1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22 ; 2017 c 83 art 3 s 18 ; 2018 c 183 s 2 ; 1Sp2019 c 5 art 6 s 2
 
 ## 86B.335 TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
 
@@ -1180,7 +1180,7 @@ The fee to transfer a watercraft license or be issued a duplicate license is $4.
 
 ### Subd. 7. Watercraft surcharge.
 
-A $5 surcharge is placed on each watercraft licensed under subdivisions 1 to 5 for control, public awareness, law enforcement, monitoring, and research of aquatic invasive species such as zebra mussel, purple loosestrife, and Eurasian watermilfoil in public waters and public wetlands.
+A $10.60 surcharge is placed on each watercraft licensed under subdivisions 1 to 5 for control, public awareness, law enforcement, monitoring, and research of aquatic invasive species such as zebra mussel, purple loosestrife, and Eurasian watermilfoil in public waters and public wetlands.
 
 ### Subd. 7a.
 
@@ -1214,7 +1214,7 @@ The commissioner may issue a refund on a license or title, not including any iss
 
 ### History:
 
-1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15
+1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34
 
 ## 86B.421 LICENSING BY POLITICAL SUBDIVISIONS.
 
