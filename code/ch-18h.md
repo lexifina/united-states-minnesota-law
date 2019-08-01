@@ -478,11 +478,11 @@ All nursery stock originating from out of state and offered for sale in Minnesot
 
 (b) Packaged dormant nursery stock must be stored under conditions that retard growth, prevent etiolated growth, and protect its viability.
 
-(c) Balled and burlapped nursery stock being held for sale to the public must be kept in a moisture-holding material approved by the commissioner and not toxic to plants. The moisture-holding material must adequately cover and protect the ball of earth and must be kept moist at all times.
+(c) Balled and burlapped nursery stock being held for sale to the public must be kept in a moisture-holding material approved by the commissioner and not toxic to plants. The moisture-holding material must adequately cover and protect the ball of earth and must be kept moist at all times. The commissioner may approve alternative nursery stock management practices to maintain the viability of balled and burlapped stock.
 
 ### History:
 
-2003 c 128 art 5 s 9 ; 2009 c 94 art 1 s 76 ; 2012 c 244 art 1 s 13
+2003 c 128 art 5 s 9 ; 2009 c 94 art 1 s 76 ; 2012 c 244 art 1 s 13 ; 2019 c 38 s 7
 
 ## 18H.11 NURSERY STOCK STANDARDS.
 
