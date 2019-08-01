@@ -816,8 +816,8 @@ A member of the committee may not participate in the discussion of or vote on a 
 
 ### Subd. 8. Gifts; grants; donations.
 
-The committee may accept gifts and grants, which are accepted on behalf of the state and constitute donations to the state. Funds received under this paragraph are appropriated to the commissioner of administration for purposes of the committee.
+The committee may accept gifts and grants, which are accepted on behalf of the state and constitute donations to the state. Funds received under this subdivision are appropriated to the commissioner of administration for purposes of the committee.
 
 ### History:
 
-2018 c 214 art 2 s 2
+2018 c 214 art 2 s 2 ; 2019 c 50 art 1 s 8
