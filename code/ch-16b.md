@@ -520,11 +520,11 @@ All moneys received by the commissioner under sections 16B.054 and 16B.055 must 
 
 ## 16B.054 DEVELOPMENTAL DISABILITIES.
 
-The Department of Administration is designated as the responsible agency to assist the Minnesota Governor's Council on Developmental Disabilities in carrying out all responsibilities under the Developmental Disabilities Assistance and Bill of Rights Act of 2000, also known as United States Code, title 42, sections 15001 to 15115, and Public Law 106-402 (October 30, 2000, 106th Congress), as well as those responsibilities relating to the program which are not delegated to the council.
+The Department of Administration is designated as the responsible agency to assist the Minnesota Governor's Council on Developmental Disabilities in carrying out all responsibilities under the Developmental Disabilities Assistance and Bill of Rights Act of 2000, also known as United States Code, title 42, sections 15001 to 15115, and Public Law 106-402 (October 30, 2000, 106th Congress), as well as those responsibilities relating to the program which are not delegated to the council. Public members of the council shall be compensated and reimbursed for expenses as provided in section 15.059, subdivision 3 .
 
 ### History:
 
-1998 c 359 s 4 ; 1Sp2003 c 8 art 1 s 1
+1998 c 359 s 4 ; 1Sp2003 c 8 art 1 s 1 ; 2019 c 53 s 1
 
 ## 16B.055 LEAD AGENCY.
 
@@ -1798,7 +1798,7 @@ The commissioner of management and budget shall determine the fractional part of
 
 ### Subd. 4. Work of department for another.
 
-To avoid duplication and improve efficiency, the commissioner may direct an agency to do work for another agency or may direct a division or section of an agency to do work for another division or section within the same agency and shall require reimbursement for the work. Reimbursements received by an agency are reappropriated to the account making the original expenditure in accordance with the transfer warrant procedure established by the commissioner of management and budget.
+To avoid duplication and improve efficiency, the commissioner may direct an agency to do work for another agency or may direct a division or section of an agency to do work for another division or section within the same agency and shall require reimbursement for the work. Reimbursements received by an agency are reappropriated to the account making the original expenditure in accordance with the transfer procedure established by the commissioner of management and budget.
 
 ### Subd. 5. Employees assigned.
 
@@ -1806,7 +1806,7 @@ With the approval of the governor and by agreement of the heads of the departmen
 
 ### History:
 
-1984 c 544 s 42 ; 1986 c 444 ; 1991 c 262 s 1 ; 1996 c 398 s 13 ; 2009 c 101 art 2 s 109
+1984 c 544 s 42 ; 1986 c 444 ; 1991 c 262 s 1 ; 1996 c 398 s 13 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 3 s 11
 
 ## 16B.371 ASSISTANCE TO SMALL AGENCIES.
 
