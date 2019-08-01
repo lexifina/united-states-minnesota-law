@@ -80,6 +80,8 @@ Section | Headnote
 
 5.41 | STUDY ABROAD PROGRAMS.
 
+5.50 | EXECUTIVE ORDER LIST SERVE.
+
 ## 5.001 DEFINITIONS.
 
 ### Subdivision 1. Applicability.
@@ -88,7 +90,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### Subd. 1a. Attempt to provide notice.
 
-"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2 , 3, and 4; 321.0809 ; 321.0906 ; 322B.935, subdivision 3 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an e-mail to the e-mail address provided by the business entity.
+"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2 , 3, and 4; 321.0809 ; 321.0906 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an e-mail to the e-mail address provided by the business entity.
 
 ### Subd. 2. Business entity.
 
@@ -104,7 +106,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### History:
 
-2009 c 101 art 2 s 9 ; 2011 c 106 s 1 ,2; 2016 c 135 art 4 s 1
+2009 c 101 art 2 s 9 ; 2011 c 106 s 1 ,2; 2016 c 135 art 4 s 1 ; 2019 c 50 art 1 s 1
 
 ## 5.002 E-MAIL ADDRESSES.
 
@@ -647,3 +649,11 @@ A postsecondary institution must include in its written materials provided to pr
 ### History:
 
 2014 c 312 art 1 s 5 ; 2015 c 69 art 3 s 1 ,2
+
+## 5.50 EXECUTIVE ORDER LIST SERVE.
+
+The secretary of state shall maintain a list of e-mail addresses of people who have requested to be notified when an executive order is filed with the secretary of state. The secretary of state shall notify people on the list by e-mail within seven days of the filing of an executive order.
+
+### History:
+
+1Sp2019 c 10 art 2 s 5
