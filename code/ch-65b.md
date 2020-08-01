@@ -904,7 +904,7 @@ The detrimental impact of automobile accidents on uncompensated injured persons,
 
 ### Subdivision 1. Scope.
 
-The following words and phrases, shall, for the purpose of sections 65B.41 to 65B.71 , have the meanings ascribed to them, except where the context clearly indicates a different meaning.
+The following words and phrases shall, for the purpose of sections 65B.41 to 65B.71 , have the meanings ascribed to them, except where the context clearly indicates a different meaning.
 
 ### Subd. 2. Motor vehicle.
 
