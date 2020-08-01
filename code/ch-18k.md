@@ -34,9 +34,21 @@ This chapter may be referred to as the "Industrial Hemp Development Act."
 
 The definitions in this section apply to this chapter.
 
+### Subd. 1a. Applicant.
+
+"Applicant" means an individual who submits an application for a license as required under this chapter. If the applicant is an entity, applicant means the owner or most responsible individual in charge of the entity.
+
+### Subd. 1b. Authorized representative.
+
+"Authorized representative" means any individual authorized by the licensee to make changes to the license and share data on behalf of the licensee.
+
 ### Subd. 2. Commissioner.
 
 "Commissioner" means the commissioner of agriculture.
+
+### Subd. 2a. Entity.
+
+"Entity" means a corporation, joint stock company, association, limited partnership, limited liability partnership, limited liability company, irrevocable trust, estate, charitable organization, or other similar organization, including any such organization participating in hemp production as a partner in a general partnership, a participant in a joint venture, or a participant in a similar organization.
 
 ### Subd. 3. Industrial hemp.
 
@@ -46,9 +58,21 @@ The definitions in this section apply to this chapter.
 
 "Marijuana" has the meaning given in section 152.01 , subdivision 9.
 
+### Subd. 5. Processing.
+
+"Processing" means rendering by refinement hemp plants or hemp plant parts from their natural or original state after harvest. Processing includes but is not limited to decortication, devitalization, chopping, crushing, extraction, and packaging. Processing does not include typical farm operations such as sorting, grading, baling, and harvesting.
+
+### Subd. 6. Processing location.
+
+"Processing location" means any area, building, plant, or facility registered with and approved by the commissioner in which a licensee converts raw hemp into a marketable product.
+
+### Subd. 7. Processor.
+
+"Processor" means a person or business that converts raw hemp into a product.
+
 ### History:
 
-1Sp2015 c 4 art 2 s 39 ; 1Sp2019 c 1 art 2 s 10
+1Sp2015 c 4 art 2 s 39 ; 1Sp2019 c 1 art 2 s 10 ; 2020 c 89 art 4 s 7 -12
 
 ## 18K.03 AGRICULTURAL CROP; POSSESSION AUTHORIZED.
 
@@ -68,11 +92,19 @@ A licensee under this chapter may sell hemp products derived from industrial hem
 
 ### Subdivision 1. Requirement; issuance; presumption.
 
-(a) A person must obtain a license from the commissioner before growing industrial hemp for commercial purposes. A person must apply to the commissioner in the form prescribed by the commissioner and must pay the annual registration and inspection fee established by the commissioner in accordance with section 16A.1285, subdivision 2 . The license application must include the name and address of the applicant and the legal description of the land area or areas where industrial hemp will be grown by the applicant.
+(a) A person must obtain a license from the commissioner before (1) growing industrial hemp for commercial or research purposes, and (2) before processing industrial hemp for commercial purposes.
 
-(b) When an applicant has paid the fee and completed the application process to the satisfaction of the commissioner, the commissioner must issue a license which is valid until December 31 of the year of application.
+(b) To obtain a license under paragraph (a), a person must apply to the commissioner in the form prescribed by the commissioner and must pay the annual registration and inspection fee established by the commissioner in accordance with section 16A.1285, subdivision 2 .
 
-(c) A person licensed under this section is presumed to be growing industrial hemp for commercial purposes.
+(c) For a license to grow industrial hemp for commercial or research purposes, the license application must include the name and address of the applicant and the legal description of the land area or areas where industrial hemp will be grown by the applicant and any other information required under Code of Federal Regulations, title 7, part 990.
+
+(d) For a license to process industrial hemp for commercial purposes, the license application must include the name and address of the applicant, the legal description of the processing location, and any other information required by the commissioner.
+
+(e) A licensee is responsible for compliance with the license requirements irrespective of the acts or omissions of an authorized representative acting on behalf of the licensee.
+
+(f) When an applicant has paid the fee and completed the application process to the satisfaction of the commissioner, the commissioner must issue a license which is valid until December 31 of the year of application.
+
+(g) A person licensed under paragraph (a) to grow industrial hemp is presumed to be growing industrial hemp for commercial or research purposes.
 
 ### Subd. 2. Background check; data classification.
 
@@ -80,11 +112,29 @@ The commissioner must require each first-time applicant for a license to submit 
 
 ### Subd. 3. Federal requirements.
 
-The applicant must demonstrate to the satisfaction of the commissioner that the applicant has complied with all applicable federal requirements pertaining to the production, distribution, and sale of industrial hemp.
+The applicant must demonstrate to the satisfaction of the commissioner that the applicant has complied with all applicable federal requirements pertaining to the processing, production, distribution, and sale of industrial hemp.
+
+### Subd. 4. Industrial hemp licensing data classification.
+
+(a) In addition to data classified pursuant to section 13.41 , the following data collected, created, or maintained by the commissioner under this chapter is classified as private data, as defined in section 13.02 , subdivision 12, or nonpublic data, as defined in section 13.02, subdivision 9 :
+
+(1) nondesignated addresses provided by licensees and applicants; and
+
+(2) data that identify the specific locations where licensees and applicants grow or process, or will grow or process, industrial hemp, including but not limited to legal descriptions, street addresses, geospatial locations, maps, and property boundaries and dimensions.
+
+(b) The commissioner may disclose data classified as private data or nonpublic data under this subdivision if the commissioner determines that there is a substantive threat to human health or safety or to the environment, or to aid in the law enforcement process.
+
+### Subd. 5. Industrial hemp licensing data security and auditing.
+
+(a) The commissioner must establish written procedures to ensure that only individuals authorized by law may access the private data and nonpublic data identified in subdivision 4. An authorized individual's ability to enter, update, or access data must correspond to the official duties or training level of the individual and to the statutory authorization granting access for that purpose. All queries and responses, including the specific purpose for which data is requested and, if applicable, disclosed, and all actions in which data are entered, updated, accessed, shared, or disseminated, must be recorded in the data audit trail. Data contained in the audit trail are public to the extent the data are not otherwise classified by law.
+
+(b) The commissioner must immediately and permanently revoke the authorization of any individual who willfully entered, updated, accessed, shared, or disseminated data in violation of state or federal law. If an individual willfully gained access to data without authorization by law, the commissioner must forward the matter to the appropriate prosecuting authority for prosecution.
+
+(c) By January 15 of each odd-numbered year, the commissioner must provide a copy of the data audit trail required under paragraph (a) to the commissioner of administration; the chairs and ranking members of the legislative committees and divisions with jurisdiction over agriculture policy and finance, public safety, and data practices; and the Legislative Commission on Data Practices and Personal Data Privacy or its successor commission.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 41
+1Sp2015 c 4 art 2 s 41 ; 2020 c 89 art 4 s 13 -16
 
 ## 18K.05 ANNUAL REPORT; SALES NOTIFICATION.
 
@@ -102,7 +152,7 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 
 ## 18K.06 RULEMAKING.
 
-(a) The commissioner shall adopt rules governing the production, testing, and licensing of industrial hemp.
+(a) The commissioner shall adopt rules governing the production, testing, processing, and licensing of industrial hemp. Notwithstanding section 14.125 , the commissioner's authority to adopt these rules expires June 30, 2022.
 
 (b) Rules adopted under paragraph (a) must include, but not be limited to, provisions governing:
 
@@ -118,7 +168,7 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 
 ### History:
 
-1Sp2015 c 4 art 2 s 43
+1Sp2015 c 4 art 2 s 43 ; 2020 c 89 art 4 s 17
 
 ## 18K.07 FEES.
 
