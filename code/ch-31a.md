@@ -114,9 +114,9 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 10. Meat food product; poultry food product.
 
-"Meat food product" or "poultry food product" means a product usable as human food and made wholly or in part from meat or poultry or a portion of the carcass of cattle, sheep, swine, poultry, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , or goats. "Meat food product" or "poultry food product" does not include products which contain meat, poultry, or other portions of the carcasses of cattle, sheep, swine, farmed Cervidae, llamas, Ratitae, or goats only in a relatively small proportion or that historically have not been considered by consumers as products of the meat food industry, and which are exempted from definition as a meat food product or poultry food product by the commissioner under the conditions the commissioner prescribes to assure that the meat or other portions of carcasses contained in the products are not adulterated and that the products are not represented as meat food products or poultry food products.
+"Meat food product" or "poultry food product" means a product usable as human food and made wholly or in part from meat or poultry or a portion of the carcass of cattle, sheep, swine, poultry, wild game or fowl, farmed Cervidae, as defined in section 35.153, subdivision 3 , llamas, as defined in section 17.455, subdivision 2 , Ratitae, as defined in section 17.453, subdivision 3 , or goats. "Meat food product" or "poultry food product" does not include products which contain meat, poultry, or other portions of the carcasses of cattle, sheep, swine, wild game or fowl, farmed Cervidae, llamas, Ratitae, or goats only in a relatively small proportion or that historically have not been considered by consumers as products of the meat food industry, and which are exempted from definition as a meat food product or poultry food product by the commissioner under the conditions the commissioner prescribes to assure that the meat or other portions of carcasses contained in the products are not adulterated and that the products are not represented as meat food products or poultry food products.
 
-"Meat food product," as applied to products of equines, has a meaning comparable to that for cattle, sheep, swine, farmed Cervidae, llamas, Ratitae, and goats.
+"Meat food product," as applied to products of equines, has a meaning comparable to that for cattle, sheep, swine, wild game or fowl, farmed Cervidae, llamas, Ratitae, and goats.
 
 ### Subd. 11. Usable as human food.
 
@@ -180,7 +180,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1969 c 225 s 2 ; 1983 c 300 s 17 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1993 c 375 art 9 s 9 ,10; 1999 c 231 s 59 -61; 2000 c 477 s 35 -39; 2006 c 212 art 1 s 22 ; 2012 c 244 art 2 s 16 -19; 2017 c 88 art 2 s 55
+1969 c 225 s 2 ; 1983 c 300 s 17 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1993 c 375 art 9 s 9 ,10; 1999 c 231 s 59 -61; 2000 c 477 s 35 -39; 2006 c 212 art 1 s 22 ; 2012 c 244 art 2 s 16 -19; 2017 c 88 art 2 s 55 ; 2020 c 89 art 4 s 22
 
 ## 31A.03 INSPECTION OF LIVE ANIMALS; DISPOSITION OF DEFECTIVE ANIMALS.
 
@@ -276,11 +276,11 @@ No person may, with respect to an animal, carcass, part of a carcass, poultry, p
 
 (3) do something to an article that is usable as human food while the article is being transported in intrastate commerce or held for sale after transportation, which is intended to cause or has the effect of causing the article to be adulterated or misbranded; or
 
-(4) sell, offer for sale, or possess with intent to sell meat derived from custom processing.
+(4) sell, offer for sale, or possess with intent to sell meat derived from custom processing, except wild game and fowl products may be donated under sections 17.035 ; 97A.505 , subdivision 5; 97A.510 ; and 97B.303 .
 
 ### History:
 
-1969 c 225 s 10 ; 1983 c 300 s 18 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 2000 c 477 s 46
+1969 c 225 s 10 ; 1983 c 300 s 18 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 2000 c 477 s 46 ; 2020 c 89 art 4 s 23
 
 ## 31A.11 FORGING OF OFFICIAL MARKS OR CERTIFICATES.
 
@@ -340,7 +340,7 @@ The provisions of sections 31A.01 to 31A.16 requiring inspection of the slaughte
 
 (1) to the processing by a person of the person's own animals and the owner's preparation and transportation in intrastate commerce of the carcasses, parts of carcasses, meat, poultry, poultry food products, and meat food products of those animals exclusively for use by the owner and members of the owner's household, nonpaying guests, and employees; or
 
-(2) to the custom processing by a person of cattle, sheep, swine, poultry, or goats delivered by the owner for processing, and the preparation or transportation in intrastate commerce of the carcasses, parts of carcasses, meat, poultry, poultry food products, and meat food products of animals, exclusively for use in the household of the owner by the owner and members of the owner's household, nonpaying guests, and employees. Meat from custom processing of cattle, sheep, swine, poultry, or goats must be identified and handled as required by the commissioner, during all phases of processing, chilling, cooling, freezing, preparation, storage, and transportation. The custom processor may not engage in the business of buying or selling carcasses, parts of carcasses, meat, poultry, poultry food products, or meat food products of animals usable as human food unless the carcasses, parts of carcasses, meat, poultry, poultry food products, or meat food products have been inspected and passed and are identified as inspected and passed by the Minnesota Department of Agriculture or the United States Department of Agriculture.
+(2) to the custom processing by a person of animals, wild game, or fowl delivered by the owner for processing, and the preparation or transportation in intrastate commerce of the carcasses, parts of carcasses, meat, poultry, poultry food products, and meat food products of animals, exclusively for use in the household of the owner by the owner and members of the owner's household, nonpaying guests, and employees. Meat from custom processing must be identified and handled as required by the commissioner, during all phases of processing, chilling, cooling, freezing, preparation, storage, and transportation. The custom processor may not engage in the business of buying or selling carcasses, parts of carcasses, meat, poultry, poultry food products, or meat food products of animals usable as human food unless the carcasses, parts of carcasses, meat, poultry, poultry food products, or meat food products have been inspected and passed and are identified as inspected and passed by the Minnesota Department of Agriculture or the United States Department of Agriculture.
 
 ### Subd. 2. Sanitary conditions.
 
@@ -352,7 +352,7 @@ The adulteration and misbranding provisions of sections 31A.01 to 31A.16 , other
 
 ### History:
 
-1969 c 225 s 15 ; 1983 c 300 s 19 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1999 c 231 s 62 ; 2000 c 477 s 48
+1969 c 225 s 15 ; 1983 c 300 s 19 ; 1986 c 444 ; 1988 c 469 art 2 s 1 ; 1999 c 231 s 62 ; 2000 c 477 s 48 ; 2020 c 89 art 4 s 24
 
 ## 31A.16 STORING AND HANDLING CONDITIONS.
 
