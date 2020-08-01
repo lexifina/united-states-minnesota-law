@@ -474,13 +474,13 @@ Notwithstanding provisions of section 11A.12 , the income of the permanent schoo
 
 (c) The assets of the supplemental investment fund must be invested by the state board in types of investments permitted under section 11A.24 .
 
-(d) The state board shall make available a volunteer firefighter account for the voluntary statewide lump-sum volunteer firefighter retirement plan under section 353G.02 .
+(d) The state board shall make available a volunteer firefighter account for the statewide lump-sum volunteer firefighter plan under section 353G.02 .
 
 ### Subd. 2. Assets.
 
-(a) The assets of the supplemental investment fund consist of the money certified and transmitted to the state board from the participating public retirement plans and funds and from the voluntary statewide volunteer firefighter retirement plan under section 353G.08 .
+(a) The assets of the supplemental investment fund consist of the money certified and transmitted to the state board from the participating public retirement plans and funds and from the statewide volunteer firefighter plan under section 353G.08 .
 
-(b) With the exception of the assets of the voluntary statewide volunteer firefighter retirement fund, the assets must be used to purchase investment shares in the investment accounts as specified by the plan or fund. The assets of the voluntary statewide volunteer firefighter retirement fund must be invested in the volunteer firefighter account.
+(b) With the exception of the assets of the statewide volunteer firefighter fund, the assets must be used to purchase investment shares in the investment accounts as specified by the plan or fund. The assets of the statewide volunteer firefighter fund must be invested in the volunteer firefighter account.
 
 (c) These accounts must be valued at least on a monthly basis but may be valued more frequently as determined by the State Board of Investment.
 
@@ -550,7 +550,7 @@ The state board shall transmit sufficient copies of the prospectus to each publi
 
 ### History:
 
-1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2; 2014 c 296 art 13 s 1 ,2; 2015 c 68 art 8 s 1
+1980 c 607 art 14 s 15 ; 1981 c 208 s 1 ; 1981 c 224 s 14 ; 1983 c 324 s 3 ; 1985 c 224 s 2 ; 1986 c 356 s 1 -5; 1988 c 453 s 1 -5; 1992 c 539 s 3 -7; 1994 c 604 art 1 s 1 -5; 1998 c 390 art 2 s 2 ; 1Sp2003 c 12 art 2 s 1 ; 2009 c 32 s 5 ; 2009 c 169 art 9 s 1 ,2; 2014 c 296 art 13 s 1 ,2; 2015 c 68 art 8 s 1 ; 2020 c 108 art 7 s 9
 
 11A.18 [Repealed, 2009 c 169 art 1 s 77 ]
 
@@ -690,7 +690,7 @@ The city may deposit money in the account and may withdraw money from the accoun
 
 (a) Pursuant to an investment policy adopted by the state board, the state board is authorized to purchase, sell, lend, and exchange the securities specified in this section, for funds or accounts specifically made subject to this section. This authority includes puts and call options, future contracts, and swap contracts marked to market, if these options and contracts are traded on a contract market regulated by a governmental agency or by a financial institution regulated by a governmental agency. These securities may be owned directly or through shares in exchange-traded or mutual funds, or as units in commingled trusts, subject to any limitations as specified in this section.
 
-(b) Any agreement to lend securities must be concurrently collateralized with cash or securities with a market value of not less than 100 percent of the market value of the loaned securities at the time of the agreement. Any agreement for put and call options and futures contracts may only be entered into with a fully offsetting amount of cash or securities. Only securities authorized by this section, excluding those under subdivision 6, paragraph (a), clauses (1) to (3), may be accepted as collateral or offsetting securities.
+(b) Any agreement to lend securities must be concurrently collateralized with cash or securities with a market value of not less than 100 percent of the market value of the loaned securities at the time of the agreement. Any agreement for put and call options and futures contracts may only be entered into with a fully offsetting amount of cash or securities. Only securities authorized by this section, excluding those under subdivision 6, paragraph (a), clauses (1) to (5), may be accepted as collateral or offsetting securities.
 
 ### Subd. 2. Government obligations.
 
@@ -760,23 +760,29 @@ The aggregate value of investments under subdivision 5, plus the aggregate value
 
 (1) equity and debt investment businesses through participation in limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations;
 
-(2) real estate ownership interests or loans secured by mortgages or deeds of trust or shares of real estate investment trusts through investment in limited partnerships, bank-sponsored collective funds, trusts, mortgage participation agreements, and insurance company commingled accounts, including separate accounts;
+(2) real estate ownership interests or loans secured by mortgages or deeds of trust or shares of real estate investment trusts through investment in limited partnerships, bank-sponsored collective funds, trusts, mortgage participation agreements, and insurance company commingled accounts;
 
-(3) resource investments through limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations; and
+(3) resource investments through limited partnerships, trusts, private placements, limited liability corporations, limited liability companies, limited liability partnerships, and corporations;
 
-(4) international securities.
+(4) investment vehicles that are co-investments or separate accounts;
 
-(b) The investments authorized in paragraph (a) must conform to the following provisions:
+(5) liquid alternatives;
 
-(1) the aggregate value of all investments made under paragraph (a), clauses (1) to (3), may not exceed 35 percent of the market value of the fund for which the state board is investing;
+(6) bank loans; and
+
+(7) international securities.
+
+(b) The investments authorized in paragraph (a) must conform to the following clauses:
+
+(1) the aggregate value of all investments made under paragraph (a), clauses (1) to (4), may not exceed 35 percent of the market value of the fund for which the state board is investing;
 
 (2) there must be at least four unrelated owners of the investment other than the state board for investments made under paragraph (a), clause (1), (2), or (3);
 
 (3) state board participation in an investment vehicle is limited to 20 percent thereof for investments made under paragraph (a), clause (1), (2), or (3); and
 
-(4) state board participation in a limited partnership does not include a general partnership interest or other interest involving general liability. The state board may not engage in any activity as a limited partner which creates general liability.
+(4) state board participation in an investment vehicle does not include a general partnership interest or other interest involving general liability. The state board may not participate in any investment vehicle in a manner which creates general liability.
 
-(c) All financial, business, or proprietary data collected, created, received, or maintained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (3), are nonpublic data under section 13.02, subdivision 9 . As used in this paragraph, "financial, business, or proprietary data" means data, as determined by the responsible authority for the state board, that is of a financial, business, or proprietary nature, the release of which could cause competitive harm to the state board, the legal entity in which the state board has invested or has considered an investment, the managing entity of an investment, or a portfolio company in which the legal entity holds an interest. As used in this section, "business data" is data described in section 13.591, subdivision 1 . Regardless of whether they could be considered financial, business, or proprietary data, the following data received, prepared, used, or retained by the state board in connection with investments authorized by paragraph (a), clause (1), (2), or (3), are public at all times:
+(c) All financial, business, or proprietary data collected, created, received, or maintained by the state board in connection with investments authorized by paragraph (a), clauses (1) to (6), are nonpublic data under section 13.02, subdivision 9 . As used in this paragraph, "financial, business, or proprietary data" means data, as determined by the responsible authority for the state board, that is of a financial, business, or proprietary nature, the release of which could cause competitive harm to the state board, the legal entity in which the state board has invested or has considered an investment, the managing entity of an investment, or a portfolio company in which the legal entity holds an interest. As used in this section, "business data" is data described in section 13.591, subdivision 1 . Regardless of whether they could be considered financial, business, or proprietary data, the following data received, prepared, used, or retained by the state board in connection with investments authorized by paragraph (a), clauses (1) to (6), are public at all times:
 
 (1) the name and industry group classification of the legal entity in which the state board has invested or in which the state board has considered an investment;
 
@@ -796,7 +802,7 @@ There is annually appropriated to the state board, from the assets of the funds 
 
 ### History:
 
-1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3 ; 2013 c 111 art 1 s 1
+1980 c 607 art 14 s 22 ; 1981 c 208 s 3 -6,9; 1982 c 587 s 2 ; 1983 c 216 art 1 s 5 ; 1983 c 324 s 7 -9; 1984 c 382 s 1 ; 1984 c 383 s 2 ,3; 1985 c 224 s 3 -5; 1987 c 72 s 1 ; 1987 c 372 art 8 s 2 -6; 1988 c 453 s 7 ,8; 1991 c 47 s 1 ; 1991 c 206 s 1 ; 1992 c 539 s 9 ; 1992 c 587 art 2 s 2 ; 1992 c 592 s 2 ; 1993 c 300 s 6 ,7; 1994 c 604 art 1 s 7 -11; 1995 c 122 s 1 ; 1998 c 386 art 2 s 8 ; 2000 c 392 s 1 ,2; 2005 c 156 art 2 s 7 ; 2005 c 163 s 2 ; 2009 c 86 art 1 s 90 ; 2012 c 286 art 10 s 3 ; 2013 c 111 art 1 s 1 ; 2020 c 108 art 1 s 1 ,2
 
 ## 11A.241 INVESTMENT IN NORTHERN IRELAND.
 
