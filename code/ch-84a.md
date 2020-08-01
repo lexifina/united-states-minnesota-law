@@ -206,9 +206,9 @@ The powers in this section are granted for the purpose of:
 
 ### Subd. 2. County proposal to state.
 
-The board of county commissioners of any county may by resolution propose to the state that one or more areas in the county be taken over by the state for afforestation, reforestation, flood control projects, or other state purposes. The projects are to be managed, controlled, and used for the purposes in subdivision 1 on lands to be acquired by the state within the projects, as set forth in sections 84A.20 to 84A.30 . The county board may propose this if the county contains lands suitable for the purposes in subdivision 1.
+(a) The board of county commissioners of any county may by resolution propose to the state that one or more areas in the county be taken over by the state for afforestation, reforestation, flood control projects, or other state purposes. The projects are to be managed, controlled, and used for the purposes in subdivision 1 on lands to be acquired by the state within the projects, as set forth in sections 84A.20 to 84A.30 . The county board may propose this if the county contains lands suitable for the purposes in subdivision 1.
 
-The area taken over must include lands that have been assessed for all or part of the cost of the establishment and construction of public drainage ditches under state law, and on which the assessments or installments are delinquent. A certified copy of the county board's resolution must be filed with the department and considered and acted upon by the department. If approved by the department, it must then be submitted to, considered, and acted upon by the executive council. If approved by the Executive Council, the proposition must be formally accepted by the governor. Acceptance must be communicated in writing to and filed with the county auditor.
+(b) The area taken over must include lands that have been assessed for all or part of the cost of the establishment and construction of public drainage ditches under state law, and on which the assessments or installments are delinquent. A certified copy of the county board's resolution must be filed with the department and considered and acted upon by the department. If approved by the department, it must then be submitted to, considered, and acted upon by the executive council. If approved by the Executive Council, the proposition must be formally accepted by the governor. Acceptance must be communicated in writing to and filed with the county auditor.
 
 ### Subd. 3. Definitions.
 
@@ -234,7 +234,7 @@ State lands that have been sold as provided by law and for which certificates of
 
 ## 84A.22 DISPOSAL OF PROCEEDS.
 
-The following funds must be paid to the state treasury, credited to the project to which they pertain and are annually appropriated to its purposes:
+(a) The following funds must be paid to the state treasury, credited to the project to which they pertain and are annually appropriated to its purposes:
 
 (1) the proceeds of all certificates of indebtedness issued under sections 84A.20 to 84A.30 ;
 
@@ -248,7 +248,7 @@ The following funds must be paid to the state treasury, credited to the project 
 
 (6) state money transferred to the project under state law.
 
-Under sections 84A.20 to 84A.30 , the aggregate of all certificates of indebtedness issued must not exceed $2,250,000.
+(b) Under sections 84A.20 to 84A.30 , the aggregate of all certificates of indebtedness issued must not exceed $2,250,000.
 
 ### History:
 
@@ -390,7 +390,7 @@ State school, swamp, indemnity, and institutional lands that are sold as provide
 
 ### Subd. 2. Proceeds paid into state treasury.
 
-The following funds must be paid to the state treasury and credited to the projects to which they pertain and are annually appropriated for its purposes:
+(a) The following funds must be paid to the state treasury and credited to the projects to which they pertain and are annually appropriated for its purposes:
 
 (1) the proceeds of certificates of indebtedness issued under sections 84A.31 to 84A.42 ;
 
@@ -402,7 +402,7 @@ The following funds must be paid to the state treasury and credited to the proje
 
 (5) state money transferred to the projects under state law.
 
-Under sections 84A.31 to 84A.42 , the total of all certificates of indebtedness issued must not exceed $750,000.
+(b) Under sections 84A.31 to 84A.42 , the total of all certificates of indebtedness issued must not exceed $750,000.
 
 ### History:
 
@@ -448,7 +448,7 @@ When the delinquent drainage assessment installment on any parcel of land includ
 
 (d) As to public drainage ditches wholly within a project, the amount paid to, or for the benefit of, the county under this subdivision must never exceed the principal and interest of the bonds issued to finance or refinance a ditch outstanding on April 22, 1933, less money on hand in the county ditch fund to the credit of a ditch. These liabilities must be reduced from time to time by the amount of any payments of assessments extended after April 22, 1933, made by the owners of lands assessed before that date for benefits on account of the ditches.
 
-As to public drainage ditches partly within and partly outside a project the amount paid from the fund pertaining to the project to or for the benefit of the county must never exceed a certain percentage of bonds issued to finance and refinance a ditch so outstanding, less money on hand in the county ditch fund to the credit of a ditch on April 22, 1932. The percentage must bear the same proportion to the whole amount of the bonds as the original benefits assessed against these lands within the project bear to the original total benefits assessed to the entire system for a ditch. This liability must be reduced from time to time by the payments of all assessments extended after April 22, 1933, made by the owners of lands within the project of assessments for benefits assessed before that date on account of a ditch.
+(e) As to public drainage ditches partly within and partly outside a project the amount paid from the fund pertaining to the project to or for the benefit of the county must never exceed a certain percentage of bonds issued to finance and refinance a ditch so outstanding, less money on hand in the county ditch fund to the credit of a ditch on April 22, 1932. The percentage must bear the same proportion to the whole amount of the bonds as the original benefits assessed against these lands within the project bear to the original total benefits assessed to the entire system for a ditch. This liability must be reduced from time to time by the payments of all assessments extended after April 22, 1933, made by the owners of lands within the project of assessments for benefits assessed before that date on account of a ditch.
 
 ### Subd. 5. Forms and information.
 
@@ -556,7 +556,7 @@ Within 30 days after the end of each fiscal year the commissioner of management 
 
 ### Subd. 4. County's use of funds.
 
-The funds received by each county must be apportioned by the county auditor as follows:
+(a) The funds received by each county must be apportioned by the county auditor as follows:
 
 (1) 30 percent to a county development fund, which is created, to be spent under the direction of the county board for the rehabilitation and development of the portion of the county within the conservation area;
 
@@ -566,7 +566,7 @@ The funds received by each county must be apportioned by the county auditor as f
 
 (4) ten percent to the township road and bridge fund of the township from which derived.
 
-If the proceeds are derived from an unorganized township with no levy for road and bridge purposes, the township portion must be credited to the county revenue fund.
+(b) If the proceeds are derived from an unorganized township with no levy for road and bridge purposes, the township portion must be credited to the county revenue fund.
 
 ### Subd. 5.
 
