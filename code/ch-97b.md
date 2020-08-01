@@ -1808,7 +1808,7 @@ There is no open season for cougar, lynx, or wolverine.
 
 ## 97B.645 WOLVES.
 
-### Subdivision 1. Use of dogs and horses prohibited; use of guard animals.
+### Subdivision 1. Using dogs and horses prohibited; using guard animals.
 
 Except as provided in this subdivision, a person may not use a dog or horse to take a wolf. A person may use a guard animal to harass, repel, or destroy wolves to protect a person's livestock, domestic animals, or pets. A person whose guard animal destroys a wolf under this subdivision must protect all evidence and report the taking to a conservation officer as soon as practicable but no later than 48 hours after the wolf is destroyed.
 
@@ -2056,13 +2056,13 @@ If a beaver dam causes a threat to personal safety or a serious threat to damage
 
 ### Subd. 4. Beaver control programs.
 
-A road authority or government unit may, after consultation with the Fish and Wildlife Division, implement a beaver control program designed to reduce the number of incidents of beaver:
+(a) A road authority or government unit may, after consultation with the Fish and Wildlife Division, implement a beaver control program designed to reduce the number of incidents of beaver:
 
 (1) interfering with or damaging a public road; or
 
 (2) causing damage, including damage to silvicultural projects and drainage ditches, on property owned or managed by the government unit.
 
-The control program may include offering a bounty to lawfully take beaver.
+(b) The control program may include offering a bounty to lawfully take beaver.
 
 ### Subd. 5. Tagging requirements for traps.
 
