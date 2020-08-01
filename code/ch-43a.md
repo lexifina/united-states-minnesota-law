@@ -1636,7 +1636,7 @@ The following persons are eligible for state paid life insurance and hospital, m
 
 (i) a person under correctional supervision for a criminal offense; or
 
-(ii) a client or patient at the Minnesota sex offender program, or at a state-operated forensic services program as defined in section 352.91, subdivision 3j , under the control of the commissioner of the Department of Human Services; and
+(ii) a client or patient at the Minnesota Sex Offender Program, or at a state-operated forensic services program as defined in section 352.91, subdivision 3j , under the control of the commissioner of the Department of Human Services; and
 
 (4) as a direct result of the assault under clause (3), was determined to be totally and permanently physically disabled under laws governing the Minnesota State Retirement System.
 
