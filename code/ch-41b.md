@@ -292,9 +292,13 @@ The members and officers of the authority are not liable personally, either join
 
 The authority must make technical assistance available to potential lenders and applicants to encourage applications for loans.
 
+### Subd. 9. Report.
+
+The authority shall submit quarterly reports to the governor and the legislative committees and divisions with jurisdiction over agriculture and capital investment that provide an estimate of when funding for the authority's state bond-financed loan programs is projected to be exhausted.
+
 ### History:
 
-1986 c 398 art 6 s 4 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 396 art 1 s 13 ,14,31; 1991 c 332 s 1 -3; 1Sp2001 c 2 s 67 ; 1Sp2003 c 4 s 1 ; 2009 c 101 art 2 s 109
+1986 c 398 art 6 s 4 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 396 art 1 s 13 ,14,31; 1991 c 332 s 1 -3; 1Sp2001 c 2 s 67 ; 1Sp2003 c 4 s 1 ; 2009 c 101 art 2 s 109 ; 5Sp2020 c 3 art 5 s 3
 
 ## 41B.026 TELEPHONE OR ELECTRONIC MEETING.
 
@@ -930,13 +934,15 @@ The authority may adopt rules necessary for the administration of the program in
 
 The authority shall establish and implement a disaster recovery loan program to help farmers:
 
-(1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock, when damaged by high winds, hail, tornado, or flood, or the weight of snow, sleet, or ice;
+(1) clean up, repair, or replace farm structures and septic and water systems, as well as replace seed, other crop inputs, feed, and livestock;
 
 (2) purchase watering systems, irrigation systems, and other drought mitigation systems and practices when drought is the cause of the purchase;
 
-(3) restore farmland; or
+(3) restore farmland;
 
-(4) replace flocks, make building improvements, or cover the loss of revenue when the replacement, improvements, or loss of revenue is due to the confirmed presence of the highly pathogenic avian influenza in a commercial poultry or game flock located in Minnesota.
+(4) replace flocks or livestock, make building improvements, or cover the loss of revenue when the replacement, improvements, or loss of revenue is due to the confirmed presence of a highly contagious animal disease in a commercial poultry or game flock, or a commercial livestock operation, located in Minnesota; or
+
+(5) cover the loss of revenue when the revenue loss is due to an infectious human disease for which the governor has declared a peacetime emergency under section 12.31 .
 
 ### Subd. 2.
 
@@ -948,7 +954,7 @@ To be eligible for this program, a borrower must:
 
 (1) meet the requirements of section 41B.03, subdivision 1 ;
 
-(2) certify that the damage or loss was (i) sustained within a county that was the subject of a state or federal disaster declaration; (ii) due to the confirmed presence of the highly pathogenic avian influenza in a commercial poultry or game flock located in Minnesota; or (iii) due to an emergency as determined by the authority;
+(2) certify that the damage or loss was (i) sustained within a county that was the subject of a state or federal disaster declaration; (ii) due to the confirmed presence of a highly contagious animal disease in Minnesota; (iii) due to an infectious human disease for which the governor has declared a peacetime emergency; or (iv) due to an emergency as determined by the authority;
 
 (3) demonstrate an ability to repay the loan; and
 
@@ -970,7 +976,7 @@ To be eligible for this program, a borrower must:
 
 ### History:
 
-1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2
+1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2
 
 ## 41B.048 AGROFORESTRY LOAN PROGRAM.
 
@@ -1216,7 +1222,7 @@ To be eligible for this program a borrower must:
 
 ### Subd. 4. Loans.
 
-(a) The authority may disburse loans through an intermediary to farmers who are eligible under subdivision 3. The total accumulative loan principal must not exceed $10,000 per loan.
+(a) The authority may disburse loans through an intermediary to farmers who are eligible under subdivision 3. The total accumulative loan principal must not exceed $20,000 per loan.
 
 (b) Refinancing an existing debt is not an eligible purpose.
 
@@ -1236,7 +1242,7 @@ To be eligible for this program a borrower must:
 
 ### History:
 
-2012 c 244 art 1 s 48 ; 1Sp2015 c 4 art 2 s 75
+2012 c 244 art 1 s 48 ; 1Sp2015 c 4 art 2 s 75 ; 2020 c 89 art 4 s 25
 
 ## 41B.057 FARM OPPORTUNITY LOAN PROGRAM.
 
