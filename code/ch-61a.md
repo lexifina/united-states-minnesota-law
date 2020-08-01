@@ -1036,7 +1036,7 @@ The policies of a life insurance company, not organized under the laws of this s
 
 ### Subdivision 1. Citation.
 
-This section shall be known as the Standard Nonforfeiture Law for Life Insurance.
+This section shall be known as the "Standard Nonforfeiture Law for Life Insurance."
 
 ### Subd. 1a. Definitions.
 
@@ -1222,7 +1222,7 @@ For purposes of determining the applicability of this section, the age at expiry
 
 ### Subdivision 1. Title.
 
-This section shall be known as the Standard Nonforfeiture Law for Individual Deferred Annuities.
+This section shall be known as the "Standard Nonforfeiture Law for Individual Deferred Annuities."
 
 ### Subd. 2. Nonapplication.
 
