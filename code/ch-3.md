@@ -432,7 +432,7 @@ LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
 
 3.8842 | LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES.
 
-3.8843 | LEGISLATIVE COMMISSION ON DATA PRACTICES.
+3.8843 | MS 2018 [Expired, 1Sp2017 c 4 art 2 s 2]
 
 3.8845 | LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
 
@@ -454,7 +454,7 @@ LEGISLATIVE BUDGET OFFICE
 
 LEGISLATIVE WATER COMMISSION
 
-3.886 | LEGISLATIVE WATER COMMISSION.
+3.886 | MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
 3.887 | MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
 
@@ -2498,7 +2498,7 @@ The commission shall promote adequate and proper rules by agencies and an unders
 
 ### Subd. 2. Jurisdiction.
 
-The jurisdiction of the commission includes all rules as defined in section 14.02, subdivision 4 . The commission also has jurisdiction of rules filed with the secretary of state in accordance with sections 14.38 , subdivisions 5, 6, 7, 8, 9, and 11; 14.386 ; and 14.388 .
+The jurisdiction of the commission includes all rules as defined in section 14.02, subdivision 4 . The commission also has jurisdiction of rules filed with the secretary of state in accordance with sections 14.38 , subdivision 11; 14.386 ; and 14.388 .
 
 The commission may periodically review statutory exemptions to the rulemaking provisions of this chapter.
 
@@ -2542,7 +2542,7 @@ The commission may hold public hearings to investigate complaints with respect t
 
 ### History:
 
-1974 c 355 s 69 ; 1975 c 271 s 6 ; 1980 c 615 s 1 ; 1980 c 618 s 26 ; 1981 c 112 s 1 ,2; 1981 c 253 s 1 ; 1981 c 342 art 2 s 1 ; 1982 c 424 s 130 ; 1984 c 655 art 1 s 4 ; 1Sp1985 c 13 s 84 ; 1989 c 155 s 2 ,6; 1994 c 629 s 2 ,3; 1995 c 233 art 2 s 1 -3; 1997 c 98 s 2 ,3; 2000 c 469 s 1
+1974 c 355 s 69 ; 1975 c 271 s 6 ; 1980 c 615 s 1 ; 1980 c 618 s 26 ; 1981 c 112 s 1 ,2; 1981 c 253 s 1 ; 1981 c 342 art 2 s 1 ; 1982 c 424 s 130 ; 1984 c 655 art 1 s 4 ; 1Sp1985 c 13 s 84 ; 1989 c 155 s 2 ,6; 1994 c 629 s 2 ,3; 1995 c 233 art 2 s 1 -3; 1997 c 98 s 2 ,3; 2000 c 469 s 1 ; 2020 c 83 art 1 s 1
 
 ## 3.843 PUBLIC HEARINGS BY STATE AGENCIES.
 
@@ -2838,45 +2838,7 @@ The commission shall report on January 15 of the even-numbered year on the effec
 
 2012 c 299 art 1 s 1
 
-## 3.8843 LEGISLATIVE COMMISSION ON DATA PRACTICES.
-
-### Subdivision 1. Established.
-
-The Legislative Commission on Data Practices and Personal Data Privacy is created to study issues relating to government data practices and individuals' personal data privacy rights and to review legislation impacting data practices, data security, and personal data privacy.
-
-### Subd. 2. Membership.
-
-The commission consists of four senators appointed by the senate Subcommittee on Committees of the Committee on Rules and Administration, and four members of the house of representatives appointed by the speaker. Two members from each chamber must be from the majority party in that chamber and two members from each chamber must be from the minority party in that chamber. Each appointing authority must make appointments as soon as possible after the beginning of the regular legislative session in the odd-numbered year. The ranking senator from the majority party appointed to the commission must convene the first meeting of a biennium by February 15 in the odd-numbered year. The commission may elect up to four former legislators who have demonstrated an interest in, or have a history of working in, the areas of government data practices and personal data privacy to serve as nonvoting members of the commission. The former legislators must not be registered lobbyists and shall be compensated as provided under section 15.0575, subdivision 3 .
-
-### Subd. 3. Terms; vacancies.
-
-Members of the commission serve for terms beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term.
-
-### Subd. 4. Officers.
-
-The commission must elect a chair and may elect other officers as it determines are necessary. The chair alternates between a member of the senate and a member of the house of representatives in January of each odd-numbered year.
-
-### Subd. 5. Staff.
-
-Legislative staff must provide administrative and research assistance to the commission. The Legislative Coordinating Commission may, if funding is available, appoint staff to provide research assistance.
-
-### Subd. 6. Duties.
-
-The commission shall:
-
-(1) review and provide the legislature with research and analysis of emerging issues relating to government data practices and security and privacy of personal data;
-
-(2) review and make recommendations on legislative proposals relating to the Minnesota Government Data Practices Act; and
-
-(3) review and make recommendations on legislative proposals impacting personal data privacy rights, data security, and other related issues.
-
-### Subd. 7. Expiration.
-
-This section expires June 30, 2019.
-
-### History:
-
-2014 c 193 s 1 ; 2015 c 77 art 2 s 1 ; 1Sp2017 c 4 art 2 s 2
+3.8843 MS 2018 [Expired, 1Sp2017 c 4 art 2 s 2]
 
 ## 3.8845 LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
 
@@ -2920,7 +2882,7 @@ The commission shall:
 
 (3) review and provide the legislature with research and analysis of policies to reduce the homeownership equity gap; and
 
-(4) review and make recommendations on legislative and rulemaking proposals positively impacting personal housing affordability, access to homeownership, and other related barriers to homeownership, especially with regard to first-time homebuyers and economically disadvantaged buyers and renters.
+(4) review and make recommendations on legislative and rulemaking proposals positively impacting personal housing affordability, access to homeownership, and other related barriers to homeownership, especially with regard to first-time home buyers and economically disadvantaged buyers and renters.
 
 ### Subd. 7. Expiration.
 
@@ -3160,51 +3122,7 @@ The director of the Legislative Budget Office is the executive secretary of the 
 
 ## LEGISLATIVE WATER COMMISSION
 
-## 3.886 LEGISLATIVE WATER COMMISSION.
-
-### Subdivision 1. Establishment.
-
-A Legislative Water Commission is established.
-
-### Subd. 2. Membership.
-
-(a) The Legislative Water Commission consists of 12 members appointed as follows:
-
-(1) six members of the senate, including three majority party members appointed by the majority leader and three minority party members appointed by the minority leader; and
-
-(2) six members of the house of representatives, including three majority party members appointed by the speaker of the house and three minority party members appointed by the minority leader.
-
-(b) Members serve at the pleasure of the appointing authority and continue to serve until their successors are appointed or until a member is no longer a member of the legislative body that appointed the member to the commission. Vacancies shall be filled in the same manner as the original positions. Vacancies occurring on the commission do not affect the authority of the remaining members of the Legislative Water Commission to carry out the function of the commission.
-
-(c) Members shall elect a chair, vice-chair, and other officers as determined by the commission. The chair may convene meetings as necessary to conduct the duties prescribed by this section.
-
-### Subd. 3. Commission staffing.
-
-The Legislative Coordinating Commission must employ staff and contract with consultants as necessary to enable the Legislative Water Commission to carry out its duties and functions.
-
-### Subd. 4. Powers and duties.
-
-(a) The Legislative Water Commission shall review water policy reports and recommendations of the Environmental Quality Board, the Board of Water and Soil Resources, the Pollution Control Agency, the Department of Natural Resources, the Metropolitan Council, and other water-related reports as may be required by law or the legislature.
-
-(b) The commission may conduct public hearings and otherwise secure data and comments.
-
-(c) The commission shall make recommendations as it deems proper to assist the legislature in formulating legislation.
-
-(d) Data or information compiled by the Legislative Water Commission or its subcommittees shall be made available to the Legislative-Citizen Commission on Minnesota Resources, the Clean Water Council, and standing and interim committees of the legislature on request of the chair of the respective commission, council, or committee.
-
-(e) The commission shall coordinate with the Clean Water Council.
-
-### Subd. 5. Compensation.
-
-Members of the commission may receive per diem and expense reimbursement incurred doing the work of the commission in the manner and amount prescribed for per diem and expense payments by the senate Committee on Rules and Administration and the house of representatives Committee on Rules and Legislative Administration.
-
-### Subd. 6. Expiration.
-
-This section expires July 1, 2019.
-
-### History:
-
-2014 c 312 art 4 s 3
+3.886 MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
 3.887 MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
 
