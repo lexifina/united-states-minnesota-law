@@ -822,9 +822,9 @@ This section does not require the department to disclose information or records 
 
 (3) If the commissioner determines that regulatory action is appropriate as a result of an examination, the commissioner may initiate proceedings or actions as provided by law.
 
-(f) All working papers, recorded information, documents and copies thereof produced by, obtained by, or disclosed to the commissioner or any other person in the course of an examination made under this subdivision, or in the course of market analysis, must be given confidential treatment and are not subject to subpoena and may not be made public by the commissioner or any other person, except to the extent provided in paragraph (e). Access may also be granted to the National Association of Insurance Commissioners (NAIC), the Financial Industry Regulatory Authority, and any national securities association registered under the Securities Exchange Act of 1934. The parties must agree in writing prior to receiving the information to provide to it the same confidential treatment as required by this section, unless the prior written consent of the company to which it pertains has been obtained. For purposes of this section, "market analysis" means a process whereby market conduct surveillance personnel collect and analyze information from filed schedules, surveys, required reports, such as the NAIC Market Conduct Annual Statement, or other sources in order to develop a baseline profile of an insurer, to review the operation or activity of an insurer, or to identify patterns or practices of insurers licensed to do business in this state that deviate significantly from the norm or that may pose a potential risk to the insurance consumer.
+(f) All working papers, scheduling orders, recorded information, documents and copies thereof produced by, obtained by, or disclosed to the commissioner or any other person in the course of an examination made under this subdivision, or in the course of market analysis, including documents related to scheduling conferences, must be given confidential treatment and are not subject to subpoena and may not be made public by the commissioner or any other person, except to the extent provided in paragraph (e). Access may also be granted to the National Association of Insurance Commissioners (NAIC), the Financial Industry Regulatory Authority, and any national securities association registered under the Securities Exchange Act of 1934. The parties must agree in writing prior to receiving the information to provide to it the same confidential treatment as required by this section, unless the prior written consent of the company to which it pertains has been obtained. For purposes of this section, "market analysis" means a process whereby market conduct surveillance personnel collect and analyze information from filed schedules, surveys, required reports, such as the NAIC Market Conduct Annual Statement, or other sources in order to develop a baseline profile of an insurer, to review the operation or activity of an insurer, or to identify patterns or practices of insurers licensed to do business in this state that deviate significantly from the norm or that may pose a potential risk to the insurance consumer.
 
-(g) Information in the possession or control of, or obtained or disclosed to, the commissioner in the course of, or derived from, market analysis, as defined in paragraph (f), by an insurance company is:
+(g) Information in the possession or control of, or obtained or disclosed to, the commissioner in the course of, or derived from, market analysis, as defined in paragraph (f), by an insurance company and any scheduling order, supplement to a scheduling order, or document related to a scheduling conference required under section 60A.033 is:
 
 (1) subject to confidential treatment as provided under paragraph (f); and
 
@@ -892,7 +892,7 @@ The commissioner may promulgate any rules which may be necessary to the administ
 
 ### History:
 
-1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4 ; 2017 c 39 s 1 ,2
+1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4 ; 2017 c 39 s 1 ,2; 2020 c 80 art 1 s 14
 
 ## 60A.032 COMMISSIONER'S ORDERS, REPORT.
 
@@ -1174,9 +1174,9 @@ The certificate may contain any other lawful provision defining and regulating t
 
 Domestic insurance corporations established in this manner are organized under and governed by chapter 302A, except as otherwise provided in subdivision 1d and chapter 66A.
 
-### Subd. 1a. Filing.
+### Subd. 1a.
 
-The certificate of an insurance corporation must be filed for record with the secretary of state. If the secretary of state finds that it conforms to law and that the required fee has been paid, the secretary of state must record it and certify that fact on it. The secretary of state may not accept a certificate for filing unless the certificate also contains the endorsement of the commissioner of commerce.
+MS 2018 [Repealed, 2020 c 80 art 1 s 29 ]
 
 ### Subd. 1b. Certificate of authority.
 
@@ -1188,7 +1188,7 @@ Bylaws may be adopted by the insurance corporation in the manner set forth in se
 
 ### Subd. 1d. Certificate of incorporation; amendments.
 
-The certificate of incorporation of an insurance corporation organized and existing under the laws of this state may be amended in the manner set forth in section 302A.135 . Amendments must be filed with the secretary of state in the manner set forth in section 302A.151 , except the secretary of state may not accept a certificate of filing unless the certificate also contains the endorsement of the commissioner of commerce.
+The certificate of incorporation of an insurance corporation organized and existing under the laws of this state may be amended in the manner set forth in section 302A.135 . Amendments are effective upon the commissioner's approval.
 
 ### Subd. 1e. Application of business corporation act.
 
@@ -1308,7 +1308,7 @@ Every company shall provide a fidelity bond for its officers and employees. The 
 
 ### History:
 
-1967 c 395 art 1 s 7 ; 1969 c 7 s 7 -13; 1969 c 598 s 1 ; 1969 c 708 s 63 ; 1973 c 634 s 2 -4; 1976 c 213 s 1 -4; 1978 c 465 s 1 ,2; 1978 c 674 s 60 ; 1980 c 516 s 2 ; 1983 c 216 art 1 s 15 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 313 s 2 ; 1986 c 444 ; 1991 c 325 art 10 s 4 ; art 14 s 1; 1992 c 564 art 1 s 15 ,16,54; 1995 c 214 s 3 ; 1996 c 446 art 2 s 1 ,2; 2005 c 69 art 2 s 1 -6, 18; 2008 c 203 s 3
+1967 c 395 art 1 s 7 ; 1969 c 7 s 7 -13; 1969 c 598 s 1 ; 1969 c 708 s 63 ; 1973 c 634 s 2 -4; 1976 c 213 s 1 -4; 1978 c 465 s 1 ,2; 1978 c 674 s 60 ; 1980 c 516 s 2 ; 1983 c 216 art 1 s 15 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 313 s 2 ; 1986 c 444 ; 1991 c 325 art 10 s 4 ; art 14 s 1; 1992 c 564 art 1 s 15 ,16,54; 1995 c 214 s 3 ; 1996 c 446 art 2 s 1 ,2; 2005 c 69 art 2 s 1 -6, 18; 2008 c 203 s 3 ; 2020 c 80 art 1 s 15
 
 60A.075 [Renumbered 66A.41]
 
@@ -1770,13 +1770,13 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (a) No policy of insurance issued or delivered in this state covering any loss, damage, expense, or liability arising out of the ownership, maintenance, or use of an aircraft, shall exclude or deny coverage because the aircraft is operated in violation of federal or civil air regulations, state law or rules, or local ordinances. This section does not prohibit the use of specific exclusions or conditions in the policy which relate to:
 
-(1) Certification of an aircraft in a stated category by the federal aviation administration;
+(1) certification of an aircraft in a stated category by the federal aviation administration;
 
-(2) Certification of a pilot in a stated category by the federal aviation administration;
+(2) certification of a pilot in a stated category by the federal aviation administration;
 
-(3) Establishing requirements for pilot experience; or
+(3) establishing requirements for pilot experience; or
 
-(4) Establishing limitations on the use of the aircraft.
+(4) establishing limitations on the use of the aircraft.
 
 (b) An insured's action or failure to act is not a basis for denial of a claim, unless the insured's action or failure to act had a direct causal connection to the loss upon which the claim is based. For purposes of this paragraph, "denial of a claim" includes refusal to pay a claim due to a retroactive termination of the policy on the basis of the insured's action or failure to act.
 
@@ -2764,7 +2764,7 @@ The following terms have the meanings assigned in this subdivision for purposes 
 
 (u) "Revenue obligations" means obligations for the payment of money by a governmental issuer where the obligations are payable from revenues, earnings, or special assessments on properties benefited by local improvements of the issuer which are specifically pledged therefor;
 
-(v) "Security" has the meaning given in section 5 of the Security Act of 1933 and specifically includes, but is not limited to, stocks, stock equivalents, warrants, rights, options, obligations, American Depository Receipts (ADR's), repurchase agreements, and reverse repurchase agreements; and
+(v) "Security" has the meaning given in section 5 of the Security Act of 1933 and specifically includes, but is not limited to, stocks, stock equivalents, warrants, rights, options, obligations, American Depository Receipts (ADRs), repurchase agreements, and reverse repurchase agreements; and
 
 (w) "Unrestricted surplus" means the amount by which qualified assets exceed 110 percent of required liabilities.
 
@@ -2774,21 +2774,21 @@ A company's investments shall be held in its own name or the name of its nominee
 
 (a) Investments may be held in the name of a clearing corporation or of a custodian bank or in the name of the nominee of either on the following conditions:
 
-(1) The clearing corporation, custodian bank, or nominee must be legally authorized to hold the particular investment for the account of others;
+(1) the clearing corporation, custodian bank, or nominee must be legally authorized to hold the particular investment for the account of others;
 
-(2) Where the investment is evidenced by a certificate and held in the name of a custodian bank or the nominee by a custodian bank, a written agreement shall provide that certificates so deposited shall at all times be kept separate and apart from other deposits with the depository, so that at all times they may be identified as belonging solely to the company making the deposit;
+(2) where the investment is evidenced by a certificate and held in the name of a custodian bank or the nominee by a custodian bank, a written agreement shall provide that certificates so deposited shall at all times be kept separate and apart from other deposits with the depository, so that at all times they may be identified as belonging solely to the company making the deposit;
 
-(3) Where a clearing corporation is to act as depository, the investment may be merged or held in bulk in the clearing corporation's or its nominee name with other investments deposited with the clearing corporation by any other person, if a written agreement provides that adequate evidence of the deposit is to be obtained and retained by the company or a custodian bank; and
+(3) where a clearing corporation is to act as depository, the investment may be merged or held in bulk in the clearing corporation's or its nominee name with other investments deposited with the clearing corporation by any other person, if a written agreement provides that adequate evidence of the deposit is to be obtained and retained by the company or a custodian bank; and
 
-(4) The company shall monitor current publicly available financial information and other pertinent data with respect to the custodian banks.
+(4) the company shall monitor current publicly available financial information and other pertinent data with respect to the custodian banks.
 
 (b) A company may loan securities held by it under this chapter to a broker-dealer registered under the Securities and Exchange Act of 1934 or a member bank. The loan must be evidenced by a written agreement which provides:
 
-(1) That the loan will be fully collateralized by cash or obligations issued or guaranteed by the United States or an agency or an instrumentality thereof, and that the collateral will be adjusted each business day during the term of the loan to maintain the required collateralization in the event of market value changes in the loaned securities or collateral;
+(1) that the loan will be fully collateralized by cash or obligations issued or guaranteed by the United States or an agency or an instrumentality thereof, and that the collateral will be adjusted each business day during the term of the loan to maintain the required collateralization in the event of market value changes in the loaned securities or collateral;
 
-(2) That the loan may be terminated by the company at any time, and that the borrower will return the loaned securities or their equivalent within five business days after termination;
+(2) that the loan may be terminated by the company at any time, and that the borrower will return the loaned securities or their equivalent within five business days after termination;
 
-(3) That the company has the right to retain the collateral or use the collateral to purchase investments equivalent to the loaned securities if the borrower defaults under the terms of the agreement and that the borrower remains liable for any losses and expenses incurred by the company due to default that are not covered by the collateral.
+(3) that the company has the right to retain the collateral or use the collateral to purchase investments equivalent to the loaned securities if the borrower defaults under the terms of the agreement and that the borrower remains liable for any losses and expenses incurred by the company due to default that are not covered by the collateral.
 
 (c) A company may participate through a member bank in the Federal Reserve book-entry system, and the records of the member bank shall at all times show that the investments are held for the company or for specific accounts of the company.
 
@@ -2846,17 +2846,17 @@ Under the standards and procedures in sections 60G.20 to 60G.22 for individual i
 
 Obligations issued, assumed or guaranteed by a corporation or business trust organized under the laws of the United States of America or any state, commonwealth, or territory of the United States, including the District of Columbia, or the laws of the Dominion of Canada or any province or territory of the Dominion of Canada, or obligations traded on a national securities exchange on the following conditions:
 
-(a) A company may invest in any obligations traded on a national securities exchange;
+(a) a company may invest in any obligations traded on a national securities exchange;
 
-(b) A company may also invest in any obligations which are secured by adequate security located in the United States or Canada;
+(b) a company may also invest in any obligations which are secured by adequate security located in the United States or Canada;
 
-(c) A company may also invest in previously outstanding or newly issued obligations not qualifying for investment under paragraph (a) or (b) if the corporation or business trust has qualified net earnings. If the obligations are not newly issued, neither principal nor interest payments on the obligations shall have been in arrears (1) for an aggregate of 90 days during the three-year period preceding the date of investment, or (2) where the obligations have been outstanding for less than 90 days, during the period the obligations have been outstanding;
+(c) a company may also invest in previously outstanding or newly issued obligations not qualifying for investment under paragraph (a) or (b) if the corporation or business trust has qualified net earnings. If the obligations are not newly issued, neither principal nor interest payments on the obligations shall have been in arrears (1) for an aggregate of 90 days during the three-year period preceding the date of investment, or (2) where the obligations have been outstanding for less than 90 days, during the period the obligations have been outstanding;
 
-(d) A company may invest no more than 15 percent of its total admitted assets in noninvestment grade obligations;
+(d) a company may invest no more than 15 percent of its total admitted assets in noninvestment grade obligations;
 
-(e) A company may invest in federal farm loan bonds and may invest up to 20 percent of its total admitted assets in the obligations of farm mortgage debenture companies; and
+(e) a company may invest in federal farm loan bonds and may invest up to 20 percent of its total admitted assets in the obligations of farm mortgage debenture companies; and
 
-(f) A company may not invest more than five percent of its admitted assets in the obligations of any one corporation or business trust; provided, however, that a company may invest in the obligations of a corporation without regard to this paragraph or the subdivision 12, paragraph (b), diversification requirement if: (1) the company is wholly owned by the issuer and affiliates of the issuer of the obligations; (2) the company insures solely the issuer of the obligations and its affiliates; (3) the issuer has a net worth, determined on a consolidated basis, which equals or exceeds $100,000,000; and (4) the issuer and its affiliates forgo any and all claims they may have against the Minnesota Insurance Guaranty Association pursuant to chapter 60C in the event of the insolvency of the company. This does not affect the rights of any unaffiliated third-party claimant under section 60C.09, subdivision 1 .
+(f) a company may not invest more than five percent of its admitted assets in the obligations of any one corporation or business trust; provided, however, that a company may invest in the obligations of a corporation without regard to this paragraph or the subdivision 12, paragraph (b), diversification requirement if: (1) the company is wholly owned by the issuer and affiliates of the issuer of the obligations; (2) the company insures solely the issuer of the obligations and its affiliates; (3) the issuer has a net worth, determined on a consolidated basis, which equals or exceeds $100,000,000; and (4) the issuer and its affiliates forgo any and all claims they may have against the Minnesota Insurance Guaranty Association pursuant to chapter 60C in the event of the insolvency of the company. This does not affect the rights of any unaffiliated third-party claimant under section 60C.09, subdivision 1 .
 
 ### Subd. 18. Stocks and limited partnerships.
 
@@ -2948,11 +2948,11 @@ Personal property for intended lease or rental in the United States or Canada. A
 
 Obligations having adequate security if:
 
-(a) The collateral is legally assigned or delivered to the company;
+(a) the collateral is legally assigned or delivered to the company;
 
-(b) The company has the right to declare the obligation immediately due and payable if the security thereafter depreciates to the point where the investment would not qualify under paragraph (c); provided, that additional qualifying security may be pledged to allow the investment to remain qualified at its face value;
+(b) the company has the right to declare the obligation immediately due and payable if the security thereafter depreciates to the point where the investment would not qualify under paragraph (c); provided, that additional qualifying security may be pledged to allow the investment to remain qualified at its face value;
 
-(c) The collateral must at the time of delivery or assignment have a market value of at least, in the case of cash, or a letter of credit meeting the requirements of subdivision 11, paragraph (f), equal to and, in all other cases, 1-1/4 times the amount of the unpaid balance of the obligations.
+(c) the collateral must at the time of delivery or assignment have a market value of at least, in the case of cash, or a letter of credit meeting the requirements of subdivision 11, paragraph (f), equal to and, in all other cases, 1-1/4 times the amount of the unpaid balance of the obligations.
 
 A collateral loan made by a company to its parent corporation or an affiliated party must be secured by collateral: (i) with a market value equal to the amount of the unpaid balance of the obligations, and (ii) which is issued or guaranteed by the United States of America or an agency or an instrumentality thereof, or any state or territory thereof, and is secured by the full faith and credit of the United States of America or any state or territory thereof. A company may not invest more than five percent of its total admitted assets under this subdivision.
 
@@ -4160,8 +4160,6 @@ Any insurer failing, without just cause, to timely file the CGAD as required in 
 
 2019 c 26 art 4 s 1
 
-NOTE: This section is effective January 1, 2020. The first CGAD filings must occur in 2020. Laws 2019, chapter 26, article 4, section 1, the effective date.
-
 ## FEES
 
 ## 60A.14 FEES.
@@ -4234,21 +4232,19 @@ When, by the laws of any other state or nation, any fines, penalties, licenses, 
 
 ### Subdivision 1. Scope.
 
-(1) Domestic insurance corporations. Any two or more domestic insurance corporations, formed for any of the purposes for which stock, mutual, or stock and mutual insurance corporations, or reciprocal or interinsurance contract exchanges might be formed under the laws of this state, may be
+(1) Domestic insurance corporations. Any two or more domestic insurance corporations, formed for any of the purposes for which stock, mutual, or stock and mutual insurance corporations, or reciprocal or interinsurance contract exchanges might be formed under the laws of this state, may be:
 
 (a) merged into one of such domestic insurance corporations, or
 
 (b) consolidated into a new insurance corporation to be formed under the laws of this state.
 
-(2) Domestic and foreign insurance corporations. Any such domestic insurance corporations and any foreign insurance corporations formed to carry on any insurance business for the conduct of which an insurance corporation might be organized under the laws of this state, may be
+(2) Domestic and foreign insurance corporations. Any such domestic insurance corporations and any foreign insurance corporations formed to carry on any insurance business for the conduct of which an insurance corporation might be organized under the laws of this state, may be:
 
 (a) merged into one of such domestic insurance corporations, or
 
 (b) merged into one of such foreign insurance corporations, or
 
-(c) consolidated into a new insurance corporation to be formed under the laws of this state, or
-
-(d) consolidated into a new insurance corporation to be formed under the laws of the government under which one of such foreign insurance corporations was formed, provided that each of such foreign insurance corporations is authorized by the laws of the government under which it was formed to effect such merger or consolidation.
+(c) consolidated into a new insurance corporation to be formed under the laws of the government under which one of such foreign insurance corporations was formed, provided that each of such foreign insurance corporations is authorized by the laws of the government under which it was formed to effect such merger or consolidation.
 
 ### Subd. 2. Procedure to be followed.
 
@@ -4258,7 +4254,7 @@ When, by the laws of any other state or nation, any fines, penalties, licenses, 
 
 (b) The plan of merger, or a summary of the plan approved by the commissioner, shall be submitted to the respective shareholders or members, as the case may be, of each constituent corporation, for consideration at a regular meeting or at a special meeting duly called for the purpose of considering and acting upon the plan. Written notice of the meeting, which shall state that the purpose of the meeting is to consider the proposed plan of merger, shall be given to each shareholder or member entitled to vote upon the plan of merger not less than 30 nor more than 60 days before the meeting. The plan of merger must be approved by the affirmative vote of the holders of two-thirds of the voting power of the shareholders or members present or represented at the meeting of each constituent corporation; provided, however, that in the case of a merger, except one in which any shares of the surviving insurance corporation are to be converted into shares or other securities of another corporation or into cash, the agreement need not be submitted to the shareholders or members of that one of the insurance corporations into which it has been agreed the others shall be merged. Upon receiving the approval of the shareholders or members of each constituent corporation, articles of merger shall be prepared that contain the plan of merger and a statement that the plan has been approved by each corporation under this section.
 
-(c) The articles of merger shall be delivered to the commissioner of commerce, who, if the plan of merger is reasonable and if the provisions thereof providing for any transfer of assets and assumption of liabilities are fair and equitable to the claimants and policyholders, shall place a certificate of approval on the articles of merger and shall file the articles in the commissioner's office, and copies of the articles, certified by the commissioner of commerce, shall be filed for record in the Office of the Secretary of State and delivered to the surviving corporation or its legal representative.
+(c) The articles of merger and plan of merger shall be delivered to the commissioner of commerce, who, if the plan of merger is reasonable and if the provisions thereof providing for any transfer of assets and assumption of liabilities are fair and equitable to the claimants and policyholders, shall issue an order approving the merger. Copies of the articles of merger, certified by the commissioner of commerce, shall be delivered to the surviving corporation or its legal representative.
 
 (2) Articles of incorporation of new company. (a) If the plan of merger is for a consolidation into a new insurance corporation to be formed under any law or laws of this state, articles of incorporation for such new insurance corporation shall be prepared and delivered to the commissioner of commerce together with the articles of merger as provided in clause (1) hereof.
 
@@ -4318,7 +4314,7 @@ Any officer, director, or stockholder of any company, or any employee of the sta
 
 ### History:
 
-1967 c 395 art 1 s 16 ; 1973 c 521 s 1 ; 1976 c 181 s 2 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1999 c 177 s 13 -15; 2001 c 215 s 6 ; 2005 c 69 art 2 s 18
+1967 c 395 art 1 s 16 ; 1973 c 521 s 1 ; 1976 c 181 s 2 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1999 c 177 s 13 -15; 2001 c 215 s 6 ; 2005 c 69 art 2 s 18 ; 2020 c 80 art 1 s 16 ,17
 
 ## 60A.161 INSURER DOMESTICATION AND CONVERSION.
 
@@ -5934,7 +5930,7 @@ An insurer shall provide notice to a third party if:
 
 Subdivisions 1 and 2 do not apply to any insurance policy that has not been previously renewed if the policy has been in effect less than 90 days at the time the notice of cancellation is mailed or delivered. No cancellation under this subdivision is effective until at least ten days after the written notice to the policyholder.
 
-### Subd. 4. Longer term policies.
+### Subd. 4. Longer-term policies.
 
 A policy may be issued for a term longer than one year or for an indefinite term with a clause providing for cancellation by the insurer for the reasons stated in subdivision 1 by giving notice as required by subdivision 2 at least 60 days before any anniversary date.
 
@@ -7268,7 +7264,7 @@ Whenever minimum reserves, as defined in sections 60A.76 to 60A.768 , exceed res
 
 ### Subdivision 1. Scope.
 
-As used in sections 60A.76 to 60A.768 , the terms in subdivisions 2 to 21 have the meaning given them.
+As used in sections 60A.76 to 60A.768 , the terms in subdivisions 2 to 21 have the meanings given them.
 
 ### Subd. 2. Annual claim cost.
 
