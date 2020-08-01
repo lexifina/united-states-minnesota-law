@@ -776,7 +776,7 @@ A health maintenance organization shall submit to the commissioner unaudited fin
 
 (3) the fact that access to health care services does not guarantee access to a particular provider type; and
 
-(4) health care services that are or may be provided only by referral of a physician.
+(4) health care services that are or may be provided only by referral of a physician or advanced practice registered nurse.
 
 (c) No marketing materials may lead consumers to believe that all health care needs will be covered. All marketing materials must alert consumers to possible uncovered expenses with the following language in bold print: "THIS HEALTH CARE PLAN MAY NOT COVER ALL YOUR HEALTH CARE EXPENSES; READ YOUR CONTRACT CAREFULLY TO DETERMINE WHICH EXPENSES ARE COVERED." Immediately following the disclosure required under paragraph (b), clause (3), consumers must be given a telephone number to use to contact the health maintenance organization for specific information about access to provider types.
 
@@ -848,7 +848,7 @@ Each health maintenance organization shall issue a membership card to its enroll
 
 ### History:
 
-1973 c 670 s 9 ; 1984 c 464 s 24 ; 1985 c 248 s 25 ; 1986 c 444 ; 1988 c 434 s 6 ; 1988 c 592 s 3 -5; 1997 c 205 s 8 -10; 1997 c 225 art 2 s 7 ; 2000 c 474 s 1 ; 2005 c 56 s 1 ; 2016 c 158 art 2 s 11
+1973 c 670 s 9 ; 1984 c 464 s 24 ; 1985 c 248 s 25 ; 1986 c 444 ; 1988 c 434 s 6 ; 1988 c 592 s 3 -5; 1997 c 205 s 8 -10; 1997 c 225 art 2 s 7 ; 2000 c 474 s 1 ; 2005 c 56 s 1 ; 2016 c 158 art 2 s 11 ; 2020 c 115 art 4 s 1
 
 ## 62D.095 ENROLLEE COST SHARING.
 
@@ -1328,8 +1328,6 @@ Within a health maintenance organization's service area, the maximum travel dist
 
 (e) Application fees collected under this subdivision shall be deposited in the state government special revenue fund in the state treasury.
 
-[See Note.]
-
 ### Subd. 4. Application.
 
 (a) Subdivisions 1 and 2 do not apply if an enrollee is referred to a referral center for health care services.
@@ -1353,8 +1351,6 @@ A health maintenance organization must provide on the organization's website the
 ### History:
 
 1999 c 239 s 2 ; 2012 c 247 art 1 s 27 ; 2013 c 84 art 2 s 1 ; 1Sp2019 c 9 art 8 s 4 ,5
-
-NOTE: The amendment to subdivision 3 by Laws 2019, First Special Session chapter 9, article 8, section 4, is effective January 1, 2020, for health plans sold, issued, or renewed on or after January 1, 2021. Laws 2019, First Special Session chapter 9, article 8, section 4, the effective date.
 
 ## 62D.13 POWERS OF INSURERS AND NONPROFIT HEALTH SERVICE PLANS.
 
@@ -1560,7 +1556,7 @@ In the event of noncompliance with a cease and desist order issued pursuant to s
 
 ### Subdivision 1. Commissioner of health; order.
 
-The commissioner of health may apply by verified petition to the district court of Ramsey County or the county in which the principal office of the health maintenance organization is located for an order directing the commissioner of health to rehabilitate or liquidate a health maintenance organization. The rehabilitation or liquidation of a health maintenance organization shall be conducted under the supervision of the commissioner of health under the procedures, and with the powers granted to a rehabilitator or liquidator, in chapter 60B, except to the extent that the nature of health maintenance organizations renders the procedures or powers clearly inappropriate and as provided in this subdivision or in chapter 60B. A health maintenance organization shall be considered an insurance company for the purposes of rehabilitation or liquidation as provided in subdivisions 4, 6, and 7.
+The commissioner of health may apply by verified petition to the district court of Ramsey County or the county in which the principal office of the health maintenance organization is located for an order directing the commissioner of health to rehabilitate or liquidate a health maintenance organization. The rehabilitation or liquidation of a health maintenance organization shall be conducted under the supervision of the commissioner of health under the procedures, and with the powers granted to a rehabilitator or liquidator, in chapter 60B, except to the extent that the nature of health maintenance organizations renders the procedures or powers clearly inappropriate and as provided in this subdivision or in chapter 60B. A health maintenance organization shall be considered an insurance company for the purposes of rehabilitation or liquidation as provided in subdivisions 4, 6, and 7. For health maintenance organizations that will be liquidated on or after August 1, 2020, chapters 60B and 61B apply.
 
 ### Subd. 2.
 
@@ -1590,7 +1586,7 @@ The commissioner of health shall assess against a health maintenance organizatio
 
 ### History:
 
-1973 c 670 s 18 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1988 c 612 s 23 ; 1990 c 538 s 29
+1973 c 670 s 18 ; 1977 c 305 s 45 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1988 c 612 s 23 ; 1990 c 538 s 29 ; 2020 c 80 art 2 s 33
 
 ## 62D.181 INSOLVENCY; MCHA ALTERNATIVE COVERAGE.
 
