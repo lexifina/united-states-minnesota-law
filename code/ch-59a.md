@@ -76,9 +76,13 @@ The applicant at the time of making application, shall pay to the commissioner t
 
 The person to whom the license or the renewal thereof may be issued shall file sworn answers to such interrogatories as the commissioner may require. The commissioner shall have authority, at any time, to require the applicant to fully disclose the identity of all stockholders, partners, officers and employees and may refuse to issue or issue a license in the name of any firm, partnership, or corporation if not satisfied that any officer, employee, stockholder or partner thereof, who may materially influence the applicant's conduct, meets the standards of sections 59A.01 to 59A.15 .
 
+### Subd. 4. Records and fees; maintenance and processing.
+
+Section 58A.04, subdivisions 2 and 3, apply to this section.
+
 ### History:
 
-1974 c 353 s 3 ; 1976 c 2 s 34 ; 1976 c 111 s 1 ; 1986 c 444 ; 1994 c 382 s 13 ; 1995 c 202 art 1 s 25 ; 1999 c 151 s 37
+1974 c 353 s 3 ; 1976 c 2 s 34 ; 1976 c 111 s 1 ; 1986 c 444 ; 1994 c 382 s 13 ; 1995 c 202 art 1 s 25 ; 1999 c 151 s 37 ; 2020 c 80 art 1 s 13
 
 ## 59A.04 ACTION BY COMMISSIONER ON APPLICATION.
 
