@@ -490,7 +490,7 @@ Examination results are valid for three years from the date of the examination.
 
 (ii) commercial lines; and
 
-(iii) Minnesota laws, rules, and regulations pertinent to property insurance.
+(iii) Minnesota laws, rules, and regulations pertinent to property insurance;
 
 (4) casualty:
 
