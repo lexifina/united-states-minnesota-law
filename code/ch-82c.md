@@ -74,7 +74,7 @@ In conformance with the Uniform Standards of Professional Appraisal Practice (US
 
 (3) serves as a third-party broker of appraisal management services between clients and appraisers.
 
-An "appraisal management company" does not include a department or division of an entity that provides appraisal management services only to that entity.
+An appraisal management company does not include a department or division of an entity that provides appraisal management services only to that entity.
 
 ### Subd. 5. Appraisal management services.
 
@@ -192,7 +192,7 @@ It is unlawful for a person, corporation, partnership, sole proprietorship, subs
 
 ### Subd. 2. Owner requirements.
 
-(a) An appraisal management company applying to the commissioner for a license in this state may not be more than ten percent owned by any person that is currently subject to any cease and desist order or injunctive order that would preclude involvement with an appraisal management company, or that has ever:
+(a) An appraisal management company applying to the commissioner for a license in this state must not be owned by any person that is currently subject to any cease and desist order or injunctive order that would preclude involvement with an appraisal management company, or that has ever:
 
 (1) voluntarily surrendered in lieu of disciplinary action an appraiser certification, registration or license, or an appraisal management company license;
 
@@ -248,9 +248,11 @@ The application must, at a minimum, include the following information:
 
 (10) a certification that the employees of the appraisal management company will be appropriately trained and familiar with the appraisal process;
 
-(11) a certification that the appraisal management company has a system and process in place to verify that a person being added to the appraiser panel of the appraisal management company holds a license in good standing in this state pursuant to chapter 82B; and
+(11) a certification that the appraisal management company has a system and process in place to verify that a person being added to the appraiser panel of the appraisal management company holds a license in good standing in this state pursuant to chapter 82B;
 
-(12) an irrevocable Uniform Consent to Service of Process, pursuant to section 82C.07 .
+(12) an irrevocable Uniform Consent to Service of Process, pursuant to section 82C.07 ; and
+
+(13) any information necessary for the commissioner to collect and transmit any required National Registry fees under section 82C.08, subdivision 2 , paragraph (c).
 
 ### Subd. 6. Effective date of license.
 
@@ -258,7 +260,7 @@ Initial licenses issued under this chapter are effective upon issuance and remai
 
 ### History:
 
-2010 c 347 art 6 s 11
+2010 c 347 art 6 s 11 ; 2020 c 80 art 1 s 19 ; 2020 c 94 s 1
 
 ## 82C.04 TERM OF LICENSE.
 
@@ -304,15 +306,17 @@ This chapter does not apply to:
 
 (ii) the employer accepts all liability associated with the performance of the appraisal by the employee;
 
-(2) a department or unit within a financial institution that is subject to direct regulation by an agency of the United States government, or to regulation by an agency of this state, that receives a request for the performance of an appraisal from one employee of the financial institution, and another employee of the same financial institution assigns the request for the appraisal to an appraiser that is an independent contractor to the institution, except that an appraisal management company that is a wholly owned subsidiary of a financial institution shall not be considered a department or unit within a financial institution to which the provisions of this chapter do not apply;
+(2) a department or unit within a financial institution that is subject to direct regulation by an agency of the United States government, or to regulation by an agency of this state, that receives a request for the performance of an appraisal from one employee of the financial institution, and another employee of the same financial institution assigns the request for the appraisal to an appraiser that is an independent contractor to the institution, except that an appraisal management company that is a wholly owned subsidiary of a financial institution is considered a department or unit within a financial institution to which the provisions of this chapter do not apply;
 
-(3) a person that enters into an agreement, whether written or otherwise, with an appraiser for the performance of an appraisal, and upon the completion of the appraisal, the report of the appraiser performing the appraisal is signed by both the appraiser who completed the appraisal and the appraiser who requested the completion of the appraisal, except that an appraisal management company may not avoid the requirements of this chapter by requiring that an employee of the appraisal management company that is an appraiser to sign an appraisal that is completed by an appraiser that is part of the appraisal panel of the appraisal management company; or
+(3) a person that enters into an agreement, whether written or otherwise, with an appraiser for the performance of an appraisal, and upon the completion of the appraisal, the report of the appraiser performing the appraisal is signed by both the appraiser who completed the appraisal and the appraiser who requested the completion of the appraisal, except that an appraisal management company may not avoid the requirements of this chapter by requiring that an employee of the appraisal management company that is an appraiser to sign an appraisal that is completed by an appraiser that is part of the appraisal panel of the appraisal management company;
 
-(4) any governmental agency performing appraisals on behalf of that level of government or any agency performing ad valorem tax appraisals for county assessors.
+(4) any governmental agency performing appraisals on behalf of that level of government or any agency performing ad valorem tax appraisals for county assessors; or
+
+(5) an appraisal management company that is a subsidiary owned and controlled by a financial institution regulated by a federal financial institution regulatory agency, except that it must provide the fees and information required to be collected by the commissioner pursuant to section 82C.08, subdivision 2 , paragraph (c), for transmission to the Appraisal Subcommittee for the National Registry.
 
 ### History:
 
-2010 c 347 art 6 s 14
+2010 c 347 art 6 s 14 ; 2020 c 80 art 1 s 20 ; 2020 c 94 s 2
 
 ## 82C.07 CONSENT TO SERVICE OF PROCESS.
 
@@ -326,7 +330,7 @@ Each entity applying for a license as an appraisal management company in this st
 
 ### Subdivision 1. Establishment and retention.
 
-The fees shall be retained by the commissioner for the sole purpose of administering this licensing and regulation program.
+Except as provided in subdivision 2, paragraph (c), the fees shall be retained by the commissioner for the sole purpose of administering this licensing and regulation program.
 
 ### Subd. 2. Amounts.
 
@@ -334,13 +338,15 @@ The fees shall be retained by the commissioner for the sole purpose of administe
 
 (b) Each application for renewal of the license must be received prior to its expiration with the renewal fee of $2,500.
 
+(c) The commissioner must collect from appraisal management companies and federally regulated appraisal management companies operating in Minnesota any fees and information required by the Appraisal Subcommittee for the National Registry. The commissioner must transmit the fees and information collected under this paragraph to the Appraisal Subcommittee.
+
 ### Subd. 3. Forfeiture.
 
 All fees are nonrefundable except that an overpayment of a fee must be refunded upon proper application.
 
 ### History:
 
-2010 c 347 art 6 s 16 ; 2011 c 108 s 48
+2010 c 347 art 6 s 16 ; 2011 c 108 s 48 ; 2020 c 94 s 3 ,4
 
 ## 82C.09 INVESTIGATIONS AND SUBPOENAS.
 
@@ -430,7 +436,7 @@ Records must be kept for a period of at least five years after the appraisal ass
 
 ## 82C.15 ADJUDICATION OF DISPUTES BETWEEN AN APPRAISAL MANAGEMENT COMPANY AND AN INDEPENDENT APPRAISER.
 
-Except within the first 30 days after an independent appraiser is first added to the appraiser panel of an appraisal management company, an appraisal management company may not remove an appraiser from its appraiser panel, or otherwise refuse to assign requests for real estate appraisal services to an independent appraiser without:
+An appraisal management company may not remove an appraiser from its appraiser panel, or otherwise refuse to assign requests for real estate appraisal services to an independent appraiser without:
 
 (1) notifying the appraiser in writing of the reasons why the appraiser is being removed from the appraiser panel or is not receiving appraisal requests from the appraisal management company;
 
@@ -440,7 +446,7 @@ Except within the first 30 days after an independent appraiser is first added to
 
 ### History:
 
-2010 c 347 art 6 s 23
+2010 c 347 art 6 s 23 ; 2020 c 80 art 1 s 21
 
 ## 82C.16 DENIAL, SUSPENSION, OR REVOCATION OF LICENSES.
 
