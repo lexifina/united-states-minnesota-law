@@ -64,6 +64,8 @@ Section | Headnote
 
 61B.32 | STAY OF PROCEEDINGS; REOPENING DEFAULT JUDGMENTS.
 
+61B.33 | RIGHTS AND OBLIGATIONS OF ASSOCIATION.
+
 61B.01 [Repealed, 1993 c 319 s 20 ]
 
 61B.02 [Repealed, 1993 c 319 s 20 ]
@@ -108,29 +110,29 @@ Sections 61B.18 to 61B.32 may be cited as the "Minnesota Life and Health Insuran
 
 ### Subdivision 1. Purpose.
 
-(a) The purpose of sections 61B.18 to 61B.32 is to protect, subject to certain limitations, the persons specified in subdivision 2 against failure in the performance of contractual obligations, under life insurance policies, health insurance policies, annuity contracts, and supplemental contracts specified in subdivision 2, because of the impairment or insolvency of the member insurer that issued the policies or contracts.
+(a) The purpose of sections 61B.18 to 61B.32 is to protect, subject to certain limitations, the persons specified in subdivision 2 against failure in the performance of contractual obligations under life, health, and annuity policies or contracts, and the supplemental contracts specified in subdivision 2, because of the impairment or insolvency of the member insurer that issued the policies or contracts.
 
-(b) To provide this protection, an Association of Insurers has been created and exists to pay benefits and to continue coverages, as limited in sections 61B.18 to 61B.32 . Members of the association are subject to assessment to provide funds to carry out the purpose of sections 61B.18 to 61B.32 .
+(b) To provide this protection, an association of member insurers has been created and exists to pay benefits and to continue coverages, as limited in sections 61B.18 to 61B.32 . Members of the association are subject to assessment to provide funds to carry out the purpose of sections 61B.18 to 61B.32 .
 
 ### Subd. 2. Scope.
 
 (a) Sections 61B.18 to 61B.32 provide coverage for the policies and contracts specified in paragraph (b) to:
 
-(1) persons who are owners of or certificate holders under these policies or contracts, or, (i) in the case of unallocated annuity contracts, to the persons who are participants in a covered retirement plan, or (ii) in the case of structured settlement annuities, to persons who are payees in respect of their liability claims (or beneficiaries of such payees who are deceased) and who:
+(1) persons who are owners, certificate holders, or enrollees under these policies or contracts, or, (i) in the case of unallocated annuity contracts, to the persons who are participants in a covered retirement plan, or (ii) in the case of structured settlement annuities, to persons who are payees in respect of their liability claims (or beneficiaries of such payees who are deceased) and who:
 
 (A) are residents; or
 
-(B) are not residents, but only under all of the following conditions: the insurers that issued the policies or contracts are domiciled in the state of Minnesota; those insurers never held a license or certificate of authority in the states in which those persons reside; those states have associations similar to the association created by sections 61B.18 to 61B.32 ; and those persons are not eligible for coverage by those associations; and
+(B) are not residents, but only under all of the following conditions: the member insurers that issued the policies or contracts are domiciled in the state of Minnesota; those insurers never held a license or certificate of authority in the states in which those persons reside; those states have associations similar to the association created by sections 61B.18 to 61B.32 ; and those persons are not eligible for coverage by those associations; and
 
-(2) persons who, regardless of where they reside, except for nonresident certificate holders under group policies or contracts, are the beneficiaries, assignees, or payees of the persons covered under clause (1).
+(2) persons who, regardless of where they reside, except for nonresident certificate holders under group policies or contracts, are the beneficiaries, assignees, or payees of the persons covered under clause (1). This includes health care providers rendering services covered by a health insurance policy or contract.
 
-(b) Sections 61B.18 to 61B.32 provide coverage to the persons specified in paragraph (a) for direct, nongroup life, health, annuity, and supplemental policies or contracts, for subscriber contracts issued by a nonprofit health service plan corporation operating under chapter 62C, for certificates under direct group policies and contracts, and for unallocated annuity contracts issued by member insurers, except as limited by sections 61B.18 to 61B.32 . Except as expressly excluded under subdivision 3, annuity contracts and certificates under group annuity contracts include, but are not limited to, guaranteed investment contracts, deposit administration contracts, unallocated funding agreements, allocated funding agreements, structured settlement annuities, annuities issued to or in connection with government lotteries, and any immediate or deferred annuity contracts. Covered unallocated annuity contracts include those that fund a qualified defined contribution retirement plan under sections 401, 403(b), and 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992.
+(b) Sections 61B.18 to 61B.32 provide coverage to the persons specified in paragraph (a) for direct, nongroup life insurance, health insurance, annuity, and supplemental policies or contracts, for subscriber contracts issued by a nonprofit health service plan corporation operating under chapter 62C, for health maintenance contracts issued by a health maintenance organization under chapter 62D, for certificates under direct group policies and contracts, and for unallocated annuity contracts issued by member insurers, except as limited by sections 61B.18 to 61B.32 . Except as expressly excluded under subdivision 3, annuity contracts and certificates under group annuity contracts include, but are not limited to, guaranteed investment contracts, deposit administration contracts, unallocated funding agreements, allocated funding agreements, structured settlement annuities, annuities issued to or in connection with government lotteries, and any immediate or deferred annuity contracts. Covered unallocated annuity contracts include those that fund a qualified defined contribution retirement plan under sections 401, 403(b), and 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992.
 
 ### Subd. 3. Limitation of coverage.
 
 Sections 61B.18 to 61B.32 do not provide coverage for:
 
-(1) a portion of a policy or contract not guaranteed by the insurer, or under which the investment risk is borne by the policy or contract holder;
+(1) a portion of a policy or contract not guaranteed by the member insurer, or under which the investment risk is borne by the policy or contract holder;
 
 (2) a policy or contract of reinsurance, unless assumption certificates have been issued and the insured has consented to the assumption as provided under section 60A.09, subdivision 4a ;
 
@@ -166,23 +168,27 @@ Sections 61B.18 to 61B.32 do not provide coverage for:
 
 (ii) on and after the date on which the member insurer becomes an impaired or insolvent insurer under this chapter, whichever is earlier, exceeds the rate of interest determined by subtracting three percentage points from Moody's Corporate Bond Yield Average as most recently available;
 
+(iii) however, this paragraph shall not apply to a contract, policy, or rider for long-term care or health insurance;
+
 (13) a portion of a policy or contract to the extent it provides for interest or other changes in value to be determined by the use of an index or other external reference stated in the policy or contract, but which have not been credited to the policy or contract, or as to which the policy or contract owner's rights are subject to forfeiture, as of the date the member insurer becomes an impaired or insolvent insurer under sections 61B.18 to 61B.32 , whichever is earlier. If a policy's or contract's interest or changes in value are credited less frequently than annually, then for purposes of determining the values that have been credited and not subject to forfeiture under this clause, the interest or changes in value determined by using the procedures defined in the policy or contract will be credited as if the contractual date of crediting interest or changing values was the date of impairment or insolvency, whichever is earlier, and will not be subject to forfeiture;
 
-(14) a portion of a policy or contract to the extent that the assessments required by section 61B.24 with respect to the policy or contract are preempted by federal or state law; and
+(14) a portion of a policy or contract to the extent that the assessments required by section 61B.24 with respect to the policy or contract are preempted by federal or state law;
 
-(15) a policy or contract providing any hospital, medical, prescription drug, or other health care benefits pursuant to United States Code, title 42, chapter 7, subchapter XVIII, Part C or Part D, commonly known as Medicare Part C & D, or any regulations issued under those provisions.
+(15) a policy or contract providing any hospital, medical, prescription drug, or other health care benefits pursuant to United States Code, title 42, chapter 7, subchapter XVIII, Part C or Part D, commonly known as Medicare Part C & D, or United States Code, title 42, chapter 7, subchapter XIX, commonly known as Medicaid, or any regulations issued under those provisions; and
+
+(16) structured settlement annuity benefits to which a payee or beneficiary has transferred his or her rights in a structured settlement factoring transaction, as defined in United States Code, title 26, section 5891, regardless of whether the transaction occurred before or after the effective date of section 5891.
 
 ### Subd. 4. Limitation of benefits.
 
 The benefits for which the association may become liable shall in no event exceed the lesser of:
 
-(1) the contractual obligations for which the insurer is liable or would have been liable if it were not an impaired or insolvent insurer; or
+(1) the contractual obligations for which the member insurer is liable or would have been liable if it were not an impaired or insolvent insurer; or
 
 (2) subject to the limitation in clause (5), with respect to any one life, regardless of the number of policies or contracts:
 
 (i) $500,000 in life insurance death benefits, but not more than $130,000 in net cash surrender and net cash withdrawal values for life insurance;
 
-(ii) $500,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values;
+(ii) $500,000 in health insurance, long-term care, and disability income insurance benefits, including any net cash surrender and net cash withdrawal values;
 
 (iii) $250,000 in the present value of annuity benefits, including net cash surrender and net cash withdrawal values;
 
@@ -192,11 +198,11 @@ The benefits for which the association may become liable shall in no event excee
 
 (4) where no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $500,000 in present value;
 
-(5) in no event shall the association be liable to expend more than $500,000 in the aggregate with respect to any one life under clause (2), items (i), (ii), (iii), (iv), and clause (4), and any one individual under clause (3);
+(5) in no event shall the association be liable to cover more than $500,000 in benefits in the aggregate with respect to any one life under clause (2), items (i), (ii), (iii), (iv), and clause (4), and any one individual under clause (3);
 
-(6) in no event shall the association be liable to expend more than $10,000,000 with respect to all unallocated annuities of a retirement plan, except a defined benefit plan, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992. If total claims from a plan exceed $10,000,000, the $10,000,000 shall be prorated among the claimants;
+(6) in no event shall the association be liable to cover more than $10,000,000 in benefits with respect to all unallocated annuities of a retirement plan, except a defined benefit plan, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992. If total claims from a plan exceed $10,000,000, the $10,000,000 shall be prorated among the claimants;
 
-(7) for purposes of applying clause (2)(ii) and clause (5), with respect only to health insurance benefits, the term "any one life" applies to each individual covered by a health insurance policy;
+(7) for purposes of applying clause (2)(ii) and clause (5), with respect only to health insurance benefits, the term "any one life" applies to each individual covered by a health insurance policy or contract;
 
 (8) where covered contractual obligations are equal to or less than the limits stated in this subdivision, the association will pay the difference between the covered contractual obligations and the amount credited by the estate of the insolvent or impaired insurer, if that amount has been determined or, if it has not, the covered contractual limit, subject to the association's right of subrogation;
 
@@ -258,7 +264,7 @@ The liability of the association is strictly limited by the express terms of the
 
 ### History:
 
-1993 c 319 s 4 ; 1994 c 426 s 11 ; 1999 c 177 s 36 ; 2001 c 142 s 1 -4; 2009 c 37 art 3 s 15 ; 2010 c 275 art 1 s 10 ,11
+1993 c 319 s 4 ; 1994 c 426 s 11 ; 1999 c 177 s 36 ; 2001 c 142 s 1 -4; 2009 c 37 art 3 s 15 ; 2010 c 275 art 1 s 10 ,11; 2020 c 80 art 2 s 2 -5
 
 ## 61B.20 DEFINITIONS.
 
@@ -300,7 +306,7 @@ The definitions in this section apply to sections 61B.18 to 61B.32 .
 
 ### Subd. 10. Health insurance.
 
-"Health insurance" means accident and health insurance as described in section 60A.06, subdivision 1 , clause (5)(a), long-term care insurance, credit accident and health insurance regulated under chapter 62B, and subscriber contracts issued by a nonprofit health service plan corporation operating under chapter 62C.
+"Health insurance" means accident and health insurance as described in section 60A.06, subdivision 1 , clause (5)(a), long-term care insurance as described in section 62A.46, subdivision 2 , and chapter 62S, credit accident and health insurance regulated under chapter 62B, subscriber contracts issued by a nonprofit health service plan corporation operating under chapter 62C, and health maintenance contracts issued by a health maintenance organization operating under chapter 62D.
 
 ### Subd. 11. Impaired insurer.
 
@@ -316,23 +322,21 @@ The definitions in this section apply to sections 61B.18 to 61B.32 .
 
 ### Subd. 13. Member insurer.
 
-"Member insurer" means an insurer licensed or holding a certificate of authority to transact in this state any kind of insurance for which coverage is provided under section 61B.19, subdivision 2 , and includes an insurer whose license or certificate of authority in this state may have been suspended, revoked, not renewed, or voluntarily withdrawn. The term does not include:
+"Member insurer" means an insurer or health maintenance organization licensed or holding a certificate of authority to transact in this state any kind of insurance or health maintenance organization business for which coverage is provided under section 61B.19, subdivision 2 , and includes an insurer or health maintenance organization whose license or certificate of authority in this state may have been suspended, revoked, not renewed, or voluntarily withdrawn. The term does not include:
 
 (1) a nonprofit hospital or medical service organization, other than a nonprofit health service plan corporation that operates under chapter 62C;
 
-(2) a health maintenance organization;
+(2) a fraternal benefit society;
 
-(3) a fraternal benefit society;
+(3) a mandatory state pooling plan;
 
-(4) a mandatory state pooling plan;
+(4) a mutual assessment company or an entity that operates on an assessment basis;
 
-(5) a mutual assessment company or an entity that operates on an assessment basis;
+(5) an insurance exchange;
 
-(6) an insurance exchange;
+(6) a community integrated service network; or
 
-(7) a community integrated service network; or
-
-(8) an entity similar to those listed in clauses (1) to (7).
+(7) an entity similar to those listed in clauses (1) to (6).
 
 ### Subd. 13a. Moody's Corporate Bond Yield Average.
 
@@ -348,7 +352,7 @@ The definitions in this section apply to sections 61B.18 to 61B.32 .
 
 ### Subd. 16. Resident.
 
-"Resident" means a person who resides in Minnesota at the time a member insurer is initially determined by the commissioner or a court to be an impaired or insolvent insurer and to whom a contractual obligation is owed. A person may be a resident of only one state, which in the case of a person other than a natural person is its principal place of business, and which, in the case of a trust, is the principal place of business of the settlor or entity which established the trust. Citizens of the United States who are either (i) residents of foreign countries, or (ii) residents of United States possessions, territories, or protectorates that do not have an association similar to the association created by sections 61B.19 to 61B.32 , are considered residents of this state if the insurer that issued the covered policies or contracts was domiciled in this state.
+"Resident" means a person whose principal place of residence is Minnesota at the time a member insurer is initially determined by the commissioner or a court to be an impaired or insolvent insurer and to whom a contractual obligation is owed, whichever occurs first. A person may be a resident of only one state, which for a natural person is the person's principal place of residence, for a person other than a natural person is its principal place of business, and for a trust, is the principal place of business of the settlor or entity which established the trust. Citizens of the United States who are either (i) residents of foreign countries, or (ii) residents of United States possessions, territories, or protectorates that do not have an association similar to the association created by sections 61B.19 to 61B.32 , are considered residents of this state if the insurer that issued the covered policies or contracts was domiciled in this state.
 
 ### Subd. 16a. State.
 
@@ -368,7 +372,7 @@ The definitions in this section apply to sections 61B.18 to 61B.32 .
 
 ### History:
 
-1993 c 319 s 5 ; 1994 c 625 art 8 s 3 ; 1996 c 446 art 2 s 10 ; 1997 c 225 art 2 s 62 ; 2001 c 142 s 5 -13; 2003 c 19 s 1
+1993 c 319 s 5 ; 1994 c 625 art 8 s 3 ; 1996 c 446 art 2 s 10 ; 1997 c 225 art 2 s 62 ; 2001 c 142 s 5 -13; 2003 c 19 s 1 ; 2020 c 80 art 2 s 6 -8
 
 ## 61B.21 MINNESOTA LIFE AND HEALTH INSURANCE GUARANTY ASSOCIATION.
 
@@ -384,7 +388,7 @@ The Minnesota Life and Health Insurance Guaranty Association shall perform its f
 
 (iii) the unallocated annuity account; and
 
-(2) the health insurance account.
+(2) the health account.
 
 ### Subd. 2. Supervision by commissioner of commerce.
 
@@ -392,13 +396,13 @@ The association is under the immediate supervision of the commissioner and is su
 
 ### History:
 
-1993 c 319 s 6 ; 1997 c 187 art 3 s 15 ; 1998 c 386 art 2 s 23
+1993 c 319 s 6 ; 1997 c 187 art 3 s 15 ; 1998 c 386 art 2 s 23 ; 2020 c 80 art 2 s 9
 
 ## 61B.22 BOARD OF DIRECTORS.
 
 ### Subdivision 1. Members.
 
-The board of directors of the association consists of nine members serving terms as established in the plan of operation under section 61B.25 . Members of the board must be elected by member insurers, subject to the approval of the commissioner, for the terms of office specified in their nominations. Vacancies on the board shall be filled for the remaining period of the term by a majority vote of the remaining board members, subject to approval of the commissioner. In approving selections or in appointing members to the board, the commissioner shall consider whether all member insurers are fairly represented.
+The board of directors of the association consists of nine member insurers serving terms as established in the plan of operation under section 61B.25 . The insurer board members must be elected by member insurers, subject to the approval of the commissioner, for the terms of office specified in their nominations. Each elected insurer board member shall designate its representative and may designate an alternate. Vacancies on the board shall be filled for the remaining period of the term by a majority vote of the remaining board members, subject to approval of the commissioner. In approving selections or in appointing insurer board members, the commissioner shall consider whether all member insurers are fairly represented.
 
 ### Subd. 2. Expenses.
 
@@ -422,7 +426,7 @@ Board meetings are not subject to chapter 13D.
 
 ### History:
 
-1993 c 319 s 7 ; 2001 c 142 s 14
+1993 c 319 s 7 ; 2001 c 142 s 14 ; 2020 c 80 art 2 s 10
 
 ## 61B.23 POWERS AND DUTIES OF ASSOCIATION.
 
@@ -430,7 +434,7 @@ Board meetings are not subject to chapter 13D.
 
 If a member insurer is an impaired domestic insurer, the association may, in its discretion, and subject to any conditions imposed by the association that do not impair the contractual obligations of the impaired insurer and that are approved by the commissioner, and that are, except in cases of court ordered conservation or rehabilitation, also approved by the impaired insurer:
 
-(1) guarantee, assume, or reinsure, or cause to be guaranteed, assumed, or reinsured, any or all of the policies or contracts of the impaired insurer;
+(1) guarantee, assume, reissue, or reinsure, or cause to be guaranteed, assumed, reissued, or reinsured, any or all of the policies or contracts of the impaired insurer;
 
 (2) provide money, pledges, notes, guarantees, or other means as are proper to exercise the power granted in clause (1) and assure payment of the contractual obligations of the impaired insurer pending action under clause (1); or
 
@@ -462,7 +466,7 @@ If a member insurer is an impaired domestic insurer, the association may, in its
 
 If a member insurer is an insolvent insurer then, subject to any conditions imposed by the association and approved by the commissioner, the association shall, in its discretion:
 
-(1) guaranty, assume, or reinsure, or cause to be guaranteed, assumed, or reinsured, the policies or contracts of the insolvent insurer;
+(1) guaranty, assume, reissue, or reinsure, or cause to be guaranteed, assumed, reissued, or reinsured, the policies or contracts of the insolvent insurer;
 
 (2) assure payment of the contractual obligations of the insolvent insurer which are due and owing;
 
@@ -472,33 +476,33 @@ If a member insurer is an insolvent insurer then, subject to any conditions impo
 
 ### Subd. 4. Payments; alternative policies.
 
-When proceeding under subdivision 2, paragraph (a), clause (2), or subdivision 3, clause (4), the association shall, with respect to life and health insurance policies and annuities:
+When proceeding under subdivision 2, paragraph (a), clause (2), or subdivision 3, clause (4), the association shall, with respect to policies and contracts:
 
-(a) Assure payment of benefits for premiums identical to the premiums and benefits, except for terms of conversion and renewability, that would have been payable under the policies of the impaired or insolvent insurer, for claims incurred:
+(a) Assure payment of benefits that would have been payable under the policies of the impaired or insolvent insurer, for claims incurred:
 
 (1) with respect to group policies, not later than the earlier of the next renewal date under those policies or contracts or 45 days, but in no event less than 30 days, after the date on which the association becomes obligated with respect to those policies; or
 
-(2) with respect to individual policies, not later than the earlier of the next renewal date, if any, under those policies or one year, but in no event less than 30 days, from the date on which the association becomes obligated with respect to those policies.
+(2) with respect to individual policies, contracts, and annuities not later than the earlier of the next renewal date, if any, under those policies or one year, but in no event less than 30 days, from the date on which the association becomes obligated with respect to those policies.
 
-(b) Make diligent efforts to provide all known insureds or annuitants for individual policies or group policy owners with respect to group policies 30 days' notice of the termination pursuant to paragraph (a) of the benefits provided.
+(b) Make diligent efforts to provide all known insureds, enrollees, or annuitants for individual policies or group policy or contract owners with respect to group policies 30 days' notice of the termination pursuant to paragraph (a) of the benefits provided.
 
-(c) With respect to individual policies, make available to each known insured or annuitant, or owner if other than the insured or annuitant, and with respect to an individual formerly insured or formerly an annuitant under a group policy who is not eligible for replacement group coverage, make available substitute coverage on an individual basis in accordance with paragraph (d), if the insureds or annuitants had a right under law or the terminated policy or annuity to convert coverage to individual coverage or to continue an individual policy or annuity in force until a specified age or for a specified time, during which the insurer had no right unilaterally to make changes in any provision of the policy or annuity or had a right only to make changes in premium by class.
+(c) With respect to individual policies and contracts, make available to each known insured, enrollee, or annuitant, or owner if other than the insured or annuitant, and with respect to an individual formerly an insured, enrollee, or annuitant under a group policy or contract who is not eligible for replacement group coverage, make available substitute coverage on an individual basis in accordance with paragraph (d), if the insureds, enrollees, or annuitants had a right under law or the terminated policy, contract, or annuity to convert coverage to individual coverage or to continue an individual policy, contract, or annuity in force until a specified age or for a specified time, during which the insurer or health maintenance organization had no right unilaterally to make changes in any provision of the policy, contract, or annuity or had a right only to make changes in premium by class.
 
-(d)(1) In providing the substitute coverage required under paragraph (c), the association may offer either to reissue the terminated coverage or to issue an alternative policy.
+(d)(1) In providing the substitute coverage required under paragraph (c), the association may offer either to reissue the terminated coverage or to issue an alternative policy or contract at actuarially justified rates subject to prior approval of the commissioner.
 
-(2) Alternative or reissued policies must be offered without requiring evidence of insurability, and must not provide for any waiting period or exclusion that would not have applied under the terminated policy.
+(2) Alternative or reissued policies or contracts must be offered without requiring evidence of insurability, and must not provide for any waiting period or exclusion that would not have applied under the terminated policy or contract.
 
-(3) The association may reinsure any alternative or reissued policy.
+(3) The association may reinsure any alternative or reissued policy or contract.
 
-(e)(1) Alternative policies adopted by the association are subject to the approval of the commissioner. The association may adopt alternative policies of various types for future issuance without regard to any particular impairment or insolvency.
+(e)(1) Alternative policies or contracts adopted by the association are subject to the approval of the commissioner. The association may adopt alternative policies or contracts of various types for future issuance without regard to any particular impairment or insolvency.
 
-(2) Alternative policies must contain at least the minimum statutory provisions required in this state and provide benefits that are not unreasonable in relation to the premium charged. The association shall set the premium in accordance with a table of rates which it shall adopt. The premium must reflect the amount of insurance to be provided and the age and class of risk of each insured, but must not reflect any changes in the health of the insured after the original policy was last underwritten.
+(2) Alternative policies or contracts must contain at least the minimum statutory provisions required in this state and provide benefits that are not unreasonable in relation to the premium charged. The association shall set the premium in accordance with a table of rates which it shall adopt. The premium must reflect the amount of insurance to be provided and the age and class of risk of each insured, but must not reflect any changes in the health of the insured after the original policy or contract was last underwritten.
 
-(3) Any alternative policy issued by the association must provide coverage of a type similar to that of the policy issued by the impaired or insolvent insurer, as determined by the association.
+(3) Any alternative policy or contract issued by the association must provide coverage of a type similar to that of the policy or contract issued by the impaired or insolvent insurer, as determined by the association.
 
-(f) If the association elects to reissue terminated coverage at a premium rate different from that charged under the terminated policy, the premium must be set by the association in accordance with the amount of insurance provided and the age and class of risk, subject to approval of the commissioner or by a court of competent jurisdiction.
+(f) If the association elects to reissue terminated coverage at a premium rate different from that charged under the terminated policy or contract, the premium must be actuarially justified and set by the association in accordance with the amount of insurance or coverage provided and the age and class of risk, subject to prior approval of the commissioner.
 
-(g) The association's obligations with respect to coverage under any policy of the impaired or insolvent insurer or under any reissued or alternative policy ceases on the date the coverage or policy is replaced by another similar policy by the policyholder, the insurer, or the association and the preexisting condition limitations have been satisfied.
+(g) The association's obligations with respect to coverage under any policy or contract of the impaired or insolvent insurer or under any reissued or alternative policy or contract ceases on the date the coverage, or on the date the policy or contract is replaced by another similar policy or contract by the policy or contract holder, the insured, the enrollee, or the association and the preexisting condition limitations have been satisfied.
 
 (h) When proceeding under this subdivision with respect to any policy carrying guaranteed minimum interest rates, the association shall assure the payment or crediting of a rate of interest consistent with section 61B.19, subdivision 3 , clause (12).
 
@@ -548,7 +552,7 @@ The association has no liability under this section for a covered policy of a fo
 
 ### Subd. 8a. Deposits in this state for insolvent or impaired insurer.
 
-A deposit in this state, held pursuant to law or required by the commissioner for the benefit of creditors, including policy owners, not turned over to the domiciliary liquidator upon the entry of a final order of liquidation or order approving a rehabilitation plan of an insurer domiciled in this state or in a reciprocal state, pursuant to section 60B.54 , shall be promptly paid to the association. The association is entitled to retain a portion of any amount so paid to it equal to the percentage determined by dividing the aggregate amount of policy owners claims related to that insolvency for which the association has provided statutory benefits by the aggregate amount of all policy owners' claims in this state related to that insolvency. The association shall remit to the domiciliary receiver the amount so paid to the association and not retained pursuant to this subdivision. Any amount retained by the association shall be treated as a distribution of estate assets pursuant to section 60B.46 or similar provision of the state of domicile of the impaired or insolvent insurer.
+A deposit in this state, held pursuant to law or required by the commissioner for the benefit of creditors, including policy or contract owners, not turned over to the domiciliary liquidator upon the entry of a final order of liquidation or order approving a rehabilitation plan of a member insurer domiciled in this state or in a reciprocal state, pursuant to section 60B.54 , shall be promptly paid to the association. The association is entitled to retain a portion of any amount so paid to it equal to the percentage determined by dividing the aggregate amount of policy or contract owners' claims related to that insolvency for which the association has provided statutory benefits by the aggregate amount of all policy or contract owners' claims in this state related to that insolvency. The association shall remit to the domiciliary receiver the amount so paid to the association and not retained pursuant to this subdivision. Any amount retained by the association shall be treated as a distribution of estate assets pursuant to section 60B.46 or similar provision of the state of domicile of the impaired or insolvent insurer.
 
 ### Subd. 9. Failure to act.
 
@@ -564,15 +568,15 @@ The association has standing to appear or intervene before any court or agency i
 
 ### Subd. 12. Assignments; subrogation rights.
 
-(a) A person receiving benefits under sections 61B.18 to 61B.32 shall be considered to have assigned the rights under, and any causes of action against any person for losses arising under, resulting from or otherwise relating to, the covered policy or contract to the association to the extent of the benefits received because of sections 61B.18 to 61B.32 , whether the benefits are payments of or on account of contractual obligations, continuation of coverage, or provision of substitute or alternative coverages. The association may require an assignment to it of those rights and causes of action by a payee, policy or contract owner, beneficiary, insured, or annuitant as a condition precedent to the receipt of rights or benefits conferred by sections 61B.18 to 61B.32 upon that person. The assignment and subrogation rights of the association include any rights that a person may have as a beneficiary of a plan covered under the Employee Retirement Income Security Act of 1974, United States Code, title 29, section 1003, as amended.
+(a) A person receiving benefits under sections 61B.18 to 61B.32 shall be considered to have assigned the rights under, and any causes of action against any person for losses arising under, resulting from or otherwise relating to, the covered policy or contract to the association to the extent of the benefits received because of sections 61B.18 to 61B.32 , whether the benefits are payments of or on account of contractual obligations, continuation of coverage, or provision of substitute or alternative policies, contracts, or coverages. The association may require an assignment to it of those rights and causes of action by an enrollee, payee, policy or contract owner, beneficiary, insured, or annuitant as a condition precedent to the receipt of rights or benefits conferred by sections 61B.18 to 61B.32 upon that person. The assignment and subrogation rights of the association include any rights that a person may have as a beneficiary of a plan covered under the Employee Retirement Income Security Act of 1974, United States Code, title 29, section 1003, as amended.
 
 (b) The subrogation rights of the association under this subdivision against the assets of the impaired or insolvent insurer have the same priority as those of a person entitled to receive benefits under sections 61B.18 to 61B.32 .
 
-(c) In addition to paragraphs (a) and (b), the association has all common law rights of subrogation and other equitable or legal remedies that would have been available to the impaired or insolvent insurer or person receiving benefits under sections 61B.18 to 61B.32 including without limitation, in the case of a structured settlement annuity, any rights of the owner, beneficiary or payee of the annuity, to the extent of benefits received pursuant to sections 61B.18 to 61B.32 , against a person originally or by succession responsible for the losses arising from the personal injury relating to the annuity or payment thereof, excepting any such person responsible solely by reason of serving as an assignee in respect of a qualified assignment under section 130 of the Internal Revenue Code of 1986, as amended.
+(c) In addition to paragraphs (a) and (b), the association has all common law rights of subrogation and other equitable or legal remedies that would have been available to the impaired or insolvent insurer or person receiving benefits under sections 61B.18 to 61B.32 including without limitation, in the case of a structured settlement annuity, any rights of the owner, enrollee, beneficiary, or payee of the annuity, to the extent of benefits received pursuant to sections 61B.18 to 61B.32 , against a person originally or by succession responsible for the losses arising from the personal injury relating to the annuity or payment thereof, excepting any such person responsible solely by reason of serving as an assignee in respect of a qualified assignment under section 130 of the Internal Revenue Code of 1986, as amended.
 
-(d) If the preceding provisions of this subdivision are invalid or ineffective with respect to any person or claim for any reason, the amount payable by the association with respect to the related covered obligations shall be reduced by the amount realized by any other person with respect to the person or claim that is attributable to the policies or portion thereof covered by the association.
+(d) If the preceding provisions of this subdivision are invalid or ineffective with respect to any person or claim for any reason, the amount payable by the association with respect to the related covered obligations shall be reduced by the amount realized by any other person with respect to the person or claim that is attributable to the policies or contracts or portion thereof covered by the association.
 
-(e) If the association has provided benefits with respect to a covered obligation and a person recovers amounts as to which the association has rights as described in the preceding paragraphs of this subdivision, the person shall pay to the association the portion of the recovery attributable to the policies or portion thereof covered by the association.
+(e) If the association has provided benefits with respect to a covered obligation and a person recovers amounts as to which the association has rights as described in the preceding paragraphs of this subdivision, the person shall pay to the association the portion of the recovery attributable to the policies or contracts or portion thereof covered by the association.
 
 ### Subd. 13. Permissive powers.
 
@@ -582,29 +586,33 @@ The association may:
 
 (2) sue or be sued, including taking any legal actions necessary or proper to recover any unpaid assessments under section 61B.26 to settle claims or potential claims against it;
 
-(3) borrow money to effect the purposes of sections 61B.18 to 61B.32 and any notes or other evidence of indebtedness of the association not in default are legal investments for domestic insurers and may be carried as admitted assets;
+(3) borrow money to effect the purposes of sections 61B.18 to 61B.32 and any notes or other evidence of indebtedness of the association not in default are legal investments for domestic member insurers and may be carried as admitted assets;
 
 (4) employ or retain persons as are necessary or appropriate to handle the financial transactions of the association, and to perform other functions as the association considers necessary or proper under sections 61B.18 to 61B.32 ;
 
 (5) enter into arbitration or take legal action as may be necessary or appropriate to avoid or recover payment of improper claims;
 
-(6) exercise, for the purposes of sections 61B.18 to 61B.32 and to the extent approved by the commissioner, the powers of a domestic life or health insurer, but in no case may the association issue insurance policies or annuity contracts other than those issued to perform its obligations under sections 61B.18 to 61B.32 ;
+(6) exercise, for the purposes of sections 61B.18 to 61B.32 and to the extent approved by the commissioner, the powers of a domestic life insurer, health insurer, or health maintenance organization, but in no case may the association issue policies or contracts other than those issued to perform its obligations under sections 61B.18 to 61B.32 ;
 
 (7) join an organization of one or more other state associations of similar purposes, to further the purposes and administer the powers and duties of the association;
 
 (8) negotiate and contract with any liquidator, rehabilitator, conservator, or ancillary receiver to carry out the powers and duties of the association;
 
-(9) participate in the organization of and/or own stock in an entity which exists or was formed for the purpose of assuming liability for contracts or policies issued by impaired or insolvent insurers; and
+(9) participate in the organization of and/or own stock in an entity which exists or was formed for the purpose of assuming liability for contracts or policies issued by impaired or insolvent insurers;
 
-(10) request information from a person seeking coverage from the association in order to aid the association in determining its obligations under sections 61B.18 to 61B.32 with respect to the person, and the person shall promptly comply with the request.
+(10) request information from a person seeking coverage from the association in order to aid the association in determining its obligations under sections 61B.18 to 61B.32 with respect to the person, and the person shall promptly comply with the request;
+
+(11) in accordance with the terms and conditions of the policy or contract, file for actuarially justified rate or premium increases for any policy or contract for which it provides coverage under sections 61B.18 to 61B.32 ; and
+
+(12) take other necessary or appropriate action to discharge its duties and obligations under sections 61B.18 to 61B.32 , or to exercise its powers under sections 61B.18 to 61B.32 .
 
 ### Subd. 14. Association election to succeed to rights of insolvent or impaired insurer under indemnity reinsurance contracts.
 
-(a) At any time within one year after the date on which the association becomes responsible for the obligations of a member insurer the coverage date, the association may elect to succeed to the rights and obligations of the member insurer, that accrue on or after the coverage date and that relate to contracts covered in whole or in part by the association, under any one or more indemnity reinsurance agreements entered into by the member insurer as a ceding insurer and selected by the association. However, the association may not exercise an election with respect to a reinsurance agreement if the receiver, rehabilitator, or liquidator of the member insurer has previously and expressly disaffirmed the reinsurance agreement. The election shall be effected by a notice to the receiver, rehabilitator, or liquidator, and to the affected reinsurers. If the association makes an election, clauses (1) through (4) apply with respect to the agreements selected by the association:
+(a) At any time within one year after the date on which the association becomes responsible for the obligations of a member insurer the coverage date, the association may elect to succeed to the rights and obligations of the member insurer, that accrue on or after the coverage date and that relate to policies, contracts, or annuities covered in whole or in part by the association, under any one or more indemnity reinsurance agreements entered into by the member insurer as a ceding insurer and selected by the association. However, the association may not exercise an election with respect to a reinsurance agreement if the receiver, rehabilitator, or liquidator of the member insurer has previously and expressly disaffirmed the reinsurance agreement. The election shall be effected by a notice to the receiver, rehabilitator, or liquidator, and to the affected reinsurers. If the association makes an election, clauses (1) through (4) apply with respect to the agreements selected by the association:
 
-(1) the association is responsible for all unpaid premiums due under the agreements for periods both before and after the coverage date, and is responsible for the performance of all other obligations to be performed after the coverage date, in each case that relates to contracts covered in whole or in part by the association and the association may charge contracts covered in part by the association, through reasonable allocation methods, the costs for reinsurance in excess of the obligations of the association;
+(1) the association is responsible for all unpaid premiums due under the agreements for periods both before and after the coverage date, and is responsible for the performance of all other obligations to be performed after the coverage date, in each case that relates to contracts covered in whole or in part by the association and the association may charge policies, contracts, or annuities covered in part by the association, through reasonable allocation methods, the costs for reinsurance in excess of the obligations of the association;
 
-(2) the association is entitled to any amounts payable by the reinsurer under the agreements with respect to losses or events that occur in periods after the coverage date and that relate to contracts covered by the association in whole or in part, provided that, upon receipt of any such amounts, the association is obliged to pay to the beneficiary under the policy or contract on account of which the amounts were paid a portion of the amount equal to the excess of:
+(2) the association is entitled to any amounts payable by the reinsurer under the agreements with respect to losses or events that occur in periods after the coverage date and that relate to policies, contracts, or annuities covered by the association in whole or in part, provided that, upon receipt of any such amounts, the association is obliged to pay to the beneficiary under the policy, contract, or annuity on account of which the amounts were paid a portion of the amount equal to the excess of:
 
 (i) the amount received by the association, over
 
@@ -624,7 +632,7 @@ The association may:
 
 (c) The provisions of this subdivision shall supersede the provisions of any law of this state or of any affected reinsurance agreement that provides for or requires any payment of reinsurance proceeds, on account of losses or events that occur in periods after the coverage date, to the receiver, liquidator, or rehabilitator of the insolvent member insurer. The receiver, rehabilitator, or liquidator shall remain entitled to any amounts payable by the reinsurer under the reinsurance agreement with respect to losses or events that occur in periods prior to the coverage date subject to applicable setoff provisions.
 
-(d) Except as otherwise expressly provided in this subdivision, nothing in this subdivision alters or modifies the terms and conditions of the indemnity reinsurance agreements of the insolvent member insurer. Nothing in this subdivision abrogates or limits any rights of any reinsurer to claim that it is entitled to rescind a reinsurance agreement. Nothing in this subdivision gives a policy owner or beneficiary an independent cause of action against an indemnity reinsurer that is not otherwise set forth in the indemnity reinsurance agreement.
+(d) Except as otherwise expressly provided in this subdivision, nothing in this subdivision alters or modifies the terms and conditions of the indemnity reinsurance agreements of the insolvent member insurer. Nothing in this subdivision abrogates or limits any rights of any reinsurer to claim that it is entitled to rescind a reinsurance agreement. Nothing in this subdivision gives a policy owner, contract owner, enrollee, certificate holder, or beneficiary an independent cause of action against an indemnity reinsurer that is not otherwise set forth in the indemnity reinsurance agreement.
 
 ### Subd. 15. Venue; appeal bond.
 
@@ -632,7 +640,7 @@ Except as otherwise provided in section 61B.24, subdivision 10 , or 61B.26, para
 
 ### History:
 
-1993 c 319 s 8 ; 2001 c 142 s 15 -25; 2002 c 379 art 1 s 27
+1993 c 319 s 8 ; 2001 c 142 s 15 -25; 2002 c 379 art 1 s 27 ; 2020 c 80 art 2 s 11 -17
 
 ## 61B.24 ASSESSMENTS.
 
@@ -650,13 +658,15 @@ There are two classes of assessments, as follows:
 
 ### Subd. 3. Formula for determination.
 
-(a) The amount of a class A assessment shall be determined by the board and may be made on a pro rata or nonpro rata basis. If pro rata, the board may provide that it be credited against future class B assessments. A nonpro rata assessment shall not exceed $500 per member insurer in any one calendar year.
+(a) The amount of a class A assessment shall be determined by the board and may be made on a pro rata or nonpro rata basis. If pro rata, the board may provide that it be credited against future class B assessments.
 
-(b) The amount of any class B assessment must be allocated for assessment purposes among the accounts or subaccounts pursuant to an allocation formula which may be based on the premiums or reserves of the impaired or insolvent insurer or any other standard considered by the board in its sole discretion as being fair and reasonable under the circumstances.
+(b) The amount of any class B assessment, except for assessments related to long-term care insurance, must be allocated for assessment purposes between the accounts and among the subaccounts of the life insurance and annuity account pursuant to an allocation formula which may be based on the premiums or reserves of the impaired or insolvent insurer or any other standard considered by the board in its sole discretion as being fair and reasonable under the circumstances.
 
-(c) Class B assessments against member insurers for each subaccount or account must be in the proportion that the average annual premiums received on business in this state by each assessed member insurer on policies or contracts covered by each subaccount or account for the three most recent calendar years for which information is available preceding the calendar year in which the insurer became impaired or insolvent, as the case may be, bears to the average annual premiums received on business in this state by all assessed member insurers on policies or contracts covered by that subaccount or account for those same calendar years. If the impaired insurer becomes insolvent, the date of impairment must be used to determine the assessment. Premiums for purposes of calculating average annual premium for calendar years prior to 1993 shall be determined in accordance with Minnesota Statutes 1992, sections 61B.01 to 61B.16 .
+(c) The amount of the Class B assessment for long-term care insurance written by the impaired or insolvent insurer shall be allocated according to a methodology included in the plan of operation and approved by the commissioner. The methodology shall provide for 50 percent of the assessment to be allocated to health insurance member insurers and 50 percent to be allocated to life and annuity member insurers.
 
-(d) Assessments for funds to meet the requirements of the association with respect to an impaired or insolvent insurer must not be made until necessary to implement the purposes of sections 61B.18 to 61B.32 . Classification of assessments under subdivision 2 and computation of assessments under this subdivision must be made with a reasonable degree of accuracy, recognizing that exact determinations may not always be possible.
+(d) Class B assessments against member insurers for each subaccount or account must be in the proportion that the average annual premiums received on business in this state by each assessed member insurer on policies or contracts covered by each subaccount or account for the three most recent calendar years for which information is available preceding the calendar year in which the member insurer became impaired or insolvent, as the case may be, bears to the average annual premiums received on business in this state by all assessed member insurers on policies or contracts covered by that subaccount or account for those same calendar years. If the impaired insurer becomes insolvent, the date of insolvency must be used to determine the assessment. Premiums for purposes of calculating average annual premium for calendar years prior to 1993 shall be determined in accordance with Minnesota Statutes 1992, sections 61B.01 to 61B.16 .
+
+(e) Assessments for funds to meet the requirements of the association with respect to an impaired or insolvent insurer must not be made until necessary to implement the purposes of sections 61B.18 to 61B.32 . Classification of assessments under subdivision 2 and computation of assessments under this subdivision must be made with a reasonable degree of accuracy, recognizing that exact determinations may not always be possible.
 
 ### Subd. 4. Abatement or deferment.
 
@@ -664,25 +674,25 @@ The association may abate or defer, in whole or in part, the assessment of a mem
 
 ### Subd. 5. Maximum assessment.
 
-(a) The total of all assessments upon a member insurer for each subaccount of the life and annuity account and for the health account shall not in any one calendar year exceed two percent of that member insurer's average annual premiums as calculated in subdivision 3, paragraph (c), on policies or contracts covered by that account or subaccount. If two or more assessments are made with respect to insurers that become impaired or insolvent in different calendar years, average annual premiums for purposes of the assessment percentage limitation are based upon the higher of the three-year averages calculated under subdivision 3, paragraph (c). If an impaired insurer becomes insolvent, the date of impairment must be used to determine the assessment. If the maximum assessment for any subaccount of the life and annuity account in any one calendar year will not provide an amount sufficient to carry out the responsibilities of the association, then pursuant to subdivision 3, the board of directors shall assess based on the other subaccounts of the life and annuity account for the necessary additional amount, subject to the maximum of two percent stated above for each subaccount.
+(a) The total of all assessments upon a member insurer for each subaccount of the life and annuity account and for the health account shall not in any one calendar year exceed two percent of that member insurer's average annual premiums as calculated in subdivision 3, paragraph (d), on policies or contracts covered by that account or subaccount. If two or more assessments are made with respect to member insurers that become impaired or insolvent in different calendar years, average annual premiums for purposes of the assessment percentage limitation are based upon the higher of the three-year averages calculated under subdivision 3, paragraph (d). If an impaired insurer becomes insolvent, the date of impairment must be used to determine the assessment. If the maximum assessment for any subaccount of the life and annuity account in any one calendar year will not provide an amount sufficient to carry out the responsibilities of the association, then pursuant to subdivision 3, the board of directors shall assess based on the other subaccounts of the life and annuity account for the necessary additional amount, subject to the maximum of two percent stated above for each subaccount.
 
 (b) If the maximum assessment for an account, together with the other assets of the association in that account, does not provide in any one calendar year in that account an amount sufficient to carry out the responsibilities of the association, the necessary additional funds must be assessed as soon as permitted by sections 61B.18 to 61B.32 .
 
 (c) The board may adopt general principles in the plan of operation for allocating funds among claims, whether relating to one or more impaired or insolvent insurers, when the maximum assessment will be insufficient to cover anticipated claims.
 
-(d) If assessments under this section are inadequate to pay all obligations of the impaired insurer that are or become due and owing, then the association shall prepare a plan approved by the commissioner for prioritization of payments. If the association adopts general principles in the plan of operations, the association shall use the general principles in preparing the plan required under this paragraph. No formerly impaired or insolvent insurer may be reinstated until all payments of or on account of the insurer's contractual obligations by the guaranty association, along with all expenses thereof and interest on all such payments and expenses, shall have been repaid to the guaranty association or a plan of repayment by the insurer shall have been approved by the commissioner.
+(d) If assessments under this section are inadequate to pay all obligations of the impaired insurer that are or become due and owing, then the association shall prepare a plan approved by the commissioner for prioritization of payments. If the association adopts general principles in the plan of operations, the association shall use the general principles in preparing the plan required under this paragraph. No formerly impaired or insolvent insurer may be reinstated until all payments of or on account of the insurer's or health maintenance organization's contractual obligations by the guaranty association, along with all expenses thereof and interest on all such payments and expenses, shall have been repaid to the guaranty association or a plan of repayment by the insurer or health maintenance organization shall have been approved by the commissioner.
 
 ### Subd. 6. Refund.
 
-The board may, by an equitable method as established in the plan of operation, refund to member insurers, in proportion to the contribution of each insurer to that account or subaccount, the amount by which the assets of the account or subaccount exceed the amount the board finds is necessary to carry out during the coming year the obligations of the association with regard to that account or subaccount, including assets accruing from assignment, subrogation, net realized gains, and income from investments. A reasonable amount may be retained in any account or subaccount to provide funds for the continuing expenses of the association and for future losses.
+The board may, by an equitable method as established in the plan of operation, refund to member insurers, in proportion to the contribution of each member insurer to that account or subaccount, the amount by which the assets of the account or subaccount exceed the amount the board finds is necessary to carry out during the coming year the obligations of the association with regard to that account or subaccount, including assets accruing from assignment, subrogation, net realized gains, and income from investments. A reasonable amount may be retained in any account or subaccount to provide funds for the continuing expenses of the association and for future losses.
 
 ### Subd. 7. Premium rates and dividends.
 
-A member insurer may, in determining its premium rates and policy owner dividends as to any kind of insurance within the scope of sections 61B.18 to 61B.32 , consider the amount reasonably necessary to meet its assessment obligations under sections 61B.18 to 61B.32 .
+A member insurer may, in determining its premium rates and policy owner dividends as to any kind of insurance or health maintenance organization business within the scope of sections 61B.18 to 61B.32 , consider the amount reasonably necessary to meet its assessment obligations under sections 61B.18 to 61B.32 .
 
 ### Subd. 8. Certificate of contribution.
 
-The association shall issue to each insurer paying an assessment under sections 61B.18 to 61B.32 , other than a class A assessment, a certificate of contribution, in a form prescribed by the commissioner, for the amount of the assessment so paid. All outstanding certificates must be of equal dignity and priority without reference to amounts or dates of issue. A certificate of contribution may be shown by the insurer in its financial statement as an asset in the form and for the amount, if any, and period of time as the commissioner may approve.
+The association shall issue to each member insurer paying an assessment under sections 61B.18 to 61B.32 , other than a class A assessment, a certificate of contribution, in a form prescribed by the commissioner, for the amount of the assessment so paid. All outstanding certificates must be of equal dignity and priority without reference to amounts or dates of issue. A certificate of contribution may be shown by the member insurer in its financial statement as an asset in the form and for the amount, if any, and period of time as the commissioner may approve.
 
 ### Subd. 9. Survival of obligation.
 
@@ -698,7 +708,7 @@ In the event a member insurer engages in any reorganization, including any merge
 
 (d) In the alternative to rendering a final decision with respect to a protest based on a question regarding the assessment base, the association may refer the protest to the commissioner for a final decision, with or without a recommendation from the association.
 
-(e) If the protest or appeal on the assessment is upheld, the amount paid in error or excess shall be returned to the member company. Interest on a refund due a protesting member shall be paid at the rate actually earned by the association.
+(e) If the protest or appeal on the assessment is upheld, the amount paid in error or excess shall be returned to the member insurer. Interest on a refund due a protesting member insurer shall be paid at the rate actually earned by the association.
 
 ### Subd. 11. Member insurers' duty to provide information to association.
 
@@ -706,7 +716,7 @@ The association may request information of member insurers in order to aid in th
 
 ### History:
 
-1993 c 319 s 9 ; 2001 c 142 s 26 -29
+1993 c 319 s 9 ; 2001 c 142 s 26 -29; 2020 c 80 art 2 s 18 -23
 
 ## 61B.25 PLAN OF OPERATION.
 
@@ -752,11 +762,11 @@ The plan of operation may provide that any or all powers and duties of the assoc
 
 (2) upon request of the board of directors, provide the association with a statement of the premiums in this and any other appropriate states for each member insurer;
 
-(3) when an impairment is declared and the amount of the impairment is determined, serve a demand upon the impaired insurer to make good the impairment within a reasonable time; notice to the impaired insurer shall constitute notice to its shareholders, if any; the failure of the insurer to promptly comply with the commissioner's demand shall not excuse the association from the performance of its powers and duties under sections 61B.18 to 61B.32 ; and
+(3) when an impairment is declared and the amount of the impairment is determined, serve a demand upon the impaired insurer to make good the impairment within a reasonable time; notice to the impaired insurer shall constitute notice to its shareholders, if any; the failure of the impaired insurer to promptly comply with the commissioner's demand shall not excuse the association from the performance of its powers and duties under sections 61B.18 to 61B.32 ; and
 
 (4) in a liquidation, conservation, or rehabilitation proceeding involving a domestic insurer, be appointed as the liquidator, conservator, or rehabilitator.
 
-(b) The commissioner may suspend or revoke, after notice and hearing, the certificate of authority to transact insurance in this state of any member insurer which fails to pay an assessment when due or fails to comply with the plan of operation. As an alternative, the commissioner may levy a forfeiture on any member insurer which fails to pay an assessment when due. A forfeiture shall not exceed five percent of the unpaid assessment per month, but no forfeiture shall be less than $100 per month.
+(b) The commissioner may suspend or revoke, after notice and hearing, the certificate of authority to transact business in this state of any member insurer which fails to pay an assessment when due or fails to comply with the plan of operation. As an alternative, the commissioner may levy a forfeiture on any member insurer which fails to pay an assessment when due. A forfeiture shall not exceed five percent of the unpaid assessment per month, but no forfeiture shall be less than $100 per month.
 
 (c) A final action of the board of directors or the association may be appealed to the commissioner if the appeal is taken within 60 days of the aggrieved party's receipt of notice of the final action being appealed. Any final action or order of the commissioner is subject to judicial review in a court of competent jurisdiction, in the manner provided by chapter 14. A determination or decision by the commissioner under sections 61B.18 to 61B.32 is not subject to the contested case or rulemaking provisions of chapter 14.
 
@@ -768,11 +778,11 @@ The plan of operation may provide that any or all powers and duties of the assoc
 
 ### History:
 
-1993 c 319 s 11 ; 2001 c 142 s 30
+1993 c 319 s 11 ; 2001 c 142 s 30 ; 2020 c 80 art 2 s 24
 
 ## 61B.27 PREVENTION OF INSOLVENCIES.
 
-(a) To aid in the detection and prevention of insurer insolvencies or impairments the commissioner shall notify the commissioners of insurance of all the other states, territories of the United States, and the District of Columbia when the commissioner takes one of the following actions against a member insurer:
+(a) To aid in the detection and prevention of member insurer insolvencies or impairments the commissioner shall notify the commissioners of insurance of all the other states, territories of the United States, and the District of Columbia when the commissioner takes one of the following actions against a member insurer:
 
 (i) revocation of license; or
 
@@ -788,17 +798,17 @@ The notice must be mailed to all commissioners within 30 days following the acti
 
 (3) Furnish to the board of directors the National Association of Insurance Commissioners insurance regulatory information system ratios and listings of companies not included in the ratios developed by the National Association of Insurance Commissioners, and the board may use the information in carrying out its duties and responsibilities under this section. The report and the information contained in it must be kept confidential by the board of directors until it has been made public by the commissioner or other lawful authority. Nothing in this provision supersedes other requirements of law.
 
-(4) Notify the board if the commissioner makes a formal order requiring the company to restrict its premium writing, obtain additional contributions to surplus, withdraw from this state, reinsure all or any part of its business, or increase capital, surplus, or any other account for the security of policyholders or creditors.
+(4) Notify the board if the commissioner makes a formal order requiring the member insurer to restrict its premium writing, obtain additional contributions to surplus, withdraw from this state, reinsure all or any part of its business, or increase capital, surplus, or any other account for the security of policyholders, contract holders, certificate holders, or creditors.
 
-(c) The commissioner may seek the advice and recommendations of the board of directors concerning any matter affecting the commissioner's duties and responsibilities regarding the financial condition of member insurers and of companies seeking admission to transact insurance business in this state.
+(c) The commissioner may seek the advice and recommendations of the board of directors concerning any matter affecting the commissioner's duties and responsibilities regarding the financial condition of member insurers and of insurers or health maintenance organizations seeking admission to transact business in this state.
 
-(d) The board of directors may, upon majority vote, make reports and recommendations to the commissioner upon matters germane to the solvency, liquidation, rehabilitation, or conservation of any member insurer or germane to the solvency of a company seeking to do an insurance business in this state. Those reports and recommendations shall not be considered public documents.
+(d) The board of directors may, upon majority vote, make reports and recommendations to the commissioner upon matters germane to the solvency, liquidation, rehabilitation, or conservation of any member insurer or germane to the solvency of an insurer or health maintenance organization seeking to do business in this state. Those reports and recommendations shall not be considered public documents.
 
 (e) The board of directors, upon majority vote, may notify the commissioner of information indicating that a member insurer may be an impaired or insolvent insurer.
 
-(f) The board of directors may, upon majority vote, make recommendations to the commissioner for the detection and prevention of insurer insolvencies.
+(f) The board of directors may, upon majority vote, make recommendations to the commissioner for the detection and prevention of member insurer insolvencies.
 
-(g) The board of directors may, at the conclusion of an insurer insolvency in which the association was obligated to pay covered claims, prepare a report to the commissioner containing the information it may have in its possession bearing on the history and causes of the insolvency. The board shall cooperate with the boards of directors of guaranty associations in other states in preparing a report on the history and causes of insolvency of a particular insurer, and may adopt by reference any report prepared by those other associations.
+(g) The board of directors may, at the conclusion of an insurer insolvency in which the association was obligated to pay covered claims, prepare a report to the commissioner containing the information it may have in its possession bearing on the history and causes of the insolvency. The board shall cooperate with the boards of directors of guaranty associations in other states in preparing a report on the history and causes of insolvency of a particular insurer or health maintenance organization, and may adopt by reference any report prepared by those other associations.
 
 (h) Nonperformance by the commissioner of any of the acts specified in this section or failure to meet the specified time limits does not affect the association, its members, or any other person as to the person's duties and obligations.
 
@@ -806,7 +816,7 @@ Nothing in this section supersedes other requirements of law.
 
 ### History:
 
-1993 c 319 s 12 ; 2001 c 142 s 31
+1993 c 319 s 12 ; 2001 c 142 s 31 ; 2020 c 80 art 2 s 25
 
 ## 61B.28 MISCELLANEOUS PROVISIONS.
 
@@ -826,15 +836,15 @@ Records must be kept of all negotiations and meetings of the board of directors 
 
 ### Subd. 3. Association as creditor.
 
-For the purpose of carrying out its obligations under sections 61B.18 to 61B.32 , the association is considered to be a creditor of the impaired or insolvent insurer to the extent of assets attributable to covered policies, reduced by amounts which the association recovers from the assets of the impaired or insolvent insurer as subrogee under section 61B.23, subdivision 12 . Recoveries by the association as subrogee under section 61B.23, subdivision 12 , from assets other than from assets of the impaired or insolvent insurer shall not reduce or act as an offset to the association's claim as creditor of the impaired or insolvent insurer. Assets of the impaired or insolvent insurer attributable to covered policies must be used to continue all covered policies and pay all contractual obligations of the impaired or insolvent insurer as required by sections 61B.18 to 61B.32 . Assets attributable to covered policies, as used in this subdivision, are that proportion of the assets which the reserves that should have been established for those policies bear to the reserves that should have been established for all policies of insurance written by the impaired or insolvent insurer.
+For the purpose of carrying out its obligations under sections 61B.18 to 61B.32 , the association is considered to be a creditor of the impaired or insolvent insurer to the extent of assets attributable to covered policies, reduced by amounts which the association recovers from the assets of the impaired or insolvent insurer as subrogee under section 61B.23, subdivision 12 . Recoveries by the association as subrogee under section 61B.23, subdivision 12 , from assets other than from assets of the impaired or insolvent insurer shall not reduce or act as an offset to the association's claim as creditor of the impaired or insolvent insurer. Assets of the impaired or insolvent insurer attributable to covered policies or contracts must be used to continue all covered policies or contracts and pay all contractual obligations of the impaired or insolvent insurer as required by sections 61B.18 to 61B.32 . Assets attributable to covered policies or contracts, as used in this subdivision, are that proportion of the assets which the reserves that should have been established for those policies bear to the reserves that should have been established for all policies of insurance written by the impaired or insolvent insurer.
 
 ### Subd. 3a. Association access to insolvent insurer's assets.
 
-As a creditor of the impaired or insolvent insurer as established in subdivision 3 of this section and consistent with section 60B.46 , the association and other similar associations is entitled to receive a disbursement of assets out of the marshalled assets, from time to time as the assets become available to reimburse it, as a credit against contractual obligations under sections 61B.18 to 61B.32 . If the liquidator has not, within 120 days of a final determination of insolvency of an insurer by the receivership court, made an application to the court for the approval of a proposal to disburse assets out of marshalled assets to guaranty associations having obligations because of the insolvency, then the association shall be entitled to make application to the receivership court for approval of its own proposal to disburse these assets.
+As a creditor of the impaired or insolvent insurer as established in subdivision 3 of this section and consistent with section 60B.46 , the association and other similar associations is entitled to receive a disbursement of assets out of the marshalled assets, from time to time as the assets become available to reimburse it, as a credit against contractual obligations under sections 61B.18 to 61B.32 . If the liquidator has not, within 120 days of a final determination of insolvency of a member insurer by the receivership court, made an application to the court for the approval of a proposal to disburse assets out of marshalled assets to guaranty associations having obligations because of the insolvency, then the association shall be entitled to make application to the receivership court for approval of its own proposal to disburse these assets.
 
 ### Subd. 4. Prohibited sales practice.
 
-No person, including an insurer, agent, or affiliate of an insurer, shall make, publish, disseminate, circulate, or place before the public, or cause directly or indirectly, to be made, published, disseminated, circulated, or placed before the public, in any newspaper, magazine, or other publication, or in the form of a notice, circular, pamphlet, letter, or poster, or over any radio station or television station, or in any other way, an advertisement, announcement, or statement, written or oral, which uses the existence of the Minnesota Life and Health Insurance Guaranty Association for the purpose of sales, solicitation, or inducement to purchase any form of insurance covered by sections 61B.18 to 61B.32 . The notice required by subdivision 8 is not a violation of this subdivision nor is it a violation of this subdivision to explain verbally to an applicant or potential applicant the coverage provided by the Minnesota Life and Health Insurance Guaranty Association at any time during the application process or thereafter. This subdivision does not apply to the Minnesota Life and Health Insurance Guaranty Association or an entity that does not sell or solicit insurance.
+No person, including a member insurer, agent, or affiliate of a member insurer, shall make, publish, disseminate, circulate, or place before the public, or cause directly or indirectly, to be made, published, disseminated, circulated, or placed before the public, in any newspaper, magazine, or other publication, or in the form of a notice, circular, pamphlet, letter, or poster, or over any radio station or television station, or in any other way, an advertisement, announcement, or statement, written or oral, which uses the existence of the Minnesota Life and Health Insurance Guaranty Association for the purpose of sales, solicitation, or inducement to purchase any form of insurance or other coverage covered by sections 61B.18 to 61B.32 . The notice required by subdivision 8 is not a violation of this subdivision nor is it a violation of this subdivision to explain verbally to an applicant or potential applicant the coverage provided by the Minnesota Life and Health Insurance Guaranty Association at any time during the application process or thereafter. This subdivision does not apply to the Minnesota Life and Health Insurance Guaranty Association or an entity that does not sell or solicit insurance or coverage by a health maintenance organization.
 
 ### Subd. 5. Distribution to stockholders.
 
@@ -842,27 +852,27 @@ No distribution to stockholders of an impaired domiciliary insurer shall be made
 
 ### Subd. 6. Reinstatement.
 
-No insurer may be reinstated to do business in this state until all payments of or on account of the impaired insurer's contractual obligations by the guaranty association, along with all expenses thereof and interest on all such payments and expenses, shall have been repaid to the guaranty association or a plan of repayment by the impaired insurer shall have been approved by the association.
+No member insurer may be reinstated to do business in this state until all payments of or on account of the impaired insurer's contractual obligations by the guaranty association, along with all expenses thereof and interest on all such payments and expenses, shall have been repaid to the guaranty association or a plan of repayment by the impaired insurer shall have been approved by the association.
 
 ### Subd. 7. Notice concerning limitations and exclusions.
 
-(a) No person, including an insurer, agent, or affiliate of an insurer or agent, shall offer for sale in this state a covered life insurance, annuity, or health insurance policy or contract without delivering, either at the time of application for that policy or contract or at the time of delivery of the policy or contract, a notice in the form specified in subdivision 8, or in a form approved by the commissioner under paragraph (b), relating to coverage provided by the Minnesota Life and Health Insurance Guaranty Association. The notice may be part of the application. A copy of the notice must be given to the applicant or the policyholder. The person offering the policy or contract shall document the fact that the notice was given at the time of application or the fact that the notice was delivered at the time the policy or contract was delivered. This does not require that the receipt of the notice be acknowledged by the applicant.
+(a) No person, including a member insurer, agent, or affiliate of a member insurer or agent, shall offer for sale in this state a covered life insurance, annuity, or health insurance policy or contract without delivering, either at the time of application for that policy or contract or at the time of delivery of the policy or contract, a notice in the form specified in subdivision 8, or in a form approved by the commissioner under paragraph (b), relating to coverage provided by the Minnesota Life and Health Insurance Guaranty Association. The notice may be part of the application. A copy of the notice must be given to the applicant or the policy owner, contract owner, certificate holder, or enrollee. The person offering the policy or contract shall document the fact that the notice was given at the time of application or the fact that the notice was delivered at the time the policy or contract was delivered. This does not require that the receipt of the notice be acknowledged by the applicant.
 
 (b) The association may prepare, and file with the commissioner for approval, a form of notice as an alternative to the form of notice specified in subdivision 8 describing the general purposes and limitations of this chapter. The form of notice shall:
 
 (1) state the name, address, and telephone number of the Minnesota Life and Health Insurance Guaranty Association;
 
-(2) prominently warn the policy or contract holder that the Minnesota Life and Health Insurance Guaranty Association may not cover the policy or, if coverage is available, it will be subject to substantial limitations and exclusions and conditioned on continued residence in the state;
+(2) prominently warn the policy owner, contract owner, certificate holder, or enrollee that the Minnesota Life and Health Insurance Guaranty Association may not cover the policy or, if coverage is available, it will be subject to substantial limitations and exclusions and conditioned on continued residence in the state;
 
-(3) state that the insurer and its agents are prohibited by law from using the existence of the Minnesota Life and Health Insurance Guaranty Association for the purpose of sales, solicitation, or inducement to purchase any form of insurance;
+(3) state that the member insurer and its agents are prohibited by law from using the existence of the Minnesota Life and Health Insurance Guaranty Association for the purpose of sales, solicitation, or inducement to purchase any form of insurance or health maintenance organization coverage;
 
-(4) emphasize that the policy or contract holder should not rely on coverage under the Minnesota Life and Health Insurance Guaranty Association when selecting an insurer;
+(4) emphasize that the policy owner, contract owner, certificate holder, or enrollee should not rely on coverage under the Minnesota Life and Health Insurance Guaranty Association when selecting an insurer or health maintenance organization;
 
-(5) provide other information as directed by the commissioner. The commissioner may approve any form of notice proposed by the association and, as to the approved form of notice, the association may notify all member insurers by mail that the form of notice is available as an alternative to the notice specified in subdivision 8.
+(5) provide other information as directed by the commissioner. The commissioner may approve any form of notice proposed by the association and, as to the approved form of notice, the association may notify all member insurers by mail or other electronic means that the form of notice is available as an alternative to the notice specified in subdivision 8.
 
 (c) A policy or contract not covered by the Minnesota Life and Health Insurance Guaranty Association or the Minnesota Insurance Guaranty Association must contain the following notice in ten-point type, stamped in red ink or contrasting type on the policy or contract and the application:
 
-"THIS POLICY OR CONTRACT IS NOT PROTECTED BY THE MINNESOTA LIFE AND HEALTH INSURANCE GUARANTY ASSOCIATION OR THE MINNESOTA INSURANCE GUARANTY ASSOCIATION. IN THE CASE OF INSOLVENCY, PAYMENT OF CLAIMS IS NOT GUARANTEED. ONLY THE ASSETS OF THIS INSURER WILL BE AVAILABLE TO PAY YOUR CLAIM."
+"THIS POLICY OR CONTRACT IS NOT PROTECTED BY THE MINNESOTA LIFE AND HEALTH INSURANCE GUARANTY ASSOCIATION OR THE MINNESOTA INSURANCE GUARANTY ASSOCIATION. IN THE CASE OF INSOLVENCY, PAYMENT OF CLAIMS IS NOT GUARANTEED. ONLY THE ASSETS OF THIS INSURER OR HEALTH MAINTENANCE ORGANIZATION WILL BE AVAILABLE TO PAY YOUR CLAIM."
 
 This section does not apply to fraternal benefit societies regulated under chapter 64B.
 
@@ -878,7 +888,7 @@ The form of notice referred to in subdivision 7, paragraph (a), is as follows:
 
 (insert name, current address, and
 
-telephone number of insurer)
+telephone number of member insurer)
 
 NOTICE CONCERNING POLICYHOLDER RIGHTS IN AN
 
@@ -886,9 +896,11 @@ INSOLVENCY UNDER THE MINNESOTA LIFE AND HEALTH
 
 INSURANCE GUARANTY ASSOCIATION LAW
 
-If the insurer that issued your life, annuity, or health insurance policy becomes impaired or insolvent, you are entitled to compensation for your policy from the assets of that insurer. The amount you recover will depend on the financial condition of the insurer.
+If the insurer or health maintenance organization that issued your life, annuity, or health insurance policy becomes impaired or insolvent, you are entitled to compensation for your policy or contract from the assets of that insurer. The amount you recover will depend on the financial condition of the insurer or health maintenance organization.
 
-In addition, residents of Minnesota who purchase life insurance, annuities, or health insurance from insurance companies authorized to do business in Minnesota are protected, SUBJECT TO LIMITS AND EXCLUSIONS, in the event the insurer becomes financially impaired or insolvent. This protection is provided by the Minnesota Life and Health Insurance Guaranty Association.
+In addition, residents of Minnesota who purchase life insurance, annuities, health insurance, or health maintenance organization coverage from insurance companies authorized to do business in Minnesota are protected, SUBJECT TO LIMITS AND EXCLUSIONS, in the event the insurer or health maintenance organization becomes financially impaired or insolvent. This protection is provided by the Minnesota Life and Health Insurance Guaranty Association.
+
+For purposes of this notice, the terms "insurance company" and "insurer" include health maintenance organizations.
 
 Minnesota Life and Health Insurance Guaranty Association
 
@@ -896,11 +908,13 @@ Minnesota Life and Health Insurance Guaranty Association
 
 address and telephone number)
 
-The maximum amount the guaranty association will pay for all policies issued on one life by the same insurer is limited to $500,000. Subject to this $500,000 limit, the guaranty association will pay up to $500,000 in life insurance death benefits, $130,000 in net cash surrender and net cash withdrawal values for life insurance, $500,000 in health insurance benefits, including any net cash surrender and net cash withdrawal values, $250,000 in annuity net cash surrender and net cash withdrawal values, $410,000 in present value of annuity benefits for annuities which are part of a structured settlement or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid on or before the date of impairment or insolvency, or if no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $500,000 in present value. Unallocated annuity contracts issued to retirement plans, other than defined benefit plans, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992, are covered up to $250,000 in net cash surrender and net cash withdrawal values, for Minnesota residents covered by the plan provided, however, that the association shall not be responsible for more than $10,000,000 in claims from all Minnesota residents covered by the plan. If total claims exceed $10,000,000, the $10,000,000 shall be prorated among all claimants. These are the maximum claim amounts. Coverage by the guaranty association is also subject to other substantial limitations and exclusions and requires continued residency in Minnesota. If your claim exceeds the guaranty association's limits, you may still recover a part or all of that amount from the proceeds of the liquidation of the insolvent insurer, if any exist. Funds to pay claims may not be immediately available. The guaranty association assesses insurers licensed to sell life and health insurance in Minnesota after the insolvency occurs. Claims are paid from this assessment.
+The maximum amount the guaranty association will pay for all policies or contracts issued on one life by the same insurer or health maintenance organization is limited to $500,000. Subject to this $500,000 limit, the guaranty association will pay up to $500,000 in life insurance death benefits, $130,000 in net cash surrender and net cash withdrawal values for life insurance, $500,000 in health insurance, health maintenance organization, and long-term care benefits, including any net cash surrender and net cash withdrawal values, $500,000 in disability income insurance, $250,000 in annuity net cash surrender and net cash withdrawal values, $410,000 in present value of annuity benefits for annuities which are part of a structured settlement or for annuities in regard to which periodic annuity benefits, for a period of not less than the annuitant's lifetime or for a period certain of not less than ten years, have begun to be paid on or before the date of impairment or insolvency, or if no coverage limit has been specified for a covered policy or benefit, the coverage limit shall be $500,000 in present value. Unallocated annuity contracts issued to retirement plans, other than defined benefit plans, established under section 401, 403(b), or 457 of the Internal Revenue Code of 1986, as amended through December 31, 1992, are covered up to $250,000 in net cash surrender and net cash withdrawal values, for Minnesota residents covered by the plan provided, however, that the association shall not be responsible for more than $10,000,000 in claims from all Minnesota residents covered by the plan. If total claims exceed $10,000,000, the $10,000,000 shall be prorated among all claimants. These are the maximum claim amounts. Coverage by the guaranty association is also subject to other substantial limitations and exclusions and requires continued residency in Minnesota. If your claim exceeds the guaranty association's limits, you may still recover a part or all of that amount from the proceeds of the liquidation of the insolvent insurer, if any exist. Funds to pay claims may not be immediately available. The guaranty association assesses insurers and health maintenance organizations licensed to sell life and health insurance in Minnesota after the insolvency occurs. Claims are paid from this assessment.
 
-THE COVERAGE PROVIDED BY THE GUARANTY ASSOCIATION IS NOT A SUBSTITUTE FOR USING CARE IN SELECTING INSURANCE COMPANIES THAT ARE WELL MANAGED AND FINANCIALLY STABLE. IN SELECTING AN INSURANCE COMPANY OR POLICY, YOU SHOULD NOT RELY ON COVERAGE BY THE GUARANTY ASSOCIATION.
+Benefits provided by a long-term care rider to a life insurance policy or annuity contract shall be considered the same type of benefits as the base life insurance policy or annuity contract to which it relates.
 
-THIS NOTICE IS REQUIRED BY MINNESOTA STATE LAW TO ADVISE POLICYHOLDERS OF LIFE, ANNUITY, OR HEALTH INSURANCE POLICIES OF THEIR RIGHTS IN THE EVENT THEIR INSURANCE CARRIER BECOMES FINANCIALLY INSOLVENT. THIS NOTICE IN NO WAY IMPLIES THAT THE COMPANY CURRENTLY HAS ANY TYPE OF FINANCIAL PROBLEMS. ALL LIFE, ANNUITY, AND HEALTH INSURANCE POLICIES ARE REQUIRED TO PROVIDE THIS NOTICE."
+THE COVERAGE PROVIDED BY THE GUARANTY ASSOCIATION IS NOT A SUBSTITUTE FOR USING CARE IN SELECTING INSURANCE COMPANIES THAT ARE WELL MANAGED AND FINANCIALLY STABLE. IN SELECTING AN INSURANCE COMPANY, CONTRACT, OR POLICY, YOU SHOULD NOT RELY ON COVERAGE BY THE GUARANTY ASSOCIATION.
+
+THIS NOTICE IS REQUIRED BY MINNESOTA STATE LAW TO ADVISE POLICYHOLDERS OF LIFE, ANNUITY, HEALTH INSURANCE, OR HEALTH MAINTENANCE ORGANIZATION POLICIES AND CONTRACTS OF THEIR RIGHTS IN THE EVENT THEIR INSURANCE CARRIER BECOMES FINANCIALLY IMPAIRED OR INSOLVENT. THIS NOTICE IN NO WAY IMPLIES THAT THE COMPANY CURRENTLY HAS ANY TYPE OF FINANCIAL PROBLEMS. ALL LIFE, ANNUITY, HEALTH INSURANCE, AND HEALTH MAINTENANCE ORGANIZATION POLICIES AND CONTRACTS ARE REQUIRED TO PROVIDE THIS NOTICE."
 
 Additional language may be added to the notice if approved by the commissioner prior to its use in the form. This section does not apply to fraternal benefit societies regulated under chapter 64B.
 
@@ -914,7 +928,7 @@ The distribution, delivery, contents, or interpretation of the notices described
 
 ### History:
 
-1993 c 319 s 13 ; 1995 c 258 s 19 ,20; 1996 c 446 art 1 s 21 ; 1999 c 227 s 22 ; 2001 c 142 s 32 -34; 2009 c 37 art 3 s 16 ,17; 2010 c 275 art 1 s 12
+1993 c 319 s 13 ; 1995 c 258 s 19 ,20; 1996 c 446 art 1 s 21 ; 1999 c 227 s 22 ; 2001 c 142 s 32 -34; 2009 c 37 art 3 s 16 ,17; 2010 c 275 art 1 s 12 ; 2020 c 80 art 2 s 26 -31
 
 ## 61B.29 EXAMINATION; ANNUAL REPORT.
 
@@ -953,3 +967,11 @@ All proceedings in which the insolvent insurer is a party in a court in this sta
 ### History:
 
 1993 c 319 s 17
+
+## 61B.33 RIGHTS AND OBLIGATIONS OF ASSOCIATION.
+
+Notwithstanding any other provision of law, the provisions of the Minnesota Life and Health Insurance Guaranty Association Act in effect on the date the association first becomes obligated for the policies or contracts of an insolvent or impaired member insurer govern the association's rights or obligations to the policy owners, contract owners, or enrollees of the insolvent or impaired member insurer.
+
+### History:
+
+2020 c 80 art 2 s 32
