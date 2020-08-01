@@ -878,9 +878,9 @@ The commissioner shall submit to the attorney general the proposed emergency rul
 
 ### Subd. 2. Review.
 
-The attorney general shall review the proposed emergency rule as to its legality, review its form to the extent the form relates to legality, and shall approve or disapprove the proposed emergency rule and any modifications on the tenth working day following the date of receipt of the proposed emergency rule from the commissioner. The attorney general shall send a statement of reasons for disapproval of the rule to the commissioner, the chief administrative law judge, the Legislative Coordinating Commission, and to the revisor of statutes.
+(a) The attorney general shall review the proposed emergency rule as to its legality, review its form to the extent the form relates to legality, and shall approve or disapprove the proposed emergency rule and any modifications on the tenth working day following the date of receipt of the proposed emergency rule from the commissioner. The attorney general shall send a statement of reasons for disapproval of the rule to the commissioner, the chief administrative law judge, the Legislative Coordinating Commission, and to the revisor of statutes.
 
-The attorney general shall disregard any error or defect in the proceeding due to the commissioner's failure to satisfy any procedural requirement imposed by law or rule if the attorney general finds:
+(b) The attorney general shall disregard any error or defect in the proceeding due to the commissioner's failure to satisfy any procedural requirement imposed by law or rule if the attorney general finds:
 
 (1) that the failure did not deprive any person or entity of an opportunity to participate meaningfully in the rulemaking process; or
 
@@ -956,7 +956,7 @@ When a rule is effective, it has the force and effect of law. Violation of a rul
 
 ### Subdivision 1. Account established; sources.
 
-The peace officer training account is created in the game and fish fund in the state treasury. Revenue from the portion of the surcharges assessed to criminal and traffic offenders in section 357.021, subdivision 7 , clause (1), shall be deposited in the account. Money in the account may be spent only for the purposes provided in subdivision 2.
+The peace officer training account is created in the game and fish fund in the state treasury. Revenue from the portion of the surcharges assessed to criminal and traffic offenders in section 357.021, subdivision 7 , paragraph (a), clause (1), shall be deposited in the account. Money in the account may be spent only for the purposes provided in subdivision 2.
 
 ### Subd. 2. Purposes of account.
 
@@ -964,7 +964,7 @@ Money in the peace officer training account may only be spent by the commissione
 
 ### History:
 
-1Sp2011 c 2 art 4 s 9
+1Sp2011 c 2 art 4 s 9 ; 2020 c 83 art 1 s 13
 
 ## 97A.055 GAME AND FISH FUND.
 
@@ -1004,9 +1004,9 @@ Money for the certified costs under section 89.0385 is transferred annually for 
 
 To reduce yearly fluctuations of the game and fish fund balance and to provide improved long-range planning of the fund, the policy of the state is to make fee adjustments as part of the budget process. Agency responsibilities are:
 
-(a) The commissioner of natural resources must make specific requests for fee adjustments for all receipt items in the game and fish fund as a part of the fee report.
+(1) The commissioner of natural resources must make specific requests for fee adjustments for all receipt items in the game and fish fund as a part of the fee report.
 
-(b) The commissioner of management and budget must review the fee report and make recommendations for each fee. The commissioner of management and budget must submit a six-year projection on revenues and expenditures to the legislature.
+(2) The commissioner of management and budget must review the fee report and make recommendations for each fee. The commissioner of management and budget must submit a six-year projection on revenues and expenditures to the legislature.
 
 ### Subd. 4. Game and fish annual reports.
 
@@ -1080,7 +1080,7 @@ Except as provided in section 97A.475 , subdivision 4, revenue from the sale of 
 
 An outdoor heritage fund, under article XI, section 15, of the Minnesota Constitution, is established as an account in the state treasury. All money earned by the outdoor heritage fund must be credited to the fund. At least 99 percent of the money appropriated from the fund must be expended to restore, protect, and enhance wetlands, prairies, forests, and habitat for fish, game, and wildlife. Money appropriated from the outdoor heritage fund shall not be spent to acquire property by eminent domain unless the owner requests that the owner's property be acquired by eminent domain.
 
-### Subd. 1a. Definitions.
+### Subd. 1a. Definition.
 
 For the purpose of appropriations from the outdoor heritage fund, "recipient" means the entity responsible for deliverables financed by the outdoor heritage fund.
 
@@ -1160,6 +1160,8 @@ For the purpose of appropriations from the outdoor heritage fund, "recipient" me
 
 (c) For legislative members of the council, enforcement of this subdivision is governed by section 3.055 , subdivision 2. For nonlegislative members of the council, enforcement of this subdivision is governed by section 13D.06 , subdivisions 1 and 2.
 
+(d) Unless held at a location outside the Capitol complex, meetings of the council must be made available on a website for live video streaming and be archived on a website for playback at a later time. For meetings of the council held at a location outside the Capitol complex, the council must make meetings available via live video stream and archive the video to the extent practicable.
+
 ### Subd. 6. Audit.
 
 The legislative auditor shall audit the outdoor heritage fund expenditures, including administrative and staffing expenditures, to ensure that the money is spent in compliance with all applicable law and the constitution.
@@ -1174,7 +1176,11 @@ The senate and house of representatives chairs of the committees with jurisdicti
 
 ### Subd. 9. Lands in public domain.
 
-Money appropriated from the outdoor heritage fund shall not be used to purchase any land in fee title or a permanent conservation easement if the land in question is fully or partially owned by the state of Minnesota or a political subdivision of the state, unless: (1) the purchase creates additional direct benefit to protect, restore, or enhance the state's wetlands, prairies, forests, or habitat for fish, game, and wildlife; and (2) the purchase is approved by an affirmative vote of at least nine members of the council.
+Money appropriated from the outdoor heritage fund shall not be used to purchase any land in fee title or a permanent conservation easement if the land in question is fully or partially owned by the state of Minnesota or a political subdivision of the state, unless:
+
+(1) the purchase creates additional direct benefit to protect, restore, or enhance the state's wetlands, prairies, forests, or habitat for fish, game, and wildlife; and
+
+(2) the purchase is approved by an affirmative vote of at least nine members of the council.
 
 ### Subd. 10. Restoration and enhancements evaluations.
 
@@ -1238,7 +1244,11 @@ A political subdivision, public or private corporation, or other entity that rec
 
 ### Subd. 15. Land acquisition restrictions.
 
-(a) An interest in real property, including, but not limited to, an easement or fee title, that is acquired with money appropriated from the outdoor heritage fund must be used in perpetuity or for the specific term of an easement interest for the purpose for which the appropriation was made. The ownership of the interest in real property transfers to the state if: (1) the holder of the interest in real property fails to comply with the terms and conditions of the grant agreement or accomplishment plan; or (2) restrictions are placed on the land that preclude its use for the intended purpose as specified in the appropriation.
+(a) An interest in real property, including, but not limited to, an easement or fee title, that is acquired with money appropriated from the outdoor heritage fund must be used in perpetuity or for the specific term of an easement interest for the purpose for which the appropriation was made. The ownership of the interest in real property transfers to the state if:
+
+(1) the holder of the interest in real property fails to comply with the terms and conditions of the grant agreement or accomplishment plan; or
+
+(2) restrictions are placed on the land that preclude its use for the intended purpose as specified in the appropriation.
 
 (b) A recipient of funding that acquires an interest in real property subject to this subdivision may not alter the intended use of the interest in real property or convey any interest in the real property acquired with the appropriation without the prior review and approval of the Lessard-Sams Outdoor Heritage Council or its successor. The council shall notify the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the outdoor heritage fund at least 15 business days before approval under this paragraph. The council shall establish procedures to review requests from recipients to alter the use of or convey an interest in real property. These procedures shall allow for the replacement of the interest in real property with another interest in real property meeting the following criteria:
 
@@ -1326,7 +1336,7 @@ Any state agency or organization requesting a direct appropriation from the outd
 
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4; 2020 c 104 art 1 s 3
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -2610,7 +2620,7 @@ A person may not hunt on water-access sites unless allowed by rule of the commis
 
 (a) The commissioner or the commissioner of administration may acquire wetlands and bordering areas, including marshes, ponds, small lakes, and stream bottoms for water conservation relating to wildlife development. The lands that are acquired may be developed for wildlife, recreation, and public hunting. The wetlands may be acquired by gift, lease, purchase, or exchange of state lands.
 
-(b) The commissioner may also acquire land owned by the state and tax-forfeited land that is suitable for wildlife development. The wetlands may not be acquired unless public access by right-of-way or easement from a public road is also acquired or available. In acquiring wetlands under this section the commissioner shall assign highest priority to type 3 and 4 wetlands, as defined in United States Fish and Wildlife Service Circular No. 39 (1971 edition), that are public waters. Lands purchased or leased under this section may not be used to produce crops unless needed for wildlife. The commissioner may designate, by written order published in the State Register, land acquired under this section as a wildlife management area for purposes of the outdoor recreation system. Designations of wildlife management areas are exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(b) The commissioner may also acquire land owned by the state and tax-forfeited land that is suitable for wildlife development. The wetlands may not be acquired unless public access by right-of-way or easement from a public road is also acquired or available. In acquiring wetlands under this section the commissioner shall assign highest priority to type 3 and 4 wetlands, as defined in United States Fish and Wildlife Service Circular No. 39 (1971 edition), that are public waters. Lands purchased or leased under this section may not be used to produce crops unless needed for wildlife. The commissioner may designate, by written order published in the State Register, land acquired under this section as a wildlife management area for purposes of the outdoor recreation system. Designations of wildlife management areas are exempt from the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### Subd. 2. Acquisition procedure.
 
@@ -2622,7 +2632,11 @@ A person may not hunt on water-access sites unless allowed by rule of the commis
 
 (d) If the county board disapproves the acquisition, it must state valid reasons. The commissioner may not purchase or lease the land if the county board disapproves the acquisition and states its reasons within the prescribed time period. The landowner or the commissioner may appeal the disapproval to the district court having jurisdiction where the land is located.
 
-(e) The commissioner or the owner of the land may submit the proposed acquisition to the Land Exchange Board if: (1) the county board does not give reason for disapproval, or does not approve or disapprove the acquisition within the prescribed time period; or (2) the court finds that the disapproval is arbitrary and capricious, or that the reasons stated for disapproval are invalid.
+(e) The commissioner or the owner of the land may submit the proposed acquisition to the Land Exchange Board if:
+
+(1) the county board does not give reason for disapproval, or does not approve or disapprove the acquisition within the prescribed time period; or
+
+(2) the court finds that the disapproval is arbitrary and capricious, or that the reasons stated for disapproval are invalid.
 
 (f) The Land Exchange Board must conduct a hearing and make a decision on the acquisition within 60 days after receiving the proposal. The Land Exchange Board must give notice of the hearing to the county board, the commissioner, the landowner, and other interested parties. The Land Exchange Board must consider the interests of the county, the state, and the landowner in determining whether the acquisition is in the public interest. If a majority of the Land Exchange Board members approves the acquisition, the commissioner may acquire the land. If a majority disapproves, the commissioner may not purchase or lease the land.
 
@@ -2746,7 +2760,7 @@ All peace officers must enforce the game and fish laws.
 
 ### Subd. 3. Prosecuting authority.
 
-County attorneys are the primary prosecuting authority for violations under section 97A.205 , clause (5). Prosecution includes associated civil forfeiture actions provided by law.
+County attorneys are the primary prosecuting authority for violations under section 97A.205 , paragraph (a), clause (5). Prosecution includes associated civil forfeiture actions provided by law.
 
 ### History:
 
@@ -2754,7 +2768,7 @@ County attorneys are the primary prosecuting authority for violations under sect
 
 ## 97A.205 ENFORCEMENT OFFICER; POWERS.
 
-An enforcement officer is authorized to:
+(a) An enforcement officer is authorized to:
 
 (1) execute and serve court issued warrants and processes relating to wild animals, wild rice, public waters, water pollution, conservation, and use of water, in the same manner as a sheriff;
 
@@ -2768,7 +2782,7 @@ An enforcement officer is authorized to:
 
 (6) take an arrested person before a court in the county where the offense was committed and make a complaint.
 
-Nothing in this section grants an enforcement officer any greater powers than other licensed peace officers.
+(b) Nothing in this section grants an enforcement officer any greater powers than other licensed peace officers.
 
 ### History:
 
@@ -3656,7 +3670,7 @@ A person may not obtain a license to take any wild animal or take wild animals u
 
 A person convicted of a violation under section 97B.065 , relating to hunting while intoxicated or using narcotics, may not obtain a license to hunt with a firearm or by archery or hunt with a firearm or by archery under a lifetime license, issued under section 97A.473 or 97A.474 , for five years after conviction.
 
-### Subd. 4a. Suspension for failure to appear in court or pay a fine or surcharge.
+### Subd. 4a. Suspension for failure to appear in court or pay fine or surcharge.
 
 When a court reports to the commissioner that a person: (1) has failed to appear in court in response to a notice to appear or fails to comply with other orders of the court regarding the appearance or proceedings for a violation of the game and fish laws; or (2) has been convicted of violating a provision of the game and fish laws, has been sentenced to the payment of a fine or had a surcharge levied against them, and refused or failed to comply with that sentence or to pay the fine or surcharge, the commissioner shall suspend the game and fish license and permit privileges of the person until notified by the court that the person has appeared in court under clause (1) or that any fine or surcharge due the court has been paid under clause (2).
 
