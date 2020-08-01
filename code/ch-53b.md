@@ -274,9 +274,13 @@ If the applicant is not a corporation, the applicant must also provide:
 
 The commissioner may, for good cause shown, waive any requirement of this section with respect to any license application or to permit a license applicant to submit substituted information in its license application in lieu of the information required by this section.
 
+### Subd. 6. Records and fees; maintenance and processing.
+
+Section 58A.04, subdivisions 2 and 3, apply to this section.
+
 ### History:
 
-2001 c 148 s 8
+2001 c 148 s 8 ; 2020 c 80 art 1 s 5
 
 ## 53B.08 BOND OR OTHER SECURITY DEVICE.
 
@@ -434,19 +438,43 @@ If the commissioner determines that a licensee is insolvent, that its capital is
 
 ## 53B.18 PROHIBITED PRACTICES.
 
-No licensee shall:
+(a) No licensee shall:
 
 (1) fail to comply with chapter 345 as it relates to unclaimed property requirements;
 
-(2) refuse to indemnify an instrument holder for any misappropriation of money caused by any of its authorized delegates in conducting activities on behalf of the licensee for whom it acts as an authorized delegate;
+(2) refuse to indemnify an instrument holder for any misappropriation of money caused by any of its authorized delegates in conducting activities on behalf of the licensee for whom it acts as an authorized delegate; or
 
-(3) fail to transmit all money received for wire transmission in accordance with the purchaser's instructions within five days; or
+(3) fail to comply with section 53B.27 .
 
-(4) fail to comply with section 53B.27 .
+(b) A licensee must transmit all money received for transmission in accordance with the sender's instructions within five business days of the date the licensee receives the money from the sender unless:
+
+(1) otherwise ordered by the sender;
+
+(2) the licensee or its authorized delegate has a reasonable belief or a reasonable basis to believe that a crime or violation of law, rule, or regulation has occurred, is occurring, or may occur as a result of transmission; or
+
+(3) the transmission is payment for goods or services.
+
+(c) A licensee must conspicuously state in an agreement with a merchant to transmit money from a sender for goods or services:
+
+(1) that the licensee has the authority to place a hold on or delay the transmission of a sender's money for more than five business days; and
+
+(2) the general circumstances under which a transmittal may be subject to a hold or delay.
+
+(d) A licensee that receives money from a sender for transmission to a merchant to pay for goods or services must transmit the money to the merchant within the time frame agreed upon in the merchant's agreement with the licensee.
+
+(e) If a licensee fails to transmit money received for transmission in accordance with this section, the licensee must respond to inquiries by the sender or recipient with the reason for the failure unless the response violates state or federal law.
+
+(f) A licensee or its authorized delegate must refund to the customer all money received for transmittal within ten days of receipt of a request for a refund unless any of the following has occurred:
+
+(1) the money has been transmitted and delivered to the person designated by the customer prior to receipt of the written request for a refund;
+
+(2) instructions have been given committing an equivalent amount of money to the person designated by the customer prior to the receipt of a request for a refund; or
+
+(3) the licensee is otherwise barred by law from making a refund.
 
 ### History:
 
-2001 c 148 s 19 ; 2012 c 234 s 1
+2001 c 148 s 19 ; 2012 c 234 s 1 ; 2020 c 107 s 1
 
 ## 53B.19 SUSPENSION OR REVOCATION OF LICENSES.
 
@@ -584,33 +612,13 @@ Each money transmitter shall:
 
 A money transmitter that originates money transfers in this state must allow an individual to voluntarily disqualify the individual from sending or receiving money transfers. The disqualification lasts for one year, unless the individual requests that it be in effect for a period longer than one year. The individual may terminate the disqualification at any time upon written notice to the money transmitter.
 
-### Subd. 3. No transmit list.
+### Subd. 3.
 
-(a) The commissioner shall create and maintain an electronic list of individuals for whom money transmitters may not make money transmissions. The commissioner may contract with a third-party vendor to create and maintain the list. The electronic list must include sufficient identifying information about individuals on the list to allow for money transmitters to match names on the "No Transmit List" with the names of individuals seeking to utilize the money transmitter's services to make money transmissions.
+MS 2018 [Repealed, 2020 c 80 art 1 s 29 ]
 
-(b) The "No Transmit List" shall be populated in the following ways:
+### Subd. 4.
 
-(1) an individual may request that the commissioner put the individual's name on the "No Transmit List;"
-
-(2) persons with the legal authority to act on behalf of an individual may request that the commissioner put the individual's name on the "No Transmit List;"
-
-(3) money transmitters shall request that the commissioner put the names of individuals on the "No Transmit List" that the money transmitter, their employees, their authorized delegates, or their authorized delegates' employees have detected are victims of a scheme to defraud and the names of individuals they have detected are participants in a scheme to defraud individuals residing in Minnesota;
-
-(4) state and local law enforcement agencies and departments may request that the commissioner put the names of individuals residing in Minnesota who have been victims of a scheme to defraud on the "No Transmit List"; and
-
-(5) money transmitters shall request that the commissioner put the names of individuals on the "No Transmit List" who have made a request directly to the money transmitter to be prohibited from making or receiving money transmissions.
-
-(c) An individual on the "No Transmit List" shall remain on the list for a minimum of one year. After the expiration of one year, the individual may at any time request that his or her name be removed from the "No Transmit List," otherwise the name will remain on the list. An individual whose name was put on the "No Transmit List" by a person authorized to act on an individual's behalf shall remain on the list for a minimum of one year. After the expiration of one year, the person authorized to act on the individual's behalf may at any time request that the commissioner remove the individual's name from the "No Transmit List," otherwise the name will remain on the list.
-
-(d) An individual who requests that the individual's name be put on the "No Transmit List" may indicate at the time of the request that the name shall not be removed from the "No Transmit List" unless both the individual and at least one of two designated individuals requests the individual's name be removed from the list.
-
-(e) The commissioner shall create request forms and establish procedures for submission of requests under this subdivision. The commissioner's forms and procedures shall include necessary requirements for verifying the identity and authority of individuals submitting requests. All requests must be submitted to the commissioner on the forms created by the commissioner and in accordance with the procedures established by the commissioner.
-
-(f) Except as otherwise provided in this paragraph, data on individuals in the "No Transmit List" and in requests to have names put on or removed from the list are private data on individuals as defined in section 13.02, subdivision 12 . The name of an individual on the "No Transmit List" may be provided to the individual or a person authorized to act on the individual's behalf and shall be provided to a money transmitter through a matching process for the purpose of determining whether it may initiate a money transmission. Data classified under this paragraph may be disclosed to requesting law enforcement agencies for law enforcement purposes or to other government agencies for purposes related to the regulation of money transmissions.
-
-### Subd. 4. Suspicious activity report.
-
-Each time a money transmitter requests that the commissioner put the name of an individual on the "No Transmit List" pursuant to subdivision 3, paragraph (b), clause (3), the money transmitter shall also submit a suspicious activity report pursuant to the federal Bank Secrecy Act.
+MS 2018 [Repealed, 2020 c 80 art 1 s 29 ]
 
 ### Subd. 5. High incidence of schemes to defraud.
 
