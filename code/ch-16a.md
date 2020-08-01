@@ -384,7 +384,13 @@ IMPROVING STATE SERVICE
 
 16A.96 | MINNESOTA PAY-FOR-PERFORMANCE PROGRAM; APPROPRIATION BONDS.
 
+16A.963 | ELECTRIC VEHICLE INFRASTRUCTURE APPROPRIATION BONDS.
+
+16A.964 | PUBLIC TELEVISION EQUIPMENT APPROPRIATION BONDS.
+
 16A.965 | STADIUM APPROPRIATION BONDS.
+
+16A.966 | RESPONSE TO RELEASES APPROPRIATION BONDS.
 
 16A.967 | LEWIS AND CLARK APPROPRIATION BONDS.
 
@@ -1716,11 +1722,11 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (c) This section does not prohibit a state official from distributing money to a person or entity other than the state in litigation or potential litigation in which the state is a defendant or potential defendant.
 
-(d) State agencies may accept funds as directed by a federal court for any restitution or monetary penalty under United States Code, title 18, section 3663(a)(3) or United States Code, title 18, section 3663A(a)(3). Funds received must be deposited in a special revenue account and are appropriated to the commissioner of the agency for the purpose as directed by the federal court.
+(d) State agencies may accept funds as directed by a federal court for any restitution or monetary penalty under United States Code, title 18, section 3663(a)(3), or United States Code, title 18, section 3663A(a)(3). Funds received must be deposited in a special revenue account and are appropriated to the commissioner of the agency for the purpose as directed by the federal court.
 
 (e) Tobacco settlement revenues as defined in section 16A.98, subdivision 1 , paragraph (t), may be deposited as provided in section 16A.98, subdivision 12 .
 
-(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, against one or more opioid manufacturers or opioid wholesale drug distributors related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in a separate account in the state treasury and the commissioner shall notify the chairs and ranking minority members of the Finance Committee in the senate and the Ways and Means Committee in the house of representatives that an account has been created. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys. If the licensing fees under section 151.065, subdivision 1 , clause (16), and subdivision 3, clause (14), are reduced and the registration fee under section 151.066, subdivision 3, is repealed in accordance with section 256.043 , subdivision 4, then the commissioner shall transfer from the separate account created in this paragraph to the opiate epidemic response account under section 256.043 an amount that ensures that $20,940,000 each fiscal year is available for distribution in accordance with section 256.043, subdivisions 2 and 3.
+(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, against one or more opioid manufacturers or opioid wholesale drug distributors related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in a separate account in the state treasury and the commissioner shall notify the chairs and ranking minority members of the Finance Committee in the senate and the Ways and Means Committee in the house of representatives that an account has been created. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys. If the licensing fees under section 151.065, subdivision 1 , clause (16), and subdivision 3, clause (14), are reduced and the registration fee under section 151.066, subdivision 3, is repealed in accordance with section 256.043 , subdivision 4, then the commissioner shall transfer from the separate account created in this paragraph to the opiate epidemic response fund under section 256.043 an amount that ensures that $20,940,000 each fiscal year is available for distribution in accordance with section 256.043, subdivisions 2 and 3.
 
 ### Subd. 3. Definitions.
 
@@ -1742,7 +1748,7 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -1770,9 +1776,11 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
-(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount; and
+(4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount;
 
-(5) the clean water fund established in section 114D.50 until $22,000,000 has been transferred into the fund.
+(5) the clean water fund established in section 114D.50 until $22,000,000 has been transferred into the fund; and
+
+(6) the amount necessary to increase the Minnesota 21st century fund by not more than the difference between $5,000,000 and the sum of the amounts credited and canceled to it in the previous 12 months under Laws 2020, chapter 71, article 1, section 11, until the sum of all transfers under this section and all amounts credited or canceled under Laws 2020, chapter 71, article 1, section 11, equals $20,000,000.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
@@ -1830,7 +1838,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1 ; 1Sp2020 c 1 s 1
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -2614,9 +2622,9 @@ The Board of Trustees of the Minnesota State Colleges and Universities shall est
 
 The Board of Regents of the University of Minnesota is requested to establish and maintain data on the location, description, and condition of university-owned facilities that is comparable with the database established by the Department of Administration. The university is requested to update the data annually and maintain both current inventory data and historical data. The Board of Regents is not eligible to receive capital funding unless the board has established and maintains the data required.
 
-### Subd. 4. Report on jobs created or retained.
+### Subd. 4.
 
-By September 1 of each odd-numbered year, the commissioner must report to legislative committees with jurisdiction over capital investment on the jobs created or retained as a result of capital project funding by the state, whether with state general obligation bond proceeds or other state funding sources, during the previous biennium. Each state agency must provide the commissioner the information necessary, and must require its capital project grantees to provide the information necessary, for the commissioner to make the report. The report must include, but is not limited to, the following information: the number and types of jobs for each project, whether the jobs are new or retained, where the jobs are located, and pay ranges of the jobs. The Board of Regents of the University of Minnesota, the Board of Trustees of the Minnesota State Colleges and Universities, and each state agency receiving an appropriation for a capital project shall collect and provide the information at the time and in the manner required by the commissioner. This subdivision does not apply to Department of Transportation state-aid projects valued less than $5,000,000.
+MS 2018 [Repealed, 5Sp2020 c 3 art 5 s 40 ]
 
 ### History:
 
@@ -2671,6 +2679,10 @@ MS 2012 [Expired, 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 38 ]
 ### Subd. 4b. Negotiated sales authority.
 
 Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , from June 1, 2009, until June 30, 2018, the commissioner may sell bonds, including refunding bonds, at negotiated sale.
+
+### Subd. 4c. Negotiated sales authority.
+
+Notwithstanding the public sale requirements of subdivision 4 and section 16A.66, subdivision 2 , the commissioner may sell bonds, including refunding bonds, at negotiated sale.
 
 ### Subd. 5. Planning maturities.
 
@@ -2748,7 +2760,7 @@ This section applies to all state bonds issued after January 1, 1985, notwithsta
 
 ### History:
 
-1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38; 2012 c 293 s 29 ,30; 2014 c 294 art 2 s 1
+1984 c 597 s 34 ; 1Sp1985 c 13 s 111 ,112; 1Sp1985 c 14 art 4 s 2 ; 1986 c 444 ; 1989 c 271 s 5 ; 1990 c 610 art 1 s 35 ,36; 1991 c 345 art 1 s 54 ; 1994 c 643 s 34 ; 1996 c 463 s 31 ; 1997 c 187 art 4 s 1 ; 1998 c 404 s 32 ; 2000 c 492 art 1 s 28 ; 1Sp2001 c 8 art 2 s 8 ; 2004 c 284 art 2 s 6 ; 2009 c 93 art 1 s 22 ; 1Sp2011 c 12 s 25 ,26,38; 2012 c 293 s 29 ,30; 2014 c 294 art 2 s 1 ; 5Sp2020 c 3 art 5 s 1
 
 ## 16A.642 STATE BONDS: REPORTS; CANCELLATIONS.
 
@@ -3920,6 +3932,174 @@ The commissioner may accept donations from private sources to defray administrat
 
 1Sp2011 c 10 art 3 s 28 ; 2012 c 293 s 31 ; 2013 c 134 s 20
 
+## 16A.963 ELECTRIC VEHICLE INFRASTRUCTURE APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (a);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (a);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds, and the fees, charges, and expenses related to the bonds.
+
+### Subd. 2. Authorization to issue appropriation bonds.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including for the purposes of financing the cost of acquiring and installing electric vehicle charging infrastructure on publicly owned property. Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money to the commissioner of administration under subdivision 7, not to exceed $2,000,000 net of costs of issuance, for the purposes as provided under this subdivision, and to pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under paragraph (d).
+
+(b) Proceeds of the appropriation bonds must be credited to a special appropriation electric vehicle infrastructure bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
+
+(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 21 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner, included in an interest exchange agreement, that the agreement relates to an appropriation bond, shall be conclusive.
+
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(f) The appropriation bonds are not subject to chapter 16C.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds must bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, at the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the special appropriation electric vehicle infrastructure bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds issued under subdivision 2, paragraph (a), and interest credited to the special appropriation electric vehicle infrastructure bond proceeds fund are appropriated as follows:
+
+(1) to the commissioner of administration to design, install, and equip electrical infrastructure and electric vehicle charging stations on state-owned property as specified in subdivision 2, paragraph (a); and
+
+(2) to the commissioner for debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds, and payments under any agreements entered into under subdivision 2, paragraph (d), as permitted by state and federal law.
+
+### Subd. 8. Appropriation for debt service and other purposes.
+
+An amount needed to pay principal and interest on appropriation bonds issued under subdivision 2, paragraph (a), is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special appropriation electric vehicle infrastructure bond proceeds fund. The appropriation is available beginning in fiscal year 2021 and remains available through fiscal year 2042.
+
+### Subd. 9. Waiver of immunity.
+
+The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
+
+### History:
+
+5Sp2020 c 3 art 4 s 1
+
+## 16A.964 PUBLIC TELEVISION EQUIPMENT APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (a);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (a);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds, and the fees, charges, and expenses related to the bonds.
+
+(d) "Equipment" means the physical infrastructure and hardware used for the production, dissemination, interconnection, and transmission of digital media content, the useful life of which may range from seven to 40 years.
+
+(e) "Public station" has the meaning given in section 129D.12, subdivision 2 .
+
+### Subd. 2. Authorization to issue appropriation bonds.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including for the purposes of financing the cost of various items of capital equipment necessary to the ongoing operations of public stations. Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money to the commissioner of administration under subdivision 7, not to exceed $15,000,000 net of costs of issuance, for the purposes as provided under this subdivision, and to pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under paragraph (d). Notwithstanding section 129D.155 , any money repaid to the commissioner of administration upon a sale or other disposition of equipment acquired under this section shall be transferred to the commissioner and applied toward principal and interest on outstanding bonds.
+
+(b) Proceeds of the appropriation bonds must be credited to a special appropriation public television equipment bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
+
+(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 21 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner, included in an interest exchange agreement, that the agreement relates to an appropriation bond, shall be conclusive.
+
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(f) The appropriation bonds are not subject to chapter 16C.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds must bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, at the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the special appropriation public television equipment bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds issued under subdivision 2, paragraph (a), and interest credited to the special appropriation public television equipment bond proceeds fund are appropriated as follows:
+
+(1) to the commissioner of administration for equipment grants to public stations under section 129D.15 and as further specified in subdivision 2, paragraph (a), which grants must be allocated two-sevenths to Twin Cities PBS, one-seventh to KSMQ public television in Austin, one-seventh to Pioneer public television in Granite Falls, one-seventh to Lakeland PBS in Bemidji, one-seventh to Prairie Public in Fargo/Moorhead, and one-seventh to WDSE public television in Duluth; and
+
+(2) to the commissioner for debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds, and payments under any agreements entered into under subdivision 2, paragraph (d), as permitted by state and federal law.
+
+### Subd. 8. Appropriation for debt service and other purposes.
+
+An amount needed to pay principal and interest on appropriation bonds issued under subdivision 2, paragraph (a), is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special appropriation public television equipment bond proceeds fund. The appropriation is available beginning in fiscal year 2021 and remains available through fiscal year 2042.
+
+### Subd. 9. Waiver of immunity.
+
+The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
+
+### History:
+
+5Sp2020 c 3 art 4 s 2
+
 ## 16A.965 STADIUM APPROPRIATION BONDS.
 
 ### Subdivision 1. Definitions.
@@ -4027,6 +4207,88 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 ### History:
 
 2012 c 299 art 2 s 1 ; 2013 c 125 art 1 s 11
+
+## 16A.966 RESPONSE TO RELEASES APPROPRIATION BONDS.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Appropriation bond" or "bond" means a bond, note, or other similar instrument of the state payable during a biennium from one or more of the following sources:
+
+(1) money appropriated by law from the general fund in any biennium for debt service due with respect to obligations described in subdivision 2, paragraph (a);
+
+(2) proceeds of the sale of obligations described in subdivision 2, paragraph (a);
+
+(3) payments received for that purpose under agreements and ancillary arrangements described in subdivision 2, paragraph (d); and
+
+(4) investment earnings on amounts in clauses (1) to (3).
+
+(c) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds, and the fees, charges, and expenses related to the bonds.
+
+### Subd. 2. Authorization to issue appropriation bonds.
+
+(a) Subject to the limitations of this subdivision, the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law, including for the purposes of financing the cost of implementing removal or remedial actions permitted under section 115B.17 and further subject to the conditions in chapter 115B to address risks to human health and the environment at contaminated sites. Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient money to the commissioner of the Pollution Control Agency under subdivision 7, not to exceed $30,400,000 net of costs of issuance, for the purposes as provided under this subdivision, and to pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under paragraph (d). Notwithstanding section 115B.17, subdivision 6 or 16, any money recovered in a civil action or any money received from the disposition of property acquired for a response action and financed with bonds under this section shall be transferred to the commissioner and applied toward principal and interest on outstanding bonds.
+
+(b) Proceeds of the appropriation bonds must be credited to a special appropriation state response to releases bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
+
+(c) Appropriation bonds may be issued in one or more issues or series on the terms and conditions the commissioner determines to be in the best interests of the state, but the term on any series of appropriation bonds may not exceed 21 years. The appropriation bonds of each issue and series thereof shall be dated and bear interest, and may be includable in or excludable from the gross income of the owners for federal income tax purposes.
+
+(d) At the time of, or in anticipation of, issuing the appropriation bonds, and at any time thereafter, so long as the appropriation bonds are outstanding, the commissioner may enter into agreements and ancillary arrangements relating to the appropriation bonds, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner included in an interest exchange agreement that the agreement relates to an appropriation bond shall be conclusive.
+
+(e) The commissioner may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of appropriation bonds in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of appropriation bonds set forth in the order or resolution authorizing the issuance of the appropriation bonds, or a separate document authorized by the order or resolution.
+
+(f) The appropriation bonds are not subject to chapter 16C.
+
+### Subd. 3. Form; procedure.
+
+(a) Appropriation bonds may be issued in the form of bonds, notes, or other similar instruments, and in the manner provided in section 16A.672 . In the event that any provision of section 16A.672 conflicts with this section, this section shall control.
+
+(b) Every appropriation bond shall include a conspicuous statement of the limitation established in subdivision 6.
+
+(c) Appropriation bonds may be sold at either public or private sale upon such terms as the commissioner shall determine are not inconsistent with this section and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(d) Appropriation bonds must bear interest at a fixed or variable rate.
+
+(e) Notwithstanding any other law, appropriation bonds issued under this section shall be fully negotiable.
+
+### Subd. 4. Refunding bonds.
+
+The commissioner may issue appropriation bonds for the purpose of refunding any appropriation bonds then outstanding, including the payment of any redemption premiums on the bonds, any interest accrued or to accrue to the redemption date, and costs related to the issuance and sale of the refunding bonds. The proceeds of any refunding bonds may, at the discretion of the commissioner, be applied to the purchase or payment at maturity of the appropriation bonds to be refunded, to the redemption of the outstanding appropriation bonds on any redemption date, or to pay interest on the refunding bonds and may, pending application, be placed in escrow to be applied to the purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on the investment may also be applied to the payment of the appropriation bonds to be refunded or interest or premiums on the refunded appropriation bonds, or to pay interest on the refunding bonds. After the terms of the escrow have been fully satisfied, any balance of the proceeds and any investment income may be returned to the general fund or, if applicable, the special appropriation state response to releases bond proceeds fund for use in any lawful manner. All refunding bonds issued under this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the appropriation bonds to be refunded.
+
+### Subd. 5. Appropriation bonds as legal investments.
+
+Any of the following entities may legally invest any sinking funds, money, or other funds belonging to them or under their control in any appropriation bonds issued under this section:
+
+(1) the state, the investment board, public officers, municipal corporations, political subdivisions, and public bodies;
+
+(2) banks and bankers, savings and loan associations, credit unions, trust companies, savings banks and institutions, investment companies, insurance companies, insurance associations, and other persons carrying on a banking or insurance business; and
+
+(3) personal representatives, guardians, trustees, and other fiduciaries.
+
+### Subd. 6. No full faith and credit; state not required to make appropriations.
+
+The appropriation bonds are not public debt of the state, and the full faith, credit, and taxing powers of the state are not pledged to the payment of the appropriation bonds or to any payment that the state agrees to make under this section. Appropriation bonds shall not be obligations paid directly, in whole or in part, from a tax of statewide application on any class of property, income, transaction, or privilege. Appropriation bonds shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make debt service payments with respect to the appropriation bonds in any fiscal year. Appropriation bonds shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for debt service, or (2) the date of final payment of the principal of and interest on the appropriation bonds.
+
+### Subd. 7. Appropriation of proceeds.
+
+The proceeds of appropriation bonds issued under subdivision 2, paragraph (a), and interest credited to the special appropriation state response to releases bond proceeds fund are appropriated as follows:
+
+(1) to the commissioner of the Pollution Control Agency for removal and remedial actions as specified in subdivision 2, paragraph (a), at the following sites: the Esko Groundwater Contamination Superfund site; the city of Duluth Dump #1 Superfund site; the Perham Arsenic site; and the Precision Plating State Superfund site; and
+
+(2) to the commissioner for debt service on the bonds including capitalized interest, nonsalary costs of issuance of the bonds, costs of credit enhancement of the bonds, and payments under any agreements entered into under subdivision 2, paragraph (d), as permitted by state and federal law.
+
+### Subd. 8. Appropriation for debt service and other purposes.
+
+An amount needed to pay principal and interest on appropriation bonds issued under subdivision 2, paragraph (a), is appropriated each fiscal year from the general fund to the commissioner, subject to repeal, unallotment under section 16A.152 , or cancellation, otherwise pursuant to subdivision 6, for deposit into the bond payments account established for such purpose in the special appropriation state response to releases bond proceeds fund. The appropriation is available beginning in fiscal year 2021 and remains available through fiscal year 2042.
+
+### Subd. 9. Waiver of immunity.
+
+The waiver of immunity by the state provided for under section 3.751, subdivision 1 , shall be applicable to the appropriation bonds and any ancillary contracts to which the commissioner is a party.
+
+### History:
+
+5Sp2020 c 3 art 4 s 3
 
 ## 16A.967 LEWIS AND CLARK APPROPRIATION BONDS.
 
@@ -4146,7 +4408,7 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 ### Subd. 2. Authorization to issue appropriation bonds.
 
-(a) Subject to the limitations of this subdivision, and upon request by the governing body of the city of Duluth as provided in section 469.54, subdivision 3 , paragraph (f), the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law.
+(a) Subject to the limitations of this subdivision, and upon request by the governing body of the city of Duluth as provided in section 469.54, subdivision 3 , paragraph (e), the commissioner may sell and issue appropriation bonds of the state under this section for public purposes as provided by law.
 
 (b) Proceeds of the appropriation bonds must be credited to a special appropriation Duluth regional exchange district bond proceeds fund in the state treasury. All income from investment of the bond proceeds, as estimated by the commissioner, is appropriated to the commissioner for the payment of principal and interest on the appropriation bonds.
 
@@ -4160,7 +4422,7 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 ### Subd. 3. Appropriation bonds authorization.
 
-(a) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds to the commissioner of employment and economic development under subdivision 8, not to exceed $97,720,000 net of costs of issuance, for the purposes as provided under this subdivision, and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under subdivision 2, paragraph (d).
+(a) Appropriation bonds may be sold and issued in amounts that, in the opinion of the commissioner, are necessary to provide sufficient funds to the commissioner of employment and economic development under subdivision 8, not to exceed $97,720,000 net of costs of issuance, for the purposes as provided under this subdivision, and pay debt service including capitalized interest, costs of issuance, costs of credit enhancement, or make payments under other agreements entered into under subdivision 2, paragraph (d). Notwithstanding section 16A.642 , this authorization is available until December 31, 2027.
 
 (b) The bonds authorized by this subdivision are for the purposes of financing public infrastructure projects authorized and approved by the city of Duluth under sections 469.50 to 469.54 . No bonds shall be sold under this subdivision until: (1) there has been a request pursuant to subdivision 2, paragraph (a); and (2) for any parking structure the requirements in section 469.54, subdivisions 2 and 3, paragraph (a), have been met. Upon certification of the required qualified expenditures under section 469.54, subdivision 3 , paragraph (a), by a medical business entity, bonds may be sold for a parking structure or structures benefiting that medical business entity, notwithstanding the status of certified qualified expenditures for another medical business entity.
 
@@ -4212,7 +4474,7 @@ The waiver of immunity by the state provided for by section 3.751, subdivision 1
 
 ### History:
 
-1Sp2019 c 6 art 10 s 1
+1Sp2019 c 6 art 10 s 1 ; 2020 c 83 art 1 s 3 ; 5Sp2020 c 3 art 5 s 2
 
 16A.969 MS 2018 [Repealed, 2019 c 2 art 1 s 9 ]
 
@@ -4242,11 +4504,11 @@ The definitions in this subdivision apply to this section.
 
 (e) "Commissioner" means the commissioner of management and budget.
 
-(f) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended, or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its attorney general, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
+(f) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended, or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
 
 (g) "General tobacco subaccount" means the account established by the authority within the tobacco settlement recovery account established under subdivision 12 for the net proceeds of bonds.
 
-(h) "Settlement agreement" means the settlement agreement and stipulation for entry of consent judgment, dated May 8, 1998, between the State of Minnesota, By Hubert Humphrey, III, Its attorney general, and Blue Cross and Blue Shield of Minnesota, on the one hand, and Philip Morris Incorporated, et al., on the other hand, and the subject of the consent judgment.
+(h) "Settlement agreement" means the settlement agreement and stipulation for entry of consent judgment, dated May 8, 1998, between the State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota, on the one hand, and Philip Morris Incorporated, et al., on the other hand, and the subject of the consent judgment.
 
 (i) "Net proceeds of bonds" means the gross proceeds of the sale of bonds issued under subdivision 5, less any amounts applied or to be applied to pay transaction and administrative expenses, including underwriting discount, to pay capitalized interest and to fund any reserves deemed necessary or appropriate by the authority, but does not include any investment earnings realized thereon.
 
@@ -4430,11 +4692,11 @@ If any provision of this section is held invalid, such provision shall be deemed
 
 (4) investment earnings on amounts in clauses (1) to (3).
 
-(c) "Consent Judgment" means the Consent Judgment, as the same has been and may be corrected, amended or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
+(c) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
 
 (d) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
 
-(e) "Settlement agreement" means the settlement agreement and Stipulation for Entry of Consent Judgment, dated May 8, 1998, between the State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota, on the one hand, and Philip Morris Incorporated, et al., on the other hand, and the subject of the Consent Judgment.
+(e) "Settlement agreement" means the settlement agreement and Stipulation for Entry of Consent Judgment, dated May 8, 1998, between the State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota, on the one hand, and Philip Morris Incorporated, et al., on the other hand, and the subject of the consent judgment.
 
 (f) "Tobacco settlement revenues" means all tobacco settlement payments received by the state on and after July 21, 2011, and required to be made, pursuant to the terms of the settlement agreement, by participating manufacturers and the state's rights to receive the tobacco settlement payments on and after July 21, 2011, exclusive of any payments made with respect to liability to make those payments for calendar years completed before July 21, 2011.
 
