@@ -396,7 +396,7 @@ Any violation of the provisions of this subdivision shall be a misdemeanor and p
 
 ## 72A.125 RENTAL VEHICLE PERSONAL ACCIDENT INSURANCE; SPECIAL REQUIREMENTS.
 
-### Subdivision 1. Definition.
+### Subdivision 1. Definitions.
 
 (a) "Auto rental company" means a corporation, partnership, individual, or other person that is engaged primarily in the renting of motor vehicles at per diem rates.
 
