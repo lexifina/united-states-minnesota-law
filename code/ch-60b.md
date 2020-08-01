@@ -182,11 +182,11 @@ The proceedings authorized by sections 60B.01 to 60B.61 may be applied to:
 
 (4) all other persons organized or in the process of organizing with the intent to do an insurance business in this state; and
 
-(5) all nonprofit service plan corporations incorporated or operating under the Nonprofit Health Service Plan Corporation Act, any health plan incorporated under chapter 317A, all fraternal benefit societies operating under chapter 64B, except those associations enumerated in section 64B.38 , all township mutual or other companies operating under chapter 67A, and all reciprocals or interinsurance exchanges operating under chapter 71A.
+(5) all nonprofit service plan corporations incorporated or operating under the Nonprofit Health Service Plan Corporation Act, all health maintenance organizations operating under chapter 62D, any health plan incorporated under chapter 317A, all fraternal benefit societies operating under chapter 64B, except those associations enumerated in section 64B.38 , all township mutual or other companies operating under chapter 67A, and all reciprocals or interinsurance exchanges operating under chapter 71A.
 
 ### History:
 
-1969 c 708 s 2 ; 1971 c 568 s 24 ; 1985 c 49 s 41 ; 1989 c 304 s 137 ; 1992 c 564 art 1 s 54 ; 1995 c 186 s 16 ; 1995 c 234 art 1 s 1 ; 1997 c 225 art 2 s 62
+1969 c 708 s 2 ; 1971 c 568 s 24 ; 1985 c 49 s 41 ; 1989 c 304 s 137 ; 1992 c 564 art 1 s 54 ; 1995 c 186 s 16 ; 1995 c 234 art 1 s 1 ; 1997 c 225 art 2 s 62 ; 2020 c 80 art 2 s 1
 
 ## 60B.03 DEFINITIONS.
 
@@ -1102,7 +1102,7 @@ A transfer of property for or on account of a new and contemporaneous considerat
 
 ### Subd. 5. Indemnifying transfers also voidable.
 
-If any lien deemed voidable under subdivision 1, clause (b), has been dissolved by the furnishing of a bond or other obligation, the surety on which has been indemnified directly or indirectly by the transfer of or the creation of a lien upon any property of an insurer before the filing of a petition under sections 60B.01 to 60B.61 which results in a liquidation order, the indemnifying transfer or lien shall also be deemed voidable.
+If any lien deemed voidable under subdivision 1, paragraph (b), has been dissolved by the furnishing of a bond or other obligation, the surety on which has been indemnified directly or indirectly by the transfer of or the creation of a lien upon any property of an insurer before the filing of a petition under sections 60B.01 to 60B.61 which results in a liquidation order, the indemnifying transfer or lien shall also be deemed voidable.
 
 ### Subd. 6. Avoidance of lien.
 
@@ -1134,7 +1134,7 @@ If an insurer, directly or indirectly, within four months before the filing of a
 
 ### History:
 
-1969 c 708 s 32 ; 1986 c 444
+1969 c 708 s 32 ; 1986 c 444; 2020 c 83 art 1 s 6
 
 ## 60B.33 CLAIMS OF HOLDERS OF VOID OR VOIDABLE RIGHTS.
 
@@ -1280,7 +1280,7 @@ The liquidator may consider any claim filed late which is not covered by subdivi
 
 (8) The name and address of the claimant and the claimant's attorney, if any.
 
-(b) No claim need be considered or allowed if it does not contain all the information under clause (a) which may be applicable. The liquidator may require that a prescribed form be used and may require that other information and documents be included.
+(b) No claim need be considered or allowed if it does not contain all the information under paragraph (a) which may be applicable. The liquidator may require that a prescribed form be used and may require that other information and documents be included.
 
 ### Subd. 2. Supplementary information.
 
@@ -1292,7 +1292,7 @@ No judgment or order against an insured or the insurer entered after the filing 
 
 ### History:
 
-1969 c 708 s 38 ; 1986 c 444
+1969 c 708 s 38 ; 1986 c 444; 2020 c 83 art 1 s 7
 
 ## 60B.39 SPECIAL CLAIMS.
 
@@ -1332,7 +1332,7 @@ Whenever any third party asserts a cause of action against an insured of an insu
 
 ### Subd. 2. Insured's claim.
 
-Whether or not the third party files a claim, the insured may file a claim on the insured's own behalf in the liquidation. If the insured fails to file a claim by the date for filing claims specified in the order of liquidation or within 60 days after mailing of the notice required by section 60B.26, subdivision 1 , clause (b), whichever is later, the insured is an unexcused late filer.
+Whether or not the third party files a claim, the insured may file a claim on the insured's own behalf in the liquidation. If the insured fails to file a claim by the date for filing claims specified in the order of liquidation or within 60 days after mailing of the notice required by section 60B.26, subdivision 1 , paragraph (b), whichever is later, the insured is an unexcused late filer.
 
 ### Subd. 3. Procedure for insured's claim.
 
@@ -1344,7 +1344,7 @@ If several claims founded upon one policy or contract of coverage are filed, whe
 
 ### History:
 
-1969 c 708 s 40 ; 1986 c 444
+1969 c 708 s 40 ; 1986 c 444; 2020 c 83 art 1 s 8
 
 ## 60B.41 DISPUTED CLAIMS.
 
@@ -1552,7 +1552,7 @@ Under the direction of the court, the liquidator shall pay dividends in a manner
 
 ### Subd. 2. Excess assets.
 
-(a) Upon liquidation of a domestic mutual insurance company, any assets held in excess of its liabilities and the amounts which may be paid to its members as provided under clause (b) shall be paid into the state treasury to the credit of the general fund.
+(a) Upon liquidation of a domestic mutual insurance company, any assets held in excess of its liabilities and the amounts which may be paid to its members as provided under paragraph (b) shall be paid into the state treasury to the credit of the general fund.
 
 (b) The maximum amount payable upon liquidation to any member for and on account of membership in a domestic mutual insurance company, in addition to the insurance benefits promised in the policy, shall be the total of all premium payments made by the member with interest at the legal rate compounded annually.
 
@@ -1586,7 +1586,7 @@ Notice of the application shall be given to the guaranty associations in, and to
 
 ### History:
 
-1969 c 399 s 1 ; 1969 c 708 s 46 ; 1977 c 273 s 20 ; 1985 c 255 s 2 -5; 1986 c 444
+1969 c 399 s 1 ; 1969 c 708 s 46 ; 1977 c 273 s 20 ; 1985 c 255 s 2 -5; 1986 c 444; 2020 c 83 art 1 s 9
 
 ## 60B.47 UNCLAIMED AND WITHHELD FUNDS.
 
