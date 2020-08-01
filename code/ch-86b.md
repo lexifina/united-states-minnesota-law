@@ -16,11 +16,11 @@ GENERAL PROVISIONS
 
 86B.106 | BARRING VEHICLES FROM UNSAFE ICE.
 
-86B.107 | REMOVAL OF SUBMERGED VEHICLES FROM WATERS OF THE STATE.
+86B.107 | REMOVING SUBMERGED VEHICLES FROM STATE WATERS.
 
 86B.111 | NAVIGATION MARKERS AND BUOYS.
 
-86B.115 | USE OF DOCKS AND STRUCTURES FOR ADVERTISING.
+86B.115 | USING DOCKS AND STRUCTURES FOR ADVERTISING.
 
 86B.121 | RACES, COMPETITIONS, AND EXHIBITIONS.
 
@@ -102,7 +102,7 @@ WATER SAFETY FUNDING
 
 86B.701 | FUNDING COUNTY WATER SAFETY.
 
-86B.705 | ALLOCATION OF WATER RECREATION ACCOUNT AND FINES AND FORFEITED BAIL MONEY.
+86B.705 | ALLOCATING WATER RECREATION ACCOUNT, FINES, AND FORFEITED BAIL MONEY.
 
 86B.706 | WATER RECREATION ACCOUNT; RECEIPTS AND PURPOSE.
 
@@ -122,7 +122,7 @@ WATERCRAFT TITLING
 
 86B.825 | CERTIFICATE OF TITLE REQUIRED.
 
-86B.830 | APPLICATION AND ISSUANCE OF CERTIFICATE OF TITLE.
+86B.830 | APPLYING FOR AND ISSUING CERTIFICATE OF TITLE.
 
 86B.835 | DEALER ACQUISITION AND TRANSFER.
 
@@ -134,7 +134,7 @@ WATERCRAFT TITLING
 
 86B.850 | DUPLICATE CERTIFICATE.
 
-86B.855 | SUSPENSION OR REVOCATION OF CERTIFICATE.
+86B.855 | SUSPENDING OR REVOKING CERTIFICATE.
 
 86B.860 | RESPONSIBILITIES OF COMMISSIONER.
 
@@ -152,7 +152,7 @@ WATERCRAFT TITLING
 
 86B.895 | SATISFACTION OF SECURITY INTEREST.
 
-86B.900 | DISCLOSURE OF SECURITY AGREEMENT.
+86B.900 | DISCLOSING SECURITY AGREEMENT.
 
 86B.905 | EFFECT OF SUSPENSION OR REVOCATION ON SECURITY INTEREST.
 
@@ -358,7 +358,7 @@ The commissioner may enter into reciprocity agreements or otherwise certify boat
 
 1992 c 584 s 1 ; 1Sp2001 c 2 s 90
 
-## 86B.107 REMOVAL OF SUBMERGED VEHICLES FROM WATERS OF THE STATE.
+## 86B.107 REMOVING SUBMERGED VEHICLES FROM STATE WATERS.
 
 ### Subdivision 1. Definitions.
 
@@ -382,11 +382,11 @@ The commissioner may enter into reciprocity agreements or otherwise certify boat
 
 ## 86B.111 NAVIGATION MARKERS AND BUOYS.
 
-### Subdivision 1. Permit for placement of navigation hazards.
+### Subdivision 1. Permit for placing navigation hazards.
 
 The commissioner may require that a permit is obtained for the placement of a structure or device determined by the commissioner to constitute a hazard to navigation.
 
-### Subd. 2. Removal and damage to buoys prohibited.
+### Subd. 2. Removing and damaging buoys prohibited.
 
 Except as authorized by the commissioner, a person may not obstruct, remove, damage, or destroy a buoy or structure placed in the waters of this state in accordance with this chapter or by authority of the United States.
 
@@ -394,7 +394,7 @@ Except as authorized by the commissioner, a person may not obstruct, remove, dam
 
 A person may not place buoys or other waterway markers unless the markers conform with the uniform marking system established by the commissioner.
 
-### Subd. 4. Government does not have duty to mark all hazards.
+### Subd. 4. No duty to mark all hazards.
 
 The marking of certain hazards to navigation on, in, or adjacent to the waters of this state by a governmental agency does not incur a duty to mark all navigational hazards by the agency or another agency.
 
@@ -402,7 +402,7 @@ The marking of certain hazards to navigation on, in, or adjacent to the waters o
 
 1990 c 391 art 9 s 5
 
-## 86B.115 USE OF DOCKS AND STRUCTURES FOR ADVERTISING.
+## 86B.115 USING DOCKS AND STRUCTURES FOR ADVERTISING.
 
 A person may not use a fixed or anchored structure on the waters of this state, not a part of a pier or dock extending from shore, for advertising purposes.
 
@@ -428,7 +428,7 @@ A person may not use a fixed or anchored structure on the waters of this state, 
 
 The commissioner shall prescribe safety standards for watercraft offered for lease, rent, or hire.
 
-### Subd. 2. Suspension or revocation of license.
+### Subd. 2. Suspending or revoking license.
 
 (a) The commissioner may suspend or revoke the license of a watercraft offered for rent, lease, or hire:
 
@@ -472,7 +472,7 @@ The commissioner may contract for services to provide training and testing servi
 
 ## 86B.201 STATE LAW AND LOCAL ORDINANCE AUTHORITY.
 
-### Subdivision 1. Application of state law.
+### Subdivision 1. Applying state law.
 
 The provisions of this chapter and of other applicable laws of this state shall govern the operation, equipment, numbering, and all other related matters for a watercraft operated on the waters of this state, or the time when an activity regulated by this chapter may take place.
 
@@ -488,7 +488,7 @@ A person may access any public waters through public land with a hand-carried no
 
 ### Subd. 4. Construction area restrictions.
 
-The commissioner, after consulting with the governmental units and contractors involved in a construction project, may adopt, by written order, temporary water surface use controls for recreational uses at public construction and maintenance sites that cross or are adjacent to waters of the state for a period of time not to exceed the duration of the construction or maintenance project. Temporary controls adopted under this subdivision are exempt from the rulemaking requirements of chapter 14 and section 14.386 does not apply.
+The commissioner, after consulting with the governmental units and contractors involved in a construction project, may adopt, by written order, temporary water surface use controls for recreational uses at public construction and maintenance sites that cross or are adjacent to waters of the state for a period of time not to exceed the duration of the construction or maintenance project. Temporary controls adopted under this subdivision are exempt from the rulemaking requirements of chapter 14, and section 14.386 does not apply.
 
 ### History:
 
@@ -512,7 +512,7 @@ The commissioner shall develop and publish guidelines to assist counties adoptin
 
 A surface use zoning ordinance adopted under subdivisions 2 to 5 by a local governmental unit after May 25, 1973, is invalid unless it is approved by the commissioner.
 
-### Subd. 4. Approval of ordinances.
+### Subd. 4. Approving ordinances.
 
 A proposed surface use zoning ordinance must be submitted to the commissioner for review and approval before adoption. The commissioner must approve or disapprove the proposed ordinance within 120 days after receiving it. If the commissioner disapproves the proposed ordinance, the commissioner must return it to the local governmental unit with a written statement of the reasons for disapproval.
 
@@ -720,7 +720,7 @@ A person may not operate a watercraft within a water area that has been marked o
 
 A person may not ride or sit and a person may not operate a motorboat while a person is riding or sitting on (i) the starboard or port gunwales; (ii) the decking over the bow, sides, or stern; or (iii) the transom, of a motorboat while underway unless the motorboat is provided with adequate guards or railing to prevent passengers from falling overboard.
 
-### Subd. 6. Law enforcement watercraft displaying emergency lights.
+### Subd. 6. Law enforcement watercraft; emergency lights.
 
 When approaching and passing a law enforcement watercraft with its emergency lights activated, the operator of a watercraft must safely move the watercraft away from the law enforcement watercraft and maintain a slow-no wake speed while within 150 feet of the law enforcement watercraft.
 
@@ -844,7 +844,7 @@ A person may not operate a motorboat under any condition of load, acceleration, 
 
 (b) The noise limits in paragraph (a) do not preclude enforcement of other laws relating to motorboat noise. The officer or deputy doing the testing shall determine which test or tests shall be used. Failure to pass either the pass-by or stationary idle test is a violation of this section.
 
-(c) Equivalent noise levels under paragraph (a) shall be specified by the commissioner by written order and published in the State Register. The noise level determinations are exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(c) Equivalent noise levels under paragraph (a) shall be specified by the commissioner by written order and published in the State Register. The noise level determinations are exempt from the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### Subd. 3. Applicability.
 
@@ -976,9 +976,9 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 ### Subd. 13. Coroner to report death.
 
-Every coroner or medical examiner shall report in writing to the Department of Natural Resources the death of any person within the jurisdiction of the coroner or medical examiner as the result of an accident involving any watercraft or drowning and the circumstances of the accident. The report shall be made within 15 days after the death or recovery.
+(a) Every coroner or medical examiner shall report in writing to the Department of Natural Resources the death of any person within the jurisdiction of the coroner or medical examiner as the result of an accident involving any watercraft or drowning and the circumstances of the accident. The report shall be made within 15 days after the death or recovery.
 
-In the case of operators killed in watercraft accidents, or the death of passengers or drowning victims 14 years of age or older, who die within four hours after accident, the coroner or medical examiner shall examine the body and shall make tests as are necessary to determine the presence and percentage concentration of alcohol, and drugs if feasible, in the blood of the victim. This information shall be included in each report submitted pursuant to the provisions of this subdivision and shall be tabulated by the Department of Natural Resources. Periodically, the commissioner of natural resources must transmit a summary of the reports to the commissioner of public safety.
+(b) In the case of operators killed in watercraft accidents, or the death of passengers or drowning victims 14 years of age or older, who die within four hours after accident, the coroner or medical examiner shall examine the body and shall make tests as are necessary to determine the presence and percentage concentration of alcohol, and drugs if feasible, in the blood of the victim. This information shall be included in each report submitted pursuant to the provisions of this subdivision and shall be tabulated by the Department of Natural Resources. Periodically, the commissioner of natural resources must transmit a summary of the reports to the commissioner of public safety.
 
 ### History:
 
@@ -1044,7 +1044,7 @@ A watercraft license is valid for three calendar years or a portion of the three
 
 Watercraft licenses may be renewed in the same manner as applying for the original license.
 
-### Subd. 7. Notification of change of address by licensee.
+### Subd. 7. Notice of change of address by licensee.
 
 If the address of an owner of a licensed watercraft changes so that it does not conform with the address on the watercraft license, the owner must notify the commissioner in writing by 30 days after the address change occurs on a form prescribed by the commissioner.
 
@@ -1338,7 +1338,7 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 ### Subd. 6. Rulemaking exemption.
 
-The test procedures under subdivisions 2, 3, and 4 shall be established by written order by the commissioner and published in the State Register. The establishment of test procedures is exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+The test procedures under subdivisions 2, 3, and 4 shall be established by written order by the commissioner and published in the State Register. The establishment of test procedures is exempt from the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### History:
 
@@ -1508,7 +1508,7 @@ A person may not scuba or skin dive while in possession of a spear from sunset t
 
 1990 c 391 art 9 s 35 ; 2017 c 93 art 2 s 40
 
-## 86B.705 ALLOCATION OF WATER RECREATION ACCOUNT AND FINES AND FORFEITED BAIL MONEY.
+## 86B.705 ALLOCATING WATER RECREATION ACCOUNT, FINES, AND FORFEITED BAIL MONEY.
 
 ### Subdivision 1. Water recreation account.
 
@@ -1764,7 +1764,7 @@ A person may not sell or otherwise transfer a titled watercraft without deliveri
 
 A person acquiring a watercraft, required to have a certificate of title under this section, through a sale or gift does not acquire a right, title, claim, or interest in the watercraft until the person has been issued a certificate of title to the watercraft or has received a manufacturer's or importer's certificate. A waiver or estoppel does not operate in favor of that person against another person who has obtained possession of the certificate of title or manufacturer's or importer's certificate for the watercraft for valuable consideration.
 
-### Subd. 6. Watercraft license may not be issued without title.
+### Subd. 6. No license without title.
 
 The commissioner may not issue or renew a watercraft license to an owner of a titled watercraft unless the owner has been issued or has applied for a certificate of title for the watercraft.
 
@@ -1772,7 +1772,7 @@ The commissioner may not issue or renew a watercraft license to an owner of a ti
 
 1989 c 335 art 1 s 223 ; 1990 c 391 art 10 s 3 ; 1995 c 207 art 9 s 60 ; 2001 c 185 s 21 ; 2008 c 350 art 1 s 1 ; 2011 c 107 s 42 ; 2013 c 121 s 27
 
-## 86B.830 APPLICATION AND ISSUANCE OF CERTIFICATE OF TITLE.
+## 86B.830 APPLYING FOR AND ISSUING CERTIFICATE OF TITLE.
 
 ### Subdivision 1. Application.
 
@@ -1858,7 +1858,7 @@ The owner of a titled watercraft must apply for the first certificate of title o
 
 (b) Records relating to watercraft titling maintained by the commissioner are public records and are open to public inspection during regular office hours.
 
-### Subd. 6. Grounds for refusal to issue certificate of title.
+### Subd. 6. Grounds for refusing to issue.
 
 The commissioner may not issue a certificate of title if a required fee is not paid or the commissioner has reasonable grounds to believe that:
 
@@ -2002,7 +2002,7 @@ The commissioner may distribute permits in booklet form to licensed dealers. If 
 
 [Repealed, 2011 c 107 s 108 ]
 
-### Subd. 3. Disappearance of original certificate.
+### Subd. 3. Loss of original certificate.
 
 If a certificate of title is lost, stolen, or destroyed, the owner or legal representative of the owner named in the certificate may obtain a duplicate by applying to the commissioner, furnishing information the commissioner requires concerning the original certificate, and the circumstances of its loss or destruction.
 
@@ -2018,7 +2018,7 @@ If a lost or stolen certificate of title for which a duplicate has been issued i
 
 1989 c 335 art 1 s 228 ; 1990 c 391 art 10 s 3 ; 2011 c 107 s 44
 
-## 86B.855 SUSPENSION OR REVOCATION OF CERTIFICATE.
+## 86B.855 SUSPENDING OR REVOKING CERTIFICATE.
 
 ### Subdivision 1. Suspension or revocation.
 
@@ -2192,7 +2192,7 @@ Upon the satisfaction of a security interest in a watercraft for which the certi
 
 1989 c 335 art 1 s 237 ; 1990 c 391 art 10 s 3
 
-## 86B.900 DISCLOSURE OF SECURITY AGREEMENT.
+## 86B.900 DISCLOSING SECURITY AGREEMENT.
 
 A secured party named in a certificate of title, upon written request of the owner or other secured party named on the certificate, must disclose pertinent information about the security agreement and the indebtedness secured by it.
 
