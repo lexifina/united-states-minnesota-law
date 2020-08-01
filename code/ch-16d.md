@@ -316,11 +316,11 @@ Notwithstanding chapter 334, the rate of interest is the rate established by the
 
 ### Subd. 3. Exclusion.
 
-A state agency may not charge interest under this section on overpayments of assistance benefits under the programs formerly codified in sections 256.031 to 256.0361 , 256.72 to 256.87 , and under chapters 119B, 256D, and 256I, or the federal food stamp program. Notwithstanding this prohibition, any debts that have been reduced to judgment under these programs are subject to the interest charges provided under section 549.09 .
+A state agency may not charge interest under this section on overpayments of assistance benefits under the programs formerly codified in sections 256.031 to 256.0361 , 256.72 to 256.87 , and under chapters 119B, 256D, and 256I, or the federal Supplemental Nutrition Assistance Program (SNAP). Notwithstanding this prohibition, any debts that have been reduced to judgment under these programs are subject to the interest charges provided under section 549.09 .
 
 ### History:
 
-1995 c 254 art 5 s 11 ; 1999 c 159 s 4 ; 2003 c 112 art 1 s 15 ,16; 2005 c 151 art 2 s 17 ; 2007 c 147 art 2 s 2 ; 2009 c 101 art 2 s 109
+1995 c 254 art 5 s 11 ; 1999 c 159 s 4 ; 2003 c 112 art 1 s 15 ,16; 2005 c 151 art 2 s 17 ; 2007 c 147 art 2 s 2 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 9 art 1 s 42
 
 ## 16D.14 VENUE.
 
