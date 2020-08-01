@@ -148,8 +148,6 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 18. Licensed real property appraiser.
 
 "Licensed real property appraiser" means an individual licensed under this chapter to perform appraisals on noncomplex one-family to four-family residential units or agricultural property having a transactional value of less than $1,000,000 and complex one-family to four-family residential units or agricultural property having a transactional value of less than $250,000.
@@ -211,8 +209,6 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 ### History:
 
 2009 c 63 s 61 ; 2011 c 15 s 5 ; 1Sp2019 c 7 art 10 s 3 ,4
-
-NOTE: The repeal of subdivision 17 is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
 
 ## 82B.03 PROHIBITIONS.
 
@@ -594,8 +590,6 @@ In addition to the fees required for licensure under this section, the commissio
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 3. Conformance to Appraisal Qualifications Board criteria.
 
 (a) The requirements to obtain a trainee real property appraiser, licensed real property appraiser, certified residential real property appraiser, or certified general real property appraiser license are the education, examination, and experience requirements established by the Appraiser Qualifications Board of the Appraisal Foundation and published in the most recent version of the Real Property Appraiser Qualification Criteria.
@@ -606,45 +600,31 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 2005 c 100 s 9 ; 2006 c 235 s 1 ; 2013 c 135 art 3 s 11 ; 1Sp2019 c 7 art 10 s 7
 
-NOTE: The repeal of subdivision 2 is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
-
 ## 82B.10
 
 ### Subdivision 1.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 2.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
 
 ### Subd. 3.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 4.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
 
 ### Subd. 5.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 6.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
 
 ### Subd. 7.
 
@@ -654,15 +634,9 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 9.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
-
-NOTE: The repeal of subdivisions 1, 2, 3, 4, 5, 6, 8, and 9, is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
 
 ## 82B.105 RECIPROCITY.
 
@@ -681,8 +655,6 @@ There are five classes of license for real estate appraisers.
 ### Subd. 2.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
 
 ### Subd. 2a. Trainee real property appraiser.
 
@@ -720,11 +692,7 @@ If more than 12 months are necessary to complete the assignment, a new temporary
 
 1989 c 341 art 1 s 11 ; 1991 c 97 s 4 ; 1992 c 363 art 1 s 3 ; 1992 c 587 art 4 s 1 ,2; 1993 c 309 s 25 ; 2005 c 100 s 11 ; 2006 c 235 s 2 ,3; 2011 c 108 s 45 ; 1Sp2019 c 7 art 10 s 8 ,9
 
-NOTE: The repeal of subdivision 2 is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
-
 82B.12 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-NOTE: The repeal of this section is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
 
 ## 82B.13 EDUCATION PREREQUISITES.
 
@@ -736,8 +704,6 @@ As a prerequisite for licensing as a trainee real property appraiser, an applica
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 2.
 
 [Repealed, 1991 c 97 s 17 ]
@@ -746,43 +712,29 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 4.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
 
 ### Subd. 5.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 6.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-[See Note.]
 
 ### Subd. 7.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### Subd. 8.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
-[See Note.]
-
 ### History:
 
 1989 c 341 art 1 s 13 ; 1991 c 97 s 5 -7; 1992 c 587 art 4 s 3 ; 1993 c 309 s 31 ; 1997 c 222 s 37 -39; 2005 c 100 s 12 -15; 2006 c 235 s 4 -8; 2009 c 63 s 69 -71; 2011 c 108 s 46 ; 2013 c 135 art 3 s 13 -17; 2014 c 198 art 1 s 5 ; 1Sp2019 c 7 art 10 s 10
-
-NOTE: The repeal of subdivisions 1a, 3, 4, 5, 6, 7, and 8, is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
 
 ## 82B.135 COURSE COMPLETION CERTIFICATIONS FOR REAL ESTATE APPRAISER LICENSE.
 
@@ -803,8 +755,6 @@ Students are responsible for maintaining copies of course completion certificate
 2009 c 63 s 72 ; 2014 c 198 art 1 s 6
 
 82B.14 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
-
-NOTE: The repeal of this section is effective January 1, 2020. The text may be viewed at MS 2018 in the statutes archives.
 
 ## 82B.15 NONRESIDENT SERVICE OF PROCESS.
 
@@ -1076,7 +1026,7 @@ If a licensed real estate appraiser enters into an agreement to perform a market
 
 ### Subdivision 1. Requirement.
 
-The commissioner shall certify and transmit to the appraisal subcommittee established pursuant to the Federal Institutions Reform, Recovery, and Enforcement Act of 1989, Public Law 100-73, the names of those licensees who have satisfied the requirements for certification and licensure established by the appraisal subcommittee and to collect and transmit any required fees.
+The commissioner shall certify and transmit to the Appraisal Subcommittee established pursuant to the Federal Institutions Reform, Recovery, and Enforcement Act of 1989, Public Law 100-73, the names of those licensees who have satisfied the requirements for certification and licensure established by the Appraisal Subcommittee and to collect and transmit any required fees.
 
 ### Subd. 2. Publication of federal certification criteria.
 
