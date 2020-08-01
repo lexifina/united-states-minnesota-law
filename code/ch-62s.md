@@ -526,7 +526,7 @@ This policy provides coverage in the form of a fixed dollar indemnity benefit fo
 
 (Activities of daily living and cognitive impairment shall be used to measure an insured's need for long-term care and must be defined and described as part of the outline of coverage.)
 
-(Any benefit screens must be explained in this section. If these screens differ for different benefits, explanation of the screen should accompany each benefit description. If an attending physician or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too must be specified. If activities of daily living (ADLs) are used to measure an insured's need for long-term care, then these qualifying criteria or screens must be explained.)
+(Any benefit screens must be explained in this section. If these screens differ for different benefits, explanation of the screen should accompany each benefit description. If an attending physician, advanced practice registered nurse, or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too must be specified. If activities of daily living (ADLs) are used to measure an insured's need for long-term care, then these qualifying criteria or screens must be explained.)
 
 (10) LIMITATIONS AND EXCLUSIONS:
 
@@ -580,7 +580,7 @@ The outline of coverage must include the inflation protection information requir
 
 ### History:
 
-1997 c 71 art 1 s 8 ; 2006 c 255 s 37 ; 2006 c 282 art 17 s 3
+1997 c 71 art 1 s 8 ; 2006 c 255 s 37 ; 2006 c 282 art 17 s 3 ; 2020 c 115 art 4 s 16
 
 ## 62S.081 REQUIRED DISCLOSURE OF RATING PRACTICES TO CONSUMERS.
 
@@ -958,7 +958,7 @@ With regard to life insurance policies that provide an accelerated benefit for l
 
 ### Subd. 5b. Benefit triggers.
 
-Activities of daily living and cognitive impairment must be used to measure an insured's need for long-term care and must be described in the policy or certificate in a separate paragraph and must be labeled "Eligibility for the Payment of Benefits." Any additional benefit triggers must also be explained in this section. If these triggers differ for different benefits, explanation of the trigger must accompany each benefit description. If an attending physician or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too shall be specified.
+Activities of daily living and cognitive impairment must be used to measure an insured's need for long-term care and must be described in the policy or certificate in a separate paragraph and must be labeled "Eligibility for the Payment of Benefits." Any additional benefit triggers must also be explained in this section. If these triggers differ for different benefits, explanation of the trigger must accompany each benefit description. If an attending physician, advanced practice registered nurse, or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too shall be specified.
 
 ### Subd. 6. Qualified long-term care insurance policy.
 
@@ -966,7 +966,7 @@ A qualified long-term care insurance policy must include a disclosure statement 
 
 ### History:
 
-1997 c 71 art 1 s 20 ; 2006 c 255 s 43 ; 2006 c 282 art 17 s 9 ; 2008 c 344 s 26 -28
+1997 c 71 art 1 s 20 ; 2006 c 255 s 43 ; 2006 c 282 art 17 s 9 ; 2008 c 344 s 26 -28; 2020 c 115 art 4 s 17
 
 ## 62S.21 PROHIBITION AGAINST POSTCLAIMS UNDERWRITING.
 
@@ -976,7 +976,7 @@ All applications for long-term care insurance policies or certificates, except t
 
 ### Subd. 2. Medication information required.
 
-If an application for long-term care insurance contains a question which asks whether the applicant has had medication prescribed by a physician, it must also ask the applicant to list the medication that has been prescribed. If the medications listed in the application were known by the insurer, or should have been known at the time of application, to be directly related to a medical condition for which coverage would otherwise be denied, then the policy or certificate shall not be rescinded for that condition.
+If an application for long-term care insurance contains a question which asks whether the applicant has had medication prescribed by a physician or advanced practice registered nurse, it must also ask the applicant to list the medication that has been prescribed. If the medications listed in the application were known by the insurer, or should have been known at the time of application, to be directly related to a medical condition for which coverage would otherwise be denied, then the policy or certificate shall not be rescinded for that condition.
 
 ### Subd. 3. Language required.
 
@@ -1014,7 +1014,7 @@ An insurer or other entity selling or issuing long-term care insurance benefits 
 
 ### History:
 
-1997 c 71 art 1 s 21
+1997 c 71 art 1 s 21 ; 2020 c 115 art 4 s 18
 
 ## 62S.22 MINIMUM STANDARDS FOR HOME HEALTH AND COMMUNITY CARE BENEFITS.
 
@@ -1832,7 +1832,7 @@ For purposes of this section, the following terms have the meanings given them:
 
 The term "chronically ill individual" does not include an individual otherwise meeting these requirements unless within the preceding 12-month period a licensed health care practitioner has certified that the individual meets these requirements.
 
-(c) "Licensed health care practitioner" means a physician, as defined in section 1861(r)(1) of the Social Security Act, a registered professional nurse, licensed social worker, or other individual who meets requirements prescribed by the Secretary of the Treasury.
+(c) "Licensed health care practitioner" means a physician, as defined in section 1861(r)(1) of the Social Security Act, an advanced practice registered nurse, a registered professional nurse, licensed social worker, or other individual who meets requirements prescribed by the Secretary of the Treasury.
 
 (d) "Maintenance or personal care services" means any care the primary purpose of which is the provision of needed assistance with any of the disabilities as a result of which the individual is a chronically ill individual, including the protection from threats to health and safety due to severe cognitive impairment.
 
@@ -1856,7 +1856,7 @@ Qualified long-term care insurance contracts must include a clear description of
 
 ### History:
 
-2008 c 344 s 35
+2008 c 344 s 35 ; 2020 c 115 art 4 s 19
 
 ## 62S.27 FILING REQUIREMENT.
 
