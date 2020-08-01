@@ -48,7 +48,7 @@ Section | Headnote
 
 72B.136 | ESCROW OR TRUST ACCOUNTS.
 
-72B.14 | VIOLATIONS.
+72B.14 | MS 2018 [Repealed, 2020 c 80 art 1 s 29 ]
 
 ## 72B.01 PURPOSE AND SCOPE.
 
@@ -754,10 +754,4 @@ A public adjuster who receives, accepts, or holds any funds on behalf of an insu
 
 2009 c 63 s 58 ,78
 
-## 72B.14 VIOLATIONS.
-
-A person who violates sections 72B.01 to 72B.14 , or the terms of any license or permit under sections 72B.01 to 72B.14 , or any lawful order of the commissioner in accordance with sections 72B.01 to 72B.14 , shall be subject to a fine imposed by the commissioner, not in excess of $500, which may be imposed in addition to the penalties prescribed in the provisions dealing with the suspension or revocation of licenses or permits.
-
-### History:
-
-1971 c 704 s 14
+72B.14 MS 2018 [Repealed, 2020 c 80 art 1 s 29 ]
