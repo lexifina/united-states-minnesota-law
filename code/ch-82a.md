@@ -472,7 +472,7 @@ No person shall, in connection with the offer or sale of any membership camping 
 
 No membership camping operator shall:
 
-(1) sell or offer to sell any membership camping contract with respect to a campground located in this state which is subject to a blanket encumbrance unless;
+(1) sell or offer to sell any membership camping contract with respect to a campground located in this state which is subject to a blanket encumbrance unless:
 
 (i) each person holding an interest in a blanket encumbrance shall have executed and delivered a nondisturbance agreement and recorded the agreement in the real estate records of the county in which the campground is located; or
 
