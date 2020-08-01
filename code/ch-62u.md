@@ -6,7 +6,7 @@ Section | Headnote
 
 62U.02 | PAYMENT RESTRUCTURING; QUALITY INCENTIVE PAYMENTS.
 
-62U.03 | PAYMENT RESTRUCTURING; CARE COORDINATION PAYMENTS.
+62U.03 | HEALTH CARE HOMES.
 
 62U.04 | PAYMENT REFORM; HEALTH CARE COSTS; QUALITY OUTCOMES.
 
@@ -92,9 +92,9 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### Subdivision 1. Development.
 
-(a) The commissioner of health shall develop a standardized set of measures for use by health plan companies as specified in subdivision 5. As part of the standardized set of measures, the commissioner shall establish statewide measures by which to assess the quality of health care services offered by health care providers, including health care providers certified as health care homes under section 256B.0751 . The statewide measures shall be used for the quality incentive payment system developed in subdivision 2 and the quality transparency requirements in subdivision 3. The statewide measures must:
+(a) The commissioner of health shall develop a standardized set of measures for use by health plan companies as specified in subdivision 5. As part of the standardized set of measures, the commissioner shall establish statewide measures by which to assess the quality of health care services offered by health care providers, including health care providers certified as health care homes under section 62U.03 . The statewide measures shall be used for the quality incentive payment system developed in subdivision 2 and the quality transparency requirements in subdivision 3. The statewide measures must:
 
-(1) for purposes of assessing the quality of care provided at physician clinics, including clinics certified as health care homes under section 256B.0751 , be selected from the available measures as defined in Code of Federal Regulations, title 42, part 414 or 495, as amended, unless the stakeholders identified under paragraph (b) determine that a particular diagnosis, condition, service, or procedure is not reflected in any of the available measures in a way that meets identified needs;
+(1) for purposes of assessing the quality of care provided at physician clinics, including clinics certified as health care homes under section 62U.03 , be selected from the available measures as defined in Code of Federal Regulations, title 42, part 414 or 495, as amended, unless the stakeholders identified under paragraph (b) determine that a particular diagnosis, condition, service, or procedure is not reflected in any of the available measures in a way that meets identified needs;
 
 (2) be based on medical evidence;
 
@@ -108,7 +108,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 The measures may also include measures of care infrastructure and patient satisfaction.
 
-(b) By June 30, 2018, the commissioner shall develop a measurement framework that identifies the most important elements for assessing the quality of care, articulates statewide quality improvement goals, ensures clinical relevance, fosters alignment with other measurement efforts, and defines the roles of stakeholders. By December 15, 2018, the commissioner shall use the framework to update the statewide measures used to assess the quality of health care services offered by health care providers, including health care providers certified as health care homes under section 256B.0751 . No more than six statewide measures shall be required for single-specialty physician practices and no more than ten statewide measures shall be required for multispecialty physician practices. Measures in addition to the six statewide measures for single-specialty practices and the ten statewide measures for multispecialty practices may be included for a physician practice if derived from administrative claims data. Care infrastructure measures collected according to section 62J.495 shall not be counted toward the maximum number of measures specified in this paragraph. The commissioner shall develop the framework in consultation with stakeholders that include consumer, community, and advocacy organizations representing diverse communities and patients; health plan companies; health care providers whose quality is assessed, including providers who serve primarily socioeconomically complex patient populations; health care purchasers; community health boards; and quality improvement and measurement organizations. The commissioner, in consultation with stakeholders, shall review the framework at least once every three years. The commissioner shall also submit a report to the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance by September 30, 2018, summarizing the development of the measurement framework and making recommendations on the type and appropriate maximum number of measures in the statewide measures set for implementation on January 1, 2020.
+(b) By June 30, 2018, the commissioner shall develop a measurement framework that identifies the most important elements for assessing the quality of care, articulates statewide quality improvement goals, ensures clinical relevance, fosters alignment with other measurement efforts, and defines the roles of stakeholders. By December 15, 2018, the commissioner shall use the framework to update the statewide measures used to assess the quality of health care services offered by health care providers, including health care providers certified as health care homes under section 62U.03 . No more than six statewide measures shall be required for single-specialty physician practices and no more than ten statewide measures shall be required for multispecialty physician practices. Measures in addition to the six statewide measures for single-specialty practices and the ten statewide measures for multispecialty practices may be included for a physician practice if derived from administrative claims data. Care infrastructure measures collected according to section 62J.495 shall not be counted toward the maximum number of measures specified in this paragraph. The commissioner shall develop the framework in consultation with stakeholders that include consumer, community, and advocacy organizations representing diverse communities and patients; health plan companies; health care providers whose quality is assessed, including providers who serve primarily socioeconomically complex patient populations; health care purchasers; community health boards; and quality improvement and measurement organizations. The commissioner, in consultation with stakeholders, shall review the framework at least once every three years. The commissioner shall also submit a report to the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance by September 30, 2018, summarizing the development of the measurement framework and making recommendations on the type and appropriate maximum number of measures in the statewide measures set for implementation on January 1, 2020.
 
 (c) Effective July 1, 2016, the commissioner shall stratify quality measures by race, ethnicity, preferred language, and country of origin beginning with five measures, and stratifying additional measures to the extent resources are available. On or after January 1, 2018, the commissioner may require measures to be stratified by other sociodemographic factors or composite indices of multiple factors that according to reliable data are correlated with health disparities and have an impact on performance on quality or cost indicators. New methods of stratifying data under this paragraph must be tested and evaluated through pilot projects prior to adding them to the statewide system. In determining whether to add additional sociodemographic factors and developing the methodology to be used, the commissioner shall consider the reporting burden on providers and determine whether there are alternative sources of data that could be used. The commissioner shall ensure that categories and data collection methods are developed in consultation with those communities impacted by health disparities using culturally appropriate community engagement principles and methods. The commissioner shall implement this paragraph in coordination with the contracting entity retained under subdivision 4, in order to build upon the data stratification methodology that has been developed and tested by the entity. Nothing in this paragraph expands or changes the commissioner's authority to collect, analyze, or report health care data. Any data collected to implement this paragraph must be data that is available or is authorized to be collected under other laws. Nothing in this paragraph grants authority to the commissioner to collect or analyze patient-level or patient-specific data of the patient characteristics identified under this paragraph.
 
@@ -140,17 +140,117 @@ Health plan companies shall use the standardized set of measures established und
 
 ### History:
 
-2008 c 358 art 4 s 5 ; 2009 c 101 art 2 s 109 ; 2015 c 71 art 9 s 4 -7; 1Sp2017 c 6 art 4 s 3
+2008 c 358 art 4 s 5 ; 2009 c 101 art 2 s 109 ; 2015 c 71 art 9 s 4 -7; 1Sp2017 c 6 art 4 s 3 ; 2020 c 115 art 3 s 39
 
-## 62U.03 PAYMENT RESTRUCTURING; CARE COORDINATION PAYMENTS.
+## 62U.03 HEALTH CARE HOMES.
 
-(a) By January 1, 2010, health plan companies shall include health care homes in their provider networks and by July 1, 2010, shall pay a care coordination fee for their members who choose to enroll in health care homes certified by the commissioners of health and human services under section 256B.0751 . Health plan companies shall develop payment conditions and terms for the care coordination fee for health care homes participating in their network in a manner that is consistent with the system developed under section 256B.0753 . Nothing in this section shall restrict the ability of health plan companies to selectively contract with health care providers, including health care homes. Health plan companies may reduce or reallocate payments to other providers to ensure that implementation of care coordination payments is cost neutral.
+### Subdivision 1. Payment restructuring and care coordination payments.
+
+(a) By January 1, 2010, health plan companies shall include health care homes in their provider networks and by July 1, 2010, shall pay a care coordination fee for their members who choose to enroll in health care homes certified by the commissioner under this section. Health plan companies shall develop payment conditions and terms for the care coordination fee for health care homes participating in their network in a manner that is consistent with the system developed under section 256B.0753 . Nothing in this section shall restrict the ability of health plan companies to selectively contract with health care providers, including health care homes. Health plan companies may reduce or reallocate payments to other providers to ensure that implementation of care coordination payments is cost neutral.
 
 (b) By July 1, 2010, the commissioner of management and budget shall implement the care coordination payments for participants in the state employee group insurance program. The commissioner of management and budget may reallocate payments within the health care system in order to ensure that the implementation of this section is cost neutral.
 
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the following definitions apply.
+
+(b) "Commissioner" means the commissioner of health.
+
+(c) "Health plan company" has the meaning provided in section 62Q.01, subdivision 4 .
+
+(d) "Personal clinician" means a physician licensed under chapter 147, a physician assistant licensed and practicing under chapter 147A, or an advanced practice nurse licensed and registered to practice under chapter 148.
+
+### Subd. 3. Development and implementation of standards.
+
+(a) The commissioner of health shall develop and implement standards of certification for health care homes. In developing these standards, the commissioner shall consider existing standards developed by national independent accrediting and medical home organizations. The standards developed by the commissioner must meet the following criteria:
+
+(1) emphasize, enhance, and encourage the use of primary care, and include the use of primary care physicians, advanced practice nurses, and physician assistants as personal clinicians;
+
+(2) focus on delivering high-quality, efficient, and effective health care services;
+
+(3) encourage patient-centered care, including active participation by the patient and family or a legal guardian, or a health care agent as defined in chapter 145C, as appropriate in decision making and care plan development, and providing care that is appropriate to the patient's race, ethnicity, and language;
+
+(4) provide patients with a consistent, ongoing contact with a personal clinician or team of clinical professionals to ensure continuous and appropriate care for the patient's condition;
+
+(5) ensure that health care homes develop and maintain appropriate comprehensive care plans for their patients with complex or chronic conditions, including an assessment of health risks and chronic conditions;
+
+(6) enable and encourage utilization of a range of qualified health care professionals, including dedicated care coordinators, in a manner that enables providers to practice to the fullest extent of their license;
+
+(7) focus initially on patients who have or are at risk of developing chronic health conditions;
+
+(8) incorporate measures of quality, resource use, cost of care, and patient experience;
+
+(9) ensure the use of health information technology and systematic follow-up, including the use of patient registries; and
+
+(10) encourage the use of scientifically based health care, patient decision-making aids that provide patients with information about treatment options and their associated benefits, risks, costs, and comparative outcomes, and other clinical decision support tools.
+
+(b) In developing these standards, the commissioner shall consult with national and local organizations working on health care home models, physicians, relevant state agencies, health plan companies, hospitals, other providers, patients, and patient advocates.
+
+(c) For the purposes of developing and implementing these standards, the commissioner may use the expedited rulemaking process under section 14.389 .
+
+### Subd. 4. Requirements for clinicians certified as health care homes.
+
+(a) A personal clinician or a primary care clinic may be certified as a health care home. If a primary care clinic is certified, all of the primary care clinic's clinicians must meet the criteria of a health care home. To be certified as a health care home, a clinician or clinic must meet the standards set by the commissioner in accordance with this section. Certification as a health care home is voluntary. To maintain their status as health care homes, clinicians or clinics must renew their certification every three years.
+
+(b) Clinicians or clinics certified as health care homes must offer their health care home services to all their patients with complex or chronic health conditions who are interested in participation.
+
+(c) Health care homes must participate in the health care home collaborative established under subdivision 6.
+
+### Subd. 5. Alternative models and waivers of requirements.
+
+(a) Nothing in this section precludes the continued development of existing medical or health care home projects currently operating or under development by the commissioner of human services or precludes the commissioner of human services from establishing alternative models and payment mechanisms for persons who are enrolled in integrated Medicare and Medicaid programs under section 256B.69, subdivisions 23 and 28, are enrolled in managed care long-term care programs under section 256B.69 , subdivision 6b, are dually eligible for Medicare and medical assistance, are in the waiting period for Medicare, or who have other primary coverage.
+
+(b) The commissioner shall waive health care home certification requirements if an applicant demonstrates that compliance with a certification requirement will create a major financial hardship or is not feasible, and the applicant establishes an alternative way to accomplish the objectives of the certification requirement.
+
+### Subd. 6. Health care home collaborative.
+
+The commissioner shall establish a health care home collaborative to provide an opportunity for health care homes and state agencies to exchange information related to quality improvement and best practices.
+
+### Subd. 7. Evaluation and continued development.
+
+(a) For continued certification under this section, health care homes must meet process, outcome, and quality standards as developed and specified by the commissioner. The commissioner shall collect data from health care homes necessary for monitoring compliance with certification standards and for evaluating the impact of health care homes on health care quality, cost, and outcomes.
+
+(b) The commissioner may contract with a private entity to perform an evaluation of the effectiveness of health care homes. Data collected under this subdivision is classified as nonpublic data under chapter 13.
+
+### Subd. 8. Outreach.
+
+The commissioner of human services shall encourage state health care program enrollees who have a complex or chronic condition to select a primary care clinic with clinicians who have been certified as health care homes.
+
+### Subd. 9. Coordination with local services.
+
+The health care home and the county shall coordinate care and services provided to patients enrolled with a health care home who have complex medical needs or a disability, and who need and are eligible for additional local services administered by counties, including but not limited to waivered services, mental health services, social services, public health services, transportation, and housing. The coordination of care and services must be as provided in the plan established by the patient and the health care home.
+
+### Subd. 10. Pediatric care coordination.
+
+The commissioner of human services shall implement a pediatric care coordination service for children with high-cost medical or high-cost psychiatric conditions who are at risk of recurrent hospitalization or emergency room use for acute, chronic, or psychiatric illness, who receive medical assistance services. Care coordination services must be targeted to children not already receiving care coordination through another service and may include but are not limited to the provision of health care home services to children admitted to hospitals that do not currently provide care coordination. Care coordination services must be provided by care coordinators who are directly linked to provider teams in the care delivery setting, but who may be part of a community care team shared by multiple primary care providers or practices. For purposes of this subdivision, the commissioner of human services shall, to the extent possible, use the existing health care home certification and payment structure established under this section and section 256B.0753 .
+
+### Subd. 11. Health care homes advisory committee.
+
+(a) The commissioner shall establish a health care homes advisory committee to advise the commissioner on the ongoing statewide implementation of the health care homes program authorized in this section.
+
+(b) The commissioner shall establish an advisory committee that includes representatives of the health care professions such as primary care providers, mental health providers, nursing and care coordinators, certified health care home clinics with statewide representation, health plan companies, state agencies, employers, academic researchers, consumers, and organizations that work to improve health care quality in Minnesota. At least 25 percent of the committee members must be consumers or patients in health care homes. The commissioner, in making appointments to the committee, shall ensure geographic representation of all regions of the state.
+
+(c) The advisory committee shall advise the commissioner on ongoing implementation of the health care homes program, including, but not limited to, the following activities:
+
+(1) implementation of certified health care homes across the state on performance management and implementation of benchmarking;
+
+(2) implementation of modifications to the health care homes program based on results of the legislatively mandated health care homes evaluation;
+
+(3) statewide solutions for engagement of employers and commercial payers;
+
+(4) potential modifications of the health care homes rules or statutes;
+
+(5) consumer engagement, including patient and family-centered care, patient activation in health care, and shared decision making;
+
+(6) oversight for health care homes subject matter task forces or workgroups; and
+
+(7) other related issues as requested by the commissioner.
+
+(d) The advisory committee shall have the ability to establish subcommittees on specific topics. The advisory committee is governed by section 15.059 . Notwithstanding section 15.059 , the advisory committee does not expire.
+
 ### History:
 
-2008 c 358 art 4 s 6 ; 2009 c 101 art 2 s 109
+2008 c 358 art 2 s 1 ,art 4 s 6; 2009 c 101 art 2 s 109 ; 2009 c 159 s 91 ; 1Sp2011 c 9 art 6 s 54 ,55; 2012 c 247 art 1 s 11 ; 2014 c 312 art 24 s 36 ; 2016 c 158 art 2 s 93 ; 2016 c 163 art 3 s 7 ; 2020 c 115 art 3 s 2 ,29,39
 
 ## 62U.04 PAYMENT REFORM; HEALTH CARE COSTS; QUALITY OUTCOMES.
 
@@ -314,7 +414,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (a) Notwithstanding subdivision 4, paragraph (b), and subdivision 5, paragraph (b), the commissioner or the commissioner's designee shall only use the data submitted under subdivisions 4 and 5 for the following purposes:
 
-(1) to evaluate the performance of the health care home program as authorized under sections 256B.0751, subdivision 6 , and 256B.0752, subdivision 2 ;
+(1) to evaluate the performance of the health care home program as authorized under section 62U.03, subdivision 7 ;
 
 (2) to study, in collaboration with the reducing avoidable readmissions effectively (RARE) campaign, hospital readmission trends and rates;
 
@@ -380,7 +480,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16 ; 2020 c 115 art 3 s 3 ,39
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -416,7 +516,7 @@ In carrying out the responsibilities of this chapter, the commissioner of health
 
 ### Subd. 2. Legislative oversight.
 
-Beginning January 15, 2009, the commissioner of health shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance periodic progress reports on the implementation of this chapter and sections 256B.0751 to 256B.0754 .
+Beginning January 15, 2009, the commissioner of health shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance periodic progress reports on the implementation of this chapter and sections 62U.03 and 256B.0752 to 256B.0754 .
 
 ### Subd. 3. Rulemaking.
 
@@ -424,7 +524,7 @@ For purposes of this chapter, the commissioner may use the expedited rulemaking 
 
 ### History:
 
-2008 c 358 art 4 s 9 ; 1Sp2011 c 9 art 6 s 17
+2008 c 358 art 4 s 9 ; 1Sp2011 c 9 art 6 s 17 ; 2020 c 115 art 3 s 39
 
 ## 62U.07 SECTION 125 PLANS.
 
@@ -574,9 +674,9 @@ When accumulated annual savings accruing to state-administered health care progr
 
 (b) The commissioner may contract with a private entity to complete the requirements in this subdivision. If the commissioner contracts with a private entity already under contract through section 62U.02 , then the commissioner may use a sole source contract and is exempt from competitive procurement processes.
 
-### Subd. 2. Learning collaborative.
+### Subd. 2.
 
-By July 1, 2012, the commissioner shall develop a health care home learning collaborative curriculum that includes screening and education on best practices regarding identification and management of Alzheimer's and other dementia patients under section 256B.0751, subdivision 5 , for providers, clinics, care coordinators, clinic administrators, patient partners and families, and community resources including public health.
+MS 2018 [Repealed, 2020 c 115 art 3 s 40 ]
 
 ### Subd. 3. Comparison data.
 
