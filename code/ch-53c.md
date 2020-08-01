@@ -36,7 +36,7 @@ Section | Headnote
 
 ### Subdivision 1. Scope.
 
-For the purposes of sections 53C.01 to 53C.14 the terms defined in this section have the meanings given them.
+For the purposes of sections 53C.01 to 53C.14 , the terms defined in this section have the meanings given them.
 
 ### Subd. 2. Cash sale price.
 
@@ -80,7 +80,7 @@ Words in the singular include the plural and vice versa.
 
 ### Subd. 12. Sales finance company.
 
-"Sales finance company" means a person engaged, in whole or in part, in the business of purchasing retail installment contracts in this state from one or more retail sellers. The term includes a bank, trust company, or industrial loan and thrift company, if so engaged. The term also includes a retail seller engaged, in whole or in part, in the business of creating and holding retail installment contracts. The term does not include the pledges of an aggregate number of the contracts to secure a bona fide loan thereon.
+"Sales finance company" means a person engaged, in whole or in part, in the business of purchasing retail installment contracts entered into in this state from one or more retail sellers. The term includes a bank, trust company, or industrial loan and thrift company, if so engaged. The term also includes a retail seller engaged, in whole or in part, in the business of creating and holding retail installment contracts. The term does not include the pledges of an aggregate number of the contracts to secure a bona fide loan thereon.
 
 ### Subd. 12a. Service contract.
 
@@ -124,7 +124,7 @@ Words in the singular include the plural and vice versa.
 
 ### History:
 
-1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13 ; 1Sp2017 c 3 art 3 s 1
+1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13 ; 1Sp2017 c 3 art 3 s 1 ; 2020 c 80 art 1 s 6
 
 ## 53C.02 SALES FINANCE COMPANY; LICENSE, FEES, REFUND.
 
@@ -132,15 +132,17 @@ Words in the singular include the plural and vice versa.
 
 (b) The application for a license shall be in writing, under oath and in the form prescribed by the commissioner. The application shall contain the name of the applicant; date of incorporation, if incorporated; the address where the business is or is to be conducted and similar information as to any branch office of the applicant; the name and resident address of the owner or partners, or, if a corporation or association, of the directors, trustees and principal officers, and other pertinent information the commissioner requires.
 
-(c) The licensee fee for the fiscal year beginning July 1 and ending June 30 of the following year, or any part thereof shall be the sum of $250 for the principal place of business of the licensee, and the sum of $125 for each branch of the licensee, maintained in this state. Any licensee who proves to the satisfaction of the commissioner, by affidavit or other proof satisfactory to the commissioner, that during the 12 calendar months of the immediately preceding fiscal year, for which the license has been paid that the licensee has not held retail installment contracts exceeding $15,000 in amount, shall be entitled to a refund of that portion of each license fee paid in excess of $25. The commissioner shall certify to the commissioner of management and budget that the licensee is entitled to a refund, and payment thereof shall be made by the commissioner of management and budget. The amount necessary to pay for the refundment of the license fee is appropriated out of the general fund. All license fees received by the commissioner under sections 53C.01 to 53C.14 shall be deposited with the commissioner of management and budget.
+(c) The licensee fee for the fiscal year beginning July 1 and ending June 30 of the following year, or any part thereof shall be the sum of $250 for the principal place of business of the licensee, and the sum of $125 for each branch of the licensee. Any licensee who proves to the satisfaction of the commissioner, by affidavit or other proof satisfactory to the commissioner, that during the 12 calendar months of the immediately preceding fiscal year, for which the license has been paid that the licensee has not held retail installment contracts exceeding $15,000 in amount, shall be entitled to a refund of that portion of each license fee paid in excess of $25. The commissioner shall certify to the commissioner of management and budget that the licensee is entitled to a refund, and payment thereof shall be made by the commissioner of management and budget. The amount necessary to pay for the refundment of the license fee is appropriated out of the general fund. All license fees received by the commissioner under sections 53C.01 to 53C.14 shall be deposited with the commissioner of management and budget.
 
 (d) Each license shall specify the location of the office or branch and must be conspicuously displayed there. In case the location be changed, the commissioner shall endorse the change of location on the license.
 
 (e) Upon the filing of such application, and the payment of the fee, the commissioner shall issue a license to the applicant to engage in the business of a sales finance company under and in accordance with the provisions of sections 53C.01 to 53C.14 for a period which shall expire the last day of June next following the date of its issuance. The license shall not be transferable or assignable. No licensee shall transact any business provided for by sections 53C.01 to 53C.14 under any other name.
 
+(f) Section 58A.04, subdivisions 2 and 3, apply to this section.
+
 ### History:
 
-1957 c 266 s 2 ; 1959 c 364 s 1 ; 1961 c 281 s 1 ; 1969 c 399 s 1 ; 1973 c 492 s 14 ; 1976 c 86 s 1 ; 1981 c 220 s 15 ; 1983 c 230 s 3 ; 1984 c 576 s 24 ; 1986 c 444 ; 1995 c 202 art 1 s 25 ; 1999 c 151 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 19 s 1 ; 2009 c 101 art 2 s 109
+1957 c 266 s 2 ; 1959 c 364 s 1 ; 1961 c 281 s 1 ; 1969 c 399 s 1 ; 1973 c 492 s 14 ; 1976 c 86 s 1 ; 1981 c 220 s 15 ; 1983 c 230 s 3 ; 1984 c 576 s 24 ; 1986 c 444 ; 1995 c 202 art 1 s 25 ; 1999 c 151 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 19 s 1 ; 2009 c 101 art 2 s 109 ; 2020 c 80 art 1 s 7
 
 ## 53C.03 SUSPENSION OR REVOCATION OF VEHICLE SALES FINANCE COMPANY LICENSE; APPEAL.
 
