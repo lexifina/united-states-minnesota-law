@@ -444,7 +444,7 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (5) maintain and operate all state buildings, as described in section 16B.24, subdivision 1 ;
 
-(6) supervise, control, review, and approve all capital improvements to state buildings and the capitol building and grounds;
+(6) supervise, control, review, and approve all capital improvements to state buildings and the Capitol building and grounds;
 
 (7) provide central mail facilities;
 
@@ -452,7 +452,7 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (9) manage and operate parking facilities for state employees and a central motor pool for travel on state business;
 
-(10) provide rental space within the capitol complex for a private day care center for children of state employees. The commissioner shall contract for services as provided in this chapter;
+(10) provide rental space within the Capitol complex for a private day care center for children of state employees. The commissioner shall contract for services as provided in this chapter;
 
 (11) settle state employee workers' compensation claims;
 
@@ -770,11 +770,11 @@ The commissioner, upon receipt of funding for these purposes, shall:
 
 ### Subd. 2. Capitol event fees; appropriation.
 
-The commissioner may collect charges or fees from users holding events in the Capitol building. Money collected by the commissioner under this subdivision shall be deposited in a Capitol events dedicated account in the special revenue fund. Money in the dedicated account is appropriated to the commissioner of administration to recover direct costs incurred from holding events in the Capitol building. The commissioner shall report annually by August 1 on the events held in the Capitol building, the amounts collected for those events, and the costs for operating events, to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over finance and policy relating to the commissioner of administration.
+The commissioner may collect charges or fees from users holding events in the Capitol building. Money collected by the commissioner under this subdivision shall be deposited in a Capitol events dedicated account in the special revenue fund. Money in the dedicated account is appropriated to the commissioner of administration to recover direct costs incurred from holding events in the Capitol building. The commissioner shall report annually by September 15 on the events held in the Capitol building, the amounts collected for those events, and the costs for operating events, to the chairs and ranking minority members of the committees in the house of representatives and the senate with jurisdiction over finance and policy relating to the commissioner of administration.
 
 ### History:
 
-1Sp2011 c 6 art 4 s 5 ; 1Sp2017 c 4 art 2 s 21
+1Sp2011 c 6 art 4 s 5 ; 1Sp2017 c 4 art 2 s 21 ; 2020 c 93 s 3
 
 ## 16B.241 COORDINATED FACILITY PLANNING.
 
