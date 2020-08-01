@@ -222,8 +222,6 @@ The commissioner of commerce shall enforce this section.
 
 2013 c 84 art 2 s 8 ,17; 2013 c 108 art 1 s 67 ; 1Sp2019 c 9 art 8 s 8
 
-NOTE: The amendment to this section by Laws 2019, First Special Session chapter 9, article 8, section 8, is effective for individual health plans and small group health plans offered, issued, sold, or renewed on or after January 1, 2021. Laws 2019, First Special Session chapter 9, article 8, section 8, the effective date.
-
 ## 62K.075 PROVIDER NETWORK NOTIFICATIONS.
 
 (a) A health carrier must provide on the carrier's website the provider network for each product offered by the carrier, and must update the carrier's website at least once a month with any changes to the carrier's provider network, including provider changes from in-network status to out-of-network status. A health carrier must also provide on the carrier's website, for each product offered by the carrier, a list of the current waivers of the requirements in section 62K.10, subdivision 2 or 3, in a format that is easily accessed and searchable by enrollees and prospective enrollees.
@@ -338,8 +336,6 @@ Each designated provider network must include a sufficient number and type of pr
 
 (e) Application fees collected under this subdivision shall be deposited in the state government special revenue fund in the state treasury.
 
-[See Note.]
-
 ### Subd. 5a.
 
 MS 2017 Supp [Expired, 2017 c 2 art 2 s 11]
@@ -359,8 +355,6 @@ The commissioner of health shall enforce this section.
 ### History:
 
 2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10
-
-NOTE: The amendment to subdivision 5 by Laws 2019, First Special Session chapter 9, article 8, section 10, is effective January 1, 2020, for health plans sold, issued, or renewed on or after January 1, 2021. Laws 2019, First Special Session chapter 9, article 8, section 10, the effective date.
 
 ## 62K.105 NETWORK ADEQUACY COMPLAINTS.
 
