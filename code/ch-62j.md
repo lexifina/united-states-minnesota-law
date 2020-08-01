@@ -256,6 +256,8 @@ PATIENT PROTECTION ACT
 
 62J.83 | REDUCED PAYMENT AMOUNTS PERMITTED.
 
+62J.84 | PRESCRIPTION DRUG PRICE TRANSPARENCY.
+
 ## 62J.01 FINDINGS.
 
 The legislature finds that substantial numbers of Minnesotans have no health care coverage and that most of these residents are wage earners or their dependents. One-third of these individuals are children.
@@ -686,7 +688,7 @@ Nothing in this section supersedes or limits the applicability of section 144.55
 
 ### Subd. 4a. Expenditure reporting.
 
-Each hospital, outpatient surgical center, diagnostic imaging center, and physician clinic shall report annually to the commissioner on all major spending commitments, in the form and manner specified by the commissioner. The report shall include the following information:
+Each hospital, outpatient surgical center, diagnostic imaging center, and physician or advanced practice registered nurse clinic shall report annually to the commissioner on all major spending commitments, in the form and manner specified by the commissioner. The report shall include the following information:
 
 (1) a description of major spending commitments made during the previous year, including the total dollar amount of major spending commitments and purpose of the expenditures;
 
@@ -776,7 +778,7 @@ For hospitals and outpatient surgical centers, this information shall be include
 
 ### History:
 
-1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2
+1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2 ; 2020 c 115 art 4 s 3
 
 62J.19 [Repealed, 1995 c 234 art 8 s 57 ]
 
@@ -816,7 +818,7 @@ The commissioner of health shall adopt rules restricting financial relationships
 
 (3) the discount or reduction in price does not exceed the amount paid directly by the individual for the prescription drug, medical supply, or medical equipment; and
 
-(4) the limited-time free supply or samples are provided by a physician or pharmacist, as provided by the federal Prescription Drug Marketing Act.
+(4) the limited-time free supply or samples are provided by a physician, advanced practice registered nurse, or pharmacist, as provided by the federal Prescription Drug Marketing Act.
 
 For purposes of this paragraph, "prescription drug" includes prescription drugs that are administered through infusion, and related services and supplies.
 
@@ -846,7 +848,7 @@ The commissioner may audit the referral patterns of providers that qualify for e
 
 ### History:
 
-1992 c 549 art 1 s 12 ; 1993 c 247 art 1 s 17 ; 1993 c 345 art 6 s 13 ; 1994 c 625 art 8 s 23 ; 1997 c 225 art 2 s 62 ; 1Sp2003 c 14 art 7 s 12 ; 2004 c 280 s 1 ; 2004 c 288 art 6 s 7 ; 1Sp2019 c 9 art 9 s 1
+1992 c 549 art 1 s 12 ; 1993 c 247 art 1 s 17 ; 1993 c 345 art 6 s 13 ; 1994 c 625 art 8 s 23 ; 1997 c 225 art 2 s 62 ; 1Sp2003 c 14 art 7 s 12 ; 2004 c 280 s 1 ; 2004 c 288 art 6 s 7 ; 1Sp2019 c 9 art 9 s 1 ; 2020 c 115 art 4 s 4
 
 ## 62J.25 MANDATORY MEDICARE ASSIGNMENT.
 
@@ -1342,7 +1344,7 @@ The commissioner of health, in consultation with the e-Health Advisory Committee
 
 (1) provide clinical decision support;
 
-(2) support physician order entry;
+(2) support provider order entry;
 
 (3) capture and query information relevant to health care quality; and
 
@@ -1552,7 +1554,7 @@ To appeal, the provider shall file with the commissioner a written notice of app
 
 ### History:
 
-1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5 ; 1Sp2019 c 9 art 11 s 2 ,3
+1Sp2005 c 4 art 6 s 1 ; 2007 c 147 art 15 s 2 ; 2008 c 358 art 4 s 2 ; 2009 c 79 art 4 s 1 ; 2009 c 102 s 1 ; 2010 c 336 s 1 -3; 1Sp2011 c 9 art 6 s 4 -12; 2013 c 81 s 1; 2013 c 134 s 30; 2013 c 142 art 3 s 36 ; 2014 c 275 art 1 s 5 ; 2014 c 286 art 8 s 5 ; 2015 c 42 s 1 ; 2015 c 78 art 5 s 1 ; 2016 c 189 art 20 s 5 ; 1Sp2019 c 9 art 11 s 2 ,3; 2020 c 115 art 4 s 5
 
 ## ELECTRONIC HEALTH RECORD SYSTEM
 
@@ -1778,7 +1780,7 @@ Data collected by the commissioner of health on the application to determine eli
 
 (a) The following definitions apply to sections 62J.498 to 62J.4982 :
 
-(b) "Clinical data repository" means a real time database that consolidates data from a variety of clinical sources to present a unified view of a single patient and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j). This does not include clinical data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
+(b) "Clinical data repository" means a real time database that consolidates data from a variety of clinical sources to present a unified view of a single patient and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (k). This does not include clinical data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
 
 (c) "Clinical transaction" means any meaningful use transaction or other health information exchange transaction that is not covered by section 62J.536 .
 
@@ -1786,13 +1788,13 @@ Data collected by the commissioner of health on the application to determine eli
 
 (e) "Health care provider" or "provider" means a health care provider or provider as defined in section 62J.03, subdivision 8 .
 
-(f) "Health data intermediary" means an entity that provides the technical capabilities or related products and services to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291 , subdivision 2, paragraph (j). This includes but is not limited to: health information service providers (HISP), electronic health record vendors, and pharmaceutical electronic data intermediaries as defined in section 62J.495 .
+(f) "Health data intermediary" means an entity that provides the technical capabilities or related products and services to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291 , subdivision 2, paragraph (k). This includes but is not limited to health information service providers (HISP), electronic health record vendors, and pharmaceutical electronic data intermediaries as defined in section 62J.495 .
 
 (g) "Health information exchange" means the electronic transmission of health-related information between organizations according to nationally recognized standards.
 
 (h) "Health information exchange service provider" means a health data intermediary or health information organization.
 
-(i) "Health information organization" means an organization that oversees, governs, and facilitates health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (j), to improve coordination of patient care and the efficiency of health care delivery.
+(i) "Health information organization" means an organization that oversees, governs, and facilitates health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2 , paragraph (k), to improve coordination of patient care and the efficiency of health care delivery.
 
 (j) "HITECH Act" means the Health Information Technology for Economic and Clinical Health Act as defined in section 62J.495 .
 
@@ -1804,7 +1806,7 @@ Data collected by the commissioner of health on the application to determine eli
 
 (3) a participating entity that nominates or appoints 30 percent or more of the board of directors or equivalent governing body of the health information organization.
 
-(l) "Master patient index" means an electronic database that holds unique identifiers of patients registered at a care facility and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2, paragraph (j). This does not include data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
+(l) "Master patient index" means an electronic database that holds unique identifiers of patients registered at a care facility and is used by a state-certified health information exchange service provider to enable health information exchange among health care providers that are not related health care entities as defined in section 144.291, subdivision 2, paragraph (k). This does not include data that are submitted to the commissioner for public health purposes required or permitted by law, including any rules adopted by the commissioner.
 
 (m) "Meaningful use" means use of certified electronic health record technology to improve quality, safety, and efficiency and reduce health disparities; engage patients and families; improve care coordination and population and public health; and maintain privacy and security of patient health information as established by the Centers for Medicare and Medicaid Services and the Minnesota Department of Human Services pursuant to sections 4101, 4102, and 4201 of the HITECH Act.
 
@@ -1866,7 +1868,7 @@ Data collected by the commissioner of health on the application to determine eli
 
 ### History:
 
-2010 c 336 s 6 ; 2015 c 71 art 8 s 2
+2010 c 336 s 6 ; 2015 c 71 art 8 s 2 ; 2020 c 83 art 2 s 1
 
 ## 62J.4981 CERTIFICATE OF AUTHORITY TO PROVIDE HEALTH INFORMATION EXCHANGE SERVICES.
 
@@ -1908,7 +1910,7 @@ The commissioner shall require a health data intermediary or a health informatio
 
 (7) the organization is compliant with national certification and accreditation programs designated by the commissioner;
 
-(8) the entity maintains the capability to query for patient information based on national standards. The query capability may utilize a master patient index, clinical data repository, or record locator service as defined in section 144.291 , subdivision 2, paragraph (i). The entity must be compliant with the requirements of section 144.293 , subdivision 8, when conducting clinical transactions;
+(8) the entity maintains the capability to query for patient information based on national standards. The query capability may utilize a master patient index, clinical data repository, or record locator service as defined in section 144.291 , subdivision 2, paragraph (j). The entity must be compliant with the requirements of section 144.293 , subdivision 8, when conducting clinical transactions;
 
 (9) the organization demonstrates interoperability with all other state-certified health information organizations using nationally recognized standards;
 
@@ -1998,7 +2000,7 @@ The commissioner shall require a health data intermediary or a health informatio
 
 ### History:
 
-2010 c 336 s 7 ; 2015 c 71 art 8 s 3
+2010 c 336 s 7 ; 2015 c 71 art 8 s 3 ; 2020 c 83 art 2 s 2
 
 ## 62J.4982 ENFORCEMENT AUTHORITY; COMPLIANCE.
 
@@ -2278,7 +2280,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 (b) The instructions and definitions for the use of the uniform billing form CMS 1500 shall be in accordance with the manual developed by the Administrative Uniformity Committee entitled standards for the use of the CMS 1500 form, dated February 1994, as further defined by the commissioner.
 
-(c) Services to be billed using the uniform billing form CMS 1500 include physician services and supplies, durable medical equipment, noninstitutional ambulance services, independent ancillary services including occupational therapy, physical therapy, speech therapy and audiology, home infusion therapy, podiatry services, optometry services, mental health licensed professional services, substance abuse licensed professional services, nursing practitioner professional services, certified registered nurse anesthetists, chiropractors, physician assistants, laboratories, medical suppliers, waivered services, personal care attendants, and other health care providers such as day activity centers and freestanding ambulatory surgical centers.
+(c) Services to be billed using the uniform billing form CMS 1500 include physician services and supplies, durable medical equipment, noninstitutional ambulance services, independent ancillary services including occupational therapy, physical therapy, speech therapy and audiology, home infusion therapy, podiatry services, optometry services, mental health licensed professional services, substance abuse licensed professional services, advanced practice registered nurse services, chiropractors, physician assistants, laboratories, medical suppliers, waivered services, personal care attendants, and other health care providers such as day activity centers and freestanding ambulatory surgical centers.
 
 (d) Services provided by Medicare Critical Access Hospitals electing Method II billing will be allowed an exception to this provision to allow the inclusion of the professional fees on the CMS 1450.
 
@@ -2300,7 +2302,7 @@ A health care clearinghouse acts as an agent of a health care provider or group 
 
 ### History:
 
-1994 c 625 art 9 s 3 ; 2000 c 460 s 4 -6; 1Sp2003 c 14 art 7 s 14 ,15; 2005 c 106 s 3 -5; 2007 c 147 art 9 s 6 ,7; 2008 c 305 s 3 -5; 2013 c 125 art 1 s 107 ; 2014 c 192 art 1 s 4
+1994 c 625 art 9 s 3 ; 2000 c 460 s 4 -6; 1Sp2003 c 14 art 7 s 14 ,15; 2005 c 106 s 3 -5; 2007 c 147 art 9 s 6 ,7; 2008 c 305 s 3 -5; 2013 c 125 art 1 s 107 ; 2014 c 192 art 1 s 4 ; 2020 c 115 art 4 s 6
 
 ## 62J.53 ACCEPTANCE OF UNIFORM BILLING FORMS BY GROUP PURCHASERS.
 
@@ -3278,13 +3280,13 @@ A health plan company or health care provider shall not retaliate or take advers
 
 (c) The list described in this subdivision must be updated annually and must be posted in the provider's reception area of the clinic or office and made available on the provider's website, if the provider maintains a website.
 
-(d) For purposes of this subdivision, "provider" means a primary care provider or clinic that specializes in family medicine, general internal medicine, gynecology, or general pediatrics.
+(d) For purposes of this section, "provider" means a primary care provider or clinic that specializes in family medicine, general internal medicine, gynecology, or general pediatrics.
 
 (e) No contract between a health plan company and a provider shall prohibit a provider from disclosing the pricing information required under this section.
 
 ### History:
 
-2018 c 168 s 2
+2018 c 168 s 2 ; 2020 c 83 art 1 s 10
 
 ## 62J.82 HOSPITAL INFORMATION REPORTING DISCLOSURE.
 
@@ -3322,7 +3324,7 @@ For the purposes of this section, "estimate" means the actual price expected to 
 
 ### Subd. 3. Applicability and scope.
 
-Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surgical center, as defined in section 144.696 , subdivision 4, shall provide a written estimate of the cost of a specific service or stay upon the request of a patient, doctor, or the patient's representative. The request must include:
+Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surgical center, as defined in section 144.696 , subdivision 4, shall provide a written estimate of the cost of a specific service or stay upon the request of a patient, doctor, advanced practice registered nurse, or the patient's representative. The request must include:
 
 (1) the health coverage status of the patient, including the specific health plan or other health coverage under which the patient is enrolled, if any; and
 
@@ -3350,7 +3352,7 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 
 ### History:
 
-2006 c 255 s 25
+2006 c 255 s 25 ; 2020 c 115 art 4 s 7
 
 ## 62J.824 FACILITY FEE DISCLOSURE.
 
@@ -3379,3 +3381,181 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 ### History:
 
 2006 c 255 s 26 ; 2008 c 344 s 56 ; 2009 c 86 art 1 s 88
+
+## 62J.84 PRESCRIPTION DRUG PRICE TRANSPARENCY.
+
+### Subdivision 1. Short title.
+
+This section may be cited as the "Prescription Drug Price Transparency Act."
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given.
+
+(b) "Biosimilar" means a drug that is produced or distributed pursuant to a biologics license application approved under United States Code, title 42, section 262(K)(3).
+
+(c) "Brand name drug" means a drug that is produced or distributed pursuant to:
+
+(1) an original, new drug application approved under United States Code, title 21, section 355(c), except for a generic drug as defined under Code of Federal Regulations, title 42, section 447.502; or
+
+(2) a biologics license application approved under United States Code, title 45, section 262(a)(c).
+
+(d) "Commissioner" means the commissioner of health.
+
+(e) "Generic drug" means a drug that is marketed or distributed pursuant to:
+
+(1) an abbreviated new drug application approved under United States Code, title 21, section 355(j);
+
+(2) an authorized generic as defined under Code of Federal Regulations, title 45, section 447.502; or
+
+(3) a drug that entered the market the year before 1962 and was not originally marketed under a new drug application.
+
+(f) "Manufacturer" means a drug manufacturer licensed under section 151.252 .
+
+(g) "New prescription drug" or "new drug" means a prescription drug approved for marketing by the United States Food and Drug Administration for which no previous wholesale acquisition cost has been established for comparison.
+
+(h) "Patient assistance program" means a program that a manufacturer offers to the public in which a consumer may reduce the consumer's out-of-pocket costs for prescription drugs by using coupons, discount cards, prepaid gift cards, manufacturer debit cards, or by other means.
+
+(i) "Prescription drug" or "drug" has the meaning provided in section 151.441, subdivision 8.
+
+(j) "Price" means the wholesale acquisition cost as defined in United States Code, title 42, section 1395w-3a(c)(6)(B).
+
+### Subd. 3. Prescription drug price increases reporting.
+
+(a) Beginning October 1, 2021, a drug manufacturer must submit to the commissioner the information described in paragraph (b) for each prescription drug for which the price was $100 or greater for a 30-day supply or for a course of treatment lasting less than 30 days and:
+
+(1) for brand name drugs where there is an increase of ten percent or greater in the price over the previous 12-month period or an increase of 16 percent or greater in the price over the previous 24-month period; and
+
+(2) for generic drugs where there is an increase of 50 percent or greater in the price over the previous 12-month period.
+
+(b) For each of the drugs described in paragraph (a), the manufacturer shall submit to the commissioner no later than 60 days after the price increase goes into effect, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) the name and price of the drug and the net increase, expressed as a percentage;
+
+(2) the factors that contributed to the price increase;
+
+(3) the name of any generic version of the prescription drug available on the market;
+
+(4) the introductory price of the prescription drug when it was approved for marketing by the Food and Drug Administration and the net yearly increase, by calendar year, in the price of the prescription drug during the previous five years;
+
+(5) the direct costs incurred by the manufacturer that are associated with the prescription drug, listed separately:
+
+(i) to manufacture the prescription drug;
+
+(ii) to market the prescription drug, including advertising costs; and
+
+(iii) to distribute the prescription drug;
+
+(6) the total sales revenue for the prescription drug during the previous 12-month period;
+
+(7) the manufacturer's net profit attributable to the prescription drug during the previous 12-month period;
+
+(8) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs, if applicable;
+
+(9) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
+
+(10) the patent expiration date of the prescription drug if it is under patent;
+
+(11) the name and location of the company that manufactured the drug; and
+
+(12) if a brand name prescription drug, the ten highest prices paid for the prescription drug during the previous calendar year in any country other than the United States.
+
+(c) The manufacturer may submit any documentation necessary to support the information reported under this subdivision.
+
+### Subd. 4. New prescription drug price reporting.
+
+(a) Beginning October 1, 2021, no later than 60 days after a manufacturer introduces a new prescription drug for sale in the United States that is a new brand name drug with a price that is greater than the tier threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program for a 30-day supply or a new generic or biosimilar drug with a price that is greater than the tier threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program for a 30-day supply and is not at least 15 percent lower than the referenced brand name drug when the generic or biosimilar drug is launched, the manufacturer must submit to the commissioner, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) the price of the prescription drug;
+
+(2) whether the Food and Drug Administration granted the new prescription drug a breakthrough therapy designation or a priority review;
+
+(3) the direct costs incurred by the manufacturer that are associated with the prescription drug, listed separately:
+
+(i) to manufacture the prescription drug;
+
+(ii) to market the prescription drug, including advertising costs; and
+
+(iii) to distribute the prescription drug; and
+
+(4) the patent expiration date of the drug if it is under patent.
+
+(b) The manufacturer may submit documentation necessary to support the information reported under this subdivision.
+
+### Subd. 5. Newly acquired prescription drug price reporting.
+
+(a) Beginning October 1, 2021, the acquiring drug manufacturer must submit to the commissioner the information described in paragraph (b) for each newly acquired prescription drug for which the price was $100 or greater for a 30-day supply or for a course of treatment lasting less than 30 days and:
+
+(1) for a newly acquired brand name drug where there is an increase of ten percent or greater in the price over the previous 12-month period or an increase of 16 percent or greater in price over the previous 24-month period; and
+
+(2) for a newly acquired generic drug where there is an increase of 50 percent or greater in the price over the previous 12-month period.
+
+(b) For each of the drugs described in paragraph (a), the acquiring manufacturer shall submit to the commissioner no later than 60 days after the acquiring manufacturer begins to sell the newly acquired drug, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) the price of the prescription drug at the time of acquisition and in the calendar year prior to acquisition;
+
+(2) the name of the company from which the prescription drug was acquired, the date acquired, and the purchase price;
+
+(3) the year the prescription drug was introduced to market and the price of the prescription drug at the time of introduction;
+
+(4) the price of the prescription drug for the previous five years;
+
+(5) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the manufacturer's drug; and
+
+(6) the patent expiration date of the drug if it is under patent.
+
+(c) The manufacturer may submit any documentation necessary to support the information reported under this subdivision.
+
+### Subd. 6. Public posting of prescription drug price information.
+
+(a) The commissioner shall post on the department's website, or may contract with a private entity or consortium that satisfies the standards of section 62U.04, subdivision 6 , to meet this requirement, the following information:
+
+(1) a list of the prescription drugs reported under subdivisions 3, 4, and 5, and the manufacturers of those prescription drugs; and
+
+(2) information reported to the commissioner under subdivisions 3, 4, and 5.
+
+(b) The information must be published in an easy-to-read format and in a manner that identifies the information that is disclosed on a per-drug basis and must not be aggregated in a manner that prevents the identification of the prescription drug.
+
+(c) The commissioner shall not post to the department's website or a private entity contracting with the commissioner shall not post any information described in this section if the information is not public data under section 13.02, subdivision 8a ; or is trade secret information under section 13.37, subdivision 1 , paragraph (b); or is trade secret information pursuant to the Defend Trade Secrets Act of 2016, United States Code, title 18, section 1836, as amended. If a manufacturer believes information should be withheld from public disclosure pursuant to this paragraph, the manufacturer must clearly and specifically identify that information and describe the legal basis in writing when the manufacturer submits the information under this section. If the commissioner disagrees with the manufacturer's request to withhold information from public disclosure, the commissioner shall provide the manufacturer written notice that the information will be publicly posted 30 days after the date of the notice.
+
+(d) If the commissioner withholds any information from public disclosure pursuant to this subdivision, the commissioner shall post to the department's website a report describing the nature of the information and the commissioner's basis for withholding the information from disclosure.
+
+### Subd. 7. Consultation.
+
+(a) The commissioner may consult with a private entity or consortium that satisfies the standards of section 62U.04, subdivision 6 , the University of Minnesota, or the commissioner of commerce, as appropriate, in issuing the form and format of the information reported under this section; in posting information pursuant to subdivision 6; and in taking any other action for the purpose of implementing this section.
+
+(b) The commissioner may consult with representatives of the manufacturers to establish a standard format for reporting information under this section and may use existing reporting methodologies to establish a standard format to minimize administrative burdens to the state and manufacturers.
+
+### Subd. 8. Enforcement and penalties.
+
+(a) A manufacturer may be subject to a civil penalty, as provided in paragraph (b), for:
+
+(1) failing to submit timely reports or notices as required by this section;
+
+(2) failing to provide information required under this section; or
+
+(3) providing inaccurate or incomplete information under this section.
+
+(b) The commissioner shall adopt a schedule of civil penalties, not to exceed $10,000 per day of violation, based on the severity of each violation.
+
+(c) The commissioner shall impose civil penalties under this section as provided in section 144.99, subdivision 4 .
+
+(d) The commissioner may remit or mitigate civil penalties under this section upon terms and conditions the commissioner considers proper and consistent with public health and safety.
+
+(e) Civil penalties collected under this section shall be deposited in the health care access fund.
+
+### Subd. 9. Legislative report.
+
+(a) No later than January 15 of each year, beginning January 15, 2022, the commissioner shall report to the chairs and ranking minority members of the legislative committees with jurisdiction over commerce and health and human services policy and finance on the implementation of this section, including but not limited to the effectiveness in addressing the following goals:
+
+(1) promoting transparency in pharmaceutical pricing for the state and other payers;
+
+(2) enhancing the understanding on pharmaceutical spending trends; and
+
+(3) assisting the state and other payers in the management of pharmaceutical costs.
+
+(b) The report must include a summary of the information submitted to the commissioner under subdivisions 3, 4, and 5.
+
+### History:
+
+2020 c 78 s 1
