@@ -156,7 +156,7 @@ This subdivision is subject to final approval by the United States Department of
 
 ### Subd. 13. Residential mortgage loan.
 
-"Residential mortgage loan" means a loan primarily for personal, family, or household use that is secured by a mortgage, deed of trust, or other equivalent consensual security interest on a dwelling, as defined in United States Code, title 15, section 1602(v), or residential real estate upon which a dwelling is constructed or intended to be constructed.
+"Residential mortgage loan" means a loan primarily for personal, family, or household use that is secured by a mortgage, deed of trust, or other equivalent consensual security interest on a dwelling, as defined in United States Code, title 15, section 1602 (w), or residential real estate upon which a dwelling is constructed or intended to be constructed.
 
 ### Subd. 14. Residential real estate.
 
@@ -172,7 +172,7 @@ This subdivision is subject to final approval by the United States Department of
 
 ### History:
 
-2010 c 347 art 4 s 2 ; 2018 c 104 s 3
+2010 c 347 art 4 s 2 ; 2018 c 104 s 3 ; 2020 c 80 art 1 s 11
 
 ## 58A.03 LICENSE AND REGISTRATION REQUIRED.
 
@@ -526,7 +526,7 @@ The commissioner shall establish a process that allows mortgage loan originators
 
 ### Subdivision 1. Coverage, form, and rules.
 
-(a) Each mortgage loan originator must be covered by a surety bond meeting the requirements of this section. In the event that the mortgage loan originator is an employee or exclusive agent of a person subject to this chapter, the surety bond of the person subject to this chapter can be used in lieu of the mortgage loan originator's surety bond requirement.
+(a) Each mortgage loan originator must be covered by a surety bond meeting the requirements of section 58.08 . In the event that the mortgage loan originator is an employee or exclusive agent of a person subject to this chapter, the surety bond of the person subject to this chapter can be used in lieu of the mortgage loan originator's surety bond requirement.
 
 (b) The surety bond shall provide coverage for each mortgage loan originator in an amount as prescribed in subdivision 2.
 
@@ -534,19 +534,19 @@ The commissioner shall establish a process that allows mortgage loan originators
 
 ### Subd. 2. Penal sum of surety bond.
 
-The penal sum of the surety bond must be maintained in an amount that reflects the dollar amount of loans originated as determined by the commissioner.
+The penal sum of the surety bond must be maintained in the amount that reflects the dollar amount of loans originated as determined under section 58.08, subdivision 1a , paragraph (c).
 
 ### Subd. 3. Action on bond.
 
-When an action is commenced on a licensee's bond the commissioner may require the filing of a new bond.
+When an action is commenced on a licensee's residential mortgage originator bond, the commissioner may require the filing of a new bond.
 
 ### Subd. 4. New bond.
 
-Immediately upon recovery upon any action on the bond the licensee shall file a new bond.
+Immediately upon recovery upon any action on the bond, the residential mortgage originator shall file a new bond.
 
 ### History:
 
-2010 c 347 art 4 s 14
+2010 c 347 art 4 s 14 ; 2020 c 80 art 1 s 12
 
 ## 58A.14 CONFIDENTIALITY.
 
