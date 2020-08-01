@@ -18,7 +18,7 @@ Section | Headnote
 
 28A.07 | ISSUANCE OF LICENSE.
 
-28A.075 | DELEGATION TO LOCAL BOARD OF HEALTH.
+28A.075 | DELEGATION TO LOCAL COMMUNITY HEALTH BOARD.
 
 28A.0752 | DELEGATION OF POWERS AND DUTIES.
 
@@ -108,7 +108,7 @@ Any vehicle or similar mobile unit from which food is sold shall be considered a
 
 ### Subd. 8. Custom processor.
 
-"Custom processor" means a person who slaughters animals or processes noninspected meat for the owner of the animals, and returns the meat products derived from the slaughter or processing to the owner. "Custom processor" does not include a person who slaughters animals or poultry or processes meat for the owner of the animals or poultry on the farm or premises of the owner of the animals, meat, or poultry. For the purpose of this clause, "animals" or "meat" do not include poultry or game animals or meat derived therefrom.
+"Custom processor" means a person who conducts activities as defined in section 31A.02, subdivision 5 .
 
 ### Subd. 9. Major violations.
 
@@ -124,7 +124,7 @@ Any vehicle or similar mobile unit from which food is sold shall be considered a
 
 ### History:
 
-1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17 ; 2008 c 297 art 1 s 10 ; 2012 c 244 art 2 s 4 -6; 2017 c 88 art 2 s 51
+1971 c 339 s 3 ; 1975 c 412 s 9 ; 1977 c 160 s 1 ; 1978 c 502 s 1 ; 1983 c 300 s 3 ; 1986 c 444 ; 1995 c 220 s 42 ; 1996 c 407 s 17 ; 2008 c 297 art 1 s 10 ; 2012 c 244 art 2 s 4 -6; 2017 c 88 art 2 s 51 ; 2020 c 89 art 4 s 20
 
 ## 28A.04 LICENSE REQUIRED; CUSTOM PROCESSING PERMIT APPLICATIONS; RENEWALS.
 
@@ -196,17 +196,17 @@ Prior to the issuance or renewal of any license herein, the commissioner may cau
 
 1971 c 339 s 7
 
-## 28A.075 DELEGATION TO LOCAL BOARD OF HEALTH.
+## 28A.075 DELEGATION TO LOCAL COMMUNITY HEALTH BOARD.
 
-(a) At the request of a local board of health that licensed and inspected grocery and convenience stores on January 1, 1999, the commissioner must enter into agreements before January 1, 2001, with local boards of health to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At the request of a local board of health that licensed and inspected part of any grocery or convenience store on January 1, 1999, the commissioner must enter into agreements before July 1, 2001, with local boards of health to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At any time thereafter, the commissioner may enter into an agreement with a local board of health that licensed and inspected all or part of any grocery or convenience store on January 1, 1999, to delegate to the appropriate local board of health the licensing and inspection duties of the commissioner pertaining to retail food handlers such as grocery or convenience stores. Retail food handlers inspected under the state meat inspection program of chapter 31A are exempt from delegation.
+(a) At the request of a local community health board that licensed and inspected grocery and convenience stores on January 1, 1999, the commissioner must enter into agreements before January 1, 2001, with local community health boards to delegate to the appropriate local community health board the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At the request of a local community health board that licensed and inspected part of any grocery or convenience store on January 1, 1999, the commissioner must enter into agreements before July 1, 2001, with local community health boards to delegate to the appropriate local community health board the licensing and inspection duties of the commissioner pertaining to retail food handlers that are grocery or convenience stores. At any time thereafter, the commissioner may enter into an agreement with a local community health board that licensed and inspected all or part of any grocery or convenience store on January 1, 1999, to delegate to the appropriate local community health board the licensing and inspection duties of the commissioner pertaining to retail food handlers such as grocery or convenience stores. Retail food handlers inspected under the state meat inspection program of chapter 31A are exempt from delegation.
 
-(b) A local board of health must adopt an ordinance consistent with the Minnesota Food Code, Minnesota Rules, chapter 4626, for all of its jurisdiction to regulate retail food handlers and the ordinance (Food Code) must not be in conflict with standards set in law or rule.
+(b) A local community health board must adopt an ordinance consistent with the Minnesota Food Code, Minnesota Rules, chapter 4626, for all of its jurisdiction to regulate retail food handlers and the ordinance (Food Code) must not be in conflict with standards set in law or rule.
 
 (c) A fee to recover the estimated costs of enforcement of this chapter must be established by ordinance and must be fair, reasonable, and proportionate to the actual cost of the licensing and inspection services. The fee must only be maintained and used for the estimated costs of enforcing this chapter.
 
 ### History:
 
-1991 c 52 s 2 ; 1999 c 231 s 50 ; 2000 c 477 s 26 ; 1Sp2001 c 2 s 44 ; 2019 c 38 s 11
+1991 c 52 s 2 ; 1999 c 231 s 50 ; 2000 c 477 s 26 ; 1Sp2001 c 2 s 44 ; 2019 c 38 s 11 ; 2020 c 83 art 1 s 4
 
 ## 28A.0752 DELEGATION OF POWERS AND DUTIES.
 
