@@ -2220,15 +2220,15 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (a) In a segment of an election cycle, the principal campaign committee of the candidate must not make campaign expenditures nor permit approved expenditures to be made on behalf of the candidate that result in aggregate expenditures in excess of the following:
 
-(1) for governor and lieutenant governor, running together, $3,817,700 in the election segment and $1,636,200 in the nonelection segment;
+(1) for governor and lieutenant governor, running together, $3,817,700 in the election segment and $1,697,400 in the nonelection segment;
 
-(2) for attorney general, $654,600 in the election segment and $218,300 in the nonelection segment;
+(2) for attorney general, $654,600 in the election segment and $226,400 in the nonelection segment;
 
-(3) for secretary of state and state auditor, separately, $436,400 in the election segment and $109,200 in the nonelection segment;
+(3) for secretary of state and state auditor, separately, $436,400 in the election segment and $113,300 in the nonelection segment;
 
-(4) for state senator, $94,700 in the election segment and $32,800 in a nonelection segment;
+(4) for state senator, $102,800 in the election segment and $32,800 in a nonelection segment;
 
-(5) for state representative, $65,500 in the election segment.
+(5) for state representative, $68,500 in the election segment.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
