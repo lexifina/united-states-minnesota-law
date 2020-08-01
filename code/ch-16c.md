@@ -996,7 +996,7 @@ The solicitation process described in this chapter is not required for acquisiti
 
 (7) utility services where no competition exists or where rates are fixed by law or ordinance;
 
-(8) goods and services from Minnesota sex offender program facilities; and
+(8) goods and services from Minnesota Sex Offender Program facilities; and
 
 (9) contracts of the Department of Employment and Economic Development distributing state and federal funds for the purpose of subcontracting the provision of program services to eligible recipients. For these contracts, the commissioner of employment and economic development is authorized to directly enter into agency contracts and encumber available funds. For contracts distributing state or federal funds pursuant to the federal Workforce Investment Act, United States Code, title 29, section 2911 et seq., the commissioner of employment and economic development in consultation with the Job Skills Partnership Board is authorized to directly enter into agency contracts and encumber available funds to ensure a rapid response to the needs of dislocated workers. The commissioner of employment and economic development shall adopt internal procedures to administer and monitor funds distributed under these contracts. This exception also applies to any contracts entered into by the commissioner of education that were previously entered into by the commissioner of employment and economic development.
 
