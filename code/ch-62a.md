@@ -2080,11 +2080,11 @@ This section applies to any of the following if issued or renewed to a Minnesota
 
 ### Subd. 2. Requirement.
 
-Coverage described in subdivision 1 that covers prescription drugs must provide the same coverage for a prescription written by a health care provider authorized to prescribe the particular drug covered by the health coverage described in subdivision 1, regardless of the type of health care provider that wrote the prescription. This section is intended to prohibit denial of coverage based on the prescription having been written by an advanced practice nurse under section 148.235 , a physician assistant under section 147A.18 , or any other nonphysician health care provider authorized to prescribe the particular drug.
+Coverage described in subdivision 1 that covers prescription drugs must provide the same coverage for a prescription written by a health care provider authorized to prescribe the particular drug covered by the health coverage described in subdivision 1, regardless of the type of health care provider that wrote the prescription. This section is intended to prohibit denial of coverage based on the prescription having been written by an advanced practice nurse under section 148.235 , a physician assistant under section 147A.185 , or any other nonphysician health care provider authorized to prescribe the particular drug.
 
 ### History:
 
-1995 c 69 s 1 ; 1996 c 305 art 1 s 17 ; 1997 c 225 art 2 s 62
+1995 c 69 s 1 ; 1996 c 305 art 1 s 17 ; 1997 c 225 art 2 s 62 ; 2020 c 115 art 2 s 1
 
 ## 62A.3075 CANCER CHEMOTHERAPY TREATMENT COVERAGE.
 
@@ -2394,8 +2394,6 @@ The definitions provided in this section apply to sections 62A.3099 to 62A.44 .
 
 (2) although under age 65, is entitled to or deemed eligible for benefits under Medicare Part A by reason of disability or otherwise.
 
-[See Note.]
-
 ### Subd. 19. Outpatient prescription drug.
 
 "Outpatient prescription drug" means a prescription drug prescribed or administered under circumstances that qualify for coverage under Medicare Part D and not under Medicare Part A or Part B.
@@ -2422,17 +2420,13 @@ The definition may be further modified to exclude sicknesses or diseases for whi
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23 ; 2010 c 384 s 18 ,19; 2019 c 26 art 5 s 1
-
-NOTE: The coverage requirements provided by subdivision 18a, as added by Laws 2019, chapter 26, article 5, section 1, apply to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 23 ; 2010 c 384 s 18 ,19; 2019 c 26 art 5 s 1 ,13
 
 ## 62A.31 MEDICARE SUPPLEMENT BENEFITS; MINIMUM STANDARDS.
 
 ### Subdivision 1. Policy requirements.
 
 No individual or group policy, certificate, subscriber contract issued by a health service plan corporation regulated under chapter 62C, or other evidence of accident and health insurance the effect or purpose of which is to supplement Medicare coverage, including to supplement coverage under Medicare Advantage plans established under Medicare Part C, issued or delivered in this state or offered to a resident of this state shall be sold or issued to an individual covered by Medicare unless the requirements in subdivisions 1a to 1v are met.
-
-[See Note.]
 
 ### Subd. 1a. Minimum coverage.
 
@@ -2700,8 +2694,6 @@ Each policy or contract issued without prescription drug coverage by any insurer
 
 A Medicare supplemental policy or certificate must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
 
-[See Note.]
-
 ### Subd. 2. General coverage.
 
 For a policy to meet the requirements of this section and section 62A.3099 it must contain (1) a designation specifying whether the policy is an extended basic Medicare supplement plan or a basic Medicare supplement plan, (2) a caption stating that the commissioner has established two categories of Medicare supplement insurance and minimum standards for each, with the extended basic Medicare supplement being the most comprehensive and the basic Medicare supplement being the least comprehensive, and (3) the policy must provide the coverage prescribed in sections 62A.315 and 62A.316 .
@@ -2804,11 +2796,7 @@ This subdivision applies to all policies with policy years beginning on or after
 
 ### History:
 
-1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25; 2019 c 26 art 5 s 2 ,3
-
-NOTE: The amendment to subdivision 1 by Laws 2019, chapter 26, article 5, section 2, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
-
-NOTE: The coverage requirements provided by subdivision 1v, as added by Laws 2019, chapter 26, article 5, section 3, apply to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+1981 c 318 s 1 ; 1983 c 263 s 10 ; 1986 c 397 s 2 ; 1987 c 337 s 55 ; 1989 c 258 s 3 ,4; 1990 c 403 s 3 ; 1990 c 415 s 3 ; 1991 c 43 s 1 ; 1991 c 129 s 1 ; 1992 c 549 art 3 s 11 ; 1992 c 554 art 1 s 1 -3; 1993 c 1 s 1 ; 1993 c 330 s 1 -3,12; 1994 c 465 art 1 s 2 ; 1994 c 625 art 10 s 6 ; 1995 c 258 s 29 ,30; 1996 c 446 art 1 s 27 -31; 1997 c 71 art 2 s 4 ; 1999 c 90 s 1 -3; 2001 c 215 s 13 -15; 2002 c 277 s 32 ; 2002 c 330 s 11 ; 1Sp2003 c 14 art 7 s 2 -4; 2005 c 17 art 1 s 1 -9,14; 2005 c 132 s 10 ; 2009 c 178 art 1 s 24 ,25; 2019 c 26 art 5 s 2 ,3,13
 
 ## 62A.315 EXTENDED BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -2842,9 +2830,7 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 ### History:
 
-1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26 ,70; 2019 c 26 art 5 s 4
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 4, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+1989 c 258 s 5 ; 1990 c 403 s 4 ; 1992 c 554 art 1 s 4 ; 1993 c 330 s 4 ; 1996 c 446 art 1 s 32 ; 1Sp2003 c 14 art 2 s 2 ; art 7 s 5; 2005 c 17 art 1 s 10 ; 2005 c 132 s 11 ; 2009 c 178 art 1 s 26 ,70; 2019 c 26 art 5 s 4 ,13
 
 ## 62A.316 BASIC MEDICARE SUPPLEMENT PLAN; COVERAGE.
 
@@ -2888,9 +2874,7 @@ Reimbursement shall be for the actual charges up to 100 percent of the Medicare-
 
 ### History:
 
-1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27 ,70; 2019 c 26 art 5 s 5
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 5, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+1989 c 258 s 6 ; 1990 c 403 s 5 ; 1990 c 612 s 5 ; 1991 c 129 s 2 ; 1992 c 554 art 1 s 5 ; 1993 c 330 s 5 ; 1997 c 225 art 2 s 4 ; 1998 c 293 s 1 ; 1Sp2003 c 14 art 7 s 6 ; 2005 c 17 art 1 s 11 ; 2005 c 132 s 12 ; 2006 c 255 s 13 ; 2009 c 178 art 1 s 27 ,70; 2019 c 26 art 5 s 5 ,13
 
 ## 62A.3161 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT COVERAGE.
 
@@ -2916,9 +2900,7 @@ NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section
 
 ### History:
 
-2006 c 255 s 14 ; 2019 c 26 art 5 s 6
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 6, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+2006 c 255 s 14 ; 2019 c 26 art 5 s 6 ,13
 
 ## 62A.3162 MEDICARE SUPPLEMENT PLAN WITH 75 PERCENT COVERAGE.
 
@@ -2944,9 +2926,7 @@ NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section
 
 ### History:
 
-2006 c 255 s 15 ; 2019 c 26 art 5 s 7
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 7, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+2006 c 255 s 15 ; 2019 c 26 art 5 s 7 ,13
 
 ## 62A.3163 MEDICARE SUPPLEMENT PLAN WITH 50 PERCENT PART A DEDUCTIBLE COVERAGE.
 
@@ -2974,9 +2954,7 @@ NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section
 
 ### History:
 
-2009 c 178 art 1 s 28 ,70; 2019 c 26 art 5 s 8
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 8, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+2009 c 178 art 1 s 28 ,70; 2019 c 26 art 5 s 8 ,13
 
 ## 62A.3164 MEDICARE SUPPLEMENT PLAN WITH $20 AND $50 CO-PAYMENT MEDICARE PART B COVERAGE.
 
@@ -3004,9 +2982,7 @@ NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section
 
 ### History:
 
-2009 c 178 art 1 s 29 ,70; 2019 c 26 art 5 s 9
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 9, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+2009 c 178 art 1 s 29 ,70; 2019 c 26 art 5 s 9 ,13
 
 ## 62A.3165 MEDICARE SUPPLEMENT PLAN WITH HIGH DEDUCTIBLE COVERAGE.
 
@@ -3036,9 +3012,7 @@ NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section
 
 ### History:
 
-2009 c 178 art 1 s 30 ,70; 2019 c 26 art 5 s 10
-
-NOTE: The amendment to this section by Laws 2019, chapter 26, article 5, section 10, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+2009 c 178 art 1 s 30 ,70; 2019 c 26 art 5 s 10 ,13
 
 ## 62A.317 STANDARDS FOR CLAIMS PAYMENT.
 
@@ -3226,13 +3200,9 @@ Medicare select policies and certificates under this section shall be regulated 
 
 (b) Medicare select policies and certificates must provide the benefits contained in this section, but must not provide coverage for 100 percent or any portion of the Medicare Part B deductible to a newly eligible individual.
 
-[See Note.]
-
 ### History:
 
-1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12 ; 2011 c 108 s 33 ; 2019 c 26 art 5 s 11
-
-NOTE: The amendment to subdivision 17 by Laws 2019, chapter 26, article 5, section 11, regarding coverage requirements applies to Medicare supplemental policies or certificates sold or issued on or after January 1, 2020, to a newly eligible individual. Laws 2019, chapter 26, article 5, section 13.
+1992 c 554 art 2 s 1 ; 1993 c 330 s 6 ; 1996 c 446 art 1 s 33 ; 2005 c 17 art 1 s 12 ; 2011 c 108 s 33 ; 2019 c 26 art 5 s 11 ,13
 
 62A.319 [Repealed, 2014 c 222 art 1 s 58 ]
 
