@@ -614,21 +614,21 @@ Notwithstanding the limits in subdivision 8, the commissioner may allow up to fi
 
 For purposes of this section, the following terms have the meanings given:
 
-(a) "Permitted fishing contest" means an open water fishing contest or ice fishing contest that requires a permit from the commissioner under subdivision 3.
+(1) "Permitted fishing contest" means an open water fishing contest or ice fishing contest that requires a permit from the commissioner under subdivision 3.
 
-(b) "Large permitted fishing contest" means an open water fishing contest with more than 50 boats or more than 100 participants that requires a permit from the commissioner under subdivision 3.
+(2) "Large permitted fishing contest" means an open water fishing contest with more than 50 boats or more than 100 participants that requires a permit from the commissioner under subdivision 3.
 
-(c) "Participant" means a person who is taking part in a fishing contest.
+(3) "Participant" means a person who is taking part in a fishing contest.
 
-(d) "Permitted fishing contest day" means a day on a water body where a permitted fishing contest is held. Two permitted fishing contests that are held on the same water body on the same day count as two permitted fishing contest days.
+(4) "Permitted fishing contest day" means a day on a water body where a permitted fishing contest is held. Two permitted fishing contests that are held on the same water body on the same day count as two permitted fishing contest days.
 
-(e) "Off-site weigh-in" means a weigh-in of fish from a fishing contest at a location that is not adjacent to the waters listed on the fishing contest permit.
+(5) "Off-site weigh-in" means a weigh-in of fish from a fishing contest at a location that is not adjacent to the waters listed on the fishing contest permit.
 
-(f) "Prefishing" means fishing by participants of a permitted fishing contest prior to the scheduled dates of the contest on waters listed on the fishing contest permit.
+(6) "Prefishing" means fishing by participants of a permitted fishing contest prior to the scheduled dates of the contest on waters listed on the fishing contest permit.
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -2018,15 +2018,15 @@ The commissioner may not issue a new commercial fishing license that allows nett
 
 The following rules and restrictions shall apply to all commercial fishing operations conducted in Lake of the Woods and Rainy Lake unless otherwise changed by rule of the commissioner under authority of section 97A.045, subdivision 4 :
 
-(a) Any fish, except largemouth bass, smallmouth bass, rock bass, muskellunge, crappies, sturgeon, and sunfish, may be taken subject to all other restrictions contained in the game and fish laws.
+(1) Any fish, except largemouth bass, smallmouth bass, rock bass, muskellunge, crappies, sturgeon, and sunfish, may be taken subject to all other restrictions contained in the game and fish laws.
 
-(b) Pound net mesh and staked trap net mesh may not be less than 2-1/2 inches nor more than four inches stretch measure in the pound or crib.
+(2) Pound net mesh and staked trap net mesh may not be less than 2-1/2 inches nor more than four inches stretch measure in the pound or crib.
 
-(c) Gill net mesh may not be less than four inches stretch measure, and may not be more than 30 meshes in width.
+(3) Gill net mesh may not be less than four inches stretch measure, and may not be more than 30 meshes in width.
 
-(d) Fyke net mesh may not be less than 2-1/2 inches nor more than four inches stretch measure in the pot or crib. Fyke nets may not have a hoop or opening more than six feet in height, wings more than 100 feet in length, nor a lead more than 400 feet in length.
+(4) Fyke net mesh may not be less than 2-1/2 inches nor more than four inches stretch measure in the pot or crib. Fyke nets may not have a hoop or opening more than six feet in height, wings more than 100 feet in length, nor a lead more than 400 feet in length.
 
-(e) Submerged trap net mesh may not be less than 2-1/2 inches nor more than three inches stretch measure in the heart, pot, or crib. A submerged trap net may not have a pot or crib exceeding 150 square feet in area, a lead exceeding 300 feet in length, nor a pot or lead exceeding 12 feet in depth.
+(5) Submerged trap net mesh may not be less than 2-1/2 inches nor more than three inches stretch measure in the heart, pot, or crib. A submerged trap net may not have a pot or crib exceeding 150 square feet in area, a lead exceeding 300 feet in length, nor a pot or lead exceeding 12 feet in depth.
 
 ### Subd. 3. Net limits for individual operators.
 
@@ -2068,7 +2068,7 @@ The commissioner may require a person licensed to take fish for commercial purpo
 
 ### History:
 
-1985 c 248 s 70 ; 1986 c 386 art 3 s 65 ; 1991 c 259 s 23 ; 2005 c 146 s 48
+1985 c 248 s 70 ; 1986 c 386 art 3 s 65 ; 1991 c 259 s 23 ; 2005 c 146 s 48 ; 2020 c 83 art 1 s 15
 
 97C.827 [Repealed, 2014 c 290 s 70 ]
 
