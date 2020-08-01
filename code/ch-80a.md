@@ -484,7 +484,7 @@ In this chapter, unless the context otherwise requires:
 
 (O) any other person, other than an individual or a private fund, of institutional character with total assets in excess of $10,000,000 not organized for the specific purpose of evading this chapter; or
 
-(P) any other person specified by rule adopted or order issued under this chapter;
+(P) any other person specified by rule adopted or order issued under this chapter.
 
 (13) "Insurance company" means a company organized as an insurance company whose primary business is writing insurance or reinsuring risks underwritten by insurance companies and which is subject to supervision by the insurance commissioner or a similar official or agency of a state.
 
