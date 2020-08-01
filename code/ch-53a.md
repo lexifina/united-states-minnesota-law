@@ -78,11 +78,13 @@ A licensee may not contract with another person or business entity to manage the
 
 (c) The commissioner shall require the applicant to submit to a background investigation conducted by the Bureau of Criminal Apprehension as a condition of licensure. As part of the background investigation, the Bureau of Criminal Apprehension shall conduct criminal history checks of Minnesota records and is authorized to exchange fingerprints with the Federal Bureau of Investigation for the purpose of a criminal background check of the national files. The cost of the investigation must be paid by the applicant.
 
-(d) For purposes of this section, "applicant" includes an employee who exercises management or policy control over the company, a director, an officer, a limited or general partner, a manager, or a shareholder holding more than ten percent of the outstanding stock of the corporation.
+(d) Section 58A.04, subdivisions 2 and 3, apply to this section.
+
+(e) For purposes of this section, "applicant" includes an employee who exercises management or policy control over the company, a director, an officer, a limited or general partner, a manager, or a shareholder holding more than ten percent of the outstanding stock of the corporation.
 
 ### History:
 
-1989 c 247 s 3 ; 1992 c 504 s 3 ; 1993 c 354 s 1 ; 1999 c 223 art 2 s 2
+1989 c 247 s 3 ; 1992 c 504 s 3 ; 1993 c 354 s 1 ; 1999 c 223 art 2 s 2 ; 2020 c 80 art 1 s 4
 
 ## 53A.04 APPROVAL OR DENIAL OF AN APPLICATION.
 
