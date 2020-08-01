@@ -124,6 +124,8 @@ Section | Headnote
 
 62Q.528 | DRUG COVERAGE IN EMERGENCY SITUATIONS.
 
+62Q.529 | COVERAGE FOR DRUGS PRESCRIBED AND DISPENSED BY PHARMACIES.
+
 62Q.53 | MENTAL HEALTH COVERAGE; MEDICALLY NECESSARY CARE.
 
 62Q.535 | COVERAGE FOR COURT-ORDERED MENTAL HEALTH SERVICES.
@@ -157,6 +159,8 @@ Section | Headnote
 62Q.676 | MEDICATION THERAPY MANAGEMENT.
 
 62Q.677 | LIFETIME AND ANNUAL LIMITS.
+
+62Q.678 | DEPENDENT CHILD NOTICE.
 
 COMPLAINT RESOLUTION
 
@@ -852,7 +856,7 @@ A health plan company shall provide the written certifications of coverage requi
 
 (d) "Health plan company" has the meaning given in section 62Q.01, subdivision 4 , but also includes a county-based purchasing plan participating in a public program under chapter 256B or 256L and an integrated health partnership under section 256B.0755 .
 
-(e) "Step therapy protocol" means a protocol or program that establishes the specific sequence in which prescription drugs for a specified medical condition, including self-administered and physician-administered drugs, are medically appropriate for a particular enrollee and are covered under a health plan.
+(e) "Step therapy protocol" means a protocol or program that establishes the specific sequence in which prescription drugs for a specified medical condition, including self-administered drugs and drugs that are administered by a physician or advanced practice nurse practitioner, are medically appropriate for a particular enrollee and are covered under a health plan.
 
 (f) "Step therapy override" means that the step therapy protocol is overridden in favor of coverage of the selected prescription drug of the prescribing health care provider because at least one of the conditions of subdivision 3, paragraph (a), exists.
 
@@ -892,13 +896,13 @@ A health plan company shall consider available recognized evidence-based and pee
 
 (1) requesting relevant documentation from an enrollee's medical record in support of a step therapy override request; or
 
-(2) requiring an enrollee to try a generic equivalent drug pursuant to section 151.21 , or a biosimilar, as defined under United States Code, chapter 42 , section 262(i)(2), prior to providing coverage for the equivalent branded prescription drug.
+(2) requiring an enrollee to try a generic equivalent drug pursuant to section 151.21 , or a biosimilar, as defined under United States Code, chapter 42, section 262(i)(2), prior to providing coverage for the equivalent branded prescription drug.
 
 (h) This section shall not be construed to allow the use of a pharmaceutical sample for the primary purpose of meeting the requirements for a step therapy override.
 
 ### History:
 
-2018 c 162 s 1 ; 1Sp2019 c 9 art 7 s 3 ,4
+2018 c 162 s 1 ; 1Sp2019 c 9 art 7 s 3 ,4; 2020 c 115 art 4 s 8
 
 ## 62Q.1841 PROHIBITION ON USE OF STEP THERAPY FOR METASTATIC CANCER.
 
@@ -1358,15 +1362,15 @@ Any documents provided to the commissioner related to the audit report that may 
 
 ### Subdivision 1. Closed-panel health plan.
 
-For purposes of this section, "closed-panel health plan" means a health plan as defined in section 62Q.01 that requires an enrollee to receive all or a majority of primary care services from a specific clinic or physician designated by the enrollee that is within the health plan company's clinic or physician network.
+For purposes of this section, "closed-panel health plan" means a health plan as defined in section 62Q.01 that requires an enrollee to receive all or a majority of primary care services from a specific clinic or primary care provider designated by the enrollee that is within the health plan company's clinic or provider network.
 
 ### Subd. 2. Access requirement.
 
-Every closed-panel health plan must allow enrollees under the age of 26 years to change their designated clinic or physician at least once per month, as long as the clinic or physician is part of the health plan company's statewide clinic or physician network. A health plan company shall not charge enrollees who choose this option higher premiums or cost sharing than would otherwise apply to enrollees who do not choose this option. A health plan company may require enrollees to provide 15 days' written notice of intent to change their designated clinic or physician.
+Every closed-panel health plan must allow enrollees under the age of 26 years to change their designated clinic or primary care provider at least once per month, as long as the clinic or provider is part of the health plan company's statewide clinic or provider network. A health plan company shall not charge enrollees who choose this option higher premiums or cost sharing than would otherwise apply to enrollees who do not choose this option. A health plan company may require enrollees to provide 15 days' written notice of intent to change their designated clinic or primary care provider.
 
 ### History:
 
-1995 c 234 art 2 s 27 ; 2013 c 84 art 1 s 73
+1995 c 234 art 2 s 27 ; 2013 c 84 art 1 s 73 ; 2020 c 115 art 4 s 9 ,10
 
 ## 62Q.45 COVERAGE FOR OUT-OF-AREA PRIMARY CARE.
 
@@ -1778,6 +1782,16 @@ A health plan that provides prescription drug coverage must provide coverage for
 
 1Sp2019 c 9 art 9 s 2
 
+## 62Q.529 COVERAGE FOR DRUGS PRESCRIBED AND DISPENSED BY PHARMACIES.
+
+(a) A health plan that provides prescription coverage must provide coverage for self-administered hormonal contraceptives, nicotine replacement medications, and opiate antagonists for the treatment of an acute opiate overdose prescribed and dispensed by a licensed pharmacist in accordance with section 151.37, subdivision 14 , 15, or 16, under the same terms of coverage that would apply had the prescription drug been prescribed by a licensed physician, physician assistant, or advanced practice nurse practitioner.
+
+(b) A health plan is not required to cover the drug if dispensed by an out-of-network pharmacy, unless the health plan covers prescription drugs dispensed by out-of-network pharmacies.
+
+### History:
+
+2020 c 115 art 2 s 2
+
 ## 62Q.53 MENTAL HEALTH COVERAGE; MEDICALLY NECESSARY CARE.
 
 ### Subdivision 1. Requirement.
@@ -1818,7 +1832,7 @@ For purposes of this section, mental health services means all covered services 
 
 ## 62Q.54 REFERRALS FOR RESIDENTS OF HEALTH CARE FACILITIES.
 
-If an enrollee is a resident of a health care facility licensed under chapter 144A or a housing with services establishment registered under chapter 144D, the enrollee's primary care physician must refer the enrollee to that facility's skilled nursing unit or that facility's appropriate care setting, provided that the health plan company and the provider can best meet the patient's needs in that setting, if the following conditions are met:
+If an enrollee is a resident of a health care facility licensed under chapter 144A or a housing with services establishment registered under chapter 144D, the enrollee's primary care provider must refer the enrollee to that facility's skilled nursing unit or that facility's appropriate care setting, provided that the health plan company and the provider can best meet the patient's needs in that setting, if the following conditions are met:
 
 (1) the facility agrees to be reimbursed at that health plan company's contract rate negotiated with similar providers for the same services and supplies; and
 
@@ -1826,7 +1840,7 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 
 ### History:
 
-1997 c 225 art 2 s 45
+1997 c 225 art 2 s 45 ; 2020 c 115 art 4 s 11
 
 ## 62Q.545 COVERAGE OF HOME CARE NURSING.
 
@@ -2032,7 +2046,7 @@ Information regarding an enrollee's rights under this section must be included i
 
 (1) designate any participating primary care provider available to accept the enrollee; and
 
-(2) for a child, designate any participating physician who specializes in pediatrics as the child's primary care provider and is available to accept the child.
+(2) for a child, designate any participating physician or advanced practice registered nurse who specializes in pediatrics as the child's primary care provider and is available to accept the child.
 
 (b) This section does not waive any exclusions of coverage under the terms and conditions of the health plan with respect to coverage of pediatric care.
 
@@ -2046,7 +2060,7 @@ The commissioner shall enforce this section.
 
 ### History:
 
-2013 c 84 art 1 s 79
+2013 c 84 art 1 s 79 ; 2020 c 115 art 4 s 12
 
 ## 62Q.58 ACCESS TO SPECIALTY CARE.
 
@@ -2250,6 +2264,14 @@ This section does not require compliance with any provision of the Affordable Ca
 
 2013 c 84 art 1 s 80
 
+## 62Q.678 DEPENDENT CHILD NOTICE.
+
+Group health plans and health plan companies that offer group or individual health plans with dependent coverage must provide written notice to an enrollee with dependent child coverage that the dependent child's coverage ends when the child reaches the age of 26. Notice must be sent to the enrollee at the enrollee's last known address at least 60 days before the dependent child reaches the age of 26. The notice must include the date on which coverage ends and information on accessing the MNsure website as applicable.
+
+### History:
+
+2020 c 73 s 2
+
 ## COMPLAINT RESOLUTION
 
 ## 62Q.68 DEFINITIONS.
@@ -2340,7 +2362,7 @@ Each health plan company shall provide to enrollees a clear and concise descript
 
 (1) how to submit a complaint to the health plan company;
 
-(2) if the health plan includes utilization review requirements, how to notify the utilization review organization in a timely manner and how to obtain certification for health care services;
+(2) if the health plan includes utilization review requirements, how to notify the utilization review organization in a timely manner and how to obtain authorization for health care services;
 
 (3) how to request an appeal either through the procedures described in section 62Q.70 , if applicable, or through the procedures described in chapter 62M;
 
@@ -2354,11 +2376,11 @@ Each health plan company shall provide to enrollees a clear and concise descript
 
 (ii) the health plan company is considered to have waived the exhaustion requirement by failing to substantially comply with any requirements including, but not limited to, time limits for internal complaints or appeals; or
 
-(iii) the enrollee has applied for an expedited external review at the same time the enrollee qualifies for and has applied for an expedited internal review under chapter 62M.
+(iii) the enrollee has applied for an expedited external review at the same time the enrollee has applied for internal review under chapter 62M.
 
 ### History:
 
-1999 c 239 s 37 ; 2003 c 2 art 1 s 8 ; 2013 c 84 art 1 s 85
+1999 c 239 s 37 ; 2003 c 2 art 1 s 8 ; 2013 c 84 art 1 s 85 ; 2020 c 114 art 2 s 17
 
 ## 62Q.72 RECORD KEEPING; REPORTING.
 
@@ -2386,7 +2408,7 @@ For purposes of this section, "adverse determination" means:
 
 (3) for group health plans, a complaint decision relating to a health care service or claim that has been appealed in accordance with section 62Q.70 and the appeal decision is partially or wholly adverse to the complainant;
 
-(4) any initial determination not to certify that has been appealed in accordance with section 62M.06 and the appeal did not reverse the initial determination not to certify;
+(4) any adverse determination, as defined in section 62M.02 , subdivision 1a, that has been appealed in accordance with section 62M.06 and the appeal did not reverse the adverse determination;
 
 (5) a decision relating to a health care service made by a health plan company licensed under chapter 60A that denies the service on the basis that the service was not medically necessary; or
 
@@ -2480,7 +2502,7 @@ The request for proposal must require that the entity demonstrate:
 
 (c) For an external review of any issue in an adverse determination by a health plan company, other than a health plan company licensed under chapter 62D, that requires a medical necessity determination, the external review must determine whether the adverse determination was consistent with the definition of medically necessary care in section 62Q.53, subdivision 2 .
 
-(d) For an external review of an adverse determination involving experimental or investigational treatment, the external review entity must base its decision on all documents submitted by the health plan company and enrollee, including medical records, the attending physician or health care professional's recommendation, consulting reports from health care professionals, the terms of coverage, federal Food and Drug Administration approval, and medical or scientific evidence or evidence-based standards.
+(d) For an external review of an adverse determination involving experimental or investigational treatment, the external review entity must base its decision on all documents submitted by the health plan company and enrollee, including medical records, the attending physician, advanced practice registered nurse, or health care professional's recommendation, consulting reports from health care professionals, the terms of coverage, federal Food and Drug Administration approval, and medical or scientific evidence or evidence-based standards.
 
 ### Subd. 8. Effects of external review.
 
@@ -2496,7 +2518,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 ### History:
 
-1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28
+1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13
 
 ## 62Q.731 APPEAL FROM ADVERSE DETERMINATION.
 
@@ -2542,7 +2564,7 @@ For purposes of sections 62Q.732 to 62Q.739 , the following definitions apply.
 
 ### Subd. 3. Health care provider or provider.
 
-"Health care provider" or "provider" means a physician, chiropractor, dentist, podiatrist, or other provider as defined under section 62J.03 , other than hospitals, ambulatory surgical centers, or freestanding emergency rooms.
+"Health care provider" or "provider" means a physician, advanced practice registered nurse, chiropractor, dentist, podiatrist, or other provider as defined under section 62J.03 , other than hospitals, ambulatory surgical centers, or freestanding emergency rooms.
 
 ### Subd. 4. Health plan company.
 
@@ -2564,7 +2586,7 @@ For purposes of sections 62Q.732 to 62Q.739 , the following definitions apply.
 
 ### History:
 
-2004 c 246 s 3
+2004 c 246 s 3 ; 2020 c 115 art 4 s 14
 
 ## 62Q.734 EXEMPTION.
 
@@ -2680,7 +2702,7 @@ A contract between a health plan company and a provider shall comply with sectio
 
 (3) workers' compensation medical benefits.
 
-(b) "Health care provider" or "provider" means a physician, chiropractor, dentist, podiatrist, hospital, ambulatory surgical center, freestanding emergency room, or other provider, as defined in section 62J.03 .
+(b) "Health care provider" or "provider" means a physician, advanced practice registered nurse, chiropractor, dentist, podiatrist, hospital, ambulatory surgical center, freestanding emergency room, or other provider, as defined in section 62J.03 .
 
 ### Subd. 2. Provider consent required.
 
@@ -2724,7 +2746,7 @@ For purposes of this section, "different underlying financial reimbursement meth
 
 ### History:
 
-1999 c 94 s 1 ; 2000 c 322 s 1 ; 2001 c 170 s 4 ,5; 2004 c 246 s 9
+1999 c 94 s 1 ; 2000 c 322 s 1 ; 2001 c 170 s 4 ,5; 2004 c 246 s 9 ; 2020 c 115 art 4 s 15
 
 62Q.745 [Repealed, 2004 c 246 s 11 ]
 
