@@ -166,15 +166,17 @@ If telephone or another electronic means is used to conduct a regular, special, 
 
 (2) members of the public present at the regular meeting location of the body can hear and see all discussion and testimony and all votes of members of the body;
 
-(3) at least one member of the body is physically present at the regular meeting location; and
+(3) at least one member of the body is physically present at the regular meeting location;
 
-(4) each location at which a member of the body is present is open and accessible to the public.
+(4) all votes are conducted by roll call so each member's vote on each issue can be identified and recorded; and
 
-(b) A meeting satisfies the requirements of paragraph (a), although a member of the public body participates from a location that is not open or accessible to the public if:
+(5) each location at which a member of the body is present is open and accessible to the public.
 
-(1) the member is serving in the military and is at a required drill, deployed, or on active duty; and
+(b) A meeting satisfies the requirements of paragraph (a), although a member of the public body participates from a location that is not open or accessible to the public, if the member has not participated more than three times in a calendar year from a location that is not open or accessible to the public, and:
 
-(2) the member has not participated more than three times in a calendar year from a location that is not open or accessible to the public.
+(1) the member is serving in the military and is at a required drill, deployed, or on active duty; or
+
+(2) the member has been advised by a health care professional against being in a public place for personal or family medical reasons. This clause only applies when a state of emergency has been declared under section 12.31 , and expires 60 days after the removal of the state of emergency.
 
 ### Subd. 2. Members are present for quorum, participation.
 
@@ -198,7 +200,7 @@ The minutes for a meeting conducted under this section must reflect the names of
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1 ; 2019 c 33 s 1 -3
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1 ; 2019 c 33 s 1 -3; 2020 c 74 art 1 s 1
 
 ## 13D.021 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS; CONDITIONS.
 
