@@ -1078,15 +1078,15 @@ For purposes of this section "cleaner fuels" means:
 
 ### Subd. 2. Fuel purchases.
 
-When purchasing fuel for use in the central motor pool or for use in a motor vehicle owned or leased by an agency, the commissioner or the agency shall purchase, and shall require persons purchasing on their behalf to purchase, cleaner fuels for use in the motor vehicle if cleaner fuels are reasonably available at similar costs to other fuels and if cleaner fuels are compatible with the use to which the motor vehicle is put.
+When purchasing fuel for use in the enterprise fleet or for use in a motor vehicle owned or leased by an agency, the commissioner or the agency shall purchase, and shall require persons purchasing on their behalf to purchase, cleaner fuels for use in the motor vehicle if cleaner fuels are reasonably available at similar costs to other fuels and if cleaner fuels are compatible with the use to which the motor vehicle is put.
 
 ### Subd. 3. Vehicle purchases.
 
-Consistent with section 16C.137, subdivision 1 , when purchasing a motor vehicle for the central motor pool or for use by an agency, the commissioner or the agency shall purchase a motor vehicle that is capable of being powered by cleaner fuels, or a motor vehicle powered by electricity or by a combination of electricity and liquid fuel, if the total life-cycle cost of ownership is less than or comparable to that of other vehicles and if the vehicle is capable of carrying out the purpose for which it is purchased.
+Consistent with section 16C.137, subdivision 1 , when purchasing a motor vehicle for the enterprise fleet or for use by an agency, the commissioner or the agency shall purchase a motor vehicle that is capable of being powered by cleaner fuels, or a motor vehicle powered by electricity or by a combination of electricity and liquid fuel, if the total life-cycle cost of ownership is less than or comparable to that of other vehicles and if the vehicle is capable of carrying out the purpose for which it is purchased.
 
 ### History:
 
-2002 c 312 s 1 ; 2014 c 281 s 1
+2002 c 312 s 1 ; 2014 c 281 s 1 ; 2021 c 31 art 1 s 26
 
 ## 16C.137 MINIMIZING ENERGY USE; RENEWABLE FUELS.
 
