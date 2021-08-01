@@ -986,7 +986,7 @@ The purpose of the agroforestry loan program is to provide low-interest financin
 
 ### Subd. 2. Establishment.
 
-The authority shall establish and implement an agroforestry loan program to help finance the production of short rotation woody crops. The authority may contract with a fiscal agent to provide an efficient delivery system for this program.
+The authority shall establish and implement an agroforestry loan program to help finance the production of short rotation woody crops.
 
 ### Subd. 3. Rules.
 
@@ -996,13 +996,11 @@ The authority may adopt rules necessary for administration of the program establ
 
 (a) The definitions in this subdivision apply to this section.
 
-(b) "Fiscal agent" means any lending institution or other organization of a for-profit or nonprofit nature that is in good standing with the state of Minnesota that has the appropriate business structure and trained personnel suitable to providing efficient disbursement of loan funds and the servicing and collection of loans over an extended period of time.
+(b) "Growing cycle" means the number of years from planting to harvest.
 
-(c) "Growing cycle" means the number of years from planting to harvest.
+(c) "Harvest" means the day that the crop arrives at the scale of the buyer of the crop.
 
-(d) "Harvest" means the day that the crop arrives at the scale of the buyer of the crop.
-
-(e) "Short rotation woody crops" or "crop" means hybrid poplar and other woody plants that are harvested for their fiber within 15 years of planting.
+(d) "Short rotation woody crops" or "crop" means hybrid poplar and other woody plants that are harvested for their fiber within 15 years of planting.
 
 ### Subd. 5. Eligibility.
 
@@ -1026,9 +1024,9 @@ To be eligible for this program a borrower must:
 
 ### Subd. 6. Loans.
 
-(a) The authority may disburse loans through a fiscal agent to farmers and agricultural landowners who are eligible under subdivision 5. The total accumulative loan principal must not exceed $75,000 per loan.
+(a) The authority may participate with eligible lenders in agroforestry loans to farmers and agricultural landowners who are eligible under subdivision 5. The authority's participation is limited to 45 percent or $75,000 of total accumulative principal per loan.
 
-(b) The fiscal agent may impose a loan origination fee in the amount of one percent of the total approved loan. This fee is to be paid by the borrower to the fiscal agent at the time of loan closing.
+(b) The interest rates and repayment terms of the authority's participation interest may differ from those of the lender's retained portion of the loan.
 
 (c) The loan may be disbursed over a period not to exceed 12 years.
 
@@ -1040,7 +1038,7 @@ To be eligible for this program a borrower must:
 
 (3) 70 percent of the estimated value of one year's growth of the crop for years four through 12.
 
-(e) Security for the loan must be the crop, a personal note executed by the borrower, an interest in the land upon which the crop is growing, and whatever other security is required by the fiscal agent or the authority. All recording fees must be paid by the borrower.
+(e) Security for the loan must be the crop, a personal note executed by the borrower, and whatever other security is required by the eligible lender or the authority.
 
 (f) The authority may prescribe forms and establish an application process for applicants to apply for a loan.
 
@@ -1050,7 +1048,7 @@ To be eligible for this program a borrower must:
 
 (i) All repayments of financial assistance granted under this section, including principal and interest, must be deposited into the revolving loan account established under section 41B.06 .
 
-(j) The interest payable on loans made by the authority for the agroforestry loan program must, if funded by revenue bond proceeds, be at a rate not less than the rate on the revenue bonds, and may be established at a higher rate necessary to pay costs associated with the issuance of the revenue bonds and a proportionate share of the cost of administering the program. The interest payable on loans for the agroforestry loan program funded from sources other than revenue bond proceeds must be at a rate determined by the authority.
+(j) The interest payable on loans for the agroforestry loan program must be at a rate determined by the authority.
 
 (k) Loan principal balance outstanding plus all assessed interest must be repaid within 120 days of harvest, but no later than 15 years from planting.
 
@@ -1058,13 +1056,13 @@ To be eligible for this program a borrower must:
 
 [Repealed, 2012 c 244 art 1 s 83 ]
 
-### Subd. 8. Revenue bonds.
+### Subd. 8.
 
-The authority may issue revenue bonds to finance the agroforestry loan program in accordance with sections 41B.08 to 41B.15 , 41B.17 , and 41B.18 . Bonds may be refunded by the issuance of refunding bonds in the manner authorized by chapter 475.
+MS 2020 [Repealed, 2021 c 28 s 26 ]
 
 ### History:
 
-2000 c 488 art 3 s 19 ; 2012 c 244 art 1 s 46 ; 1Sp2015 c 4 art 2 s 72
+2000 c 488 art 3 s 19 ; 2012 c 244 art 1 s 46 ; 1Sp2015 c 4 art 2 s 72 ; 2021 c 28 s 20 -22
 
 ## 41B.049 METHANE DIGESTER LOAN PROGRAM.
 
