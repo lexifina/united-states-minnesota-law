@@ -54,6 +54,8 @@ POLICIES, RATES, AND COVERAGES
 
 62A.081 | PAYMENTS TO FACILITIES OPERATED BY STATE OR LOCAL GOVERNMENT.
 
+62A.082 | NONDISCRIMINATION IN ACCESS TO TRANSPLANTS.
+
 62A.09 | LIMITATION.
 
 62A.095 | SUBROGATION CLAUSES REGULATED.
@@ -318,11 +320,13 @@ INDIVIDUAL MARKET REGULATION
 
 TELEMEDICINE COVERAGE
 
-62A.67 | SHORT TITLE.
+62A.67 | MS 2020 [Repealed, 1Sp2021 c 7 art 6 s 29 ]
 
-62A.671 | DEFINITIONS.
+62A.671 | MS 2020 [Repealed, 1Sp2021 c 7 art 6 s 29 ]
 
-62A.672 | COVERAGE OF TELEMEDICINE SERVICES.
+62A.672 | MS 2020 [Repealed, 1Sp2021 c 7 art 6 s 29 ]
+
+62A.673 | COVERAGE OF SERVICES PROVIDED THROUGH TELEHEALTH.
 
 62A.001 MS 2006 [Renumbered 15.001 ]
 
@@ -1066,6 +1070,42 @@ Every group or individual policy of accident and sickness insurance issued or re
 
 1973 c 765 s 24
 
+## 62A.082 NONDISCRIMINATION IN ACCESS TO TRANSPLANTS.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the following terms have the meanings given unless the context clearly requires otherwise.
+
+(b) "Disability" has the meaning given in section 363A.03, subdivision 12 .
+
+(c) "Enrollee" means a natural person covered by a health plan or group health plan and includes an insured, policy holder, subscriber, covered person, member, contract holder, or certificate holder.
+
+(d) "Organ transplant" means the transplantation or transfusion of a part of a human body into the body of another for the purpose of treating or curing a medical condition.
+
+### Subd. 2. Transplant discrimination prohibited.
+
+A health plan or group health plan that provides coverage for anatomical gifts, organ transplants, or related treatment and services shall not:
+
+(1) deny coverage to an enrollee based on the enrollee's disability;
+
+(2) deny eligibility, or continued eligibility, to enroll or to renew coverage under the terms of the health plan or group health plan solely for the purpose of avoiding the requirements of this section;
+
+(3) penalize or otherwise reduce or limit the reimbursement of a health care provider, or provide monetary or nonmonetary incentives to a health care provider, to induce the provider to provide care to a patient in a manner inconsistent with this section; or
+
+(4) reduce or limit an enrollee's coverage benefits because of the enrollee's disability for medical services and other services related to organ transplantation performed pursuant to this section as determined in consultation with the enrollee's treating health care provider and the enrollee.
+
+### Subd. 3. Collective bargaining.
+
+In the case of a group health plan maintained pursuant to one or more collective bargaining agreements between employee representatives and one or more employers, any plan amendment made pursuant to a collective bargaining agreement relating to the plan which amends the plan solely to conform to any requirement imposed pursuant to this section shall not be treated as a termination of the collective bargaining agreement.
+
+### Subd. 4. Coverage limitation.
+
+Nothing in this section shall be deemed to require a health plan or group health plan to provide coverage for a medically inappropriate organ transplant.
+
+### History:
+
+2021 c 30 art 14 s 1
+
 ## 62A.09 LIMITATION.
 
 Nothing in sections 62A.01 , 62A.02 , 62A.03 , 62A.04 , 62A.05 , 62A.06 , 62A.07 , and 62A.08 shall apply to or affect:
@@ -1460,13 +1500,17 @@ All group policies and all group subscriber contracts providing benefits for men
 
 ### Subd. 3. Provider discrimination prohibited.
 
-All group policies and group subscriber contracts that provide benefits for mental or nervous disorder treatments in a hospital must provide direct reimbursement for those services if performed by a mental health professional, as defined in sections 245.462, subdivision 18 , clauses (1) to (5); and 245.4871, subdivision 27 , clauses (1) to (5), to the extent that the services and treatment are within the scope of mental health professional licensure.
+All group policies and group subscriber contracts that provide benefits for mental or nervous disorder treatments in a hospital must provide direct reimbursement for those services if performed by a mental health professional qualified according to section 245I.04, subdivision 2 , to the extent that the services and treatment are within the scope of mental health professional licensure.
 
 This subdivision is intended to provide payment of benefits for mental or nervous disorder treatments performed by a licensed mental health professional in a hospital and is not intended to change or add benefits for those services provided in policies or contracts to which this subdivision applies.
 
+[See Note.]
+
 ### History:
 
-1975 c 89 s 1 ; 1981 c 265 s 1 ; 1Sp1981 c 4 art 1 s 49 ; 1983 c 354 s 1 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 49 ; 1987 c 384 art 2 s 1 ; 1988 c 689 art 2 s 7 ; 1989 c 330 s 15 ,16; 1991 c 255 s 1 ,2; 1993 c 81 s 1 ,2; 2008 c 344 s 10
+1975 c 89 s 1 ; 1981 c 265 s 1 ; 1Sp1981 c 4 art 1 s 49 ; 1983 c 354 s 1 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 49 ; 1987 c 384 art 2 s 1 ; 1988 c 689 art 2 s 7 ; 1989 c 330 s 15 ,16; 1991 c 255 s 1 ,2; 1993 c 81 s 1 ,2; 2008 c 344 s 10 ; 2021 c 30 art 17 s 1
+
+NOTE: The amendment to subdivision 3 by Laws 2021, chapter 30, article 17, section 1, is effective July 1, 2022, or upon federal approval, whichever is later. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
 
 ## 62A.153 OUTPATIENT MEDICAL AND SURGICAL SERVICES.
 
@@ -2188,7 +2232,9 @@ This subdivision does not apply to a health plan providing the coverage specifie
 
 (c) "Medically necessary care" means health care services appropriate, in terms of type, frequency, level, setting, and duration, to the enrollee's condition, and diagnostic testing and preventative services. Medically necessary care must be consistent with generally accepted practice parameters as determined by physicians and licensed psychologists who typically manage patients who have autism spectrum disorders.
 
-(d) "Mental health professional" means a mental health professional as defined in section 245.4871, subdivision 27 , clause (1), (2), (3), (4), or (6), who has training and expertise in autism spectrum disorder and child development.
+(d) "Mental health professional" means a mental health professional who is qualified according to section 245I.04, subdivision 2 , clause (1), (2), (3), (4), or (6), who has training and expertise in autism spectrum disorder and child development.
+
+[See Note.]
 
 ### Subd. 2. Coverage required.
 
@@ -2226,7 +2272,9 @@ This section does not affect benefits available under the medical assistance and
 
 ### History:
 
-2013 c 108 art 12 s 3
+2013 c 108 art 12 s 3 ; 2021 c 30 art 17 s 2
+
+NOTE: The amendment to subdivision 1 by Laws 2021, chapter 30, article 17, section 2, is effective July 1, 2022, or upon federal approval, whichever is later. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
 
 ## 62A.3095 PRESCRIPTION EYE DROPS COVERAGE.
 
@@ -4478,84 +4526,106 @@ Notwithstanding the provisions of subdivisions 1 to 7, a health carrier may elec
 
 ## TELEMEDICINE COVERAGE
 
-## 62A.67 SHORT TITLE.
+62A.67 MS 2020 [Repealed, 1Sp2021 c 7 art 6 s 29 ]
 
-Sections 62A.67 to 62A.672 may be cited as the "Minnesota Telemedicine Act."
+62A.671 MS 2020 [Repealed, 1Sp2021 c 7 art 6 s 29 ]
+
+62A.672 MS 2020 [Repealed, 1Sp2021 c 7 art 6 s 29 ]
+
+## 62A.673 COVERAGE OF SERVICES PROVIDED THROUGH TELEHEALTH.
+
+### Subdivision 1. Citation.
+
+This section may be cited as the "Minnesota Telehealth Act."
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the terms defined in this subdivision have the meanings given.
+
+(b) "Distant site" means a site at which a health care provider is located while providing health care services or consultations by means of telehealth.
+
+(c) "Health care provider" means a health care professional who is licensed or registered by the state to perform health care services within the provider's scope of practice and in accordance with state law. A health care provider includes a mental health professional as defined under section 245.462, subdivision 18 , or 245.4871, subdivision 27 ; a mental health practitioner as defined under section 245.462, subdivision 17 , or 245.4871, subdivision 26 ; a treatment coordinator under section 245G.11, subdivision 7 ; an alcohol and drug counselor under section 245G.11, subdivision 5 ; and a recovery peer under section 245G.11, subdivision 8.
+
+(d) "Health carrier" has the meaning given in section 62A.011, subdivision 2 .
+
+(e) "Health plan" has the meaning given in section 62A.011, subdivision 3 . Health plan includes dental plans as defined in section 62Q.76, subdivision 3 , but does not include dental plans that provide indemnity-based benefits, regardless of expenses incurred, and are designed to pay benefits directly to the policy holder.
+
+(f) "Originating site" means a site at which a patient is located at the time health care services are provided to the patient by means of telehealth. For purposes of store-and-forward technology, the originating site also means the location at which a health care provider transfers or transmits information to the distant site.
+
+(g) "Store-and-forward technology" means the asynchronous electronic transfer or transmission of a patient's medical information or data from an originating site to a distant site for the purposes of diagnostic and therapeutic assistance in the care of a patient.
+
+(h) "Telehealth" means the delivery of health care services or consultations through the use of real time two-way interactive audio and visual communications to provide or support health care delivery and facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care. Telehealth includes the application of secure video conferencing, store-and-forward technology, and synchronous interactions between a patient located at an originating site and a health care provider located at a distant site. Until July 1, 2023, telehealth also includes audio-only communication between a health care provider and a patient in accordance with subdivision 6, paragraph (b). Telehealth does not include communication between health care providers that consists solely of a telephone conversation, e-mail, or facsimile transmission. Telehealth does not include communication between a health care provider and a patient that consists solely of an e-mail or facsimile transmission. Telehealth does not include telemonitoring services as defined in paragraph (i).
+
+(i) "Telemonitoring services" means the remote monitoring of clinical data related to the enrollee's vital signs or biometric data by a monitoring device or equipment that transmits the data electronically to a health care provider for analysis. Telemonitoring is intended to collect an enrollee's health-related data for the purpose of assisting a health care provider in assessing and monitoring the enrollee's medical condition or status.
+
+### Subd. 3. Coverage of telehealth.
+
+(a) A health plan sold, issued, or renewed by a health carrier in Minnesota must (1) cover benefits delivered through telehealth in the same manner as any other benefits covered under the health plan, and (2) comply with this section.
+
+(b) Coverage for services delivered through telehealth must not be limited on the basis of geography, location, or distance for travel subject to the health care provider network available to the enrollee through the enrollee's health plan.
+
+(c) A health carrier must not create a separate provider network to deliver services through telehealth that does not include network providers who provide in-person care to patients for the same service or require an enrollee to use a specific provider within the network to receive services through telehealth.
+
+(d) A health carrier may require a deductible, co-payment, or coinsurance payment for a health care service provided through telehealth, provided that the deductible, co-payment, or coinsurance payment is not in addition to, and does not exceed, the deductible, co-payment, or coinsurance applicable for the same service provided through in-person contact.
+
+(e) Nothing in this section:
+
+(1) requires a health carrier to provide coverage for services that are not medically necessary or are not covered under the enrollee's health plan; or
+
+(2) prohibits a health carrier from:
+
+(i) establishing criteria that a health care provider must meet to demonstrate the safety or efficacy of delivering a particular service through telehealth for which the health carrier does not already reimburse other health care providers for delivering the service through telehealth;
+
+(ii) establishing reasonable medical management techniques, provided the criteria or techniques are not unduly burdensome or unreasonable for the particular service; or
+
+(iii) requiring documentation or billing practices designed to protect the health carrier or patient from fraudulent claims, provided the practices are not unduly burdensome or unreasonable for the particular service.
+
+(f) Nothing in this section requires the use of telehealth when a health care provider determines that the delivery of a health care service through telehealth is not appropriate or when an enrollee chooses not to receive a health care service through telehealth.
+
+### Subd. 4. Parity between telehealth and in-person services.
+
+(a) A health carrier must not restrict or deny coverage of a health care service that is covered under a health plan solely:
+
+(1) because the health care service provided by the health care provider through telehealth is not provided through in-person contact; or
+
+(2) based on the communication technology or application used to deliver the health care service through telehealth, provided the technology or application complies with this section and is appropriate for the particular service.
+
+(b) Prior authorization may be required for health care services delivered through telehealth only if prior authorization is required before the delivery of the same service through in-person contact.
+
+(c) A health carrier may require a utilization review for services delivered through telehealth, provided the utilization review is conducted in the same manner and uses the same clinical review criteria as a utilization review for the same services delivered through in-person contact.
+
+(d) A health carrier or health care provider shall not require an enrollee to pay a fee to download a specific communication technology or application.
+
+### Subd. 5. Reimbursement for services delivered through telehealth.
+
+(a) A health carrier must reimburse the health care provider for services delivered through telehealth on the same basis and at the same rate as the health carrier would apply to those services if the services had been delivered by the health care provider through in-person contact.
+
+(b) A health carrier must not deny or limit reimbursement based solely on a health care provider delivering the service or consultation through telehealth instead of through in-person contact.
+
+(c) A health carrier must not deny or limit reimbursement based solely on the technology and equipment used by the health care provider to deliver the health care service or consultation through telehealth, provided the technology and equipment used by the provider meets the requirements of this section and is appropriate for the particular service.
+
+(d) Nothing in this subdivision prohibits a health carrier and health care provider from entering into a contract that includes a value-based reimbursement arrangement for the delivery of covered services that may include services delivered through telehealth, and such an arrangement shall not be considered a violation of this subdivision.
+
+### Subd. 6. Telehealth equipment.
+
+(a) A health carrier must not require a health care provider to use specific telecommunications technology and equipment as a condition of coverage under this section, provided the health care provider uses telecommunications technology and equipment that complies with current industry interoperable standards and complies with standards required under the federal Health Insurance Portability and Accountability Act of 1996, Public Law 104-191, and regulations promulgated under that Act, unless authorized under this section.
+
+(b) A health carrier must provide coverage for health care services delivered through telehealth by means of the use of audio-only communication if the communication is a scheduled appointment and the standard of care for that particular service can be met through the use of audio-only communication. Substance use disorder treatment services and mental health care services delivered through telehealth by means of audio-only communication may be covered without a scheduled appointment if the communication was initiated by the enrollee while in an emergency or crisis situation and a scheduled appointment was not possible due to the need of an immediate response. This paragraph expires July 1, 2023.
+
+### Subd. 7. Telemonitoring services.
+
+A health carrier must provide coverage for telemonitoring services if:
+
+(1) the telemonitoring service is medically appropriate based on the enrollee's medical condition or status;
+
+(2) the enrollee is cognitively and physically capable of operating the monitoring device or equipment, or the enrollee has a caregiver who is willing and able to assist with the monitoring device or equipment; and
+
+(3) the enrollee resides in a setting that is suitable for telemonitoring and not in a setting that has health care staff on site.
+
+### Subd. 8. Exception.
+
+This section does not apply to coverage provided to state public health care program enrollees under chapter 256B or 256L.
 
 ### History:
 
-2015 c 71 art 9 s 1
-
-## 62A.671 DEFINITIONS.
-
-### Subdivision 1. Applicability.
-
-For purposes of sections 62A.67 to 62A.672 , the terms defined in this section have the meanings given.
-
-### Subd. 2. Distant site.
-
-"Distant site" means a site at which a licensed health care provider is located while providing health care services or consultations by means of telemedicine.
-
-### Subd. 3. Health care provider.
-
-"Health care provider" has the meaning provided in section 62A.63, subdivision 2 .
-
-### Subd. 4. Health carrier.
-
-"Health carrier" has the meaning provided in section 62A.011, subdivision 2 .
-
-### Subd. 5. Health plan.
-
-"Health plan" means a health plan as defined in section 62A.011, subdivision 3 , and includes dental plans as defined in section 62Q.76, subdivision 3, but does not include dental plans that provide indemnity-based benefits, regardless of expenses incurred and are designed to pay benefits directly to the policyholder.
-
-### Subd. 6. Licensed health care provider.
-
-"Licensed health care provider" means a health care provider who is:
-
-(1) licensed under chapter 147, 147A, 148, 148B, 148E, 148F, 150A, or 153; a mental health professional as defined under section 245.462, subdivision 18 , or 245.4871 , subdivision 27; or vendor of medical care defined in section 256B.02, subdivision 7 ; and
-
-(2) authorized within their respective scope of practice to provide the particular service with no supervision or under general supervision.
-
-### Subd. 7. Originating site.
-
-"Originating site" means a site including, but not limited to, a health care facility at which a patient is located at the time health care services are provided to the patient by means of telemedicine.
-
-### Subd. 8. Store-and-forward technology.
-
-"Store-and-forward technology" means the transmission of a patient's medical information from an originating site to a health care provider at a distant site without the patient being present, or the delivery of telemedicine that does not occur in real time via synchronous transmissions.
-
-### Subd. 9. Telemedicine.
-
-"Telemedicine" means the delivery of health care services or consultations while the patient is at an originating site and the licensed health care provider is at a distant site. A communication between licensed health care providers that consists solely of a telephone conversation, e-mail, or facsimile transmission does not constitute telemedicine consultations or services. A communication between a licensed health care provider and a patient that consists solely of an e-mail or facsimile transmission does not constitute telemedicine consultations or services. Telemedicine may be provided by means of real-time two-way, interactive audio and visual communications, including the application of secure video conferencing or store-and-forward technology to provide or support health care delivery, which facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care.
-
-### History:
-
-2015 c 71 art 9 s 2
-
-## 62A.672 COVERAGE OF TELEMEDICINE SERVICES.
-
-### Subdivision 1. Coverage of telemedicine.
-
-(a) A health plan sold, issued, or renewed by a health carrier for which coverage of benefits begins on or after January 1, 2017, shall include coverage for telemedicine benefits in the same manner as any other benefits covered under the policy, plan, or contract, and shall comply with the regulations of this section.
-
-(b) Nothing in this section shall be construed to:
-
-(1) require a health carrier to provide coverage for services that are not medically necessary;
-
-(2) prohibit a health carrier from establishing criteria that a health care provider must meet to demonstrate the safety or efficacy of delivering a particular service via telemedicine for which the health carrier does not already reimburse other health care providers for delivering via telemedicine, so long as the criteria are not unduly burdensome or unreasonable for the particular service; or
-
-(3) prevent a health carrier from requiring a health care provider to agree to certain documentation or billing practices designed to protect the health carrier or patients from fraudulent claims so long as the practices are not unduly burdensome or unreasonable for the particular service.
-
-### Subd. 2. Parity between telemedicine and in-person services.
-
-A health carrier shall not exclude a service for coverage solely because the service is provided via telemedicine and is not provided through in-person consultation or contact between a licensed health care provider and a patient.
-
-### Subd. 3. Reimbursement for telemedicine services.
-
-(a) A health carrier shall reimburse the distant site licensed health care provider for covered services delivered via telemedicine on the same basis and at the same rate as the health carrier would apply to those services if the services had been delivered in person by the distant site licensed health care provider.
-
-(b) It is not a violation of this subdivision for a health carrier to include a deductible, co-payment, or coinsurance requirement for a health care service provided via telemedicine, provided that the deductible, co-payment, or coinsurance is not in addition to, and does not exceed, the deductible, co-payment, or coinsurance applicable if the same services were provided through in-person contact.
-
-### History:
-
-2015 c 71 art 9 s 3
+1Sp2021 c 7 art 6 s 1
