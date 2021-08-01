@@ -36,6 +36,8 @@ LEGISLATURE
 
 3.083 | RETENTION OF SENIORITY, FRINGE BENEFITS AND TENURE.
 
+3.084 | LOBBYING ACTIVITIES PROHIBITED.
+
 3.085 | [Repealed, 1974 c 306 s 5 ]
 
 3.086 | [Repealed, 1974 c 306 s 5 ]
@@ -434,6 +436,12 @@ LEGISLATIVE COMMISSION ON MINNESOTA SPORTS FACILITIES
 
 3.8843 | MS 2018 [Expired, 1Sp2017 c 4 art 2 s 2]
 
+LEGISLATIVE COMMISSION ON DATA PRACTICES
+
+3.8844 | LEGISLATIVE COMMISSION ON DATA PRACTICES.
+
+LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY
+
 3.8845 | LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
 
 LEGISLATIVE COMMISSION ON PLANNING AND FISCAL POLICY
@@ -452,11 +460,17 @@ LEGISLATIVE BUDGET OFFICE
 
 3.8854 | LEGISLATIVE BUDGET OFFICE OVERSIGHT COMMISSION.
 
-LEGISLATIVE WATER COMMISSION
+TAX EXPENDITURE REVIEW COMMISSION
+
+3.8855 | TAX EXPENDITURE REVIEW COMMISSION.
 
 3.886 | MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
 3.887 | MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
+
+LEGISLATIVE COMMISSION ON CYBERSECURITY
+
+3.888 | LEGISLATIVE COMMISSION ON CYBERSECURITY.
 
 3.89 | [Repealed, 1974 c 470 s 43 ]
 
@@ -469,6 +483,10 @@ LEGISLATIVE WATER COMMISSION
 STANDING COMMITTEES OF THE LEGISLATURE
 
 3.921 | STANDING COMMITTEES AS INTERIM STUDY COMMITTEES.
+
+3.9215 | OMBUDSPERSON FOR AMERICAN INDIAN FAMILIES.
+
+3.9216 | AMERICAN INDIAN COMMUNITY-SPECIFIC BOARD.
 
 INDIAN AFFAIRS
 
@@ -738,6 +756,32 @@ No employer or employee organization may discharge or otherwise discriminate aga
 
 1974 c 306 s 2 ; 1978 c 650 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1
 
+## 3.084 LOBBYING ACTIVITIES PROHIBITED.
+
+### Subdivision 1. Definition.
+
+As used in this section, "lobbying" means engaging in activities that would require an individual to register as a lobbyist, as defined in section 10A.01 , subdivision 21.
+
+### Subd. 2. Prohibition.
+
+(a) A sitting member of the legislature is prohibited from accepting employment with or otherwise receiving compensation for services performed from:
+
+(1) a business whose primary source of revenue is derived from lobbying, government relations or government affairs services;
+
+(2) a business whose primary source of revenue is derived from facilitating government relations or government affairs services between two third parties; or
+
+(3) any other business that employs or contracts with lobbyists, government relations or government affairs professionals, if the member's job duties include acting in that capacity or providing direct or indirect consulting, advice, or administrative support for that work.
+
+(b) This prohibition applies regardless of the location where the work of the business is substantially conducted or its clients are located.
+
+(c) The house of representatives and the senate must adopt rules to enforce this section.
+
+### History:
+
+1Sp2021 c 14 art 11 s 1
+
+NOTE: This section, as added by Laws 2021, First Special Session chapter 14, article 11, section 1, is effective January 3, 2023. Laws 2021, First Special Session chapter 14, article 11, section 1, the effective date.
+
 3.085 [Repealed, 1974 c 306 s 5 ]
 
 3.086 [Repealed, 1974 c 306 s 5 ]
@@ -994,11 +1038,17 @@ A person who fraudulently alters the engrossed copy or enrollment of a bill whic
 
 ## 3.192 REQUIREMENTS FOR NEW OR RENEWED TAX EXPENDITURES.
 
-Any bill that creates, renews, or continues a tax expenditure must include a statement of intent that clearly provides the purpose of the tax expenditure and a standard or goal against which its effectiveness may be measured. For purposes of this section, "tax expenditure" has the meaning given in section 270C.11, subdivision 6 .
+(a) Any bill that creates, renews, or continues a tax expenditure must include a statement of intent that clearly provides the purpose of the tax expenditure and a standard or goal against which its effectiveness may be measured.
+
+(b) For purposes of this section, "tax expenditure" has the meaning given in section 270C.11, subdivision 6 .
+
+(c) Any bill that creates a new tax expenditure or continues an expiring tax expenditure must include an expiration date for the tax expenditure that is no more than eight years from the day the provision takes effect.
 
 ### History:
 
-2010 c 389 art 10 s 1
+2010 c 389 art 10 s 1 ; 1Sp2021 c 14 art 11 s 2
+
+NOTE: The amendment to this section by Laws 2021, First Special Session chapter 14, article 11, section 2, is effective beginning with the 2022 legislative session. Laws 2021, First Special Session chapter 14, article 11, section 2, the effective date.
 
 ## 3.195 REPORTS TO THE LEGISLATURE.
 
@@ -1074,13 +1124,13 @@ A report to the legislature must contain, at the beginning of the report, the co
 
 The senate, the house of representatives, and joint legislative offices and commissions must comply with accessibility standards adopted for state agencies by the chief information officer under section 16E.03, subdivision 9, for technology, software, and hardware procurement, unless the responsible authority for a legislative body or office has approved an exception for a standard for that body or office.
 
-### Subd. 3. Not subject to MN.IT authority.
+### Subd. 3. Not subject to the Department of Information Technology Services authority.
 
 The chief information officer is not authorized to manage or direct compliance of the legislature with accessibility standards.
 
 ### History:
 
-1Sp2019 c 10 art 5 s 1
+1Sp2019 c 10 art 5 s 1 ; 2021 c 31 art 2 s 16
 
 NOTE: This section, as added by Laws 2019, First Special Session chapter 10, article 5, section 1, is effective October 1, 2024. Laws 2019, First Special Session chapter 10, article 5, section 1, the effective date.
 
@@ -1420,7 +1470,7 @@ The library shall collect, index, and make available in suitable form informatio
 
 ### Subd. 3. State documents.
 
-The library is a depository of all documents published by the state and shall receive them automatically without cost. As used in this chapter, "document" includes any publication issued by the state, constitutional officers, departments, commissions, councils, bureaus, research centers, societies, task forces, including advisory task forces created under section 15.014 or 15.0593 , or other agencies supported by state funds, or any publication prepared for the state by private individuals or organizations considered to be of interest or value to the library. Intraoffice or interoffice memos and forms and information concerning only the internal operation of an agency are not included.
+The library is a depository of all documents published by the state and shall receive them automatically without cost to the legislature or library. As used in this chapter, "document" includes any publication issued by the state, constitutional officers, departments, commissions, councils, bureaus, research centers, societies, task forces, including advisory task forces created under section 15.014 or 15.0593 , or other agencies supported by state funds, or any publication prepared for the state by private individuals or organizations considered to be of interest or value to the library. Intraoffice or interoffice memos and forms and information concerning only the internal operation of an agency are not included.
 
 ### Subd. 3a. Identification of documents.
 
@@ -1432,7 +1482,7 @@ The library may use its collection to prepare studies and reports to provide per
 
 ### History:
 
-1969 c 1130 s 2 ; 1973 c 598 s 3 ; 1975 c 271 s 6 ; 1976 c 30 s 2 ; 1983 c 255 s 2 ; 1Sp1985 c 13 s 61 ; 1988 c 469 art 1 s 1 ; 2009 c 32 s 3
+1969 c 1130 s 2 ; 1973 c 598 s 3 ; 1975 c 271 s 6 ; 1976 c 30 s 2 ; 1983 c 255 s 2 ; 1Sp1985 c 13 s 61 ; 1988 c 469 art 1 s 1 ; 2009 c 32 s 3 ; 2021 c 31 art 1 s 1
 
 ## 3.3025 DIRECTOR OF LEGISLATIVE REFERENCE LIBRARY.
 
@@ -1460,7 +1510,7 @@ The library shall be kept open during the time provided by law for other state o
 
 ### Subdivision 1. Purpose.
 
-The Legislative Coordinating Commission is created to coordinate the legislative activities of the senate and house of representatives.
+The Legislative Coordinating Commission is created to coordinate the legislative activities of the senate and house of representatives and the joint legislative commissions, committees, offices, and task forces.
 
 ### Subd. 2. Membership.
 
@@ -1558,7 +1608,7 @@ The commission may accept gifts and grants for purposes related to the duties of
 
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5; 2021 c 31 art 1 s 2
 
 ## 3.304
 
@@ -1980,9 +2030,19 @@ The commissioner must pursue federal reimbursement for any compensation payment 
 
 (2) the federal government otherwise prohibits livestock producers from protecting their livestock from wolf depredation.
 
+### Subd. 7. Report.
+
+The commissioner must submit a report to the chairs and ranking minority members of the house of representatives and senate committees and divisions with jurisdiction over agriculture and environment and natural resources by December 15 each year. The report must include:
+
+(1) all payments made under this section, by county and statewide, in the previous five fiscal years;
+
+(2) the program's total revenue by funding source including state appropriations; and
+
+(3) how each revenue source is used in expenditures including administrative costs used to carry out this section.
+
 ### History:
 
-1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1,2 ; 2012 c 277 art 1 s 90 ; 1Sp2015 c 4 art 2 s 1
+1977 c 450 s 4 ; 1982 c 424 s 130 ; 1982 c 629 s 1 ; 1983 c 247 s 2 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 469 art 1 s 1 ; 1998 c 401 s 11 -13; 2000 c 463 s 1 ,22; 2007 c 45 art 1 s 6 ; 2009 c 94 art 1 s 6 ; 2010 c 333 art 1 s 1,2 ; 2012 c 277 art 1 s 90 ; 1Sp2015 c 4 art 2 s 1 ; 2021 c 28 s 1
 
 ## 3.7371 COMPENSATION FOR CROP OR FENCE DAMAGE CAUSED BY ELK.
 
@@ -2840,6 +2900,46 @@ The commission shall report on January 15 of the even-numbered year on the effec
 
 3.8843 MS 2018 [Expired, 1Sp2017 c 4 art 2 s 2]
 
+## LEGISLATIVE COMMISSION ON DATA PRACTICES
+
+## 3.8844 LEGISLATIVE COMMISSION ON DATA PRACTICES.
+
+### Subdivision 1. Established.
+
+The Legislative Commission on Data Practices and Personal Data Privacy is created to study issues relating to government data practices and individuals' personal data privacy rights and to review legislation impacting data practices, data security, and personal data privacy. The commission is a continuation of the commission that was established by Laws 2014, chapter 193, as amended, and which expired June 30, 2019.
+
+### Subd. 2. Membership.
+
+The commission consists of two senators appointed by the senate majority leader, two senators appointed by the minority leader in the senate, two members of the house of representatives appointed by the speaker, and two members of the house of representatives appointed by the minority leader in the house. Two members from each chamber must be from the majority party in that chamber and two members from each chamber must be from the minority party in that chamber. Each appointing authority must make appointments as soon as possible after the beginning of the regular legislative session in the odd-numbered year. The ranking senator from the majority party appointed to the commission must convene the first meeting of a biennium by February 15 in the odd-numbered year. The commission may elect up to four former legislators who have demonstrated an interest in, or have a history of working in, the areas of government data practices and personal data privacy to serve as nonvoting members of the commission. The former legislators must not be registered lobbyists and shall be compensated as provided under section 15.0575, subdivision 3 .
+
+### Subd. 3. Terms; vacancies.
+
+Members of the commission serve for terms beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term.
+
+### Subd. 4. Officers.
+
+The commission must elect a chair and may elect other officers as it determines are necessary. The chair alternates between a member of the senate and a member of the house of representatives in January of each odd-numbered year.
+
+### Subd. 5. Staff.
+
+Legislative staff must provide administrative and research assistance to the commission. The Legislative Coordinating Commission may, if funding is available, appoint staff to provide research assistance.
+
+### Subd. 6. Duties.
+
+The commission shall:
+
+(1) review and provide the legislature with research and analysis of emerging issues relating to government data practices and security and privacy of personal data;
+
+(2) review and make recommendations on legislative proposals relating to the Minnesota Government Data Practices Act; and
+
+(3) review and make recommendations on legislative proposals impacting personal data privacy rights, data security, and other related issues.
+
+### History:
+
+1Sp2021 c 11 art 3 s 1
+
+## LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY
+
 ## 3.8845 LEGISLATIVE COMMISSION ON HOUSING AFFORDABILITY.
 
 ### Subdivision 1. Membership.
@@ -3078,7 +3178,9 @@ The Legislative Budget Office is established to provide the house of representat
 
 ### Subd. 2. Director; staff.
 
-The Legislative Budget Office Oversight Commission must appoint a director and establish the director's duties. The director may hire staff necessary to do the work of the office. The director serves in the unclassified service for a term of six years and may not be removed during a term except for cause after a public hearing.
+(a) The Legislative Budget Office Oversight Commission must appoint a director and establish the director's duties. The director may hire staff necessary to do the work of the office. The director serves in the unclassified service for a term of six years and may not be removed during a term except for cause after a public hearing.
+
+(b) The director and staff hired under this section must provide professional and technical assistance to the Tax Expenditure Review Commission under section 3.8855 .
 
 ### Subd. 3. Uniform standards and procedures.
 
@@ -3094,7 +3196,7 @@ The director of the Legislative Budget Office must deliver a completed fiscal no
 
 ### History:
 
-1Sp2017 c 4 art 2 s 3 ; 2018 c 214 art 5 s 1 -5
+1Sp2017 c 4 art 2 s 3 ; 2018 c 214 art 5 s 1 -5; 1Sp2021 c 14 art 11 s 3
 
 ## 3.8854 LEGISLATIVE BUDGET OFFICE OVERSIGHT COMMISSION.
 
@@ -3120,11 +3222,153 @@ The director of the Legislative Budget Office is the executive secretary of the 
 
 2018 c 214 art 5 s 6
 
-## LEGISLATIVE WATER COMMISSION
+## TAX EXPENDITURE REVIEW COMMISSION
+
+## 3.8855 TAX EXPENDITURE REVIEW COMMISSION.
+
+### Subdivision 1. Establishment.
+
+The Tax Expenditure Review Commission is created to review Minnesota's tax expenditures and evaluate their effectiveness and fiscal impact.
+
+### Subd. 2. Definitions.
+
+For the purposes of this section, "significant tax expenditure," "tax," and "tax expenditure" have the meanings given in section 270C.11, subdivision 6 .
+
+### Subd. 3. Membership.
+
+(a) The commission consists of:
+
+(1) two senators appointed by the senate majority leader;
+
+(2) two senators appointed by the senate minority leader;
+
+(3) two representatives appointed by the speaker of the house;
+
+(4) two representatives appointed by the minority leader of the house of representatives; and
+
+(5) the commissioner of revenue or the commissioner's designee.
+
+(b) Each appointing authority must make appointments by January 31 of the regular legislative session in the odd-numbered year.
+
+(c) If the chair of the house or senate committee with primary jurisdiction over taxes is not an appointed member, the chair is an ex officio, nonvoting member of the commission.
+
+### Subd. 4. Duties.
+
+(a) In the first three years after the commission is established, the commission must complete an initial review of the state's tax expenditures. The initial review must identify the purpose of each of the state's tax expenditures, if none was identified in the enacting legislation in accordance with section 3.192 . The commission may also identify metrics for evaluating the effectiveness of an expenditure.
+
+(b) In each year following the initial review under paragraph (a), the commission must review and evaluate Minnesota's tax expenditures on a regular, rotating basis. The commission must establish a review schedule that ensures each tax expenditure will be reviewed by the commission at least once every ten years. The commission may review expenditures affecting similar constituencies or policy areas in the same year, but the commission must review a subset of the tax expenditures within each tax type each year. To the extent possible, the commission must review a similar number of tax expenditures within each tax type each year. The commission may decide not to review a tax expenditure that is adopted by reference to federal law.
+
+(c) Before December 1 of the year a tax expenditure is included in a commission report, the commission must hold a public hearing on the expenditure, including but not limited to a presentation of the review components in subdivision 5.
+
+### Subd. 5. Components of review.
+
+(a) When reviewing a tax expenditure, the commission must at a minimum:
+
+(1) provide an estimate of the annual revenue lost as a result of the expenditure;
+
+(2) identify the purpose of the tax expenditure if none was identified in the enacting legislation in accordance with section 3.192 ;
+
+(3) estimate the measurable impacts and efficiency of the tax expenditure in accomplishing the purpose of the expenditure;
+
+(4) compare the effectiveness of the tax expenditure and a direct expenditure with the same purpose;
+
+(5) identify potential modifications to the tax expenditure to increase its efficiency or effectiveness;
+
+(6) estimate the amount by which the tax rate for the relevant tax could be reduced if the revenue lost due to the tax expenditure were applied to a rate reduction;
+
+(7) if the tax expenditure is a significant tax expenditure, estimate the incidence of the tax expenditure and the effect of the expenditure on the incidence of the state's tax system;
+
+(8) consider the cumulative fiscal impacts of other state and federal taxes providing benefits to taxpayers for similar activities; and
+
+(9) recommend whether the expenditure be continued, repealed, or modified.
+
+(b) The commission may omit a component in paragraph (a) if the commission determines it is not feasible due to the lack of available data, third-party research, staff resources, or lack of a majority support for a recommendation.
+
+### Subd. 6. Department of Revenue; research support.
+
+(a) The research division of the Department of Revenue must provide the commission with the summary data required to complete the review components in subdivision 5, paragraph (a), clauses (1), (6), (7), and (8).
+
+(b) At the request of the commission, the research division of the Department of Revenue must provide the commission with summary data on a tax expenditure in support of a review.
+
+(c) Data shared under this section must comply with the rules governing statistical studies under section 270B.04, subdivision 2 .
+
+### Subd. 7. Report to legislature.
+
+(a) By December 15 of each year, the commission must submit a written report to the legislative committees with jurisdiction over tax policy. The report must detail the results of the commission's review of tax expenditures in the previous calendar year, including the review components detailed in subdivision 5.
+
+(b) Notwithstanding paragraph (a), during the period of initial review under subdivision 4, the report may be limited to the purpose statements and metrics for evaluating the effectiveness of expenditures, as identified by the commission. The report may also include relevant publicly available data on an expenditure.
+
+(c) The report may include any additional information the commission deems relevant to the review of an expenditure.
+
+(d) The legislative committees with jurisdiction over tax policy must hold a public hearing on the report during the regular legislative session in the year following the year in which the report was submitted.
+
+### Subd. 8. Terms; vacancies.
+
+(a) Members of the commission serve a term beginning upon appointment and ending at the beginning of the regular legislative session in the next odd-numbered year. The appropriate appointing authority must fill a vacancy for a seat of a current legislator for the remainder of the unexpired term. Members may be removed or replaced at the pleasure of the appointing authority.
+
+(b) If a commission member ceases to be a member of the legislative body from which the member was appointed, the member vacates membership on the commission.
+
+### Subd. 9. Officers.
+
+The commission shall elect a chair and vice-chair as presiding officers. The chair and vice-chair must alternate every two years between members of the house of representatives and senate. The chair and vice-chair may not be from the same legislative chamber.
+
+### Subd. 10. Staff.
+
+Legislative Budget Office staff hired under section 3.8853, subdivision 2, must provide professional and technical assistance to the commission as the commission deems necessary, including assistance with the report under subdivision 7.
+
+### Subd. 11. Expenses.
+
+The members of the commission and its staff shall be reimbursed for all expenses actually and necessarily incurred in the performance of their duties. Reimbursement for expenses incurred shall be made in accordance with policies adopted by the Legislative Coordinating Commission.
+
+### History:
+
+1Sp2021 c 14 art 11 s 4
+
+NOTE: Appointing authorities for the commission must make initial appointments by January 15, 2022. The speaker of the house must designate one member of the commission to convene the first meeting of the commission by July 1, 2022. The first report of the commission under Minnesota Statutes, section 3.8855, subdivision 7, is due on December 15, 2022. Laws 2021, First Special Session chapter 14, article 11, section 4, the effective date.
 
 3.886 MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
 3.887 MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
+
+## LEGISLATIVE COMMISSION ON CYBERSECURITY
+
+## 3.888 LEGISLATIVE COMMISSION ON CYBERSECURITY.
+
+### Subdivision 1. Membership.
+
+The Legislative Commission on Cybersecurity consists of the following eight members:
+
+(1) four senators, including two senators appointed by the senate majority leader and two senators appointed by the senate minority leader; and
+
+(2) four members of the house of representatives, including two members appointed by the speaker of the house and two members appointed by the minority leader of the house.
+
+### Subd. 2. Terms; vacancies.
+
+Members of the commission serve for a two-year term beginning on appointment and expiring on appointment of a successor after the opening of the next regular session of the legislature in the odd-numbered year. A vacancy in the membership of the commission must be filled for the unexpired term in a manner that will preserve the representation established by this section.
+
+### Subd. 3. Duties.
+
+The commission shall provide oversight of the state's cybersecurity measures. The commission shall review the policies and practices of state agencies with regard to cybersecurity and may recommend changes in policy to adequately protect the state from cybersecurity threats. The commission may develop recommendations and draft legislation to support and strengthen the state's cybersecurity infrastructure.
+
+### Subd. 4. Chair.
+
+The commission shall elect a chair by a majority vote of members present. If the commission is unable to elect a chair by a majority vote at its first meeting of a biennium, the ranking member of the majority party shall serve as chair. The officers shall alternate between a member of the senate and a member of the house of representatives. A chair shall serve a two-year term expiring upon election of a new chair after the opening of the next regular session of the legislature in the odd-numbered year.
+
+### Subd. 5. Meetings.
+
+The commission must meet at least three times per calendar year. The meetings of the commission are subject to section 3.055 , except that the commission may close a meeting when necessary to safeguard the state's cybersecurity. The minutes, recordings, and documents from a closed meeting under this subdivision shall be maintained by the Legislative Coordinating Commission and shall not be made available to the public until eight years after the date of the meeting.
+
+### Subd. 6. Administration.
+
+The Legislative Coordinating Commission shall provide administrative services for the commission.
+
+### Subd. 7. Expiration.
+
+The commission expires December 31, 2028.
+
+### History:
+
+1Sp2021 c 12 art 2 s 1
 
 3.89 [Repealed, 1974 c 470 s 43 ]
 
@@ -3157,6 +3401,186 @@ The expenses of a committee shall be paid upon the certification to the commissi
 ### History:
 
 1963 c 887 s 1 ; 1973 c 492 s 14 ; 1973 c 720 s 69 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109
+
+## 3.9215 OMBUDSPERSON FOR AMERICAN INDIAN FAMILIES.
+
+### Subdivision 1. Scope.
+
+In recognition of the sovereign status of Indian Tribes and the unique laws and standards involved in protecting Indian children, this section creates the Office of the Ombudsperson for American Indian Families and gives the ombudsperson the powers and duties necessary to effectively carry out the functions of the office.
+
+### Subd. 2. Creation.
+
+The ombudsperson shall operate independently from and in collaboration with the Indian Affairs Council and the American Indian Child Welfare Advisory Council under section 260.835 .
+
+### Subd. 3. Selection; qualifications.
+
+The ombudsperson shall be selected by the American Indian community-specific board established in section 3.9216 . The ombudsperson serves in the unclassified service at the pleasure of the community-specific board and may be removed only for just cause. Each ombudsperson must be selected without regard to political affiliation and shall be a person highly competent and qualified to analyze questions of law, administration, and public policy regarding the protection and placement of children. In addition, the ombudsperson must be experienced in working collaboratively with the American Indian and Alaska Native communities or nations and knowledgeable about the needs of those communities, the Indian Child Welfare Act and Minnesota Indian Family Preservation Act, and best practices regarding prevention, cultural resources, and historical trauma. No individual may serve as the ombudsperson for American Indian families while holding any other public office.
+
+### Subd. 4. Appropriation.
+
+Money appropriated for the ombudsperson for American Indian families from the general fund or the special fund authorized by section 256.01, subdivision 2, paragraph (o), is under the control of the ombudsperson.
+
+### Subd. 5. Definitions.
+
+(a) For the purposes of this section, the following terms have the meanings given them.
+
+(b) "Agency" means the local district courts or a designated county social service agency as defined in section 256G.02, subdivision 7 , engaged in providing child protection and placement services for children. Agency also means any individual, service, organization, or program providing child protection, placement, or adoption services in coordination with or under contract with any other entity specified in this subdivision, including guardians ad litem.
+
+(c) "American Indian" refers to individuals who are members of federally recognized Tribes, eligible for membership in a federally recognized Tribe, or children or grandchildren of a member of a federally recognized Tribe. American Indian is a political status established through treaty rights between the federal government and Tribes. Each Tribe has a unique culture and practices specific to the Tribe.
+
+(d) "Facility" means any entity required to be licensed under chapter 245A.
+
+(e) "Indian custodian" has the meaning given in United States Code, title 25, section 1903.
+
+### Subd. 6. Organization.
+
+(a) The ombudsperson may select, appoint, and compensate assistants and employees that the ombudsperson finds necessary to discharge responsibilities. All employees, except the secretarial and clerical staff, serve at the pleasure of the ombudsperson in the unclassified service. The ombudsperson and full-time staff are members of the Minnesota State Retirement Association.
+
+(b) The ombudsperson may delegate to staff members or members of the American Indian Community-Specific Board under section 3.9216 any of the ombudsperson's authority or duties except the duty of formally making recommendations to an administrative agency or reports to the Office of the Governor or to the legislature.
+
+### Subd. 7. Duties and powers.
+
+(a) The ombudsperson has the duties listed in this paragraph.
+
+(1) The ombudsperson shall monitor agency compliance with all laws governing child protection and placement, public education, and housing issues related to child protection that impact American Indian children and their families. In particular, the ombudsperson shall monitor agency compliance with sections 260.751 to 260.835 ; section 260C.193 , subdivision 3; and section 260C.215 .
+
+(2) The ombudsperson shall work with local state courts to ensure that:
+
+(i) court officials, public policy makers, and service providers are trained in cultural competency. The ombudsperson shall document and monitor court activities to heighten awareness of diverse belief systems and family relationships;
+
+(ii) qualified expert witnesses from the appropriate American Indian community, including Tribal advocates, are used as court advocates and are consulted in placement decisions that involve American Indian children; and
+
+(iii) guardians ad litem and other individuals from American Indian communities are recruited, trained, and used in court proceedings to advocate on behalf of American Indian children.
+
+(3) The ombudsperson shall primarily work on behalf of American Indian children and families, but shall also work on behalf of any Minnesota children and families as the ombudsperson deems necessary and appropriate.
+
+(b) The ombudsperson has the authority to investigate decisions, acts, and other matters of an agency, program, or facility providing protection or placement services to American Indian children. In carrying out this authority and the duties in paragraph (a), the ombudsperson has the power to:
+
+(1) prescribe the methods by which complaints are made, reviewed, and acted upon;
+
+(2) determine the scope and manner of investigations;
+
+(3) investigate, upon a complaint or upon personal initiative, any action of any agency;
+
+(4) request and be given access to any information in the possession of any agency deemed necessary for the discharge of responsibilities. The ombudsperson is authorized to set reasonable deadlines within which an agency must respond to requests for information. Data obtained from any agency under this clause retains the classification that the data has under section 13.02 and the ombudsperson shall maintain and disseminate the data according to chapter 13;
+
+(5) examine the records and documents of an agency;
+
+(6) enter and inspect, during normal business hours, premises within the control of an agency; and
+
+(7) subpoena any agency personnel to appear, testify, or produce documentation or other evidence that the ombudsperson deems relevant to a particular matter under investigation, and petition the appropriate state court to seek enforcement of the subpoena. Any witness at a hearing or for an investigation has the same privileges of a witness in the courts or under the laws of this state. The ombudsperson may compel individuals who are not agency personnel to testify or produce evidence according to procedures developed by the advisory board.
+
+(c) The ombudsperson may apply for grants and accept gifts, donations, and appropriations for training relating to the duties of the ombudsperson. Grants, gifts, donations, and appropriations received by the ombudsperson shall be used for training. The ombudsperson may seek and apply for grants to develop new programs and initiatives and to continue existing programs and initiatives. These funds may not be used for operating expenses for the Office of the Ombudsperson for American Indian Families.
+
+### Subd. 8. Matters appropriate for review.
+
+(a) In selecting matters for review, an ombudsperson should give particular attention to actions of an agency, facility, or program that:
+
+(1) may be contrary to law or rule;
+
+(2) may be unreasonable, unfair, oppressive, or inconsistent with a policy or order of an agency, facility, or program;
+
+(3) may result in abuse or neglect of a child;
+
+(4) may disregard the rights of a child or another individual served by an agency or facility; or
+
+(5) may be unclear or inadequately explained, when reasons should have been revealed.
+
+(b) The ombudsperson shall, in selecting matters for review, inform other interested agencies in order to avoid duplicating other investigations or regulatory efforts, including activities undertaken by a Tribal organization under the authority of sections 260.751 to 260.835 .
+
+### Subd. 9. Complaints.
+
+The ombudsperson may receive a complaint from any source concerning an action of an agency, facility, or program. After completing a review, the ombudsperson shall inform the complainant, agency, facility, or program. Services to a child shall not be unfavorably altered as a result of an investigation or complaint. An agency, facility, or program shall not retaliate or take adverse action, as defined in section 260E.07 , against an individual who, in good faith, makes a complaint or assists in an investigation.
+
+### Subd. 10. Recommendations to agency.
+
+(a) If, after reviewing a complaint or conducting an investigation and considering the response of an agency, facility, or program and any other pertinent material, the ombudsperson determines that the complaint has merit or that the investigation reveals a problem, the ombudsperson may recommend that the agency, facility, or program:
+
+(1) consider the matter further;
+
+(2) modify or cancel its actions;
+
+(3) alter a rule, order, or internal policy;
+
+(4) explain more fully the action in question; or
+
+(5) take other action as authorized under section 257.0762 .
+
+(b) At the ombudsperson's request, the agency, facility, or program shall, within a reasonable time, inform the ombudsperson about the action taken on the recommendation or the reasons for not complying with the recommendation.
+
+(c) Data obtained from any agency under this section retains the classification that the data has under section 13.02 , and the ombudsperson shall maintain and disseminate the data according to chapter 13.
+
+### Subd. 11. Recommendations and public reports.
+
+(a) The ombudsperson may send conclusions and suggestions concerning any reviewed matter to the governor and shall provide copies of all reports to the advisory board and to the groups specified in section 257.0768, subdivision 1 . Before making public a conclusion or recommendation that expressly or implicitly criticizes an agency, facility, program, or any person, the ombudsperson shall inform the governor and the affected agency, facility, program, or person concerning the conclusion or recommendation. When sending a conclusion or recommendation to the governor that is adverse to an agency, facility, program, or any person, the ombudsperson shall include any statement of reasonable length made by that agency, facility, program, or person in defense or mitigation of the ombudsperson's conclusion or recommendation.
+
+(b) In addition to conclusions or recommendations that the ombudsperson makes to the governor on an ad hoc basis, the ombudsperson shall, at the end of each year, report to the governor concerning the exercise of the ombudsperson's functions during the preceding year.
+
+### Subd. 12. Civil actions.
+
+The ombudsperson and designees are not civilly liable for any action taken under this section if the action was taken in good faith, was within the scope of the ombudsperson's authority, and did not constitute willful or reckless misconduct.
+
+### Subd. 13. Use of funds.
+
+Any funds received by the ombudsperson from any source may be used to compensate members of the American Indian community-specific board for reasonable and necessary expenses incurred in aiding and assisting the ombudsperson in programs and initiatives.
+
+### History:
+
+1Sp2021 c 7 art 14 s 1
+
+## 3.9216 AMERICAN INDIAN COMMUNITY-SPECIFIC BOARD.
+
+### Subdivision 1. Membership.
+
+The board consists of five members who are members of a federally recognized Tribe or members of the American Indian community. The chair of the Indian Affairs Council shall appoint the members of the board. In making appointments, the chair must consult with other members of the council.
+
+### Subd. 2. Compensation.
+
+Members do not receive compensation but are entitled to receive reimbursement for reasonable and necessary expenses incurred doing board-related work, including travel for meetings, trainings, and presentations. Board members may also receive per diem payments in a manner and amount prescribed by the board.
+
+### Subd. 3. Meetings.
+
+The board shall meet regularly at the request of the appointing chair, board chair, or ombudsperson. The board must meet at least quarterly. The appointing chair, board chair, or ombudsperson may also call special or emergency meetings as necessary.
+
+### Subd. 4. Removal and vacancy.
+
+(a) A member may be removed by the appointing authority at any time, either for cause, as described in paragraph (b), or after missing three consecutive meetings, as described in paragraph (c).
+
+(b) If a removal is for cause, the member must be given notice and an opportunity for a hearing before removal.
+
+(c) After a member misses two consecutive meetings, and before the next meeting, the board chair shall notify the member in writing that the member may be removed if the member misses the next meeting. If a member misses three consecutive meetings, the board chair must notify the appointing authority.
+
+(d) If there is a vacancy on the board, the appointing authority shall appoint a person to fill the vacancy for the remainder of the unexpired term.
+
+### Subd. 5. Duties.
+
+(a) The board shall appoint the Ombudsperson for American Indian Families and shall advise and assist the ombudsperson in various ways, including but not limited to:
+
+(1) selecting matters for attention;
+
+(2) developing policies, plans, and programs to carry out the ombudsperson's functions and powers;
+
+(3) attending policy meetings when requested by the ombudsperson;
+
+(4) establishing protocols for working with American Indian communities;
+
+(5) developing procedures for the ombudsperson's use of the subpoena power to compel testimony and evidence from individuals who are not agency personnel; and
+
+(6) making reports and recommendations for changes designed to improve standards of competence, efficiency, justice, and protection of rights.
+
+(b) The board shall not make individual case recommendations.
+
+### Subd. 6. Grants, gifts, donations, and appropriations.
+
+The board may apply for grants for the purpose of training and educating the American Indian community on child protection issues involving American Indian families. The board may also accept gifts, donations, and appropriations for training and education. Grants, gifts, donations, and appropriations received by the board shall be used for training and education purposes. The board may seek and apply for grants to develop new programs and initiatives and to continue existing programs and initiatives. These funds may also be used to reimburse board members for reasonable and necessary expenses incurred in aiding and assisting the Office of the Ombudsperson for American Indian Families in Office of the Ombudsperson for American Indian Families programs and initiatives, but may not be used for operating expenses for the Office of Ombudsperson for American Indian Families.
+
+### Subd. 7. Terms and expiration.
+
+The terms and expiration of board membership are governed by section 15.0575 .
+
+### History:
+
+1Sp2021 c 7 art 14 s 2
 
 ## INDIAN AFFAIRS
 
@@ -3598,13 +4022,13 @@ The legislative auditor is the executive secretary of the commission. The legisl
 
 (a) The legislative auditor shall establish a Financial Audits Division and a Program Evaluation Division to fulfill the duties prescribed in this section.
 
-(b) Each division may be supervised by a deputy auditor, appointed by the legislative auditor, with the approval of the commission, for a term coterminous with the legislative auditor's term. The deputy auditors may be removed before the expiration of their terms only for cause. The legislative auditor and deputy auditors may each appoint a confidential secretary to serve at pleasure. The salaries and benefits of the legislative auditor, deputy auditors and confidential secretaries shall be determined by the compensation plan approved by the Legislative Coordinating Commission. The deputy auditors may perform and exercise the powers, duties and responsibilities imposed by law on the legislative auditor when authorized by the legislative auditor.
+(b) Each division may be supervised by a deputy auditor, appointed by the legislative auditor, with the approval of the commission, for a term coterminous with the legislative auditor's term. The deputy auditors may be removed before the expiration of their terms only for cause. The legislative auditor and deputy auditors may each appoint an administrative support specialist to serve at pleasure. The salaries and benefits of the legislative auditor, deputy auditors, and administrative support specialists shall be determined by the compensation plan approved by the Legislative Coordinating Commission. The deputy auditors may perform and exercise the powers, duties and responsibilities imposed by law on the legislative auditor when authorized by the legislative auditor.
 
-(c) The legislative auditor must appoint a fiscal oversight officer with duties that include performing the review under section 3.972, subdivision 4 .
+(c) The legislative auditor, deputy auditors, and administrative support specialists shall serve in the unclassified civil service, but all other employees of the legislative auditor shall serve in the classified civil service. Compensation for employees of the legislative auditor in the classified service shall be governed by a plan prepared by the legislative auditor and approved by the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 3 .
 
-(d) The deputy auditors and the confidential secretaries serve in the unclassified civil service, but the fiscal oversight officer and all other employees of the legislative auditor are in the classified civil service. Compensation for employees of the legislative auditor in the classified service shall be governed by a plan prepared by the legislative auditor and approved by the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 3 .
+(d) While in office, a person appointed deputy for the Financial Audit Division must hold an active license as a certified public accountant.
 
-(e) While in office, a person appointed deputy for the Financial Audit Division must hold an active license as a certified public accountant.
+(e) Notwithstanding section 43A.32, subdivisions 2 and 3, or any other law to the contrary, an employee of the legislative auditor is prohibited from being a candidate for a partisan elected public office.
 
 ### Subd. 3.
 
@@ -3638,13 +4062,17 @@ The legislative auditor shall conduct program evaluations to determine the degre
 
 [Repealed, 1Sp2003 c 1 art 2 s 136 ]
 
+### Subd. 8a. Special reviews.
+
+The legislative auditor may conduct a special review to: (1) fulfill a legal requirement; (2) investigate allegations that an individual or organization subject to audit by the legislative auditor may not have complied with legal requirements related to the use of public money, other public resources, or government data classified as not public; (3) respond to a legislative request for a review of an organization or program subject to audit by the legislative auditor; or (4) investigate allegations that an individual may not have complied with section 43A.38 or 43A.39 .
+
 ### Subd. 9. Obligation to notify the legislative auditor.
 
 The chief executive, financial, or information officers of an organization subject to audit under this section must promptly notify the legislative auditor when the officer obtains information indicating that public money or other public resources may have been used for an unlawful purpose, or when the officer obtains information indicating that government data classified by chapter 13 as not public may have been accessed by or provided to a person without lawful authorization. As necessary, the legislative auditor shall coordinate an investigation of the allegation with appropriate law enforcement officials.
 
 ### History:
 
-( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5; 1Sp2019 c 10 art 2 s 4
+( 53-13 , 3286-9 , 3286-16 ) 1925 c 426 art 3 s 10 ; 1939 c 431 art 4 s 2 ,9; 1949 c 33 s 1 ; 1973 c 492 s 12 ,27; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ,91; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1984 c 638 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1988 c 703 art 1 s 7 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ,39; 1993 c 4 s 5 ; 1993 c 192 s 35 ; 1994 c 632 art 3 s 15 ,16; 1997 c 184 s 1 ,2; 1998 c 325 s 1 ; 1999 c 99 s 2 ,23; 1Sp2003 c 1 art 2 s 2 ; 2008 c 194 s 2 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 4 ,109; 2012 c 299 art 1 s 2 ; 2013 c 142 art 3 s 5 -7; 1Sp2017 c 4 art 2 s 4 ,5; 1Sp2019 c 10 art 2 s 4 ; 2021 c 31 art 1 s 3 ,4
 
 ## 3.972 AUDITS OF AGENCIES.
 
@@ -3654,31 +4082,11 @@ For the purposes of this section, "public accountant" means a certified public a
 
 ### Subd. 2. Audits of state and semistate agencies.
 
-The legislative auditor shall make a constant audit of all financial affairs of all departments and agencies of the state, and of the financial records and transactions of public boards, associations, and societies supported, wholly or in part, by state funds. Once in each year, if funds and personnel permit, without previous notice, the legislative auditor shall visit each state department and agency, association or society and, so far as practicable,
-
-(1) inspect;
-
-(2) thoroughly examine its books and accounts, verifying the funds, securities, and other assets;
-
-(3) check the items of receipts and disbursements with its voucher records;
-
-(4) ascertain the character of the official bonds for its officers and the financial ability of the bonding institution;
-
-(5) inspect its sources of revenue and the use and disposition of state appropriations and property;
-
-(6) investigate the methods of purchase and sale and the character of contracts on public account;
-
-(7) ascertain proper custody and depository for its funds and securities;
-
-(8) verify the inventory of public property and other assets held in trust; and
-
-(9) ascertain that all financial transactions and operations involving the public funds and property of the state comply with the spirit and purpose of the law, are sound by modern standards of financial management and are for the best protection of the public interest.
+The legislative auditor shall, as resources permit, audit the financial activities of: (1) all departments, agencies, offices, and other organizations in the state executive branch; (2) courts, offices, and other organizations in the state judicial branch; and (3) public boards, associations, societies, and other public organizations created by state law or supported, wholly or in part, by state funds. The legislative auditor shall ascertain that all financial transactions and operations involving the public funds and property of the state comply with the spirit and purpose of the law, are sound by modern standards of financial management, and are for the best protection of public funds and other public resources.
 
 ### Subd. 2a. Audits of Department of Human Services.
 
-(a) To ensure continuous legislative oversight and accountability, the legislative auditor shall give high priority to auditing the programs, services, and benefits administered by the Department of Human Services. The audits shall determine whether the department offered programs and provided services and benefits only to eligible persons and organizations, and complied with applicable legal requirements.
-
-(b) The legislative auditor shall, based on an assessment of risk and using professional standards to provide a statistically significant sample, no less than three times each year, test a representative sample of persons enrolled in a medical assistance program or MinnesotaCare to determine whether they are eligible to receive benefits under those programs. The legislative auditor shall report the results to the commissioner of human services and recommend corrective actions. The commissioner shall provide a response to the legislative auditor within 20 business days, including corrective actions to be taken to address any problems identified by the legislative auditor and anticipated completion dates. The legislative auditor shall monitor the commissioner's implementation of corrective actions and periodically report the results to the Legislative Audit Commission and the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance. The legislative auditor's reports to the commission and the chairs and ranking minority members must include recommendations for any legislative actions needed to ensure that medical assistance and MinnesotaCare benefits are provided only to eligible persons.
+To ensure effective legislative oversight and accountability, the legislative auditor shall give high priority to auditing the programs, services, and benefits administered by the Department of Human Services. As resources permit, the legislative auditor shall track and assess expenditures throughout the human service delivery system, from the department to the point of service delivery, and determine whether human services programs, services, and benefits are being provided cost-effectively and only to eligible individuals and organizations in compliance with applicable legal requirements.
 
 ### Subd. 2b. Audits of managed care organizations.
 
@@ -3686,13 +4094,13 @@ The legislative auditor shall make a constant audit of all financial affairs of 
 
 (b) For purposes of this subdivision, a "managed care organization" means a demonstration provider as defined under section 256B.69, subdivision 2 .
 
-### Subd. 2c. Audits of the Department of Transportation.
+### Subd. 2c.
 
-The legislative auditor must audit, as resources permit, the programs and services administered by the Department of Transportation.
+[Repealed, 2021 c 31 art 1 s 27 ]
 
-### Subd. 2d. Audits of the Department of Public Safety.
+### Subd. 2d.
 
-The legislative auditor must audit, as resources permit, the programs and services administered by the Department of Public Safety.
+[Repealed, 2021 c 31 art 1 s 27 ]
 
 ### Subd. 3. Audit contracts.
 
@@ -3704,7 +4112,7 @@ MS 2018 [Repealed, 1Sp2019 c 3 art 3 s 140 ]
 
 ### History:
 
-( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2; 1Sp2019 c 3 art 3 s 1 ,2
+( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2; 1Sp2019 c 3 art 3 s 1 ,2; 2021 c 31 art 1 s 5 ,6
 
 3.973 [Repealed, 1999 c 99 s 24 ]
 
@@ -3774,7 +4182,7 @@ In all matters relating to official duties, the legislative auditor has the powe
 
 ### Subd. 2. Inquiry and inspection power; duty to aid legislative auditor.
 
-All public officials and their deputies and employees, and all corporations, firms, and individuals having business involving the receipt, disbursement, or custody of public funds shall at all times afford reasonable facilities for examinations by the legislative auditor, make returns and reports required by the legislative auditor, attend and answer under oath the legislative auditor's lawful inquiries, produce and exhibit all books, accounts, documents, data of any classification, and property that the legislative auditor may need to inspect, and in all things aid the legislative auditor in the performance of duties.
+All public officials and their deputies and employees, and all corporations, firms, and individuals having business involving the receipt, disbursement, or custody of public funds shall at all times afford reasonable facilities for examinations by the legislative auditor, make returns and reports required by the legislative auditor, attend and answer under oath the legislative auditor's lawful inquiries, produce and exhibit all books, accounts, documents, data of any classification, and property that the legislative auditor requests to inspect, and in all things cooperate with the legislative auditor.
 
 ### Subd. 3. Penalties.
 
@@ -3784,7 +4192,7 @@ All public officials and their deputies and employees, and all corporations, fir
 
 ### History:
 
-1974 c 118 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2005 c 163 s 1
+1974 c 118 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2005 c 163 s 1 ; 2021 c 31 art 1 s 7
 
 ## 3.979 DATA CLASSIFICATION AND DISCLOSURE.
 
@@ -3798,11 +4206,11 @@ Members of the commission have access to data that is collected or used by the l
 
 ### Subd. 3. Audit data.
 
-(a) "Audit" as used in this subdivision means a financial audit, review, program evaluation, best practices review, or investigation. Data relating to an audit are not public or with respect to data on individuals are confidential until the final report of the audit has been released by the legislative auditor or the audit is no longer being actively pursued. Upon release of a final audit report by the legislative auditor, data relating to an audit are public except data otherwise classified as not public.
+(a) "Audit" as used in this subdivision means a financial audit, program evaluation, special review, or investigation. Data relating to an audit are not public or with respect to data on individuals are confidential until the final report of the audit has been released by the legislative auditor or the audit is no longer being actively pursued. Upon release of a final audit report by the legislative auditor, data relating to an audit are public except data otherwise classified as not public.
 
 (b) Data related to an audit but not published in the audit report and that the legislative auditor reasonably believes will be used in litigation are not public and with respect to data on individuals are confidential until the litigation has been completed or is no longer being actively pursued.
 
-(c) Data on individuals that could reasonably be used to determine the identity of an individual supplying data for an audit are private if the data supplied by the individual were needed for an audit and the individual would not have provided the data to the legislative auditor without an assurance that the individual's identity would remain private, or the legislative auditor reasonably believes that the subject would not have provided the data.
+(c) Data that could reasonably be used to determine the identity of an individual supplying data for an audit are private if the data supplied by the individual were needed for an audit and the individual would not have provided the data to the legislative auditor without an assurance that the individual's identity would remain private, or the legislative auditor reasonably believes that the subject would not have provided the data.
 
 (d) The definitions of terms provided in section 13.02 apply for purposes of this subdivision.
 
@@ -3816,7 +4224,7 @@ If, before releasing a report, the legislative auditor provides a person with da
 
 ### History:
 
-1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 23 ; 1Sp2001 c 10 art 2 s 11
+1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 23 ; 1Sp2001 c 10 art 2 s 11 ; 2021 c 31 art 1 s 8
 
 ## FISCAL NOTES
 
