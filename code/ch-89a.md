@@ -424,8 +424,8 @@ Implementation of this chapter is subject to biennial appropriations of the legi
 
 ## 89A.11 SUNSET.
 
-Sections 89A.01 ; 89A.02 ; 89A.03 ; 89A.04 ; 89A.05 ; 89A.06 ; 89A.07 ; 89A.08 ; 89A.09 ; 89A.10 ; 89A.105 ; and 89A.11 are repealed June 30, 2021.
+Sections 89A.01 ; 89A.02 ; 89A.03 ; 89A.04 ; 89A.05 ; 89A.06 ; 89A.07 ; 89A.08 ; 89A.09 ; 89A.10 ; 89A.105 ; and 89A.11 expire June 30, 2028.
 
 ### History:
 
-2002 c 379 art 1 s 28 ; 2007 c 57 art 1 s 75 ; 2014 c 289 s 47
+2002 c 379 art 1 s 28 ; 2007 c 57 art 1 s 75 ; 2014 c 289 s 47 ; 1Sp2021 c 6 art 2 s 45
