@@ -2,13 +2,15 @@
 
 Section | Headnote
 
+13D.001 | DEFINITION.
+
 13D.01 | MEETINGS MUST BE OPEN TO THE PUBLIC; EXCEPTIONS.
 
-13D.015 | MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
+13D.015 | STATE ENTITY MEETINGS BY TELEPHONE OR INTERACTIVE TECHNOLOGY.
 
-13D.02 | MEETINGS CONDUCTED BY INTERACTIVE TV; CONDITIONS.
+13D.02 | OTHER ENTITY MEETINGS BY INTERACTIVE TECHNOLOGY.
 
-13D.021 | MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS; CONDITIONS.
+13D.021 | MEETINGS DURING PANDEMIC OR CHAPTER 12 EMERGENCY.
 
 13D.03 | CLOSED MEETINGS FOR LABOR NEGOTIATIONS STRATEGY.
 
@@ -23,6 +25,20 @@ Section | Headnote
 13D.07 | CITATION.
 
 13D.08 | OPEN MEETING LAW CODED ELSEWHERE.
+
+## 13D.001 DEFINITION.
+
+### Subdivision 1. Applicability.
+
+For the purposes of this chapter, the term defined in this section has the meaning given.
+
+### Subd. 2. Interactive technology.
+
+"Interactive technology" means a device, software program, or other application that allows individuals in different physical locations to see and hear one another.
+
+### History:
+
+2021 c 14 s 1
 
 ## 13D.01 MEETINGS MUST BE OPEN TO THE PUBLIC; EXCEPTIONS.
 
@@ -90,15 +106,15 @@ This chapter does not apply
 
 Before closing a meeting, a public body shall state on the record the specific grounds permitting the meeting to be closed and describe the subject to be discussed.
 
-### Subd. 4. Votes to be kept in journal.
+### Subd. 4. Votes to be kept in journal or minutes.
 
-(a) The votes of the members of the state agency, board, commission, or department; or of the governing body, committee, subcommittee, board, department, or commission on an action taken in a meeting required by this section to be open to the public must be recorded in a journal kept for that purpose.
+(a) The votes of the members of the state agency, board, commission, or department; or of the governing body, committee, subcommittee, board, department, or commission on an action taken in a meeting required by this section to be open to the public must be recorded in a journal or minutes.
 
 (b) The vote of each member must be recorded on each appropriation of money, except for payments of judgments, claims, and amounts fixed by statute.
 
-### Subd. 5. Public access to journal.
+### Subd. 5. Public access to journal and minutes.
 
-The journal must be open to the public during all normal business hours where records of the public body are kept.
+The journal or any minutes used to record votes of a meeting subject to this chapter must be open to the public during all normal business hours where records of the public body are kept.
 
 ### Subd. 6. Public copy of members' materials.
 
@@ -116,9 +132,9 @@ shall be available in the meeting room for inspection by the public while the go
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2 ,14; 2013 c 111 art 5 s 4 ,80
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2001 c 10 art 4 s 1 ; 2010 c 359 art 12 s 3 ; 1Sp2011 c 8 art 8 s 2 ,14; 2013 c 111 art 5 s 4 ,80; 2021 c 14 s 2 ,3
 
-## 13D.015 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS.
+## 13D.015 STATE ENTITY MEETINGS BY TELEPHONE OR INTERACTIVE TECHNOLOGY.
 
 ### Subdivision 1. Application.
 
@@ -130,7 +146,7 @@ This section applies to:
 
 ### Subd. 2. Conditions.
 
-An entity listed in subdivision 1 may conduct a meeting governed by this section and section 13D.01, subdivisions 1 , 2, 4, and 5, by telephone or other electronic means so long as the following conditions are met:
+An entity listed in subdivision 1 may conduct a meeting governed by this section and section 13D.01, subdivisions 1 , 2, 4, and 5, by telephone or interactive technology so long as the following conditions are met:
 
 (1) all members of the entity participating in the meeting, wherever their physical location, can hear one another and can hear all discussion and testimony;
 
@@ -142,25 +158,25 @@ An entity listed in subdivision 1 may conduct a meeting governed by this section
 
 ### Subd. 3. Quorum; participation.
 
-Each member of the entity participating in a meeting by telephone or other electronic means is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
+Each member of the entity participating in a meeting by telephone or interactive technology is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
 
-### Subd. 4. Monitoring from remote site; costs.
+### Subd. 4. Monitoring from remote site.
 
-If telephone or another electronic means is used to conduct a meeting, the entity, to the extent practical, shall allow a person to monitor the meeting electronically from a remote location. The entity may require the person making a connection to pay for documented marginal costs that the entity incurs as a result of the additional connection.
+If telephone or interactive technology is used to conduct a meeting, the entity, to the extent practical, shall allow a person to monitor the meeting electronically from a remote location.
 
 ### Subd. 5. Notice.
 
-If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by electronic means, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its website at least ten days before any regular meeting as defined in section 13D.04, subdivision 1 .
+If telephone or interactive technology is used to conduct a regular, special, or emergency meeting, the entity shall provide notice of the regular meeting location, of the fact that some members may participate by interactive technology, and of the provisions of subdivision 4. The timing and method of providing notice is governed by section 13D.04 . In addition, the entity must post the notice on its website at least ten days before any regular meeting as defined in section 13D.04, subdivision 1 .
 
 ### History:
 
-2009 c 80 s 1 ; 2012 c 290 s 63
+2009 c 80 s 1 ; 2012 c 290 s 63 ; 2021 c 14 s 4
 
-## 13D.02 MEETINGS CONDUCTED BY INTERACTIVE TV; CONDITIONS.
+## 13D.02 OTHER ENTITY MEETINGS BY INTERACTIVE TECHNOLOGY.
 
 ### Subdivision 1. Conditions.
 
-(a) A meeting governed by section 13D.01, subdivisions 1, 2, 4, and 5 , and this section may be conducted by interactive television so long as:
+(a) A meeting governed by section 13D.01, subdivisions 1, 2, 4, and 5 , and this section may be conducted by interactive technology so long as:
 
 (1) all members of the body participating in the meeting, wherever their physical location, can hear and see one another and can hear and see all discussion and testimony presented at any location at which at least one member is present;
 
@@ -178,37 +194,45 @@ If telephone or another electronic means is used to conduct a regular, special, 
 
 (2) the member has been advised by a health care professional against being in a public place for personal or family medical reasons. This clause only applies when a state of emergency has been declared under section 12.31 , and expires 60 days after the removal of the state of emergency.
 
+### Subd. 1a. Meeting exception.
+
+This section applies to meetings of entities described in section 13D.01, subdivision 1 , except meetings of:
+
+(1) a state agency, board, commission, or department, and a statewide public pension plan defined in section 356A.01, subdivision 24 ; and
+
+(2) a committee, subcommittee, board, department, or commission of an entity listed in clause (1).
+
 ### Subd. 2. Members are present for quorum, participation.
 
-Each member of a body participating in a meeting by interactive television is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
+Each member of a body participating in a meeting by interactive technology is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
 
-### Subd. 3. Monitoring from remote site; costs.
+### Subd. 3. Monitoring from remote site.
 
-If interactive television is used to conduct a meeting, to the extent practical, a public body shall allow a person to monitor the meeting electronically from a remote location. The body may require the person making such a connection to pay for documented marginal costs that the public body incurs as a result of the additional connection.
+If interactive technology is used to conduct a meeting, to the extent practical, a public body shall allow a person to monitor the meeting electronically from a remote location.
 
-### Subd. 4. Notice of regular and all member sites.
+### Subd. 4. Notice of regular and all member locations.
 
-If interactive television is used to conduct a regular, special, or emergency meeting, the public body shall provide notice of the regular meeting location and notice of any site where a member of the public body will be participating in the meeting by interactive television. The timing and method of providing notice must be as described in section 13D.04 .
+If interactive technology is used to conduct a regular, special, or emergency meeting, the public body shall provide notice of the regular meeting location and notice of any location where a member of the public body will be participating in the meeting by interactive technology, except for the locations of members participating pursuant to subdivision 1, paragraph (b). The timing and method of providing notice must be as described in section 13D.04 .
 
-### Subd. 5. School boards; interactive technology with an audio and visual link.
+### Subd. 5.
 
-A school board conducting a meeting under this section may use interactive technology with an audio and visual link to conduct the meeting if the school board complies with all other requirements under this section.
+MS 2020 [Repealed by amendment, 2021 c 14 s 5 ]
 
 ### Subd. 6. Record.
 
-The minutes for a meeting conducted under this section must reflect the names of any members appearing by interactive television and state the reason or reasons for the appearance by interactive television.
+The minutes for a meeting conducted under this section must reflect the names of any members appearing by interactive technology and state the reason or reasons for the appearance by interactive technology.
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1 ; 2019 c 33 s 1 -3; 2020 c 74 art 1 s 1
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1 ; 2019 c 33 s 1 -3; 2020 c 74 art 1 s 1 ; 2021 c 14 s 5
 
-## 13D.021 MEETINGS BY TELEPHONE OR OTHER ELECTRONIC MEANS; CONDITIONS.
+## 13D.021 MEETINGS DURING PANDEMIC OR CHAPTER 12 EMERGENCY.
 
 ### Subdivision 1. Conditions.
 
-A meeting governed by this section and section 13D.01 , subdivisions 1, 2, 4, and 5, may be conducted by telephone or other electronic means so long as the following conditions are met:
+A meeting governed by this section and section 13D.01 , subdivisions 1, 2, 4, and 5, may be conducted by telephone or interactive technology so long as the following conditions are met:
 
-(1) the presiding officer, chief legal counsel, or chief administrative officer for the affected governing body determines that an in-person meeting or a meeting conducted under section 13D.02 is not practical or prudent because of a health pandemic or an emergency declared under chapter 12;
+(1) the presiding officer, chief legal counsel, or chief administrative officer for the affected governing body determines that an in-person meeting or a meeting conducted under section 13D.015 or 13D.02 is not practical or prudent because of a health pandemic or an emergency declared under chapter 12;
 
 (2) all members of the body participating in the meeting, wherever their physical location, can hear one another and can hear all discussion and testimony;
 
@@ -220,19 +244,23 @@ A meeting governed by this section and section 13D.01 , subdivisions 1, 2, 4, an
 
 ### Subd. 2. Members are present for quorum, participation.
 
-Each member of the body participating in a meeting by telephone or other electronic means is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
+Each member of the body participating in a meeting by telephone or interactive technology is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
 
-### Subd. 3. Monitoring from remote site; costs.
+### Subd. 3. Monitoring from remote site.
 
-If telephone or another electronic means is used to conduct a meeting, to the extent practical, the body shall allow a person to monitor the meeting electronically from a remote location. The body may require the person making a connection to pay for the documented additional cost that the body incurs as a result of the additional connection.
+If telephone or interactive technology is used to conduct a meeting, to the extent practical, the body shall allow a person to monitor the meeting electronically from a remote location.
 
 ### Subd. 4. Notice of regular and all member sites.
 
-If telephone or another electronic means is used to conduct a regular, special, or emergency meeting, the public body shall provide notice of the regular meeting location, of the fact that some members may participate by telephone or other electronic means, and of the provisions of subdivision 3. The timing and method of providing notice is governed by section 13D.04 of the Open Meeting Law.
+If telephone or interactive technology is used to conduct a regular, special, or emergency meeting, the public body shall provide notice of the regular meeting location, of the fact that some members may participate by telephone or interactive technology, and of the provisions of subdivision 3. The timing and method of providing notice is governed by section 13D.04 .
+
+### Subd. 5. Public comment period during health pandemic or emergency.
+
+If attendance at the regular meeting location is not feasible due to the health pandemic or emergency declaration and the public body's practice is to offer a public comment period at in-person meetings, members of the public shall be permitted to comment from a remote location during the public comment period of the meeting, to the extent practical.
 
 ### History:
 
-2007 c 110 s 1
+2007 c 110 s 1 ; 2021 c 14 s 6
 
 ## 13D.03 CLOSED MEETINGS FOR LABOR NEGOTIATIONS STRATEGY.
 
