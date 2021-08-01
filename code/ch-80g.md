@@ -22,6 +22,8 @@ Section | Headnote
 
 80G.10 | INVESTIGATIONS AND CIVIL ENFORCEMENT.
 
+80G.11 | NOTIFICATION TO COMMISSIONER.
+
 80G.01 [Renumbered 80G.02 , subd. 5]
 
 ## 80G.01 DEFINITIONS.
@@ -198,13 +200,13 @@ The screening process for the renewal of a registration must include a national 
 
 ### Subdivision 1. Surety bond requirement.
 
-Every dealer shall maintain a current, valid surety bond issued by a surety company admitted to do business in Minnesota in an amount based on the transactions (purchases from and sales to consumers at retail) during the 12-month period prior to registration, or renewal, whichever is applicable.
+(a) Every dealer shall maintain a current, valid surety bond issued by a surety company admitted to do business in Minnesota in an amount based on the transactions conducted with Minnesota consumers (purchases from and sales to consumers at retail) during the 12-month period prior to registration, or renewal, whichever is applicable.
 
-The amount of the surety bond shall be as specified in the table below:
+(b) The amount of the surety bond shall be as specified in the table below:
 
 Transaction Amount in Preceding 12-month Period | Surety Bond Required
 
-$25,000 to $200,000 | $25,000
+$0 to $200,000 | $25,000
 
 $200,000.01 to $500,000 | $50,000
 
@@ -220,7 +222,7 @@ A consumer injured in money or property by a dealer's or dealer representative's
 
 ### History:
 
-2013 c 120 s 6 ; 2016 c 134 s 6
+2013 c 120 s 6 ; 2016 c 134 s 6 ; 1Sp2021 c 4 art 3 s 19
 
 ## 80G.07 PROHIBITED CONDUCT.
 
@@ -331,3 +333,11 @@ The commissioner may not be required to post a bond in an action or proceeding u
 ### History:
 
 2013 c 120 s 10 ; 2016 c 134 s 9
+
+## 80G.11 NOTIFICATION TO COMMISSIONER.
+
+A dealer must notify the commissioner of any dealer representative termination within ten days of the termination if the termination is based in whole or in part on a violation of this chapter.
+
+### History:
+
+1Sp2021 c 4 art 3 s 20
