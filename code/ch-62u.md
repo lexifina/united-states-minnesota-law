@@ -352,7 +352,7 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 ### Subd. 4. Encounter data.
 
-(a) Beginning July 1, 2009, and every six months thereafter, all health plan companies and third-party administrators shall submit encounter data to a private entity designated by the commissioner of health. The data shall be submitted in a form and manner specified by the commissioner subject to the following requirements:
+(a) All health plan companies and third-party administrators shall submit encounter data on a monthly basis to a private entity designated by the commissioner of health. The data shall be submitted in a form and manner specified by the commissioner subject to the following requirements:
 
 (1) the data must be de-identified data as described under the Code of Federal Regulations, title 45, section 164.514;
 
@@ -370,7 +370,7 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 ### Subd. 5. Pricing data.
 
-(a) Beginning July 1, 2009, and annually on January 1 thereafter, all health plan companies and third-party administrators shall submit data on their contracted prices with health care providers to a private entity designated by the commissioner of health for the purposes of performing the analyses required under this subdivision. The data shall be submitted in the form and manner specified by the commissioner of health.
+(a) All health plan companies and third-party administrators shall submit, on a monthly basis, data on their contracted prices with health care providers to a private entity designated by the commissioner of health for the purposes of performing the analyses required under this subdivision. The data shall be submitted in the form and manner specified by the commissioner of health.
 
 (b) The commissioner or the commissioner's designee shall only use the data submitted under this subdivision to carry out the commissioner's responsibilities under this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
 
@@ -480,7 +480,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16 ; 2020 c 115 art 3 s 3 ,39
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16 ; 2020 c 115 art 3 s 3 ,39; 1Sp2021 c 7 art 3 s 8 ,9
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
