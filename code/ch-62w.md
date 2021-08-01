@@ -586,13 +586,15 @@ For purposes of this section, "entity" means a pharmacy benefit manager or any p
 
 (b) A pharmacy or pharmacist must provide to an enrollee information regarding the enrollee's total cost for each prescription drug dispensed where part or all of the cost of the prescription is being paid or reimbursed by the employer-sponsored plan or by a health carrier or pharmacy benefit manager, in accordance with section 151.214, subdivision 1 .
 
-(c) A pharmacy benefit manager or health carrier must not prohibit a pharmacist or pharmacy from discussing information regarding the total cost for pharmacy services for a prescription drug, including the patient's co-payment amount and the pharmacy's own usual and customary price of the prescription.
+(c) A pharmacy benefit manager or health carrier must not prohibit a pharmacist or pharmacy from discussing information regarding the total cost for pharmacy services for a prescription drug, including the patient's co-payment amount, the pharmacy's own usual and customary price for the prescription drug, the pharmacy's acquisition cost for the prescription drug, and the amount the pharmacy is being reimbursed by the pharmacy benefit manager or health carrier for the prescription drug.
 
-(d) A pharmacy benefit manager or health carrier must not prohibit a pharmacist or pharmacy from discussing the availability of any therapeutically equivalent alternative prescription drugs or alternative methods for purchasing the prescription drug, including but not limited to paying out-of-pocket the pharmacy's usual and customary price when that amount is less expensive to the enrollee than the amount the enrollee is required to pay for the prescription drug under the enrollee's health plan.
+(d) A pharmacy benefit manager must not prohibit a pharmacist or pharmacy from discussing with a health carrier the amount the pharmacy is being paid or reimbursed for a prescription drug by the pharmacy benefit manager or the pharmacy's acquisition cost for a prescription drug.
+
+(e) A pharmacy benefit manager or health carrier must not prohibit a pharmacist or pharmacy from discussing the availability of any therapeutically equivalent alternative prescription drugs or alternative methods for purchasing the prescription drug, including but not limited to paying out-of-pocket the pharmacy's usual and customary price when that amount is less expensive to the enrollee than the amount the enrollee is required to pay for the prescription drug under the enrollee's health plan.
 
 ### History:
 
-2019 c 39 s 14
+2019 c 39 s 14 ; 2021 c 30 art 5 s 1
 
 ## 62W.12 POINT OF SALE.
 
