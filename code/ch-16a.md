@@ -192,6 +192,8 @@ CLAIMS; WARRANTS; TRANSACTIONS
 
 16A.40 | WARRANTS AND ELECTRONIC FUND TRANSFERS.
 
+16A.401 | VIRTUAL PAYMENTS AUTHORIZED.
+
 16A.41 | CLAIMS AGAINST STATE.
 
 16A.42 | CLAIMS: FORM, APPROVAL, REGISTER.
@@ -250,7 +252,7 @@ REPORTS; FUNDS; ACCOUNTS; PROJECTS
 
 16A.59 | [Repealed, 1984 c 654 art 2 s 155 ]
 
-16A.60 | COST TO COLLECT HIGHWAY TAXES TO GENERAL FUND.
+16A.60 | MS 2020 [Repealed, 1Sp2021 c 5 art 4 s 151 ]
 
 16A.61 | CERTIFICATE MONEY TO GENERAL FUND.
 
@@ -880,9 +882,13 @@ The commissioner shall obtain from an executive agency any information needed to
 
 The commissioner shall annually report to the Legislative Permanent School Fund Commission and the legislature the amount of the permanent school fund transfer and information about the investment of the permanent school fund provided by the State Board of Investment. The State Board of Investment shall provide information about how they maximized the long-term economic return of the permanent school fund.
 
+### Subd. 12. Audit of state's use of federal funds.
+
+The commissioner shall contract with a qualified auditor to conduct the annual audit required by the Single Audit Act of 1984, Public Law 98-502; the Single Audit Act Amendments of 1996, Public Law 104-156; and Code of Federal Regulations, title 2, part 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards (Uniform Guidance). The cost of the audit shall be billed to the agencies audited during the subsequent fiscal year. Amounts paid by state agencies shall be deposited in the general fund.
+
 ### History:
 
-1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 2 ; 2012 c 286 art 8 s 1 ; 2012 c 298 s 7
+1973 c 492 s 6 ; 1973 c 582 s 3 ; 1984 c 628 art 2 s 1 ; 1984 c 654 art 2 s 53 ; 1987 c 275 s 2 ; 1993 c 192 s 48 ; 1996 c 438 art 4 s 1 ; 1Sp2001 c 10 art 2 s 20 ; 2008 c 357 s 1 ; 2009 c 96 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2012 c 249 s 2 ; 2012 c 286 art 8 s 1 ; 2012 c 298 s 7 ; 1Sp2021 c 12 art 2 s 4
 
 ## 16A.061 MAY ISSUE COMMEMORATIVE MEDALLIONS.
 
@@ -1110,6 +1116,14 @@ The detailed capital budget must include recommendations for capital projects to
 
 [Repealed, 1998 c 366 s 90 ]
 
+### Subd. 3d. Highway user tax distribution fund and trunk highway fund details.
+
+(a) For purposes of this subdivision, "commissioner" means any commissioner of a state agency that proposes to spend funds out of the highway user tax distribution fund or the trunk highway fund.
+
+(b) A commissioner must include detailed information about proposed appropriations from the highway user tax distribution fund or the trunk highway fund. At a minimum, the commissioner must include a detailed narrative describing the specific purposes for which the funds will be spent and an estimated appropriation for each purpose.
+
+[See Note.]
+
 ### Subd. 4. Information; hearings.
 
 The commissioner shall, on request, give the governor or the legislature information on the budget and attend legislative budget hearings.
@@ -1128,7 +1142,9 @@ The detailed operating budget for each executive branch agency must include prop
 
 ### History:
 
-( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1 ; 1Sp2017 c 3 art 3 s 143
+( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1 ; 1Sp2017 c 3 art 3 s 143 ; 1Sp2021 c 5 art 4 s 1
+
+NOTE: Subdivision 3d, as added by Laws 2021, First Special Session chapter 5, article 1, section 1, is effective July 1, 2022. Laws 2021, First Special Session chapter 5, article 1, section 1, the effective date.
 
 ## STATE AGENCIES
 
@@ -1726,7 +1742,9 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (e) Tobacco settlement revenues as defined in section 16A.98, subdivision 1 , paragraph (t), may be deposited as provided in section 16A.98, subdivision 12 .
 
-(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, against one or more opioid manufacturers or opioid wholesale drug distributors related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in a separate account in the state treasury and the commissioner shall notify the chairs and ranking minority members of the Finance Committee in the senate and the Ways and Means Committee in the house of representatives that an account has been created. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys. If the licensing fees under section 151.065, subdivision 1 , clause (16), and subdivision 3, clause (14), are reduced and the registration fee under section 151.066, subdivision 3, is repealed in accordance with section 256.043 , subdivision 4, then the commissioner shall transfer from the separate account created in this paragraph to the opiate epidemic response fund under section 256.043 an amount that ensures that $20,940,000 each fiscal year is available for distribution in accordance with section 256.043, subdivisions 2 and 3.
+(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in a separate account in the state treasury and the commissioner shall notify the chairs and ranking minority members of the Finance Committee in the senate and the Ways and Means Committee in the house of representatives that an account has been created. Notwithstanding section 11A.20 , all investment income and all investment losses attributable to the investment of this account shall be credited to the account. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys. If the licensing fees under section 151.065, subdivision 1 , clause (16), and subdivision 3, clause (14), are reduced and the registration fee under section 151.066, subdivision 3, is repealed in accordance with section 256.043 , subdivision 4, then the commissioner shall transfer from the separate account created in this paragraph to the opiate epidemic response fund under section 256.043 an amount that ensures that $20,940,000 each fiscal year is available for distribution in accordance with section 256.043, subdivision 3.
+
+(g) Notwithstanding paragraph (f), if money is received from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency against a consulting firm working for an opioid manufacturer or opioid wholesale drug distributor and deposited into the separate account created under paragraph (f), the commissioner shall annually transfer from the separate account to the opiate epidemic response fund under section 256.043 an amount equal to the estimated amount submitted to the commissioner by the Board of Pharmacy in accordance with section 151.066 , subdivision 3, paragraph (b). The amount transferred shall be included in the amount available for distribution in accordance with section 256.043, subdivision 3 . This transfer shall occur each year until the registration fee under section 151.066, subdivision 3 , is repealed in accordance with section 256.043, subdivision 4 , or the money deposited in the account in accordance with this paragraph has been transferred, whichever occurs first.
 
 ### Subd. 3. Definitions.
 
@@ -1748,7 +1766,7 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1 ; 1Sp2021 c 7 art 5 s 1
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -1772,21 +1790,19 @@ A budget reserve account is created in the general fund in the state treasury. T
 
 (1) the cash flow account established in subdivision 1 until that account reaches $350,000,000;
 
-(2) the budget reserve account established in subdivision 1a until that account reaches $1,596,522,000;
+(2) the budget reserve account established in subdivision 1a until that account reaches $2,377,399,000;
 
 (3) the amount necessary to increase the aid payment schedule for school district aids and credits payments in section 127A.45 to not more than 90 percent rounded to the nearest tenth of a percent without exceeding the amount available and with any remaining funds deposited in the budget reserve;
 
 (4) the amount necessary to restore all or a portion of the net aid reductions under section 127A.441 and to reduce the property tax revenue recognition shift under section 123B.75, subdivision 5 , by the same amount;
 
-(5) the clean water fund established in section 114D.50 until $22,000,000 has been transferred into the fund; and
+(5) the amount necessary to increase the Minnesota 21st century fund by not more than the difference between $5,000,000 and the sum of the amounts credited and canceled to it in the previous 12 months under Laws 2020, chapter 71, article 1, section 11, until the sum of all transfers under this section and all amounts credited or canceled under Laws 2020, chapter 71, article 1, section 11, equals $20,000,000; and
 
-(6) the amount necessary to increase the Minnesota 21st century fund by not more than the difference between $5,000,000 and the sum of the amounts credited and canceled to it in the previous 12 months under Laws 2020, chapter 71, article 1, section 11, until the sum of all transfers under this section and all amounts credited or canceled under Laws 2020, chapter 71, article 1, section 11, equals $20,000,000.
+(6) for a forecast in November only, the amount remaining after the transfer under clause (5) must be used to reduce the percentage of accelerated June liability sales tax payments required under section 289A.20, subdivision 4 , paragraph (b), until the percentage equals zero, rounded to the nearest tenth of a percent. By March 15 following the November forecast, the commissioner must provide the commissioner of revenue with the percentage of accelerated June liability owed based on the reduction required by this clause. By April 15 each year, the commissioner of revenue must certify the percentage of June liability owed by vendors based on the reduction required by this clause.
 
 (b) The amounts necessary to meet the requirements of this section are appropriated from the general fund within two weeks after the forecast is released or, in the case of transfers under paragraph (a), clauses (3) and (4), as necessary to meet the appropriations schedules otherwise established in statute.
 
 (c) The commissioner of management and budget shall certify the total dollar amount of the reductions under paragraph (a), clauses (3) and (4), to the commissioner of education. The commissioner of education shall increase the aid payment percentage and reduce the property tax shift percentage by these amounts and apply those reductions to the current fiscal year and thereafter.
-
-(d) Paragraph (a), clause (5), expires after the entire amount of the transfer has been made.
 
 ### Subd. 3. Use.
 
@@ -1838,7 +1854,7 @@ The commissioner may delay paying up to 15 percent of an appropriation to a spec
 
 ### History:
 
-1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1 ; 1Sp2020 c 1 s 1
+1973 c 492 s 23 ; 1978 c 793 s 47 ; 1981 c 1 s 2 ; 1Sp1981 c 5 s 1 ; 2Sp1981 c 1 s 3 ; 3Sp1981 c 1 art 1 s 1 ; 3Sp1981 c 2 art 2 s 3 ; 1983 c 342 art 18 s 1 -3; 1984 c 502 art 1 s 1 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 14 art 18 s 1 ,2,4; 1Sp1986 c 1 art 5 s 1 -3; 1987 c 268 art 18 s 1 -3; 1988 c 690 art 2 s 1 ; 1988 c 719 art 13 s 1 ,2; 1989 c 329 art 1 s 1 ; 1Sp1989 c 1 art 15 s 1 ,2; 1990 c 604 art 10 s 4 ; 1991 c 291 art 21 s 2 ; 1992 c 511 art 9 s 1 ; 1993 c 192 s 58 -63,111; 1993 c 375 art 17 s 1 ,2; 1994 c 632 art 5 s 1 ; 1994 c 647 art 1 s 1 ; 1995 c 264 art 6 s 1 ; 1Sp1995 c 3 art 14 s 1 -3; 1996 c 461 s 1 ; 1996 c 471 art 10 s 1 ; 1997 c 231 art 9 s 1 ; 1998 c 389 art 9 s 1 ; 1Sp2001 c 5 art 20 s 2 ,3; 1Sp2001 c 10 art 2 s 24 ; 2002 c 220 art 13 s 3 -5; 2002 c 377 art 12 s 1 ; 1Sp2003 c 21 art 11 s 2 -4; 2004 c 272 art 3 s 1 ; 2005 c 156 art 2 s 16 ; 2007 c 146 art 1 s 1 ; 2009 c 36 art 3 s 1 ; 2009 c 86 art 1 s 4 ; 2009 c 101 art 2 s 49 ,109; 2010 c 215 art 11 s 15 ; 1Sp2011 c 11 art 5 s 1 ; 2012 c 289 s 1 ; 2014 c 150 art 6 s 1 -3; 2015 c 77 art 2 s 7 ; 1Sp2015 c 4 art 4 s 1 ,2; 2016 c 189 art 13 s 19 ; 2017 c 40 art 1 s 4 ; 1Sp2017 c 1 art 11 s 1 ; 1Sp2020 c 1 s 1 ; 2021 c 31 art 1 s 9 ; 1Sp2021 c 14 art 4 s 1 ; art 11 s 7
 
 16A.1521 [Repealed, 1Sp2001 c 5 art 20 s 24 ]
 
@@ -2165,6 +2181,24 @@ The commissioner may require payees to supply their bank routing information to 
 ### History:
 
 ( 67 ) RL s 35 ; 1917 c 480 s 1 ; 1955 c 863 s 3 ; 1984 c 628 art 2 s 1 ; 1Sp1985 c 13 s 105 ; 1995 c 254 art 1 s 50 ; 2002 c 220 art 10 s 29 ; 2003 c 112 art 1 s 10 ; 1Sp2003 c 1 art 2 s 36 ; 1Sp2019 c 10 art 3 s 7
+
+## 16A.401 VIRTUAL PAYMENTS AUTHORIZED.
+
+### Subdivision 1. Virtual payments.
+
+The commissioner may establish a program to issue virtual payments from the state treasury. Any rebate to the state generated by the program must be deposited in the general fund unless retained under subdivision 3.
+
+### Subd. 2. Rebates.
+
+Notwithstanding subdivision 1, rebates attributable to expenditures in funds established in the state constitution or protected by federal law must be returned to the account from which the expenditure originated.
+
+### Subd. 3. Rebates retained.
+
+The commissioner may retain a portion of rebates for the administration of this section. Money retained under this subdivision must be deposited in an account in the special revenue fund and is appropriated to the commissioner for the purposes of this section.
+
+### History:
+
+1Sp2021 c 12 art 2 s 5
 
 ## 16A.41 CLAIMS AGAINST STATE.
 
@@ -2506,13 +2540,7 @@ The commissioner or the head of a state agency designated by the commissioner is
 
 16A.59 [Repealed, 1984 c 654 art 2 s 155 ]
 
-## 16A.60 COST TO COLLECT HIGHWAY TAXES TO GENERAL FUND.
-
-The commissioner, when authorized from time to time by law, shall transfer money from the highway user tax distribution fund to the general fund. The transfer is to reimburse the general fund for the cost of collecting the taxes mentioned in the constitution, article XIV.
-
-### History:
-
-1959 c 403 s 1 ; 1973 c 492 s 14 ; 1976 c 2 s 172 ; 1978 c 793 s 50 ; 1984 c 628 art 2 s 1
+16A.60 MS 2020 [Repealed, 1Sp2021 c 5 art 4 s 151 ]
 
 ## 16A.61 CERTIFICATE MONEY TO GENERAL FUND.
 
@@ -3464,6 +3492,8 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
+[See Note.]
+
 ### Subd. 3. MinnesotaCare federal receipts.
 
 All federal funding received by Minnesota for implementation and administration of MinnesotaCare as a basic health program, as authorized in section 1331 of the Affordable Care Act, Public Law 111-148, as amended by Public Law 111-152, is appropriated to the commissioner of human services to be used only for the MinnesotaCare program under chapter 256L. Federal funding that is received for implementing and administering MinnesotaCare as a basic health program shall be used only for that program to purchase health care coverage for enrollees and reduce enrollee premiums and cost-sharing or provide additional enrollee benefits.
@@ -3475,6 +3505,8 @@ The commissioner of human services may expend money appropriated from the health
 ### History:
 
 1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1 ; 1Sp2019 c 9 art 7 s 2
+
+NOTE: Subdivision 2 is repealed by Laws 2021, First Special Session chapter 7, article 1, section 40, effective July 1, 2025. Laws 2021, First Special Session chapter 7, article 1, section 40, the effective date.
 
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
@@ -3730,7 +3762,7 @@ A transit assistance fund is established within the state treasury. The fund rec
 
 ### Subd. 1a. Greater Minnesota transit account.
 
-The greater Minnesota transit account is established within the transit assistance fund in the state treasury. Money in the account is annually appropriated to the commissioner of transportation for assistance to transit systems outside the metropolitan area under section 174.24 . The commissioner may use up to $408,000 in fiscal year 2008 and $416,000 in fiscal year 2009 and thereafter for administration of the transit program. The commissioner shall use the account for transit operations as provided in section 174.24 and related program administration.
+The greater Minnesota transit account is established within the transit assistance fund in the state treasury. Money in the account is annually appropriated to the commissioner of transportation for assistance to transit systems outside the metropolitan area under section 174.24 . The commissioner may use up to two percent of the available revenues in the account in each fiscal year for administration of the transit program. The commissioner shall use the account for transit operations as provided in section 174.24 and related program administration.
 
 ### Subd. 2. Metropolitan area transit account.
 
@@ -3742,7 +3774,7 @@ The metropolitan area transit account is established within the transit assistan
 
 ### History:
 
-1Sp2001 c 5 art 3 s 2 ; 2002 c 220 art 7 s 7 ; 1Sp2003 c 19 art 2 s 2 ; 2007 c 143 art 2 s 1
+1Sp2001 c 5 art 3 s 2 ; 2002 c 220 art 7 s 7 ; 1Sp2003 c 19 art 2 s 2 ; 2007 c 143 art 2 s 1 ; 1Sp2021 c 5 art 4 s 2
 
 ## IMPROVING STATE SERVICE
 
