@@ -994,9 +994,13 @@ An insurer, including, but not limited to, a health plan company as defined in s
 
 For purposes of this subdivision, "health care provider" and "provider" have the meaning given in section 62J.03 , subdivision 8.
 
+### Subd. 40. Prescription for opiate antagonist.
+
+When determining whether to issue, renew, cancel, or modify a policy of life insurance, an insurer may not make an underwriting determination based solely on information revealing that a proposed insured has a prescription for an opiate antagonist, as defined in section 604A.04, subdivision 1 .
+
 ### History:
 
-1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38 ; 2013 c 84 art 1 s 91
+1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38 ; 2013 c 84 art 1 s 91 ; 2021 c 10 s 1
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
