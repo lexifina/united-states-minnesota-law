@@ -52,7 +52,9 @@ WATERCRAFT OPERATION
 
 86B.325 | DISCHARGE FROM MARINE TOILETS PROHIBITED.
 
-86B.331 | OPERATION WHILE USING ALCOHOL OR DRUGS OR WITH A PHYSICAL OR MENTAL DISABILITY.
+86B.33 | OPERATING WHILE IMPAIRED.
+
+86B.331 | Subdivisions renumbered, repealed, or no longer in effect
 
 86B.335 | TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
 
@@ -870,23 +872,41 @@ The provisions of this section do not apply to motorboats operating under a perm
 
 1990 c 391 art 9 s 17
 
-## 86B.331 OPERATION WHILE USING ALCOHOL OR DRUGS OR WITH A PHYSICAL OR MENTAL DISABILITY.
+## 86B.33 OPERATING WHILE IMPAIRED.
 
-### Subdivision 1. Acts prohibited.
+### Subdivision 1. Definitions.
 
-(a) An owner or other person having charge or control of a motorboat may not authorize or allow an individual the person knows or has reason to believe is under the influence of alcohol or a controlled or other substance to operate the motorboat in operation on the waters of this state.
+For purposes of this section, "controlled substance," "intoxicating substance," and "motorboat in operation" have the meanings given under section 169A.03 .
 
-(b) An owner or other person having charge or control of a motorboat may not knowingly authorize or allow a person, who by reason of a physical or mental disability is incapable of operating the motorboat, to operate the motorboat in operation on the waters of this state.
+### Subd. 2. Acts prohibited.
 
-(c) A person who operates or is in physical control of a motorboat on the waters of this state is subject to chapter 169A . In addition to the applicable sanctions under chapter 169A , a person who is convicted of violating section 169A.20 or an ordinance in conformity with it, or who fails a test lawfully administered under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with any of these sections, is prohibited from operating a motorboat on the waters of this state for 90 days between May 1 and October 31, extending over two consecutive years if necessary. If the person refuses to comply with a lawful demand to submit to testing under sections 169A.50 to 169A.53 or 171.177 , or an ordinance in conformity with any of these sections, the person is prohibited from operating a motorboat for one year. The commissioner shall notify the person of the period during which the person is prohibited from operating a motorboat.
+(a) An owner or other person having charge or control of a motorboat must not authorize or allow an individual the person knows or has reason to believe is under the influence of alcohol, a controlled substance, or an intoxicating substance to operate the motorboat in operation on waters of the state.
 
-(d) Administrative and judicial review of the operating privileges prohibition is governed by section 169A.53 or 171.177 .
+(b) A person who operates or is in physical control of a motorboat on waters of the state is subject to chapter 169A.
 
-(e) The court shall promptly forward to the commissioner and the Department of Public Safety copies of all convictions and criminal and civil sanctions imposed under: (1) this section; (2) chapter 169 relating to motorboats; (3) chapter 169A ; and (4) section 171.177 .
+(c) The provisions of chapters 169A, 171, and 609 relating to revoking, suspending, or canceling a driver's license, an instruction permit, or a nonresident operating privilege for alcohol, controlled substance, or intoxicating substance violations apply to motorboat operators and to operating privileges for motorboats.
 
-(f) A person who violates paragraph (a) or (b), or an ordinance in conformity with either of them, is guilty of a misdemeanor.
+(d) The commissioner of public safety must notify a person of the period during which the person is prohibited from operating a motorboat under section 169A.52 , 169A.54 , or 171.177 .
 
-(g) For purposes of this subdivision, a motorboat "in operation" does not include a motorboat that is anchored, beached, or securely fastened to a dock or other permanent mooring, or a motorboat that is being rowed or propelled by other than mechanical means.
+(e) The court must promptly forward to the commissioner of public safety copies of all convictions and criminal and civil sanctions imposed under chapter 169A and section 171.177 .
+
+(f) If the person operating or in physical control of a motorboat is a program participant in the ignition interlock device program described in section 171.306 , the motorboat may be operated only if it is equipped with an approved ignition interlock device and all requirements of section 171.306 are satisfied. For purposes of this paragraph, "program participant" and "ignition interlock device" have the meanings given in section 171.306 , subdivision 1.
+
+### Subd. 3. Penalties.
+
+(a) A person who violates subdivision 2, paragraph (a), or an ordinance conforming with subdivision 2, paragraph (a), is guilty of a misdemeanor.
+
+(b) A person who operates a motorboat during the period the person is prohibited from operating a motorboat under subdivision 2, paragraph (d), is guilty of a misdemeanor.
+
+### History:
+
+1Sp2021 c 6 art 3 s 4
+
+## 86B.331
+
+### Subdivision 1.
+
+MS 2020 [Repealed, 1Sp2021 c 6 art 3 s 13 ]
 
 ### Subd. 2.
 
@@ -919,10 +939,6 @@ The provisions of this section do not apply to motorboats operating under a perm
 ### Subd. 8.
 
 [Repealed, 1Sp1997 c 2 s 69 ]
-
-### History:
-
-1990 c 391 art 9 s 18 ; 1992 c 570 art 3 s 1 ; 1994 c 615 s 5 ,6; 1995 c 230 s 6 ; 1Sp1997 c 2 s 5 ; 2000 c 478 art 2 s 7 ; 2000 c 495 s 7 ; 2001 c 7 s 23 ; 2012 c 272 s 22 ; 2017 c 83 art 3 s 18 ; 2018 c 183 s 2 ; 1Sp2019 c 5 art 6 s 2
 
 ## 86B.335 TESTING FOR ALCOHOL AND CONTROLLED SUBSTANCES.
 
@@ -1520,13 +1536,13 @@ A person may not scuba or skin dive while in possession of a spear from sunset t
 
 ### Subd. 2. Fines and bail money.
 
-(a) All fines, installment payments, and forfeited bail money collected from persons convicted of violations of this chapter or rules adopted thereunder, or of a violation of section 169A.20 involving a motorboat, shall be deposited in the state treasury.
+(a) All fines, installment payments, and forfeited bail money collected from persons convicted of violating this chapter or rules adopted thereunder must be deposited in the state treasury.
 
-(b) One-half of the receipts shall be credited to the general revenue fund. The other one-half of the receipts shall be transmitted to the commissioner of natural resources and credited to the water recreation account for the purpose of boat and water safety.
+(b) Half the receipts must be credited to the general fund, and half the receipts must be credited to the water recreation account for the purpose of boat and water safety.
 
 ### History:
 
-1990 c 391 art 9 s 36 ; 1Sp1997 c 2 s 6 ; 2000 c 478 art 2 s 7 ; 2001 c 185 s 19 ; 2009 c 83 art 2 s 5
+1990 c 391 art 9 s 36 ; 1Sp1997 c 2 s 6 ; 2000 c 478 art 2 s 7 ; 2001 c 185 s 19 ; 2009 c 83 art 2 s 5 ; 1Sp2021 c 6 art 3 s 5
 
 ## 86B.706 WATER RECREATION ACCOUNT; RECEIPTS AND PURPOSE.
 
