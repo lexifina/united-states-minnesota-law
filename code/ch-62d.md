@@ -1322,7 +1322,7 @@ Within a health maintenance organization's service area, the maximum travel dist
 
 (2) the steps that were and will be taken to address the network inadequacy and the time frame for implementing these steps satisfy the standards established by the commissioner.
 
-(c) If, in its waiver application, a health maintenance organization demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health maintenance organization is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telemedicine, as defined in section 62A.671, subdivision 9 .
+(c) If, in its waiver application, a health maintenance organization demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health maintenance organization is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telehealth, as defined in section 62A.673, subdivision 2 .
 
 (d) A waiver shall automatically expire after three years. Upon or prior to expiration of a waiver, a health maintenance organization unable to meet the requirements in subdivision 1 or 2 must submit a new waiver application under paragraph (a) and must also submit evidence of steps the organization took to address the network inadequacy. When the commissioner reviews a waiver application for a network adequacy requirement which has been waived for the organization for the most recent three-year period, the commissioner shall also examine the steps the organization took during that three-year period to address network inadequacy, and shall only approve a subsequent waiver application if it satisfies the requirements in paragraph (b), demonstrates that the organization took the steps it proposed to address network inadequacy, and explains why the organization continues to be unable to satisfy the requirements in subdivision 1 or 2.
 
@@ -1350,7 +1350,7 @@ A health maintenance organization must provide on the organization's website the
 
 ### History:
 
-1999 c 239 s 2 ; 2012 c 247 art 1 s 27 ; 2013 c 84 art 2 s 1 ; 1Sp2019 c 9 art 8 s 4 ,5
+1999 c 239 s 2 ; 2012 c 247 art 1 s 27 ; 2013 c 84 art 2 s 1 ; 1Sp2019 c 9 art 8 s 4 ,5; 1Sp2021 c 7 art 6 s 28
 
 ## 62D.13 POWERS OF INSURERS AND NONPROFIT HEALTH SERVICE PLANS.
 
