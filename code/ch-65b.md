@@ -668,7 +668,7 @@ No cancellation or reduction in the limits of liability of coverage during the p
 
 (a) so mechanically defective that its operation might endanger public safety; or
 
-(b) used in carrying passengers for hire or compensation, provided however that the use of an automobile for a car pool shall not be considered use of an automobile for hire or compensation; or
+(b) used in carrying passengers for hire or compensation, provided however that the use of an automobile for a car pool or a private passenger vehicle used by a volunteer driver, as defined under section 65B.472, subdivision 1 , paragraph (h), shall not be considered use of an automobile for hire or compensation; or
 
 (c) used in the business of transportation of flammables or explosives; or
 
@@ -688,7 +688,7 @@ This section shall not apply to any policy of automobile liability insurance whi
 
 ### History:
 
-1967 c 463 s 2 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 337 s 99 ; 1989 c 260 s 13 ; 1996 c 446 art 1 s 57 ; 2000 c 478 art 2 s 7
+1967 c 463 s 2 ; 1985 c 248 s 70 ; 1986 c 444 ; 1987 c 337 s 99 ; 1989 c 260 s 13 ; 1996 c 446 art 1 s 57 ; 2000 c 478 art 2 s 7 ; 1Sp2021 c 4 art 6 s 12
 
 ## 65B.16 STATEMENT OF REASONS FOR CANCELLATION OR REDUCTION.
 
@@ -964,7 +964,7 @@ A person resides in the same household with the named insured if that person's h
 
 (c) any motor vehicle while used in the for-hire transportation of property.
 
-Commercial vehicle does not include a "commuter van," which for purposes of this chapter shall mean a motor vehicle having a capacity of seven to 16 persons which is used principally to provide prearranged transportation of persons to or from their place of employment or to or from a transit stop authorized by a local transit authority which vehicle is to be operated by a person who does not drive the vehicle as a principal occupation but is driving it only to or from the principal place of employment, to or from a transit stop authorized by a local transit authority or for personal use as permitted by the owner of the vehicle.
+Commercial vehicle does not include a "commuter van," which for purposes of this chapter means (1) a motor vehicle having a capacity of seven to 16 persons which is used principally to provide prearranged transportation of persons to or from their place of employment or to or from a transit stop authorized by a local transit authority which vehicle is to be operated by a person who does not drive the vehicle as a principal occupation but is driving it only to or from the principal place of employment, to or from a transit stop authorized by a local transit authority or, for personal use as permitted by the owner of the vehicle, or (2) a private passenger vehicle driven by a volunteer driver.
 
 ### Subd. 13. Motorcycle.
 
@@ -1000,7 +1000,7 @@ Except where otherwise indicated, "commissioner" means the commissioner of comme
 
 ### History:
 
-1974 c 408 s 3 ; 1975 c 18 s 1 ,2; 1976 c 233 s 6 ; 1978 c 674 s 57 ; 1979 c 190 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 60 -62; 1984 c 655 art 1 s 92 ; 1985 c 168 s 1 -5; 1985 c 309 s 1 -4; 1986 c 444 ; 1987 c 269 s 2 ; 1989 c 140 s 2 ; 1996 c 435 s 2 ; 2005 c 163 s 88
+1974 c 408 s 3 ; 1975 c 18 s 1 ,2; 1976 c 233 s 6 ; 1978 c 674 s 57 ; 1979 c 190 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 60 -62; 1984 c 655 art 1 s 92 ; 1985 c 168 s 1 -5; 1985 c 309 s 1 -4; 1986 c 444 ; 1987 c 269 s 2 ; 1989 c 140 s 2 ; 1996 c 435 s 2 ; 2005 c 163 s 88 ; 1Sp2021 c 4 art 6 s 13
 
 ## 65B.44 BASIC ECONOMIC LOSS BENEFITS.
 
@@ -1206,7 +1206,7 @@ Unless a policyholder makes a specific election to have two or more policies add
 
 (1) owned, leased, or otherwise authorized for use by the transportation network company driver; and
 
-(2) not a taxicab, limousine, or for-hire vehicle.
+(2) not a taxicab, limousine, for-hire vehicle, or a private passenger vehicle driven by a volunteer driver.
 
 (d) A "prearranged ride" means the provision of transportation by a driver to a rider, beginning when a driver accepts a ride requested by a rider through a digital network controlled by a transportation network company, continuing while the driver transports a requesting rider, and ending when the last requesting rider departs from the personal vehicle. A prearranged ride does not include transportation provided using a taxicab, limousine, or other for-hire vehicle.
 
@@ -1219,6 +1219,8 @@ Unless a policyholder makes a specific election to have two or more policies add
 (2) uses a personal vehicle to provide a prearranged ride to riders upon connection through a digital network controlled by a transportation network company in return for compensation or payment of a fee.
 
 (g) A "transportation network company rider" or "rider" means an individual or persons who use a transportation network company's digital network to connect with a transportation network driver who provides prearranged rides to the rider in the driver's personal vehicle between points chosen by the rider.
+
+(h) A "volunteer driver" means an individual who transports persons or goods on behalf of a nonprofit entity or governmental unit in a private passenger vehicle and receives no compensation for services provided other than the reimbursement of actual expenses.
 
 ### Subd. 2. Maintenance of transportation network financial responsibility.
 
@@ -1308,7 +1310,7 @@ Nothing in this section shall be deemed to preclude an insurer from providing co
 
 ### History:
 
-2015 c 48 s 1
+2015 c 48 s 1 ; 1Sp2021 c 4 art 6 s 14
 
 ## 65B.48 REPARATION SECURITY COMPULSORY.
 
