@@ -216,7 +216,15 @@ Within the limits of state appropriations, assistance is provided to homeowners 
 
 ### Subd. 3. Capacity building grants.
 
-Grants may be made under section 462A.21, subdivision 3b , to local units of government, including regional consortia, in the disaster area and nonprofit organizations working in the disaster area to assess housing and related needs, develop and implement community or regional plans to meet those needs, and provide capacity to implement recovery plans.
+Grants may be made under section 462A.21, subdivision 3b :
+
+(1) to local units of government, including regional consortia, in the disaster area;
+
+(2) to nonprofit organizations; and
+
+(3) to federally recognized American Indian Tribes or subdivisions located in Minnesota, and Tribal housing corporations
+
+working in the disaster area to assess housing and related needs, develop and implement community or regional plans to meet those needs, and provide capacity to implement recovery plans.
 
 ### Subd. 4. Waivers authorized.
 
@@ -228,7 +236,7 @@ Any repayments of loans made under this section must be deposited in the Housing
 
 ### History:
 
-2008 c 247 s 9 ; 2011 c 67 s 5 ; 2012 c 187 art 1 s 7 ; 1Sp2012 c 1 art 1 s 19
+2008 c 247 s 9 ; 2011 c 67 s 5 ; 2012 c 187 art 1 s 7 ; 1Sp2012 c 1 art 1 s 19 ; 1Sp2021 c 8 art 2 s 1
 
 ## 12A.10 HUMAN SERVICES.
 
