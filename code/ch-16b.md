@@ -106,6 +106,8 @@ MANAGEMENT OF STATE PROPERTY
 
 16B.2405 | CAPITOL BUILDING POWERS AND DUTIES.
 
+16B.2406 | CAPITOL AREA BUILDING ACCOUNT TO ADDRESS HEALTH, LIFE SAFETY, AND SECURITY NEEDS.
+
 16B.241 | COORDINATED FACILITY PLANNING.
 
 16B.242 | ENTERPRISE REAL PROPERTY ACCOUNT.
@@ -121,6 +123,8 @@ MANAGEMENT OF STATE PROPERTY
 16B.27 | GOVERNOR'S RESIDENCE.
 
 16B.275 | CAPITOL AREA CAFETERIAS.
+
+16B.276 | CAPITOL FLAG PROGRAM.
 
 16B.28 | [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -256,7 +260,7 @@ TRAVEL MANAGEMENT
 
 16B.531 | TRAVEL SERVICES.
 
-16B.54 | CENTRAL MOTOR POOL; ESTABLISHMENT.
+16B.54 | ENTERPRISE FLEET; ESTABLISHMENT.
 
 16B.55 | USE OF STATE VEHICLES; COMPENSATION FOR USE OF PERSONAL VEHICLES.
 
@@ -344,9 +348,9 @@ GENERAL
 
 16B.85 | RISK MANAGEMENT.
 
-16B.86 | PRODUCTIVITY LOAN ACCOUNT.
+16B.86 | STATE BUILDING ENERGY CONSERVATION IMPROVEMENT REVOLVING LOAN ACCOUNT.
 
-16B.87 | AWARD AND REPAYMENT OF PRODUCTIVITY LOANS.
+16B.87 | AWARD AND REPAYMENT OF STATE BUILDING ENERGY IMPROVEMENT CONSERVATION LOANS.
 
 16B.875 | REVIEW BY COMMISSIONER OF ADMINISTRATION.
 
@@ -450,7 +454,7 @@ Subject to other provisions of this chapter, the commissioner is authorized to:
 
 (8) oversee publication of official documents and provide for their sale;
 
-(9) manage and operate parking facilities for state employees and a central motor pool for travel on state business;
+(9) manage and operate parking facilities for state employees and an enterprise fleet for travel on state business;
 
 (10) provide rental space within the Capitol complex for a private day care center for children of state employees. The commissioner shall contract for services as provided in this chapter;
 
@@ -484,7 +488,7 @@ It is part of the department's mission that within the department's resources th
 
 ### History:
 
-1984 c 485 s 1 ; 1984 c 544 s 9 ; 1984 c 655 art 2 s 13 subd 1; 1995 c 248 art 11 s 2 ; 1998 c 359 s 2 ; 1998 c 366 s 26 ; 2005 c 156 art 5 s 3 ; 2007 c 140 art 4 s 1 ; 2008 c 204 s 5 ; 2010 c 215 art 12 s 25 ; 2014 c 196 art 1 s 2 ,3; art 2 s 15
+1984 c 485 s 1 ; 1984 c 544 s 9 ; 1984 c 655 art 2 s 13 subd 1; 1995 c 248 art 11 s 2 ; 1998 c 359 s 2 ; 1998 c 366 s 26 ; 2005 c 156 art 5 s 3 ; 2007 c 140 art 4 s 1 ; 2008 c 204 s 5 ; 2010 c 215 art 12 s 25 ; 2014 c 196 art 1 s 2 ,3; art 2 s 15; 2021 c 31 art 1 s 26
 
 ## 16B.05 DELEGATION BY COMMISSIONER.
 
@@ -638,7 +642,7 @@ The Department of Administration is designated as the responsible agency to assi
 
 ### Subdivision 1. Operation and maintenance of buildings.
 
-The commissioner is authorized to maintain and operate the State Capitol building and grounds, subject to whatever standards and policies are set for its appearance and cleanliness by the Capitol Area Architectural and Planning Board and the commissioner under section 15B.15, subdivision 2 , and all other buildings, cafeterias, and grounds in state-owned buildings in the Capitol Area under section 15B.02 , the state Department of Public Safety, Bureau of Criminal Apprehension building in St. Paul, the state Department of Health building in Minneapolis, 321 Grove Street buildings in St. Paul, any other properties acquired by the Department of Administration, and, when the commissioner considers it advisable and practicable, any other building or premises owned or rented by the state for the use of a state agency. The commissioner shall assign and reassign office space in the Capitol and state buildings to make an equitable division of available space among agencies. The commissioner shall regularly update the long-range strategic plan for locating agencies and shall follow the plan in assigning and reassigning space to agencies. The plan must include locational and urban design criteria, a cost-analysis method to be used in weighing state ownership against leasing of space in specific instances, and a transportation management plan. If the commissioner determines that a deviation from the plan is necessary or desirable in a specific instance, the commissioner shall provide the legislature with a timely written explanation of the reasons for the deviation. The power granted in this subdivision does not apply to state hospitals or to educational, penal, correctional, or other institutions not enumerated in this subdivision the control of which is vested by law in some other agency.
+The commissioner is authorized to maintain and operate the State Capitol building and grounds, subject to whatever standards and policies are set for its appearance and cleanliness by the Capitol Area Architectural and Planning Board and the commissioner under section 15B.15, subdivision 2 , and all other buildings, cafeterias, and grounds in state-owned buildings in the Capitol Area under section 15B.02 , the state Department of Public Safety, Bureau of Criminal Apprehension building in St. Paul, 603 Pine Street building in St. Paul, Fleet and Surplus Services building in Arden Hills, Ely Revenue building, any other properties acquired by the Department of Administration, and, when the commissioner considers it advisable and practicable, any other building or premises owned or rented by the state for the use of a state agency. The commissioner shall assign and reassign office space in the Capitol and state buildings to make an equitable division of available space among agencies. The commissioner shall regularly update the long-range strategic plan for locating agencies and shall follow the plan in assigning and reassigning space to agencies. The plan must include locational and urban design criteria, a cost-analysis method to be used in weighing state ownership against leasing of space in specific instances, and a transportation management plan. If the commissioner determines that a deviation from the plan is necessary or desirable in a specific instance, the commissioner shall provide the legislature with a timely written explanation of the reasons for the deviation. The power granted in this subdivision does not apply to state hospitals or to educational, penal, correctional, or other institutions not enumerated in this subdivision the control of which is vested by law in some other agency.
 
 ### Subd. 2. Repairs.
 
@@ -746,9 +750,13 @@ When a fluorescent lamp containing mercury is removed from service in a building
 
 The commissioner must provide free rehearsal and storage space in the same building in the Capitol Area to an entity known as the Minnesota State Band, which is a tax-exempt organization under section 501(c)(3) of the Internal Revenue Code.
 
+### Subd. 13. Electric vehicle charging.
+
+The commissioner shall require that a user of a charging station located on the State Capitol complex used to charge a private electric vehicle pay an electric service fee. The commissioner shall set the electric service fee rate to cover the electricity costs for charging an electric vehicle and for the administrative costs associated with providing electric charging stations.
+
 ### History:
 
-1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109; 2010 c 369 s 1 ; 2010 c 382 s 7 ; 1Sp2015 c 2 art 5 s 1
+1983 c 216 art 1 s 87 ; 1984 c 544 s 29 ; 1Sp1985 c 13 s 121 ; 1986 c 444 ; 1987 c 98 s 1 ; 1988 c 613 s 9 ,10; 1988 c 685 s 1 ; 1988 c 686 art 1 s 44 ,45; 1989 c 335 art 1 s 62 ; 1990 c 506 art 2 s 11 ; 1990 c 572 s 4 ,5; 1990 c 594 art 1 s 46 ; 1991 c 345 art 1 s 60 ; 1992 c 514 s 5 ,6; 1992 c 558 s 33 ; 1993 c 192 s 70 ; 1993 c 249 s 4 ; 1994 c 483 s 1 ; 1994 c 634 art 1 s 2 ; 1994 c 643 s 39 ; 1Sp1995 c 2 art 1 s 23 ; 1996 c 395 s 18 ; 1996 c 463 s 33 ,34; 1997 c 202 art 2 s 23 ; 1997 c 206 s 1 ,2; 1998 c 359 s 6 ; 1999 c 250 art 1 s 55 ; 2003 c 17 s 2 ; 1Sp2003 c 1 art 2 s 39 ; 1Sp2003 c 8 art 1 s 2 ,3; 2004 c 255 s 1 ; 2004 c 284 art 2 s 7 ; 2007 c 148 art 2 s 20 ; 2009 c 101 art 2 s 52 ,109; 2010 c 369 s 1 ; 2010 c 382 s 7 ; 1Sp2015 c 2 art 5 s 1 ; 2021 c 31 art 1 s 10 ; 1Sp2021 c 12 art 2 s 6
 
 ## 16B.2405 CAPITOL BUILDING POWERS AND DUTIES.
 
@@ -775,6 +783,66 @@ The commissioner may collect charges or fees from users holding events in the Ca
 ### History:
 
 1Sp2011 c 6 art 4 s 5 ; 1Sp2017 c 4 art 2 s 21 ; 2020 c 93 s 3
+
+## 16B.2406 CAPITOL AREA BUILDING ACCOUNT TO ADDRESS HEALTH, LIFE SAFETY, AND SECURITY NEEDS.
+
+### Subdivision 1. Account established; appropriations and use of funds.
+
+(a) A Capitol Area building account is established in the state treasury. The commissioner of management and budget shall deposit the proceeds from the lease revenue bonds or certificates of participation received under subdivision 2 to the account. Net income from investment of the proceeds, as estimated by the commissioner of management and budget, must be credited to the appropriate accounts in the Capitol Area building account.
+
+(b) Funds in the Capitol Area building account are appropriated to the commissioner of administration for capital expenditures that address identified critical health, life safety, and security needs of buildings located on the State Capitol complex that were constructed before 1940 and for expenditures to ensure the continued operations of affected tenants while those needs are being addressed. The funds may be used for predesign, design, construction, equipping, and hazardous materials abatement activities related to these authorized uses including but not limited to addressing necessary accessibility, infrastructure, function, and building systems changes. This appropriation may only be used for renovation or rehabilitation of existing buildings in the State Capitol complex and to expand an existing building as part of a renovation or rehabilitation project funded under this section. This appropriation may not be used to demolish an existing building in its entirety.
+
+(c) Amounts necessary for predesign, design, rent loss, and tenant relocation for projects authorized by this subdivision are appropriated from the general fund to the commissioner of administration. The predesign must include a needs assessment prepared by an independent contractor. To prepare the needs assessment, the contractor must consider the needs of all tenants of the building. The assessment should identify goals to be achieved by the renovation or rehabilitation project and must address needs for health, life safety, security, and function, including space and layout needs for each tenant. The commissioner must not prepare final plans and specifications until the program plan and cost estimates for all elements necessary to complete the project are approved by the affected building's primary tenant. The final plans and specifications must resolve the needs identified in the needs assessment.
+
+(d) The commissioner of administration may not prepare final plans and specifications for any project authorized by this subdivision until at least 60 days after the commissioner has submitted the results of the needs assessment to the Capitol Area Architectural and Planning Board. Projects authorized by this section are exempt from the design competition requirement of section 15B.10 .
+
+### Subd. 2. Lease-purchase agreement authorization.
+
+(a) The commissioner of administration may enter into a long-term lease-purchase agreement for a term of up to 25 years for activities authorized by subdivision 1. The commissioner of management and budget may issue by public or private sale lease revenue bonds or certificates of participation associated with the lease-purchase agreement. The lease-purchase agreements must not be terminated except for nonappropriation of money. The lease-purchase agreements must provide the state with a unilateral right to purchase the leased equipment or premises at specified times for specified amounts. The lease-purchase agreements are exempt from section 16B.24, subdivisions 6 and 6a.
+
+(b) The amount needed to make lease payments with respect to a lease-purchase agreement entered into under this section is appropriated each fiscal year from the general fund to the commissioner of administration subject to repeal, unallotment under section 16A.152 , or cancellation otherwise pursuant to subdivision 4. By January 1 in each odd-numbered year, the commissioner of administration must certify to the chairs and ranking minority members of the committees in the house of representatives and senate with jurisdiction over state government finance the amount of appropriations received by the commissioner under this paragraph during each fiscal year of the fiscal biennium ending June 30 of that year and specify the amount of appropriations anticipated to be received under this paragraph for each year of the fiscal biennium beginning July 1 of that year.
+
+(c) The commissioner of administration may enter into a ground lease for state-owned property on the State Capitol complex in conjunction with the execution of a lease-purchase agreement entered into under this section for any improvements constructed on that site. Notwithstanding the requirements of section 16A.695, subdivision 2 , paragraph (b), the ground lease must be for a term equal to the term of the lease-purchase agreement and must include an option to purchase the land at its then fair market value, if the improvements are not purchased by the state at the end of the term of the lease-purchase agreement or at any earlier time that the lease-purchase agreement is terminated.
+
+(d) Certificates of participation or lease revenue bonds may be issued in one or more series on the terms and conditions the commissioner of management and budget determines to be in the best interests of the state, shall be dated and bear interest at a fixed or variable rate, may be includable in or excludable from the gross income of the owners for federal income tax purposes, and may be sold at any price or percentage of par value. Any bid received may be rejected.
+
+(e) At the time of, or in anticipation of, issuing the lease revenue bonds or certificates of participation, and at any time thereafter, so long as the bonds or certificates are outstanding, the commissioner of management and budget may enter into agreements and ancillary arrangements relating to the bonds or certificates, including but not limited to trust indentures, grant agreements, lease or use agreements, operating agreements, management agreements, liquidity facilities, remarketing or dealer agreements, letter of credit agreements, insurance policies, guaranty agreements, reimbursement agreements, indexing agreements, or interest exchange agreements. Any payments made or received according to the agreement or ancillary arrangement shall be made from or deposited as provided in the agreement or ancillary arrangement. The determination of the commissioner of management and budget included in an interest exchange agreement that the agreement relates to a certificate or bond shall be conclusive.
+
+(f) The commissioner of management and budget may enter into written agreements or contracts relating to the continuing disclosure of information necessary to comply with or facilitate the issuance of the lease-purchase agreement and the related lease revenue bonds or certificates of participation in accordance with federal securities laws, rules, and regulations, including Securities and Exchange Commission rules and regulations in Code of Federal Regulations, title 17, section 240.15c 2-12. An agreement may be in the form of covenants with purchasers and holders of certificates or bonds set forth in the order or resolution authorizing the issuance of the certificates or bonds or in a separate document authorized by the order or resolution.
+
+### Subd. 3. Lease-purchase not public debt.
+
+A lease-purchase agreement does not constitute or create a general or moral obligation or indebtedness of the state in excess of the money from time to time appropriated or otherwise available for payments or obligations under such agreement. Payments due under a lease-purchase agreement during a current lease term for which money has been appropriated is a current expense of the state. A lease-purchase agreement and the related lease revenue bonds or certificates of participation shall be payable in each fiscal year only from amounts that the legislature may appropriate for debt service for any fiscal year, provided that nothing in this section shall be construed to require the state to appropriate money sufficient to make lease payments with respect to the lease-purchase agreement in any fiscal year. The lease-purchase agreement and the related lease revenue bonds or certificates of participation shall be canceled and shall no longer be outstanding on the earlier of (1) the first day of a fiscal year for which the legislature shall not have appropriated amounts sufficient for lease payments, or (2) the date of final payment of the principal of and interest on the bonds or certificates.
+
+### Subd. 4. Refunding certificates.
+
+The commissioner of administration from time to time may enter into a new lease-purchase agreement and the commissioner of management and budget may issue and sell lease revenue bonds or certificates of participation for the purpose of refunding any lease-purchase agreement and related lease revenue bonds or certificates of participation then outstanding, including the payment of any redemption premiums, any interest accrued or that is to accrue to the redemption date, and costs related to the issuance and sale of such refunding bonds or certificates. The proceeds of any refunding bonds or certificates may, in the discretion of the commissioner of management and budget, be applied to the purchase or payment at maturity of the bonds or certificates to be refunded, to the redemption of outstanding lease-purchase agreements and bonds or certificates on any redemption date, or to pay interest on the refunding lease-purchase agreements and bonds or certificates and may, pending such application, be placed in escrow to be applied to such purchase, payment, retirement, or redemption. Any escrowed proceeds, pending such use, may be invested and reinvested in obligations that are authorized investments under section 11A.24 . The income earned or realized on any authorized investment may also be applied to the payment of the lease-purchase agreements and bonds or certificates to be refunded, to interest or premiums on the refunded bonds or certificates, or to pay interest on the refunding lease-purchase agreements and bonds or certificates. After the terms of the escrow have been fully satisfied, any balance of proceeds and any investment income may be returned to the general fund, or, if applicable, the Capitol Area building account, for use in a lawful manner. All refunding lease-purchase agreements and bonds or certificates issued under the provisions of this subdivision must be prepared, executed, delivered, and secured by appropriations in the same manner as the lease-purchase agreements and bonds or certificates to be refunded.
+
+### Subd. 5. Waiver of immunity.
+
+The waiver of immunity by the state provided for by section 3.751, subdivision 1 , shall be applicable to lease revenue bonds or certificates of participation issued under this section and any ancillary contracts to which the commissioner is a party.
+
+### Subd. 6. Collection of rent.
+
+Notwithstanding section 16B.24, subdivision 5 , paragraph (d), the commissioner of administration shall not collect rent to recover bond interest costs or building depreciation costs for any projects funded from the Capitol Area building account.
+
+### Subd. 7. Repair and replacement accounts.
+
+Money collected as rent to fund future building repairs must be credited to a segregated account for each building in the special revenue fund and is appropriated to the commissioner to make the repairs. When the lease revenue bonds are paid in full, the account for that building must be abolished and any balance remaining in the account must be transferred to the appropriate asset preservation and replacement account created under section 16B.24, subdivision 5 , paragraph (d).
+
+### Subd. 8. Schedule of activities; legislative report.
+
+(a) Consistent with existing requirements of law related to construction and improvement of state buildings, the commissioner must take steps to ensure improvements to address identified critical needs are completed in a timely manner.
+
+(b) The commissioner must submit a report to the speaker of the house, the president of the senate, and the minority leaders of the house of representatives and senate no later than January 1, 2022, detailing the estimated costs and the expected timeline for design, construction, and completion of necessary work to address identified needs.
+
+### Subd. 9. Expiration.
+
+The authority to issue lease revenue bonds or certificates of participation under subdivision 2, paragraph (a), expires December 31, 2023.
+
+### History:
+
+1Sp2021 c 12 art 2 s 7
 
 ## 16B.241 COORDINATED FACILITY PLANNING.
 
@@ -917,6 +985,44 @@ In entering into contracts for operation of cafeterias in the capitol complex, t
 ### History:
 
 1997 c 202 art 2 s 24
+
+## 16B.276 CAPITOL FLAG PROGRAM.
+
+### Subdivision 1. Definitions.
+
+(a) The terms used in this section have the meanings given them.
+
+(b) "Active service" has the meaning given in section 190.05, subdivision 5 .
+
+(c) "Eligible family member" means a surviving spouse, parent or legal guardian, child, or sibling of (1) a public safety officer killed in the line of duty, or (2) a person who has died while serving honorably in active service in the United States armed forces. For purposes of this section, an eligibility relationship may be established by birth or adoption.
+
+(d) "Killed in the line of duty" has the meaning given in section 299A.41, subdivision 3.
+
+(e) "Public safety officer" has the meaning given in section 299A.41, subdivision 4 .
+
+### Subd. 2. Establishment.
+
+A Capitol flag program is established. The purpose of the program is to make a Minnesota state flag and an American flag that were flown over the Minnesota State Capitol available to the family members of a public safety officer killed in the line of duty or a member of the United States armed forces who died while in active service. In addition to appropriations provided by law, the commissioner of management and budget may receive gifts to support the program as authorized in sections 16A.013 to 16A.016 . The program established by this section is required only to the extent that sufficient funds are available through appropriations or gifts to support its operations.
+
+### Subd. 3. Submission of request; presentation.
+
+(a) A flag request may only be made by a legislator or state constitutional officer on behalf of an eligible family member after verification of the family member's eligibility under the procedures adopted under subdivision 4. The request must be made to the commissioner of administration, and must indicate the type of flag requested, a certification that the family member's eligibility has been verified, special requests for the date the flag is requested to be flown over the Capitol, and the method of presentment. The commissioner may adopt a form to be used for this purpose. With at least 30 days' notice, the commissioner must honor a request that a flag be flown on a specific commemorative date.
+
+(b) Upon receipt of a request, the commissioner shall deliver the requested flags to the requesting legislator or constitutional officer for coordination of a later presentment ceremony. If relevant information is made available, the commissioner shall provide a certificate memorializing the details of the occasion and the date the flag was flown with each flag presented.
+
+### Subd. 4. Verification of eligibility.
+
+The house of representatives, the senate, and each constitutional officer must adopt procedures for the administration of flag requests received from eligible family members, including a procedure for verification of a family member's eligibility to receive a flag.
+
+### Subd. 5. Eligibility; fees.
+
+(a) For deaths that occur on or after August 1, 2021, the family of a public safety officer killed in the line of duty or service member of the United States armed forces who died in active service is entitled to receive one United States flag and one Minnesota state flag free of charge under this section. If multiple flags of the same type are requested to be flown in honor of the same decedent, the commissioner may charge a reasonable fee that does not exceed the actual cost of flying each flag and preparing a certificate memorializing the occasion.
+
+(b) For deaths that occurred before August 1, 2021, the family of a public safety officer killed in the line of duty or service member of the United States armed forces who died in active service may receive a Minnesota state flag and a United States flag for a fee, unless there are donated, nonstate funds available to provide a flag without a fee. If payment of a fee is required under this paragraph, the commissioner may charge an eligible family an amount that does not exceed the actual cost of flying each flag and preparing a certificate memorializing the occasion.
+
+### History:
+
+2021 c 31 art 1 s 11
 
 16B.28 [Repealed, 1998 c 386 art 1 s 35 ]
 
@@ -1092,9 +1198,13 @@ The commissioner may transfer state surplus computers to Minnesota Computers for
 
 The commissioner is authorized to solicit and accept donated money and fixed and consumable property for the benefit of the state and any other governmental unit or nonprofit organization for any purpose authorized by state and federal law and in accordance with federal regulations and rules. The gift acceptance procedures of sections 16A.013 to 16A.016 do not apply to this subdivision.
 
+### Subd. 8. Canine management.
+
+The commissioner may give and convey to a canine's handler the state's entirety of the right, title, interest, and estate in and to a canine who is retired from service, with whom the handler trained and worked while the canine was in service to the state. The handler is solely responsible for all future expenses related to the retired canine.
+
 ### History:
 
-1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 4 ; 2014 c 196 art 2 s 15
+1998 c 386 art 1 s 24 ; 2003 c 112 art 2 s 50 ; 2005 c 65 s 1 ; 2007 c 54 art 6 s 3 ; 2009 c 101 art 2 s 109 ; 1Sp2010 c 1 art 14 s 4 ; 2014 c 196 art 2 s 15 ; 2021 c 31 art 1 s 12
 
 ## 16B.298 SURPLUS PROPERTY.
 
@@ -1632,7 +1742,15 @@ The commissioner of administration, in consultation with the commissioner of com
 
 ### Subd. 2. Other projects.
 
-All other capital projects for which a specific appropriation is made must not proceed until the recipient undertaking the project has notified the chairs and ranking minority members of the senate Capital Investment and Finance Committees and the house of representatives Capital Investment and Ways and Means Committees that the work is ready to begin. Notice is not required for capital projects needed to comply with the Americans with Disabilities Act, for asset preservation projects to which section 16B.307 applies, or for projects funded by an agency's operating budget or by a capital asset preservation and replacement account under section 16A.632 , or a higher education asset preservation and replacement account under section 135A.046 .
+All other capital projects for which a specific appropriation is made must not proceed until the recipient undertaking the project has notified the chairs and ranking minority members of the senate Capital Investment and Finance Committees and the house of representatives Capital Investment and Ways and Means Committees that the work is ready to begin. Notice is not required for:
+
+(1) capital projects needed to comply with the Americans with Disabilities Act;
+
+(2) asset preservation projects to which section 16B.307 applies;
+
+(3) projects funded by an agency's operating budget; or
+
+(4) projects funded by a capital asset preservation and replacement account under section 16A.632 , a higher education asset preservation and replacement account under section 135A.046 , or a natural resources asset preservation and replacement account under section 84.946 .
 
 ### Subd. 3. Predesign requirement.
 
@@ -1652,7 +1770,7 @@ A recipient to whom a direct appropriation is made for a capital improvement pro
 
 ### Subd. 5. Information technology.
 
-Agency requests for construction and remodeling funds shall include money for cost-effective information technology investments that would enable an agency to reduce its need for office space, provide more of its services electronically, and decentralize its operations. The Office of MN.IT Services must review and approve the information technology portion of construction and major remodeling program plans before the plans are submitted to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee for their recommendations and the chair and ranking minority member of the senate Capital Investment Committee and the chair and ranking minority member of the house of representatives Capital Investment Committee are notified as required by subdivision 1.
+Agency requests for construction and remodeling funds shall include money for cost-effective information technology investments that would enable an agency to reduce its need for office space, provide more of its services electronically, and decentralize its operations. The Department of Information Technology Services must review and approve the information technology portion of construction and major remodeling program plans before the plans are submitted to the chairs of the senate Finance Committee and the house of representatives Ways and Means Committee for their recommendations and the chair and ranking minority member of the senate Capital Investment Committee and the chair and ranking minority member of the house of representatives Capital Investment Committee are notified as required by subdivision 1.
 
 ### Subd. 6. Information technology review precondition.
 
@@ -1660,7 +1778,7 @@ No state agency or department shall propose and the legislature shall not consid
 
 ### History:
 
-1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6; 2018 c 214 art 2 s 5
+1989 c 300 art 1 s 27 ; 1990 c 591 art 6 s 1 ; 1990 c 610 art 1 s 42 ; 1992 c 513 art 4 s 23 ; 1993 c 4 s 11 ; 1994 c 643 s 42 -45; 1Sp1995 c 2 art 1 s 24 -26; 1996 c 463 s 35 ; 1997 c 159 art 2 s 5 ; 1997 c 202 art 3 s 35 ; 1997 c 246 s 11 ; 1998 c 404 s 34 ; 1999 c 86 art 1 s 9 ; 1Sp2001 c 4 art 6 s 8 ; 1Sp2001 c 12 s 12 ; 2002 c 393 s 39 ; 2005 c 156 art 5 s 23 ; 2008 c 179 s 31 ; 2008 c 365 s 10 ; 2008 c 370 s 2 ; 2010 c 189 s 34 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2014 c 196 art 1 s 5 ; 2014 c 227 art 1 s 2 ; 2014 c 294 art 2 s 4 -6; 2018 c 214 art 2 s 5 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 6 art 2 s 1
 
 ## 16B.34 INMATE LABOR.
 
@@ -1936,13 +2054,9 @@ Money in the state treasury credited to the general services revolving fund and 
 
 (3) to provide services for the maintenance, operation, and upkeep of buildings and grounds managed by the commissioner of administration;
 
-(4) to operate a materials handling service, including interagency mail and product delivery, solid waste removal, courier service, equipment rental, and vehicle and equipment maintenance;
+(4) to provide analytical, statistical, and organizational development services to state agencies, local units of government, metropolitan and regional agencies, and school districts; and
 
-(5) to provide analytical, statistical, and organizational development services to state agencies, local units of government, metropolitan and regional agencies, and school districts;
-
-(6) to perform services for any other agency. Money may be expended for this purpose only when directed by the governor. The agency receiving the services shall reimburse the fund for their cost, and the commissioner shall make the appropriate transfers when requested. The term "services" as used in this clause means compensation paid officers and employees of the state government; supplies, materials, equipment, and other articles and things used by or furnished to an agency; and utility services and other services for the maintenance, operation, and upkeep of buildings and offices of the state government; and
-
-(7) to operate a state recycling center.
+(5) to perform services for any other agency. Money may be expended for this purpose only when directed by the governor. The agency receiving the services shall reimburse the fund for their cost, and the commissioner shall make the appropriate transfers when requested. The term "services" as used in this clause means compensation paid officers and employees of the state government; supplies, materials, equipment, and other articles and things used by or furnished to an agency; and utility services and other services for the maintenance, operation, and upkeep of buildings and offices of the state government.
 
 ### Subd. 3.
 
@@ -1958,7 +2072,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 ### History:
 
-1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26 ; 2014 c 196 art 1 s 4
+1984 c 544 s 53 ; 1984 c 654 art 2 s 50 ; 1984 c 655 art 2 s 13 subd 1; 1Sp1985 c 13 s 125 ; 1986 c 363 s 7 ; 1988 c 613 s 13 ; 1989 c 335 art 4 s 10 ; 1990 c 506 art 2 s 13 ; 1991 c 345 art 1 s 65 ; 1994 c 634 art 1 s 10 ,11; 1996 c 457 s 8 ; 2000 c 488 art 12 s 15 ; 1Sp2003 c 1 art 2 s 44 ; 2005 c 156 art 5 s 4 ,5; 2009 c 101 art 2 s 109 ; 2010 c 215 art 12 s 26 ; 2014 c 196 art 1 s 4 ; 2021 c 31 art 1 s 13
 
 ## 16B.4805 ACCOMMODATION REIMBURSEMENT.
 
@@ -2128,19 +2242,19 @@ The commissioner may offer a centralized travel service to all state departments
 
 1987 c 365 s 15 ; 1996 c 398 s 19
 
-## 16B.54 CENTRAL MOTOR POOL; ESTABLISHMENT.
+## 16B.54 ENTERPRISE FLEET; ESTABLISHMENT.
 
 ### Subdivision 1. Motor pools.
 
-The commissioner shall manage a central motor pool of passenger motor vehicles and trucks used by state agencies with principal offices in the city of St. Paul and may provide for branch central motor pools at other places within the state. For purposes of this section, (1) "agencies" includes the Minnesota State Colleges and Universities, and (2) "truck" means a pickup or panel truck up to one ton carrying capacity.
+The commissioner shall manage an enterprise fleet of passenger motor vehicles and trucks used by state agencies with principal offices in the city of St. Paul and may provide for branch enterprise fleets at other places within the state. For purposes of this section, (1) "agencies" includes the Minnesota State Colleges and Universities, (2) "passenger motor vehicle" means an on-road vehicle capable of transporting people, and (3) "truck" means a pickup or panel truck up to one ton carrying capacity.
 
 ### Subd. 2. Vehicles.
 
-(a) The commissioner may direct an agency to make a transfer of a passenger motor vehicle or truck currently assigned to it. The transfer must be made to the commissioner for use in the central motor pool. The commissioner shall reimburse an agency whose motor vehicles have been paid for with funds dedicated by the constitution for a special purpose and which are assigned to the central motor pool. The amount of reimbursement for a motor vehicle is its average wholesale price as determined from the midwest edition of the National Automobile Dealers Association official used car guide.
+(a) The commissioner may direct an agency to make a transfer of a passenger motor vehicle or truck currently assigned to it. The transfer must be made to the commissioner for use in the enterprise fleet. The commissioner shall reimburse an agency whose motor vehicles have been paid for with funds dedicated by the constitution for a special purpose and which are assigned to the enterprise fleet. The amount of reimbursement for a motor vehicle is its average wholesale price as determined from the midwest edition of the National Automobile Dealers Association official used car guide.
 
-(b) To the extent that funds are available for the purpose, the commissioner may purchase or otherwise acquire additional passenger motor vehicles and trucks necessary for the central motor pool. The title to all motor vehicles assigned to or purchased or acquired for the central motor pool is in the name of the Department of Administration.
+(b) To the extent that funds are available for the purpose, the commissioner may purchase or otherwise acquire additional passenger motor vehicles and trucks necessary for the enterprise fleet. The title to all motor vehicles assigned to or purchased or acquired for the enterprise fleet is in the name of the Department of Administration.
 
-(c) On the request of an agency, the commissioner may transfer to the central motor pool any passenger motor vehicle or truck for the purpose of disposing of it. The department or agency transferring the vehicle or truck must be paid for it from the motor pool revolving account established by this section in an amount equal to two-thirds of the average wholesale price of the vehicle or truck as determined from the midwest edition of the National Automobile Dealers Association official used car guide.
+(c) On the request of an agency, the commissioner may transfer to the enterprise fleet any passenger motor vehicle or truck for the purpose of disposing of it. The department or agency transferring the vehicle or truck must be paid for it from the motor pool revolving account established by this section in an amount equal to two-thirds of the average wholesale price of the vehicle or truck as determined from the midwest edition of the National Automobile Dealers Association official used car guide.
 
 (d) The commissioner shall provide for the uniform marking of all motor vehicles. Motor vehicle colors must be selected from the regular color chart provided by the manufacturer each year. The commissioner may further provide for the use of motor vehicles without marking by:
 
@@ -2160,27 +2274,29 @@ The commissioner shall manage a central motor pool of passenger motor vehicles a
 
 (8) state-owned community service facilities in the Department of Human Services;
 
-(9) the Office of the Attorney General; and
+(9) the Office of the Attorney General;
 
-(10) the investigative staff of the Gambling Control Board.
+(10) the investigative staff of the Gambling Control Board; and
+
+(11) the Department of Corrections inmate community work crew program under section 352.91, subdivision 3g .
 
 ### Subd. 3. Responsible person; personnel.
 
-The commissioner is responsible for the control, regulation, acquisition, operation, maintenance, repair, and disposal of all motor vehicles of the central motor pool. The commissioner may employ a director and other necessary classified employees for the operation of the central motor pool in accordance with chapter 43A.
+The commissioner is responsible for the control, regulation, acquisition, operation, maintenance, repair, and disposal of all motor vehicles of the enterprise fleet. The commissioner may employ a director and other necessary classified employees for the operation of the enterprise fleet in accordance with chapter 43A.
 
 ### Subd. 4. Maintenance, repair, and storage; appropriation.
 
-(a) Maintenance, repair, storage. The commissioner may contract with the head of an agency or another person operating facilities for the maintenance, repair, and storage of motor vehicles to provide for maintenance, repair, and storage of motor vehicles of the central motor pool.
+(a) Maintenance, repair, storage. The commissioner may contract with the head of an agency or another person operating facilities for the maintenance, repair, and storage of motor vehicles to provide for maintenance, repair, and storage of motor vehicles of the enterprise fleet.
 
 (b) Appropriation. Money received by the head of an agency under a contract with the commissioner under this subdivision is annually appropriated to the agency for the same purposes as money expended by the agency head for the operation of state-owned facilities for the maintenance, repair, and storage of motor pool vehicles.
 
 ### Subd. 5. Use of motor vehicles.
 
-The motor vehicles in the central motor pool are for official state business only. An agency requiring the services of a motor vehicle shall request it from the central motor pool on either a temporary or permanent basis. No privately owned motor vehicle may be used for official state business except when authorized by the commissioner.
+The motor vehicles in the enterprise fleet are for official state business only. An agency requiring the services of a motor vehicle shall request it from the enterprise fleet on either a temporary or permanent basis. No privately owned motor vehicle may be used for official state business except when authorized by the commissioner.
 
 ### Subd. 6. Schedule of charges.
 
-An agency using the facilities of the central motor pool shall periodically reimburse the commissioner for the services, in accordance with the schedule of charges the commissioner establishes. This schedule of charges must be based on the costs incurred in operating the central motor pool, including reasonable overhead costs, vehicle depreciation, insurance for public liability and property damage, and other costs. The commissioner must retain records and reports and all schedules used as a basis for charging state agencies for the services furnished.
+An agency using the facilities of the enterprise fleet shall periodically reimburse the commissioner for the services, in accordance with the schedule of charges the commissioner establishes. This schedule of charges must be based on the costs incurred in operating the enterprise fleet, including reasonable overhead costs, vehicle depreciation, insurance for public liability and property damage, and other costs. The commissioner must retain records and reports and all schedules used as a basis for charging state agencies for the services furnished.
 
 ### Subd. 7. Exceptions.
 
@@ -2188,13 +2304,13 @@ This section does not apply to motor vehicles of the State Patrol or the Univers
 
 ### Subd. 8. Motor pool revolving account.
 
-(a) Account established. Money or reimbursements the commissioner receives from the operation of the central motor pool is deposited in the state treasury and credited to a motor pool revolving account. Money in the account is annually appropriated to the commissioner to carry out this section. The motor pool revolving account may be used to provide material transfer services to agencies.
+(a) Account established. Money or reimbursements the commissioner receives from the operation of the enterprise fleet is deposited in the state treasury and credited to a motor pool revolving account. Money in the account is annually appropriated to the commissioner to carry out this section. The motor pool revolving account may be used to provide material transfer services to agencies.
 
 (b) Unobligated excess transferred. When the unobligated amount of money in the state treasury credited to the motor pool revolving account exceeds the average monthly operating expense at the end of the fiscal year, the unobligated amount in excess of one month's operating expense must be transferred to the general fund in the state treasury.
 
 ### History:
 
-1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2
+1984 c 544 s 59 ; 1Sp1985 c 13 s 126 ; 1986 c 444 ; 1989 c 277 art 1 s 1 ; 1989 c 334 art 6 s 4 ; 1990 c 506 art 2 s 14 ; 1990 c 572 s 8 ; 1991 c 233 s 109 ; 1992 c 486 s 1 ; 1994 c 483 s 1 ; 1996 c 269 s 1 ; 1996 c 398 s 20 ; 1997 c 129 art 2 s 1 ; 1997 c 206 s 6 ; 1Sp2001 c 8 art 2 s 9 ; 2004 c 206 s 52 ; 2009 c 78 art 2 s 2 ; 2021 c 31 art 1 s 14 ,15,26
 
 ## 16B.55 USE OF STATE VEHICLES; COMPENSATION FOR USE OF PERSONAL VEHICLES.
 
@@ -2500,27 +2616,69 @@ A state agency, including an entity defined as a part of the state in section 3.
 
 1986 c 455 s 3 ; 1988 c 613 s 18 ; 1992 c 513 art 4 s 32 ; 1993 c 192 s 111 ; 1994 c 634 art 1 s 17 ; 1996 c 398 s 21 ; 2001 c 162 s 7 ,8; 2006 c 212 art 1 s 2 ; 2009 c 86 art 1 s 7 ; 2009 c 101 art 2 s 109
 
-## 16B.86 PRODUCTIVITY LOAN ACCOUNT.
+## 16B.86 STATE BUILDING ENERGY CONSERVATION IMPROVEMENT REVOLVING LOAN ACCOUNT.
 
-The productivity loan account is a special account in the state treasury. Money in the account is appropriated to the commissioner of administration to make loans to finance agency projects that will result in either reduced operating costs or increased revenues, or both, for a state agency.
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section and section 16B.87 , the following terms have the meanings given.
+
+(b) "Energy conservation" has the meaning given in section 216B.241, subdivision 1 , paragraph (d).
+
+(c) "Energy conservation improvement" has the meaning given in section 216B.241 , subdivision 1, paragraph (e).
+
+(d) "Energy efficiency" has the meaning given in section 216B.241, subdivision 1 , paragraph (f).
+
+(e) "Project" means the energy conservation improvements financed by a loan made under this section.
+
+(f) "State building" means an existing building owned by the state of Minnesota.
+
+### Subd. 2. Account established.
+
+The state building energy conservation improvement revolving loan account is established as a separate account in the state treasury. The commissioner shall manage the account and shall credit to the account investment income, repayments of principal and interest, and any other earnings arising from assets of the account. Money in the account is appropriated to the commissioner of administration to make loans to state agencies to implement energy conservation and energy efficiency improvements in state buildings under section 16B.87 .
 
 ### History:
 
-1987 c 365 s 16
+1987 c 365 s 16 ; 1Sp2021 c 4 art 8 s 1
 
-## 16B.87 AWARD AND REPAYMENT OF PRODUCTIVITY LOANS.
+## 16B.87 AWARD AND REPAYMENT OF STATE BUILDING ENERGY IMPROVEMENT CONSERVATION LOANS.
 
 ### Subdivision 1. Committee.
 
-The Productivity Loan Committee consists of the commissioners of administration, management and budget, and revenue. The commissioner of administration serves as chair of the committee. The members serve without compensation or reimbursement for expenses.
+The State Building Energy Conservation Improvement Loan Committee consists of the commissioners of administration, management and budget, and commerce. The commissioner of administration serves as chair of the committee. The members serve without compensation or reimbursement for expenses.
 
 ### Subd. 2. Award and terms of loans.
 
-An agency shall apply for a loan on a form provided by the commissioner of administration. The committee shall review applications for loans and shall award a loan based upon criteria adopted by the committee. The committee shall determine the amount, interest, and other terms of the loan. The time for repayment of a loan may not exceed five years.
+(a) An agency shall apply for a loan on a form developed by the commissioner of administration that requires an applicant to submit the following information:
+
+(1) a description of the proposed project, including existing equipment, structural elements, operating characteristics, and other conditions affecting energy use that the energy conservation improvements financed by the loan modify or replace;
+
+(2) the total estimated project cost and the loan amount sought;
+
+(3) a detailed project budget;
+
+(4) projections of the proposed project's expected energy and monetary savings;
+
+(5) information demonstrating the agency's ability to repay the loan;
+
+(6) a description of the energy conservation programs offered by the utility providing service to the state building from which the applicant seeks additional funding for the project; and
+
+(7) any additional information requested by the commissioner.
+
+(b) The committee shall review applications for loans and shall award a loan based upon criteria adopted by the committee. A loan made under this section must:
+
+(1) be at or below the market rate of interest, including a zero interest loan; and
+
+(2) have a term no longer than seven years.
+
+(c) In making awards, the committee shall give preference to:
+
+(1) applicants that have sought funding for the project through energy conservation projects offered by the utility serving the state building that is the subject of the application; and
+
+(2) to the extent feasible, applications for state buildings located within the electric retail service area of the utility that is subject to section 116C.779 .
 
 ### Subd. 3. Repayment.
 
-An agency receiving a loan under this section shall repay the loan according to the terms of the loan agreement. The principal and interest must be paid to the commissioner of administration who shall deposit it in the productivity loan fund.
+An agency receiving a loan under this section shall repay the loan according to the terms of the loan agreement. The principal and interest must be paid to the commissioner of administration, who shall deposit it in the state building energy conservation improvement revolving loan account. Payments of loan principal and interest must begin no later than one year after the project is completed.
 
 ### Subd. 4.
 
@@ -2528,7 +2686,7 @@ An agency receiving a loan under this section shall repay the loan according to 
 
 ### History:
 
-1987 c 365 s 17 ; 2008 c 204 s 6 ; 2009 c 101 art 2 s 109
+1987 c 365 s 17 ; 2008 c 204 s 6 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 8 s 2
 
 ## 16B.875 REVIEW BY COMMISSIONER OF ADMINISTRATION.
 
