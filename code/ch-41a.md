@@ -70,6 +70,8 @@ SIDING PRODUCTION INCENTIVE
 
 41A.20 | SIDING PRODUCTION INCENTIVE.
 
+41A.21 | ORIENTED STRAND BOARD PRODUCTION INCENTIVE.
+
 ## MINNESOTA AGRICULTURAL AND ECONOMIC DEVELOPMENT BOARD
 
 ## 41A.01 PURPOSE.
@@ -772,7 +774,7 @@ All forestry-derived cellulosic biomass used for advanced biofuel production mus
 
 ### Subd. 5. Agricultural cellulosic biomass sourcing plan.
 
-(a) An eligible producer who utilizes agricultural cellulosic biomass must submit a responsible biomass sourcing plan for approval by the commissioner prior to applying for payments under this section. The commissioner shall make the plan publicly available. The plan must:
+(a) An eligible producer who utilizes agricultural cellulosic biomass other than corn kernel fiber or biogas must submit a responsible biomass sourcing plan for approval by the commissioner prior to applying for payments under this section. The commissioner shall make the plan publicly available. The plan must:
 
 (1) provide a detailed explanation of how agricultural cellulosic biomass will be produced and managed in a way that preserves soil quality, does not increase soil and nutrient runoff, avoids introduction of harmful invasive species, limits negative impacts on wildlife habitat, and reduces greenhouse gas emissions;
 
@@ -790,13 +792,13 @@ All forestry-derived cellulosic biomass used for advanced biofuel production mus
 
 ### Subd. 6. Claims.
 
-(a) By the last day of October, January, April, and July, each eligible biofuel producer shall file a claim for payment for advanced biofuel production during the preceding three calendar months. An eligible biofuel producer that files a claim under this subdivision shall include a statement of the eligible biofuel producer's total advanced biofuel production in Minnesota during the quarter covered by the claim. For each claim and statement of total advanced biofuel production filed under this subdivision, the volume of advanced biofuel production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+(a) By the last day of October, January, April, and July, each eligible biofuel producer shall file a claim for payment for advanced biofuel production during the preceding three calendar months. An eligible biofuel producer that files a claim under this subdivision shall include a statement of the eligible biofuel producer's total advanced biofuel production in Minnesota during the quarter covered by the claim and certify that the eligible producer will not use payments received under this section to compensate a lobbyist who is required to register with the Campaign Finance and Public Disclosure Board under section 10A.03 . For each claim and statement of total advanced biofuel production filed under this subdivision, the volume of advanced biofuel production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6
+1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6; 2021 c 28 s 15 ,16
 
 ## 41A.17 RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
 
@@ -830,7 +832,7 @@ All forestry-derived cellulosic biomass used for renewable chemical production m
 
 ### Subd. 4. Agricultural cellulosic biomass sourcing plan.
 
-(a) An eligible producer who utilizes agricultural cellulosic biomass must submit a responsible biomass sourcing plan to the commissioner prior to applying for payments under this section. The plan must:
+(a) An eligible producer who utilizes agricultural cellulosic biomass other than corn kernel fiber or biogas must submit a responsible biomass sourcing plan to the commissioner prior to applying for payments under this section. The plan must:
 
 (1) provide a detailed explanation of how agricultural cellulosic biomass will be produced and managed in a way that preserves soil quality, does not increase soil and nutrient runoff, avoids introduction of harmful invasive species, limits negative impacts on wildlife habitat, and reduces greenhouse gas emissions;
 
@@ -844,13 +846,13 @@ All forestry-derived cellulosic biomass used for renewable chemical production m
 
 ### Subd. 5. Claims.
 
-(a) By the last day of October, January, April, and July, each eligible renewable chemical producer shall file a claim for payment for renewable chemical production during the preceding three calendar months. An eligible renewable chemical producer that files a claim under this subdivision shall include a statement of the eligible producer's total renewable chemical production in Minnesota during the quarter covered by the claim. For each claim and statement of total renewable chemical production filed under this paragraph, the volume of renewable chemical production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+(a) By the last day of October, January, April, and July, each eligible renewable chemical producer shall file a claim for payment for renewable chemical production during the preceding three calendar months. An eligible renewable chemical producer that files a claim under this subdivision shall include a statement of the eligible producer's total renewable chemical production in Minnesota during the quarter covered by the claim and certify that the eligible producer will not use payments received under this section to compensate a lobbyist who is required to register with the Campaign Finance and Public Disclosure Board under section 10A.03 . For each claim and statement of total renewable chemical production filed under this paragraph, the volume of renewable chemical production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20; 1Sp2019 c 1 art 3 s 7 -9
+1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20; 1Sp2019 c 1 art 3 s 7 -9; 2021 c 28 s 17 ,18
 
 ## 41A.18 BIOMASS THERMAL PRODUCTION INCENTIVE.
 
@@ -900,21 +902,21 @@ All forestry-derived cellulosic biomass used for biomass thermal production must
 
 ### Subd. 5. Claims.
 
-(a) By the last day of October, January, April, and July, each producer shall file a claim for payment for biomass thermal production during the preceding three calendar months. A producer that files a claim under this subdivision shall include a statement of the producer's total biomass thermal production in Minnesota during the quarter covered by the claim. For each claim and statement of total biomass thermal production filed under this paragraph, the volume of biomass thermal production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+(a) By the last day of October, January, April, and July, each producer shall file a claim for payment for biomass thermal production during the preceding three calendar months. A producer that files a claim under this subdivision shall include a statement of the producer's total biomass thermal production in Minnesota during the quarter covered by the claim and certify that the eligible producer will not use payments received under this section to compensate a lobbyist who is required to register with the Campaign Finance and Public Disclosure Board under section 10A.03 . For each claim and statement of total biomass thermal production filed under this paragraph, the volume of biomass thermal production must be examined by a CPA firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment shall be made for each claim filed.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21 ; 1Sp2019 c 1 art 3 s 10 -12
+1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21 ; 1Sp2019 c 1 art 3 s 10 -12; 2021 c 28 s 19
 
 ## 41A.19 REPORT; INCENTIVE PROGRAMS.
 
-By January 15 each year, the commissioner shall report on the incentive programs under sections 41A.16 , 41A.17 , and 41A.18 to the legislative committees with jurisdiction over environment and agriculture policy and finance. The report shall include information on production and incentive expenditures under the programs.
+By January 15 each year, the commissioner shall report on the incentive programs under sections 41A.16 , 41A.17 , 41A.18 , 41A.20 , and 41A.21 to the legislative committees with jurisdiction over environment and agriculture policy and finance. The report shall include information on production and incentive expenditures under the programs.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 61
+1Sp2015 c 4 art 2 s 61 ; 1Sp2021 c 14 art 11 s 8
 
 ## SIDING PRODUCTION INCENTIVE
 
@@ -963,3 +965,53 @@ Forest resources that come from land parcels greater than 160 acres must be cert
 ### History:
 
 2016 c 189 art 2 s 22 ; 2017 c 88 art 2 s 59
+
+## 41A.21 ORIENTED STRAND BOARD PRODUCTION INCENTIVE.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the terms defined in this subdivision have the meanings given them.
+
+(b) "Commissioner" means the commissioner of agriculture.
+
+(c) "Forest resources" means raw wood logs and material primarily made up of cellulose, hemicellulose, or lignin, or a combination of those ingredients.
+
+(d) "Oriented strand board" or "OSB" means a material manufactured into panels using forest resources.
+
+### Subd. 2. Eligibility.
+
+(a) A facility eligible for payment under this section must source at least 80 percent of its forest resources raw materials from Minnesota. The facility must be located in Minnesota; must begin construction activities by December 31, 2022, for a specific location; must begin production at a specific location by June 30, 2025; and must not begin operating before January 1, 2022. Eligible facilities must be new OSB construction sites with total capital investment in excess of $250,000,000. Eligible OSB production facilities must produce at least 200,000,000 OSB square feet on a 3/8-inch nominal basis of OSB each year. At least one product produced at the facility should be a wood-based wall or roof structural sheathing panel that has an integrated, cellulose-based paper overlay that serves as a water resistive barrier.
+
+(b) No payments shall be made for OSB production that occurs after June 30, 2036, for those eligible producers under paragraph (a).
+
+(c) An eligible producer of OSB shall not transfer the producer's eligibility for payments under this section to a facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+### Subd. 3. Payment amounts; limits.
+
+(a) The commissioner shall make payments to eligible producers of OSB. The amount of the payment for each eligible producer's annual production is $7.50 per 1,000 OSB square feet on a 3/8-inch nominal basis of OSB produced at a specific location for ten years starting after the first calendar year in which production begins.
+
+(b) Total payments under this section to an eligible OSB producer in a fiscal year may not exceed the amount necessary for 400,000,000 OSB square feet on a 3/8-inch nominal basis of OSB produced. Total payments under this section to all eligible OSB producers in a fiscal year may not exceed the amount necessary for 400,000,000 OSB square feet on a 3/8-inch nominal basis of OSB produced. If the total amount for which all producers are eligible in a quarter exceeds the amount available for payments, the commissioner shall make the payments on a pro rata basis.
+
+(c) For purposes of this section, an entity that holds a controlling interest in more than one OSB facility is considered a single eligible producer.
+
+### Subd. 4. Forest resources requirements.
+
+Forest resources that are purchased to be used at the facility must be in compliance with one or more of the following: the Sustainable Forestry Initiative Fiber Sourcing Standard, the Forest Stewardship Council Chain of Custody Standard, or the Forest Stewardship Controlled Wood Standard. For forest resources that come from land parcels greater than 160 acres, all efforts must be made to procure from land that is certified by one or more of the following: the Forest Stewardship Council Forest Management Standard, the Sustainable Forestry Initiative Forest Management Standard, or the American Tree Farm System.
+
+### Subd. 5. Claims.
+
+(a) By the last day of October, January, April, and July, each eligible OSB producer shall file a claim for payment for OSB production during the preceding three calendar months. An eligible OSB producer that files a claim under this subdivision shall include a statement of the eligible producer's total board feet of OSB produced during the quarter covered by the claim. For each claim and statement of total board feet of OSB filed under this subdivision, the board feet of OSB produced must be examined by a certified public accounting firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+
+(b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
+
+### Subd. 6. Appropriation.
+
+(a) In fiscal year 2025, a sum sufficient to make the payments required by this section, not to exceed $1,500,000, is appropriated from the general fund to the commissioner. This is a onetime appropriation.
+
+(b) From fiscal year 2026 through fiscal year 2034, a sum sufficient to make the payments required by this section, not to exceed $3,000,000 in a fiscal year, is annually appropriated from the general fund to the commissioner.
+
+### History:
+
+1Sp2021 c 14 art 11 s 9
