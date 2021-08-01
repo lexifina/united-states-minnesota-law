@@ -1246,7 +1246,7 @@ This section shall not apply to any reinsurance, group annuity purchased under a
 
 ### Subd. 4. Minimum values.
 
-The minimum values as specified in subdivisions 5, 6, 7, 8 and 10 of any paid-up annuity, cash surrender or death benefits available under an annuity contract shall be based upon minimum nonforfeiture amounts as defined in this subdivision.
+The minimum values as specified in subdivisions 5, 6, 7, 8, and 10 of any paid-up annuity, cash surrender or death benefits available under an annuity contract shall be based upon minimum nonforfeiture amounts as defined in this subdivision.
 
 (a) The minimum nonforfeiture amount at any time at or prior to the commencement of any annuity payments shall be equal to an accumulation up to that time at rates of interest as indicated in paragraph (b) of the net considerations, as defined in this subdivision, paid prior to that time, decreased by the sum of clauses (1) through (4):
 
@@ -1266,7 +1266,7 @@ The net considerations for a given contract year used to define the minimum nonf
 
 (2) reduced by 125 basis points;
 
-(3) where the resulting interest rate is not less than one percent; and
+(3) where the resulting interest rate is not less than 0.15 percent; and
 
 (4) the interest rate shall apply for an initial period and may be redetermined for additional periods. The redetermination date, basis, and period, if any, shall be stated in the contract. The basis is the date or average over a specified period that produces the value of the five-year constant maturity treasury rate to be used at each redetermination date.
 
@@ -1306,7 +1306,7 @@ After August 1, 2003, a company may elect to apply its provisions to annuity con
 
 ### History:
 
-1978 c 662 s 6 ; 1979 c 50 s 8 -10; 2003 c 51 s 10 -14; 2010 c 275 art 1 s 7
+1978 c 662 s 6 ; 1979 c 50 s 8 -10; 2003 c 51 s 10 -14; 2010 c 275 art 1 s 7 ; 1Sp2021 c 4 art 3 s 14
 
 ## RESERVES AND NONFORFEITURE VALUES
 
