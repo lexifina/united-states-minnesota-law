@@ -24,6 +24,8 @@ Section | Headnote
 
 62Q.096 | CREDENTIALING OF PROVIDERS.
 
+62Q.097 | REQUIREMENTS FOR TIMELY PROVIDER CREDENTIALING.
+
 62Q.10 | [Repealed, 2012 c 187 art 1 s 75 ]
 
 62Q.101 | EVALUATION OF PROVIDER PERFORMANCE.
@@ -105,6 +107,8 @@ Section | Headnote
 62Q.47 | ALCOHOLISM, MENTAL HEALTH, AND CHEMICAL DEPENDENCY SERVICES.
 
 62Q.471 | EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
+
+62Q.472 | SCREENING AND TESTING FOR OPIOIDS.
 
 62Q.48 | COST-SHARING IN PRESCRIPTION INSULIN DRUGS.
 
@@ -558,7 +562,7 @@ If a health plan company has initially credentialed, as providers in its provide
 
 (1) is authorized to bill under section 256B.0625, subdivision 5 ;
 
-(2) meets the requirements of Minnesota Rules, parts 9520.0750 to 9520.0870 ;
+(2) is a mental health clinic certified under section 245I.20 ;
 
 (3) is designated an essential community provider under section 62Q.19 ; and
 
@@ -568,7 +572,33 @@ A health plan company shall not refuse to credential these providers on the grou
 
 ### History:
 
-1998 c 407 art 8 s 4
+1998 c 407 art 8 s 4 ; 2021 c 30 art 17 s 3
+
+NOTE: The amendment to this section by Laws 2021, chapter 30, article 17, section 3, is effective July 1, 2022, or upon federal approval, whichever is later. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
+
+## 62Q.097 REQUIREMENTS FOR TIMELY PROVIDER CREDENTIALING.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Clean application for provider credentialing" or "clean application" means an application for provider credentialing submitted by a health care provider to a health plan company that is complete, is in the format required by the health plan company, and includes all information and substantiation required by the health plan company and does not require evaluation of any identified potential quality or safety concern.
+
+(c) "Provider credentialing" means the process undertaken by a health plan company to evaluate and approve a health care provider's education, training, residency, licenses, certifications, and history of significant quality or safety concerns in order to approve the health care provider to provide health care services to patients at a clinic or facility.
+
+### Subd. 2. Time limit for credentialing determination.
+
+A health plan company that receives an application for provider credentialing must:
+
+(1) if the application is determined to be a clean application for provider credentialing and if the health care provider submitting the application or the clinic or facility at which the health care provider provides services requests the information, affirm that the health care provider's application is a clean application and notify the health care provider or clinic or facility of the date by which the health plan company will make a determination on the health care provider's application;
+
+(2) if the application is determined not to be a clean application, inform the health care provider of the application's deficiencies or missing information or substantiation within three business days after the health plan company determines the application is not a clean application; and
+
+(3) make a determination on the health care provider's clean application within 45 days after receiving the clean application unless the health plan company identifies a substantive quality or safety concern in the course of provider credentialing that requires further investigation. Upon notice to the health care provider, clinic, or facility, the health plan company is allowed 30 additional days to investigate any quality or safety concerns.
+
+### History:
+
+2021 c 30 art 6 s 1
 
 62Q.10 [Repealed, 2012 c 187 art 1 s 75 ]
 
@@ -1466,6 +1496,16 @@ The report must be written in nontechnical, readily understandable language and 
 
 1Sp2001 c 9 art 9 s 1 ; 2002 c 379 art 1 s 113 ; 2005 c 132 s 16 ; 2014 c 275 art 1 s 9
 
+## 62Q.472 SCREENING AND TESTING FOR OPIOIDS.
+
+(a) A health plan company shall not place a lifetime or annual limit on screenings and urinalysis testing for opioids for an enrollee in an inpatient or outpatient substance use disorder treatment program when the screening or testing is ordered by a health care provider and performed by an accredited clinical laboratory. A health plan company is not prohibited from conducting a medical necessity review when screenings or urinalysis testing for an enrollee exceeds 24 tests in any 12-month period.
+
+(b) This section does not apply to managed care plans or county-based purchasing plans when the plan provides coverage to public health care program enrollees under chapter 256B or 256L.
+
+### History:
+
+1Sp2021 c 4 art 3 s 16
+
 ## 62Q.48 COST-SHARING IN PRESCRIPTION INSULIN DRUGS.
 
 ### Subdivision 1. Scope of coverage.
@@ -1832,7 +1872,7 @@ For purposes of this section, mental health services means all covered services 
 
 ## 62Q.54 REFERRALS FOR RESIDENTS OF HEALTH CARE FACILITIES.
 
-If an enrollee is a resident of a health care facility licensed under chapter 144A or a housing with services establishment registered under chapter 144D, the enrollee's primary care provider must refer the enrollee to that facility's skilled nursing unit or that facility's appropriate care setting, provided that the health plan company and the provider can best meet the patient's needs in that setting, if the following conditions are met:
+If an enrollee is a resident of a health care facility licensed under chapter 144A or an assisted living facility licensed under chapter 144G, the enrollee's primary care provider must refer the enrollee to that facility's skilled nursing unit or that facility's appropriate care setting, provided that the health plan company and the provider can best meet the patient's needs in that setting, if the following conditions are met:
 
 (1) the facility agrees to be reimbursed at that health plan company's contract rate negotiated with similar providers for the same services and supplies; and
 
@@ -1840,7 +1880,7 @@ If an enrollee is a resident of a health care facility licensed under chapter 14
 
 ### History:
 
-1997 c 225 art 2 s 45 ; 2020 c 115 art 4 s 11
+1997 c 225 art 2 s 45 ; 2020 c 115 art 4 s 11 ; 7Sp2020 c 1 art 6 s 25
 
 ## 62Q.545 COVERAGE OF HOME CARE NURSING.
 
