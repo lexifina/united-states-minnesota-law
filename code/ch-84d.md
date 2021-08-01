@@ -686,7 +686,7 @@ The commissioner may issue a permit for the propagation, possession, importation
 
 ### Subd. 1a. Permit for invasive carp.
 
-The commissioner may issue a permit to departmental divisions for tagging bighead, black, grass, or silver carp for research or control. Under the permit, the carp may be released into the water body from which the carp was captured. This subdivision expires December 31, 2021.
+The commissioner may issue a permit to departmental divisions for tagging bighead, black, grass, or silver carp for research or control. Under the permit, the carp may be released into the water body from which the carp was captured.
 
 ### Subd. 2. Regulated invasive species.
 
@@ -726,7 +726,7 @@ A permit decision may be appealed as a contested case under chapter 14.
 
 ### History:
 
-1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19 ; 2017 c 93 art 2 s 28 ; 2019 c 50 art 1 s 19
+1996 c 385 art 1 s 11 ; 1999 c 92 s 8 ; 2004 c 243 s 29 -31; 2011 c 107 s 29 ; 1Sp2011 c 2 art 5 s 14 ; 2013 c 121 s 15 -17; 2014 c 289 s 26 ; 1Sp2015 c 4 art 4 s 27 ; 2016 c 189 art 3 s 19 ; 2017 c 93 art 2 s 28 ; 2019 c 50 art 1 s 19 ; 1Sp2021 c 6 art 2 s 31
 
 ## 84D.12 RULES.
 
