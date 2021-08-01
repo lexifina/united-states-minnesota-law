@@ -326,8 +326,6 @@ Whenever the secretary of state is required to return a document filed with or s
 
 If a person files an instrument authorized to be filed with the secretary of state with a payment order or item that is rejected or dishonored, the secretary of state is authorized to refuse the filing of further instruments submitted by that person or on behalf of the business entity or notary on whose behalf the prior instrument was filed or relating to the same assumed name or trademark filing. The secretary may also pursue collection of the rejected or dishonored payment order or item and recover the face amount of the payment order or item, any service fee, and any additional collection costs incurred to collect the amount. If the payment order or item is honored, or the delinquent amount is paid, the secretary of state must resume filing instruments submitted by that person or on behalf of that business entity or notary or relating to the same assumed name or trademark filing as of the date the payment order or item is honored and an instrument is presented for filing. The secretary may impose restrictions on the manner of payment that will be accepted for any future filings. This subdivision does not apply to financing statements filed under chapter 336 or to an effective financing statement or lien notice filed under chapter 336A.
 
-[See Note.]
-
 ### Subd. 2. Failure to pay fee.
 
 If a party enters into a continuing agreement with the secretary of state for the receipt of information or products containing information and payment for services or products is made by a payment order or item that is rejected or dishonored, the secretary shall immediately terminate the agreement. The secretary may also pursue collection of the rejected or dishonored payment order or item and recover the face amount of the payment order or item and any additional costs incurred to collect the amount. If the payment order or item is honored, the agreement may be reinstated and the secretary may impose restrictions on the manner of payment that will be accepted during the course of the agreement.
@@ -343,8 +341,6 @@ The secretary of state must collect the face amount of the rejected or dishonore
 ### History:
 
 1991 c 205 s 3 ; 1997 c 137 s 2 ; 1999 c 133 s 1 ; 2009 c 98 s 2 ,3
-
-NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 2, is effective September 1, 2018. The secretary of state certified on August 2, 2018, that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1.
 
 ## 5.24 SUPPLEMENTAL FILING AND INFORMATION SERVICES.
 
@@ -416,8 +412,6 @@ Nothing in this section limits the right of a person to serve any process, notic
 
 "Good standing" means that a business entity or other filer of an assumed name or trademark filing has complied with all of the filing and registration requirements with the Office of the Secretary of State described in the entity's governing chapter. A business entity or other filer of an assumed name or trademark filing that has submitted, or on whose behalf has been submitted, a payment order or item that is rejected or dishonored, is not in good standing until the payment or item is honored or the delinquent amount is paid. The secretary of state shall note on the record of the business entity whether it is in good standing.
 
-[See Note.]
-
 ### Subd. 2. Effect of status.
 
 (a) When a business entity is in good standing it may amend its organizing document that is on file with the secretary of state.
@@ -435,8 +429,6 @@ Reinstatement of good standing is controlled by the provisions of the chapter th
 ### History:
 
 1997 c 137 s 4 ; 2009 c 98 s 4
-
-NOTE: The amendment to subdivision 1 by Laws 2009, chapter 98, section 4, is effective September 1, 2018. The secretary of state certified on August 2, 2018, that the information systems of the Office of the Secretary of State have been modified to implement the amendment to subdivision 1.
 
 ## 5.29 GLOBAL FILINGS.
 
