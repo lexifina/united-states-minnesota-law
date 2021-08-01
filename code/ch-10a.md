@@ -204,7 +204,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 4. Approved expenditure.
 
-"Approved expenditure" means an expenditure made on behalf of a candidate by an entity other than the principal campaign committee of the candidate, if the expenditure is made with the authorization or expressed or implied consent of, or in cooperation or in concert with, or at the request or suggestion of the candidate, the candidate's principal campaign committee, or the candidate's agent. An approved expenditure is a contribution to that candidate.
+"Approved expenditure" means an expenditure made on behalf of a candidate or a local candidate by an entity other than the candidate's principal campaign committee or the local candidate, if the expenditure is made with the authorization or expressed or implied consent of, or in cooperation or in concert with, or at the request or suggestion of the candidate or local candidate, the candidate's principal campaign committee, or the candidate's or local candidate's agent. An approved expenditure is a contribution to that candidate or local candidate.
 
 ### Subd. 5. Associated business.
 
@@ -216,7 +216,17 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 7. Ballot question.
 
-"Ballot question" means a question or proposition that is placed on the ballot and that may be voted on by all voters of the state. "Promoting or defeating a ballot question" includes activities, other than lobbying activities, related to qualifying the question for placement on the ballot.
+"Ballot question" means a question or proposition that is placed on the ballot and that may be voted on by:
+
+(1) all voters of the state;
+
+(2) all voters of Hennepin County;
+
+(3) all voters of any home rule charter city or statutory city located wholly within Hennepin County and having a population of 75,000 or more; or
+
+(4) all voters of Special School District No. 1.
+
+"Promoting or defeating a ballot question" includes activities, other than lobbying activities, related to qualifying the question for placement on the ballot.
 
 ### Subd. 7a.
 
@@ -240,11 +250,11 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 9. Campaign expenditure.
 
-"Campaign expenditure" or "expenditure" means a purchase or payment of money or anything of value, or an advance of credit, made or incurred for the purpose of influencing the nomination or election of a candidate or for the purpose of promoting or defeating a ballot question.
+"Campaign expenditure" or "expenditure" means a purchase or payment of money or anything of value, or an advance of credit, made or incurred for the purpose of influencing the nomination or election of a candidate or a local candidate or for the purpose of promoting or defeating a ballot question.
 
 An expenditure is considered to be made in the year in which the candidate made the purchase of goods or services or incurred an obligation to pay for goods or services.
 
-An expenditure made for the purpose of defeating a candidate is considered made for the purpose of influencing the nomination or election of that candidate or any opponent of that candidate.
+An expenditure made for the purpose of defeating a candidate or a local candidate is considered made for the purpose of influencing the nomination or election of that candidate or local candidate or any opponent of that candidate or local candidate.
 
 Except as provided in clause (1), "expenditure" includes the dollar value of a donation in kind.
 
@@ -252,7 +262,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (1) noncampaign disbursements as defined in subdivision 26;
 
-(2) services provided without compensation by an individual volunteering personal time on behalf of a candidate, ballot question, political committee, political fund, principal campaign committee, or party unit;
+(2) services provided without compensation by an individual volunteering personal time on behalf of a candidate or a local candidate, ballot question, political committee, political fund, principal campaign committee, or party unit;
 
 (3) the publishing or broadcasting of news items or editorial comments by the news media; or
 
@@ -278,13 +288,23 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 [Renumbered subd 26]
 
+### Subd. 10d. Local candidate.
+
+"Local candidate" means an individual who seeks nomination or election to:
+
+(1) any county office in Hennepin County;
+
+(2) any city office in any home rule charter city or statutory city located wholly within Hennepin County and having a population of 75,000 or more; or
+
+(3) the school board in Special School District No. 1.
+
 ### Subd. 11. Contribution.
 
-(a) "Contribution" means money, a negotiable instrument, or a donation in kind that is given to a political committee, political fund, principal campaign committee, or party unit. An allocation by an association of general treasury money to be used for activities that must be or are reported through the association's political fund is considered to be a contribution for the purposes of disclosure required by this chapter.
+(a) "Contribution" means money, a negotiable instrument, or a donation in kind that is given to a political committee, political fund, principal campaign committee, local candidate, or party unit. An allocation by an association of general treasury money to be used for activities that must be or are reported through the association's political fund is considered to be a contribution for the purposes of disclosure required by this chapter.
 
-(b) "Contribution" includes a loan or advance of credit to a political committee, political fund, principal campaign committee, or party unit, if the loan or advance of credit is: (1) forgiven; or (2) repaid by an individual or an association other than the political committee, political fund, principal campaign committee, or party unit to which the loan or advance of credit was made. If an advance of credit or a loan is forgiven or repaid as provided in this paragraph, it is a contribution in the year in which the loan or advance of credit was made.
+(b) "Contribution" includes a loan or advance of credit to a political committee, political fund, principal campaign committee, local candidate, or party unit, if the loan or advance of credit is: (1) forgiven; or (2) repaid by an individual or an association other than the political committee, political fund, principal campaign committee, local candidate, or party unit to which the loan or advance of credit was made. If an advance of credit or a loan is forgiven or repaid as provided in this paragraph, it is a contribution in the year in which the loan or advance of credit was made.
 
-(c) "Contribution" does not include services provided without compensation by an individual volunteering personal time on behalf of a candidate, ballot question, political committee, political fund, principal campaign committee, or party unit; the publishing or broadcasting of news items or editorial comments by the news media; or an individual's unreimbursed personal use of an automobile owned by the individual while volunteering personal time.
+(c) "Contribution" does not include services provided without compensation by an individual volunteering personal time on behalf of a candidate, local candidate, ballot question, political committee, political fund, principal campaign committee, or party unit; the publishing or broadcasting of news items or editorial comments by the news media; or an individual's unreimbursed personal use of an automobile owned by the individual while volunteering personal time.
 
 ### Subd. 12. Depository.
 
@@ -308,7 +328,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 16a. Expressly advocating.
 
-"Expressly advocating" means that a communication clearly identifies a candidate and uses words or phrases of express advocacy.
+"Expressly advocating" means that a communication clearly identifies a candidate or a local candidate and uses words or phrases of express advocacy.
 
 ### Subd. 17. Financial institution.
 
@@ -324,11 +344,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 17c. General treasury money.
 
-"General treasury money" means money that an association other than a principal campaign committee, party unit, or political committee accumulates through membership dues and fees, donations to the association for its general purposes, and income from the operation of a business. General treasury money does not include money collected to influence the nomination or election of candidates or to promote or defeat a ballot question.
+"General treasury money" means money that an association other than a principal campaign committee, party unit, or political committee accumulates through membership dues and fees, donations to the association for its general purposes, and income from the operation of a business. General treasury money does not include money collected to influence the nomination or election of candidates or local candidates or to promote or defeat a ballot question.
 
 ### Subd. 18. Independent expenditure.
 
-"Independent expenditure" means an expenditure expressly advocating the election or defeat of a clearly identified candidate, if the expenditure is made without the express or implied consent, authorization, or cooperation of, and not in concert with or at the request or suggestion of, any candidate or any candidate's principal campaign committee or agent. An independent expenditure is not a contribution to that candidate. An independent expenditure does not include the act of announcing a formal public endorsement of a candidate for public office, unless the act is simultaneously accompanied by an expenditure that would otherwise qualify as an independent expenditure under this subdivision.
+"Independent expenditure" means an expenditure expressly advocating the election or defeat of a clearly identified candidate or local candidate, if the expenditure is made without the express or implied consent, authorization, or cooperation of, and not in concert with or at the request or suggestion of, any candidate or any candidate's principal campaign committee or agent or any local candidate or local candidate's agent. An independent expenditure is not a contribution to that candidate or local candidate. An independent expenditure does not include the act of announcing a formal public endorsement of a candidate or local candidate for public office, unless the act is simultaneously accompanied by an expenditure that would otherwise qualify as an independent expenditure under this subdivision.
 
 ### Subd. 18a. Independent expenditure political committee.
 
@@ -344,13 +364,17 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 20. Loan.
 
-"Loan" means an advance of money or anything of value made to a political committee, political fund, principal campaign committee, or party unit.
+"Loan" means an advance of money or anything of value made to a political committee, political fund, principal campaign committee, local candidate, or party unit.
 
 ### Subd. 21. Lobbyist.
 
 (a) "Lobbyist" means an individual:
 
-(1) engaged for pay or other consideration of more than $3,000 from all sources in any year for the purpose of attempting to influence legislative or administrative action, or the official action of a metropolitan governmental unit, by communicating or urging others to communicate with public or local officials; or
+(1) engaged for pay or other consideration of more than $3,000 from all sources in any year:
+
+(i) for the purpose of attempting to influence legislative or administrative action, or the official action of a metropolitan governmental unit, by communicating or urging others to communicate with public or local officials; or
+
+(ii) from a business whose primary source of revenue is derived from facilitating government relations or government affairs services between two third parties; or
 
 (2) who spends more than $250, not including the individual's own traveling expenses and membership dues, in any year for the purpose of attempting to influence legislative or administrative action, or the official action of a metropolitan governmental unit, by communicating or urging others to communicate with public or local officials.
 
@@ -377,6 +401,8 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 (c) An individual who volunteers personal time to work without pay or other consideration on a lobbying campaign, and who does not spend more than the limit in paragraph (a), clause (2), need not register as a lobbyist.
 
 (d) An individual who provides administrative support to a lobbyist and whose salary and administrative expenses attributable to lobbying activities are reported as lobbying expenses by the lobbyist, but who does not communicate or urge others to communicate with public or local officials, need not register as a lobbyist.
+
+[See Note.]
 
 ### Subd. 22. Local official.
 
@@ -448,9 +474,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (25) costs paid by a candidate's principal campaign committee for a single reception given in honor of the candidate's retirement from public office after the filing period for affidavits of candidacy for that office has closed;
 
-(26) a donation from a terminating principal campaign committee to the state general fund; and
+(26) a donation from a terminating principal campaign committee to the state general fund;
 
-(27) a donation from a terminating principal campaign committee to a county obligated to incur special election expenses due to that candidate's resignation from state office.
+(27) a donation from a terminating principal campaign committee to a county obligated to incur special election expenses due to that candidate's resignation from state office; and
+
+(28) during a period starting January 1 in the year following a general election and ending on December 31 of the year of general election, total payments of up to $3,000 for security expenses for a candidate, including home security hardware, maintenance of home security hardware, identity theft monitoring services, and credit monitoring services.
 
 (b) The board must determine whether an activity involves a noncampaign disbursement within the meaning of this subdivision.
 
@@ -462,11 +490,11 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 ### Subd. 27. Political committee.
 
-"Political committee" means an association whose major purpose is to influence the nomination or election of one or more candidates or to promote or defeat a ballot question, other than a principal campaign committee or a political party unit.
+"Political committee" means an association whose major purpose is to influence the nomination or election of one or more candidates or local candidates or to promote or defeat a ballot question, other than a principal campaign committee, local candidate, or a political party unit.
 
 ### Subd. 28. Political fund.
 
-"Political fund" means an accumulation of dues or voluntary contributions by an association other than a political committee, principal campaign committee, or party unit, if the accumulation is collected or expended to influence the nomination or election of one or more candidates or to promote or defeat a ballot question. The term political fund as used in this chapter may also refer to the association acting through its political fund.
+"Political fund" means an accumulation of dues or voluntary contributions by an association other than a political committee, principal campaign committee, or party unit, if the accumulation is collected or expended to influence the nomination or election of one or more candidates or local candidates or to promote or defeat a ballot question. The term political fund as used in this chapter may also refer to the association acting through its political fund.
 
 ### Subd. 29. Political party.
 
@@ -558,9 +586,11 @@ A prima facie determination is a determination that a complaint filed under sect
 
 (27) county commissioner;
 
-(28) member of the Greater Minnesota Regional Parks and Trails Commission; or
+(28) member of the Greater Minnesota Regional Parks and Trails Commission;
 
-(29) member of the Destination Medical Center Corporation established in section 469.41 .
+(29) member of the Destination Medical Center Corporation established in section 469.41 ; or
+
+(30) chancellor or member of the Board of Trustees of the Minnesota State Colleges and Universities.
 
 ### Subd. 35a. Securities.
 
@@ -578,7 +608,9 @@ A prima facie determination is a determination that a complaint filed under sect
 
 ### History:
 
-1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8
+1974 c 470 s 1 ; 1975 c 271 s 6 ; 1976 c 307 s 1 -4; 1978 c 463 s 1 -18; 1979 c 59 s 1 -3; 1980 c 509 s 1 ; 1980 c 587 art 2 s 1 -7; 1980 c 607 art 14 s 45 subd 1; art 17 s 1-8; 1980 c 614 s 40 ; 1980 c 615 s 60 ; 1981 c 29 art 7 s 1 ; 1981 c 346 s 1 ; 1981 c 356 s 248 ; 1982 c 424 s 130 ; 1983 c 247 s 5 ,6; 1983 c 258 s 10 ; 1983 c 289 s 114 subd 1; 1984 c 619 s 11 ; 1984 c 640 s 32 ; 1984 c 654 art 3 s 13 ; 1984 c 655 art 1 s 92 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 2 ; 1987 c 186 s 15 ; 1988 c 686 art 1 s 40 ; 1989 c 209 art 1 s 1 ,2; 1989 c 334 art 6 s 1 ; 1990 c 562 art 8 s 2 ; 1990 c 608 art 1 s 1 -5; art 3 s 1-3; 1991 c 233 s 109 ; 1991 c 322 s 19 ; 1991 c 349 s 1 ,2; 1993 c 13 art 1 s 1 ; 1993 c 318 art 2 s 1 -4; 1994 c 483 s 1 ; 1994 c 628 art 3 s 2 ; 1995 c 189 s 8 ; 1995 c 202 art 1 s 25 ; 1996 c 277 s 1 ; 1997 c 129 art 2 s 15 ; 1997 c 202 art 2 s 63 ; 1998 c 254 art 2 s 3 ; 1999 c 220 s 1 ,50; 2000 c 260 s 2 ,3; 2002 c 363 s 1 ; 1Sp2003 c 1 art 2 s 18 ; 2004 c 206 s 52 ; 2005 c 156 art 5 s 1 ; art 6 s 1,2; 2006 c 242 s 11 ; 2006 c 243 s 1 ; 2006 c 257 s 1 ; 2007 c 57 art 1 s 10 ; 2008 c 290 s 2 ; 2008 c 295 s 1 ,2; 2008 c 300 s 1,51 ; 2008 c 368 art 2 s 1 ; 2009 c 172 art 1 s 8 ; 2010 c 327 s 1 -4; 2010 c 397 s 1 -3; 1Sp2011 c 6 art 2 s 12 ; 2012 c 299 art 1 s 4 ; 2013 c 137 art 3 s 7 ; 2013 c 138 art 1 s 1 -10; art 2 s 1; art 3 s 1; 2014 c 185 s 1 ; 2014 c 275 art 1 s 1 ; 2014 c 309 s 1 -3; 2015 c 73 s 26 ; 2017 c 40 art 1 s 1 ; 1Sp2017 c 4 art 3 s 1 ,2; 2018 c 119 s 1 -4; 2018 c 214 art 5 s 8 ; 2021 c 31 art 4 s 1 -13; 1Sp2021 c 14 art 11 s 6
+
+NOTE: The amendment to subdivision 21 by Laws 2021, First Special Session chapter 14, article 11, section 6, is effective January 3, 2023. Laws 2021, First Special Session chapter 14, article 11, section 6, the effective date.
 
 ## 10A.02 CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD.
 
@@ -1222,7 +1254,7 @@ Notwithstanding subdivision 1, a public official who is a district court judge, 
 
 ### Subdivision 1. Time for filing.
 
-An individual must file a statement of economic interest with the board:
+An individual must file a statement of economic interest:
 
 (1) within 60 days of accepting employment as a public official or a local official in a metropolitan governmental unit;
 
@@ -1240,7 +1272,7 @@ Notwithstanding subdivision 1, a retired judge or justice appointed to serve as 
 
 ### Subd. 2. Notice to board.
 
-The secretary of state or the appropriate county auditor, upon receiving an affidavit of candidacy or petition to appear on the ballot from an individual required by this section to file a statement of economic interest, and any official who nominates or employs a public or local official required by this section to file a statement of economic interest, must notify the board of the name of the individual required to file a statement and the date of the affidavit, petition, or nomination.
+The secretary of state or the appropriate county auditor, upon receiving an affidavit of candidacy or petition to appear on the ballot from an individual required by this section to file a statement of economic interest, and any official who nominates or employs a public official required by this section to file a statement of economic interest, must notify the board of the name of the individual required to file a statement and the date of the affidavit, petition, or nomination.
 
 ### Subd. 3. Notice of filing.
 
@@ -1264,7 +1296,7 @@ The board must notify the presiding officer of the house that will approve or di
 
 (5) a listing of any investments, ownership, or interests in property connected with pari-mutuel horse racing in the United States and Canada, including a racehorse, in which the individual directly or indirectly holds a partial or full interest or an immediate family member holds a partial or full interest;
 
-(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $250 in any month as an employee, if the individual has an ownership interest of 25 percent or more in the business;
+(6) a listing of the principal business or professional activity category of each business from which the individual receives more than $250 in any month during the reporting period as an employee, if the individual has an ownership interest of 25 percent or more in the business;
 
 (7) a listing of each principal business or professional activity category from which the individual received compensation of more than $2,500 in the past 12 months as an independent contractor; and
 
@@ -1272,27 +1304,27 @@ The board must notify the presiding officer of the house that will approve or di
 
 (b) The business or professional categories for purposes of paragraph (a), clauses (6) and (7), must be the general topic headings used by the federal Internal Revenue Service for purposes of reporting self-employment income on Schedule C. This paragraph does not require an individual to report any specific code number from that schedule. Any additional principal business or professional activity category may only be adopted if the category is enacted by law.
 
-(c) For the purpose of an original statement of economic interest, "compensation in any month" includes only compensation received in the calendar month immediately preceding the date of appointment as a public official or filing as a candidate.
+(c) For the purpose of calculating the amount of compensation received from any single source in a single month, the amount shall include the total amount received from the source during the month, whether or not the amount covers compensation for more than one month.
 
-(d) For the purpose of calculating the amount of compensation received from any single source in a single month, the amount shall include the total amount received from the source during the month, whether or not the amount covers compensation for more than one month.
+(d) For the purpose of determining the value of an individual's interest in real property, the value of the property is the market value shown on the property tax statement.
 
-(e) For the purpose of determining the value of an individual's interest in real property, the value of the property is the market value shown on the property tax statement.
+(e) For the purpose of this section, "date of appointment" means the effective date of appointment to a position.
 
-(f) For the purpose of an original statement of economic interest, the individual shall disclose only those real properties owned on the date of appointment as a public official or filing as a candidate.
+(f) For the purpose of this section, "accepting employment as a public official" means the effective date of the appointment to the position, as stated in the appointing authority's notice to the board.
 
-(g) For the purpose of this section, "date of appointment" means the effective date of appointment to a position.
+### Subd. 5a. Original statement; reporting period.
 
-(h) For the purpose of this section, "accepting employment as a public official" means the effective date of the appointment to the position, as stated in the appointing authority's notice to the board.
+(a) An original statement of economic interest required under subdivision 1, clause (1), must cover the calendar month before the month in which the individual accepted employment as a public official or a local official in a metropolitan governmental unit.
+
+(b) An original statement of economic interest required under subdivision 1, clauses (2), (4), and (5), must cover the calendar month before the month in which the individual assumed or undertook the duties of office.
+
+(c) An original statement of economic interest required under subdivision 1, clause (3), must cover the calendar month before the month in which the candidate filed the affidavit of candidacy.
 
 ### Subd. 6. Annual statement.
 
-(a) Each individual who is required to file a statement of economic interest must also file an annual statement by the last Monday in January of each year that the individual remains in office. The annual statement must cover the period through December 31 of the year prior to the year when the statement is due. The annual statement must include the amount of each honorarium in excess of $50 received since the previous statement and the name and address of the source of the honorarium. The board must maintain each annual statement of economic interest submitted by an officeholder in the same file with the statement submitted as a candidate.
+(a) Each individual who is required to file a statement of economic interest must also file an annual statement by the last Monday in January of each year that the individual remains in office. The annual statement must cover the period through December 31 of the year prior to the year when the statement is due. The annual statement must include the amount of each honorarium in excess of $250 received since the previous statement and the name and address of the source of the honorarium. The board must maintain each annual statement of economic interest submitted by an officeholder in the same file with the statement submitted as a candidate.
 
-(b) For the purpose of annual statements of economic interest to be filed, "compensation in any month" includes compensation and honoraria received in any month between the end of the period covered in the preceding statement of economic interest and the end of the current period.
-
-(c) An individual must file the annual statement of economic interest required by this subdivision to cover the period for which the individual served as a public official even though at the time the statement was filed, the individual is no longer holding that office as a public official.
-
-(d) For the purpose of an annual statement of economic interest, the individual shall disclose any real property owned at any time between the end of the period covered by the preceding statement of economic interest and through the last day of the month preceding the current filing or the last day of employment, if the individual is no longer a public official.
+(b) An individual must file the annual statement of economic interest required by this subdivision to cover the period for which the individual served as a public official even though at the time the statement was filed, the individual is no longer holding that office as a public official.
 
 ### Subd. 6a. Place of filing.
 
@@ -1316,7 +1348,7 @@ Upon written request and for good cause shown, the board may waive the requireme
 
 ### History:
 
-1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7; 2018 c 119 s 15 ,16
+1974 c 470 s 9 ; 1975 c 271 s 6 ; 1976 c 307 s 11 ; 1978 c 463 s 35 -37; 1982 c 424 s 130 ; 1983 c 214 s 30 ,31; 1983 c 305 s 3 ,4; 1986 c 444 ; 1989 c 334 art 6 s 2 ; 1990 c 608 art 2 s 2 -4; 1991 c 233 s 109 ; 1997 c 202 art 2 s 6 ; 1999 c 220 s 12 ,50; 2002 c 363 s 10 ; 2010 c 327 s 10 ; 2013 c 138 art 2 s 5 ,6; 2014 c 309 s 13 -16; 2015 c 73 s 4 ,5,26; 2016 c 158 art 1 s 4 ; 1Sp2017 c 4 art 3 s 6 ,7; 2018 c 119 s 15 ,16; 2021 c 31 art 4 s 14 -18
 
 10A.10 [Renumbered 10A.025, subd 2 ]
 
@@ -1374,7 +1406,7 @@ A person who knowingly violates this section is subject to a civil penalty impos
 
 ### Subdivision 1. When required for contributions and approved expenditures.
 
-An association other than a political committee or party unit may not contribute more than $750 in aggregate in any calendar year to candidates, political committees, or party units or make approved expenditures of more than $750 in aggregate in any calendar year unless the contribution or expenditure is made through a political fund.
+An association other than a political committee or party unit may not contribute more than $750 in aggregate in any calendar year to candidates, local candidates, political committees, or party units or make approved expenditures of more than $750 in aggregate in any calendar year unless the contribution or expenditure is made through a political fund.
 
 ### Subd. 1a. When required for independent expenditures or ballot questions.
 
@@ -1386,7 +1418,7 @@ An association that makes an independent expenditure without complying with subd
 
 ### Subd. 2. Commingling prohibited.
 
-The contents of an association's political fund may not be commingled with other funds or with the personal funds of an officer or member of the association or the fund. It is not commingling for an association that uses only its own general treasury money to make expenditures and disbursements permitted under section 10A.121, subdivision 1 , directly from the depository used for its general treasury money. An association that accepts more than $1,500 in contributions to influence the nomination or election of candidates or more than $5,000 in contributions to promote or defeat a ballot question must establish a separate depository for those contributions.
+The contents of an association's political fund may not be commingled with other funds or with the personal funds of an officer or member of the association or the fund. It is not commingling for an association that uses only its own general treasury money to make expenditures and disbursements permitted under section 10A.121, subdivision 1 , directly from the depository used for its general treasury money. An association that accepts more than $1,500 in aggregate in contributions to influence the nomination or election of candidates or local candidates or more than $5,000 in contributions to promote or defeat a ballot question must establish a separate depository for those contributions.
 
 ### Subd. 3. Treasurer.
 
@@ -1406,7 +1438,7 @@ A person who knowingly violates this section is subject to a civil penalty impos
 
 ### History:
 
-1974 c 470 s 12 ; 1978 c 463 s 40 -42; 1980 c 587 art 2 s 8 ; 1980 c 607 art 17 s 9 ; 1987 c 214 s 2 ; 1999 c 220 s 15 ,50; 2002 c 363 s 12 ; 2010 c 397 s 4 ,5; 2013 c 138 art 1 s 20 -22; 2014 c 309 s 17
+1974 c 470 s 12 ; 1978 c 463 s 40 -42; 1980 c 587 art 2 s 8 ; 1980 c 607 art 17 s 9 ; 1987 c 214 s 2 ; 1999 c 220 s 15 ,50; 2002 c 363 s 12 ; 2010 c 397 s 4 ,5; 2013 c 138 art 1 s 20 -22; 2014 c 309 s 17 ; 2021 c 31 art 4 s 19 ,20
 
 ## 10A.121 INDEPENDENT EXPENDITURE AND BALLOT QUESTION POLITICAL COMMITTEES AND FUNDS.
 
@@ -1434,7 +1466,7 @@ An independent expenditure political committee or fund, or a ballot question pol
 
 (a) An independent expenditure political committee or independent expenditure political fund is subject to a civil penalty of up to four times the amount of the contribution or approved expenditure if it does the following:
 
-(1) makes a contribution to a candidate, party unit, political committee, or political fund other than an independent expenditure political committee or an independent expenditure political fund; or
+(1) makes a contribution to a candidate, local candidate, party unit, political committee, or political fund other than an independent expenditure political committee or an independent expenditure political fund; or
 
 (2) makes an approved expenditure.
 
@@ -1442,7 +1474,7 @@ An independent expenditure political committee or fund, or a ballot question pol
 
 ### History:
 
-2010 c 397 s 6 ; 2013 c 138 art 1 s 23
+2010 c 397 s 6 ; 2013 c 138 art 1 s 23 ; 2021 c 31 art 4 s 21
 
 ## 10A.13 ACCOUNTS THAT MUST BE KEPT.
 
@@ -1458,7 +1490,7 @@ The treasurer of a political committee, political fund, principal campaign commi
 
 (4) each approved expenditure made on behalf of the committee, fund, or party unit, together with the date and amount; and
 
-(5) the name and address of each political committee, political fund, principal campaign committee, or party unit to which contributions in excess of $20 have been made, together with the date and amount.
+(5) the name and address of each political committee, political fund, principal campaign committee, local candidate, or party unit to which contributions in excess of $20 have been made, together with the date and amount.
 
 Any individual who knowingly violates this subdivision is subject to a civil penalty imposed by the board of up to $1,000.
 
@@ -1468,7 +1500,7 @@ The treasurer must obtain a receipted bill, stating the particulars, for every e
 
 ### History:
 
-1974 c 470 s 13 ; 1978 c 463 s 43 ; 1999 c 220 s 16 ,50; 2002 c 363 s 13
+1974 c 470 s 13 ; 1978 c 463 s 43 ; 1999 c 220 s 16 ,50; 2002 c 363 s 13 ; 2021 c 31 art 4 s 22
 
 ## 10A.14 REGISTRATION.
 
@@ -1520,6 +1552,20 @@ The statement of organization must include:
 
 (7) for the state committee of a political party only, a list of its party units.
 
+### Subd. 2a. Alternate contact information; form.
+
+(a) A candidate; treasurer of a political committee, political fund, principal campaign committee, or party unit; or chair of a political committee, principal campaign committee, or party unit may file a form with the board that includes alternate contact information. If a form is filed, the form must include the following information for the filer:
+
+(1) name;
+
+(2) political committee, political fund, principal campaign committee, or party unit; and
+
+(3) alternate contact information.
+
+(b) The board must only use the alternate contact information to contact the filer for the purposes of administering chapter 10A. Information collected pursuant to this subdivision is private data on individuals.
+
+(c) For purposes of this subdivision, "alternate contact information" means an address, phone number, or e-mail address that is different from the information provided on the form required by subdivision 2.
+
 ### Subd. 3.
 
 [Repealed, 1976 c 307 s 35 ]
@@ -1536,7 +1582,7 @@ For good cause shown, the board must grant exemptions to the requirement that e-
 
 ### History:
 
-1974 c 470 s 14 ; 1975 c 271 s 6 ; 1976 c 307 s 12 ; 1978 c 463 s 44 -46; 1979 c 59 s 4 ; 1986 c 444 ; 1993 c 318 art 2 s 8 ; 1999 c 220 s 17 ,50; 2002 c 363 s 14 ; 2008 c 295 s 4 ; 2010 c 327 s 11 -13; 2013 c 138 art 1 s 24 ,25; 2015 c 73 s 6 -8
+1974 c 470 s 14 ; 1975 c 271 s 6 ; 1976 c 307 s 12 ; 1978 c 463 s 44 -46; 1979 c 59 s 4 ; 1986 c 444 ; 1993 c 318 art 2 s 8 ; 1999 c 220 s 17 ,50; 2002 c 363 s 14 ; 2008 c 295 s 4 ; 2010 c 327 s 11 -13; 2013 c 138 art 1 s 24 ,25; 2015 c 73 s 6 -8; 2021 c 31 art 4 s 23
 
 ## 10A.15 CONTRIBUTIONS.
 
@@ -1590,9 +1636,9 @@ An individual violating this section is subject to a civil penalty imposed by th
 
 A contribution made to a candidate by a lobbyist, political committee, political fund, or party unit must show the name of the lobbyist, political committee, political fund, or party unit and the number under which it is registered with the board.
 
-### Subd. 6. Contributions from Hennepin County registered associations.
+### Subd. 6.
 
-In lieu of registration with the board, an association registered with the Hennepin County filing officer under sections 383B.041 to 383B.058 that makes contributions of more than $200 to a committee or fund in a calendar year may notify the recipient committee of its registration with Hennepin County, including its registration number, and instruct the recipient committee to include the notice when the recipient committee discloses receipt of the contribution.
+MS 2020 [Repealed, 2021 c 31 art 4 s 33 ]
 
 ### Subd. 7. Electronic contribution processors.
 
@@ -1648,7 +1694,7 @@ A principal campaign committee, political committee, political fund, or party un
 
 ### Subd. 4. Independent expenditures.
 
-An individual, political committee, political fund, principal campaign committee, or party unit that independently solicits or accepts contributions or makes independent expenditures on behalf of a candidate must publicly disclose that the expenditure is an independent expenditure. All written and broadcast communications with those from whom contributions are independently solicited or accepted or to whom independent expenditures are made on behalf of a candidate must contain a statement in substantially the form provided in section 211B.04, subdivision 2 . The statement must be on the front page of all written communications and at the end of all broadcast communications made by that individual, political committee, political fund, principal campaign committee, or party unit on the candidate's behalf.
+An individual, political committee, political fund, principal campaign committee, or party unit that independently solicits or accepts contributions or makes independent expenditures on behalf of a candidate or local candidate must publicly disclose that the expenditure is an independent expenditure. All written and broadcast communications with those from whom contributions are independently solicited or accepted or to whom independent expenditures are made on behalf of a candidate or local candidate must contain a statement in substantially the form provided in section 211B.04, subdivision 2 . The statement must be on the front page of all written communications and at the end of all broadcast communications made by that individual, political committee, political fund, principal campaign committee, or party unit on the candidate's or local candidate's behalf.
 
 ### Subd. 5. Penalty.
 
@@ -1656,7 +1702,7 @@ A person who violates subdivision 2 is subject to a civil penalty imposed by the
 
 ### History:
 
-1974 c 470 s 17 ; 1978 c 463 s 49 ; 1986 c 444 ; 1993 c 318 art 2 s 12 ,13; 1999 c 220 s 20 ,50; 2002 c 363 s 17 ,18; 2015 c 73 s 9 ; 2018 c 119 s 20
+1974 c 470 s 17 ; 1978 c 463 s 49 ; 1986 c 444 ; 1993 c 318 art 2 s 12 ,13; 1999 c 220 s 20 ,50; 2002 c 363 s 17 ,18; 2015 c 73 s 9 ; 2018 c 119 s 20 ; 2021 c 31 art 4 s 24
 
 ## 10A.173 NONCAMPAIGN DISBURSEMENTS.
 
@@ -1938,6 +1984,30 @@ A report filed under this section is nonpublic data until 8:00 a.m. on the day f
 
 (2) the principal campaign committee of a candidate whose name will not be on the general election ballot is not required to file the report due 42 days before the general election, the report due ten days before a general election, or the report due seven days before a special general election.
 
+### Subd. 2a. Local election reports.
+
+(a) This subdivision applies to a political committee, political fund, or political party unit that during a non-general election year:
+
+(1) spends in aggregate more than $200 to influence the nomination or election of local candidates;
+
+(2) spends in aggregate more than $200 to make independent expenditures on behalf of local candidates; or
+
+(3) spends in aggregate more than $200 to promote or defeat ballot questions defined in section 10A.01, subdivision 7 , clause (2), (3), or (4).
+
+(b) In addition to the reports required by subdivision 2, the entities listed in paragraph (a) must file the following reports in each non-general election year:
+
+(1) a first-quarter report covering the calendar year through March 31, which is due April 14;
+
+(2) a report covering the calendar year through May 31, which is due June 14;
+
+(3) a pre-primary-election report due 15 days before the local primary election date specified in section 205.065 ;
+
+(4) a pre-general-election report due 42 days before the local general election; and
+
+(5) a pre-general-election report due ten days before a local general election.
+
+The reporting obligations in this paragraph begin with the first report due after the reporting period in which the entity reaches the spending threshold specified in paragraph (a).
+
 ### Subd. 3. Contents of report.
 
 (a) The report required by this section must include each of the items listed in paragraphs (b) to (q) that are applicable to the filer. The board shall prescribe forms based on filer type indicating which of those items must be included on the filer's report.
@@ -1954,15 +2024,15 @@ A report filed under this section is nonpublic data until 8:00 a.m. on the day f
 
 (g) The report must disclose the sum of all receipts of the reporting entity during the reporting period.
 
-(h) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom aggregate expenditures, approved expenditures, independent expenditures, and ballot question expenditures have been made by or on behalf of the reporting entity within the year in excess of $200, together with the amount, date, and purpose of each expenditure, including an explanation of how the expenditure was used, and the name and address of, and office sought by, each candidate on whose behalf the expenditure was made, identification of the ballot question that the expenditure was intended to promote or defeat and an indication of whether the expenditure was to promote or to defeat the ballot question, and in the case of independent expenditures made in opposition to a candidate, the candidate's name, address, and office sought. A reporting entity making an expenditure on behalf of more than one candidate for state or legislative office must allocate the expenditure among the candidates on a reasonable cost basis and report the allocation for each candidate.
+(h) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom aggregate expenditures, approved expenditures, independent expenditures, and ballot question expenditures have been made by or on behalf of the reporting entity within the year in excess of $200, together with the amount, date, and purpose of each expenditure, including an explanation of how the expenditure was used, and the name and address of, and office sought by, each candidate or local candidate on whose behalf the expenditure was made, identification of the ballot question that the expenditure was intended to promote or defeat and an indication of whether the expenditure was to promote or to defeat the ballot question, and in the case of independent expenditures made in opposition to a candidate or local candidate, the candidate's or local candidate's name, address, and office sought. A reporting entity making an expenditure on behalf of more than one candidate or local candidate must allocate the expenditure among the candidates and local candidates on a reasonable cost basis and report the allocation for each candidate or local candidate. The report must list on separate schedules any independent expenditures made on behalf of local candidates and any expenditures made for ballot questions as defined in section 10A.01, subdivision 7 , clause (2), (3), or (4).
 
 (i) The report must disclose the sum of all expenditures made by or on behalf of the reporting entity during the reporting period.
 
 (j) The report must disclose the amount and nature of an advance of credit incurred by the reporting entity, continuously reported until paid or forgiven. If an advance of credit incurred by the principal campaign committee of a candidate is forgiven by the creditor or paid by an entity other than that principal campaign committee, it must be reported as a donation in kind for the year in which the advance of credit was made.
 
-(k) The report must disclose the name, address, and registration number if registered with the board of each political committee, political fund, principal campaign committee, or party unit to which contributions have been made that aggregate in excess of $200 within the year and the amount and date of each contribution.
+(k) The report must disclose the name, address, and registration number if registered with the board of each political committee, political fund, principal campaign committee, local candidate, or party unit to which contributions have been made that aggregate in excess of $200 within the year and the amount and date of each contribution. The report must list on separate schedules any contributions made to state candidates' principal campaign committees and any contributions made to local candidates.
 
-(l) The report must disclose the sum of all contributions made by the reporting entity during the reporting period.
+(l) The report must disclose the sum of all contributions made by the reporting entity during the reporting period and must separately disclose the sum of all contributions made to local candidates by the reporting entity during the reporting period.
 
 (m) The report must disclose the name, address, and registration number if registered with the board of each individual or association to whom noncampaign disbursements have been made that aggregate in excess of $200 within the year by or on behalf of the reporting entity and the amount, date, and purpose of each noncampaign disbursement, including an explanation of how the expenditure was used.
 
@@ -2016,7 +2086,7 @@ received between the last day covered in the last report before an election and 
 
 ### Subd. 6a. Statement of independence.
 
-An individual, political committee, political fund, or party unit filing a report or statement disclosing an independent expenditure under subdivision 3 or 6 must file with the report a sworn statement that the disclosed expenditures were not made with the authorization or expressed or implied consent of, or in cooperation or in concert with, or at the request or suggestion of any candidate or any candidate's principal campaign committee or agent.
+An individual, political committee, political fund, or party unit filing a report or statement disclosing an independent expenditure under subdivision 3 or 6 must file with the report a sworn statement that the disclosed expenditures were not made with the authorization or expressed or implied consent of, or in cooperation or in concert with, or at the request or suggestion of any candidate; any candidate's principal campaign committee or agent; any local candidate, or any local candidate's agent.
 
 ### Subd. 6b.
 
@@ -2058,7 +2128,7 @@ The board must send notice by certified mail to an individual who fails to file 
 
 ### Subd. 13. Third-party reimbursement.
 
-An individual or association filing a report disclosing an expenditure or noncampaign disbursement that must be reported and itemized under subdivision 3, paragraph (g) or (l), that is a reimbursement to a third party must report the purpose of each expenditure or disbursement for which the third party is being reimbursed. In the alternative, the reporting individual or association may report individually each of the underlying expenditures being reimbursed. An expenditure or disbursement is a reimbursement to a third party if it is for goods or services that were not directly provided by the individual or association to whom the expenditure or disbursement is made. Third-party reimbursements include payments to credit card companies and reimbursement of individuals for expenses they have incurred.
+An individual or association filing a report disclosing an expenditure or noncampaign disbursement that must be reported and itemized under subdivision 3, paragraph (h) or (m), that is a reimbursement to a third party must report the purpose of each expenditure or disbursement for which the third party is being reimbursed. In the alternative, the reporting individual or association may report individually each of the underlying expenditures being reimbursed. An expenditure or disbursement is a reimbursement to a third party if it is for goods or services that were not directly provided by the individual or association to whom the expenditure or disbursement is made. Third-party reimbursements include payments to credit card companies and reimbursement of individuals for expenses they have incurred.
 
 ### Subd. 14. Reports by solicitors.
 
@@ -2070,7 +2140,7 @@ A candidate whose opponent does not timely file the report due 15 days before th
 
 ### History:
 
-1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26
+1974 c 470 s 20 ; 1975 c 271 s 6 ; 1976 c 307 s 14 -18; 1977 c 346 s 1 ; 1978 c 463 s 51 -59; 1978 c 793 s 37 ; 1979 c 59 s 5 ; 1980 c 587 art 2 s 9 ,10; 1980 c 607 art 17 s 10 ,11; 1985 c 40 s 1 ; 1986 c 444 ; 1987 c 214 s 3 ,4; 1990 c 608 art 3 s 5 -7; 1991 c 349 s 11 ,12; 1993 c 318 art 2 s 15 -18; 1996 c 459 s 1 ; 1997 c 202 art 2 s 7 ; 1999 c 220 s 23 ,50; 2002 c 363 s 20 -22; 2005 c 156 art 6 s 6 ; 2008 c 295 s 5 ; 2010 c 327 s 14 -18; 2010 c 397 s 7 -9; 2013 c 138 art 1 s 28 -34; art 3 s 5,6; 2014 c 309 s 18 ,19; 2015 c 73 s 10 -12; 2017 c 40 art 1 s 2 ; 1Sp2017 c 4 art 3 s 10 ; 2018 c 119 s 26 ; 2021 c 31 art 4 s 25 -28
 
 10A.21 [Repealed, 1997 c 202 art 2 s 64 ]
 
@@ -2422,21 +2492,23 @@ A candidate must not permit the candidate's principal campaign committee to acce
 
 ### Subd. 13. Unregistered association limit; statement; penalty.
 
-(a) The treasurer of a political committee, political fund, principal campaign committee, or party unit must not accept a contribution of more than $200 from an association not registered under this chapter unless the contribution is accompanied by a written statement that meets the disclosure and reporting period requirements imposed by section 10A.20 . This statement must be certified as true and correct by an officer of the contributing association. The committee, fund, or party unit that accepts the contribution must include a copy of the statement with the report that discloses the contribution to the board.
+(a) The treasurer of a political committee, political fund, principal campaign committee, or party unit must not accept a contribution of more than $200 from an association not registered under this chapter unless the contribution is accompanied by a statement that meets the disclosure and reporting period requirements imposed by section 10A.20 . The statement may be a written statement or a government website where the disclosure report for the unregistered association may be viewed. This statement must be certified as true and correct by an officer of the contributing association. The committee, fund, or party unit that accepts the contribution must include a copy of the written statement or website with the report that discloses the contribution to the board.
 
-(b) An unregistered association may provide the written statement required by this subdivision to no more than three committees, funds, or party units in a calendar year. Each statement must cover at least the 30 days immediately preceding and including the date on which the contribution was made. An unregistered association or an officer of it is subject to a civil penalty imposed by the board of up to $1,000, if the association or its officer:
+(b) An unregistered association may provide the statement required by this subdivision to no more than three committees, funds, or party units in a calendar year. Each statement must cover at least the 30 days immediately preceding and including the date on which the contribution was made. An unregistered association or an officer of it is subject to a civil penalty imposed by the board of up to $1,000, if the association or its officer:
 
-(1) fails to provide a written statement as required by this subdivision; or
+(1) fails to provide a statement as required by this subdivision; or
 
-(2) fails to register after giving the written statement required by this subdivision to more than three committees, funds, or party units in a calendar year.
+(2) fails to register after giving the statement required by this subdivision to more than three committees, funds, or party units in a calendar year.
 
-(c) The treasurer of a political committee, political fund, principal campaign committee, or party unit who accepts a contribution in excess of $200 from an unregistered association without the required written disclosure statement is subject to a civil penalty up to four times the amount in excess of $200.
+(c) The treasurer of a political committee, political fund, principal campaign committee, or party unit who accepts a contribution in excess of $200 from an unregistered association without the required disclosure statement is subject to a civil penalty up to four times the amount in excess of $200.
 
 (d) This subdivision does not apply:
 
-(1) when a national political party contributes money to its state committee; or
+(1) when a national political party contributes money to its state committee;
 
-(2) to purchases by candidates for federal office of tickets to events or space rental at events held by party units in this state (i) if the geographical area represented by the party unit includes any part of the geographical area of the office that the federal candidate is seeking and (ii) the purchase price is not more than that paid by other attendees or renters of similar spaces.
+(2) when a federal committee of a major or minor political party registered with the board gives an in-kind contribution to the federal committee's state central committee or a party organization within a house of the state legislature; or
+
+(3) to purchases by candidates for federal office of tickets to events or space rental at events held by party units in this state (i) if the geographical area represented by the party unit includes any part of the geographical area of the office that the federal candidate is seeking and (ii) the purchase price is not more than that paid by other attendees or renters of similar spaces.
 
 ### Subd. 14. Contributions of business revenue.
 
@@ -2492,7 +2564,7 @@ Contribution limits apply independently for election segments, nonelection segme
 
 ### History:
 
-1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14; 2018 c 119 s 28
+1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14; 2018 c 119 s 28 ; 2021 c 31 art 4 s 29
 
 ## 10A.271 SALE OF GOODS AND SERVICES FOR FUND-RAISING PURPOSES.
 
@@ -2544,13 +2616,13 @@ This section does not apply in a legislative special election during the period 
 
 ### Subdivision 1. Exceptions.
 
-Notwithstanding other provisions of this chapter, the following expenditures by a party unit, or two or more party units acting together, with at least one party unit being either: the state committee or the party organization within a congressional district, county, or legislative district, are not considered contributions to or expenditures on behalf of a candidate for the purposes of section 10A.25 or 10A.27 and must not be allocated to candidates under section 10A.20, subdivision 3 , paragraph (g):
+Notwithstanding other provisions of this chapter, the following expenditures by a party unit, or two or more party units acting together, with at least one party unit being either: the state committee or the party organization within a congressional district, county, or legislative district, are not considered contributions to or expenditures on behalf of a candidate for the purposes of section 10A.25 or 10A.27 and must not be allocated to candidates under section 10A.20, subdivision 3 , paragraph (h):
 
 (1) expenditures on behalf of candidates of that party generally without referring to any of them specifically in a published, posted, or broadcast advertisement;
 
 (2) expenditures for the preparation, display, mailing, or other distribution of an official party sample ballot listing the names of three or more individuals whose names are to appear on the ballot;
 
-(3) expenditures for a telephone conversation including the names of three or more individuals whose names are to appear on the ballot;
+(3) expenditures for a telephone call, voice mail, text message, multimedia message, internet chat message, or e-mail when the communication includes the names of three or more individuals whose names are to appear on the ballot;
 
 (4) expenditures for a political party fund-raising effort on behalf of three or more candidates; or
 
@@ -2566,7 +2638,7 @@ Notwithstanding other provisions of this chapter, the following expenditures by 
 
 ### History:
 
-1978 c 463 s 83 ; 1983 c 216 art 1 s 1 ; 1990 c 608 art 3 s 19 ; 1999 c 220 s 35
+1978 c 463 s 83 ; 1983 c 216 art 1 s 1 ; 1990 c 608 art 3 s 19 ; 1999 c 220 s 35 ; 2021 c 31 art 4 s 30
 
 ## EXPENDITURES AND CONTRIBUTIONS; PENALTIES
 
@@ -2896,7 +2968,7 @@ The forms must provide duplicate copies of the receipt to be attached to the con
 
 (iii) any contribution for which the name and address of the contributor is not known and recorded; and
 
-(3) submit the affidavit required by this section to the board in writing by the deadline for reporting of receipts and expenditures before a primary under section 10A.20 , subdivision 4.
+(3) submit the affidavit required by this section to the board in writing by the deadline for reporting of receipts and expenditures before a primary under section 10A.20 , subdivision 2.
 
 (b) A candidate for a vacancy to be filled at a special election for which the filing period does not coincide with the filing period for the general election must accumulate the contributions specified in paragraph (a) and must submit the affidavit required by this section to the board within five days after the close of the filing period for the special election for which the candidate filed.
 
@@ -2906,7 +2978,7 @@ The forms must provide duplicate copies of the receipt to be attached to the con
 
 ### History:
 
-1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14 ; 2013 c 138 art 1 s 50 ; 1Sp2017 c 4 art 3 s 16 ; 2018 c 119 s 32
+1990 c 608 art 3 s 25 ; 1993 c 318 art 2 s 41 ; 1998 c 254 art 1 s 1 ; 1999 c 220 s 43 ,50; 2002 c 363 s 40 ; 2008 c 295 s 7 ; 2010 c 184 s 4 ; 2010 c 327 s 22 ; 2010 c 397 s 14 ; 2013 c 138 art 1 s 50 ; 1Sp2017 c 4 art 3 s 16 ; 2018 c 119 s 32 ; 2021 c 31 art 4 s 31
 
 ## 10A.324 RETURN OF PUBLIC SUBSIDY.
 
