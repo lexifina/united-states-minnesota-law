@@ -160,7 +160,7 @@ REPTILES
 
 97C.605 | TURTLES.
 
-97C.611 | SNAPPING TURTLES; LIMITS.
+97C.611 | TURTLE SPECIES; LIMITS.
 
 97C.615 | [Repealed, 1989 c 266 s 5 ]
 
@@ -274,11 +274,11 @@ The commissioner may, in accordance with the procedures in subdivision 2 or by r
 
 ### Subd. 3. Seasons, limits, and other rules.
 
-The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota, 119 S. Ct. 1187 (1999). The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
+The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota, 119 S. Ct. 1187 (1999) and in the state waters of Upper Red Lake. The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
 
 ### History:
 
-1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54
+1986 c 386 art 3 s 2 ; 1992 c 462 s 16 ; 1Sp2011 c 2 art 5 s 54 ; 1Sp2021 c 6 art 2 s 70
 
 ## 97C.007 NORTHERN PIKE EXPERIMENTAL AND SPECIAL MANAGEMENT WATERS.
 
@@ -500,9 +500,11 @@ A person may not conduct a fishing contest on waters except as provided in this 
 
 (3) $280 for an open-water contest not exceeding 50 boats with off-site weigh-in;
 
-(4) $560 for an open-water contest with more than 50 boats with off-site weigh-in; or
+(4) $560 for an open-water contest with more than 50 boats with off-site weigh-in;
 
-(5) $135 for an ice-fishing contest with more than 150 participants.
+(5) $135 for an ice-fishing contest with more than 150 participants; or
+
+(6) $50 for a contest where all participants are age 18 years or under.
 
 ### Subd. 3a. No permit required.
 
@@ -510,11 +512,9 @@ A person may conduct a fishing contest without a permit from the commissioner if
 
 (1) the contest is not limited to specifically named waters;
 
-(2) all the contest participants are age 18 years or under;
+(2) the contest is limited to rough fish and participants are required to fish with a hook and line; or
 
-(3) the contest is limited to rough fish; or
-
-(4) the total prize value is $500 or less.
+(3) the total prize value is $500 or less.
 
 ### Subd. 4. Restrictions.
 
@@ -628,7 +628,7 @@ For purposes of this section, the following terms have the meanings given:
 
 ### History:
 
-1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14
+1986 c 386 art 3 s 17 ; 1991 c 259 s 23 ; 1993 c 231 s 49 -51; 1993 c 269 s 25 ; 1Sp1995 c 1 s 33 ; 2000 c 473 s 13 -19; 2002 c 351 s 22 ; 2006 c 281 art 2 s 43 -46; 2007 c 57 art 1 s 101 ; 2009 c 176 art 2 s 51 -55; 2011 c 107 s 51 ; 1Sp2011 c 2 art 5 s 56 ,57; 2017 c 93 art 2 s 99 ; 2020 c 83 art 1 s 14 ; 1Sp2021 c 6 art 2 s 71 ,72
 
 ## 97C.085 PERMIT REQUIRED FOR TAGGING FISH.
 
@@ -1046,7 +1046,13 @@ For purposes of this section, the following terms have the meanings given:
 
 ### Subd. 2. Bait restrictions.
 
-Frozen or dead fish on the official list of viral hemorrhagic septicemia susceptible species published by the United States Department of Agriculture, Animal and Plant Health Inspection Services; cisco (all Coregonus , including lake herring and tullibee); and smelt (all Osmerus , Spirincus , Hypomesus , and Allosmerus ) being used as bait in waters of the state must originate from water bodies certified disease-free. Certification for these water bodies is valid for one year from the date of test results.
+(a) Frozen or dead fish on the VHS-susceptible-species list under section 17.4982, subdivision 21b ; cisco (all Coregonus , including lake herring and tullibee); and smelt (all Osmerus , Spirincus , Hypomesus , and Allosmerus ) being used as bait in waters of the state must originate from water bodies certified disease-free. A water body is certified as disease-free if:
+
+(1) the water body has been tested for viral hemorrhagic septicemia and the testing indicates the disease is not present; or
+
+(2) the water body is located within a viral hemorrhagic septicemia-free zone posted on the Department of Natural Resources website.
+
+(b) Certification for individually tested water bodies is valid for one year from the date of test results. Certification of water bodies within a viral hemorrhagic septicemia-free zone posted on the Department of Natural Resources website is valid for the dates included in the posting. A viral hemorrhagic septicemia-free certification is also referred to as fish health certification.
 
 ### Subd. 3. Testing requests.
 
@@ -1094,7 +1100,7 @@ A person on, or taking wild animals in, waters of the state with frozen or dead 
 
 ### History:
 
-1Sp2011 c 2 art 5 s 62
+1Sp2011 c 2 art 5 s 62 ; 1Sp2021 c 6 art 2 s 73
 
 ## 97C.345 RESTRICTIONS ON USING AND POSSESSING NETS AND SPEARS.
 
@@ -1402,9 +1408,13 @@ Unless otherwise provided in this chapter, the commissioner shall, by rule, pres
 
 A person may have no more than one walleye larger than 20 inches in possession. This subdivision does not apply to boundary waters.
 
+### Subd. 3. Gar.
+
+The commissioner must annually establish daily and possession limits for gar under section 84.027, subdivision 13 , paragraph (b).
+
 ### History:
 
-1986 c 386 art 3 s 42 ; 1991 c 259 s 23 ; 1993 c 185 s 2 ; 1994 c 523 s 1 ; 2005 c 146 s 47 ; 2008 c 368 art 2 s 68 ; 2017 c 93 art 2 s 102
+1986 c 386 art 3 s 42 ; 1991 c 259 s 23 ; 1993 c 185 s 2 ; 1994 c 523 s 1 ; 2005 c 146 s 47 ; 2008 c 368 art 2 s 68 ; 2017 c 93 art 2 s 102 ; 1Sp2021 c 6 art 2 s 74
 
 97C.402 [Repealed, 1988 c 588 s 17 ]
 
@@ -1742,15 +1752,21 @@ A person does not need a turtle seller's license or an angling license:
 
 ### Subd. 3. Taking; methods prohibited.
 
-(a) A person may take turtles in any manner, except by the use of:
+(a) A person may not take turtles by using:
 
 (1) explosives, drugs, poisons, lime, and other harmful substances;
 
 (2) traps, except as provided in paragraph (b) and rules adopted under this section;
 
-(3) nets other than anglers' fish landing nets; or
+(3) nets other than anglers' fish landing nets;
 
-(4) commercial equipment, except as provided in rules adopted under this section.
+(4) commercial equipment, except as provided in rules adopted under this section;
+
+(5) firearms and ammunition;
+
+(6) bow and arrow or crossbow; or
+
+(7) spears, harpoons, or any other implements that impale turtles.
 
 (b) Until new rules are adopted under this section, a person with a turtle seller's license may take turtles with a floating turtle trap that:
 
@@ -1778,15 +1794,31 @@ The commissioner may adopt rules for taking turtles. The commissioner may prescr
 
 ### History:
 
-1986 c 386 art 3 s 53 ; 1989 c 266 s 2 ,3; 1Sp1995 c 1 s 43 ; 2000 c 495 s 44 ,45; 2002 c 351 s 23 ; 2003 c 107 s 28 ; 2004 c 215 s 30 ,31
+1986 c 386 art 3 s 53 ; 1989 c 266 s 2 ,3; 1Sp1995 c 1 s 43 ; 2000 c 495 s 44 ,45; 2002 c 351 s 23 ; 2003 c 107 s 28 ; 2004 c 215 s 30 ,31; 1Sp2021 c 6 art 2 s 75
 
-## 97C.611 SNAPPING TURTLES; LIMITS.
+## 97C.611 TURTLE SPECIES; LIMITS.
+
+### Subdivision 1. Snapping turtles.
 
 A person may not possess more than three snapping turtles of the species Chelydra serpentina without a turtle seller's license. Until new rules are adopted under section 97C.605 , a person may not take snapping turtles of a size less than ten inches wide including curvature, measured from side to side across the shell at midpoint. After new rules are adopted under section 97C.605 , a person may only take snapping turtles of a size specified in the adopted rules.
 
+### Subd. 2. Western painted turtles.
+
+(a) A person may not possess more than three Western painted turtles of the species Chrysemys picta without a turtle seller's license. Western painted turtles must be between 4 and 5-1/2 inches in shell length.
+
+(b) This subdivision does not apply to persons acting under section 97C.605, subdivision 2c, clause (4).
+
+### Subd. 3. Spiny softshell.
+
+A person may not possess spiny softshell turtles of the species Apalone spinifera after December 1, 2021, without an aquatic farm or private fish hatchery license with a turtle endorsement.
+
+### Subd. 4. Other species.
+
+A person may not possess any other species of turtle without an aquatic farm or private fish hatchery license with a turtle endorsement or as specified under section 97C.605, subdivision 2c .
+
 ### History:
 
-1986 c 386 art 3 s 54 ; 1989 c 266 s 4 ; 2002 c 351 s 24
+1986 c 386 art 3 s 54 ; 1989 c 266 s 4 ; 2002 c 351 s 24 ; 1Sp2021 c 6 art 2 s 76
 
 97C.615 [Repealed, 1989 c 266 s 5 ]
 
@@ -1880,17 +1912,17 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 ### Subd. 2. Restrictions.
 
-(a) The netting of lake whitefish and ciscoes is subject to the restrictions in this subdivision.
+(a) Netting lake whitefish and ciscoes is subject to the restrictions in this subdivision.
 
 (b) A person may not use:
 
-(1) more than two nets;
+(1) more than one net;
 
 (2) a net more than 100 feet long; or
 
 (3) a net more than three feet wide.
 
-(c) The mesh size of the nets may not be less than:
+(c) The mesh size of the net may not be less than:
 
 (1) 1-3/4 inches, stretch measure, for nets used to take ciscoes; and
 
@@ -1898,7 +1930,7 @@ Live mussels may not be harvested. A person possessing a valid resident or nonre
 
 (d) A net may not be set in water, including ice thickness, deeper than six feet.
 
-(e) The commissioner may designate waters where nets may be set so that portions of the net extend into water deeper than six feet under conditions prescribed by the commissioner to protect game fish. A pole or stake must project at least two feet above the surface of the water or ice at one end of each net.
+(e) The commissioner may designate waters where nets may be set so that portions of the net extend into water deeper than six feet under conditions prescribed by the commissioner to protect game fish. A pole or stake must project at least two feet above the surface of the water or ice at one end of the net.
 
 (f) A net may not be set within 50 feet of another net.
 
@@ -1914,7 +1946,7 @@ Lake whitefish and ciscoes taken under this section may be taken and possessed w
 
 ### History:
 
-1986 c 386 art 3 s 61 ; 1988 c 588 s 14 ; 1991 c 259 s 22 ; 1993 c 231 s 63 -65
+1986 c 386 art 3 s 61 ; 1988 c 588 s 14 ; 1991 c 259 s 22 ; 1993 c 231 s 63 -65; 1Sp2021 c 6 art 2 s 77
 
 ## 97C.811 COMMERCIAL FISHING IN INLAND WATERS.
 
@@ -2142,11 +2174,11 @@ The commissioner may issue special permits to duly licensed commercial fishing o
 
 ## 97C.836 LAKE SUPERIOR LAKE TROUT; EXPANDED ASSESSMENT HARVEST.
 
-The commissioner shall provide for taking of lake trout by licensed commercial operators in Lake Superior management zones MN-3 and MN-2 for expanded assessment and sale. The commissioner shall authorize expanded assessment taking and sale of lake trout in Lake Superior management zone MN-3 beginning annually in 2007 and zone MN-2 beginning annually in 2010. Total assessment taking and sale may not exceed 3,000 lake trout in zone MN-3 and 2,000 lake trout in zone MN-2 and may be reduced when necessary to protect the lake trout population or to manage the effects of invasive species or fish disease. Taking lake trout for expanded assessment and sale shall be allowed from June 1 to September 30, but may end earlier in the respective zones if the quotas are reached. The quotas must be reassessed at the expiration of the current ten-year Fisheries Management Plan for the Minnesota Waters of Lake Superior dated September 2006.
+The commissioner shall provide for taking of lake trout by licensed commercial operators in Lake Superior management zones MN-3 and MN-2 for expanded assessment and sale. The commissioner shall authorize expanded assessment taking and sale of lake trout in Lake Superior management zone MN-3 beginning annually in 2007 and zone MN-2 beginning annually in 2010. Total assessment taking and sale may not exceed 3,000 lake trout in zone MN-3 and 2,000 lake trout in zone MN-2 and may be reduced when necessary to protect the lake trout population or to manage the effects of invasive species or fish disease. Taking lake trout for expanded assessment and sale shall be allowed from June 1 to September 30, but may end earlier in the respective zones if the quotas are reached. The quotas must be reassessed at the expiration of the current ten-year Fisheries Management Plan for the Minnesota Waters of Lake Superior.
 
 ### History:
 
-2007 c 131 art 1 s 54
+2007 c 131 art 1 s 54 ; 1Sp2021 c 6 art 2 s 78
 
 ## 97C.841 APPRENTICE LICENSE.
 
