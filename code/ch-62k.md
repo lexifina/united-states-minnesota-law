@@ -330,7 +330,7 @@ Each designated provider network must include a sufficient number and type of pr
 
 (2) the steps that were and will be taken to address the network inadequacy and the time frame for taking these steps satisfy the standards established by the commissioner.
 
-(c) If, in its waiver application, a health carrier demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health carrier is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telemedicine, as defined in section 62A.671, subdivision 9 .
+(c) If, in its waiver application, a health carrier demonstrates to the commissioner that there are no providers of a specific type or specialty in a county, the commissioner may approve a waiver in which the health carrier is allowed to address network inadequacy in that county by providing for patient access to providers of that type or specialty via telehealth, as defined in section 62A.673, subdivision 2 .
 
 (d) The waiver shall automatically expire after one year. Upon or prior to expiration of a waiver, a health carrier unable to meet the requirements in subdivision 2 or 3 must submit a new waiver application under paragraph (a) and must also submit evidence of steps the carrier took to address the network inadequacy. When the commissioner reviews a waiver application for a network adequacy requirement which has been waived for the carrier for the most recent one-year period, the commissioner shall also examine the steps the carrier took during that one-year period to address network inadequacy, and shall only approve a subsequent waiver application that satisfies the requirements in paragraph (b), demonstrates that the carrier took the steps it proposed to address network inadequacy, and explains why the carrier continues to be unable to satisfy the requirements in subdivision 2 or 3.
 
@@ -354,7 +354,7 @@ The commissioner of health shall enforce this section.
 
 ### History:
 
-2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10
+2013 c 84 art 2 s 11 ,17; 2017 c 2 art 2 s 11 ; 2017 c 13 art 2 s 1 ; 1Sp2019 c 9 art 8 s 10 ; 1Sp2021 c 7 art 6 s 28
 
 ## 62K.105 NETWORK ADEQUACY COMPLAINTS.
 
