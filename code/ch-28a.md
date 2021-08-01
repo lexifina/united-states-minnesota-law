@@ -50,6 +50,8 @@ Section | Headnote
 
 28A.152 | COTTAGE FOODS EXEMPTION.
 
+28A.153 | WILD GAME PROCESSOR EXEMPTION.
+
 28A.16 | PERSONS SELLING LIQUOR.
 
 28A.17 | LICENSE RENEWAL.
@@ -616,21 +618,23 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 (1) an individual who prepares and sells food that is not potentially hazardous food, as defined in Minnesota Rules, part 4626.0020 , subpart 62, if the following requirements are met:
 
-(i) the prepared food offered for sale under this clause is labeled to accurately reflect the name and address of the individual preparing and selling the food, the date on which the food was prepared, and the ingredients and any possible allergens; and
+(i) the prepared food offered for sale under this clause is labeled to accurately reflect the name and the registration number or address of the individual preparing and selling the food, the date on which the food was prepared, the ingredients and any possible allergens, and the statement "These products are homemade and not subject to state inspection."; and
 
 (ii) the individual displays at the point of sale a clearly legible sign or placard stating: "These products are homemade and not subject to state inspection."; and
 
 (2) an individual who prepares and sells home-processed and home-canned food products if the following requirements are met:
 
-(i) the products are pickles, vegetables, or fruits having an equilibrium pH value of 4.6 or lower;
+(i) the products are pickles, vegetables, or fruits having an equilibrium pH value of 4.6 or lower or a water activity value of .85 or less;
 
 (ii) the products are home-processed and home-canned in Minnesota;
 
-(iii) the individual displays at the point of sale a clearly legible sign or placard stating: "These canned goods are homemade and not subject to state inspection."; and
+(iii) the individual displays at the point of sale a clearly legible sign or placard stating: "These products are homemade and not subject to state inspection."; and
 
-(iv) each container of the product sold or offered for sale under this clause is accurately labeled to provide the name and address of the individual who processed and canned the goods, the date on which the goods were processed and canned, and ingredients and any possible allergens.
+(iv) each container of the product sold or offered for sale under this clause is accurately labeled to provide the name and the registration number or address of the individual who processed and canned the goods, the date on which the goods were processed and canned, ingredients and any possible allergens, and the statement "These products are homemade and not subject to state inspection."
 
 (b) An individual who qualifies for an exemption under paragraph (a), clause (2), is also exempt from the provisions of sections 31.31 and 31.392 .
+
+(c) An individual who qualifies for an exemption under paragraph (a) may organize the individual's cottage food business as a business entity recognized by state law.
 
 ### Subd. 2. Direct sales to consumers.
 
@@ -650,17 +654,17 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 ### Subd. 3. Limitation on sales.
 
-An individual selling exempt foods under this section is limited to total sales with gross receipts of $18,000 or less in a calendar year.
+An individual selling exempt foods under this section is limited to total sales with gross receipts of $78,000 or less in a calendar year.
 
 ### Subd. 4. Registration.
 
-An individual who prepares and sells exempt food under subdivision 1 must register annually with the commissioner. The annual registration fee is $50. An individual with $5,000 or less in annual gross receipts from the sale of exempt food under this section is not required to pay the registration fee.
+An individual who prepares and sells exempt food under subdivision 1 must register annually with the commissioner. The commissioner shall register an individual within 30 days of submitting a complete registration to the commissioner. A registration shall be deemed accepted after 30 days following an individual's complete registration to the commissioner. The annual registration fee is $50. An individual with $5,000 or less in annual gross receipts from the sale of exempt food under this section is not required to pay the registration fee. By January 1, 2022, the commissioner shall adjust the gross receipts amount of this fee exemption based on the consumer price index using 2002 as the index year for the $5,000 gross receipts exemption.
 
 ### Subd. 5. Training.
 
-(a) An individual with gross receipts between $5,000 and $18,000 in a calendar year from the sale of exempt food under this section must complete a safe food handling training course that is approved by the commissioner before registering under subdivision 4. The training shall not exceed eight hours and must be completed every three years while the individual is registered under subdivision 4.
+(a) An individual who sells exempt food under this section and is required to pay the registration fee in subdivision 4 must complete a safe food handling training course that is approved by the commissioner before registering under subdivision 4. The training shall not exceed eight hours and must be completed every three years while the individual is registered under subdivision 4.
 
-(b) An individual with gross receipts of less than $5,000 in a calendar year from the sale of exempt food under this section must satisfactorily complete an online course and exam as approved by the commissioner before registering under subdivision 4. The commissioner shall offer the online course and exam under this paragraph at no cost to the individual.
+(b) An individual who sells exempt food under this section and is exempt from paying the registration fee in subdivision 4 must satisfactorily complete an online course and exam as approved by the commissioner before registering under subdivision 4. The commissioner shall offer the online course and exam under this paragraph at no cost to the individual.
 
 ### Subd. 6. Local ordinances.
 
@@ -672,7 +676,43 @@ A cottage foods account is created as a separate account in the agricultural fun
 
 ### History:
 
-1Sp2015 c 4 art 2 s 53 ; 2017 c 88 art 2 s 53
+1Sp2015 c 4 art 2 s 53 ; 2017 c 88 art 2 s 53 ; 2021 c 28 s 7 -10
+
+## 28A.153 WILD GAME PROCESSOR EXEMPTION.
+
+### Subdivision 1. Licensing provisions applicability.
+
+The licensing provisions of sections 28A.01 to 28A.16 do not apply to an individual who processes wild game or fowl as described in section 31A.15, subdivision 1 , clause (2), if the following requirements are met:
+
+(1) the individual does not own an operation subject to the licensing provisions of sections 28A.01 to 28A.16 ;
+
+(2) the individual's operation is limited to the handling of raw products, to include cutting, grinding, and packaging, and without further preparation of the wild game or fowl products;
+
+(3) the individual does not add any additional ingredients to the wild game or fowl products;
+
+(4) the wild game or fowl products are not donated or sold; and
+
+(5) all wild game or fowl products are packaged and labeled as "Not for Sale."
+
+### Subd. 2. Sales limitation.
+
+An individual processing wild game or fowl under this section is limited to total services with gross receipts of $20,000 or less in a calendar year or the processing of 200 deer in a calendar year, whichever is greater.
+
+### Subd. 3. Registration.
+
+Individuals processing wild game under this section are encouraged to register annually with the commissioner. The commissioner must not assess a registration fee.
+
+### Subd. 4. Permit exemption.
+
+An individual processing wild game under this section is not required to obtain a custom processing permit under section 28A.04, subdivision 2 .
+
+### Subd. 5. Chronic wasting disease.
+
+If a white-tailed deer was harvested from a chronic wasting disease management area established by the commissioner of natural resources, an individual processing wild game under this section must dispose of the carcass through any disposal method approved for the management area in Department of Natural Resources hunting rules.
+
+### History:
+
+2021 c 28 s 11
 
 ## 28A.16 PERSONS SELLING LIQUOR.
 
