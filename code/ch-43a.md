@@ -88,6 +88,8 @@ Section | Headnote
 
 43A.23 | CONTRACTING AUTHORITY.
 
+43A.231 | PROCUREMENT OF A PHARMACY BENEFIT MANAGER AND A PLATFORM TECHNOLOGY VENDOR.
+
 43A.24 | ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
 43A.241 | INSURANCE CONTRIBUTIONS; FORMER EMPLOYEES.
@@ -732,7 +734,7 @@ Unclassified positions are held by employees who are:
 
 ### Subd. 1a. Additional unclassified positions.
 
-Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Office of MN.IT Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
+Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Department of Information Technology Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
 
 A position designated by an appointing authority according to this subdivision must meet the following standards and criteria:
 
@@ -776,7 +778,7 @@ A person may not be employed as a student worker in the unclassified service und
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25
+1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25 ; 2021 c 31 art 2 s 16
 
 ## 43A.081
 
@@ -1575,6 +1577,136 @@ For participants in the state employee group insurance program, the commissioner
 ### History:
 
 1981 c 210 s 23 ; 1983 c 290 s 1 ; 1983 c 301 s 101 ; 1984 c 544 s 81 ; 1984 c 642 s 2 ; 1988 c 667 s 12 ,13; 1990 c 571 s 28 ; 1991 c 199 art 2 s 1 ; 1998 c 386 art 2 s 20 ; 1999 c 250 art 1 s 73 ,74; 2000 c 394 art 2 s 1 ; 2005 c 156 art 3 s 1 ; 2007 c 35 s 2 ; 2007 c 147 art 12 s 1 ; 2008 c 204 s 20,42 ; 2008 c 358 art 4 s 1 ; 2009 c 94 art 3 s 7 ; 2009 c 101 art 2 s 109 ; 2013 c 84 art 1 s 1 ; 2013 c 108 art 12 s 2 ; 2017 c 99 s 1
+
+## 43A.231 PROCUREMENT OF A PHARMACY BENEFIT MANAGER AND A PLATFORM TECHNOLOGY VENDOR.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the following terms have the meanings given.
+
+(b) "Market check" means a technology-driven evaluation of prescription drug pricing based on benchmarks derived from reverse auction processes conducted in the United States over the immediately preceding 12 months.
+
+(c) "Pharmacy benefit management services" means:
+
+(1) the procurement of prescription drugs at a negotiated rate for dispensation within the State Employees Group Insurance Program (SEGIP) to enrollees;
+
+(2) the administration and management of the prescription drug benefit under SEGIP; and
+
+(3) any services defined in section 62W.02, subdivisions 8 , 12, and 15, paragraph (a).
+
+(d) "Pharmacy benefit manager" has the meaning given in section 62W.02, subdivision 15, paragraph (a).
+
+(e) "Price" means the projected cost of a bid for providing pharmacy benefit management services over the duration of the contract.
+
+(f) "Reverse auction" means an automated bidding process conducted online that starts with an opening price and allows qualified bidders to counteroffer a lower price for multiple rounds of bidding.
+
+(g) "SEGIP" means the State Employees Group Insurance Program under sections 43A.22 to 43A.31 .
+
+### Subd. 2. Purpose.
+
+The purpose of this section is to optimize prescription drug savings in SEGIP through:
+
+(1) contracting with a pharmacy benefit manager to manage and administer the prescription drug benefit for SEGIP;
+
+(2) the adoption of a reverse auction process for the selection of a pharmacy benefit manager;
+
+(3) providing a process for the electronic review and validation of pharmacy benefit manager claims invoices for the purpose of reconciling pharmacy bills;
+
+(4) market checks of the pharmacy benefit manager's prescription drug pricing; and
+
+(5) limiting independent pharmacies from unsustainable reimbursement practices.
+
+### Subd. 3. Procurement of a pharmacy benefit manager.
+
+(a) Notwithstanding any law to the contrary, the commissioner of management and budget shall procure a contract for the services of a pharmacy benefit manager to administer the prescription drug benefit and pharmacy benefit management services, effective January 1, 2023.
+
+(b) For the contract effective January 1, 2023, the commissioner shall conduct a reverse auction as described in this section to select the pharmacy benefit manager and use a reverse auction for procurement of subsequent pharmacy benefit manager contracts as provided in subdivision 5, paragraph (b).
+
+(c) In consultation with the technology platform vendor selected under subdivision 4, the commissioner shall specify the terms of a participant bidding agreement that all bidders must accept as a prerequisite for participation in the reverse auction process, including:
+
+(1) common definitions;
+
+(2) prescription drug classifications;
+
+(3) retail pricing rules, including maximum allowable cost price lists and dispensing fees; and
+
+(4) any other contract terms the commissioner deems necessary to further the purpose of this section as specified under subdivision 2.
+
+(d) A pharmacy benefit manager who submits a bid under this subdivision must provide the commissioner access to complete pharmacy claims data necessary for the commissioner to conduct the reverse auction and to carry out administrative and management duties.
+
+(e) The terms of a contract entered into under this subdivision shall not be modified by the pharmacy benefit manager except with the approval of the commissioner.
+
+(f) The commissioner may structure the contract awarded under this subdivision to pay the cost of the technology platform and the associated professional services contracted for under this subdivision by assessing a fee per prescription to be paid directly by the pharmacy benefit manager to the technology platform vendor.
+
+(g) The commissioner must perform annual market checks on pharmacy benefit manager services performed by the pharmacy benefit manager during the term of the contract. A market check performed under this paragraph may include an evaluation of the effect of alternative drug pricing metrics, such as the national average drug acquisition cost and average wholesale price, on the cost of prescription drugs and savings to the state.
+
+(h) The commissioner shall make regular, periodic payment of invoices within the time periods specified in the contract based on the automated adjudication of invoiced claims using the technology platform to validate that claims payments comply with the terms of the contract.
+
+(i) The joint labor-management committee on health plans shall assist in the process through which the commissioner conducts the reverse auction, evaluation, and comparison of the competing pharmacy benefit manager bids for award of the contract.
+
+### Subd. 4. Technology platform.
+
+(a) At least three months before the reverse auction process is scheduled to be completed, the commissioner shall procure through a competitive bidding process a contract with a professional services vendor for a technology platform and any associated professional services necessary to operate the platform to:
+
+(1) evaluate the qualifications of prospective pharmacy benefit manager bidders for the pharmacy benefit manager procurement;
+
+(2) automatically adjudicate prescription drug claims; and
+
+(3) collect data on pharmacy reimbursement.
+
+(b) The platform procured under paragraph (a) must have the following capabilities to ensure optimal performance of the reverse auction and security of data:
+
+(1) host and conduct an online automated reverse auction:
+
+(i) using a software application and high-performance data infrastructure to intake, cleanse, and normalize pharmacy benefit manager data; and
+
+(ii) with development methods and information security standards that have been validated by receiving Service Organization Control 2 (SOC 2) and National Institute of Standards and Technology certification;
+
+(2) automate repricing of diverse and complex pharmacy benefit manager prescription drug pricing proposals to enable direct comparisons of the price of bids using all annual claims data available for the program using code-based classification or prescription drugs from nationally accepted drug sources;
+
+(3) simultaneously evaluate, within six hours, diverse and complex multiple proposals from full-service pharmacy benefit managers that shall include at least guaranteed net cost, Average Wholesale Price and National Average Drug Acquisition Cost (NADAC) pricing models, as well as proposals from pharmacy benefit administrators and specialty drug and rebate carve-out services providers;
+
+(4) produce an automated report and analysis of bids, including ranking of bids on the comparative costs and qualitative aspects of the costs within six hours after the close of each round of reverse auction bidding; and
+
+(5) after the close of the reverse auction process, perform an electronic, line-by-line, claim-by-claim review of all invoiced pharmacy benefit manager claims within six hours of receipt that allows for an online comparison of pharmacy benefit manager invoices and identifies all deviations from the specific terms of the services contract resulting from the reverse auction.
+
+(c) The commissioner may require additional capabilities or more rigorous standards than those specified in paragraph (b).
+
+(d) The commissioner shall not award the platform technology vendor contract under this subdivision to:
+
+(1) a pharmacy benefit manager;
+
+(2) a subsidiary or affiliate of a pharmacy benefit manager; or
+
+(3) a vendor who is managed by a pharmacy benefit manager or who receives, directly or indirectly, remuneration from a pharmacy benefit manager for aggregating clients into a contractual relationship with a pharmacy benefit manager.
+
+(e) The vendor who is awarded the contract under this subdivision must not subcontract any part of the reverse auction process or the review described under paragraph (b), clause (5).
+
+### Subd. 5. Report; savings determination; process for selecting successor pharmacy benefit manager.
+
+(a) The commissioner of management and budget, with the assistance of an actuarial consultant, shall compare the following: (1) actual, electronically adjudicated prescription drug costs under the first two years of the contract that begins on January 1, 2023, with a pharmacy benefit manager that was selected by the reverse auction; and (2) a projection of what prescription drug costs would have been for those same two years under the pharmacy benefit manager contract in effect from 2018 to 2022, with appropriate adjustment for any adopted formulary or beneficiary utilization changes. The projection must use industry-recognized data sources. The commissioner of management and budget shall report the results of the comparison to the legislative auditor and to the chairs and ranking minority members of the committees in the senate and house of representatives with jurisdiction over state government finance and policy by March 1, 2025.
+
+(b) The commissioner of management and budget must require the actuarial consultant to take appropriate measures to ensure that the consultant's work is not compromised by a conflict of interest.
+
+(c) By April 1, 2025, the legislative auditor shall provide a report to the commissioner of management and budget and to the chairs and ranking minority members of the committees in the senate and house of representatives with jurisdiction over state government finance and policy. The legislative auditor's report must make a determination as to whether the commissioner's report accurately performs the comparison required under paragraph (a).
+
+(d) The technology platform vendor shall provide to the commissioner of management and budget and to the legislative auditor the electronically adjudicated prescription drug data and any other support or assistance required by the commissioner of management and budget to prepare a report and for the legislative auditor to validate the accuracy of the commissioner's results of the comparison, by deadlines established by the commissioner of management and budget and the legislative auditor. Individual-identifying data received from the technology platform vendor is private data on individuals, as defined by section 13.02, subdivision 12 .
+
+(e) If the commissioner of management and budget determines that savings on prescription drug costs were not achieved, based on the comparison required under paragraph (a), with appropriate adjustment for any adopted formulary or beneficiary utilization changes, the commissioner may forego the use of a reverse auction for procurement of a successor pharmacy benefit manager contract. If the commissioner of management and budget determines that savings have been achieved, the commissioner must select the successor pharmacy benefit manager contract using the reverse auction process described in this section. If the commissioner's comparison in paragraph (a) finds that savings are not achieved, the commissioner's report under paragraph (a) must include the commissioner's findings that support a determination that savings were not achieved, analysis of the factors that caused a failure to achieve savings, and recommendations for how savings could be achieved in the next contract with a pharmacy benefit manager.
+
+### Subd. 6. Data protections.
+
+The commissioner of management and budget may only enter into an agreement with a technology platform vendor if the agreement provides privacy protections for data collected and maintained by the technology platform vendor, including:
+
+(1) procedures for the prevention of unauthorized access or use;
+
+(2) a prohibition on the sale of data collected and maintained as provided in the agreement; and
+
+(3) a prohibition on dissemination of data unless authorized by state or federal law or the agreement.
+
+### History:
+
+1Sp2021 c 12 art 2 s 8
 
 ## 43A.24 ELIGIBILITY FOR STATE PAID INSURANCE AND BENEFITS.
 
