@@ -320,6 +320,26 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (e) The board must ensure that any information provided by navigators, in-person assisters, the call center, or other customer assistance portals be accessible to persons with disabilities and that information provided on public health care programs include information on other coverage options available to persons with disabilities.
 
+### Subd. 4a. Background study required.
+
+(a) The board must initiate background studies under section 245C.031 of:
+
+(1) each navigator;
+
+(2) each in-person assister; and
+
+(3) each certified application counselor.
+
+(b) The board may initiate the background studies required by paragraph (a) using the online NETStudy 2.0 system operated by the commissioner of human services.
+
+(c) The board shall not permit any individual to provide any service or function listed in paragraph (a) until the board has received notification from the commissioner of human services indicating that the individual:
+
+(1) is not disqualified under chapter 245C; or
+
+(2) is disqualified, but has received a set aside from the board of that disqualification according to sections 245C.22 and 245C.23 .
+
+(d) The board or its delegate shall review a reconsideration request of an individual in paragraph (a), including granting a set aside, according to the procedures and criteria in chapter 245C. The board shall notify the individual and the Department of Human Services of the board's decision.
+
 ### Subd. 5. Health carrier and health plan requirements; participation.
 
 (a) Beginning January 1, 2015, the board may establish certification requirements for health carriers and health plans to be offered through MNsure that satisfy federal requirements under section 1311(c)(1) of the Affordable Care Act, Public Law 111-148.
@@ -404,7 +424,7 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (c) The board shall consult with Indian tribes and organizations regarding the operation of MNsure.
 
-(d) Beginning March 15, 2016, and each March 15 thereafter, the board shall submit a report to the chairs and ranking minority members of the committees in the senate and house of representatives with primary jurisdiction over commerce, health, and human services on all the agreements entered into with the chief information officer of the Office of MN.IT Services, or the commissioners of human services, health, or commerce in accordance with this subdivision. The report shall include the agency in which the agreement is with; the time period of the agreement; the purpose of the agreement; and a summary of the terms of the agreement. A copy of the agreement must be submitted to the extent practicable.
+(d) Beginning March 15, 2016, and each March 15 thereafter, the board shall submit a report to the chairs and ranking minority members of the committees in the senate and house of representatives with primary jurisdiction over commerce, health, and human services on all the agreements entered into with the chief information officer of the Department of Information Technology Services, or the commissioners of human services, health, or commerce in accordance with this subdivision. The report shall include the agency in which the agreement is with; the time period of the agreement; the purpose of the agreement; and a summary of the terms of the agreement. A copy of the agreement must be submitted to the extent practicable.
 
 ### Subd. 8. Rulemaking.
 
@@ -430,7 +450,7 @@ MNsure is prohibited from certifying, selecting, or offering products and polici
 
 The MNsure Board shall provide quarterly reports to the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services policy and finance on:
 
-(1) interagency agreements or service-level agreements and any renewals or extensions of existing interagency or service-level agreements with a state department under section 15.01 , state agency under section 15.012 , or the Office of MN.IT Services, with a value of more than $100,000, or related agreements with the same department or agency with a cumulative value of more than $100,000; and
+(1) interagency agreements or service-level agreements and any renewals or extensions of existing interagency or service-level agreements with a state department under section 15.01 , state agency under section 15.012 , or the Department of Information Technology Services, with a value of more than $100,000, or related agreements with the same department or agency with a cumulative value of more than $100,000; and
 
 (2) transfers of appropriations of more than $100,000 between accounts within or between agencies.
 
@@ -438,7 +458,7 @@ The report must include the statutory citation authorizing the agreement, transf
 
 ### History:
 
-2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2
+2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 2 s 1
 
 ## 62V.051 MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
 
@@ -456,7 +476,7 @@ For purposes of this section, "Minnesota eligibility system" means the system th
 
 ### Subd. 2. Establishment; committee membership; costs.
 
-(a) The Minnesota Eligibility System Executive Steering Committee is established to provide recommendations to the MNsure board, the commissioner of human services, and the commissioner of MN.IT services on the governance, administration, and business operations of the Minnesota eligibility system. The steering committee shall be composed of:
+(a) The Minnesota Eligibility System Executive Steering Committee is established to provide recommendations to the MNsure board, the commissioner of human services, and the commissioner of information technology services on the governance, administration, and business operations of the Minnesota eligibility system. The steering committee shall be composed of:
 
 (1) two members appointed by the commissioner of human services;
 
@@ -464,11 +484,11 @@ For purposes of this section, "Minnesota eligibility system" means the system th
 
 (3) two members appointed jointly by the Association of Minnesota Counties, the Minnesota Inter-County Association, and the Minnesota Association of County Social Service Administrators. One member appointed under this clause shall represent counties within the seven-county metropolitan area, and one member shall represent counties outside the seven-county metropolitan area; and
 
-(4) two nonvoting members appointed by the commissioner of MN.IT services.
+(4) two nonvoting members appointed by the commissioner of information technology services.
 
-(b) One member appointed by the commissioner of human services and one member appointed by the commissioner of MN.IT services shall serve as co-chairpersons for the steering committee.
+(b) One member appointed by the commissioner of human services and one member appointed by the commissioner of information technology services shall serve as co-chairpersons for the steering committee.
 
-(c) Steering committee costs must be paid from the budgets of the Department of Human Services, the Office of MN.IT Services, and MNsure.
+(c) Steering committee costs must be paid from the budgets of the Department of Human Services, the Department of Information Technology Services, and MNsure.
 
 ### Subd. 3. Duties.
 
@@ -492,11 +512,11 @@ The Minnesota Eligibility System Executive Steering Committee shall provide reco
 
 ### Subd. 5. Administrative structure.
 
-The Office of MN.IT Services shall be responsible for the design, build, maintenance, operation, and upgrade of the information technology for the Minnesota eligibility system. In carrying out its duties, the office shall consider recommendations made by the steering committee.
+The Department of Information Technology Services shall be responsible for the design, build, maintenance, operation, and upgrade of the information technology for the Minnesota eligibility system. In carrying out its duties, the office shall consider recommendations made by the steering committee.
 
 ### History:
 
-2016 c 163 art 4 s 2
+2016 c 163 art 4 s 2 ; 2021 c 31 art 2 s 16
 
 ## 62V.06 DATA PRACTICES.
 
