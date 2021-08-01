@@ -1418,6 +1418,8 @@ A person who is an agricultural pesticide dealer, or is a licensed pesticide dea
 
 (c) A person licensed under this section is considered qualified and is not required to verify, document, or otherwise prove a particular need prior to use, except as required by the federal label.
 
+(d) A person who uses a general-use sanitizer or disinfectant for hire in response to COVID-19 is exempt from the commercial applicator license requirements under this section.
+
 ### Subd. 2. Responsibility.
 
 A person required to be licensed under this section who performs pesticide applications for hire or who employs a licensed applicator to perform pesticide application for pro rata compensation is responsible for proper application of the pesticide or device.
@@ -1464,7 +1466,7 @@ A commercial applicator license:
 
 ### History:
 
-1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7 ; 2017 c 88 art 2 s 17
+1987 c 358 s 75 ; 1989 c 326 art 5 s 39 -41; 1993 c 283 s 2 ,3; 1996 c 330 s 6 ; 1997 c 7 art 1 s 8 ; 1Sp2005 c 1 art 1 s 21 ; 2007 c 45 art 1 s 25 ; 1Sp2015 c 4 art 2 s 7 ; 2017 c 88 art 2 s 17 ; 2021 c 28 s 5
 
 ## 18B.34 NONCOMMERCIAL APPLICATOR LICENSE.
 
