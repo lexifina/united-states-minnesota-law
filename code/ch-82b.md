@@ -76,6 +76,8 @@ Section | Headnote
 
 82B.24 | PRIVATE RIGHT OF ACTION.
 
+82B.25 | VALUATION BIAS.
+
 82B.02 [Repealed, 2009 c 63 s 77]
 
 ## 82B.021 DEFINITIONS.
@@ -136,6 +138,10 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 "Appraisal Subcommittee" means the appraisal subcommittee of the Federal Financial Institutions Examinations Council under United States Code, title 12, section 3301 et seq.
 
+### Subd. 14a. Evaluation.
+
+"Evaluation" means an estimate of the value of real property, made in accordance with the Interagency Appraisal and Evaluation Guidelines provided to an entity regulated by a federal financial institution's regulatory agency, for use in a real estate-related financial transaction for which an appraisal is not required by federal law.
+
 ### Subd. 15. Federal financial institutions regulatory agency.
 
 "Federal financial institutions regulatory agency" means the Board of Governors of the Federal Reserve System, Consumer Financial Protection Bureau, the Federal Deposit Insurance Corporation, the Office of the Comptroller of the Currency, or the National Credit Union Administration.
@@ -144,13 +150,17 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 "Federally related transaction" means any real estate related financial transaction that a federal financial institutions regulatory agency or the federal Resolution Trust Corporation engages in, contracts for, or regulates; and that requires the services of a licensed or certified real estate appraiser.
 
+### Subd. 16a. Interagency Appraisal and Evaluation Guidelines.
+
+"Interagency Appraisal and Evaluation Guidelines" means the appraisal and evaluation guidelines provided by a federal financial institution's regulatory agency, as provided by Federal Register, volume 75, page 77450 (2010), as amended.
+
 ### Subd. 17.
 
 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 ### Subd. 18. Licensed real property appraiser.
 
-"Licensed real property appraiser" means an individual licensed under this chapter to perform appraisals on noncomplex one-family to four-family residential units or agricultural property having a transactional value of less than $1,000,000 and complex one-family to four-family residential units or agricultural property having a transactional value of less than $250,000.
+"Licensed real property appraiser" means an individual licensed under this chapter to perform appraisals on noncomplex one-family to four-family residential units or agricultural property having a transactional value of less than $1,000,000 and complex one-family to four-family residential units or agricultural property having a transactional value of less than $400,000.
 
 ### Subd. 19. Market analysis; broker price opinion.
 
@@ -208,7 +218,7 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 ### History:
 
-2009 c 63 s 61 ; 2011 c 15 s 5 ; 1Sp2019 c 7 art 10 s 3 ,4
+2009 c 63 s 61 ; 2011 c 15 s 5 ; 1Sp2019 c 7 art 10 s 3 ,4; 2021 c 16 s 6 ,7; 1Sp2021 c 4 art 3 s 25
 
 ## 82B.03 PROHIBITIONS.
 
@@ -228,9 +238,13 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 (c) If a real estate appraisal is made by a person who is exempt from licensing under this subdivision, the person for whom the appraisal is conducted must be given written notice that the appraisal was not conducted by a licensed appraiser, and the appraisal report must clearly state that it was conducted by an interested party and not by a licensed real estate appraiser.
 
+### Subd. 3. Evaluation.
+
+A licensed real estate appraiser may provide an evaluation. When providing an evaluation, a licensed real estate appraiser is not engaged in real estate appraisal activity and is not subject to this chapter. An evaluation by a licensed real estate appraiser under this subdivision must contain a disclosure that the evaluation is not an appraisal.
+
 ### History:
 
-1989 c 341 art 1 s 2 ; 1993 c 257 s 44
+1989 c 341 art 1 s 2 ; 1993 c 257 s 44 ; 2021 c 16 s 8
 
 ## 82B.035 EXEMPTION.
 
@@ -662,7 +676,7 @@ The scope of practice for a trainee real property appraiser is the appraisal of 
 
 ### Subd. 3. Licensed residential real property appraiser.
 
-A licensed residential real property appraiser may appraise noncomplex residential property or agricultural property having a transaction value less than $1,000,000 and complex residential or agricultural property having a transaction value less than $250,000.
+A licensed residential real property appraiser may appraise noncomplex residential property or agricultural property having a transaction value less than $1,000,000 and complex residential or agricultural property having a transaction value less than $400,000.
 
 ### Subd. 4. Certified residential real property appraiser.
 
@@ -690,7 +704,7 @@ If more than 12 months are necessary to complete the assignment, a new temporary
 
 ### History:
 
-1989 c 341 art 1 s 11 ; 1991 c 97 s 4 ; 1992 c 363 art 1 s 3 ; 1992 c 587 art 4 s 1 ,2; 1993 c 309 s 25 ; 2005 c 100 s 11 ; 2006 c 235 s 2 ,3; 2011 c 108 s 45 ; 1Sp2019 c 7 art 10 s 8 ,9
+1989 c 341 art 1 s 11 ; 1991 c 97 s 4 ; 1992 c 363 art 1 s 3 ; 1992 c 587 art 4 s 1 ,2; 1993 c 309 s 25 ; 2005 c 100 s 11 ; 2006 c 235 s 2 ,3; 2011 c 108 s 45 ; 1Sp2019 c 7 art 10 s 8 ,9; 1Sp2021 c 4 art 3 s 26
 
 82B.12 MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
@@ -912,9 +926,13 @@ In addition to the requirements of subdivisions 1 and 2, an appraiser must:
 
 Failure to comply with the provisions of this section is a prohibited practice under section 82B.20 , subdivision 2, clause (17).
 
+### Subd. 5. Evaluation.
+
+When providing an evaluation, a licensed real estate appraiser is not required to comply with the Uniform Standards of Professional Appraisal Practice.
+
 ### History:
 
-2009 c 63 s 75 ; 2012 c 187 art 1 s 14 ; 2019 c 59 s 5 ; 1Sp2019 c 7 art 10 s 11
+2009 c 63 s 75 ; 2012 c 187 art 1 s 14 ; 2019 c 59 s 5 ; 1Sp2019 c 7 art 10 s 11 ; 2021 c 16 s 9
 
 ## 82B.20 PROHIBITED PRACTICES.
 
@@ -1077,3 +1095,19 @@ The remedies provided in this section are cumulative and do not restrict any oth
 ### History:
 
 2007 c 74 s 6 ; 2017 c 37 s 5
+
+## 82B.25 VALUATION BIAS.
+
+### Subdivision 1. Definition.
+
+For the purposes of this section, "valuation bias" means to explicitly, implicitly, or structurally select and apply data to an appraisal methodology or technique in a biased manner that harms a protected class, as defined by the Fair Housing Act of 1968, as amended.
+
+### Subd. 2. Education.
+
+Within two years of receiving a license under this chapter and as required by the Appraiser Qualifications Board, a real property appraiser shall provide to the commissioner evidence of satisfactory completion of a continuing education course on the valuation bias of real property.
+
+### History:
+
+2021 c 16 s 10
+
+NOTE: A real property appraiser who has received a license prior to September 1, 2021, must complete the course required by this section by August 31, 2023. Laws 2021, chapter 16, section 10, the effective date.
