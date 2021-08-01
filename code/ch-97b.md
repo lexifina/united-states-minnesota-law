@@ -570,9 +570,13 @@ For the purpose of this section, "accompanied" means to stay within a distance o
 
 (d) An apprentice-hunter-validation holder must obtain all required licenses and stamps.
 
+### Subd. 3. Apprentice-hunter validation; fee.
+
+The fee for an apprentice-hunter validation is $3.50. Fees collected must be deposited in the firearms safety training account, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , and issuing fees collected under section 97A.485, subdivision 6, and are appropriated annually to the Enforcement Division of the Department of Natural Resources for administering the firearm safety course program.
+
 ### History:
 
-2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38 ; 2013 c 121 s 43
+2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38 ; 2013 c 121 s 43 ; 1Sp2021 c 6 art 2 s 63
 
 ## 97B.025 HUNTER AND TRAPPER EDUCATION.
 
@@ -664,11 +668,11 @@ The commissioner may not impose restrictions on the possession, transportation, 
 
 ## 97B.036 CROSSBOW HUNTING DURING FIREARMS SEASON.
 
-Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, bear, or turkey by crossbow during the respective regular firearms seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular firearms deer, bear, or turkey season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person taking deer, bear, or turkey by crossbow under this section must have a valid firearms license to take the respective game.
+Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, bear, or turkey by crossbow during the respective firearms seasons. The transportation requirements of section 97B.051 apply to crossbows during the firearms deer, bear, or turkey season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person taking deer, bear, or turkey by crossbow under this section must have a valid license to take the respective game by firearm. This section does not allow the use of a crossbow by licensed muzzleloader hunters during the muzzleloader firearms deer season under section 97B.311 .
 
 ### History:
 
-2007 c 131 art 1 s 38 ; 2008 c 368 art 2 s 41
+2007 c 131 art 1 s 38 ; 2008 c 368 art 2 s 41 ; 1Sp2021 c 6 art 2 s 64
 
 ## 97B.037 CROSSBOW HUNTING; AGE 60 OR OVER.
 
@@ -768,7 +772,15 @@ Except as specified under section 97B.055, subdivision 2 , a person may not tran
 
 ### Subd. 2. Restrictions related to motor vehicles.
 
-A person may not take a wild animal with a firearm or by archery from a motor vehicle except as permitted in this section. Notwithstanding section 97B.091 , a person may transport a bow uncased while in a motorized watercraft and may take rough fish while in the boat as provided in section 97C.376, subdivision 3 .
+(a) A person may not take a wild animal with a firearm or by archery from a motor vehicle except as permitted in this section.
+
+(b) A person may not shoot at a decoy of a wild animal that is placed by a licensed peace officer by:
+
+(1) discharging a firearm from a motor vehicle; or
+
+(2) discharging an arrow from a bow from a motor vehicle.
+
+(c) Notwithstanding section 97B.091 , a person may transport a bow uncased while in a motorized watercraft and may take rough fish while in the boat as provided in section 97C.376, subdivision 3 .
 
 ### Subd. 3. Hunting from vehicle by disabled hunters.
 
@@ -796,7 +808,7 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ### History:
 
-1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44
+1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44 ; 1Sp2021 c 6 art 2 s 65
 
 97B.061 [Repealed, 2014 c 290 s 70 ]
 
@@ -1112,15 +1124,15 @@ This section does not prohibit the use of:
 
 (d) If the motor vehicle under paragraph (b) or (c) does not have a trunk, the firearm or bow must be placed in the rearmost location of the vehicle.
 
-(e) This section does not apply to night vision or thermal imaging equipment possessed by:
+(e) This section does not apply to night vision, night vision enhanced with an infrared illuminator, or thermal imaging equipment possessed by:
 
 (1) peace officers or military personnel while exercising their duties; or
 
-(2) a person taking coyote or fox as provided under section 97B.075 and rules adopted under section 97B.605 .
+(2) a person taking coyote or fox as provided under section 97B.075 and rules adopted under section 97B.605 , but the equipment must not be possessed during the regular firearms deer season.
 
 ### History:
 
-2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44 ; 2014 c 290 s 41 ; 1Sp2019 c 4 art 3 s 57
+2007 c 131 art 1 s 41 ; 2009 c 176 art 2 s 44 ; 2014 c 290 s 41 ; 1Sp2019 c 4 art 3 s 57 ; 1Sp2021 c 6 art 2 s 66
 
 ## 97B.091 USING MOTOR VEHICLES TO CHASE WILD ANIMALS PROHIBITED.
 
@@ -2176,7 +2188,7 @@ A person who is authorized to take a great horned owl under a federal permit doe
 
 (3) resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and
 
-(4) residents and nonresidents hunting on licenses issued under section 97A.475, subdivision 2 , clause (18); or 3, paragraph (a), clause (14).
+(4) residents and nonresidents hunting on licenses issued under section 97A.475, subdivision 2 , clause (20); or 3, paragraph (a), clause (16).
 
 ### Subd. 2.
 
@@ -2188,7 +2200,7 @@ A person may not take pheasants between the evening time that the commissioner e
 
 ### History:
 
-1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99 ; 2012 c 277 art 2 s 30 ,38
+1986 c 386 art 2 s 60 ; 1988 c 588 s 7 ; 1991 c 259 s 23 ; 1997 c 216 s 85 ; 2002 c 323 s 13 ; 2007 c 57 art 1 s 99 ; 2012 c 277 art 2 s 30 ,38; 1Sp2021 c 6 art 2 s 67
 
 ## 97B.716 PRAIRIE CHICKENS.
 
@@ -2280,11 +2292,11 @@ The commissioner shall prescribe a 124-day open season and restrictions for taki
 
 (b) Residents under age 18 or over age 65; resident disabled veterans with a license issued under section 97A.441, subdivision 6a ; and persons hunting on their own property are not required to possess a stamp validation under this section.
 
-(c) Residents and nonresidents with licenses issued under section 97A.475, subdivision 2 , clause (18); or 3, paragraph (a), clause (14), are not required to possess a stamp validation under this section.
+(c) Residents and nonresidents with licenses issued under section 97A.475, subdivision 2 , clause (20); or 3, paragraph (a), clause (16), are not required to possess a stamp validation under this section.
 
 ### History:
 
-1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38
+1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38; 1Sp2021 c 6 art 2 s 68
 
 ## 97B.802 SPECIAL CANADA-GOOSE SEASON; LICENSE REQUIRED.
 
@@ -2352,7 +2364,7 @@ A person may not leave decoys in public waters between sunset and one hour befor
 
 ### Subd. 4a. Restrictions on certain motorized decoys.
 
-From the opening day of the duck season through the Saturday nearest October 8, a person may not use a motorized decoy, or other motorized device designed to attract migratory waterfowl. During the remainder of the duck season, the commissioner may, by rule, designate all or any portion of a wetland or lake closed to the use of motorized decoys or motorized devices designed to attract migratory waterfowl. On water bodies and lands fully contained within wildlife management area boundaries, a person may not use motorized decoys or motorized devices designed to attract migratory waterfowl at any time during the duck season.
+During the duck season, the commissioner may, by rule, designate all or any portion of a wetland or lake closed to the use of motorized decoys or motorized devices designed to attract migratory waterfowl.
 
 ### Subd. 5. Rules governing blinds.
 
@@ -2360,7 +2372,7 @@ The commissioner may adopt rules for the use of blinds on public lands and publi
 
 ### History:
 
-1986 c 386 art 2 s 66 ; 1988 c 587 s 2 ; 1988 c 677 s 2 ; 1993 c 231 s 44 ; 2002 c 351 s 20 ; 2005 c 146 s 41 ,42; 2009 c 176 art 2 s 48 ,49
+1986 c 386 art 2 s 66 ; 1988 c 587 s 2 ; 1988 c 677 s 2 ; 1993 c 231 s 44 ; 2002 c 351 s 20 ; 2005 c 146 s 41 ,42; 2009 c 176 art 2 s 48 ,49; 1Sp2021 c 6 art 2 s 69
 
 ## FUR-BEARING ANIMALS; TRAPPING
 
