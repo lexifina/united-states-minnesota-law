@@ -1,0 +1,5 @@
+# 510.120. Permit required for changes.
+
+No person shall lay, relay or repair, or make any extension or addition to or alteration of any storm sewer service lateral connected with the public storm sewer system without first having obtained from the city engineer or city engineer’s designee a written permit to do so for each building or place where such work is to be performed and to make any necessary openings in any street, avenue, alley or public ground for the same. The fee for each permit shall be an amount as established in the schedule contained in the rate resolution, which the applicant shall pay to the city finance department, who shall issue a receipt therefor to be presented by the applicant to the city engineer or city engineer’s designee before such permit be issued. In case of a second offense by any person in doing the work above mentioned without a permit, the city engineer or city engineer’s designee shall have authority to refuse any further permits to such person.
+
+(Ord. No. 2022-024, § 6, 5-26-22)
