@@ -322,9 +322,23 @@ Notification of disapproval or withdrawal of approval must be made to the insure
 
 A domestic insurer may file with the commissioner for informational purposes only a policy, certificate of insurance, or annuity contract that is not intended to be offered or sold within this state. This subdivision only applies to the filing in Minnesota of a policy, certificate of insurance, or annuity contract issued to an insured, certificate holder, or annuitant located outside of this state when the filing is for the express purpose of complying with the law of the state in which the insured, certificate holder, or annuitant resides. In no event may a policy, certificate of insurance, or annuity contract filed under this subdivision for out-of-state use be issued or delivered in Minnesota unless and until the policy, certificate of insurance, or annuity contract is approved under subdivision 2.
 
+### Subd. 7. Regulatory flexibility.
+
+(a) Notwithstanding any provision of this section, the commissioner may authorize certain long-term care coverage to be sold as part of or in conjunction with a life insurance product, where that type of product:
+
+(1) is not already permitted;
+
+(2) represents an innovative and reasonable approach to provide both life insurance and long-term care protection;
+
+(3) provides reasonable coverage; and
+
+(4) is in the best interest of insureds.
+
+(b) The insurer filing the product must demonstrate that the proposed new policy satisfies the criteria in paragraph (a), clauses (1) to (4).
+
 ### History:
 
-1967 c 395 art 2 s 2 ; 1984 c 592 s 44 ; 1993 c 319 s 1 ,2; 1994 c 485 s 16 ; 1996 c 446 art 1 s 9 ,10; 2005 c 74 s 9 ,10; 2006 c 255 s 5
+1967 c 395 art 2 s 2 ; 1984 c 592 s 44 ; 1993 c 319 s 1 ,2; 1994 c 485 s 16 ; 1996 c 446 art 1 s 9 ,10; 2005 c 74 s 9 ,10; 2006 c 255 s 5 ; 2022 c 79 s 1
 
 ## 61A.021 SALE OF LIFE INSURANCE AND ANNUITY AS SINGLE POLICY PROHIBITED.
 
@@ -400,9 +414,9 @@ Any of the foregoing provisions or portions thereof relating to premiums not app
 
 (e) The maximum rate referred to in paragraph (d) must be determined at regular intervals at least once every 12 months, but not more frequently than once in any three-month period. At the intervals specified in the policy:
 
-(1) The rate being charged may be increased whenever the increase as determined under paragraph (c) would increase that rate by one-half percent or more per annum; and
+(1) the rate being charged may be increased whenever the increase as determined under paragraph (c) would increase that rate by one-half percent or more per annum; and
 
-(2) The rate being charged must be reduced whenever the reduction as determined under paragraph (c) would decrease that rate by one-half percent or more per annum.
+(2) the rate being charged must be reduced whenever the reduction as determined under paragraph (c) would decrease that rate by one-half percent or more per annum.
 
 (f) The life insurer shall:
 
@@ -1038,7 +1052,7 @@ The policies of a life insurance company, not organized under the laws of this s
 
 This section shall be known as the "Standard Nonforfeiture Law for Life Insurance."
 
-### Subd. 1a. Definitions.
+### Subd. 1a. Definition.
 
 "Operative date of the valuation manual" means January 1 of the first calendar year that the valuation manual, as defined in section 61A.25, subdivision 1a, is effective.
 
