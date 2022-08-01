@@ -472,7 +472,7 @@ A pharmacy benefit manager that uses a preferred network of pharmacies must disc
 
 (1) the period covered by the audit may not exceed 24 months from the date that the claim was submitted to or adjudicated by the entity, unless a longer period is required under state or federal law;
 
-(2) if an entity uses random sampling as a method for selecting a set of claims for examination, the sample size must be appropriate for a statistically reliable sample. Notwithstanding section 151.69 , the auditing entity shall provide the pharmacy a masked list that provides a prescription number or date range that the auditing entity is seeking to audit;
+(2) if an entity uses random sampling as a method for selecting a set of claims for examination, the sample size must be appropriate for a statistically reliable sample. The auditing entity shall provide the pharmacy a masked list that provides a prescription number or date range that the auditing entity is seeking to audit;
 
 (3) an on-site audit may not take place during the first five business days of the month unless consented to by the pharmacy;
 
@@ -552,7 +552,7 @@ For purposes of this section, "entity" means a pharmacy benefit manager or any p
 
 ### History:
 
-2019 c 39 s 12
+2019 c 39 s 12 ; 2022 c 55 art 1 s 16
 
 ## 62W.10 SYNCHRONIZATION.
 
