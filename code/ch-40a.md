@@ -564,9 +564,11 @@ Land within an agricultural preserve must be maintained for agricultural product
 
 (2) storage use of existing farm buildings that does not disrupt the integrity of the agricultural preserve;
 
-(3) small commercial use of existing farm buildings for trades not disruptive to the integrity of the agricultural preserve such as a carpentry shop, small scale mechanics shop, and similar activities that a farm operator might conduct; and
+(3) small commercial use of existing farm buildings for trades not disruptive to the integrity of the agricultural preserve such as a carpentry shop, small scale mechanics shop, and similar activities that a farm operator might conduct;
 
-(4) wireless communication installments and related equipment and structure capable of providing technology potentially beneficial to farming activities. A property owner who installs wireless communication equipment does not violate a covenant made prior to January 1, 2018, under section 40A.10, subdivision 1 .
+(4) wireless communication installments and related equipment and structure capable of providing technology potentially beneficial to farming activities. A property owner who installs wireless communication equipment does not violate a covenant made prior to January 1, 2018, under section 40A.10, subdivision 1 ; and
+
+(5) solar energy generating systems with an output capacity of one megawatt or less.
 
 (b) For purposes of paragraph (a), clauses (2) and (3), "existing" means existing on August 1, 1989.
 
@@ -576,7 +578,7 @@ If a separate parcel is created for a residential structure, commercial, or indu
 
 ### History:
 
-1989 c 313 s 6 ; 1Sp2017 c 1 art 2 s 1
+1989 c 313 s 6 ; 1Sp2017 c 1 art 2 s 1 ; 2022 c 95 art 2 s 17
 
 ## 40A.19 TRANSFER FROM AGRICULTURAL PROPERTY TAX LAW TREATMENT.
 
