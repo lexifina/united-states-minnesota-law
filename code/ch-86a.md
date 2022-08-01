@@ -92,13 +92,13 @@ For the purposes of the outdoor recreation system, the terms defined in this sec
 
 "Administration" or "administer" means the process, or any part thereof, of the preparation, operation, and management of a unit, including but not limited to the following:
 
-(a) management of natural resources and visitors;
+(1) management of natural resources and visitors;
 
-(b) construction and development of structures, service facilities, and programs for visitor and administrative use;
+(2) construction and development of structures, service facilities, and programs for visitor and administrative use;
 
-(c) maintenance of natural resources and facilities;
+(3) maintenance of natural resources and facilities;
 
-(d) operations.
+(4) operations.
 
 ### Subd. 5. Landscape region.
 
@@ -372,7 +372,7 @@ Upon authorization of a unit pursuant to subdivision 1, the managing agency shal
 
 ### Subd. 3. Authorization by designation.
 
-In any instance where a managing agency, or the commissioner of administration on behalf of the managing agency, is specifically empowered by law to acquire lands or waters or any interest in lands or waters for the purpose of establishing units of the outdoor recreation system a unit may be authorized upon (1) the acquisition of land and waters pursuant to the lawful exercise of the power to acquire and (2) the designation by the managing agency of the land and waters as a classified unit of the outdoor recreation system by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+In any instance where a managing agency, or the commissioner of administration on behalf of the managing agency, is specifically empowered by law to acquire lands or waters or any interest in lands or waters for the purpose of establishing units of the outdoor recreation system a unit may be authorized upon (1) the acquisition of land and waters pursuant to the lawful exercise of the power to acquire and (2) the designation by the managing agency of the land and waters as a classified unit of the outdoor recreation system by written order published in the State Register. Designations are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### History:
 
