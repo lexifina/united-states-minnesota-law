@@ -96,13 +96,13 @@ The agricultural chemical response and reimbursement account is established as a
 
 (a) The commissioner shall determine the amount of the response and reimbursement fee under subdivision 4 after a public hearing based on:
 
-(1) the amount needed to maintain an unencumbered balance in the account of $1,000,000;
+(1) the amount needed to maintain an unencumbered balance in the account of $2,000,000;
 
 (2) the amount estimated to be needed for responses to incidents as provided in subdivision 2, clauses (1) and (2); and
 
 (3) the amount needed for payment and reimbursement under section 18E.04 .
 
-(b) The commissioner shall determine the response and reimbursement fee so that the total balance in the account does not exceed $5,000,000.
+(b) The commissioner shall determine the response and reimbursement fee so that the total balance in the account does not exceed $6,500,000.
 
 (c) Money from the response and reimbursement fee shall be deposited in the treasury and credited to the agricultural chemical response and reimbursement account.
 
@@ -156,7 +156,7 @@ The amount of the response and reimbursement fee imposed under subdivisions 3 an
 
 ### History:
 
-1989 c 326 art 8 s 3 ; 1990 c 597 s 10 -13; 1991 c 355 s 1 ,2; 1993 c 367 s 19 -23; 1995 c 233 art 2 s 36 ; 1996 c 330 s 22 ; 1997 c 7 art 1 s 9 ; 1999 c 231 s 42 ; 2002 c 373 s 12 ; 1Sp2005 c 1 art 1 s 27 ; 2007 c 45 art 1 s 34 ; 2009 c 94 art 1 s 66 ,67; 2011 c 14 s 11
+1989 c 326 art 8 s 3 ; 1990 c 597 s 10 -13; 1991 c 355 s 1 ,2; 1993 c 367 s 19 -23; 1995 c 233 art 2 s 36 ; 1996 c 330 s 22 ; 1997 c 7 art 1 s 9 ; 1999 c 231 s 42 ; 2002 c 373 s 12 ; 1Sp2005 c 1 art 1 s 27 ; 2007 c 45 art 1 s 34 ; 2009 c 94 art 1 s 66 ,67; 2011 c 14 s 11 ; 2022 c 95 art 2 s 12
 
 ## 18E.035 FINANCIAL SECURITY; MUNICIPAL AIRPORTS.
 
@@ -204,13 +204,13 @@ Pesticides that are sanitizers and disinfectants and are exempt from surcharges 
 
 ### Subd. 3. Partial reimbursement.
 
-(a) If the unencumbered balance of the account drops below $2,000,000, the board may only pay or reimburse an eligible person up to $100,000 within the same fiscal year.
+(a) If the unencumbered balance of the account drops below $3,000,000, the board may only pay or reimburse an eligible person up to $100,000 within the same fiscal year.
 
 (b) If the board determines that an incident was caused by a violation of chapter 18B, 18C, or 18D, the board may reimburse or pay a portion of the corrective action costs of the eligible person based on the culpability of the eligible person and the percentage of the costs not attributable to the violation.
 
 ### Subd. 4. Reimbursement payments.
 
-(a) The board shall pay a person that is eligible for reimbursement or payment under subdivisions 1, 2, and 3 from the agricultural chemical response and reimbursement account for 80 percent of the total reasonable and necessary corrective action costs greater than $1,000 and less than or equal to $350,000.
+(a) The board shall pay a person that is eligible for reimbursement or payment under subdivisions 1, 2, and 3 from the agricultural chemical response and reimbursement account for 80 percent of the total reasonable and necessary corrective action costs greater than $1,000 and less than or equal to $550,000.
 
 (b) A reimbursement or payment may not be made until the board has determined that the costs are reasonable and are for a reimbursement of the costs that were actually incurred.
 
@@ -228,7 +228,7 @@ Pesticides that are sanitizers and disinfectants and are exempt from surcharges 
 
 (g) Except for an emergency incident, the board may not reimburse or pay for more than 60 percent of the corrective action costs of an eligible person or for an incident within five years of a previous incident at a single site resulting from a site recontamination.
 
-(h) The deduction of $1,000 and 20 percent from the $350,000 remuneration may be waived by the board if the incident took place on or after August 18, 2007, and was caused by flooding associated with Presidential Declaration of Major Disaster DR-1717.
+(h) The deduction of $1,000 and 20 percent from the $550,000 remuneration may be waived by the board if the incident took place on or after August 18, 2007, and was caused by flooding associated with Presidential Declaration of Major Disaster DR-1717.
 
 ### Subd. 5. Reimbursement or payment decisions.
 
@@ -252,7 +252,7 @@ Pesticides that are sanitizers and disinfectants and are exempt from surcharges 
 
 ### History:
 
-1989 c 326 art 8 s 4 ; 1990 c 597 s 14 ; 1991 c 355 s 3 ,4; 1993 c 367 s 24 ; 1995 c 182 s 2 ,3; 2000 c 477 s 22 ; 2000 c 488 art 3 s 10 ; 1Sp2001 c 2 s 38 -40; 2002 c 373 s 13 -15; 1Sp2007 c 2 art 3 s 5 ; 2008 c 297 art 1 s 9
+1989 c 326 art 8 s 4 ; 1990 c 597 s 14 ; 1991 c 355 s 3 ,4; 1993 c 367 s 24 ; 1995 c 182 s 2 ,3; 2000 c 477 s 22 ; 2000 c 488 art 3 s 10 ; 1Sp2001 c 2 s 38 -40; 2002 c 373 s 13 -15; 1Sp2007 c 2 art 3 s 5 ; 2008 c 297 art 1 s 9 ; 2022 c 95 art 2 s 13 ,14
 
 ## 18E.05 AGRICULTURAL CHEMICAL RESPONSE COMPENSATION BOARD.
 
