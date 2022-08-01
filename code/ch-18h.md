@@ -642,7 +642,7 @@ A nursery and phytosanitary account is established in the state treasury. The fe
 
 ### Subdivision 1. Restrictions on collecting.
 
-No person shall distribute any species of orchids (Orchidaceae), any gentian (Gentiana), arbutus (Epigaea repens), lilies (Lilium species), coneflowers (Echinacea species), bloodroot (Sanguinaria canadensis), mayapple (Podophyllum peltatutum), any species of trillium (Trillium species), or lotus (Nelumbo lutea), which have been collected in any manner from any public or private property without the written permission of the property owner and written authorization from the commissioner.
+No person shall distribute any species of orchids ( Orchidaceae ), any gentian ( Gentiana ), arbutus ( Epigaea repens ), lilies ( Lilium species), coneflowers ( Echinacea species), bloodroot ( Sanguinaria canadensis ), mayapple ( Podophyllum peltatutum ), any species of trillium ( Trillium species), or lotus ( Nelumbo lutea ), which have been collected in any manner from any public or private property without the written permission of the property owner and written authorization from the commissioner.
 
 ### Subd. 2. Collection without sale.
 
