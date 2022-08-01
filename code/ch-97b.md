@@ -58,7 +58,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.081 | USING ARTIFICIAL LIGHTS TO LOCATE ANIMALS.
 
-97B.085 | USE OF RADIOS TO TAKE ANIMALS.
+97B.085 | USING RADIOS TO TAKE ANIMALS.
 
 97B.086 | POSSESSING NIGHT VISION OR THERMAL IMAGING EQUIPMENT.
 
@@ -580,7 +580,7 @@ The fee for an apprentice-hunter validation is $3.50. Fees collected must be dep
 
 ## 97B.025 HUNTER AND TRAPPER EDUCATION.
 
-(a) The commissioner may establish education courses for hunters. The commissioner shall collect a fee from each person attending a course. A fee, to include a $1 issuing fee for licensing agents, shall be collected for issuing a duplicate certificate. The commissioner shall establish the fees in a manner that neither significantly overrecovers nor underrecovers costs, including overhead costs, involved in providing the services. The fees are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. The commissioner may establish the fees notwithstanding section 16A.1283 . The fees, except for the issuing fee for licensing agents under this subdivision, shall be deposited in the game and fish fund and the amount thereof, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , is appropriated annually to the Enforcement Division of the Department of Natural Resources for the administration of the program. In addition to the fee established by the commissioner for each course, instructors may charge each person up to the established fee amount for class materials and expenses. School districts may cooperate with the commissioner and volunteer instructors to provide space for the classroom portion of the training.
+(a) The commissioner may establish education courses for hunters. The commissioner shall collect a fee from each person attending a course. A fee, to include a $1 issuing fee for licensing agents, shall be collected for issuing a duplicate certificate. The commissioner shall establish the fees in a manner that neither significantly overrecovers nor underrecovers costs, including overhead costs, involved in providing the services. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply. The commissioner may establish the fees notwithstanding section 16A.1283 . The fees, except for the issuing fee for licensing agents under this subdivision, shall be deposited in the game and fish fund and the amount thereof, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , is appropriated annually to the Enforcement Division of the Department of Natural Resources for the administration of the program. In addition to the fee established by the commissioner for each course, instructors may charge each person up to the established fee amount for class materials and expenses. School districts may cooperate with the commissioner and volunteer instructors to provide space for the classroom portion of the training.
 
 (b) The commissioner shall enter into an agreement with a statewide nonprofit trappers association to conduct a trapper education program. At a minimum, the program must include at least six hours of classroom, electronic, or correspondence instruction and in the field training. The program must include a review of state trapping laws and regulations, trapping ethics, the setting and tending of traps and snares, tagging and registration requirements, and the preparation of pelts. The association shall issue a certificate to persons who complete the program. The association shall be responsible for all costs of conducting the education program, and shall not charge any fee for attending the course.
 
@@ -790,7 +790,7 @@ Except as specified under section 97B.055, subdivision 2 , a person may not tran
 
 (2) unable to walk any distance because of a permanent lung, heart, or other internal disease that requires the person to use supplemental oxygen to assist breathing.
 
-(b) The permanent physical disability must be established by medical evidence verified in writing by a licensed physician, chiropractor, or certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician. The commissioner may request additional information from the physician or chiropractor if needed to verify the applicant's eligibility for the permit. Notwithstanding section 97A.418 , the commissioner may, in consultation with appropriate advocacy groups, establish reasonable minimum standards for permits to be issued under this section. In addition to providing the medical evidence of a permanent disability, the applicant must possess a valid disability parking certificate authorized by section 169.345 or license plates issued under section 168.021 .
+(b) The permanent physical disability must be established by medical evidence verified in writing by a licensed physician, chiropractor, advanced practice registered nurse, or licensed physician assistant. The commissioner may request additional information from the physician, chiropractor, advanced practice registered nurse, or physician assistant if needed to verify the applicant's eligibility for the permit. Notwithstanding section 97A.418 , the commissioner may, in consultation with appropriate advocacy groups, establish reasonable minimum standards for permits to be issued under this section. In addition to providing the medical evidence of a permanent disability, the applicant must possess a valid disability parking certificate authorized by section 169.345 or license plates issued under section 168.021 .
 
 (c) A person issued a special permit under this subdivision and hunting deer may take a deer of either sex, except in those antlerless permit areas and seasons where no antlerless permits are offered. This subdivision does not authorize another member of a party to take an antlerless deer under section 97B.301, subdivision 3 .
 
@@ -798,7 +798,7 @@ Except as specified under section 97B.055, subdivision 2 , a person may not tran
 
 (e) The commissioner may deny, modify, suspend, or revoke a permit issued under this section for cause, including a violation of the game and fish laws or rules.
 
-(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this section is guilty of a misdemeanor. A physician, certified nurse practitioner, certified physician assistant, or chiropractor who fraudulently certifies to the commissioner that a person is permanently disabled as described in this section is guilty of a misdemeanor.
+(f) A person who knowingly makes a false application or assists another in making a false application for a permit under this section is guilty of a misdemeanor. A licensed physician, licensed advanced practice registered nurse, licensed physician assistant, or licensed chiropractor who fraudulently certifies to the commissioner that a person is permanently disabled as described in this section is guilty of a misdemeanor.
 
 (g) Notwithstanding paragraph (d), the commissioner may issue a permit valid for the entire life of the applicant if the commissioner determines that there is no chance that an applicant will become ineligible for a permit under this section and the applicant requests a lifetime permit.
 
@@ -808,7 +808,7 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ### History:
 
-1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44 ; 1Sp2021 c 6 art 2 s 65
+1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44 ; 1Sp2021 c 6 art 2 s 65 ; 2022 c 58 s 21
 
 97B.061 [Repealed, 2014 c 290 s 70 ]
 
@@ -1080,7 +1080,7 @@ Except as provided in subdivision 3, a person may not cast the rays of a spotlig
 
 1986 c 386 art 2 s 17 ; 1987 c 131 s 1 ; 1987 c 149 art 1 s 46 ; 2002 c 351 s 16 ; 2006 c 281 art 2 s 36 ; 2009 c 176 art 2 s 43 ; 2014 c 290 s 40 ; 1Sp2015 c 4 art 5 s 23 ; 1Sp2019 c 4 art 3 s 56
 
-## 97B.085 USE OF RADIOS TO TAKE ANIMALS.
+## 97B.085 USING RADIOS TO TAKE ANIMALS.
 
 ### Subdivision 1. Taking big and small game.
 
@@ -1226,7 +1226,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 (a) The commissioner may issue a special permit, without a fee, to take big game, small game, or rough fish with a crossbow to a person that is unable to hunt or take rough fish by archery because of a permanent or temporary physical disability. A crossbow permit issued under this section also allows the permittee to use a bow with a mechanical device that draws, releases, or holds the bow at full draw as provided in section 97B.035, subdivision 1 , paragraph (a).
 
-(b) To qualify for a crossbow permit under this section, a temporary disability must render the person unable to hunt or fish by archery for a minimum of two years after application for the permit is made. The permanent or temporary disability must be established by medical evidence, and the inability to hunt or fish by archery for the required period of time must be verified in writing by (1) a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician; or (2) a licensed chiropractor. A person who has received a special permit under this section because of a permanent disability is eligible for subsequent special permits without providing medical evidence and verification of the disability.
+(b) To qualify for a crossbow permit under this section, a temporary disability must render the person unable to hunt or fish by archery for a minimum of two years after application for the permit is made. The permanent or temporary disability must be established by medical evidence, and the inability to hunt or fish by archery for the required period of time must be verified in writing by (1) a licensed physician, licensed advanced practice registered nurse, or licensed physician assistant; or (2) a licensed chiropractor. A person who has received a special permit under this section because of a permanent disability is eligible for subsequent special permits without providing medical evidence and verification of the disability.
 
 (c) The person must obtain the appropriate license.
 
@@ -1248,7 +1248,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ### History:
 
-1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44 ; 1Sp2019 c 4 art 3 s 59
+1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44 ; 1Sp2019 c 4 art 3 s 59 ; 2022 c 58 s 22
 
 ## 97B.111 SPECIAL FIREARM HUNTING SEASONS FOR PHYSICALLY DISABLED.
 
@@ -1284,13 +1284,13 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ## 97B.1115 USING MECHANICAL OR ELECTRONIC ASSISTANCE TO HOLD AND DISCHARGE FIREARMS OR BOWS; PERSON WITH PHYSICAL DISABILITY.
 
-(a) Notwithstanding sections 97B.035, subdivision 1 , 97B.321 , and 97B.701 , subdivision 2, the commissioner may issue a special permit to take big game and small game, without a fee, to a person with a physical disability who has a verified statement of the disability from a licensed physician or a certified nurse practitioner or certified physician assistant acting under the direction of a licensed physician to use a swivel or otherwise mounted firearm or bow or any electronic or mechanical device to discharge a firearm or bow as long as the participant is physically present at the site.
+(a) Notwithstanding sections 97B.035, subdivision 1 , 97B.321 , and 97B.701 , subdivision 2, the commissioner may issue a special permit to take big game and small game, without a fee, to a person with a physical disability who has a verified statement of the disability from a licensed physician, licensed advanced practice registered nurse, or licensed physician assistant to use a swivel or otherwise mounted firearm or bow or any electronic or mechanical device to discharge a firearm or bow as long as the participant is physically present at the site.
 
 (b) A person using mechanical or electronic assistance under this section may be assisted by another person. The person assisting may take a wounded animal shot by the person using mechanical or electronic assistance under this section if the person with the disability is physically incapable of doing so. The person assisting must be licensed to take the animal.
 
 ### History:
 
-2012 c 277 art 1 s 57 ; 1Sp2019 c 4 art 3 s 60
+2012 c 277 art 1 s 57 ; 1Sp2019 c 4 art 3 s 60 ; 2022 c 58 s 23
 
 ## 97B.112 SPECIAL HUNTS.
 
@@ -2390,7 +2390,7 @@ The commissioner may adopt rules for the use of blinds on public lands and publi
 
 ## 97B.903 USE OF BODY-GRIPPING TRAPS.
 
-A person may not set, place, or operate, except as a waterset, a body-gripping or conibear-type trap on public lands and waters that has a maximum jaw opening when set greater than 6-1/2 inches and less than 7-1/2 inches measured from the inside edges of the body-gripping portions of the jaws, unless:
+A person may not set, place, or operate, except as a water set, a body-gripping or conibear-type trap on public lands and waters that has a maximum jaw opening when set greater than 6-1/2 inches and less than 7-1/2 inches measured from the inside edges of the body-gripping portions of the jaws, unless:
 
 (1) the trap is in a baited or unbaited enclosure and the trap trigger is recessed seven inches or more from the top and frontmost portion of the open end of the enclosure;
 
