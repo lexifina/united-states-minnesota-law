@@ -114,6 +114,8 @@ LEGISLATIVE DISTRICTS
 
 2.153 | [Repealed, 2003 c 2 art 1 s 45 ]
 
+2.155 | FIFTEENTH DISTRICT.
+
 2.16 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
 2.161 | [Repealed, 1983 c 191 s 5 ]
@@ -121,6 +123,8 @@ LEGISLATIVE DISTRICTS
 2.162 | [Repealed, 1991 c 246 s 69 ]
 
 2.163 | [Repealed, 2003 c 2 art 1 s 45 ]
+
+2.165 | SIXTEENTH DISTRICT.
 
 2.17 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -306,7 +310,7 @@ LEGISLATIVE DISTRICTS
 
 2.393 | [Repealed, 2003 c 2 art 1 s 45 ]
 
-2.395 | THIRTY-NINTH DISTRICT.
+2.395 | MS 2020 [Repealed, 2022 c 92 s 6 ]
 
 2.40 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -392,7 +396,7 @@ LEGISLATIVE DISTRICTS
 
 2.493 | [Repealed, 2003 c 2 art 1 s 45 ]
 
-2.495 | FORTY-NINTH DISTRICT.
+2.495 | MS 2020 [Repealed, 2022 c 92 s 6 ]
 
 2.50 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -465,6 +469,8 @@ LEGISLATIVE DISTRICTS
 2.582 | [Repealed, 1991 c 246 s 69 ]
 
 2.583 | [Repealed, 2003 c 2 art 1 s 45 ]
+
+2.585 | FIFTY-EIGHTH DISTRICT.
 
 2.59 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -600,6 +606,8 @@ CONGRESSIONAL DISTRICTS
 
 2.752 | [Repealed, 2003 c 2 art 1 s 45 ]
 
+2.755 | SEVENTH CONGRESSIONAL DISTRICT.
+
 2.76 | [Repealed, 2 Ex1961 c 2 s 10 ]
 
 2.761 | [Repealed, 1994 c 406 s 10 ]
@@ -637,6 +645,8 @@ CONGRESSIONAL DISTRICTS
 2.812 | [Repealed, 2003 c 2 art 1 s 45 ]
 
 2.82 | [Repealed, 2 Ex1961 c 2 s 10 ]
+
+2.855 | EIGHTH CONGRESSIONAL DISTRICT.
 
 2.91 | REDISTRICTING PLANS.
 
@@ -808,6 +818,24 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 
 2.153 [Repealed, 2003 c 2 art 1 s 45 ]
 
+## 2.155 FIFTEENTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 15 consists of the district as described in that order, with the modification contained in file L15A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 15 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 15A consists of the district as described in that order, with the modification contained in file L15A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+(b) House of Representatives District 15B consists of all territory of Senate District 15 not included in House of Representatives District 15A, as described in paragraph (a).
+
+### History:
+
+2022 c 92 s 1
+
 2.16 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
 2.16 MS 1961 [Repealed, Ex1966 c 1 s 71 ]
@@ -817,6 +845,24 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 2.162 [Repealed, 1991 c 246 s 69 ]
 
 2.163 [Repealed, 2003 c 2 art 1 s 45 ]
+
+## 2.165 SIXTEENTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 16 consists of the district as described in that order, with the modification contained in file L15A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 16 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 16A consists of the district as described in that order, with the modification contained in file L15A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+(b) House of Representatives District 16B consists of all territory of Senate District 16 not included in House of Representatives District 16A, as described in paragraph (a).
+
+### History:
+
+2022 c 92 s 2
 
 2.17 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1048,23 +1094,7 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 
 2.393 [Repealed, 2003 c 2 art 1 s 45 ]
 
-## 2.395 THIRTY-NINTH DISTRICT.
-
-### Subdivision 1. Senate district.
-
-Senate District 39 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012).
-
-### Subd. 2. House of representatives districts.
-
-Notwithstanding the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012), Senate District 39, as described in that order, is divided into two house of representatives districts as follows:
-
-(a) House of Representatives District 39A consists of the district as described in that order, with the modification contained in file L39A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on March 9, 2012.
-
-(b) House of Representatives District 39B consists of that district as described in that order, with the modification contained in file L39B-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on March 9, 2012.
-
-### History:
-
-2013 c 131 art 2 s 1
+2.395 MS 2020 [Repealed, 2022 c 92 s 6 ]
 
 2.40 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1170,23 +1200,7 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Hipper
 
 2.493 [Repealed, 2003 c 2 art 1 s 45 ]
 
-## 2.495 FORTY-NINTH DISTRICT.
-
-### Subdivision 1. Senate district.
-
-Senate District 49 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012).
-
-### Subd. 2. House of representatives districts.
-
-Notwithstanding the order of the Minnesota Special Redistricting Panel in Hippert v. Ritchie, No. A11-152 (February 21, 2012), Senate District 49 is divided into two house of representatives districts as follows:
-
-(a) House of Representatives District 49A consists of the district as described in that order, with the modification contained in file L49A-2, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on March 28, 2012.
-
-(b) House of Representatives District 49B consists of the district as described in that order, with the modification contained in file L49B-2, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on March 28, 2012.
-
-### History:
-
-2013 c 131 art 2 s 2
+2.495 MS 2020 [Repealed, 2022 c 92 s 6 ]
 
 2.50 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1277,6 +1291,24 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Hipper
 2.582 [Repealed, 1991 c 246 s 69 ]
 
 2.583 [Repealed, 2003 c 2 art 1 s 45 ]
+
+## 2.585 FIFTY-EIGHTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Senate District 58 consists of that district as described in the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022).
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 58 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 58A consists of the district as described in that order, with the modification contained in file L58A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on March 29, 2022.
+
+(b) House of Representatives District 58B consists of all territory of Senate District 58 not included in House of Representatives District 58A, as described in paragraph (a).
+
+### History:
+
+2022 c 92 s 3
 
 2.59 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1526,6 +1558,14 @@ The state of Minnesota is divided into eight congressional districts, each of wh
 
 2.752 [Repealed, 2003 c 2 art 1 s 45 ]
 
+## 2.755 SEVENTH CONGRESSIONAL DISTRICT.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), the seventh congressional district consists of the district as described in that order, with the modification contained in file C07-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on May 4, 2022.
+
+### History:
+
+2022 c 92 s 4
+
 2.76 [Repealed, 2 Ex1961 c 2 s 10 ]
 
 2.761 [Repealed, 1994 c 406 s 10 ]
@@ -1563,6 +1603,14 @@ The state of Minnesota is divided into eight congressional districts, each of wh
 2.812 [Repealed, 2003 c 2 art 1 s 45 ]
 
 2.82 [Repealed, 2 Ex1961 c 2 s 10 ]
+
+## 2.855 EIGHTH CONGRESSIONAL DISTRICT.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon , Nos. A21-0243, A21-0546 (February 15, 2022), the eighth congressional district consists of the district as described in that order, with the modification contained in file C07-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on May 4, 2022.
+
+### History:
+
+2022 c 92 s 5
 
 ## 2.91 REDISTRICTING PLANS.
 
