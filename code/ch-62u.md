@@ -516,7 +516,7 @@ In carrying out the responsibilities of this chapter, the commissioner of health
 
 ### Subd. 2. Legislative oversight.
 
-Beginning January 15, 2009, the commissioner of health shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance periodic progress reports on the implementation of this chapter and sections 62U.03 and 256B.0752 to 256B.0754 .
+Beginning January 15, 2009, the commissioner of health shall submit to the chairs and ranking minority members of the legislative committees with jurisdiction over health care policy and finance periodic progress reports on the implementation of this chapter and sections 62U.03 and 256B.0753 to 256B.0754 .
 
 ### Subd. 3. Rulemaking.
 
@@ -524,7 +524,7 @@ For purposes of this chapter, the commissioner may use the expedited rulemaking 
 
 ### History:
 
-2008 c 358 art 4 s 9 ; 1Sp2011 c 9 art 6 s 17 ; 2020 c 115 art 3 s 39
+2008 c 358 art 4 s 9 ; 1Sp2011 c 9 art 6 s 17 ; 2020 c 115 art 3 s 39 ; 2022 c 55 art 1 s 15
 
 ## 62U.07 SECTION 125 PLANS.
 
@@ -622,9 +622,9 @@ On June 30, 2009, the commissioner of management and budget shall transfer $50,0
 
 (d) Medicare and long-term care spending must not be included in the calculations required under this section.
 
-### Subd. 3. Actual spending and savings determination.
+### Subd. 3.
 
-By June 1, 2010, and each June 1 thereafter until June 1, 2020, the commissioner of health shall determine the actual total private and public health care spending for residents of this state for the calendar year two years before the current calendar year, based on data collected under chapter 62J, and shall determine the difference between the projected spending, as determined under subdivision 2, and the actual spending for that year. The actual spending must be certified by an independent actuarial consultant. If the actual spending is less than the projected spending, the commissioner shall determine, based on the proportion of spending for state-administered health care programs to total private and public health care spending for the calendar year two years before the current calendar year, the percentage of the calculated aggregate savings amount accruing to state-administered health care programs.
+MS 2020 [Repealed, 2022 c 98 art 14 s 33 ]
 
 ### Subd. 4. Repayment of transfer.
 
