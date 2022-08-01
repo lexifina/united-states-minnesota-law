@@ -324,7 +324,7 @@ The board of directors shall make reasonable rules and regulations for the preve
 
 (h) Investments. The association shall invest and keep invested all its funds of every description, excepting such cash as may be required in the transaction of its business, in accordance with the laws of this state or relating to the investment of funds of domestic insurance companies.
 
-No such association shall purchase, hold, or convey real estate except as provided by section 60A.11, subdivision 6 .
+No such association shall purchase, hold, or convey real estate except as provided by section 60A.11, subdivision 6.
 
 (i) Withdrawal of subscriber. Any subscriber of the association who has complied with all its rules and regulations may withdraw therefrom by written notice to that effect sent by the subscriber by certified mail to the association and this withdrawal shall become effective on the first day of the month immediately following the tenth day after the receipt of the notice, but the withdrawal shall not release the subscriber from liability for the payment of assessments thereafter made by the board of directors to make up deficiencies existing at the date of withdrawal and the subscriber shall be entitled to the subscriber's share of any dividends earned at the date of withdrawal.
 
