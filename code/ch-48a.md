@@ -610,9 +610,9 @@ The commissioner may deny approval of the additional office if the commissioner 
 
 ### Subdivision 1. Authorization.
 
-A trust company organized under the laws of this state or a state bank and trust may, after completing the notification procedure required by this subdivision, establish and maintain a trust service office at any office in this state or of any other state or national bank. A state bank may, after completing the notification procedure required by this subdivision, permit a trust company organized under the laws of this state or a state bank and trust or a national bank in this state that is authorized to exercise trust powers to establish and maintain a trust service office at any of its banking offices.
+(a) A trust company organized under the laws of this state or a state bank and trust may, after completing the notification procedure required by this subdivision, establish and maintain a trust service office at any office in this state or of any other state or national bank. A state bank may, after completing the notification procedure required by this subdivision, permit a trust company organized under the laws of this state or a state bank and trust or a national bank in this state that is authorized to exercise trust powers to establish and maintain a trust service office at any of its banking offices.
 
-The trust company or state bank and trust and a state bank at which a trust service office is to be established according to this section shall jointly file, on forms provided by the commissioner, a notification of intent to establish a trust service office. The notification must be accompanied by a filing fee of $100 payable to the commissioner, to be deposited in the general fund of the state. No trust service office shall be established according to this section if disallowed by order of the commissioner within 30 days of the filing of a complete and acceptable notification of intent to establish a trust service office. An order of the commissioner to disallow the establishment of a trust service office under this section is subject to judicial review under sections 14.63 to 14.69 .
+(b) The trust company or state bank and trust and a state bank at which a trust service office is to be established according to this section shall jointly file, on forms provided by the commissioner, a notification of intent to establish a trust service office. The notification must be accompanied by a filing fee of $100 payable to the commissioner, to be deposited in the financial institutions account under section 46.131, subdivision 11. No trust service office shall be established according to this section if disallowed by order of the commissioner within 30 days of the filing of a complete and acceptable notification of intent to establish a trust service office. An order of the commissioner to disallow the establishment of a trust service office under this section is subject to judicial review under sections 14.63 to 14.69 .
 
 ### Subd. 2. Services permitted.
 
@@ -646,7 +646,7 @@ Not less than 60 days before the effective date of the proposed substitution und
 
 ### History:
 
-1998 c 331 s 28 ; 1999 c 151 s 23
+1998 c 331 s 28 ; 1999 c 151 s 23 ; 2022 c 93 art 2 s 12
 
 ## 48A.16 DETACHED FACILITIES.
 
