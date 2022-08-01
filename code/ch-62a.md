@@ -1424,7 +1424,7 @@ The provisions of this section apply to all group policies of accident and healt
 
 This section does not apply to policies designed primarily to provide coverage payable on a per diem, fixed indemnity or nonexpense incurred basis or policies that provide accident only coverage.
 
-Every insurance policy or subscriber contract included within the provisions of this subdivision, upon issuance or renewal, shall provide coverage that complies with the requirements of section 62Q.47 , paragraphs (b) and (c), for the treatment of alcoholism, chemical dependency or drug addiction to any Minnesota resident entitled to coverage.
+Every insurance policy or subscriber contract included within the provisions of this subdivision, upon issuance or renewal, shall provide coverage that complies with the requirements of section 62Q.47 , paragraphs (b) and (c), for the treatment of alcoholism, chemical dependency, or drug addiction to any Minnesota resident entitled to coverage.
 
 ### Subd. 2.
 
@@ -1432,7 +1432,7 @@ Every insurance policy or subscriber contract included within the provisions of 
 
 ### History:
 
-1973 c 585 s 1 ,2; 1976 c 262 s 1 ; 1978 c 793 s 60 ; 1980 c 496 s 2 ; 1986 c 444 ; 2008 c 344 s 9 ; 2013 c 84 art 1 s 18
+1973 c 585 s 1 ,2; 1976 c 262 s 1 ; 1978 c 793 s 60 ; 1980 c 496 s 2 ; 1986 c 444 ; 2008 c 344 s 9 ; 2013 c 84 art 1 s 18 ; 2022 c 98 art 4 s 51
 
 ## 62A.15 COVERAGE OF CERTAIN LICENSED HEALTH PROFESSIONAL SERVICES.
 
@@ -1460,7 +1460,7 @@ This subdivision is intended to provide payment of benefits for treatment and se
 
 ### Subd. 3b. Acupuncture services.
 
-(a) This subdivision, subdivision 4, and section 62D.107 may be cited as the Equal Access to Acupuncture Act and as a memorial to Edith R. Davis, Minnesota's pioneer acupuncturist.
+(a) This subdivision, subdivision 4, and section 62D.107 may be cited as the "Equal Access to Acupuncture Act" and as a memorial to Edith R. Davis, Minnesota's pioneer acupuncturist.
 
 (b) All benefits provided by a policy or contract referred to in subdivision 1 relating to expenses for acupuncture services that are provided by a physician must also include acupuncture treatment and services of a licensed acupuncture practitioner to the extent that the acupuncture services and treatment are within the scope of acupuncture practitioner licensure.
 
@@ -1468,9 +1468,13 @@ This subdivision is intended to provide equal access to benefits for insureds an
 
 This subdivision is not intended to change or add to the benefits provided for in these policies or contracts.
 
+### Subd. 3c. Physician assistant services.
+
+All benefits provided by a policy or contract referred to in subdivision 1, relating to expenses incurred for medical treatment or services of a licensed physician, must include services provided by a physician assistant licensed under chapter 147A. This subdivision is intended to provide payment of benefits for treatment and services by a physician assistant and is not intended to add to the benefits provided for in these policies or contracts.
+
 ### Subd. 4. Denial of benefits.
 
-(a) No carrier referred to in subdivision 1 may, in the payment of claims to employees in this state, deny benefits payable for services covered by the policy or contract if the services are lawfully performed by a licensed chiropractor, licensed optometrist, a registered nurse meeting the requirements of subdivision 3a, or a licensed acupuncture practitioner.
+(a) No carrier referred to in subdivision 1 may, in the payment of claims to employees in this state, deny benefits payable for services covered by the policy or contract if the services are lawfully performed by a licensed chiropractor, a licensed optometrist, a registered nurse meeting the requirements of subdivision 3a, a licensed physician assistant, or a licensed acupuncture practitioner.
 
 (b) When carriers referred to in subdivision 1 make claim determinations concerning the appropriateness, quality, or utilization of chiropractic health care for Minnesotans, any of these determinations that are made by health care professionals must be made by, or under the direction of, or subject to the review of licensed doctors of chiropractic.
 
@@ -1478,7 +1482,7 @@ This subdivision is not intended to change or add to the benefits provided for i
 
 ### History:
 
-1973 c 252 s 1 ; 1976 c 192 s 1 ,2; 1976 c 242 s 1 ; 1983 c 221 s 2 ; 1988 c 441 s 1 ; 1988 c 642 s 2 -4; 1989 c 330 s 13 ,14; 1999 c 172 s 1 ,18; 2009 c 45 s 1 ,2
+1973 c 252 s 1 ; 1976 c 192 s 1 ,2; 1976 c 242 s 1 ; 1983 c 221 s 2 ; 1988 c 441 s 1 ; 1988 c 642 s 2 -4; 1989 c 330 s 13 ,14; 1999 c 172 s 1 ,18; 2009 c 45 s 1 ,2; 2022 c 58 s 2 ,3
 
 ## 62A.151 HEALTH INSURANCE BENEFITS FOR EMOTIONALLY DISABLED CHILDREN.
 
@@ -1510,7 +1514,7 @@ This subdivision is intended to provide payment of benefits for mental or nervou
 
 1975 c 89 s 1 ; 1981 c 265 s 1 ; 1Sp1981 c 4 art 1 s 49 ; 1983 c 354 s 1 ; 1984 c 654 art 5 s 58 ; 1987 c 337 s 49 ; 1987 c 384 art 2 s 1 ; 1988 c 689 art 2 s 7 ; 1989 c 330 s 15 ,16; 1991 c 255 s 1 ,2; 1993 c 81 s 1 ,2; 2008 c 344 s 10 ; 2021 c 30 art 17 s 1
 
-NOTE: The amendment to subdivision 3 by Laws 2021, chapter 30, article 17, section 1, is effective July 1, 2022, or upon federal approval, whichever is later. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
+NOTE: The amendment to subdivision 3 by Laws 2021, chapter 30, article 17, section 1, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
 
 ## 62A.153 OUTPATIENT MEDICAL AND SURGICAL SERVICES.
 
@@ -2180,11 +2184,11 @@ This section applies to any of the following if issued or renewed to a Minnesota
 
 ### Subd. 2. Requirement.
 
-Coverage described in subdivision 1 that covers laboratory tests, diagnostic tests, and x-rays must provide the same coverage, without requiring additional signatures, for all such tests ordered by an advanced practice nurse operating pursuant to chapter 148. Nothing in this section shall be construed to interfere with any written agreement between a physician and an advanced practice nurse.
+Coverage described in subdivision 1 that covers laboratory tests, diagnostic tests, and x-rays must provide the same coverage, without requiring additional signatures, for all such tests ordered by an advanced practice nurse operating pursuant to chapter 148 or a physician assistant practicing pursuant to chapter 147A. Nothing in this section shall be construed to interfere with any written agreement between a physician and an advanced practice nurse or between a physician and a physician assistant.
 
 ### History:
 
-1996 c 446 art 1 s 24 ; 1997 c 225 art 2 s 62
+1996 c 446 art 1 s 24 ; 1997 c 225 art 2 s 62 ; 2022 c 58 s 4
 
 ## 62A.3092 EQUAL TREATMENT OF SURGICAL FIRST ASSISTING SERVICES.
 
@@ -2274,7 +2278,7 @@ This section does not affect benefits available under the medical assistance and
 
 2013 c 108 art 12 s 3 ; 2021 c 30 art 17 s 2
 
-NOTE: The amendment to subdivision 1 by Laws 2021, chapter 30, article 17, section 2, is effective July 1, 2022, or upon federal approval, whichever is later. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
+NOTE: The amendment to subdivision 1 by Laws 2021, chapter 30, article 17, section 2, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
 
 ## 62A.3095 PRESCRIPTION EYE DROPS COVERAGE.
 
@@ -4544,7 +4548,7 @@ This section may be cited as the "Minnesota Telehealth Act."
 
 (b) "Distant site" means a site at which a health care provider is located while providing health care services or consultations by means of telehealth.
 
-(c) "Health care provider" means a health care professional who is licensed or registered by the state to perform health care services within the provider's scope of practice and in accordance with state law. A health care provider includes a mental health professional as defined under section 245.462, subdivision 18 , or 245.4871, subdivision 27 ; a mental health practitioner as defined under section 245.462, subdivision 17 , or 245.4871, subdivision 26 ; a treatment coordinator under section 245G.11, subdivision 7 ; an alcohol and drug counselor under section 245G.11, subdivision 5 ; and a recovery peer under section 245G.11, subdivision 8.
+(c) "Health care provider" means a health care professional who is licensed or registered by the state to perform health care services within the provider's scope of practice and in accordance with state law. A health care provider includes a mental health professional under section 245I.04 , subdivision 2; a mental health practitioner under section 245I.04, subdivision 4 ; a clinical trainee under section 245I.04, subdivision 6 ; a treatment coordinator under section 245G.11, subdivision 7 ; an alcohol and drug counselor under section 245G.11, subdivision 5 ; and a recovery peer under section 245G.11, subdivision 8.
 
 (d) "Health carrier" has the meaning given in section 62A.011, subdivision 2 .
 
@@ -4554,9 +4558,11 @@ This section may be cited as the "Minnesota Telehealth Act."
 
 (g) "Store-and-forward technology" means the asynchronous electronic transfer or transmission of a patient's medical information or data from an originating site to a distant site for the purposes of diagnostic and therapeutic assistance in the care of a patient.
 
-(h) "Telehealth" means the delivery of health care services or consultations through the use of real time two-way interactive audio and visual communications to provide or support health care delivery and facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care. Telehealth includes the application of secure video conferencing, store-and-forward technology, and synchronous interactions between a patient located at an originating site and a health care provider located at a distant site. Until July 1, 2023, telehealth also includes audio-only communication between a health care provider and a patient in accordance with subdivision 6, paragraph (b). Telehealth does not include communication between health care providers that consists solely of a telephone conversation, e-mail, or facsimile transmission. Telehealth does not include communication between a health care provider and a patient that consists solely of an e-mail or facsimile transmission. Telehealth does not include telemonitoring services as defined in paragraph (i).
+(h) "Telehealth" means the delivery of health care services or consultations through the use of real time two-way interactive audio and visual communications to provide or support health care delivery and facilitate the assessment, diagnosis, consultation, treatment, education, and care management of a patient's health care. Telehealth includes the application of secure video conferencing, store-and-forward technology, and synchronous interactions between a patient located at an originating site and a health care provider located at a distant site. Until July 1, 2023, telehealth also includes audio-only communication between a health care provider and a patient in accordance with subdivision 6, paragraph (b). Telehealth does not include communication between health care providers that consists solely of a telephone conversation, email, or facsimile transmission. Telehealth does not include communication between a health care provider and a patient that consists solely of an email or facsimile transmission. Telehealth does not include telemonitoring services as defined in paragraph (i).
 
 (i) "Telemonitoring services" means the remote monitoring of clinical data related to the enrollee's vital signs or biometric data by a monitoring device or equipment that transmits the data electronically to a health care provider for analysis. Telemonitoring is intended to collect an enrollee's health-related data for the purpose of assisting a health care provider in assessing and monitoring the enrollee's medical condition or status.
+
+[See Note.]
 
 ### Subd. 3. Coverage of telehealth.
 
@@ -4628,4 +4634,6 @@ This section does not apply to coverage provided to state public health care pro
 
 ### History:
 
-1Sp2021 c 7 art 6 s 1
+1Sp2021 c 7 art 6 s 1 ; 2022 c 98 art 4 s 1
+
+NOTE: The amendment to subdivision 2 by Laws 2022, chapter 98, article 4, section 1, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2022, chapter 98, article 4, section 1, the effective date.
