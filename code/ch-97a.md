@@ -102,7 +102,7 @@ GENERAL PROVISIONS
 
 97A.134 | ADOPT-A-WMA PROGRAM.
 
-97A.135 | ACQUISITION OF WILDLIFE LANDS.
+97A.135 | ACQUIRING WILDLIFE LANDS.
 
 97A.137 | HUNTING, FISHING, AND TRESPASSING IN WILDLIFE MANAGEMENT AREAS.
 
@@ -240,7 +240,7 @@ POSSESSING AND TRANSPORTING WILD ANIMALS
 
 97A.505 | POSSESSING WILD ANIMALS.
 
-97A.510 | GAME FOR CONSUMPTION AT FUND-RAISING EVENTS.
+97A.510 | GAME FOR CONSUMPTION AT FUNDRAISING EVENTS.
 
 97A.511 | FUR-BEARING ANIMALS.
 
@@ -284,7 +284,7 @@ This chapter and chapters 97B and 97C may be cited as the "game and fish laws."
 
 The terms defined in this section apply to this chapter and chapters 97B and 97C.
 
-### Subd. 2. Angling.
+### Subd. 2. Angling; angler.
 
 "Angling" means taking fish with a hook and line. An "angler" is a person who takes fish by angling.
 
@@ -346,7 +346,13 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 13. Conviction.
 
-"Conviction" means: (1) a final conviction after a trial or a plea of guilty; (2) a forfeiture of cash or collateral deposited to guarantee an appearance of a defendant in court, if the forfeiture has not been vacated or the court has not reinstated the trial within 15 days after the forfeiture; or (3) a breach of a condition of release without bail.
+"Conviction" means:
+
+(1) a final conviction after a trial or a plea of guilty;
+
+(2) a forfeiture of cash or collateral deposited to guarantee an appearance of a defendant in court, if the forfeiture has not been vacated or the court has not reinstated the trial within 15 days after the forfeiture; or
+
+(3) a breach of a condition of release without bail.
 
 ### Subd. 14. Dark house.
 
@@ -442,7 +448,19 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 29. Minnows.
 
-"Minnows" means: (1) members of the minnow family, Cyprinidae, except carp and goldfish; (2) members of the mudminnow family, Umbridae; (3) members of the sucker family, Catostomidae, not over 12 inches in length; (4) bullheads, ciscoes, lake whitefish, goldeyes, and mooneyes, not over seven inches long; (5) leeches; and (6) tadpole madtoms (willow cats) and stonecats.
+"Minnows" means:
+
+(1) members of the minnow family, Cyprinidae, except carp and goldfish;
+
+(2) members of the mudminnow family, Umbridae;
+
+(3) members of the sucker family, Catostomidae, not over 12 inches in length;
+
+(4) bullheads, ciscoes, lake whitefish, goldeyes, and mooneyes, not over seven inches long;
+
+(5) leeches; and
+
+(6) tadpole madtoms (willow cats) and stonecats.
 
 ### Subd. 30. Minnow dealer.
 
@@ -510,7 +528,15 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 42. Resident.
 
-"Resident" means: (1) an individual who is a citizen of the United States or a resident alien, and has maintained a legal residence in the state at least the immediately preceding 60 days; (2) a nonresident under the age of 21 who is the child of a resident; (3) a domestic corporation; or (4) a foreign corporation authorized to do business in the state that has conducted a licensed business at a location within the state for at least ten years.
+"Resident" means:
+
+(1) an individual who is a citizen of the United States or a resident alien, and has maintained a legal residence in the state at least the immediately preceding 60 days;
+
+(2) a nonresident under the age of 21 who is the child of a resident;
+
+(3) a domestic corporation; or
+
+(4) a foreign corporation authorized to do business in the state that has conducted a licensed business at a location within the state for at least ten years.
 
 ### Subd. 42a. Restitution value of the wild animals.
 
@@ -682,7 +708,7 @@ A person who has intent to violate subdivision 1 or 2 may not enter or remain on
 
 ### Subd. 4. Peace officer order; penalty.
 
-A person must obey the order of a peace officer to stop the harassing conduct that violates this section if the officer observes the conduct. For purposes of this subdivision, "harassing conduct" does not include a landowner's or lessee's action to enforce the Trespass Law. Violation of this subdivision is a misdemeanor.
+A person must obey the order of a peace officer to stop the harassing conduct that violates this section if the officer observes the conduct. For purposes of this subdivision, "harassing conduct" does not include a landowner's or lessee's action to enforce the trespass law. Violation of this subdivision is a misdemeanor.
 
 ### History:
 
@@ -802,7 +828,7 @@ In addition to notice requirements under chapter 14, the commissioner shall atte
 
 ### Subd. 10. Reciprocal agreements on violations.
 
-The commissioner may enter into reciprocal agreements with game and fish authorities in other states and the United States government to provide for:
+(a) The commissioner may enter into reciprocal agreements with game and fish authorities in other states and the United States government to provide for:
 
 (1) revocation of the appropriate Minnesota game and fish licenses of Minnesota residents for violations of game and fish laws committed in signatory jurisdictions that result in license revocation in that jurisdiction;
 
@@ -810,7 +836,7 @@ The commissioner may enter into reciprocal agreements with game and fish authori
 
 (3) release upon signature without posting of bail for residents of signatory states accused of game and fish law violations in this state, providing for recovery, in the resident jurisdiction, of fines levied if the citation is not answered in this state.
 
-As used in this subdivision, "conviction" includes a plea of guilty or a forfeiture of bail.
+(b) As used in this subdivision, "conviction" includes a plea of guilty or a forfeiture of bail.
 
 ### Subd. 11. Power to prevent or control wildlife disease.
 
@@ -1166,9 +1192,9 @@ For the purpose of appropriations from the outdoor heritage fund, "recipient" me
 
 The legislative auditor shall audit the outdoor heritage fund expenditures, including administrative and staffing expenditures, to ensure that the money is spent in compliance with all applicable law and the constitution.
 
-### Subd. 7. Legislative oversight.
+### Subd. 7.
 
-The senate and house of representatives chairs of the committees with jurisdiction over the environment and natural resources budget shall convene a joint hearing to review the activities and evaluate the effectiveness of the council and to receive reports on the council from the legislative auditor no later than June 30, 2014.
+MS 2020 [Repealed, 2022 c 55 art 1 s 187 ]
 
 ### Subd. 8.
 
@@ -1186,9 +1212,17 @@ The senate and house of representatives chairs of the committees with jurisdicti
 
 (c) For purposes of this subdivision, "conservation easement" means a conservation easement as defined in section 84C.01 .
 
-### Subd. 10. Restoration and enhancements evaluations.
+### Subd. 10. Restoration and enhancement evaluations.
 
-The commissioner of natural resources and the Board of Water and Soil Resources must convene a technical evaluation panel comprised of five members, including one technical representative from the Board of Water and Soil Resources, one technical representative from the Department of Natural Resources, one technical expert from the University of Minnesota or the Minnesota State Colleges and Universities, and two representatives with expertise in the project being evaluated. The board and the commissioner may add a technical representative from a unit of federal or local government. The members of the technical evaluation panel may not be associated with the restoration or enhancement, may vary depending upon the projects being reviewed, and shall avoid any potential conflicts of interest. Each year, the board and the commissioner may assign a coordinator to identify habitat restoration or enhancement projects completed with outdoor heritage funding. The coordinator shall secure the plans for the projects specified and direct the technical evaluation panel to evaluate the restorations and enhancements relative to the law, current science, and the stated goals and standards in the project plan and, when applicable, to the Board of Water and Soil Resources' native vegetation establishment and enhancement guidelines. The coordinator shall summarize the findings of the panel and provide a report to the chair of the Lessard-Sams Outdoor Heritage Council and the chairs of the respective house of representatives and senate policy and finance committees with jurisdiction over natural resources and spending from the outdoor heritage fund. The report shall determine if the restorations and enhancements are meeting planned goals, any problems with the implementation of restorations and enhancements, and, if necessary, recommendations on improving restorations and enhancements. The report shall be focused on improving future restorations and enhancements. At least one-tenth of one percent of forecasted receipts from the outdoor heritage fund must be used for restoration and enhancements evaluations under this section.
+(a) The commissioner of natural resources and the Board of Water and Soil Resources must convene a technical evaluation panel comprised of five members, including one technical representative from the Board of Water and Soil Resources, one technical representative from the Department of Natural Resources, one technical expert from the University of Minnesota or the Minnesota State Colleges and Universities, and two representatives with expertise in the project being evaluated. The board and the commissioner may add a technical representative from a unit of federal or local government.
+
+(b) The members of the technical evaluation panel may not be associated with the restoration or enhancement, may vary depending upon the projects being reviewed, and shall avoid any potential conflicts of interest.
+
+(c) Each year, the board and the commissioner may assign a coordinator to identify habitat restoration or enhancement projects completed with outdoor heritage funding. The coordinator shall secure the plans for the projects specified and direct the technical evaluation panel to evaluate the restorations and enhancements relative to the law, current science, and the stated goals and standards in the project plan and, when applicable, to the Board of Water and Soil Resources' Native Vegetation Establishment and Enhancement Guidelines.
+
+(d) The coordinator shall summarize the findings of the panel and provide a report to the chair of the Lessard-Sams Outdoor Heritage Council and the chairs of the respective house of representatives and senate policy and finance committees with jurisdiction over natural resources and spending from the outdoor heritage fund. The report shall determine if the restorations and enhancements are meeting planned goals, any problems with the implementation of restorations and enhancements, and, if necessary, recommendations on improving restorations and enhancements. The report shall be focused on improving future restorations and enhancements.
+
+(e) At least one-tenth of one percent of forecasted receipts from the outdoor heritage fund must be used for restoration and enhancements evaluations under this section.
 
 ### Subd. 11. Recipient requirements.
 
@@ -2504,11 +2538,11 @@ The purpose of the program is to encourage sporting, outdoor, business, and civi
 
 2011 c 98 s 3 ; 2011 c 107 s 50
 
-## 97A.135 ACQUISITION OF WILDLIFE LANDS.
+## 97A.135 ACQUIRING WILDLIFE LANDS.
 
 ### Subdivision 1. Public hunting and wildlife areas.
 
-(a) The commissioner or the commissioner of administration shall acquire and improve land for public hunting, game refuges, and food and cover planting. The land may be acquired by a gift, lease, easement, purchase, or condemnation. At least two-thirds of the total area acquired in a county must be open to public hunting. The commissioner may designate, by written order published in the State Register, land acquired under this subdivision as a wildlife management area for the purposes of the outdoor recreation system. Designations of wildlife management areas are exempt from the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(a) The commissioner or the commissioner of administration shall acquire and improve land for public hunting, game refuges, and food and cover planting. The land may be acquired by a gift, lease, easement, purchase, or condemnation. At least two-thirds of the total area acquired in a county must be open to public hunting. The commissioner may designate, by written order published in the State Register, land acquired under this subdivision as a wildlife management area for the purposes of the outdoor recreation system. Designations of wildlife management areas are exempt from the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 (b) The commissioner of administration may transfer money to the commissioner for acquiring wildlife lands to qualify for Pittman-Robertson funds. The transferred money is reappropriated to the commissioner for the wildlife land acquisition.
 
@@ -2656,7 +2690,7 @@ If a drainage outlet is petitioned and drainage proceedings are conducted under 
 
 ### Subdivision 1. Purpose.
 
-The purpose of this section is to give recognition and effect to the rights of the Leech Lake Band of Chippewa Indians that are preserved by federal treaty relating to hunting, fishing, and trapping, and to the gathering of wild rice on the Leech Lake Indian Reservation. These rights have been recognized and given effect by the decision of the United States District Court in the following entitled actions: Leech Lake Band of Chippewa Indians, et al v. Robert L. Herbst, No. 3-69 Civ. 65; and United States of America v. State of Minnesota, No. 3-70 Civ. 228. The state of Minnesota desires to settle all outstanding issues and claims relating to the above rights.
+The purpose of this section is to give recognition and effect to the rights of the Leech Lake Band of Chippewa Indians that are preserved by federal treaty relating to hunting, fishing, and trapping, and to the gathering of wild rice on the Leech Lake Indian Reservation. These rights have been recognized and given effect by the decision of the United States District Court in the following entitled actions: Leech Lake Band of Chippewa Indians, et al. v. Robert L. Herbst , No. 3-69 Civ. 65; and United States of America v. State of Minnesota , No. 3-70 Civ. 228. The state of Minnesota desires to settle all outstanding issues and claims relating to the above rights.
 
 ### Subd. 2. Definitions.
 
@@ -2668,7 +2702,7 @@ The definitions in this subdivision apply to this section.
 
 (c) "Reservation" means the Leech Lake Indian Reservation described in the settlement agreement.
 
-(d) "Settlement agreement" means the document entitled "Agreement and Settlement" on file and of record in the United States District Court for the District of Minnesota, Third Division, in the following entitled actions: Leech Lake Band of Chippewa Indians, et al v. Robert L. Herbst, No. 3-69 Civ. 65; and United States of America v. State of Minnesota, No. 3-70 Civ. 228.
+(d) "Settlement agreement" means the document entitled "Agreement and Settlement" on file and of record in the United States District Court for the District of Minnesota, Third Division, in the following entitled actions: Leech Lake Band of Chippewa Indians, et al. v. Robert L. Herbst , No. 3-69 Civ. 65; and United States of America v. State of Minnesota , No. 3-70 Civ. 228.
 
 ### Subd. 3. Ratification of settlement agreement.
 
@@ -2716,7 +2750,7 @@ The commissioner shall not interpret commercial fishing in the settlement agreem
 
 ### Subdivision 1. Purpose.
 
-The purpose of this section is to effectuate resolution of issues in dispute between the state of Minnesota and the Grand Portage, Bois Forte, and Fond du Lac Bands of Chippewa Indians that relate to hunting, fishing, trapping, and gathering in the ceded area described in the September 30, 1854, treaty between the Lake Superior Chippewa and the government of the United States. This treaty was ratified by the United States Senate on January 10, 1855, and was recognized and affirmed in a subsequent treaty between the Bois Forte Band of Chippewa Indians and the government of the United States dated April 7, 1866, and ratified by the United States Senate on April 26, 1866. The enforcement of certain rights claimed by Lake Superior Chippewas under these treaties has been sought in a civil action brought in the United States District Court for the District of Minnesota, Fourth Division, that is entitled Grand Portage Band of Chippewas, et al. v. State of Minnesota, et al., Civ. No. 4-85-1090. The state of Minnesota desires to settle all outstanding matters relating to the above dispute.
+The purpose of this section is to effectuate resolution of issues in dispute between the state of Minnesota and the Grand Portage, Bois Forte, and Fond du Lac Bands of Chippewa Indians that relate to hunting, fishing, trapping, and gathering in the Ceded Area described in the September 30, 1854, treaty between the Lake Superior Chippewa and the government of the United States. This treaty was ratified by the United States Senate on January 10, 1855, and was recognized and affirmed in a subsequent treaty between the Bois Forte Band of Chippewa Indians and the government of the United States dated April 7, 1866, and ratified by the United States Senate on April 26, 1866. The enforcement of certain rights claimed by Lake Superior Chippewas under these treaties has been sought in a civil action brought in the United States District Court for the District of Minnesota, Fourth Division, that is entitled Grand Portage Band of Chippewas, et al. v. State of Minnesota, et al. , Civ. No. 4-85-1090. The state of Minnesota desires to settle all outstanding matters relating to the above dispute.
 
 ### Subd. 2. Settlement agreement.
 
@@ -2744,7 +2778,7 @@ The commissioner may enter into an agreement with authorized representatives of 
 
 ## 97A.165 SOURCE OF PAYMENTS FOR INDIAN AGREEMENT.
 
-Money to make payments to the Leech Lake Band, the 1854 treaty area agreement, and White Earth Band special license account under sections 97A.151, subdivision 4 , 97A.155, subdivision 2 , and 97A.157, subdivision 4 , is annually appropriated for that purpose from the general fund.
+Money to make payments to the Leech Lake Band, the 1854 Treaty Area agreement, and White Earth Band special license account under sections 97A.151, subdivision 4 , 97A.155, subdivision 2 , and 97A.157, subdivision 4 , is annually appropriated for that purpose from the general fund.
 
 ### History:
 
@@ -2968,7 +3002,7 @@ At any time after seizure of the property specified in this section, the propert
 
 (c) The court order must be served upon any person known or believed to have any right, title, interest, or lien in the same manner as provided for service of a summons in a civil action, and upon unknown persons by publication, in the same manner as provided for publication of a summons in a civil action.
 
-### Subd. 6. Court ordered sale after no answer.
+### Subd. 6. Court-ordered sale after no answer.
 
 If an answer is not filed within the time provided in subdivision 5, the court administrator shall notify the court and the court shall order the commissioner to sell the property. The net proceeds of the sale shall be deposited in the state treasury and credited to the game and fish fund.
 
@@ -5080,19 +5114,19 @@ A person may not possess live Cervidae, except as authorized in sections 17.452 
 
 1986 c 386 art 1 s 72 ; 1987 c 149 art 1 s 34 ,35; 1993 c 231 s 30 ,31; 2000 c 406 s 1 ; 2003 c 128 art 1 s 75 ,76; 2004 c 215 s 16 ; 1Sp2005 c 1 art 1 s 97 ; 2007 c 131 art 1 s 31 ; 1Sp2011 c 2 art 5 s 35 ; 1Sp2019 c 4 art 3 s 53 ; 1Sp2021 c 6 art 2 s 61 ,62
 
-## 97A.510 GAME FOR CONSUMPTION AT FUND-RAISING EVENTS.
+## 97A.510 GAME FOR CONSUMPTION AT FUNDRAISING EVENTS.
 
-(a) Nonprofit organizations may charge a fee for admission to fund-raising events when lawfully taken and possessed game, excluding migratory game birds, as defined in Code of Federal Regulations, title 50, section 20.11 , that cannot be sold under federal law, is donated to the organization and is served for consumption on the premises where the fund-raising event is held.
+(a) Nonprofit organizations may charge a fee for admission to fundraising events when lawfully taken and possessed game, excluding migratory game birds, as defined in Code of Federal Regulations, title 50, section 20.11 , that cannot be sold under federal law, is donated to the organization and is served for consumption on the premises where the fundraising event is held.
 
 (b) Game donated to the nonprofit organization must be marked as provided in section 97A.505, subdivision 4 . The game donated to a nonprofit organization and stored by the organization is considered to be in the possession of the person making the donation, and is subject to inspection as provided in section 97A.215, subdivision 1 . As provided in section 97A.505, subdivision 5 , a license is not required for the nonprofit organization to possess or transport the donated game.
 
-(c) The nonprofit organization must keep records of the game donated to the organization, and the records must be available for inspection for two years from the date of the fund-raising event. The records must show:
+(c) The nonprofit organization must keep records of the game donated to the organization, and the records must be available for inspection for two years from the date of the fundraising event. The records must show:
 
 (1) the names and addresses of persons donating the game;
 
 (2) the license number or possession permit number under which the game was lawfully taken or possessed; and
 
-(3) the date, location, and purpose of the fund-raising event that utilized the donation.
+(3) the date, location, and purpose of the fundraising event that utilized the donation.
 
 ### History:
 
