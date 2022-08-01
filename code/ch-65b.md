@@ -1520,7 +1520,7 @@ No plan of reparation security shall exclude coverage for a vehicle when used to
 
 1974 c 408 s 9 ; 1977 c 266 s 2 ,3; 1977 c 276 s 3 ; 1978 c 674 s 57 ; 1985 c 168 s 10 -12; 1985 c 309 s 5 ,6; 1Sp1985 c 10 s 68 ,123 subd 5; 1Sp1985 c 13 s 191 ; 1986 c 444 ; 1987 c 337 s 106 ; 1988 c 611 s 2 ; 1989 c 213 s 1 ,2; 1989 c 260 s 15 ; 1989 c 356 s 20 ,41; 1990 c 394 s 1 ; 1990 c 496 s 3 ; 1990 c 504 s 1 ; 1991 c 207 s 6 ; 1994 c 465 art 3 s 6 ; 1994 c 485 s 53 ; 1995 c 140 s 1 ; 1995 c 225 s 1 ; 1996 c 446 art 1 s 72 ; 2000 c 309 s 1 ; 2002 c 234 s 1 ; 2005 c 163 s 88 ; 2006 c 212 art 1 s 23 ; 2007 c 72 s 1
 
-NOTE: Subdivision 5a, paragraph (i)(2), was preempted by federal law in Meyer v. Nwokedi, 777 N.W.2d 218 (Minn. 2010).
+NOTE: Subdivision 5a, paragraph (i)(2), was preempted by federal law in Meyer v. Nwokedi , 777 N.W.2d 218 (Minn. 2010).
 
 65B.491 [Renumbered 65B.44, subd 3a ]
 
@@ -2046,9 +2046,11 @@ Whoever violates the provisions of subdivision 1 or 2 is guilty of a misdemeanor
 
 (c) At the end of each fiscal year, the commissioner may transfer any unobligated balances in the auto theft prevention account to the insurance fraud prevention account under section 45.0135, subdivision 6 .
 
+(d) The commissioner must establish a library of equipment to combat automobile-related theft offenses. The equipment must be available to all law enforcement agencies upon request to support law enforcement agency efforts to combat automobile theft.
+
 ### Subd. 2. Annual report.
 
-By January 15 of each year, the commissioner shall report to the governor and the chairs and ranking minority members of the house of representatives and senate committees having jurisdiction over the Departments of Commerce and Public Safety on the activities and expenditures in the preceding year.
+By September 30 each year, the commissioner shall report to the governor and the chairs and ranking minority members of the house of representatives and senate committees having jurisdiction over the Departments of Commerce and Public Safety on the activities and expenditures in the preceding year.
 
 ### Subd. 3. Grant criteria; application.
 
@@ -2082,4 +2084,4 @@ For purposes of this section, "automobile theft" includes automobile-related the
 
 ### History:
 
-2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4 ; 2017 c 94 art 8 s 4 ; 2017 c 98 s 4
+2000 c 488 art 6 s 7 ; 1Sp2001 c 8 art 5 s 6 -8; 2002 c 220 art 7 s 12 ; 2004 c 269 art 2 s 1 -3,5; 2013 c 85 art 6 s 3 ; 2013 c 142 art 5 s 2 ; 2014 c 286 art 5 s 4 ; 2017 c 94 art 8 s 4 ; 2017 c 98 s 4 ; 2022 c 93 art 2 s 27 ,28
