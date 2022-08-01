@@ -280,13 +280,13 @@ A plan of health coverage shall be certified as a number three qualified plan if
 
 The prohibition on lifetime maximums for essential health benefits and $3,000 limitation on total annual out-of-pocket expenses shall not be subject to change or substitution by use of an actuarially equivalent benefit.
 
-(b) Covered expenses shall be the usual and customary charges for the following services and articles when prescribed by a physician or advanced practice registered nurse:
+(b) Covered expenses shall be the usual and customary charges for the following services and articles when prescribed by a physician, advanced practice registered nurse, or physician assistant:
 
 (1) hospital services;
 
-(2) professional services for the diagnosis or treatment of injuries, illnesses, or conditions, other than dental, which are rendered by a physician or advanced practice registered nurse or at the physician's or advanced practice registered nurse's direction;
+(2) professional services for the diagnosis or treatment of injuries, illnesses, or conditions, other than dental, which are rendered by a physician, advanced practice registered nurse, or physician assistant or at the physician's, advanced practice registered nurse's, or physician assistant's direction;
 
-(3) drugs requiring a physician's or advanced practice registered nurse's prescription;
+(3) drugs requiring a physician's, advanced practice registered nurse's, or physician assistant's prescription;
 
 (4) services of a nursing home for not more than 120 days in a year if the services would qualify as reimbursable services under Medicare;
 
@@ -316,21 +316,21 @@ The prohibition on lifetime maximums for essential health benefits and $3,000 li
 
 (1) any charge for care for injury or disease either (i) arising out of an injury in the course of employment and subject to a workers' compensation or similar law, (ii) for which benefits are payable without regard to fault under coverage statutorily required to be contained in any motor vehicle, or other liability insurance policy or equivalent self-insurance, or (iii) for which benefits are payable under another policy of accident and health insurance, Medicare, or any other governmental program except as otherwise provided by section 62A.04, subdivision 3 , clause (4);
 
-(2) any charge for treatment for cosmetic purposes other than for reconstructive surgery when such service is incidental to or follows surgery resulting from injury, sickness, or other diseases of the involved part or when such service is performed on a covered dependent child because of congenital disease or anomaly which has resulted in a functional defect as determined by the attending physician or advanced practice registered nurse;
+(2) any charge for treatment for cosmetic purposes other than for reconstructive surgery when such service is incidental to or follows surgery resulting from injury, sickness, or other diseases of the involved part or when such service is performed on a covered dependent child because of congenital disease or anomaly which has resulted in a functional defect as determined by the attending physician, advanced practice registered nurse, or physician assistant;
 
 (3) care which is primarily for custodial or domiciliary purposes which would not qualify as eligible services under Medicare;
 
-(4) any charge for confinement in a private room to the extent it is in excess of the institution's charge for its most common semiprivate room, unless a private room is prescribed as medically necessary by a physician or advanced practice registered nurse, provided, however, that if the institution does not have semiprivate rooms, its most common semiprivate room charge shall be considered to be 90 percent of its lowest private room charge;
+(4) any charge for confinement in a private room to the extent it is in excess of the institution's charge for its most common semiprivate room, unless a private room is prescribed as medically necessary by a physician, advanced practice registered nurse, or physician assistant, provided, however, that if the institution does not have semiprivate rooms, its most common semiprivate room charge shall be considered to be 90 percent of its lowest private room charge;
 
-(5) that part of any charge for services or articles rendered or prescribed by a physician, advanced practice registered nurse, dentist, or other health care personnel which exceeds the prevailing charge in the locality where the service is provided; and
+(5) that part of any charge for services or articles rendered or prescribed by a physician, advanced practice registered nurse, physician assistant, dentist, or other health care personnel which exceeds the prevailing charge in the locality where the service is provided; and
 
 (6) any charge for services or articles the provision of which is not within the scope of authorized practice of the institution or individual rendering the services or articles.
 
-(d) The minimum benefits for a qualified plan shall include, in addition to those benefits specified in clauses (a) and (e), benefits for well baby care, effective July 1, 1980, subject to applicable deductibles, coinsurance provisions, and maximum lifetime benefit limitations.
+(d) The minimum benefits for a qualified plan shall include, in addition to those benefits specified in paragraphs (a) and (e), benefits for well baby care, effective July 1, 1980, subject to applicable deductibles, coinsurance provisions, and maximum lifetime benefit limitations.
 
-(e) Effective July 1, 1979, the minimum benefits of a qualified plan shall include, in addition to those benefits specified in clause (a), a second opinion from a physician on all surgical procedures expected to cost a total of $500 or more in physician, laboratory, and hospital fees, provided that the coverage need not include the repetition of any diagnostic tests.
+(e) Effective July 1, 1979, the minimum benefits of a qualified plan shall include, in addition to those benefits specified in paragraph (a), a second opinion from a physician on all surgical procedures expected to cost a total of $500 or more in physician, laboratory, and hospital fees, provided that the coverage need not include the repetition of any diagnostic tests.
 
-(f) Effective August 1, 1985, the minimum benefits of a qualified plan must include, in addition to the benefits specified in clauses (a), (d), and (e), coverage for special dietary treatment for phenylketonuria when recommended by a physician or advanced practice registered nurse.
+(f) Effective August 1, 1985, the minimum benefits of a qualified plan must include, in addition to the benefits specified in paragraphs (a), (d), and (e), coverage for special dietary treatment for phenylketonuria when recommended by a physician, advanced practice registered nurse, or physician assistant.
 
 (g) Outpatient mental health coverage is subject to section 62A.152, subdivision 2 .
 
@@ -352,7 +352,7 @@ For any policy of accident and health insurance subject to the requirements of t
 
 ### History:
 
-1975 c 359 s 23 ; 1976 c 296 art 1 s 6 ; 1977 c 409 s 11 ; 1979 c 272 s 5 ; 1980 c 496 s 3 ; 1981 c 265 s 2 ; 1Sp1985 c 9 art 2 s 2 ; 1986 c 444 ; 1987 c 202 s 2 ; 1987 c 337 s 66 ; 1988 c 704 s 2 ; 1989 c 330 s 24 ; 2001 c 215 s 19 ; 1Sp2003 c 14 art 7 s 10 ; 2013 c 84 art 1 s 40 ; 1Sp2017 c 6 art 5 s 7 ; 2020 c 115 art 4 s 2
+1975 c 359 s 23 ; 1976 c 296 art 1 s 6 ; 1977 c 409 s 11 ; 1979 c 272 s 5 ; 1980 c 496 s 3 ; 1981 c 265 s 2 ; 1Sp1985 c 9 art 2 s 2 ; 1986 c 444 ; 1987 c 202 s 2 ; 1987 c 337 s 66 ; 1988 c 704 s 2 ; 1989 c 330 s 24 ; 2001 c 215 s 19 ; 1Sp2003 c 14 art 7 s 10 ; 2013 c 84 art 1 s 40 ; 1Sp2017 c 6 art 5 s 7 ; 2020 c 115 art 4 s 2 ; 2022 c 58 s 6
 
 ## 62E.07 QUALIFIED MEDICARE SUPPLEMENT PLAN.
 
@@ -1092,7 +1092,7 @@ The commissioner shall require eligible health carriers to calculate the premium
 
 (b) If the amount in the premium security plan account in section 62E.25, subdivision 1, is not anticipated to be adequate to fully fund the approved payment parameters as of July 1 of the year before the applicable benefit year, the board, in consultation with the commissioner and the commissioner of management and budget, shall propose payment parameters within the available appropriations. The commissioner must permit an eligible health carrier to revise an applicable rate filing based on the final payment parameters for the next benefit year.
 
-(c) Notwithstanding paragraph (a), the payment parameters for benefit year 2020 are:
+(c) Notwithstanding paragraph (a), the payment parameters for benefit years 2023 through 2027 are:
 
 (1) an attachment point of $50,000;
 
@@ -1138,7 +1138,7 @@ Government data of the association under this section are private data on indivi
 
 ### History:
 
-2017 c 13 art 1 s 4 ; 1Sp2019 c 9 art 8 s 6
+2017 c 13 art 1 s 4 ; 1Sp2019 c 9 art 8 s 6 ; 2022 c 44 s 2
 
 ## 62E.24 ACCOUNTING, REPORTS, AND AUDITS OF THE ASSOCIATION.
 
