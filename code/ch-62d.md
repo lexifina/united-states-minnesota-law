@@ -40,7 +40,7 @@ Section | Headnote
 
 62D.102 | FAMILY THERAPY.
 
-62D.103 | SECOND OPINION RELATED TO CHEMICAL DEPENDENCY AND MENTAL HEALTH.
+62D.103 | SECOND OPINION RELATED TO SUBSTANCE USE DISORDER AND MENTAL HEALTH.
 
 62D.104 | REQUIRED OUT-OF-AREA CONVERSION.
 
@@ -776,7 +776,7 @@ A health maintenance organization shall submit to the commissioner unaudited fin
 
 (3) the fact that access to health care services does not guarantee access to a particular provider type; and
 
-(4) health care services that are or may be provided only by referral of a physician or advanced practice registered nurse.
+(4) health care services that are or may be provided only by referral of a physician, advanced practice registered nurse, or physician assistant.
 
 (c) No marketing materials may lead consumers to believe that all health care needs will be covered. All marketing materials must alert consumers to possible uncovered expenses with the following language in bold print: "THIS HEALTH CARE PLAN MAY NOT COVER ALL YOUR HEALTH CARE EXPENSES; READ YOUR CONTRACT CAREFULLY TO DETERMINE WHICH EXPENSES ARE COVERED." Immediately following the disclosure required under paragraph (b), clause (3), consumers must be given a telephone number to use to contact the health maintenance organization for specific information about access to provider types.
 
@@ -848,7 +848,7 @@ Each health maintenance organization shall issue a membership card to its enroll
 
 ### History:
 
-1973 c 670 s 9 ; 1984 c 464 s 24 ; 1985 c 248 s 25 ; 1986 c 444 ; 1988 c 434 s 6 ; 1988 c 592 s 3 -5; 1997 c 205 s 8 -10; 1997 c 225 art 2 s 7 ; 2000 c 474 s 1 ; 2005 c 56 s 1 ; 2016 c 158 art 2 s 11 ; 2020 c 115 art 4 s 1
+1973 c 670 s 9 ; 1984 c 464 s 24 ; 1985 c 248 s 25 ; 1986 c 444 ; 1988 c 434 s 6 ; 1988 c 592 s 3 -5; 1997 c 205 s 8 -10; 1997 c 225 art 2 s 7 ; 2000 c 474 s 1 ; 2005 c 56 s 1 ; 2016 c 158 art 2 s 11 ; 2020 c 115 art 4 s 1 ; 2022 c 58 s 5
 
 ## 62D.095 ENROLLEE COST SHARING.
 
@@ -958,13 +958,13 @@ Covered treatment for a minor includes treatment for the family if family therap
 
 1984 c 641 s 3 ; 1987 c 337 s 65 ; 1988 c 689 art 2 s 12 ; 1997 c 205 s 11
 
-## 62D.103 SECOND OPINION RELATED TO CHEMICAL DEPENDENCY AND MENTAL HEALTH.
+## 62D.103 SECOND OPINION RELATED TO SUBSTANCE USE DISORDER AND MENTAL HEALTH.
 
-A health maintenance organization shall promptly evaluate the treatment needs of any enrollee who is seeking treatment for a problem related to chemical dependency or mental health conditions. In the event that the health maintenance organization or a participating provider determines that no type of structured treatment is necessary, the enrollee shall be immediately entitled to a second opinion paid for by the health maintenance organization, by a health care professional qualified in diagnosis and treatment of the problem and not affiliated with the health maintenance organization. The health maintenance organization or participating provider shall consider the second opinion but is not obligated to accept the conclusion of the second opinion. The health maintenance organization or participating provider shall document its consideration of the second opinion.
+A health maintenance organization shall promptly evaluate the treatment needs of any enrollee who is seeking treatment for a problem related to substance use disorder or mental health conditions. In the event that the health maintenance organization or a participating provider determines that no type of structured treatment is necessary, the enrollee shall be immediately entitled to a second opinion paid for by the health maintenance organization, by a health care professional qualified in diagnosis and treatment of the problem and not affiliated with the health maintenance organization. The health maintenance organization or participating provider shall consider the second opinion but is not obligated to accept the conclusion of the second opinion. The health maintenance organization or participating provider shall document its consideration of the second opinion.
 
 ### History:
 
-1984 c 641 s 4
+1984 c 641 s 4 ; 2022 c 98 art 4 s 51
 
 ## 62D.104 REQUIRED OUT-OF-AREA CONVERSION.
 
