@@ -1076,7 +1076,7 @@ The commissioner may authorize the administration of a qualifying selection proc
 
 ### Subd. 14. On-the-job demonstration process and appointment.
 
-(a) The commissioner shall establish qualifying procedures for applicants whose disabilities are of such a significant nature that the applicants are unable to demonstrate their abilities in the selection process. The qualifying procedures must consist of up to 700 hours on-the-job trial work experience. Up to three persons with significant disabilities and their job coach may be allowed to demonstrate their job competence as a unit through the on-the-job trial work experience selection procedure. This on-the-job demonstration process must be limited to applicants for whom there is no reasonable accommodation in the selection process.
+(a) The commissioner shall establish qualifying procedures for applicants whose disabilities are of such a significant nature that the applicants are unable to demonstrate their abilities in the selection process. The qualifying procedures must consist of up to 700 hours of on-the-job trial work experience. Up to three persons with significant disabilities and their job coach may be allowed to demonstrate their job competence as a unit through the on-the-job trial work experience selection procedure. This on-the-job demonstration process must be limited to applicants for whom there is no reasonable accommodation in the selection process.
 
 (b) The commissioner may authorize the probationary appointment of an applicant based on the request of the appointing authority that documents that the applicant has successfully demonstrated qualifications for the position through completion of an on-the-job trial work experience. The implementation of this subdivision may not be deemed a violation of chapter 43A or 363A.
 
@@ -1086,7 +1086,7 @@ An appointing authority may directly reinstate a person who is a former permanen
 
 ### History:
 
-1981 c 210 s 15 ; 1982 c 560 s 24 ,25; 1Sp1985 c 13 s 168 ; 1988 c 667 s 6 ; 1990 c 571 s 19 ; 1995 c 248 art 10 s 6 ; 1999 c 182 s 9 ,10; 2004 c 207 s 18 -24; 2005 c 144 s 2 ; 1Sp2019 c 10 art 2 s 11
+1981 c 210 s 15 ; 1982 c 560 s 24 ,25; 1Sp1985 c 13 s 168 ; 1988 c 667 s 6 ; 1990 c 571 s 19 ; 1995 c 248 art 10 s 6 ; 1999 c 182 s 9 ,10; 2004 c 207 s 18 -24; 2005 c 144 s 2 ; 1Sp2019 c 10 art 2 s 11 ; 2022 c 55 art 1 s 13
 
 ## 43A.16 PROBATIONARY PERIODS.
 
@@ -1230,7 +1230,7 @@ Total compensation for unclassified managerial positions under section 43A.08, s
 
 ### Subd. 3b. State Board of Investment plan.
 
-Total compensation for unclassified positions not covered by a collective bargaining agreement under section 11A.04 in the State Board of Investment must be determined by the State Board of Investment. Before submitting a compensation plan to the legislature and the Legislative Coordinating Commission, the State Board of Investment must submit the plan to the commissioner of management and budget for review and comment. The commissioner must complete the review within 14 days of its receipt. Compensation plans established under this subdivision must be approved by the legislature and the Legislative Coordinating Commission under section 3.855 , before becoming effective.
+Total compensation for unclassified positions under section 11A.04 , clause (14), in the State Board of Investment must be determined by the State Board of Investment. Before submitting a compensation plan to the legislature and the Legislative Coordinating Commission, the State Board of Investment must submit the plan to the commissioner of management and budget for review and comment. The commissioner must complete the review within 14 days of its receipt. Compensation plans established under this subdivision must be approved by the legislature and the Legislative Coordinating Commission under section 3.855 , before becoming effective.
 
 ### Subd. 4. Plans not established but approved by commissioner.
 
@@ -1276,7 +1276,7 @@ Before the commissioner submits a proposed collective bargaining agreement, arbi
 
 ### History:
 
-1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2
+1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2 ; 2022 c 65 art 6 s 5
 
 ## 43A.181 UNREIMBURSED MEDICAL COSTS VACATION DONATION PROGRAM.
 
@@ -1318,7 +1318,7 @@ Expenditures from the account established by subdivision 2 may be made to pay un
 
 Each agency head shall pay to each eligible member an amount equal to the person's salary differential for each month or portion of month that the person is ordered to serve in active service.
 
-This payment may be made only to a person for whom the amount in subdivision 2, paragraph (b), clause (1), is greater than the amount in subdivision 2, paragraph (b), clause (2). Payments must be made at the intervals at which the member received pay as a state employee, except that any back pay due under this section may be paid as a lump sum. Payment under this section must not extend beyond four years from the date the employee reported for active service, plus any additional time the employee may be legally required to serve. An eligible member may apply for the salary differential benefits authorized under this section prior to, during, or following the person's active service on or after May 29, 2003.
+This payment may be made only to a person for whom the amount in subdivision 2, paragraph (b), clause (1), is greater than the amount in subdivision 2, paragraph (b), clause (2). Payments must be made at the intervals at which the member received pay as a state employee, except that any back pay due under this section may be paid as a lump sum. Payment under this section must not extend beyond four years from the date the employee reported for active service, plus any additional time the employee may be legally required to serve. An eligible member may apply for the salary differential benefits authorized under this section no later than two years after completion of active service. The eligible member must be provided with notice as described in subdivision 4 of the two-year deadline. A copy of military orders showing active service must be provided prior to payment.
 
 ### Subd. 2. Definitions.
 
@@ -1368,7 +1368,7 @@ This section does not apply to a judge, legislator, or constitutional officer of
 
 ### History:
 
-2003 c 123 s 1 ; 2005 c 35 s 1 ; 2006 c 273 s 1 ; 2008 c 204 s 17 -19; 2009 c 101 art 2 s 109
+2003 c 123 s 1 ; 2005 c 35 s 1 ; 2006 c 273 s 1 ; 2008 c 204 s 17 -19; 2009 c 101 art 2 s 109 ; 2022 c 54 art 2 s 1
 
 ## 43A.184 SICK LEAVE FOR VETERANS WITH SERVICE-RELATED DISABILITIES.
 
@@ -2698,7 +2698,7 @@ The commissioner may use FICA savings generated from the dependent care and medi
 
 (4) which is governed either by an independent, voluntary board and at least 90 percent of the directors of the governing board live or work in Minnesota or contiguous counties or, if the charitable agencies are solely educational institutions which meet the requirements of paragraph (c), by a national board of directors that has a local advisory board composed of members who live or work in Minnesota or contiguous counties;
 
-(5) which expended no more than 30 percent of total contributions received in the organization's accounting year last reported for management and general costs and fund-raising costs;
+(5) which expended no more than 30 percent of total contributions received in the organization's accounting year last reported for management and general costs and fundraising costs;
 
 (6) which distributed at least 70 percent of total contributions received in the organization's accounting year last reported to affiliated agencies, programs, and designated agencies in Minnesota and contiguous counties or, if the charitable agencies are solely educational institutions which meet the requirements of paragraph (c), distributes at least 70 percent of the state employee combined charitable campaign income and revenue directly to Minnesota residents or schools using established eligibility criteria; and
 
@@ -2714,7 +2714,7 @@ Registered combined charitable organization includes a charitable organization o
 
 (f) "Management and general costs" means costs as defined in section 309.50 , subdivision 11.
 
-(g) "Fund-raising costs" means costs as defined in section 309.50, subdivision 12 .
+(g) "Fundraising costs" means costs as defined in section 309.50, subdivision 12 .
 
 (h) "Contiguous counties" means counties in Iowa, North Dakota, South Dakota, and Wisconsin that share a border with Minnesota.
 
@@ -2736,7 +2736,7 @@ Registered combined charitable organization includes a charitable organization o
 
 (6) a list of any related organizations, as defined in section 317A.011, subdivision 18 ;
 
-(7) the total contributions received in the organization's accounting year last reported and, from those contributions, the amounts expended by the federated funding organization for management and general costs and for fund-raising costs and the amount distributed to the affiliated agencies, programs, and designated agencies it supports; and
+(7) the total contributions received in the organization's accounting year last reported and, from those contributions, the amounts expended by the federated funding organization for management and general costs and for fundraising costs and the amount distributed to the affiliated agencies, programs, and designated agencies it supports; and
 
 (8) a fee of $100, or ten percent of the funds raised from state employees in the previous campaign, whichever is less. The fee for an organization which did not participate in the previous year's state employee campaign is $100. These fees must be credited to an account in the special revenue fund and are appropriated to the commissioner to be expended with the approval of the Combined Charities Board in section 43A.04 for costs associated with administering the annual campaign.
 
