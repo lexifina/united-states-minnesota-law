@@ -14,7 +14,7 @@ Section | Headnote
 
 18B.05 | PESTICIDE REGULATORY ACCOUNT.
 
-18B.051 | POLLINATOR HABITAT AND RESEARCH ACCOUNT.
+18B.051 | POLLINATOR RESEARCH ACCOUNT.
 
 18B.055 | COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
 
@@ -448,19 +448,19 @@ A pesticide regulatory account is established in the agricultural fund. Fees, as
 
 1987 c 358 s 47 ; 1991 c 199 art 2 s 4 ; 1993 c 172 s 23 ; 1999 c 231 s 38 ; 1Sp2005 c 1 art 1 s 15 ; 1Sp2015 c 4 art 2 s 5
 
-## 18B.051 POLLINATOR HABITAT AND RESEARCH ACCOUNT.
+## 18B.051 POLLINATOR RESEARCH ACCOUNT.
 
 ### Subdivision 1. Account established.
 
-A pollinator habitat and research account is established in the agricultural fund. Money in the account, including interest, is appropriated to the Board of Regents of the University of Minnesota for pollinator research and outreach including, but not limited to, science-based best practices and the identification and establishment of habitat beneficial to pollinators.
+A pollinator research account is established in the agricultural fund. Money in the account, including interest, is appropriated to the Board of Regents of the University of Minnesota for pollinator research and outreach including, but not limited to, science-based best practices and the identification and establishment of habitat beneficial to pollinators.
 
 ### Subd. 2. Expiration.
 
-This section expires July 1, 2022.
+This section expires July 1, 2025.
 
 ### History:
 
-2017 c 88 art 2 s 11
+2017 c 88 art 2 s 11 ; 2022 c 95 art 2 s 11
 
 ## 18B.055 COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
 
@@ -658,7 +658,7 @@ Pesticides must be applied in accordance with the product label or labeling and 
 
 (2) the pesticide is among the least toxic available for control of the target pest; and
 
-(3) notification to residents in the area to be treated is provided at least 24 hours before application through direct notification, posting daily on the treating organization's website, if any, and by sending a broadcast e-mail to those persons who request notification of such, of those areas to be treated by adult mosquito control techniques during the next calendar day. For control operations related to human disease, notice under this paragraph may be given less than 24 hours in advance.
+(3) notification to residents in the area to be treated is provided at least 24 hours before application through direct notification, posting daily on the treating organization's website, if any, and by sending a broadcast email to those persons who request notification of such, of those areas to be treated by adult mosquito control techniques during the next calendar day. For control operations related to human disease, notice under this paragraph may be given less than 24 hours in advance.
 
 (e) For pesticide applications under paragraph (c), clauses (3) and (4), the following conditions apply:
 
@@ -1262,7 +1262,7 @@ A person required to be licensed under subdivisions 1 and 2, or a person license
 
 (2) a registered agent, who may be either a resident of this state whose business office or residence is identical with the registered office under clause (1), a domestic corporation or limited liability company, or a foreign corporation of limited liability company authorized to transact business in this state and having a business office identical with the registered office.
 
-A person licensed under this section or section 18B.31 shall annually file with the commissioner, either at the time of initial licensing or as part of license renewal, the name, address, telephone number, and e-mail address of the licensee's registered agent.
+A person licensed under this section or section 18B.31 shall annually file with the commissioner, either at the time of initial licensing or as part of license renewal, the name, address, telephone number, and email address of the licensee's registered agent.
 
 For licensees under section 18B.31 who are located in the state, the licensee is the registered agent.
 
