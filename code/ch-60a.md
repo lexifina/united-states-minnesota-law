@@ -784,7 +784,7 @@ The commissioner shall examine the affairs and conditions of every insurer licen
 
 (h) engaged in the business of adjusting losses or financing premiums.
 
-Nothing contained in this clause (2) shall authorize the commissioner to examine any person, association, or corporation which is subject to regular examination by another division of the Commerce Department of this state. The commissioner shall notify the other division when an examination is deemed advisable.
+Nothing contained in this clause shall authorize the commissioner to examine any person, association, or corporation which is subject to regular examination by another division of the Commerce Department of this state. The commissioner shall notify the other division when an examination is deemed advisable.
 
 ### Subd. 2.
 
@@ -870,7 +870,19 @@ Within a reasonable time of receipt of an examination report the commissioner ma
 
 ### Subd. 6. Penalty.
 
-Notwithstanding section 72A.05 , any person who violates or aids and abets any violation of a written order issued pursuant to this section may be fined not more than $10,000 for each day the violation continues for each violation of the order and the money so recovered shall be paid into the general fund.
+(a) Notwithstanding section 72A.05 , any person who violates or aids and abets any violation of a written order issued pursuant to this section may be fined not more than $10,000 for each day the violation continues for each violation of the order and the money so recovered shall be paid into the general fund.
+
+(b) For conduct prohibited under chapters 60A to 79, multiple violations of an identical or substantially similar law, rule, or order shall be considered a single violation under this section and section 45.027 . This paragraph does not apply to willful violations by the insurer. This paragraph does not apply to violations that the insurer has not taken corrective action for and that:
+
+(1) cause financial harm to the policyholder;
+
+(2) constitute an unfair method of competition; or
+
+(3) constitute an unfair or deceptive act or practice.
+
+(c) For any applicable penalty imposed by the commissioner under this section, the commissioner must consider whether corrective action for the consumer was taken promptly after a violation was discovered or the violation was not part of a pattern or practice, and shall reduce or eliminate the penalty accordingly.
+
+(d) This subdivision does not apply if a different penalty is specified under law.
 
 ### Subd. 7. Alternatives to examinations.
 
@@ -908,9 +920,17 @@ The commissioner may promulgate any rules which may be necessary to the administ
 
 (d) A person identified in paragraph (a) may be awarded attorney fees and costs if the person is the prevailing party in a civil cause of action for libel, slander, or other relevant tort arising out of activities in carrying out the provisions of this section, and the party bringing the action was not substantially justified in doing so. For purposes of this section, a proceeding is "substantially justified" if it had a reasonable basis in law or fact at the time that it was initiated.
 
+### Subd. 10. Limitation of enforcement actions or administrative proceedings.
+
+An enforcement action or administrative proceeding brought by the commissioner against a licensee who violates any law, rule, or order related to the duties and responsibilities entrusted to the commissioner in chapters 60A to 79, including without limitation the issuance of an order pursuant to chapters 60A to 79, must be commenced within nine years of the date the violation occurs unless the violation arises out of a contract that remains in force, in which case the action or administrative proceeding must be commenced within two years of the date of the discovery of the violation. If the licensee attempts to conceal a violation, an enforcement action or administrative proceeding must be brought by the commissioner within nine years of discovery of the violation by the commissioner.
+
+### Subd. 11. Multistate examinations.
+
+If the commissioner elects to participate in an examination of a licensee that involves multiple states, the commissioner is prohibited from commencing, undertaking, or continuing an examination under this section against the subject examinee related to the same alleged conduct, including without limitation incurring or charging any examination costs, unless and until the multistate examination is complete or Minnesota has formally withdrawn from that examination. With respect to any completed multistate examination that Minnesota elected to participate in, the commissioner is prohibited from taking separate action against a licensee that was subject to the multistate examination unless the commissioner follows the procedures set forth in this section and section 60A.033 , as applicable.
+
 ### History:
 
-1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4 ; 2017 c 39 s 1 ,2; 2020 c 80 art 1 s 14
+1967 c 591 s 1 ; 1969 c 234 s 1 ,2; 1969 c 399 s 1 ; 1981 c 211 s 1 -7; 1984 c 628 art 3 s 11 ; 1986 c 444 ; 1991 c 325 art 10 s 3 ; 1992 c 540 art 2 s 2 ; 2004 c 285 art 4 s 3 ; 2004 c 290 s 22 ; 2010 c 384 s 4 ; 2017 c 39 s 1 ,2; 2020 c 80 art 1 s 14 ; 2022 c 93 art 2 s 18 -20
 
 ## 60A.032 COMMISSIONER'S ORDERS, REPORT.
 
@@ -930,9 +950,9 @@ This section applies to examinations limited to market analysis, as defined in s
 
 Within 30 days of issuing an examination order under section 60A.031 , the commissioner must hold a scheduling conference with the insurance company.
 
-### Subd. 3. Exception.
+### Subd. 3.
 
-A scheduling conference and order is not required under this section if the insurance company waives its right to a scheduling conference and order.
+[Repealed, 2022 c 93 art 2 s 43 ]
 
 ### Subd. 4. Scheduling conference.
 
@@ -998,13 +1018,13 @@ All bills for examination costs being charged to an insurance company pursuant t
 
 (1) be itemized and, with respect to examiner billings, contain activity detail on a quarterly hourly basis by an individual examiner and disclose the applicable hourly billing rates, together with per-charge detail for related travel or other expenses; and
 
-(2) provide a due date no less than 30 days from receipt of the bill.
+(2) provide a due date no less than 60 days from receipt of the bill.
 
 ### Subd. 9. Completion of examination.
 
 An examination under section 60A.031 must not exceed 18 months from the date the commissioner receives the insurance company's first submission pursuant to a scheduling order, unless:
 
-(1) the commissioner determines that there has been a material lack of cooperation by the insurance company;
+(1) the commissioner determines that there has been a material lack of cooperation by the insurance company and advises the company in writing of the specific instances demonstrating a lack of cooperation;
 
 (2) the examination is a multistate examination; or
 
@@ -1020,9 +1040,27 @@ An examination under section 60A.031 must not exceed 18 months from the date the
 
 (d) Time used to complete a hearing and appeal under this section must not be counted toward the time frame for completion of an examination under subdivision 9.
 
+### Subd. 11. Informal disposition.
+
+(a) The commissioner must make an attempt to informally resolve any alleged violations of law identified during the examination or investigation. An attempt to informally resolve a violation may consist of a consent order, nonpublic letter of reprimand, or other informal resolution or disposition.
+
+(b) The terms of a consent order or other informal disposition that prescribes compliance requirements must be consistent with the requirements of Minnesota law.
+
+### Subd. 12. Report to the legislature.
+
+Each year by February 1, the commissioner must report the following information to the chairs and ranking minority members of the house of representatives and senate committees having jurisdiction over commerce:
+
+(1) a listing of the number of pending market conduct exams and the year the exams were commenced;
+
+(2) the number of exams closed during the prior year and the current total of costs charged to the companies for each exam;
+
+(3) whether the exam is being conducted, in whole or in part, by third-party examiners; and
+
+(4) other information that the chairs or ranking minority members may reasonably request, subject to the limitations of section 60A.031, subdivision 4 , paragraph (f).
+
 ### History:
 
-2017 c 39 s 3
+2017 c 39 s 3 ; 2022 c 93 art 2 s 21 -24
 
 ## 60A.035 GOVERNMENT CONTROLLED OR OWNED COMPANY PROHIBITED FROM TRANSACTING BUSINESS.
 
@@ -1098,7 +1136,7 @@ No insurer shall withdraw from this state until its direct liability to its poli
 
 Insurance corporations may be authorized to transact in any state or territory in the United States, in the Dominion of Canada, and in foreign countries, when specified in their charters or certificates of incorporation, either as originally granted or as thereafter amended, any of the following kinds of business, upon the stock plan, or upon the mutual plan when the formation of such mutual companies is otherwise authorized by law; and business trusts as authorized by law of this state shall only be authorized to transact in this state the following kind of business hereinafter specified in clause (7) hereof when specified in their "declaration of trust":
 
-(1) To insure against loss or damage to property on land and against loss of rents and rental values, leaseholds of buildings, use and occupancy and direct or consequential loss or damage caused by fire, smoke or smudge, water or other fluid or substance, lightning, windstorm, tornado, cyclone, earthquake, collapse and slippage, rain, hail, frost, snow, freeze, change of temperature, weather or climatic conditions, excess or deficiency of moisture, floods, the rising of waters, oceans, lakes, rivers or their tributaries, bombardment, invasion, insurrection, riot, civil war or commotion, military or usurped power, electrical power interruption or electrical breakdown from any cause, railroad equipment, motor vehicles or aircraft, accidental injury to sprinklers, pumps, conduits or containers or other apparatus erected for extinguishing fires, explosion, whether fire ensues or not, except explosions on risks specified in clause (3); provided, however, that there may be insured hereunder the following: (a) explosion of any kind originating outside the insured building or outside of the building containing the property insured, (b) explosion of pressure vessels which do not contain steam or which are not operated with steam coils or steam jackets; and (c) risks under home owners multiple peril policies;
+(1) To insure against loss or damage to property on land and against loss of rents and rental values, leaseholds of buildings, use and occupancy and direct or consequential loss or damage caused by fire, smoke or smudge, water or other fluid or substance, lightning, windstorm, tornado, cyclone, earthquake, collapse and slippage, rain, hail, frost, snow, freeze, change of temperature, weather or climatic conditions, excess or deficiency of moisture, floods, the rising of waters, oceans, lakes, rivers or their tributaries, bombardment, invasion, insurrection, riot, civil war or commotion, military or usurped power, electrical power interruption or electrical breakdown from any cause, railroad equipment, motor vehicles or aircraft, accidental injury to sprinklers, pumps, conduits or containers or other apparatus erected for extinguishing fires, explosion, whether fire ensues or not, except explosions on risks specified in clause (3); provided, however, that there may be insured hereunder the following: (a) explosion of any kind originating outside the insured building or outside of the building containing the property insured; (b) explosion of pressure vessels which do not contain steam or which are not operated with steam coils or steam jackets; and (c) risks under home owners multiple peril policies;
 
 (2)(a) To insure vessels, freight, goods, wares, merchandise, specie, bullion, jewels, profits, commissions, bank notes, bills of exchange, and other evidences of debt, bottomry and respondentia interest, and every insurance appertaining to or connected with risks of transportation and navigation on and under water, on land or in the air;
 
@@ -2660,7 +2698,7 @@ As used in this section, the following terms have the meanings given:
 
 (2) to make payment to the assuming insurer of any amounts held in the trust account that exceed 102 percent of the actual amount required to fund the assuming insurer's obligations under the specific reinsurance agreement; or
 
-(3) where the ceding insurer has received notification of termination of the trust account and where the assuming insurer's entire obligations under the specific reinsurance agreement remain unliquidated and undischarged ten days before the termination date, to withdraw amounts equal to the obligations and deposit those amounts in a separate account, in the name of the ceding insurer in any qualified United States financial institution as defined in section 60A.091 apart from its general assets, in trust for the uses and purposes specified in paragraphs (1) and (2) that remain executory after the withdrawal and for any period after the termination date.
+(3) where the ceding insurer has received notification of termination of the trust account and where the assuming insurer's entire obligations under the specific reinsurance agreement remain unliquidated and undischarged ten days before the termination date, to withdraw amounts equal to the obligations and deposit those amounts in a separate account, in the name of the ceding insurer in any qualified United States financial institution as defined in section 60A.091 apart from its general assets, in trust for the uses and purposes specified in clauses (1) and (2) that remain executory after the withdrawal and for any period after the termination date.
 
 (l) Assets in the trust account must meet the requirements of section 60A.093, subdivision 1 . The trust agreement must stipulate that assets deposited in the trust account shall be valued according to their current fair market value. The agreement may further specify the types of investments to be deposited. If the reinsurance agreement covers life, annuities, or accident and health risks, then the provisions required by this paragraph must be included in the reinsurance agreement.
 
@@ -2824,67 +2862,67 @@ No officer, director, or member of any committee passing on investments shall bo
 
 The following considerations apply in the interpretation of this section:
 
-(a) This section applies to the investments of insurance companies other than life and health insurance companies;
+(a) this section applies to the investments of insurance companies other than life and health insurance companies;
 
-(b) The purpose of this section is to protect and further the interests of policyholders, claimants, creditors and the public by providing standards for the development and administration of programs for the investment of the assets of domestic companies. These standards and the investment programs developed by companies must take into account the safety of company's principal, investment yield and growth, stability in the value of the investment, the liquidity necessary to meet the company's expected business needs, and investment diversification;
+(b) the purpose of this section is to protect and further the interests of policyholders, claimants, creditors and the public by providing standards for the development and administration of programs for the investment of the assets of domestic companies. These standards and the investment programs developed by companies must take into account the safety of company's principal, investment yield and growth, stability in the value of the investment, the liquidity necessary to meet the company's expected business needs, and investment diversification;
 
-(c) All financial terms relating to insurance companies have the meanings assigned to them under statutory accounting methods. All financial terms relating to noninsurance companies have the meanings assigned to them under generally accepted accounting principles;
+(c) all financial terms relating to insurance companies have the meanings assigned to them under statutory accounting methods. All financial terms relating to noninsurance companies have the meanings assigned to them under generally accepted accounting principles;
 
-(d) Investments must be valued in accordance with the valuation procedures established by the National Association of Insurance Commissioners, unless the commissioner requires or finds another method of valuation reasonable under the circumstances. Another method of valuation permitted by the commissioner must be at least as conservative as those prescribed in the association's manual. Other invested assets must be valued according to the procedures promulgated by the National Association of Insurance Commissioners, if not addressed in another section, unless the commissioner requires or finds another method of valuation reasonable under the circumstances;
+(d) investments must be valued in accordance with the valuation procedures established by the National Association of Insurance Commissioners, unless the commissioner requires or finds another method of valuation reasonable under the circumstances. Another method of valuation permitted by the commissioner must be at least as conservative as those prescribed in the association's manual. Other invested assets must be valued according to the procedures promulgated by the National Association of Insurance Commissioners, if not addressed in another section, unless the commissioner requires or finds another method of valuation reasonable under the circumstances;
 
-(e) A company may elect to hold an investment which qualifies under more than one subdivision, under the subdivision of its choice. Nothing herein prevents a company from electing to hold an investment under a subdivision different from the one in which it previously held the investment; and
+(e) a company may elect to hold an investment which qualifies under more than one subdivision, under the subdivision of its choice. Nothing herein prevents a company from electing to hold an investment under a subdivision different from the one in which it previously held the investment; and
 
-(f) An investment which qualifies under any provision of the law governing investments of insurance companies when acquired will continue to be a qualified investment for as long as it is held by the insurance company.
+(f) an investment which qualifies under any provision of the law governing investments of insurance companies when acquired will continue to be a qualified investment for as long as it is held by the insurance company.
 
 ### Subd. 10. Definitions.
 
 The following terms have the meanings assigned in this subdivision for purposes of this section:
 
-(a) "Adequate evidence" means a written confirmation, advice, or other verification issued by a depository, issuer, or custodian bank which shows that the investment is held for the company;
+(a) "adequate evidence" means a written confirmation, advice, or other verification issued by a depository, issuer, or custodian bank which shows that the investment is held for the company;
 
-(b) "Adequate security" means a letter of credit qualifying under subdivision 11, paragraph (f), cash, or the pledge of an investment authorized by any subdivision of this section;
+(b) "adequate security" means a letter of credit qualifying under subdivision 11, paragraph (f), cash, or the pledge of an investment authorized by any subdivision of this section;
 
-(c) "Admitted assets," for purposes of computing percentage limitations on particular types of investments, means the assets as shown by the company's annual statement, required by section 60A.13 , as of the December 31 immediately preceding the date the company acquires the investment;
+(c) "admitted assets," for purposes of computing percentage limitations on particular types of investments, means the assets as shown by the company's annual statement, required by section 60A.13 , as of the December 31 immediately preceding the date the company acquires the investment;
 
-(d) "Clearing corporation" means The Depository Trust Company or any other clearing agency registered with the Securities and Exchange Commission pursuant to the Securities Exchange Act of 1934, section 17A, Euro-clear Clearance System Limited and CEDEL S.A., and, with the approval of the commissioner, any other clearing corporation as defined in section 336.8-102 ;
+(d) "clearing corporation" means The Depository Trust Company or any other clearing agency registered with the Securities and Exchange Commission pursuant to the Securities Exchange Act of 1934, section 17A, Euro-clear Clearance System Limited and CEDEL S.A., and, with the approval of the commissioner, any other clearing corporation as defined in section 336.8-102 ;
 
-(e) "Control" has the meaning assigned to that term in, and must be determined in accordance with, section 60D.15, subdivision 4 ;
+(e) "control" has the meaning assigned to that term in, and must be determined in accordance with, section 60D.15, subdivision 4 ;
 
-(f) "Custodian bank" means a bank or trust company or a branch of a bank or trust company that is acting as custodian and is supervised and examined by state or federal authority having supervision over the bank or trust company or with respect to a company's foreign investments only by the regulatory authority having supervision over banks or trust companies in the jurisdiction in which the bank, trust company, or branch is located, and any banking institutions qualifying as an "Eligible Foreign Custodian" under the Code of Federal Regulations, section 270.17f-5, adopted under section 17(f) of the Investment Company Act of 1940, and specifically including Euro-clear Clearance System Limited and CEDEL S.A., acting as custodians;
+(f) "custodian bank" means a bank or trust company or a branch of a bank or trust company that is acting as custodian and is supervised and examined by state or federal authority having supervision over the bank or trust company or with respect to a company's foreign investments only by the regulatory authority having supervision over banks or trust companies in the jurisdiction in which the bank, trust company, or branch is located, and any banking institutions qualifying as an "Eligible Foreign Custodian" under the Code of Federal Regulations, section 270.17f-5, adopted under section 17(f) of the Investment Company Act of 1940, and specifically including Euro-clear Clearance System Limited and CEDEL S.A., acting as custodians;
 
-(g) "Evergreen clause" means a provision that automatically renews a letter of credit for a time certain if the issuer of the letter of credit fails to affirmatively signify its intention to nonrenew upon expiration;
+(g) "evergreen clause" means a provision that automatically renews a letter of credit for a time certain if the issuer of the letter of credit fails to affirmatively signify its intention to nonrenew upon expiration;
 
-(h) "Government obligations" means direct obligations for the payment of money, or obligations for the payment of money to the extent guaranteed as to the payment of principal and interest by any governmental issuer where the obligations are payable from ad valorem taxes or guaranteed by the full faith, credit, and taxing power of the issuer and are not secured solely by special assessments for local improvements;
+(h) "government obligations" means direct obligations for the payment of money, or obligations for the payment of money to the extent guaranteed as to the payment of principal and interest by any governmental issuer where the obligations are payable from ad valorem taxes or guaranteed by the full faith, credit, and taxing power of the issuer and are not secured solely by special assessments for local improvements;
 
-(i) "Noninvestment grade obligations" means obligations which, at the time of acquisition, were rated below Baa/BBB or the equivalent by a securities rating agency or which, at the time of acquisition, were not in one of the two highest categories established by the Securities Valuation Office of the National Association of Insurance Commissioners;
+(i) "noninvestment grade obligations" means obligations which, at the time of acquisition, were rated below Baa/BBB or the equivalent by a securities rating agency or which, at the time of acquisition, were not in one of the two highest categories established by the Securities Valuation Office of the National Association of Insurance Commissioners;
 
-(j) "Issuer" means the corporation, business trust, governmental unit, partnership, association, individual, or other entity which issues or on behalf of which is issued any form of obligation;
+(j) "issuer" means the corporation, business trust, governmental unit, partnership, association, individual, or other entity which issues or on behalf of which is issued any form of obligation;
 
-(k) "Licensed real estate appraiser" means a person who develops and communicates real estate appraisals and who holds a current, valid license under chapter 82B or a substantially similar licensing requirement in another jurisdiction;
+(k) "licensed real estate appraiser" means a person who develops and communicates real estate appraisals and who holds a current, valid license under chapter 82B or a substantially similar licensing requirement in another jurisdiction;
 
-(l) "Member bank" means a national bank, state bank or trust company which is a member of the Federal Reserve System;
+(l) "member bank" means a national bank, state bank or trust company which is a member of the Federal Reserve System;
 
-(m) "National securities exchange" means an exchange registered under section 6 of the Securities Exchange Act of 1934 or an exchange regulated under the laws of the Dominion of Canada;
+(m) "national securities exchange" means an exchange registered under section 6 of the Securities Exchange Act of 1934 or an exchange regulated under the laws of the Dominion of Canada;
 
 (n) "NASDAQ" means the reporting system for securities meeting the definition of National Market System security as provided under Part I to Schedule D of the National Association of Securities Dealers Incorporated bylaws;
 
-(o) "Obligations" include bonds, notes, debentures, transportation equipment certificates, repurchase agreements, bank certificates of deposit, time deposits, bankers' acceptances, and other obligations for the payment of money not in default as to payments of principal and interest on the date of investment, whether constituting general obligations of the issuer or payable only out of certain revenues or certain funds pledged or otherwise dedicated for payment. Leases are considered obligations if the lease is assigned for the benefit of the company and is nonterminable by the lessee or lessees thereunder upon foreclosure of any lien upon the leased property, and rental payments are sufficient to amortize the investment over the primary lease term;
+(o) "obligations" include bonds, notes, debentures, transportation equipment certificates, repurchase agreements, bank certificates of deposit, time deposits, bankers' acceptances, and other obligations for the payment of money not in default as to payments of principal and interest on the date of investment, whether constituting general obligations of the issuer or payable only out of certain revenues or certain funds pledged or otherwise dedicated for payment. Leases are considered obligations if the lease is assigned for the benefit of the company and is nonterminable by the lessee or lessees thereunder upon foreclosure of any lien upon the leased property, and rental payments are sufficient to amortize the investment over the primary lease term;
 
-(p) "Qualified assets" means the sum of (1) all investments qualified in accordance with this section other than investments in affiliates and subsidiaries, (2) investments in obligations of affiliates as defined in section 60D.15, subdivision 2 , secured by real or personal property sufficient to qualify the investment under subdivision 19 or 23, (3) qualified investments in subsidiaries, as defined in section 60D.15, subdivision 9 , on a consolidated basis with the insurance company without allowance for goodwill or other intangible value, and (4) cash on hand and on deposit, agent's balances or uncollected premiums not due more than 90 days, investment income due and accrued, funds due or on deposit or recoverable on loss payments under contracts of reinsurance entered into pursuant to section 60A.09 , premium bills and notes receivable, federal income taxes recoverable, and equities and deposits in pools and associations;
+(p) "qualified assets" means the sum of (1) all investments qualified in accordance with this section other than investments in affiliates and subsidiaries, (2) investments in obligations of affiliates as defined in section 60D.15, subdivision 2 , secured by real or personal property sufficient to qualify the investment under subdivision 19 or 23, (3) qualified investments in subsidiaries, as defined in section 60D.15, subdivision 9 , on a consolidated basis with the insurance company without allowance for goodwill or other intangible value, and (4) cash on hand and on deposit, agent's balances or uncollected premiums not due more than 90 days, investment income due and accrued, funds due or on deposit or recoverable on loss payments under contracts of reinsurance entered into pursuant to section 60A.09 , premium bills and notes receivable, federal income taxes recoverable, and equities and deposits in pools and associations;
 
-(q) "Qualified net earnings" means that the net earnings of the issuer after elimination of extraordinary nonrecurring items of income and expense and before income taxes and fixed charges over the five immediately preceding completed fiscal years, or its period of existence if less than five years, has averaged not less than 1-1/4 times its average annual fixed charges applicable to the period;
+(q) "qualified net earnings" means that the net earnings of the issuer after elimination of extraordinary nonrecurring items of income and expense and before income taxes and fixed charges over the five immediately preceding completed fiscal years, or its period of existence if less than five years, has averaged not less than 1-1/4 times its average annual fixed charges applicable to the period;
 
-(r) "Replicated investment position" means the statement value of the position reported under the heading "Replicated (Synthetic) Asset" on Schedule DB, Part F, of the annual statement of the insurer, or any successor provision;
+(r) "replicated investment position" means the statement value of the position reported under the heading "Replicated (Synthetic) Asset" on Schedule DB, Part F, of the annual statement of the insurer, or any successor provision;
 
-(s) "Replication transaction" means a derivative transaction that is intended to replicate the performance of one or more assets that an insurer is authorized to acquire under this section. A derivative transaction that either is authorized by subdivision 18, clause (5), or by subdivision 24, or is entered into as a hedging transaction shall not be considered a replication transaction;
+(s) "replication transaction" means a derivative transaction that is intended to replicate the performance of one or more assets that an insurer is authorized to acquire under this section. A derivative transaction that either is authorized by subdivision 18, clause (5), or by subdivision 24, or is entered into as a hedging transaction shall not be considered a replication transaction;
 
-(t) "Required liabilities" means the sum of (1) total liabilities as required to be reported in the company's most recent annual report to the commissioner of commerce of this state, (2) for companies operating under the stock plan, the minimum paid-up capital and surplus required to be maintained pursuant to section 60A.07, subdivision 5a , (3) for companies operating under the mutual or reciprocal plan, the minimum amount of surplus required to be maintained pursuant to section 60A.07, subdivision 5b , and (4) the amount, if any, by which the company's loss and loss adjustment expense reserves exceed 350 percent of its surplus as it pertains to policyholders as of the same date. The commissioner may waive the requirement in clause (4) unless the company's written premiums exceed 300 percent of its surplus as it pertains to policyholders as of the same date. In addition to the required amounts pursuant to clauses (1) to (4), the commissioner may require that the amount of any apparent reserve deficiency that may be revealed by one-to-five-year loss and loss adjustment expense development analysis for the five years reported in the company's most recent annual statement to the commissioner be added to required liabilities;
+(t) "required liabilities" means the sum of (1) total liabilities as required to be reported in the company's most recent annual report to the commissioner of commerce of this state, (2) for companies operating under the stock plan, the minimum paid-up capital and surplus required to be maintained pursuant to section 60A.07, subdivision 5a , (3) for companies operating under the mutual or reciprocal plan, the minimum amount of surplus required to be maintained pursuant to section 60A.07, subdivision 5b , and (4) the amount, if any, by which the company's loss and loss adjustment expense reserves exceed 350 percent of its surplus as it pertains to policyholders as of the same date. The commissioner may waive the requirement in clause (4) unless the company's written premiums exceed 300 percent of its surplus as it pertains to policyholders as of the same date. In addition to the required amounts pursuant to clauses (1) to (4), the commissioner may require that the amount of any apparent reserve deficiency that may be revealed by one-to-five-year loss and loss adjustment expense development analysis for the five years reported in the company's most recent annual statement to the commissioner be added to required liabilities;
 
-(u) "Revenue obligations" means obligations for the payment of money by a governmental issuer where the obligations are payable from revenues, earnings, or special assessments on properties benefited by local improvements of the issuer which are specifically pledged therefor;
+(u) "revenue obligations" means obligations for the payment of money by a governmental issuer where the obligations are payable from revenues, earnings, or special assessments on properties benefited by local improvements of the issuer which are specifically pledged therefor;
 
-(v) "Security" has the meaning given in section 5 of the Security Act of 1933 and specifically includes, but is not limited to, stocks, stock equivalents, warrants, rights, options, obligations, American Depository Receipts (ADRs), repurchase agreements, and reverse repurchase agreements; and
+(v) "security" has the meaning given in section 5 of the Security Act of 1933 and specifically includes, but is not limited to, stocks, stock equivalents, warrants, rights, options, obligations, American Depository Receipts (ADRs), repurchase agreements, and reverse repurchase agreements; and
 
-(w) "Unrestricted surplus" means the amount by which qualified assets exceed 110 percent of required liabilities.
+(w) "unrestricted surplus" means the amount by which qualified assets exceed 110 percent of required liabilities.
 
 ### Subd. 11. Investments in name of company or nominee and prohibitions.
 
@@ -2980,19 +3018,19 @@ Obligations issued, assumed or guaranteed by a corporation or business trust org
 
 (a) Stocks issued or guaranteed by any corporation incorporated under the laws of the United States of America or any state, commonwealth, or territory of the United States, including the District of Columbia, or the laws of the Dominion of Canada or any province or territory of Canada, or stocks or stock equivalents, including American Depository Receipts or unit investment trusts, listed or regularly traded on a national securities exchange on the following conditions:
 
-(1) A company may not invest more than a total of 25 percent of its total admitted assets in stocks, stock equivalents, and convertible issues. Not more than ten percent of a company's total admitted assets may be invested in stocks, stock equivalents, and convertible issues not traded or listed on a national securities exchange or designated or approved for designation upon notice of issuance on the NASDAQ/National Market System. This limitation does not apply to investments under clause (4);
+(1) a company may not invest more than a total of 25 percent of its total admitted assets in stocks, stock equivalents, and convertible issues. Not more than ten percent of a company's total admitted assets may be invested in stocks, stock equivalents, and convertible issues not traded or listed on a national securities exchange or designated or approved for designation upon notice of issuance on the NASDAQ/National Market System. This limitation does not apply to investments under clause (4);
 
-(2) A company may not invest in more than two percent of its total admitted assets in preferred stocks of any corporation which are traded on a national securities exchange and may also invest in other preferred stocks if the issuer has qualified net earnings and if current or cumulative dividends are not then in arrears;
+(2) a company may not invest in more than two percent of its total admitted assets in preferred stocks of any corporation which are traded on a national securities exchange and may also invest in other preferred stocks if the issuer has qualified net earnings and if current or cumulative dividends are not then in arrears;
 
-(3) A company may not invest in more than two percent of its total admitted assets in common stocks, common stock equivalents, or securities convertible into common stock or common stock equivalents of any corporation or business trust which are traded on a national securities exchange or designated or approved for designation upon notice of issuance on the NASDAQ/National Market System, and may also invest in other common stocks, stock equivalents, and convertible issues subject to the limitations specified in clause (1);
+(3) a company may not invest in more than two percent of its total admitted assets in common stocks, common stock equivalents, or securities convertible into common stock or common stock equivalents of any corporation or business trust which are traded on a national securities exchange or designated or approved for designation upon notice of issuance on the NASDAQ/National Market System, and may also invest in other common stocks, stock equivalents, and convertible issues subject to the limitations specified in clause (1);
 
-(4) A company may organize or acquire and hold voting control of a corporation or business trust through its ownership of common stock, common stock equivalents, or other securities, provided the corporation or business trust is: (i) a corporation providing investment advisory, banking, management or sale services to an investment company or to an insurance company, (ii) a data processing or computer service company, (iii) a mortgage loan corporation engaged in the business of making, originating, purchasing or otherwise acquiring or investing in, and servicing or selling or otherwise disposing of loans secured by mortgages on real property, (iv) a corporation if its business is owning and managing or leasing personal property, (v) a corporation providing securities underwriting services or acting as a securities broker or dealer, (vi) a real property holding, developing, managing, brokerage or leasing corporation, (vii) any domestic or foreign insurance company, (viii) any alien insurance company, if the organization or acquisition and the holding of the company is subject to the prior approval of the commissioner of commerce, which approval must be given upon good cause shown and is deemed to have been given if the commissioner does not disapprove of the organization or acquisition within 30 days after notification by the company, (ix) an investment subsidiary to acquire and hold investments which the company could acquire and hold directly, if the investments of the subsidiary are considered direct investments for purposes of this chapter and are subject to the same percentage limitations, requirements and restrictions as are contained herein, or (x) any corporation whose business has been approved by the commissioner as complementary or supplementary to the business of the company. A company may invest up to an aggregate of ten percent of its total admitted assets under items (i) to (v) of this clause. The diversification requirement of subdivision 12, paragraph (b), does not apply to this clause;
+(4) a company may organize or acquire and hold voting control of a corporation or business trust through its ownership of common stock, common stock equivalents, or other securities, provided the corporation or business trust is: (i) a corporation providing investment advisory, banking, management or sale services to an investment company or to an insurance company, (ii) a data processing or computer service company, (iii) a mortgage loan corporation engaged in the business of making, originating, purchasing or otherwise acquiring or investing in, and servicing or selling or otherwise disposing of loans secured by mortgages on real property, (iv) a corporation if its business is owning and managing or leasing personal property, (v) a corporation providing securities underwriting services or acting as a securities broker or dealer, (vi) a real property holding, developing, managing, brokerage or leasing corporation, (vii) any domestic or foreign insurance company, (viii) any alien insurance company, if the organization or acquisition and the holding of the company is subject to the prior approval of the commissioner of commerce, which approval must be given upon good cause shown and is deemed to have been given if the commissioner does not disapprove of the organization or acquisition within 30 days after notification by the company, (ix) an investment subsidiary to acquire and hold investments which the company could acquire and hold directly, if the investments of the subsidiary are considered direct investments for purposes of this chapter and are subject to the same percentage limitations, requirements and restrictions as are contained herein, or (x) any corporation whose business has been approved by the commissioner as complementary or supplementary to the business of the company. A company may invest up to an aggregate of ten percent of its total admitted assets under items (i) to (v) of this clause. The diversification requirement of subdivision 12, paragraph (b), does not apply to this clause;
 
-(5) A company may invest in warrants and rights granted by an issuer to purchase securities of the issuer if that security of the issuer, at the time of the acquisition of the warrant or right to purchase, would qualify as an investment under paragraph (a), clause (2) or (3), whichever is applicable, provided that security meets the standards prescribed in the clause at the time of acquisition of the securities; and
+(5) a company may invest in warrants and rights granted by an issuer to purchase securities of the issuer if that security of the issuer, at the time of the acquisition of the warrant or right to purchase, would qualify as an investment under paragraph (a), clause (2) or (3), whichever is applicable, provided that security meets the standards prescribed in the clause at the time of acquisition of the securities; and
 
-(6)(i) A company may invest in the securities of any face amount certificate company, unit investment trust, or management type investment company, registered or in the process of registration under the Investment Company Act of 1940 as from time to time amended, provided that the aggregate of all these investments other than in securities of money market mutual funds or mutual funds investing primarily in United States government securities, determined at cost, shall not exceed five percent of its total admitted assets; investments may be made under this clause without regard to the percentage limitations applicable to investments in voting securities.
+(6)(i) a company may invest in the securities of any face amount certificate company, unit investment trust, or management type investment company, registered or in the process of registration under the Investment Company Act of 1940 as from time to time amended, provided that the aggregate of all these investments other than in securities of money market mutual funds or mutual funds investing primarily in United States government securities, determined at cost, shall not exceed five percent of its total admitted assets; investments may be made under this clause without regard to the percentage limitations applicable to investments in voting securities;
 
-(ii) A company may invest in any proportion of the shares or investment units of an investment company or investment trust, whether or not registered under the Investment Company Act of 1940, which is managed by an insurance company, member bank, trust company regulated by state or federal authority or an investment manager or adviser registered under the Investment Advisers Act of 1940 or qualified to manage the investments of an investment company registered under the Investment Company Act of 1940, provided that the investments of the investment company or investment trust are qualified investments made under this section and that the articles of incorporation, bylaws, trust agreement, investment management agreement, or some other governing instrument limits its investments to investments qualified under this section.
+(ii) a company may invest in any proportion of the shares or investment units of an investment company or investment trust, whether or not registered under the Investment Company Act of 1940, which is managed by an insurance company, member bank, trust company regulated by state or federal authority or an investment manager or adviser registered under the Investment Advisers Act of 1940 or qualified to manage the investments of an investment company registered under the Investment Company Act of 1940, provided that the investments of the investment company or investment trust are qualified investments made under this section and that the articles of incorporation, bylaws, trust agreement, investment management agreement, or some other governing instrument limits its investments to investments qualified under this section.
 
 (b) A company may invest in or otherwise acquire and hold a limited partnership interest in any limited partnership formed under the laws of any state, commonwealth, or territory of the United States or under the laws of the United States of America. A company may invest in or otherwise acquire and hold a member interest in any limited liability company formed under the laws of any state, commonwealth, or territory of the United States or under the laws of the United States. No limited partnership or limited liability company member interest shall be acquired if the investment, valued at cost, exceeds two percent of the admitted assets of the company or if the investment, plus the book value on the date of the investment of all limited partnership and limited liability company interests then held by the company and held under the authority of this subdivision, exceeds ten percent of the company's admitted assets. Limited partnership and limited liability company interests traded on a national securities exchange must be classified as stock equivalents and are not subject to the percentage limitations contained in this paragraph.
 
@@ -3000,25 +3038,25 @@ Obligations issued, assumed or guaranteed by a corporation or business trust org
 
 Up to 25 percent of a company's total admitted assets may be invested in loans or obligations secured by a mortgage or a trust deed on real estate located in any state, commonwealth, or territory of the United States, including the District of Columbia, or in any province or territory of the Dominion of Canada, on the following conditions:
 
-(a) A leasehold estate constitutes real estate under this section if its unexpired term on the date of investment is at least five years longer than the term of the obligation secured by it. The obligation must be repayable within the leasehold term in annual or more frequent installments, except that obligations for commercial purposes may begin up to five years after the date of the obligations. The mortgage must entitle the company upon default to be subrogated to all rights of the lessor under the leasehold;
+(a) a leasehold estate constitutes real estate under this section if its unexpired term on the date of investment is at least five years longer than the term of the obligation secured by it. The obligation must be repayable within the leasehold term in annual or more frequent installments, except that obligations for commercial purposes may begin up to five years after the date of the obligations. The mortgage must entitle the company upon default to be subrogated to all rights of the lessor under the leasehold;
 
-(b) The real estate to which the mortgage applies must be (1) improved with permanent buildings, or (2) used for agriculture or pasture, or (3) income-producing, including but not limited to parking lots and leases, royalty or other mineral interests in properties producing oil, gas or other minerals and interests in properties for the harvesting of forest products, or (4) subject to a definite plan for the commencement of development within five years;
+(b) the real estate to which the mortgage applies must be (1) improved with permanent buildings, or (2) used for agriculture or pasture, or (3) income-producing, including but not limited to parking lots and leases, royalty or other mineral interests in properties producing oil, gas or other minerals and interests in properties for the harvesting of forest products, or (4) subject to a definite plan for the commencement of development within five years;
 
-(c) The real estate to which the mortgage applies must be otherwise unencumbered when the mortgage loan is funded except as provided in paragraph (d) and except for encumbrances which do not unreasonably interfere with the intended use of the real estate as security;
+(c) the real estate to which the mortgage applies must be otherwise unencumbered when the mortgage loan is funded except as provided in paragraph (d) and except for encumbrances which do not unreasonably interfere with the intended use of the real estate as security;
 
-(d) The real estate to which the mortgage applies may be subject to a prior mortgage or trust deed if (1) the amount of the obligation is equal to the sum of the company's loan and the other outstanding indebtedness and (2) the company has control over the payments under the prior mortgage or trust deed;
+(d) the real estate to which the mortgage applies may be subject to a prior mortgage or trust deed if (1) the amount of the obligation is equal to the sum of the company's loan and the other outstanding indebtedness and (2) the company has control over the payments under the prior mortgage or trust deed;
 
-(e) The amount of the obligation may not exceed 80 percent of the real estate. If the amount of the obligation exceeds 66-2/3 percent of the market value of the real estate, principal payments must commence within five years after the date of the mortgage loan and principal and interest on the loan shall be fully amortized by regular installments payable during the term of the loan without irregular or balloon payments, unless the schedule of irregular or balloon payments is more favorable to the insurer than regular installments of equal amount would be. The market value shall be established by the written certification of a licensed real estate appraiser qualified to appraise the particular type of real estate involved. The appraisal must be required at the time the loan is made;
+(e) the amount of the obligation may not exceed 80 percent of the real estate. If the amount of the obligation exceeds 66-2/3 percent of the market value of the real estate, principal payments must commence within five years after the date of the mortgage loan and principal and interest on the loan shall be fully amortized by regular installments payable during the term of the loan without irregular or balloon payments, unless the schedule of irregular or balloon payments is more favorable to the insurer than regular installments of equal amount would be. The market value shall be established by the written certification of a licensed real estate appraiser qualified to appraise the particular type of real estate involved. The appraisal must be required at the time the loan is made;
 
-(f) The maximum term of any obligation shall be 40 years, except as provided in paragraph (g) and except for obligations secured by a mortgage or trust deed which are or are to be insured by a private mortgage insurance company approved by the commissioner;
+(f) the maximum term of any obligation shall be 40 years, except as provided in paragraph (g) and except for obligations secured by a mortgage or trust deed which are or are to be insured by a private mortgage insurance company approved by the commissioner;
 
-(g) The 25 percent of total admitted asset limitation in the preamble of this subdivision and the maximum amount and term limitations in paragraphs (e) and (f) shall not apply to obligations secured by mortgage or trust deed which are insured or guaranteed by the United States of America or any agency or instrumentality of the United States;
+(g) the 25 percent of total admitted asset limitation in the preamble of this subdivision and the maximum amount and term limitations in paragraphs (e) and (f) shall not apply to obligations secured by mortgage or trust deed which are insured or guaranteed by the United States of America or any agency or instrumentality of the United States;
 
-(h) A company may invest in collateralized mortgage obligations, mortgage participation certificates and pools issued or administered by a bank or banks and secured by first mortgages or trust deeds on improved real estate located in the United States provided the private placement memorandum, prospectus or other offering circular, or a written agreement with the issuer of the collateralized mortgage obligations, certificate or other pool interest provides that each loan meets the requirements of this subdivision;
+(h) a company may invest in collateralized mortgage obligations, mortgage participation certificates and pools issued or administered by a bank or banks and secured by first mortgages or trust deeds on improved real estate located in the United States provided the private placement memorandum, prospectus or other offering circular, or a written agreement with the issuer of the collateralized mortgage obligations, certificate or other pool interest provides that each loan meets the requirements of this subdivision;
 
-(i) Notwithstanding the restrictions in paragraph (e), if a company disposes of real estate acquired by it under subdivision 20, it may take back a purchase money mortgage from its purchaser in an amount up to 90 percent of the appraised value; and
+(i) notwithstanding the restrictions in paragraph (e), if a company disposes of real estate acquired by it under subdivision 20, it may take back a purchase money mortgage from its purchaser in an amount up to 90 percent of the appraised value; and
 
-(j) The vendor's equity in a contract for deed shall be treated as a mortgage for purposes of this subdivision.
+(j) the vendor's equity in a contract for deed shall be treated as a mortgage for purposes of this subdivision.
 
 ### Subd. 20. Real estate.
 
@@ -3980,7 +4018,7 @@ In this section, the following words have the meanings given them:
 
 (1) "delivered by electronic means" includes:
 
-(i) delivery to an e-mail address at which a party has consented to receive notices or documents; or
+(i) delivery to an email address at which a party has consented to receive notices or documents; or
 
 (ii) posting on an electronic network or website accessible via the Internet, mobile application, computer, mobile device, tablet, or other electronic device, together with separate notice of posting, which must be provided by electronic mail to the address at which the party has consented to receive notice or by any other delivery method that has been consented to by the party; and
 
@@ -4402,7 +4440,7 @@ When, by the laws of any other state or nation, any fines, penalties, licenses, 
 
 Upon the consummation of the merger or consolidation as provided in subdivision 3, the effect of the merger or consolidation shall be:
 
-(1) That the several corporate parties to the plan of merger shall be one insurance corporation, which shall be
+(1) That the several corporate parties to the plan of merger shall be one insurance corporation, which shall be:
 
 (a) in the case of a merger, that one of the constituent insurance corporations into which it has been agreed the others shall be merged and which shall survive the merger for that purpose, or
 
@@ -6972,7 +7010,7 @@ For purposes of sections 60A.70 to 60A.756 , the terms defined in this section h
 
 "Reinsurance intermediary" means a reinsurance intermediary-broker or a reinsurance intermediary-manager.
 
-### Subd. 7. Reinsurance intermediary-broker.
+### Subd. 7. Reinsurance intermediary-broker; RB.
 
 "Reinsurance intermediary-broker" or "RB" means any person, other than an officer or employee of the ceding insurer, firm, association, or corporation who solicits, negotiates, or places reinsurance cessions or retrocessions on behalf of a ceding insurer without the authority or power to bind reinsurance on behalf of this insurer.
 
@@ -8216,7 +8254,7 @@ The intentional failure to provide relevant information as required by section 6
 
 ### Subdivision 1. Establishment.
 
-An insurer shall institute, implement, and maintain an antifraud plan. For the purpose of this section, the term insurer does not include reinsurers, the Workers' Compensation Reinsurance Association, self-insurers, and excess insurers. Within 30 days after instituting or modifying an antifraud plan, the insurer shall notify the commissioner in writing. The notice must include the name of the person responsible for administering the plan. An antifraud plan shall establish procedures to:
+An insurer shall institute, implement, and maintain an antifraud plan. For the purpose of this section, the term insurer does not include reinsurers, the Workers' Compensation Reinsurance Association, self-insurers, and excess insurers. Within 30 days after instituting or materially modifying an antifraud plan, the insurer shall notify the commissioner in writing. The notice must include the name of the person responsible for administering the plan. An antifraud plan shall establish procedures to:
 
 (1) prevent insurance fraud, including: internal fraud involving the insurer's officers, employees, or agents; fraud resulting from misrepresentations on applications for insurance; and claims fraud;
 
@@ -8230,7 +8268,7 @@ The commissioner may review each insurer's antifraud plan to determine whether i
 
 ### History:
 
-1994 c 574 s 4 ; 1995 c 258 s 11
+1994 c 574 s 4 ; 1995 c 258 s 11 ; 2022 c 93 art 2 s 25
 
 ## 60A.955 CLAIM FORMS TO CONTAIN FRAUD WARNING.
 
@@ -9160,7 +9198,7 @@ For the purposes of this definition, a licensee has a reasonable basis to believ
 
 ### Subd. 13. Risk assessment.
 
-"Risk assessment" means the risk assessment that each licensee is required to conduct under section 60A.9853, subdivision 3 .
+"Risk assessment" means the risk assessment that each licensee is required to conduct under section 60A.9851, subdivision 3 .
 
 ### Subd. 14. State.
 
@@ -9172,7 +9210,7 @@ For the purposes of this definition, a licensee has a reasonable basis to believ
 
 ### History:
 
-1Sp2021 c 4 art 3 s 5
+1Sp2021 c 4 art 3 s 5 ; 2022 c 55 art 1 s 14
 
 ## 60A.9851 INFORMATION SECURITY PROGRAM.
 
@@ -9396,7 +9434,7 @@ A licensee making the notification required under subdivision 1 shall provide th
 
 (3) if the cost of providing notice exceeds $250,000, the affected class of consumers to be notified exceeds 500,000, or the licensee does not have sufficient contact information for the subject consumers, notice as follows:
 
-(i) e-mail notice when the licensee has an e-mail address for the subject consumers;
+(i) email notice when the licensee has an email address for the subject consumers;
 
 (ii) conspicuous posting of the notice on the website page of the licensee; and
 
