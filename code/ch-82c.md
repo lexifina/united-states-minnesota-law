@@ -232,7 +232,7 @@ The application must, at a minimum, include the following information:
 
 (2) the business address or addresses of the entity seeking registration;
 
-(3) telephone contact and e-mail information of the entity seeking registration;
+(3) telephone contact and email information of the entity seeking registration;
 
 (4) if the entity is not a corporation that is domiciled in this state, the name and contact information for the company's agent for service of process in this state;
 
@@ -512,7 +512,7 @@ An appraisal management company shall compensate appraisers with fees that are r
 
 (a) An appraisal management company can evidence that the fees paid to an appraiser were reasonable and customary through:
 
-(1) objective third-party information, including, but not limited to, government agency fee schedules or academic studies. An academic study used must exclude appraisal assignments ordered by an appraisal management company. The commissioner may establish a fee scheduled for use by an appraisal management company; or
+(1) objective third-party information, including, but not limited to, government agency fee schedules or academic studies. An academic study used must exclude appraisal assignments ordered by an appraisal management company; or
 
 (2) reviewing each of the following factors and making adjustments to recent fees paid for appraisal services performed in the market area:
 
@@ -554,4 +554,4 @@ Except in the case of breach of contract or an appraisal that contains one or mo
 
 ### History:
 
-2016 c 156 s 8
+2016 c 156 s 8 ; 2022 c 87 s 4
