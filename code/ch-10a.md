@@ -112,7 +112,7 @@ CONTRIBUTION LIMITS
 
 10A.27 | CONTRIBUTION LIMITS.
 
-10A.271 | SALE OF GOODS AND SERVICES FOR FUND-RAISING PURPOSES.
+10A.271 | SALE OF GOODS AND SERVICES FOR FUNDRAISING PURPOSES.
 
 10A.273 | CONTRIBUTIONS AND SOLICITATIONS DURING LEGISLATIVE SESSION.
 
@@ -432,7 +432,7 @@ Except as provided in clause (1), "expenditure" includes the dollar value of a d
 
 (4) return of a public subsidy;
 
-(5) payment for food, beverages, and necessary utensils and supplies, entertainment, and facility rental for a fund-raising event;
+(5) payment for food, beverages, and necessary utensils and supplies, entertainment, and facility rental for a fundraising event;
 
 (6) services for a constituent by a member of the legislature or a constitutional officer in the executive branch as provided in section 10A.173, subdivision 1 ;
 
@@ -900,7 +900,7 @@ If a scheduled filing date under this chapter falls on a Saturday, Sunday, or le
 
 (b) A document filed by facsimile transmission or electronic filing system has the same force and effect as filing an original paper document.
 
-(c) In order to provide a secure environment for the submission of electronic files, the board must require that a filer use a personal identification code when submitting an electronic file. The board may also request the filer to provide a valid e-mail address in order to receive confirmation and verification messages from the board.
+(c) In order to provide a secure environment for the submission of electronic files, the board must require that a filer use a personal identification code when submitting an electronic file. The board may also request the filer to provide a valid email address in order to receive confirmation and verification messages from the board.
 
 (d) After an electronic file is processed by the board, the information contained in the electronic file becomes the property of the state subject to the terms of the Data Practices Act under chapter 13.
 
@@ -982,7 +982,7 @@ A lobbyist must file a registration form with the board within five days after b
 
 The board must prescribe a registration form, which must include:
 
-(1) the name, address, and e-mail address of the lobbyist;
+(1) the name, address, and email address of the lobbyist;
 
 (2) the principal place of business of the lobbyist;
 
@@ -1004,7 +1004,7 @@ The restrictions of section 10.60 notwithstanding, the board may publish the inf
 
 ### Subd. 5. Exemptions.
 
-For good cause shown, the board must grant exemptions to the requirement that e-mail addresses be provided.
+For good cause shown, the board must grant exemptions to the requirement that email addresses be provided.
 
 ### History:
 
@@ -1446,7 +1446,7 @@ A person who knowingly violates this section is subject to a civil penalty impos
 
 An independent expenditure political committee or fund, or a ballot question political committee or fund, may:
 
-(1) pay costs associated with its fund-raising and general operations;
+(1) pay costs associated with its fundraising and general operations;
 
 (2) pay for communications that do not constitute contributions or approved expenditures;
 
@@ -1540,13 +1540,13 @@ The statement of organization must include:
 
 (1) the name, address, and website address if the registrant maintains a website, of the committee, fund, or party unit;
 
-(2) the name, address, and e-mail address of the chair of a political committee, principal campaign committee, or party unit;
+(2) the name, address, and email address of the chair of a political committee, principal campaign committee, or party unit;
 
 (3) the name and address of any supporting association of a political fund;
 
-(4) the name, address, and e-mail address of the treasurer and any deputy treasurers;
+(4) the name, address, and email address of the treasurer and any deputy treasurers;
 
-(5) the name, address, and e-mail address of the candidate of a principal campaign committee;
+(5) the name, address, and email address of the candidate of a principal campaign committee;
 
 (6) a listing of all depositories or safety deposit boxes used; and
 
@@ -1564,7 +1564,7 @@ The statement of organization must include:
 
 (b) The board must only use the alternate contact information to contact the filer for the purposes of administering chapter 10A. Information collected pursuant to this subdivision is private data on individuals.
 
-(c) For purposes of this subdivision, "alternate contact information" means an address, phone number, or e-mail address that is different from the information provided on the form required by subdivision 2.
+(c) For purposes of this subdivision, "alternate contact information" means an address, phone number, or email address that is different from the information provided on the form required by subdivision 2.
 
 ### Subd. 3.
 
@@ -1578,7 +1578,7 @@ The board must send notice by certified mail to any individual who fails to file
 
 ### Subd. 5. Exemptions.
 
-For good cause shown, the board must grant exemptions to the requirement that e-mail addresses be provided.
+For good cause shown, the board must grant exemptions to the requirement that email addresses be provided.
 
 ### History:
 
@@ -1798,17 +1798,17 @@ The definitions in subdivisions 2 to 6 apply to sections 10A.175 to 10A.177 .
 
 An expenditure described in this section that expressly advocates for the election of the candidate or the defeat of the candidate's opponent is a coordinated expenditure and is not independent under section 10A.01, subdivision 18 .
 
-### Subd. 2. Fund-raising.
+### Subd. 2. Fundraising.
 
-(a) An expenditure is a coordinated expenditure if the expenditure is made on or after January 1 of the year the office will appear on the ballot by a spender for which the candidate, on or after January 1 of the year the office will appear on the ballot, has engaged in fund-raising of money that is not general treasury money, as defined in section 10A.01, subdivision 17c , of the spender.
+(a) An expenditure is a coordinated expenditure if the expenditure is made on or after January 1 of the year the office will appear on the ballot by a spender for which the candidate, on or after January 1 of the year the office will appear on the ballot, has engaged in fundraising of money that is not general treasury money, as defined in section 10A.01, subdivision 17c , of the spender.
 
-(b) For purposes of this subdivision, candidate fund-raising includes:
+(b) For purposes of this subdivision, candidate fundraising includes:
 
 (1) soliciting or collecting money for or to the spender that is not general treasury money; and
 
 (2) appearing for the spender as a speaker at an event raising money that is not general treasury money.
 
-(c) This subdivision does not apply to a candidate's fund-raising on behalf of a party unit.
+(c) This subdivision does not apply to a candidate's fundraising on behalf of a party unit.
 
 ### Subd. 3. Relationship with spender.
 
@@ -2014,7 +2014,7 @@ The reporting obligations in this paragraph begin with the first report due afte
 
 (b) The report must disclose the amount of liquid assets on hand at the beginning of the reporting period.
 
-(c) The report must disclose the name, address, employer, or occupation if self-employed, and registration number if registered with the board, of each individual or association that has made one or more contributions to the reporting entity, including the purchase of tickets for a fund-raising effort, that in aggregate within the year exceed $200 for legislative or statewide candidates or more than $500 for ballot questions, together with the amount and date of each contribution, and the aggregate amount of contributions within the year from each source so disclosed. A donation in kind must be disclosed at its fair market value. An approved expenditure must be listed as a donation in kind. A donation in kind is considered consumed in the reporting period in which it is received. The names of contributors must be listed in alphabetical order. Contributions from the same contributor must be listed under the same name. When a contribution received from a contributor in a reporting period is added to previously reported unitemized contributions from the same contributor and the aggregate exceeds the disclosure threshold of this paragraph, the name, address, and employer, or occupation if self-employed, of the contributor must then be listed on the report.
+(c) The report must disclose the name, address, employer, or occupation if self-employed, and registration number if registered with the board, of each individual or association that has made one or more contributions to the reporting entity, including the purchase of tickets for a fundraising effort, that in aggregate within the year exceed $200 for legislative or statewide candidates or more than $500 for ballot questions, together with the amount and date of each contribution, and the aggregate amount of contributions within the year from each source so disclosed. A donation in kind must be disclosed at its fair market value. An approved expenditure must be listed as a donation in kind. A donation in kind is considered consumed in the reporting period in which it is received. The names of contributors must be listed in alphabetical order. Contributions from the same contributor must be listed under the same name. When a contribution received from a contributor in a reporting period is added to previously reported unitemized contributions from the same contributor and the aggregate exceeds the disclosure threshold of this paragraph, the name, address, and employer, or occupation if self-employed, of the contributor must then be listed on the report.
 
 (d) The report must disclose the sum of contributions to the reporting entity during the reporting period.
 
@@ -2290,15 +2290,15 @@ The expenditure limits imposed by this section apply only to a candidate who has
 
 (a) In a segment of an election cycle, the principal campaign committee of the candidate must not make campaign expenditures nor permit approved expenditures to be made on behalf of the candidate that result in aggregate expenditures in excess of the following:
 
-(1) for governor and lieutenant governor, running together, $3,817,700 in the election segment and $1,697,400 in the nonelection segment;
+(1) for governor and lieutenant governor, running together, $4,232,700 in the election segment and $1,697,400 in the nonelection segment;
 
-(2) for attorney general, $654,600 in the election segment and $226,400 in the nonelection segment;
+(2) for attorney general, $725,800 in the election segment and $226,400 in the nonelection segment;
 
-(3) for secretary of state and state auditor, separately, $436,400 in the election segment and $113,300 in the nonelection segment;
+(3) for secretary of state and state auditor, separately, $483,900 in the election segment and $113,300 in the nonelection segment;
 
-(4) for state senator, $102,800 in the election segment and $32,800 in a nonelection segment;
+(4) for state senator, $109,100 in the election segment and $32,800 in a nonelection segment;
 
-(5) for state representative, $68,500 in the election segment.
+(5) for state representative, $72,700 in the election segment.
 
 (b) In addition to the amount in paragraph (a), clause (1), a candidate for endorsement for the office of lieutenant governor at the convention of a political party may make campaign expenditures and approved expenditures of five percent of that amount to seek endorsement.
 
@@ -2434,7 +2434,7 @@ Postage that is purchased but not used during an election cycle and credit balan
 
 (b) The following deliveries are not subject to the bundling limitation in this subdivision:
 
-(1) delivery of contributions collected by a member of the candidate's principal campaign committee, such as a block worker or a volunteer who hosts a fund-raising event, to the committee's treasurer; and
+(1) delivery of contributions collected by a member of the candidate's principal campaign committee, such as a block worker or a volunteer who hosts a fundraising event, to the committee's treasurer; and
 
 (2) a delivery made by an individual on behalf of the individual's spouse.
 
@@ -2566,7 +2566,7 @@ Contribution limits apply independently for election segments, nonelection segme
 
 1974 c 470 s 22 ,27; 1975 c 271 s 6 ; 1976 c 307 s 24 ; 1978 c 463 s 62 -65,76-82; 1978 c 793 s 38 ; 1986 c 444 ; 1990 c 608 art 3 s 8 ,17,18; 1991 c 349 s 17 ; 1993 c 318 art 2 s 26 -31; 1Sp1993 c 3 s 2 ; 1996 c 305 art 1 s 1 ; 1999 c 220 s 34 ,50; 2002 c 363 s 26 -30; 2005 c 156 art 6 s 7 ; 2010 c 327 s 19 ; 2010 c 397 s 10 -13; 2013 c 138 art 1 s 44 -49; art 4 s 2; 2015 c 73 s 14 ,15; 1Sp2017 c 4 art 3 s 12 -14; 2018 c 119 s 28 ; 2021 c 31 art 4 s 29
 
-## 10A.271 SALE OF GOODS AND SERVICES FOR FUND-RAISING PURPOSES.
+## 10A.271 SALE OF GOODS AND SERVICES FOR FUNDRAISING PURPOSES.
 
 ### Subdivision 1. Notice to contributors.
 
@@ -2574,7 +2574,7 @@ A political committee, political fund, political party unit, or principal campai
 
 ### Subd. 2. Exception.
 
-This section does not apply to goods or services sold at fund-raising events that require the purchase of a ticket to attend or at events where the main purpose is to conduct fund-raising.
+This section does not apply to goods or services sold at fundraising events that require the purchase of a ticket to attend or at events where the main purpose is to conduct fundraising.
 
 ### Subd. 3. Penalty.
 
@@ -2622,9 +2622,9 @@ Notwithstanding other provisions of this chapter, the following expenditures by 
 
 (2) expenditures for the preparation, display, mailing, or other distribution of an official party sample ballot listing the names of three or more individuals whose names are to appear on the ballot;
 
-(3) expenditures for a telephone call, voice mail, text message, multimedia message, internet chat message, or e-mail when the communication includes the names of three or more individuals whose names are to appear on the ballot;
+(3) expenditures for a telephone call, voice mail, text message, multimedia message, internet chat message, or email when the communication includes the names of three or more individuals whose names are to appear on the ballot;
 
-(4) expenditures for a political party fund-raising effort on behalf of three or more candidates; or
+(4) expenditures for a political party fundraising effort on behalf of three or more candidates; or
 
 (5) expenditures for party committee staff services that benefit three or more candidates.
 
