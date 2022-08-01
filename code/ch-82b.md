@@ -242,9 +242,13 @@ MS 2018 [Repealed, 1Sp2019 c 7 art 10 s 15 ]
 
 A licensed real estate appraiser may provide an evaluation. When providing an evaluation, a licensed real estate appraiser is not engaged in real estate appraisal activity and is not subject to this chapter. An evaluation by a licensed real estate appraiser under this subdivision must contain a disclosure that the evaluation is not an appraisal.
 
+### Subd. 4. Minimum damage acquisition report.
+
+A real estate appraiser may provide a minimum damage acquisition report for purposes of section 117.036 . When providing a minimum damage acquisition report, a real estate appraiser is not engaged in real estate appraisal activity and is not subject to this chapter.
+
 ### History:
 
-1989 c 341 art 1 s 2 ; 1993 c 257 s 44 ; 2021 c 16 s 8
+1989 c 341 art 1 s 2 ; 1993 c 257 s 44 ; 2021 c 16 s 8 ; 2022 c 87 s 1
 
 ## 82B.035 EXEMPTION.
 
@@ -850,9 +854,31 @@ A license as a real estate appraiser that has been suspended for less than two y
 
 The commissioner is authorized to establish a procedure for renewal of course accreditation.
 
+### Subd. 5. Out-of-state continuing education credit.
+
+(a) For purposes of this subdivision, the following terms have the meanings given:
+
+(1) "asynchronous educational offering" has the meaning given in the most recent version of the Real Property Appraiser Qualification Criteria, as established by the Appraiser Qualifications Board; and
+
+(2) "synchronous educational offering" has the meaning given in the most recent version of the Real Property Appraiser Qualification Criteria, as established by the Appraiser Qualifications Board, and includes an educational process based on live or real-time instruction where there is no geographic separation of instructor and student.
+
+(b) Notwithstanding section 45.30, subdivisions 1 and 6, a real estate appraiser may submit, in a form prescribed by the commissioner, an application for continuing education credit for a synchronous educational offering that has not been submitted for prior approval in Minnesota. The commissioner must grant a real estate appraiser continuing education credit if:
+
+(1) the application is submitted on or before August 1 of the year in which the real estate appraiser license is due for renewal;
+
+(2) the synchronous educational offering has been approved for continuing education credit by the regulator of real estate appraisers in at least one other state or United States territory; and
+
+(3) an application is submitted by the real estate appraiser to the commissioner within 30 days of successful completion of the synchronous educational offering.
+
+(c) The application must include a certificate of successful completion from the synchronous educational offering provider. The commissioner must grant a real estate appraiser the same number of continuing education credits for the successful completion of the synchronous educational offering as was approved for the offering by the out-of-state real estate appraiser regulatory authority. The commissioner must grant a real estate appraiser continuing education credit within 60 days of the submission of the completed application for out-of-state continuing education credit.
+
+(d) The commissioner may charge a fee to a real estate appraiser, in an amount to be determined by the commissioner, to submit an application under this subdivision.
+
+(e) This subdivision does not apply to asynchronous educational offerings.
+
 ### History:
 
-1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9
+1989 c 341 art 1 s 19 ; 1991 c 97 s 12 ; 1992 c 363 art 1 s 5 ; 1993 c 309 s 27 ; 1994 c 632 art 4 s 42 ; 1996 c 439 art 3 s 11 ; 1997 c 222 s 41 ; 2002 c 387 s 10 ; 2005 c 100 s 17 ; 2009 c 63 s 73 ,74; 2014 c 198 art 1 s 7 -9; 2022 c 87 s 2
 
 ## 82B.195 STANDARDS OF CONDUCT.
 
@@ -1104,10 +1130,10 @@ For the purposes of this section, "valuation bias" means to explicitly, implicit
 
 ### Subd. 2. Education.
 
-Within two years of receiving a license under this chapter and as required by the Appraiser Qualifications Board, a real property appraiser shall provide to the commissioner evidence of satisfactory completion of a continuing education course on the valuation bias of real property.
+A real property appraiser shall provide to the commissioner evidence of satisfactory completion of a continuing education course on the valuation bias of real property. An appraiser licensed after September 1, 2021, must complete the course required by this section prior to the appraiser's first license renewal.
 
 ### History:
 
-2021 c 16 s 10
+2021 c 16 s 10 ; 2022 c 87 s 3
 
 NOTE: A real property appraiser who has received a license prior to September 1, 2021, must complete the course required by this section by August 31, 2023. Laws 2021, chapter 16, section 10, the effective date.
