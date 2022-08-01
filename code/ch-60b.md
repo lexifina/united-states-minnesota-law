@@ -76,6 +76,8 @@ Section | Headnote
 
 60B.33 | CLAIMS OF HOLDERS OF VOID OR VOIDABLE RIGHTS.
 
+60B.335 | FEDERAL HOME LOAN BANK RIGHTS; COLLATERAL PLEDGED BY INSURER-MEMBERS.
+
 60B.34 | SETOFFS AND COUNTERCLAIMS.
 
 60B.35 | ASSESSMENTS.
@@ -1106,7 +1108,7 @@ If any lien deemed voidable under subdivision 1, paragraph (b), has been dissolv
 
 ### Subd. 6. Avoidance of lien.
 
-The property affected by any lien deemed voidable under subdivisions 1, clause (b), and 5 is discharged from the lien, and that property and any of the indemnifying property transferred to or for the benefit of a surety shall pass to the liquidator, except that the court may on due notice order the lien to be preserved for the benefit of the estate and the court may direct that a conveyance be executed which is adequate to evidence the title of the liquidator.
+The property affected by any lien deemed voidable under subdivisions 1, paragraph (b), and 5 is discharged from the lien, and that property and any of the indemnifying property transferred to or for the benefit of a surety shall pass to the liquidator, except that the court may on due notice order the lien to be preserved for the benefit of the estate and the court may direct that a conveyance be executed which is adequate to evidence the title of the liquidator.
 
 ### Subd. 7. Hearings to determine rights.
 
@@ -1128,7 +1130,7 @@ If an insurer, directly or indirectly, within four months before the filing of a
 
 (a) Every officer, manager, employee, shareholder, member, subscriber, attorney, or any other person acting on behalf of the insurer who knowingly participates in giving any preference when that person has reasonable cause to believe the insurer to be or about to become insolvent at the time of the preference shall be personally liable to the liquidator for the amount of the preference. It is permissible to infer that there is reasonable cause to so believe if the transfer was made within four months before the date of filing of the successful petition for liquidation.
 
-(b) Every person receiving any property from the insurer or the benefit thereof as a preference voidable under subdivision 1, clause (b), shall be personally liable therefor and shall be bound to account to the liquidator.
+(b) Every person receiving any property from the insurer or the benefit thereof as a preference voidable under subdivision 1, paragraph (b), shall be personally liable therefor and shall be bound to account to the liquidator.
 
 (c) Nothing in this subdivision shall prejudice any other claim by the liquidator against any person.
 
@@ -1149,6 +1151,50 @@ A claim allowable under subdivision 1 by reason of the avoidance, whether volunt
 ### History:
 
 1969 c 708 s 33 ; 1986 c 444
+
+## 60B.335 FEDERAL HOME LOAN BANK RIGHTS; COLLATERAL PLEDGED BY INSURER-MEMBERS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Federal home loan bank" means a federal home loan bank established under the federal Home Loan Bank Act, United States Code, title 12, section 1421 et seq.
+
+(c) "Insurer-member" means an insurer that is a member of a federal home loan bank.
+
+### Subd. 2. Certain rights provided.
+
+(a) Notwithstanding any law to the contrary, after the seventh day following the filing of a delinquency proceeding, a federal home loan bank must not be stayed or prohibited from exercising the federal home loan bank's rights regarding collateral pledged by an insurer-member.
+
+(b) If a federal home loan bank exercises rights regarding collateral pledged by an insurer-member subject to a delinquency proceeding, the federal home loan bank must repurchase any outstanding capital stock that is in excess of the amount of federal home loan bank stock that the insurer-member is required to hold as a minimum investment, to the extent the federal home loan bank determines in good faith that the repurchase is: (1) permissible under applicable laws, regulations, regulatory obligations, and the federal home loan bank's capital plan; and (2) consistent with the federal home loan bank's current capital stock practices applicable to the federal home loan bank's entire membership.
+
+### Subd. 3. Process and timeline required.
+
+Following the appointment of a receiver for an insurer-member, the federal home loan bank must, within ten business days after the date a request is received from the receiver, provide a process and establish a timeline for:
+
+(1) release of collateral that exceeds the amount required to support secured obligations remaining after any repayment of loans, as determined in accordance with the applicable agreements between the federal home loan bank and the insurer-member;
+
+(2) release of any of the insurer-member's collateral remaining in the federal home loan bank's possession following repayment in full of the insurer-member's outstanding secured obligations;
+
+(3) payment of fees owed by the insurer-member and the operation of the insurer-member's deposits and other accounts with the federal home loan bank; and
+
+(4) possible redemption or repurchase of federal home loan bank stock or excess stock of any class that an insurer-member is required to own.
+
+### Subd. 4. Options; renew or restructure.
+
+Upon request from a receiver, the federal home loan bank must provide the options available for an insurer-member subject to a delinquency proceeding to renew or restructure a loan to defer associated prepayment fees, subject to: (1) market conditions; (2) the terms of any loans outstanding to the insurer-member; (3) the federal home loan bank's applicable policies; and (4) the federal home loan bank's compliance with federal laws and regulations.
+
+### Subd. 5. Void transfers prohibited.
+
+(a) Notwithstanding any law to the contrary, the receiver for an insurer-member is prohibited from voiding any transfer of, or any obligation to transfer, money or any other property arising under or in connection with: (1) any federal home loan bank security agreement; (2) any pledge, security, collateral, or guarantee agreement; or (3) any other similar arrangement or credit enhancement relating to a federal home loan bank security agreement made in the ordinary course of business and in compliance with the applicable federal home loan bank agreement.
+
+(b) A transfer may be voided under this section if the transfer was made with intent to hinder, delay, or defraud the insurer-member, the receiver for the insurer-member, or existing or future creditors.
+
+(c) This section does not affect a receiver's rights regarding advances to an insurer-member in delinquency proceedings pursuant to Code of Federal Regulations, title 12, part 1266.4.
+
+### History:
+
+2022 c 93 art 2 s 26
 
 ## 60B.34 SETOFFS AND COUNTERCLAIMS.
 
@@ -1520,7 +1566,7 @@ The remaining claims or portions of claims not already paid, with interest as in
 
 ### Subd. 10. Preferred ownership claims.
 
-Surplus or contribution notes, or similar obligations, and premium refunds on assessable policies. Payments to members of domestic mutual insurance companies shall be limited to the amount set forth in section 60B.46, subdivision 2 , clause (b). Interest at the legal rate shall be added to each claim, as in subdivisions 8 and 9.
+Surplus or contribution notes, or similar obligations, and premium refunds on assessable policies. Payments to members of domestic mutual insurance companies shall be limited to the amount set forth in section 60B.46, subdivision 2 , paragraph (b). Interest at the legal rate shall be added to each claim, as in subdivisions 8 and 9.
 
 ### Subd. 11. Proprietary claims.
 
