@@ -404,7 +404,7 @@ The secretary of state shall file a photograph of the state flag. The secretary 
 
 ### Subd. 3. Description.
 
-The design of the flag shall conform substantially to the following description: The staff is surmounted by a bronze eagle with outspread wings; the flag is rectangular in shape and is on a medium blue background with a narrow gold border and a golden fringe. A circular emblem is contained in the center of the blue field. The circular emblem is on a general white background with a yellow border. The word MINNESOTA is inscribed in red lettering on the lower part of the white field. The white emblem background surrounding a center design contains 19 five pointed stars arranged symmetrically in four groups of four stars each and one group of three stars. The latter group is in the upper part of the center circular white emblem. The group of stars at the top in the white emblem consists of three stars of which the uppermost star is the largest and represents the North Star. A center design is contained on the white emblem and is made up of the scenes from the Great Seal of the State of Minnesota, surrounded by a border of intertwining Cypripedium reginae, the state flower, on a blue field of the same color as the general flag background. The flower border design contains the figures 1819, 1858, 1893.
+The design of the flag shall conform substantially to the following description: The staff is surmounted by a bronze eagle with outspread wings; the flag is rectangular in shape and is on a medium blue background with a narrow gold border and a golden fringe. A circular emblem is contained in the center of the blue field. The circular emblem is on a general white background with a yellow border. The word MINNESOTA is inscribed in red lettering on the lower part of the white field. The white emblem background surrounding a center design contains 19 five pointed stars arranged symmetrically in four groups of four stars each and one group of three stars. The latter group is in the upper part of the center circular white emblem. The group of stars at the top in the white emblem consists of three stars of which the uppermost star is the largest and represents the North Star. A center design is contained on the white emblem and is made up of the scenes from the Great Seal of the State of Minnesota, surrounded by a border of intertwining Cypripedium reginae , the state flower, on a blue field of the same color as the general flag background. The flower border design contains the figures 1819, 1858, 1893.
 
 The coloring is the same on both sides of the flag, but the lettering and the figures appear reversed on one side.
 
@@ -432,7 +432,7 @@ When folding the Minnesota State Flag for storage, the proper procedure is to fo
 
 ### Subdivision 1. Lady slipper.
 
-The pink and white lady slipper, Cypripedium reginae, is the official flower of the state of Minnesota.
+The pink and white lady slipper, Cypripedium reginae , is the official flower of the state of Minnesota.
 
 ### Subd. 2. Photograph.
 
@@ -446,7 +446,7 @@ A photograph of the pink and white lady slipper, obtained and approved by the co
 
 ### Subdivision 1. Red or Norway pine.
 
-The Red pine (Pinus resinosa), more commonly known as Norway pine, is designated as the official state tree of the state of Minnesota.
+The Red pine ( Pinus resinosa ), more commonly known as Norway pine, is designated as the official state tree of the state of Minnesota.
 
 ### Subd. 2. Photograph.
 
@@ -462,7 +462,7 @@ A photograph of the Red pine, to be obtained and approved by the commissioner of
 
 ### Subdivision 1. Loon.
 
-The loon, Gavia immer, is the official bird of the state of Minnesota.
+The loon, Gavia immer , is the official bird of the state of Minnesota.
 
 ### Subd. 2. Photograph.
 
@@ -476,7 +476,7 @@ A photograph of the loon shall be preserved in the Office of the Secretary of St
 
 ### Subdivision 1. Walleye.
 
-The walleye, Stizostedion v. vitreum, is the official fish of the state of Minnesota.
+The walleye, Stizostedion v. vitreum , is the official fish of the state of Minnesota.
 
 ### Subd. 2. Photograph.
 
@@ -526,11 +526,11 @@ The Honeycrisp apple is the official fruit of the state of Minnesota.
 
 ### Subdivision 1. Wild rice.
 
-Zizania aquatica, commonly known as wild rice or manomin, is the official state grain of the state of Minnesota.
+Zizania aquatica , commonly known as wild rice or manomin, is the official state grain of the state of Minnesota.
 
 ### Subd. 2. Photograph.
 
-A photograph of zizania aquatica, commonly known as wild rice or manomin, may be displayed in the Office of the Secretary of State.
+A photograph of zizania aquatica , commonly known as wild rice or manomin, may be displayed in the Office of the Secretary of State.
 
 ### History:
 
@@ -548,7 +548,7 @@ Lester is designated as the official soil of the state of Minnesota.
 
 ### Subdivision 1. Designation.
 
-Morchella esculenta, commonly known as the morel, sponge mushroom, or honeycomb morel, is adopted as the official state mushroom of the state of Minnesota.
+Morchella esculenta , commonly known as the morel, sponge mushroom, or honeycomb morel, is adopted as the official state mushroom of the state of Minnesota.
 
 ### Subd. 2. Photograph.
 
@@ -576,7 +576,7 @@ The blueberry muffin is adopted as the official muffin of the state of Minnesota
 
 ## 1.1497 STATE BUTTERFLY.
 
-The Monarch butterfly (Danaus plexippus) is the official butterfly of the state of Minnesota.
+The Monarch butterfly ( Danaus plexippus ) is the official butterfly of the state of Minnesota.
 
 ### History:
 
@@ -924,7 +924,7 @@ This section shall be supreme if it is employed notwithstanding any other statut
 
 ### Subdivision 1. Short title.
 
-This section is the Local Interim Emergency Succession Act.
+This section is the "Local Interim Emergency Succession Act."
 
 ### Subd. 2. Declaration of policy.
 
