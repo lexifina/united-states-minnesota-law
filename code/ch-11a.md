@@ -56,9 +56,11 @@ Section | Headnote
 
 11A.241 | INVESTMENT IN NORTHERN IRELAND.
 
-11A.243 | INVESTMENT IN SUDAN.
+11A.243 | MS 2020 [Expired, 2007 c 117 s 1 ]
 
 11A.244 | INVESTMENT IN IRAN.
+
+11A.245 | INVESTMENT IN RUSSIA AND BELARUS.
 
 11A.25 | ADDITIONAL INVESTMENT PROVISIONS.
 
@@ -140,7 +142,7 @@ The state board shall:
 
 (13) Adopt an investment policy statement that includes investment objectives, asset allocation, and the investment management structure for the retirement fund assets under its control. The statement may be revised at the discretion of the state board. The state board shall seek the advice of the council regarding its investment policy statement. Adoption of the statement is not subject to chapter 14.
 
-(14) Adopt a compensation plan setting the terms and conditions of employment for unclassified board employees who are not covered by a collective bargaining agreement.
+(14) Adopt a compensation plan setting the terms and conditions of employment for unclassified employees of the state board pursuant to section 43A.18, subdivision 3b .
 
 (15) Contract, as necessary, with the board of trustees of the Minnesota State Universities and Colleges System for the provision of investment review and selection services under section 354B.25, subdivision 3 , and arrange for the receipt of payment for those services.
 
@@ -148,7 +150,7 @@ There is annually appropriated to the state board, from the assets of the funds 
 
 ### History:
 
-1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 8 s 1
+1980 c 607 art 14 s 4 ; 1982 c 587 s 1 ; 1986 c 444 ; 1987 c 372 art 8 s 1 ; 1989 c 319 art 8 s 3 ; 1993 c 244 art 2 s 1 ; 1998 c 254 art 1 s 2 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 1 ; 2006 c 277 art 4 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 359 art 8 s 1 ; 2022 c 65 art 6 s 1
 
 11A.041 [Repealed, 2009 c 169 art 1 s 77 ]
 
@@ -174,17 +176,17 @@ The director, at the direction of the state board, shall:
 
 (2) prepare and submit biennial and annual budgets to the board and with the approval of the board submit the budgets to the Department of Management and Budget;
 
-(3) employ professional and clerical staff as necessary. Employees whose primary responsibility is to invest or manage money or employees who hold positions designated as unclassified under section 43A.08, subdivision 1a , are in the unclassified service of the state. Other employees are in the classified service. Unclassified employees who are not covered by a collective bargaining agreement are employed under the terms and conditions of the compensation plan approved under section 43A.18, subdivision 3b ;
+(3) employ professional and clerical staff as necessary;
 
 (4) report to the state board on all operations under the director's control and supervision;
 
 (5) maintain accurate and complete records of securities transactions and official activities;
 
-(6) establish a policy relating to the purchase and sale of securities on the basis of competitive offerings or bids. The policy is subject to board approval;
+(6) establish a policy, which is subject to state board approval, relating to the purchase and sale of securities on the basis of competitive offerings or bids;
 
 (7) cause securities acquired to be kept in the custody of the commissioner of management and budget or other depositories consistent with chapter 356A, as the state board deems appropriate;
 
-(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year. The report must be prepared so as to provide the legislature and the people of the state with a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds whose assets are invested by the state board, and the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, money managers, and brokerage organizations and the amount of these commissions or other fees. The report must include an executive summary;
+(8) prepare and file with the director of the Legislative Reference Library, by December 31 of each year, a report summarizing the activities of the state board, the council, and the director during the preceding fiscal year;
 
 (9) include on the state board's website its annual report and an executive summary of its quarterly reports;
 
@@ -193,6 +195,24 @@ The director, at the direction of the state board, shall:
 (11) receive and expend legislative appropriations; and
 
 (12) undertake any other activities necessary to implement the duties and powers set forth in this subdivision consistent with chapter 356A.
+
+### Subd. 4a. Classification of state board employees.
+
+(a) Employees of the state board who are in the unclassified service of the state are employed under the terms and conditions of the compensation plan approved under section 43A.18, subdivision 3b . The following state board employees are in the unclassified service of the state:
+
+(1) professional employees who, in the determination of the director, are primarily responsible for managing or administering the investment portfolio, including but not limited to investment diligence and analysis, investment risk mitigation, and implementing investment strategy; and
+
+(2) employees who hold positions designated as unclassified under section 43A.08 , subdivision 1a.
+
+(b) Employees of the state board who are not in the unclassified service under paragraph (a) are in the classified service of the state.
+
+### Subd. 4b. Annual report.
+
+The report required under subdivision 4, clause (8), must include an executive summary and must be prepared so as to provide the legislature and the people of the state with:
+
+(1) a clear, comprehensive summary of the portfolio composition, the transactions, the total annual rate of return, and the yield to the state treasury and to each of the funds with assets invested by the state board; and
+
+(2) the recipients of business placed or commissions allocated among the various commercial banks, investment bankers, money managers, and brokerage organizations and the amount of these commissions or other fees.
 
 ### Subd. 5. Apportionment of expenses.
 
@@ -208,7 +228,7 @@ The annual expenses incurred by the State Board of Investment will be apportione
 
 ### History:
 
-1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109; 2012 c 286 art 10 s 1
+1980 c 607 art 14 s 5 ; 1982 c 560 s 3 ; 1983 c 324 s 1 ; 1Sp1985 c 13 s 76 ; 1986 c 444 ; 1989 c 319 art 8 s 4 ; 1990 c 594 art 1 s 40 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 2 ; 2006 c 277 art 4 s 3 ,4; 2009 c 101 art 2 s 19 ,109; 2012 c 286 art 10 s 1 ; 2022 c 65 art 6 s 2 -4
 
 ## 11A.075 DISCLOSURE OF EXPENSE REIMBURSEMENT.
 
@@ -846,149 +866,7 @@ Nothing in this section may be construed to require the state board to dispose o
 
 1988 c 687 s 1
 
-## 11A.243 INVESTMENT IN SUDAN.
-
-### Subdivision 1. Definitions.
-
-(a) For the purposes of this section, the following items have the meanings given them in this subdivision.
-
-(b) "Active business operations" means all business operations that are not inactive business operations.
-
-(c) "Business operations" means engaging in commerce in any form in Sudan, including by acquiring, developing, maintaining, owning, selling, possessing, leasing, or operating equipment, facilities, personnel, products, services, personal property, real property, or any other apparatus of business or commerce.
-
-(d) "Company" means any sole proprietorship, organization, association, corporation, partnership, joint venture, limited partnership, limited liability partnership, limited liability company, or other entity or business association, including all wholly owned subsidiaries, majority-owned subsidiaries, parent companies, or affiliates of such entities or business associations, that exists for profit-making purposes.
-
-(e) "Complicit" means taking actions during any preceding 20-month period that have directly supported or promoted the genocidal campaign in Darfur, including, but not limited to, preventing Darfur's victimized population from communicating with each other, encouraging Sudanese citizens to speak out against an internationally approved security force for Darfur, actively working to deny, cover up, or alter the record on human rights abuses in Darfur, or other similar actions.
-
-(f) "Direct holdings" in a company means all securities of that company held directly by the State Board of Investment or in an account or fund in which the State Board of Investment owns all shares or interests.
-
-(g) "Government of Sudan" means the government in Khartoum, Sudan, which is led by the national congress party (formerly known as the national Islamic front) or any successor government formed on or after October 13, 2006, including the coalition national unity government agreed upon in the comprehensive peace agreement for Sudan, and does not include the regional government of southern Sudan.
-
-(h) "Inactive business operations" means the mere continued holding or renewal of rights to property previously operated for the purpose of generating revenues but not presently deployed for such purpose.
-
-(i) "Indirect holdings" in a company means all securities of that company held in an account or fund, such as a mutual fund, managed by one or more persons not employed by the State Board of Investment, in which the State Board of Investment owns shares or interests together with other investors not subject to the provisions of this section.
-
-(j) "Marginalized populations of Sudan" include, but are not limited to, the portion of the population in the Darfur region that has been genocidally victimized; the portion of the population of southern Sudan victimized by Sudan's north-south civil war; the Beja, Rashidiya, and other similarly underserved groups of eastern Sudan; the Nubian and other similarly underserved groups in Sudan's Abyei, Southern Blue Nile, and Nuba Mountain regions; and the Amri, Hamadab, Manasir, and other similarly underserved groups of northern Sudan.
-
-(k) "Military equipment" means weapons, arms, military supplies, and equipment that readily may be used for military purposes, including, but not limited to, radar systems or military-grade transport vehicles, or supplies or services sold or provided directly or indirectly to any force actively participating in armed conflict in Sudan.
-
-(l) "Mineral extraction activities" include exploring, extracting, processing, transporting, or wholesale selling or trading of elemental minerals or associated metal alloys or oxides (ore), including gold, copper, chromium, chromite, diamonds, iron, iron ore, silver, tungsten, uranium, and zinc, as well as facilitating such activities, including the provision of supplies or services in support of such activities.
-
-(m) "Oil-related activities" include, but are not limited to, owning rights to oil blocks; exporting, extracting, producing, refining, processing, exploring for, transporting, selling, or trading of oil; constructing, maintaining, or operating a pipeline, refinery, or other oil-field infrastructure; and facilitating such activities, including the provision of supplies or services in support of such activities, provided that the mere retail sale of gasoline and related consumer products shall not be considered oil-related activities.
-
-(n) "Power production activities" means any business operation that involves a project commissioned by the National Electricity Corporation (NEC) of Sudan or other similar government of Sudan entity whose purpose is to facilitate power generation and delivery, including, but not limited to, establishing power-generating plants or hydroelectric dams, selling or installing components for the project, providing service contracts related to the installation or maintenance of the project, as well as facilitating such activities, including the provision of supplies or services in support of such activities.
-
-(o) "Scrutinized company" means any company that meets the criteria in clause (1), (2), or (3):
-
-(1) the company has business operations that involve contracts with or provision of supplies or services to:
-
-(i) the government of Sudan;
-
-(ii) companies in which the government of Sudan has any direct or indirect equity share;
-
-(iii) government of Sudan-commissioned consortiums or projects; or
-
-(iv) companies involved in government of Sudan-commissioned consortiums or projects; and
-
-(A) more than ten percent of the company's revenues or assets linked to Sudan involve oil-related activities or mineral extraction activities; less than 75 percent of the company's revenues or assets linked to Sudan involve contracts with or provision of oil-related or mineral extracting products or services to the regional government of southern Sudan or a project or consortium created exclusively by that regional government; and the company has failed to take substantial action; or
-
-(B) more than ten percent of the company's revenues or assets linked to Sudan involve power production activities; less than 75 percent of the company's power production activities include projects whose intent is to provide power or electricity to the marginalized populations of Sudan; and the company has failed to take substantial action;
-
-(2) the company is complicit in the Darfur genocide; or
-
-(3) the company supplies military equipment within Sudan, unless it clearly shows that the military equipment cannot be used to facilitate offensive military actions in Sudan or the company implements rigorous and verifiable safeguards to prevent use of that equipment by forces actively participating in armed conflict, for example, through postsale tracking of such equipment by the company, certification from a reputable and objective third party that such equipment is not being used by a party participating in armed conflict in Sudan, or sale of such equipment solely to the regional government of southern Sudan or any internationally recognized peacekeeping force or humanitarian organization.
-
-Notwithstanding any other provision to the contrary in this section, a social development company that is not complicit in the Darfur genocide shall not be considered a scrutinized company.
-
-(p) "Social development company" means a company whose primary purpose in Sudan is to provide humanitarian goods or services, including medicine or medical equipment, agricultural supplies or infrastructure, educational opportunities, journalism-related activities, information or information materials, spiritual-related activities, services of a purely clerical or reporting nature, food, clothing, or general consumer goods that are unrelated to oil-related activities, mineral extraction activities, or power production activities.
-
-(q) "Substantial action" means adopting, publicizing, and implementing a formal plan to cease scrutinized business operations within one year and to refrain from any such new business operations; undertaking significant humanitarian efforts in conjunction with an international organization, the government of Sudan, the regional government of southern Sudan, or a nonprofit entity that has been evaluated and certified by an independent third party to be in substantial relationship to the company's Sudan business operations and of benefit to one or more marginalized populations of Sudan; or through engagement with the government of Sudan, materially improving conditions for the genocidally victimized population in Darfur.
-
-### Subd. 2. Identification of companies.
-
-(a) Within 90 days following May 23, 2007, the State Board of Investment shall make its best efforts to identify all scrutinized companies in which the State Board of Investment has direct or indirect holdings or could possibly have such holdings in the future. Such efforts shall include, as appropriate:
-
-(1) reviewing and relying, as appropriate in the State Board of Investment's judgment, on publicly available information regarding companies with business operations in Sudan, including information provided by nonprofit organizations, research firms, international organizations, and government entities;
-
-(2) contacting asset managers contracting with the State Board of Investment who invest in companies with business operations in Sudan; or
-
-(3) contacting other institutional investors that have divested from or engaged with companies that have business operations in Sudan.
-
-(b) At the first meeting of the State Board of Investment after it has completed the requirements of paragraph (a), the State Board of Investment shall assemble a list of scrutinized companies.
-
-(c) The State Board of Investment shall update the scrutinized companies list each quarter based on continuing information, including, but not limited to, information from sources identified in paragraph (a).
-
-### Subd. 3. Engagement of scrutinized companies.
-
-The State Board of Investment shall use the following procedure for companies on the scrutinized companies list:
-
-(a) After completing the list required under subdivision 2, paragraph (a), the State Board of Investment shall immediately identify the companies on the list in which the State Board of Investment owns direct or indirect holdings.
-
-(b) For each company identified in paragraph (a) with only inactive business operations, the State Board of Investment shall send a written notice to the company with information about this section and encourage it to continue to refrain from initiating active business operations in Sudan until it is able to avoid scrutinized business operations. The State Board of Investment shall continue such correspondence on a semiannual basis.
-
-(c) For each company newly identified in paragraph (a) with active business operations, the State Board of Investment shall send a written notice informing the company of its scrutinized company status and that it may become subject to divestment by the State Board of Investment. The notice shall offer the company the opportunity to clarify its Sudan-related activities and shall encourage the company, within 90 days, to either cease its scrutinized business operations or convert such operations to inactive business operations in order to avoid qualifying for divestment by the State Board of Investment.
-
-(d) If, within 90 days following the State Board of Investment's first engagement with a company under paragraph (c), that company ceases scrutinized business operations, the company shall be removed from the scrutinized companies list and the provisions of this section shall cease to apply to it unless it resumes scrutinized business operations. If, within 90 days following the State Board of Investment's first engagement, the company converts its scrutinized active business operations to inactive business operations, the company shall be subject to all provisions of this section relating to inactive business operations.
-
-### Subd. 4. Divestment.
-
-(a) If, after 90 days following the State Board of Investment's first engagement with a company under subdivision 3, paragraph (c), the company continues to have scrutinized active business operations, and only while the company continues to have scrutinized active business operations, the State Board of Investment shall sell, redeem, divest, or withdraw all publicly traded securities of the company, except as provided in subdivisions 5 to 11, according to the following schedule:
-
-(1) at least 50 percent of the assets in the company shall be removed from the State Board of Investment's assets under management by nine months after the company's most recent appearance on the scrutinized companies list; and
-
-(2) 100 percent of the assets in the company shall be removed from the State Board of Investment's assets under management within 15 months after the company's most recent appearance on the scrutinized companies list.
-
-(b) If a company that ceased scrutinized active business operations following engagement under subdivision 3, paragraph (c), resumes such operations, paragraph (a) shall immediately apply to the company and the State Board of Investment shall send a written notice to the company. The company shall also be immediately reintroduced onto the scrutinized companies list.
-
-### Subd. 5. Prohibition on acquisition of certain securities.
-
-At no time shall the State Board of Investment acquire securities of companies on the scrutinized companies list that have active business operations, except as provided in this section.
-
-### Subd. 6. Exemption.
-
-If the federal government affirmatively excludes a company from its present or any future federal sanctions regime relating to Sudan, the company is exempt from the divestment and investment requirements of subdivisions 4 and 5.
-
-### Subd. 7. Excluded securities.
-
-Notwithstanding any other provision in this section to the contrary, subdivisions 4 and 5 do not apply to indirect holdings in actively managed investment funds. The State Board of Investment shall submit letters to the managers of investment funds containing companies with scrutinized active business operations requesting the managers to consider removing such companies from the fund or to create a similar actively managed fund with indirect holdings that do not include the companies. If a manager creates a similar fund, the State Board of Investment shall promptly replace all applicable investments with investments in the similar fund consistent with prudent investing standards. For the purposes of this section, "private equity" funds shall be deemed to be actively managed investment funds.
-
-### Subd. 8. Reporting.
-
-(a) Within 30 days after creating the scrutinized companies list, the State Board of Investment shall submit the list to the chairs of the legislative committees and divisions with jurisdiction over the State Board of Investment.
-
-(b) By January 15, 2008, and on January 15 of each year thereafter, the State Board of Investment shall submit a report to the chairs of the legislative committees and divisions with jurisdiction over the State Board of Investment and send a copy of that report to the United States Presidential Special Envoy to Sudan or the appropriate designee or successor for the envoy. The report must include:
-
-(1) a summary of correspondence with companies engaged by the State Board of Investment under subdivision 3, paragraphs (b) and (c);
-
-(2) a list of all investments sold, redeemed, divested, or withdrawn in compliance with subdivision 4;
-
-(3) a list of all prohibited investments under subdivision 5; and
-
-(4) a description of any progress made under subdivision 7.
-
-### Subd. 9. Expiration.
-
-This section shall expire upon the occurrence of any of the following:
-
-(1) the Congress or president of the United States declares that the Darfur genocide has been halted for at least 12 months;
-
-(2) the United States revokes all sanctions imposed against the government of Sudan;
-
-(3) the Congress or president of the United States declares that the government of Sudan has honored its commitments to cease attacks on civilians, demobilize and demilitarize the Janjaweed and associated militias, grant free and unfettered access for deliveries of humanitarian assistance, and allow for the safe and voluntary return of refugees and internally displaced persons; or
-
-(4) the Congress or president of the United States, through legislation or executive order, declares that mandatory divestment of the type provided for in this section interferes with the conduct of United States foreign policy.
-
-### Subd. 10. Other legal obligations.
-
-The State Board of Investment is exempt from any statutory or common law obligations that conflict with actions taken in compliance with this section, including all good faith determinations regarding companies as required by this section, including any obligations regarding the choice of asset managers, investment funds, or investments for the State Board of Investment's securities portfolios.
-
-### Subd. 11. Reinvestment in certain companies with scrutinized active business operations.
-
-Notwithstanding any provision of this section to the contrary, the State Board of Investment shall be permitted to cease divesting from certain scrutinized companies under subdivision 4 or to reinvest in certain scrutinized companies from which it divested under subdivision 4 if clear and convincing evidence shows that the value for all assets under management by the State Board of Investment is equal to or less than 99.5 percent (50 basis points) of the hypothetical value of all assets under management by the State Board of Investment without any divestment for any company under subdivision 4. Cessation of divestment, reinvestment, or any subsequent ongoing investment authorized by this subdivision shall be strictly limited to the minimum steps necessary to avoid the contingency. For any cessation of divestment, reinvestment, or subsequent ongoing investment authorized by this subdivision, the State Board of Investment shall provide a written report to the chairs of the legislative committees and divisions with jurisdiction over the State Board of Investment in advance of initial reinvestment, updated semiannually thereafter as applicable, setting forth the reasons and justification, supported by clear and convincing evidence, for its decisions to cease divestment, reinvest, or remain invested in companies with scrutinized active business operations. This subdivision does not apply to reinvestment in companies because they have ceased scrutinized active business operations.
-
-### History:
-
-2007 c 117 s 1
+11A.243 MS 2020 [Expired, 2007 c 117 s 1 ]
 
 ## 11A.244 INVESTMENT IN IRAN.
 
@@ -1101,6 +979,100 @@ The provisions of this section are severable. If any provision of this section o
 ### History:
 
 2009 c 90 s 1
+
+## 11A.245 INVESTMENT IN RUSSIA AND BELARUS.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the following terms have the meanings given.
+
+(b) "Active business operations" means all business operations that are not inactive business operations.
+
+(c) "Belarus" means the government of the Republic of Belarus and its instrumentalities or political subdivisions, and companies owned or controlled by the Republic of Belarus.
+
+(d) "Company" means any sole proprietorship, organization, association, corporation, partnership, joint venture, limited partnership, limited liability partnership, limited liability company, or other entity or business association, including all wholly owned subsidiaries, majority-owned subsidiaries, parent companies, or affiliates of such entities or business associations, that exists for profit-making purposes.
+
+(e) "Direct holdings" means all publicly traded debt and equity securities, including depository receipts representing ownership rights of such securities, of an entity subject to this section, or derivatives or notes representing exposure to such securities, that are held directly by the state board or held in an account or fund in which the state board owns all shares or interests.
+
+(f) "Inactive business operations" means the continued holding or renewal of rights to property previously operated for the purpose of generating revenues but not presently deployed for such a purpose.
+
+(g) "Indirect holdings" means all investments held in an account or fund, including a mutual fund, a real estate fund, a private equity fund, or a commingled fund, managed by one or more persons who are not employed by the state board, in which the public funds own shares or interests together with other investors who are not subject to this section.
+
+(h) "Russia" means the government of the Russian Federation or its instrumentalities or political subdivisions, and companies owned or controlled by the Russian Federation.
+
+### Subd. 2. Divestment required.
+
+(a) The state board must sell, redeem, or withdraw, in a fiscally prudent manner and consistent with applicable laws and regulations not in conflict with this section, all direct holdings of the following assets:
+
+(1) securities issued by a company with a principal place of business in Russia or Belarus, or depository receipts representing ownership rights to such securities;
+
+(2) securities issued by Russia or Belarus;
+
+(3) securities issued by any governmental unit of Russia or Belarus;
+
+(4) currency issued by Russia, Belarus, or a governmental unit of Russia or Belarus; and
+
+(5) derivatives or notes representing exposure to any assets listed in this subdivision.
+
+(b) For purposes of this subdivision, when determining whether a company has a principal place of business in Russia or Belarus, the state board must give consideration to the company's country of risk; domicile; country of incorporation; the country in which the company's securities are issued; and other relevant factors as determined by the state board or its director.
+
+(c) At least quarterly, the director must report to the state board on the status of any actions taken under this subdivision.
+
+### Subd. 3. Schedule.
+
+To the extent practicable, the sale, redemption, or withdrawal of assets under subdivision 2 must be completed according to the following schedule:
+
+(1) at least 50 percent of any direct holdings must be removed from the state board's assets under management by nine months after April 2, 2022; and
+
+(2) 100 percent of any direct holdings must be removed from the state board's assets under management within 15 months after April 2, 2022.
+
+### Subd. 4. Prohibition on new acquisitions.
+
+The state board may not further acquire securities that are subject to sale, redemption, or withdrawal under subdivision 2.
+
+### Subd. 5. Relation to federal action.
+
+If the federal government excludes an asset from its present, or any future, federal sanctions relating to Russia or Belarus, that asset is exempt from the divestment requirements and the investment prohibitions in this section.
+
+### Subd. 6. Exemptions.
+
+Subdivision 2 does not apply to any of the following:
+
+(1) investments in a company that is primarily engaged in supplying goods or services intended to relieve human suffering in Russia or Belarus;
+
+(2) investments in a company that is primarily engaged in promoting health; education; or journalistic, religious, or welfare activities in Russia or Belarus; and
+
+(3) investments in a United States company that is authorized by the federal government to have active business operations in Russia or Belarus.
+
+### Subd. 7. Excluded securities.
+
+Subdivision 2 does not apply to indirect holdings in actively managed investment funds. The state board must submit letters to the managers of investment funds containing assets that would otherwise be subject to sale, redemption, or withdrawal under subdivision 2 requesting the managers to consider removing those assets from the fund or to create a similar actively managed fund with indirect holdings that do not include those assets. If a manager creates a similar fund, the state board shall promptly replace all applicable investments with investments in the similar fund consistent with prudent investing standards. For the purposes of this section, private equity funds shall be deemed to be actively managed investment funds.
+
+### Subd. 8. Reporting.
+
+By January 15 of each calendar year, the state board shall submit a report to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the state board. The report must include:
+
+(1) a list of all investments sold, redeemed, or withdrawn in compliance with subdivision 2;
+
+(2) a list of all prohibited investments under subdivision 4; and
+
+(3) a description of any progress made under subdivision 7.
+
+### Subd. 9. Expiration.
+
+This section ceases to be operative if the President of the United States determines and certifies that state legislation similar to this section interferes with the conduct of United States foreign policy.
+
+### Subd. 10. Other legal obligations.
+
+The state board, including its executive director and staff, is exempt from any statutory or common law obligations that conflict with actions taken in compliance with this section, including all good-faith determinations regarding companies as required by this section, including any obligations regarding the choice of asset managers, investment funds, or investments for the State Board of Investment's securities portfolios.
+
+### Subd. 11. Severability.
+
+The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity does not affect other provisions or applications that can be given effect without the invalid provision or application.
+
+### History:
+
+2022 c 43 s 1
 
 ## 11A.25 ADDITIONAL INVESTMENT PROVISIONS.
 
