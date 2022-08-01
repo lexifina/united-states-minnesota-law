@@ -274,7 +274,7 @@ The commissioner may, in accordance with the procedures in subdivision 2 or by r
 
 ### Subd. 3. Seasons, limits, and other rules.
 
-The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota, 119 S. Ct. 1187 (1999) and in the state waters of Upper Red Lake. The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
+The commissioner may, in accordance with the procedures in subdivision 2, paragraphs (c) and (e), or by rule under chapter 14, establish open seasons, limits, methods, and other requirements for taking fish on special management waters. The commissioner may, by written order published in the State Register, amend daily, possession, or size limits to make midseason adjustments based on available harvest, angling pressure, and population data to manage the fisheries in the 1837 Ceded Territory in compliance with the court orders in Mille Lacs Band of Chippewa v. Minnesota , 119 S. Ct. 1187 (1999) and in the state waters of Upper Red Lake. The midseason adjustments in daily, possession, or size limits are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. Before the written order is effective, the commissioner shall attempt to notify persons or groups of persons affected by the written order by public announcement, posting, and other appropriate means as determined by the commissioner.
 
 ### History:
 
@@ -336,7 +336,7 @@ An area may be posted under this paragraph if necessary to prevent excessive dep
 
 (f) An owner of riparian land adjacent to an area posted under paragraph (a) may operate a motorboat through the area by the shortest direct route at a speed of not more than five miles per hour.
 
-(g) Postings for water bodies designated under paragraph (a), clause (1), or being used for fisheries research or management under paragraph (a), clause (2), are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(g) Postings for water bodies designated under paragraph (a), clause (1), or being used for fisheries research or management under paragraph (a), clause (2), are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### History:
 
@@ -1306,7 +1306,7 @@ A person shall not discharge an arrow while bow fishing within 150 feet of an oc
 
 ### Subd. 5. Returning rough fish to waters.
 
-Rough fish taken by bow fishing shall not be returned to the water and rough fish may not be left on the banks of any water of the state.
+Rough fish taken by bow fishing shall not be returned to the water, and rough fish may not be left on the banks of any water of the state.
 
 ### History:
 
