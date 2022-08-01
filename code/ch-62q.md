@@ -10,7 +10,9 @@ Section | Headnote
 
 62Q.021 | FEDERAL ACT; COMPLIANCE REQUIRED.
 
-62Q.025 | PRODUCT APPROVALS.
+HIGH DEDUCTIBLE HEALTH PLANS
+
+62Q.025 | HIGH DEDUCTIBLE HEALTH PLANS.
 
 62Q.03 | PROCESS FOR RISK ADJUSTMENT SYSTEM.
 
@@ -119,6 +121,8 @@ Section | Headnote
 62Q.51 | POINT-OF-SERVICE OPTION.
 
 62Q.52 | DIRECT ACCESS TO OBSTETRIC AND GYNECOLOGIC SERVICES.
+
+62Q.521 | POSTNATAL CARE.
 
 62Q.525 | COVERAGE FOR OFF-LABEL DRUG USE.
 
@@ -392,7 +396,9 @@ Each health plan company shall comply with the Affordable Care Act to the extent
 
 1997 c 175 art 4 s 2 ; 2013 c 84 art 1 s 68
 
-## 62Q.025 PRODUCT APPROVALS.
+## HIGH DEDUCTIBLE HEALTH PLANS
+
+## 62Q.025 HIGH DEDUCTIBLE HEALTH PLANS.
 
 ### Subdivision 1. Qualified plan.
 
@@ -574,7 +580,7 @@ A health plan company shall not refuse to credential these providers on the grou
 
 1998 c 407 art 8 s 4 ; 2021 c 30 art 17 s 3
 
-NOTE: The amendment to this section by Laws 2021, chapter 30, article 17, section 3, is effective July 1, 2022, or upon federal approval, whichever is later. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
+NOTE: The amendment to this section by Laws 2021, chapter 30, article 17, section 3, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
 
 ## 62Q.097 REQUIREMENTS FOR TIMELY PROVIDER CREDENTIALING.
 
@@ -886,7 +892,7 @@ A health plan company shall provide the written certifications of coverage requi
 
 (d) "Health plan company" has the meaning given in section 62Q.01, subdivision 4 , but also includes a county-based purchasing plan participating in a public program under chapter 256B or 256L and an integrated health partnership under section 256B.0755 .
 
-(e) "Step therapy protocol" means a protocol or program that establishes the specific sequence in which prescription drugs for a specified medical condition, including self-administered drugs and drugs that are administered by a physician or advanced practice nurse practitioner, are medically appropriate for a particular enrollee and are covered under a health plan.
+(e) "Step therapy protocol" means a protocol or program that establishes the specific sequence in which prescription drugs for a specified medical condition, including self-administered drugs and drugs that are administered by a physician, advanced practice registered nurse, or physician assistant, are medically appropriate for a particular enrollee and are covered under a health plan.
 
 (f) "Step therapy override" means that the step therapy protocol is overridden in favor of coverage of the selected prescription drug of the prescribing health care provider because at least one of the conditions of subdivision 3, paragraph (a), exists.
 
@@ -932,7 +938,7 @@ A health plan company shall consider available recognized evidence-based and pee
 
 ### History:
 
-2018 c 162 s 1 ; 1Sp2019 c 9 art 7 s 3 ,4; 2020 c 115 art 4 s 8
+2018 c 162 s 1 ; 1Sp2019 c 9 art 7 s 3 ,4; 2020 c 115 art 4 s 8 ; 2022 c 58 s 11
 
 ## 62Q.1841 PROHIBITION ON USE OF STEP THERAPY FOR METASTATIC CANCER.
 
@@ -1374,9 +1380,7 @@ Nothing in this section precludes the commissioner from conducting audits and in
 
 ### Subd. 7. Human services.
 
-(a) The commissioner of human services shall implement this section in a manner that is consistent with applicable federal laws and regulations and that avoids the duplication of review activities performed by a nationally recognized independent organization.
-
-(b) By December 31 of each year, the commissioner shall submit to the legislature a written report identifying the number of audits performed by a nationally recognized independent organization that were accepted, partially accepted, or rejected by the commissioner under this section. The commissioner shall provide the rationale for partial acceptance or rejection. If the rationale for the partial acceptance or rejection was based on the commissioner's determination that the standards used in the audit were not equivalent to state law, regulation, or contract requirement, the report must document the variances between the audit standards and the applicable state requirements.
+The commissioner of human services shall implement this section in a manner that is consistent with applicable federal laws and regulations and that avoids the duplication of review activities performed by a nationally recognized independent organization.
 
 ### Subd. 8. Confidentiality.
 
@@ -1384,7 +1388,7 @@ Any documents provided to the commissioner related to the audit report that may 
 
 ### History:
 
-2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1 ; 2015 c 71 art 8 s 7 ; 2016 c 158 art 2 s 26 ,27
+2004 c 288 art 6 s 8 ; 1Sp2005 c 4 art 8 s 4 ; 2009 c 174 art 2 s 1 ; 2015 c 71 art 8 s 7 ; 2016 c 158 art 2 s 26 ,27; 2022 c 98 art 14 s 2
 
 62Q.41 [Repealed, 1997 c 225 art 2 s 63 ]
 
@@ -1636,6 +1640,24 @@ The commissioner of health shall enforce this section.
 
 1997 c 26 s 1 ; 2013 c 84 art 1 s 76
 
+## 62Q.521 POSTNATAL CARE.
+
+(a) For purposes of this section, "comprehensive postnatal visit" means a visit with a health care provider that includes a full assessment of the mother's and infant's physical, social, and psychological well-being, including but not limited to: mood and emotional well-being; infant care and feeding; sexuality, contraception, and birth spacing; sleep and fatigue; physical recovery from birth; chronic disease management; and health maintenance.
+
+(b) A health plan must provide coverage for the following:
+
+(1) a comprehensive postnatal visit with a health care provider not more than three weeks from the date of delivery;
+
+(2) any postnatal visits recommended by a health care provider between three and 11 weeks from the date of delivery; and
+
+(3) a comprehensive postnatal visit with a health care provider 12 weeks from the date of delivery.
+
+(c) The requirements of this section are separate from and cannot be met by a visit made pursuant to section 62A.0411 .
+
+### History:
+
+2022 c 44 s 3
+
 ## 62Q.525 COVERAGE FOR OFF-LABEL DRUG USE.
 
 ### Subdivision 1. Scope of coverage.
@@ -1824,13 +1846,13 @@ A health plan that provides prescription drug coverage must provide coverage for
 
 ## 62Q.529 COVERAGE FOR DRUGS PRESCRIBED AND DISPENSED BY PHARMACIES.
 
-(a) A health plan that provides prescription coverage must provide coverage for self-administered hormonal contraceptives, nicotine replacement medications, and opiate antagonists for the treatment of an acute opiate overdose prescribed and dispensed by a licensed pharmacist in accordance with section 151.37, subdivision 14 , 15, or 16, under the same terms of coverage that would apply had the prescription drug been prescribed by a licensed physician, physician assistant, or advanced practice nurse practitioner.
+(a) A health plan that provides prescription coverage must provide coverage for self-administered hormonal contraceptives, nicotine replacement medications, and opiate antagonists for the treatment of an acute opiate overdose prescribed and dispensed by a licensed pharmacist in accordance with section 151.37, subdivision 14 , 15, or 16, under the same terms of coverage that would apply had the prescription drug been prescribed by a licensed physician, physician assistant, or advanced practice registered nurse.
 
 (b) A health plan is not required to cover the drug if dispensed by an out-of-network pharmacy, unless the health plan covers prescription drugs dispensed by out-of-network pharmacies.
 
 ### History:
 
-2020 c 115 art 2 s 2
+2020 c 115 art 2 s 2 ; 2022 c 58 s 170
 
 ## 62Q.53 MENTAL HEALTH COVERAGE; MEDICALLY NECESSARY CARE.
 
@@ -2086,7 +2108,7 @@ Information regarding an enrollee's rights under this section must be included i
 
 (1) designate any participating primary care provider available to accept the enrollee; and
 
-(2) for a child, designate any participating physician or advanced practice registered nurse who specializes in pediatrics as the child's primary care provider and is available to accept the child.
+(2) for a child, designate any participating physician, advanced practice registered nurse, or physician assistant who specializes in pediatrics as the child's primary care provider and is available to accept the child.
 
 (b) This section does not waive any exclusions of coverage under the terms and conditions of the health plan with respect to coverage of pediatric care.
 
@@ -2100,7 +2122,7 @@ The commissioner shall enforce this section.
 
 ### History:
 
-2013 c 84 art 1 s 79 ; 2020 c 115 art 4 s 12
+2013 c 84 art 1 s 79 ; 2020 c 115 art 4 s 12 ; 2022 c 58 s 12
 
 ## 62Q.58 ACCESS TO SPECIALTY CARE.
 
@@ -2542,7 +2564,19 @@ The request for proposal must require that the entity demonstrate:
 
 (c) For an external review of any issue in an adverse determination by a health plan company, other than a health plan company licensed under chapter 62D, that requires a medical necessity determination, the external review must determine whether the adverse determination was consistent with the definition of medically necessary care in section 62Q.53, subdivision 2 .
 
-(d) For an external review of an adverse determination involving experimental or investigational treatment, the external review entity must base its decision on all documents submitted by the health plan company and enrollee, including medical records, the attending physician, advanced practice registered nurse, or health care professional's recommendation, consulting reports from health care professionals, the terms of coverage, federal Food and Drug Administration approval, and medical or scientific evidence or evidence-based standards.
+(d) For an external review of an adverse determination involving experimental or investigational treatment, the external review entity must base its decision on all documents submitted by the health plan company and enrollee, including:
+
+(1) medical records;
+
+(2) the recommendation of the attending physician, advanced practice registered nurse, physician assistant, or health care professional;
+
+(3) consulting reports from health care professionals;
+
+(4) the terms of coverage;
+
+(5) federal Food and Drug Administration approval; and
+
+(6) medical or scientific evidence or evidence-based standards.
 
 ### Subd. 8. Effects of external review.
 
@@ -2558,7 +2592,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 ### History:
 
-1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13
+1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13 ; 2022 c 58 s 13
 
 ## 62Q.731 APPEAL FROM ADVERSE DETERMINATION.
 
@@ -2604,7 +2638,7 @@ For purposes of sections 62Q.732 to 62Q.739 , the following definitions apply.
 
 ### Subd. 3. Health care provider or provider.
 
-"Health care provider" or "provider" means a physician, advanced practice registered nurse, chiropractor, dentist, podiatrist, or other provider as defined under section 62J.03 , other than hospitals, ambulatory surgical centers, or freestanding emergency rooms.
+"Health care provider" or "provider" means a physician, advanced practice registered nurse, physician assistant, chiropractor, dentist, podiatrist, or other provider as defined under section 62J.03 , other than hospitals, ambulatory surgical centers, or freestanding emergency rooms.
 
 ### Subd. 4. Health plan company.
 
@@ -2626,7 +2660,7 @@ For purposes of sections 62Q.732 to 62Q.739 , the following definitions apply.
 
 ### History:
 
-2004 c 246 s 3 ; 2020 c 115 art 4 s 14
+2004 c 246 s 3 ; 2020 c 115 art 4 s 14 ; 2022 c 58 s 14
 
 ## 62Q.734 EXEMPTION.
 
@@ -2742,7 +2776,7 @@ A contract between a health plan company and a provider shall comply with sectio
 
 (3) workers' compensation medical benefits.
 
-(b) "Health care provider" or "provider" means a physician, advanced practice registered nurse, chiropractor, dentist, podiatrist, hospital, ambulatory surgical center, freestanding emergency room, or other provider, as defined in section 62J.03 .
+(b) "Health care provider" or "provider" means a physician, advanced practice registered nurse, physician assistant, chiropractor, dentist, podiatrist, hospital, ambulatory surgical center, freestanding emergency room, or other provider, as defined in section 62J.03 .
 
 ### Subd. 2. Provider consent required.
 
@@ -2786,7 +2820,7 @@ For purposes of this section, "different underlying financial reimbursement meth
 
 ### History:
 
-1999 c 94 s 1 ; 2000 c 322 s 1 ; 2001 c 170 s 4 ,5; 2004 c 246 s 9 ; 2020 c 115 art 4 s 15
+1999 c 94 s 1 ; 2000 c 322 s 1 ; 2001 c 170 s 4 ,5; 2004 c 246 s 9 ; 2020 c 115 art 4 s 15 ; 2022 c 58 s 15
 
 62Q.745 [Repealed, 2004 c 246 s 11 ]
 
@@ -2978,7 +3012,7 @@ An amendment or change in terms of an existing contract between a dental organiz
 
 (a) The provisions contained in section 62Q.77 shall not require a dental organization to disclose information which the dental organization is already obligated to disclose under applicable Minnesota law governing the operation of the dental organization.
 
-(b) Any information a dental organization is required to disclose or communicate under section 62Q.77 to its subscribers, enrollees, participating providers, contracting groups, or dentists may be accomplished by electronic communication including, but not limited to, e-mail, the Internet, websites, and employer electronic bulletin boards.
+(b) Any information a dental organization is required to disclose or communicate under section 62Q.77 to its subscribers, enrollees, participating providers, contracting groups, or dentists may be accomplished by electronic communication including, but not limited to, email, the Internet, websites, and employer electronic bulletin boards.
 
 ### History:
 
@@ -3220,9 +3254,43 @@ For purposes of this section, "essential health benefits" has the meaning given 
 
 This section does not apply to a dental plan described in section 1311(d)(2)(B)(ii) of the Affordable Care Act.
 
+### Subd. 6. Prescription drug benefits.
+
+(a) A health plan company that offers individual health plans must ensure that, in each geographic area the health plan company services, no fewer than one silver plan and one gold plan the health plan company offers apply a predeductible, flat-dollar amount co-payment structure to the entire drug benefit, including all tiers.
+
+(b) A health plan company that offers small group health plans must ensure that, in each geographic area the health plan company services, no fewer than one silver plan and one gold plan the health plan company offers apply a predeductible, flat-dollar amount co-payment structure to the entire drug benefit, including all tiers.
+
+(c) The highest allowable co-payment for the highest cost drug tier for health plans offered pursuant to this subdivision must be no greater than 1/12 of the plan's out-of-pocket maximum for an individual.
+
+(d) The flat-dollar amount co-payment tier structure for prescription drugs under this subdivision must be graduated and proportionate.
+
+(e) All individual and small group health plans offered pursuant to this subdivision must be:
+
+(1) clearly and appropriately named to aid the purchaser in the selection process;
+
+(2) marketed in the same manner as other health plans offered by the health plan company; and
+
+(3) offered for purchase to any individual or small group.
+
+(f) This subdivision does not apply to catastrophic plans, grandfathered plans, large group health plans, health savings accounts, qualified high deductible health benefit plans, limited health benefit plans, or short-term limited-duration health insurance policies.
+
+(g) A health plan company or a pharmacy benefit manager, as defined in section 62W.02 , subdivision 15, must not delay or divide payment to a pharmacy or pharmacy provider, as defined in section 62W.02, subdivision 14 , because of the co-payment structure of a health plan offered pursuant to this subdivision.
+
+(h) Health plan companies must meet the requirements in this subdivision separately for plans offered through MNsure under chapter 62V and plans offered outside of MNsure.
+
+(i) Notwithstanding section 62A.65, subdivision 2 , a health plan company may discontinue offering a health plan under this subdivision if, three years after the date the silver or gold health plan is initially offered, the silver or gold health plan has fewer than 75 enrollees enrolled in the plan. A health plan company discontinuing a plan under this paragraph must only discontinue the silver or gold health plan that has fewer than 75 enrollees and:
+
+(1) provide notice of the plan's discontinuation in writing, in a form prescribed by the commissioner, to each individual enrolled in the plan at least 90 calendar days before the date the coverage is discontinued;
+
+(2) offer on a guaranteed issue basis to each individual enrolled the option to purchase an individual health plan currently being offered by the health plan company for individuals in that geographic rating area. An enrollee who does not select an option must be automatically enrolled in the individual health plan closest in actuarial value to the enrollee's current plan; and
+
+(3) act uniformly without regard to any health status-related factor of enrolled individuals or dependents of enrolled individuals who may become eligible for coverage.
+
+(j) A health plan company must annually report to the commissioner, as specified by the commissioner, the total enrollment in silver and gold plans under this subdivision.
+
 ### History:
 
-2013 c 84 art 1 s 89
+2013 c 84 art 1 s 89 ; 2022 c 44 s 4
 
 ## 62Q.82 BENEFITS AND COVERAGE EXPLANATION.
 
