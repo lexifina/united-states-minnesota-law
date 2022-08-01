@@ -238,7 +238,7 @@ Every corporation formed under the provisions of sections 67A.01 to 67A.26 , sha
 
 (7) to wind up and liquidate its business in the manner provided by chapter 60B;
 
-(8) to indemnify certain persons against expenses and liabilities as provided in section 302A.521 . In applying section 302A.521 for this purpose, the term "members" shall be substituted for the terms "shareholders" and "stockholders "; and
+(8) to indemnify certain persons against expenses and liabilities as provided in section 302A.521 . In applying section 302A.521 for this purpose, the term "members" shall be substituted for the terms "shareholders" and "stockholders"; and
 
 (9) to eliminate or limit a director's personal liability to the company or its members for monetary damages for breach of fiduciary duty as a director. A company shall not eliminate or limit the liability of a director:
 
