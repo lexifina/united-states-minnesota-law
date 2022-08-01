@@ -288,7 +288,7 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 (c) The presence of common carp and curly-leaf pondweed shall not be the basis for listing a water as infested.
 
-(d) The commissioner shall maintain a list of infested waters and provide access to a copy of the listed waters. Listings are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply.
+(d) The commissioner shall maintain a list of infested waters and provide access to a copy of the listed waters. Listings are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
 
 ### Subd. 2.
 
@@ -832,11 +832,15 @@ After appropriate training, conservation officers, other licensed peace officers
 
 A civil citation may be issued to suspend, for up to a year, the watercraft license of an owner or person in control of a watercraft or trailer who refuses to submit to an inspection under section 84D.105 or who refuses to comply with a removal order given under this section.
 
-### Subd. 7. Satisfaction of civil penalties.
+### Subd. 7. Satisfying civil penalties.
 
-A civil penalty is due and a watercraft license suspension is effective 30 days after issuance of the civil citation. A civil penalty collected under this section must be paid to either: (1) the commissioner if the citation was issued by a conservation officer and must be credited to the invasive species account; or (2) the treasury of the unit of government employing the officer who issued the civil citation.
+A civil penalty is due and a watercraft license suspension is effective 30 days after issuance of the civil citation. A civil penalty collected under this section must be paid to either:
 
-### Subd. 8. Appeal of civil citations and penalties.
+(1) the commissioner if the citation was issued by a conservation officer and must be credited to the invasive species account; or
+
+(2) the treasury of the unit of government employing the officer who issued the civil citation.
+
+### Subd. 8. Appealing civil citations and penalties.
 
 A civil citation and penalty may be appealed under the procedures in section 116.072, subdivision 6 , if the person to whom the citation was issued requests a hearing by notifying the commissioner within 15 days after receipt of the citation. If a hearing is not requested within the 15-day period, the citation becomes a final order not subject to further review.
 
