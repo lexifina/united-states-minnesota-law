@@ -4,7 +4,7 @@ Section | Headnote
 
 5.001 | DEFINITIONS.
 
-5.002 | E-MAIL ADDRESSES.
+5.002 | EMAIL ADDRESSES.
 
 5.01 | CUSTODIAN OF RECORDS AND STATE SEAL.
 
@@ -90,7 +90,7 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 ### Subd. 1a. Attempt to provide notice.
 
-"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2 , 3, and 4; 321.0809 ; 321.0906 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an e-mail to the e-mail address provided by the business entity.
+"Attempt to provide notice," "attempting to provide notice," or "attempted to provide notice" as used in sections 303.17, subdivisions 2 , 3, and 4; 321.0809 ; 321.0906 ; and 323A.1004 , means that the secretary of state has sent notice by mail or transmitted an email to the email address provided by the business entity.
 
 ### Subd. 2. Business entity.
 
@@ -108,13 +108,13 @@ As used in this chapter, the terms defined in this section have the meanings giv
 
 2009 c 101 art 2 s 9 ; 2011 c 106 s 1 ,2; 2016 c 135 art 4 s 1 ; 2019 c 50 art 1 s 1
 
-## 5.002 E-MAIL ADDRESSES.
+## 5.002 EMAIL ADDRESSES.
 
-(a) The secretary of state is authorized to provide a field on each of the forms and on each online entry screen, used to file business entity filings, Uniform Commercial Code records, and central notification system filings, for the collection of an e-mail address to which the secretary of state can forward official notices required by law and other notices to the business entity, assumed name, or the person filing the Uniform Commercial Code or central notification system record. The e-mail address may be updated by or on behalf of the business entity by sending a notification of the change to the secretary of state. No fee shall be charged for an e-mail address update.
+(a) The secretary of state is authorized to provide a field on each of the forms and on each online entry screen, used to file business entity filings, Uniform Commercial Code records, and central notification system filings, for the collection of an email address to which the secretary of state can forward official notices required by law and other notices to the business entity, assumed name, or the person filing the Uniform Commercial Code or central notification system record. The email address may be updated by or on behalf of the business entity by sending a notification of the change to the secretary of state. No fee shall be charged for an email address update.
 
-(b) Except as provided in paragraph (c), the business entity, holder of assumed name, or other person providing the e-mail address under this section may indicate on the screen that they do not wish the e-mail address provided under this section to be provided as bulk data.
+(b) Except as provided in paragraph (c), the business entity, holder of assumed name, or other person providing the email address under this section may indicate on the screen that they do not wish the email address provided under this section to be provided as bulk data.
 
-(c) If the e-mail address in paragraph (b) is provided to the requester as a portion of a digitally scanned or digitally created image, as part of a specific request for the records of the entity or of a specific lien debtor, the e-mail address on that image is public.
+(c) If the email address in paragraph (b) is provided to the requester as a portion of a digitally scanned or digitally created image, as part of a specific request for the records of the entity or of a specific lien debtor, the email address on that image is public.
 
 ### History:
 
@@ -496,7 +496,7 @@ If any Minnesota business or nonprofit corporation, limited liability company, c
 
 (10) the name, street, mailing address, and telephone number of an individual who may be contacted for purposes other than services of process on behalf of a limited partnership or a limited liability partnership, if the agent for the limited liability partnership, limited partnership, or foreign limited partnership is not an individual; and
 
-(11) the e-mail address of the organization to which notices from the secretary of state will be directed, if the organization has an e-mail address.
+(11) the email address of the organization to which notices from the secretary of state will be directed, if the organization has an email address.
 
 (b) Any business entity filed with the secretary of state whose articles were first filed with the commissioner of commerce need not file an annual renewal with the secretary of state.
 
@@ -644,7 +644,7 @@ A postsecondary institution must include in its written materials provided to pr
 
 ## 5.50 EXECUTIVE ORDER LIST SERVE.
 
-The secretary of state shall maintain a list of e-mail addresses of people who have requested to be notified when an executive order is filed with the secretary of state. The secretary of state shall notify people on the list by e-mail within seven days of the filing of an executive order.
+The secretary of state shall maintain a list of email addresses of people who have requested to be notified when an executive order is filed with the secretary of state. The secretary of state shall notify people on the list by email within seven days of the filing of an executive order.
 
 ### History:
 
