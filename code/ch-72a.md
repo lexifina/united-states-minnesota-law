@@ -26,7 +26,9 @@ PROHIBITIONS AND PENALTIES IN GENERAL
 
 72A.07 | VIOLATIONS OF LAWS RELATING TO AGENTS, PENALTIES.
 
-72A.08 | LAWS AGAINST REBATE.
+72A.071 | REBATES.
+
+72A.08 | MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
 
 72A.09 | VIOLATIONS WHERE OFFENSE IS NOT SPECIFICALLY DESIGNATED.
 
@@ -314,29 +316,71 @@ Any person, firm, or corporation violating, or failing to comply with, any of th
 
 1967 c 395 art 12 s 7 ; 1977 c 243 s 4 ; 1983 c 289 s 114 subd 1; 1984 c 592 s 72 ; 1984 c 655 art 1 s 92 ; 1992 c 564 art 3 s 25 ; 2001 c 117 art 2 s 15
 
-## 72A.08 LAWS AGAINST REBATE.
+## 72A.071 REBATES.
 
-### Subdivision 1. Rebate defined and prohibited.
+### Subdivision 1. Prohibition.
 
-No insurance company or association, however constituted or entitled, including any affiliate of the insurance company or association, doing business in this state, nor any officer, agent, subagent, solicitor, employee, intermediary, or representative thereof, shall make or permit any advantage or distinction in favor of any insured individual, firm, corporation, or association with respect to the amount of premium named in, or to be paid on, any policy of insurance, or shall offer to pay or allow directly or indirectly or by means of any device or artifice, as inducements to insurance, any rebate or premium payable on the policy, or any special favor or advantage in the dividends or other profit to accrue thereon, or any valuable consideration or inducement not specified in the policy contract of insurance, or give, sell, or purchase, offer to give, sell or purchase, as inducement to insure or in connection therewith, any stocks, bonds, or other securities of any insurance company or other corporation, association, partnership, or individual, or any dividends or profits accrued or to accrue thereon, or anything of value, not specified in the policy. For purposes of this section, "affiliate" has the meaning given in section 60D.15, subdivision 2 .
+Notwithstanding any law to the contrary, insurers and producers are prohibited from knowingly permitting or offering to make or making any life insurance policy or annuity, or policy of accident and sickness insurance, or health plan or other insurance, or agreement as to such contract other than as plainly expressed in the policy issued thereon, or paying or allowing, or giving or offering to pay, allow, or give, directly or indirectly, as inducement to such policy, any rebate of premiums payable on the policy, or any special favor or advantage in the dividends or other benefits thereon, or any valuable consideration or inducement whatever not specified in the policy; or giving, or selling, or purchasing or offering to give, sell, or purchase as inducement to such policy or annuity or in connection therewith, any stocks, bonds or other securities of any company or other corporation, association or partnership, or any dividends or profits accrued thereon, or anything of value whatsoever not specified in the policy.
 
-### Subd. 2. Insured prohibited from receiving rebates.
+### Subd. 2. Practices not considered discrimination or rebates.
 
-No person shall receive or accept from any such company or association, including any affiliate of the insurance company or association, or from any of its officers, agents, subagents, solicitors, employees, intermediaries, or representatives, or any other person any such rebate of premium payable on the policy, or any special favor or advantage in the dividends or other financial profits accrued, or to accrue, thereon, or any valuable consideration or inducement not specified in the policy of insurance. No person shall be excused from testifying, or from producing any books, papers, contracts, agreements, or documents, at the trial of any other person, copartnership, association, or company charged with violation of any provision of this section on the ground that the testimony or evidence may tend to incriminate; but no person shall be prosecuted for any act concerning which the person shall be compelled to so testify or produce evidence, documentary or otherwise, except for perjury committed in so testifying.
+(a) Nothing in subdivision 1, section 72A.20, subdivision 8 or 9, or section 72A.12, subdivision 3 or 4, shall be construed as including within the definition of discrimination or rebates any of the following practices:
 
-### Subd. 3. Penalty for rebate.
+(1) in the case of life insurance policies or annuities, paying bonuses to policyholders or otherwise abating their premiums in whole or in part out of surplus accumulated from nonparticipating insurance, provided that any such bonuses or abatement of premiums shall be fair and equitable to policyholders and for the best interests of the company and its policyholders;
 
-Any company, association, or individual violating any provisions of this section, whether the violation be in the giving or accepting of anything herein prohibited, shall be punished by a fine of not less than $60 nor more than $200. In the case of a violation by an affiliate or by an individual on behalf of an affiliate, this subdivision applies to the insurance company or association.
+(2) in the case of life insurance policies issued on the industrial debit plan, making allowance to policyholders who have continuously for a specified period made premium payments directly to an office of the insurer in an amount that fairly represents the saving in collection expenses;
 
-### Subd. 4. Exceptions.
+(3) readjusting the rate of premium for a group insurance policy based on the loss or expense thereunder, at the end of the first or any subsequent policy year of insurance thereunder, which may be made retroactive only for such policy year;
 
-(a) The provisions of this section shall not apply to any policy procured by officers, agents, subagents, employees, intermediaries, or representatives wholly and solely upon property of which they are, respectively, the owner at the time of procuring the policy, where the officers, agents, subagents, employees, intermediaries, or representatives are, and have been for more than six months prior to the issuing of the policy, regularly employed by, or connected with, the company or association issuing the policy; and any life insurance company doing business in this state may issue industrial policies of life or endowment insurance, with or without annuities, with special rates of premiums less than the usual rates of premiums for these policies, to members of labor organizations, credit unions, lodges, beneficial societies, or similar organizations, or employees of one employer, who, through their secretary or employer, may take out insurance in an aggregate of not less than 50 members and pay their premiums through the secretary or employer.
+(4) engaging in an arrangement that would not violate United States Code 1972, title 12, section 106, as interpreted by the Board of Governors of the Federal Reserve System, or United States Code, title 12, section 1464(q); or
 
-(b) A promotional advertising item of $25 or less or a gift of $25 or less per year is not a rebate if the receipt of the item or gift is not conditioned upon purchase of an insurance policy or product.
+(5) the offer or provision by insurers or producers, by or through employees, affiliates, or third-party representatives, of value-added products or services at no or reduced cost when such products or services are not specified in the policy of insurance if the product or service relates to the insurance coverage and is designed to satisfy one or more of the following:
+
+(i) provide loss mitigation or loss control;
+
+(ii) reduce claim costs or claim settlement costs;
+
+(iii) provide education about liability risks or risk of loss to persons or property;
+
+(iv) monitor or assess risk, identify sources of risk, or develop strategies for eliminating or reducing risk;
+
+(v) enhance health;
+
+(vi) enhance financial wellness through items such as education or financial planning services;
+
+(vii) provide post-loss services;
+
+(viii) incent behavioral changes to improve the health or reduce the risk of death or disability of a customer, a policyholder, potential policyholder, certificate holder, potential certificate holder, insured, potential insured, or applicant; or
+
+(ix) assist in the administration of the employee or retiree benefit insurance coverage.
+
+(b) The cost to the insurer or producer offering the product or service to a customer must be reasonable in comparison to that customer's premiums or insurance coverage for the policy class.
+
+(c) If the insurer or producer is providing the product or service offered, the insurer or producer must ensure that upon request the customer is provided with contact information to assist the customer with questions regarding the product or service.
+
+(d) The availability of the value-added product or service must be based on documented objective criteria and offered in a manner that is not unfairly discriminatory. The documented criteria must be maintained by the insurer or producer and produced upon request of the commissioner.
+
+(e) If an insurer or producer does not have sufficient evidence but has a good-faith belief that the product or service meets the criteria of paragraph (a), clause (5), items (i) through (ix), the insurer or producer may provide the product or service in a manner that is not unfairly discriminatory as part of a pilot or testing program for no more than one year. An insurer or producer must notify the commissioner of such a pilot or testing program offered to consumers in this state prior to launching and may proceed with the program unless the commissioner objects within 45 days of notice.
+
+### Subd. 3. Exceptions.
+
+(a) An insurer or producer may:
+
+(1) offer or give noncash gifts, items, or services, including meals to or charitable donations on behalf of a customer, in connection with the marketing, sale, purchase, or retention of contracts of insurance, as long as the cost does not exceed the lesser of five percent of the current or projected policyholder premium or $250 per policy year per term. The offer must be made in a manner that is not unfairly discriminatory. The customer may not be required to purchase, continue to purchase, or renew a policy in exchange for the gift, item, or service;
+
+(2) offer or give noncash gifts, items, or services including meals to or charitable donations on behalf of a customer, to commercial or institutional customers in connection with the marketing, sale, purchase, or retention of contracts of insurance, as long as the cost is reasonable in comparison to the premium or proposed premium and the cost of the gift or service is not included in any amounts charged to another person or entity. The offer must be made in a manner that is not unfairly discriminatory. The customer may not be required to purchase, continue to purchase, or renew a policy in exchange for the gift, item, or service; and
+
+(3) conduct raffles or drawings to the extent permitted by state law, as long as there is no financial cost to entrants to participate, the drawing or raffle does not obligate participants to purchase insurance, the prizes do not exceed the lesser of five percent of the current or projected policyholder premium or $500, and the drawing or raffle is open to the public. The raffle or drawing must be offered in a manner that is not unfairly discriminatory. The customer may not be required to purchase, continue to purchase, or renew a policy in exchange for the gift, item, or service.
+
+(b) An insurer, producer, or representative of either may not offer or provide insurance at no cost as an inducement to the purchase of another policy.
 
 ### History:
 
-1967 c 395 art 12 s 8 ; 1986 c 444 ; 1998 c 375 s 1 -3; 2002 c 330 s 30 ,34; 2002 c 331 s 18 ; 2002 c 342 s 11 ; 2002 c 357 s 2 ; 2010 c 384 s 29
+2022 c 93 art 2 s 29
+
+72A.08 MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
+
+NOTE: The repeal of this section is effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.09 VIOLATIONS WHERE OFFENSE IS NOT SPECIFICALLY DESIGNATED.
 
@@ -378,13 +422,11 @@ Any person violating the provisions of this subdivision shall be guilty of a mis
 
 No life insurance company or agent, all other conditions being equal, shall make any discrimination in the acceptance of risks, in rates, premiums, dividends, or benefits of any kind, or by way of rebates, between persons of the same class, or on account of race; and upon request of any person whose application has been rejected, the company shall furnish the rejected applicant, in writing, the reasons therefor, including a certificate of the examining physician that such rejection was not for any racial cause. Every company violating either of the foregoing provisions shall forfeit not less than $500, nor more than $1,000, and every officer, agent, or solicitor violating the same shall be guilty of a gross misdemeanor; and the commissioner shall revoke the license of such company and its agents, and grant no new license within one year thereafter.
 
-### Subd. 4. Discrimination; rebates.
+### Subd. 4. Discrimination.
 
-(a) No life insurance company doing business in this state shall make or permit any distinction or discrimination in favor of individuals between insurants of the same class and equal expectation of life in the amount or payment of premiums or rates charged for policies of life or endowment insurance, or in the dividends or other benefits payable thereon, or in any other of the terms and conditions of the contracts it makes; nor shall any such company or agent thereof make any contract of insurance or agreement as to such contract other than as plainly expressed in the policy issued thereon; nor shall any such company or any officer, agent, solicitor, or representative thereof pay, allow or give, or offer to pay, allow or give, directly or indirectly, as inducement to insurance, any rebate of premium payable on the policy, or any special favor or advantage in the dividends or other benefits to accrue thereon or any paid employment or contract for services of any kind, or any valuable consideration or inducement whatever not specified in the policy contract of insurance.
+(a) No life insurance company doing business in this state shall make or permit any distinction or discrimination in favor of individuals between insurants of the same class and equal expectation of life in the amount or payment of premiums or rates charged for policies of life or endowment insurance, or in the dividends or other benefits payable thereon, or in any other of the terms and conditions of the contracts it makes; nor shall any such company or agent thereof make any contract of insurance or agreement as to such contract other than as plainly expressed in the policy issued thereon.
 
-Any violation of the provisions of this subdivision shall be a misdemeanor and punishable as such.
-
-(b) A promotional advertising item of $25 or less or a gift of $25 or less per year is not a rebate if the receipt of the item or gift is not conditioned upon purchase of an insurance policy or product.
+(b) Any violation of the provisions of this subdivision shall be a misdemeanor and punishable as such.
 
 ### Subd. 5.
 
@@ -392,7 +434,7 @@ Any violation of the provisions of this subdivision shall be a misdemeanor and p
 
 ### History:
 
-1967 c 395 art 12 s 12 ; 1983 c 359 s 1 ; 1986 c 444 ; 1992 c 564 art 1 s 54 ; 2010 c 384 s 30
+1967 c 395 art 12 s 12 ; 1983 c 359 s 1 ; 1986 c 444 ; 1992 c 564 art 1 s 54 ; 2010 c 384 s 30 ; 2022 c 93 art 2 s 30
 
 ## 72A.125 RENTAL VEHICLE PERSONAL ACCIDENT INSURANCE; SPECIAL REQUIREMENTS.
 
@@ -658,15 +700,15 @@ For purposes of this paragraph, "domestic abuse" has the meaning given in sectio
 
 Making or permitting any unfair discrimination between individuals of the same class and of essentially the same hazard in the amount of premium, policy fees, or rates charged for any policy or contract of accident or health insurance or in the benefits payable thereunder, or in any of the terms or conditions of such contract, or in any other manner whatever, or in making or permitting the rejection of an individual's application for accident or health insurance coverage, as well as the determination of the rate class for such individual, on the basis of a disability, shall constitute an unfair method of competition and an unfair and deceptive act or practice, unless the claims experience and actuarial projections and other data establish significant and substantial differences in class rates because of the disability.
 
-### Subd. 10. Rebates.
+### Subd. 10.
 
-(a) Except as otherwise expressly provided by law, knowingly permitting or offering to make or making any contract of life insurance, annuity, or accident and health insurance, or agreement as to such contract, other than as plainly expressed in the contract issued thereon, or paying or allowing or giving, or offering to pay, allow, or give, directly or indirectly, as inducement to such insurance or annuity, any rebate of premiums payable on the contract, or any special favor or advantage in the dividends or other benefits thereon, or any valuable consideration or inducement whatever not specified in the contract; or giving or selling or purchasing, or offering to give, sell, or purchase, as inducement to such insurance or annuity, or in connection therewith, any stocks, bonds, or other securities of any insurance company or other corporation, association, or partnership, or any dividends or profits accrued thereon, or anything of value whatsoever not specified in the contract, shall constitute an unfair method of competition and an unfair and deceptive act or practice.
+MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
 
-(b) A promotional advertising item of $25 or less or a gift of $25 or less per year is not a rebate if the receipt of the item or gift is not conditioned upon purchase of an insurance policy or product.
+[See Note.]
 
 ### Subd. 11. Application to certain sections.
 
-Violating any provision of the following sections of this chapter not set forth in this section shall constitute an unfair method of competition and an unfair and deceptive act or practice: sections 72A.12, subdivisions 2, 3, and 4 , 72A.16, subdivision 2 , 72A.03 and 72A.04 , 72A.08, subdivision 1 , as modified by sections 72A.08, subdivision 4 , 72A.201 , and sections 72A.49 to 72A.505 .
+Violating any provision of the following sections of this chapter not set forth in this section shall constitute an unfair method of competition and an unfair and deceptive act or practice: sections 72A.12, subdivisions 2, 3, and 4 , 72A.16, subdivision 2 , 72A.03 and 72A.04 , 72A.071 , 72A.201 , and 72A.49 to 72A.505 .
 
 ### Subd. 12. Unfair service.
 
@@ -732,21 +774,11 @@ This subdivision shall not prohibit the insurer from applying underwriting or ra
 
 An insurance agent refusing to supply a requested application form for homeowner's insurance with any insurer whom the agent represents or refusing to transmit forthwith any completed application form to the insurer, shall constitute an unfair method of competition and an unfair and deceptive act or practice.
 
-### Subd. 15. Practices not held to be discrimination or rebates.
+### Subd. 15.
 
-Nothing in subdivision 8, 9, or 10, or in section 72A.12 , subdivisions 3 and 4, shall be construed as including within the definition of discrimination or rebates any of the following practices:
+MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
 
-(1) in the case of any contract of life insurance or annuity, paying bonuses to policyholders or otherwise abating their premiums in whole or in part out of surplus accumulated from nonparticipating insurance, provided that any bonuses or abatement of premiums shall be fair and equitable to policyholders and for the best interests of the company and its policyholders;
-
-(2) in the case of life insurance policies issued on the industrial debit plan, making allowance, to policyholders who have continuously for a specified period made premium payments directly to an office of the insurer, in an amount which fairly represents the saving in collection expense;
-
-(3) readjustment of the rate of premium for a group insurance policy based on the loss or expense experienced thereunder, at the end of the first or any subsequent policy year of insurance thereunder, which may be made retroactive only for such policy year;
-
-(4) in the case of an individual or group health insurance policy, the payment of differing amounts of reimbursement to insureds who elect to receive health care goods or services from providers designated by the insurer; and
-
-(5) in the case of an individual or group health insurance policy, offering incentives to individuals for taking part in preventive health care services, medical management incentive programs, or activities designed to improve the health of the individual.
-
-If the commissioner requests copies of contracts with a provider under clause (4) and the provider requests a determination, all information contained in the contracts that the commissioner determines may place the provider or health care plan at a competitive disadvantage is nonpublic data.
+[See Note.]
 
 ### Subd. 16. Discrimination based on sex or marital status.
 
@@ -998,9 +1030,15 @@ For purposes of this subdivision, "health care provider" and "provider" have the
 
 When determining whether to issue, renew, cancel, or modify a policy of life insurance, an insurer may not make an underwriting determination based solely on information revealing that a proposed insured has a prescription for an opiate antagonist, as defined in section 604A.04, subdivision 1 .
 
+### Subd. 41. Discrimination based on status as a living organ or bone marrow donor prohibited.
+
+A life insurance, long-term care insurance, or disability insurance carrier is prohibited from declining or limiting coverage of an insured or otherwise discriminating in the premium rating, offering, issuance, cancellation, amount of coverage, or any other condition based solely upon the status of an insured as a living organ or bone marrow donor and without additional actuarial risks.
+
 ### History:
 
-1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38 ; 2013 c 84 art 1 s 91 ; 2021 c 10 s 1
+1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38 ; 2013 c 84 art 1 s 91 ; 2021 c 10 s 1 ; 2022 c 93 art 2 s 31 ; 2022 c 97 s 1
+
+NOTE: The repeals of subdivisions 10 and 15 are effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
@@ -1346,19 +1384,49 @@ For purposes of sections 72A.203 to 72A.2036 , the terms defined in this section
 
 "Annuity" means an annuity that is an insurance product under state law that is individually solicited, whether the product is classified as an individual or group annuity.
 
-### Subd. 3. Broker-dealer.
+### Subd. 3.
 
-"Broker-dealer" means a person engaged in the business of effecting transactions in securities for the account of others or for the person's own account. The term does not include:
+MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-(1) an agent;
+[See Note.]
 
-(2) an issuer;
+### Subd. 3a. Cash compensation.
 
-(3) a depository institution, provided such activities are conducted in accordance with rules as may be adopted by the administrator;
+"Cash compensation" means any discount, concession fee, service fee, commission, sales charge, loan, override, or cash benefit received by an insurance producer from an insurer, intermediary, or consumer in connection with recommending or selling an annuity.
 
-(4) an international banking institution; or
+### Subd. 3b. Consumer profile information.
 
-(5) a person excluded by rule adopted or order issued under this chapter.
+"Consumer profile information" means information that is reasonably appropriate to determine whether a recommendation addresses the consumer's financial situation, insurance needs, and financial objectives, including at a minimum the following:
+
+(1) age;
+
+(2) annual income and anticipated material changes in annual income;
+
+(3) financial situation and needs, including debts and other obligations, and anticipated material changes in financial situation and needs;
+
+(4) financial experience;
+
+(5) insurance needs;
+
+(6) financial objectives;
+
+(7) intended use of the annuity;
+
+(8) financial time horizon;
+
+(9) existing assets or financial products, including investment, annuity, and insurance holdings, and anticipated material changes in existing assets;
+
+(10) liquidity needs and anticipated material changes in liquidity needs;
+
+(11) liquid net worth and anticipated material changes in liquid net worth;
+
+(12) risk tolerance, including but not limited to willingness to accept nonguaranteed elements in the annuity;
+
+(13) financial resources used to fund the annuity;
+
+(14) tax status; and
+
+(15) whether or not the consumer has a reverse mortgage.
 
 ### Subd. 4. Continuing education credit or CE credit.
 
@@ -1378,15 +1446,37 @@ For purposes of sections 72A.203 to 72A.2036 , the terms defined in this section
 
 ### Subd. 8. Insurance producer.
 
-"Insurance producer" means a person required to be licensed under the laws of this state to sell, solicit, or negotiate insurance, including annuities.
+"Insurance producer" means a person required to be licensed under the laws of this state to sell, solicit, or negotiate insurance, including annuities. For purposes of sections 72A.203 to 72A.2036 , insurance producer includes an insurer where no insurance producer is involved.
 
-### Subd. 9. Registered principal.
+### Subd. 8a. Intermediary.
 
-"Registered principal" means a person associated with a FINRA member broker-dealer, who is actively engaged in the management of the FINRA member broker-dealer investment banking or securities business, including supervision, solicitation, conduct of business, or the training of persons associated with a FINRA member broker-dealer for any of these functions.
+"Intermediary" means an entity contracted directly with an insurer or with another entity contracted with an insurer to facilitate the sale of the insurer's annuities by insurance producers.
+
+### Subd. 8b. Material conflict of interest.
+
+"Material conflict of interest" means a financial interest of the insurance producer in the sale of an annuity that a reasonable person would expect to influence the impartiality of a recommendation. The payment of compensation, including both cash and noncash compensation, does not in and of itself constitute a material conflict of interest.
+
+### Subd. 8c. Noncash compensation.
+
+"Noncash compensation" means any form of compensation that is not cash compensation, including but not limited to health insurance, office rent, office support, and retirement benefits.
+
+### Subd. 8d. Nonguaranteed elements.
+
+"Nonguaranteed elements" means the premiums and credited interest rates, including any bonus, benefits, values, dividends, noninterest-based credits, charges, or elements of formulas used to determine any of the elements in this subdivision, that are subject to company discretion and are not guaranteed at issue. An element is considered nonguaranteed if any of the underlying nonguaranteed elements are used in the element's calculation.
+
+### Subd. 8e. Recommendation.
+
+"Recommendation" means advice provided by an insurance producer to an individual consumer that was intended to result or does result in a purchase, exchange, or replacement of an annuity in accordance with the advice rendered. Recommendation does not include a general communication to the public, generalized customer services, assistance or administrative support, general educational information and tools, prospectuses, or other product and sales material.
+
+### Subd. 9.
+
+MS 2020 [Repealed, 2022 c 84 s 24 ]
+
+[See Note.]
 
 ### Subd. 10. Replacement.
 
-"Replacement" means a transaction in which a new policy or contract is to be purchased, and it is known or should be known to the proposing producer, or the proposing insurer, whether or not there is an insurance producer, that by reason of the transaction, an existing policy or contract has been or is to be any of the following:
+"Replacement" means a transaction in which a new annuity is to be purchased and it is known or should be known to the proposing insurance producer or the proposing insurer, whether or not an insurance producer is involved, that by reason of the transaction an existing annuity or other insurance policy has been or is to be any of the following:
 
 (1) lapsed, forfeited, surrendered or partially surrendered, assigned to the replacing insurer, or otherwise terminated;
 
@@ -1398,165 +1488,253 @@ For purposes of sections 72A.203 to 72A.2036 , the terms defined in this section
 
 (5) used in a financed purchase.
 
-### Subd. 11. Suitability information.
+### Subd. 11.
 
-"Suitability information" means information that is reasonably appropriate to determine the suitability of a recommendation, including but not limited to the following:
+MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-(1) age;
-
-(2) annual income and anticipated material changes in annual income;
-
-(3) financial situation and needs, including the financial resources used for the funding of the annuity, and including anticipated material changes in financial situation and needs;
-
-(4) financial experience;
-
-(5) financial objectives;
-
-(6) intended use of the annuity;
-
-(7) financial time horizon;
-
-(8) existing assets, including investment and life insurance holdings and anticipated material changes in existing assets;
-
-(9) liquidity needs and anticipated material changes in liquidity needs;
-
-(10) liquid net worth and anticipated material changes in liquid net worth;
-
-(11) risk tolerance;
-
-(12) tax status; and
-
-(13) whether or not the consumer has a reverse mortgage.
+[See Note.]
 
 ### History:
 
-2013 c 54 s 2
+2013 c 54 s 2 ; 2022 c 84 s 1 -9
+
+NOTE: The repeals of subdivisions 3, 9, and 11 are effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.2032 DUTIES OF INSURERS AND INSURANCE PRODUCERS.
 
-### Subdivision 1. Suitability standard.
+### Subdivision 1.
 
-In recommending to a consumer the purchase of an annuity or the exchange of an annuity that results in another insurance transaction or series of insurance transactions, the insurance producer, or the insurer where no producer is involved, shall have reasonable grounds for believing, after a reasonable inquiry, that the recommendation is suitable for the consumer, under the totality of the circumstances based on the facts disclosed by the consumer as to the consumer's investments and other insurance products and as to the consumer's financial situation and needs, including the consumer's suitability information, and that there is a reasonable basis to believe all of the following:
+MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-(1) the consumer has been reasonably informed of various features of the annuity, such as the potential surrender period and surrender charge, potential tax penalty if the consumer sells, exchanges, surrenders, redeems, or annuitizes the annuity, mortality and expense fees, investment advisory fees, potential charges for and features of riders, limitations on interest returns, insurance and investment components, and market risk;
+[See Note.]
 
-(2) the consumer would receive a tangible net benefit from the transaction;
+### Subd. 1a. Best interest obligations.
 
-(3) for the particular consumer based on the consumer's suitability information:
+An insurance producer, when recommending an annuity, shall act in the best interest of the consumer under the circumstances known at the time the recommendation is made. An insurance producer shall not place the insurance producer's or the insurer's financial interest ahead of the consumer's interest. An insurance producer has acted in the best interest of the consumer if the insurance producer has satisfied obligations regarding care, disclosure, conflict of interest, and documentation specified in subdivisions 1b, 1c, 1d, and 1e.
 
-(i) the particular annuity as a whole, the underlying subaccounts to which funds are allocated at the time of purchase or exchange of the annuity, and riders and similar product enhancements, if any, are suitable; and
+### Subd. 1b. Care obligation.
 
-(ii) in the case of an exchange or replacement, the transaction as a whole is suitable taking into account, among other things, the age of the consumer; and
+(a) The insurance producer, in making a recommendation, shall exercise reasonable diligence, care, and skill to:
 
-(4) in the case of an exchange or replacement of an annuity, the exchange or replacement is suitable including taking into consideration all of the following:
+(1) know the consumer's financial situation, insurance needs, and financial objectives;
 
-(i) the consumer will incur a surrender charge; be subject to the commencement of a new surrender period; lose existing benefits, such as death, living, or other contractual benefits; or be subject to increased fees, investment advisory fees, or charges for riders and similar product enhancements;
+(2) understand the available recommendation options after making a reasonable inquiry into the options available to the insurance producer;
 
-(ii) the consumer would receive a tangible net benefit from the transaction, and in the case of a person 65 years of age or older, neither a producer nor an insurer shall recommend a replacement or exchange of an annuity that requires the insured to pay a surrender charge for the annuity being replaced or exchanged if the replacement or exchange does not confer a substantial financial benefit over the life of the annuity to the consumer so that a reasonable person would believe the purchase is unnecessary; and
+(3) have a reasonable basis to believe the recommended option effectively addresses the consumer's financial situation, insurance needs, and financial objectives over the life of the product, as evaluated in light of the consumer profile information; and
 
-(iii) the consumer has had another annuity exchange or replacement and, in particular, an exchange or replacement within the preceding 60 months.
+(4) communicate the basis or rationale supporting the recommendation.
 
-### Subd. 2. Obtaining suitability information.
+(b) The requirements under paragraph (a) include making reasonable efforts to obtain consumer profile information from the consumer prior to recommending an annuity.
 
-Before the execution of a purchase, exchange, or replacement of an annuity resulting from a recommendation, an insurance producer, or an insurer where no producer is involved, shall make reasonable efforts to obtain the consumer's suitability information, and record this information on a form, inventory, or similar record. The producer, upon request, shall provide to the consumer or the consumer's legal representative a copy of the information used in the making of the suitability determination.
+(c) The requirements under paragraph (a) require an insurance producer to consider the types of products the insurance producer is authorized and licensed to recommend or sell that address the consumer's financial situation, insurance needs, and financial objectives. This paragraph does not require analysis or consideration of any products outside the insurance producer's authority and license, or other possible alternative products or strategies available in the market at the time of the recommendation. Insurance producers shall be held to standards applicable to insurance producers with similar authority and licensure.
 
-### Subd. 3. Restriction on issuance of annuity.
+(d) The requirements under this subdivision do not create a fiduciary obligation or relationship and only create a statutory obligation under sections 72A.203 to 72A.2036 .
 
-Except as permitted under subdivision 4, an insurer shall not issue an annuity recommended to a consumer unless there is a reasonable basis to believe the annuity is suitable based on the consumer's suitability information.
+(e) The consumer profile information; characteristics of the insurer; and product costs, rates, benefits, and features are the factors generally relevant in determining whether an annuity effectively addresses the consumer's financial situation, insurance needs, and financial objectives. The level of importance of each factor under paragraph (a) may vary depending on the facts and circumstances of a particular case. Each factor must not be considered in isolation.
 
-### Subd. 4. Exception.
+(f) The requirements under paragraph (a) include having a reasonable basis to believe the consumer benefits from certain features of the annuity, including but not limited to annuitization, death or living benefit, or other insurance-related features.
 
-(a) Except as provided under paragraph (b), an insurance producer, or an insurer, does not have any obligation to a consumer under subdivision 1 or 3 related to an annuity transaction if:
+(g) The requirements under paragraph (a) apply to the particular annuity as a whole and the underlying subaccounts to which funds are allocated at the time of the purchase or exchange of an annuity, riders, and similar product enhancements, if any.
 
-(1) a recommendation was made and was later found to have been prepared based on materially inaccurate information provided by the consumer; or
+(h) The requirements under paragraph (a) do not require that the annuity with the lowest onetime or multiple-occurrence compensation structure must be recommended.
 
-(2) a consumer refuses to provide relevant suitability information and the annuity transaction is not recommended.
+(i) The requirements under paragraph (a) do not require the insurance producer to assume ongoing monitoring obligations. An ongoing monitoring obligation may be separately owed under the terms of a fiduciary, consulting, investment advising, or financial planning agreement between the consumer and the insurance producer.
 
-(b) An insurer's issuance of an annuity subject to paragraph (a) shall be reasonable under all the circumstances actually known, or which after reasonable inquiry should be known to the insurer or the insurance producer, at the time the annuity is issued.
+(j) In the case of an exchange or replacement of an annuity, the insurance producer shall consider the whole transaction, which includes considering whether:
 
-### Subd. 5. Documentation.
+(1) the consumer incurs a surrender charge; is subject to the commencement of a new surrender period; loses existing benefits such as death, living, or other contractual benefits; or is subject to increased fees, investment advisory fees, or charges for riders and similar product enhancements;
 
-An insurance producer or, where no insurance producer is involved, the responsible insurer representative shall at the time of sale:
+(2) the replacing product substantially benefits the consumer in comparison to the replaced product over the life of the product; and
 
-(1) make a record of any recommendation subject to subdivision 1;
+(3) the consumer had another annuity exchange or replacement and, in particular, an exchange or replacement within the preceding 60 months.
 
-(2) obtain a consumer-signed statement documenting a consumer's refusal to provide suitability information, if any; and
+(k) In the case of a person 65 years of age or older, neither an insurance producer nor an insurer shall recommend replacing or exchanging an annuity that requires the insured to pay a surrender charge for the annuity being replaced or exchanged if the replacement or exchange does not confer a substantial financial benefit over the life of the annuity to the consumer, so that a reasonable person would believe the purchase is unnecessary.
 
-(3) obtain a consumer-signed statement acknowledging that an annuity transaction is not recommended if a consumer decides to enter into an annuity transaction that is not based on the insurance producer's or insurer's recommendation.
+(l) Nothing in sections 72A.203 to 72A.2036 requires an insurance producer to obtain any license other than an insurance producer license with the appropriate line of authority to sell, solicit, or negotiate insurance in Minnesota, including but not limited to any securities license in order to fulfill the duties and obligations contained in sections 72A.203 to 72A.2036 , provided that the insurance producer does not give advice or provide services that are subject to other securities law or engage in any other activity requiring other professional licenses.
 
-### Subd. 6. Supervision system.
+### Subd. 1c. Disclosure obligation.
 
-(a) An insurer shall establish a supervision system that is reasonably designed to achieve the insurer's and its insurance producers' compliance with sections 72A.203 to 72A.2036 , including, but not limited to, all of the following:
+(a) Prior to recommending and selling an annuity, the insurance producer shall prominently disclose to the consumer the information required under this paragraph on a form prescribed by the commissioner. The form prescribed by the commissioner must contain:
 
-(1) the insurer shall maintain reasonable procedures to inform its insurance producers of the requirements of sections 72A.203 to 72A.2036 and shall incorporate the requirements of sections 72A.203 to 72A.2036 into relevant insurance producer training programs and manuals;
+(1) a description of (i) the scope and terms of the relationship with the consumer, and (ii) the role of the insurance producer in the transaction;
 
-(2) the insurer shall establish standards for insurance producer product training and shall maintain reasonable procedures to require its insurance producers to comply with the requirements of section 72A.2033 ;
+(2) an affirmative statement on whether the insurance producer is licensed and authorized to sell the following products:
+
+(i) fixed annuities;
+
+(ii) fixed indexed annuities;
+
+(iii) variable annuities;
+
+(iv) life insurance;
+
+(v) mutual funds;
+
+(vi) stocks and bonds; and
+
+(vii) certificates of deposit;
+
+(3) an affirmative statement describing the insurers that the insurance producer is authorized, contracted, appointed, or otherwise able to sell insurance products for, using the following descriptions:
+
+(i) from one insurer;
+
+(ii) from two or more insurers; or
+
+(iii) from two or more insurers, although primarily contracted with one insurer;
+
+(4) a description of the sources and types of cash and noncash compensation received by the insurance producer, including whether the insurance producer is (i) compensated for the sale of a recommended annuity by commission as part of a premium, or (ii) receives other remuneration from the insurer, intermediary, or other insurance producer or by fee as a result of a contract for advice or consulting service; and
+
+(5) a notice of the consumer's right to request additional information regarding cash compensation.
+
+(b) Upon request of the consumer or the consumer's designated representative, the insurance producer shall disclose:
+
+(1) a reasonable estimate of the amount of cash compensation to be received by the insurance producer, which may be stated as a range of amounts or percentages; and
+
+(2) whether the cash compensation is a onetime or multiple-occurrence amount and, if a multiple-occurrence amount, the frequency and amount of the occurrence, which may be stated as a range of amounts or percentages.
+
+(c) Prior to or at the time an annuity is recommended or sold, the insurance producer shall have a reasonable basis to believe the consumer has been reasonably informed of various features of the annuity, including the potential surrender period and surrender charge; potential tax penalty if the consumer sells, exchanges, surrenders, redeems, or annuitizes the annuity; mortality and expense fees; investment advisory fees; annual fees; potential charges for and features of riders or other options of the annuity; limitations on interest returns; potential changes in nonguaranteed elements of the annuity; insurance and investment components; and market risk.
+
+### Subd. 1d. Conflict of interest obligation.
+
+An insurance producer shall identify and avoid or reasonably manage and disclose material conflicts of interest, including a material conflict of interest related to an ownership interest.
+
+### Subd. 1e. Documentation obligation.
+
+An insurance producer shall, at the time of recommendation or sale:
+
+(1) make a written record of any recommendation and the basis for the recommendation, subject to sections 72A.203 to 72A.2036 ;
+
+(2) obtain a signed statement, on a form prescribed by the commissioner, that includes:
+
+(i) a customer's refusal to provide the consumer profile information, if any; and
+
+(ii) a customer's understanding of the ramifications of not providing the customer's consumer profile information or providing insufficient consumer profile information; and
+
+(3) a consumer-signed statement, on a form prescribed by the commissioner, that acknowledges the annuity transaction is not recommended if the customer decides to enter into an annuity transaction that is not based on the insurance producer's recommendation.
+
+### Subd. 1f. Application of best interest obligation.
+
+Any requirement applicable to an insurance producer under this section applies to every insurance producer who exercises control or influence in making a recommendation and has received direct compensation as a result of the recommendation or sale, regardless of whether the insurance producer had any direct contact with the consumer. Providing or delivering marketing or educational materials, product wholesaling or other back office product support, and general supervision of an insurance producer do not, in and of themselves, constitute material control or influence.
+
+### Subd. 2.
+
+MS 2020 [Repealed, 2022 c 84 s 24 ]
+
+[See Note.]
+
+### Subd. 3.
+
+MS 2020 [Repealed, 2022 c 84 s 24 ]
+
+[See Note.]
+
+### Subd. 4. Transactions not based on recommendation.
+
+(a) Except as provided under paragraph (b), an insurance producer or an insurer does not have any obligation to a consumer under subdivision 1a related to an annuity transaction if:
+
+(1) no recommendation is made;
+
+(2) a recommendation was made and was later found to have been prepared based on materially inaccurate information provided by the consumer;
+
+(3) a consumer refuses to provide relevant consumer profile information and the annuity transaction is not recommended; or
+
+(4) a consumer decides to enter into an annuity transaction that is not based on a recommendation of the insurance producer.
+
+(b) An insurer's issuance of an annuity subject to paragraph (a) shall be reasonable under all the circumstances actually known to the insurer or the insurance producer at the time the annuity is issued.
+
+### Subd. 5.
+
+MS 2020 [Repealed, 2022 c 84 s 24 ]
+
+[See Note.]
+
+### Subd. 6. Insurer duties.
+
+(a) Except as permitted under subdivision 4, an insurer shall not issue an annuity recommended to a consumer unless there is a reasonable basis to believe the annuity effectively addresses the particular consumer's financial situation, insurance needs, and financial objectives based on the consumer's consumer profile information.
+
+(b) An insurer shall establish and maintain a supervision system that is reasonably designed to achieve the insurer's and its insurance producers' compliance with sections 72A.203 to 72A.2036 , including, but not limited to, all of the following:
+
+(1) the insurer shall establish and maintain reasonable procedures to inform its insurance producers of the requirements of sections 72A.203 to 72A.2036 and shall incorporate the requirements of sections 72A.203 to 72A.2036 into relevant insurance producer training programs and manuals;
+
+(2) the insurer shall establish and maintain standards for insurance producer product training and shall, by July 1, 2023, establish and maintain reasonable procedures to require its insurance producers to comply with the requirements of section 72A.2033 ;
 
 (3) the insurer shall provide product-specific training and training materials which explain all material features of its annuity products to its insurance producers;
 
-(4) the insurer shall maintain procedures for review of each recommendation before issuance of an annuity that are designed to ensure that there is a reasonable basis to determine that a recommendation is suitable. The review procedures shall apply a screening system for the purpose of identifying selected transactions for additional review and may be accomplished electronically or through other reasonable means including, but not limited to, physical review. The electronic or other system shall be designed to require an elevated individual review for those transactions involving consumers 65 years of age or older on the basis of the review procedure's thresholds for liquidity, liquid net worth, income, and anticipated material changes in their financial situation and needs and the elevated review shall be conducted by a natural person or persons;
+(4) the insurer shall establish and maintain procedures for the review of each recommendation before issuance of an annuity that are designed to ensure there is a reasonable basis to determine the recommended annuity effectively addresses the particular consumer's financial situation, insurance needs, and financial objectives. The review procedures shall apply a screening system for the purpose of identifying selected transactions for additional review and may be accomplished electronically or through other reasonable means including, but not limited to, physical review. The electronic or other system shall be designed to require an elevated individual review for those transactions involving consumers 65 years of age or older on the basis of the review procedure's thresholds for liquidity, liquid net worth, income, and anticipated material changes in their financial situation and needs and the elevated review shall be conducted by a natural person or persons;
 
-(5) the insurer shall maintain reasonable procedures to detect recommendations that are not suitable. This may include, but is not limited to, confirmation of consumer suitability information, systematic customer surveys, interviews, confirmation letters, and programs of internal monitoring. Nothing in this clause prevents an insurer from complying with this clause by applying sampling procedures, or by confirming suitability information after issuance or delivery of the annuity; and
+(5) the insurer shall establish and maintain reasonable procedures to detect recommendations that are not in compliance with subdivisions 1a to 1f, 4, 7, and 8. This may include, but is not limited to, confirmation of the consumer's profile information, systematic customer surveys, insurance producer and consumer interviews, confirmation letters, insurance producer attestations, and programs of internal monitoring. Nothing in this clause prevents an insurer from complying with this clause by applying sampling procedures, or by confirming consumer profile information or other required information under this subdivision after issuance or delivery of the annuity;
 
-(6) the insurer shall annually provide a report to senior management, including to the senior manager responsible for audit functions, which details a review, with appropriate testing, reasonably designed to determine the effectiveness of the supervision system, the exceptions found, and corrective action taken or recommended, if any.
+(6) the insurer shall establish and maintain reasonable procedures to assess, prior to or upon issuance or delivery of an annuity, whether an insurance producer has provided to the consumer the information required under this subdivision;
 
-(b)(1) Nothing in this subdivision restricts an insurer from contracting for performance of a function, including maintenance of procedures, required under paragraph (a). An insurer is responsible for taking appropriate corrective action and may be subject to sanctions and penalties pursuant to section 72A.2034 regardless of whether the insurer contracts for performance of a function and regardless of the insurer's compliance with subdivision 2, and an insurer is responsible for the compliance of an insurance producer with the provisions of sections 72A.203 to 72A.2036 regardless of whether the insurer contracts for performance of a function required under this paragraph; and
+(7) the insurer shall establish and maintain reasonable procedures to identify and address suspicious consumer refusals to provide consumer profile information;
 
-(2) an insurer's supervision system under paragraph (a) must include supervision of contractual performance under this clause. This includes, but is not limited to, the following:
+(8) the insurer shall establish and maintain reasonable procedures to identify and eliminate any sales contests, sales quotas, bonuses, and noncash compensation that are based on the sales of specific annuities within a limited period of time. The requirements of this clause do not prohibit the receipt of health insurance, office rent, office support, retirement benefits, or other employee benefits, as long as the benefits are not based on the volume of sales of a specific annuity within a limited period of time; and
+
+(9) the insurer shall annually provide a written report to senior management, including to the senior manager responsible for audit functions, which details a review, with appropriate testing, reasonably designed to determine the effectiveness of the supervision system, the exceptions found, and corrective action taken or recommended, if any.
+
+(c)(1) Nothing in this subdivision restricts an insurer from contracting for performance of a function, including maintenance of procedures, required under paragraph (b). An insurer is responsible for taking appropriate corrective action and may be subject to sanctions and penalties pursuant to section 72A.2034 regardless of whether the insurer contracts for performance of a function and regardless of the insurer's compliance with clause (2), and an insurer is responsible for the compliance of an insurance producer with the provisions of sections 72A.203 to 72A.2036 regardless of whether the insurer contracts for performance of a function required under this paragraph; and
+
+(2) an insurer's supervision system under paragraph (b) must include supervision of contractual performance under this clause. This includes, but is not limited to, the following:
 
 (i) monitoring and, as appropriate, conducting audits to assure that the contracted function is properly performed; and
 
 (ii) annually obtaining a certification from a senior manager who has responsibility for the contracted function that the manager has a reasonable basis to represent, and does represent, that the function is properly performed.
 
-(c) An insurer is not required to include in its system of supervision an insurance producer's recommendations to consumers of products other than the annuities offered by the insurer.
+(d) An insurer is not required to include in its system of supervision an insurance producer's recommendations to consumers of products other than the annuities offered by the insurer, or consideration of or comparison to options available to the insurance producer or compensation relating to the options other than annuities or other products offered by the insurer.
 
-### Subd. 7. Undue influence.
+### Subd. 7. Prohibited practices.
 
 An insurance producer or insurer shall not dissuade, or attempt to dissuade, a consumer from:
 
-(1) providing suitability information to the insurance producer or insurer and truthfully responding to an insurer's request for confirmation of suitability information;
+(1) providing consumer profile information to the insurance producer or insurer and truthfully responding to an insurer's request for confirmation of consumer profile information;
 
 (2) filing a complaint; or
 
 (3) cooperating with the investigation of a complaint.
 
-### Subd. 8. FINRA compliance.
+### Subd. 8. Comparable standards; compliance.
 
-(a) Sales of annuities made by broker-dealers satisfy the requirements under sections 72A.203 to 72A.2036 , so long as:
+(a) Recommendations and sales of annuities made in compliance with comparable standards satisfy the requirements under sections 72A.203 to 72A.2036 . This subdivision applies to recommendations and sales of annuities made by financial professionals in compliance with business rules, controls, and procedures that satisfy a comparable standard even if the standard would not otherwise apply to the product or recommendation at issue. Nothing in this subdivision limits the commissioner's ability to investigate and enforce sections 72A.203 to 72A.2036 .
 
-(1) those sales comply with FINRA requirements pertaining to suitability and supervision of annuity transactions; and
+(b) For paragraph (a) to apply, an insurer shall:
 
-(2) a registered principal reviews and approves the transaction based on review criteria that include consideration of the customer's age, income, liquidity needs, and financial situation.
+(1) monitor the relevant conduct of the financial professional seeking to rely on paragraph (a) or the entity responsible for supervising the financial professional, including the financial professional's broker-dealer or an investment adviser registered under federal or state securities law using information collected in the normal course of the insurer's business; and
 
-(b) The insurer remains responsible for the suitability of every transaction and must take reasonably appropriate corrective action for any consumer harmed by violation of law and is subject to the penalty provisions described in section 72A.2034, subdivision 1 .
+(2) provide to the entity responsible for supervising the financial professional seeking to rely on paragraph (a), including the financial professional's broker-dealer or investment adviser registered under federal or state securities law, information and reports that are reasonably appropriate to assist the entity to maintain its supervision system.
 
-(c) For paragraph (a) to apply, an insurer shall:
+(c) For purposes of this subdivision, "financial professional" means an insurance producer that is regulated and acting as:
 
-(1) monitor the FINRA member broker-dealer using information collected in the normal course of the insurer's business; and
+(1) a broker-dealer registered under federal or state securities law or a registered representative of a broker-dealer;
 
-(2) provide to the FINRA member broker-dealer information and reports that are reasonably appropriate to assist the FINRA member broker-dealer to maintain its supervision system.
+(2) an investment adviser registered under federal or state securities law, or an investment adviser representative associated with the federal or state registered investment adviser; or
 
-(d) Nothing in this subdivision limits:
+(3) a plan fiduciary under the Employee Retirement Income Security Act of 1974 (ERISA), United States Code, title 29, section 1001; Code of Federal Regulations, title 29, part 2510.3-21; fiduciary under the Internal Revenue Code, section 4975(e)(3); or any amendments or successor statutes.
 
-(1) the responsibilities of the insurer to monitor the broker-dealer as provided in this subdivision; and
+(d) For purposes of this subdivision, "comparable standards" means:
 
-(2) the commissioner of commerce's ability to enforce the provisions of sections 72A.203 to 72A.2036 with respect to sales made in compliance with FINRA requirements and federal law.
+(1) with respect to broker-dealers and registered representatives of broker-dealers, applicable United States Securities and Exchange Commission and FINRA rules pertaining to best interest obligations and supervision of annuity recommendations and sales, including but not limited to regulation best interest and any amendments or successor regulations;
+
+(2) with respect to investment advisers registered under federal or state securities law or investment adviser representatives, the fiduciary duties and all other requirements imposed on the investment advisers or investment adviser representatives by contract or under the Investment Advisers Act of 1940 or applicable state securities law, including but not limited to Form ADV and interpretations; and
+
+(3) with respect to plan fiduciaries or fiduciaries, the duties, obligations, prohibitions, and all other requirements attendant to status under ERISA or the Internal Revenue Code and any amendments or successor statutes.
 
 ### History:
 
-2013 c 54 s 3 ; 2014 c 275 art 1 s 12
+2013 c 54 s 3 ; 2014 c 275 art 1 s 12 ; 2022 c 84 s 10 -19
+
+NOTE: The repeals of subdivisions 1, 2, 3, and 5 are effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.2033 INSURANCE PRODUCER TRAINING.
 
 ### Subdivision 1. Requirement.
 
-An insurance producer shall not solicit the sale of an annuity product unless the insurance producer has adequate knowledge of the product to recommend the annuity and the insurance producer is in compliance with the insurer's standards for product training. An insurance producer may rely on insurer-provided product-specific training standards and materials to comply with this subdivision.
+An insurance producer shall not solicit the sale of an annuity product unless the insurance producer has adequate knowledge of the product to recommend the annuity and the insurance producer is in compliance with the insurer's standards for product training. An insurance producer may rely on insurer-provided product-specific training standards and materials to comply with this section.
 
 ### Subd. 2. Initial training.
 
 (a) An insurance producer who is otherwise entitled to engage in the sale of annuity products shall complete a onetime four-credit training course approved by the commissioner and provided by a continuing education provider approved by the commissioner prior to commencing the transaction of annuities.
 
-Insurance producers who hold a life insurance line of authority on June 1, 2013, and who desire to sell annuities shall complete the requirements of this subdivision no later than six months after January 1, 2014. Individuals who obtain a life insurance line of authority on or after January 1, 2014, may not engage in the sale of annuities until the annuity training course required under this subdivision has been completed.
+Insurance producers who hold a life insurance line of authority on December 31, 2022, and who desire to sell annuities shall complete the requirements of this subdivision no later than six months after January 1, 2023. Individuals who obtain a life insurance line of authority on or after January 1, 2023, may not engage in the sale of annuities until the annuity training course required under this subdivision has been completed.
 
 (b) The length of the training required under this subdivision must be four continuing education hours.
 
@@ -1572,7 +1750,7 @@ Insurance producers who hold a life insurance line of authority on June 1, 2013,
 
 (5) the primary uses of annuities;
 
-(6) appropriate and lawful sales practices, replacement, and disclosure requirements, and suitability information and whether an annuity is suitable for a consumer; and
+(6) appropriate standard of conduct, sales practices, replacement, and disclosure requirements; and
 
 (7) the recognition of indicators that a prospective insured may lack the short-term memory or judgment to knowingly purchase an insurance product.
 
@@ -1580,25 +1758,33 @@ Insurance producers who hold a life insurance line of authority on June 1, 2013,
 
 (e) A provider of an annuity training course intended to comply with this subdivision must be an approved continuing education provider in this state and comply with the requirements applicable to insurance producer continuing education courses.
 
-(f) Annuity training courses may be conducted and completed by classroom or self-study methods in accordance with chapter 45. In order to assist compliance with this section, all courses approved by the commissioner for the purposes of this section shall be given the course title "Annuity Suitability and Disclosure." Only courses satisfying the requirements of this section shall use this course title after June 1, 2013.
+(f) An insurance producer licensed by December 31, 2022, who holds a life insurance line of authority and has previously completed the training in subdivision 2, paragraph (a), shall complete either:
+
+(1) a new four-credit training course approved by the Department of Commerce after July 1, 2022; or
+
+(2) an additional onetime one-credit training course approved by the Department of Commerce after July 1, 2022, and provided by a Department of Commerce-approved education provider on appropriate sales practices and replacement and disclosure requirements under sections 72A.203 to 72A.2036 .
+
+Annuity training courses may be conducted and completed by classroom or self-study methods in accordance with chapter 45. In order to assist compliance with this section, all courses approved by the commissioner for the purposes of this section shall be given the course title "Best Interest Standards of Conduct for Annuity Sales." Only courses satisfying the requirements of this section shall use this course title after July 1, 2022.
 
 (g) Providers of annuity training shall comply with the course completion reporting requirements of chapter 45.
 
-(h) The satisfaction of the training requirements of another state that are substantially similar to the provisions of this subdivision satisfies the training requirements of this subdivision in this state, but does not satisfy any of the continuing education requirements of chapter 60K unless the training requirements of the other state are satisfied through one or more continuing education courses approved by the commissioner.
+(h) The satisfaction of the training requirements of another state that are substantially similar to the provisions of this subdivision satisfies the training requirements of this subdivision in this state.
 
-(i) An insurer shall verify that an insurance producer has completed the annuity training course required under this subdivision before allowing the producer to sell an annuity product for that insurer. An insurer may satisfy its responsibility under this subdivision by obtaining certificates of completion of the training course or obtaining reports provided by commissioner-sponsored database systems, vendors, or from a reasonably reliable commercial database vendor that has a reporting arrangement with approved insurance education providers. If such data collection and reporting arrangements are not in place, an insurer must maintain records verifying that the producer has completed the annuity training course required under this subdivision and make the records available to the commissioner upon request.
+(i) The satisfaction of the components of the training requirements of any course or courses with components substantially similar to the provisions of this subdivision satisfy the training requirements of this subdivision.
+
+(j) An insurer shall verify that an insurance producer has completed the annuity training course required under this subdivision before allowing the insurance producer to sell an annuity product for that insurer. An insurer may satisfy its responsibility under this subdivision by obtaining certificates of completion of the training course or obtaining reports provided by commissioner-sponsored database systems, vendors, or from a reasonably reliable commercial database vendor that has a reporting arrangement with approved insurance education providers. If such data collection and reporting arrangements are not in place, an insurer must maintain records verifying that the producer has completed the annuity training course required under this subdivision and make the records available to the commissioner upon request.
 
 ### History:
 
-2013 c 54 s 4
+2013 c 54 s 4 ; 2022 c 84 s 20
 
 ## 72A.2034 PENALTIES.
 
-### Subdivision 1. Imposition.
+### Subdivision 1. Imposition; mitigation; enforcement.
 
 (a) An insurer is responsible for compliance with sections 72A.203 to 72A.2036 . If a violation occurs, either because of the action or inaction of the insurer or its insurance producer, the commissioner may order, in addition to any available penalties, remedies, or administrative actions:
 
-(1) an insurer to take reasonably appropriate corrective action, including but not limited to canceling a transaction action for any consumer harmed by the insurer's, or by its insurance producer's, violation of sections 72A.203 to 72A.2036 ;
+(1) an insurer to take reasonably appropriate corrective action, including but not limited to canceling a transaction, for any consumer harmed by a failure to comply with sections 72A.203 to 72A.2036 by the insurer, an entity contracted to perform the insurer supervisory duties, or by the insurer's insurance producer;
 
 (2) a general agency, independent agency, or the insurance producer to take reasonably appropriate corrective action for any consumer harmed by the insurance producer's violation of sections 72A.203 to 72A.2036 ; and
 
@@ -1608,17 +1794,17 @@ Insurance producers who hold a life insurance line of authority on June 1, 2013,
 
 ### Subd. 2. Aggravation or mitigation.
 
-Any applicable penalty for a violation of sections 72A.203 to 72A.2036 may be increased or decreased upon consideration of any aggravating or mitigating circumstances.
+Any applicable penalty for a violation of sections 72A.203 to 72A.2036 may be increased or decreased upon consideration of any aggravating or mitigating circumstances, including if corrective action for the consumer was taken promptly after a violation was discovered, or the violation was not part of a pattern or practice. The authority to enforce compliance with sections 72A.203 to 72A.2036 is vested exclusively with the commissioner.
 
 ### History:
 
-2013 c 54 s 5
+2013 c 54 s 5 ; 2022 c 84 s 21
 
 ## 72A.2035 RECORD KEEPING.
 
 ### Subdivision 1. Duration.
 
-Insurers and insurance producers shall maintain or be able to make available to the commissioner records of the information collected from the consumer and other information used in making the recommendations that were the basis for insurance transactions for ten years after the insurance transaction is completed by the insurer. An insurer is permitted, but shall not be required, to maintain documentation on behalf of an insurance producer.
+Insurers and insurance producers shall maintain or be able to make available to the commissioner records of the information collected from the consumer, disclosures made to the consumer, including summaries of oral disclosures, and other information used in making the recommendations that were the basis for insurance transactions for ten years after the insurance transaction is completed by the insurer. An insurer is permitted, but shall not be required, to maintain documentation on behalf of an insurance producer.
 
 ### Subd. 2. Medium.
 
@@ -1626,21 +1812,17 @@ Records required to be maintained by sections 72A.203 to 72A.2036 may be maintai
 
 ### History:
 
-2013 c 54 s 6
+2013 c 54 s 6 ; 2022 c 84 s 22
 
 ## 72A.2036 RELATIONSHIP TO OTHER LAWS; ENFORCEMENT.
 
-(a) Nothing in sections 72A.203 to 72A.2036 shall be interpreted to:
-
-(1) change, alter, or modify any of the obligations, duties, or responsibilities of insurers or insurance producers, pursuant to any orders of the commissioner or consent decrees in effect as of June 1, 2013; or
-
-(2) limit the commissioner's authority to make any investigation or take any action under chapter 45 or other applicable state law with respect to any insurer, insurance producer, broker-dealer, third-party contractor, or other entity engaged in any activity involving the sale of an annuity that is subject to sections 72A.203 to 72A.2036 .
+(a) Nothing in sections 72A.203 to 72A.2036 limits the commissioner's authority to make any investigation or take any action under chapter 45 or other applicable law with respect to any insurer, insurance producer, broker-dealer, third-party contractor, or other entity engaged in any activity involving the sale of an annuity that is subject to sections 72A.203 to 72A.2036 .
 
 (b) In addition to any other penalties provided by the laws of this state, a violation of sections 72A.203 to 72A.2036 shall be considered a violation of section 72A.20 .
 
 ### History:
 
-2013 c 54 s 7
+2013 c 54 s 7 ; 2022 c 84 s 23
 
 ## 72A.204 PROHIBITED USES OF SENIOR-SPECIFIC CERTIFICATIONS AND PROFESSIONAL DESIGNATIONS.
 
@@ -1890,7 +2072,7 @@ Nothing in this section constitutes a waiver or exception to the requirements of
 
 (a) For purposes of this section the following terms have the meanings given.
 
-(b) "Affinity program" means a group of individuals who are members of an entity that offers individuals benefits based on their membership in that entity. Affinity program does not include an entity that obtains group insurance, as defined in section 60A.02, subdivision 28 , or risk retention groups as defined in section 60E.02, subdivision 12 .
+(b) "Affinity program" means an organization or group formed around a common interest or specified purpose, or a group of individuals who are members of an entity that offers individuals benefits based on their membership in that entity. Affinity program does not include an entity that obtains group insurance, as defined in section 60A.02, subdivision 28 , or risk retention groups as defined in section 60E.02, subdivision 12 .
 
 (c) "Policy" means an individually underwritten policy of private passenger vehicle insurance, as defined in section 65B.001, subdivision 2 , an individually underwritten policy of homeowner's insurance, as defined in section 65A.27, subdivision 4 , or an individually underwritten policy issued under section 60A.06, subdivision 1 , clause (10).
 
@@ -1898,13 +2080,13 @@ Nothing in this section constitutes a waiver or exception to the requirements of
 
 An insurance company may offer an individual a discount or other benefit relating to a policy based on the individual's membership in an affinity program if:
 
-(1) the benefit or discount is based on an actuarial justification; and
+(1) the benefit or discount is calculated in accordance with section 70A.04 ; and
 
-(2) the insurance company offers the benefit or discount to all members of the affinity program eligible for the discount or benefit.
+(2) all members of the affinity program are eligible for the discount or benefit.
 
 ### History:
 
-2017 c 94 art 8 s 5 ; 2017 c 99 s 11
+2017 c 94 art 8 s 5 ; 2017 c 99 s 11 ; 2022 c 93 art 2 s 32 ,33
 
 ## UNAUTHORIZED INSURERS FALSE ADVERTISING PROCESS
 
@@ -1944,7 +2126,7 @@ No unauthorized foreign or alien insurer of the kind described in section 72A.33
 
 ## 72A.36 ACTION BY COMMISSIONER.
 
-If after 30 days following the giving of the notice mentioned in section 72A.35 such insurer has failed to cease making, issuing, or circulating such false representations or causing the same to be made, issued or circulated in this state, and if the commissioner has reason to believe that a proceeding in respect to such matters would be to the interest of the public, and that such insurer is issuing or delivering contracts of insurance to residents of this state or collecting premiums on such contracts or doing any of the acts enumerated in section 72A.37 , the commissioner shall take action against such insurer under the unfair trade practice act.
+If after 30 days following the giving of the notice mentioned in section 72A.35 such insurer has failed to cease making, issuing, or circulating such false representations or causing the same to be made, issued or circulated in this state, and if the commissioner has reason to believe that a proceeding in respect to such matters would be to the interest of the public, and that such insurer is issuing or delivering contracts of insurance to residents of this state or collecting premiums on such contracts or doing any of the acts enumerated in section 72A.37 , the commissioner shall take action against such insurer under the Unfair Trade Practice Act.
 
 ### History:
 
