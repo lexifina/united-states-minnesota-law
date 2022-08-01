@@ -364,7 +364,7 @@ TECHNOLOGY; EQUIPMENT; CAPITOL IMPROVEMENT
 
 16A.81 | TECHNOLOGY DEVELOPMENT LEASE-PURCHASE FINANCING.
 
-16A.82 | TECHNOLOGY LEASE-PURCHASE APPROPRIATION.
+16A.82 | MS 2020 [Expired, 2010 c 215 art 12 s 24 ]
 
 16A.85 | MASTER LEASE.
 
@@ -1122,8 +1122,6 @@ The detailed capital budget must include recommendations for capital projects to
 
 (b) A commissioner must include detailed information about proposed appropriations from the highway user tax distribution fund or the trunk highway fund. At a minimum, the commissioner must include a detailed narrative describing the specific purposes for which the funds will be spent and an estimated appropriation for each purpose.
 
-[See Note.]
-
 ### Subd. 4. Information; hearings.
 
 The commissioner shall, on request, give the governor or the legislature information on the budget and attend legislative budget hearings.
@@ -1143,8 +1141,6 @@ The detailed operating budget for each executive branch agency must include prop
 ### History:
 
 ( 53-18n ) 1939 c 431 art 2 s 15 ; 1969 c 399 s 1 ; 1973 c 35 s 5 ; 1974 c 355 s 43 ; 1977 c 455 s 74 ,75; 1978 c 791 s 17 ; 1984 c 628 art 2 s 1 ; 1989 c 81 s 1 ; 1990 c 594 art 1 s 43 ; 1991 c 342 s 2 -5; 1993 c 192 s 53 ,54; 1995 c 254 art 1 s 45 ; 1996 c 390 s 12 ,13; 1997 c 202 art 2 s 14 -16; 1998 c 366 s 23 ,24; 1998 c 404 s 29 ,30; 1999 c 250 art 1 s 47 ; 2000 c 488 art 12 s 10 ; 2002 c 393 s 32 ; 1Sp2003 c 1 art 2 s 32 ; 2004 c 284 art 2 s 5 ; 2006 c 258 s 27 ; 2009 c 101 art 2 s 109 ; 1Sp2011 c 3 art 3 s 1 ; 1Sp2017 c 3 art 3 s 143 ; 1Sp2021 c 5 art 4 s 1
-
-NOTE: Subdivision 3d, as added by Laws 2021, First Special Session chapter 5, article 1, section 1, is effective July 1, 2022. Laws 2021, First Special Session chapter 5, article 1, section 1, the effective date.
 
 ## STATE AGENCIES
 
@@ -1742,9 +1738,9 @@ In the case of appropriations made for permanent improvements, including acquisi
 
 (e) Tobacco settlement revenues as defined in section 16A.98, subdivision 1 , paragraph (t), may be deposited as provided in section 16A.98, subdivision 12 .
 
-(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in a separate account in the state treasury and the commissioner shall notify the chairs and ranking minority members of the Finance Committee in the senate and the Ways and Means Committee in the house of representatives that an account has been created. Notwithstanding section 11A.20 , all investment income and all investment losses attributable to the investment of this account shall be credited to the account. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys. If the licensing fees under section 151.065, subdivision 1 , clause (16), and subdivision 3, clause (14), are reduced and the registration fee under section 151.066, subdivision 3, is repealed in accordance with section 256.043 , subdivision 4, then the commissioner shall transfer from the separate account created in this paragraph to the opiate epidemic response fund under section 256.043 an amount that ensures that $20,940,000 each fiscal year is available for distribution in accordance with section 256.043, subdivision 3.
+(f) Any money received by the state resulting from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state, or a court order in litigation brought by the attorney general of the state, on behalf of the state or a state agency, related to alleged violations of consumer fraud laws in the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids, must be deposited in the settlement account established in the opiate epidemic response fund under section 256.043, subdivision 1. This paragraph does not apply to attorney fees and costs awarded to the state or the Attorney General's Office, to contract attorneys hired by the state or Attorney General's Office, or to other state agency attorneys.
 
-(g) Notwithstanding paragraph (f), if money is received from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency against a consulting firm working for an opioid manufacturer or opioid wholesale drug distributor and deposited into the separate account created under paragraph (f), the commissioner shall annually transfer from the separate account to the opiate epidemic response fund under section 256.043 an amount equal to the estimated amount submitted to the commissioner by the Board of Pharmacy in accordance with section 151.066 , subdivision 3, paragraph (b). The amount transferred shall be included in the amount available for distribution in accordance with section 256.043, subdivision 3 . This transfer shall occur each year until the registration fee under section 151.066, subdivision 3 , is repealed in accordance with section 256.043, subdivision 4 , or the money deposited in the account in accordance with this paragraph has been transferred, whichever occurs first.
+(g) Notwithstanding paragraph (f), if money is received from a settlement agreement or an assurance of discontinuance entered into by the attorney general of the state or a court order in litigation brought by the attorney general of the state on behalf of the state or a state agency against a consulting firm working for an opioid manufacturer or opioid wholesale drug distributor, the commissioner shall deposit any money received into the settlement account established within the opiate epidemic response fund under section 256.042, subdivision 1 . Notwithstanding section 256.043, subdivision 3a, paragraph (a), any amount deposited into the settlement account in accordance with this paragraph shall be appropriated to the commissioner of human services to award as grants as specified by the opiate epidemic response advisory council in accordance with section 256.043, subdivision 3a , paragraph (d).
 
 ### Subd. 3. Definitions.
 
@@ -1766,7 +1762,7 @@ This section supersedes section 8.31, subdivision 2c .
 
 ### History:
 
-1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1 ; 1Sp2021 c 7 art 5 s 1
+1Sp2001 c 10 art 2 s 23 ; 2002 c 379 art 1 s 7 ,8; 1Sp2003 c 1 art 2 s 34 ; 1Sp2003 c 2 art 8 s 1 ; 2005 c 156 art 2 s 15 ; 2009 c 101 art 2 s 48 ; 1Sp2011 c 7 art 11 s 1 ; 2019 c 63 art 1 s 1 ; 2020 c 115 art 3 s 1 ; 1Sp2021 c 7 art 5 s 1 ; 2022 c 53 s 2
 
 ## 16A.152 BUDGET RESERVE AND CASH FLOW ACCOUNTS.
 
@@ -3488,7 +3484,7 @@ A health care access fund is created in the state treasury. The fund is a direct
 
 ### Subd. 2. Transfers.
 
-(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in fiscal year 2016 shall not exceed $48,000,000, the amount in fiscal year 2017 shall not exceed $122,000,000, and the amount in any fiscal biennium thereafter shall not exceed $244,000,000. The purpose of this transfer is to meet the rate increase required under section 256B.04, subdivision 25 .
+(a) Notwithstanding section 295.581 , to the extent available resources in the health care access fund exceed expenditures in that fund, effective for the biennium beginning July 1, 2007, the commissioner of management and budget shall transfer the excess funds from the health care access fund to the general fund on June 30 of each year, provided that the amount transferred in fiscal year 2016 shall not exceed $48,000,000, the amount in fiscal year 2017 shall not exceed $122,000,000, the amount in fiscal year 2024 shall not exceed $70,215,000, and the amount in any fiscal biennium thereafter shall not exceed $244,000,000. The purpose of this transfer is to meet the rate increase required under section 256B.04, subdivision 25 .
 
 (b) For fiscal years 2006 to 2011, MinnesotaCare shall be a forecasted program, and, if necessary, the commissioner shall reduce these transfers from the health care access fund to the general fund to meet annual MinnesotaCare expenditures or, if necessary, transfer sufficient funds from the general fund to the health care access fund to meet annual MinnesotaCare expenditures.
 
@@ -3504,9 +3500,9 @@ The commissioner of human services may expend money appropriated from the health
 
 ### History:
 
-1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1 ; 1Sp2019 c 9 art 7 s 2
+1992 c 549 art 9 s 1 ; 1995 c 234 art 9 s 1 ; 1Sp2005 c 4 art 8 s 1 ; 2007 c 147 art 4 s 1 ; art 5 s 1; art 19 s 11,12; 2009 c 101 art 2 s 109 ; 2013 c 108 art 1 s 1 ; art 12 s 1; 2014 c 312 art 24 s 1 ; 2015 c 71 art 8 s 1 ; 2016 c 189 art 19 s 1 ; 1Sp2019 c 9 art 7 s 2 ; 2022 c 44 s 1
 
-NOTE: Subdivision 2 is repealed by Laws 2021, First Special Session chapter 7, article 1, section 40, effective July 1, 2025. Laws 2021, First Special Session chapter 7, article 1, section 40, the effective date.
+NOTE: Subdivision 2 is repealed by Laws 2021, First Special Session chapter 7, article 1, section 40, effective July 1, 2024. Laws 2021, First Special Session chapter 7, article 1, section 40, as amended by Laws 2022, chapter 44, section 6.
 
 16A.725 [Repealed, 2013 c 143 art 5 s 28 ]
 
@@ -3636,35 +3632,7 @@ The commissioner from time to time may enter into a new lease-purchase agreement
 
 2009 c 101 art 2 s 50
 
-## 16A.82 TECHNOLOGY LEASE-PURCHASE APPROPRIATION.
-
-The following amounts are appropriated from the general fund to the commissioner to make payments under a lease-purchase agreement as defined in section 16A.81 for replacement of the state's accounting and procurement systems, provided that the state is not obligated to continue such appropriation of funds or to make lease payments in any future fiscal year.
-
- | Fiscal year 2010 | $2,828,038
-
- | Fiscal year 2011 | $3,063,950
-
- | Fiscal year 2012 | $8,967,850
-
- | Fiscal year 2013 | $8,968,950
-
- | Fiscal year 2014 | $8,970,850
-
- | Fiscal year 2015 | $8,971,150
-
- | Fiscal year 2016 | $8,966,450
-
- | Fiscal year 2017 | $8,967,500
-
- | Fiscal year 2018 | $8,970,750
-
- | Fiscal year 2019 | $8,968,500
-
-Of these appropriations, up to $2,000 per year may be used to pay the annual trustee fees for the lease-purchase agreements authorized in this section. Any unexpended portions of this appropriation cancel to the general fund at the close of each biennium. This section expires June 30, 2019.
-
-### History:
-
-2009 c 101 art 2 s 51 ; 2010 c 215 art 12 s 24 ; 2013 c 142 art 5 s 1
+16A.82 MS 2020 [Expired, 2010 c 215 art 12 s 24 ]
 
 ## 16A.85 MASTER LEASE.
 
@@ -3956,7 +3924,7 @@ The commissioner may accept donations from private sources to defray administrat
 
 (j) If the judgment validates appropriation bonds, the judgment is forever conclusive as to all matters adjudicated and as against all parties affected and all others having or claiming any right, title, or interest affected by the issuance of appropriation bonds, or to be affected in any way by issuing the bonds, and the validity of appropriation bonds or of any revenues pledged for the payment of the bonds, or of the proceedings authorizing the issuance of the bonds, including any remedies provided for their collection, shall never be called in question in any court by any person or party.
 
-(k)(1) Appropriation bonds, when validated under this section, shall have stamped or written on the bonds, by the proper officers of the state issuing them, a statement in substantially the following form: "This bond is one of a series of appropriation bonds, which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ....., (year) ......"
+(k)(1) Appropriation bonds, when validated under this section, shall have stamped or written on the bonds, by the proper officers of the state issuing them, a statement in substantially the following form: "This bond is one of a series of appropriation bonds, which were validated by judgment of the Supreme Court of the State of Minnesota, rendered on ....., (year) ......".
 
 (2) A certified copy of the judgment or decree shall be received as evidence in any court in this state.
 
@@ -4536,7 +4504,7 @@ The definitions in this subdivision apply to this section.
 
 (e) "Commissioner" means the commissioner of management and budget.
 
-(f) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended, or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
+(f) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended, or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al. , No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
 
 (g) "General tobacco subaccount" means the account established by the authority within the tobacco settlement recovery account established under subdivision 12 for the net proceeds of bonds.
 
@@ -4724,7 +4692,7 @@ If any provision of this section is held invalid, such provision shall be deemed
 
 (4) investment earnings on amounts in clauses (1) to (3).
 
-(c) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al., No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
+(c) "Consent judgment" means the consent judgment, as the same has been and may be corrected, amended or modified, in the action styled as The State of Minnesota, By Hubert Humphrey, III, Its Attorney General, and Blue Cross and Blue Shield of Minnesota v. Philip Morris Incorporated, et al. , No. C1-94-8565 (Minnesota District Court, Second Judicial District, May 8, 1998).
 
 (d) "Debt service" means the amount payable in any biennium of principal, premium, if any, and interest on appropriation bonds.
 
