@@ -390,7 +390,7 @@ The notice shall be sent by certified mail or personally delivered to the new mo
 
 Upon the termination, cancellation, or nonrenewal of any franchise, the new motor vehicle dealer shall, in the time prescribed, be allowed fair and reasonable compensation by the manufacturer for the following items:
 
-(a) new motor vehicle inventory which was originally acquired from the manufacturer, as limited in clause (f);
+(a) new motor vehicle inventory which was originally acquired from the manufacturer, as limited in paragraph (f);
 
 (b) equipment and furnishings if the new motor vehicle dealer purchased them from the manufacturer;
 
@@ -410,7 +410,7 @@ Fair and reasonable compensation shall be paid by the manufacturer when possible
 
 ### Subd. 3. Voluntary terminations, cancellations, or nonrenewals.
 
-For the purposes of reimbursement under this section, termination, cancellation, or nonrenewal includes a voluntary termination, cancellation, or nonrenewal by the dealer, and the compensation provided for in subdivision 1, except clauses (e) and (g) thereof, shall be paid to the dealer.
+For the purposes of reimbursement under this section, termination, cancellation, or nonrenewal includes a voluntary termination, cancellation, or nonrenewal by the dealer, and the compensation provided for in subdivision 1, except paragraphs (e) and (g) thereof, shall be paid to the dealer.
 
 ### History:
 
@@ -484,7 +484,7 @@ For purposes of this section and sections 80E.07, subdivision 1 , paragraph (c),
 
 ## 80E.13 UNFAIR PRACTICES BY MANUFACTURERS, DISTRIBUTORS, FACTORY BRANCHES.
 
-It is unlawful and an unfair practice for a manufacturer, distributor, or factory branch to engage in any of the following practices:
+It is unlawful and an unfair practice for a manufacturer, distributor, or factory branch to engage in any of the following practices directly or through an entity that it controls or is controlled by:
 
 (a) delay, refuse, or fail to deliver new motor vehicles or new motor vehicle parts or accessories in reasonable time and in reasonable quantity relative to the new motor vehicle dealer's facilities and sales potential in the dealer's relevant market area, after having accepted an order from a new motor vehicle dealer having a franchise for the retail sale of any new motor vehicle sold or distributed by the manufacturer or distributor, if the new motor vehicle or new motor vehicle parts or accessories are publicly advertised as being available for delivery or actually being delivered. This clause is not violated, however, if the failure is caused by acts or causes beyond the control of the manufacturer;
 
@@ -502,7 +502,7 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 (h) unfairly discriminate among its new motor vehicle dealers with respect to warranty reimbursement or authority granted its new vehicle dealers to make warranty adjustments with retail customers;
 
-(i) compete with a new motor vehicle dealer in the same line make operating under an agreement or franchise from the same manufacturer, distributor, or factory branch. A manufacturer, distributor, or factory branch is considered to be competing when it has an ownership interest, other than a passive interest held for investment purposes, in a dealership of its line make located within the state. A manufacturer, distributor, or factory branch shall not, however, be deemed to be competing when operating a dealership, either temporarily or for a reasonable period, which is for sale to any qualified independent person at a fair and reasonable price, or when involved in a bona fide relationship in which an independent person has made a significant investment subject to loss in the dealership and can reasonably expect to acquire full ownership and full management and operational control of the dealership within a reasonable time on reasonable terms and conditions;
+(i) compete with a new motor vehicle dealer in the same line make operating under an agreement or franchise from the same manufacturer, distributor, or factory branch. A manufacturer, distributor, or factory branch is considered to be competing when it has an ownership interest, other than a passive interest held for investment purposes, in a dealership of its line make in this state, or in a dealership of a competing line make in this state. A manufacturer, distributor, or factory branch shall not, however, be deemed to be competing when operating a dealership, either temporarily or for a reasonable period, which is for sale to any qualified independent person at a fair and reasonable price, or when involved in a bona fide relationship in which an independent person has made a significant investment subject to loss in the dealership and can reasonably expect to acquire full ownership and full management and operational control of the dealership within a reasonable time on reasonable terms and conditions;
 
 (j) prevent a new motor vehicle dealer from transferring or assigning a new motor vehicle dealership to a qualified transferee. There shall be no transfer, assignment of the franchise, or major change in the executive management of the dealership, except as is otherwise provided in sections 80E.01 to 80E.17 , without consent of the manufacturer, which shall not be withheld without good cause. In determining whether good cause exists for withholding consent to a transfer or assignment, the manufacturer, distributor, factory branch, or importer has the burden of proving that the transferee is a person who is not of good moral character or does not meet the franchisor's existing and reasonable capital standards and, considering the volume of sales and service of the new motor vehicle dealer, reasonable business experience standards in the market area. Denial of the request must be in writing and delivered to the new motor vehicle dealer within 60 days after the manufacturer receives the completed application customarily used by the manufacturer, distributor, factory branch, or importer for dealer appointments. If a denial is not sent within this period, the manufacturer shall be deemed to have given its consent to the proposed transfer or change. In the event of a proposed sale or transfer of a franchise, the manufacturer, distributor, factory branch, or importer shall be permitted to exercise a right of first refusal to acquire the franchisee's assets or ownership if:
 
@@ -522,9 +522,9 @@ It is unlawful and an unfair practice for a manufacturer, distributor, or factor
 
 (l) unreasonably deny the right to acquire factory program vehicles to any dealer holding a valid franchise from the manufacturer to sell the same line make of vehicles, provided that the manufacturer may impose reasonable restrictions and limitations on the purchase or resale of program vehicles to be applied equitably to all of its franchised dealers. For the purposes of this paragraph, "factory program vehicle" has the meaning given the term in section 80E.06, subdivision 2 ;
 
-(m) fail or refuse to offer to its same line make franchised dealers all models manufactured for that line make, other than alternative fuel vehicles as defined in section 216C.01, subdivision 1b . Failure to offer a model is not a violation of this section if the failure is not arbitrary and is due to a lack of manufacturing capacity, a strike, labor difficulty, or other cause over which the manufacturer, distributor, or factory branch has no control;
+(m) except as provided in paragraph (n), fail or refuse to offer to its same line make franchised dealers all models manufactured for that line make, including alternative fuel vehicles as defined in section 216C.01, subdivision 1b . Failure to offer a model is not a violation of this section if the failure is not arbitrary and is due to a lack of manufacturing capacity, a strike, labor difficulty, or other cause over which the manufacturer, distributor, or factory branch has no control;
 
-(n) require a dealer to pay an extra fee, or remodel, renovate, or recondition the dealer's existing facilities, or purchase unreasonable advertising displays, training, tools, or other materials, or to require the dealer to establish exclusive facilities or dedicated personnel as a prerequisite to receiving a model or a series of vehicles;
+(n) require a dealer to pay an extra fee, or remodel, renovate, or recondition the dealer's existing facilities, or purchase unreasonable advertising displays, training, tools, or other materials, or to require the dealer to establish exclusive facilities or dedicated personnel as a prerequisite to receiving a model or a series of vehicles. A manufacturer, distributor, or factory branch may require a dealer to comply with reasonable requirements for the sale and service of an alternative fuel vehicle or to serve an alternative fuel vehicle customer;
 
 (o) require a dealer by program, incentive provision, or otherwise to adhere to performance standards that are not applied uniformly to other similarly situated dealers.
 
@@ -556,7 +556,7 @@ This paragraph shall not apply to a program or agreement that provides lump sum 
 
 ### History:
 
-1981 c 59 s 14 ; 1988 c 611 s 8 ; 1991 c 69 s 6 ; 2000 c 409 s 1 ; 2001 c 62 s 1 ; 2010 c 339 s 3 ; 2016 c 107 s 1 ; 2018 c 203 s 4 ; 1Sp2019 c 3 art 3 s 5
+1981 c 59 s 14 ; 1988 c 611 s 8 ; 1991 c 69 s 6 ; 2000 c 409 s 1 ; 2001 c 62 s 1 ; 2010 c 339 s 3 ; 2016 c 107 s 1 ; 2018 c 203 s 4 ; 1Sp2019 c 3 art 3 s 5 ; 2022 c 93 art 2 s 36
 
 ## 80E.135 WAIVERS AND MODIFICATIONS PROHIBITED.
 
