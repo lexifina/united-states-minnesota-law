@@ -422,7 +422,7 @@ For purposes of determining compliance with section 60L.11 , securities of a sin
 
 ### Subd. 3. Investment subsidiaries.
 
-For purposes of determining compliance with this section, the admitted portion of assets of subsidiaries under section 60A.11, subdivision 18 , paragraph (a) clause (4); 60D.16, subdivision 2 , paragraph (b); or 61A.281, subdivision 5 , are considered to be owned directly by the insurer and any other investors in proportion to the market value, or if there is no market, the reasonable value, of their interest in the subsidiaries.
+For purposes of determining compliance with this section, the admitted portion of assets of subsidiaries under section 60A.11, subdivision 18 , paragraph (a), clause (4); 60D.16, subdivision 2 , paragraph (b); or 61A.281, subdivision 5 , are considered to be owned directly by the insurer and any other investors in proportion to the market value, or if there is no market, the reasonable value, of their interest in the subsidiaries.
 
 ### Subd. 4. Effect of quantity limitations.
 
