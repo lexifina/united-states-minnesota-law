@@ -322,7 +322,7 @@ Every application for registration, including amendments thereto, and annual rep
 
 ### Subd. 2. Commissioner's powers.
 
-The commissioner shall have power to place such conditions, limitations, and restrictions on any registration as may be necessary to carry out the purposes of sections 80C.01 to 80C.22 . Upon compliance with the provisions of sections 80C.01 to 80C.22 and other requirements of the commissioner, and if the commissioner finds no ground for denial of the registration, the commissioner shall register the franchise. Registration shall be by entry in a book called Register of Franchises, which entry shall show the franchise registered and for whom registered, and shall specify the conditions, limitations, and restrictions upon such registration, if any, or shall make proper reference to a formal order of the commissioner on file showing such conditions, limitations, and restrictions. The registration shall become effective upon issuance by the commissioner of an order for registration.
+The commissioner shall have power to place such conditions, limitations, and restrictions on any registration as may be necessary to carry out the purposes of sections 80C.01 to 80C.22 . Upon compliance with the provisions of sections 80C.01 to 80C.22 and other requirements of the commissioner, and if the commissioner finds no ground for denial of the registration, the commissioner shall register the franchise. Registration shall show the franchise registered and for whom registered, and shall specify the conditions, limitations, and restrictions upon such registration, if any, or shall make proper reference to a formal order of the commissioner on file showing such conditions, limitations, and restrictions. The registration shall become effective upon issuance by the commissioner of an order for registration.
 
 ### Subd. 3. Escrow or impoundment of fees and other funds by commissioner.
 
@@ -334,7 +334,7 @@ If no activity occurs with respect to an application for registration for a peri
 
 ### History:
 
-1973 c 612 s 5 ; 1996 c 439 art 2 s 17 ; 2000 c 483 s 42
+1973 c 612 s 5 ; 1996 c 439 art 2 s 17 ; 2000 c 483 s 42 ; 2022 c 93 art 2 s 35
 
 ## 80C.06 PUBLIC OFFERING STATEMENT.
 
@@ -380,7 +380,7 @@ The commissioner may withdraw an amendment application that has not become effec
 
 ### Subdivision 1. Filing; fee.
 
-Within 120 days after the fiscal year end of the registrant, the registrant shall file a report in the form prescribed by rule of the commissioner. A fee of $200 shall accompany the annual report.
+A registration is effective for 12 months from the date the commissioner's order is issued. A registrant must file a report, in the form prescribed by rule of the commissioner, before the end of the registration effective period. A fee of $200 shall accompany the annual report.
 
 ### Subd. 2. Noncompliance.
 
@@ -388,7 +388,7 @@ Failure to file the annual report and pay the fee shall constitute cause for can
 
 ### History:
 
-1973 c 612 s 8 ; 1977 c 9 s 2 ; 1991 c 233 s 47
+1973 c 612 s 8 ; 1977 c 9 s 2 ; 1991 c 233 s 47 ; 2022 c 91 s 1
 
 ## 80C.09 ADVERTISING.
 
