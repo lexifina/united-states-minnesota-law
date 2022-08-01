@@ -434,7 +434,7 @@ The following definitions apply for the purposes of this section only:
 
 (iii) in no market would the combined market share of the involved insurers exceed 12 percent of the total market; and the market share increases by more than two percent of the total market.
 
-For the purpose of this clause, a market means direct written insurance premium in this state for a line of business as contained in the annual statement required to be filed by insurers licensed to do business in this state;
+For the purpose of this clause, a "market" means direct written insurance premium in this state for a line of business as contained in the annual statement required to be filed by insurers licensed to do business in this state;
 
 (5) an acquisition for which a preacquisition notification would be required pursuant to this section due solely to the resulting effect on the ocean marine insurance line of business; and
 
