@@ -136,7 +136,9 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 
 62J.47 | [Repealed, 1999 c 86 art 1 s 83 ]
 
-62J.48 | CRITERIA FOR REIMBURSEMENT.
+CRITERIA FOR AMBULANCE SERVICES REIMBURSEMENT
+
+62J.48 | CRITERIA FOR AMBULANCE SERVICES REIMBURSEMENT.
 
 62J.49 | AMBULANCE SERVICES FINANCIAL DATA.
 
@@ -160,7 +162,7 @@ HEALTH CARE INFORMATION EXCHANGE
 
 62J.4982 | ENFORCEMENT AUTHORITY; COMPLIANCE.
 
-HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT
+HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT; BILLING AND PURCHASING IMPROVEMENT
 
 62J.50 | CITATION AND PURPOSE.
 
@@ -243,6 +245,8 @@ PATIENT PROTECTION ACT
 62J.79 | [Repealed, 1999 c 245 art 2 s 45 ]
 
 62J.80 | RETALIATION.
+
+PRICE TRANSPARENCY; INFORMATION REPORTING
 
 62J.81 | DISCLOSURE OF PAYMENTS FOR HEALTH CARE SERVICES.
 
@@ -676,7 +680,7 @@ The cost of acquisition of medical equipment, and the amount of a capital expend
 
 (6) any new medical technology for which premarket approval has been granted by the United States Food and Drug Administration, excluding implantable and wearable devices.
 
-(g) "Specialty care" includes but is not limited to cardiac, neurology, orthopedic, obstetrics, mental health, chemical dependency, and emergency services.
+(g) "Specialty care" includes but is not limited to cardiac, neurology, orthopedic, obstetrics, mental health, substance use disorder, and emergency services.
 
 ### Subd. 3. Hospital and nursing home moratoria preserved; nursing homes exempt.
 
@@ -688,7 +692,7 @@ Nothing in this section supersedes or limits the applicability of section 144.55
 
 ### Subd. 4a. Expenditure reporting.
 
-Each hospital, outpatient surgical center, diagnostic imaging center, and physician or advanced practice registered nurse clinic shall report annually to the commissioner on all major spending commitments, in the form and manner specified by the commissioner. The report shall include the following information:
+Each hospital, outpatient surgical center, diagnostic imaging center, and physician, advanced practice registered nurse, or physician assistant clinic shall report annually to the commissioner on all major spending commitments, in the form and manner specified by the commissioner. The report shall include the following information:
 
 (1) a description of major spending commitments made during the previous year, including the total dollar amount of major spending commitments and purpose of the expenditures;
 
@@ -778,7 +782,7 @@ For hospitals and outpatient surgical centers, this information shall be include
 
 ### History:
 
-1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2 ; 2020 c 115 art 4 s 3
+1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2 ; 2020 c 115 art 4 s 3 ; 2022 c 58 s 7 ; 2022 c 98 art 4 s 51
 
 62J.19 [Repealed, 1995 c 234 art 8 s 57 ]
 
@@ -818,7 +822,7 @@ The commissioner of health shall adopt rules restricting financial relationships
 
 (3) the discount or reduction in price does not exceed the amount paid directly by the individual for the prescription drug, medical supply, or medical equipment; and
 
-(4) the limited-time free supply or samples are provided by a physician, advanced practice registered nurse, or pharmacist, as provided by the federal Prescription Drug Marketing Act.
+(4) the limited-time free supply or samples are provided by a physician, advanced practice registered nurse, physician assistant, or pharmacist, as provided by the federal Prescription Drug Marketing Act.
 
 For purposes of this paragraph, "prescription drug" includes prescription drugs that are administered through infusion, injection, or other parenteral methods, and related services and supplies.
 
@@ -848,7 +852,7 @@ The commissioner may audit the referral patterns of providers that qualify for e
 
 ### History:
 
-1992 c 549 art 1 s 12 ; 1993 c 247 art 1 s 17 ; 1993 c 345 art 6 s 13 ; 1994 c 625 art 8 s 23 ; 1997 c 225 art 2 s 62 ; 1Sp2003 c 14 art 7 s 12 ; 2004 c 280 s 1 ; 2004 c 288 art 6 s 7 ; 1Sp2019 c 9 art 9 s 1 ; 2020 c 115 art 4 s 4 ; 1Sp2021 c 4 art 3 s 15
+1992 c 549 art 1 s 12 ; 1993 c 247 art 1 s 17 ; 1993 c 345 art 6 s 13 ; 1994 c 625 art 8 s 23 ; 1997 c 225 art 2 s 62 ; 1Sp2003 c 14 art 7 s 12 ; 2004 c 280 s 1 ; 2004 c 288 art 6 s 7 ; 1Sp2019 c 9 art 9 s 1 ; 2020 c 115 art 4 s 4 ; 1Sp2021 c 4 art 3 s 15 ; 2022 c 58 s 8
 
 ## 62J.25 MANDATORY MEDICARE ASSIGNMENT.
 
@@ -1012,7 +1016,7 @@ The information clearinghouse shall provide information on all health plan compa
 
 (3) serve as an advocate for consumers in disputes with health plan companies.
 
-(c) Nothing in this subdivision shall interfere with the ombudsman program established under section 256B.69, subdivision 20 , or other existing ombudsman programs.
+(c) Nothing in this subdivision shall interfere with the ombudsman program established under section 256B.6903 or other existing ombudsman programs.
 
 ### Subd. 4. Coordination.
 
@@ -1020,7 +1024,7 @@ To the extent possible, the commissioner shall coordinate the activities of the 
 
 ### History:
 
-1995 c 234 art 5 s 5 ; 1997 c 225 art 2 s 62 ; 1999 c 245 art 2 s 7 ; 2009 c 173 art 3 s 1
+1995 c 234 art 5 s 5 ; 1997 c 225 art 2 s 62 ; 1999 c 245 art 2 s 7 ; 2009 c 173 art 3 s 1 ; 2022 c 98 art 2 s 1
 
 62J.30 [Repealed, 1995 c 234 art 5 s 24 ]
 
@@ -1202,7 +1206,7 @@ To carry out the duties assigned in sections 62J.301 to 62J.42 , the commissione
 
 (a) The commissioner shall require group purchasers to submit detailed data on total health care spending for each calendar year. Group purchasers shall submit data for the 1993 calendar year by April 1, 1994, and each April 1 thereafter shall submit data for the preceding calendar year.
 
-(b) The commissioner shall require each group purchaser to submit data on revenue, expenses, and member months, as applicable. Revenue data must distinguish between premium revenue and revenue from other sources and must also include information on the amount of revenue in reserves and changes in reserves. Expenditure data must distinguish between costs incurred for patient care and administrative costs. Patient care and administrative costs must include only expenses incurred on behalf of health plan members and must not include the cost of providing health care services for nonmembers at facilities owned by the group purchaser or affiliate. Expenditure data must be provided separately for the following categories and for other categories required by the commissioner: physician services, dental services, other professional services, inpatient hospital services, outpatient hospital services, emergency, pharmacy services and other nondurable medical goods, mental health, and chemical dependency services, other expenditures, subscriber liability, and administrative costs. Administrative costs must include costs for marketing; advertising; overhead; salaries and benefits of central office staff who do not provide direct patient care; underwriting; lobbying; claims processing; provider contracting and credentialing; detection and prevention of payment for fraudulent or unjustified requests for reimbursement or services; clinical quality assurance and other types of medical care quality improvement efforts; concurrent or prospective utilization review as defined in section 62M.02 ; costs incurred to acquire a hospital, clinic, or health care facility, or the assets thereof; capital costs incurred on behalf of a hospital or clinic; lease payments; or any other costs incurred pursuant to a partnership, joint venture, integration, or affiliation agreement with a hospital, clinic, or other health care provider. Capital costs and costs incurred must be recorded according to standard accounting principles. The reports of this data must also separately identify expenses for local, state, and federal taxes, fees, and assessments. The commissioner may require each group purchaser to submit any other data, including data in unaggregated form, for the purposes of developing spending estimates, setting spending limits, and monitoring actual spending and costs. In addition to reporting administrative costs incurred to acquire a hospital, clinic, or health care facility, or the assets thereof; or any other costs incurred pursuant to a partnership, joint venture, integration, or affiliation agreement with a hospital, clinic, or other health care provider; reports submitted under this section also must include the payments made during the calendar year for these purposes. The commissioner shall make public, by group purchaser data collected under this paragraph in accordance with section 62J.321, subdivision 5 . Workers' compensation insurance plans and automobile insurance plans are exempt from complying with this paragraph as it relates to the submission of administrative costs.
+(b) The commissioner shall require each group purchaser to submit data on revenue, expenses, and member months, as applicable. Revenue data must distinguish between premium revenue and revenue from other sources and must also include information on the amount of revenue in reserves and changes in reserves. Expenditure data must distinguish between costs incurred for patient care and administrative costs. Patient care and administrative costs must include only expenses incurred on behalf of health plan members and must not include the cost of providing health care services for nonmembers at facilities owned by the group purchaser or affiliate. Expenditure data must be provided separately for the following categories and for other categories required by the commissioner: physician services, dental services, other professional services, inpatient hospital services, outpatient hospital services, emergency, pharmacy services and other nondurable medical goods, mental health, and substance use disorder services, other expenditures, subscriber liability, and administrative costs. Administrative costs must include costs for marketing; advertising; overhead; salaries and benefits of central office staff who do not provide direct patient care; underwriting; lobbying; claims processing; provider contracting and credentialing; detection and prevention of payment for fraudulent or unjustified requests for reimbursement or services; clinical quality assurance and other types of medical care quality improvement efforts; concurrent or prospective utilization review as defined in section 62M.02 ; costs incurred to acquire a hospital, clinic, or health care facility, or the assets thereof; capital costs incurred on behalf of a hospital or clinic; lease payments; or any other costs incurred pursuant to a partnership, joint venture, integration, or affiliation agreement with a hospital, clinic, or other health care provider. Capital costs and costs incurred must be recorded according to standard accounting principles. The reports of this data must also separately identify expenses for local, state, and federal taxes, fees, and assessments. The commissioner may require each group purchaser to submit any other data, including data in unaggregated form, for the purposes of developing spending estimates, setting spending limits, and monitoring actual spending and costs. In addition to reporting administrative costs incurred to acquire a hospital, clinic, or health care facility, or the assets thereof; or any other costs incurred pursuant to a partnership, joint venture, integration, or affiliation agreement with a hospital, clinic, or other health care provider; reports submitted under this section also must include the payments made during the calendar year for these purposes. The commissioner shall make public, by group purchaser data collected under this paragraph in accordance with section 62J.321, subdivision 5 . Workers' compensation insurance plans and automobile insurance plans are exempt from complying with this paragraph as it relates to the submission of administrative costs.
 
 (c) The commissioner may collect information on:
 
@@ -1216,7 +1220,7 @@ To carry out the duties assigned in sections 62J.301 to 62J.42 , the commissione
 
 ### History:
 
-1993 c 345 art 3 s 10 ; 1994 c 625 art 8 s 28 ; 1995 c 234 art 5 s 11 ; 1Sp2001 c 9 art 16 s 4 ; 2002 c 379 art 1 s 113
+1993 c 345 art 3 s 10 ; 1994 c 625 art 8 s 28 ; 1995 c 234 art 5 s 11 ; 1Sp2001 c 9 art 16 s 4 ; 2002 c 379 art 1 s 113 ; 2022 c 98 art 4 s 51
 
 62J.381 [Repealed, 1Sp2011 c 9 art 2 s 29 ]
 
@@ -1310,11 +1314,13 @@ The commissioner shall monitor the extent to which reimbursement rates for gover
 
 62J.47 [Repealed, 1999 c 86 art 1 s 83 ]
 
-## 62J.48 CRITERIA FOR REIMBURSEMENT.
+## CRITERIA FOR AMBULANCE SERVICES REIMBURSEMENT
+
+## 62J.48 CRITERIA FOR AMBULANCE SERVICES REIMBURSEMENT.
 
 All ambulance services licensed under section 144E.10 are eligible for reimbursement under health plan companies. The commissioner shall require health plan companies to adopt the following reimbursement policies.
 
-(1) All scheduled or prearranged air and ground ambulance transports must be reimbursed if requested by an attending physician or nurse, and, if the person is an enrollee in a health plan company, if approved by a designated representative of a health plan company who is immediately available on a 24-hour basis. The designated representative must be a registered nurse or a physician assistant with at least three years of critical care or trauma experience, or a licensed physician.
+(1) All scheduled or prearranged air and ground ambulance transports must be reimbursed if requested by an attending physician, nurse, or physician assistant, and, if the person is an enrollee in a health plan company, if approved by a designated representative of a health plan company who is immediately available on a 24-hour basis. The designated representative must be a registered nurse or a physician assistant with at least three years of critical care or trauma experience, or a licensed physician.
 
 (2) Reimbursement must be provided for all emergency ambulance calls in which a patient is transported or medical treatment rendered.
 
@@ -1322,7 +1328,7 @@ All ambulance services licensed under section 144E.10 are eligible for reimburse
 
 ### History:
 
-1994 c 625 art 4 s 1 ; 1995 c 234 art 8 s 11 ; 1997 c 199 s 14
+1994 c 625 art 4 s 1 ; 1995 c 234 art 8 s 11 ; 1997 c 199 s 14 ; 2022 c 58 s 9
 
 ## 62J.49 AMBULANCE SERVICES FINANCIAL DATA.
 
@@ -2074,7 +2080,7 @@ The commissioner shall, to the extent possible, seek the advice of the Minnesota
 
 2010 c 336 s 8 ; 2015 c 71 art 8 s 4 ,5; 2021 c 30 art 3 s 4
 
-## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT
+## HEALTH CARE ADMINISTRATIVE SIMPLIFICATION ACT; BILLING AND PURCHASING IMPROVEMENT
 
 ## 62J.50 CITATION AND PURPOSE.
 
@@ -2320,7 +2326,7 @@ All group purchasers that accept paper claim transactions must accept, and healt
 
 (4) the appropriate NCPDP response standard as the electronic acknowledgment.
 
-Health care providers, health care clearinghouses, and group purchasers may send and receive more than one type of standard acknowledgment as mutually agreed upon. The mutually agreed upon acknowledgments must be exchanged electronically. Electronic exchanges of acknowledgments do not include e-mail or facsimile.
+Health care providers, health care clearinghouses, and group purchasers may send and receive more than one type of standard acknowledgment as mutually agreed upon. The mutually agreed upon acknowledgments must be exchanged electronically. Electronic exchanges of acknowledgments do not include email or facsimile.
 
 (f) Each of the transactions described in paragraphs (a) to (e) shall require the use of a single, uniform companion guide to the implementation guides described under Code of Federal Regulations, title 45, part 162. The companion guides will be developed pursuant to subdivision 2.
 
@@ -2822,7 +2828,7 @@ The legislature finds that medical education and research are important to the h
 
 (c) "Commissioner" means the commissioner of health.
 
-(d) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
+(d) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice registered nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
 
 (e) "Sponsoring institution" means a hospital, school, or consortium located in Minnesota that sponsors and maintains primary organizational and financial responsibility for a clinical medical education program in Minnesota and which is accountable to the accrediting body.
 
@@ -2914,7 +2920,7 @@ If federal approval is not received for the formula described in subdivision 4, 
 
 (5) other information the commissioner deems appropriate to evaluate the effectiveness of the use of funds for medical education.
 
-(c) Each year, the commissioner shall provide an annual summary report to the legislature on the implementation of this section.
+(c) Each year, the commissioner shall provide an annual summary report to the legislature on the implementation of this section. This report is exempt from section 144.05, subdivision 7.
 
 ### Subd. 6. Other available funds.
 
@@ -2972,7 +2978,7 @@ The commissioner may review provider groups included in the definition of a clin
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6 ; 2016 c 158 art 2 s 17
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6 ; 2016 c 158 art 2 s 17 ; 2022 c 58 s 170 ; 2022 c 98 art 14 s 1
 
 62J.693 [Repealed, 2013 c 108 art 12 s 109 ]
 
@@ -3186,6 +3192,8 @@ A health plan company or health care provider shall not retaliate or take advers
 
 1998 c 407 art 2 s 18
 
+## PRICE TRANSPARENCY; INFORMATION REPORTING
+
 ## 62J.81 DISCLOSURE OF PAYMENTS FOR HEALTH CARE SERVICES.
 
 ### Subdivision 1. Required disclosure by provider.
@@ -3272,7 +3280,7 @@ For the purposes of this section, "estimate" means the actual price expected to 
 
 ### Subd. 3. Applicability and scope.
 
-Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surgical center, as defined in section 144.696 , subdivision 4, shall provide a written estimate of the cost of a specific service or stay upon the request of a patient, doctor, advanced practice registered nurse, or the patient's representative. The request must include:
+Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surgical center, as defined in section 144.696 , subdivision 4, shall provide a written estimate of the cost of a specific service or stay upon the request of a patient, a doctor, an advanced practice registered nurse, a physician assistant, or the patient's representative. The request must include:
 
 (1) the health coverage status of the patient, including the specific health plan or other health coverage under which the patient is enrolled, if any; and
 
@@ -3300,7 +3308,7 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 
 ### History:
 
-2006 c 255 s 25 ; 2020 c 115 art 4 s 7
+2006 c 255 s 25 ; 2020 c 115 art 4 s 7 ; 2022 c 58 s 10
 
 ## 62J.824 FACILITY FEE DISCLOSURE.
 
