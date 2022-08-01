@@ -158,7 +158,7 @@ WATERCRAFT TITLING
 
 86B.905 | EFFECT OF SUSPENSION OR REVOCATION ON SECURITY INTEREST.
 
-86B.910 | PREVIOUSLY LICENSED WATERCRAFT UNDISCLOSED SECURITY INTERESTS.
+86B.910 | UNDISCLOSED SECURITY INTERESTS.
 
 86B.915 | LIENS ATTACHING TO WATERCRAFT.
 
@@ -2224,7 +2224,7 @@ Suspension or revocation of a certificate of title does not, in itself, affect t
 
 1989 c 335 art 1 s 239 ; 1990 c 391 art 10 s 3
 
-## 86B.910 PREVIOUSLY LICENSED WATERCRAFT UNDISCLOSED SECURITY INTERESTS.
+## 86B.910 UNDISCLOSED SECURITY INTERESTS.
 
 If the commissioner is not satisfied that there are no undisclosed security interests created before the watercraft is initially titled, the commissioner may, in addition to its options under section 86B.830, subdivision 4 , issue a distinctive certificate of title for the watercraft containing the legend: "This watercraft may be subject to an undisclosed lien," and any other information the commissioner prescribes.
 
