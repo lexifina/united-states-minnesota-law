@@ -174,11 +174,11 @@ All persons required to have a license under section 28A.04 shall be classified 
 
 ## 28A.06 EXTENT OF LICENSE.
 
-No person, except as described in sections 27.03 and 27.04 , shall be required to hold more than one license in order to engage in any aspect of food handling described in section 28A.05 provided, that each issued license shall be valid for no more than one place of business, except that a license for a mobile unit or a retail food vehicle, portable structure, or cart is valid statewide and is required to be issued only once each year unless the licensee fails to display the license as required by section 28A.07 or it is a seasonal permanent food stand, seasonal temporary food stand, food cart, or special event food stand as defined in section 157.15 , in which case the duration of the license is restricted by the limitations found in the definitions in section 157.15 .
+No person, except as described in section 27.03 , shall be required to hold more than one license in order to engage in any aspect of food handling described in section 28A.05 provided, that each issued license shall be valid for no more than one place of business, except that a license for a mobile unit or a retail food vehicle, portable structure, or cart is valid statewide and is required to be issued only once each year unless the licensee fails to display the license as required by section 28A.07 or it is a seasonal permanent food stand, seasonal temporary food stand, food cart, or special event food stand as defined in section 157.15 , in which case the duration of the license is restricted by the limitations found in the definitions in section 157.15 .
 
 ### History:
 
-1971 c 339 s 6 ; 2007 c 45 art 1 s 37
+1971 c 339 s 6 ; 2007 c 45 art 1 s 37 ; 2022 c 55 art 1 s 12
 
 ## 28A.065 LICENSE REQUIREMENTS FOR A CARNIVAL, CIRCUS, OR FAIR.
 
@@ -644,7 +644,7 @@ The definition of farmers' market in subdivision 1, paragraph (b), does not proh
 
 (2) directly from the individual's home to the ultimate consumer, to the extent allowed by local ordinance; or
 
-(3) through donation to a community event with the purpose of fund-raising for an individual, or fund-raising for an educational, charitable, or religious organization.
+(3) through donation to a community event with the purpose of fundraising for an individual, or fundraising for an educational, charitable, or religious organization.
 
 (b) If an exempt food product will be delivered to the ultimate consumer upon sale of the food product, the individual who prepared the food product must be the person who delivers the food product to the ultimate consumer.
 
@@ -758,7 +758,7 @@ The Food Safety and Defense Task Force is established to advise the commissioner
 
 (7) one member from the University of Minnesota knowledgeable in food and food safety issues; and
 
-(8) nine members appointed by the governor who are interested in food and food safety, of whom:
+(8) ten members appointed by the governor who are interested in food and food safety, of whom:
 
 (i) two persons are health or food professionals;
 
@@ -766,9 +766,11 @@ The Food Safety and Defense Task Force is established to advise the commissioner
 
 (iii) one person represents a local food inspection agency;
 
-(iv) one person represents a food-oriented consumer group; and
+(iv) one person represents a food-oriented consumer group;
 
-(v) one person represents a Minnesota-based manufacturer of microbial detection equipment and remediation products.
+(v) one person represents a Minnesota-based manufacturer of microbial detection equipment and remediation products; and
+
+(vi) one person is knowledgeable in cybersecurity.
 
 (b) Members shall serve without compensation. Members appointed by the governor shall serve four-year terms.
 
@@ -802,4 +804,4 @@ This section expires June 30, 2027.
 
 ### History:
 
-2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4 ; 2017 c 88 art 2 s 54
+2007 c 45 art 1 s 39 ; 2009 c 94 art 1 s 78 ; 2012 c 244 art 2 s 7 ; 2014 c 286 art 8 s 4 ; 2017 c 88 art 2 s 54 ; 2022 c 95 art 2 s 15
