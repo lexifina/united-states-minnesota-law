@@ -704,7 +704,7 @@ The commissioner shall provide for the periodic inspection and appraisal of all 
 
 ### Subd. 5b. Employee fitness and wellness facilities.
 
-An entity in the executive, legislative, or judicial branch may use space under its control to offer fitness, wellness, or similar classes or activities to its employees, and may allow persons conducting these classes or activities to charge employees a fee to participate. Revenue received by a public entity under this section is appropriated to the entity. This authorization applies to all state space, including property in the Capitol area, and other designated property as defined in rules adopted by the commissioner of public safety. Persons conducting these classes or activities, and participating employees, waive any and all claims of liability against the state for any damage or injury arising from the use of state space for employee fitness and wellness classes or similar classes or activities. Persons conducting these classes or activities agree to indemnify, save, and hold the state, its agents, and employees harmless from any claims or causes of action, including attorney fees incurred by the state that arise from these classes or activities.
+An entity in the executive, legislative, or judicial branch may use space under its control to offer fitness, wellness, or similar classes or activities to its employees, and may allow persons conducting these classes or activities to charge employees a fee to participate. Revenue received by a public entity under this section is appropriated to the entity. This authorization applies to all state space, including property in the Capitol Area, and other designated property as defined in rules adopted by the commissioner of public safety. Persons conducting these classes or activities, and participating employees, waive any and all claims of liability against the state for any damage or injury arising from the use of state space for employee fitness and wellness classes or similar classes or activities. Persons conducting these classes or activities agree to indemnify, save, and hold the state, its agents, and employees harmless from any claims or causes of action, including attorney fees incurred by the state that arise from these classes or activities.
 
 ### Subd. 6. Property leases.
 
@@ -980,7 +980,7 @@ A nonstate entity using the governor's residence must pay the state for all dire
 
 ## 16B.275 CAPITOL AREA CAFETERIAS.
 
-In entering into contracts for operation of cafeterias in the capitol complex, the commissioner must attempt to ensure the department does not receive revenues in excess of those needed to operate and maintain the cafeteria space.
+In entering into contracts for operation of cafeterias in the Capitol complex, the commissioner must attempt to ensure the department does not receive revenues in excess of those needed to operate and maintain the cafeteria space.
 
 ### History:
 
@@ -1246,7 +1246,7 @@ The commissioner shall review agency requests for state buildings and help agenc
 
 ### Subd. 3. Consultation required.
 
-State agencies and other public bodies considering capitol area projects shall consult with the Capitol Area Architectural and Planning Board before developing plans for capital improvements or capital budget proposals for submission to the legislature and governor. The board shall provide to the governor and legislature a statement as to the request's impact upon the capitol area and its compatibility with the comprehensive plan for the capitol area.
+State agencies and other public bodies considering Capitol Area projects shall consult with the Capitol Area Architectural and Planning Board before developing plans for capital improvements or capital budget proposals for submission to the legislature and governor. The board shall provide to the governor and legislature a statement as to the request's impact upon the capitol area and its compatibility with the comprehensive plan for the capitol area.
 
 ### History:
 
@@ -2622,11 +2622,11 @@ A state agency, including an entity defined as a part of the state in section 3.
 
 (a) For purposes of this section and section 16B.87 , the following terms have the meanings given.
 
-(b) "Energy conservation" has the meaning given in section 216B.241, subdivision 1 , paragraph (d).
+(b) "Energy conservation" has the meaning given in section 216B.2402, subdivision 5 .
 
-(c) "Energy conservation improvement" has the meaning given in section 216B.241 , subdivision 1, paragraph (e).
+(c) "Energy conservation improvement" has the meaning given in section 216B.2402, subdivision 6 .
 
-(d) "Energy efficiency" has the meaning given in section 216B.241, subdivision 1 , paragraph (f).
+(d) "Energy efficiency" has the meaning given in section 216B.2402, subdivision 7 .
 
 (e) "Project" means the energy conservation improvements financed by a loan made under this section.
 
@@ -2638,7 +2638,7 @@ The state building energy conservation improvement revolving loan account is est
 
 ### History:
 
-1987 c 365 s 16 ; 1Sp2021 c 4 art 8 s 1
+1987 c 365 s 16 ; 1Sp2021 c 4 art 8 s 1 ; 2022 c 55 art 1 s 11
 
 ## 16B.87 AWARD AND REPAYMENT OF STATE BUILDING ENERGY IMPROVEMENT CONSERVATION LOANS.
 
