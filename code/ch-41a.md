@@ -736,9 +736,9 @@ MS 2018 [Repealed, 1Sp2019 c 1 art 3 s 13 ]
 
 ## 41A.16 ADVANCED BIOFUEL PRODUCTION INCENTIVE.
 
-### Subdivision 1. Eligibility.
+### Subdivision 1. Eligibility for participants on or before April 1, 2023.
 
-(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used to produce an advanced biofuel, except that, if a facility is sited 50 miles or less from the state border, biomass used to produce an advanced biofuel may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility or from within Minnesota. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly advanced biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 1,500 MMbtu of advanced biofuel quarterly.
+(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used to produce an advanced biofuel, except that, if a facility is sited 50 miles or less from the state border, biomass used to produce an advanced biofuel may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility or from within Minnesota. The facility must be located in Minnesota, must begin production at a specific location on or before April 1, 2023, and must not begin operating above 23,750 MMbtu of quarterly advanced biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 1,500 MMbtu of advanced biofuel quarterly.
 
 (b) No payments shall be made for advanced biofuel production that occurs after June 30, 2035, for those eligible biofuel producers under paragraph (a).
 
@@ -796,15 +796,29 @@ All forestry-derived cellulosic biomass used for advanced biofuel production mus
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
 
+### Subd. 7. Eligibility for participants after April 1, 2023.
+
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials may be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location after April 1, 2023, and before June 30, 2025, and must not begin operating above 23,750 MMbtu of quarterly biofuel production before July 1, 2015. Eligible facilities include existing companies and facilities that are adding advanced biofuel production capacity, or retrofitting existing capacity, as well as new companies and facilities. Production of conventional corn ethanol and conventional biodiesel is not eligible. Eligible advanced biofuel facilities must produce at least 23,750 MMbtu of biofuel quarterly.
+
+(b) No payments shall be made for advanced biofuel production that occurs after June 30, 2035, for those eligible biofuel producers under paragraph (a).
+
+(c) An eligible producer of advanced biofuel shall not transfer the producer's eligibility for payments under this section to an advanced biofuel facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+(e) Renewable chemical production for which payment has been received under section 41A.17 , and biomass thermal production for which payment has been received under section 41A.18 , are not eligible for payment under this section.
+
+(f) Biobutanol is eligible under this section.
+
 ### History:
 
-1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6; 2021 c 28 s 15 ,16
+1Sp2015 c 4 art 2 s 58 ; 2016 c 189 art 2 s 18 ; 1Sp2019 c 1 art 3 s 4 -6; 2021 c 28 s 15 ,16; 2022 c 95 art 2 s 18 ,19
 
 ## 41A.17 RENEWABLE CHEMICAL PRODUCTION INCENTIVE.
 
-### Subdivision 1. Eligibility.
+### Subdivision 1. Eligibility for participants on or before April 1, 2023.
 
-(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used to produce a renewable chemical, except that, if a facility is sited 50 miles or less from the state border, biomass used to produce a renewable chemical may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility or from within Minnesota. The facility must be located in Minnesota, must begin production at a specific location by June 30, 2025, and must not begin production of 250,000 pounds of chemicals quarterly before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 250,000 pounds of renewable chemicals quarterly. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
+(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used to produce a renewable chemical, except that, if a facility is sited 50 miles or less from the state border, biomass used to produce a renewable chemical may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility or from within Minnesota. The facility must be located in Minnesota, must begin production at a specific location on or before April 1, 2023, and must not begin production of 250,000 pounds of chemicals quarterly before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 250,000 pounds of renewable chemicals quarterly. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
 
 (b) No payments shall be made for renewable chemical production that occurs after June 30, 2035, for those eligible renewable chemical producers under paragraph (a).
 
@@ -850,15 +864,27 @@ All forestry-derived cellulosic biomass used for renewable chemical production m
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
 
+### Subd. 6. Eligibility for participants after April 1, 2023.
+
+(a) A facility eligible for payment under this program must source at least 80 percent biobased content from Minnesota. For the purposes of this subdivision, "biobased content" means a chemical, polymer, monomer, or plastic that is not sold primarily for use as food, feed, or fuel and that has a biobased percentage of at least 51 percent as determined by testing representative samples using American Society for Testing and Materials specification D6866. If a facility is sited 50 miles or less from the state border, biobased content must be sourced from within a 100-mile radius. Biobased content must be from agricultural or forestry sources or from solid waste. The facility must be located in Minnesota, must begin production at a specific location after April 1, 2023, and before June 30, 2025, and must not begin production of 750,000 pounds or more of chemicals quarterly before January 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible renewable chemical facilities must produce at least 750,000 pounds of renewable chemicals quarterly. Renewable chemicals produced through processes that are fully commercial before January 1, 2000, are not eligible.
+
+(b) No payments shall be made for renewable chemical production that occurs after June 30, 2035, for those eligible renewable chemical producers under paragraph (a).
+
+(c) An eligible producer of renewable chemicals shall not transfer the producer's eligibility for payments under this section to a renewable chemical facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+(e) Advanced biofuel production for which payment has been received under section 41A.16 , and biomass thermal production for which payment has been received under section 41A.18 , are not eligible for payment under this section.
+
 ### History:
 
-1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20; 1Sp2019 c 1 art 3 s 7 -9; 2021 c 28 s 17 ,18
+1Sp2015 c 4 art 2 s 59 ; 2016 c 158 art 1 s 15 ; 2016 c 189 art 2 s 19 ,20; 1Sp2019 c 1 art 3 s 7 -9; 2021 c 28 s 17 ,18; 2022 c 95 art 2 s 20 ,21
 
 ## 41A.18 BIOMASS THERMAL PRODUCTION INCENTIVE.
 
-### Subdivision 1. Eligibility.
+### Subdivision 1. Eligibility for participants on or before April 1, 2023.
 
-(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used for biomass thermal production, except that, if a facility is sited 50 miles or less from the state border, biomass used for biomass thermal production may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility, or from within Minnesota. Biomass must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location by June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 250 MMbtu of biomass thermal quarterly.
+(a) A facility eligible for payment under this section must source from Minnesota at least 80 percent of the biomass used for biomass thermal production, except that, if a facility is sited 50 miles or less from the state border, biomass used for biomass thermal production may be sourced from outside of Minnesota, but only if at least 80 percent of the biomass is sourced from within a 100-mile radius of the facility, or from within Minnesota. Biomass must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location on or before April 1, 2023, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 250 MMbtu of biomass thermal quarterly.
 
 (b) No payments shall be made for biomass thermal production that occurs after June 30, 2035, for those eligible biomass thermal producers under paragraph (a).
 
@@ -906,9 +932,21 @@ All forestry-derived cellulosic biomass used for biomass thermal production must
 
 (b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment shall be made for each claim filed.
 
+### Subd. 6. Eligibility for participants after April 1, 2023.
+
+(a) A facility eligible for payment under this section must source at least 80 percent raw materials from Minnesota. If a facility is sited 50 miles or less from the state border, raw materials should be sourced from within a 100-mile radius. Raw materials must be from agricultural or forestry sources. The facility must be located in Minnesota, must have begun production at a specific location after April 1, 2023, and before June 30, 2025, and must not begin before July 1, 2015. Eligible facilities include existing companies and facilities that are adding production capacity, or retrofitting existing capacity, as well as new companies and facilities. Eligible biomass thermal production facilities must produce at least 250 MMbtu of biomass thermal quarterly.
+
+(b) No payments shall be made for biomass thermal production that occurs after June 30, 2035, for those eligible biomass thermal producers under paragraph (a).
+
+(c) An eligible producer of biomass thermal production shall not transfer the producer's eligibility for payments under this section to a biomass thermal production facility at a different location.
+
+(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+
+(e) Biofuel production for which payment has been received under section 41A.16 , and renewable chemical production for which payment has been received under section 41A.17 , are not eligible for payment under this section.
+
 ### History:
 
-1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21 ; 1Sp2019 c 1 art 3 s 10 -12; 2021 c 28 s 19
+1Sp2015 c 4 art 2 s 60 ; 2016 c 189 art 2 s 21 ; 1Sp2019 c 1 art 3 s 10 -12; 2021 c 28 s 19 ; 2022 c 95 art 2 s 22 ,23
 
 ## 41A.19 REPORT; INCENTIVE PROGRAMS.
 
@@ -980,7 +1018,7 @@ Forest resources that come from land parcels greater than 160 acres must be cert
 
 ### Subd. 2. Eligibility.
 
-(a) A facility eligible for payment under this section must source at least 80 percent of its forest resources raw materials from Minnesota. The facility must be located in Minnesota; must begin construction activities by December 31, 2022, for a specific location; must begin production at a specific location by June 30, 2025; and must not begin operating before January 1, 2022. Eligible facilities must be new OSB construction sites with total capital investment in excess of $250,000,000. Eligible OSB production facilities must produce at least 200,000,000 OSB square feet on a 3/8-inch nominal basis of OSB each year. At least one product produced at the facility should be a wood-based wall or roof structural sheathing panel that has an integrated, cellulose-based paper overlay that serves as a water resistive barrier.
+(a) A facility eligible for payment under this section must source at least 80 percent of its forest resources raw materials from Minnesota. The facility must be located in Minnesota; must begin construction activities by December 31, 2023, for a specific location; must have produced at least one OSB square foot on a 3/8-inch nominal basis at a specific location by June 30, 2026; and must not begin operating before January 1, 2022. Eligible facilities must be new OSB construction sites with total capital investment in excess of $250,000,000. Eligible OSB production facilities must produce at least 50,000,000 OSB square feet on a 3/8-inch nominal basis of OSB each quarter. At least one product produced at the facility should be a wood-based wall or roof structural sheathing panel that has an integrated, cellulose-based paper overlay that serves as a water resistive barrier.
 
 (b) No payments shall be made for OSB production that occurs after June 30, 2036, for those eligible producers under paragraph (a).
 
@@ -1014,4 +1052,4 @@ Forest resources that are purchased to be used at the facility must be in compli
 
 ### History:
 
-1Sp2021 c 14 art 11 s 9
+1Sp2021 c 14 art 11 s 9 ; 2022 c 95 art 2 s 24
