@@ -1564,7 +1564,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (11) an individual who represents one or more issuers with respect to an offer or sale of the issuer's securities if the offer or sale of the securities is exempted by section 80A.46 (11) or 80A.46 (14) and the individual complies with or satisfies each of the following conditions:
 
-(A) the individual (i) would not be deemed disqualified pursuant to section 80A.50 (b)(3)(D)(ii) to (iv); (ii) is not employed by or associated with a broker-dealer; and (iii) has not been the subject of (a) an action, order, or decision by any self-regulatory organization, commodities exchange, or securities exchange resulting in a censure or other sanction within 12 months prior to the offer or sale or (b) a denial, revocation, or restriction of any license or membership by any self-regulatory organization, commodities exchange, or securities exchange that has been effective at any time within 12 months prior to the offer or sale;
+(A) the individual (i) would not be deemed disqualified pursuant to section 80A.50(b)(3)(D)(ii) to (iv); (ii) is not employed by or associated with a broker-dealer; and (iii) has not been the subject of (a) an action, order, or decision by any self-regulatory organization, commodities exchange, or securities exchange resulting in a censure or other sanction within 12 months prior to the offer or sale or (b) a denial, revocation, or restriction of any license or membership by any self-regulatory organization, commodities exchange, or securities exchange that has been effective at any time within 12 months prior to the offer or sale;
 
 (B) neither the individual nor any person associated with the individual handles or takes possession of funds or securities;
 
@@ -1702,7 +1702,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 (A) the Uniform Investment Adviser Law Examination (Series 65); or
 
-(B) the General Securities Representative Examination (Series 7) and the Uniform Combined State Law Examination (Series 66);
+(B) the Uniform Combined State Law Examination (Series 66);
 
 (ii) any other information the administrator may reasonably require.
 
@@ -1720,7 +1720,7 @@ The administrator may waive or modify, in whole or in part, any or all of the re
 
 ### History:
 
-2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4 ; 2017 c 94 art 8 s 6
+2006 c 196 art 1 s 21 ,52; 2013 c 106 s 4 ; 2017 c 94 art 8 s 6 ; 2022 c 93 art 2 s 34
 
 ## 80A.62 SECTION 407; SUCCESSION AND CHANGE IN REGISTRATION OF BROKER-DEALER OR INVESTMENT ADVISER.
 
