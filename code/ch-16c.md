@@ -18,6 +18,8 @@ Section | Headnote
 
 16C.05 | CONTRACT MANAGEMENT; VALIDITY AND REVIEW.
 
+16C.051 | CONTRACTS WITH RUSSIA OR BELARUS.
+
 16C.053 | CONTRACTS WITH VENDORS WHO DISCRIMINATE AGAINST ISRAEL PROHIBITED.
 
 16C.054 | ACCOMMODATION FOR HARD-OF-HEARING IN STATE-FUNDED CAPITAL PROJECTS.
@@ -501,6 +503,36 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 ### History:
 
 1994 c 632 art 3 s 33 ; 1998 c 386 art 1 s 6 ; 1999 c 86 art 1 s 11 ; 1999 c 230 s 1 ; 2000 c 488 art 2 s 1 ; 1Sp2001 c 8 art 2 s 10 ; 1Sp2001 c 10 art 2 s 37 ; 2003 c 130 s 12 ; 1Sp2003 c 1 art 2 s 48 ,49; 2004 c 206 s 7 ; 2007 c 148 art 2 s 35 ,36; 2009 c 101 art 2 s 109 ; 2014 c 187 s 3 ; 2014 c 196 art 1 s 5 ; art 2 s 4
+
+## 16C.051 CONTRACTS WITH RUSSIA OR BELARUS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Belarusian entity" means an institution or company that is headquartered in the Republic of Belarus or has its principal place of business in the Republic of Belarus.
+
+(c) "Russian entity" means an institution or company that is headquartered in the Russian Federation or has its principal place of business in the Russian Federation.
+
+### Subd. 2. Terminating contracts with Russia or Belarus.
+
+(a) All state agencies must:
+
+(1) review existing contracts to determine if any existing contracts are with Russian entities or Belarusian entities;
+
+(2) promptly terminate existing contracts with Russian entities or Belarusian entities as practicable; and
+
+(3) refrain from entering into contracts with Russian entities or Belarusian entities unless the head of the state agency determines that there is no suitable alternative.
+
+(b) Nothing in this section is intended to require or encourage state agencies to terminate or avoid contracts with Minnesota companies or other domestic entities, or to relieve state agencies of any obligations under applicable laws, rules, or regulations related to contracting and procurement.
+
+### Subd. 3. Severability.
+
+The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity does not affect other provisions or applications that can be given effect without the invalid provision or application.
+
+### History:
+
+2022 c 43 s 2
 
 ## 16C.053 CONTRACTS WITH VENDORS WHO DISCRIMINATE AGAINST ISRAEL PROHIBITED.
 
@@ -1360,7 +1392,7 @@ The commissioner of administration shall ensure that a portion of all contracts 
 
 (1) the address for all locations where the service provider operates;
 
-(2) the name, telephone number, and e-mail address for a contact person at each location;
+(2) the name, telephone number, and email address for a contact person at each location;
 
 (3) the capacity of the organization, by location, to provide the services identified in subdivision 1; and
 
@@ -1894,7 +1926,7 @@ As used in sections 16C.32 to 16C.35 , the following terms have the meanings giv
 
 (4) "board" means the state Designer Selection Board, unless the estimated cost of the project is less than $2,000,000, in which case the commissioner may act as the board;
 
-(5) "Capitol Area Architectural and Planning Board" means the board established to govern the Capitol area under chapter 15B;
+(5) "Capitol Area Architectural and Planning Board" means the board established to govern the Capitol Area under chapter 15B;
 
 (6) "commissioner" means the commissioner of administration or the Board of Trustees of the Minnesota State Colleges and Universities, whichever controls a project;
 
@@ -1946,7 +1978,7 @@ As used in sections 16C.32 to 16C.35 , the following terms have the meanings giv
 
 (c) The commissioner may not utilize construction manager at risk contracts for more than five percent of its total projects let, by number, in each of the fiscal years 2006 and 2007, and ten percent of its total projects let, by number, in each fiscal year thereafter, that are funded in whole or in part with proceeds from the sale of state general obligation bonds.
 
-(d) Pursuant to section 16B.31, subdivision 4 , if the project is within the Capitol area, the project shall comply with sections 15B.03, subdivision 3 ; 15B.08, subdivision 2 ; 15B.10 ; and 15B.15, subdivision 4 .
+(d) Pursuant to section 16B.31, subdivision 4 , if the project is within the Capitol Area, the project shall comply with sections 15B.03, subdivision 3 ; 15B.08, subdivision 2 ; 15B.10 ; and 15B.15, subdivision 4 .
 
 (e) The commissioner shall, for each design-build or construction manager at risk contract, make a written determination, including specific findings, indicating whether use of the design-build or construction manager at risk procurement serves the public interest.
 
