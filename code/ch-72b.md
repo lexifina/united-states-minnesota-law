@@ -52,17 +52,17 @@ Section | Headnote
 
 ## 72B.01 PURPOSE AND SCOPE.
 
-It is the purpose of sections 72B.01 to 72B.14 to provide high quality service to insureds and insurance claimants in the state of Minnesota by providing for well trained adjusters and persons engaged in soliciting business for adjusters, who are qualified to deal with the public in the interest of a fair resolution of insurance claims.
+It is the purpose of sections 72B.01 to 72B.136 to provide high quality service to insureds and insurance claimants in the state of Minnesota by providing for well trained adjusters and persons engaged in soliciting business for adjusters, who are qualified to deal with the public in the interest of a fair resolution of insurance claims.
 
 ### History:
 
-1971 c 704 s 1 ; 1979 c 141 s 1 ; 1986 c 444 ; 2010 c 384 s 36
+1971 c 704 s 1 ; 1979 c 141 s 1 ; 1986 c 444 ; 2010 c 384 s 36 ; 2022 c 55 art 1 s 186
 
 ## 72B.02 DEFINITIONS.
 
 ### Subdivision 1. Scope.
 
-For the purposes of sections 72B.01 to 72B.14 the terms defined in this section have the meanings ascribed to them unless the context otherwise requires.
+For the purposes of sections 72B.01 to 72B.136 the terms defined in this section have the meanings ascribed to them unless the context otherwise requires.
 
 ### Subd. 2. Person.
 
@@ -170,7 +170,7 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 ### History:
 
-1971 c 704 s 2 ; 1980 c 456 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1992 c 564 art 1 s 48 ; 2007 c 104 s 20 ; 2009 c 63 s 32 -43,78; 2011 c 95 s 1
+1971 c 704 s 2 ; 1980 c 456 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1992 c 564 art 1 s 48 ; 2007 c 104 s 20 ; 2009 c 63 s 32 -43,78; 2011 c 95 s 1 ; 2022 c 55 art 1 s 186
 
 ## 72B.03 LICENSES.
 
@@ -248,11 +248,11 @@ An "emergency situation" means the occurrence of insured losses of such a number
 
 ### Subd. 3. Payment for services; unlawful practice.
 
-No insurer, agent, or other representative of an insurer nor any adjuster shall pay any fee or other compensation to any person for acting as an adjuster, except to a person duly licensed to so act or to a person not required to be licensed by sections 72B.01 to 72B.14 ; and it shall be unlawful for any person to act as an independent adjuster or a public adjuster who is not duly licensed, or excluded from the licensing requirement.
+No insurer, agent, or other representative of an insurer nor any adjuster shall pay any fee or other compensation to any person for acting as an adjuster, except to a person duly licensed to so act or to a person not required to be licensed by sections 72B.01 to 72B.136; and it shall be unlawful for any person to act as an independent adjuster or a public adjuster who is not duly licensed, or excluded from the licensing requirement.
 
 ### History:
 
-1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2 ; 2014 c 222 art 1 s 12 ; 2019 c 59 s 3
+1971 c 704 s 3 ; 1975 c 359 s 23 ; 1979 c 141 s 2 ; 1986 c 444 ; 1992 c 564 art 1 s 49 ; 1994 c 485 s 58 ; 2009 c 63 s 44,78 ; 2010 c 384 s 37 ; 2011 c 95 s 2 ; 2014 c 222 art 1 s 12 ; 2019 c 59 s 3 ; 2022 c 55 art 1 s 186
 
 72B.04 [Repealed, 2009 c 63 s 77,78; 2010 c 384 s 104 ]
 
@@ -310,7 +310,7 @@ No insurer, agent, or other representative of an insurer nor any adjuster shall 
 
 ### Subd. 3. Bonding.
 
-No initial or renewal public adjuster's license shall be issued to any applicant unless there is on file with the commissioner a good and sufficient surety bond, issued by an insurer authorized to do business in this state. The bond shall be in the amount of $10,000 with the state of Minnesota as obligee, conditioned for the prompt payment to any person entitled thereto, other than a partner or associate of the applicant, of any amounts received by the applicant or to protect any person other than a partner or associate of the applicant from loss resulting from fraud, dishonesty, forgery or theft in connection with the applicant's duties under sections 72B.01 to 72B.14 ; provided, however, that the aggregate liability of the surety to all persons for all losses shall, in no event, exceed the amount of such bond. The bond shall remain in effect during the term of the license, or until the surety is released from liability by the commissioner, or until canceled by the surety. The surety may cancel a bond, without prejudice to any liability which occurred prior to the cancellation, by giving at least 30 days' written notice to the commissioner. In the event that the required bond is terminated, the public adjuster's license shall automatically be suspended until a new bond is filed with the commissioner.
+No initial or renewal public adjuster's license shall be issued to any applicant unless there is on file with the commissioner a good and sufficient surety bond, issued by an insurer authorized to do business in this state. The bond shall be in the amount of $10,000 with the state of Minnesota as obligee, conditioned for the prompt payment to any person entitled thereto, other than a partner or associate of the applicant, of any amounts received by the applicant or to protect any person other than a partner or associate of the applicant from loss resulting from fraud, dishonesty, forgery or theft in connection with the applicant's duties under sections 72B.01 to 72B.136; provided, however, that the aggregate liability of the surety to all persons for all losses shall, in no event, exceed the amount of such bond. The bond shall remain in effect during the term of the license, or until the surety is released from liability by the commissioner, or until canceled by the surety. The surety may cancel a bond, without prejudice to any liability which occurred prior to the cancellation, by giving at least 30 days' written notice to the commissioner. In the event that the required bond is terminated, the public adjuster's license shall automatically be suspended until a new bond is filed with the commissioner.
 
 ### Subd. 4. Examinations.
 
@@ -344,7 +344,7 @@ No initial or renewal public adjuster's license shall be issued to any applicant
 
 ### Subd. 7. Renewal.
 
-An application for renewal of a license issued under sections 72B.01 to 72B.14 shall be on a form prescribed by the commissioner and shall be filed with the commissioner with payment of the renewal fee prior to the expiration date of the license.
+An application for renewal of a license issued under sections 72B.01 to 72B.136 shall be on a form prescribed by the commissioner and shall be filed with the commissioner with payment of the renewal fee prior to the expiration date of the license.
 
 ### Subd. 8. Notice of changes.
 
@@ -360,7 +360,7 @@ All executive officers and directors of a business entity applying for a nonresi
 
 ### History:
 
-2009 c 63 s 45 ,78; 2011 c 95 s 3 -5; 2011 c 108 s 39 ; 2014 c 222 art 1 s 13
+2009 c 63 s 45 ,78; 2011 c 95 s 3 -5; 2011 c 108 s 39 ; 2014 c 222 art 1 s 13 ; 2022 c 55 art 1 s 186
 
 ## 72B.045 CONTINUING EDUCATION.
 
@@ -432,11 +432,11 @@ A licensed crop hail adjuster who has satisfactorily completed the loss adjustme
 
 (c) An emergency independent adjuster's license or registration remains in force for 180 days; such license or registration shall be effective for all catastrophes described in paragraph (a), clauses (1) and (2). Such license or registration may be extended for 180 days.
 
-The commissioner may summarily suspend or revoke the right of any person adjusting in this state under the authority of this section to continue to adjust in this state, if the commissioner finds that that person has engaged in any of the practices forbidden to a licensed adjuster under sections 72B.01 to 72B.14 . Notice of such suspension or revocation may be given personally or by mail sent to the temporary address stated in the registration and to the insurer or independent adjusting company who submitted the independent adjuster information.
+The commissioner may summarily suspend or revoke the right of any person adjusting in this state under the authority of this section to continue to adjust in this state, if the commissioner finds that that person has engaged in any of the practices forbidden to a licensed adjuster under sections 72B.01 to 72B.136. Notice of such suspension or revocation may be given personally or by mail sent to the temporary address stated in the registration and to the insurer or independent adjusting company who submitted the independent adjuster information.
 
 ### History:
 
-1971 c 704 s 6 ; 1986 c 444 ; 2009 c 63 s 48,78 ; 2010 c 384 s 39
+1971 c 704 s 6 ; 1986 c 444 ; 2009 c 63 s 48,78 ; 2010 c 384 s 39 ; 2022 c 55 art 1 s 186
 
 72B.07 [Repealed, 1994 c 485 s 66 ]
 
@@ -450,7 +450,7 @@ The commissioner may place on probation, suspend, revoke, or refuse to issue or 
 
 (2) obtaining or attempting to obtain a license through misrepresentation or fraud providing incorrect, misleading, incomplete, or materially untrue information in the license application;
 
-(3) violating any insurance laws, rules, subpoena, or order of the commissioner or of another state's insurance commissioner or any provision of sections 72B.01 to 72B.14 ;
+(3) violating any insurance laws, rules, subpoena, or order of the commissioner or of another state's insurance commissioner or any provision of sections 72B.01 to 72B.136;
 
 (4) improperly withholding, misappropriating, or converting any money or properties received in the course of doing insurance business;
 
@@ -522,11 +522,11 @@ In the case of any licensee or permit holder who has had a license or permit sus
 
 ### Subd. 9. Civil and criminal liability.
 
-This section shall not relieve a person from civil liability or from criminal prosecution under sections 72B.01 to 72B.14 or any other law of this state.
+This section shall not relieve a person from civil liability or from criminal prosecution under sections 72B.01 to 72B.136 or any other law of this state.
 
 ### History:
 
-1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444 ; 2009 c 63 s 49 -51,78; 2010 c 384 s 40 ; 2014 c 222 art 1 s 14
+1971 c 704 s 8 ; 1979 c 141 s 7 ; 1982 c 424 s 130 ; 1986 c 444 ; 2009 c 63 s 49 -51,78; 2010 c 384 s 40 ; 2014 c 222 art 1 s 14 ; 2022 c 55 art 1 s 186
 
 72B.09 [Repealed, 1976 c 149 s 63 ]
 
@@ -598,13 +598,13 @@ When a damaged vehicle is towed to a motor vehicle repair shop, the storage and 
 
 ## 72B.10 STAFF ADJUSTERS.
 
-A staff adjuster who adjusts losses or claims in this state shall not be subject to the application, licensing, or examination requirements or other qualifications set forth in sections 72B.01 to 72B.14 . Such a staff adjuster shall not, however, engage in any of the practices forbidden to a licensee under section 72B.08, subdivision 1 , clauses (3) through (15). If the commissioner has information, which if true, would establish that a staff adjuster has engaged or is engaging in any such prohibited practices, the commissioner may issue an order for a hearing to determine the facts involved. The order shall fix the time and place for hearing. The staff adjuster and one or more representatives of the insurer or insurers employing the staff adjuster shall make an appearance at the hearing unless the commissioner expressly waives the appearance of one or more such parties. If, following the hearing, the commissioner determines that the staff adjuster has engaged or is engaging in any prohibited practices, the commissioner may impose a fine, not in excess of $500, on the staff adjuster or on the employing insurer or insurers, or on both such parties. In addition, the commissioner may order the employing insurer to suspend the staff adjuster from all duties for such period as the commissioner may deem appropriate.
+A staff adjuster who adjusts losses or claims in this state shall not be subject to the application, licensing, or examination requirements or other qualifications set forth in sections 72B.01 to 72B.136. Such a staff adjuster shall not, however, engage in any of the practices forbidden to a licensee under section 72B.08, subdivision 1 , clauses (3) through (15). If the commissioner has information, which if true, would establish that a staff adjuster has engaged or is engaging in any such prohibited practices, the commissioner may issue an order for a hearing to determine the facts involved. The order shall fix the time and place for hearing. The staff adjuster and one or more representatives of the insurer or insurers employing the staff adjuster shall make an appearance at the hearing unless the commissioner expressly waives the appearance of one or more such parties. If, following the hearing, the commissioner determines that the staff adjuster has engaged or is engaging in any prohibited practices, the commissioner may impose a fine, not in excess of $500, on the staff adjuster or on the employing insurer or insurers, or on both such parties. In addition, the commissioner may order the employing insurer to suspend the staff adjuster from all duties for such period as the commissioner may deem appropriate.
 
 Any final order of the commissioner shall be subject to judicial review. Any hearing or judicial review under this section shall be in accordance with the contested case provisions of chapter 14.
 
 ### History:
 
-1971 c 704 s 10 ; 1979 c 141 s 8 ; 1982 c 424 s 130 ; 1986 c 444 ; 2013 c 135 art 1 s 2
+1971 c 704 s 10 ; 1979 c 141 s 8 ; 1982 c 424 s 130 ; 1986 c 444 ; 2013 c 135 art 1 s 2 ; 2022 c 55 art 1 s 186
 
 ## 72B.105 RECORDS OF INDEPENDENT ADJUSTERS TO BE RETAINED.
 
@@ -652,11 +652,11 @@ The commissioner may, by order, require any licensee or permit holder to produce
 
 ## 72B.12 RULES.
 
-The commissioner may promulgate rules to carry out the purpose of sections 72B.01 to 72B.14 , pursuant to chapter 14.
+The commissioner may promulgate rules to carry out the purpose of sections 72B.01 to 72B.136, pursuant to chapter 14.
 
 ### History:
 
-1971 c 704 s 12 ; 1982 c 424 s 130 ; 1985 c 248 s 70
+1971 c 704 s 12 ; 1982 c 424 s 130 ; 1985 c 248 s 70 ; 2022 c 55 art 1 s 186
 
 ## 72B.13 ACTING WITHIN CONTRACT AND LAW.
 
