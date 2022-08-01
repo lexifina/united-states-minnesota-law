@@ -44,7 +44,7 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 
 
 ### Subd. 4. Food.
 
-"Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients.
+"Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients, except that edible cannabinoid products, as defined in section 151.72, subdivision 1 , paragraph (c), are not food.
 
 ### Subd. 5. Frozen food.
 
@@ -86,7 +86,7 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 
 
 ### History:
 
-2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34
+2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34 ; 2022 c 98 art 13 s 1
 
 ## 34A.012 EXCLUSIONS.
 
