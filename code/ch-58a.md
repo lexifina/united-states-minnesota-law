@@ -156,7 +156,7 @@ This subdivision is subject to final approval by the United States Department of
 
 ### Subd. 13. Residential mortgage loan.
 
-"Residential mortgage loan" means a loan primarily for personal, family, or household use that is secured by a mortgage, deed of trust, or other equivalent consensual security interest on a dwelling, as defined in United States Code, title 15, section 1602 (w), or residential real estate upon which a dwelling is constructed or intended to be constructed.
+"Residential mortgage loan" means a loan primarily for personal, family, or household use that is secured by a mortgage, deed of trust, or other equivalent consensual security interest on a dwelling, as defined in United States Code, title 15, section 1602(w), or residential real estate upon which a dwelling is constructed or intended to be constructed.
 
 ### Subd. 14. Residential real estate.
 
