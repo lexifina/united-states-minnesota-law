@@ -256,7 +256,7 @@ All providers of services, including but not limited to "skilled nursing facilit
 
 ### Subd. 24. Qualified long-term care insurance policy.
 
-"Qualified long-term care insurance policy" means a policy that meets the requirements of Section 7702B of the Internal Revenue Code, as amended, and this chapter.
+"Qualified long-term care insurance policy" means a policy that meets the requirements of section 7702B of the Internal Revenue Code, as amended, and this chapter.
 
 ### Subd. 25. Qualified long-term care services.
 
@@ -312,7 +312,7 @@ A qualified long-term care insurance policy shall not pay or reimburse expenses 
 
 ### Subd. 5. Activities of daily living.
 
-A qualified long-term care insurance policy shall take into account at least five of the activities of daily living in making the determination of whether an individual is chronically ill. Assessments of activities of daily living and cognitive impairment must be performed by a licensed or certified professional, such as a physician, nurse, or social worker.
+A qualified long-term care insurance policy shall take into account at least five of the activities of daily living in making the determination of whether an individual is chronically ill. Assessments of activities of daily living and cognitive impairment must be performed by a licensed or certified professional, such as a physician, physician assistant, nurse, or social worker.
 
 ### Subd. 6. Appeals process.
 
@@ -320,7 +320,7 @@ A qualified long-term care insurance policy must include a clear description of 
 
 ### History:
 
-1997 c 71 art 1 s 2 ; 2000 c 483 s 17
+1997 c 71 art 1 s 2 ; 2000 c 483 s 17 ; 2022 c 58 s 16
 
 ## 62S.021 LONG-TERM CARE INSURANCE; INITIAL FILING.
 
@@ -526,7 +526,7 @@ This policy provides coverage in the form of a fixed dollar indemnity benefit fo
 
 (Activities of daily living and cognitive impairment shall be used to measure an insured's need for long-term care and must be defined and described as part of the outline of coverage.)
 
-(Any benefit screens must be explained in this section. If these screens differ for different benefits, explanation of the screen should accompany each benefit description. If an attending physician, advanced practice registered nurse, or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too must be specified. If activities of daily living (ADLs) are used to measure an insured's need for long-term care, then these qualifying criteria or screens must be explained.)
+(Any benefit screens must be explained in this section. If these screens differ for different benefits, explanation of the screen should accompany each benefit description. If an attending physician, advanced practice registered nurse, physician assistant, or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too must be specified. If activities of daily living (ADLs) are used to measure an insured's need for long-term care, then these qualifying criteria or screens must be explained.)
 
 (10) LIMITATIONS AND EXCLUSIONS:
 
@@ -580,7 +580,7 @@ The outline of coverage must include the inflation protection information requir
 
 ### History:
 
-1997 c 71 art 1 s 8 ; 2006 c 255 s 37 ; 2006 c 282 art 17 s 3 ; 2020 c 115 art 4 s 16
+1997 c 71 art 1 s 8 ; 2006 c 255 s 37 ; 2006 c 282 art 17 s 3 ; 2020 c 115 art 4 s 16 ; 2022 c 58 s 17
 
 ## 62S.081 REQUIRED DISCLOSURE OF RATING PRACTICES TO CONSUMERS.
 
@@ -958,7 +958,7 @@ With regard to life insurance policies that provide an accelerated benefit for l
 
 ### Subd. 5b. Benefit triggers.
 
-Activities of daily living and cognitive impairment must be used to measure an insured's need for long-term care and must be described in the policy or certificate in a separate paragraph and must be labeled "Eligibility for the Payment of Benefits." Any additional benefit triggers must also be explained in this section. If these triggers differ for different benefits, explanation of the trigger must accompany each benefit description. If an attending physician, advanced practice registered nurse, or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too shall be specified.
+Activities of daily living and cognitive impairment must be used to measure an insured's need for long-term care and must be described in the policy or certificate in a separate paragraph and must be labeled "Eligibility for the Payment of Benefits." Any additional benefit triggers must also be explained in this section. If these triggers differ for different benefits, explanation of the trigger must accompany each benefit description. If an attending physician, advanced practice registered nurse, physician assistant, or other specified person must certify a certain level of functional dependency in order to be eligible for benefits, this too shall be specified.
 
 ### Subd. 6. Qualified long-term care insurance policy.
 
@@ -966,7 +966,7 @@ A qualified long-term care insurance policy must include a disclosure statement 
 
 ### History:
 
-1997 c 71 art 1 s 20 ; 2006 c 255 s 43 ; 2006 c 282 art 17 s 9 ; 2008 c 344 s 26 -28; 2020 c 115 art 4 s 17
+1997 c 71 art 1 s 20 ; 2006 c 255 s 43 ; 2006 c 282 art 17 s 9 ; 2008 c 344 s 26 -28; 2020 c 115 art 4 s 17 ; 2022 c 58 s 18
 
 ## 62S.21 PROHIBITION AGAINST POSTCLAIMS UNDERWRITING.
 
@@ -976,7 +976,7 @@ All applications for long-term care insurance policies or certificates, except t
 
 ### Subd. 2. Medication information required.
 
-If an application for long-term care insurance contains a question which asks whether the applicant has had medication prescribed by a physician or advanced practice registered nurse, it must also ask the applicant to list the medication that has been prescribed. If the medications listed in the application were known by the insurer, or should have been known at the time of application, to be directly related to a medical condition for which coverage would otherwise be denied, then the policy or certificate shall not be rescinded for that condition.
+If an application for long-term care insurance contains a question which asks whether the applicant has had medication prescribed by a physician, advanced practice registered nurse, or physician assistant, it must also ask the applicant to list the medication that has been prescribed. If the medications listed in the application were known by the insurer, or should have been known at the time of application, to be directly related to a medical condition for which coverage would otherwise be denied, then the policy or certificate shall not be rescinded for that condition.
 
 ### Subd. 3. Language required.
 
@@ -1014,7 +1014,7 @@ An insurer or other entity selling or issuing long-term care insurance benefits 
 
 ### History:
 
-1997 c 71 art 1 s 21 ; 2020 c 115 art 4 s 18
+1997 c 71 art 1 s 21 ; 2020 c 115 art 4 s 18 ; 2022 c 58 s 19
 
 ## 62S.22 MINIMUM STANDARDS FOR HOME HEALTH AND COMMUNITY CARE BENEFITS.
 
@@ -1832,7 +1832,7 @@ For purposes of this section, the following terms have the meanings given them:
 
 The term "chronically ill individual" does not include an individual otherwise meeting these requirements unless within the preceding 12-month period a licensed health care practitioner has certified that the individual meets these requirements.
 
-(c) "Licensed health care practitioner" means a physician, as defined in section 1861(r)(1) of the Social Security Act, an advanced practice registered nurse, a registered professional nurse, licensed social worker, or other individual who meets requirements prescribed by the Secretary of the Treasury.
+(c) "Licensed health care practitioner" means a physician, as defined in section 1861(r)(1) of the Social Security Act, an advanced practice registered nurse, a physician assistant, a registered professional nurse, a licensed social worker, or other individual who meets requirements prescribed by the Secretary of the Treasury.
 
 (d) "Maintenance or personal care services" means any care the primary purpose of which is the provision of needed assistance with any of the disabilities as a result of which the individual is a chronically ill individual, including the protection from threats to health and safety due to severe cognitive impairment.
 
@@ -1856,7 +1856,7 @@ Qualified long-term care insurance contracts must include a clear description of
 
 ### History:
 
-2008 c 344 s 35 ; 2020 c 115 art 4 s 19
+2008 c 344 s 35 ; 2020 c 115 art 4 s 19 ; 2022 c 58 s 20
 
 ## 62S.27 FILING REQUIREMENT.
 
@@ -2110,7 +2110,7 @@ Subdivision 1 does not apply to life insurance policies or riders containing acc
 
 ## 62S.312 CONSUMER PROTECTION STANDARDS FOR LONG-TERM CARE PARTNERSHIP POLICIES.
 
-To qualify as a long-term care partnership policy under this chapter, long-term care insurance policies must meet the requirements for being tax qualified as defined in section 7702B(b) of the Internal Revenue Code and meet certain consumer protection requirements in Section 6021(a)(1)(B)(5)(A) of the Deficit Reduction Act of 2005, Public Law 109-171, which are taken from the National Association of Insurance Commissioners (NAIC) Model Act and Regulation of 2000. Insurance carriers must certify for each policy form to be included in the long-term care partnership that the form complies with the requirements of the NAIC Model Act and Regulation of 2000 as implemented in sections 62S.05 to 62S.11 ; 62S.13 to 62S.18 ; 62S.19 ; 62S.20, subdivisions 1 to 5; 62S.21 ; 62S.22 ; 62S.24 ; 62S.25 ; 62S.266 ; 62S.28 ; 62S.29 ; 62S.30 ; and 62S.31 .
+To qualify as a long-term care partnership policy under this chapter, long-term care insurance policies must meet the requirements for being tax qualified as defined in section 7702B(b) of the Internal Revenue Code and meet certain consumer protection requirements in section 6021(a)(1)(B)(5)(A) of the Deficit Reduction Act of 2005, Public Law 109-171, which are taken from the National Association of Insurance Commissioners (NAIC) Model Act and Regulation of 2000. Insurance carriers must certify for each policy form to be included in the long-term care partnership that the form complies with the requirements of the NAIC Model Act and Regulation of 2000 as implemented in sections 62S.05 to 62S.11 ; 62S.13 to 62S.18 ; 62S.19 ; 62S.20, subdivisions 1 to 5; 62S.21 ; 62S.22 ; 62S.24 ; 62S.25 ; 62S.266 ; 62S.28 ; 62S.29 ; 62S.30 ; and 62S.31 .
 
 ### History:
 
