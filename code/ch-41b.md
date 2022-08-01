@@ -296,9 +296,13 @@ The authority must make technical assistance available to potential lenders and 
 
 The authority shall submit quarterly reports to the governor and the legislative committees and divisions with jurisdiction over agriculture and capital investment that provide an estimate of when funding for the authority's state bond-financed loan programs is projected to be exhausted.
 
+### Subd. 10. Timely decisions.
+
+When feasible, the authority must make a decision on a completed loan application submitted by a borrower or eligible agricultural lender within ten business days.
+
 ### History:
 
-1986 c 398 art 6 s 4 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 396 art 1 s 13 ,14,31; 1991 c 332 s 1 -3; 1Sp2001 c 2 s 67 ; 1Sp2003 c 4 s 1 ; 2009 c 101 art 2 s 109 ; 5Sp2020 c 3 art 5 s 3
+1986 c 398 art 6 s 4 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1987 c 396 art 1 s 13 ,14,31; 1991 c 332 s 1 -3; 1Sp2001 c 2 s 67 ; 1Sp2003 c 4 s 1 ; 2009 c 101 art 2 s 109 ; 5Sp2020 c 3 art 5 s 3 ; 2022 c 95 art 2 s 25
 
 ## 41B.026 TELEPHONE OR ELECTRONIC MEETING.
 
@@ -958,7 +962,7 @@ To be eligible for this program, a borrower must:
 
 (3) demonstrate an ability to repay the loan; and
 
-(4) have received at least 50 percent of average annual gross income from farming for the past three years.
+(4) have received at least 25 percent of annual gross income from farming in the past year.
 
 ### Subd. 4. Loans.
 
@@ -976,7 +980,7 @@ To be eligible for this program, a borrower must:
 
 ### History:
 
-1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2
+1998 c 383 s 32 ; 2002 c 379 art 1 s 17 ; 2007 c 45 art 1 s 52 ; 2015 c 44 s 27 -29; 1Sp2015 c 4 art 2 s 69 -71; 2019 c 4 s 1 ,2; 2020 c 71 art 2 s 1 ,2; 2022 c 95 art 3 s 1
 
 ## 41B.048 AGROFORESTRY LOAN PROGRAM.
 
