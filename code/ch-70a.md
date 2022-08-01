@@ -322,15 +322,15 @@ Every rate service organization shall supply without discrimination any services
 
 A rate service organization applying for a license as required by section 70A.13, subdivision 1 , shall include with its application:
 
-(a) a copy of its constitution, charter, articles of organization, agreement, association or incorporation, and a copy of its bylaws, plan of operation and any other rules or regulations governing the conduct of its business;
+(1) a copy of its constitution, charter, articles of organization, agreement, association or incorporation, and a copy of its bylaws, plan of operation and any other rules or regulations governing the conduct of its business;
 
-(b) a list of its members and subscribers;
+(2) a list of its members and subscribers;
 
-(c) the name and address of one or more residents of this state upon whom notices, process affecting it or orders of the commissioner may be served;
+(3) the name and address of one or more residents of this state upon whom notices, process affecting it or orders of the commissioner may be served;
 
-(d) a statement showing its technical qualifications for acting in the capacity for which it seeks a license; and
+(4) a statement showing its technical qualifications for acting in the capacity for which it seeks a license; and
 
-(e) any other relevant information and documents that the commissioner may require.
+(5) any other relevant information and documents that the commissioner may require.
 
 ### Subd. 2. Change of circumstances.
 
@@ -346,7 +346,7 @@ Licenses issued pursuant to this section shall remain in effect until the licens
 
 ### Subd. 5. Amendments to constitution and bylaws.
 
-Any amendment to a document filed under subdivision 1(a) shall be filed within 30 days of its adoption. Failure to comply with this subsection shall be a ground for revocation of the license granted under subdivision 3.
+Any amendment to a document filed under subdivision 1, clause (1), shall be filed within 30 days of its adoption. Failure to comply with this subsection shall be a ground for revocation of the license granted under subdivision 3.
 
 ### History:
 
