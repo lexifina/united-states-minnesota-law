@@ -162,7 +162,7 @@ As used in this section, "commissioner" means the commissioner of employment and
 
 ### Subd. 2. Assistance.
 
-Criteria and requirements must be locally established with the approval of the commissioner. Local plans must specify the type of assistance to be provided to eligible organizations. Within the limits of the available grant amounts, assistance may be provided as loans with or without interest and as forgivable loans. The criteria must, at a minimum, specify that an organization receiving a forgivable loan must remain in the local community a minimum of five years after the date of the loan, after which the amount of loan forgiveness must follow a schedule provided by the commissioner for an additional five years. Loans made under this section must not be used to refinance debt that existed on the date of the disaster. Repayment of loan amounts is made to the local community consistent with subdivision 6. All assistance awards under this section must meet the requirements of section 116J.8731, subdivision 8 .
+Criteria and requirements must be locally established with the approval of the commissioner. Local plans must specify the type of assistance to be provided to eligible organizations. Within the limits of the available grant amounts, assistance may be provided as loans with or without interest and as forgivable loans. The criteria must, at a minimum, specify that an organization receiving a forgivable loan must remain in the local community a minimum of five years after the date of the loan, after which the amount of loan forgiveness must follow a schedule provided by the commissioner for an additional five years. Loans made under this section must not be used to refinance debt that existed on the date of the disaster. Repayment of loan amounts is made to the local community consistent with subdivision 6. All assistance awards under this section must meet the requirements of section 116J.8731, subdivision 9 .
 
 ### Subd. 3. Eligible organizations.
 
@@ -184,7 +184,7 @@ Any repayments of loans to the local government unit under this section shall be
 
 ### History:
 
-2008 c 247 s 7 ; 2011 c 67 s 3 ,4; 2012 c 187 art 1 s 5 ; 1Sp2012 c 1 art 1 s 17 ,18
+2008 c 247 s 7 ; 2011 c 67 s 3 ,4; 2012 c 187 art 1 s 5 ; 1Sp2012 c 1 art 1 s 17 ,18; 2022 c 55 art 1 s 4
 
 ## 12A.08 HEALTH.
 
@@ -308,7 +308,7 @@ Notwithstanding sections 115C.08, subdivision 4 , and 115C.09, subdivision 3i , 
 
 ### Subdivision 1. Public infrastructure.
 
-The Public Facilities Authority may make grants to local units of government to assist with the cost of rehabilitation and replacement of publicly owned infrastructure, including storm sewers, wastewater systems, municipal utility services, and drinking water systems. The grants must be used for costs related to the disaster for damage that occurred on or after the date of the disaster. A general fund appropriation may be used for grants to assess underground wastewater and storm water collection systems for damages related to the disaster or for feasibility studies to address the possibility of extending municipal service to residential areas with septic systems damaged as a result of the disaster.
+The Public Facilities Authority may make grants to local units of government to assist with the cost of rehabilitation and replacement of publicly owned infrastructure, including storm sewers, wastewater systems, municipal utility services, and drinking water systems. The grants must be used for costs related to the disaster for damage that occurred on or after the date of the disaster. A general fund appropriation may be used for grants to assess underground wastewater and stormwater collection systems for damages related to the disaster or for feasibility studies to address the possibility of extending municipal service to residential areas with septic systems damaged as a result of the disaster.
 
 ### Subd. 2. Waivers authorized.
 
