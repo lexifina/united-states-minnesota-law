@@ -692,7 +692,7 @@ If an enrollee obtains coverage from a new health plan company and the health pl
 
 (2) the number of prior authorization requests for which an adverse determination was issued and sorted by: (i) health care service; (ii) whether the adverse determination was appealed; and (iii) whether the adverse determination was upheld or reversed on appeal;
 
-(3) the number of prior authorization requests that were submitted electronically and not by facsimile or e-mail or other method pursuant to section 62J.497 ; and
+(3) the number of prior authorization requests that were submitted electronically and not by facsimile or email or other method pursuant to section 62J.497 ; and
 
 (4) the reasons for prior authorization denial including but not limited to:
 
