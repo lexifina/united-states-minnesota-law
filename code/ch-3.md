@@ -298,7 +298,7 @@ SETTLEMENT OF CLAIMS
 
 3.7381 | LOSS, DAMAGE, OR DESTRUCTION OF PROPERTY; STATE INSTITUTIONS; CORRECTIONAL FACILITIES.
 
-3.739 | INJURY OR DEATH OF CONDITIONALLY RELEASED INMATE.
+3.739 | INJURY OR DEATH OF CERTAIN INMATES OR PERSONS.
 
 3.7391 | PURPOSE.
 
@@ -345,6 +345,8 @@ SETTLEMENT OF CLAIMS
 3.755 | DAMAGE BY ESCAPING INMATES.
 
 3.756 | MISDEMEANOR.
+
+3.757 | RELEASE OF OPIOID-RELATED CLAIMS.
 
 3.76 | [Repealed, 1976 c 331 s 42 ]
 
@@ -538,7 +540,7 @@ INDIAN AFFAIRS
 
 CONTINUITY OF THE LEGISLATURE
 
-3.93 | DEFINITIONS.
+3.93 | DEFINITION.
 
 3.94 | PLACE OF SESSION.
 
@@ -1047,8 +1049,6 @@ A person who fraudulently alters the engrossed copy or enrollment of a bill whic
 ### History:
 
 2010 c 389 art 10 s 1 ; 1Sp2021 c 14 art 11 s 2
-
-NOTE: The amendment to this section by Laws 2021, First Special Session chapter 14, article 11, section 2, is effective beginning with the 2022 legislative session. Laws 2021, First Special Session chapter 14, article 11, section 2, the effective date.
 
 ## 3.195 REPORTS TO THE LEGISLATURE.
 
@@ -1568,7 +1568,7 @@ MS 2010 [Expired, 2007 c 148 art 2 s 2 ]
 
 (i) the name of the project and a project description;
 
-(ii) the name, telephone number, members of the board or equivalent governing body, and e-mail address of the funding recipient and, when applicable, the website address where the public can directly access detailed information on the recipient's receipt and use of money for the project;
+(ii) the name, telephone number, members of the board or equivalent governing body, and email address of the funding recipient and, when applicable, the website address where the public can directly access detailed information on the recipient's receipt and use of money for the project;
 
 (iii) the amount and source of funding, including the fiscal year of the appropriation;
 
@@ -1932,7 +1932,7 @@ The limitation imposed by this subdivision on individual claimants includes dama
 
 The total liability of the state and its employees acting within the scope of their employment on any claim of whatever matter arising from the issuance and sale of securities by the state shall not exceed:
 
-(a) $100,000 to any one person or
+(a) $100,000 to any one person; or
 
 (b) $500,000 to all claimants in respect of the securities of the same series.
 
@@ -2126,7 +2126,7 @@ The procedure established by this section is exclusive of all other legal, equit
 
 2016 c 148 art 3 s 2
 
-## 3.739 INJURY OR DEATH OF CONDITIONALLY RELEASED INMATE.
+## 3.739 INJURY OR DEATH OF CERTAIN INMATES OR PERSONS.
 
 ### Subdivision 1. Permissible claims.
 
@@ -2512,6 +2512,38 @@ A person who knowingly and willfully presents, or attempts to present, a false o
 
 1957 c 899 s 19 ; 1986 c 444 ; 1988 c 469 art 1 s 1
 
+## 3.757 RELEASE OF OPIOID-RELATED CLAIMS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Municipality" has the meaning provided in section 466.01, subdivision 1 .
+
+(c) "Opioid litigation" means any civil litigation, demand, or settlement in lieu of litigation alleging unlawful conduct related to the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids.
+
+(d) "Released claim" means any cause of action or other claim that has been released in a statewide opioid settlement agreement, including matters identified as a released claim as that term or a comparable term is defined in a statewide opioid settlement agreement.
+
+(e) "Settling defendant" means Johnson & Johnson, AmerisourceBergen Corporation, Cardinal Health, Inc., and McKesson Corporation, as well as related subsidiaries, affiliates, officers, directors, and other related entities specifically named as a released entity in a statewide opioid settlement agreement.
+
+(f) "Statewide opioid settlement agreement" means an agreement, including consent judgments, assurances of discontinuance, and related agreements or documents, between the attorney general, on behalf of the state, and a settling defendant, to provide or allocate remuneration for conduct related to the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids.
+
+### Subd. 2. Release of claims.
+
+(a) No municipality shall have the authority to assert, file, or enforce a released claim against a settling defendant.
+
+(b) Any claim in pending opioid litigation filed by a municipality against a settling defendant that is within the scope of a released claim is extinguished by operation of law.
+
+(c) The attorney general shall have authority to appear or intervene in opioid litigation where a municipality has asserted, filed, or enforced a released claim against a settling defendant and release with prejudice any released claims.
+
+(d) This section does not limit any causes of action, claims, or remedies, nor the authority to assert, file, or enforce such causes of action, claims, or remedies, by a party other than a municipality.
+
+(e) This section does not limit any causes of action, claims, or remedies, nor the authority to assert, file, or enforce such causes of action, claims, or remedies by a municipality against entities and individuals other than a released claim against a settling defendant.
+
+### History:
+
+2022 c 53 s 1
+
 3.76 [Repealed, 1976 c 331 s 42 ]
 
 3.761 [Renumbered 15.471 ]
@@ -2694,7 +2726,7 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 [Repealed, 1995 c 248 art 2 s 8 ]
 
-### Subd. 1a. Definitions.
+### Subd. 1a. Definition.
 
 "Commission" means the Legislative Coordinating Commission or a legislative commission established by the coordinating commission, as provided in section 3.305, subdivision 6 , to exercise the powers and discharge the duties of the coordinating commission under this section or other law requiring action by the coordinating commission on matters of public employment or compensation.
 
@@ -3324,8 +3356,6 @@ The members of the commission and its staff shall be reimbursed for all expenses
 
 1Sp2021 c 14 art 11 s 4
 
-NOTE: Appointing authorities for the commission must make initial appointments by January 15, 2022. The speaker of the house must designate one member of the commission to convene the first meeting of the commission by July 1, 2022. The first report of the commission under Minnesota Statutes, section 3.8855, subdivision 7, is due on December 15, 2022. Laws 2021, First Special Session chapter 14, article 11, section 4, the effective date.
-
 3.886 MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
 3.887 MS 1998 [Repealed, 1995 c 248 art 2 s 6 ]
@@ -3610,7 +3640,7 @@ the Upper Sioux Community;
 
 the Lower Sioux Community;
 
-the Shakopee-Mdewankanton Sioux Community;
+the Shakopee Mdewakanton Sioux Community;
 
 the Prairie Island Mdewakanton Dakota Community;
 
@@ -3874,9 +3904,9 @@ The governor, the attorney general, and the governor's designated representative
 
 ## CONTINUITY OF THE LEGISLATURE
 
-## 3.93 DEFINITIONS.
+## 3.93 DEFINITION.
 
-As used in sections 3.93 to 3.96 "attack" means an action or series of actions taken by an enemy of the United States resulting in substantial damage or injury to persons or property in this state through sabotage, bombs, missiles, shellfire, or atomic, radiological, chemical, bacteriological, or biological means.
+As used in sections 3.93 to 3.96 , "attack" means an action or series of actions taken by an enemy of the United States resulting in substantial damage or injury to persons or property in this state through sabotage, bombs, missiles, shellfire, or atomic, radiological, chemical, bacteriological, or biological means.
 
 ### History:
 
