@@ -38,13 +38,7 @@ For purposes of this chapter, the following terms have the meanings given to the
 
 ### Subd. 3. Dealer.
 
-(a) Subject to the exceptions in paragraph (b), a "dealer" means any person who buys, sells, solicits, or markets bullion products or investments in bullion products to consumers and:
-
-(1) is incorporated, registered, domiciled, or otherwise located in this state;
-
-(2) has a dealer representative located in this state; or
-
-(3) does business with a consumer at a location in this state, or delivers or ships a bullion product or makes a payment to a consumer at an address in this state, unless the transaction occurs when the consumer is at a business location outside of this state.
+(a) Subject to the exceptions in paragraph (b), a "dealer" means any person who buys, sells, solicits, or markets bullion products or investments in bullion products to consumers and conducts Minnesota transactions.
 
 (b) A dealer does not include any of the following persons:
 
@@ -56,7 +50,7 @@ For purposes of this chapter, the following terms have the meanings given to the
 
 (4) an auctioneer who auctions bullion products on behalf of an owner, if the auctioneer does not take title or ownership of the bullion products, or the operator of an Internet website that allows users to offer the sale of bullion products through that website, does not set the price, is not the seller of record, and does not take possession of any bullion products to be offered;
 
-(5) a person who engages only in transactions at no more than 12 trade shows per year in this state where the consumer is present and the transaction is made at the trade show; or
+(5) a person who engages only in transactions at no more than 12 trade shows per year where the consumer is present and the transaction is made at the trade show; or
 
 (6) a federally or state-chartered bank, bank and trust, savings bank, savings association, or credit union or any operating subsidiary of them.
 
@@ -67,6 +61,24 @@ For purposes of this chapter, the following terms have the meanings given to the
 ### Subd. 5. Commissioner.
 
 "Commissioner" means the commissioner of commerce.
+
+### Subd. 5a. Minnesota transaction.
+
+"Minnesota transaction" means a bullion product transaction conducted:
+
+(1) by a dealer that is incorporated, registered, domiciled, or otherwise located in Minnesota;
+
+(2) by a dealer representative at a location in Minnesota;
+
+(3) between a dealer and a consumer who lives in Minnesota; or
+
+(4) between a dealer and a Minnesota consumer when the transaction involves:
+
+(i) delivering or shipping a bullion product to an address in Minnesota;
+
+(ii) delivering to or shipping from a precious metal depository on behalf of a Minnesota resident; or
+
+(iii) making payment to a consumer or receiving a payment from a consumer at an address in Minnesota, unless the transaction occurs when the consumer is at a business location outside of Minnesota.
 
 ### Subd. 6. Owner.
 
@@ -82,13 +94,13 @@ For purposes of this chapter, the following terms have the meanings given to the
 
 ### History:
 
-2013 c 85 art 6 s 4 ; 2013 c 120 s 1 ; 2016 c 134 s 1
+2013 c 85 art 6 s 4 ; 2013 c 120 s 1 ; 2016 c 134 s 1 ; 2022 c 75 s 1 ,2
 
 ## 80G.02 REGISTRATION.
 
 ### Subdivision 1. Registration required.
 
-It is unlawful for a dealer or dealer representative to solicit, market, buy, sell, or deliver bullion products or investments in bullion products to a consumer without being registered by the commissioner as provided for in this chapter. A dealer must submit an application to register itself and each of its dealer representatives within 45 days of reaching $25,000 in the aggregate of bullion product transactions with consumers between July 1 and June 30 of any year, as determined by the transactions' sale or purchase prices. Once a dealer is required to register itself and its dealer representatives, the dealer must thereafter renew its registration and the registration of each of its dealer representatives in accordance with this chapter, regardless of the aggregate annual amount of transactions, unless the person ceases to be a dealer. A dealer representative may not buy, sell, solicit, or market bullion products or investments in bullion products on behalf of a dealer unless the dealer is properly registered with the commissioner under this section.
+It is unlawful for a dealer or dealer representative to conduct a Minnesota transaction without being registered by the commissioner as provided for in this chapter. A dealer must submit an application to register itself and each of its dealer representatives within 45 days of reaching $25,000 in the aggregate of Minnesota transactions between July 1 and June 30 of any year, as determined by the transactions' sale or purchase prices. Once a dealer is required to register itself and its dealer representatives, the dealer must thereafter renew its registration and the registration of each of its dealer representatives in accordance with this chapter unless the person ceases to be a dealer. A dealer representative may not buy, sell, solicit, or market bullion products or investments in bullion products on behalf of a dealer unless the dealer is properly registered with the commissioner under this section.
 
 ### Subd. 2. Registration obligations.
 
@@ -102,7 +114,7 @@ The application and renewal forms shall include the following information, as ap
 
 (2) if a dealer is doing business under any name other than the dealer's legal name, documentation that the assumed name has been properly filed with the secretary of state or appropriate government office;
 
-(3) the dealer's primary telephone number, e-mail address, and website domain name used or intended to be used by the dealer and its dealer representatives to buy, sell, solicit, market, or deliver to consumers bullion products or investments in bullion products;
+(3) the dealer's primary telephone number, email address, and website domain name used or intended to be used by the dealer and its dealer representatives to buy, sell, solicit, market, or deliver to consumers bullion products or investments in bullion products;
 
 (4) the disclosure of all criminal convictions by any court, including military courts, within the last ten years, except those relating to misdemeanor traffic citations and misdemeanor convictions involving driving under the influence, driving while intoxicated, driving without a license, reckless driving, or driving with a suspended or revoked license, and juvenile offenses, for the dealer and each officer and owner of the dealer and for each of its dealer representatives;
 
@@ -114,7 +126,7 @@ The application and renewal forms shall include the following information, as ap
 
 ### Subd. 4. Notice of change in registration information.
 
-A dealer must provide the commissioner written notice of a change in the dealer's name, assumed names, doing business as names, business addresses, including all business addresses at which it or its dealer representatives conduct business, owners, e-mail addresses, website domain names, or primary telephone number used by it or its dealer representatives to buy, sell, solicit, or market to consumers bullion products or investments in bullion products no later than 30 days after the change occurs.
+A registered dealer must provide the commissioner written notice of a change in the dealer's name, assumed names, doing business as names, business addresses, including all business addresses at which it or its dealer representatives conduct business, owners, email addresses, website domain names, or primary telephone number used by it or its dealer representatives to buy, sell, solicit, or market to consumers bullion products or investments in bullion products no later than 30 days after the change occurs.
 
 ### Subd. 5. Registration fee.
 
@@ -128,7 +140,7 @@ A dealer must provide the commissioner written notice of a change in the dealer'
 
 ### History:
 
-2013 c 85 art 6 s 4 ; 2013 c 120 s 2 ; 2016 c 134 s 2
+2013 c 85 art 6 s 4 ; 2013 c 120 s 2 ; 2016 c 134 s 2 ; 2022 c 75 s 3 ,4
 
 ## 80G.03 REGISTRATION DENIAL, NONRENEWAL, REVOCATION, AND SUSPENSION.
 
@@ -150,7 +162,7 @@ The commissioner may, by order, suspend, revoke, or refuse to issue or renew a d
 
 ### Subd. 2. Dealer responsibility for actions of dealer representatives.
 
-The commissioner may take action against a dealer for any violations of this chapter by its dealer representatives conducting activities on behalf of or at the direction of the dealer. The commissioner may also take action against the dealer representative.
+The commissioner may take action against a dealer for any violations of this chapter by its dealer representatives conducting Minnesota transactions on behalf of or at the direction of the dealer. The commissioner may also take action against the dealer representative.
 
 ### Subd. 3. Other authority of the commissioner.
 
@@ -162,13 +174,13 @@ A revocation of a registration prohibits the dealer or dealer representatives fr
 
 ### History:
 
-2013 c 120 s 3 ; 2016 c 134 s 3
+2013 c 120 s 3 ; 2016 c 134 s 3 ; 2022 c 75 s 5
 
 ## 80G.04 CRIMINAL CONVICTIONS.
 
 ### Subdivision 1. Dealer registration precluded.
 
-The commissioner must deny an application for registration or renewal of a dealer, or revoke such registration, if the bullion coin dealer or its owners or officers have within the last ten years been convicted in any court of any financial crime or other crime involving fraud or theft.
+The commissioner must deny an application for registration or renewal of a dealer, or revoke such registration, if the bullion product dealer or its owners or officers have within the last ten years been convicted in any court of any financial crime or other crime involving fraud or theft.
 
 ### Subd. 2. Dealer representative registration precluded.
 
@@ -176,13 +188,13 @@ The commissioner must deny an application for registration or renewal of a deale
 
 ### History:
 
-2013 c 120 s 4 ; 2016 c 134 s 4
+2013 c 120 s 4 ; 2016 c 134 s 4 ; 2022 c 75 s 6
 
 ## 80G.05 SCREENING.
 
 ### Subdivision 1. Screening process required.
 
-Each dealer must establish procedures to screen each of its owners and officers and each of its dealer representatives prior to submitting the application to the commissioner for initial registration and at each renewal. The results of such screenings shall be kept on file by the dealer and, if requested by the commissioner, provided to the commissioner as part of the initial registration and all renewal registrations.
+Each registered dealer must establish procedures to screen each of its owners and officers and each of its dealer representatives prior to submitting the application to the commissioner for initial registration and at each renewal. The results of such screenings shall be kept on file by the dealer and, if requested by the commissioner, provided to the commissioner as part of the initial registration and all renewal registrations.
 
 ### Subd. 2. Initial screening.
 
@@ -194,19 +206,19 @@ The screening process for the renewal of a registration must include a national 
 
 ### History:
 
-2013 c 120 s 5 ; 2016 c 134 s 5
+2013 c 120 s 5 ; 2016 c 134 s 5 ; 2022 c 75 s 7
 
 ## 80G.06 SURETY BOND.
 
 ### Subdivision 1. Surety bond requirement.
 
-(a) Every dealer shall maintain a current, valid surety bond issued by a surety company admitted to do business in Minnesota in an amount based on the transactions conducted with Minnesota consumers (purchases from and sales to consumers at retail) during the 12-month period prior to registration, or renewal, whichever is applicable.
+(a) Every dealer shall maintain a current, valid surety bond issued by a surety company admitted to do business in Minnesota in an amount based on the Minnesota transactions during the 12-month period prior to registration, or renewal, whichever is applicable.
 
 (b) The amount of the surety bond shall be as specified in the table below:
 
 Transaction Amount in Preceding 12-month Period | Surety Bond Required
 
-$0 to $200,000 | $25,000
+$25,000 to $200,000 | $25,000
 
 $200,000.01 to $500,000 | $50,000
 
@@ -218,19 +230,19 @@ Over $2,000,000 | $200,000
 
 ### Subd. 2. Action on bond permitted.
 
-A consumer injured in money or property by a dealer's or dealer representative's failure to provide bullion products that the consumer has paid for or failure to remit money or goods owed to the consumer in connection with the consumer's sale of bullion products may file a claim with the surety and if the claim is not paid, is authorized to bring an action based on the bond and recover against the surety. The commissioner or attorney general may also file a claim and bring an action on the bond and recover against the surety on behalf of a consumer so injured.
+A consumer involved in a Minnesota transaction who is injured in money or property by a dealer's or dealer representative's failure to comply with this chapter may file a claim with the surety and if the claim is not paid, is authorized to bring an action based on the bond and recover against the surety. The commissioner or attorney general may also file a claim and bring an action on the bond and recover against the surety on behalf of a consumer so injured.
 
 ### History:
 
-2013 c 120 s 6 ; 2016 c 134 s 6 ; 1Sp2021 c 4 art 3 s 19
+2013 c 120 s 6 ; 2016 c 134 s 6 ; 1Sp2021 c 4 art 3 s 19 ; 2022 c 75 s 8 ,9
 
 ## 80G.07 PROHIBITED CONDUCT.
 
 ### Subdivision 1. Sales practices.
 
-No dealer or dealer representative shall:
+When conducting a Minnesota transaction, a dealer or dealer representative must not:
 
-(1) prior to a transaction regarding bullion products, or concurrent with the delivery thereof, fail to provide to the consumer an invoice, which, in a clear and conspicuous manner, discloses the dealer's registration number, the Department of Commerce's e-mail address and telephone number, the sale or purchase price, the quantity of the bullion products, and specifically identifies and describes the bullion products, as well as their precious metal content, but only if it differs from the precious metal content specified by a government mint issuing the product and struck on the product, or if the product is not issued by a government mint;
+(1) prior to a transaction regarding bullion products, or concurrent with the delivery thereof, fail to provide to the consumer an invoice, which, in a clear and conspicuous manner, discloses the dealer's registration number, the Department of Commerce's email address and telephone number, the sale or purchase price, the quantity of the bullion products, and specifically identifies and describes the bullion products, as well as their precious metal content, but only if it differs from the precious metal content specified by a government mint issuing the product and struck on the product, or if the product is not issued by a government mint;
 
 (2) fail to investigate any consumer complaint and retain records of all consumer complaints, the results of its investigations, and the dealer's response and resolution of the complaint;
 
@@ -266,7 +278,7 @@ No dealer or dealer representative shall:
 
 ### History:
 
-2013 c 120 s 7 ; 2016 c 134 s 7
+2013 c 120 s 7 ; 2016 c 134 s 7 ; 2022 c 75 s 10
 
 ## 80G.08 CRIMINAL VIOLATION.
 
@@ -336,8 +348,8 @@ The commissioner may not be required to post a bond in an action or proceeding u
 
 ## 80G.11 NOTIFICATION TO COMMISSIONER.
 
-A dealer must notify the commissioner of any dealer representative termination within ten days of the termination if the termination is based in whole or in part on a violation of this chapter.
+A registered dealer must notify the commissioner of any dealer representative termination within ten days of the termination if the termination is based in whole or in part on a violation of this chapter.
 
 ### History:
 
-1Sp2021 c 4 art 3 s 20
+1Sp2021 c 4 art 3 s 20 ; 2022 c 75 s 11
