@@ -202,7 +202,7 @@ This section applies to meetings of entities described in section 13D.01, subdiv
 
 (2) a committee, subcommittee, board, department, or commission of an entity listed in clause (1).
 
-### Subd. 2. Members are present for quorum, participation.
+### Subd. 2. Members are present for quorum; participation.
 
 Each member of a body participating in a meeting by interactive technology is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
 
@@ -242,7 +242,7 @@ A meeting governed by this section and section 13D.01 , subdivisions 1, 2, 4, an
 
 (5) all votes are conducted by roll call, so each member's vote on each issue can be identified and recorded.
 
-### Subd. 2. Members are present for quorum, participation.
+### Subd. 2. Members are present for quorum; participation.
 
 Each member of the body participating in a meeting by telephone or interactive technology is considered present at the meeting for purposes of determining a quorum and participating in all proceedings.
 
@@ -442,7 +442,7 @@ An action to enforce the penalty in subdivision 1 may be brought by any person i
 
 ## 13D.065 USE OF SOCIAL MEDIA.
 
-The use of social media by members of a public body does not violate this chapter so long as the social media use is limited to exchanges with all members of the general public. For purposes of this section, e-mail is not considered a type of social media.
+The use of social media by members of a public body does not violate this chapter so long as the social media use is limited to exchanges with all members of the general public. For purposes of this section, email is not considered a type of social media.
 
 ### History:
 
