@@ -1,0 +1,3 @@
+# LICENSES AND BUSINESS REGULATIONS
+
+(h) All Class A parking lots located within the Downtown DT1 zoning district shall post at all points of entry a Minneapolis Police Department no trespassing sign of dimensions as approved by the Minneapolis Police Department. Additionally, at least one (1) no trespassing sign shall be visible from any point in the lot. (82-Or-162, § 2, 8-13-82; 84-Or-149, § 1, 8-10-84; 86-Or-118, § 1, 5-23-86; 87-Or-088, § 1, 5-22-87; Pet. No. 251179, § 208, 12-29-89; 2001-Or-105, § 8, 9-14-01; 2005-Or-033, § 1, 4-29-05; 2005-Or-055, § 1, 7-1-05; 2013-Or-202, § 7, 12-6-13; Ord. No. 2023-039, § 15, 5-25-23)
