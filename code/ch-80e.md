@@ -172,7 +172,7 @@ If a manufacturer furnishes a new part to a dealer at no cost or at a reduced co
 
 ### Subd. 4. Retail rate for labor.
 
-(a) Compensation for warranty labor must equal the dealer's effective nonwarranty labor rate multiplied by the time allowances recognized by the manufacturer to compensate its dealers for warranty work. The effective nonwarranty labor rate is determined by dividing the total customer labor charges for qualifying nonwarranty repairs in the repair orders submitted under subdivision 2 by the total number of labor hours that generated those sales. Compensation for warranty labor must include reasonable diagnostic time for repairs performed under this section.
+(a) Compensation for warranty labor must equal the dealer's effective nonwarranty labor rate multiplied by the time guide used by the dealer for nonwarranty customer-paid service repair orders. If no time guide exists for a warranty repair, compensation for warranty labor must equal the dealer's effective nonwarranty labor rate multiplied by the time actually spent to complete the repair order and must not be less than the time charged to retail customers for the same or similar work performed. The effective nonwarranty labor rate is determined by dividing the total customer labor charges for qualifying nonwarranty repairs in the repair orders submitted under subdivision 2 by the total number of labor hours that generated those sales. Compensation for warranty labor must include all diagnostic time for repairs performed under this section, including but not limited to all time spent communicating with the manufacturer's technical assistance or external manufacturer source in order to provide a warranty repair, and must not be less than the time charged to retail customers for the same or similar work performed.
 
 (b) A manufacturer may disapprove a dealer's effective nonwarranty labor rate if:
 
@@ -234,7 +234,7 @@ It is a violation of this section for any new motor vehicle manufacturer to fail
 
 ### History:
 
-2018 c 203 s 1
+2018 c 203 s 1 ; 2023 c 57 art 4 s 4
 
 ## 80E.045 RECALL REPAIRS; MANUFACTURER AND DEALER OBLIGATIONS.
 
