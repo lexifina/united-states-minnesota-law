@@ -50,6 +50,8 @@ Section | Headnote
 
 8.31 | ADDITIONAL DUTIES OF ATTORNEY GENERAL.
 
+8.315 | CONSUMER LITIGATION FUND.
+
 8.32 | CONSUMER AFFAIRS.
 
 8.33 | REPRESENTATION OF CONSUMER AND SMALL BUSINESS INTEREST IN PUBLIC UTILITY MATTERS.
@@ -367,6 +369,32 @@ The courts of this state are vested with jurisdiction to appoint an administrato
 ### History:
 
 1947 c 587 s 8 ; 1957 c 821 s 10 ; 1965 c 51 s 70 ; 1967 c 302 s 1 ; 1969 c 6 s 41 ; 1973 c 35 s 50 ; 1973 c 155 s 1 -5; 1974 c 524 s 2 -8; 1980 c 509 s 125 ; 1985 c 248 s 2 ; 1986 c 444 ; 1987 c 366 s 1 -4; 1987 c 384 art 2 s 2 ; 1989 c 304 s 129 ; 1989 c 335 art 4 s 5 ,6; 1992 c 377 s 1 ; 1992 c 504 s 1 ; 1996 c 305 art 1 s 139
+
+## 8.315 CONSUMER LITIGATION FUND.
+
+### Subdivision 1. Establishment.
+
+The consumer litigation account is established in the special revenue fund in the state treasury.
+
+### Subd. 2. Disbursements from account.
+
+The attorney general may authorize disbursements from the consumer litigation account for the following purposes related to multistate consumer litigation:
+
+(1) payment of the costs of litigation, investigation, administration, or settlement of any matter related to the duties and authorities provided by this chapter, federal law, or common law as it pertains to consumer litigation;
+
+(2) cost-share payments subject to agreements entered into with other states, governmental entities, law enforcement agencies, or federal agencies in furtherance of litigation, investigation, administration, or settlement of any matter that pertains to consumer litigation;
+
+(3) retention of expert witnesses, professional or technical services, consultants, specialists, mediators, or necessary services related to litigation, investigation, administration, or settlement of any matter that pertains to consumer litigation; and
+
+(4) document review, issue coding, electronic data hosting, or discovery-related costs, including reasonable costs for services incurred by a state agency if related to litigation or an investigation pertaining to consumer litigation in which the state is a party and the attorney general determines it is beneficial to the state to authorize such payments.
+
+### Subd. 3. Reporting.
+
+The attorney general shall report annually by October 15 to the chairs and ranking minority members of the committees in the senate and the house of representatives with jurisdiction over state government finance on activities funded through money disbursed from the consumer litigation account during the prior fiscal year. The report must include an accounting of the starting balance and ending balance of the consumer litigation account for the relevant reporting period and a summary description of all disbursements from the account, along with the purpose of any disbursements.
+
+### History:
+
+2023 c 62 art 2 s 28
 
 ## 8.32 CONSUMER AFFAIRS.
 
