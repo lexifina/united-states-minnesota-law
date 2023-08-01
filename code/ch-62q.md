@@ -52,7 +52,7 @@ HIGH DEDUCTIBLE HEALTH PLANS
 
 62Q.14 | RESTRICTIONS ON ENROLLEE SERVICES.
 
-62Q.145 | ABORTION AND SCOPE OF PRACTICE.
+62Q.145 | MS 2022 [Repealed, 2023 c 70 art 4 s 113 ]
 
 62Q.16 | MIDMONTH TERMINATION PROHIBITED.
 
@@ -104,7 +104,11 @@ HIGH DEDUCTIBLE HEALTH PLANS
 
 62Q.45 | COVERAGE FOR OUT-OF-AREA PRIMARY CARE.
 
+62Q.451 | UNRESTRICTED ACCESS TO SERVICES FOR THE DIAGNOSIS, MONITORING, AND TREATMENT OF RARE DISEASES.
+
 62Q.46 | PREVENTIVE ITEMS AND SERVICES.
+
+62Q.465 | MENTAL HEALTH PARITY AND SUBSTANCE ABUSE ACCOUNTABILITY OFFICE.
 
 62Q.47 | ALCOHOLISM, MENTAL HEALTH, AND CHEMICAL DEPENDENCY SERVICES.
 
@@ -112,7 +116,11 @@ HIGH DEDUCTIBLE HEALTH PLANS
 
 62Q.472 | SCREENING AND TESTING FOR OPIOIDS.
 
+62Q.473 | BIOMARKER TESTING.
+
 62Q.48 | COST-SHARING IN PRESCRIPTION INSULIN DRUGS.
+
+62Q.481 | COST-SHARING FOR PRESCRIPTION DRUGS AND RELATED MEDICAL SUPPLIES TO TREAT CHRONIC DISEASE.
 
 62Q.49 | ENROLLEE COST SHARING; NEGOTIATED PROVIDER PAYMENTS.
 
@@ -123,6 +131,10 @@ HIGH DEDUCTIBLE HEALTH PLANS
 62Q.52 | DIRECT ACCESS TO OBSTETRIC AND GYNECOLOGIC SERVICES.
 
 62Q.521 | POSTNATAL CARE.
+
+62Q.522 | COVERAGE OF CONTRACEPTIVE METHODS AND SERVICES.
+
+62Q.523 | COVERAGE FOR PRESCRIPTION CONTRACEPTIVES; SUPPLY REQUIREMENTS.
 
 62Q.525 | COVERAGE FOR OFF-LABEL DRUG USE.
 
@@ -144,7 +156,7 @@ HIGH DEDUCTIBLE HEALTH PLANS
 
 62Q.55 | EMERGENCY SERVICES.
 
-62Q.556 | UNAUTHORIZED PROVIDER SERVICES.
+62Q.556 | CONSUMER PROTECTIONS AGAINST BALANCE BILLING.
 
 62Q.56 | CONTINUITY OF CARE.
 
@@ -162,7 +174,7 @@ HIGH DEDUCTIBLE HEALTH PLANS
 
 62Q.67 | DISCLOSURE OF COVERED DURABLE MEDICAL EQUIPMENT.
 
-62Q.675 | HEARING AIDS; PERSONS 18 OR YOUNGER.
+62Q.675 | HEARING AIDS.
 
 62Q.676 | MEDICATION THERAPY MANAGEMENT.
 
@@ -362,13 +374,17 @@ MS 2012 [Renumbered subd 2b]
 
 (16) provider reimbursement rates, including rates of reimbursement for mental health and substance use disorder services in primary care.
 
+### Subd. 6b. No Surprises Act.
+
+"No Surprises Act" means Division BB of the Consolidated Appropriations Act, 2021, which amended Title XXVII of the Public Health Service Act, Public Law 116-260, and any amendments to and any federal guidance or regulations issued under this act.
+
 ### Subd. 7. Primary care provider.
 
 "Primary care provider" means a health care professional who specializes in the practice of family medicine, general internal medicine, obstetrics and gynecology, or general pediatrics and is a licensed physician, a licensed and certified advanced practice registered nurse, or a licensed physician assistant.
 
 ### History:
 
-1994 c 625 art 2 s 14 ; 1995 c 234 art 2 s 2 -6; art 3 s 5; 1997 c 225 art 2 s 37 -39,62; 1998 c 254 art 1 s 15 ; 2001 c 215 s 26 ; 2004 c 268 s 7 ; 2005 c 17 art 1 s 14 ; art 3 s 2; 2013 c 84 art 1 s 60 -67; 1Sp2019 c 9 art 8 s 12
+1994 c 625 art 2 s 14 ; 1995 c 234 art 2 s 2 -6; art 3 s 5; 1997 c 225 art 2 s 37 -39,62; 1998 c 254 art 1 s 15 ; 2001 c 215 s 26 ; 2004 c 268 s 7 ; 2005 c 17 art 1 s 14 ; art 3 s 2; 2013 c 84 art 1 s 60 -67; 1Sp2019 c 9 art 8 s 12 ; 2023 c 70 art 2 s 23
 
 ## 62Q.02 APPLICABILITY OF CHAPTER.
 
@@ -392,9 +408,13 @@ Each health plan company shall comply with the federal Health Insurance Portabil
 
 Each health plan company shall comply with the Affordable Care Act to the extent that it imposes a requirement that applies in this state but is not required under the laws of this state. This section does not require compliance with any provision of the Affordable Care Act before the effective date provided for that provision in the Affordable Care Act. The commissioner shall enforce this subdivision.
 
+### Subd. 3. Compliance with 2021 federal law.
+
+Each health plan company, health provider, and health facility shall comply with the No Surprises Act, including any federal regulations adopted under the act, to the extent that the act imposes requirements that apply in this state but are not required under the laws of this state. This subdivision does not require compliance with any provision of the No Surprises Act before the effective date provided for that provision in the No Surprises Act. The commissioner shall enforce this subdivision.
+
 ### History:
 
-1997 c 175 art 4 s 2 ; 2013 c 84 art 1 s 68
+1997 c 175 art 4 s 2 ; 2013 c 84 art 1 s 68 ; 2023 c 70 art 2 s 24
 
 ## HIGH DEDUCTIBLE HEALTH PLANS
 
@@ -564,7 +584,7 @@ Upon receipt of the plan, the commissioner of health shall provide a copy to the
 
 ## 62Q.096 CREDENTIALING OF PROVIDERS.
 
-If a health plan company has initially credentialed, as providers in its provider network, individual providers employed by or under contract with an entity that:
+(a) If a health plan company has initially credentialed, as providers in its provider network, individual providers employed by or under contract with an entity that:
 
 (1) is authorized to bill under section 256B.0625, subdivision 5 ;
 
@@ -574,11 +594,27 @@ If a health plan company has initially credentialed, as providers in its provide
 
 (4) is under contract with the health plan company to provide mental health services, the health plan company must continue to credential at least the same number of providers from that entity, as long as those providers meet the health plan company's credentialing standards.
 
-A health plan company shall not refuse to credential these providers on the grounds that their provider network has a sufficient number of providers of that type.
+(b) In order to ensure timely access by patients to mental health services, between July 1, 2023, and June 30, 2025, a health plan company must credential and enter into a contract for mental health services with any provider of mental health services that:
+
+(1) meets the health plan company's credential requirements. For purposes of credentialing under this paragraph, a health plan company may waive credentialing requirements that are not directly related to quality of care in order to ensure patient access to providers from underserved communities or to providers in rural areas;
+
+(2) seeks to receive a credential from the health plan company;
+
+(3) agrees to the health plan company's contract terms. The contract shall include payment rates that are usual and customary for the services provided;
+
+(4) is accepting new patients; and
+
+(5) is not already under a contract with the health plan company under a separate tax identification number or, if already under a contract with the health plan company, has provided notice to the health plan company of termination of the existing contract.
+
+(c) A health plan company shall not refuse to credential these providers on the grounds that their provider network has:
+
+(1) a sufficient number of providers of that type, including but not limited to the provider types identified in paragraph (a); or
+
+(2) a sufficient number of providers of mental health services in the aggregate.
 
 ### History:
 
-1998 c 407 art 8 s 4 ; 2021 c 30 art 17 s 3
+1998 c 407 art 8 s 4 ; 2021 c 30 art 17 s 3 ; 2023 c 57 art 2 s 40
 
 NOTE: The amendment to this section by Laws 2021, chapter 30, article 17, section 3, is effective upon federal approval. The commissioner of human services shall notify the revisor of statutes when federal approval is obtained. Laws 2021, chapter 30, article 17, section 114.
 
@@ -624,11 +660,11 @@ A health plan company, or a vendor of risk management services as defined under 
 
 ## 62Q.1055 CHEMICAL DEPENDENCY.
 
-All health plan companies shall use the assessment criteria in Minnesota Rules, parts 9530.6600 to 9530.6655 , when assessing and placing enrollees for chemical dependency treatment.
+All health plan companies shall use the assessment criteria in section 245G.05 when assessing and treating enrollees for chemical dependency treatment.
 
 ### History:
 
-1995 c 234 art 2 s 22 ; 2016 c 158 art 1 s 214
+1995 c 234 art 2 s 22 ; 2016 c 158 art 1 s 214 ; 2023 c 50 art 2 s 2
 
 ## 62Q.106 DISPUTE RESOLUTION BY COMMISSIONER.
 
@@ -710,13 +746,7 @@ No health plan company may restrict the choice of an enrollee as to where the en
 
 1994 c 625 art 2 s 22
 
-## 62Q.145 ABORTION AND SCOPE OF PRACTICE.
-
-Health plan company policies related to scope of practice for allied independent health providers, midlevel practitioners as defined in section 144.1501, subdivision 1 , and other nonphysician health care professionals must comply with the requirements governing the performance of abortions in section 145.412, subdivision 1 .
-
-### History:
-
-1995 c 234 art 2 s 25 ; 1997 c 183 art 2 s 20 ; 1Sp2003 c 14 art 7 s 88 ; 2018 c 182 art 1 s 108
+62Q.145 MS 2022 [Repealed, 2023 c 70 art 4 s 113 ]
 
 ## 62Q.16 MIDMONTH TERMINATION PROHIBITED.
 
@@ -1102,6 +1132,8 @@ An employer may provide a health plan permitted under this section to its employ
 
 (d) For the purpose of this subdivision, supportive and stabilizing services include at a minimum, transportation, child care, cultural, and linguistic services where appropriate.
 
+[See Note.]
+
 ### Subd. 2. Application.
 
 (a) Any provider may apply to the commissioner for designation as an essential community provider by submitting an application form developed by the commissioner.
@@ -1144,7 +1176,53 @@ By January 1, 1996, the commissioner shall adopt rules for establishing essentia
 
 ### History:
 
-1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4 ; 2013 c 108 art 12 s 10 ; 2016 c 158 art 2 s 24
+1994 c 625 art 4 s 6 ; 1995 c 234 art 2 s 26 ; 1996 c 451 art 2 s 1 ,2; 1997 c 225 art 2 s 42 ; 1999 c 239 s 33 ; 2000 c 340 s 1 ,2; 2001 c 170 s 3 ; 2003 c 100 s 1 ; 1Sp2003 c 14 art 7 s 22 ,23; 2004 c 279 art 9 s 1 ; 2006 c 212 art 3 s 4 ; 2007 c 50 s 1 ,2; 1Sp2010 c 1 art 20 s 4 ; 2013 c 108 art 12 s 10 ; 2016 c 158 art 2 s 24 ; 2023 c 57 art 2 s 41
+
+NOTE: The amendment to subdivision 1 by Laws 2023, chapter 57, article 2, section 41, is effective January 1, 2025. Laws 2023, chapter 57, article 2, section 41, the effective date. On January 1, 2025, subdivision 1, will read as follows:
+
+### "Subdivision 1. Designation.
+
+(a) The commissioner shall designate essential community providers. The criteria for essential community provider designation shall be the following:
+
+(1) a demonstrated ability to integrate applicable supportive and stabilizing services with medical care for uninsured persons and high-risk and special needs populations, underserved, and other special needs populations; and
+
+(2) a commitment to serve low-income and underserved populations by meeting the following requirements:
+
+(i) has nonprofit status in accordance with chapter 317A;
+
+(ii) has tax-exempt status in accordance with the Internal Revenue Service Code, section 501(c)(3);
+
+(iii) charges for services on a sliding fee schedule based on current poverty income guidelines; and
+
+(iv) does not restrict access or services because of a client's financial limitation;
+
+(3) status as a local government unit as defined in section 62D.02, subdivision 11 , a hospital district created or reorganized under sections 447.31 to 447.37 , an Indian Tribal government, an Indian health service unit, or a community health board as defined in chapter 145A;
+
+(4) a former state hospital that specializes in the treatment of cerebral palsy, spina bifida, epilepsy, closed head injuries, specialized orthopedic problems, and other disabling conditions;
+
+(5) a sole community hospital. For these rural hospitals, the essential community provider designation applies to all health services provided, including both inpatient and outpatient services. For purposes of this section, "sole community hospital" means a rural hospital that:
+
+(i) is eligible to be classified as a sole community hospital according to Code of Federal Regulations, title 42, section 412.92, or is located in a community with a population of less than 5,000 and located more than 25 miles from a like hospital currently providing acute short-term services;
+
+(ii) has experienced net operating income losses in two of the previous three most recent consecutive hospital fiscal years for which audited financial information is available; and
+
+(iii) consists of 40 or fewer licensed beds;
+
+(6) a birth center licensed under section 144.615 ;
+
+(7) a hospital and affiliated specialty clinics that predominantly serve patients who are under 21 years of age and meet the following criteria:
+
+(i) provide intensive specialty pediatric services that are routinely provided in fewer than five hospitals in the state; and
+
+(ii) serve children from at least one-half of the counties in the state; or
+
+(8) a psychiatric residential treatment facility, as defined in section 256B.0625 , subdivision 45a, paragraph (b), that is certified by the commissioner of health and licensed by the commissioner of human services.
+
+(b) Prior to designation, the commissioner shall publish the names of all applicants in the State Register. The public shall have 30 days from the date of publication to submit written comments to the commissioner on the application. No designation shall be made by the commissioner until the 30-day period has expired.
+
+(c) The commissioner may designate an eligible provider as an essential community provider for all the services offered by that provider or for specific services designated by the commissioner.
+
+(d) For the purpose of this subdivision, supportive and stabilizing services include at a minimum, transportation, child care, cultural, and linguistic services where appropriate."
 
 62Q.21 [Repealed, 1995 c 234 art 2 s 36 ]
 
@@ -1426,11 +1504,119 @@ For purposes of this section, "managed care organization" means:
 
 1995 c 234 art 2 s 28 ; 1997 c 225 art 2 s 44
 
+## 62Q.451 UNRESTRICTED ACCESS TO SERVICES FOR THE DIAGNOSIS, MONITORING, AND TREATMENT OF RARE DISEASES.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Rare disease or condition" means any disease or condition:
+
+(1) that affects fewer than 200,000 persons in the United States and is chronic, serious, life-altering, or life-threatening;
+
+(2) that affects more than 200,000 persons in the United States and a drug for treatment has been designated as a drug for a rare disease or condition pursuant to United States Code, title 21, section 360bb;
+
+(3) that is labeled as a rare disease or condition on the Genetic and Rare Diseases Information Center list created by the National Institutes of Health; or
+
+(4) for which an enrollee:
+
+(i) has received two or more clinical consultations from a primary care provider or specialty provider that are specific to the presenting complaint;
+
+(ii) has documentation in the enrollee's medical record of a developmental delay through standardized assessment, developmental regression, failure to thrive, or progressive multisystemic involvement; and
+
+(iii) had laboratory or clinical testing that failed to provide a definitive diagnosis or resulted in conflicting diagnoses.
+
+A rare disease or condition does not include an infectious disease that has widely available and known protocols for diagnosis and treatment and that is commonly treated in a primary care setting, even if it affects less than 200,000 persons in the United States.
+
+### Subd. 2. Unrestricted access.
+
+(a) No health plan company may restrict the choice of an enrollee as to where the enrollee receives services from a licensed health care provider related to the diagnosis, monitoring, and treatment of a rare disease or condition, including but not limited to additional restrictions through any prior authorization, preauthorization, prior approval, precertification process, increased fees, or other methods.
+
+(b) Any services provided by, referred for, or ordered by an out-of-network provider for an enrollee who, before receiving and being notified of a definitive diagnosis, satisfied the requirements in subdivision 1, paragraph (b), clause (4), are governed by paragraph (c), even if the subsequent definitive diagnosis does not meet the definition of rare disease or condition in subdivision 1, paragraph (b), clause (1), (2), or (3). Once the enrollee is definitively diagnosed with a disease or condition that does not meet the definition of rare disease or condition in subdivision 1, paragraph (b), clause (1), (2), or (3), and notification of the diagnosis has been provided to both the health plan and the enrollee, or a parent or guardian of a minor enrollee, any services provided by, referred for, or ordered by an out-of-network provider related to the diagnosis are governed by paragraph (c) for up to 60 days, providing time for care to be transferred to a qualified in-network provider and to schedule needed in-network appointments. After this 60-day period, subsequent services provided by, referred for, or ordered by an out-of-network provider related to the diagnosis are no longer governed by paragraph (c).
+
+(c) Cost-sharing requirements and benefit or services limitations for the diagnosis and treatment of a rare disease or condition must not place a greater financial burden on the enrollee or be more restrictive than those requirements for in-network medical treatment.
+
+(d) A health plan company must provide enrollees with written information on the content and application of this section and must train customer service representatives on the content and application of this section.
+
+### Subd. 3. Coverage; prior authorization.
+
+(a) Nothing in this section requires a health plan company to provide coverage for a medication, procedure or treatment, or laboratory or clinical testing, that is not covered under the enrollee's health plan.
+
+(b) Coverage for a service must not be denied solely on the basis that it was provided by, referred for, or ordered by an out-of-network provider.
+
+(c) Any prior authorization requirements for a service that is provided by, referred for, or ordered by an out-of-network provider must be the same as any prior authorization requirements for a service that is provided by, referred for, or ordered by an in-network provider.
+
+(d) Subject to the requirements of this section and chapter 62W, a health plan may require use of a specialty pharmacy, as defined in section 62W.02, subdivision 20 .
+
+### Subd. 4. Payments to out-of-network providers for services provided in this state.
+
+(a) If a health plan company has an established contractual payment under a health plan in the commercial insurance market with an out-of-network provider for a service provided in Minnesota related to the diagnosis, monitoring, and treatment of a rare disease or condition, across any of the health plan's networks, then the provider shall accept the established contractual payment for that service as payment in full.
+
+(b) If a health plan company does not have an established contractual payment under a health plan in the commercial insurance market with an out-of-network provider for a service provided in Minnesota related to the diagnosis, monitoring, and treatment of a rare disease or condition, across any of the health plan's networks, then the provider shall accept:
+
+(1) the provider's established rate for uninsured patients for that service as payment in full; or
+
+(2) if the provider does not have an established rate for uninsured patients for that service, then the average commercial insurance rate the health plan company has paid for that service in this state over the past 12 months as payment in full.
+
+(c) If the payment amount is determined under paragraph (b), clause (2), and the health plan company has not paid for that service in this state within the past 12 months, then the health plan company shall pay the lesser of the following:
+
+(1) the average rate in the commercial insurance market the health plan company paid for that service across all states over the past 12 months; or
+
+(2) the provider's standard charge.
+
+(d) This subdivision does not apply to managed care organizations or county-based purchasing plans when the plan provides coverage to public health care program enrollees under chapters 256B or 256L.
+
+### Subd. 5. Payments to out-of-network providers when services are provided outside of the state.
+
+(a) If a health plan company has an established contractual payment under a health plan in the commercial insurance market with an out-of-network provider for a service provided in another state related to the diagnosis, monitoring, and treatment of a rare disease or condition, across any of the health plan's networks in the state where the service is provided, then the health plan company shall pay the established contractual payment for that service.
+
+(b) If a health plan company does not have an established contractual payment under a health plan in the commercial insurance market with an out-of-network provider for a service provided in another state related to the diagnosis, monitoring, and treatment of a rare disease or condition, across any of the health plan's networks in the state where the service is provided, then the health plan company shall pay:
+
+(1) the provider's established rate for uninsured patients for that service; or
+
+(2) if the provider does not have an established rate for uninsured patients for that service, then the average commercial insurance rate the health plan company has paid for that service in the state where the service is provided over the past 12 months.
+
+(c) If the payment amount is determined under paragraph (b), clause (2), and the health plan company has not paid for that service in the state where the service is provided within the past 12 months, then the health plan company shall pay the lesser of the following:
+
+(1) the average commercial insurance rate the health plan company has paid for that service across all states over the last 12 months; or
+
+(2) the provider's standard charge.
+
+(d) This subdivision does not apply to managed care organizations or county-based purchasing plans when the plan provides coverage to public health care program enrollees under chapter 256B or 256L.
+
+### Subd. 6. Exclusion.
+
+This section does not apply to medications obtained from a retail pharmacy as defined in section 62W.02, subdivision 18 .
+
+### History:
+
+2023 c 70 art 2 s 25
+
 ## 62Q.46 PREVENTIVE ITEMS AND SERVICES.
 
 ### Subdivision 1. Coverage for preventive items and services.
 
-(a) "Preventive items and services" has the meaning specified in the Affordable Care Act.
+(a) "Preventive items and services" has the meaning specified in the Affordable Care Act. Preventive items and services includes:
+
+(1) evidence-based items or services that have in effect a rating of A or B in the current recommendations of the United States Preventive Services Task Force with respect to the individual involved;
+
+(2) immunizations for routine use in children, adolescents, and adults that have in effect a recommendation from the Advisory Committee on Immunization Practices of the Centers for Disease Control and Prevention with respect to the individual involved. For purposes of this clause, a recommendation from the Advisory Committee on Immunization Practices of the Centers for Disease Control and Prevention is considered in effect after the recommendation has been adopted by the Director of the Centers for Disease Control and Prevention, and a recommendation is considered to be for routine use if the recommendation is listed on the Immunization Schedules of the Centers for Disease Control and Prevention;
+
+(3) with respect to infants, children, and adolescents, evidence-informed preventive care and screenings provided for in comprehensive guidelines supported by the Health Resources and Services Administration;
+
+(4) with respect to women, additional preventive care and screenings that are not listed with a rating of A or B by the United States Preventive Services Task Force but that are provided for in comprehensive guidelines supported by the Health Resources and Services Administration;
+
+(5) all contraceptive methods established in guidelines published by the United States Food and Drug Administration;
+
+(6) screenings for human immunodeficiency virus for:
+
+(i) all individuals at least 15 years of age but less than 65 years of age; and
+
+(ii) all other individuals with increased risk of human immunodeficiency virus infection according to guidance from the Centers for Disease Control;
+
+(7) all preexposure prophylaxis when used for the prevention or treatment of human immunodeficiency virus, including but not limited to all preexposure prophylaxis, as defined in any guidance by the United States Preventive Services Task Force or the Centers for Disease Control, including the June 11, 2019, Preexposure Prophylaxis for the Prevention of HIV Infection United States Preventive Services Task Force Recommendation Statement; and
+
+(8) all postexposure prophylaxis when used for the prevention or treatment of human immunodeficiency virus, including but not limited to all postexposure prophylaxis as defined in any guidance by the United States Preventive Services Task Force or the Centers for Disease Control.
 
 (b) A health plan company must provide coverage for preventive items and services at a participating provider without imposing cost-sharing requirements, including a deductible, coinsurance, or co-payment. Nothing in this section prohibits a health plan company that has a network of providers from excluding coverage or imposing cost-sharing requirements for preventive items or services that are delivered by an out-of-network provider.
 
@@ -1452,19 +1638,39 @@ For purposes of this section, "managed care organization" means:
 
 ### Subd. 3. Additional services not prohibited.
 
-Nothing in this section prohibits a health plan company from providing coverage for preventive items and services in addition to those specified in the Affordable Care Act, or from denying coverage for preventive items and services that are not recommended as preventive items and services under the Affordable Care Act. A health plan company may impose cost-sharing requirements for a treatment not described in the Affordable Care Act even if the treatment results from a preventive item or service described in the Affordable Care Act.
+Nothing in this section prohibits a health plan company from providing coverage for preventive items and services in addition to those specified under subdivision 1, paragraph (a), or from denying coverage for preventive items and services that are not recommended as preventive items and services specified under subdivision 1, paragraph (a). A health plan company may impose cost-sharing requirements for a treatment not described under subdivision 1, paragraph (a), even if the treatment results from a preventive item or service described under subdivision 1, paragraph (a).
 
 ### History:
 
-2013 c 84 art 1 s 74
+2013 c 84 art 1 s 74 ; 2023 c 57 art 2 s 42 ,43
+
+## 62Q.465 MENTAL HEALTH PARITY AND SUBSTANCE ABUSE ACCOUNTABILITY OFFICE.
+
+(a) The Mental Health Parity and Substance Abuse Accountability Office is established within the Department of Commerce to create and execute effective strategies for implementing the requirements under:
+
+(1) section 62Q.47 ;
+
+(2) the federal Mental Health Parity Act of 1996, Public Law 104-204;
+
+(3) the federal Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008, Public Law 110-343, division C, sections 511 and 512;
+
+(4) the Affordable Care Act, as defined under section 62A.011, subdivision 1a ; and
+
+(5) amendments made to, and federal guidance or regulations issued or adopted under, the acts listed under clauses (2) to (4).
+
+(b) The office may oversee compliance reviews, conduct and lead stakeholder engagement, review consumer and provider complaints, and serve as a resource for ensuring health plan compliance with mental health and substance abuse requirements.
+
+### History:
+
+2023 c 57 art 2 s 44
 
 ## 62Q.47 ALCOHOLISM, MENTAL HEALTH, AND CHEMICAL DEPENDENCY SERVICES.
 
 (a) All health plans, as defined in section 62Q.01 , that provide coverage for alcoholism, mental health, or chemical dependency services, must comply with the requirements of this section.
 
-(b) Cost-sharing requirements and benefit or service limitations for outpatient mental health and outpatient chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6655 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for outpatient medical services.
+(b) Cost-sharing requirements and benefit or service limitations for outpatient mental health and outpatient chemical dependency and alcoholism services, except for persons seeking chemical dependency services under section 245G.05 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for outpatient medical services.
 
-(c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health and inpatient hospital and residential chemical dependency and alcoholism services, except for persons placed in chemical dependency services under Minnesota Rules, parts 9530.6600 to 9530.6655 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
+(c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health and inpatient hospital and residential chemical dependency and alcoholism services, except for persons seeking chemical dependency services under section 245G.05 , must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
 
 (d) A health plan company must not impose an NQTL with respect to mental health and substance use disorders in any classification of benefits unless, under the terms of the health plan as written and in operation, any processes, strategies, evidentiary standards, or other factors used in applying the NQTL to mental health and substance use disorders in the classification are comparable to, and are applied no more stringently than, the processes, strategies, evidentiary standards, or other factors used in applying the NQTL with respect to medical and surgical benefits in the same classification.
 
@@ -1488,7 +1694,63 @@ The report must be written in nontechnical, readily understandable language and 
 
 ### History:
 
-1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75 ; 2016 c 158 art 1 s 22 ,214; 1Sp2019 c 9 art 8 s 14
+1995 c 234 art 2 s 29 ; 2008 c 344 s 16 ; 2013 c 84 art 1 s 75 ; 2016 c 158 art 1 s 22 ,214; 1Sp2019 c 9 art 8 s 14 ; 2023 c 50 art 2 s 3 ; 2023 c 57 art 2 s 45
+
+NOTE: The amendment to this section by Laws 2023, chapter 57, article 2, section 45, is effective January 1, 2025. Laws 2023, chapter 57, article 2, section 45, the effective date. On January 1, 2025, section 62Q.47 will read as follows:
+
+" 62Q.47 ALCOHOLISM, MENTAL HEALTH, AND CHEMICAL DEPENDENCY SERVICES.
+
+(a) All health plans, as defined in section 62Q.01 , that provide coverage for alcoholism, mental health, or chemical dependency services, must comply with the requirements of this section.
+
+(b) Cost-sharing requirements and benefit or service limitations for outpatient mental health and outpatient chemical dependency and alcoholism services, except for persons seeking chemical dependency services under section 245G.05, must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for outpatient medical services.
+
+(c) Cost-sharing requirements and benefit or service limitations for inpatient hospital mental health services, psychiatric residential treatment facility services, and inpatient hospital and residential chemical dependency and alcoholism services, except for persons seeking chemical dependency services under section 245G.05, must not place a greater financial burden on the insured or enrollee, or be more restrictive than those requirements and limitations for inpatient hospital medical services.
+
+(d) A health plan company must not impose an NQTL with respect to mental health and substance use disorders in any classification of benefits unless, under the terms of the health plan as written and in operation, any processes, strategies, evidentiary standards, or other factors used in applying the NQTL to mental health and substance use disorders in the classification are comparable to, and are applied no more stringently than, the processes, strategies, evidentiary standards, or other factors used in applying the NQTL with respect to medical and surgical benefits in the same classification.
+
+(e) All health plans must meet the requirements of the federal Mental Health Parity Act of 1996, Public Law 104-204; Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008; the Affordable Care Act; and any amendments to, and federal guidance or regulations issued under, those acts.
+
+(f) The commissioner may require information from health plan companies to confirm that mental health parity is being implemented by the health plan company. Information required may include comparisons between mental health and substance use disorder treatment and other medical conditions, including a comparison of prior authorization requirements, drug formulary design, claim denials, rehabilitation services, and other information the commissioner deems appropriate.
+
+(g) Regardless of the health care provider's professional license, if the service provided is consistent with the provider's scope of practice and the health plan company's credentialing and contracting provisions, mental health therapy visits and medication maintenance visits shall be considered primary care visits for the purpose of applying any enrollee cost-sharing requirements imposed under the enrollee's health plan.
+
+(h) All health plan companies offering health plans that provide coverage for alcoholism, mental health, or chemical dependency benefits shall provide reimbursement for the benefits delivered through the psychiatric Collaborative Care Model, which must include the following Current Procedural Terminology or Healthcare Common Procedure Coding System billing codes:
+
+(1) 99492;
+
+(2) 99493;
+
+(3) 99494;
+
+(4) G2214; and
+
+(5) G0512.
+
+This paragraph does not apply to managed care plans or county-based purchasing plans when the plan provides coverage to public health care program enrollees under chapter 256B or 256L.
+
+(i) The commissioner of commerce shall update the list of codes in paragraph (h) if any alterations or additions to the billing codes for the psychiatric Collaborative Care Model are made.
+
+(j) "Psychiatric Collaborative Care Model" means the evidence-based, integrated behavioral health service delivery method described at Federal Register, volume 81, page 80230, which includes a formal collaborative arrangement among a primary care team consisting of a primary care provider, a care manager, and a psychiatric consultant, and includes but is not limited to the following elements:
+
+(1) care directed by the primary care team;
+
+(2) structured care management;
+
+(3) regular assessments of clinical status using validated tools; and
+
+(4) modification of treatment as appropriate.
+
+(k) By June 1 of each year, beginning June 1, 2021, the commissioner of commerce, in consultation with the commissioner of health, shall submit a report on compliance and oversight to the chairs and ranking minority members of the legislative committees with jurisdiction over health and commerce. The report must:
+
+(1) describe the commissioner's process for reviewing health plan company compliance with United States Code, title 42, section 18031(j), any federal regulations or guidance relating to compliance and oversight, and compliance with this section and section 62Q.53 ;
+
+(2) identify any enforcement actions taken by either commissioner during the preceding 12-month period regarding compliance with parity for mental health and substance use disorders benefits under state and federal law, summarizing the results of any market conduct examinations. The summary must include: (i) the number of formal enforcement actions taken; (ii) the benefit classifications examined in each enforcement action; and (iii) the subject matter of each enforcement action, including quantitative and nonquantitative treatment limitations;
+
+(3) detail any corrective action taken by either commissioner to ensure health plan company compliance with this section, section 62Q.53 , and United States Code, title 42, section 18031(j); and
+
+(4) describe the information provided by either commissioner to the public about alcoholism, mental health, or chemical dependency parity protections under state and federal law.
+
+The report must be written in nontechnical, readily understandable language and must be made available to the public by, among other means as the commissioners find appropriate, posting the report on department websites. Individually identifiable information must be excluded from the report, consistent with state and federal privacy protections."
 
 ## 62Q.471 EXCLUSION FOR SUICIDE ATTEMPTS PROHIBITED.
 
@@ -1509,6 +1771,44 @@ The report must be written in nontechnical, readily understandable language and 
 ### History:
 
 1Sp2021 c 4 art 3 s 16
+
+## 62Q.473 BIOMARKER TESTING.
+
+### Subdivision 1. Definitions.
+
+(a) For the purposes of this section, the terms defined in this subdivision have the meanings given.
+
+(b) "Biomarker" means a characteristic that is objectively measured and evaluated as an indicator of normal biological processes, pathogenic processes, or pharmacologic responses to a specific therapeutic intervention, including but not limited to known gene-drug interactions for medications being considered for use or already being administered. Biomarkers include but are not limited to gene mutations, characteristics of genes, or protein expression.
+
+(c) "Biomarker testing" means the analysis of an individual's tissue, blood, or other biospecimen for the presence of a biomarker. Biomarker testing includes but is not limited to single-analyst tests; multiplex panel tests; protein expression; and whole exome, whole genome, and whole transcriptome sequencing.
+
+(d) "Clinical utility" means a test provides information that is used to formulate a treatment or monitoring strategy that informs a patient's outcome and impacts the clinical decision. The most appropriate test may include information that is actionable and some information that cannot be immediately used to formulate a clinical decision.
+
+(e) "Consensus statement" means a statement that: (1) describes optimal clinical care outcomes, based on the best available evidence, for a specific clinical circumstance; and (2) is developed by an independent, multidisciplinary panel of experts that: (i) uses a rigorous and validated development process that includes a transparent methodology and reporting structure; and (ii) strictly adheres to the panel's conflict of interest policy.
+
+(f) "Nationally recognized clinical practice guideline" means an evidence-based clinical practice guideline that: (1) establishes a standard of care informed by: (i) a systematic review of evidence; and (ii) an assessment of the risks and benefits of alternative care options; and (2) is developed by an independent organization or medical professional society that: (i) uses a transparent methodology and reporting structure; and (ii) adheres to a conflict of interest policy. Nationally recognized clinical practice guideline includes recommendations to optimize patient care.
+
+### Subd. 2. Biomarker testing; coverage required.
+
+(a) A health plan must provide coverage for biomarker testing to diagnose, treat, manage, and monitor illness or disease if the test provides clinical utility. For purposes of this section, a test's clinical utility may be demonstrated by medical and scientific evidence, including but not limited to:
+
+(1) nationally recognized clinical practice guidelines as defined in this section;
+
+(2) consensus statements as defined in this section;
+
+(3) labeled indications for a United States Food and Drug Administration (FDA) approved or FDA-cleared test, indicated tests for an FDA-approved drug, or adherence to warnings and precautions on FDA-approved drug labels; or
+
+(4) Centers for Medicare and Medicaid Services national coverage determinations or Medicare Administrative Contractor local coverage determinations.
+
+(b) Coverage under this section must be provided in a manner that limits disruption of care, including the need for multiple biopsies or biospecimen samples.
+
+(c) Nothing in this section prohibits a health plan company from requiring a prior authorization or imposing other utilization controls when approving coverage for biomarker testing.
+
+### History:
+
+2023 c 70 art 2 s 26
+
+NOTE: This section, as added by Laws 2023, chapter 70, article 2, section 26, is effective January 1, 2025. Laws 2023, chapter 70, article 2, section 26, the effective date.
 
 ## 62Q.48 COST-SHARING IN PRESCRIPTION INSULIN DRUGS.
 
@@ -1537,6 +1837,30 @@ This section applies to all health plans issued or renewed to a Minnesota reside
 ### History:
 
 1Sp2019 c 9 art 8 s 15
+
+## 62Q.481 COST-SHARING FOR PRESCRIPTION DRUGS AND RELATED MEDICAL SUPPLIES TO TREAT CHRONIC DISEASE.
+
+### Subdivision 1. Cost-sharing limits.
+
+(a) A health plan must limit the amount of any enrollee cost-sharing for prescription drugs prescribed to treat a chronic disease to no more than: (1) $25 per one-month supply for each prescription drug, regardless of the amount or type of medication required to fill the prescription; and (2) $50 per month in total for all related medical supplies. The cost-sharing limit for related medical supplies does not increase with the number of chronic diseases for which an enrollee is treated. Coverage under this section shall not be subject to any deductible.
+
+(b) If application of this section before an enrollee has met the enrollee's plan deductible results in: (1) health savings account ineligibility under United States Code, title 26, section 223; or (2) catastrophic health plan ineligibility under United States Code, title 42, section 18022(e), this section applies to the specific prescription drug or related medical supply only after the enrollee has met the enrollee's plan deductible.
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the following definitions apply.
+
+(b) "Chronic disease" means diabetes, asthma, and allergies requiring the use of epinephrine auto-injectors.
+
+(c) "Cost-sharing" means co-payments and coinsurance.
+
+(d) "Related medical supplies" means syringes, insulin pens, insulin pumps, test strips, glucometers, continuous glucose monitors, epinephrine auto-injectors, asthma inhalers, and other medical supply items necessary to effectively and appropriately treat a chronic disease or administer a prescription drug prescribed to treat a chronic disease.
+
+### History:
+
+2023 c 57 art 2 s 46
+
+NOTE: This section, as added by Laws 2023, chapter 57, article 2, section 46, is effective January 1, 2025, and applies to health plans offered, issued, or renewed on or after that date. Laws 2023, chapter 57, article 2, section 46, the effective date.
 
 ## 62Q.49 ENROLLEE COST SHARING; NEGOTIATED PROVIDER PAYMENTS.
 
@@ -1657,6 +1981,128 @@ The commissioner of health shall enforce this section.
 ### History:
 
 2022 c 44 s 3
+
+## 62Q.522 COVERAGE OF CONTRACEPTIVE METHODS AND SERVICES.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "Closely held for-profit entity" means an entity that:
+
+(1) is not a nonprofit entity;
+
+(2) has more than 50 percent of the value of its ownership interest owned directly or indirectly by five or fewer owners; and
+
+(3) has no publicly traded ownership interest.
+
+For purposes of this paragraph:
+
+(i) ownership interests owned by a corporation, partnership, limited liability company, estate, trust, or similar entity are considered owned by that entity's shareholders, partners, members, or beneficiaries in proportion to their interest held in the corporation, partnership, limited liability company, estate, trust, or similar entity;
+
+(ii) ownership interests owned by a nonprofit entity are considered owned by a single owner;
+
+(iii) ownership interests owned by all individuals in a family are considered held by a single owner. For purposes of this item, "family" means brothers and sisters, including half-brothers and half-sisters, a spouse, ancestors, and lineal descendants; and
+
+(iv) if an individual or entity holds an option, warrant, or similar right to purchase an ownership interest, the individual or entity is considered to be the owner of those ownership interests.
+
+(c) "Contraceptive method" means a drug, device, or other product approved by the Food and Drug Administration to prevent unintended pregnancy.
+
+(d) "Contraceptive service" means consultation, examination, procedures, and medical services related to the prevention of unintended pregnancy, excluding vasectomies. This includes but is not limited to voluntary sterilization procedures, patient education, counseling on contraceptives, and follow-up services related to contraceptive methods or services, management of side effects, counseling for continued adherence, and device insertion or removal.
+
+(e) "Eligible organization" means an organization that opposes providing coverage for some or all contraceptive methods or services on account of religious objections and that is:
+
+(1) organized as a nonprofit entity and holds itself out to be religious; or
+
+(2) organized and operates as a closely held for-profit entity, and the organization's owners or highest governing body has adopted, under the organization's applicable rules of governance and consistent with state law, a resolution or similar action establishing that the organization objects to covering some or all contraceptive methods or services on account of the owners' sincerely held religious beliefs.
+
+(f) "Exempt organization" means an organization that is organized and operates as a nonprofit entity and meets the requirements of section 6033(a)(3)(A)(i) or (iii) of the Internal Revenue Code of 1986, as amended.
+
+(g) "Medical necessity" includes but is not limited to considerations such as severity of side effects, difference in permanence and reversibility of a contraceptive method or service, and ability to adhere to the appropriate use of the contraceptive method or service, as determined by the attending provider.
+
+(h) "Therapeutic equivalent version" means a drug, device, or product that can be expected to have the same clinical effect and safety profile when administered to a patient under the conditions specified in the labeling, and that:
+
+(1) is approved as safe and effective;
+
+(2) is a pharmaceutical equivalent: (i) containing identical amounts of the same active drug ingredient in the same dosage form and route of administration; and (ii) meeting compendial or other applicable standards of strength, quality, purity, and identity;
+
+(3) is bioequivalent in that:
+
+(i) the drug, device, or product does not present a known or potential bioequivalence problem and meets an acceptable in vitro standard; or
+
+(ii) if the drug, device, or product does present a known or potential bioequivalence problem, it is shown to meet an appropriate bioequivalence standard;
+
+(4) is adequately labeled; and
+
+(5) is manufactured in compliance with current manufacturing practice regulations.
+
+### Subd. 2. Required coverage; cost sharing prohibited.
+
+(a) A health plan must provide coverage for contraceptive methods and services.
+
+(b) A health plan company must not impose cost-sharing requirements, including co-pays, deductibles, or coinsurance, for contraceptive methods or services.
+
+(c) A health plan company must not impose any referral requirements, restrictions, or delays for contraceptive methods or services.
+
+(d) A health plan must include at least one of each type of Food and Drug Administration approved contraceptive method in its formulary. If more than one therapeutic equivalent version of a contraceptive method is approved, a health plan must include at least one therapeutic equivalent version in its formulary, but is not required to include all therapeutic equivalent versions.
+
+(e) For each health plan, a health plan company must list the contraceptive methods and services that are covered without cost-sharing in a manner that is easily accessible to enrollees, health care providers, and representatives of health care providers. The list for each health plan must be promptly updated to reflect changes to the coverage.
+
+(f) If an enrollee's attending provider recommends a particular contraceptive method or service based on a determination of medical necessity for that enrollee, the health plan must cover that contraceptive method or service without cost-sharing. The health plan company issuing the health plan must defer to the attending provider's determination that the particular contraceptive method or service is medically necessary for the enrollee.
+
+### Subd. 3. Exemption.
+
+(a) An exempt organization is not required to cover contraceptives or contraceptive services if the exempt organization has religious objections to the coverage. An exempt organization that chooses to not provide coverage for some or all contraceptives and contraceptive services must notify employees as part of the hiring process and to all employees at least 30 days before:
+
+(1) an employee enrolls in the health plan; or
+
+(2) the effective date of the health plan, whichever occurs first.
+
+(b) If the exempt organization provides coverage for some contraceptive methods or services, the notice required under paragraph (a) must provide a list of the contraceptive methods or services the organization refuses to cover.
+
+### Subd. 4. Accommodation for eligible organizations.
+
+(a) A health plan established or maintained by an eligible organization complies with the requirements of subdivision 2 to provide coverage of contraceptive methods and services, with respect to the contraceptive methods or services identified in the notice under this paragraph, if the eligible organization provides notice to any health plan company the eligible organization contracts with that it is an eligible organization and that the eligible organization has a religious objection to coverage for all or a subset of contraceptive methods or services.
+
+(b) The notice from an eligible organization to a health plan company under paragraph (a) must include: (1) the name of the eligible organization; (2) a statement that it objects to coverage for some or all of contraceptive methods or services, including a list of the contraceptive methods or services the eligible organization objects to, if applicable; and (3) the health plan name. The notice must be executed by a person authorized to provide notice on behalf of the eligible organization.
+
+(c) An eligible organization must provide a copy of the notice under paragraph (a) to prospective employees as part of the hiring process and to all employees at least 30 days before:
+
+(1) an employee enrolls in the health plan; or
+
+(2) the effective date of the health plan, whichever occurs first.
+
+(d) A health plan company that receives a copy of the notice under paragraph (a) with respect to a health plan established or maintained by an eligible organization must, for all future enrollments in the health plan:
+
+(1) expressly exclude coverage for those contraceptive methods or services identified in the notice under paragraph (a) from the health plan; and
+
+(2) provide separate payments for any contraceptive methods or services required to be covered under subdivision 2 for enrollees as long as the enrollee remains enrolled in the health plan.
+
+(e) The health plan company must not impose any cost-sharing requirements, including co-pays, deductibles, or coinsurance, or directly or indirectly impose any premium, fee, or other charge for contraceptive services or methods on the eligible organization, health plan, or enrollee.
+
+(f) On January 1, 2024, and every year thereafter a health plan company must notify the commissioner, in a manner determined by the commissioner, of the number of eligible organizations granted an accommodation under this subdivision.
+
+### History:
+
+2023 c 70 art 2 s 27
+
+## 62Q.523 COVERAGE FOR PRESCRIPTION CONTRACEPTIVES; SUPPLY REQUIREMENTS.
+
+### Subdivision 1. Scope of coverage.
+
+Except as otherwise provided in section 62Q.522 , subdivisions 3 and 4, all health plans that provide prescription coverage must comply with the requirements of this section.
+
+### Subd. 2. Definition.
+
+For purposes of this section, "prescription contraceptive" means any drug or device that requires a prescription and is approved by the Food and Drug Administration to prevent pregnancy. Prescription contraceptive does not include an emergency contraceptive drug that prevents pregnancy when administered after sexual contact.
+
+### Subd. 3. Required coverage.
+
+Health plan coverage for a prescription contraceptive must provide a 12-month supply for any prescription contraceptive if a 12-month supply is prescribed by the prescribing health care provider. The prescribing health care provider must determine the appropriate duration to prescribe the prescription contraceptives for up to 12 months.
+
+### History:
+
+2023 c 70 art 2 s 28
 
 ## 62Q.525 COVERAGE FOR OFF-LABEL DRUG USE.
 
@@ -1954,45 +2400,53 @@ For purposes of this section, "stabilize," with respect to an emergency medical 
 
 ### Subd. 5. Coverage restrictions or limitations.
 
-If emergency services are provided by a nonparticipating provider, with or without prior authorization, the health plan company shall not impose coverage restrictions or limitations that are more restrictive than apply to emergency services received from a participating provider. Cost-sharing requirements that apply to emergency services received out-of-network must be the same as the cost-sharing requirements that apply to services received in-network.
+If emergency services are provided by a nonparticipating provider, with or without prior authorization, the health plan company shall not impose coverage restrictions or limitations that are more restrictive than apply to emergency services received from a participating provider. Cost-sharing requirements that apply to emergency services received out-of-network must be the same as the cost-sharing requirements that apply to services received in-network and shall count toward the in-network deductible. All coverage and charges for emergency services must comply with the No Surprises Act.
 
 ### History:
 
-1997 c 237 s 11 ; 2013 c 84 art 1 s 78 ; 2015 c 71 art 2 s 3
+1997 c 237 s 11 ; 2013 c 84 art 1 s 78 ; 2015 c 71 art 2 s 3 ; 2023 c 70 art 2 s 29
 
-## 62Q.556 UNAUTHORIZED PROVIDER SERVICES.
+## 62Q.556 CONSUMER PROTECTIONS AGAINST BALANCE BILLING.
 
-### Subdivision 1. Unauthorized provider services.
+### Subdivision 1. Nonparticipating provider balance billing prohibition.
 
-(a) Except as provided in paragraph (c), unauthorized provider services occur when an enrollee receives services:
+(a) Except as provided in paragraph (b), balance billing is prohibited when an enrollee receives services from:
 
-(1) from a nonparticipating provider at a participating hospital or ambulatory surgical center, when the services are rendered:
+(1) a nonparticipating provider at a participating hospital or ambulatory surgical center, as described by the No Surprises Act, including any federal regulations adopted under that act;
 
-(i) due to the unavailability of a participating provider;
+(2) a participating provider that sends a specimen taken from the enrollee in the participating provider's practice setting to a nonparticipating laboratory, pathologist, or other medical testing facility; or
 
-(ii) by a nonparticipating provider without the enrollee's knowledge; or
+(3) a nonparticipating provider or facility providing emergency services as defined in section 62Q.55, subdivision 3 , and other services as described in the requirements of the No Surprises Act.
 
-(iii) due to the need for unforeseen services arising at the time the services are being rendered; or
+(b) The services described in paragraph (a), clauses (1), (2), and (3), as defined in the No Surprises Act, and any federal regulations adopted under that act, are subject to balance billing if the enrollee provides informed consent prior to receiving services from the nonparticipating provider acknowledging that the use of a provider, or the services to be rendered, may result in costs not covered by the health plan. The informed consent must comply with all requirements of the No Surprises Act, including any federal regulations adopted under that act.
 
-(2) from a participating provider that sends a specimen taken from the enrollee in the participating provider's practice setting to a nonparticipating laboratory, pathologist, or other medical testing facility.
+### Subd. 2. Cost-sharing requirements and independent dispute resolution.
 
-(b) Unauthorized provider services do not include emergency services as defined in section 62Q.55, subdivision 3 .
+(a) An enrollee's financial responsibility for the nonparticipating provider services described in subdivision 1, paragraph (a), shall be the same cost-sharing requirements, including co-payments, deductibles, coinsurance, coverage restrictions, and coverage limitations, as those applicable to services received by the enrollee from a participating provider. A health plan company must apply any enrollee cost sharing requirements, including co-payments, deductibles, and coinsurance, for nonparticipating provider services to the enrollee's annual out-of-pocket limit to the same extent payments to a participating provider would be applied.
 
-(c) The services described in paragraph (a), clause (2), are not unauthorized provider services if the enrollee gives advance written consent to the provider acknowledging that the use of a provider, or the services to be rendered, may result in costs not covered by the health plan.
+(b) A health plan company must attempt to negotiate the reimbursement, less any applicable enrollee cost sharing under paragraph (a), for the nonparticipating provider services with the nonparticipating provider. If the attempt to negotiate reimbursement for the nonparticipating provider services does not result in a resolution, either party may initiate the federal independent dispute resolution process pursuant to the No Surprises Act, including any federal regulations adopted under that act.
 
-### Subd. 2. Prohibition.
+### Subd. 3. Annual data reporting.
 
-(a) An enrollee's financial responsibility for the unauthorized provider services shall be the same cost-sharing requirements, including co-payments, deductibles, coinsurance, coverage restrictions, and coverage limitations, as those applicable to services received by the enrollee from a participating provider. A health plan company must apply any enrollee cost sharing requirements, including co-payments, deductibles, and coinsurance, for unauthorized provider services to the enrollee's annual out-of-pocket limit to the same extent payments to a participating provider would be applied.
+(a) Beginning April 1, 2024, a health plan company must report annually to the commissioner of health:
 
-(b) A health plan company must attempt to negotiate the reimbursement, less any applicable enrollee cost sharing under paragraph (a), for the unauthorized provider services with the nonparticipating provider. If a health plan company's and nonparticipating provider's attempts to negotiate reimbursement for the health care services do not result in a resolution, the health plan company or provider may elect to refer the matter for binding arbitration, chosen in accordance with paragraph (c). A nondisclosure agreement must be executed by both parties prior to engaging an arbitrator in accordance with this section. The cost of arbitration must be shared equally between the parties.
+(1) the total number of claims and total billed and paid amounts for nonparticipating provider services, by service and provider type, submitted to the health plan in the prior calendar year; and
 
-(c) The commissioner of health, in consultation with the commissioner of the Bureau of Mediation Services, must develop a list of professionals qualified in arbitration, for the purpose of resolving disputes between a health plan company and nonparticipating provider arising from the payment for unauthorized provider services. The commissioner of health shall publish the list on the Department of Health website, and update the list as appropriate.
+(2) the total number of enrollee complaints received regarding the rights and protections established by the No Surprises Act in the prior calendar year.
 
-(d) The arbitrator must consider relevant information, including the health plan company's payments to other nonparticipating providers for the same services, the circumstances and complexity of the particular case, and the usual and customary rate for the service based on information available in a database in a national, independent, not-for-profit corporation, and similar fees received by the provider for the same services from other health plans in which the provider is nonparticipating, in reaching a decision.
+(b) The commissioners of commerce and health shall develop the form and manner for health plan companies to comply with paragraph (a).
+
+### Subd. 4. Enforcement.
+
+(a) Any provider or facility, including a health care provider or facility pursuant to section 62A.63, subdivision 2 , or 62J.03, subdivision 8 , that is subject to the relevant provisions of the No Surprises Act is subject to the requirements of this section and section 62J.811 .
+
+(b) The commissioner of commerce or health shall enforce this section.
+
+(c) If a health-related licensing board has cause to believe that a provider has violated this section, it may further investigate and enforce the provisions of this section pursuant to chapter 214.
 
 ### History:
 
-2017 c 2 art 2 s 13 ; 2017 c 13 art 2 s 6
+2017 c 2 art 2 s 13 ; 2017 c 13 art 2 s 6 ; 2023 c 70 art 2 s 30
 
 ## 62Q.56 CONTINUITY OF CARE.
 
@@ -2056,7 +2510,7 @@ If the contract termination was for cause, enrollees must be notified of the cha
 
 (ii) a life-threatening mental or physical illness;
 
-(iii) pregnancy beyond the first trimester of pregnancy;
+(iii) pregnancy;
 
 (iv) a physical or mental disability defined as an inability to engage in one or more major life activities, provided that the disability has lasted or can be expected to last for at least one year, or can be expected to result in death; or
 
@@ -2098,7 +2552,7 @@ Information regarding an enrollee's rights under this section must be included i
 
 ### History:
 
-1997 c 237 s 12 ; 1Sp2001 c 9 art 16 s 7 ; 2002 c 379 art 1 s 113 ; 2017 c 59 s 1
+1997 c 237 s 12 ; 1Sp2001 c 9 art 16 s 7 ; 2002 c 379 art 1 s 113 ; 2017 c 59 s 1 ; 2023 c 70 art 2 s 31
 
 ## 62Q.57 DESIGNATION OF PRIMARY CARE PROVIDER.
 
@@ -2240,13 +2694,13 @@ A health plan company that covers durable medical equipment shall disclose the f
 
 1998 c 334 s 2
 
-## 62Q.675 HEARING AIDS; PERSONS 18 OR YOUNGER.
+## 62Q.675 HEARING AIDS.
 
-A health plan must cover hearing aids for individuals 18 years of age or younger for hearing loss that is not correctable by other covered procedures. Coverage required under this section is limited to one hearing aid in each ear every three years. No special deductible, coinsurance, co-payment, or other limitation on the coverage under this section that is not generally applicable to other coverages under the plan may be imposed.
+A health plan must cover hearing aids for all individuals for hearing loss that is not correctable by other covered procedures. Coverage required under this section is limited to one hearing aid in each ear every three years. No special deductible, coinsurance, co-payment, or other limitation on the coverage under this section that is not generally applicable to other coverages under the plan may be imposed.
 
 ### History:
 
-1Sp2003 c 14 art 7 s 24 ; 2007 c 60 s 1
+1Sp2003 c 14 art 7 s 24 ; 2007 c 60 s 1 ; 2023 c 70 art 3 s 2
 
 ## 62Q.676 MEDICATION THERAPY MANAGEMENT.
 
@@ -2472,9 +2926,11 @@ For purposes of this section, "adverse determination" means:
 
 (4) any adverse determination, as defined in section 62M.02 , subdivision 1a, that has been appealed in accordance with section 62M.06 and the appeal did not reverse the adverse determination;
 
-(5) a decision relating to a health care service made by a health plan company licensed under chapter 60A that denies the service on the basis that the service was not medically necessary; or
+(5) a decision relating to a health care service made by a health plan company licensed under chapter 60A that denies the service on the basis that the service was not medically necessary;
 
-(6) the enrollee has met the requirements of subdivision 6, paragraph (e).
+(6) the enrollee has met the requirements of subdivision 6, paragraph (e); or
+
+(7) a decision relating to a health plan's coverage of nonparticipating provider services as described in and subject to section 62Q.556, subdivision 1 , paragraph (a).
 
 An adverse determination does not include complaints relating to fraudulent marketing practices or agent misrepresentation.
 
@@ -2558,7 +3014,7 @@ The request for proposal must require that the entity demonstrate:
 
 ### Subd. 7. Standards of review.
 
-(a) For an external review of any issue in an adverse determination that does not require a medical necessity determination, the external review must be based on whether the adverse determination was in compliance with the enrollee's health benefit plan.
+(a) For an external review of any issue in an adverse determination that does not require a medical necessity determination, the external review must be based on whether the adverse determination was in compliance with the enrollee's health benefit plan or section 62Q.556, subdivision 1 , paragraph (a).
 
 (b) For an external review of any issue in an adverse determination by a health plan company licensed under chapter 62D that requires a medical necessity determination, the external review must determine whether the adverse determination was consistent with the definition of medically necessary care in Minnesota Rules, part 4685.0100 , subpart 9b.
 
@@ -2592,7 +3048,7 @@ The commissioners shall make available to the public, upon request, summary data
 
 ### History:
 
-1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13 ; 2022 c 58 s 13
+1999 c 239 s 39 ; 2000 c 474 s 2 ; 2001 c 215 s 27 ; 2013 c 84 art 1 s 86 ; 2013 c 107 art 1 s 9 ; 2016 c 158 art 2 s 28 ; 2020 c 114 art 2 s 18 ; 2020 c 115 art 4 s 13 ; 2022 c 58 s 13 ; 2023 c 70 art 2 s 32 ,33
 
 ## 62Q.731 APPEAL FROM ADVERSE DETERMINATION.
 
@@ -2686,7 +3142,7 @@ Sections 62Q.735 to 62Q.739 and 62Q.74 do not apply to health plan companies who
 
 (b) The health plan company shall make available to the provider the fee schedule or a method or process that allows the provider to determine the fee schedule for each health care service to be provided under the contract.
 
-(c) Notwithstanding paragraph (b), a health plan company that is a dental plan organization, as defined in section 62Q.76 , shall disclose information related to the individual contracted provider's expected reimbursement from the dental plan organization. Nothing in this section requires a dental plan organization to disclose the plan's aggregate maximum allowable fee table used to determine other providers' fees. The contracted provider must not release this information in any way that would violate any state or federal antitrust law.
+(c) Nothing in this section requires a dental plan organization to disclose the plan's aggregate maximum allowable fee table used to determine other providers' fees. The contracted provider must not release this information in any way that would violate any state or federal antitrust law.
 
 ### Subd. 2. Proposed amendments.
 
@@ -2714,9 +3170,7 @@ Sections 62Q.735 to 62Q.739 and 62Q.74 do not apply to health plan companies who
 
 ### Subd. 5. Fee schedules.
 
-(a) A health plan company shall provide, upon request, any additional fees or fee schedules relevant to the particular provider's practice beyond those provided with the renewal documents for the next contract year to all participating providers, excluding claims paid under the pharmacy benefit. Health plan companies may fulfill the requirements of this section by making the full fee schedules available through a secure web portal for contracted providers.
-
-(b) A dental organization may satisfy paragraph (a) by complying with section 62Q.735, subdivision 1 , paragraph (c).
+A health plan company shall provide, upon request, any additional fees or fee schedules relevant to the particular provider's practice beyond those provided with the renewal documents for the next contract year to all participating providers, excluding claims paid under the pharmacy benefit. Health plan companies may fulfill the requirements of this section by making the full fee schedules available through a secure web portal for contracted providers.
 
 ### Subd. 6. Reimbursement tiering methodologies.
 
@@ -2724,7 +3178,7 @@ Where health plan company reimbursement is related to tiering of providers, the 
 
 ### History:
 
-2004 c 246 s 5 ; 2010 c 331 s 1 -3
+2004 c 246 s 5 ; 2010 c 331 s 1 -3; 2023 c 57 art 2 s 47 ,48
 
 ## 62Q.736 PAYMENT RATES.
 
@@ -2934,9 +3388,13 @@ For purposes of sections 62Q.76 to 62Q.79 , the terms defined in this section ha
 
 "Dental provider contract" means a written agreement between a dentist or dental clinic and dental organization to provide dental care services.
 
+### Subd. 9. Third party.
+
+"Third party" means a person or entity that enters into a contract with a dental organization or with another third party to gain access to the dental care services or contractual discounts under a dental provider contract. Third party does not include an enrollee of a dental organization or an employer or other group for whom the dental organization provides administrative services.
+
 ### History:
 
-2000 c 410 s 1 ; 2011 c 64 s 1
+2000 c 410 s 1 ; 2011 c 64 s 1 ; 2023 c 57 art 2 s 49
 
 ## 62Q.77 TERMS OF COVERAGE DISCLOSURE.
 
@@ -3004,9 +3462,35 @@ An amendment or change in terms of an existing contract between a dental organiz
 
 (c) "Covered services" means dental care services for which a reimbursement is available under an enrollee's plan contract, or for which a reimbursement would be available but for the application of contractual limitations such as deductibles, co-payments, coinsurance, waiting periods, annual or lifetime maximums, frequency limitations, alternative benefit payments, or any other limitation.
 
+### Subd. 7. Method of payments.
+
+A dental provider contract must include a method of payment for dental care services in which no fees associated with the method of payment, including credit card fees and fees related to payment in the form of digital or virtual currency, are incurred by the dentist or dental clinic. Any fees that may be incurred from a payment must be disclosed to a dentist prior to entering into or renewing a dental provider contract. For purposes of this section, fees related to a provider's electronic claims processing vendor, financial institution, or other vendor used by a provider to facilitate the submission of claims are excluded.
+
+### Subd. 8. Network leasing.
+
+(a) A dental organization may grant a third party access to a dental provider contract or a provider's dental care services or contractual discounts provided pursuant to a dental provider contract if, at the time the dental provider contract is entered into or renewed, the dental organization allows a dentist to choose not to participate in third-party access to the dental provider contract, without any penalty to the dentist. The third-party access provision of the dental provider contract must be clearly identified. A dental organization must not grant a third party access to the dental provider contract of any dentist who does not participate in third-party access to the dental provider contract.
+
+(b) Notwithstanding paragraph (a), if a dental organization exists solely for the purpose of recruiting dentists for dental provider contracts that establish a network to be leased to third parties, the dentist waives the right to choose whether to participate in third-party access.
+
+(c) A dental organization may grant a third party access to a dental provider contract, or a dentist's dental care services or contractual discounts under a dental provider contract, if the following requirements are met:
+
+(1) the dental organization lists all third parties that may have access to the dental provider contract on the dental organization's website, which must be updated at least once every 90 days;
+
+(2) the dental provider contract states that the dental organization may enter into an agreement with a third party that would allow the third party to obtain the dental organization's rights and responsibilities as if the third party were the dental organization, and the dentist chose to participate in third-party access at the time the dental provider contract was entered into; and
+
+(3) the third party accessing the dental provider contract agrees to comply with all applicable terms of the dental provider contract.
+
+(d) A dentist is not bound by and is not required to perform dental care services under a dental provider contract granted to a third party in violation of this section.
+
+(e) This subdivision does not apply when:
+
+(1) the dental provider contract is for dental services provided under a public health plan program, including but not limited to medical assistance, MinnesotaCare, Medicare, or Medicare Advantage; or
+
+(2) access to a dental provider contract is granted to a dental organization, an entity operating in accordance with the same brand licensee program as the dental organization or other entity, or to an entity that is an affiliate of the dental organization, provided the entity agrees to substantially similar terms and conditions as the originating dental provider contract between the dental organization and the dentist or dental clinic. A list of the dental organization's affiliates must be posted on the dental organization's website.
+
 ### History:
 
-2000 c 410 s 3 ; 2011 c 64 s 2 -4
+2000 c 410 s 3 ; 2011 c 64 s 2 -4; 2023 c 57 art 2 s 50 ,51
 
 ## 62Q.79 LIMITATIONS.
 
@@ -3248,7 +3732,7 @@ For purposes of this section, "essential health benefits" has the meaning given 
 
 (10) rehabilitative and habilitative services and devices; and
 
-(11) additional essential health benefits included in the EHB-benchmark plan, as defined under the Affordable Care Act.
+(11) additional essential health benefits included in the EHB-benchmark plan, as defined under the Affordable Care Act, and preventive items and services, as defined under section 62Q.46, subdivision 1 , paragraph (a).
 
 ### Subd. 5. Exception.
 
@@ -3288,9 +3772,39 @@ This section does not apply to a dental plan described in section 1311(d)(2)(B)(
 
 (j) A health plan company must annually report to the commissioner, as specified by the commissioner, the total enrollment in silver and gold plans under this subdivision.
 
+### Subd. 7. Standard plans.
+
+(a) A health plan company that offers individual health plans must ensure that no less than one individual health plan at each level of coverage described in subdivision 1, paragraph (b), clause (3), that the health plan company offers in each geographic rating area the health plan company serves conforms to the standard plan parameters determined by the commissioner under paragraph (e).
+
+(b) An individual health plan offered under this subdivision must be:
+
+(1) clearly and appropriately labeled as standard plans to aid the purchaser in the selection process;
+
+(2) marketed as standard plans and in the same manner as other individual health plans offered by the health plan company; and
+
+(3) offered for purchase to any individual.
+
+(c) This subdivision does not apply to catastrophic plans, grandfathered plans, small group health plans, large group health plans, health savings accounts, qualified high deductible health benefit plans, limited health benefit plans, or short-term limited-duration health insurance policies.
+
+(d) Health plan companies must meet the requirements in this subdivision separately for plans offered through MNsure under chapter 62V and plans offered outside of MNsure.
+
+(e) The commissioner of commerce, in consultation with the commissioner of health, must annually determine standard plan parameters, including but not limited to cost-sharing structure and covered benefits, that comprise a standard plan in Minnesota.
+
+(f) Notwithstanding section 62A.65, subdivision 2 , a health plan company may discontinue offering a health plan under this subdivision if, three years after the date the plan is initially offered, the plan has fewer than 75 enrollees. A health plan company discontinuing a health plan under this paragraph may discontinue a health plan that has fewer than 75 enrollees if it:
+
+(1) provides notice of the plan's discontinuation in writing, in a form prescribed by the commissioner, to each enrollee of the plan at least 90 calendar days before the date the coverage is discontinued;
+
+(2) offers on a guaranteed issue basis to each enrollee the option to purchase an individual health plan currently being offered by the health plan company for individuals in that geographic rating area. An enrollee who does not select an option shall be automatically enrolled in the individual health plan closest in actuarial value to the enrollee's current plan; and
+
+(3) acts uniformly without regard to any health status-related factor of an enrollee or an enrollee's dependents who may become eligible for coverage.
+
+[See Note.]
+
 ### History:
 
-2013 c 84 art 1 s 89 ; 2022 c 44 s 4
+2013 c 84 art 1 s 89 ; 2022 c 44 s 4 ; 2023 c 57 art 2 s 52 ,53
+
+NOTE: Subdivision 7, as added by Laws 2023, chapter 57, article 2, section 53, is effective January 1, 2025, and applies to individual health plans offered, issued, or renewed on or after that date. Laws 2023, chapter 57, article 2, section 53, the effective date.
 
 ## 62Q.82 BENEFITS AND COVERAGE EXPLANATION.
 
