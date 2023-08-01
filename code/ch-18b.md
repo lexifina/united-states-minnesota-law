@@ -28,9 +28,13 @@ Section | Headnote
 
 18B.07 | PESTICIDE USE, APPLICATION, AND EQUIPMENT CLEANING.
 
+18B.075 | PESTICIDE-TREATED SEED.
+
 18B.08 | CHEMIGATION.
 
 18B.09 | PESTICIDE APPLICATION IN CITIES.
+
+18B.091 | PESTICIDES ON MEDICAL CANNABIS.
 
 18B.095 | PESTICIDE APPLICATION IN SCHOOLS.
 
@@ -138,7 +142,11 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 2b. Bee owner.
 
-"Bee owner" means a person who owns an apiary.
+"Bee owner" means a person who owns a bee colony or colonies.
+
+### Subd. 2c. Bee kill incident.
+
+"Bee kill incident" means an acute pesticide poisoning of a bee colony or colonies located within one-half mile of each other at a single time point.
 
 ### Subd. 3. Beneficial insects.
 
@@ -164,6 +172,10 @@ MS 2012 [Renumbered subd 4b]
 
 "Colony" means the aggregate of worker bees, drones, the queen, and developing young bees living together as a family unit in a hive or other dwelling.
 
+### Subd. 4d. Cleaning product.
+
+"Cleaning product" means a pesticide used primarily for domestic, commercial, or institutional cleaning purposes, including but not limited to an air care product, an automotive maintenance product, a general cleaning product, or a polish or floor maintenance product.
+
 ### Subd. 5. Commercial applicator.
 
 "Commercial applicator" means a person who has or is required to have a commercial applicator license.
@@ -179,6 +191,10 @@ MS 2012 [Renumbered subd 4b]
 ### Subd. 6b. Corrective action.
 
 "Corrective action" means an action taken to minimize, eliminate, or clean up an incident.
+
+### Subd. 6c. Currently unavoidable use.
+
+"Currently unavoidable use" means a use of PFAS that is essential for the health, safety, or functioning of society and for which alternatives are not reasonably available. Currently unavoidable use may include consideration of the need to prevent or minimize potential pest resistance and the potential human health and environmental impacts of alternative products.
 
 ### Subd. 7. Device.
 
@@ -232,6 +248,10 @@ MS 2012 [Renumbered subd 4b]
 
 "Incident" means a flood, fire, tornado, transportation accident, storage container rupture, leak, spill, emission discharge, escape, disposal, or other event that releases or immediately threatens to release a pesticide accidentally or otherwise into the environment, and may cause unreasonable adverse effects on the environment. "Incident" does not include a release from normal use of a pesticide or practice in accordance with law.
 
+### Subd. 12a. Intentionally added.
+
+"Intentionally added" means PFAS deliberately added during the manufacture of a product where the continued presence of PFAS is desired in the final product or one of the product's components to perform a specific function.
+
 ### Subd. 13. Label.
 
 "Label" means the written, printed, or graphic matter on, or attached to, the pesticide or device or their containers or wrappers.
@@ -256,6 +276,10 @@ MS 2012 [Renumbered subd 4b]
 
 "Nonagricultural pesticide" means a pesticide that does not bear labeling that meets federal worker protection agricultural use requirements established in Code of Federal Regulations, title 40, parts 156 and 170.
 
+### Subd. 14c. Minimum risk pesticide.
+
+"Minimum risk pesticide" means a pesticide or class of pesticides that is exempt from the United States Environmental Protection Agency's registration requirements under section 25(b) of the federal Insecticide, Fungicide, and Rodenticide Act in Code of Federal Regulations, title 40, section 152.25(f).
+
 ### Subd. 15. Noncommercial applicator.
 
 "Noncommercial applicator" means a person who has or is required to have a noncommercial applicator license.
@@ -267,6 +291,10 @@ MS 2012 [Renumbered subd 4b]
 ### Subd. 15b. Owner of real property.
 
 "Owner of real property" means a person who is in possession of, has the right of control, or controls the use of real property, including a person who has legal title to property and a person who has the right to use or contract use of the property under a lease, contract for deed, or license.
+
+### Subd. 15c. Perfluoroalkyl and polyfluoroalkyl substances.
+
+"Perfluoroalkyl and polyfluoroalkyl substances" or "PFAS" means a class of fluorinated organic chemicals containing at least one fully fluorinated carbon atom.
 
 ### Subd. 16.
 
@@ -360,7 +388,7 @@ MS 2012 [Renumbered subd 4b]
 
 ### Subd. 31. Unreasonable adverse effects on the environment.
 
-"Unreasonable adverse effects on the environment" means any unreasonable risk to humans or the environment, taking into account the economic, social, and environmental costs and benefits of the use of any pesticide.
+"Unreasonable adverse effects on the environment" means any unreasonable risk to humans or the environment, taking into account the economic, social, and environmental costs and benefits of the use of any pesticide or seed treated with pesticide.
 
 ### Subd. 31a. Waste pesticide.
 
@@ -372,7 +400,7 @@ MS 2012 [Renumbered subd 4b]
 
 ### History:
 
-1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4; 2017 c 88 art 2 s 9 ,10,92
+1987 c 358 s 43 ; 1989 c 326 art 5 s 1 -15; 1991 c 250 s 6 -9; 1993 c 367 s 1 ,2; 1Sp2001 c 2 s 34 ; 2009 c 94 art 1 s 44 -47; 2013 c 114 art 2 s 28 ,68; 2014 c 312 art 13 s 3 -8; 1Sp2015 c 4 art 2 s 3 ,4; 2017 c 88 art 2 s 9 ,10,92; 2023 c 43 art 2 s 15 -21; 2023 c 60 art 9 s 1
 
 ## 18B.02 PREEMPTION OF LOCAL LAW.
 
@@ -392,17 +420,21 @@ The commissioner shall administer, implement, and enforce this chapter and the D
 
 The functions vested in the commissioner by this chapter may be delegated to designated employees or agents of the Department of Agriculture.
 
-### Subd. 3. Delegation to approved agencies.
+### Subd. 3. Delegation and data sharing to approved agencies.
 
-The commissioner may, by written agreements, delegate specific inspection, enforcement, and other regulatory duties of this chapter to officials of approved agencies.
+The commissioner may, by written agreements, delegate specific inspection, enforcement, and other regulatory duties of this chapter to officials of approved agencies. The commissioner may enter into data sharing agreements with other state agencies to help assess the potential for unreasonable adverse effects to human health and the environment from the use of a pesticide.
 
 ### Subd. 4. Pollinator enforcement.
 
 The commissioner may take enforcement action under chapter 18D for a violation of this chapter, or any rule adopted under this chapter, that results in harm to pollinators, including but not limited to applying a pesticide in a manner inconsistent with the pesticide product's label or labeling and resulting in pollinator death or willfully applying pesticide in a manner inconsistent with the pesticide product's label or labeling. The commissioner must deposit any penalty collected under this subdivision in the pesticide regulatory account in section 18B.05 .
 
+### Subd. 5. Perfluoroalkyl and polyfluoroalkyl substances.
+
+The commissioner has the sole regulatory authority over the terrestrial application of pesticides containing PFAS, including but not limited to the application of pesticides to agricultural crops, structures, and other nonaquatic environments. In order to reduce duplication, a registrant is not required to provide technical data to another state agency if the registrant previously submitted the data to the commissioner and the data is available to the other state agencies.
+
 ### History:
 
-1987 c 358 s 45 ; 2011 c 14 s 7 ; 2011 c 107 s 2 ; 2014 c 312 art 13 s 9
+1987 c 358 s 45 ; 2011 c 14 s 7 ; 2011 c 107 s 2 ; 2014 c 312 art 13 s 9 ; 2023 c 43 art 2 s 22 ,23
 
 ## 18B.04 PESTICIDE IMPACT ON ENVIRONMENT.
 
@@ -452,39 +484,47 @@ A pesticide regulatory account is established in the agricultural fund. Fees, as
 
 ### Subdivision 1. Account established.
 
-A pollinator research account is established in the agricultural fund. Money in the account, including interest, is appropriated to the Board of Regents of the University of Minnesota for pollinator research and outreach including, but not limited to, science-based best practices and the identification and establishment of habitat beneficial to pollinators.
+A pollinator research account is established in the agricultural fund. Money in the account, including interest, is appropriated to the Board of Regents of the University of Minnesota for pollinator research and outreach, including but not limited to:
+
+(1) the identification and establishment of habitat beneficial to pollinators;
+
+(2) the development and promotion of science-based best management practices;
+
+(3) the development and promotion of practices that can reduce the effects of pesticides on pollinators;
+
+(4) the effects of seed treatments on pollinators; and
+
+(5) the development and promotion of integrated pest management, including pest economic thresholds.
+
+The University of Minnesota must select projects in consultation with the Minnesota Department of Agriculture.
 
 ### Subd. 2. Expiration.
 
-This section expires July 1, 2025.
+This section expires July 1, 2027.
 
 ### History:
 
-2017 c 88 art 2 s 11 ; 2022 c 95 art 2 s 11
+2017 c 88 art 2 s 11 ; 2022 c 95 art 2 s 11 ; 2023 c 43 art 2 s 24
 
 ## 18B.055 COMPENSATION FOR BEES KILLED BY PESTICIDE; APPROPRIATION.
 
 ### Subdivision 1. Compensation required.
 
-(a) The commissioner must compensate a person for an acute pesticide poisoning resulting in the death of bees or loss of bee colonies owned by the person, provided:
+(a) The commissioner must compensate a bee owner for an acute pesticide poisoning resulting in the death of bees or loss of bee colonies owned by the bee owner.
 
-(1) the person who applied the pesticide cannot be determined;
+(b) Except as provided in this section, the bee owner is entitled to the fair market value of the dead bees and bee colonies losses as determined by the commissioner upon recommendation by academic experts and bee keepers. A bee owner must not be compensated for a claim that is less than $100 or compensated more than $10,000 for a bee kill incident. A bee owner may only make one claim for a single bee kill incident.
 
-(2) the person who applied the pesticide did so in a manner consistent with the pesticide product's label or labeling; or
+(c) A bee owner must not be compensated more than $20,000 in a fiscal year for bee kill incidents.
 
-(3) the person who applied the pesticide did so in a manner inconsistent with the pesticide product's label or labeling.
+(d) To be eligible for compensation under this section, the bee owner and the affected apiary must be registered prior to the bee kill incident with a commonly utilized pesticide registry program, as designated by the commissioner.
 
-(b) Except as provided in this section, the bee owner is entitled to the fair market value of the dead bees and bee colonies losses as determined by the commissioner upon recommendation by academic experts and bee keepers. In any fiscal year, a bee owner must not be compensated for a claim that is less than $100 or compensated more than $20,000 for all eligible claims.
+### Subd. 2.
 
-(c) To be eligible for compensation under this section, the bee owner must be registered with a commonly utilized pesticide registry program, as designated by the commissioner.
-
-### Subd. 2. Applicator responsible.
-
-In the event a person applies a pesticide in a manner inconsistent with the pesticide product's label or labeling requirements as approved by the commissioner and is determined to have caused the acute pesticide poisoning of bees, resulting in death or loss of a bee colony kept for commercial purposes, then the person so identified must bear the responsibility of restitution for the value of the bees to the owner. In these cases the commissioner must not provide compensation as provided in this section.
+MS 2022 [Repealed by amendment, 2023 c 43 art 2 s 25 ]
 
 ### Subd. 3. Claim form.
 
-The bee owner must file a claim on forms provided by the commissioner and available on the Department of Agriculture's website.
+Within three months of the commissioner making a determination of whether the death of bees or loss of bee colonies was caused by acute pesticide poisoning, the bee owner must file a claim on forms provided by the commissioner and available on the Department of Agriculture's website.
 
 ### Subd. 4. Determination.
 
@@ -492,15 +532,17 @@ The commissioner must determine whether the death of the bees or loss of bee col
 
 ### Subd. 5. Payments; denial of compensation.
 
-(a) If the commissioner determines the bee death or loss of bee colony was caused by an acute pesticide poisoning and either the pesticide applicator cannot be determined or the pesticide applicator applied the pesticide product in a manner consistent with the pesticide product's label or labeling, the commissioner may award compensation from the pesticide regulatory account. If the pesticide applicator can be determined and the applicator applied the pesticide product in a manner inconsistent with the product's label or labeling, the commissioner may collect a penalty from the pesticide applicator sufficient to compensate the bee owner for the fair market value of the dead bees and bee colonies losses, and must award the money to the bee owner.
+(a) If the commissioner denies compensation claimed by a bee owner under this section, the commissioner must issue a written decision based upon the available evidence. The decision must include specification of the facts upon which the decision is based and the conclusions on the material issues of the claim. The commissioner must mail a copy of the decision to the bee owner.
 
-(b) If the commissioner denies compensation claimed by a bee owner under this section, the commissioner must issue a written decision based upon the available evidence. The decision must include specification of the facts upon which the decision is based and the conclusions on the material issues of the claim. The commissioner must mail a copy of the decision to the bee owner.
-
-(c) A decision to deny compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but may be reviewed upon a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator must mail a copy to the commissioner and set a time for hearing within 90 days of the filing.
+(b) A decision to deny compensation claimed under this section is not subject to the contested case review procedures of chapter 14, but may be reviewed upon a trial de novo in a court in the county where the loss occurred. The decision of the court may be appealed as in other civil cases. Review in court may be obtained by filing a petition for review with the administrator of the court within 60 days following receipt of a decision under this section. Upon the filing of a petition, the administrator must mail a copy to the commissioner and set a time for hearing within 90 days of the filing.
 
 ### Subd. 6. Deduction from payment.
 
 The commissioner must reduce payments made under this section by any compensation received by the bee owner for dead bees and bee colonies losses as proceeds from an insurance policy or from another source.
+
+### Subd. 6a. Enhanced penalty factor.
+
+If the commissioner determines that a bee death or loss of bee colony was caused by acute pesticide poisoning, is able to determine the pesticide applicator that was responsible, and determines that the applicator applied the pesticide in a manner inconsistent with the product's label or labeling, the commissioner may add the amount that the bee owner received from the bee owner's claim to any penalty amount assessed by the commissioner under any penalty actions against the pesticide applicator under section 18D.315 or 18D.325 .
 
 ### Subd. 7. Appropriation.
 
@@ -508,7 +550,7 @@ The amount necessary to pay claims under this section, not to exceed $150,000 pe
 
 ### History:
 
-2014 c 312 art 13 s 11 ; 2015 c 44 s 3
+2014 c 312 art 13 s 11 ; 2015 c 44 s 3 ; 2023 c 43 art 2 s 25
 
 ## 18B.06 RULES.
 
@@ -600,7 +642,9 @@ The commissioner shall develop the program in this section in consultation and c
 
 ### Subd. 8. Waste pesticide program surcharge.
 
-The commissioner shall annually collect a waste pesticide program surcharge of $50 on each agricultural waste pesticide product and $125 on each nonagricultural waste pesticide product registered in the state as part of a pesticide product registration application under section 18B.26 , subdivision 3.
+(a) Except as provided in paragraph (b), the commissioner shall annually collect a waste pesticide program surcharge of $50 on each agricultural waste pesticide product and $125 on each nonagricultural waste pesticide product registered in the state as part of a pesticide product registration application under section 18B.26 , subdivision 3.
+
+(b) Pesticide products classified as minimum risk by the United States Environmental Protection Agency are exempt from the waste pesticide program surcharge.
 
 ### Subd. 9. Waste pesticide cooperative agreement account.
 
@@ -622,7 +666,7 @@ The commissioner shall annually collect a waste pesticide program surcharge of $
 
 ### History:
 
-1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5; 2015 c 44 s 4 ,5; 2017 c 88 art 2 s 12
+1989 c 326 art 5 s 20 ; 1993 c 367 s 3 ; 1Sp2001 c 2 s 35 ; 2007 c 45 art 1 s 22 ,23; 2008 c 297 art 1 s 2 -5; 2009 c 94 art 1 s 48 -54; 2012 c 244 art 1 s 4 ,5; 2015 c 44 s 4 ,5; 2017 c 88 art 2 s 12 ; 2023 c 43 art 2 s 26
 
 ## 18B.07 PESTICIDE USE, APPLICATION, AND EQUIPMENT CLEANING.
 
@@ -712,6 +756,18 @@ A person may only dispose of pesticide, rinsate, and pesticide containers in acc
 
 1987 c 358 s 49 ; 1989 c 326 art 5 s 21 -24; 1990 c 391 art 8 s 4 ; 1994 c 482 s 1 ; 1994 c 619 s 4 ; 1995 c 95 s 1 ; 2002 c 369 s 1 ; 2003 c 127 art 13 s 1 ; 1Sp2003 c 21 art 11 s 5 ; 2004 c 254 s 3 ; 2008 c 297 art 1 s 6 ; 2013 c 114 art 2 s 29 -31; 2017 c 40 art 1 s 121 ; 1Sp2019 c 1 art 2 s 3
 
+## 18B.075 PESTICIDE-TREATED SEED.
+
+A person may not use, store, handle, distribute, or dispose of seed treated with pesticide in a manner that:
+
+(1) endangers humans, food, livestock, fish, or wildlife; or
+
+(2) will cause unreasonable adverse effects on the environment.
+
+### History:
+
+2023 c 60 art 9 s 2
+
 ## 18B.08 CHEMIGATION.
 
 ### Subdivision 1. Permit required.
@@ -752,7 +808,9 @@ This section applies only to statutory and home rule charter cities that enact o
 
 ### Subd. 2. Authority.
 
-Statutory and home rule charter cities may enact an ordinance containing the pesticide application warning information contained in subdivision 3, including their own licensing, penalty, and enforcement provisions. Statutory and home rule charter cities may not enact an ordinance that contains more restrictive pesticide application warning information than is contained in subdivision 3.
+(a) Statutory and home rule charter cities may enact an ordinance, which may include penalty and enforcement provisions, containing the pesticide application warning information contained in subdivision 3. An ordinance may not be adopted that is more restrictive than the ordinance authorized by subdivision 3.
+
+(b) Cities of the first class may enact an ordinance, which may include penalty and enforcement provisions, containing the pesticide prohibition contained in subdivision 4. An ordinance may not be adopted that is more restrictive than the ordinance authorized by subdivision 4.
 
 ### Subd. 3. Warning signs for pesticide application.
 
@@ -768,9 +826,49 @@ Statutory and home rule charter cities may enact an ordinance containing the pes
 
 (d) The warning sign must be posted on a lawn or yard between two feet and five feet from the sidewalk or street. For parks, golf courses, athletic fields, playgrounds, or other similar recreational property, the warning signs must be posted immediately adjacent to areas within the property where pesticides have been applied and at or near the entrances to the property.
 
+### Subd. 4. Application of certain pesticides prohibited.
+
+(a) A person may not apply or use a pollinator-lethal pesticide within the geographic boundaries of a city that has enacted an ordinance under subdivision 2 prohibiting such use.
+
+(b) For purposes of this subdivision, "pollinator-lethal pesticide" means a pesticide that has a pollinator protection box on the label or labeling or a pollinator, bee, or honey bee precautionary statement in the environmental hazards section of the label or labeling.
+
+(c) This subdivision does not apply to:
+
+(1) pet care products used to mitigate fleas, mites, ticks, heartworms, or other animals that are harmful to the health of a domesticated animal;
+
+(2) personal care products used to mitigate lice and bedbugs;
+
+(3) indoor pest control products used to mitigate insects indoors, including ant bait;
+
+(4) pesticides as used or applied by the Metropolitan Mosquito Control District for public health protection if the pesticide includes vector species on the label;
+
+(5) wood preservative pesticides used either within a sealed steel cylinder or inside an enclosed building at a secure facility by trained technicians and pesticide-treated wood products;
+
+(6) pesticides used or applied to control or eradicate a noxious weed designated by the commissioner under section 18.79, subdivision 13 ; and
+
+(7) pesticides used or applied on land used for agricultural production and located in an area zoned for agricultural use.
+
+(d) The commissioner must maintain a list of pollinator-lethal pesticides on the department's website.
+
+(e) The commissioner must consult with federal regulatory authorities to ensure this section and ordinances adopted under subdivision 2, paragraph (b), comply with federal law. A city of the first class must consult with the commissioner before adopting an ordinance under subdivision 2, paragraph (b), to ensure that the proposed ordinance complies with state law.
+
 ### History:
 
-1987 c 358 s 51
+1987 c 358 s 51 ; 2023 c 60 art 9 s 3 ,4
+
+## 18B.091 PESTICIDES ON MEDICAL CANNABIS.
+
+A person working on behalf of an approved medical cannabis manufacturer may apply minimum risk pesticide for growing medical cannabis as defined in section 152.22 , subdivision 6, unless:
+
+(1) the commissioner determines that the product label prohibits the use of minimum risk pesticide on medical cannabis;
+
+(2) the commissioner, in consultation with the commissioner of health, determines that the continued use of minimum risk pesticide would cause unreasonable adverse effects on human health; or
+
+(3) the commissioner determines that the continued use of minimum risk pesticide would cause unreasonable adverse effects on the environment.
+
+### History:
+
+2023 c 43 art 2 s 27
 
 ## 18B.095 PESTICIDE APPLICATION IN SCHOOLS.
 
@@ -1034,9 +1132,27 @@ To ensure complete withdrawal from distribution or further use of a pesticide, a
 
 (3) submit to the commissioner evidence adequate to document that no distribution of the registered pesticide has occurred in the state.
 
+### Subd. 7. Notification required; waivers and extensions.
+
+(a) Beginning January 1, 2026, a pesticide registrant must annually provide a statement that a product contains no intentionally added PFAS or, for products that contain intentionally added PFAS, a pesticide registrant must submit to the commissioner the following information:
+
+(1) the name and purpose for which PFAS are used in the pesticide, including in any product components;
+
+(2) the amount of each PFAS in the product, identified by its name, chemical structure, analytical methods, chemical abstracts service registry number, or other unique method approved by the commissioner; and
+
+(3) any additional information required by the commissioner.
+
+(b) The commissioner may waive all or part of the notification requirement under paragraph (a) if the commissioner determines that substantially equivalent information is available. The commissioner may extend the deadline for the submission of the information required under paragraph (a) if the commissioner determines that more time is needed by the registrant to comply with the submission requirement.
+
+### Subd. 8. PFAS prohibitions.
+
+(a) Beginning January 1, 2026, the commissioner may not register a cleaning product if the product contains intentionally added PFAS unless the commissioner determines that the use of PFAS is a currently unavoidable use.
+
+(b) Beginning January 1, 2032, the commissioner may not register a pesticide product that contains intentionally added PFAS unless the commissioner determines that the use of PFAS is a currently unavoidable use.
+
 ### History:
 
-1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13
+1987 c 358 s 68 ; 1989 c 326 art 5 s 30 -33; 1990 c 597 s 2 ; 1991 c 309 s 11 ; 1992 c 439 s 1 ; 1992 c 513 art 2 s 15 ; 1992 c 603 s 22 ; 1993 c 226 s 15 ; 1993 c 367 s 6 ,7; 1999 c 6 s 1 ; 1999 c 231 s 39 ; 2003 c 128 art 3 s 26 ; 1Sp2005 c 1 art 1 s 17 ; 2007 c 45 art 1 s 24 ; 2008 c 297 art 1 s 7 ; 2009 c 94 art 1 s 55 ,56; 2013 c 114 art 2 s 32 ; 2016 c 189 art 2 s 9 ; 2017 c 88 art 2 s 13 ; 2023 c 43 art 2 s 28 ,29
 
 ## 18B.27 PESTICIDE REGISTRATION FOR SPECIAL LOCAL NEEDS.
 
@@ -1102,9 +1218,11 @@ A person must file an application for experimental use pesticide product registr
 
 (5) the name, address, and telephone number of cooperators or participants in this state;
 
-(6) the amount of material to be shipped or used in this state; and
+(6) the amount of material to be shipped or used in this state;
 
-(7) other information requested by the commissioner.
+(7) information about any intentionally added PFAS in the product, including PFAS ingredients, amount, chemical structure, analytical methods, and purposes for which PFAS are used in the product, including in any product components; and
+
+(8) other information requested by the commissioner.
 
 ### Subd. 4. Application fee.
 
@@ -1114,7 +1232,7 @@ A person must file an application for experimental use pesticide product registr
 
 ### History:
 
-1987 c 358 s 70 ; 1990 c 597 s 4 ; 2017 c 88 art 2 s 14 ,15
+1987 c 358 s 70 ; 1990 c 597 s 4 ; 2017 c 88 art 2 s 14 ,15; 2023 c 43 art 2 s 30
 
 18B.285 [Repealed, 2017 c 88 art 2 s 93 ]
 
