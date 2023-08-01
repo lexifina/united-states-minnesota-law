@@ -66,6 +66,8 @@ LEGISLATIVE DISTRICTS
 
 2.093 | [Repealed, 2003 c 2 art 1 s 45 ]
 
+2.095 | NINTH DISTRICT.
+
 2.10 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
 2.101 | [Repealed, 1983 c 191 s 5 ]
@@ -89,6 +91,8 @@ LEGISLATIVE DISTRICTS
 2.122 | [Repealed, 1991 c 246 s 69 ]
 
 2.123 | [Repealed, 2003 c 2 art 1 s 45 ]
+
+2.125 | TWELFTH DISTRICT.
 
 2.13 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -133,6 +137,8 @@ LEGISLATIVE DISTRICTS
 2.172 | [Repealed, 1991 c 246 s 69 ]
 
 2.173 | [Repealed, 2003 c 2 art 1 s 45 ]
+
+2.175 | SEVENTEENTH DISTRICT.
 
 2.18 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -353,6 +359,8 @@ LEGISLATIVE DISTRICTS
 2.443 | [Repealed, 2003 c 2 art 1 s 45 ]
 
 2.444 | [Repealed, 2013 c 125 art 1 s 108 ; 2013 c 131 art 2 s 85 ]
+
+2.445 | FORTY-FOURTH DISTRICT.
 
 2.45 | MS 1961 [Repealed, Ex1966 c 1 s 71 ]
 
@@ -650,6 +658,8 @@ CONGRESSIONAL DISTRICTS
 
 2.91 | REDISTRICTING PLANS.
 
+2.92 | ACCESS TO MULTIUNIT FACILITIES BY UNITED STATES CENSUS EMPLOYEES.
+
 ## COUNTIES
 
 ## 2.01 NAMES AND BOUNDARIES.
@@ -758,6 +768,26 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 
 2.093 [Repealed, 2003 c 2 art 1 s 45 ]
 
+## 2.095 NINTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 9 consists of the district as described in that order, with the modification contained in file L12B-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 9 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 9A consists of the district as described in that order.
+
+(b) House of Representatives District 9B consists of all territory of Senate District 9, as modified by subdivision 1, that is not included in House of Representatives District 9A.
+
+### History:
+
+2023 c 62 art 4 s 2
+
+NOTE: This section, as added by Laws 2023, chapter 62, article 4, section 2, is effective for the state primary and state general elections conducted in 2024 for terms of office beginning on the first Monday in January of 2025, and for all elections held thereafter. Laws 2023, chapter 62, article 4, section 2, the effective date.
+
 2.10 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
 2.10 MS 1961 [Repealed, Ex1966 c 1 s 71 ]
@@ -787,6 +817,26 @@ Ex1966 c 1 s 2 ; 1973 c 123 art 5 s 7 ; 1983 c 191 s 4 ; 1991 c 246 s 1 ; 1994 c
 2.122 [Repealed, 1991 c 246 s 69 ]
 
 2.123 [Repealed, 2003 c 2 art 1 s 45 ]
+
+## 2.125 TWELFTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 12 consists of the district as described in that order, with the modification contained in file L12B-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 12 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 12A consists of the district as described in that order.
+
+(b) House of Representatives District 12B consists of all territory of Senate District 12, as modified by subdivision 1, that is not included in House of Representatives District 12A.
+
+### History:
+
+2023 c 62 art 4 s 1
+
+NOTE: This section, as added by Laws 2023, chapter 62, article 4, section 1, is effective for the state primary and state general elections conducted in 2024 for terms of office beginning on the first Monday in January of 2025, and for all elections held thereafter. Laws 2023, chapter 62, article 4, section 1, the effective date.
 
 2.13 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -873,6 +923,26 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattso
 2.172 [Repealed, 1991 c 246 s 69 ]
 
 2.173 [Repealed, 2003 c 2 art 1 s 45 ]
+
+## 2.175 SEVENTEENTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Senate District 17 consists of the district as described in the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022).
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 17 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 17A consists of the district as described in that order, with the modification contained in file L17A-2, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on May 10, 2023.
+
+(b) House of Representatives District 17B consists of all territory of Senate District 17 not included in House of Representatives District 17A, as described in paragraph (a).
+
+### History:
+
+2023 c 62 art 4 s 3
+
+NOTE: This section, as added by Laws 2023, chapter 62, article 4, section 3, is effective for the state primary and state general elections conducted in 2024 for terms of office beginning on the first Monday in January of 2025, and for all elections held thereafter. Laws 2023, chapter 62, article 4, section 3, the effective date.
 
 2.18 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1147,6 +1217,26 @@ Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattso
 2.443 [Repealed, 2003 c 2 art 1 s 45 ]
 
 2.444 [Repealed, 2013 c 125 art 1 s 108 ; 2013 c 131 art 2 s 85 ]
+
+## 2.445 FORTY-FOURTH DISTRICT.
+
+### Subdivision 1. Senate district.
+
+Senate District 44 consists of the district as described in the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022).
+
+### Subd. 2. House of representatives districts.
+
+Notwithstanding the order of the Minnesota Special Redistricting Panel in Wattson v. Simon, Nos. A21-0243, A21-0546 (February 15, 2022), Senate District 44 is divided into two house of representatives districts as follows:
+
+(a) House of Representatives District 44A consists of the district as described in that order, with the modification contained in file L44A-1, on file with the Geographic Information Systems Office of the Legislative Coordinating Commission and published on its website on April 27, 2022.
+
+(b) House of Representatives District 44B consists of all territory of Senate District 44 not included in House of Representatives District 44A, as described in paragraph (a).
+
+### History:
+
+2023 c 62 art 4 s 4
+
+NOTE: This section, as added by Laws 2023, chapter 62, article 4, section 4, is effective for the state primary and state general elections conducted in 2024 for terms of office beginning on the first Monday in January of 2025, and for all elections held thereafter. Laws 2023, chapter 62, article 4, section 4, the effective date.
 
 2.45 MS 1957 [Repealed, Ex1959 c 45 s 70 ]
 
@@ -1643,3 +1733,35 @@ The secretary of state and the revisor of statutes shall recommend to the legisl
 ### History:
 
 1994 c 406 s 9 ; 1994 c 612 s 67
+
+## 2.92 ACCESS TO MULTIUNIT FACILITIES BY UNITED STATES CENSUS EMPLOYEES.
+
+### Subdivision 1. Access required.
+
+It is unlawful for a person, either directly or indirectly, to deny access to an apartment house, dormitory, nursing home, manufactured home park, other multiple unit facility used as a residence, or area in which two or more single-family dwellings are located on private roadways, to an employee of the United States Census Bureau who displays a current, valid census credential and who is engaged in official census business. An employee granted access under this section must be permitted to knock on the doors of individual units to speak with residents and to leave census materials for residents at their doors, except that the manager of a nursing home may direct that the materials be left at a central location within the facility. The materials must be left in an orderly manner.
+
+### Subd. 2. Limitations.
+
+This section does not prohibit:
+
+(1) denial of admittance into a particular apartment, room, manufactured home, or personal residential unit;
+
+(2) in the case of a nursing home or an assisted living facility licensed under chapter 144G, denial of permission to visit certain persons for valid health reasons;
+
+(3) limiting visits to a reasonable number of census employees or reasonable hours;
+
+(4) requiring a prior appointment to gain access to the facility; or
+
+(5) denial of admittance to or expulsion of an individual employee from a multiple unit dwelling for good cause.
+
+### Subd. 3. Compliance with federal law.
+
+A person in compliance with United States Code, title 13, section 223, and any guidance or rules adopted by the United States Department of Commerce, Bureau of the Census, governing access to a facility described in subdivision 1 is considered to be in compliance with the requirements of this section.
+
+### Subd. 4. Applicability.
+
+This section applies from January 1 to July 1 in any year during which a decennial census is conducted under the authority of the United States Constitution, article 1, section 2.
+
+### History:
+
+2023 c 62 art 4 s 5
