@@ -140,7 +140,7 @@ The membership terms, compensation, and removal of board members and filling of 
 
 ### Subd. 4. Executive secretary, employees, contractors.
 
-(a) The board must appoint an executive secretary to serve the board.
+(a) The chair of the board must appoint an executive secretary to serve the board. The chair must consult with the board before making an appointment. The executive secretary serves in the unclassified service.
 
 (b) The board may employ any other officers and employees it considers necessary. Those employed under this paragraph are in the state classified civil service.
 
@@ -162,7 +162,7 @@ The board may adopt rules under chapter 14, the Administrative Procedure Act, th
 
 ### History:
 
-Ex1967 c 13 s 13 ; 1969 c 1150 s 1 -3; 1974 c 580 s 4 -6; 1976 c 134 s 6 ,7; 1980 c 614 s 47 ; 1Sp1981 c 4 art 2 s 2 ; 1983 c 305 s 11 ; 1Sp1985 c 13 s 90 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 2-4,35,36,38,39;2; 2007 c 94 s 1
+Ex1967 c 13 s 13 ; 1969 c 1150 s 1 -3; 1974 c 580 s 4 -6; 1976 c 134 s 6 ,7; 1980 c 614 s 47 ; 1Sp1981 c 4 art 2 s 2 ; 1983 c 305 s 11 ; 1Sp1985 c 13 s 90 ; 1993 c 144 s 1 ; 2003 c 17 s 1 , subds 2-4,35,36,38,39;2; 2007 c 94 s 1 ; 2023 c 71 art 2 s 1
 
 ## 15B.05 COMPREHENSIVE USE PLAN.
 
