@@ -160,6 +160,8 @@ Section | Headnote
 
 43A.43 | Subdivisions renumbered, repealed, or no longer in effect
 
+43A.431 | AMERICANS WITH DISABILITIES ACT COORDINATORS.
+
 43A.44 | [Repealed, 1999 c 182 s 20 ]
 
 43A.45 | [Repealed, 1999 c 182 s 20 ]
@@ -188,7 +190,7 @@ It is the policy of the state to maintain an efficient and effective merit based
 
 ### Subd. 2. Precedence of merit principles and nondiscrimination.
 
-It is the policy of this state to provide for equal employment opportunity consistent with chapter 363A by ensuring that all personnel actions be based on the ability to perform the duties and responsibilities assigned to the position without regard to age, race, creed or religion, color, disability, sex, national origin, marital status, status with regard to public assistance, or political affiliation. It is the policy of this state to take affirmative action to eliminate the underutilization of qualified members of protected groups in the civil service, where such action is not in conflict with other provisions of this chapter or chapter 179, in order to correct imbalances and eliminate the present effects of past discrimination.
+It is the policy of this state to provide for equal employment opportunity consistent with chapter 363A by ensuring that all personnel actions be based on the ability to perform the duties and responsibilities assigned to the position without regard to age, race, creed or religion, color, disability, sex, national origin, marital status, status with regard to public assistance, or political affiliation. It is the policy of this state to take affirmative action to eliminate the underutilization of qualified members of protected groups in the civil service, where such action is not in conflict with other provisions of this chapter or chapter 179, in order to correct imbalances and eliminate the effects of discrimination and support full and equal participation in the social and economic life in the state. Heads of departments and agencies must provide training to managers and supervisors that are responsible for hiring and evaluating employee performance regarding bias that can be present in the hiring and performance evaluation processes.
 
 No contract executed pursuant to chapter 179A shall modify, waive or abridge this section and sections 43A.07 to 43A.121 , 43A.15 , and 43A.17 to 43A.21 , except to the extent expressly permitted in those sections.
 
@@ -198,13 +200,17 @@ It is the policy of this state to attempt to establish equitable compensation re
 
 ### History:
 
-1981 c 210 s 1 ; 1982 c 634 s 1 ; 1997 c 79 s 1 ; 2016 c 158 art 1 s 16
+1981 c 210 s 1 ; 1982 c 634 s 1 ; 1997 c 79 s 1 ; 2016 c 158 art 1 s 16 ; 2023 c 62 art 8 s 1
 
 ## 43A.02 DEFINITIONS.
 
 ### Subdivision 1. Interpretation.
 
 Unless the language or context indicates that a different meaning is intended, the following terms, for the purposes of this chapter, have the meanings given them in this section.
+
+### Subd. 1a. Accommodation fund.
+
+"Accommodation fund" means the fund created under section 16B.4805 for reimbursing state agencies for eligible expenses incurred in providing reasonable accommodations to state employees with disabilities.
 
 ### Subd. 2. Agency.
 
@@ -213,6 +219,10 @@ Unless the language or context indicates that a different meaning is intended, t
 ### Subd. 3. Allocation.
 
 "Allocation" means the assignment of an individual position to an appropriate class on the basis of the kind, difficulty, or responsibility of the work performed in the position.
+
+### Subd. 3a. Americans with Disabilities Act.
+
+"Americans With Disabilities Act" or "ADA" means the Americans with Disabilities Act of 1990, as amended, United States Code, title 42, sections 12101 to 12117.
 
 ### Subd. 4. Applicant.
 
@@ -285,6 +295,10 @@ Unless the language or context indicates that a different meaning is intended, t
 ### Subd. 18. Department.
 
 "Department" means the Department of Management and Budget.
+
+### Subd. 18a. Digital accessibility.
+
+"Digital accessibility" means information and communication technology, including products, devices, services, and content that are designed and built so people with disabilities can use or participate in them, as defined by the accessibility standard adopted under section 16E.03, subdivision 9 . Any statutory reference to accessible or accessibility in the context of information and communication technology includes digital accessibility.
 
 ### Subd. 19.
 
@@ -370,6 +384,10 @@ For affirmative action purposes, "protected groups" means females, persons with 
 
 "Reallocation" means reclassification resulting from significant changes over a period of time in the duties and responsibilities of a position.
 
+### Subd. 35a. Reasonable accommodation.
+
+"Reasonable accommodation" has the meaning given under section 363A.08, subdivision 6 .
+
 ### Subd. 36. Reclassification.
 
 "Reclassification" means changing the allocation of a position to a higher, lower or equivalent class.
@@ -392,7 +410,7 @@ For affirmative action purposes, "protected groups" means females, persons with 
 
 ### History:
 
-1981 c 210 s 2 ; 1982 c 560 s 8 ; 1982 c 634 s 2 -5; 1983 c 247 s 19 ; 1989 c 335 art 3 s 2 ; 1990 c 594 art 2 s 1 ; 1993 c 146 art 2 s 9 ; 1997 c 79 s 2 -6; 1999 c 182 s 2 ,3; 1999 c 216 art 7 s 1 ; 2004 c 207 s 1 -8; 2004 c 287 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2017 c 94 art 7 s 6
+1981 c 210 s 2 ; 1982 c 560 s 8 ; 1982 c 634 s 2 -5; 1983 c 247 s 19 ; 1989 c 335 art 3 s 2 ; 1990 c 594 art 2 s 1 ; 1993 c 146 art 2 s 9 ; 1997 c 79 s 2 -6; 1999 c 182 s 2 ,3; 1999 c 216 art 7 s 1 ; 2004 c 207 s 1 -8; 2004 c 287 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2017 c 94 art 7 s 6 ; 2023 c 62 art 8 s 2 -5
 
 43A.03 [Repealed, 2008 c 204 s 43 ]
 
@@ -424,11 +442,15 @@ It is part of the department's mission that within the department's resources th
 
 (4) use technology where appropriate to increase agency productivity, improve customer service, increase public access to information about government, and increase public participation in the business of government;
 
-(5) utilize constructive and cooperative labor-management practices to the extent otherwise required by chapters 43A and 179A;
+(5) ensure that all technology utilized is accessible to employees and provided in a timely manner as described in sections 363A.42 and 363A.43 and the accessibility standards under section 16E.03, subdivisions 2 , clause (3), and 9;
 
-(6) report to the legislature on the performance of agency operations and the accomplishment of agency goals in the agency's biennial budget according to section 16A.10, subdivision 1 ; and
+(6) utilize constructive and cooperative labor-management practices to the extent otherwise required by chapters 43A and 179A;
 
-(7) recommend to the legislature appropriate changes in law necessary to carry out the mission and improve the performance of the department.
+(7) report to the legislature on the performance of agency operations and the accomplishment of agency goals in the agency's biennial budget according to section 16A.10, subdivision 1 ;
+
+(8) recommend to the legislature appropriate changes in law necessary to carry out the mission and improve the performance of the department; and
+
+(9) endeavor to use equitable and inclusive practices to attract and recruit protected class employees; actively eliminate discrimination against protected group employees; and ensure equitable access to development and training, advancement, and promotional opportunities.
 
 ### Subd. 2. Executive direction.
 
@@ -458,7 +480,7 @@ The commissioner shall adopt rules under the Administrative Procedure Act to imp
 
 The commissioner shall develop administrative procedures, which are not subject to the rulemaking provisions of the Administrative Procedure Act, to effect provisions of chapter 43A which do not directly affect the rights of or processes available to the general public. The commissioner may also adopt administrative procedures, not subject to the Administrative Procedure Act, which concern topics affecting the general public if those procedures concern only the internal management of the department or other agencies and if those elements of the topics which affect the general public are the subject of department rules.
 
-Administrative procedures shall be reproduced and made available for comment to agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 , for at least 15 days prior to implementation and shall include but are not limited to:
+Administrative procedures shall be reproduced and made available for comment in accessible digital formats under section 16E.03 to agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 , for at least 15 days prior to implementation and shall include but are not limited to:
 
 (1) maintenance and administration of a plan of classification for all positions in the classified service and for comparisons of unclassified positions with positions in the classified service;
 
@@ -468,7 +490,7 @@ Administrative procedures shall be reproduced and made available for comment to 
 
 (4) maintenance and administration of employee performance appraisal, training and other programs; and
 
-(5) procedures for pilots of the reengineered employee selection process. Employment provisions of this chapter, associated personnel rules adopted under subdivision 3, and administrative procedures established under clauses (1) and (3) may be waived for the purposes of these pilots. The pilots may affect the rights of and processes available to members of the general public seeking employment in the classified service. The commissioner will provide public notice of any pilot directly affecting the rights of and processes available to the general public and make the administrative procedures available for comment to the general public, agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 for at least 30 days prior to implementation.
+(5) procedures for pilots of the reengineered employee selection process. Employment provisions of this chapter, associated personnel rules adopted under subdivision 3, and administrative procedures established under clauses (1) and (3) may be waived for the purposes of these pilots. The pilots may affect the rights of and processes available to members of the general public seeking employment in the classified service. The commissioner will provide public notice of any pilot directly affecting the rights of and processes available to the general public and make the administrative procedures available for comment to the general public, agencies, employees, and appropriate exclusive representatives certified pursuant to sections 179A.01 to 179A.25 for at least 30 days prior to implementation. The commissioner must publish the public notice in an accessible digital format under section 16E.03 . The commissioner must provide a comment process that allows the public to submit comments through multiple formats to ensure accessibility. These formats must include telephone, digital content, and email.
 
 ### Subd. 5. Precedence of collective bargaining provisions.
 
@@ -480,7 +502,7 @@ Notwithstanding any other law to the contrary, the commissioner may authorize an
 
 ### Subd. 7. Reporting.
 
-The commissioner shall issue a written report by February 1 and August 1 of each year to the chair of the Legislative Coordinating Commission. The report must list the number of appointments made under each of the categories in section 43A.15 , the number made to the classified service other than under section 43A.15 , and the number made under section 43A.08, subdivision 2a , during the six-month periods ending June 30 and December 31, respectively.
+The commissioner shall issue a written report by February 1 and August 1 of each year to the chair of the Legislative Coordinating Commission. The report must list the number of appointments made under each of the categories in section 43A.15 , the number made to the classified service other than under section 43A.15 , and the number made under section 43A.08, subdivision 2a , during the six-month periods ending June 30 and December 31, respectively. The report must be posted online and must be accessible under section 16E.03 . The commissioner shall advertise these reports in multiple formats to ensure broad dissemination.
 
 ### Subd. 8. Donation of time.
 
@@ -526,7 +548,7 @@ The Office of Administrative Hearings, the attorney general, agencies involved i
 
 ### History:
 
-1981 c 210 s 4 ; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1982 c 560 s 9 -11; 1983 c 293 s 61 ; 1984 c 462 s 27 ; 1984 c 654 art 3 s 48 ; 1985 c 11 s 3 ; 1Sp1985 c 13 s 164 ; 1986 c 444 ; 1988 c 667 s 4 ; 1990 c 571 s 6 -8; 1991 c 128 s 2 ; 1995 c 233 art 2 s 37 ; 1995 c 248 art 2 s 7 ; art 10 s 2; art 11 s 4; 1997 c 79 s 7 -10; 1997 c 97 s 4 ; 1998 c 286 s 1 ; 1998 c 366 s 48 ; 1999 c 182 s 4 ; 2001 c 70 s 2 ; 1Sp2001 c 10 art 2 s 49 ,50; 2004 c 207 s 9 ,10; 2006 c 277 art 5 s 1 ; 2007 c 101 s 2 ; 2008 c 204 s 7 -9; 2009 c 101 art 2 s 109
+1981 c 210 s 4 ; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1982 c 560 s 9 -11; 1983 c 293 s 61 ; 1984 c 462 s 27 ; 1984 c 654 art 3 s 48 ; 1985 c 11 s 3 ; 1Sp1985 c 13 s 164 ; 1986 c 444 ; 1988 c 667 s 4 ; 1990 c 571 s 6 -8; 1991 c 128 s 2 ; 1995 c 233 art 2 s 37 ; 1995 c 248 art 2 s 7 ; art 10 s 2; art 11 s 4; 1997 c 79 s 7 -10; 1997 c 97 s 4 ; 1998 c 286 s 1 ; 1998 c 366 s 48 ; 1999 c 182 s 4 ; 2001 c 70 s 2 ; 1Sp2001 c 10 art 2 s 49 ,50; 2004 c 207 s 9 ,10; 2006 c 277 art 5 s 1 ; 2007 c 101 s 2 ; 2008 c 204 s 7 -9; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 84 ; art 8 s 6-8
 
 43A.044 MS 2006 [Renumbered 16B.495 ]
 
@@ -608,11 +630,11 @@ The commissioner of human rights or any state court may use as evidence the resu
 
 ### Subdivision 1. General.
 
-(a) The commissioner shall perform the duties assigned to the commissioner by sections 3.855 , 179A.01 to 179A.25 and this section.
+(a) The commissioner shall perform the duties assigned to the commissioner by this section and sections 3.855 and 179A.01 to 179A.25 .
 
 (b) The commissioner shall be the state labor negotiator for purposes of negotiating and administering agreements with exclusive representatives of employees and shall perform any other duties delegated by the commissioner subject to the limitations in paragraph (c).
 
-(c) The Board of Trustees of the Minnesota State Colleges and Universities may exercise the powers under this section for employees included in the units provided in clauses (9), (10), and (11) of section 179A.10, subdivision 2 , except with respect to sections 43A.22 to 43A.31 , which shall continue to be the responsibility of the commissioner. The commissioner shall have the right to review and comment to the Minnesota State Colleges and Universities on the board's final proposals prior to exchange of final positions with the designated bargaining units as well as any requests for interest arbitration. The legislature encourages the Board of Trustees, in coordination with the commissioner of management and budget and the Board of Regents of the University of Minnesota, to endeavor in collective bargaining negotiations to seek fiscal balance recognizing the ability of the employer to fund the agreements or awards. When submitting a proposed collective bargaining agreement to the Legislative Coordinating Commission and the legislature under section 3.855, subdivision 2 , the Board of Trustees must use procedures and assumptions consistent with those used by the commissioner in calculating the costs of the proposed contract. The Legislative Coordinating Commission must, when considering a collective bargaining agreement or arbitration award submitted by the Board of Trustees, evaluate market conditions affecting the employees in the bargaining unit, equity with other bargaining units in the executive branch, and the ability of the trustees and the state to fund the agreement or award.
+(c) The Board of Trustees of the Minnesota State Colleges and Universities may exercise the powers under this section for employees included in the units provided in section 179A.10, subdivision 2 , clauses (9), (10), and (11), except with respect to sections 43A.22 to 43A.31 , which shall continue to be the responsibility of the commissioner. The commissioner shall have the right to review and comment to the Minnesota State Colleges and Universities on the board's final proposals prior to exchange of final positions with the designated bargaining units as well as any requests for interest arbitration. The legislature encourages the Board of Trustees, in coordination with the commissioner of management and budget and the Board of Regents of the University of Minnesota, to endeavor in collective bargaining negotiations to seek fiscal balance recognizing the ability of the employer to fund the agreements or awards.
 
 ### Subd. 2. Hearings.
 
@@ -644,7 +666,7 @@ The commissioner shall direct investigations and shall have authority to decide 
 
 ### History:
 
-1981 c 210 s 6 ; 1984 c 462 s 27 ; 1987 c 186 s 15 ; 1992 c 582 s 2 ; 1994 c 532 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 23 ; 1997 c 156 s 2 ; 1999 c 182 s 5 ; 2001 c 133 s 1 ; 2008 c 204 s 13 ,14; 2017 c 89 art 2 s 1
+1981 c 210 s 6 ; 1984 c 462 s 27 ; 1987 c 186 s 15 ; 1992 c 582 s 2 ; 1994 c 532 art 4 s 1 ; 1995 c 212 art 4 s 64 ; 1995 c 248 art 2 s 7 ; 1996 c 398 s 23 ; 1997 c 156 s 2 ; 1999 c 182 s 5 ; 2001 c 133 s 1 ; 2008 c 204 s 13 ,14; 2017 c 89 art 2 s 1 ; 2023 c 62 art 2 s 85
 
 ## 43A.07 CLASSIFIED SERVICE.
 
@@ -696,7 +718,7 @@ Unclassified positions are held by employees who are:
 
 (2) heads of agencies required by law to be appointed by the governor or other elective officers, and the executive or administrative heads of departments, bureaus, divisions, and institutions specifically established by law in the unclassified service;
 
-(3) deputy and assistant agency heads and one confidential secretary in the agencies listed in subdivision 1a and in the Office of Strategic and Long-Range Planning;
+(3) deputy and assistant agency heads and one confidential secretary in the agencies listed in subdivision 1a;
 
 (4) the confidential secretary to each of the elective officers of this state and, for the secretary of state and state auditor, an additional deputy, clerk, or employee;
 
@@ -734,7 +756,7 @@ Unclassified positions are held by employees who are:
 
 ### Subd. 1a. Additional unclassified positions.
 
-Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Commerce; Corrections; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Labor and Industry; Natural Resources; Public Safety; Human Services; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Department of Information Technology Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
+Appointing authorities for the following agencies may designate additional unclassified positions according to this subdivision: the Departments of Administration; Agriculture; Children, Youth, and Families; Commerce; Corrections; Direct Care and Treatment; Education; Employment and Economic Development; Explore Minnesota Tourism; Management and Budget; Health; Human Rights; Human Services; Labor and Industry; Natural Resources; Public Safety; Revenue; Transportation; and Veterans Affairs; the Housing Finance and Pollution Control Agencies; the State Lottery; the State Board of Investment; the Office of Administrative Hearings; the Department of Information Technology Services; the Offices of the Attorney General, Secretary of State, and State Auditor; the Minnesota State Colleges and Universities; the Minnesota Office of Higher Education; the Perpich Center for Arts Education; and the Minnesota Zoological Board.
 
 A position designated by an appointing authority according to this subdivision must meet the following standards and criteria:
 
@@ -751,6 +773,8 @@ A position designated by an appointing authority according to this subdivision m
 (6) the position would be at the level of division or bureau director or assistant to the agency head; and
 
 (7) the commissioner has approved the designation as being consistent with the standards and criteria in this subdivision.
+
+[See Note.]
 
 ### Subd. 1b. Exception.
 
@@ -778,7 +802,11 @@ A person may not be employed as a student worker in the unclassified service und
 
 ### History:
 
-1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25 ; 2021 c 31 art 2 s 16
+1981 c 37 s 2 ; 1981 c 210 s 8 ; 1982 c 560 s 13 -16; 1982 c 634 s 9 ; 1983 c 258 s 11 ; 1983 c 289 s 10 ; 1984 c 462 s 27 ; 1984 c 544 s 79 ; 1984 c 640 s 29 ; 1Sp1985 c 13 s 166 ; 1Sp1985 c 14 art 9 s 75 ; 1986 c 444 ; 1987 c 186 s 3 ; 1987 c 312 art 1 s 13 ; 1987 c 398 art 10 s 5 ,6; 1988 c 667 s 5 ; 1988 c 686 art 1 s 49 ; 1989 c 269 s 38 ; 1989 c 326 art 5 s 51 ; 1989 c 329 art 12 s 1 ; 1989 c 335 art 1 s 269 ; 1990 c 375 s 3 ; 1990 c 571 s 9 ; 1990 c 589 art 1 s 1 ; 1991 c 233 s 109 ; 1991 c 238 art 1 s 2 -4; 1992 c 567 art 3 s 3 ,4; 1994 c 483 s 1 ; 1994 c 532 art 4 s 2 ; 1994 c 560 art 2 s 11 ,12; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 247 art 2 s 54 ; 1995 c 248 art 10 s 3 ; 1Sp1995 c 3 art 16 s 13 ; 1996 c 395 s 18 ; 1996 c 412 art 9 s 19 ; 1996 c 425 s 3 ; 1997 c 79 s 13 ,14; 1999 c 241 art 10 s 8 ; 2001 c 70 s 3 ; 1Sp2001 c 4 art 6 s 13 ; 2003 c 112 art 2 s 50 ; 2003 c 130 s 12 ; 1Sp2003 c 4 s 1 ; 2005 c 107 art 2 s 60 ; 1Sp2005 c 1 art 2 s 161 ; 2006 c 260 art 4 s 1 ; 2006 c 281 art 4 s 1 ; 2008 c 204 s 15,42 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 25 ; 2021 c 31 art 2 s 16 ; 2023 c 61 art 8 s 3 ; 2023 c 62 art 2 s 86 ; 2023 c 70 art 12 s 6
+
+NOTE: The amendment to subdivision 1a by Laws 2023, chapter 61, article 8, section 3, is effective January 1, 2025. Laws 2023, chapter 61, article 8, section 3, the effective date.
+
+NOTE: The amendment to subdivision 1a by Laws 2023, chapter 70, article 12, section 6, is effective July 1, 2024. Laws 2023, chapter 70, article 12, section 6, the effective date.
 
 ## 43A.081
 
@@ -806,11 +834,11 @@ A person may not be employed as a student worker in the unclassified service und
 
 ## 43A.09 RECRUITMENT.
 
-The commissioner in cooperation with appointing authorities of all state agencies shall maintain an active recruiting program publicly conducted and designed to attract sufficient numbers of well-qualified people to meet the needs of the civil service, and to enhance the image and public esteem of state service employment. Special emphasis shall be given to recruitment of veterans and protected group members to assist state agencies in meeting affirmative action goals to achieve a balanced work force.
+The commissioner in cooperation with appointing authorities of all state agencies shall maintain an active recruiting program publicly conducted and designed to attract sufficient numbers of well-qualified people to meet the needs of the civil service, and to enhance the image and public esteem of state service employment. Special emphasis shall be given to recruitment of veterans and protected group members, including qualified individuals with disabilities, to assist state agencies in meeting affirmative action goals to achieve a balanced work force. All technology and digital content related to recruiting and hiring shall be accessible to people with disabilities.
 
 ### History:
 
-1981 c 210 s 9 ; 2012 c 192 s 2
+1981 c 210 s 9 ; 2012 c 192 s 2 ; 2023 c 62 art 8 s 9
 
 ## 43A.10 SELECTION PROCESS; ELIGIBILITY TO COMPETE.
 
@@ -824,7 +852,17 @@ All selection criteria and methods for filling positions in the classified servi
 
 ### Subd. 2a. Application requirements.
 
-The commissioner shall establish and maintain a database of applicants for state employment. The commissioner shall establish, publicize, and enforce minimum requirements for application. The appointing authority shall enforce the established minimum requirements for application for individuals who express interest directly to the appointing authority.
+(a) The commissioner shall establish and maintain a database of applicants for state employment. The commissioner shall establish, publicize, and enforce minimum requirements for applications, and shall ensure that:
+
+(1) all postings shall be written so as to be relevant to the duties of the job and be nondiscriminatory;
+
+(2) the appointing authority enforces the established minimum requirements for application;
+
+(3) the 700-hour on-the-job demonstration experience is considered an alternative, noncompetitive hiring process for classified positions for qualified individuals with disabilities; and
+
+(4) hiring managers and others involved in the selection process are aware of the accommodation fund under section 16B.4805 to ensure that people with disabilities obtain timely and appropriate accommodations within the hiring process and the state agency can request reimbursement.
+
+(b) The commissioner shall ensure that all online application processes and all digital content relating to the database referenced in paragraph (a) shall be accessible for people with disabilities.
 
 ### Subd. 2b. Term of eligibility.
 
@@ -886,7 +924,7 @@ When the commissioner refuses to consider an applicant, the commissioner shall, 
 
 ### Subd. 7. Selection process accommodations.
 
-Upon request, the commissioner or appointing authority shall provide selection process accommodations to an applicant with a disability that does not prevent performance of the duties of the position. The accommodations must provide an opportunity to fairly assess the ability of the applicant to perform the duties of the position notwithstanding the disability but must preserve, to the extent feasible, the validity of the selection process and equitable comparison of results with the results of competitors without disabilities.
+Upon request, the commissioner or appointing authority shall provide reasonable accommodations to a qualified applicant with a disability to ensure full participation in the selection process, including use of the accommodation fund under section 16B.4805 during the selection process. The commissioner must ensure that each agency head is aware of the accommodation fund and its critical function of removing cost considerations from interview selection decisions.
 
 ### Subd. 8.
 
@@ -894,7 +932,7 @@ Upon request, the commissioner or appointing authority shall provide selection p
 
 ### History:
 
-1981 c 210 s 10 ; 1983 c 39 s 1 ; 1984 c 544 s 80 ; 1984 c 642 s 1 ; 1985 c 11 s 4 ; 1Sp1985 c 13 s 167 ; 1986 c 444 ; 1987 c 232 s 2 ; 1990 c 571 s 10 ,11; 1995 c 248 art 10 s 4 ; 1996 c 398 s 24 ; 2004 c 207 s 12 ; 2005 c 144 s 1 ; 1Sp2019 c 10 art 2 s 10
+1981 c 210 s 10 ; 1983 c 39 s 1 ; 1984 c 544 s 80 ; 1984 c 642 s 1 ; 1985 c 11 s 4 ; 1Sp1985 c 13 s 167 ; 1986 c 444 ; 1987 c 232 s 2 ; 1990 c 571 s 10 ,11; 1995 c 248 art 10 s 4 ; 1996 c 398 s 24 ; 2004 c 207 s 12 ; 2005 c 144 s 1 ; 1Sp2019 c 10 art 2 s 10 ; 2023 c 62 art 8 s 10 ,11
 
 ## 43A.11 VETERAN'S PREFERENCE.
 
@@ -1006,11 +1044,11 @@ Applicants referred from a layoff list shall be ranked as provided in the collec
 
 ## 43A.14 APPOINTMENTS.
 
-All appointments to the classified service shall be based upon merit and ability to perform the duties of the position and the needs of the employing agency, including the need to achieve and maintain a representative work force. For employees in a bargaining unit as defined in section 179A.10 appointments shall be subject to applicable provisions of collective bargaining agreements.
+All appointments to the classified service shall be based upon merit and ability to perform the duties of the position and the needs of the employing agency, including the need to achieve and maintain a representative work force, including representation of people with disabilities. For employees in a bargaining unit as defined in section 179A.10 appointments shall be subject to applicable provisions of collective bargaining agreements.
 
 ### History:
 
-1981 c 210 s 14 ; 1984 c 462 s 27
+1981 c 210 s 14 ; 1984 c 462 s 27 ; 2023 c 62 art 8 s 12
 
 ## 43A.15 NONCOMPETITIVE AND QUALIFYING APPOINTMENTS.
 
@@ -1074,11 +1112,43 @@ The commissioner may authorize the probationary appointment of persons who succe
 
 The commissioner may authorize the administration of a qualifying selection process for the filling of seasonal positions in the Department of Revenue used in the processing of returns and providing information during the tax season. The commissioner of revenue may consider any candidate found qualified through this process for probationary appointment.
 
-### Subd. 14. On-the-job demonstration process and appointment.
+### Subd. 14. 700-hour on-the-job demonstration experience.
 
-(a) The commissioner shall establish qualifying procedures for applicants whose disabilities are of such a significant nature that the applicants are unable to demonstrate their abilities in the selection process. The qualifying procedures must consist of up to 700 hours of on-the-job trial work experience. Up to three persons with significant disabilities and their job coach may be allowed to demonstrate their job competence as a unit through the on-the-job trial work experience selection procedure. This on-the-job demonstration process must be limited to applicants for whom there is no reasonable accommodation in the selection process.
+(a) The commissioner shall consult with the Department of Employment and Economic Development's Vocational Rehabilitation Services and State Services for the Blind and other disability experts in establishing, reviewing, and modifying the qualifying procedures for applicants whose disabilities are of such a significant nature that the applicants are unable to demonstrate their abilities in the selection process. The qualifying procedures must consist of up to 700 hours of on-the-job demonstration experience. The 700-hour on-the-job demonstration experience is an alternative, noncompetitive hiring process for qualified applicants with disabilities. All permanent executive branch classified positions are eligible for a 700-hour on-the-job demonstration experience, and all permanent classified job postings must provide information regarding the on-the-job demonstration overview and certification process.
 
-(b) The commissioner may authorize the probationary appointment of an applicant based on the request of the appointing authority that documents that the applicant has successfully demonstrated qualifications for the position through completion of an on-the-job trial work experience. The implementation of this subdivision may not be deemed a violation of chapter 43A or 363A.
+(b) The commissioner may authorize the probationary appointment of an applicant based on the request of the appointing authority that documents that the applicant has successfully demonstrated qualifications for the position through completion of an on-the-job demonstration experience. A qualified applicant should be converted to permanent, probationary appointments at the point in the 700-hour on-the-job experience when the applicant has demonstrated the ability to perform the essential functions of the job with or without reasonable accommodation. The implementation of this subdivision may not be deemed a violation of chapter 43A or 363A.
+
+(c) The commissioner and the ADA and disability employment director, described in section 43A.19, subdivision 1 , paragraph (e), are responsible for the administration and oversight of the 700-hour on-the-job demonstration experience, including the establishment of policies and procedures, data collection and reporting requirements, and compliance.
+
+(d) The commissioner or the commissioner's designee shall design and implement a training curriculum for the 700-hour on-the-job demonstration experience. All executive leaders, managers, supervisors, human resources professionals, affirmative action officers, and ADA coordinators must receive annual training on the program.
+
+(e) The commissioner or the commissioner's designee shall develop, administer, and make public a formal grievance process for individuals in the 700-hour on-the-job demonstration experience under this subdivision and supported work program under section 43A.421, subdivision 2 .
+
+(f) An appointing authority must make reasonable accommodations in response to a request from an applicant with a disability, including providing accommodations in a timely manner during the application and hiring process and throughout the 700-hour on-the-job demonstration experience. Requirements for accessibility for public records under section 363A.42 , continuing education under section 363A.43 , and technology under section 16E.03 , subdivision 2, clauses (3) and (9), apply to an agency filling an appointment during the application and hiring process and through the on-the-job demonstration experience period.
+
+### Subd. 14a. Report and survey.
+
+(a) The commissioner shall annually collect enterprise-wide statistics on the 700-hour on-the-job demonstration experience under subdivision 14. The statistics collected and reported annually must include:
+
+(1) the number of certifications submitted, granted, and rejected;
+
+(2) the number of applicants interviewed, appointed, and converted to probationary status;
+
+(3) the number of employees retained after one year in state employment;
+
+(4) the number of employees with terminated appointments and the reason for termination;
+
+(5) the average length of time in an on-the-job demonstration appointment;
+
+(6) the number and category of entity certifications; and
+
+(7) by department or agency, the number of appointments and hires and the number of managers and supervisors trained.
+
+(b) The commissioner shall administer an annual survey of participants in the 700-hour on-the-job demonstration experience who are hired and those who are not hired, as well as the managers of participants in the 700-hour on-the-job demonstration experience.
+
+(c) The commissioner must consult at least annually with the Department of Employment and Economic Development's Vocational Rehabilitation Services and State Services for the Blind and other disability experts to review the survey results, assess program satisfaction, and recommend areas for continuous improvement.
+
+(d) The commissioner shall annually publish a report on the department's website that includes the data described in paragraph (a), survey results described in paragraph (b), and recommendations for continuous improvement described in paragraph (c).
 
 ### Subd. 15. Reinstatement.
 
@@ -1086,7 +1156,7 @@ An appointing authority may directly reinstate a person who is a former permanen
 
 ### History:
 
-1981 c 210 s 15 ; 1982 c 560 s 24 ,25; 1Sp1985 c 13 s 168 ; 1988 c 667 s 6 ; 1990 c 571 s 19 ; 1995 c 248 art 10 s 6 ; 1999 c 182 s 9 ,10; 2004 c 207 s 18 -24; 2005 c 144 s 2 ; 1Sp2019 c 10 art 2 s 11 ; 2022 c 55 art 1 s 13
+1981 c 210 s 15 ; 1982 c 560 s 24 ,25; 1Sp1985 c 13 s 168 ; 1988 c 667 s 6 ; 1990 c 571 s 19 ; 1995 c 248 art 10 s 6 ; 1999 c 182 s 9 ,10; 2004 c 207 s 18 -24; 2005 c 144 s 2 ; 1Sp2019 c 10 art 2 s 11 ; 2022 c 55 art 1 s 13 ; 2023 c 62 art 8 s 13 ,14
 
 ## 43A.16 PROBATIONARY PERIODS.
 
@@ -1152,25 +1222,9 @@ The commissioner shall not agree to a collective bargaining agreement or recomme
 
 This section does not prohibit the commissioner from negotiating a collective bargaining agreement or recommending approval of a compensation plan which: (1) permits an employee to receive payment for accumulated vacation leave upon beginning an unpaid leave of absence approved for more than one year in duration if the leave of absence is not for the purpose of accepting an unclassified position in state civil service; (2) permits an employee to receive payment for accumulated vacation leave upon layoff; or (3) permits an employee to receive payment for accumulated vacation leave if a change in employment results in the employee being ineligible to accrue further vacation leave.
 
-### Subd. 9. Political subdivision compensation limit.
+### Subd. 9.
 
-(a) The salary and the value of all other forms of compensation of a person employed by a political subdivision of this state, excluding a school district, may not exceed 110 percent of the salary of the governor as set under section 15A.082 , except as provided in this subdivision. For purposes of this subdivision, "political subdivision of this state" includes a statutory or home rule charter city, county, town, metropolitan or regional agency, or other political subdivision, but does not include a hospital, clinic, or health maintenance organization owned by such a governmental unit.
-
-(b) Beginning in 2006, the limit in paragraph (a) must be adjusted annually in January. The limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
-
-(c) Deferred compensation and payroll allocations to purchase an individual annuity contract for an employee are included in determining the employee's salary. Other forms of compensation which must be included to determine an employee's total compensation are all other direct and indirect items of compensation which are not specifically excluded by this subdivision. Other forms of compensation which must not be included in a determination of an employee's total compensation for the purposes of this subdivision are:
-
-(1) employee benefits that are also provided for the majority of all other full-time employees of the political subdivision, vacation and sick leave allowances, health and dental insurance, disability insurance, term life insurance, and pension benefits or like benefits the cost of which is borne by the employee or which is not subject to tax as income under the Internal Revenue Code of 1986;
-
-(2) dues paid to organizations that are of a civic, professional, educational, or governmental nature; and
-
-(3) reimbursement for actual expenses incurred by the employee which the governing body determines to be directly related to the performance of job responsibilities, including any relocation expenses paid during the initial year of employment.
-
-The value of other forms of compensation is the annual cost to the political subdivision for the provision of the compensation.
-
-(d) The salary of a medical doctor or doctor of osteopathic medicine occupying a position that the governing body of the political subdivision has determined requires an M.D. or D.O. degree is excluded from the limitation in this subdivision.
-
-(e) The commissioner may increase the limitation in this subdivision for a position that the commissioner has determined requires special expertise necessitating a higher salary to attract or retain a qualified person. The commissioner shall review each proposed increase giving due consideration to salary rates paid to other persons with similar responsibilities in the state and nation. The commissioner may not increase the limitation until the commissioner has presented the proposed increase to the Legislative Coordinating Commission and received the commission's recommendation on it. The recommendation is advisory only. If the commission does not give its recommendation on a proposed increase within 30 days from its receipt of the proposal, the commission is deemed to have made no recommendation. If the commissioner grants or granted an increase under this paragraph, the new limitation must be adjusted beginning in August 2005 and in each subsequent calendar year in January by the percentage increase equal to the percentage increase, if any, in the Consumer Price Index for all-urban consumers from October of the second prior year to October of the immediately prior year.
+MS 2022 [Repealed, 2023 c 62 art 3 s 22 ]
 
 ### Subd. 10. Local elected officials; certain compensation prohibited.
 
@@ -1208,7 +1262,7 @@ The compensation plan for an elected official of a statutory or home rule charte
 
 ### Subdivision 1. Collective bargaining agreements.
 
-Except as provided in section 43A.01 and to the extent they are covered by a collective bargaining agreement, the compensation, terms and conditions of employment for all employees represented by an exclusive representative certified pursuant to chapter 179A shall be governed solely by the collective bargaining agreement executed by the parties and approved by the legislature.
+Except as provided in section 43A.01 and to the extent they are covered by a collective bargaining agreement, the compensation, terms and conditions of employment for all employees represented by an exclusive representative certified pursuant to chapter 179A shall be governed solely by the collective bargaining agreement executed by the parties.
 
 ### Subd. 2. Commissioner's plan.
 
@@ -1276,7 +1330,7 @@ Before the commissioner submits a proposed collective bargaining agreement, arbi
 
 ### History:
 
-1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2 ; 2022 c 65 art 6 s 5
+1981 c 210 s 18 ; 1982 c 424 s 130 ; 1982 c 560 s 27 ,28; 1982 c 634 s 7 ; 1983 c 216 art 1 s 12 ; 1983 c 258 s 12 ; 1983 c 299 s 15 -17; 1984 c 462 s 27 ; 1984 c 640 s 32 ; 1Sp1985 c 10 s 48 ; 1Sp1985 c 13 s 170 ; 1986 c 444 ; 1987 c 186 s 6 ; 1988 c 667 s 9 ; 1990 c 375 s 3 ; 1990 c 571 s 22 -24; 1991 c 238 art 1 s 5 ; 1993 c 122 s 2 ; 1994 c 532 art 4 s 3 ,4; 1994 c 560 art 2 s 13 -16; 1995 c 212 art 3 s 59 ; art 4 s 64; 1995 c 248 art 2 s 7 ; 1996 c 425 s 5 ; 2Sp1997 c 3 s 11 ,12,18; 1999 c 86 art 1 s 79 ; 1999 c 182 s 12 ; 2000 c 260 s 10 ; 2003 c 112 art 2 s 50 ; 2005 c 55 s 4 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 42 ; 2008 c 290 s 2 ; 2009 c 101 art 2 s 109 ; 2010 c 323 s 2 ; 2022 c 65 art 6 s 5 ; 2023 c 62 art 2 s 87
 
 ## 43A.181 UNREIMBURSED MEDICAL COSTS VACATION DONATION PROGRAM.
 
@@ -1404,7 +1458,7 @@ A state employee must be granted leave from work with 100 percent of pay to dona
 
 ### Subdivision 1. Statewide affirmative action program.
 
-(a) To assure that positions in the executive branch of the civil service are equally accessible to all qualified persons, and to eliminate the underutilization of qualified members of protected groups, the commissioner shall adopt and periodically revise, if necessary, a statewide affirmative action program. The statewide affirmative action program must consist of at least the following:
+(a) To assure that positions in the executive branch of the civil service are equally accessible to all qualified persons, and to eliminate the effects of past and present discrimination, intended or unintended, on the basis of protected group status, the commissioner shall adopt and periodically revise, if necessary, a statewide affirmative action program. The statewide affirmative action program must consist of at least the following:
 
 (1) objectives, goals, and policies;
 
@@ -1413,6 +1467,8 @@ A state employee must be granted leave from work with 100 percent of pay to dona
 (3) the analysis of separation patterns to determine the impact on protected group members; and
 
 (4) requirements for annual objectives and submission of affirmative action progress reports from heads of agencies.
+
+Agency heads must report the data in clause (3) to the state Director of Recruitment, Retention and Affirmative Action and the state ADA coordinator, in addition to being available to anyone upon request. The commissioner must annually post the aggregate and agency-level reports under clause (4) on the agency's website.
 
 (b) The commissioner shall establish statewide affirmative action goals for each of the federal Equal Employment Opportunity (EEO) occupational categories applicable to state employment, using at least the following factors:
 
@@ -1430,6 +1486,10 @@ A state employee must be granted leave from work with 100 percent of pay to dona
 
 (d) The commissioner shall designate a state director of diversity and equal employment opportunity who may be delegated the preparation, revision, implementation, and administration of the program. The commissioner of management and budget may place the director's position in the unclassified service if the position meets the criteria established in section 43A.08, subdivision 1a .
 
+(e) The commissioner shall designate a statewide ADA and disability employment director. The commissioner may delegate the preparation, revision, implementation, evaluation, and administration of the program to the director. The director must administer the 700-hour on-the-job demonstration experience under the supported work program and disabled veteran's employment programs. The ADA and disability employment director shall have education, knowledge, and skills in disability policy, employment, and the ADA. The commissioner may place the director's position in the unclassified service if the position meets the criteria established in section 43A.08, subdivision 1a .
+
+(f) Agency affirmative action plans, including reports and progress, must be posted on the agency's public and internal websites within 30 days of being approved. The commissioner of management and budget shall post a link to all executive branch agency-approved affirmative action plans on its public website. Accessible copies of the affirmative action plan must be available to all employees and members of the general public upon request.
+
 ### Subd. 2.
 
 [Repealed, 1Sp1985 c 13 s 376 ]
@@ -1440,13 +1500,13 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 ### History:
 
-1981 c 210 s 19 ; 1982 c 560 s 29 ; 1Sp1985 c 13 s 171 ; 1988 c 667 s 10 ; 1995 c 248 art 10 s 7 ; 1999 c 182 s 13 ; 2004 c 287 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109
+1981 c 210 s 19 ; 1982 c 560 s 29 ; 1Sp1985 c 13 s 171 ; 1988 c 667 s 10 ; 1995 c 248 art 10 s 7 ; 1999 c 182 s 13 ; 2004 c 287 s 2 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 8 s 15
 
 ## 43A.191 AGENCY AFFIRMATIVE ACTION PROGRAMS.
 
 ### Subdivision 1. Affirmative action officers.
 
-(a) Each agency with 1,000 employees or more shall have at least one full-time affirmative action officer, who shall have primary responsibility for developing and maintaining the agency's affirmative action plan. The officer shall devote full time to affirmative action activities. The affirmative action officer shall report administratively and on policy issues directly to the agency head.
+(a) Each agency with 1,000 employees or more shall have at least one full-time affirmative action officer, who shall have primary responsibility for developing and maintaining the agency's affirmative action plan. The officer shall devote full time to affirmative action activities. The affirmative action officer shall report administratively and on policy issues directly to the agency head. The affirmative action officer shall be in the classified service.
 
 (b) The agency heads shall assign affirmative action officers or designees for agencies with fewer than 1,000 employees. The designees shall report administratively and on policy issues directly to the agency head.
 
@@ -1456,11 +1516,11 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (a) The head of each agency in the executive branch shall prepare and implement an agency affirmative action plan consistent with this section and rules issued under section 43A.04, subdivision 3 .
 
-(b) The agency plan must include a plan for the provision of reasonable accommodation in the hiring and promotion of qualified disabled persons. The reasonable accommodation plan must consist of at least the following:
+(b) The agency plan must include a plan for the provision of reasonable accommodation in the hiring and promotion of qualified persons with disabilities. The reasonable accommodation plan must consist of at least the following:
 
 (1) procedures for compliance with sections 16E.03, subdivision 9 , 363A.08 to 363A.19 , and 363A.28, subdivision 10 , and, where appropriate, regulations implementing United States Code, title 29, section 794, as amended through December 31, 1984, which is section 504 of the Rehabilitation Act of 1973, as amended and the Americans with Disabilities Act, United States Code, title 42, sections 101 to 108, 201 to 231, 241 to 246, 401, 402, and 501 to 514;
 
-(2) methods and procedures for providing reasonable accommodation for disabled job applicants, current employees, and employees seeking promotion;
+(2) methods and procedures for providing timely access to reasonable accommodations during the application process, throughout current employment, and when seeking promotion;
 
 (3) provisions for funding reasonable accommodations; and
 
@@ -1468,17 +1528,39 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 (c) The agency plan must be prepared by the agency head with the assistance of the agency affirmative action officer and the director of diversity and equal employment opportunity. The agency may consult with the Council on Disability, vocational rehabilitation services, state services for the blind, and other disability experts to review and make recommendations on recruitment and retention of people with disabilities.
 
-(d) The agency plan must identify any positions in the agency that can be used for supported employment as defined in section 268A.01, subdivision 13 , of persons with severe disabilities. The agency shall report this information to the commissioner. An agency that hires more than one supported worker in the identified positions must receive recognition for each supported worker toward meeting the agency's affirmative action goals and objectives.
+(d) The agency plan must identify any positions in the agency that can be used for supported employment as defined in section 268A.01, subdivision 13 , of persons with significant disabilities. The agency shall report this information to the commissioner. An agency that hires more than one supported worker in the identified positions must receive recognition for each supported worker toward meeting the agency's affirmative action goals and objectives.
 
 (e) An agency affirmative action plan may not be implemented without the commissioner's approval.
 
+### Subd. 2a. Disability recruitment, hiring, and advancement.
+
+(a) Each agency affirmative action plan must include a section that provides sufficient assurances, procedures, and commitments to provide adequate hiring, placement, and advancement opportunities for individuals with disabilities at all levels of state employment. The criteria for this section of the agency affirmative action plan must include a section on disability hiring and advancement, including the provisions in this subdivision.
+
+(b) The plan must describe specific actions to ensure that a broad range of individuals with disabilities will be aware of and be encouraged to apply for job vacancies when eligible. The actions must include, at a minimum:
+
+(1) the use of programs and resources that identify job applicants with disabilities who are eligible to be appointed under a hiring authority that takes disability into account, consistent with the demonstration program under section 43A.15, subdivision 14 . The programs may include the Department of Employment and Economic Development's Vocational Rehabilitation Services and State Services for the Blind that provide the qualifications necessary for positions within the agency to individuals with disabilities. Resources may include databases of individuals with disabilities who previously applied to the agency but were not hired for the positions they applied for, and training and internship programs that lead directly to employment for individuals with disabilities; and
+
+(2) establishment and maintenance of contacts, that may include formal agreements, with organizations that specialize in providing assistance to individuals with disabilities in securing and maintaining employment, such as the Department of Employment and Economic Development's Vocational Rehabilitation Services, State Services for the Blind, community rehabilitation programs, day training and habilitation programs, and employment network service providers.
+
+(c) The plan must ensure that the agency has designated sufficient staff to handle any disability-related issues that arise during the application and selection process, and shall require the agency to provide staff with sufficient training, support, and other resources to carry out the responsibilities under this section. Responsibilities include, at a minimum:
+
+(1) ensuring that disability-related questions from members of the public regarding the agency's application and selection processes are answered promptly and correctly, including questions about reasonable accommodations needed by job applicants during the application and selection process and questions about how individuals may apply for positions under hiring authorities that take disability into account;
+
+(2) processing requests for reasonable accommodations needed by job applicants during the application and placement process and ensuring that the agency provides such accommodations when required;
+
+(3) accepting applications for a position under hiring authorities that take disability into account;
+
+(4) if an individual has applied for appointment to a particular position under a hiring authority that takes disability into account, determining whether the individual is eligible for appointment under such authority and if so forwarding the individual's application to the relevant hiring officials with an explanation of how and when the individual may be appointed, consistent with all applicable laws; and
+
+(5) overseeing any other agency programs designed to increase hiring of individuals with disabilities.
+
 ### Subd. 3. Audits; sanctions and incentives.
 
-(a) The commissioner shall annually audit the record of each agency to determine the rate of compliance with affirmative action requirements.
+(a) The commissioner shall annually audit the record of each agency to determine the rate of compliance with affirmative action requirements. The commissioner must report all audit findings to the governor if a state agency fails to meet any of its affirmative action requirements for two consecutive years.
 
-(b) By March 1 of each odd-numbered year, the commissioner shall submit a report on affirmative action progress of each agency and the state as a whole to the governor and to the Finance Committee of the senate, the Ways and Means Committee of the house of representatives, the Governmental Operations Committees of both houses of the legislature, and the Legislative Coordinating Commission. The report must include noncompetitive appointments made under section 43A.08, subdivision 2a , or 43A.15 , subdivisions 3 to 7, 10, and 12, and cover each agency's rate of compliance with affirmative action requirements.
+(b) By March 1 of each odd-numbered year, the commissioner shall submit a report on affirmative action progress of each agency and the state as a whole to the governor and to the Finance Committee of the senate, the Ways and Means Committee of the house of representatives, the Governmental Operations Committees of both houses of the legislature, and the Legislative Coordinating Commission. The report must include noncompetitive appointments made under section 43A.08, subdivision 2a , or 43A.15 , subdivisions 3 to 7, 10, and 12, and cover each agency's rate of compliance with affirmative action requirements. The report must be made available to the public on the department's website.
 
-(c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive appointments and noncompetitive appointments made under section 43A.08, subdivisions 1 , clauses (9), (11), and (16), and 2a; and section 43A.15, subdivisions 3, 10, 12, and 13, according to criteria issued by the Department of Management and Budget. In addition, an agency shall:
+(c) An agency that does not meet its hiring goals must justify its nonaffirmative action hires in competitive appointments and noncompetitive appointments made under section 43A.08, subdivisions 1 , clauses (9), (11), and (16), and 2a; and section 43A.15, subdivisions 3, 10, 12, and 13, according to criteria issued by the department. In addition, an agency shall:
 
 (1) demonstrate a good faith effort to recruit protected group members by following an active recruitment plan;
 
@@ -1498,7 +1580,7 @@ Implementation of the provisions of this section shall not be deemed a violation
 
 ### History:
 
-1Sp1985 c 13 s 172 ; 1987 c 186 s 7 ; 1987 c 354 s 8 ; 1988 c 667 s 11 ; 1990 c 571 s 26 ,27; 1992 c 513 art 9 s 2 ; 1995 c 248 art 10 s 8 -10; 1996 c 305 art 1 s 11 ; 2004 c 207 s 26 ; 2007 c 35 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 2 s 12 ,13
+1Sp1985 c 13 s 172 ; 1987 c 186 s 7 ; 1987 c 354 s 8 ; 1988 c 667 s 11 ; 1990 c 571 s 26 ,27; 1992 c 513 art 9 s 2 ; 1995 c 248 art 10 s 8 -10; 1996 c 305 art 1 s 11 ; 2004 c 207 s 26 ; 2007 c 35 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2019 c 10 art 2 s 12 ,13; 2023 c 62 art 8 s 16
 
 43A.192 [Repealed, 1990 c 426 art 1 s 12 ]
 
@@ -1514,15 +1596,35 @@ The commissioner shall design and maintain a performance appraisal system under 
 
 ### Subdivision 1. Authority; purpose.
 
-The commissioner shall develop and interpret policy and administer and, to the extent possible, conduct programs in training and development for employees to promote individual, group and agency efficiency and effectiveness.
+The commissioner, in coordination with the statewide ADA and disability employment director and chief inclusion officer, shall develop and interpret policy and administer and, to the extent possible, conduct programs in training and development for employees to, at a minimum:
+
+(1) promote individual, group and agency efficiency and effectiveness;
+
+(2) build employee capacity to deliver accessible and inclusive services to the public, including people with disabilities; and
+
+(3) support an inclusive work environment for employees with disabilities and employees of other protected classes.
 
 ### Subd. 2. Responsibilities.
 
-The commissioner is responsible for developing and coordinating consistent training policy which shall be binding on all state agencies in the executive branch. The policies shall include conditions under which employees may receive or be assigned to training; internships and work-training programs; minimum and maximum training standards for employee participation and agency reporting requirements. Career development training is a permissive subject of collective bargaining. Each appointing authority in the executive branch, including the Minnesota State Retirement System and the Teachers Retirement Association, is primarily responsible for planning, budgeting, conducting and evaluating training programs.
+(a) The commissioner is responsible for developing and coordinating consistent training policy which shall be binding on all state agencies in the executive branch. The policies shall include conditions under which employees may receive or be assigned to training; internships and work-training programs; minimum and maximum training standards for employee participation and agency reporting requirements. At a minimum, state employees must receive annual training on statutes or policies related to:
+
+(1) Title II of the Americans with Disabilities Act;
+
+(2) the state's affirmative action policy;
+
+(3) equal opportunity employment; and
+
+(4) digital accessibility standards.
+
+(b) Career development training is a permissive subject of collective bargaining. Each appointing authority in the executive branch, including the Minnesota State Retirement System and the Teachers Retirement Association, is primarily responsible for planning, budgeting, conducting and evaluating training programs.
 
 ### Subd. 3. Programs.
 
-The commissioner or the commissioner's designee shall design and implement management training and development programs for the state service. The programs shall include but not be limited to mandatory training and development requirements for managers and supervisors. No person shall acquire permanent status in a management or supervisory position in the classified service until training and development requirements have been met.
+(a) The commissioner or the commissioner's designee shall design and implement management training and development programs for the state service. The programs shall include but not be limited to mandatory training and development requirements for managers and supervisors. No person shall acquire permanent status in a management or supervisory position in the classified service until training and development requirements have been met.
+
+(b) All managers and supervisors must receive training on inclusive work environments, disability awareness, cultural competence, and other equity and diversity areas.
+
+(c) Agencies shall conduct an annual Americans with Disabilities Act self-assessment to ensure training programs meet the standards for universal design in learning.
 
 ### Subd. 4. Funds.
 
@@ -1532,9 +1634,13 @@ For purposes of training and development, the commissioner is authorized to appl
 
 [Repealed, 1994 c 429 s 5 ]
 
+### Subd. 6. Accessibility.
+
+The commissioner must ensure that all training content and platforms meet the accessibility standards under section 16E.03, subdivisions 2 , clause (3), and 9. Reasonable accommodations must be implemented in a timely and appropriate manner to ensure that all state employees can participate in state-offered trainings. All state employees, including ADA coordinators and human resources staff, must have the training and resources to implement an accessible and inclusive workplace.
+
 ### History:
 
-1981 c 210 s 21 ; 1983 c 299 s 18 ; 1Sp1985 c 17 s 8 ; 1989 c 335 art 4 s 106 ; 1994 c 429 s 3
+1981 c 210 s 21 ; 1983 c 299 s 18 ; 1Sp1985 c 17 s 8 ; 1989 c 335 art 4 s 106 ; 1994 c 429 s 3 ; 2023 c 62 art 8 s 17 -20
 
 43A.211 [Repealed, 1995 c 254 art 1 s 97 ]
 
@@ -2476,13 +2582,15 @@ Employees who retire from the civil service on or after July 1, 1981 shall be en
 
 ### Subdivision 1. Cooperation; state agencies.
 
-The commissioner may delegate administrative functions associated with the duties of the commissioner to appointing authorities who have the capability to perform such functions when the commissioner determines that it is in the best interests of the state civil service. The commissioner shall consult with agencies and agencies shall cooperate as appropriate in implementation of this chapter.
+(a) The commissioner may delegate administrative functions associated with the duties of the commissioner to appointing authorities who have the capability to perform such functions when the commissioner determines that it is in the best interests of the state civil service. The commissioner shall consult with agencies and agencies shall cooperate as appropriate in implementation of this chapter.
 
-The commissioner, in conjunction with appointing authorities, shall analyze and assess current and future human resource requirements of the civil service and coordinate personnel actions throughout the civil service to meet the requirements. The commissioner shall provide recruiting assistance and make the applicant database available to appointing authorities to use in making appointments to positions in the unclassified service.
+(b) The commissioner, in conjunction with appointing authorities, shall analyze and assess current and future human resource requirements of the civil service and coordinate personnel actions throughout the civil service to meet the requirements. The commissioner shall provide recruiting assistance and make the applicant database available to appointing authorities to use in making appointments to positions in the unclassified service.
 
-The head of each agency in the executive branch shall designate an agency personnel officer. The agency personnel officer shall be accountable to the agency head for all personnel functions prescribed by laws, rules, collective bargaining agreements, the commissioner and the agency head. Except when otherwise prescribed by the agency head in a specific instance, the personnel officer shall be assumed to be the authority accountable to the agency head over any other officer or employee in the agency for personnel functions.
+(c) The head of each agency in the executive branch shall designate an agency personnel officer. The agency personnel officer shall be accountable to the agency head for all personnel functions prescribed by laws, rules, collective bargaining agreements, the commissioner and the agency head. Except when otherwise prescribed by the agency head in a specific instance, the personnel officer shall be assumed to be the authority accountable to the agency head over any other officer or employee in the agency for personnel functions.
 
-The head of each agency in the executive branch shall designate an affirmative action officer who shall have primary responsibility for the administration of the agency's affirmative action plan. The officer shall report directly to the head of the agency on affirmative action matters.
+(d) The head of each agency in the executive branch shall designate an affirmative action officer who shall have primary responsibility for the administration of the agency's affirmative action plan. The officer shall report directly to the head of the agency on affirmative action matters.
+
+(e) Pursuant to section 43A.431 , the head of each agency in the executive branch shall designate an ADA coordinator who shall have primary responsibility for the administration of ADA policies, procedures, trainings, requests, and arbitration. The coordinator shall report directly to the commissioner.
 
 ### Subd. 2. Services available to political subdivisions.
 
@@ -2494,7 +2602,7 @@ The commissioner may enter into arrangements with personnel agencies in other ju
 
 ### History:
 
-1981 c 210 s 36 ; 1997 c 79 s 18 ,19; 2004 c 207 s 27
+1981 c 210 s 36 ; 1997 c 79 s 18 ,19; 2004 c 207 s 27 ; 2023 c 62 art 8 s 21
 
 ## 43A.37 PAYROLLS.
 
@@ -2638,11 +2746,21 @@ Intentional violation of section 43A.37 may be cause for disciplinary action and
 
 ## 43A.421 SUPPORTED WORK PROGRAM.
 
-A total of 50 full-time positions within agencies of state government may be selected for inclusion for a supported work program for persons with severe disabilities. A full-time position may be shared by up to three persons with severe disabilities and their job coach. The job coach is not a state employee within the scope of section 43A.02, subdivision 21 , or 179A.03, subdivision 14 , unless the job coach holds another position within the scope of section 43A.02, subdivision 21 , or 179A.03, subdivision 14 .
+### Subdivision 1. Program established.
+
+Active positions within agencies of state government may be selected for inclusion for a supported work program for persons with significant disabilities. A full-time position may be shared by up to three persons with significant disabilities and their job coach. The job coach is not a state employee within the scope of section 43A.02, subdivision 21 , or 179A.03, subdivision 14 , unless the job coach holds another position within the scope of section 43A.02, subdivision 21 , or 179A.03, subdivision 14 . All classified supported work job postings need to link to the overview and application process for the supported work program.
+
+### Subd. 2. Responsibilities.
+
+(a) The commissioner is responsible for the administration and oversight of the supported work program, including the establishment of policies and procedures, data collection and reporting requirements, and compliance.
+
+(b) The commissioner or the commissioner's designee shall design and implement a training curriculum for the supported work program. All executive leaders, managers, supervisors, human resources professionals, affirmative action officers, and Americans with Disabilities Act coordinators must receive annual training regarding the program.
+
+(c) The commissioner or the commissioner's designee shall develop, administer, and make public a formal grievance process for individuals in the program.
 
 ### History:
 
-1987 c 232 s 3 ; 1988 c 667 s 20 ; 1999 c 182 s 17
+1987 c 232 s 3 ; 1988 c 667 s 20 ; 1999 c 182 s 17 ; 2023 c 62 art 8 s 22
 
 ## 43A.43
 
@@ -2653,6 +2771,26 @@ A total of 50 full-time positions within agencies of state government may be sel
 ### Subd. 2.
 
 [Repealed, 1999 c 182 s 20 ]
+
+## 43A.431 AMERICANS WITH DISABILITIES ACT COORDINATORS.
+
+(a) Each state agency shall designate at least one ADA coordinator who is responsible for implementation of Title I of the ADA, to advance the prohibition on discrimination against qualified individuals with disabilities in job application procedures, hiring, firing, advancement, compensation, job training and other terms, conditions, and privileges of employment. The ADA coordinator must have demonstrated knowledge and experience in:
+
+(1) the recruitment, selection, development, and retention of people with disabilities;
+
+(2) workforce data analysis;
+
+(3) disability employment laws and regulations; and
+
+(4) strategy development for universal and inclusive workplaces.
+
+(b) The ADA coordinator is responsible for overseeing the development, implementation, monitoring, and evaluation of effective strategies to attract, engage, and advance people with disabilities. This includes assisting employees with identifying, acquiring, and maintaining effective accommodations and submitting reimbursement requests to the statewide accommodation fund under section 16B.4805 .
+
+(c) The ADA coordinator is responsible for collecting data and preparing reports to ensure transparency and accountability and must serve as a key liaison for disability employment and training initiatives.
+
+### History:
+
+2023 c 62 art 8 s 23
 
 43A.44 [Repealed, 1999 c 182 s 20 ]
 
