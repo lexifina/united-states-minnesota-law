@@ -80,7 +80,7 @@ For the purposes of this chapter, the terms defined in this section have the mea
 
 ### Subd. 4. Attending health care professional.
 
-"Attending health care professional" means the health care professional providing care within the scope of the professional's practice and with primary responsibility for the care provided to an enrollee. Attending health care professional shall include only physicians; chiropractors; dentists; mental health professionals as defined in section 245.462, subdivision 18 , or 245.4871, subdivision 27 ; podiatrists; and advanced practice nurses.
+"Attending health care professional" means the health care professional providing care within the scope of the professional's practice and with primary responsibility for the care provided to an enrollee. Attending health care professional shall include only physicians; chiropractors; dentists; mental health professionals as defined in section 245.462, subdivision 18 , or 245.4871, subdivision 27 ; podiatrists; and advanced practice registered nurses.
 
 ### Subd. 5. Authorization.
 
@@ -180,7 +180,7 @@ MS 2018 [Repealed, 2020 c 114 art 1 s 22 ]
 
 ### History:
 
-1992 c 574 s 2 ; 1994 c 625 art 2 s 7 ,8; 1997 c 225 art 2 s 30 ; 1999 c 239 s 4 -16; 1Sp2001 c 9 art 16 s 5 ; 2002 c 379 art 1 s 113 ; 2008 c 344 s 15 ; 2020 c 114 art 1 s 3 -9; art 2 s 1,20
+1992 c 574 s 2 ; 1994 c 625 art 2 s 7 ,8; 1997 c 225 art 2 s 30 ; 1999 c 239 s 4 -16; 1Sp2001 c 9 art 16 s 5 ; 2002 c 379 art 1 s 113 ; 2008 c 344 s 15 ; 2020 c 114 art 1 s 3 -9; art 2 s 1,20; 2023 c 25 s 8
 
 ## 62M.03 COMPLIANCE WITH STANDARDS.
 
