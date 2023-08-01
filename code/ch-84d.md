@@ -218,7 +218,7 @@ The commissioner shall establish a statewide program to prevent and curb the spr
 
 ### Subd. 3. Management plan.
 
-The commissioner shall prepare and maintain a long-term plan, which may include specific plans for individual species and actions, for the statewide management of invasive species of aquatic plants and wild animals. The plan must address:
+By December 31, 2023, and every five years thereafter, the commissioner shall prepare a long-term plan, which may include specific plans for individual species and actions, for the statewide management of invasive species of aquatic plants and wild animals. The plan must address:
 
 (1) coordinated detection and prevention of accidental introductions;
 
@@ -234,9 +234,11 @@ The commissioner shall prepare and maintain a long-term plan, which may include 
 
 (7) the closing of points of access to infested waters, if the commissioner determines it is necessary, for a total of not more than seven days during the open water season for control or eradication purposes;
 
-(8) maintaining public accesses on infested waters to be reasonably free of aquatic macrophytes; and
+(8) maintaining public accesses on infested waters to be reasonably free of aquatic macrophytes;
 
-(9) notice to travelers of the penalties for violation of laws relating to invasive species of aquatic plants and wild animals.
+(9) notice to travelers of the penalties for violation of laws relating to invasive species of aquatic plants and wild animals; and
+
+(10) the impacts of climate change on invasive species management.
 
 ### Subd. 4.
 
@@ -266,7 +268,7 @@ The commissioner may contract for or accept the services of any persons whose ai
 
 ### History:
 
-1996 c 385 art 1 s 2 ; 1999 c 92 s 3 ; 2004 c 243 s 15 -19; 2006 c 281 art 1 s 9 ; 2007 c 57 art 1 s 32 ; 2011 c 107 s 20
+1996 c 385 art 1 s 2 ; 1999 c 92 s 3 ; 2004 c 243 s 15 -19; 2006 c 281 art 1 s 9 ; 2007 c 57 art 1 s 32 ; 2011 c 107 s 20 ; 2023 c 60 art 4 s 18
 
 ## 84D.03 INFESTED WATERS; RESTRICTED ACTIVITIES.
 
@@ -520,7 +522,7 @@ Unless otherwise prohibited by law, a person may place into the waters of the st
 
 (a) A conservation officer or other licensed peace officer may order:
 
-(1) the removal of aquatic macrophytes or prohibited invasive species from water-related equipment, including decontamination using hot water or high pressure equipment when available on site, before the water-related equipment is transported or before it is placed into waters of the state;
+(1) the removal of aquatic macrophytes or prohibited invasive species from water-related equipment, including decontamination using hot water or high pressure equipment, before the water-related equipment is transported or before it is placed into waters of the state;
 
 (2) confinement of the water-related equipment at a mooring, dock, or other location until the water-related equipment is removed from the water;
 
@@ -528,7 +530,7 @@ Unless otherwise prohibited by law, a person may place into the waters of the st
 
 (4) a prohibition on placing water-related equipment into waters of the state when the water-related equipment has aquatic macrophytes or prohibited invasive species attached in violation of subdivision 1 or when water has not been drained or the drain plug has not been removed in violation of subdivision 4; and
 
-(5) decontamination of water-related equipment when available on site.
+(5) decontamination of water-related equipment.
 
 (b) An order for removal of prohibited invasive species under paragraph (a), clause (1), or decontamination of water-related equipment under paragraph (a), clause (5), may include tagging the water-related equipment and issuing a notice that specifies a time frame for completing the removal or decontamination and reinspection of the water-related equipment.
 
@@ -554,7 +556,7 @@ Unless otherwise prohibited by law, a person may place into the waters of the st
 
 ### History:
 
-1996 c 385 art 1 s 10 ; 1999 c 92 s 7 ; 2004 c 243 s 27 ,28; 2008 c 368 art 2 s 5 ; 2010 c 361 art 4 s 25 ; 2011 c 107 s 24 -26; 2012 c 272 s 11 ,12; 2013 c 121 s 12 ,13; 2014 c 289 s 23 ,24; 1Sp2015 c 4 art 4 s 25 ; 2016 c 189 art 3 s 17
+1996 c 385 art 1 s 10 ; 1999 c 92 s 7 ; 2004 c 243 s 27 ,28; 2008 c 368 art 2 s 5 ; 2010 c 361 art 4 s 25 ; 2011 c 107 s 24 -26; 2012 c 272 s 11 ,12; 2013 c 121 s 12 ,13; 2014 c 289 s 23 ,24; 1Sp2015 c 4 art 4 s 25 ; 2016 c 189 art 3 s 17 ; 2023 c 60 art 4 s 19
 
 ## 84D.105 INSPECTION OF WATER-RELATED EQUIPMENT.
 
