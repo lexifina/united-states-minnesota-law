@@ -1000,7 +1000,7 @@ The solicitation process described in this chapter is not required when there is
 
 ### Subd. 2. Emergency acquisition.
 
-The solicitation process described in this chapter is not required in emergencies. In emergencies, the commissioner may make any purchases necessary for the repair, rehabilitation, and improvement of a state-owned structure or may authorize an agency to do so and may purchase, or may authorize an agency to purchase, goods, services, or utility services directly for immediate use.
+The solicitation process described in this chapter and chapter 16B is not required in emergencies. In emergencies, the commissioner may make or authorize any purchases necessary for the design, construction, repair, rehabilitation, and improvement of a publicly owned structure or may make or authorize an agency to do so and may purchase, or may authorize an agency to purchase, any goods, services, or utility services directly for immediate use. This provision applies to projects conducted by Minnesota State Colleges and Universities.
 
 ### Subd. 3. Federal agency price schedules.
 
@@ -1044,7 +1044,7 @@ A competitive solicitation process described in this chapter is not required for
 
 ### History:
 
-1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9 ; 2016 c 189 art 12 s 3
+1998 c 386 art 1 s 11 ; 1999 c 245 art 5 s 1 ; 2000 c 420 s 2 ; 1Sp2003 c 1 art 2 s 56 ; 1Sp2003 c 8 art 1 s 8 ; art 2 s 14; 2004 c 206 s 52 ; 2005 c 9 s 1 ; 2005 c 156 art 2 s 22 ; 2007 c 148 art 2 s 42 ; 2009 c 111 s 2 ; 2013 c 108 art 9 s 1 ; 2013 c 142 art 3 s 19 ; 2014 c 196 art 2 s 9 ; 2016 c 189 art 12 s 3 ; 2023 c 62 art 2 s 76
 
 ## 16C.105 COOPERATIVES AUTHORIZED.
 
@@ -1114,11 +1114,25 @@ When purchasing fuel for use in the enterprise fleet or for use in a motor vehic
 
 ### Subd. 3. Vehicle purchases.
 
-Consistent with section 16C.137, subdivision 1 , when purchasing a motor vehicle for the enterprise fleet or for use by an agency, the commissioner or the agency shall purchase a motor vehicle that is capable of being powered by cleaner fuels, or a motor vehicle powered by electricity or by a combination of electricity and liquid fuel, if the total life-cycle cost of ownership is less than or comparable to that of other vehicles and if the vehicle is capable of carrying out the purpose for which it is purchased.
+(a) Consistent with section 16C.137, subdivision 1 , when purchasing a motor vehicle for the enterprise fleet or for use by an agency, the commissioner or the agency shall purchase the motor vehicle according to the following vehicle preference order:
+
+(1) an electric vehicle;
+
+(2) a hybrid electric vehicle;
+
+(3) a vehicle capable of being powered by cleaner fuels; and
+
+(4) a vehicle powered by gasoline or diesel fuel.
+
+(b) The commissioner may only reject a vehicle that is higher on the vehicle preference order if:
+
+(1) the vehicle type is incapable of carrying out the purpose for which it is purchased; or
+
+(2) the total life-cycle cost of ownership of a preferred vehicle type is more than ten percent higher than the next vehicle type in the vehicle preference order.
 
 ### History:
 
-2002 c 312 s 1 ; 2014 c 281 s 1 ; 2021 c 31 art 1 s 26
+2002 c 312 s 1 ; 2014 c 281 s 1 ; 2021 c 31 art 1 s 26; 2023 c 60 art 12 s 3
 
 ## 16C.137 MINIMIZING ENERGY USE; RENEWABLE FUELS.
 
@@ -1126,13 +1140,7 @@ Consistent with section 16C.137, subdivision 1 , when purchasing a motor vehicle
 
 Each state department must, whenever legally, technically, and economically feasible, subject to the specific needs of the department and responsible management of agency finances:
 
-(1) ensure that all new on-road vehicles purchased, excluding emergency and law enforcement vehicles:
-
-(i) use "cleaner fuels" as that term is defined in section 16C.135, subdivision 1 ;
-
-(ii) have fuel efficiency ratings that exceed 30 miles per gallon for city usage or 35 miles per gallon for highway usage, including but not limited to hybrid electric cars and hydrogen-powered vehicles; or
-
-(iii) are powered solely by electricity;
+(1) ensure that all new on-road vehicles, excluding emergency and law enforcement vehicles, are purchased in conformity with the vehicle preference order established in section 16C.135, subdivision 3 ;
 
 (2) increase its use of renewable transportation fuels, including ethanol, biodiesel, and hydrogen from agricultural products; and
 
@@ -1150,7 +1158,7 @@ Petroleum-based diesel fuel used in a vehicle which a department has retrofit to
 
 ### History:
 
-1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3; 2015 c 21 art 1 s 6
+1Sp2005 c 1 art 1 s 6 ; 2009 c 134 s 1 ; 2014 c 281 s 2 ,3; 2015 c 21 art 1 s 6 ; 2023 c 60 art 12 s 4
 
 ## 16C.138 STATE PURCHASING OF ELECTRIC AND PLUG-IN HYBRID ELECTRIC VEHICLES.
 
@@ -1454,9 +1462,9 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 ### Subd. 6. Purchasing methods.
 
-(a) The commissioner may award up to a six percent preference for specified goods or services to small targeted group businesses.
+(a) The commissioner may award up to a 12 percent preference for specified goods or services to small targeted group businesses.
 
-(b) The commissioner may award a contract for goods, services, or construction directly to a small business or small targeted group business without going through a competitive solicitation process up to a total contract award value, including extension options, of $25,000.
+(b) The commissioner may award a contract for goods, services, or construction directly to a small business or small targeted group business without going through a competitive solicitation process up to a total contract award value, including extension options, of $100,000.
 
 (c) The commissioner may designate a purchase of goods or services for award only to small businesses or small targeted group businesses if the commissioner determines that at least three small businesses or small targeted group businesses are likely to respond to a solicitation.
 
@@ -1464,9 +1472,9 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 ### Subd. 6a. Veteran-owned small businesses.
 
-(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a six percent preference, but no less than the percentage awarded to any other group under this section, on state procurement to certified small businesses that are majority-owned and operated by veterans.
+(a) Except when mandated by the federal government as a condition of receiving federal funds, the commissioner shall award up to a 12 percent preference, but no less than the percentage awarded to any other group under this section, on state procurement to certified small businesses that are majority-owned and operated by veterans.
 
-(b) The commissioner may award a contract for goods, services, or construction directly to a veteran-owned small business without going through a competitive solicitation process up to a total contract award value, including extension options, of $25,000.
+(b) The commissioner may award a contract for goods, services, or construction directly to a veteran-owned small business without going through a competitive solicitation process up to a total contract award value, including extension options, of $100,000.
 
 (c) The commissioner may designate a purchase of goods or services for award only to a veteran-owned small business if the commissioner determines that at least three veteran-owned small businesses are likely to respond to a solicitation.
 
@@ -1478,9 +1486,9 @@ The commissioner shall establish a program for purchasing goods and services fro
 
 ### Subd. 7. Economically disadvantaged areas.
 
-(a) The commissioner may award up to a six percent preference on state procurement to small businesses located in an economically disadvantaged area.
+(a) The commissioner may award up to a 12 percent preference on state procurement to small businesses located in an economically disadvantaged area.
 
-(b) The commissioner may award a contract for goods, services, or construction directly to a small business located in an economically disadvantaged area without going through a competitive solicitation process up to a total contract award value, including extension options, of $25,000.
+(b) The commissioner may award a contract for goods, services, or construction directly to a small business located in an economically disadvantaged area without going through a competitive solicitation process up to a total contract award value, including extension options, of $100,000.
 
 (c) The commissioner may designate a purchase of goods or services for award only to a small business located in an economically disadvantaged area if the commissioner determines that at least three small businesses located in an economically disadvantaged area are likely to respond to a solicitation.
 
@@ -1534,7 +1542,7 @@ This section does not apply to construction contracts or contracts for professio
 
 ### History:
 
-1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15; 2016 c 189 art 12 s 4 -8
+1998 c 386 art 1 s 17 ; 1999 c 232 s 1 ; 1Sp2003 c 8 art 1 s 11 ; 2005 c 156 art 2 s 25 ; 2009 c 94 art 3 s 3 ; 2009 c 101 art 2 s 56 ,110; 2010 c 333 art 2 s 3 ; 2010 c 385 s 12 ; 2010 c 392 art 1 s 6 ; 2011 c 76 art 1 s 80 ; 2012 c 294 art 2 s 1 ; 2014 c 312 art 4 s 7 ; 2015 c 77 art 2 s 13 -15; 2016 c 189 art 12 s 4 -8; 2023 c 62 art 2 s 77 -79
 
 ## 16C.17 ENCOURAGEMENT OF PARTICIPATION.
 
@@ -1574,13 +1582,15 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 ## 16C.19 ELIGIBILITY; RULES.
 
-(a) A small business wishing to participate in the programs under section 16C.16 , subdivisions 4 to 7, must be certified by the commissioner. The commissioner shall adopt by rule standards and procedures for certifying that small targeted group businesses, small businesses located in economically disadvantaged areas, and veteran-owned small businesses are eligible to participate under the requirements of sections 16C.16 to 16C.21 . The commissioner shall adopt by rule standards and procedures for hearing appeals and grievances and other rules necessary to carry out the duties set forth in sections 16C.16 to 16C.21 .
+(a) A small business wishing to participate in the programs under section 16C.16 , subdivisions 4 to 7, must be certified by the commissioner or, if authorized by the commissioner, by a nationally recognized certifying organization. The commissioner may choose to authorize a nationally recognized certifying organization if the certification requirements are substantially the same as those adopted under the rules authorized in this section and the business meets the requirements in section 16C.16, subdivision 2 .
 
-(b) The commissioner may make rules which exclude or limit the participation of nonmanufacturing business, including third-party lessors, brokers, franchises, jobbers, manufacturers' representatives, and others from eligibility under sections 16C.16 to 16C.21 .
+(b) The commissioner shall adopt by rule standards and procedures for certifying that small targeted group businesses, small businesses located in economically disadvantaged areas, and veteran-owned small businesses are eligible to participate under the requirements of sections 16C.16 to 16C.21 . The commissioner shall adopt by rule standards and procedures for hearing appeals and grievances and other rules necessary to carry out the duties set forth in sections 16C.16 to 16C.21 .
 
-(c) The commissioner may make rules that set time limits and other eligibility limits on business participation in programs under sections 16C.16 to 16C.21 .
+(c) The commissioner may make rules which exclude or limit the participation of nonmanufacturing business, including third-party lessors, brokers, franchises, jobbers, manufacturers' representatives, and others from eligibility under sections 16C.16 to 16C.21 .
 
-(d) Notwithstanding paragraph (a), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business, the principal place of business of which is in Minnesota, is certified if:
+(d) The commissioner may make rules that set time limits and other eligibility limits on business participation in programs under sections 16C.16 to 16C.21 .
+
+(e) Notwithstanding paragraph (a), for purposes of sections 16C.16 to 16C.21 , a veteran-owned small business, the principal place of business of which is in Minnesota, is certified if:
 
 (1) it has been verified by the United States Department of Veterans Affairs as being either a veteran-owned small business or a service-disabled veteran-owned small business, in accordance with Public Law 109-461 and Code of Federal Regulations, title 38, part 74; or
 
@@ -1590,15 +1600,15 @@ The commissioner of transportation, and each metropolitan agency listed in secti
 
 (ii) a veteran with a service-connected disability, as determined at any time by the United States Department of Veterans Affairs.
 
-(e) Until rules are adopted pursuant to paragraph (a) for the purpose of certifying veteran-owned small businesses, the provisions of Minnesota Rules, part 1230.1700 , may be read to include veteran-owned small businesses. In addition to the documentation required in Minnesota Rules, part 1230.1700 , the veteran owner must have been discharged under honorable conditions from active service, as indicated by the veteran owner's most current United States Department of Defense form DD-214.
+(f) Until rules are adopted pursuant to paragraph (a) for the purpose of certifying veteran-owned small businesses, the provisions of Minnesota Rules, part 1230.1700 , may be read to include veteran-owned small businesses. In addition to the documentation required in Minnesota Rules, part 1230.1700 , the veteran owner must have been discharged under honorable conditions from active service, as indicated by the veteran owner's most current United States Department of Defense form DD-214.
 
-(f) Notwithstanding paragraph (a), for purposes of sections 16C.16 to 16C.21 , a minority- or woman-owned small business, the principal place of business of which is in Minnesota, is certified if it has been certified by the Minnesota unified certification program under the provisions of Code of Federal Regulations, title 49, part 26.
+(g) Notwithstanding paragraph (a), for purposes of sections 16C.16 to 16C.21 , a minority- or woman-owned small business, the principal place of business of which is in Minnesota, is certified if it has been certified by the Minnesota unified certification program under the provisions of Code of Federal Regulations, title 49, part 26, and a Tribal-owned small business, the principal place of business of which is in Minnesota, is certified if it has been certified by the Small Business Administration (SBA) 8(a) program under the provisions of Code of Federal Regulations, title 13, part 124.
 
-(g) The commissioner may adopt rules to implement the programs under section 16C.16, subdivisions 4 to 7, using the expedited rulemaking process in section 14.389 .
+(h) The commissioner may adopt rules to implement the programs under section 16C.16, subdivisions 4 to 7, using the expedited rulemaking process in section 14.389 .
 
 ### History:
 
-1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4 ; 2014 c 312 art 4 s 8 ; 2015 c 77 art 2 s 16
+1998 c 386 art 1 s 20 ; 2009 c 94 art 3 s 4 ; 2009 c 101 art 2 s 57 ,110; 2010 c 333 art 2 s 4 ; 2014 c 312 art 4 s 8 ; 2015 c 77 art 2 s 16 ; 2023 c 62 art 2 s 80
 
 ## 16C.20 CERTIFICATION.
 
@@ -1634,11 +1644,11 @@ Notwithstanding sections 16C.06 and 16C.10 , sections 16C.251 to 16C.29 , and ot
 
 ## 16C.251 BEST AND FINAL OFFER.
 
-A "best and final offer" solicitation process may not be used for building and construction contracts.
+A "best and final offer" solicitation process may not be used for building and construction contracts awarded based on competitive bids.
 
 ### History:
 
-2007 c 148 art 2 s 44
+2007 c 148 art 2 s 44 ; 2023 c 62 art 2 s 81
 
 ## 16C.26 COMPETITIVE BIDS OR PROPOSALS.
 
@@ -1924,7 +1934,7 @@ As used in sections 16C.32 to 16C.35 , the following terms have the meanings giv
 
 (3) "architect" means an architect or landscape architect registered to practice under sections 326.02 to 326.15 ;
 
-(4) "board" means the state Designer Selection Board, unless the estimated cost of the project is less than $2,000,000, in which case the commissioner may act as the board;
+(4) "board" means the state Designer Selection Board, unless the estimated cost of the project is less than the amount specified in section 16B.33, subdivision 3 , in which case the commissioner may act as the board;
 
 (5) "Capitol Area Architectural and Planning Board" means the board established to govern the Capitol Area under chapter 15B;
 
@@ -1990,7 +2000,7 @@ As used in sections 16C.32 to 16C.35 , the following terms have the meanings giv
 
 ### History:
 
-2005 c 78 s 6 ; 2014 c 196 art 2 s 15
+2005 c 78 s 6 ; 2014 c 196 art 2 s 15 ; 2023 c 62 art 2 s 82
 
 ## 16C.33 DESIGN-BUILD.
 
@@ -2256,8 +2266,6 @@ The commissioner of administration must make available under a master contract p
 
 (2) bring about internal reorganization of management functions in order to flatten the organizational structure by requiring that decisions are made closer to the service needed, eliminating redundancies, and optimizing the span of control ratios to public and private sector industry benchmarks.
 
-The commissioner of administration must report to the legislature by January 15, 2013, and January 15, 2014, on state agency use of eligible contractors under this section, and on improvements in efficiency and effectiveness, including the contract oversight process, of state services as a result of services provided by contractors.
-
 ### History:
 
-2012 c 220 s 1
+2012 c 220 s 1 ; 2023 c 62 art 2 s 83
