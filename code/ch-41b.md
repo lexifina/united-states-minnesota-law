@@ -502,9 +502,9 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 (3) intends to farm land located within the state borders of Minnesota;
 
-(4) is not and whose spouse is not a family member of the owner of the agricultural assets from whom the beginning farmer is seeking to purchase or rent agricultural assets;
+(4) except as provided in subdivision 2, paragraph (f), is not and whose spouse is not a family member of the owner of the agricultural assets from whom the beginning farmer is seeking to purchase or rent agricultural assets;
 
-(5) is not and whose spouse is not a family member of a partner, member, shareholder, or trustee of the owner of agricultural assets from whom the beginning farmer is seeking to purchase or rent agricultural assets; and
+(5) except as provided in subdivision 2, paragraph (f), is not and whose spouse is not a family member of a partner, member, shareholder, or trustee of the owner of agricultural assets from whom the beginning farmer is seeking to purchase or rent agricultural assets; and
 
 (6) meets the following eligibility requirements as determined by the authority:
 
@@ -526,23 +526,25 @@ The state may participate in a new real estate loan with an eligible lender to a
 
 The authority may waive the requirement in item (vi) if the participant requests a waiver and has a four-year degree in an agricultural program or related field, reasonable agricultural job-related experience, or certification as an adult farm management instructor.
 
-(d) "Family member" means a family member within the meaning of the Internal Revenue Code, section 267(c)(4).
+(d) "Emerging farmer" means an emerging farmer within the meaning of section 17.055 , subdivision 1.
 
-(e) "Farm product" means plants and animals useful to humans and includes, but is not limited to, forage and sod crops, oilseeds, grain and feed crops, dairy and dairy products, poultry and poultry products, livestock, fruits, and vegetables.
+(e) "Family member" means a family member within the meaning of the Internal Revenue Code, section 267(c)(4).
 
-(f) "Farming" means the active use, management, and operation of real and personal property for the production of a farm product.
+(f) "Farm product" means plants and animals useful to humans and includes, but is not limited to, forage and sod crops, oilseeds, grain and feed crops, dairy and dairy products, poultry and poultry products, livestock, fruits, and vegetables.
 
-(g) "Owner of agricultural assets" means an individual, trust, or pass-through entity that is the owner in fee of agricultural land or has legal title to any other agricultural asset. Owner of agricultural assets does not mean an equipment dealer, livestock dealer defined in section 17A.03, subdivision 7 , or comparable entity that is engaged in the business of selling agricultural assets for profit and that is not engaged in farming as its primary business activity. An owner of agricultural assets approved and certified by the authority under subdivision 4 must notify the authority if the owner no longer meets the definition in this paragraph within the three year certification period and is then no longer eligible for credits under this section.
+(g) "Farming" means the active use, management, and operation of real and personal property for the production of a farm product.
 
-(h) "Resident" has the meaning given in section 290.01, subdivision 7 .
+(h) "Owner of agricultural assets" means an individual, trust, or pass-through entity that is the owner in fee of agricultural land or has legal title to any other agricultural asset. Owner of agricultural assets does not mean an equipment dealer, livestock dealer defined in section 17A.03, subdivision 7 , or comparable entity that is engaged in the business of selling agricultural assets for profit and that is not engaged in farming as its primary business activity. An owner of agricultural assets approved and certified by the authority under subdivision 4 must notify the authority if the owner no longer meets the definition in this paragraph within the three year certification period and is then no longer eligible for credits under this section.
 
-(i) "Share rent agreement" means a rental agreement in which the principal consideration given to the owner of agricultural assets is a predetermined portion of the production of farm products produced from the rented agricultural assets and which provides for sharing production costs or risk of loss, or both.
+(i) "Resident" has the meaning given in section 290.01, subdivision 7 .
+
+(j) "Share rent agreement" means a rental agreement in which the principal consideration given to the owner of agricultural assets is a predetermined portion of the production of farm products produced from the rented agricultural assets and which provides for sharing production costs or risk of loss, or both.
 
 ### Subd. 2. Tax credit for owners of agricultural assets.
 
 (a) An owner of agricultural assets may take a credit against the tax due under chapter 290 for the sale or rental of agricultural assets to a beginning farmer in the amount allocated by the authority under subdivision 4. An owner of agricultural assets is eligible for allocation of a credit equal to:
 
-(1) five percent of the lesser of the sale price or the fair market value of the agricultural asset, up to a maximum of $32,000;
+(1) eight percent of the lesser of the sale price or the fair market value of the agricultural asset, up to a maximum of $50,000;
 
 (2) ten percent of the gross rental income in each of the first, second, and third years of a rental agreement, up to a maximum of $7,000 per year; or
 
@@ -555,6 +557,14 @@ The authority may waive the requirement in item (vi) if the participant requests
 (d) An owner of agricultural assets or beginning farmer may terminate a rental agreement, including a share rent agreement, for reasonable cause upon approval of the authority. If a rental agreement is terminated without the fault of the owner of agricultural assets, the tax credits shall not be retroactively disallowed. In determining reasonable cause, the authority must look at which party was at fault in the termination of the agreement. If the authority determines the owner of agricultural assets did not have reasonable cause, the owner of agricultural assets must repay all credits received as a result of the rental agreement to the commissioner of revenue. The repayment is additional income tax for the taxable year in which the authority makes its decision or when a final adjudication under subdivision 5, paragraph (a), is made, whichever is later.
 
 (e) The credit is limited to the liability for tax as computed under chapter 290 for the taxable year. If the amount of the credit determined under this section for any taxable year exceeds this limitation, the excess is a beginning farmer incentive credit carryover according to section 290.06, subdivision 37 .
+
+(f) For purposes of the credit for the sale of agricultural land only, the family member definitional exclusions in subdivision 1, paragraph (c), clauses (4) and (5), do not apply. For a sale to a family member to qualify for the credit, the sales price of the agricultural land must equal or exceed the assessed value of the land as of the date of the sale. For purposes of this paragraph, "sale to a family member" means a sale to a beginning farmer in which the beginning farmer or the beginning farmer's spouse is a family member of:
+
+(1) the owner of the agricultural land; or
+
+(2) a partner, member, shareholder, or trustee of the owner of the agricultural land.
+
+(g) For a sale to an emerging farmer, the credit rate under paragraph (a), clause (1), is twelve percent rather than eight percent.
 
 ### Subd. 3. Beginning farmer management tax credit.
 
@@ -580,7 +590,7 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 (b) The certification of a beginning farmer or an owner of agricultural assets under this section is valid for the year of the certification and the two following years, after which time the beginning farmer or owner of agricultural assets must apply to the authority for recertification.
 
-(c) For credits for owners of agricultural assets allowed under subdivision 2, the authority must not allocate more than $5,000,000 for taxable years beginning after December 31, 2017, and before January 1, 2019, and must not allocate more than $6,000,000 for taxable years beginning after December 31, 2018. The authority must allocate credits on a first-come, first-served basis beginning on January 1 of each year, except that recertifications for the second and third years of credits under subdivision 2, paragraph (a), clauses (1) and (2), have first priority. Any amount authorized but not allocated in any taxable year does not cancel and is added to the allocation for the next taxable year.
+(c) For credits for owners of agricultural assets allowed under subdivision 2, the authority must not allocate more than $6,500,000 for taxable years beginning after December 31, 2022, and before January 1, 2024, and $4,000,000 for taxable years beginning after December 31, 2023. The authority must allocate credits on a first-come, first-served basis beginning on January 1 of each year, except that recertifications for the second and third years of credits under subdivision 2, paragraph (a), clauses (1) and (2), have first priority. Any amount authorized but not allocated for taxable years ending before January 1, 2023, is canceled and is not allocated for future taxable years. For taxable years beginning after December 31, 2022, any amount authorized but not allocated in any taxable year does not cancel and is added to the allocation for the next taxable year. For each taxable year, 50 percent of newly allocated credits must be allocated to emerging farmers. Any portion of a taxable year's newly allocated credits that is reserved for emerging farmers that is not allocated by September 30 of the taxable year is available for allocation to other credit allocations beginning on October 1.
 
 ### Subd. 5. Appeals of authority determinations.
 
@@ -592,7 +602,7 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 ### Subd. 6. Report to legislature.
 
-(a) No later than February 1, 2022, the Rural Finance Authority, in consultation with the commissioner of revenue, must provide a report to the chairs and ranking minority members of the legislative committees having jurisdiction over agriculture, economic development, rural development, and taxes, in compliance with sections 3.195 and 3.197 , on the beginning farmer tax credits under this section issued in tax years beginning after December 31, 2017, and before January 1, 2022.
+(a) No later than February 1, 2024, the Rural Finance Authority, in consultation with the commissioner of revenue, must provide a report to the chairs and ranking minority members of the legislative committees having jurisdiction over agriculture, economic development, rural development, and taxes, in compliance with sections 3.195 and 3.197 , on the beginning farmer tax credits under this section issued in tax years beginning after December 31, 2017, and before January 1, 2024.
 
 (b) The report must include background information on beginning farmers in Minnesota and any other information the commissioner and authority find relevant to evaluating the effect of the credits on increasing opportunities for and the number of beginning farmers.
 
@@ -608,7 +618,11 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 (5) the number and amount of credits disallowed under subdivision 2, paragraph (d);
 
-(6) data on the number of beginning farmers by geographic region in calendar years 2017 through 2021; and
+(6) data on the number of beginning farmers by geographic region in calendar years 2017 through 2023, including:
+
+(i) the number of beginning farmers by race and ethnicity, as those terms are applied in the 2020 United States Census; and
+
+(ii) to the extent available, the number of beginning farmers who are emerging farmers; and
 
 (7) the number and amount of credit applications that exceeded the allocation available in each year.
 
@@ -624,11 +638,11 @@ The authority may waive the requirement in item (vi) if the participant requests
 
 ### Subd. 7. Sunset.
 
-This section expires for taxable years beginning after December 31, 2023.
+This section expires for taxable years beginning after December 31, 2030.
 
 ### History:
 
-1Sp2017 c 1 art 1 s 1 ; 2019 c 38 s 23
+1Sp2017 c 1 art 1 s 1 ; 2019 c 38 s 23 ; 2023 c 64 art 1 s 1 -5
 
 ## 41B.04 LOAN RESTRUCTURING PROGRAM.
 
