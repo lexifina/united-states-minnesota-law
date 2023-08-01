@@ -22,7 +22,7 @@ Section | Headnote
 
 16E.0465 | TECHNOLOGY APPROVAL.
 
-16E.0466 | STATE AGENCY TECHNOLOGY PROJECTS.
+16E.0466 | Subdivisions renumbered, repealed, or no longer in effect
 
 16E.0475 | [Repealed, 2014 c 271 art 4 s 7; 2014 c 286 art 1 s 5 ]
 
@@ -68,6 +68,8 @@ Section | Headnote
 
 16E.30 | GEOSPATIAL INFORMATION OFFICE.
 
+16E.35 | COUNTY AND LOCAL CYBERSECURITY GRANTS.
+
 ## 16E.01 DEPARTMENT OF INFORMATION TECHNOLOGY SERVICES.
 
 ### Subdivision 1. Creation; chief information officer.
@@ -76,7 +78,11 @@ The Department of Information Technology Services, which may also be known as Mi
 
 ### Subd. 1a. Responsibilities.
 
-The department shall provide oversight, leadership, and direction for information and telecommunications technology policy and the management, delivery, accessibility, and security of executive branch information and telecommunications technology systems and services in Minnesota. The department shall manage strategic investments in information and telecommunications technology systems and services to ensure sufficient access to and efficient delivery of accessible government services and to maximize benefits for the state government as an enterprise.
+The department shall provide oversight, leadership, and direction for information and telecommunications technology policy and the management, delivery, accessibility, and security of executive branch information and telecommunications technology systems and services in Minnesota. The department shall partner with executive branch state agencies to manage strategic investments in information and telecommunications technology systems and services to ensure sufficient access to and efficient delivery of accessible government services and to maximize benefits for the state government as an enterprise.
+
+### Subd. 1b. Deputy; appointments.
+
+The commissioner may appoint a deputy, assistant commissioners, and a confidential secretary. Each serves at the commissioner's pleasure in the unclassified service.
 
 ### Subd. 2. Discretionary powers.
 
@@ -110,35 +116,45 @@ The department may:
 
 (4) cooperate and collaborate with the legislative and judicial branches in the development of information and communications systems in those branches, as requested;
 
-(5) continue the development of North Star, the state's official comprehensive online service and information initiative;
+(5) promote and coordinate public information access and network initiatives, consistent with chapter 13, to connect Minnesota's citizens and communities to each other, to their governments, and to the world;
 
-(6) promote and coordinate public information access and network initiatives, consistent with chapter 13, to connect Minnesota's citizens and communities to each other, to their governments, and to the world;
+(6) manage and promote the regular and periodic reinvestment in the information and telecommunications technology systems and services infrastructure so that state and local government agencies can effectively and efficiently serve their customers;
 
-(7) manage and promote the regular and periodic reinvestment in the information and telecommunications technology systems and services infrastructure so that state and local government agencies can effectively and efficiently serve their customers;
+(7) facilitate the cooperative development of and ensure compliance with standards and policies for information and telecommunications technology systems and services and electronic data practices and privacy within the executive branch;
 
-(8) facilitate the cooperative development of and ensure compliance with standards and policies for information and telecommunications technology systems and services and electronic data practices and privacy within the executive branch;
+(8) eliminate unnecessary duplication of existing information and telecommunications technology systems and services provided by state agencies;
 
-(9) eliminate unnecessary duplication of existing information and telecommunications technology systems and services provided by state agencies;
+(9) identify, sponsor, develop, and execute shared information and telecommunications technology projects and ongoing operations;
 
-(10) identify, sponsor, develop, and execute shared information and telecommunications technology projects and ongoing operations;
+(10) ensure overall security of the state's information and technology systems and services; and
 
-(11) ensure overall security of the state's information and technology systems and services; and
+(11) manage and direct compliance with accessibility standards for informational technology, including hardware, software, websites, online forms, and online surveys.
 
-(12) manage and direct compliance with accessibility standards for informational technology, including hardware, software, websites, online forms, and online surveys.
+(b) The chief information officer, in consultation with the commissioner of management and budget, must determine when it is cost-effective for agencies to develop and use shared information technology systems, platforms, and services for the delivery of digital government services. The chief information officer may require agencies to use shared information and telecommunications technology systems and services. The chief information officer shall establish reimbursement rates in cooperation with the commissioner of management and budget to be billed to agencies and other governmental entities sufficient to cover the actual development, operating, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
 
-(b) The chief information officer, in consultation with the commissioner of management and budget, must determine when it is cost-effective for agencies to develop and use shared information and telecommunications technology systems and services for the delivery of electronic government services. The chief information officer may require agencies to use shared information and telecommunications technology systems and services. The chief information officer shall establish reimbursement rates in cooperation with the commissioner of management and budget to be billed to agencies and other governmental entities sufficient to cover the actual development, operating, maintenance, and administrative costs of the shared systems. The methodology for billing may include the use of interagency agreements, or other means as allowed by law.
-
-(c) A state agency that has an information and telecommunications technology project, whether funded as part of the biennial budget or by any other means, shall register with the department by submitting basic project startup documentation as specified by the chief information officer in both format and content. State agency project leaders must demonstrate that the project will be properly managed, provide updates to the project documentation as changes are proposed, and regularly report on the current status of the project on a schedule agreed to with the chief information officer. The chief information officer has the authority to define a project for the purposes of this chapter.
+(c) A state agency that has an information and telecommunications technology project, whether funded as part of the biennial budget or by any other means, shall register with the department by submitting basic project startup documentation as specified by the chief information officer in both format and content. State agency project leaders, in accordance with policies and standards set forth by the chief information officer, must demonstrate that the project will be properly managed, provide updates to the project documentation as changes are proposed, and regularly report on the current status of the project on a schedule agreed to with the chief information officer. The chief information officer has the authority to define a project for the purposes of this chapter.
 
 (d) The chief information officer shall monitor progress on any active information and telecommunications technology project with a total expected project cost of more than $5,000,000 and report on the performance of the project in comparison with the plans for the project in terms of time, scope, and budget. The chief information officer may conduct an independent project audit of the project. The audit analysis and evaluation of the projects subject to paragraph (c) must be presented to agency executive sponsors, the project governance bodies, and the chief information officer. All reports and responses must become part of the project record.
 
 (e) For any active information and telecommunications technology project with a total expected project cost of more than $10,000,000, the state agency must perform an annual independent audit that conforms to published project audit principles adopted by the department.
 
-(f) The chief information officer shall report by January 15 of each year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the department regarding projects the department has reviewed under paragraph (a), clause (10). The report must include the reasons for the determinations made in the review of each project and a description of its current status.
+(f) The chief information officer shall report by January 15 of each year to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over the department regarding projects the department has reviewed under paragraph (a), clause (10). The report must include:
+
+(1) each project in the IT portfolio whose status is either active or on hold;
+
+(2) each project presented to the office for consultation in the time since the last report;
+
+(3) the information technology cost associated with the project;
+
+(4) the current status of the information technology project;
+
+(5) the date the information technology project is expected to be completed; and
+
+(6) the projected costs for ongoing support and maintenance after the project is complete.
 
 ### History:
 
-1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36 ; 2014 c 271 art 4 s 1 ; 2021 c 31 art 2 s 2
+1997 c 202 art 3 s 7 ; 1998 c 366 s 41 ; 1999 c 250 art 1 s 68 ; 1Sp2003 c 1 art 2 s 58 ; 2005 c 156 art 5 s 6 ,7; 2008 c 318 art 1 s 8 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 4 ,5; 2013 c 134 s 21 ,30; 2013 c 142 art 3 s 36 ; 2014 c 271 art 4 s 1 ; 2021 c 31 art 2 s 2 ; 2023 c 62 art 6 s 6 -8
 
 ## 16E.015 DEFINITIONS.
 
@@ -168,7 +184,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 ## 16E.016 RESPONSIBILITY FOR INFORMATION TECHNOLOGY SERVICES AND EQUIPMENT.
 
-(a) The chief information officer is responsible for providing or entering into managed services contracts for the provision, improvement, and development of the following information technology systems and services to state agencies:
+(a) The chief information officer is responsible for providing or entering into managed services contracts for the provision, improvement, development, and lifecycle management of the following information technology systems and services to state agencies:
 
 (1) state data centers;
 
@@ -190,7 +206,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 (10) maintenance, problem resolution, and break-fix for the components listed in clauses (1) to (8);
 
-(11) regular upgrades and replacement for the components listed in clauses (1) to (8); and
+(11) regular upgrades, replacement, and lifecycle management for the components listed in clauses (1) to (8); and
 
 (12) network-connected output devices.
 
@@ -202,7 +218,7 @@ For the purposes of this chapter, the following terms have the meanings given th
 
 ### History:
 
-1Sp2011 c 10 art 4 s 2 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2021 c 31 art 2 s 3
+1Sp2011 c 10 art 4 s 2 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2021 c 31 art 2 s 3 ; 2023 c 62 art 6 s 9
 
 ## 16E.02 DEPARTMENT OF INFORMATION TECHNOLOGY SERVICES; STRUCTURE AND PERSONNEL.
 
@@ -250,7 +266,7 @@ The chief information officer reports to the governor. The chief information off
 
 The chief information officer shall:
 
-(1) design a master plan for information and telecommunications technology systems and services in the state and shall report on the plan to the governor and legislature at the beginning of each regular session;
+(1) design a strategic plan for information and telecommunications technology systems and services in the state and shall report on the plan to the governor and legislature at the beginning of each regular session;
 
 (2) coordinate, review, and approve all information and telecommunications technology projects and oversee the state's information and telecommunications technology systems and services;
 
@@ -260,7 +276,7 @@ The chief information officer shall:
 
 (5) direct and manage the shared operations of the state's information and telecommunications technology systems and services; and
 
-(6) establish and enforce standards and ensure acquisition of hardware and software necessary to protect data and systems in state agency networks connected to the Internet.
+(6) establish and enforce standards and ensure acquisition of hardware, software, and services necessary to protect data and systems in state agency networks connected to the Internet.
 
 ### Subd. 3. Evaluation and approval.
 
@@ -272,11 +288,21 @@ The chief information officer shall establish and, as necessary, update and modi
 
 ### Subd. 4a. Cloud computing services.
 
-The project evaluation procedure required by subdivision 4 must include a review of cloud computing service options, including any security benefits and cost savings associated with purchasing those service options from a cloud computing service provider.
+The project evaluation procedure required by subdivision 4 must include a review of cloud computing service options, including any security benefits and cost savings associated with purchasing those service options from a cloud computing service provider. When projects involve cloud computing services, the state chief information officer shall, in consultation with the Technology Advisory Council, establish metrics to assess the progress of any cloud computing project for each state agency.
 
 ### Subd. 5. Report to legislature.
 
 The chief information officer shall submit to the legislature, at the same time as the governor's budget required by section 16A.11 , a concise narrative explanation of any information and communication technology project that involves collaboration between state agencies and an explanation of how the budget requests of the several agencies collaborating on the project relate to each other.
+
+### Subd. 5a. Cloud computing progress report.
+
+(a) No later than January 15, 2024, and annually thereafter, the state chief information officer shall, in consultation with the Technology Advisory Council, report on the progress of executive branch cloud adoption to the chairs and ranking members of the legislative committees with jurisdiction over executive branch information technology policy. The report shall include, but not be limited to, the following:
+
+(1) an accounting of each state agency's expenditures for cloud computing initiatives and software as service solutions; and
+
+(2) cost projections, timelines, and the names of any cloud provider selected for current computing projects that incorporate cloud computing solutions, and percentage of total cloud use.
+
+(b) This subdivision expires December 31, 2027.
 
 ### Subd. 6. System development methods.
 
@@ -318,7 +344,7 @@ The chief information officer must provide these services at no cost to the legi
 
 ### History:
 
-1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2 ; 2019 c 50 art 1 s 11 ,12; 1Sp2019 c 10 art 5 s 2 -4; 2021 c 31 art 2 s 5 -8
+1997 c 202 art 3 s 9 ; 1997 c 212 s 3 ,4; 1998 c 359 s 15 ; 1998 c 366 s 42 -45; 1999 c 250 art 1 s 114 ; 2005 c 107 art 2 s 60 ; 2005 c 156 art 5 s 9 -12,23; 2008 c 318 art 1 s 9 ; 2009 c 101 art 2 s 109 ; 2009 c 131 s 8 -11; 2014 c 271 art 4 s 2 ; 2019 c 50 art 1 s 11 ,12; 1Sp2019 c 10 art 5 s 2 -4; 2021 c 31 art 2 s 5 -8; 2023 c 62 art 6 s 10 -12
 
 ## 16E.031 USER ACCEPTANCE TESTING.
 
@@ -460,29 +486,15 @@ This section applies to an appropriation of more than $1,000,000 of state or fed
 
 1Sp2001 c 10 art 2 s 46 ; 2005 c 156 art 5 s 14 ,15; 2009 c 101 art 2 s 109 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2021 c 31 art 2 s 11
 
-## 16E.0466 STATE AGENCY TECHNOLOGY PROJECTS.
+## 16E.0466
 
 ### Subdivision 1.
 
 MS 2020 [Repealed, 2021 c 31 art 2 s 17 ]
 
-### Subd. 2. Legislative report.
+### Subd. 2.
 
-No later than October 1, 2017, and annually thereafter, the state chief information officer must submit a comprehensive project portfolio report to the chairs and ranking minority members of the house of representatives and senate committees with jurisdiction over state government finance on projects requiring consultation under subdivision 1. The report must itemize:
-
-(1) each project presented to the office for consultation in the time since the last report;
-
-(2) the information technology cost associated with the project, including the information technology cost as a percentage of the project's complete budget;
-
-(3) the status of the information technology components of the project's development;
-
-(4) the date the information technology components of the project are expected to be completed; and
-
-(5) the projected costs for ongoing support and maintenance of the information technology components after the project is complete.
-
-### History:
-
-2013 c 134 s 30 ; 2013 c 142 art 3 s 23 ,36; 2016 c 189 art 13 s 21 ; 1Sp2017 c 4 art 2 s 24
+MS 2022 [Repealed, 2023 c 62 art 6 s 17 ]
 
 16E.0475 [Repealed, 2014 c 271 art 4 s 7; 2014 c 286 art 1 s 5 ]
 
@@ -666,7 +678,9 @@ Except as specifically provided otherwise by law, each agency shall reimburse th
 
 ### Subd. 4. Cash flow.
 
-The commissioner of management and budget shall make appropriate transfers to the revolving fund when requested by the chief information officer. The chief information officer may make allotments and encumbrances in anticipation of such transfers. In addition, the chief information officer, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the chief information officer under this section must be deposited in the MNIT services revolving fund.
+(a) The commissioner of management and budget shall make appropriate transfers to the revolving fund when requested by the chief information officer. The chief information officer may make allotments and encumbrances in anticipation of such transfers. In addition, the chief information officer, with the approval of the commissioner of management and budget, may require an agency to make advance payments to the revolving fund sufficient to cover the office's estimated obligation for a period of at least 60 days. All reimbursements and other money received by the chief information officer under this section must be deposited in the MNIT services revolving fund.
+
+(b) Each biennium, the commissioner of management and budget is authorized to provide cash flow assistance of up to $60,000,000 from the special revenue fund or other statutory general fund as defined in section 16A.671, subdivision 3 , paragraph (a), to the Department of Information Technology Services for the purpose of managing revenue and expenditure differences. These funds shall be repaid with interest by the end of the closing period of the second fiscal year of the same biennium.
 
 ### Subd. 5. Liquidation.
 
@@ -674,7 +688,7 @@ If the MNIT services revolving fund is abolished or liquidated, the total net pr
 
 ### History:
 
-2005 c 156 art 5 s 18 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2021 c 31 art 2 s 16
+2005 c 156 art 5 s 18 ; 2009 c 101 art 2 s 109 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2021 c 31 art 2 s 16 ; 2023 c 62 art 6 s 13
 
 16E.145 MS 2020 [Repealed, 2021 c 31 art 2 s 17 ]
 
@@ -820,13 +834,13 @@ The chief information officer shall develop and implement a system under which:
 
 ### Subdivision 1. Account established; appropriation.
 
-The information and telecommunications technology systems and services account is created in the special revenue fund. Receipts credited to the account are appropriated to the Department of Information Technology Services for the purpose of defraying the costs of personnel and technology for activities that create government efficiencies in accordance with this chapter.
+The information and telecommunications technology systems and services account is created in the special revenue fund. Receipts credited to the account are appropriated to the Department of Information Technology Services for the purpose of defraying the costs of personnel and technology for activities that create government efficiencies, secure state systems, or address project or product backlogs in accordance with this chapter.
 
 ### Subd. 2. Charges.
 
 (a) Upon agreement of the participating agency, the Department of Information Technology Services may collect a charge or receive a fund transfer under section 16E.0466 for purchases of information and telecommunications technology systems and services by state agencies and other governmental entities through state contracts for purposes described in subdivision 1. Charges collected under this section must be credited to the information and telecommunications technology systems and services account.
 
-(b) Notwithstanding section 16A.28, subdivision 3 , any unexpended operating balance appropriated to a state agency may be transferred to the information and telecommunications technology systems and services account for the information technology cost of a specific project, subject to the review of the Legislative Advisory Commission under subdivision 3.
+(b) Notwithstanding section 16A.28, subdivision 3 , any unexpended operating balance appropriated to a state agency may be transferred to the information and telecommunications technology systems and services account for the information technology cost of a specific project, product, or services, subject to the review of the Legislative Advisory Commission under subdivision 3.
 
 ### Subd. 3. Legislative Advisory Commission review.
 
@@ -844,7 +858,7 @@ The chief information officer shall report by September 15 of each odd-numbered 
 
 ### History:
 
-2006 c 282 art 14 s 9 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2016 c 189 art 13 s 22 -25; 2021 c 31 art 2 s 14 ,16
+2006 c 282 art 14 s 9 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2016 c 189 art 13 s 22 -25; 2021 c 31 art 2 s 14 ,16; 2023 c 62 art 6 s 14 ,15
 
 16E.22 MS 2016 [Expired, L 2009 c 101 art 2 s 59]
 
@@ -929,3 +943,21 @@ The office may:
 ### History:
 
 2009 c 101 art 2 s 55 ,107,109; 2011 c 68 s 1 ; 1Sp2011 c 10 art 4 s 1,8 ; 2013 c 95 s 1 -4
+
+## 16E.35 COUNTY AND LOCAL CYBERSECURITY GRANTS.
+
+### Subdivision 1. Cybersecurity grant program established.
+
+The Department of IT Services may make grants to political subdivisions to support addressing cybersecurity risks and cybersecurity threats to information systems owned or operated by, or on behalf of, state, local, or Tribal governments, as provided in section 70612 of Public Law 117-58.
+
+### Subd. 2. Match requirement.
+
+The political subdivision receiving a grant must provide for the remainder of the costs of the project that exceed available state match appropriated funds, or that exceed goals defined in the statewide cybersecurity plan.
+
+### Subd. 3. Criteria.
+
+The department may set criteria for program priorities and standards of review.
+
+### History:
+
+2023 c 62 art 6 s 16
