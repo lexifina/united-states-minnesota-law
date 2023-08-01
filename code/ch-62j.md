@@ -20,6 +20,10 @@ COST CONTROLS
 
 62J.041 | INTERIM HEALTH PLAN COMPANY COST CONTAINMENT GOALS.
 
+62J.0416 | IDENTIFY STRATEGIES FOR REDUCTION OF ADMINISTRATIVE SPENDING AND LOW-VALUE CARE.
+
+62J.0417 | PAYMENT MECHANISMS IN RURAL HEALTH CARE.
+
 62J.042 | [Repealed, 1997 c 150 s 6 ]
 
 62J.045 | [Repealed, 1995 c 234 art 8 s 57 ]
@@ -95,6 +99,8 @@ DATA COLLECTION AND RESEARCH INITIATIVES
 62J.31 | [Repealed, 1995 c 234 art 5 s 24 ]
 
 62J.311 | ANALYSIS AND USE OF DATA.
+
+62J.312 | CENTER FOR HEALTH CARE AFFORDABILITY.
 
 62J.32 | [Repealed, 1995 c 234 art 5 s 24 ]
 
@@ -250,6 +256,8 @@ PRICE TRANSPARENCY; INFORMATION REPORTING
 
 62J.81 | DISCLOSURE OF PAYMENTS FOR HEALTH CARE SERVICES.
 
+62J.811 | PROVIDER BALANCE BILLING REQUIREMENTS.
+
 62J.812 | PRIMARY CARE PRICE TRANSPARENCY.
 
 62J.82 | HOSPITAL INFORMATION REPORTING DISCLOSURE.
@@ -258,9 +266,45 @@ PRICE TRANSPARENCY; INFORMATION REPORTING
 
 62J.824 | FACILITY FEE DISCLOSURE.
 
+62J.826 | MEDICAL AND DENTAL PRACTICES; CURRENT STANDARD CHARGES.
+
 62J.83 | REDUCED PAYMENT AMOUNTS PERMITTED.
 
 62J.84 | PRESCRIPTION DRUG PRICE TRANSPARENCY.
+
+62J.841 | DEFINITIONS.
+
+62J.842 | EXCESSIVE PRICE INCREASES PROHIBITED.
+
+62J.843 | REGISTERED AGENT AND OFFICE WITHIN THE STATE.
+
+62J.844 | ENFORCEMENT.
+
+62J.845 | PROHIBITION ON WITHDRAWAL OF GENERIC OR OFF-PATENT DRUGS FOR SALE.
+
+62J.846 | SEVERABILITY.
+
+62J.85 | CITATION.
+
+62J.86 | DEFINITIONS.
+
+62J.87 | PRESCRIPTION DRUG AFFORDABILITY BOARD.
+
+62J.88 | PRESCRIPTION DRUG AFFORDABILITY ADVISORY COUNCIL.
+
+62J.89 | CONFLICTS OF INTEREST.
+
+62J.90 | PRESCRIPTION DRUG PRICE INFORMATION; DECISION TO CONDUCT COST REVIEW.
+
+62J.91 | PRESCRIPTION DRUG PRODUCT REVIEWS.
+
+62J.92 | DETERMINATIONS; COMPLIANCE; REMEDIES.
+
+62J.93 | REPORTS.
+
+62J.94 | ERISA PLANS AND MEDICARE DRUG PLANS.
+
+62J.95 | SEVERABILITY.
 
 ## 62J.01 FINDINGS.
 
@@ -352,9 +396,13 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 "Health plan company" means a health plan company as defined in section 62Q.01, subdivision 4 .
 
+### Subd. 11. Health care entity.
+
+"Health care entity" includes clinics, hospitals, ambulatory surgical centers, physician organizations, accountable care organizations, integrated provider and plan systems, county-based purchasing plans, health carriers, health care providers as defined under section 62J.03, subdivision 8 , and entities required to report under section 62J.84 .
+
 ### History:
 
-1992 c 549 art 1 s 2 ; 1993 c 345 art 3 s 1 ; art 4 s 1; art 6 s 1; 1994 c 625 art 8 s 14 ,15; 1997 c 225 art 2 s 62 ; 1Sp2021 c 4 art 4 s 1
+1992 c 549 art 1 s 2 ; 1993 c 345 art 3 s 1 ; art 4 s 1; art 6 s 1; 1994 c 625 art 8 s 14 ,15; 1997 c 225 art 2 s 62 ; 1Sp2021 c 4 art 4 s 1 ; 2023 c 70 art 16 s 2
 
 ## 62J.04 MONITORING THE RATE OF GROWTH OF HEALTH CARE SPENDING.
 
@@ -501,6 +549,34 @@ The commissioner of commerce shall provide assistance to the commissioner of hea
 ### History:
 
 1993 c 345 art 2 s 4 ; 1994 c 625 art 3 s 4 ; 1995 c 234 art 3 s 9 ; 1997 c 150 s 4 ; 1997 c 225 art 2 s 62
+
+## 62J.0416 IDENTIFY STRATEGIES FOR REDUCTION OF ADMINISTRATIVE SPENDING AND LOW-VALUE CARE.
+
+(a) The commissioner of health shall develop recommendations for strategies to reduce the volume and growth of administrative spending by health care organizations and group purchasers, and the magnitude of low-value care delivered to Minnesota residents. The commissioner shall:
+
+(1) review the availability of data and identify gaps in the data infrastructure to estimate aggregated and disaggregated administrative spending and low-value care;
+
+(2) based on available data, estimate the volume and change over time of administrative spending and low-value care in Minnesota;
+
+(3) conduct an environmental scan and key informant interviews with experts in health care finance, health economics, health care management or administration, and the administration of health insurance benefits to determine drivers of spending growth for spending on administrative services or the provision of low-value care; and
+
+(4) convene a clinical learning community and an employer task force to review the evidence from clauses (1) to (3) and develop a set of actionable strategies to address administrative spending volume and growth and the magnitude of the volume of low-value care.
+
+(b) By March 31, 2025, the commissioner shall deliver the recommendations to the chairs and ranking minority members of the legislative committees with jurisdiction over health and human services finance and policy.
+
+### History:
+
+2023 c 70 art 16 s 3
+
+## 62J.0417 PAYMENT MECHANISMS IN RURAL HEALTH CARE.
+
+(a) The commissioner shall develop a plan to assess readiness of rural communities and rural health care providers to adopt value-based, global budgeting or alternative payment systems and recommend steps needed to implement them. The commissioner may use the development of case studies and modeling of alternate payment systems to demonstrate value-based payment systems that ensure a baseline level of essential community or regional health services and address population health needs.
+
+(b) The commissioner shall develop recommendations for pilot projects with the aim of ensuring financial viability of rural health care entities in the context of spending growth targets. The commissioner shall include the plan, recommendations, and related findings in the reports required under section 62J.312, subdivision 3 .
+
+### History:
+
+2023 c 70 art 16 s 4
 
 62J.042 [Repealed, 1997 c 150 s 6 ]
 
@@ -714,7 +790,7 @@ For hospitals and outpatient surgical centers, this information shall be include
 
 ### Subd. 5a. Retrospective review.
 
-(a) The commissioner shall retrospectively review each major spending commitment and notify the provider of the results of the review. The commissioner shall determine whether the major spending commitment was appropriate. In making the determination, the commissioner may consider the following criteria: the major spending commitment's impact on the cost, access, and quality of health care; the clinical effectiveness and cost-effectiveness of the major spending commitment; and the alternatives available to the provider.
+(a) The commissioner shall retrospectively review each major spending commitment and determine whether the major spending commitment was appropriate. In making the determination, the commissioner may consider the following criteria: the major spending commitment's impact on the cost, access, and quality of health care; the clinical effectiveness and cost-effectiveness of the major spending commitment; and the alternatives available to the provider. If the major expenditure is determined to not be appropriate, the commissioner shall notify the provider.
 
 (b) The commissioner may not prevent or prohibit a major spending commitment subject to retrospective review. However, if the provider fails the retrospective review, any major spending commitments by that provider for the five-year period following the commissioner's decision are subject to prospective review under subdivision 6a.
 
@@ -782,7 +858,7 @@ For hospitals and outpatient surgical centers, this information shall be include
 
 ### History:
 
-1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2 ; 2020 c 115 art 4 s 3 ; 2022 c 58 s 7 ; 2022 c 98 art 4 s 51
+1992 c 549 art 1 s 8 ; 1993 c 345 art 6 s 9 -11; 1995 c 234 art 8 s 8 -10; 1997 c 225 art 2 s 21 ; 1998 c 254 art 1 s 12 ; 2000 c 307 s 1 ; 1Sp2003 c 14 art 7 s 11 ; 2007 c 147 art 9 s 1 -4; 1Sp2011 c 9 art 2 s 2 ; 2020 c 115 art 4 s 3 ; 2022 c 58 s 7 ; 2022 c 98 art 4 s 51 ; 2023 c 70 art 3 s 1
 
 62J.19 [Repealed, 1995 c 234 art 8 s 57 ]
 
@@ -874,7 +950,7 @@ The commissioner may audit the referral patterns of providers that qualify for e
 
 ### Subdivision 1. Definitions.
 
-For purposes of this section, the following terms have the meanings given unless the context otherwise requires:
+(a) For purposes of this section, the following terms have the meanings given unless the context otherwise requires:
 
 (1) "commissioner" means the commissioner of commerce;
 
@@ -900,7 +976,11 @@ For purposes of this section, the following terms have the meanings given unless
 
 (v) impose limits or conditions on a contract between a health plan company and a health care provider.
 
-"Mandated health benefit proposal" does not include health benefit proposals amending the scope of practice of a licensed health care professional.
+(b) "Mandated health benefit proposal" does not include health benefit proposals:
+
+(1) amending the scope of practice of a licensed health care professional; or
+
+(2) that make state law consistent with federal law.
 
 ### Subd. 2. Evaluation process and content.
 
@@ -922,11 +1002,13 @@ For purposes of this section, the following terms have the meanings given unless
 
 (7) the extent to which the mandated health benefit proposal may increase enrollee premiums; and
 
-(8) if the proposal applies to a qualified health plan as defined in section 62A.011 , subdivision 7, the cost to the state to defray the cost of the mandated health benefit proposal using commercial market reimbursement rates in accordance with Code of Federal Regulations, title 45, section 155.70 .
+(8) if the proposal applies to a qualified health plan as defined in section 62A.011 , subdivision 7, the cost to the state to defray the cost of the mandated health benefit proposal using commercial market reimbursement rates in accordance with Code of Federal Regulations, title 45, section 155.170.
 
 (c) The commissioner shall consider actuarial analysis done by health plan companies and any other proponent or opponent of the mandated health benefit proposal in determining the cost of the proposal.
 
-(d) The commissioner must summarize the nature and quality of available information on these issues, and, if possible, must provide preliminary information to the public. The commissioner may conduct research on these issues or may determine that existing research is sufficient to meet the informational needs of the legislature. The commissioner may seek the assistance and advice of researchers, community leaders, or other persons or organizations with relevant expertise.
+(d) The commissioner must summarize the nature and quality of available information on these issues, and, if possible, must provide preliminary information to the public. The commissioner may conduct research on these issues or may determine that existing research is sufficient to meet the informational needs of the legislature. The commissioner may seek the assistance and advice of researchers, community leaders, or other persons or organizations with relevant expertise. The commissioner must provide the public with at least 45 days' notice when requesting information pursuant to this section. The commissioner must notify the chief authors of a bill when a request for information is issued.
+
+(e) Information submitted to the commissioner pursuant to this section that meets the definition of trade secret information, as defined in section 13.37, subdivision 1 , paragraph (b), is nonpublic data.
 
 ### Subd. 3. Requirements for evaluation.
 
@@ -956,7 +1038,7 @@ The commissioner must submit a written report on the evaluation to the author of
 
 ### History:
 
-1Sp2003 c 14 art 7 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 4 s 2 -6
+1Sp2003 c 14 art 7 s 13 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 4 s 2 -6; 2023 c 57 art 2 s 20 ,21
 
 62J.29 [Repealed, 1993 c 345 art 6 s 26 ]
 
@@ -1131,6 +1213,84 @@ The commissioner shall analyze the data collected to:
 ### History:
 
 1995 c 234 art 5 s 7
+
+## 62J.312 CENTER FOR HEALTH CARE AFFORDABILITY.
+
+### Subdivision 1. Center establishment; research and analysis.
+
+(a) The commissioner shall establish a center for health care affordability within the Minnesota Department of Health. The commissioner, through the center, shall carry out the duties assigned under this section.
+
+(b) The commissioner shall conduct research on and analyze the drivers of health care spending growth in order to increase transparency and identify strategies that help to reduce waste and low-value care; eliminate unproductive administrative spending; enhance the provision of effective, high-value care; consider the sustainability of health care spending growth and the relationship of health care spending growth to health equity; and identify delivery system, payment, and health care market reforms to increase health care affordability.
+
+(c) To perform the duties under paragraph (b), the commissioner shall:
+
+(1) identify additional data needed from health care entities and the level of granularity of required reporting, while limiting additional reporting burdens to the extent possible by ensuring effective use of existing data and reporting mechanisms;
+
+(2) establish the form and manner for data reporting, including but not limited to data specifications, methods of reporting, and reporting schedules;
+
+(3) assist reporting entities in submitting data and information; and
+
+(4) conduct background research and environmental scans, perform qualitative and quantitative analyses, and perform economic modeling.
+
+### Subd. 2. Public input.
+
+(a) The commissioner shall obtain public feedback on the research agenda for the center for health care affordability and on the research activities conducted under this section by consulting with health care entities, licensed physicians and other health care providers, employers and other purchasers, the commissioners of human services and management and budget, patients and patient advocates, individuals with expertise in health care spending or health economics, and other stakeholders. The commissioner may convene an advisory body or bodies to obtain public feedback.
+
+(b) The commissioner shall hold public hearings, at least annually, to share initial and final analyses conducted under this section, solicit community input on strategies to strengthen health care affordability, and hear testimony about experiences and challenges related to health care affordability.
+
+### Subd. 3. Reporting.
+
+The commissioner shall provide periodic reports to the chairs and ranking minority members of the legislative committees with jurisdiction over health care finance and policy describing the analyses conducted under this section and making recommendations for strategies to address unsustainable rates of health care spending growth.
+
+### Subd. 4. Contracting.
+
+In carrying out the duties required by this section, the commissioner may contract with entities with expertise in health economics, health care finance, accounting, and actuarial science.
+
+### Subd. 5. Access to information.
+
+(a) The commissioner may request that a state agency provide data in a usable format as requested by the commissioner at no cost to the commissioner.
+
+(b) The commissioner may also request from a state agency unique or custom data sets. That agency may charge the commissioner for providing the data at the same rate the agency would charge any other public or private entity.
+
+(c) Unless specified elsewhere in statute, any information provided to the commissioner by a state agency must be de-identified. For purposes of this requirement, "de-identified" means that a process was used to prevent the identity of a person from being connected with information and to ensure that all identifiable information has been removed.
+
+(d) Notwithstanding any provisions to the contrary, the commissioner may use data collected and maintained under section 62U.04 to carry out the duties required under this section.
+
+(e) Any health care entity subject to reporting under this section that fails to provide data in the form and manner prescribed by the commissioner is subject to a fine paid to the commissioner of up to $500 for each day the data are past due. The commissioner may grant an extension of the reporting deadlines upon a showing of good cause by the entity. Any fine levied against the entity under this subdivision is subject to the contested case and judicial review provisions of sections 14.57 and 14.69 .
+
+(f) Any data submitted to the commissioner must retain their original classification under the Minnesota Data Practices Act under chapter 13.
+
+### Subd. 6. 340B covered entity report.
+
+(a) Beginning April 1, 2024, each 340B covered entity, as defined by section 340B(a)(4) of the Public Health Service Act, must report to the commissioner of health by April 1 of each year the following information related to its participation in the federal 340B program for the previous calendar year:
+
+(1) the National Provider Identification (NPI) number;
+
+(2) the name of the 340B covered entity;
+
+(3) the servicing address of the 340B covered entity;
+
+(4) the classification of the 340B covered entity;
+
+(5) the aggregated acquisition cost for prescription drugs obtained under the 340B program;
+
+(6) the aggregated payment amount received for drugs obtained under the 340B program and dispensed to patients;
+
+(7) the aggregated payment made to pharmacies under contract to dispense drugs obtained under the 340B program; and
+
+(8) the number of claims for prescription drugs described in clause (6).
+
+(b) The information required under paragraph (a) must be reported by payer type, including commercial insurance, medical assistance and MinnesotaCare, and Medicare, in the form and manner defined by the commissioner. For covered entities that are hospitals, the information required under paragraph (a), clauses (5) to (8), must also be reported at the national drug code level for the 50 most frequently dispensed drugs by the facility under the 340B program.
+
+(c) Data submitted under paragraph (a) must include prescription drugs dispensed by outpatient facilities that are identified as child facilities under the federal 340B program based on their inclusion on the hospital's Medicare cost report.
+
+(d) Data submitted to the commissioner under paragraph (a) must be classified as nonpublic data as defined in section 13.02, subdivision 9 .
+
+(e) Beginning November 15, 2024, and by November 15 of each year thereafter, the commissioner shall prepare a report that aggregates the data submitted under paragraph (a). The commissioner shall submit this report to the chairs and ranking minority members of the legislative committees with jurisdiction over health care finance and policy.
+
+### History:
+
+2023 c 70 art 16 s 5
 
 62J.32 [Repealed, 1995 c 234 art 5 s 24 ]
 
@@ -2606,7 +2766,7 @@ The commissioner, with the advice of the Minnesota Administrative Uniformity Com
 
 ### Subdivision 1. Minnesota uniform remittance advice.
 
-All group purchasers shall provide a uniform claim payment/advice transaction to health care providers when a claim is adjudicated. The uniform claim payment/advice transaction shall comply with section 62J.536, subdivision 1b , and rules adopted under section 62J.536 , subdivision 2.
+All group purchasers shall provide a uniform claim payment/advice transaction to health care providers when a claim is adjudicated. The uniform claim payment/advice transaction shall comply with section 62J.536, subdivision 1, paragraph (b), and rules adopted under section 62J.536 , subdivision 2.
 
 ### Subd. 2. Minnesota uniform explanation of benefits document.
 
@@ -2628,7 +2788,7 @@ The requirements in subdivisions 1 and 2 are effective June 30, 2007. The requir
 
 ### History:
 
-2000 c 460 s 7 ; 2002 c 307 art 2 s 7 ; 2002 c 330 s 23 ; 2005 c 106 s 8 ; 2014 c 192 art 1 s 14 -16
+2000 c 460 s 7 ; 2002 c 307 art 2 s 7 ; 2002 c 330 s 23 ; 2005 c 106 s 8 ; 2014 c 192 art 1 s 14 -16; 2023 c 25 s 7
 
 62J.59 [Repealed, 2014 c 192 art 1 s 19 ]
 
@@ -2828,7 +2988,7 @@ The legislature finds that medical education and research are important to the h
 
 (c) "Commissioner" means the commissioner of health.
 
-(d) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners, doctors of chiropractic, dentists, advanced practice registered nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
+(d) "Clinical medical education program" means the accredited clinical training of physicians (medical students and residents), doctor of pharmacy practitioners (pharmacy students and residents), doctors of chiropractic, dentists (dental students and residents), advanced practice registered nurses (clinical nurse specialists, certified registered nurse anesthetists, nurse practitioners, and certified nurse midwives), physician assistants, dental therapists and advanced dental therapists, psychologists, clinical social workers, community paramedics, and community health workers.
 
 (e) "Sponsoring institution" means a hospital, school, or consortium located in Minnesota that sponsors and maintains primary organizational and financial responsibility for a clinical medical education program in Minnesota and which is accountable to the accrediting body.
 
@@ -2836,7 +2996,7 @@ The legislature finds that medical education and research are important to the h
 
 (g) "Trainee" means a student or resident involved in a clinical medical education program.
 
-(h) "Eligible trainee FTE's" means the number of trainees, as measured by full-time equivalent counts, that are at training sites located in Minnesota with currently active medical assistance enrollment status and a National Provider Identification (NPI) number where training occurs in either an inpatient or ambulatory patient care setting and where the training is funded, in part, by patient care revenues. Training that occurs in nursing facility settings is not eligible for funding under this section.
+(h) "Eligible trainee FTE's" means the number of trainees, as measured by full-time equivalent counts, that are at training sites located in Minnesota with currently active medical assistance enrollment status and a National Provider Identification (NPI) number where training occurs as part of or under the scope of either an inpatient or ambulatory patient care setting and where the training is funded, in part, by patient care revenues. Training that occurs in nursing facility settings, rural health clinics, or federally qualified health centers is not eligible for funding under this section.
 
 ### Subd. 2.
 
@@ -2848,39 +3008,25 @@ The legislature finds that medical education and research are important to the h
 
 (1) is funded, in part, by patient care revenues;
 
-(2) occurs in patient care settings that face increased financial pressure as a result of competition with nonteaching patient care entities; and
+(2) occurs in patient care settings that face increased financial pressure as a result of competition with nonteaching patient care entities, including training hours in settings outside of the hospital or clinic site, as applicable, including but not limited to school, home, and community settings; and
 
 (3) emphasizes primary care or specialties that are in undersupply in Minnesota.
 
 (b) A clinical medical education program for advanced practice nursing is eligible for funds under subdivision 4 if the program meets the eligibility requirements in paragraph (a), clauses (1) to (3), and is sponsored by the University of Minnesota Academic Health Center, the Mayo Foundation, or institutions that are part of the Minnesota State Colleges and Universities system or members of the Minnesota Private College Council.
 
-(c) Applications must be submitted to the commissioner by a sponsoring institution on behalf of an eligible clinical medical education program and must be received by October 31 of each year for distribution in the following year. An application for funds must contain the following information:
+(c) Applications must be submitted to the commissioner by a sponsoring institution on behalf of an eligible clinical medical education program on a timeline determined by the commissioner. An application for funds must contain information the commissioner deems necessary to determine program eligibility based on the criteria in paragraphs (a) and (b) and to ensure the equitable distribution of funds.
 
-(1) the official name and address of the sponsoring institution and the official name and site address of the clinical medical education programs on whose behalf the sponsoring institution is applying;
-
-(2) the name, title, and business address of those persons responsible for administering the funds;
-
-(3) for each clinical medical education program for which funds are being sought; the type and specialty orientation of trainees in the program; the name, site address, and medical assistance provider number and national provider identification number of each training site used in the program; the federal tax identification number of each training site used in the program, where available; the total number of trainees at each training site; and the total number of eligible trainee FTEs at each site; and
-
-(4) other supporting information the commissioner deems necessary to determine program eligibility based on the criteria in paragraphs (a) and (b) and to ensure the equitable distribution of funds.
-
-(d) An application must include the information specified in clauses (1) to (3) for each clinical medical education program on an annual basis for three consecutive years. After that time, an application must include the information specified in clauses (1) to (3) when requested, at the discretion of the commissioner:
-
-(1) audited clinical training costs per trainee for each clinical medical education program when available or estimates of clinical training costs based on audited financial data;
-
-(2) a description of current sources of funding for clinical medical education costs, including a description and dollar amount of all state and federal financial support, including Medicare direct and indirect payments; and
-
-(3) other revenue received for the purposes of clinical training.
-
-(e) An applicant that does not provide information requested by the commissioner shall not be eligible for funds for the current funding cycle.
+(d) An applicant that does not provide information requested by the commissioner shall not be eligible for funds for the applicable funding cycle.
 
 ### Subd. 4. Distribution of funds.
 
-(a) The commissioner shall annually distribute the available medical education funds to all qualifying applicants based on a public program volume factor, which is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool.
+(a) The commissioner shall annually distribute revenue credited or money transferred to the medical education and research costs account under subdivision 8 and section 297F.10, subdivision 1, clause (2), to all qualifying applicants based on a public program volume factor, which is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool.
 
-Public program revenue for the distribution formula includes revenue from medical assistance and prepaid medical assistance. Training sites that receive no public program revenue are ineligible for funds available under this subdivision. For purposes of determining training-site level grants to be distributed under this paragraph, total statewide average costs per trainee for medical residents is based on audited clinical training costs per trainee in primary care clinical medical education programs for medical residents. Total statewide average costs per trainee for dental residents is based on audited clinical training costs per trainee in clinical medical education programs for dental students. Total statewide average costs per trainee for pharmacy residents is based on audited clinical training costs per trainee in clinical medical education programs for pharmacy students. Training sites whose training site level grant is less than $5,000, based on the formula described in this paragraph, or that train fewer than 0.1 FTE eligible trainees, are ineligible for funds available under this subdivision. No training sites shall receive a grant per FTE trainee that is in excess of the 95th percentile grant per FTE across all eligible training sites; grants in excess of this amount will be redistributed to other eligible sites based on the formula described in this paragraph.
+Public program revenue for the distribution formula includes revenue from medical assistance and prepaid medical assistance. Training sites that receive no public program revenue are ineligible for funds available under this subdivision.
 
-(b) For funds distributed in fiscal years 2014 and 2015, the distribution formula shall include a supplemental public program volume factor, which is determined by providing a supplemental payment to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. The supplemental public program volume factor shall be equal to ten percent of each training site's grant for funds distributed in fiscal year 2014 and for funds distributed in fiscal year 2015. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment. For fiscal year 2016 and beyond, the distribution of funds shall be based solely on the public program volume factor as described in paragraph (a).
+Training sites whose training site level grant is less than $5,000, based on the formulas described in this subdivision, or that train fewer than 0.1 FTE eligible trainees, are ineligible for funds available under this subdivision. No training sites shall receive a grant per FTE trainee that is in excess of the 95th percentile grant per FTE across all eligible training sites; grants in excess of this amount will be redistributed to other eligible sites based on the formulas described in this subdivision.
+
+(b) Money appropriated through the state general fund, the health care access fund, and any additional fund for the purpose of funding medical education and research costs and that does not require federal approval must be awarded only to eligible training sites that do not qualify for a medical education and research cost rate factor under sections 256.969, subdivision 2b , paragraph (k), or 256B.75 , paragraph (b). The commissioner shall distribute the available medical education money appropriated to eligible training sites that do not qualify for a medical education and research cost rate factor based on a distribution formula determined by the commissioner. The distribution formula under this paragraph must consider clinical training costs, public program revenues, and other factors identified by the commissioner that address the objective of supporting clinical training.
 
 (c) Funds distributed shall not be used to displace current funding appropriations from federal or state sources.
 
@@ -2888,39 +3034,27 @@ Public program revenue for the distribution formula includes revenue from medica
 
 (1) develop contracts specifying the terms, expectations, and outcomes of the clinical training conducted at sites; and
 
-(2) take necessary action if the contract requirements are not met. Action may include the withholding of payments under this section or the removal of students from the site.
+(2) take necessary action if the contract requirements are not met. Action may include disqualifying the training site under this section or the removal of students from the site.
 
-(e) Use of funds is limited to expenses related to clinical training program costs for eligible programs.
+(e) Use of funds is limited to expenses related to eligible clinical training costs. The commissioner shall develop a methodology for determining eligible costs.
 
-(f) Any funds not distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
+(f) Any funds that cannot be distributed in accordance with the commissioner's approval letter must be returned to the medical education and research fund within 30 days of receiving notice from the commissioner. When appropriate, the commissioner shall include the undistributed money in the subsequent distribution cycle using the applicable methodology described in this subdivision.
 
-(g) A maximum of $150,000 of the funds dedicated to the commissioner under section 297F.10, subdivision 1 , clause (2), may be used by the commissioner for administrative expenses associated with implementing this section.
+### Subd. 4a.
 
-### Subd. 4a. Alternative distribution.
-
-If federal approval is not received for the formula described in subdivision 4, paragraphs (a) and (b), 100 percent of available medical education and research funds shall be distributed based on a distribution formula that reflects a summation of two factors:
-
-(1) a public program volume factor, that is determined by the total volume of public program revenue received by each training site as a percentage of all public program revenue received by all training sites in the fund pool; and
-
-(2) a supplemental public program volume factor, that is determined by providing a supplemental payment of 20 percent of each training site's grant to training sites whose public program revenue accounted for at least 0.98 percent of the total public program revenue received by all eligible training sites. Grants to training sites whose public program revenue accounted for less than 0.98 percent of the total public program revenue received by all eligible training sites shall be reduced by an amount equal to the total value of the supplemental payment.
+MS 2022 [Repealed, 2023 c 70 art 5 s 16 ]
 
 ### Subd. 5. Report.
 
-(a) Sponsoring institutions receiving funds under this section must sign and submit a medical education grant verification report (GVR) to verify that the correct grant amount was forwarded to each eligible training site. If the sponsoring institution fails to submit the GVR by the stated deadline, or to request and meet the deadline for an extension, the sponsoring institution is required to return the full amount of funds received to the commissioner within 30 days of receiving notice from the commissioner. The commissioner shall distribute returned funds to the appropriate training sites in accordance with the commissioner's approval letter.
+(a) Sponsoring institutions receiving funds under this section must submit a medical education grant verification report (GVR) to verify that the correct grant amount was forwarded to each eligible training site.
 
 (b) The reports must provide verification of the distribution of the funds and must include:
 
-(1) the total number of eligible trainee FTEs in each clinical medical education program;
+(1) documentation of any discrepancies between the grant distribution notice included in the commissioner's approval letter and the actual distribution;
 
-(2) the name of each funded program and, for each program, the dollar amount distributed to each training site and a training site expenditure report;
+(2) a statement by the sponsoring institution stating that the completed grant verification report is valid and accurate; and
 
-(3) documentation of any discrepancies between the initial grant distribution notice included in the commissioner's approval letter and the actual distribution;
-
-(4) a statement by the sponsoring institution stating that the completed grant verification report is valid and accurate; and
-
-(5) other information the commissioner deems appropriate to evaluate the effectiveness of the use of funds for medical education.
-
-(c) Each year, the commissioner shall provide an annual summary report to the legislature on the implementation of this section. This report is exempt from section 144.05, subdivision 7.
+(3) other information the commissioner deems appropriate to evaluate the effectiveness of the use of funds for medical education.
 
 ### Subd. 6. Other available funds.
 
@@ -2932,41 +3066,17 @@ The commissioner is authorized to distribute, in accordance with subdivision 4, 
 
 (3) other sources as identified and deemed appropriate by the legislature for inclusion in the fund.
 
-### Subd. 7. Transfers from commissioner of human services.
+### Subd. 7.
 
-Of the amount transferred according to section 256B.69, subdivision 5c , paragraph (a), clauses (1) to (4), $21,714,000 shall be distributed as follows:
+MS 2022 [Repealed, 2023 c 70 art 5 s 16 ]
 
-(1) $2,157,000 shall be distributed by the commissioner to the University of Minnesota Board of Regents for the purposes described in sections 137.38 to 137.40 ;
+### Subd. 7a.
 
-(2) $1,035,360 shall be distributed by the commissioner to the Hennepin County Medical Center for clinical medical education;
-
-(3) $17,400,000 shall be distributed by the commissioner to the University of Minnesota Board of Regents for purposes of medical education;
-
-(4) $1,121,640 shall be distributed by the commissioner to clinical medical education dental innovation grants in accordance with subdivision 7a; and
-
-(5) the remainder of the amount transferred according to section 256B.69 , subdivision 5c, clauses (1) to (4), shall be distributed by the commissioner annually to clinical medical education programs that meet the qualifications of subdivision 3 based on the formula in subdivision 4, paragraph (a).
-
-### Subd. 7a. Clinical medical education innovations grants.
-
-(a) The commissioner shall award grants to teaching institutions and clinical training sites for projects that increase dental access for underserved populations and promote innovative clinical training of dental professionals. In awarding the grants, the commissioner, in consultation with the commissioner of human services, shall consider the following:
-
-(1) potential to successfully increase access to an underserved population;
-
-(2) the long-term viability of the project to improve access beyond the period of initial funding;
-
-(3) evidence of collaboration between the applicant and local communities;
-
-(4) the efficiency in the use of the funding; and
-
-(5) the priority level of the project in relation to state clinical education, access, and workforce goals.
-
-(b) The commissioner shall periodically evaluate the priorities in awarding the innovations grants in order to ensure that the priorities meet the changing workforce needs of the state.
+MS 2022 [Repealed, 2023 c 70 art 5 s 16 ]
 
 ### Subd. 8. Federal financial participation.
 
-The commissioner of human services shall seek to maximize federal financial participation in payments for medical education and research costs.
-
-The commissioner shall use physician clinic rates where possible to maximize federal financial participation. Any additional funds that become available must be distributed under subdivision 4, paragraph (a).
+The commissioner of human services shall seek federal financial participation for the dedicated revenue for medical education and research costs provided under section 297F.10, subdivision 1 , clause (2).
 
 ### Subd. 9. Review of eligible providers.
 
@@ -2978,7 +3088,7 @@ The commissioner may review provider groups included in the definition of a clin
 
 ### History:
 
-1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6 ; 2016 c 158 art 2 s 17 ; 2022 c 58 s 170 ; 2022 c 98 art 14 s 1
+1999 c 245 art 2 s 10 ; 2000 c 494 s 1 -3; 2001 c 161 s 14 ; 1Sp2001 c 9 art 2 s 2 ,3; 2002 c 220 art 15 s 1 ,2; 2002 c 277 s 32 ; 2002 c 375 art 3 s 1 ; 2002 c 379 art 1 s 113 ; 1Sp2003 c 14 art 7 s 16 -19; art 12 s 1; 1Sp2003 c 21 art 9 s 1 ,2; 2004 c 228 art 1 s 16 ; 2005 c 10 art 1 s 81 ; 2005 c 84 s 1 -3; 1Sp2005 c 4 art 2 s 1 ; 2007 c 147 art 15 s 5 -8; 2009 c 79 art 5 s 4 ; 1Sp2010 c 1 art 21 s 1 ; 1Sp2011 c 9 art 2 s 3 ; art 6 s 13; 2013 c 108 art 12 s 4 -9; 2015 c 71 art 8 s 6 ; 2016 c 158 art 2 s 17 ; 2022 c 58 s 170 ; 2022 c 98 art 14 s 1 ; 2023 c 70 art 5 s 1 -5
 
 62J.693 [Repealed, 2013 c 108 art 12 s 109 ]
 
@@ -3228,6 +3338,40 @@ A health plan company or health care provider shall not retaliate or take advers
 
 2004 c 288 art 7 s 3 ; 2006 c 255 s 24 ; 2007 c 147 art 15 s 9 ; 2011 c 108 s 36 ; 2016 c 158 art 2 s 20 ; 2018 c 168 s 1
 
+## 62J.811 PROVIDER BALANCE BILLING REQUIREMENTS.
+
+### Subdivision 1. Billing requirements.
+
+(a) Each health care provider and health facility shall comply with the federal Consolidated Appropriations Act, 2021, Division BB also known as the "No Surprises Act," including any federal regulations adopted under that act.
+
+(b) For the purposes of this section, "provider" or "facility" means any health care provider or facility pursuant to section 62A.63, subdivision 2 , or 62J.03, subdivision 8 , that is subject to relevant provisions of the No Surprises Act.
+
+### Subd. 2. Investigations and compliance.
+
+(a) The commissioner shall, to the extent practicable, seek the cooperation of health care providers and facilities, and may provide any support and assistance as available, in obtaining compliance with this section.
+
+(b) The commissioner shall determine the manner and processes for fulfilling any responsibilities and taking any of the actions in paragraphs (c) to (f).
+
+(c) A person who believes a health care provider or facility has not complied with the requirements of the No Surprises Act or this section may file a complaint with the commissioner in the manner determined by the commissioner.
+
+(d) The commissioner shall conduct compliance reviews and investigate complaints filed under this section in the manner determined by the commissioner to ascertain whether health care providers and facilities are complying with this section.
+
+(e) The commissioner may report violations under this section to other relevant federal and state departments and jurisdictions as appropriate, including the attorney general and relevant licensing boards, and may also coordinate on investigations and enforcement of this section with other relevant federal and state departments and jurisdictions as appropriate, including the attorney general and relevant licensing boards.
+
+(f) A health care provider or facility may contest whether the finding of facts constitute a violation of this section according to the contested case proceeding in sections 14.57 to 14.62 , subject to appeal according to sections 14.63 to 14.68 .
+
+(g) Any data collected by the commissioner as part of an active investigation or active compliance review under this section are classified (1) if the data is not on individuals, it is classified as protected nonpublic data pursuant to section 13.02 subdivision 13; or (2) if the data is on individuals, it is classified as confidential pursuant to section 13.02 , subdivision 3. Data describing the final disposition of an investigative or compliance review are classified as public.
+
+### Subd. 3. Civil penalty.
+
+(a) The commissioner, in monitoring and enforcing this section, may levy a civil monetary penalty against each health care provider or facility found to be in violation of up to $100 for each violation, but may not exceed $25,000 for identical violations during a calendar year.
+
+(b) No civil monetary penalty shall be imposed under this section for violations that occur prior to January 1, 2024.
+
+### History:
+
+2023 c 70 art 2 s 5
+
 ## 62J.812 PRIMARY CARE PRICE TRANSPARENCY.
 
 (a) Each provider shall maintain a list of the services over $25 that correspond with the provider's 25 most frequently billed current procedural terminology (CPT) codes, including the provider's ten most commonly billed evaluation and management codes, and of the ten most frequently billed CPT codes for preventive services. If the provider is associated with a health care system, the health care system may develop the list of services required under this paragraph for the providers within the health care system.
@@ -3312,7 +3456,7 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 
 ## 62J.824 FACILITY FEE DISCLOSURE.
 
-(a) Prior to the delivery of nonemergency services, a provider-based clinic that charges a facility fee shall provide notice to any patient stating that the clinic is part of a hospital and the patient may receive a separate charge or billing for the facility component, which may result in a higher out-of-pocket expense.
+(a) Prior to the delivery of nonemergency services, a provider-based clinic that charges a facility fee shall provide notice to any patient, including patients served by telehealth as defined in section 62A.673, subdivision 2 , paragraph (h), stating that the clinic is part of a hospital and the patient may receive a separate charge or billing for the facility component, which may result in a higher out-of-pocket expense.
 
 (b) Each health care facility must post prominently in locations easily accessible to and visible by patients, including on its website, a statement that the provider-based clinic is part of a hospital and the patient may receive a separate charge or billing for the facility, which may result in a higher out-of-pocket expense.
 
@@ -3326,7 +3470,87 @@ Any hospital, as defined in section 144.696 , subdivision 3, and outpatient surg
 
 ### History:
 
-2019 c 7 s 1
+2019 c 7 s 1 ; 2023 c 70 art 2 s 6
+
+## 62J.826 MEDICAL AND DENTAL PRACTICES; CURRENT STANDARD CHARGES.
+
+### Subdivision 1. Definitions.
+
+(a) The definitions in this subdivision apply to this section.
+
+(b) "CDT code" means a code value drawn from the Code on Dental Procedures and Nomenclature published by the American Dental Association.
+
+(c) "Chargemaster" means the list of all individual items and services maintained by a medical or dental practice for which the medical or dental practice has established a charge.
+
+(d) "Commissioner" means the commissioner of health.
+
+(e) "CPT code" means a code value drawn from the Current Procedural Terminology published by the American Medical Association.
+
+(f) "Dental service" means a service charged using a CDT code.
+
+(g) "Diagnostic laboratory testing" means a service charged using a CPT code within the CPT code range of 80047 to 89398.
+
+(h) "Diagnostic radiology service" means a service charged using a CPT code within the CPT code range of 70010 to 79999 and includes the provision of x-rays, computed tomography scans, positron emission tomography scans, magnetic resonance imaging scans, and mammographies.
+
+(i) "Hospital" means an acute care institution licensed under sections 144.50 to 144.58 , but does not include a health care institution conducted for those who rely primarily upon treatment by prayer or spiritual means in accordance with the creed or tenets of any church or denomination.
+
+(j) "Medical or dental practice" means a business that:
+
+(1) earns revenue by providing medical care or dental services to the public;
+
+(2) issues payment claims to health plan companies and other payers; and
+
+(3) may be identified by its federal tax identification number.
+
+(k) "Outpatient surgical center" means a health care facility other than a hospital offering elective outpatient surgery under a license issued under sections 144.50 to 144.58 .
+
+(l) "Standard charge" means the regular rate established by the medical or dental practice for an item or service provided to a specific group of paying patients. This includes all of the following:
+
+(1) the charge for an individual item or service that is reflected on a medical or dental practice's chargemaster, absent any discounts;
+
+(2) the charge that a medical or dental practice has negotiated with a third-party payer for an item or service;
+
+(3) the lowest charge that a medical or dental practice has negotiated with all third-party payers for an item or service;
+
+(4) the highest charge that a medical or dental practice has negotiated with all third-party payers for an item or service; and
+
+(5) the charge that applies to an individual who pays cash, or cash equivalent, for an item or service.
+
+### Subd. 2. Requirement; current standard charges.
+
+The following medical or dental practices must make available to the public a list of their current standard charges for all items and services, as reflected in the medical or dental practice's chargemaster, provided by the medical or dental practice:
+
+(1) hospitals;
+
+(2) outpatient surgical centers; and
+
+(3) any other medical or dental practice that has revenue of greater than $50,000,000 per year and that derives the majority of its revenue by providing one or more of the following services:
+
+(i) diagnostic radiology services;
+
+(ii) diagnostic laboratory testing;
+
+(iii) orthopedic surgical procedures, including joint arthroplasty procedures within the CPT code range of 26990 to 27899;
+
+(iv) ophthalmologic surgical procedures, including cataract surgery coded using CPT code 66982 or 66984, or refractive correction surgery to improve visual acuity;
+
+(v) anesthesia services commonly provided as an ancillary to services provided at a hospital, outpatient surgical center, or medical practice that provides orthopedic surgical procedures or ophthalmologic surgical procedures;
+
+(vi) oncology services, including radiation oncology treatments within the CPT code range of 77261 to 77799 and drug infusions; or
+
+(vii) dental services.
+
+### Subd. 3. Required file format and content.
+
+(a) A medical or dental practice that is subject to this section must make available to the public current standard charges using the format and data elements specified in the currently effective version of the Hospital Price Transparency Sample Format (Tall) (CSV) and related data dictionary recommended for hospitals by the Centers for Medicare and Medicaid Services (CMS). If CMS modifies or replaces the specifications for this format, the form of this file must be modified or replaced to conform with the new CMS specifications by the date specified by CMS for compliance with its new specifications. All prices included in the file must be expressed as dollar amounts. The data must be in the form of a comma separated values file which can be directly imported, without further editing or remediation, into a relational database table which has been designed to receive these files. The medical or dental practice must make the file available to the public in a manner specified by the commissioner.
+
+(b) A medical or dental practice must test its file for compliance with paragraph (a) before making the file available to the public.
+
+(c) A hospital must comply with this section no later than January 1, 2024. A medical or dental practice that meets the requirements in subdivision 2, clause (3), or an outpatient surgical center must comply with this section no later than January 1, 2025.
+
+### History:
+
+2023 c 70 art 2 s 7
 
 ## 62J.83 REDUCED PAYMENT AMOUNTS PERMITTED.
 
@@ -3352,9 +3576,9 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (c) "Brand name drug" means a drug that is produced or distributed pursuant to:
 
-(1) an original, new drug application approved under United States Code, title 21, section 355(c), except for a generic drug as defined under Code of Federal Regulations, title 42, section 447.502; or
+(1) a new drug application approved under United States Code, title 21, section 355(c), except for a generic drug as defined under Code of Federal Regulations, title 42, section 447.502; or
 
-(2) a biologics license application approved under United States Code, title 45, section 262(a)(c).
+(2) a biologics license application approved under United States Code, title 42, section 262(a)(c).
 
 (d) "Commissioner" means the commissioner of health.
 
@@ -3362,13 +3586,13 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (1) an abbreviated new drug application approved under United States Code, title 21, section 355(j);
 
-(2) an authorized generic as defined under Code of Federal Regulations, title 45, section 447.502; or
+(2) an authorized generic as defined under Code of Federal Regulations, title 42, section 447.502; or
 
 (3) a drug that entered the market the year before 1962 and was not originally marketed under a new drug application.
 
 (f) "Manufacturer" means a drug manufacturer licensed under section 151.252 .
 
-(g) "New prescription drug" or "new drug" means a prescription drug approved for marketing by the United States Food and Drug Administration for which no previous wholesale acquisition cost has been established for comparison.
+(g) "New prescription drug" or "new drug" means a prescription drug approved for marketing by the United States Food and Drug Administration (FDA) for which no previous wholesale acquisition cost has been established for comparison.
 
 (h) "Patient assistance program" means a program that a manufacturer offers to the public in which a consumer may reduce the consumer's out-of-pocket costs for prescription drugs by using coupons, discount cards, prepaid gift cards, manufacturer debit cards, or by other means.
 
@@ -3376,25 +3600,61 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (j) "Price" means the wholesale acquisition cost as defined in United States Code, title 42, section 1395w-3a(c)(6)(B).
 
+(k) "30-day supply" means the total daily dosage units of a prescription drug recommended by the prescribing label approved by the FDA for 30 days. If the FDA-approved prescribing label includes more than one recommended daily dosage, the 30-day supply is based on the maximum recommended daily dosage on the FDA-approved prescribing label.
+
+(l) "Course of treatment" means the total dosage of a single prescription for a prescription drug recommended by the FDA-approved prescribing label. If the FDA-approved prescribing label includes more than one recommended dosage for a single course of treatment, the course of treatment is the maximum recommended dosage on the FDA-approved prescribing label.
+
+(m) "Drug product family" means a group of one or more prescription drugs that share a unique generic drug description or nontrade name and dosage form.
+
+(n) "Individual salable unit" means the smallest container of product introduced into commerce by the manufacturer or repackager that is intended by the manufacturer or repackager for individual sale to a dispenser.
+
+(o) "National drug code" means the three-segment code maintained by the federal Food and Drug Administration that includes a labeler code, a product code, and a package code for a drug product and that has been converted to an 11-digit format consisting of five digits in the first segment, four digits in the second segment, and two digits in the third segment. A three-segment code shall be considered converted to an 11-digit format when, as necessary, at least one "0" has been added to the front of each segment containing less than the specified number of digits such that each segment contains the specified number of digits.
+
+(p) "Pharmacy" or "pharmacy provider" means a community/outpatient pharmacy as defined in Minnesota Rules, part 6800.0100 , subpart 2, that is also licensed as a pharmacy by the Board of Pharmacy under section 151.19 .
+
+(q) "Pharmacy benefit manager" or "PBM" means an entity licensed to act as a pharmacy benefit manager under section 62W.03 .
+
+(r) "Pricing unit" means the smallest dispensable amount of a prescription drug product that could be dispensed.
+
+(s) "Rebate" means a discount, chargeback, or other price concession that affects the price of a prescription drug product, regardless of whether conferred through regular aggregate payments, on a claim-by-claim basis at the point of sale, as part of retrospective financial reconciliations, including reconciliations that also reflect other contractual arrangements, or by any other method. "Rebate" does not mean a bona fide service fee as defined in Code of Federal Regulations, title 42, section 447.502.
+
+(t) "Reporting entity" means any manufacturer, pharmacy, pharmacy benefit manager, wholesale drug distributor, or any other entity required to submit data under this section.
+
+(u) "Wholesale drug distributor" or "wholesaler" means an entity that:
+
+(1) is licensed to act as a wholesale drug distributor under section 151.47 ; and
+
+(2) distributes prescription drugs, for which it is not the manufacturer, to persons or entities, or both, other than a consumer or patient in the state.
+
 ### Subd. 3. Prescription drug price increases reporting.
 
 (a) Beginning January 1, 2022, a drug manufacturer must submit to the commissioner the information described in paragraph (b) for each prescription drug for which the price was $100 or greater for a 30-day supply or for a course of treatment lasting less than 30 days and:
 
 (1) for brand name drugs where there is an increase of ten percent or greater in the price over the previous 12-month period or an increase of 16 percent or greater in the price over the previous 24-month period; and
 
-(2) for generic drugs where there is an increase of 50 percent or greater in the price over the previous 12-month period.
+(2) for generic or biosimilar drugs where there is an increase of 50 percent or greater in the price over the previous 12-month period.
 
 (b) For each of the drugs described in paragraph (a), the manufacturer shall submit to the commissioner no later than 60 days after the price increase goes into effect, in the form and manner prescribed by the commissioner, the following information, if applicable:
 
-(1) the name and price of the drug and the net increase, expressed as a percentage;
+(1) the description and price of the drug and the net increase, expressed as a percentage, with the following listed separately:
+
+(i) the national drug code;
+
+(ii) the product name;
+
+(iii) the dosage form;
+
+(iv) the strength; and
+
+(v) the package size;
 
 (2) the factors that contributed to the price increase;
 
 (3) the name of any generic version of the prescription drug available on the market;
 
-(4) the introductory price of the prescription drug when it was approved for marketing by the Food and Drug Administration and the net yearly increase, by calendar year, in the price of the prescription drug during the previous five years;
+(4) the introductory price of the prescription drug when it was introduced for sale in the United States and the price of the drug on the last day of each of the five calendar years preceding the price increase;
 
-(5) the direct costs incurred by the manufacturer that are associated with the prescription drug, listed separately:
+(5) the direct costs incurred during the previous 12-month period by the manufacturer that are associated with the prescription drug, listed separately:
 
 (i) to manufacture the prescription drug;
 
@@ -3406,27 +3666,51 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (7) the manufacturer's net profit attributable to the prescription drug during the previous 12-month period;
 
-(8) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs, if applicable;
+(8) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs during the previous 12-month period, if applicable;
 
 (9) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
 
 (10) the patent expiration date of the prescription drug if it is under patent;
 
-(11) the name and location of the company that manufactured the drug; and
+(11) the name and location of the company that manufactured the drug;
 
-(12) if a brand name prescription drug, the ten highest prices paid for the prescription drug during the previous calendar year in any country other than the United States.
+(12) if a brand name prescription drug, the highest price paid for the prescription drug during the previous calendar year in the ten countries, excluding the United States, that charged the highest single price for the prescription drug; and
+
+(13) if the prescription drug was acquired by the manufacturer during the previous 12-month period, all of the following information:
+
+(i) price at acquisition;
+
+(ii) price in the calendar year prior to acquisition;
+
+(iii) name of the company from which the drug was acquired;
+
+(iv) date of acquisition; and
+
+(v) acquisition price.
 
 (c) The manufacturer may submit any documentation necessary to support the information reported under this subdivision.
 
 ### Subd. 4. New prescription drug price reporting.
 
-(a) Beginning January 1, 2022, no later than 60 days after a manufacturer introduces a new prescription drug for sale in the United States that is a new brand name drug with a price that is greater than the tier threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program for a 30-day supply or a new generic or biosimilar drug with a price that is greater than the tier threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program for a 30-day supply and is not at least 15 percent lower than the referenced brand name drug when the generic or biosimilar drug is launched, the manufacturer must submit to the commissioner, in the form and manner prescribed by the commissioner, the following information, if applicable:
+(a) Beginning January 1, 2022, no later than 60 days after a manufacturer introduces a new prescription drug for sale in the United States that is a new brand name drug with a price that is greater than the tier threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program for a 30-day supply or for a course of treatment lasting fewer than 30 days or a new generic or biosimilar drug with a price that is greater than the tier threshold established by the Centers for Medicare and Medicaid Services for specialty drugs in the Medicare Part D program for a 30-day supply or for a course of treatment lasting fewer than 30 days and is not at least 15 percent lower than the referenced brand name drug when the generic or biosimilar drug is launched, the manufacturer must submit to the commissioner, in the form and manner prescribed by the commissioner, the following information, if applicable:
 
-(1) the price of the prescription drug;
+(1) the description of the drug, with the following listed separately:
 
-(2) whether the Food and Drug Administration granted the new prescription drug a breakthrough therapy designation or a priority review;
+(i) the national drug code;
 
-(3) the direct costs incurred by the manufacturer that are associated with the prescription drug, listed separately:
+(ii) the product name;
+
+(iii) the dosage form;
+
+(iv) the strength; and
+
+(v) the package size;
+
+(2) the price of the prescription drug;
+
+(3) whether the Food and Drug Administration granted the new prescription drug a breakthrough therapy designation or a priority review;
+
+(4) the direct costs incurred by the manufacturer that are associated with the prescription drug, listed separately:
 
 (i) to manufacture the prescription drug;
 
@@ -3434,45 +3718,25 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (iii) to distribute the prescription drug; and
 
-(4) the patent expiration date of the drug if it is under patent.
+(5) the patent expiration date of the drug if it is under patent.
 
 (b) The manufacturer may submit documentation necessary to support the information reported under this subdivision.
 
-### Subd. 5. Newly acquired prescription drug price reporting.
+### Subd. 5.
 
-(a) Beginning January 1, 2022, the acquiring drug manufacturer must submit to the commissioner the information described in paragraph (b) for each newly acquired prescription drug for which the price was $100 or greater for a 30-day supply or for a course of treatment lasting less than 30 days and:
-
-(1) for a newly acquired brand name drug where there is an increase of ten percent or greater in the price over the previous 12-month period or an increase of 16 percent or greater in price over the previous 24-month period; and
-
-(2) for a newly acquired generic drug where there is an increase of 50 percent or greater in the price over the previous 12-month period.
-
-(b) For each of the drugs described in paragraph (a), the acquiring manufacturer shall submit to the commissioner no later than 60 days after the acquiring manufacturer begins to sell the newly acquired drug, in the form and manner prescribed by the commissioner, the following information, if applicable:
-
-(1) the price of the prescription drug at the time of acquisition and in the calendar year prior to acquisition;
-
-(2) the name of the company from which the prescription drug was acquired, the date acquired, and the purchase price;
-
-(3) the year the prescription drug was introduced to market and the price of the prescription drug at the time of introduction;
-
-(4) the price of the prescription drug for the previous five years;
-
-(5) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the manufacturer's drug; and
-
-(6) the patent expiration date of the drug if it is under patent.
-
-(c) The manufacturer may submit any documentation necessary to support the information reported under this subdivision.
+MS 2022 [Repealed, 2023 c 70 art 2 s 43 ]
 
 ### Subd. 6. Public posting of prescription drug price information.
 
 (a) The commissioner shall post on the department's website, or may contract with a private entity or consortium that satisfies the standards of section 62U.04, subdivision 6 , to meet this requirement, the following information:
 
-(1) a list of the prescription drugs reported under subdivisions 3, 4, and 5, and the manufacturers of those prescription drugs; and
+(1) a list of the prescription drugs reported under subdivisions 3, 4, and 11 to 14 and the manufacturers of those prescription drugs; and
 
-(2) information reported to the commissioner under subdivisions 3, 4, and 5.
+(2) information reported to the commissioner under subdivisions 3, 4, and 11 to 14.
 
 (b) The information must be published in an easy-to-read format and in a manner that identifies the information that is disclosed on a per-drug basis and must not be aggregated in a manner that prevents the identification of the prescription drug.
 
-(c) The commissioner shall not post to the department's website or a private entity contracting with the commissioner shall not post any information described in this section if the information is not public data under section 13.02, subdivision 8a ; or is trade secret information under section 13.37, subdivision 1 , paragraph (b); or is trade secret information pursuant to the Defend Trade Secrets Act of 2016, United States Code, title 18, section 1836, as amended. If a manufacturer believes information should be withheld from public disclosure pursuant to this paragraph, the manufacturer must clearly and specifically identify that information and describe the legal basis in writing when the manufacturer submits the information under this section. If the commissioner disagrees with the manufacturer's request to withhold information from public disclosure, the commissioner shall provide the manufacturer written notice that the information will be publicly posted 30 days after the date of the notice.
+(c) The commissioner shall not post to the department's website or a private entity contracting with the commissioner shall not post any information described in this section if the information is not public data under section 13.02, subdivision 8a ; or is trade secret information under section 13.37, subdivision 1 , paragraph (b); or is trade secret information pursuant to the Defend Trade Secrets Act of 2016, United States Code, title 18, section 1836, as amended. If a reporting entity believes information should be withheld from public disclosure pursuant to this paragraph, the reporting entity must clearly and specifically identify that information and describe the legal basis in writing when the reporting entity submits the information under this section. If the commissioner disagrees with the reporting entity's request to withhold information from public disclosure, the commissioner shall provide the reporting entity written notice that the information will be publicly posted 30 days after the date of the notice.
 
 (d) If the commissioner withholds any information from public disclosure pursuant to this subdivision, the commissioner shall post to the department's website a report describing the nature of the information and the commissioner's basis for withholding the information from disclosure.
 
@@ -3482,17 +3746,19 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (a) The commissioner may consult with a private entity or consortium that satisfies the standards of section 62U.04, subdivision 6 , the University of Minnesota, or the commissioner of commerce, as appropriate, in issuing the form and format of the information reported under this section; in posting information pursuant to subdivision 6; and in taking any other action for the purpose of implementing this section.
 
-(b) The commissioner may consult with representatives of the manufacturers to establish a standard format for reporting information under this section and may use existing reporting methodologies to establish a standard format to minimize administrative burdens to the state and manufacturers.
+(b) The commissioner may consult with representatives of the reporting entities to establish a standard format for reporting information under this section and may use existing reporting methodologies to establish a standard format to minimize administrative burdens to the state and reporting entities.
 
 ### Subd. 8. Enforcement and penalties.
 
-(a) A manufacturer may be subject to a civil penalty, as provided in paragraph (b), for:
+(a) A reporting entity may be subject to a civil penalty, as provided in paragraph (b), for:
 
-(1) failing to submit timely reports or notices as required by this section;
+(1) failing to register under subdivision 15;
 
-(2) failing to provide information required under this section; or
+(2) failing to submit timely reports or notices as required by this section;
 
-(3) providing inaccurate or incomplete information under this section.
+(3) failing to provide information required under this section; or
+
+(4) providing inaccurate or incomplete information under this section.
 
 (b) The commissioner shall adopt a schedule of civil penalties, not to exceed $10,000 per day of violation, based on the severity of each violation.
 
@@ -3512,8 +3778,726 @@ This section may be cited as the "Prescription Drug Price Transparency Act."
 
 (3) assisting the state and other payers in the management of pharmaceutical costs.
 
-(b) The report must include a summary of the information submitted to the commissioner under subdivisions 3, 4, and 5.
+(b) The report must include a summary of the information submitted to the commissioner under subdivisions 3, 4, and 11 to 14.
+
+### Subd. 10. Notice of prescription drugs of substantial public interest.
+
+(a) No later than January 31, 2024, and quarterly thereafter, the commissioner shall produce and post on the department's website a list of prescription drugs that the commissioner determines to represent a substantial public interest and for which the commissioner intends to request data under subdivisions 11 to 14, subject to paragraph (c). The commissioner shall base its inclusion of prescription drugs on any information the commissioner determines is relevant to providing greater consumer awareness of the factors contributing to the cost of prescription drugs in the state, and the commissioner shall consider drug product families that include prescription drugs:
+
+(1) that triggered reporting under subdivision 3 or 4 during the previous calendar quarter;
+
+(2) for which average claims paid amounts exceeded 125 percent of the price as of the claim incurred date during the most recent calendar quarter for which claims paid amounts are available; or
+
+(3) that are identified by members of the public during a public comment process.
+
+(b) Not sooner than 30 days after publicly posting the list of prescription drugs under paragraph (a), the department shall notify, via email, reporting entities registered with the department of the requirement to report under subdivisions 11 to 14.
+
+(c) The commissioner must not designate more than 500 prescription drugs as having a substantial public interest in any one notice.
+
+### Subd. 11. Manufacturer prescription drug substantial public interest reporting.
+
+(a) Beginning January 1, 2024, a manufacturer must submit to the commissioner the information described in paragraph (b) for any prescription drug:
+
+(1) included in a notification to report issued to the manufacturer by the department under subdivision 10;
+
+(2) which the manufacturer manufactures or repackages;
+
+(3) for which the manufacturer sets the wholesale acquisition cost; and
+
+(4) for which the manufacturer has not submitted data under subdivision 3 during the 120-day period prior to the date of the notification to report.
+
+(b) For each of the drugs described in paragraph (a), the manufacturer shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) a description of the drug with the following listed separately:
+
+(i) the national drug code;
+
+(ii) the product name;
+
+(iii) the dosage form;
+
+(iv) the strength; and
+
+(v) the package size;
+
+(2) the price of the drug product on the later of:
+
+(i) the day one year prior to the date of the notification to report;
+
+(ii) the introduced to market date; or
+
+(iii) the acquisition date;
+
+(3) the price of the drug product on the date of the notification to report;
+
+(4) the introductory price of the prescription drug when it was introduced for sale in the United States and the price of the drug on the last day of each of the five calendar years preceding the date of the notification to report;
+
+(5) the direct costs incurred during the 12-month period prior to the date of the notification to report by the manufacturers that are associated with the prescription drug, listed separately:
+
+(i) to manufacture the prescription drug;
+
+(ii) to market the prescription drug, including advertising costs; and
+
+(iii) to distribute the prescription drug;
+
+(6) the number of units of the prescription drug sold during the 12-month period prior to the date of the notification to report;
+
+(7) the total sales revenue for the prescription drug during the 12-month period prior to the date of the notification to report;
+
+(8) the total rebate payable amount accrued for the prescription drug during the 12-month period prior to the date of the notification to report;
+
+(9) the manufacturer's net profit attributable to the prescription drug during the 12-month period prior to the date of the notification to report;
+
+(10) the total amount of financial assistance the manufacturer has provided through patient prescription assistance programs during the 12-month period prior to the date of the notification to report, if applicable;
+
+(11) any agreement between a manufacturer and another entity contingent upon any delay in offering to market a generic version of the prescription drug;
+
+(12) the patent expiration date of the prescription drug if the prescription drug is under patent;
+
+(13) the name and location of the company that manufactured the drug;
+
+(14) if the prescription drug is a brand name prescription drug, the ten countries other than the United States that paid the highest prices for the prescription drug during the previous calendar year and their prices; and
+
+(15) if the prescription drug was acquired by the manufacturer within a 12-month period prior to the date of the notification to report, all of the following information:
+
+(i) the price at acquisition;
+
+(ii) the price in the calendar year prior to acquisition;
+
+(iii) the name of the company from which the drug was acquired;
+
+(iv) the date of acquisition; and
+
+(v) the acquisition price.
+
+(c) The manufacturer may submit any documentation necessary to support the information reported under this subdivision.
+
+### Subd. 12. Pharmacy prescription drug substantial public interest reporting.
+
+(a) Beginning January 1, 2024, a pharmacy must submit to the commissioner the information described in paragraph (b) for any prescription drug included in a notification to report issued to the pharmacy by the department under subdivision 10.
+
+(b) For each of the drugs described in paragraph (a), the pharmacy shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) a description of the drug with the following listed separately:
+
+(i) the national drug code;
+
+(ii) the product name;
+
+(iii) the dosage form;
+
+(iv) the strength; and
+
+(v) the package size;
+
+(2) the number of units of the drug acquired during the 12-month period prior to the date of the notification to report;
+
+(3) the total spent before rebates by the pharmacy to acquire the drug during the 12-month period prior to the date of the notification to report;
+
+(4) the total rebate receivable amount accrued by the pharmacy for the drug during the 12-month period prior to the date of the notification to report;
+
+(5) the number of pricing units of the drug dispensed by the pharmacy during the 12-month period prior to the date of the notification to report;
+
+(6) the total payment receivable by the pharmacy for dispensing the drug including ingredient cost, dispensing fee, and administrative fees during the 12-month period prior to the date of the notification to report;
+
+(7) the total rebate payable amount accrued by the pharmacy for the drug during the 12-month period prior to the date of the notification to report; and
+
+(8) the average cash price paid by consumers per pricing unit for prescriptions dispensed where no claim was submitted to a health care service plan or health insurer during the 12-month period prior to the date of the notification to report.
+
+(c) The pharmacy may submit any documentation necessary to support the information reported under this subdivision.
+
+(d) The commissioner may grant extensions, exemptions, or both to compliance with the requirements of paragraphs (a) and (b) by small or independent pharmacies, if compliance with paragraphs (a) and (b) would represent a hardship or undue burden to the pharmacy. The commissioner may establish procedures for small or independent pharmacies to request extensions or exemptions under this paragraph.
+
+### Subd. 13. PBM prescription drug substantial public interest reporting.
+
+(a) Beginning January 1, 2024, a PBM must submit to the commissioner the information described in paragraph (b) for any prescription drug included in a notification to report issued to the PBM by the department under subdivision 10.
+
+(b) For each of the drugs described in paragraph (a), the PBM shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) a description of the drug with the following listed separately:
+
+(i) the national drug code;
+
+(ii) the product name;
+
+(iii) the dosage form;
+
+(iv) the strength; and
+
+(v) the package size;
+
+(2) the number of pricing units of the drug product filled for which the PBM administered claims during the 12-month period prior to the date of the notification to report;
+
+(3) the total reimbursement amount accrued and payable to pharmacies for pricing units of the drug product filled for which the PBM administered claims during the 12-month period prior to the date of the notification to report;
+
+(4) the total reimbursement or administrative fee amount, or both, accrued and receivable from payers for pricing units of the drug product filled for which the PBM administered claims during the 12-month period prior to the date of the notification to report;
+
+(5) the total rebate receivable amount accrued by the PBM for the drug product during the 12-month period prior to the date of the notification to report; and
+
+(6) the total rebate payable amount accrued by the PBM for the drug product during the 12-month period prior to the date of the notification to report.
+
+(c) The PBM may submit any documentation necessary to support the information reported under this subdivision.
+
+### Subd. 14. Wholesale drug distributor prescription drug substantial public interest reporting.
+
+(a) Beginning January 1, 2024, a wholesale drug distributor must submit to the commissioner the information described in paragraph (b) for any prescription drug included in a notification to report issued to the wholesale drug distributor by the department under subdivision 10.
+
+(b) For each of the drugs described in paragraph (a), the wholesale drug distributor shall submit to the commissioner no later than 60 days after the date of the notification to report, in the form and manner prescribed by the commissioner, the following information, if applicable:
+
+(1) a description of the drug with the following listed separately:
+
+(i) the national drug code;
+
+(ii) the product name;
+
+(iii) the dosage form;
+
+(iv) the strength; and
+
+(v) the package size;
+
+(2) the number of units of the drug product acquired by the wholesale drug distributor during the 12-month period prior to the date of the notification to report;
+
+(3) the total spent before rebates by the wholesale drug distributor to acquire the drug product during the 12-month period prior to the date of the notification to report;
+
+(4) the total rebate receivable amount accrued by the wholesale drug distributor for the drug product during the 12-month period prior to the date of the notification to report;
+
+(5) the number of units of the drug product sold by the wholesale drug distributor during the 12-month period prior to the date of the notification to report;
+
+(6) gross revenue from sales in the United States generated by the wholesale drug distributor for this drug product during the 12-month period prior to the date of the notification to report; and
+
+(7) total rebate payable amount accrued by the wholesale drug distributor for the drug product during the 12-month period prior to the date of the notification to report.
+
+(c) The wholesale drug distributor may submit any documentation necessary to support the information reported under this subdivision.
+
+### Subd. 15. Registration requirements.
+
+Beginning January 1, 2024, a reporting entity subject to this chapter shall register with the department in a form and manner prescribed by the commissioner.
+
+### Subd. 16. Rulemaking.
+
+For the purposes of this section, the commissioner may use the expedited rulemaking process under section 14.389 .
 
 ### History:
 
-2020 c 78 s 1 ; 2021 c 30 art 3 s 5 -9
+2020 c 78 s 1 ; 2021 c 30 art 3 s 5 -9; 2023 c 70 art 2 s 8 -21
+
+## 62J.841 DEFINITIONS.
+
+### Subdivision 1. Scope.
+
+For purposes of sections 62J.841 to 62J.845 , the following definitions apply.
+
+### Subd. 2. Consumer Price Index.
+
+"Consumer Price Index" means the Consumer Price Index, Annual Average, for All Urban Consumers, CPI-U: U.S. City Average, All Items, reported by the United States Department of Labor, Bureau of Labor Statistics, or its successor or, if the index is discontinued, an equivalent index reported by a federal authority or, if no such index is reported, "Consumer Price Index" means a comparable index chosen by the Bureau of Labor Statistics.
+
+### Subd. 3. Generic or off-patent drug.
+
+"Generic or off-patent drug" means any prescription drug for which any exclusive marketing rights granted under the Federal Food, Drug, and Cosmetic Act, section 351 of the federal Public Health Service Act, and federal patent law have expired, including any drug-device combination product for the delivery of a generic drug.
+
+### Subd. 4. Manufacturer.
+
+"Manufacturer" has the meaning given in section 151.01 , subdivision 14a, but does not include an entity that must be licensed solely because the entity repackages or relabels drugs.
+
+### Subd. 5. Prescription drug.
+
+"Prescription drug" means a drug for human use subject to United States Code, title 21, section 353(b)(1).
+
+### Subd. 6. Wholesale acquisition cost.
+
+"Wholesale acquisition cost" has the meaning provided in United States Code, title 42, section 1395w-3a.
+
+### Subd. 7. Wholesale distributor.
+
+"Wholesale distributor" has the meaning provided in section 151.441, subdivision 14 .
+
+### History:
+
+2023 c 57 art 2 s 22
+
+## 62J.842 EXCESSIVE PRICE INCREASES PROHIBITED.
+
+### Subdivision 1. Prohibition.
+
+No manufacturer shall impose, or cause to be imposed, an excessive price increase, whether directly or through a wholesale distributor, pharmacy, or similar intermediary, on the sale of any generic or off-patent drug sold, dispensed, or delivered to any consumer in the state.
+
+### Subd. 2. Excessive price increase.
+
+A price increase is excessive for purposes of this section when:
+
+(1) the price increase, adjusted for inflation utilizing the Consumer Price Index, exceeds:
+
+(i) 15 percent of the wholesale acquisition cost over the immediately preceding calendar year; or
+
+(ii) 40 percent of the wholesale acquisition cost over the immediately preceding three calendar years; and
+
+(2) the price increase, adjusted for inflation utilizing the Consumer Price Index, exceeds $30 for:
+
+(i) a 30-day supply of the drug; or
+
+(ii) a course of treatment lasting less than 30 days.
+
+### Subd. 3. Exemption.
+
+It is not a violation of this section for a wholesale distributor or pharmacy to increase the price of a generic or off-patent drug if the price increase is directly attributable to additional costs for the drug imposed on the wholesale distributor or pharmacy by the manufacturer of the drug.
+
+### History:
+
+2023 c 57 art 2 s 23
+
+## 62J.843 REGISTERED AGENT AND OFFICE WITHIN THE STATE.
+
+Any manufacturer that sells, distributes, delivers, or offers for sale any generic or off-patent drug in the state must maintain a registered agent and office within the state.
+
+### History:
+
+2023 c 57 art 2 s 24
+
+## 62J.844 ENFORCEMENT.
+
+### Subdivision 1. Notification.
+
+(a) The commissioner of health shall notify the manufacturer of a generic or off-patent drug and the attorney general of any price increase that the commissioner believes may violate section 62J.842 .
+
+(b) The commissioner of management and budget and any other state agency that provides or purchases a pharmacy benefit except the Department of Human Services, and any entity under contract with a state agency to provide a pharmacy benefit other than an entity under contract with the Department of Human Services, may notify the manufacturer of a generic or off-patent drug and the attorney general of any price increase that the commissioner or entity believes may violate section 62J.842 .
+
+### Subd. 2. Submission of drug cost statement and other information by manufacturer; investigation by attorney general.
+
+(a) Within 45 days of receiving a notice under subdivision 1, the manufacturer of the generic or off-patent drug shall submit a drug cost statement to the attorney general. The statement must:
+
+(1) itemize the cost components related to production of the drug;
+
+(2) identify the circumstances and timing of any increase in materials or manufacturing costs that caused any increase during the preceding calendar year, or preceding three calendar years as applicable, in the price of the drug; and
+
+(3) provide any other information that the manufacturer believes to be relevant to a determination of whether a violation of section 62J.842 has occurred.
+
+(b) The attorney general may investigate whether a violation of section 62J.842 has occurred, in accordance with section 8.31, subdivision 2 .
+
+### Subd. 3. Petition to court.
+
+(a) On petition of the attorney general, a court may issue an order:
+
+(1) compelling the manufacturer of a generic or off-patent drug to:
+
+(i) provide the drug cost statement required under subdivision 2, paragraph (a); and
+
+(ii) answer interrogatories, produce records or documents, or be examined under oath, as required by the attorney general under subdivision 2, paragraph (b);
+
+(2) restraining or enjoining a violation of sections 62J.841 to 62J.845 , including issuing an order requiring that drug prices be restored to levels that comply with section 62J.842 ;
+
+(3) requiring the manufacturer to provide an accounting to the attorney general of all revenues resulting from a violation of section 62J.842 ;
+
+(4) requiring the manufacturer to repay to all Minnesota consumers, including any third-party payers, any money acquired as a result of a price increase that violates section 62J.842 ;
+
+(5) notwithstanding section 16A.151 , requiring that all revenues generated from a violation of section 62J.842 be remitted to the state and deposited into a special fund, to be used for initiatives to reduce the cost to consumers of acquiring prescription drugs, if a manufacturer is unable to determine the individual transactions necessary to provide the repayments described in clause (4);
+
+(6) imposing a civil penalty of up to $10,000 per day for each violation of section 62J.842 ;
+
+(7) providing for the attorney general's recovery of costs and disbursements incurred in bringing an action against a manufacturer found in violation of section 62J.842 , including the costs of investigation and reasonable attorney's fees; and
+
+(8) providing any other appropriate relief, including any other equitable relief as determined by the court.
+
+(b) For purposes of paragraph (a), clause (6), every individual transaction in violation of section 62J.842 is considered a separate violation.
+
+### Subd. 4. Private right of action.
+
+Any action brought pursuant to section 8.31, subdivision 3a, by a person injured by a violation of section 62J.842 is for the benefit of the public.
+
+### History:
+
+2023 c 57 art 2 s 25
+
+## 62J.845 PROHIBITION ON WITHDRAWAL OF GENERIC OR OFF-PATENT DRUGS FOR SALE.
+
+### Subdivision 1. Prohibition.
+
+A manufacturer of a generic or off-patent drug is prohibited from withdrawing that drug from sale or distribution within this state for the purpose of avoiding the prohibition on excessive price increases under section 62J.842 .
+
+### Subd. 2. Notice to board and attorney general.
+
+Any manufacturer that intends to withdraw a generic or off-patent drug from sale or distribution within the state shall provide a written notice of withdrawal to the attorney general at least 90 days prior to the withdrawal.
+
+### Subd. 3. Financial penalty.
+
+The attorney general shall assess a penalty of $500,000 on any manufacturer of a generic or off-patent drug that the attorney general determines has failed to comply with the requirements of this section.
+
+### History:
+
+2023 c 57 art 2 s 26
+
+## 62J.846 SEVERABILITY.
+
+If any provision of sections 62J.841 to 62J.845 or the application thereof to any person or circumstance is held invalid for any reason in a court of competent jurisdiction, the invalidity does not affect other provisions or any other application of sections 62J.841 to 62J.845 that can be given effect without the invalid provision or application.
+
+### History:
+
+2023 c 57 art 2 s 27
+
+## 62J.85 CITATION.
+
+Sections 62J.85 to 62J.95 may be cited as the "Prescription Drug Affordability Act."
+
+### History:
+
+2023 c 57 art 2 s 28
+
+## 62J.86 DEFINITIONS.
+
+### Subdivision 1. Definitions.
+
+For the purposes of sections 62J.85 to 62J.95 , the following terms have the meanings given.
+
+### Subd. 2. Advisory council.
+
+"Advisory council" means the Prescription Drug Affordability Advisory Council established under section 62J.88 .
+
+### Subd. 3. Biologic.
+
+"Biologic" means a drug that is produced or distributed in accordance with a biologics license application approved under Code of Federal Regulations, title 42, section 447.502.
+
+### Subd. 4. Biosimilar.
+
+"Biosimilar" has the meaning provided in section 62J.84, subdivision 2, paragraph (b).
+
+### Subd. 5. Board.
+
+"Board" means the Prescription Drug Affordability Board established under section 62J.87 .
+
+### Subd. 6. Brand name drug.
+
+"Brand name drug" means a drug that is produced or distributed pursuant to:
+
+(1) a new drug application approved under United States Code, title 21, section 355(c), except for a generic drug as defined under Code of Federal Regulations, title 42, section 447.502; or
+
+(2) a biologics license application approved under United States Code, title 45, section 262(a)(c).
+
+### Subd. 7. Generic drug.
+
+"Generic drug" has the meaning provided in section 62J.84 , subdivision 2, paragraph (e).
+
+### Subd. 8. Group purchaser.
+
+"Group purchaser" has the meaning given in section 62J.03 , subdivision 6, and includes pharmacy benefit managers, as defined in section 62W.02 , subdivision 15.
+
+### Subd. 9. Manufacturer.
+
+"Manufacturer" means an entity that:
+
+(1) engages in the manufacture of a prescription drug product or enters into a lease with another manufacturer to market and distribute a prescription drug product under the entity's own name; and
+
+(2) sets or changes the wholesale acquisition cost of the prescription drug product it manufacturers or markets.
+
+### Subd. 10. Prescription drug product.
+
+"Prescription drug product" means a brand name drug, a generic drug, a biologic, or a biosimilar.
+
+### Subd. 11. Wholesale acquisition cost or WAC.
+
+"Wholesale acquisition cost" or "WAC" has the meaning given in United States Code, title 42, section 1395W-3a(c)(6)(B).
+
+### History:
+
+2023 c 57 art 2 s 29
+
+## 62J.87 PRESCRIPTION DRUG AFFORDABILITY BOARD.
+
+### Subdivision 1. Establishment.
+
+The commissioner of commerce shall establish the Prescription Drug Affordability Board, which shall be governed as a board under section 15.012 , paragraph (a), to protect consumers, state and local governments, health plan companies, providers, pharmacies, and other health care system stakeholders from unaffordable costs of certain prescription drugs.
+
+### Subd. 2. Membership.
+
+(a) The Prescription Drug Affordability Board consists of nine members appointed as follows:
+
+(1) seven voting members appointed by the governor;
+
+(2) one nonvoting member appointed by the majority leader of the senate; and
+
+(3) one nonvoting member appointed by the speaker of the house.
+
+(b) All members appointed must have knowledge and demonstrated expertise in pharmaceutical economics and finance or health care economics and finance. A member must not be an employee of, a board member of, or a consultant to a manufacturer or trade association for manufacturers, or a pharmacy benefit manager or trade association for pharmacy benefit managers.
+
+(c) Initial appointments must be made by January 1, 2024.
+
+### Subd. 3. Terms.
+
+(a) Board appointees shall serve four-year terms, except that initial appointees shall serve staggered terms of two, three, or four years as determined by lot by the secretary of state. A board member shall serve no more than two consecutive terms.
+
+(b) A board member may resign at any time by giving written notice to the board.
+
+### Subd. 4. Chair; other officers.
+
+(a) The governor shall designate an acting chair from the members appointed by the governor.
+
+(b) The board shall elect a chair to replace the acting chair at the first meeting of the board by a majority of the members. The chair shall serve for one year.
+
+(c) The board shall elect a vice-chair and other officers from its membership as it deems necessary.
+
+### Subd. 5. Staff; technical assistance.
+
+(a) The board shall hire an executive director and other staff, who shall serve in the unclassified service. The executive director must have knowledge and demonstrated expertise in pharmacoeconomics, pharmacology, health policy, health services research, medicine, or a related field or discipline.
+
+(b) The commissioner of health shall provide technical assistance to the board. The board may also employ or contract for professional and technical assistance as the board deems necessary to perform the board's duties.
+
+(c) The attorney general shall provide legal services to the board.
+
+### Subd. 6. Compensation.
+
+The board members shall not receive compensation but may receive reimbursement for expenses as authorized under section 15.059, subdivision 3 .
+
+### Subd. 7. Meetings.
+
+(a) Meetings of the board are subject to chapter 13D. The board shall meet publicly at least every three months to review prescription drug product information submitted to the board under section 62J.90 . If there are no pending submissions, the chair of the board may cancel or postpone the required meeting. The board may meet in closed session when reviewing proprietary information, as determined under the standards developed in accordance with section 62J.91, subdivision 3 .
+
+(b) The board shall announce each public meeting at least three weeks prior to the scheduled date of the meeting. Any materials for the meeting shall be made public at least two weeks prior to the scheduled date of the meeting.
+
+(c) At each public meeting, the board shall provide the opportunity for comments from the public, including the opportunity for written comments to be submitted to the board prior to a decision by the board.
+
+### History:
+
+2023 c 57 art 2 s 30
+
+## 62J.88 PRESCRIPTION DRUG AFFORDABILITY ADVISORY COUNCIL.
+
+### Subdivision 1. Establishment.
+
+The governor shall appoint a 18-member stakeholder advisory council to provide advice to the board on drug cost issues and to represent stakeholders' views. The governor shall appoint the members of the advisory council based on the members' knowledge and demonstrated expertise in one or more of the following areas: the pharmaceutical business; practice of medicine; patient perspectives; health care cost trends and drivers; clinical and health services research; and the health care marketplace.
+
+### Subd. 2. Membership.
+
+The council's membership shall consist of the following:
+
+(1) two members representing patients and health care consumers;
+
+(2) two members representing health care providers;
+
+(3) one member representing health plan companies;
+
+(4) two members representing employers, with one member representing large employers and one member representing small employers;
+
+(5) one member representing government employee benefit plans;
+
+(6) one member representing pharmaceutical manufacturers;
+
+(7) one member who is a health services clinical researcher;
+
+(8) one member who is a pharmacologist;
+
+(9) one member representing the commissioner of health with expertise in health economics;
+
+(10) one member representing pharmaceutical wholesalers;
+
+(11) one member representing pharmacy benefit managers;
+
+(12) one member from the Rare Disease Advisory Council;
+
+(13) one member representing generic drug manufacturers;
+
+(14) one member representing pharmaceutical distributors; and
+
+(15) one member who is an oncologist who is not employed by, under contract with, or otherwise affiliated with a hospital.
+
+### Subd. 3. Terms.
+
+(a) The initial appointments to the advisory council must be made by January 1, 2024. The initial appointed advisory council members shall serve staggered terms of two, three, or four years, determined by lot by the secretary of state. Following the initial appointments, the advisory council members shall serve four-year terms.
+
+(b) Removal and vacancies of advisory council members shall be governed by section 15.059 .
+
+### Subd. 4. Compensation.
+
+Advisory council members may be compensated according to section 15.059 , except that those advisory council members designated in subdivision 2, clauses (10) to (15), must not be compensated.
+
+### Subd. 5. Meetings.
+
+Meetings of the advisory council are subject to chapter 13D. The advisory council shall meet publicly at least every three months to advise the board on drug cost issues related to the prescription drug product information submitted to the board under section 62J.90 .
+
+### Subd. 6. Exemption.
+
+Notwithstanding section 15.059 , the advisory council shall not expire.
+
+### History:
+
+2023 c 57 art 2 s 31
+
+## 62J.89 CONFLICTS OF INTEREST.
+
+### Subdivision 1. Definition.
+
+For purposes of this section, "conflict of interest" means a financial or personal association that has the potential to bias or have the appearance of biasing a person's decisions in matters related to the board, the advisory council, or in the conduct of the board's or council's activities. A conflict of interest includes any instance in which a person, a person's immediate family member, including a spouse, parent, child, or other legal dependent, or an in-law of any of the preceding individuals, has received or could receive a direct or indirect financial benefit of any amount deriving from the result or findings of a decision or determination of the board. For purposes of this section, a financial benefit includes honoraria, fees, stock, the value of the member's, immediate family member's, or in-law's stock holdings, and any direct financial benefit deriving from the finding of a review conducted under sections 62J.85 to 62J.95 . Ownership of securities is not a conflict of interest if the securities are: (1) part of a diversified mutual or exchange traded fund; or (2) in a tax-deferred or tax-exempt retirement account that is administered by an independent trustee.
+
+### Subd. 2. General.
+
+(a) Prior to the acceptance of an appointment or employment, or prior to entering into a contractual agreement, a board or advisory council member, board staff member, or third-party contractor must disclose to the appointing authority or the board any conflicts of interest. The information disclosed must include the type, nature, and magnitude of the interests involved.
+
+(b) A board member, board staff member, or third-party contractor with a conflict of interest with regard to any prescription drug product under review must recuse themselves from any discussion, review, decision, or determination made by the board relating to the prescription drug product.
+
+(c) Any conflict of interest must be disclosed in advance of the first meeting after the conflict is identified or within five days after the conflict is identified, whichever is earlier.
+
+### Subd. 3. Prohibitions.
+
+Board members, board staff, or third-party contractors are prohibited from accepting gifts, bequeaths, or donations of services or property that raise the specter of a conflict of interest or have the appearance of injecting bias into the activities of the board.
+
+### History:
+
+2023 c 57 art 2 s 32
+
+## 62J.90 PRESCRIPTION DRUG PRICE INFORMATION; DECISION TO CONDUCT COST REVIEW.
+
+### Subdivision 1. Drug price information from the commissioner of health and other sources.
+
+(a) The commissioner of health shall provide to the board the information reported to the commissioner by drug manufacturers under section 62J.84, subdivisions 3 , 4, and 5. The commissioner shall provide this information to the board within 30 days of the date the information is received from drug manufacturers.
+
+(b) The board may subscribe to one or more prescription drug pricing files, such as Medispan or FirstDatabank, or as otherwise determined by the board.
+
+### Subd. 2. Identification of certain prescription drug products.
+
+(a) The board, in consultation with the advisory council, shall identify selected prescription drug products based on the following criteria:
+
+(1) brand name drugs or biologics for which the WAC increases by more than 15 percent or by more than $3,000 during any 12-month period or course of treatment if less than 12 months, after adjusting for changes in the consumer price index (CPI);
+
+(2) brand name drugs or biologics with a WAC of $60,000 or more per calendar year or per course of treatment;
+
+(3) biosimilar drugs that have a WAC that is not at least 20 percent lower than the referenced brand name biologic at the time the biosimilar is introduced; and
+
+(4) generic drugs for which the WAC:
+
+(i) is $100 or more, after adjusting for changes in the CPI, for:
+
+(A) a 30-day supply;
+
+(B) a course of treatment lasting less than 30 days; or
+
+(C) one unit of the drug, if the labeling approved by the Food and Drug Administration does not recommend a finite dosage; and
+
+(ii) increased by 200 percent or more during the immediate preceding 12-month period, as determined by the difference between the resulting WAC and the average WAC reported over the preceding 12 months, after adjusting for changes in the CPI.
+
+The board is not required to identify all prescription drug products that meet the criteria in this paragraph.
+
+(b) The board, in consultation with the advisory council and the commissioner of health, may identify prescription drug products not described in paragraph (a) that may impose costs that create significant affordability challenges for the state health care system or for patients, including but not limited to drugs to address public health emergencies.
+
+(c) The board shall make available to the public the names and related price information of the prescription drug products identified under this subdivision, with the exception of information determined by the board to be proprietary under the standards developed by the board under section 62J.91, subdivision 3 , and information provided by the commissioner of health classified as not public data under section 13.02, subdivision 8a , or as trade secret information under section 13.37, subdivision 1 , paragraph (b), or as trade secret information under the Defend Trade Secrets Act of 2016, United States Code, title 18, section 1836, as amended.
+
+### Subd. 3. Determination to proceed with review.
+
+(a) The board may initiate a cost review of a prescription drug product identified by the board under this section.
+
+(b) The board shall consider requests by the public for the board to proceed with a cost review of any prescription drug product identified under this section.
+
+(c) If there is no consensus among the members of the board on whether to initiate a cost review of a prescription drug product, any member of the board may request a vote to determine whether to review the cost of the prescription drug product.
+
+### History:
+
+2023 c 57 art 2 s 33
+
+## 62J.91 PRESCRIPTION DRUG PRODUCT REVIEWS.
+
+### Subdivision 1. General.
+
+Once a decision by the board has been made to proceed with a cost review of a prescription drug product, the board shall conduct the review and make a determination as to whether appropriate utilization of the prescription drug under review, based on utilization that is consistent with the United States Food and Drug Administration (FDA) label or standard medical practice, has led or will lead to affordability challenges for the state health care system or for patients.
+
+### Subd. 2. Review considerations.
+
+In reviewing the cost of a prescription drug product, the board may consider the following factors:
+
+(1) the price at which the prescription drug product has been and will be sold in the state;
+
+(2) manufacturer monetary price concessions, discounts, or rebates, and drug-specific patient assistance;
+
+(3) the price of therapeutic alternatives;
+
+(4) the cost to group purchasers based on patient access consistent with the FDA-labeled indications and standard medical practice;
+
+(5) measures of patient access, including cost-sharing and other metrics;
+
+(6) the extent to which the attorney general or a court has determined that a price increase for a generic or off-patent prescription drug product was excessive under sections 62J.842 and 62J.844 ;
+
+(7) any information a manufacturer chooses to provide; and
+
+(8) any other factors as determined by the board.
+
+### Subd. 3. Public data; proprietary information.
+
+(a) Any submission made to the board related to a drug cost review must be made available to the public with the exception of information determined by the board to be proprietary and information provided by the commissioner of health classified as not public data under section 13.02, subdivision 8a , or as trade secret information under section 13.37, subdivision 1 , paragraph (b), or as trade secret information under the Defend Trade Secrets Act of 2016, United States Code, title 18, section 1836, as amended.
+
+(b) The board shall establish the standards for the information to be considered proprietary under paragraph (a) and section 62J.90, subdivision 2 , including standards for heightened consideration of proprietary information for submissions for a cost review of a drug that is not yet approved by the FDA.
+
+(c) Prior to the board establishing the standards under paragraph (b), the public shall be provided notice and the opportunity to submit comments.
+
+(d) The establishment of standards under this subdivision is exempt from the rulemaking requirements under chapter 14, and section 14.386 does not apply.
+
+### History:
+
+2023 c 57 art 2 s 34
+
+## 62J.92 DETERMINATIONS; COMPLIANCE; REMEDIES.
+
+### Subdivision 1. Upper payment limit.
+
+(a) In the event the board finds that the spending on a prescription drug product reviewed under section 62J.91 creates an affordability challenge for the state health care system or for patients, the board shall establish an upper payment limit after considering:
+
+(1) extraordinary supply costs, if applicable;
+
+(2) the range of prices at which the drug is sold in the United States according to one or more pricing files accessed under section 62J.90, subdivision 1 , and the range at which pharmacies are reimbursed in Canada; and
+
+(3) any other relevant pricing and administrative cost information for the drug.
+
+(b) An upper payment limit applies to all purchases of, and payer reimbursements for, a prescription drug that is dispensed or administered to individuals in the state in person, by mail, or by other means, and for which an upper payment limit has been established.
+
+(c) In determining whether a drug creates an affordability challenge or determining an upper payment limit amount, the board may not use cost-effectiveness analyses that include the cost-per-quality adjusted life year or similar measure to identify subpopulations for which a treatment would be less cost-effective due to severity of illness, age, or pre-existing disability. For any treatment that extends life, if the board uses cost-effectiveness results, it must use results that weigh the value of all additional lifetime gained equally for all patients no matter their severity of illness, age, or pre-existing disability.
+
+### Subd. 2. Implementation and administration of the upper payment limit.
+
+(a) An upper payment limit may take effect no sooner than 120 days following the date of its public release by the board.
+
+(b) When setting an upper payment limit for a drug subject to the Medicare maximum fair price under United States Code, title 42, section 1191(c), the board shall set the upper payment limit at the Medicare maximum fair price.
+
+(c) Health plan companies and pharmacy benefit managers shall report annually to the board, in the form and manner specified by the board, on how cost savings resulting from the establishment of an upper payment limit have been used by the health plan company or pharmacy benefit manager to benefit enrollees, including but not limited to reducing enrollee cost-sharing.
+
+### Subd. 3. Noncompliance.
+
+(a) The board shall, and other persons may, notify the Office of the Attorney General of a potential failure by an entity subject to an upper payment limit to comply with that limit.
+
+(b) If the Office of the Attorney General finds that an entity was noncompliant with the upper payment limit requirements, the attorney general may pursue remedies consistent with chapter 8 or appropriate criminal charges if there is evidence of intentional profiteering.
+
+(c) An entity who obtains price concessions from a drug manufacturer that result in a lower net cost to the stakeholder than the upper payment limit established by the board is not considered noncompliant.
+
+(d) The Office of the Attorney General may provide guidance to stakeholders concerning activities that could be considered noncompliant.
+
+### Subd. 4. Appeals.
+
+(a) Persons affected by a decision of the board may request an appeal of the board's decision within 30 days of the date of the decision. The board shall hear the appeal and render a decision within 60 days of the hearing.
+
+(b) All appeal decisions are subject to judicial review in accordance with chapter 14.
+
+### History:
+
+2023 c 57 art 2 s 35
+
+## 62J.93 REPORTS.
+
+Beginning March 1, 2024, and each March 1 thereafter, the board shall submit a report to the governor and legislature on general price trends for prescription drug products and the number of prescription drug products that were subject to the board's cost review and analysis, including the result of any analysis as well as the number and disposition of appeals and judicial reviews.
+
+### History:
+
+2023 c 57 art 2 s 36
+
+## 62J.94 ERISA PLANS AND MEDICARE DRUG PLANS.
+
+(a) Nothing in sections 62J.85 to 62J.95 shall be construed to require ERISA plans or Medicare Part D plans to comply with decisions of the board. ERISA plans or Medicare Part D plans are free to choose to exceed the upper payment limit established by the board under section 62J.92 .
+
+(b) Providers who dispense and administer drugs in the state must bill all payers no more than the upper payment limit without regard to whether an ERISA plan or Medicare Part D plan chooses to reimburse the provider in an amount greater than the upper payment limit established by the board.
+
+(c) For purposes of this section, an ERISA plan or group health plan is an employee welfare benefit plan established by or maintained by an employer or an employee organization, or both, that provides employer sponsored health coverage to employees and the employee's dependents and is subject to the Employee Retirement Income Security Act of 1974 (ERISA).
+
+### History:
+
+2023 c 57 art 2 s 37
+
+## 62J.95 SEVERABILITY.
+
+If any provision of sections 62J.85 to 62J.94 or the application thereof to any person or circumstance is held invalid for any reason in a court of competent jurisdiction, the invalidity does not affect other provisions or any other application of sections 62J.85 to 62J.94 that can be given effect without the invalid provision or application.
+
+### History:
+
+2023 c 57 art 2 s 38
