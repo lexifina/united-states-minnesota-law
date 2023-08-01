@@ -10,7 +10,7 @@ Section | Headnote
 
 18K.04 | LICENSING.
 
-18K.05 | ANNUAL REPORT; SALES NOTIFICATION.
+18K.05 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 18K.06 | RULEMAKING.
 
@@ -18,7 +18,7 @@ Section | Headnote
 
 18K.08 | DEFENSE FOR POSSESSION OF MARIJUANA.
 
-18K.09 | PILOT PROGRAM; OTHER RESEARCH AUTHORIZED.
+18K.09 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ## 18K.01 SHORT TITLE.
 
@@ -60,7 +60,9 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 5. Processing.
 
-"Processing" means rendering by refinement hemp plants or hemp plant parts from their natural or original state after harvest. Processing includes but is not limited to decortication, devitalization, chopping, crushing, extraction, and packaging. Processing does not include typical farm operations such as sorting, grading, baling, and harvesting.
+"Processing" means rendering by refinement hemp plants or hemp plant parts from their natural or original state after harvest. Processing includes but is not limited to decortication, devitalization, chopping, crushing, extraction, and packaging. Processing does not include typical farm operations such as sorting, grading, baling, and harvesting. Processing does not include the production of artificially derived cannabinoids as defined in section 342.01, subdivision 6 .
+
+[See Note.]
 
 ### Subd. 6. Processing location.
 
@@ -72,7 +74,9 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 39 ; 1Sp2019 c 1 art 2 s 10 ; 2020 c 89 art 4 s 7 -12
+1Sp2015 c 4 art 2 s 39 ; 1Sp2019 c 1 art 2 s 10 ; 2020 c 89 art 4 s 7 -12; 2023 c 63 art 6 s 5
+
+NOTE: The amendment to subdivision 5 by Laws 2023, chapter 63, article 6, section 5, is effective July 1, 2024. Laws 2023, chapter 63, article 6, section 5, the effective date.
 
 ## 18K.03 AGRICULTURAL CROP; POSSESSION AUTHORIZED.
 
@@ -92,13 +96,13 @@ A licensee under this chapter may sell hemp products derived from industrial hem
 
 ### Subdivision 1. Requirement; issuance; presumption.
 
-(a) A person must obtain a license from the commissioner before (1) growing industrial hemp for commercial or research purposes, and (2) before processing industrial hemp for commercial purposes.
+(a) A person must obtain a license from the commissioner before (1) growing industrial hemp, (2) processing industrial hemp, or (3) researching industrial hemp.
 
 (b) To obtain a license under paragraph (a), a person must apply to the commissioner in the form prescribed by the commissioner and must pay the annual registration and inspection fee established by the commissioner in accordance with section 16A.1285, subdivision 2 .
 
-(c) For a license to grow industrial hemp for commercial or research purposes, the license application must include the name and address of the applicant and the legal description of the land area or areas where industrial hemp will be grown by the applicant and any other information required under Code of Federal Regulations, title 7, part 990.
+(c) For a license to grow industrial hemp, the license application must include the name and address of the applicant and the legal description of the land area or areas where industrial hemp will be grown by the applicant and any other information required under Code of Federal Regulations, title 7, part 990.
 
-(d) For a license to process industrial hemp for commercial purposes, the license application must include the name and address of the applicant, the legal description of the processing location, and any other information required by the commissioner.
+(d) For a license to process industrial hemp, the license application must include the name and address of the applicant, the legal description of the processing location, and any other information required by the commissioner.
 
 (e) A licensee is responsible for compliance with the license requirements irrespective of the acts or omissions of an authorized representative acting on behalf of the licensee.
 
@@ -106,9 +110,9 @@ A licensee under this chapter may sell hemp products derived from industrial hem
 
 (g) A person licensed under paragraph (a) to grow industrial hemp is presumed to be growing industrial hemp for commercial or research purposes.
 
-### Subd. 2. Background check; data classification.
+### Subd. 2. Background investigation; data classification.
 
-The commissioner must require each first-time applicant for a license to submit to a background investigation conducted by the Bureau of Criminal Apprehension as a condition of licensure. As part of the background investigation, the Bureau of Criminal Apprehension must conduct criminal history checks of Minnesota records and is authorized to exchange fingerprints with the United States Department of Justice, Federal Bureau of Investigation for the purpose of a criminal background check of the national files. The cost of the investigation must be paid by the applicant. Criminal history records provided to the commissioner under this section must be treated as private data on individuals, as defined in section 13.02, subdivision 12 .
+The commissioner must require each first-time applicant for a license to submit to a background investigation conducted by the Bureau of Criminal Apprehension as a condition of licensure. Any first-time authorized representatives designated by the applicant must also submit to a background investigation. As part of the background investigation, the Bureau of Criminal Apprehension must conduct criminal history checks of Minnesota records and is authorized to exchange fingerprints with the United States Department of Justice, Federal Bureau of Investigation for the purpose of a criminal background check of the national files. The cost of the investigation must be paid by the applicant. Criminal history records provided to the commissioner under this section must be treated as private data on individuals, as defined in section 13.02, subdivision 12 .
 
 ### Subd. 3. Federal requirements.
 
@@ -134,27 +138,15 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 
 ### History:
 
-1Sp2015 c 4 art 2 s 41 ; 2020 c 89 art 4 s 13 -16
+1Sp2015 c 4 art 2 s 41 ; 2020 c 89 art 4 s 13 -16; 2023 c 43 art 2 s 111 ,112
 
-## 18K.05 ANNUAL REPORT; SALES NOTIFICATION.
-
-(a) Annually, a licensee must file with the commissioner:
-
-(1) documentation demonstrating to the commissioner's satisfaction that the seeds planted by the licensee are of a type and variety that contain no more than three-tenths of one percent delta-9 tetrahydrocannabinol; and
-
-(2) a copy of any contract to grow industrial hemp.
-
-(b) Within 30 days, a licensee must notify the commissioner of each sale or distribution of industrial hemp grown by the licensee including, but not limited to, the name and address of the person receiving the industrial hemp and the amount of industrial hemp sold or distributed.
-
-### History:
-
-1Sp2015 c 4 art 2 s 42
+18K.05 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ## 18K.06 RULEMAKING.
 
-(a) The commissioner shall adopt rules governing the production, testing, processing, and licensing of industrial hemp. Notwithstanding section 14.125 , the commissioner's authority to adopt these rules expires June 30, 2022.
+(a) The commissioner shall adopt rules governing the production, testing, processing, and licensing of industrial hemp. Notwithstanding the two-year limitation for exempt rules under section 14.388, subdivision 1 , Minnesota Rules, chapter 1565, published in the State Register on August 16, 2021, is effective until August 16, 2025, or until permanent rules implementing chapter 18K are adopted, whichever occurs first.
 
-(b) Rules adopted under paragraph (a) must include, but not be limited to, provisions governing:
+(b) Rules adopted under paragraph (a) must include but not be limited to provisions governing:
 
 (1) the supervision and inspection of industrial hemp during its growth and harvest;
 
@@ -168,7 +160,7 @@ The applicant must demonstrate to the satisfaction of the commissioner that the 
 
 ### History:
 
-1Sp2015 c 4 art 2 s 43 ; 2020 c 89 art 4 s 17
+1Sp2015 c 4 art 2 s 43 ; 2020 c 89 art 4 s 17 ; 2023 c 43 art 2 s 113
 
 ## 18K.07 FEES.
 
@@ -190,20 +182,4 @@ It is an affirmative defense to a prosecution for the possession of marijuana un
 
 1Sp2015 c 4 art 2 s 45
 
-## 18K.09 PILOT PROGRAM; OTHER RESEARCH AUTHORIZED.
-
-### Subdivision 1. Authorized activity.
-
-The commissioner may grow or cultivate industrial hemp pursuant to a pilot program administered by the commissioner to study the growth, cultivation, or marketing of industrial hemp. The commissioner may: (1) authorize institutions of higher education to grow or cultivate industrial hemp as part of the commissioner's pilot program or as is necessary to perform other agricultural, renewable energy, or academic research; and (2) contract with public or private entities for testing or other activities authorized under this subdivision. Authorized activity under this section may include collecting seed from wild hemp sources.
-
-### Subd. 2. Site registration.
-
-Before growing or cultivating industrial hemp pursuant to this section, each site must be registered with and certified by the commissioner. A person must register each site annually in the form prescribed by the commissioner and must pay the annual registration and certification fee established by the commissioner in accordance with section 16A.1285, subdivision 2 .
-
-### Subd. 3. Rulemaking.
-
-The commissioner may adopt rules that govern the pilot program pursuant to this section and Public Law 113-79.
-
-### History:
-
-1Sp2015 c 4 art 2 s 46
+18K.09 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
