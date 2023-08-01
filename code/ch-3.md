@@ -102,6 +102,8 @@ LEGISLATURE
 
 3.198 | [Repealed, 1Sp1995 c 3 art 9 s 42 ]
 
+3.1985 | LEGISLATIVE FUNDING; APPROPRIATION.
+
 3.199 | ACCESSIBILITY IN THE LEGISLATURE'S INFORMATION TECHNOLOGY.
 
 AMENDMENTS TO CONSTITUTION
@@ -500,11 +502,15 @@ INDIAN AFFAIRS
 
 3.9223 | [Repealed, 2015 c 77 art 2 s 88 ]
 
+3.9224 | MEDICAL CANNABIS; COMPACTS TO BE NEGOTIATED.
+
 3.9225 | [Repealed, 2015 c 77 art 2 s 88 ]
 
 3.9226 | Subdivisions renumbered, repealed, or no longer in effect
 
 3.9227 | [Repealed, 1995 c 248 art 2 s 8 ]
+
+3.9228 | ADULT-USE CANNABIS; COMPACTS TO BE NEGOTIATED.
 
 3.923 | [Repealed, 1973 c 377 s 1 ]
 
@@ -614,19 +620,21 @@ LOCAL FISCAL IMPACTS
 
 ## 3.011 SESSIONS.
 
-The legislature shall meet at the seat of government on the first Tuesday after the first Monday in January of each odd-numbered year. When the first Monday in January falls on January 1, it shall meet on the first Wednesday after the first Monday. It shall also meet when called by the governor to meet in special session.
+The legislature shall meet at the seat of government on the first Tuesday after the second Monday in January of each odd-numbered year. It shall also meet when called by the governor to meet in special session.
 
 ### History:
 
-1973 c 1 s 1 ; 1988 c 469 art 1 s 1
+1973 c 1 s 1 ; 1988 c 469 art 1 s 1 ; 2023 c 62 art 2 s 7
 
 ## 3.012 LEGISLATIVE DAY.
 
-A legislative day is a day when either house of the legislature is called to order. A legislative day begins at seven o'clock a.m. and continues until seven o'clock a.m. of the following calendar day.
+For the purposes of the Minnesota Constitution, article IV, section 12, a legislative day is a day when either house of the legislature gives any bill a third reading, adopts a rule of procedure or organization, elects a university regent, confirms a gubernatorial appointment, or votes to override a gubernatorial veto. A legislative day begins at seven o'clock a.m. and continues until seven o'clock a.m. of the following calendar day.
 
 ### History:
 
-1973 c 1 s 2 ; 1988 c 469 art 1 s 1
+1973 c 1 s 2 ; 1988 c 469 art 1 s 1 ; 2023 c 62 art 2 s 8
+
+NOTE: The amendment to this section by Laws 2023, chapter 62, article 2, section 8, is effective January 13, 2025, and applies to sessions of the legislature convening on or after that date. Laws 2023, chapter 62, article 2, section 8, the effective date.
 
 ## 3.02 EVIDENCE OF MEMBERSHIP.
 
@@ -782,8 +790,6 @@ As used in this section, "lobbying" means engaging in activities that would requ
 
 1Sp2021 c 14 art 11 s 1
 
-NOTE: This section, as added by Laws 2021, First Special Session chapter 14, article 11, section 1, is effective January 3, 2023. Laws 2021, First Special Session chapter 14, article 11, section 1, the effective date.
-
 3.085 [Repealed, 1974 c 306 s 5 ]
 
 3.086 [Repealed, 1974 c 306 s 5 ]
@@ -884,7 +890,7 @@ On January 15 in the first month of each term and on the first day of each follo
 
 ### Subd. 3. Leaders.
 
-The senate Committee on Rules and Administration for the senate and the house of representatives Committee on Rules and Legislative Administration for the house of representatives may each designate for their respective body up to three leadership positions to receive up to 140 percent of the compensation of other members.
+The senate Committee on Rules and Administration for the senate and the house of representatives Committee on Rules and Legislative Administration for the house of representatives may each designate for their respective body up to five leadership positions to receive up to 140 percent of the compensation of other members.
 
 At the commencement of each biennial legislative session, each house of the legislature shall adopt a resolution designating its majority and minority leader.
 
@@ -892,7 +898,7 @@ The majority leader is the person elected by the caucus of members in each house
 
 ### History:
 
-Ex1971 c 32 s 22 subd 1; 1973 c 492 s 14 ; 1977 c 35 s 10 ; 1984 c 654 art 2 s 30 ; 1Sp1985 c 13 s 59 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109
+Ex1971 c 32 s 22 subd 1; 1973 c 492 s 14 ; 1977 c 35 s 10 ; 1984 c 654 art 2 s 30 ; 1Sp1985 c 13 s 59 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 9
 
 3.10 [Repealed, Ex1971 c 32 s 22 subd 2]
 
@@ -1054,7 +1060,7 @@ A person who fraudulently alters the engrossed copy or enrollment of a bill whic
 
 ### Subdivision 1. Distribution of reports.
 
-(a) Except as provided in subdivision 4, a report to the legislature required of a department or agency shall be made, unless otherwise specifically required by law, by filing two copies with the Legislative Reference Library, and by making the report available electronically to the Legislative Reference Library. The same distribution procedure shall be followed for other reports and publications unless otherwise requested by a legislator or the Legislative Reference Library.
+(a) Except as provided in subdivision 4, a report to the legislature required of a department or agency shall be made, unless otherwise specifically required by law, by filing one copy with the Legislative Reference Library, and by making the report available electronically to the Legislative Reference Library. The same distribution procedure shall be followed for other reports and publications unless otherwise requested by a legislator or the Legislative Reference Library.
 
 (b) A public entity as defined in section 16C.073 shall not distribute a report or publication to a member or employee of the legislature, except the Legislative Reference Library, unless the entity has determined that the member or employee wants the reports or publications published by that entity or the member or employee has requested the report or publication. This prohibition applies to both mandatory and voluntary reports and publications. A report or publication may be summarized in an executive summary and distributed as the entity chooses. Distribution of a report to legislative committee or commission members during a committee or commission hearing is not prohibited by this section.
 
@@ -1078,7 +1084,7 @@ The Legislative Reference Library shall monthly publish on its website a checkli
 
 ### History:
 
-1974 c 456 s 1 ; 1976 c 30 s 1 ; 1983 c 255 s 1 ; 1988 c 469 art 1 s 1 ; 1991 c 337 s 1 ; 2009 c 32 s 1 ,2; 2009 c 83 art 3 s 1 ,2; 2014 c 196 art 1 s 5
+1974 c 456 s 1 ; 1976 c 30 s 1 ; 1983 c 255 s 1 ; 1988 c 469 art 1 s 1 ; 1991 c 337 s 1 ; 2009 c 32 s 1 ,2; 2009 c 83 art 3 s 1 ,2; 2014 c 196 art 1 s 5 ; 2023 c 62 art 2 s 10
 
 ## 3.196 AUDITS.
 
@@ -1097,6 +1103,44 @@ A report to the legislature must contain, at the beginning of the report, the co
 1994 c 559 s 1
 
 3.198 [Repealed, 1Sp1995 c 3 art 9 s 42 ]
+
+## 3.1985 LEGISLATIVE FUNDING; APPROPRIATION.
+
+### Subdivision 1. Definition.
+
+As used in this section, "member expenses" means:
+
+(1) compensation to members of the legislature, to include salary; payroll taxes; leadership pay; employer-paid benefits or contributions offered through the state employee group insurance program or the Minnesota State Retirement System; and any fees related to items identified in this clause; and
+
+(2) per diem and mileage costs associated with the conduct of legislative business by members of the legislature, and housing and communication costs for members, as authorized by the house of representatives Committee on Rules and Legislative Administration or the senate Committee on Rules and Administration.
+
+### Subd. 2. Legislative funding.
+
+(a) Sums sufficient to fund member expenses of the house of representatives and the senate are appropriated from the general fund to the house of representatives and senate, as applicable.
+
+(b) No later than June 15 of each year, the controller of the house of representatives and the secretary of the senate must each certify to the commissioner of management and budget the amounts to be appropriated under this section for the fiscal year beginning July 1 of the same year.
+
+(c) No later than January 15 of each year, the controller of the house of representatives and the secretary of the senate must each certify to the commissioner of management and budget any changes to the current biennium's appropriations. Certifications provided by January 15 of an odd-numbered year must include estimated amounts to be appropriated for the fiscal biennium beginning the next July 1.
+
+(d) Amounts certified under paragraphs (b) and (c) must be the amounts determined by a majority vote conducted during a public meeting of the house of representatives Committee on Rules and Legislative Administration, or the senate Committee on Rules and Administration, as applicable.
+
+(e) At any time between the date funds are certified under this subdivision and the last date for adjusting the certified amount, the Legislative Advisory Commission may convene a meeting to review and provide advice on the certified amount. At its discretion, the committees may incorporate the advice of the Legislative Advisory Commission when making an adjustment to the certified amount.
+
+(f) Sums sufficient to address emergency needs of the house of representatives, senate, Legislative Coordinating Commission, and any other joint legislative office, council, or commission, are appropriated from the general fund to the house of representatives, senate, or Legislative Coordinating Commission, as applicable. Emergency needs may include but are not limited to information technology system failures, cybersecurity incidents, and physical infrastructure failures. The controller of the house of representatives, the secretary of the senate, or the executive director of the Legislative Coordinating Commission must certify to the commissioner of management and budget any amount to be appropriated under this paragraph, as directed by the speaker of the house, majority leader of the senate, or chair of the Legislative Coordinating Commission. To the extent practical, any amount proposed for appropriation must be submitted to the commissioner of management and budget for advice and comment prior to final certification. The total amount appropriated by this paragraph in a fiscal year must not exceed $1,000,000.
+
+(g) In the event of a nonappropriation caused by a gubernatorial veto impacting the house of representatives, the senate, the Legislative Coordinating Commission, or any other joint legislative office, council, or commission, the general fund appropriation base for the house of representatives, senate, or Legislative Coordinating Commission, plus three percent, is appropriated in the next fiscal year from the general fund to the house of representatives, senate, or Legislative Coordinating Commission, as applicable, for any expenses for which an appropriation is not otherwise provided by this section.
+
+(h) By October 15 each year, the house of representatives, the senate, and the Legislative Coordinating Commission must each submit a report to the commissioner of management and budget detailing expenditures made under paragraphs (a) and (f) for the prior fiscal year.
+
+### Subd. 3. Other appropriations.
+
+Nothing in this section precludes the house of representatives, the senate, or a joint legislative office or commission of the Legislative Coordinating Commission from receiving a direct appropriation by law or another statutory appropriation for a specific purpose provided in the direct or statutory appropriation. If the house of representatives, the senate, or a joint legislative office or commission receives a direct or statutory appropriation, the amount appropriated is distinct from and must not be considered during the biennial appropriation certification process under this section.
+
+### History:
+
+2023 c 62 art 2 s 11
+
+NOTE: This section, as added by Laws 2023, chapter 62, article 2, section 11, is effective July 1, 2025, and applies to appropriations for fiscal years 2026 and thereafter. Laws 2023, chapter 62, article 2, section 11, the effective date.
 
 ## 3.199 ACCESSIBILITY IN THE LEGISLATURE'S INFORMATION TECHNOLOGY.
 
@@ -1528,9 +1572,11 @@ The members of the commission shall serve without compensation but be reimbursed
 
 The commission shall represent the legislature and assist state agencies to make arrangements to accommodate and appropriately recognize individuals or groups visiting Minnesota as direct or indirect representatives of foreign governments, other states, or subdivisions or agencies of foreign governments or other states and to provide other services determined by the commission.
 
-### Subd. 6. Grants; staff; space; equipment.
+### Subd. 6. Grants; staff; space; equipment; contracts.
 
-The commission may make grants, employ an executive director and other staff, and obtain office space, equipment, and supplies necessary to perform its duties.
+(a) The commission may make grants, employ an executive director and other staff, and obtain office space, equipment, and supplies necessary to perform its duties.
+
+(b) The executive director may enter into contracts in compliance with section 3.225 to provide necessary services and supplies for the house of representatives and the senate, and for legislative commissions and joint legislative offices. A contract for professional or technical services that is valued at more than $50,000 may be made only after the executive director has consulted with the chair and vice-chair of the commission.
 
 ### Subd. 7. Economic status of women.
 
@@ -1608,7 +1654,7 @@ The commission may accept gifts and grants for purposes related to the duties of
 
 ### History:
 
-1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5; 2021 c 31 art 1 s 2
+1973 c 598 s 1 ; 1975 c 271 s 6 ; 1Sp1985 c 13 s 62 ; 1986 c 444 ; 1987 c 404 s 61 ; 1988 c 469 art 1 s 1 ; 1995 c 248 art 2 s 1 ; 1Sp2005 c 1 art 4 s 1 ; 2007 c 148 art 2 s 1 ,2; 2009 c 101 art 2 s 1 ; 2009 c 172 art 5 s 2 ; 1Sp2011 c 6 art 5 s 1 ; 2012 c 264 art 6 s 1 ; 2013 c 142 art 3 s 2 ; 2016 c 130 s 4 ,5; 2021 c 31 art 1 s 2 ; 2023 c 62 art 2 s 12
 
 ## 3.304
 
@@ -2524,7 +2570,7 @@ A person who knowingly and willfully presents, or attempts to present, a false o
 
 (d) "Released claim" means any cause of action or other claim that has been released in a statewide opioid settlement agreement, including matters identified as a released claim as that term or a comparable term is defined in a statewide opioid settlement agreement.
 
-(e) "Settling defendant" means Johnson & Johnson, AmerisourceBergen Corporation, Cardinal Health, Inc., and McKesson Corporation, as well as related subsidiaries, affiliates, officers, directors, and other related entities specifically named as a released entity in a statewide opioid settlement agreement.
+(e) "Settling defendant" means Johnson & Johnson, AmerisourceBergen Corporation, Cardinal Health, Inc., McKesson Corporation, Teva Pharmaceuticals, Allergan plc, CVS Health Corporation, Walgreens Boots Alliance, Inc., and Walmart, Inc., as well as related subsidiaries, affiliates, officers, directors, and other related entities specifically named as a released entity in a statewide opioid settlement agreement.
 
 (f) "Statewide opioid settlement agreement" means an agreement, including consent judgments, assurances of discontinuance, and related agreements or documents, between the attorney general, on behalf of the state, and a settling defendant, to provide or allocate remuneration for conduct related to the marketing, sale, or distribution of opioids in this state or other alleged illegal actions that contributed to the excessive use of opioids.
 
@@ -2542,7 +2588,7 @@ A person who knowingly and willfully presents, or attempts to present, a false o
 
 ### History:
 
-2022 c 53 s 1
+2022 c 53 s 1 ; 2023 c 50 art 4 s 1
 
 3.76 [Repealed, 1976 c 331 s 42 ]
 
@@ -2730,31 +2776,27 @@ The commission shall adopt standards prescribing specific detailed methods to ca
 
 "Commission" means the Legislative Coordinating Commission or a legislative commission established by the coordinating commission, as provided in section 3.305, subdivision 6 , to exercise the powers and discharge the duties of the coordinating commission under this section or other law requiring action by the coordinating commission on matters of public employment or compensation.
 
-### Subd. 2. State employee negotiations.
+### Subd. 2. Unrepresented state employee compensation.
 
-(a) The commissioner of management and budget shall regularly advise the commission on the progress of collective bargaining activities with state employees under the state Public Employment Labor Relations Act. During negotiations, the commission may make recommendations to the commissioner as it deems appropriate but no recommendation shall impose any obligation or grant any right or privilege to the parties.
+(a) The commissioner of management and budget shall submit to the chair of the commission any compensation plans or salaries prepared under section 43A.18, subdivisions 2 , 3, 3b, and 4. The chancellor of the Minnesota State Colleges and Universities shall submit any compensation plan under section 43A.18, subdivision 3a . If the commission disapproves a compensation plan or salary, the commission shall specify in writing to the parties those portions with which it disagrees and its reasons. If the commission approves a compensation plan or salary, it shall submit the matter to the legislature to be accepted or rejected under this section.
 
-(b) The commissioner shall submit to the chair of the commission any negotiated collective bargaining agreements, arbitration awards, compensation plans, or salaries for legislative approval or disapproval. Negotiated agreements shall be submitted within five days of the date of approval by the commissioner or the date of approval by the affected state employees, whichever occurs later. Arbitration awards shall be submitted within five days of their receipt by the commissioner. If the commission disapproves a collective bargaining agreement, award, compensation plan, or salary, the commission shall specify in writing to the parties those portions with which it disagrees and its reasons. If the commission approves a collective bargaining agreement, award, compensation plan, or salary, it shall submit the matter to the legislature to be accepted or rejected under this section.
+(b) When the legislature is not in session, the commission may give interim approval to a salary or compensation plan. The commission shall submit the salaries and compensation plans for which it has provided approval to the entire legislature for ratification at a special legislative session called to consider them or at its next regular legislative session as provided in this section. Approval or disapproval by the commission is not binding on the legislature.
 
-(c) When the legislature is not in session, the commission may give interim approval to a negotiated collective bargaining agreement, salary, compensation plan, or arbitration award. When the legislature is not in session, failure of the commission to disapprove a collective bargaining agreement or arbitration award within 30 days constitutes approval. The commission shall submit the negotiated collective bargaining agreements, salaries, compensation plans, or arbitration awards for which it has provided approval to the entire legislature for ratification at a special legislative session called to consider them or at its next regular legislative session as provided in this section. Approval or disapproval by the commission is not binding on the legislature.
-
-(d) When the legislature is not in session, the proposed collective bargaining agreement, arbitration decision, salary, or compensation plan must be implemented upon its approval by the commission, and state employees covered by the proposed agreement or arbitration decision do not have the right to strike while the interim approval is in effect. Wages and economic fringe benefit increases provided for in the agreement or arbitration decision paid in accordance with the interim approval by the commission are not affected, but the wages or benefit increases must cease to be paid or provided effective upon the rejection of the agreement, arbitration decision, salary, or compensation plan, or upon adjournment of the legislature without acting on it.
+(c) When the legislature is not in session, the proposed salary or compensation plan must be implemented upon its approval by the commission, and state employees covered by the proposed plan or salary do not have the right to strike while the interim approval is in effect.
 
 ### Subd. 3. Other salaries and compensation plans.
 
-The commission shall also:
+The commission shall:
 
-(1) review and approve, reject, or modify a plan for compensation and terms and conditions of employment prepared and submitted by the commissioner of management and budget under section 43A.18, subdivision 2 , covering all state employees who are not represented by an exclusive bargaining representative and whose compensation is not provided for by chapter 43A or other law;
+(1) review and approve or reject a plan for compensation and terms and conditions of employment prepared and submitted by the commissioner of management and budget under section 43A.18, subdivision 2 , covering all state employees who are not represented by an exclusive bargaining representative and whose compensation is not provided for by chapter 43A or other law;
 
-(2) review and approve, reject, or modify a plan for total compensation and terms and conditions of employment for employees in positions identified as being managerial under section 43A.18, subdivision 3 , whose salaries and benefits are not otherwise provided for in law or other plans established under chapter 43A;
+(2) review and approve or reject a plan for total compensation and terms and conditions of employment for employees in positions identified as being managerial under section 43A.18, subdivision 3 , whose salaries and benefits are not otherwise provided for in law or other plans established under chapter 43A;
 
-(3) review and approve, reject, or modify recommendations for salaries submitted by the governor or other appointing authority under section 15A.0815, subdivision 5 , covering agency head positions listed in section 15A.0815 ;
+(3) review and approve or reject recommendations for salary range of officials of higher education systems under section 15A.081 , subdivision 7c;
 
-(4) review and approve, reject, or modify recommendations for salary range of officials of higher education systems under section 15A.081 , subdivision 7c;
+(4) review and approve or reject plans for compensation, terms, and conditions of employment proposed under section 43A.18 , subdivisions 3a, 3b, and 4; and
 
-(5) review and approve, reject, or modify plans for compensation, terms, and conditions of employment proposed under section 43A.18 , subdivisions 3a, 3b, and 4; and
-
-(6) review and approve, reject, or modify the plan for compensation, terms, and conditions of employment of classified employees in the office of the legislative auditor under section 3.971, subdivision 2 .
+(5) review and approve or reject the plan for compensation, terms, and conditions of employment of classified employees in the office of the legislative auditor under section 3.971, subdivision 2 .
 
 ### Subd. 4. Other duties.
 
@@ -2770,19 +2812,31 @@ The commission shall:
 
 ### Subd. 5. Information required.
 
-The commissioner of management and budget must submit to the Legislative Coordinating Commission the following information with the submission of a collective bargaining agreement or compensation plan under subdivisions 2 and 3:
+The commissioner of management and budget must submit to the Legislative Coordinating Commission the following information with the submission of a compensation plan under subdivision 2:
 
-(1) for each agency and for each proposed agreement or plan, a comparison of biennial compensation costs under the current agreement or plan to the projected biennial compensation costs under the proposed agreement or plan, paid with funds appropriated from the general fund;
+(1) for each agency and for each proposed plan, a comparison of biennial compensation costs under the current plan to the projected biennial compensation costs under the proposed plan, paid with funds appropriated from the general fund;
 
-(2) for each agency and for each proposed agreement or plan, a comparison of biennial compensation costs under the current agreement or plan to the projected biennial compensation costs under the proposed agreement or plan, paid with funds appropriated from each fund other than the general fund;
+(2) for each agency and for each proposed plan, a comparison of biennial compensation costs under the current plan to the projected biennial compensation costs under the proposed plan, paid with funds appropriated from each fund other than the general fund;
 
-(3) for each agency and for each proposed agreement or plan, an identification of the amount of the additional biennial compensation costs that are attributable to salary and wages and to the cost of nonsalary and nonwage benefits; and
+(3) for each agency and for each proposed plan, an identification of the amount of the additional biennial compensation costs that are attributable to salary and wages and to the cost of nonsalary and nonwage benefits; and
 
-(4) for each agency, for clauses (1) to (3), the impact of the aggregate of all agreements and plans being submitted to the commission.
+(4) for each agency, for clauses (1) to (3), the impact of the aggregate of all plans being submitted to the commission.
+
+### Subd. 6. Information required; collective bargaining agreements, memoranda of understanding, and interest arbitration awards.
+
+Within 14 days after the implementation of a collective bargaining agreement, memorandum of understanding, or receipt of an interest arbitration award, the commissioner of management and budget must submit to the Legislative Coordinating Commission the following:
+
+(1) a copy of the collective bargaining agreement showing changes from previous agreements and a copy of the executed agreement;
+
+(2) a copy of any memorandum of understanding that has a fiscal impact or interest arbitration award;
+
+(3) a comparison of biennial compensation costs under the current agreement to the projected biennial compensation costs under the new agreement, memorandum of understanding, or interest arbitration award; and
+
+(4) a comparison of biennial compensation costs under the current agreement to the projected biennial compensation costs for the following biennium under the new agreement, memorandum of understanding, or interest arbitration award.
 
 ### History:
 
-1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1 ; 1Sp2019 c 10 art 2 s 1
+1979 c 332 art 1 s 2 ; 1980 c 617 s 1 ; 1981 c 314 s 1 ; 1982 c 560 s 1 ; 1983 c 299 s 2 ; 1984 c 462 s 27 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1993 c 4 s 3 ; 1994 c 560 art 2 s 1 -3; 1995 c 239 s 1 ; 1995 c 248 art 2 s 4 ; 1996 c 425 s 1 ; 1997 c 156 s 1 ; 2Sp1997 c 3 s 1 ; 1Sp2001 c 10 art 2 s 9 ; 2008 c 194 s 1 ; 2008 c 204 s 42 ; 2009 c 101 art 2 s 109 ; 2013 c 142 art 6 s 1 ; 2015 c 3 s 1 ; 2016 c 158 art 1 s 1 ; 1Sp2019 c 10 art 2 s 1 ; 2023 c 62 art 2 s 13 -16; 2023 c 69 s 7
 
 3.86 [Repealed, 1983 c 301 s 235 ]
 
@@ -3242,7 +3296,7 @@ The director of the Legislative Budget Office must deliver a completed fiscal no
 
 (4) two members of the house of representatives appointed by the minority leader.
 
-The director of the Legislative Budget Office is the executive secretary of the commission. The chief nonpartisan fiscal analyst of the house of representatives, the lead nonpartisan fiscal analyst of the senate, the commissioner of management and budget or a designee, and the legislative auditor are ex-officio, nonvoting members of the commission.
+The director of the Legislative Budget Office is the executive secretary of the commission. The chief nonpartisan fiscal analyst of the house of representatives, the principal nonpartisan fiscal analyst of the senate, the commissioner of management and budget or a designee, and the legislative auditor are ex-officio, nonvoting members of the commission.
 
 (b) Members serve at the pleasure of the appointing authority, or until they are not members of the legislative body from which they were appointed. Appointing authorities shall fill vacancies on the commission within 30 days of a vacancy being created.
 
@@ -3252,7 +3306,7 @@ The director of the Legislative Budget Office is the executive secretary of the 
 
 ### History:
 
-2018 c 214 art 5 s 6
+2018 c 214 art 5 s 6 ; 2023 c 25 s 1
 
 ## TAX EXPENDITURE REVIEW COMMISSION
 
@@ -3286,9 +3340,9 @@ For the purposes of this section, "significant tax expenditure," "tax," and "tax
 
 ### Subd. 4. Duties.
 
-(a) In the first three years after the commission is established, the commission must complete an initial review of the state's tax expenditures. The initial review must identify the purpose of each of the state's tax expenditures, if none was identified in the enacting legislation in accordance with section 3.192 . The commission may also identify metrics for evaluating the effectiveness of an expenditure.
+(a) For not more than three years after the commission is established, the commission must complete an initial review of the state's tax expenditures. The initial review must identify the purpose of each of the state's tax expenditures, if none was identified in the enacting legislation in accordance with section 3.192 . The commission may also identify metrics for evaluating the effectiveness of an expenditure.
 
-(b) In each year following the initial review under paragraph (a), the commission must review and evaluate Minnesota's tax expenditures on a regular, rotating basis. The commission must establish a review schedule that ensures each tax expenditure will be reviewed by the commission at least once every ten years. The commission may review expenditures affecting similar constituencies or policy areas in the same year, but the commission must review a subset of the tax expenditures within each tax type each year. To the extent possible, the commission must review a similar number of tax expenditures within each tax type each year. The commission may decide not to review a tax expenditure that is adopted by reference to federal law.
+(b) The commission must review and evaluate Minnesota's tax expenditures on a regular, rotating basis. The commission must establish a review schedule that ensures each tax expenditure will be reviewed by the commission at least once every ten years. The commission may review expenditures affecting similar constituencies or policy areas in the same year, but the commission must review a subset of the tax expenditures within each tax type each year. To the extent possible, the commission must review a similar number of tax expenditures within each tax type each year. The commission may decide not to review a tax expenditure that is adopted by reference to federal law.
 
 (c) Before December 1 of the year a tax expenditure is included in a commission report, the commission must hold a public hearing on the expenditure, including but not limited to a presentation of the review components in subdivision 5.
 
@@ -3326,7 +3380,7 @@ For the purposes of this section, "significant tax expenditure," "tax," and "tax
 
 ### Subd. 7. Report to legislature.
 
-(a) By December 15 of each year, the commission must submit a written report to the legislative committees with jurisdiction over tax policy. The report must detail the results of the commission's review of tax expenditures in the previous calendar year, including the review components detailed in subdivision 5.
+(a) By December 15 of each year, the commission must submit a written report to the legislative committees with jurisdiction over tax policy. The report must detail the results of the commission's review of tax expenditures for the year, including the review components detailed in subdivision 5.
 
 (b) Notwithstanding paragraph (a), during the period of initial review under subdivision 4, the report may be limited to the purpose statements and metrics for evaluating the effectiveness of expenditures, as identified by the commission. The report may also include relevant publicly available data on an expenditure.
 
@@ -3354,7 +3408,7 @@ The members of the commission and its staff shall be reimbursed for all expenses
 
 ### History:
 
-1Sp2021 c 14 art 11 s 4
+1Sp2021 c 14 art 11 s 4 ; 2023 c 64 art 15 s 1 ,2
 
 3.886 MS 2018 [Expired, 2014 c 312 art 4 s 3]
 
@@ -3372,6 +3426,16 @@ The Legislative Commission on Cybersecurity consists of the following eight memb
 
 (2) four members of the house of representatives, including two members appointed by the speaker of the house and two members appointed by the minority leader of the house.
 
+### Subd. 1a. Definition.
+
+(a) For purposes of this section, the following term has the meaning given.
+
+(b) "Security records" means data, documents, recordings, or similar that:
+
+(1) were originally collected, created, received, maintained, or disseminated by a member of the commission during a closed meeting or a closed portion of a meeting; and
+
+(2) are security information as defined by section 13.37, subdivision 1 , or otherwise pertain to cybersecurity briefings and reports; issues related to cybersecurity systems; or deficiencies in or recommendations regarding cybersecurity services, infrastructure, and facilities, if disclosure of the records would pose a danger to or compromise cybersecurity infrastructure, facilities, procedures, or responses.
+
 ### Subd. 2. Terms; vacancies.
 
 Members of the commission serve for a two-year term beginning on appointment and expiring on appointment of a successor after the opening of the next regular session of the legislature in the odd-numbered year. A vacancy in the membership of the commission must be filled for the unexpired term in a manner that will preserve the representation established by this section.
@@ -3386,7 +3450,25 @@ The commission shall elect a chair by a majority vote of members present. If the
 
 ### Subd. 5. Meetings.
 
-The commission must meet at least three times per calendar year. The meetings of the commission are subject to section 3.055 , except that the commission may close a meeting when necessary to safeguard the state's cybersecurity. The minutes, recordings, and documents from a closed meeting under this subdivision shall be maintained by the Legislative Coordinating Commission and shall not be made available to the public until eight years after the date of the meeting.
+The commission must meet at least three times per calendar year. The meetings of the commission are subject to section 3.055 , except that the commission may close a meeting when necessary to safeguard the state's cybersecurity. Security records shall be maintained by the Legislative Coordinating Commission and shall not be made available to the public until at least eight years but no more than 20 years after the date of the closed meeting.
+
+### Subd. 5a. Closed meetings procedures.
+
+The commission must adopt procedures for conducting closed meetings before the commission's first closed meeting. At a minimum, the procedures must include:
+
+(1) a requirement to provide notice to the public, when practicable, before each closed meeting of the commission's intent and authority to hold a closed meeting or to hold a closed session during an otherwise open meeting;
+
+(2) a requirement that the commission minimize the number of people present at a closed meeting to those necessary to conduct the meeting;
+
+(3) a requirement that votes shall not be taken during a closed meeting or a closed portion of a meeting pursuant to this section;
+
+(4) steps the commission must take if a commission member is alleged to have violated the confidentiality of a closed meeting; and
+
+(5) guidance for the Legislative Coordinating Commission for the public release of security records following the eight-year record requirement in subdivision 5. The meetings of the Legislative Coordinating Commission under this subdivision are exempt from section 3.055 when necessary to safeguard the confidentiality of security records.
+
+### Subd. 5b. Alleged member closed meeting confidentiality violations.
+
+Notwithstanding any law to the contrary, if a complaint alleging a member violated the confidentiality of a closed meeting is brought to a legislative committee with jurisdiction over ethical conduct, the committee with jurisdiction over ethical conduct must preserve the confidentiality of the closed meeting at issue.
 
 ### Subd. 6. Administration.
 
@@ -3398,7 +3480,7 @@ The commission expires December 31, 2028.
 
 ### History:
 
-1Sp2021 c 12 art 2 s 1
+1Sp2021 c 12 art 2 s 1 ; 2023 c 62 art 2 s 17 -20
 
 3.89 [Repealed, 1974 c 470 s 43 ]
 
@@ -3780,6 +3862,122 @@ The governor, the attorney general, and the governor's designated representative
 
 3.9223 [Repealed, 2015 c 77 art 2 s 88 ]
 
+## 3.9224 MEDICAL CANNABIS; COMPACTS TO BE NEGOTIATED.
+
+### Subdivision 1. Definitions.
+
+(a) As used in this section, the following terms have the meanings given.
+
+(b) "Medical cannabis law" or "medical cannabis program" means the regulatory framework for cultivation, production, distribution, and sale of cannabis to qualifying patients for therapeutic use in the treatment of a qualifying condition.
+
+(c) "Medical cannabis flower" means cannabis flower approved for sale under the medical cannabis law of a Minnesota Tribal government or under a compact entered into under this section.
+
+(d) "Medical cannabis product" means a cannabis product approved for sale under the medical cannabis law of a Minnesota Tribal government or under a compact entered into under this section.
+
+(e) "Medical cannabis business" means a medical cannabis cultivator, processor, or retailer.
+
+(f) "Medical cannabis industry" means every item, product, person, process, action, business, or other thing or activity related to medical cannabis flower or medical cannabis products and subject to regulation under the law of a Minnesota Tribal government or under a compact entered into under this section.
+
+(g) "Cannabis product" means any of the following:
+
+(1) cannabis concentrate;
+
+(2) a product infused with cannabinoids, whether artificially derived, or extracted or derived from cannabis plants or cannabis flower, including but not limited to tetrahydrocannabinol; or
+
+(3) any other product that contains cannabis concentrate.
+
+(h) "Minnesota Tribal governments" means the following federally recognized Indian Tribes located in Minnesota:
+
+(1) Bois Forte Band;
+
+(2) Fond Du Lac Band;
+
+(3) Grand Portage Band;
+
+(4) Leech Lake Band;
+
+(5) Mille Lacs Band;
+
+(6) White Earth Band;
+
+(7) Red Lake Nation;
+
+(8) Lower Sioux Indian Community;
+
+(9) Prairie Island Indian Community;
+
+(10) Shakopee Mdewakanton Sioux Community; and
+
+(11) Upper Sioux Indian Community.
+
+(i) "Tribal medical cannabis business" means a medical cannabis business licensed by a Minnesota Tribal government, including the business categories identified in paragraph (e), as well as any others that may be provided under the law of a Minnesota Tribal government.
+
+(j) "Tribally regulated land" means:
+
+(1) all land held in trust by the United States for the benefit of a Minnesota Tribal government ("trust land");
+
+(2) all land held by a Minnesota Tribal government in restricted fee status; and
+
+(3) all land within the exterior boundaries of the reservation of a Minnesota Tribal government that is subject to the civil regulatory jurisdiction of the Tribal government. For the purposes of this section, land that is subject to the civil regulatory jurisdiction of the Tribal government includes:
+
+(i) trust land, or fee land held, including leased land, by the Tribe, entities organized under Tribal law, or individual Indians; and
+
+(ii) land held, including leased land, by non-Indian entities or individuals who consent to the civil regulation of the Tribal government or are otherwise subject to such regulation under federal law.
+
+### Subd. 2. Acknowledgment and purpose; negotiations authorized.
+
+(a) The state of Minnesota acknowledges the sovereign right of Minnesota Tribal governments to regulate the medical cannabis industry and address other matters of cannabis regulation related to the internal affairs of Minnesota Tribal governments or otherwise within their jurisdiction, without regard to whether such Tribal government has entered a compact authorized by this section. The purpose of this section is to provide for the negotiation of compacts to proactively address jurisdictional issues related to the regulation of the medical cannabis industry. The legislature finds that these agreements will facilitate and promote a cooperative and mutually beneficial relationship between the state and the Tribes regarding the legalization of cannabis. Such cooperative agreements will enhance public health and safety, ensure a lawful and well-regulated medical cannabis market, encourage economic development, and provide fiscal benefits to both Indian Tribes and the state.
+
+(b) The governor or the governor's designee shall negotiate in good faith, and has the authority to execute and bind the state to, a compact with any Minnesota Tribal government wishing to enter into such a compact regulating medical cannabis flower and medical cannabis products.
+
+### Subd. 3. Terms of compact; rights of parties.
+
+(a) A compact agreed to under this section may address any issues related to the medical cannabis industry, including medical cannabis flower, medical cannabis products, extracts, concentrates, and artificially derived cannabinoids that affect the interest of both the state and Minnesota Tribal government or otherwise have an impact on Tribal-state relations. Indian Tribes are not required to enter into compacts pursuant to this section in order to regulate the medical cannabis industry, or engage in medical cannabis businesses or activities on Tribally regulated land or participate as a licensee in the state's legal medical cannabis market.
+
+(b) The state shall not, as a condition for entering into a compact under this section:
+
+(1) require any Minnesota Tribal government to waive any right, privilege, or immunity based on their status as independent sovereigns;
+
+(2) require that any revenue generated by a medical cannabis business licensed by a Minnesota Tribal government be subject to any state cannabis gross receipt taxes or state and local sales or use taxes on sales of cannabis;
+
+(3) require any taxes collected by Minnesota Tribal governments to be shared in any manner with the state or any subdivisions thereof;
+
+(4) require a Minnesota Tribal government to consent to state licensing of a medical cannabis business on the Tribally regulated land of the Minnesota Tribal government;
+
+(5) require any Minnesota Tribal government or any medical cannabis business licensed by a Minnesota Tribal government pursuant to a compact agreed to under this section to comply with specific state law or regulations on Tribally regulated land; or
+
+(6) impose, or attempt to impose, and shall not require or attempt to require any Indian Tribe to impose, any taxes, fees, assessments, and other charges related to the production, processing, sale, purchase, distribution, or possession of medical cannabis flower and medical cannabis products on Minnesota Tribal governments, or their members, on a reservation or Tribally regulated land.
+
+(c) Compacts agreed to under this section may allow an exemption from any otherwise applicable tax for: (i) sales to a Minnesota Tribal government, a Tribal medical cannabis business, or Tribal members, of medical cannabis flower and cannabis products grown, produced, or processed as provided for in said compacts; or (ii) for activities of Tribal medical cannabis businesses.
+
+### Subd. 4. Civil and criminal immunities.
+
+(a) Without limiting any immunity or exemption that may apply under federal law, the following acts, when performed by a Tribal medical cannabis business or an employee in the course of their employment for a Tribal medical cannabis business, pursuant to a compact entered into under this section, do not constitute a criminal or civil offense under state law:
+
+(1) the cultivation of medical cannabis flower, and the extraction, processing, or manufacture of medical cannabis and artificially derived cannabinoid products, extracts, or concentrates;
+
+(2) the possession, purchase, and receipt of medical cannabis seed, flower, and medical cannabis products that are properly packaged and labeled as authorized under a compact entered into pursuant to this section, and the sale, delivery, transport, or distribution of such products to a licensed cannabis business; and
+
+(3) the delivery, distribution, and sale of medical cannabis seed, flower, and medical cannabis products as authorized under a compact entered into pursuant to this section and that takes place on, or originates from, the premises of a Tribal medical cannabis business on Tribally regulated land, to any person eligible to participate in a medical cannabis program.
+
+(b) The following acts, when performed by a patron of a Tribal medical cannabis business do not constitute a criminal or civil offense under state law: the purchase, possession, or receipt of medical cannabis seed, flower, and medical cannabis products as authorized under a compact entered into pursuant to this section.
+
+(c) Without limiting any immunity or exemption that may apply under federal law, actions by a Tribal medical cannabis business, a Tribal member, employee, or agent of a Minnesota Tribal government or Tribal medical cannabis business on Tribally regulated land pursuant to Tribal laws governing cannabis, or a compact entered into under this section, do not constitute a criminal or civil offense under state law.
+
+(d) The following acts, when performed by a state-licensed medical cannabis business, or an employee of such business, and which would be permitted under the terms of the applicable medical cannabis business license if undertaken with another state-licensed medical cannabis business, are permitted under the state license conditions when undertaken with a Tribal medical cannabis business and do not constitute a criminal or civil offense under state law: the possession, purchase, wholesale and retail sale, delivery, transport, distribution, and receipt of medical cannabis, seed, flower, and medical cannabis products that are properly packaged and labeled as authorized under a compact entered into pursuant to this section.
+
+(e) Without limiting any immunity or exemption that may apply under federal law, the following acts, when performed by a Minnesota Tribal government, a Tribal medical cannabis business licensed by such Tribal government, or an employee of such Tribal government or Tribal medical cannabis business, regardless of whether the Minnesota Tribal government issuing such license has compacted with the state under this section, do not constitute a criminal or civil offense under state law: purchase, sale, receipt, or delivery (including delivery that involves transit through the state, outside a reservation), of medical cannabis flower, seed, and medical cannabis products from or to another Minnesota Tribal government or cannabis business licensed by such government.
+
+(f) Notwithstanding any other provision of law, a state-licensed cannabis testing facility may provide cannabis testing services to a Tribal medical cannabis business, and the possession or transport of cannabis flower or cannabis products for such purpose by a Tribal cannabis business shall not constitute a criminal or civil offense under state law.
+
+### Subd. 5. Publication.
+
+The governor shall post any compact entered into under this section on a publicly accessible website.
+
+### History:
+
+2023 c 63 art 6 s 1
+
 3.9225 [Repealed, 2015 c 77 art 2 s 88 ]
 
 ## 3.9226
@@ -3817,6 +4015,120 @@ The governor, the attorney general, and the governor's designated representative
 [Repealed, 1987 c 404 s 191 ]
 
 3.9227 [Repealed, 1995 c 248 art 2 s 8 ]
+
+## 3.9228 ADULT-USE CANNABIS; COMPACTS TO BE NEGOTIATED.
+
+### Subdivision 1. Definitions.
+
+(a) As used in this section, the following terms have the meanings given.
+
+(b) "Adult-use cannabis flower" means cannabis flower approved for sale to adults under the law of a Minnesota Tribal government or under a compact entered under this section.
+
+(c) "Adult-use cannabis product" means cannabis product approved for sale to adults under the law of a Minnesota Tribal government or under a compact entered under this section.
+
+(d) "Cannabis business" means a cannabis cultivator, manufacturer, retailer, wholesaler, transporter, testing facility, microbusiness, mezzobusiness, event organizer, delivery service, or lower potency hemp edible manufacturer or retailer.
+
+(e) "Cannabis industry" means every item, product, person, process, action, business, or other thing or activity related to cannabis flower or cannabis products and subject to regulation under the law of a Minnesota Tribal government or under a compact entered under this section.
+
+(f) "Cannabis product" means any of the following:
+
+(1) cannabis concentrate;
+
+(2) a product infused with cannabinoids (whether artificially derived, or extracted or derived from cannabis plants or cannabis flower) including but not limited to tetrahydrocannabinol; or
+
+(3) any other product that contains cannabis concentrate.
+
+(g) "Minnesota Tribal governments" means the following federally recognized Indian Tribes located in Minnesota:
+
+(1) Bois Forte Band;
+
+(2) Fond Du Lac Band;
+
+(3) Grand Portage Band;
+
+(4) Leech Lake Band;
+
+(5) Mille Lacs Band;
+
+(6) White Earth Band;
+
+(7) Red Lake Nation;
+
+(8) Lower Sioux Indian Community;
+
+(9) Prairie Island Indian Community;
+
+(10) Shakopee Mdewakanton Sioux Community; and
+
+(11) Upper Sioux Indian Community.
+
+(h) "Tribal cannabis business" means a cannabis business licensed by a Minnesota Tribal government, including the business categories identified in paragraph (d), as well as any others that may be provided under the law of a Minnesota Tribal government.
+
+(i) "Tribally regulated land" means:
+
+(1) all land held in trust by the United States for the benefit of a Minnesota Tribal government ("trust land");
+
+(2) all land held by a Minnesota Tribal government in restricted fee status; and
+
+(3) all land within the exterior boundaries of the reservation of a Minnesota Tribal government that is subject to the civil regulatory jurisdiction of the Tribal government. For the purposes of this section, land that is subject to the civil regulatory jurisdiction of the Tribal government includes:
+
+(i) trust land, or fee land held, including leased land, by the Tribe, entities organized under Tribal law, or individual Indians; and
+
+(ii) land held, including leased land, by non-Indian entities or individuals who consent to the civil regulation of the Tribal government or are otherwise subject to such regulation under federal law.
+
+### Subd. 2. Acknowledgment and purpose; negotiations authorized.
+
+(a) The state of Minnesota acknowledges the sovereign right of Minnesota Tribal governments to regulate the cannabis industry and address other matters of cannabis regulation related to the internal affairs of Minnesota Tribal governments or otherwise within their jurisdiction, without regard to whether such Tribal government has entered a compact authorized by this section. The purpose of this section is to provide for the negotiation of compacts to proactively address jurisdictional issues related to the regulation of the cannabis industry. The legislature finds that these agreements will facilitate and promote a cooperative and mutually beneficial relationship between the state and the Tribes regarding the legalization of cannabis. Such cooperative agreements will enhance public health and safety, ensure a lawful and well-regulated cannabis market, encourage economic development, and provide fiscal benefits to both Indian Tribes and the state.
+
+(b) The governor or the governor's designee shall negotiate in good faith, and has the authority to execute and bind the state to, a compact with any Minnesota Tribal government wishing to enter into such compact regulating adult-use cannabis flower and adult-use cannabis products.
+
+### Subd. 3. Terms of compact; rights of parties.
+
+(a) A compact agreed to under this section may address any issues related to the cannabis industry including adult-use cannabis flower, adult-use cannabis products, extracts, concentrates, and artificially derived cannabinoids that affect the interest of both the state and Minnesota Tribal government or otherwise have an impact on Tribal-state relations. Indian Tribes are not required to enter into compacts pursuant to this section in order to: regulate the cannabis industry, or engage in cannabis businesses or activities on Tribally regulated lands; or participate as a licensee in the state's legal cannabis market.
+
+(b) The state shall not, as a condition for entering into a compact under this section:
+
+(1) require any Minnesota Tribal government to waive any right, privilege, or immunity based on their status as independent sovereigns;
+
+(2) require that any revenue generated by cannabis businesses licensed by a Minnesota Tribal government be subject to any state cannabis gross receipt taxes imposed under section 295.81 or state and local sales or use taxes on sales of cannabis;
+
+(3) require any taxes collected by Minnesota Tribal governments to be shared in any manner with the state or any subdivisions thereof;
+
+(4) require a Minnesota Tribal government to consent to state licensing of cannabis businesses on the Tribally regulated land of the Minnesota Tribal government;
+
+(5) require any Minnesota Tribal government, or any cannabis business licensed by a Minnesota Tribal government pursuant to a compact agreed to under this section, to comply with specific state law or regulations on Tribally regulated land; or
+
+(6) impose, or attempt to impose, and shall not require or attempt to require any Indian Tribe to impose, any taxes, fees, assessments, and other charges related to the production, processing, sale, purchase, distribution, or possession of adult-use cannabis flower and adult-use cannabis products on Minnesota Tribal governments, or their members, on a reservation or Tribally regulated land.
+
+(c) Compacts agreed to under this section may allow an exemption from any otherwise applicable tax for: (i) sales to a Minnesota Tribal government, a Tribal cannabis business, or Tribal members, of cannabis flower and adult use cannabis products grown, produced, or processed as provided for in said compacts; or (ii) for activities of Tribal cannabis businesses.
+
+### Subd. 4. Civil and criminal immunities.
+
+(a) Without limiting any immunity or exemption that may apply under federal law, the following acts, when performed by a Tribal cannabis business or an employee in the course of their employment for a Tribal cannabis business, pursuant to a compact entered into under this section, do not constitute a criminal or civil offense under state law:
+
+(1) the cultivation of cannabis flower, and the extraction, processing, or manufacture of adult-use cannabis and artificially derived cannabinoid products, extracts, or concentrates;
+
+(2) the possession, purchase, and receipt of adult-use cannabis seed, flower, and adult-use cannabis products that are properly packaged and labeled as authorized under a compact entered into pursuant to this section, and the sale, delivery, transport, or distribution of such products to a licensed cannabis business; and
+
+(3) the delivery, distribution, and sale of adult-use cannabis seed, flower, and adult-use cannabis products as authorized under a compact entered into pursuant to this section and that takes place on, or originates from, the premises of a Tribal cannabis business on Tribally regulated land, to any person 21 years of age or older.
+
+(b) The following acts, when performed by a patron of a Tribal cannabis business do not constitute a criminal or civil offense under state law: the purchase, possession, or receipt of adult-use cannabis seed, flower, and adult-use cannabis products as authorized under a compact entered into pursuant to this section.
+
+(c) Without limiting any immunity or exemption that may apply under federal law, actions by a Tribal cannabis business, a Tribal member, employee, or agent of a Minnesota Tribal government or Tribal cannabis business on Tribally regulated land pursuant to Tribal laws governing cannabis, or a compact entered into under this section, do not constitute a criminal or civil offense under state law.
+
+(d) The following acts, when performed by a state-licensed cannabis business, or an employee of such business, and which would be permitted under the terms of the applicable cannabis business license if undertaken with another state-licensed cannabis business, are permitted under the state license conditions when undertaken with a Tribal cannabis business and do not constitute a criminal or civil offense under state law: the possession, purchase, wholesale and retail sale, delivery, transport, distribution, and receipt of adult-use cannabis, seed, flower, and adult-use cannabis products that are properly packaged and labeled as authorized under a compact entered into pursuant to this section.
+
+(e) Without limiting any immunity or exemption that may apply under federal law, the following acts, when performed by a Minnesota Tribal government, a Tribal cannabis business licensed by such Tribal government, or an employee of such Tribal government or Tribal cannabis business, regardless of whether the Minnesota Tribal government issuing such license has compacted with the state under this section, do not constitute a criminal or civil offense under state law: purchase, sale, receipt, or delivery (including delivery that involves transit through the state, outside a reservation), of adult-use cannabis flower, seed, or adult-use cannabis product from or to another Minnesota Tribal government or cannabis business licensed by such government.
+
+(f) Notwithstanding any other provision of law, a state-licensed cannabis testing facility may provide cannabis testing services to a Tribal cannabis business, and the possession or transport of cannabis flower or cannabis products for such purpose by a Tribal cannabis business shall not constitute a criminal or civil offense under state law.
+
+### Subd. 5. Publication.
+
+The governor shall post any compact entered into under this section on a publicly accessible website.
+
+### History:
+
+2023 c 63 art 6 s 2
 
 3.923 [Repealed, 1973 c 377 s 1 ]
 
@@ -3974,7 +4286,7 @@ Continuous legislative review of the spending of public funds and financing at a
 
 The Legislative Audit Commission consists of:
 
-(1) three members of the senate appointed by the Subcommittee on Committees of the Committee on Rules and Administration of the senate;
+(1) three members of the senate appointed by the senate majority leader;
 
 (2) three members of the senate appointed by the senate minority leader;
 
@@ -3984,7 +4296,7 @@ The Legislative Audit Commission consists of:
 
 Members shall serve until replaced, or until they are not members of the legislative body from which they were appointed. Appointing authorities shall fill vacancies on the commission within 30 days of a vacancy being created.
 
-The commission shall meet in January of each odd-numbered year to elect its chair and vice-chair. They shall serve until successors are elected. The chair and vice-chair shall alternate biennially between the senate and the house of representatives. The commission shall meet at the call of the chair. The members shall serve without compensation but be reimbursed for their reasonable expenses as members of the legislature. The commission may exercise the powers prescribed by section 3.153 .
+The commission shall meet in January of each odd-numbered year to elect its chair and vice-chair. They shall serve until successors are elected. The chair and vice-chair shall alternate biennially between the senate and the house of representatives, and shall be of different political parties. The commission shall meet at the call of the chair. The members shall serve without compensation but be reimbursed for their reasonable expenses as members of the legislature. The commission may exercise the powers prescribed by section 3.153 .
 
 ### Subd. 3.
 
@@ -4040,7 +4352,7 @@ The commission shall review legislative auditor reports and make recommendations
 
 ### History:
 
-1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 1 ,23; 1Sp2001 c 10 art 2 s 10 ; 2006 c 262 s 1 ; 2007 c 13 art 1 s 1 ; 2009 c 101 art 2 s 3 ; 1Sp2019 c 10 art 2 s 3
+1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 1 ,23; 1Sp2001 c 10 art 2 s 10 ; 2006 c 262 s 1 ; 2007 c 13 art 1 s 1 ; 2009 c 101 art 2 s 3 ; 1Sp2019 c 10 art 2 s 3 ; 2023 c 62 art 2 s 21
 
 ## 3.971 LEGISLATIVE AUDITOR.
 
@@ -4134,7 +4446,7 @@ To ensure effective legislative oversight and accountability, the legislative au
 
 ### Subd. 3. Audit contracts.
 
-Notwithstanding any other law, a state department, board, commission, or other state agency shall not negotiate a contract with a public accountant for an audit, except a contract negotiated by the state auditor for an audit of a local government, unless the contract has been reviewed by the legislative auditor. The legislative auditor shall not participate in the selection of the public accountant but shall review and submit written comments on the proposed contract within seven days of its receipt. Upon completion of the audit, the legislative auditor shall be given a copy of the final report.
+A state department, board, commission, or other state agency contracting with a public accountant for an audit, except a contract negotiated by the state auditor for an audit of a local government, must provide the legislative auditor with a copy of the final report of the audit upon completion of the audit.
 
 ### Subd. 4.
 
@@ -4142,7 +4454,7 @@ MS 2018 [Repealed, 1Sp2019 c 3 art 3 s 140 ]
 
 ### History:
 
-( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2; 1Sp2019 c 3 art 3 s 1 ,2; 2021 c 31 art 1 s 5 ,6
+( 3276 ) 1913 c 555 s 3 ; 1949 c 33 s 2 ; 1973 c 492 s 28 ; 1983 c 317 s 2 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1992 c 542 s 4 ; 2001 c 109 art 2 s 1 ; 2010 c 191 s 1 ; 1Sp2017 c 4 art 2 s 6 ; 1Sp2017 c 6 art 4 s 1 ,2; 1Sp2019 c 3 art 3 s 1 ,2; 2021 c 31 art 1 s 5 ,6; 2023 c 62 art 2 s 22
 
 3.973 [Repealed, 1999 c 99 s 24 ]
 
@@ -4174,23 +4486,17 @@ The outdoor heritage fund, the clean water fund, the parks and trails fund, and 
 
 Upon the audit of the financial accounts and affairs of the Minnesota Sports Facilities Authority, the authority is liable to the state for the total cost and expenses of the audit, including the salaries paid to the examiners while actually engaged in making the examination. The legislative auditor may bill the authority either monthly or at the completion of the audit. All collections received for the audits must be deposited in the general fund.
 
-### Subd. 5. State data security; account, appropriation.
+### Subd. 5. Data security account; appropriation.
 
-(a) The data security account is created in the special revenue fund.
+The data security account is created in the special revenue fund. Receipts credited to the account are annually appropriated to the legislative auditor for the purpose of oversight relating to security of data stored and transmitted by state systems, including to:
 
-(b) Subject to available funds appropriated under paragraph (a), the legislative auditor shall:
+(1) review and audit the audit reports of subscribers and requesters submitted under section 168.327, subdivision 6 , including but not limited to assessing compliance with section 171.12, subdivision 7b , paragraph (d), and producing findings and opinions; and
 
-(1) review and audit the audit reports of subscribers and requesters submitted under section 168.327, subdivision 6 , including producing findings and opinions;
-
-(2) in collaboration with the commissioner and affected subscribers and requesters, recommend corrective action plans to remediate any deficiencies identified under clause (1); and
-
-(3) review and audit driver records subscription services and bulk data practices of the Department of Public Safety, including identifying any deficiencies and making recommendations to the commissioner.
-
-(c) The legislative auditor shall submit any reports, findings, and recommendations under this subdivision to the legislative commission on data practices.
+(2) review and audit driver records subscription services and bulk data practices of the Department of Public Safety, including identifying any deficiencies and making recommendations to the commissioner.
 
 ### History:
 
-1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1 ; 2012 c 299 art 1 s 3 ; 2014 c 293 s 1
+1984 c 638 s 2 ; 1988 c 469 art 1 s 1 ; 1993 c 13 art 2 s 2 ; 1Sp1993 c 2 art 3 s 1 ; 1995 c 212 art 4 s 1 ; 1995 c 254 art 1 s 37 ; 2010 c 361 art 3 s 1 ; 1Sp2010 c 1 art 14 s 1 ; 2012 c 299 art 1 s 3 ; 2014 c 293 s 1 ; 2023 c 68 art 4 s 1
 
 ## 3.975 DUTIES CONCERNING MISUSE OF PUBLIC MONEY OR OTHER RESOURCES.
 
@@ -4212,7 +4518,7 @@ In all matters relating to official duties, the legislative auditor has the powe
 
 ### Subd. 2. Inquiry and inspection power; duty to aid legislative auditor.
 
-All public officials and their deputies and employees, and all corporations, firms, and individuals having business involving the receipt, disbursement, or custody of public funds shall at all times afford reasonable facilities for examinations by the legislative auditor, make returns and reports required by the legislative auditor, attend and answer under oath the legislative auditor's lawful inquiries, produce and exhibit all books, accounts, documents, data of any classification, and property that the legislative auditor requests to inspect, and in all things cooperate with the legislative auditor.
+All public officials and their deputies and employees, and all corporations, firms, and individuals having business involving the receipt, disbursement, or custody of public funds shall at all times: (1) afford reasonable facilities for examinations by the legislative auditor; (2) provide returns and reports required by the legislative auditor; (3) attend and answer under oath the legislative auditor's lawful inquiries; (4) produce and exhibit all books, accounts, documents, data of any classification, and property that the legislative auditor requests to inspect; and (5) in all things cooperate with the legislative auditor.
 
 ### Subd. 3. Penalties.
 
@@ -4222,7 +4528,7 @@ All public officials and their deputies and employees, and all corporations, fir
 
 ### History:
 
-1974 c 118 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2005 c 163 s 1 ; 2021 c 31 art 1 s 7
+1974 c 118 s 1 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 2005 c 163 s 1 ; 2021 c 31 art 1 s 7 ; 2023 c 62 art 2 s 23
 
 ## 3.979 DATA CLASSIFICATION AND DISCLOSURE.
 
@@ -4232,17 +4538,29 @@ The legislative auditor is subject to the Government Data Practices Act, chapter
 
 ### Subd. 2. Access to data by commission members.
 
-Members of the commission have access to data that is collected or used by the legislative auditor and classified as not public or as private or confidential only as authorized by resolution of the commission. The commission may not authorize its members to have access to private or confidential data on individuals collected or used in connection with the collection of any tax.
+Members of the commission have access to not public data that is collected or used by the legislative auditor only as authorized by resolution of the commission. The commission may not authorize its members to have access to private or confidential data on individuals collected or used in connection with the collection of any tax.
 
 ### Subd. 3. Audit data.
 
-(a) "Audit" as used in this subdivision means a financial audit, program evaluation, special review, or investigation. Data relating to an audit are not public or with respect to data on individuals are confidential until the final report of the audit has been released by the legislative auditor or the audit is no longer being actively pursued. Upon release of a final audit report by the legislative auditor, data relating to an audit are public except data otherwise classified as not public.
+(a) "Audit" as used in this subdivision means a financial audit, program evaluation, special review, investigation, or assessment of an allegation or report submitted to the legislative auditor.
 
-(b) Data related to an audit but not published in the audit report and that the legislative auditor reasonably believes will be used in litigation are not public and with respect to data on individuals are confidential until the litigation has been completed or is no longer being actively pursued.
+(b) Notwithstanding any other law, data relating to an audit are confidential or protected nonpublic until the final report of the audit has been released by the legislative auditor or the audit is no longer being actively pursued. Upon release of a final audit report by the legislative auditor, data relating to an audit are public except data otherwise classified as not public.
 
-(c) Data that could reasonably be used to determine the identity of an individual supplying data for an audit are private if the data supplied by the individual were needed for an audit and the individual would not have provided the data to the legislative auditor without an assurance that the individual's identity would remain private, or the legislative auditor reasonably believes that the subject would not have provided the data.
+(c) Unless the data are subject to a more restrictive classification by another law, upon the legislative auditor's decision to no longer actively pursue an audit without the release of a final audit report, data relating to an audit are private or nonpublic except for data: (1) relating to the audit's existence, status, and disposition; and (2) that document the work of the legislative auditor. For any such audit, data identifying individuals or nongovernmental entities are private or nonpublic.
 
-(d) The definitions of terms provided in section 13.02 apply for purposes of this subdivision.
+(d) Data related to an audit but not published in the audit report and that the legislative auditor reasonably believes will be used in litigation are confidential or protected nonpublic until the litigation has been completed or is no longer being actively pursued.
+
+(e) Data that could reasonably be used to determine the identity of an individual or entity supplying data for an audit are private or nonpublic if the data supplied were needed for an audit and would not have been provided to the legislative auditor without an assurance that the identity of the individual or entity would remain private or nonpublic, or the legislative auditor reasonably believes that the data would not have been provided.
+
+(f) Data related to an audit that were obtained from a nongovernmental entity have the classification that the data would have if obtained from the governmental entity for which the data were created, collected, or maintained by the nongovernmental entity.
+
+(g) The legislative auditor may disseminate data of any classification to:
+
+(1) a governmental entity, other than a law enforcement agency or prosecuting authority, if the dissemination of the data aids a pending audit; or
+
+(2) a law enforcement agency or prosecuting authority if there is reason to believe that the data are evidence of criminal activity within the agency's or authority's jurisdiction.
+
+(h) Notwithstanding the classification of data as confidential or protected nonpublic, an individual or entity who supplies information for an audit may authorize the legislative auditor to release data that would identify the individual or entity for the purpose of conducting the audit. Data disseminated pursuant to this paragraph are subject to section 13.03, subdivision 4 , paragraph (c).
 
 ### Subd. 4. Review of data; data protection.
 
@@ -4252,9 +4570,13 @@ If, before releasing a report, the legislative auditor provides a person with da
 
 [Repealed, 2006 c 262 s 2 ]
 
+### Subd. 6. Definitions.
+
+The definitions of terms provided in section 13.02 apply for purposes of this section.
+
 ### History:
 
-1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 23 ; 1Sp2001 c 10 art 2 s 11 ; 2021 c 31 art 1 s 8
+1973 c 492 s 12 ; 1973 c 720 s 76 subd 2; 1975 c 204 s 90 ; 1980 c 484 s 1 -3; 1981 c 311 s 39 ; 1982 c 545 s 24 ; 1983 c 317 s 1 ; 1985 c 248 s 70 ; 1986 c 444 ; 1988 c 469 art 1 s 1 ; 1989 c 351 s 1 ; 1991 c 345 art 1 s 38 ; 1993 c 4 s 5 ; 1994 c 632 art 3 s 15 ; 1997 c 184 s 1 ; 1999 c 99 s 23 ; 1Sp2001 c 10 art 2 s 11 ; 2021 c 31 art 1 s 8 ; 2023 c 62 art 2 s 24 -26
 
 ## FISCAL NOTES
 
