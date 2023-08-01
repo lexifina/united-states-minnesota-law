@@ -18,6 +18,8 @@ Section | Headnote
 
 4.046 | OPIOIDS, SUBSTANCE USE, AND ADDICTION SUBCABINET.
 
+4.047 | HEALTH SUBCABINET.
+
 4.05 | [Repealed, 1961 c 561 s 17 ]
 
 4.055 | GOVERNOR'S RESIDENCE EMPLOYEES AND GOVERNOR APPOINTEE BACKGROUND CHECKS.
@@ -31,6 +33,8 @@ Section | Headnote
 4.073 | [Repealed, 1983 c 301 s 235 ]
 
 4.075 | ADMINISTRATION OF HIGHWAY SAFETY PROGRAM; FEDERAL FUNDS.
+
+4.076 | ADVISORY COUNCIL ON TRAFFIC SAFETY.
 
 4.077 | ST. PAUL LANDMARK AUTHORITY.
 
@@ -160,11 +164,13 @@ The governor may delegate to the lieutenant governor such powers, duties, respon
 
 ## 4.045 CHILDREN'S CABINET.
 
-The Children's Cabinet shall consist of the commissioners of education, human services, employment and economic development, public safety, corrections, management and budget, health, administration, Housing Finance Agency, and transportation, and the director of the Office of Strategic and Long-Range Planning. The governor shall designate one member to serve as cabinet chair. The chair is responsible for ensuring that the duties of the Children's Cabinet are performed.
+The Children's Cabinet shall consist of the commissioners of education; human services; employment and economic development; public safety; corrections; management and budget; health; administration; Housing Finance Agency; transportation; and children, youth, and families. The governor shall designate one member to serve as cabinet chair. The chair is responsible for ensuring that the duties of the Children's Cabinet are performed.
 
 ### History:
 
-1993 c 224 art 4 s 6 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 2003 c 130 s 12 ; 2004 c 206 s 52 ; 2009 c 101 art 2 s 109
+1993 c 224 art 4 s 6 ; 1994 c 483 s 1 ; 1Sp1995 c 3 art 16 s 13 ; 2003 c 130 s 12 ; 2004 c 206 s 52 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 27 ; 2023 c 70 art 12 s 1
+
+NOTE: The amendment to this section by Laws 2023, chapter 70, article 12, section 1, is effective July 1, 2024. Laws 2023, chapter 70, article 12, section 1, the effective date.
 
 ## 4.046 OPIOIDS, SUBSTANCE USE, AND ADDICTION SUBCABINET.
 
@@ -252,23 +258,45 @@ The subcabinet must develop and implement a framework to ensure meaningful publi
 
 (c) The terms, compensation, and removal of members of the advisory council are governed by section 15.059 .
 
-### Subd. 6. Addiction and recovery director.
+### Subd. 6. Office of Addiction and Recovery; director.
 
-The governor must appoint an addiction and recovery director, who shall serve as chair of the subcabinet. The director shall serve in the unclassified service and shall report to the governor. The director must:
+The Office of Addiction and Recovery is created in the Department of Management and Budget. The governor must appoint an addiction and recovery director, who shall serve as chair of the subcabinet and administer the Office of Addiction and Recovery. The director shall serve in the unclassified service and shall report to the governor. The director must:
 
-(1) make efforts to break down silos and work across agencies to better target the state's role in addressing addiction, treatment, and recovery;
+(1) make efforts to break down silos and work across agencies to better target the state's role in addressing addiction, treatment, and recovery for youth and adults;
 
-(2) assist in leading the subcabinet and the advisory council toward progress on measurable goals that track the state's efforts in combatting addiction; and
+(2) assist in leading the subcabinet and the advisory council toward progress on measurable goals that track the state's efforts in combatting addiction for youth and adults, and preventing substance use and addiction among the state's youth population; and
 
 (3) establish and manage external partnerships and build relationships with communities, community leaders, and those who have direct experience with addiction to ensure that all voices of recovery are represented in the work of the subcabinet and advisory council.
 
 ### Subd. 7. Staff and administrative support.
 
-The commissioner of human services, in coordination with other state agencies and boards as applicable, must provide staffing and administrative support to the addiction and recovery director, the subcabinet, and the advisory council established in this section.
+The commissioner of management and budget, in coordination with other state agencies and boards as applicable, must provide staffing and administrative support to the Office of Addiction and Recovery, the addiction and recovery director, the subcabinet, and the advisory council established in this section.
 
 ### History:
 
-2022 c 98 art 6 s 1
+2022 c 98 art 6 s 1 ; 2023 c 61 art 4 s 1 ,2
+
+## 4.047 HEALTH SUBCABINET.
+
+### Subdivision 1. Establishment.
+
+The Health Subcabinet is established.
+
+### Subd. 2. Membership.
+
+The Health Subcabinet shall consist of the commissioners of human services, commerce, management and budget, and health and the executive director of MNsure.
+
+### Subd. 3. Director; staffing and administrative support.
+
+An executive director must be hired to manage the activities of the Health Subcabinet and serve as its chair. The commissioner of management and budget, in coordination with other state agencies and boards, as applicable, must provide staffing and administrative support to the executive director and the subcabinet established in this section.
+
+### Subd. 4. Duties.
+
+The Health Subcabinet shall coordinate state agency and, as applicable, private sector efforts to reform the health care delivery and payment systems; foster sustainability in health care spending; ensure the availability of affordable and comprehensive health care coverage and health care; ensure access to high-quality health care services; and reduce disparities and inequities in the experience or outcomes of health care.
+
+### History:
+
+2023 c 70 art 16 s 1
 
 4.05 [Repealed, 1961 c 561 s 17 ]
 
@@ -359,6 +387,124 @@ Counties, cities, towns, municipalities, and other political subdivisions are au
 ### History:
 
 1967 c 443 s 1 -3
+
+## 4.076 ADVISORY COUNCIL ON TRAFFIC SAFETY.
+
+### Subdivision 1. Definition.
+
+For purposes of this section, "advisory council" means the Advisory Council on Traffic Safety established in this section.
+
+### Subd. 2. Establishment.
+
+(a) The Advisory Council on Traffic Safety is established to advise, consult with, assist in planning coordination, and make program recommendations to the commissioners of public safety, transportation, and health on the development and implementation of projects and programs intended to improve traffic safety on all Minnesota road systems.
+
+(b) The advisory council serves as the lead for the state Toward Zero Deaths program.
+
+### Subd. 3. Membership; chair.
+
+(a) The advisory council consists of the following members:
+
+(1) the chair, which is filled on a two-year rotating basis by a designee from:
+
+(i) the Office of Traffic Safety in the Department of Public Safety;
+
+(ii) the Office of Traffic Engineering in the Department of Transportation; and
+
+(iii) the Injury and Violence Prevention Section in the Department of Health;
+
+(2) two vice chairs, which must be filled by the two designees who are not currently serving as chair of the advisory council under clause (1);
+
+(3) the statewide Toward Zero Deaths coordinator;
+
+(4) a regional coordinator from the Toward Zero Deaths program;
+
+(5) the chief of the State Patrol or a designee;
+
+(6) the state traffic safety engineer in the Department of Transportation or a designee;
+
+(7) a law enforcement liaison from the Department of Public Safety;
+
+(8) a representative from the Department of Human Services;
+
+(9) a representative from the Department of Education;
+
+(10) a representative from the Council on Disability;
+
+(11) a representative for Tribal governments;
+
+(12) a representative from the Center for Transportation Studies at the University of Minnesota;
+
+(13) a representative from the Minnesota Chiefs of Police Association;
+
+(14) a representative from the Minnesota Sheriffs' Association;
+
+(15) a representative from the Minnesota Safety Council;
+
+(16) a representative from AAA Minnesota;
+
+(17) a representative from the Minnesota Trucking Association;
+
+(18) a representative from the Insurance Federation of Minnesota;
+
+(19) a representative from the Association of Minnesota Counties;
+
+(20) a representative from the League of Minnesota Cities;
+
+(21) the American Bar Association State Judicial Outreach Liaison;
+
+(22) a representative from the City Engineers Association of Minnesota;
+
+(23) a representative from the Minnesota County Engineers Association;
+
+(24) a representative from the Bicycle Alliance of Minnesota;
+
+(25) two individuals representing vulnerable road users, including pedestrians, bicyclists, and other operators of a personal conveyance;
+
+(26) a representative from Minnesota Operation Lifesaver;
+
+(27) a representative from the Minnesota Driver and Traffic Safety Education Association;
+
+(28) a representative from the Minnesota Association for Pupil Transportation;
+
+(29) a representative from the State Trauma Advisory Council;
+
+(30) a person representing metropolitan planning organizations; and
+
+(31) a person representing contractors engaged in construction and maintenance of highways and other infrastructure.
+
+(b) The commissioners of public safety and transportation must jointly appoint the advisory council members under paragraph (a), clauses (11), (25), (30), and (31).
+
+### Subd. 4. Duties.
+
+The advisory council must:
+
+(1) advise the governor and heads of state departments and agencies on policies, programs, and services affecting traffic safety;
+
+(2) advise the appropriate representatives of state departments on the activities of the Toward Zero Deaths program, including but not limited to educating the public about traffic safety;
+
+(3) encourage state departments and other agencies to conduct needed research in the field of traffic safety;
+
+(4) review recommendations of the subcommittees and working groups;
+
+(5) review and comment on all grants dealing with traffic safety and on the development and implementation of state and local traffic safety plans; and
+
+(6) make recommendations on safe road zone safety measures under section 169.065 .
+
+### Subd. 5. Administration.
+
+(a) The Office of Traffic Safety in the Department of Public Safety, in cooperation with the Departments of Transportation and Health, must serve as the host agency for the advisory council and must manage the administrative and operational aspects of the advisory council's activities. The commissioner of public safety must perform financial management on behalf of the council.
+
+(b) The advisory council must meet no less than four times per year, or more frequently as determined by the chair, a vice chair, or a majority of the council members. The advisory council is subject to chapter 13D.
+
+(c) The chair must regularly report to the respective commissioners on the activities of the advisory council and on the state of traffic safety in Minnesota.
+
+(d) The terms, compensation, and appointment of members are governed by section 15.059 .
+
+(e) The advisory council may appoint subcommittees and working groups. Subcommittees must consist of council members. Working groups may include nonmembers. Nonmembers on working groups must be compensated pursuant to section 15.059, subdivision 3 , only for expenses incurred for working group activities.
+
+### History:
+
+2023 c 68 art 4 s 2
 
 ## 4.077 ST. PAUL LANDMARK AUTHORITY.
 
