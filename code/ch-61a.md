@@ -466,11 +466,13 @@ The commissioner may adopt rules pursuant to chapter 14 to further implement and
 
 ## 61A.031 SUICIDE PROVISIONS.
 
-The sanity or insanity of a person shall not be a factor in determining whether a person committed suicide within the terms of an individual or group life insurance policy regulating the payment of benefits in the event of the insured's suicide. This section shall not be construed to alter present law but is intended to clarify present law.
+(a) The sanity or insanity of a person shall not be a factor in determining whether a person committed suicide within the terms of an individual or group life insurance policy regulating the payment of benefits in the event of the insured's suicide. This paragraph shall not be construed to alter present law but is intended to clarify present law.
+
+(b) A life insurance policy or certificate issued or delivered in this state may exclude or restrict liability for any death benefit in the event the insured dies as a result of suicide within one year from the date of the issue of the policy or certificate. Any exclusion or restriction shall be clearly stated in the policy or certificate. Any life insurance policy or certificate which contains any exclusion or restriction under this paragraph shall also provide that in the event any death benefit is denied because the insured dies as a result of suicide within one year from the date of issue of the policy or certificate, the insurer shall refund all premiums paid for coverage providing the denied death benefit on the insured.
 
 ### History:
 
-1981 c 286 s 1
+1981 c 286 s 1 ; 2023 c 57 art 2 s 4
 
 ## 61A.04 SPENDTHRIFT PROVISIONS.
 
@@ -2674,7 +2676,7 @@ EVIDENCE OF INSURABILITY: This means proof that you are an acceptable risk. You 
 
 INCONTESTABLE CLAUSE: This says that after two years, depending on the policy or insurer, the life insurer will not resist a claim because you made a false or incomplete statement when you applied for the policy. For the early years, though, if there are wrong answers on the application and the insurer finds out about them, the insurer can deny a claim as if the policy had never existed.
 
-SUICIDE CLAUSE: This says that if you commit suicide after being insured for less than two years, depending on the policy and insurer, your beneficiaries will receive only a refund of the premiums that were paid.
+SUICIDE CLAUSE: This says that if you complete suicide after being insured for less than one year, depending on the policy and insurer, your beneficiaries will receive only a refund of the premiums that were paid.
 
 ### Subd. 4. Printing of notices.
 
@@ -2682,7 +2684,7 @@ The notices in subdivisions 1 and 2 must be reproduced in their entirety on one 
 
 ### History:
 
-1996 c 446 art 1 s 20 ; 1999 c 177 s 35
+1996 c 446 art 1 s 20 ; 1999 c 177 s 35 ; 2023 c 57 art 2 s 5
 
 ## LIFE INSURANCE POLICY ILLUSTRATIONS
 
