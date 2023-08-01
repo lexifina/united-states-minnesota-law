@@ -214,9 +214,13 @@ For the purposes of sections 62D.01 to 62D.30 , unless the context clearly indic
 
 "Affiliate" means a person or entity controlling, controlled by, or under common control with the person or entity.
 
+### Subd. 17. Preventive items and services.
+
+"Preventive items and services" has the meaning given in section 62Q.46, subdivision 1 , paragraph (a).
+
 ### History:
 
-1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4 ; 2019 c 50 art 1 s 17
+1973 c 670 s 2 ; 1974 c 284 s 1 ; 1977 c 305 s 45 ; 1981 c 122 s 1 ; 1983 c 205 s 1 ,2; 1983 c 289 s 114 subd 1; 1984 c 464 s 8 -11; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1987 c 384 art 2 s 1 ; 1988 c 612 s 1 ,2; 1989 c 304 s 137 ; 1990 c 538 s 12 ,13; 1993 c 50 s 1 ; 1994 c 625 art 8 s 5 ; 1995 c 234 art 7 s 6 ; 1995 c 258 s 39 ; 1996 c 305 art 1 s 18 ; 1997 c 205 s 1 ; 1997 c 225 art 2 s 6 ; 2002 c 387 s 2 ; 2017 c 2 art 2 s 4 ; 2019 c 50 art 1 s 17 ; 2023 c 57 art 2 s 16
 
 ## 62D.03 ESTABLISHMENT OF HEALTH MAINTENANCE ORGANIZATIONS.
 
@@ -858,11 +862,11 @@ A health maintenance contract may contain enrollee cost-sharing provisions as sp
 
 ### Subd. 2. Co-payments.
 
-A health maintenance contract may impose a co-payment and coinsurance consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a .
+A health maintenance contract may impose a co-payment and coinsurance consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a , and for items and services that are not preventive items and services.
 
 ### Subd. 3. Deductibles.
 
-A health maintenance contract may impose a deductible consistent with the provisions of the Affordable Care Act as defined under section 62A.011, subdivision 1a .
+A health maintenance contract must not impose a deductible for preventive items and services.
 
 ### Subd. 4. Annual out-of-pocket maximums.
 
@@ -870,7 +874,7 @@ A health maintenance contract may impose an annual out-of-pocket maximum consist
 
 ### Subd. 5. Exceptions.
 
-No co-payments or deductibles may be imposed on preventive health care services consistent with the provisions of the Affordable Care Act as defined under section 62A.011 , subdivision 1a.
+Co-payments or deductibles must not be imposed on preventive items and services.
 
 ### Subd. 6. Public programs.
 
@@ -878,7 +882,7 @@ This section does not apply to the prepaid medical assistance program, the Minne
 
 ### History:
 
-2002 c 387 s 3 ; 1Sp2003 c 14 art 7 s 8 ,9; 2013 c 84 art 1 s 35
+2002 c 387 s 3 ; 1Sp2003 c 14 art 7 s 8 ,9; 2013 c 84 art 1 s 35 ; 2023 c 57 art 2 s 17 -19
 
 ## 62D.10 PROVISIONS APPLICABLE TO ALL HEALTH PLANS.
 
