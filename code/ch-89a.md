@@ -174,7 +174,7 @@ The council shall employ an executive director who shall have the authority to e
 
 ### Subd. 5. Membership regulation.
 
-Terms, compensation, nomination, appointment, and removal of council members are governed by section 15.059 .
+Terms, compensation, nomination, appointment, and removal of council members are governed by section 15.059 , except that a council member may be compensated at the rate of up to $125 a day.
 
 ### Subd. 6. Biennial report.
 
@@ -186,7 +186,7 @@ The council must report to the governor and to the legislative committees and di
 
 ### History:
 
-1995 c 220 s 80 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1998 c 401 s 30 ; 1999 c 231 s 116 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 286 art 8 s 8 ; 2014 c 289 s 32 ,33
+1995 c 220 s 80 ,141,142; 1995 c 263 s 12 ; 1996 c 351 s 1 ; 1998 c 401 s 30 ; 1999 c 231 s 116 ,191; 1Sp2001 c 2 s 151 ; 2002 c 379 art 1 s 108 ; 2014 c 286 art 8 s 8 ; 2014 c 289 s 32 ,33; 2023 c 60 art 4 s 35
 
 ## 89A.04 PARTNERSHIP.
 
@@ -424,8 +424,8 @@ Implementation of this chapter is subject to biennial appropriations of the legi
 
 ## 89A.11 SUNSET.
 
-Sections 89A.01 ; 89A.02 ; 89A.03 ; 89A.04 ; 89A.05 ; 89A.06 ; 89A.07 ; 89A.08 ; 89A.09 ; 89A.10 ; 89A.105 ; and 89A.11 expire June 30, 2028.
+Sections 89A.01 ; 89A.02 ; 89A.03 ; 89A.04 ; 89A.05 ; 89A.06 ; 89A.07 ; 89A.08 ; 89A.09 ; 89A.10 ; 89A.105 ; and 89A.11 expire June 30, 2033.
 
 ### History:
 
-2002 c 379 art 1 s 28 ; 2007 c 57 art 1 s 75 ; 2014 c 289 s 47 ; 1Sp2021 c 6 art 2 s 45
+2002 c 379 art 1 s 28 ; 2007 c 57 art 1 s 75 ; 2014 c 289 s 47 ; 1Sp2021 c 6 art 2 s 45 ; 2023 c 60 art 4 s 36
