@@ -188,17 +188,19 @@ Ex1971 c 32 s 11 ; 1973 c 5 s 1 ; 1973 c 254 s 3 ; 1973 c 349 s 2 ; 1973 c 582 s
 
 ### Subdivision 1. Salary limits.
 
-The governor or other appropriate appointing authority shall set the salary rates for positions listed in this section within the salary limits listed in subdivisions 2 to 4. The governor's or other appointing authority's action is subject to approval of the Legislative Coordinating Commission and the legislature as provided by subdivision 5 and section 3.855 .
+The appropriate appointing authority shall set the salary rates for positions listed in this section based upon the salaries prescribed by the Compensation Council established under section 15A.082 .
 
-### Subd. 2. Group I salary limits.
+### Subd. 2. Agency head salaries.
 
-The salary for a position listed in this subdivision shall not exceed 133 percent of the salary of the governor. This limit must be adjusted annually on January 1. The new limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all urban consumers from October of the second prior year to October of the immediately prior year. The commissioner of management and budget must publish the limit on the department's website. This subdivision applies to the following positions:
+The salary for a position listed in this subdivision shall be determined by the Compensation Council under section 15A.082 . The commissioner of management and budget must publish the salaries on the department's website. This subdivision applies to the following positions:
 
 Commissioner of administration;
 
 Commissioner of agriculture;
 
 Commissioner of education;
+
+Commissioner of children, youth, and families;
 
 Commissioner of commerce;
 
@@ -207,6 +209,8 @@ Commissioner of corrections;
 Commissioner of health;
 
 Commissioner, Minnesota Office of Higher Education;
+
+Commissioner, Minnesota IT Services;
 
 Commissioner, Housing Finance Agency;
 
@@ -228,15 +232,13 @@ Commissioner of revenue;
 
 Commissioner of employment and economic development;
 
-Commissioner of transportation; and
+Commissioner of transportation;
 
-Commissioner of veterans affairs.
+Commissioner of veterans affairs;
 
-### Subd. 3. Group II salary limits.
+Executive director of the Gambling Control Board;
 
-The salary for a position listed in this subdivision shall not exceed 120 percent of the salary of the governor. This limit must be adjusted annually on January 1. The new limit must equal the limit for the prior year increased by the percentage increase, if any, in the Consumer Price Index for all urban consumers from October of the second prior year to October of the immediately prior year. The commissioner of management and budget must publish the limit on the department's website. This subdivision applies to the following positions:
-
-Executive director of Gambling Control Board;
+Executive director of the Minnesota State Lottery;
 
 Commissioner of Iron Range resources and rehabilitation;
 
@@ -248,53 +250,65 @@ Ombudsperson for corrections;
 
 Chair, Metropolitan Council;
 
+Chair, Metropolitan Airports Commission;
+
 School trust lands director;
 
 Executive director of pari-mutuel racing; and
 
 Commissioner, Public Utilities Commission.
 
-### Subd. 4. Group III salary limits.
+[See Note.]
 
-The salary for a position in this subdivision may not exceed 25 percent of the salary of the governor:
+### Subd. 3.
 
-Chair, Metropolitan Airports Commission.
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
-### Subd. 5. Determining individual salaries.
+### Subd. 4.
 
-(a) The governor or other appointing authority may submit to the Legislative Coordinating Commission recommendations for salaries within the salary limits for the positions listed in subdivisions 2 to 4. Before recommending a salary, the governor or other appointing authority must consult with the commissioner of management and budget concerning the salary. In recommending a salary, the governor or other appointing authority shall consider the criteria established in section 43A.18, subdivision 8 , and the performance of individual incumbents. The performance evaluation must include a review of an incumbent's progress toward attainment of affirmative action goals. The governor or other appointing authority shall establish an objective system for quantifying knowledge, abilities, duties, responsibilities, and accountabilities, and in determining recommendations rate each position by this system.
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
-(b) Before the governor or other appointing authority's recommended salaries take effect, the recommendations must be reviewed and approved, rejected, or modified by the Legislative Coordinating Commission and the legislature under section 3.855, subdivisions 2 and 3 .
+### Subd. 5.
 
-(c) The governor or other appointing authority may propose additions or deletions of positions from those listed in subdivisions 2 to 4.
-
-(d) The governor or other appointing authority shall set the initial salary of a head of a new agency or a chair of a new metropolitan board or commission whose salary is not specifically prescribed by law after consultation with the commissioner, whose recommendation is advisory only. The amount of the new salary must be comparable to the salary of an agency head or commission chair having similar duties and responsibilities.
-
-(e) The salary of a newly appointed head of an agency or chair of a metropolitan agency listed in subdivisions 2 to 4 may be increased or decreased by the governor or other appointing authority from the salary previously set for that position within 30 days of the new appointment after consultation with the commissioner. If the appointing authority increases a salary under this paragraph, the appointing authority shall submit the new salary to the Legislative Coordinating Commission and the full legislature for approval, modification, or rejection under section 3.855, subdivisions 2 and 3 .
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### History:
 
-2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1 ; 2015 c 3 s 2 ,3; 2016 c 173 s 7 ; 2017 c 94 art 7 s 5 ; 1Sp2019 c 5 art 3 s 2
+2Sp1997 c 3 s 5 ; 1998 c 351 s 1 ; 2000 c 501 s 1 ,2; 1Sp2001 c 4 art 6 s 6 ; 1Sp2001 c 10 art 2 s 18 ,19; 2003 c 130 s 12 ; 1Sp2003 c 2 art 5 s 1 ; 1Sp2003 c 4 s 1 ; 2004 c 206 s 6 ; 2005 c 55 s 3 ; 2005 c 56 s 1 ; 2005 c 107 art 2 s 60 ; 2008 c 204 s 3 ,42; 2008 c 363 art 13 s 15 ,16; 2009 c 101 art 2 s 23 ,109; 2012 c 249 s 1 ; 2013 c 99 art 2 s 29 ; 2013 c 125 art 1 s 8 ; 2013 c 142 art 6 s 2 -5; 2013 c 99 art 2 s 29; 2014 c 151 s 1 ; 2015 c 3 s 2 ,3; 2016 c 173 s 7 ; 2017 c 94 art 7 s 5 ; 1Sp2019 c 5 art 3 s 2 ; 2023 c 62 art 2 s 37 ,38; 2023 c 70 art 12 s 5
+
+NOTE: The amendment to subdivision 2 by Laws 2023, chapter 70, article 12, section 5, is effective July 1, 2024. Laws 2023, chapter 70, article 12, section 5, the effective date.
 
 ## 15A.082 COMPENSATION COUNCIL.
 
 ### Subdivision 1. Creation.
 
-A Compensation Council is created each odd-numbered year to assist the legislature in establishing the compensation of constitutional officers, justices of the supreme court, judges of the court of appeals and district court, and the heads of state and metropolitan agencies included in section 15A.0815 .
+A Compensation Council is created each odd-numbered year to establish the compensation of constitutional officers and the heads of state and metropolitan agencies identified in section 15A.0815 , and to assist the legislature in establishing the compensation of justices of the supreme court and judges of the court of appeals and district court.
 
 ### Subd. 2. Membership.
 
-The Compensation Council consists of 16 members: eight nonjudges appointed by the chief justice of the supreme court, of whom no more than four may belong to the same political party; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members appointed by the governor or the chief justice shall be as provided in section 15.059, subdivisions 3 and 4 . The Legislative Coordinating Commission shall provide the council with administrative and support services.
+(a) The Compensation Council consists of the following members: eight nonjudges appointed by the chief justice of the supreme court, of whom no more than four may belong to the same political party; and one member from each congressional district appointed by the governor, of whom no more than four may belong to the same political party. The speaker and minority leader of the house of representatives must each appoint two members. The majority leader and minority leader of the senate must each appoint two members. Appointments must be made after the first Monday in January and before January 15. The compensation and removal of members shall be as provided in section 15.059, subdivisions 3 and 4 . Members continue to serve until new members are appointed. Members appointed by the governor may not vote on the salary of the governor. The Legislative Coordinating Commission shall provide the council with administrative and support services. The commissioner of management and budget must provide analytical and policy support to the council related to the compensation of agency heads. The provision of analytical and policy support under this subdivision shall not be considered ex parte communication under subdivision 7.
 
-### Subd. 3. Submission of recommendations.
+(b) Members appointed under paragraph (a) may not be a:
 
-(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for constitutional officers, justices of the supreme court, and judges of the court of appeals and district court. The recommended salary for each other office must take effect on the first Monday in January of the next odd-numbered year, with no more than one adjustment, to take effect on January 1 of the year after that. The salary recommendations for judges and constitutional officers take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
+(1) current or former judge;
 
-(b) The council shall also submit to the speaker of the house and the president of the senate recommendations for the salary ranges of the heads of state and metropolitan agencies, to be effective retroactively from January 1 of that year if enacted into law. The recommendations shall include the appropriate group in section 15A.0815 to which each agency head should be assigned and the appropriate limitation on the maximum range of the salaries of the agency heads in each group, expressed as a percentage of the salary of the governor.
+(2) current lobbyist registered under Minnesota law;
+
+(3) current employee in the judicial, legislative, or executive branch of state government;
+
+(4) current or former governor, lieutenant governor, attorney general, secretary of state, or state auditor; or
+
+(5) current or former legislator, or the spouse of a current legislator.
+
+### Subd. 3. Submission of recommendations and determination.
+
+(a) By April 1 in each odd-numbered year, the Compensation Council shall submit to the speaker of the house and the president of the senate salary recommendations for justices of the supreme court, and judges of the court of appeals and district court. The recommended salaries take effect on July 1 of that year and July 1 of the subsequent even-numbered year and at whatever interval the council recommends thereafter, unless the legislature by law provides otherwise. The salary recommendations take effect if an appropriation of money to pay the recommended salaries is enacted after the recommendations are submitted and before their effective date. Recommendations may be expressly modified or rejected.
+
+(b) By April 1 in each odd-numbered year, the Compensation Council must prescribe salaries for constitutional officers, and for the agency and metropolitan agency heads identified in section 15A.0815 . The prescribed salary for each office must take effect July 1 of that year and July 1 of the subsequent even-numbered year and at whatever interval the council determines thereafter, unless the legislature by law provides otherwise. An appropriation by the legislature to fund the relevant office, branch, or agency of an amount sufficient to pay the salaries prescribed by the council constitutes a prescription by law as provided in the Minnesota Constitution, article V, sections 4 and 5.
 
 ### Subd. 4. Criteria.
 
-In making compensation recommendations, the council shall consider the amount of compensation paid in government service and the private sector to persons with similar qualifications, the amount of compensation needed to attract and retain experienced and competent persons, and the ability of the state to pay the recommended compensation.
+In making compensation recommendations and determinations, the council shall consider the amount of compensation paid in government service and the private sector to persons with similar qualifications, the amount of compensation needed to attract and retain experienced and competent persons, and the ability of the state to pay the recommended compensation.
 
 ### Subd. 4a. Constitutional officers.
 
@@ -308,9 +322,13 @@ No constitutional officer whose compensation is set under this section may recei
 
 Each Compensation Council shall expire upon submission of the recommendations required by subdivision 3.
 
+### Subd. 7. No ex parte communications.
+
+Members may not have any communication with a constitutional officer, a head of a state agency, or member of the judiciary during the period after the first meeting is convened under this section and the date the prescribed and recommended salaries are submitted under subdivision 3.
+
 ### History:
 
-1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6
+1983 c 299 s 8 ; 1984 c 654 art 2 s 42 ; 1Sp1985 c 13 s 93 ,94; 1988 c 686 art 1 s 43 ; 1991 c 22 s 1 ; 1991 c 345 art 1 s 51 ; 1992 c 592 s 4 ; 1994 c 560 art 2 s 7 ,8; 1994 c 628 art 1 s 2 ; 1995 c 236 s 1 ; 2Sp1997 c 3 s 18 ; 1998 c 254 art 2 s 4 ,5; 2013 c 124 s 3 -6; 2013 c 142 art 6 s 6 -8; 2014 c 312 art 4 s 4 -6; 2023 c 62 art 2 s 39 -43
 
 ## 15A.0825 LEGISLATIVE SALARY COUNCIL.
 
@@ -334,23 +352,25 @@ Each Compensation Council shall expire upon submission of the recommendations re
 
 (3) a current employee of the legislature;
 
-(4) a current or former judge; or
+(4) a current or former judge;
 
-(5) a current or former governor, lieutenant governor, attorney general, secretary of state, or state auditor.
+(5) a current or former governor, lieutenant governor, attorney general, secretary of state, or state auditor; or
 
-### Subd. 2. Initial appointment; convening authority; first meeting.
+(6) a current employee of an entity in the executive or judicial branch.
 
-Appointing authorities must make their initial appointments by January 2, 2017. The governor shall designate one member to convene and chair the first meeting of the council. The first meeting must be before January 15, 2017. At its first meeting, the council must elect a chair from among its members. Members that reside in an even-numbered congressional district serve a first term ending January 15, 2019. Members residing in an odd-numbered congressional district serve a first term ending January 15, 2021.
+### Subd. 2. Appointments; convening authority; first meeting in odd-numbered year.
+
+Appointing authorities must make their appointments after the first Monday in January and before January 15 in each odd-numbered year. Appointing authorities who determine that a vacancy exists under subdivision 3, paragraph (b), must make an appointment to fill that vacancy by January 15 in each odd-numbered year. The governor shall designate one member to convene and chair the first meeting of the council, that must occur by February 15 of each odd-numbered year. At its first meeting, the council must elect a chair from among its members.
 
 ### Subd. 3. Terms.
 
-(a) Except for initial terms and for the first term following redistricting, a term is four years or until new appointments are made after congressional redistricting as provided in subdivision 4. Members may serve no more than two full terms or portions of two consecutive terms.
+(a) Except for the first term following redistricting, a term is four years or until new appointments are made after congressional redistricting as provided in subdivision 4. Members may serve no more than two full terms or portions of two consecutive terms.
 
 (b) If a member ceases to reside in the congressional district that the member resided in at the time of appointment as a result of moving or redistricting, the appointing authority who appointed the member must appoint a replacement who resides in the congressional district to serve the unexpired term.
 
 ### Subd. 4. Appointments following redistricting.
 
-Appointing authorities shall make appointments within three months after a congressional redistricting plan is adopted. Members that reside in an even-numbered district shall be appointed to a term of two years following redistricting. Members that reside in an odd-numbered district shall be appointed to a term of four years following redistricting.
+Appointing authorities shall make appointments after a congressional redistricting plan is adopted. Appointing authorities shall make appointments in accordance with the timing requirements in subdivision 2. Members that reside in an even-numbered district shall be appointed to a term of two years following redistricting. Members that reside in an odd-numbered district shall be appointed to a term of four years following redistricting.
 
 ### Subd. 5. Removal; vacancies.
 
@@ -370,7 +390,7 @@ The council shall elect a chair from among its members.
 
 ### Subd. 9. Staffing.
 
-The Legislative Coordinating Commission shall provide administrative and support services for the council.
+The Legislative Coordinating Commission shall provide administrative and support services for the council. The provision of administrative and support services under this subdivision shall not be considered ex parte communication under subdivision 10.
 
 ### Subd. 10. No ex parte communications.
 
@@ -378,7 +398,7 @@ Members may not have any communication with a member of the legislature during t
 
 ### History:
 
-2014 c 282 s 1 ; 2017 c 40 art 1 s 3
+2014 c 282 s 1 ; 2017 c 40 art 1 s 3 ; 2023 c 62 art 2 s 44 -48
 
 ## 15A.083 SALARIES FOR POSITIONS IN THE JUDICIAL BRANCH.
 
