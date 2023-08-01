@@ -426,11 +426,11 @@ This section shall not render it illegal to resist by legal proceedings the peti
 
 ### Subd. 4. Sanction.
 
-Any person included within subdivision 1 who fails to cooperate with the commissioner, or any person who obstructs or interferes with the commissioner in the conduct of any delinquency proceeding or any investigation preliminary or incidental thereto, may be fined not more than $10,000 or imprisoned in the county jail not more than one year or both.
+Any person included within subdivision 1 who fails to cooperate with the commissioner, or any person who obstructs or interferes with the commissioner in the conduct of any delinquency proceeding or any investigation preliminary or incidental thereto, may be fined not more than $10,000 or imprisoned in the county jail not more than 364 days or both.
 
 ### History:
 
-1969 c 708 s 7 ; 1984 c 628 art 3 s 11 ; 1986 c 444
+1969 c 708 s 7 ; 1984 c 628 art 3 s 11 ; 1986 c 444; 2023 c 52 art 6 s 16
 
 60B.08 [Repealed, 1991 c 326 s 27 ]
 
@@ -556,11 +556,11 @@ If at any time it appears to the court that any person whose interest is or will
 
 ### Subd. 5. Sanctions.
 
-Any person having possession or custody of and refusing to deliver any of the property, books, accounts, documents, or other records of an insurer against which a seizure order or a summary order has been issued by the commissioner or by the court, may be fined not more than $20,000 or imprisoned in the county jail for not more than one year or both.
+Any person having possession or custody of and refusing to deliver any of the property, books, accounts, documents, or other records of an insurer against which a seizure order or a summary order has been issued by the commissioner or by the court, may be fined not more than $20,000 or imprisoned in the county jail for not more than 364 days or both.
 
 ### History:
 
-1969 c 708 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82
+1969 c 708 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 2023 c 52 art 6 s 16
 
 ## 60B.15 GROUNDS FOR REHABILITATION.
 
