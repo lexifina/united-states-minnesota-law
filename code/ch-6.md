@@ -424,17 +424,23 @@ Copies of the written report of the state auditor on the financial condition and
 
 [Repealed, 1987 c 404 s 191 ]
 
-### Subd. 3. Report to commissioner of revenue.
+### Subd. 3. Reports to commissioner of revenue.
 
-The state auditor shall file with the commissioner of revenue a financial compliance report certifying for each relief association:
+(a) On or before September 15, November 1, March 1, and June 1, the state auditor must file with the commissioner of revenue a financial compliance report certifying for each relief association:
 
 (1) the completion of the annual financial report required under section 424A.014 and the auditing or certification of those financial reports under subdivision 1; and
 
 (2) the receipt of any actuarial valuations required under section 424A.093 or Laws 2013, chapter 111, article 5, sections 31 to 42.
 
+(b) The commissioner of revenue shall prescribe the content, format, and manner of the financial compliance reports required by paragraph (a), pursuant to section 270C.30 .
+
+[See Note.]
+
 ### History:
 
-1986 c 359 s 2 ; 2013 c 111 art 5 s 1 ,2,80; 1Sp2019 c 6 art 22 s 1
+1986 c 359 s 2 ; 2013 c 111 art 5 s 1 ,2,80; 1Sp2019 c 6 art 22 s 1 ; 2023 c 64 art 17 s 1
+
+NOTE: The amendment to subdivision 3 by Laws 2023, chapter 64, article 17, section 1, is effective for aids payable in calendar year 2024 and thereafter. Laws 2023, chapter 64, article 17, section 1, the effective date.
 
 ## 6.496 VOLUNTEER FIREFIGHTER RELIEF ASSOCIATIONS; STATE BOARD OF INVESTMENT OPTIONS.
 
@@ -1022,13 +1028,11 @@ If a local government unit, through a cooperative program under this section, ga
 
 ### Subd. 4. Appropriation.
 
-(a) The amount necessary to fund obligations under subdivision 2 is annually appropriated from the general fund to the commissioner of revenue.
-
-(b) The sum of $6,000 in fiscal year 2011 and $2,000 in each fiscal year thereafter is annually appropriated from the general fund to the state auditor to carry out the auditor's responsibilities under sections 6.90 to 6.91 .
+The amount necessary to fund obligations under subdivision 2 is annually appropriated from the general fund to the commissioner of revenue.
 
 ### History:
 
-2010 c 389 art 2 s 2
+2010 c 389 art 2 s 2 ; 2023 c 62 art 1 s 49
 
 ## 6.92 LITIGATION EXPENSES; LEGISLATIVE REPORT.
 
