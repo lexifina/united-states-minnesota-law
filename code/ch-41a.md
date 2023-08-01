@@ -70,7 +70,9 @@ SIDING PRODUCTION INCENTIVE
 
 41A.20 | SIDING PRODUCTION INCENTIVE.
 
-41A.21 | ORIENTED STRAND BOARD PRODUCTION INCENTIVE.
+41A.21 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
+
+41A.30 | SUSTAINABLE AVIATION FUEL; TAX CREDITS.
 
 ## MINNESOTA AGRICULTURAL AND ECONOMIC DEVELOPMENT BOARD
 
@@ -600,9 +602,9 @@ The commissioner must allocate appropriated funds as provided by law, develop co
 
 Grant projects may continue for up to three years. Multiyear projects must be reevaluated by the commissioner before second- and third-year funding is approved. A project is limited to one grant for its funding.
 
-### Subd. 4. Sunset.
+### Subd. 4.
 
-This section expires on June 30, 2025.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### History:
 
@@ -648,11 +650,13 @@ The agriculture research, education, extension, and technology transfer grant pr
 
 (6) a person representing an association of primary manufacturers of forest products;
 
-(7) a person representing organic or sustainable agriculture; and
+(7) a person representing organic or sustainable agriculture;
 
-(8) a person representing statewide environment and natural resource conservation organizations.
+(8) a person representing statewide environment and natural resource conservation organizations; and
 
-(b) Members under paragraph (a), clauses (1) to (3) and (5), shall be chosen by their respective organizations.
+(9) a person representing the interests of Minnesota Tribal governments as defined in section 10.65, subdivision 2 , paragraph (a), clause (4).
+
+(b) Members under paragraph (a), clauses (1) to (3) and (5), shall be chosen by their respective organizations. The member under paragraph (a), clause (9), may be appointed by the Minnesota Indian Affairs Council at the council's discretion.
 
 ### Subd. 3. Account.
 
@@ -660,7 +664,7 @@ An agriculture research, education, extension, and technology transfer account i
 
 ### History:
 
-1Sp2015 c 4 art 2 s 56 ; 2016 c 184 s 7 ; 2016 c 189 art 2 s 11
+1Sp2015 c 4 art 2 s 56 ; 2016 c 184 s 7 ; 2016 c 189 art 2 s 11 ; 2023 c 43 art 2 s 124
 
 ## BIOINCENTIVE PROGRAMS
 
@@ -950,11 +954,11 @@ All forestry-derived cellulosic biomass used for biomass thermal production must
 
 ## 41A.19 REPORT; INCENTIVE PROGRAMS.
 
-By January 15 each year, the commissioner shall report on the incentive programs under sections 41A.16 , 41A.17 , 41A.18 , 41A.20 , and 41A.21 to the legislative committees with jurisdiction over environment and agriculture policy and finance. The report shall include information on production and incentive expenditures under the programs.
+By January 15 each year, the commissioner shall report on the incentive programs under sections 41A.16 , 41A.17 , 41A.18 , and 41A.20 to the legislative committees with jurisdiction over environment and agriculture policy and finance. The report shall include information on production and incentive expenditures under the programs.
 
 ### History:
 
-1Sp2015 c 4 art 2 s 61 ; 1Sp2021 c 14 art 11 s 8
+1Sp2015 c 4 art 2 s 61 ; 1Sp2021 c 14 art 11 s 8 ; 2023 c 43 art 2 s 125
 
 ## SIDING PRODUCTION INCENTIVE
 
@@ -1004,52 +1008,116 @@ Forest resources that come from land parcels greater than 160 acres must be cert
 
 2016 c 189 art 2 s 22 ; 2017 c 88 art 2 s 59
 
-## 41A.21 ORIENTED STRAND BOARD PRODUCTION INCENTIVE.
+41A.21 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
+
+## 41A.30 SUSTAINABLE AVIATION FUEL; TAX CREDITS.
 
 ### Subdivision 1. Definitions.
 
-(a) For the purposes of this section, the terms defined in this subdivision have the meanings given them.
+(a) For purposes of this section, the following terms have the meanings given.
 
-(b) "Commissioner" means the commissioner of agriculture.
+(b) "Aircraft" has the meaning given in section 296A.01, subdivision 3 .
 
-(c) "Forest resources" means raw wood logs and material primarily made up of cellulose, hemicellulose, or lignin, or a combination of those ingredients.
+(c) "Aviation gasoline" has the meaning given in section 296A.01, subdivision 7 .
 
-(d) "Oriented strand board" or "OSB" means a material manufactured into panels using forest resources.
+(d) "Commissioner" means the commissioner of agriculture.
 
-### Subd. 2. Eligibility.
+(e) "Jet fuel" has the meaning given in section 296A.01, subdivision 8 .
 
-(a) A facility eligible for payment under this section must source at least 80 percent of its forest resources raw materials from Minnesota. The facility must be located in Minnesota; must begin construction activities by December 31, 2023, for a specific location; must have produced at least one OSB square foot on a 3/8-inch nominal basis at a specific location by June 30, 2026; and must not begin operating before January 1, 2022. Eligible facilities must be new OSB construction sites with total capital investment in excess of $250,000,000. Eligible OSB production facilities must produce at least 50,000,000 OSB square feet on a 3/8-inch nominal basis of OSB each quarter. At least one product produced at the facility should be a wood-based wall or roof structural sheathing panel that has an integrated, cellulose-based paper overlay that serves as a water resistive barrier.
+(f) "Qualifying taxpayer" means a taxpayer, as defined in section 290.01, subdivision 6, that is engaged in the business of:
 
-(b) No payments shall be made for OSB production that occurs after June 30, 2036, for those eligible producers under paragraph (a).
+(1) producing sustainable aviation fuel; or
 
-(c) An eligible producer of OSB shall not transfer the producer's eligibility for payments under this section to a facility at a different location.
+(2) blending sustainable aviation fuel with aviation gasoline or jet fuel.
 
-(d) A producer that ceases production for any reason is ineligible to receive payments under this section until the producer resumes production.
+(g) "Sustainable aviation fuel" means liquid fuel that:
 
-### Subd. 3. Payment amounts; limits.
+(1) is derived from biomass, as defined in section 41A.15, subdivision 2e ;
 
-(a) The commissioner shall make payments to eligible producers of OSB. The amount of the payment for each eligible producer's annual production is $7.50 per 1,000 OSB square feet on a 3/8-inch nominal basis of OSB produced at a specific location for ten years starting after the first calendar year in which production begins.
+(2) is not derived from palm fatty acid distillates; and
 
-(b) Total payments under this section to an eligible OSB producer in a fiscal year may not exceed the amount necessary for 400,000,000 OSB square feet on a 3/8-inch nominal basis of OSB produced. Total payments under this section to all eligible OSB producers in a fiscal year may not exceed the amount necessary for 400,000,000 OSB square feet on a 3/8-inch nominal basis of OSB produced. If the total amount for which all producers are eligible in a quarter exceeds the amount available for payments, the commissioner shall make the payments on a pro rata basis.
+(3) achieves at least a 50 percent life cycle greenhouse gas emissions reduction in comparison with petroleum-based aviation gasoline, aviation turbine fuel, and jet fuel as determined by a test that shows:
 
-(c) For purposes of this section, an entity that holds a controlling interest in more than one OSB facility is considered a single eligible producer.
+(i) that the fuel production pathway achieves at least a 50 percent life cycle greenhouse gas emissions reduction in comparison with petroleum-based aviation gasoline, aviation turbine fuel, and jet fuel utilizing the most recent version of Argonne National Laboratory's Greenhouse Gases, Regulated Emissions, and Energy Use in Technologies (GREET) model that accounts for reduced emissions throughout the fuel production process; or
 
-### Subd. 4. Forest resources requirements.
+(ii) that the fuel production pathway achieves at least a 50 percent reduction of the aggregate attributional core life cycle emissions and the positive induced land use change values under the life cycle methodology for sustainable aviation fuels adopted by the International Civil Aviation Organization with the agreement of the United States.
 
-Forest resources that are purchased to be used at the facility must be in compliance with one or more of the following: the Sustainable Forestry Initiative Fiber Sourcing Standard, the Forest Stewardship Council Chain of Custody Standard, or the Forest Stewardship Controlled Wood Standard. For forest resources that come from land parcels greater than 160 acres, all efforts must be made to procure from land that is certified by one or more of the following: the Forest Stewardship Council Forest Management Standard, the Sustainable Forestry Initiative Forest Management Standard, or the American Tree Farm System.
+### Subd. 2. Tax credit establishment.
 
-### Subd. 5. Claims.
+(a) A qualifying taxpayer may claim a tax credit against the tax due under chapter 290 equal to $1.50 for each gallon of sustainable aviation fuel that is:
 
-(a) By the last day of October, January, April, and July, each eligible OSB producer shall file a claim for payment for OSB production during the preceding three calendar months. An eligible OSB producer that files a claim under this subdivision shall include a statement of the eligible producer's total board feet of OSB produced during the quarter covered by the claim. For each claim and statement of total board feet of OSB filed under this subdivision, the board feet of OSB produced must be examined by a certified public accounting firm with a valid permit to practice under chapter 326A, in accordance with Statements on Standards for Attestation Engagements established by the American Institute of Certified Public Accountants.
+(1) produced in Minnesota or blended with aviation or gasoline or jet fuel in Minnesota; and
 
-(b) The commissioner must issue payments by November 15, February 15, May 15, and August 15. A separate payment must be made for each claim filed.
+(2) sold in Minnesota to a purchaser who certifies that the sustainable aviation fuel is for use as fuel in an aircraft departing from an airport in Minnesota.
 
-### Subd. 6. Appropriation.
+(b) The credit may be claimed only after approval and certification by the commissioner and is limited to the amount stated on the credit certificate issued under subdivision 3. A qualifying taxpayer must apply to the commissioner for certification and allocation of a credit in a form and manner prescribed by the commissioner.
 
-(a) In fiscal year 2025, a sum sufficient to make the payments required by this section, not to exceed $1,500,000, is appropriated from the general fund to the commissioner. This is a onetime appropriation.
+(c) A qualifying taxpayer may claim a credit for blending or producing sustainable aviation fuel, but not both. If sustainable aviation fuel is blended with aviation gasoline or jet fuel, the credit is allowed only for the portion of sustainable aviation fuel that is included in the blended fuel.
 
-(b) From fiscal year 2026 through fiscal year 2034, a sum sufficient to make the payments required by this section, not to exceed $3,000,000 in a fiscal year, is annually appropriated from the general fund to the commissioner.
+(d) If the amount of credit that the taxpayer is eligible to receive under this section exceeds the liability for tax under chapter 290, the commissioner of revenue must refund the excess to the taxpayer.
+
+### Subd. 3. Credit certificates.
+
+(a) A business must apply to the commissioner to be eligible for a credit certificate as a qualifying taxpayer within two months after the close of its taxable year for all sustainable aviation fuel sold under subdivision 2, paragraph (a), in the taxable year. The application must be in the form and be made under the procedures specified by the commissioner and must include:
+
+(1) evidence of production or blending in Minnesota required under subdivision 2, paragraph (a), clause (1); and
+
+(2) a purchaser's certification that the sustainable aviation fuel is for use as fuel in an aircraft departing from an airport in Minnesota, as required under subdivision 2, paragraph (a), clause (2).
+
+(b) Within 30 days of receiving an application for certification under this subdivision, the commissioner must:
+
+(1) issue a credit certificate under paragraph (c);
+
+(2) request additional information from the business; or
+
+(3) reject the application for certification.
+
+If the commissioner requests additional information from the business, the commissioner must either issue a credit certificate or reject the application within 30 days of receiving the additional information. If a business fails to submit the additional information within 30 days or if the commissioner neither issues a credit certificate within 30 days of receiving the original application or within 30 days of receiving the additional information requested, whichever is later, the application is deemed rejected.
+
+(c) A credit certificate must state:
+
+(1) the fiscal year for which the credit certificate is issued;
+
+(2) the amount of the tax credit; and
+
+(3) the taxable year for which the taxpayer may claim the tax credit under section 290.0688 .
+
+### Subd. 4. Duties.
+
+(a) The commissioner must certify qualifying taxpayers as eligible for the tax credit under subdivision 2 and issue credit certificates under subdivision 3 subject to the allocation limits under subdivision 5.
+
+(b) Notwithstanding any other law to the contrary, the commissioner must share information with the commissioner of revenue to the extent necessary to administer the provisions under this section and section 290.0688 . For credit certificates issued under subdivision 3, the commissioner must notify the commissioner of revenue of the issuance within 30 days.
+
+(c) Applications for credit certificates must be made available on the department's website by July 1 of each year identified under subdivision 5.
+
+(d) The commissioner must allocate credit certificates on a first-come, first-served basis beginning on August 1 of each year listed under subdivision 5.
+
+### Subd. 5. Allocation limits.
+
+(a) For tax credits allowed under subdivision 2, the commissioner must not issue credit certificates for more than:
+
+(1) $7,400,000 for fiscal year 2025; and
+
+(2) $2,100,000 for each of fiscal years 2026 and 2027.
+
+(b) If the entire amount authorized under paragraph (a) is not allocated in fiscal year 2025 or 2026, any remaining amount is available for allocation through fiscal year 2030 until the entire allocation has been made. The commissioner must not issue any credit certificates for fiscal years beginning after June 30, 2030, and any unallocated amounts cancel on that date.
+
+### Subd. 6. Appeals.
+
+(a) Any decision of the commissioner under this section may be challenged as a contested case under chapter 14. The contested case proceeding must be initiated within 60 days of the date of written notification by the commissioner.
+
+(b) If a taxpayer challenges a decision of the commissioner under this subdivision, upon perfection of the appeal, the commissioner must notify the commissioner of revenue of the challenge within five days.
+
+(c) Nothing in this subdivision affects the commissioner of revenue's authority to audit, review, correct, or adjust returns claiming the credit.
+
+(d) The commissioner may not hold credit amounts in reserve pending any contested case hearing under this subdivision.
+
+### Subd. 7. Expiration.
+
+This section expires for taxable years beginning after December 31, 2030.
 
 ### History:
 
-1Sp2021 c 14 art 11 s 9 ; 2022 c 95 art 2 s 24
+2023 c 68 art 3 s 1
+
+NOTE: This section, as added by Laws 2023, chapter 68, article 3, section 1, is effective for taxable years beginning after December 31, 2023, for sustainable aviation fuel sold after June 30, 2024, and before July 1, 2030. Laws 2023, chapter 68, article 3, section 1, the effective date.
