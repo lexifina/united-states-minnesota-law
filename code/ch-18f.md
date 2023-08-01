@@ -10,17 +10,17 @@ Section | Headnote
 
 18F.07 | GENETICALLY ENGINEERED AGRICULTURALLY RELATED ORGANISM PERMIT.
 
-18F.12 | RULES.
+18F.12 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 18F.13 | EXEMPTIONS.
 
 ## 18F.01 PURPOSE.
 
-The purpose of sections 18F.01 to 18F.13 is to establish permits for the release of certain genetically engineered agriculturally related organisms to protect humans and the environment from the potential for significant adverse effects of those releases.
+The purpose of sections 18F.01 to 18F.13 is to establish conditions for the release of certain genetically engineered agriculturally related organisms to protect humans and the environment from the potential for significant adverse effects of those releases.
 
 ### History:
 
-1991 c 250 s 1 ; 1994 c 454 s 1
+1991 c 250 s 1 ; 1994 c 454 s 1 ; 2023 c 43 art 2 s 42
 
 ## 18F.02 DEFINITIONS.
 
@@ -28,9 +28,9 @@ The purpose of sections 18F.01 to 18F.13 is to establish permits for the release
 
 As used in sections 18F.01 to 18F.13 , the terms defined in this section have the meanings given them.
 
-### Subd. 2. Agency.
+### Subd. 2.
 
-"Agency" means the Department of Agriculture.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 2a. Agriculturally related organism.
 
@@ -39,6 +39,10 @@ As used in sections 18F.01 to 18F.13 , the terms defined in this section have th
 ### Subd. 3. Commissioner.
 
 "Commissioner" means the commissioner of agriculture or an agent authorized by the commissioner.
+
+### Subd. 3a. Coordinated Framework.
+
+"Coordinated Framework" means the federal Coordinated Framework for the Regulation of Biotechnology set forth in Federal Register, volume 51, pages 23,302 to 23,350 (June 26, 1986), as amended.
 
 ### Subd. 4. Genetic engineering.
 
@@ -56,17 +60,21 @@ As used in sections 18F.01 to 18F.13 , the terms defined in this section have th
 
 [Repealed, 1994 c 454 s 14 ]
 
+### Subd. 7a. Regulated organism.
+
+"Regulated organism" means a genetically engineered organism that is not exempt from federal regulations or that is not yet authorized for commercial use by the appropriate federal agency in the Coordinated Framework.
+
 ### Subd. 8. Release.
 
 "Release" means the placement or use of a genetically engineered organism outside a contained laboratory, greenhouse, building, structure, or other similar facility or under other conditions not specifically determined by the commissioner to be adequately contained.
 
-### Subd. 9. Unreasonable adverse effects on the environment.
+### Subd. 9.
 
-"Unreasonable adverse effects on the environment" means an unreasonable risk to humans or the environment, taking into account the environmental costs and benefits of the use of a genetically engineered organism.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### History:
 
-1991 c 250 s 2 ; 1994 c 454 s 2 -4; 2004 c 228 art 1 s 12
+1991 c 250 s 2 ; 1994 c 454 s 2 -4; 2004 c 228 art 1 s 12 ; 2023 c 43 art 2 s 43 ,44
 
 ## 18F.04 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -80,52 +88,34 @@ The commissioner shall administer, implement, and enforce sections 18F.01 to 18F
 
 ### Subdivision 1. Requirement.
 
-A person may not conduct a release of a genetically engineered agriculturally related organism until a permit for the release has been obtained from the commissioner. Each release of a genetically engineered agriculturally related organism requires a new permit until the commissioner determines by rule that the proposed use of the agriculturally related organism is no longer subject to regulation under this chapter.
+A person may not conduct a release of a genetically engineered agriculturally related organism until a permit for the release has been obtained from the United States Department of Agriculture (USDA) or Environmental Protection Agency (EPA) unless the organism is exempt from regulation by the applicable agency under the Coordinated Framework. The commissioner may accept a USDA or an EPA permit or may review a USDA or an EPA permit and add additional requirements to ensure that the proposed release of a genetically engineered agriculturally related organism would not create a hazard to the agricultural, forest, or horticultural interests of this state or the state's general environmental quality.
 
-### Subd. 2. Permit application and review.
+### Subd. 2. Permit review.
 
-(a) After reviewing a completed application, the commissioner may issue a genetically engineered agriculturally related organism permit if the commissioner determines that the applicant has adequately demonstrated that the proposed release does not have the potential for unreasonable adverse effects on the environment. The commissioner may prescribe terms and conditions including, but not limited to, the period for the genetically engineered agriculturally related organism permit, the amount or number of genetically engineered agriculturally related organisms to be used, monitoring activities, department inspection schedules, reporting of experiment results, and experiment termination procedures. A person may not violate terms or conditions of a permit issued under this section. After a genetically engineered agriculturally related organism permit is issued, the commissioner may revoke or change the permit at any time if the commissioner finds that its terms or conditions are being violated or are inadequate to avoid unreasonable adverse effects on the environment.
+(a) If the commissioner reviews a USDA or an EPA permit, the commissioner may recommend terms and conditions, including but not limited to the period for the genetically engineered agriculturally related organism permit, the amount or number of genetically engineered agriculturally related organisms to be used, monitoring activities, department inspection schedules, reporting of experiment results, and experiment termination procedures. After a genetically engineered agriculturally related organism permit is issued, the commissioner must inform the permitting agency if the permit terms or conditions are being violated or are inadequate to avoid unreasonable adverse effects on the environment.
 
-(b) The commissioner may deny issuance of a genetically engineered agriculturally related organism permit if the commissioner determines that the use to be made of the agriculturally related organisms under the proposed terms and conditions may cause unreasonable adverse effects on the environment.
+(b) The commissioner may request that the USDA or EPA not issue a permit if the commissioner determines that the release of the genetically engineered agriculturally related organism would create a hazard to the agricultural, forest, or horticultural interests of this state or the state's general environmental quality.
+
+(c) The commissioner shall publish a notice of the proposed release at the earliest opportunity in the EQB Monitor and shall notify the chair of the county board and, if applicable, the Tribal council of any reservation where the organism will be released.
 
 ### Subd. 3. Application.
 
-A person shall file an application for a genetically engineered agriculturally related organism permit with the commissioner. The application must include:
+A person shall file an application for a genetically engineered agriculturally related organism permit with the appropriate federal agency in the Coordinated Framework, unless exempted as set forth in section 18F.13 .
 
-(1) the name and address of the applicant;
+### Subd. 4.
 
-(2) any United States Environmental Protection Agency, United States Department of Agriculture, or other federal agency regulatory application or approval document, if required under federal law or rule;
-
-(3) the purpose or objectives of the agriculturally related organism;
-
-(4) the name, address, and telephone number of cooperators or participants in this state;
-
-(5) the amount or number of organisms, materials, cultures, or seeds to be shipped or used in this state; and
-
-(6) other information requested by the commissioner.
-
-### Subd. 4. Application fee.
-
-An application for a permit for a genetically engineered agriculturally related organism must be accompanied by a nonrefundable application fee of $125.
+MS 2022 [Repealed by amendment, 2023 c 43 art 2 s 45 ]
 
 ### History:
 
-1991 c 250 s 4 ; 1994 c 454 s 6
+1991 c 250 s 4 ; 1994 c 454 s 6 ; 2023 c 43 art 2 s 45
 
-## 18F.12 RULES.
-
-The commissioner shall adopt rules governing the issuance of permits for proposed releases of genetically engineered agriculturally related organisms, experimental genetically engineered pesticides, and genetically engineered fertilizers, genetically engineered soil amendments, and genetically engineered plant amendments. The rules must include a requirement for environmental review subject to the provisions of chapter 116D and rules adopted under it. The rules must also include provisions requiring concurrent permit review for proposed releases that would require more than one permit under this chapter, chapter 18B or 18C.
-
-### History:
-
-1991 c 250 s 5 ; 1994 c 454 s 7
+18F.12 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ## 18F.13 EXEMPTIONS.
 
-(a) The commissioner may provide exemptions to the requirements to prepare an environmental assessment worksheet and obtain a permit for release of genetically engineered agriculturally related organisms for which substantial evidence, including past releases, has shown that the organism can be released without adverse effects on humans and the environment.
-
-(b) The commissioner may provide exemptions from the requirements to prepare an environmental assessment worksheet and obtain a permit for release of genetically engineered agriculturally related organisms for which substantial evidence, including past releases, has shown that the organism can be released under alternative oversight without adverse effects to humans and the environment.
+The commissioner must recognize federal exemptions for the regulation of genetically engineered organisms. The commissioner must allow the commercial use of agriculturally related genetically engineered organisms, pesticides, fertilizers, soil amendments, or plant amendments that have been deregulated by any federal agency.
 
 ### History:
 
-1994 c 454 s 8
+1994 c 454 s 8 ; 2023 c 43 art 2 s 46
