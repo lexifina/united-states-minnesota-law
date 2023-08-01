@@ -198,11 +198,11 @@ The commissioner may take necessary steps to remediate the effects of a disaster
 
 ### Subd. 3. Implementation.
 
-To implement the requirements of this section, the commissioner may cooperate with private health care providers and facilities and community health boards as defined in section 145A.02 , provide grants to assist community health boards, use volunteer services of individuals qualified to provide public health services, and enter into cooperative or mutual aid agreements to provide public health services.
+To implement the requirements of this section, the commissioner may cooperate with private health care providers and facilities, Tribal nations, and community health boards as defined in section 145A.02 ; provide grants to assist community health boards and Tribal nations; use volunteer services of individuals qualified to provide public health services; and enter into cooperative or mutual aid agreements to provide public health services.
 
 ### History:
 
-2008 c 247 s 8 ; 2012 c 187 art 1 s 6 ; 2015 c 21 art 1 s 109
+2008 c 247 s 8 ; 2012 c 187 art 1 s 6 ; 2015 c 21 art 1 s 109 ; 2023 c 70 art 4 s 1
 
 ## 12A.09 HOUSING FINANCE.
 
