@@ -28,7 +28,7 @@ It is the intent of the legislature to foster a partnership between the private 
 
 (a) The Minnesota Zoological Garden is established under the supervision and control of the Minnesota Zoological Board. The board consists of 30 public and private sector members having a background or interest in zoological societies or zoo management or an ability to generate community interest in the Minnesota Zoological Garden. Fifteen members shall be appointed by the board after consideration of a list supplied by board members serving on a nominating committee, and 15 members shall be appointed by the governor. One member of the board must be a resident of Dakota County and shall be appointed by the governor after consideration of the recommendation of the Dakota County Board. Board appointees shall not be subject to the advice and consent of the senate.
 
-(b) To the extent possible, the board and governor shall appoint members who are residents of the various geographic regions of the state. Terms, compensation, and removal of members are as provided in section 15.0575 . In making appointments, the governor and board shall utilize the appointment process as provided under section 15.0597 and consider, among other factors, the ability of members to garner support for the Minnesota Zoological Garden.
+(b) To the extent possible, the board and governor shall appoint members who are residents of the various geographic regions of the state. Terms, compensation, and removal of members are as provided in section 15.0575 , except that a member may be compensated at the rate of up to $125 a day. In making appointments, the governor and board shall utilize the appointment process as provided under section 15.0597 and consider, among other factors, the ability of members to garner support for the Minnesota Zoological Garden.
 
 (c) A member of the board may not be an employee of or have a direct or immediate family financial interest in a business that provides goods or services to the zoo. A member of the board may not be an employee of the zoo.
 
@@ -58,7 +58,7 @@ Members of the board are not required to file a statement of economic interest w
 
 ### History:
 
-1969 c 868 s 1 ; 1976 c 134 s 19 -21; 1977 c 368 s 1 ; 1983 c 301 s 102 ; 1983 c 305 s 13 ; 1Sp1985 c 13 s 202 ,203,374; 1986 c 444 ; 1987 c 206 s 2 -4; 1989 c 335 art 1 s 72 ; 1997 c 202 art 2 s 63
+1969 c 868 s 1 ; 1976 c 134 s 19 -21; 1977 c 368 s 1 ; 1983 c 301 s 102 ; 1983 c 305 s 13 ; 1Sp1985 c 13 s 202 ,203,374; 1986 c 444 ; 1987 c 206 s 2 -4; 1989 c 335 art 1 s 72 ; 1997 c 202 art 2 s 63 ; 2023 c 60 art 9 s 7
 
 ## 85A.02 POWERS AND DUTIES.
 
