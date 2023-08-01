@@ -80,11 +80,17 @@ HOMEOWNER'S INSURANCE
 
 65A.297 | ACTIVE DUTY MEMBER OF ARMED SERVICES RESERVE OR NATIONAL GUARD; USE IN UNDERWRITING PROHIBITED.
 
+65A.298 | HOMEOWNER'S INSURANCE; FORTIFIED PROGRAM STANDARDS.
+
+65A.299 | STRENGTHEN MINNESOTA HOMES PROGRAM.
+
 65A.30 | DAY CARE SERVICES; COVERAGE.
 
 65A.301 | ADULT FOSTER CARE SERVICES; COVERAGE.
 
 65A.302 | FLOOD INSURANCE COVERAGE; DISCLOSURE OF NONCOVERAGE.
+
+65A.303 | HOMEOWNER'S LIABILITY INSURANCE; DOGS.
 
 MINNESOTA FAIR PLAN ACT
 
@@ -812,6 +818,164 @@ No insurer, including the Minnesota FAIR plan, shall refuse to renew, decline to
 
 2005 c 132 s 19
 
+## 65A.298 HOMEOWNER'S INSURANCE; FORTIFIED PROGRAM STANDARDS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section the following term has the meaning given.
+
+(b) "Insurable property" means a residential property designated as meeting Fortified program standards that include a hail supplement as administered by the Insurance Institute for Business and Home Safety (IBHS).
+
+### Subd. 2. Fortified new property.
+
+(a) An insurer must provide a premium discount or an insurance rate reduction to an owner who builds or locates a new insurable property in Minnesota.
+
+(b) An owner of insurable property claiming a premium discount or rate reduction under this subdivision must submit and maintain a certificate issued by IBHS showing proof of compliance with the Fortified program standards to the insurer prior to receiving the premium discount or rate reduction. At the time of policy renewal an insurer may require evidence that the issued certificate remains in good standing.
+
+### Subd. 3. Fortified existing property.
+
+(a) An insurer must provide a premium discount or insurance rate reduction to an owner who retrofits an existing property to meet the requirements to be an insurable property in Minnesota.
+
+(b) An owner of insurable property claiming a premium discount or rate reduction under this subdivision must submit a certificate issued by IBHS showing proof of compliance with the Fortified program standards to the insurer prior to receiving the premium discount or rate reduction.
+
+### Subd. 4. Insurers.
+
+(a) A participating insurer must submit to the commissioner actuarially justified rates and a rating plan for a person who builds or locates a new insurable property in Minnesota.
+
+(b) A participating insurer must submit to the commissioner actuarially justified rates and a rating plan for a person who retrofits an existing property to meet the requirements to be an insurable property.
+
+(c) A participating insurer may offer, in addition to the premium discount and insurance rate reductions required under subdivisions 2 and 3, more generous mitigation adjustments to an owner of insurable property.
+
+(d) Any premium discount, rate reduction, or mitigation adjustment offered by an insurer under this section applies only to policies that include wind coverage and may be applied to: (1) only the portion of the premium for wind coverage; or (2) the total premium, if the insurer does not separate the premium for wind coverage in the insurer's rate filing.
+
+(e) A rate and rating plan submitted to the commissioner under this section must not be used until 60 days after the rate and rating plan has been filed with the commissioner, unless the commissioner approves the rate and rating plan before that time. A rating plan, rating classification, and territories applicable to insurance written by a participating insurer and any related statistics are subject to chapter 70A. When the commissioner is evaluating rate and rating plans submitted under this section, the commissioner must evaluate:
+
+(i) evidence of cost savings directly attributable to the Fortified program standards as administered by IBHS; and
+
+(ii) whether the cost savings are passed along in full to qualified policyholders.
+
+(f) A participating insurer must resubmit a rate and rating plan at least once every five years following the initial submission under this section.
+
+(g) The commissioner may annually publish the premium savings that policyholders experience pursuant to this section.
+
+(h) An insurer must provide the commissioner with all requested information necessary for the commissioner to meet the requirements of this subdivision.
+
+### History:
+
+2023 c 57 art 2 s 55
+
+## 65A.299 STRENGTHEN MINNESOTA HOMES PROGRAM.
+
+### Subdivision 1. Short title.
+
+This section may be cited as the "Strengthen Minnesota Homes Act."
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the terms in this subdivision have the meanings given.
+
+(b) "Insurable property" has the meaning given in section 65A.298, subdivision 1 .
+
+(c) "Program" means the Strengthen Minnesota Homes program established under this section.
+
+### Subd. 3. Program established; purpose, permitted activities.
+
+The Strengthen Minnesota Homes program is established within the Department of Commerce. The purpose of the program is to provide grants to retrofit insurable property to resist loss due to common perils, including but not limited to tornadoes or other catastrophic windstorm events.
+
+### Subd. 4. Strengthen Minnesota homes account; appropriation.
+
+(a) A strengthen Minnesota homes account is created as a separate account in the special revenue fund of the state treasury. The account consists of money provided by law and any other money donated, allotted, transferred, or otherwise provided to the account. Earnings, including interest, dividends, and any other earnings arising from assets of the account, must be credited to the account. Money remaining in the account at the end of a fiscal year does not cancel to the general fund and remains in the account until expended. The commissioner must manage the account.
+
+(b) Money in the account is appropriated to the commissioner to pay for (1) grants issued under the program, and (2) the reasonable costs incurred by the commissioner to administer the program.
+
+### Subd. 5. Use of grants.
+
+(a) A grant under this section must be used to retrofit an insurable property.
+
+(b) Grant money provided under this section must not be used for maintenance or repairs, but may be used in conjunction with repairs or reconstruction necessitated by damage from wind or hail.
+
+(c) A project funded by a grant under this section must be completed within three months of the date the grant is approved. Failure to complete the project in a timely manner may result in forfeiture of the grant.
+
+### Subd. 6. Applicant eligibility.
+
+The commissioner must develop (1) administrative procedures to implement this section, and (2) criteria used to determine whether an applicant is eligible for a grant under this section.
+
+### Subd. 7. Contractor eligibility; conflicts of interest.
+
+(a) To be eligible to work as a contractor on a project funded by a grant under this section, the contractor must meet all of the following program requirements and must maintain a current copy of all certificates, licenses, and proof of insurance coverage with the program office. The eligible contractor must:
+
+(1) hold a valid residential building contractor and residential remodeler license issued by the commissioner of labor and industry;
+
+(2) not be subject to disciplinary action by the commissioner of labor and industry;
+
+(3) hold any other valid state or jurisdictional business license or work permits required by law;
+
+(4) possess an in-force general liability policy with $1,000,000 in liability coverage;
+
+(5) possess an in-force workers compensation policy;
+
+(6) possess a certificate of compliance from the commissioner of revenue;
+
+(7) successfully complete the Fortified Roof for High Wind and Hail training provided by the IBHS and maintain an active certification. The training may be offered as separate courses;
+
+(8) agree to the terms and successfully register as a vendor with the commissioner of management and budget and receive direct deposit of payment for mitigation work performed under the program;
+
+(9) maintain Internet access and keep a valid email address on file with the program and remain active in the commissioner of management and budget's vendor and supplier portal while working on the program;
+
+(10) maintain an active email address for the communication with the program;
+
+(11) successfully complete the program training; and
+
+(12) agree to follow program procedures and rules established under this section and by the commissioner.
+
+(b) An eligible contractor must not have a financial interest, other than payment on behalf of the homeowner, in any project for which the eligible contractor performs work toward a fortified designation under the program. An eligible contractor is prohibited from acting as the evaluator for a fortified designation on any project funded by the program. An eligible contractor must report to the commissioner regarding any potential conflict of interest before work commences on any job funded by the program.
+
+### Subd. 8. Evaluator eligibility; conflicts of interest.
+
+(a) To be eligible to work on the program as an evaluator, the evaluator must meet all program eligibility requirements and must submit to the commissioner and maintain a copy of all current certificates and licenses. The evaluator must:
+
+(1) be in good standing with IBHS and maintain an active certification as a fortified home evaluator for high wind and hail or a successor certification;
+
+(2) possess a Minnesota business license and be registered with the secretary of state; and
+
+(3) successfully complete the program training.
+
+(b) An evaluator must not have a financial interest in any project that the evaluator inspects for designation purposes for the program. An evaluator must not be an eligible contractor or supplier of any material, product, or system installed in any home that the evaluator inspects for designation purposes for the program. An evaluator must not be a sales agent for any home being designated for the program. An evaluator must inform the commissioner of any potential conflict of interest impacting the evaluator's participation in the program.
+
+### Subd. 9. Grant approval; allocation.
+
+(a) The commissioner must review all applications for completeness and must perform appropriate audits to verify (1) the accuracy of the information on the application, and (2) that the applicant meets all eligibility rules. All verified applicants must be placed in the order the application was received. Grants must be awarded on a first-come, first-served basis, subject to availability of money for the program.
+
+(b) When a grant is approved, an approval letter must be sent to the applicant.
+
+(c) An eligible contractor is prohibited from beginning work until a grant is approved.
+
+(d) In order to assure equitable distribution of grants in proportion to the income demographics in counties where the program is made available, grant applications must be accepted on a first-come, first-served basis. The commissioner may establish pilot projects as needed to establish a sustainable program distribution system in any geographic area within Minnesota.
+
+### Subd. 10. Grant award process; release of grant money.
+
+(a) After a grant application is approved, the eligible contractor selected by the homeowner may begin the mitigation work.
+
+(b) Once the mitigation work is completed, the eligible contractor must submit a copy of the signed contract to the commissioner, along with an invoice seeking payment and an affidavit stating the fortified standards were met by the work.
+
+(c) The IBHS evaluator must conduct all required evaluations, including a required interim inspection during construction and the final inspection, and must confirm that the work was completed according to the mitigation specifications.
+
+(d) Grant money must be released on behalf of an approved applicant only after a fortified designation certificate has been issued for the home. The program or another designated entity must, on behalf of the homeowner, directly pay the eligible contractor that performed the mitigation work. The program or the program's designated entity must pay the eligible contractor the costs covered by the grant. The homeowner must pay the eligible contractor for the remaining cost after receiving an IBHS fortified certificate.
+
+(e) The program must confirm that the homeowner's insurer provides the appropriate premium discount.
+
+(f) The program must conduct random reinspections to detect any fraud and must submit any irregularities to the attorney general.
+
+### Subd. 11. Limitations.
+
+(a) This section does not create an entitlement for property owners or obligate the state of Minnesota to pay for residential property in Minnesota to be inspected or retrofitted. The program under this section is subject to legislative appropriations, the receipt of federal grants or money, or the receipt of other sources of grants or money. The department may obtain grants or other money from the federal government or other funding sources to support and enhance program activities.
+
+(b) All mitigation under this section is contingent upon securing all required local permits and applicable inspections to comply with local building codes and applicable Fortified program standards. A mitigation project receiving a grant under this section is subject to random reinspection at a later date.
+
+### History:
+
+2023 c 57 art 2 s 56
+
 ## 65A.30 DAY CARE SERVICES; COVERAGE.
 
 ### Subdivision 1. No coverage.
@@ -863,6 +1027,24 @@ The disclosure may also inform the policyholders that the insurer offers flood i
 ### History:
 
 2008 c 293 s 1
+
+## 65A.303 HOMEOWNER'S LIABILITY INSURANCE; DOGS.
+
+### Subdivision 1. Discrimination prohibited.
+
+An insurer writing homeowner's insurance for property is prohibited from (1) refusing to issue or renew an insurance policy or contract, or (2) canceling an insurance policy or contract based solely on the fact that the homeowner harbors or owns one dog of a specific breed or mixture of breeds.
+
+### Subd. 2. Exception.
+
+(a) Subdivision 1 does not prohibit an insurer from (1) refusing to issue or renew an insurance policy or contract, (2) canceling an insurance policy or contract, or (3) imposing a reasonably increased premium or rate for an insurance policy or contract based on a dog meeting the criteria of a dangerous dog or potentially dangerous dog under section 347.50 , or based on sound underwriting and actuarial principles that are reasonably related to actual or anticipated loss experience.
+
+(b) Subdivision 1 does not prohibit an insurer from (1) refusing to issue or renew an insurance policy or contract, (2) canceling an insurance policy or contract, or (3) imposing a reasonably increased premium or rate for an insurance policy or contract if the dog has a history of causing bodily injury or if the dog owner has a history of owning other animals who caused bodily injury.
+
+### History:
+
+2023 c 57 art 2 s 57
+
+NOTE: This section, as added by Laws 2023, chapter 57, article 2, section 57, is effective April 1, 2024. Laws 2023, chapter 57, article 2, section 57, the effective date.
 
 ## MINNESOTA FAIR PLAN ACT
 
