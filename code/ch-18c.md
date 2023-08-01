@@ -28,6 +28,8 @@ SALE, USE, AND STORAGE
 
 18C.201 | PROHIBITED FERTILIZER ACTIVITIES.
 
+18C.202 | PERFLUOROALKYL AND POLYFLUOROALKYL SUBSTANCES.
+
 18C.205 | CHEMIGATION.
 
 18C.211 | GUARANTEED ANALYSIS.
@@ -170,6 +172,10 @@ The definitions in this section apply to this chapter.
 
 "Composting" is the biological decomposition of organic matter. It is accomplished by mixing and piling in such a way as to promote aerobic or anaerobic decay or both. The process inhibits pathogens, viable weed seeds, and odors.
 
+### Subd. 6b. Currently unavoidable use.
+
+"Currently unavoidable use" means a use of PFAS that is essential for the health, safety, or functioning of society and for which alternatives are not reasonably available.
+
 ### Subd. 7. Custom apply.
 
 "Custom apply" means to apply a fertilizer, soil amendment, or plant amendment product for compensation.
@@ -226,6 +232,10 @@ The definitions in this section apply to this chapter.
 
 "Incident" means a flood, fire, tornado, transportation accident, storage container rupture, portable container rupture, leak, spill, emission, discharge, escape, disposal, or other event that releases or immediately threatens to release a fertilizer, soil amendment, or plant amendment accidentally or otherwise into the environment, and may cause unreasonable adverse effects on the environment. Incident does not include a release resulting from the normal use of a product or practice in accordance with law.
 
+### Subd. 15a. Intentionally added.
+
+"Intentionally added" has the meaning given in section 18B.01, subdivision 12a .
+
 ### Subd. 16. Investigational allowance.
 
 "Investigational allowance" means an allowance for variations inherent in the taking, preparation, and analysis of an official sample of fertilizer.
@@ -245,6 +255,10 @@ The definitions in this section apply to this chapter.
 ### Subd. 19. Manipulated.
 
 "Manipulated" means fertilizers that are manufactured, blended, or mixed, or animal or vegetable manures that have been treated in any manner, including mechanical drying, grinding, pelleting, and other means, or by adding other chemicals or substances.
+
+### Subd. 19a. Manufacturer.
+
+"Manufacturer" means a guarantor, registrant, distributor, producer, or other person that creates or produces a product or whose brand name is affixed to the product. In the case of a product imported into the United States, manufacturer includes the importer or first domestic distributor of the product if the person that manufactured or assembled the product or whose brand name is affixed to the product does not have a presence in the United States.
 
 ### Subd. 20. Mobile mechanical unit.
 
@@ -266,6 +280,10 @@ The definitions in this section apply to this chapter.
 
 "Percent" or "percentage" means the percentage by weight.
 
+### Subd. 23a. Perfluoroalkyl and polyfluoroalkyl substances.
+
+"Perfluoroalkyl and polyfluoroalkyl substances" or "PFAS" has the meaning given in section 18B.01, subdivision 15c.
+
 ### Subd. 24. Person.
 
 "Person" means an individual, firm, corporation, partnership, association, trust, joint stock company, or unincorporated organization, the state, a state agency, or a political subdivision.
@@ -277,6 +295,10 @@ The definitions in this section apply to this chapter.
 ### Subd. 26. Plant food.
 
 "Plant food" means a plant nutrient generally recognized as beneficial for plant growth, including nitrogen, phosphorus, potassium, calcium, magnesium, sulfur, boron, chlorine, cobalt, copper, iron, manganese, molybdenum, sodium, and zinc.
+
+### Subd. 26a. Product.
+
+"Product" means a fertilizer, specialty fertilizer, soil amendment, plant amendment, agricultural liming material, or other material that is manufactured, assembled, packaged, or otherwise prepared for sale to consumers, including its product components, sold or distributed for agricultural, personal, residential, commercial, or industrial use, including for use in making other products, and that is regulated under this chapter.
 
 ### Subd. 27. Registrant.
 
@@ -354,7 +376,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1989 c 326 art 6 s 2 ; 1991 c 250 s 11 -16; 1993 c 367 s 11 ,12; 1996 c 330 s 8 -14; 2000 c 477 s 9 -12; 2002 c 345 s 1 ; 2011 c 14 s 8
+1989 c 326 art 6 s 2 ; 1991 c 250 s 11 -16; 1993 c 367 s 11 ,12; 1996 c 330 s 8 -14; 2000 c 477 s 9 -12; 2002 c 345 s 1 ; 2011 c 14 s 8 ; 2023 c 43 art 2 s 31 -35
 
 ## GENERAL PROVISIONS
 
@@ -386,9 +408,9 @@ The commissioner shall administer, implement, and enforce this chapter and the D
 
 The commissioner may delegate duties under this chapter to designated employees or agents of the Department of Agriculture.
 
-### Subd. 3. Delegation to approved agencies.
+### Subd. 3. Delegation and data sharing to approved agencies.
 
-The commissioner may, by written agreements, delegate specific inspection, enforcement, and other regulatory duties of this chapter to officials of other agencies. The delegation may only be made to a state agency, a political subdivision, or a political subdivision's agency that has signed a joint powers agreement with the commissioner as provided in section 471.59 .
+The commissioner may, by written agreements, delegate specific inspection, enforcement, and other regulatory duties of this chapter to officials of other agencies. The delegation may only be made to a state agency, a political subdivision, or a political subdivision's agency that has signed a joint powers agreement with the commissioner as provided in section 471.59 . The commissioner may also enter into data sharing agreements with other state agencies to help assess the potential for unreasonable adverse effects to human health and the environment from the use of a fertilizer.
 
 ### Subd. 4. Certification of regulatory compliance.
 
@@ -400,9 +422,13 @@ The commissioner may, by written agreements, delegate specific inspection, enfor
 
 (d) Certifications of compliance are valid for a period of three years. The commissioner may determine a different time period in the interest of public safety or for other reasonable cause.
 
+### Subd. 5. Perfluoroalkyl and polyfluoroalkyl substances.
+
+The Department of Agriculture is the lead state agency for the regulation of fertilizer containing PFAS, including the storage, handling, distribution, use, and disposal of fertilizer containing PFAS. In order to reduce duplication, a distributor, registrant, or guarantor is not required to provide technical data to another state agency if the distributor, registrant, or guarantor has previously submitted the data to the commissioner and the data is available to the other state agencies.
+
 ### History:
 
-1989 c 326 art 6 s 4 ; 2011 c 14 s 9 ; 2013 c 114 art 2 s 40
+1989 c 326 art 6 s 4 ; 2011 c 14 s 9 ; 2013 c 114 art 2 s 40 ; 2023 c 43 art 2 s 36 ,37
 
 ## 18C.115 ADOPTION OF NATIONAL STANDARDS.
 
@@ -557,6 +583,30 @@ A person may only dispose of fertilizer, rinsate, and fertilizer containers in a
 ### History:
 
 1989 c 326 art 6 s 10 ; 1990 c 391 art 10 s 3 ; 2000 c 477 s 13 ,14; 2017 c 40 art 1 s 121
+
+## 18C.202 PERFLUOROALKYL AND POLYFLUOROALKYL SUBSTANCES.
+
+### Subdivision 1. Notification required.
+
+Beginning January 1, 2026, a product manufacturer must annually provide a statement that a product contains no intentionally added PFAS or, for products that contain intentionally added PFAS, must submit to the commissioner the following information:
+
+(1) the name and purpose for which PFAS are used in the product, including in any product components;
+
+(2) the amount of each PFAS chemical, identified by its name, chemical structure, analytical methods, chemical abstracts service registry number, or other method approved by the commissioner, in the product; and
+
+(3) any additional information required by the commissioner.
+
+### Subd. 2. Notification requirement waivers; extensions.
+
+The commissioner may waive all or part of the notification requirement under subdivision 1 if the commissioner determines that substantially equivalent information is available. The commissioner may extend the deadline for the submission of the information required under subdivision 1 if the commissioner determines that more time is needed by the manufacturer to comply with the submission requirement. With the approval of the commissioner, a manufacturer may supply the information for a category or type of product rather than for each individual product. This may include raw materials used to produce blended fertilizers.
+
+### Subd. 3. Prohibition.
+
+Beginning January 1, 2032, the commissioner must not register or approve a product for use under this chapter if the product contains intentionally added PFAS unless the commissioner determines that the use of PFAS is a currently unavoidable use.
+
+### History:
+
+2023 c 43 art 2 s 38
 
 ## 18C.205 CHEMIGATION.
 
@@ -1040,7 +1090,7 @@ The license must be posted in a conspicuous place in each fixed location in this
 
 (c) The annual tonnage report must be submitted to the commissioner on or before July 31 of each year.
 
-(d) The inspection fee at the rate stated in section 18C.425, subdivision 6 , must accompany the statement.
+(d) The inspection fee under section 18C.425, subdivision 6 , must accompany the statement.
 
 ### Subd. 2. Additional reports.
 
@@ -1064,7 +1114,7 @@ The commissioner may verify the records on which the annual tonnage report is ba
 
 ### History:
 
-1989 c 326 art 6 s 24 ; 1997 c 216 s 28 ; 2000 c 477 s 19 ; 2009 c 94 art 1 s 63
+1989 c 326 art 6 s 24 ; 1997 c 216 s 28 ; 2000 c 477 s 19 ; 2009 c 94 art 1 s 63 ; 2023 c 43 art 2 s 39
 
 ## 18C.425 APPLICATION AND INSPECTION FEES.
 
@@ -1102,13 +1152,15 @@ If an application for renewal of a registration under section 18C.411 or a licen
 
 (b) The person licensed under section 18C.415 who distributes a fertilizer to a person not required to be so licensed shall pay the inspection fee to the commissioner, except as exempted under section 18C.421, subdivision 1 , paragraph (b).
 
-(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay an inspection fee of 39 cents per ton, and until June 30, 2024, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
+(c) The person responsible for payment of the inspection fees for fertilizers, soil amendments, or plant amendments sold and used in this state must pay the inspection fee set under paragraph (e), and until June 30, 2024, an additional 40 cents per ton, of fertilizer, soil amendment, and plant amendment sold or distributed in this state, with a minimum of $10 on all tonnage reports. Notwithstanding section 18C.131 , the commissioner must deposit all revenue from the additional 40 cents per ton fee in the agricultural fertilizer research and education account in section 18C.80 . Products sold or distributed to manufacturers or exchanged between them are exempt from the inspection fee imposed by this subdivision if the products are used exclusively for manufacturing purposes.
 
 (d) A registrant or licensee must retain invoices showing proof of fertilizer, plant amendment, or soil amendment distribution amounts and inspection fees paid for a period of three years.
 
+(e) By commissioner's order, the commissioner must set the inspection fee at no less than 39 cents per ton and no more than 70 cents per ton. The commissioner must hold a public meeting before increasing the fee by more than five cents per ton.
+
 ### History:
 
-1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9 ; 1Sp2019 c 1 art 2 s 4
+1989 c 326 art 6 s 25 ; 1991 c 250 s 18 ; 1997 c 216 s 29 -32; 1Sp2005 c 1 art 1 s 26 ; 2009 c 94 art 1 s 64 ,65; 1Sp2015 c 4 art 2 s 9 ; 1Sp2019 c 1 art 2 s 4 ; 2023 c 43 art 2 s 40
 
 ## COMMERCIAL ANIMAL WASTE TECHNICIAN; MANURE APPLICATOR
 
