@@ -26,7 +26,7 @@ FISHING HABITAT
 
 97C.035 | ENDANGERED FISH POPULATIONS.
 
-97C.041 | COMMISSIONER MAY REMOVE ROUGH FISH AND CATFISH.
+97C.041 | COMMISSIONER MAY REMOVE ROUGH FISH.
 
 97C.045 | REMOVING ROUGH FISH FROM BOUNDARY WATERS.
 
@@ -103,6 +103,8 @@ FISHING METHODS
 97C.355 | SHELTERS ON ICE; DARK HOUSES AND FISH HOUSES.
 
 97C.361 | RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN BOUNDARY WATERS CANOE AREA.
+
+97C.363 | STORING GARBAGE AND OTHER WASTE ON ICE.
 
 97C.365 | [Repealed, 2007 c 131 art 1 s 96 ]
 
@@ -370,13 +372,13 @@ If the commissioner rescues fish endangered by lack of oxygen in the winter, the
 
 1986 c 386 art 3 s 8 ; 1991 c 259 s 23 ; 1996 c 410 s 41 ; 1997 c 226 s 36
 
-## 97C.041 COMMISSIONER MAY REMOVE ROUGH FISH AND CATFISH.
+## 97C.041 COMMISSIONER MAY REMOVE ROUGH FISH.
 
-The commissioner may take rough fish, lake whitefish, and rainbow smelt with seines, nets, and other devices. The commissioner may also take catfish with seines, nets, and other devices on the Minnesota-Wisconsin boundary waters. The commissioner may hire or contract persons, or issue permits, to take the fish. The commissioner shall prescribe the manner of taking and disposal. The commissioner may award a contract under this section without competitive bidding. Before establishing the contractor's compensation, the commissioner must consider the qualifications of the contractor, including the contractor's equipment, knowledge of the waters, and ability to perform the work.
+The commissioner may take rough fish and rainbow smelt with seines, nets, and other devices. The commissioner may hire or contract persons, or issue permits, to take the fish. The commissioner shall prescribe the manner of taking and disposal. The commissioner may award a contract under this section without competitive bidding. Before establishing the contractor's compensation, the commissioner must consider the qualifications of the contractor, including the contractor's equipment, knowledge of the waters, and ability to perform the work.
 
 ### History:
 
-1986 c 386 art 3 s 9 ; 2000 c 495 s 41
+1986 c 386 art 3 s 9 ; 2000 c 495 s 41 ; 2023 c 60 art 4 s 62
 
 ## 97C.045 REMOVING ROUGH FISH FROM BOUNDARY WATERS.
 
@@ -890,11 +892,13 @@ A person may not use a watercraft for activities authorized under this section u
 
 ### Subdivision 1. Lines.
 
-An angler may not use more than one line except:
+An angler may not use more than one line, except that:
 
-(1) two lines may be used to take fish through the ice; and
+(1) two lines may be used to take fish through the ice;
 
-(2) the commissioner may, by rule, authorize the use of two lines in areas designated by the commissioner in Lake Superior.
+(2) the commissioner may, by rule, authorize the use of two lines in areas designated by the commissioner in Lake Superior; and
+
+(3) two lines may be used in the Minnesota River downstream of the Granite Falls Dam and in the Mississippi River downstream of St. Anthony Falls.
 
 ### Subd. 2. Hooks.
 
@@ -908,7 +912,7 @@ An angler may not have more than one hook on a line, except:
 
 ### History:
 
-1986 c 386 art 3 s 25 ; 1991 c 259 s 23 ; 2006 c 281 art 2 s 48
+1986 c 386 art 3 s 25 ; 1991 c 259 s 23 ; 2006 c 281 art 2 s 48 ; 2023 c 60 art 4 s 63
 
 ## 97C.317 FISHING BY PARTY.
 
@@ -1106,7 +1110,7 @@ A person on, or taking wild animals in, waters of the state with frozen or dead 
 
 ### Subdivision 1. When use prohibited.
 
-Except as specifically authorized, a person may not take fish with a spear from the third Monday in February to the Friday before the last Saturday in April and may not take fish with a fish trap, net, dip net, seine, or other device capable of taking fish from the third Monday in February to April 30.
+Except as specifically authorized, a person may not take fish with a spear from the third Monday in February to the Friday before the last Saturday in April and may not take fish with a fish trap, net, dip net, seine, or other device capable of taking fish from the third Monday in February through April 30.
 
 ### Subd. 2. Possession.
 
@@ -1148,7 +1152,7 @@ The commissioner may adopt rules to regulate the use of nets to take fish.
 
 ### History:
 
-1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48; 1Sp2015 c 4 art 5 s 28 ; 1Sp2019 c 4 art 3 s 71
+1986 c 386 art 3 s 31 ; 1987 c 149 art 1 s 52 ,53; 1992 c 566 s 20 ; 1993 c 231 s 57 ,58; 1Sp1995 c 1 s 36 -38; 2005 c 146 s 45 ; 2009 c 176 art 2 s 57 ; 2013 c 121 s 47 ,48; 1Sp2015 c 4 art 5 s 28 ; 1Sp2019 c 4 art 3 s 71 ; 2023 c 60 art 4 s 64
 
 97C.346 [Repealed, 2013 c 121 s 59 ]
 
@@ -1224,9 +1228,13 @@ A fish house, dark house, or shelter left on the ice overnight must be marked wi
 
 (c) This subdivision also applies to structures left on state public access sites for more than 48 hours past the deadlines specified in subdivision 7.
 
+### Subd. 9. Placing waste on ice prohibited.
+
+A person using a fish house, dark house, or other shelter on the ice of state waters is subject to section 97C.363 .
+
 ### History:
 
-1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101; 2018 c 182 art 1 s 9
+1986 c 386 art 3 s 33 ; 1989 c 199 s 1 ; 1991 c 84 s 1 ; 1991 c 259 s 23 ; 1993 c 172 s 57 ; 1995 c 65 s 1 ; 1Sp1995 c 1 s 39 ,40; 1996 c 403 s 1 ; 1998 c 252 s 2 ; 2001 c 185 s 31 ,32; 2003 c 28 art 1 s 15 ,16; 2004 c 215 s 28 ; 2006 c 281 art 2 s 49 ; 2007 c 57 art 1 s 102 ; 2007 c 131 art 1 s 49 ; 2008 c 368 art 2 s 61 -65; 2009 c 176 art 2 s 59 ; 2012 c 277 art 1 s 73 ,74; 2017 c 93 art 2 s 100 ,101; 2018 c 182 art 1 s 9 ; 2023 c 60 art 4 s 65
 
 ## 97C.361 RESTRICTIONS ON FISH HOUSES AND DARK HOUSES IN BOUNDARY WATERS CANOE AREA.
 
@@ -1236,17 +1244,39 @@ A person may only use a portable fish house or dark house within the Boundary Wa
 
 1986 c 386 art 3 s 34
 
+## 97C.363 STORING GARBAGE AND OTHER WASTE ON ICE.
+
+### Subdivision 1. Prohibition.
+
+A person using a shelter, a motor vehicle, or any other conveyance on the ice of state waters may not deposit garbage, rubbish, cigarette filters, debris from fireworks, offal, the body of a dead animal, litter, sewage, or any other waste outside the shelter, motor vehicle, or conveyance unless the material is:
+
+(1) placed in a container that is secured to the shelter, motor vehicle, or conveyance; and
+
+(2) not placed directly on the ice or in state waters.
+
+### Subd. 2. Definition.
+
+For purposes of this section, "sewage" means excrementitious or other discharge from the bodies of human beings or animals, together with such other water as may be present.
+
+### Subd. 3. Penalty.
+
+A violation of this section is a petty misdemeanor, and a person who violates this section is subject to a civil penalty of $100 for each violation.
+
+### History:
+
+2023 c 60 art 4 s 66
+
 97C.365 [Repealed, 2007 c 131 art 1 s 96 ]
 
 ## 97C.371 SPEARING FISH.
 
 ### Subdivision 1. Species allowed.
 
-Only rough fish, catfish, lake whitefish, and northern pike may be taken by spearing.
+Only rough fish, catfish, lake whitefish, cisco (tulibee), and northern pike may be taken by spearing.
 
 ### Subd. 2. Dark houses required for certain species.
 
-Catfish, lake whitefish, and northern pike may be speared only from dark houses.
+Catfish, lake whitefish, cisco (tulibee), and northern pike may be speared only from dark houses.
 
 ### Subd. 3. Restrictions while spearing from dark house.
 
@@ -1254,7 +1284,7 @@ A person may not take fish by angling or the use of tip-ups while spearing fish 
 
 ### Subd. 4. Open season.
 
-The open season for spearing through the ice is November 15 to the last Sunday in February.
+The open season for spearing through the ice is November 15 through the last Sunday in February.
 
 ### Subd. 5. Nonresidents.
 
@@ -1262,7 +1292,7 @@ Nonresidents may spear from a fish house or dark house.
 
 ### History:
 
-1986 c 386 art 3 s 36 ; 1Sp1995 c 1 s 41 ; 2006 c 281 art 2 s 50 ,51; 2008 c 368 art 2 s 66 ; 2009 c 176 art 2 s 60
+1986 c 386 art 3 s 36 ; 1Sp1995 c 1 s 41 ; 2006 c 281 art 2 s 50 ,51; 2008 c 368 art 2 s 66 ; 2009 c 176 art 2 s 60 ; 2023 c 60 art 4 s 67 -69
 
 ## 97C.375 TAKING ROUGH FISH BY SPEARING.
 
@@ -1376,15 +1406,15 @@ The commissioner may by rule establish reasonable conditions on the buying and s
 
 (a) The open seasons to take fish by angling are as follows:
 
-(1) for walleye, sauger, northern pike, muskellunge, largemouth bass, and smallmouth bass, the Saturday two weeks prior to the Saturday of Memorial Day weekend to the last Sunday in February;
+(1) for walleye, sauger, northern pike, muskellunge, largemouth bass, and smallmouth bass, the Saturday two weeks prior to the Saturday of Memorial Day weekend through the last Sunday in February;
 
-(2) for lake trout, from January 1 to October 31;
+(2) for lake trout, from January 1 through October 31;
 
-(3) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located outside or partially within the Boundary Waters Canoe Area, from January 15 to March 31;
+(3) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located outside or partially within the Boundary Waters Canoe Area, from January 15 through March 31;
 
-(4) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located entirely within the Boundary Waters Canoe Area, from January 1 to March 31;
+(4) for the winter season for lake trout, brown trout, brook trout, rainbow trout, and splake on all lakes located entirely within the Boundary Waters Canoe Area, from January 1 through March 31;
 
-(5) for brown trout, brook trout, rainbow trout, and splake, between January 1 to October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ; and
+(5) for brown trout, brook trout, rainbow trout, and splake, between January 1 through October 31 as prescribed by the commissioner by rule except as provided in section 97C.415, subdivision 2 ; and
 
 (6) for salmon, as prescribed by the commissioner by rule.
 
@@ -1396,7 +1426,7 @@ For sunfish, white crappie, black crappie, yellow perch, catfish, rock bass, whi
 
 ### History:
 
-1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73
+1986 c 386 art 3 s 41 ; 1989 c 242 s 2 ; 1991 c 259 s 23 ; 1Sp1995 c 1 s 42 ; 2005 c 146 s 46 ; 2008 c 368 art 2 s 67 ; 2009 c 176 art 2 s 63 ; 2012 c 277 art 1 s 75 ; 1Sp2019 c 4 art 3 s 73 ; 2023 c 60 art 4 s 70
 
 ## 97C.401 LIMITS.
 
@@ -1668,7 +1698,7 @@ An exporting minnow dealer may transport minnows by common carrier and must prov
 
 ### Subdivision 1. Season.
 
-The open season for frogs is May 16 to March 31. The commissioner may, by rule, establish closed seasons in specified areas.
+The open season for frogs is May 16 through March 31. The commissioner may, by rule, establish closed seasons in specified areas.
 
 ### Subd. 2. License required.
 
@@ -1708,59 +1738,63 @@ The commissioner may issue permits for importing, raising, and selling frogs for
 
 ### History:
 
-1986 c 386 art 3 s 52 ; 1991 c 259 s 23 ; 1993 c 231 s 62
+1986 c 386 art 3 s 52 ; 1991 c 259 s 23 ; 1993 c 231 s 62 ; 2023 c 60 art 4 s 71
 
 ## REPTILES
 
 ## 97C.605 TURTLES.
 
-### Subdivision 1. Resident angling license required.
+### Subdivision 1. Taking turtles; requirements.
 
-In addition to any other license required in this section, a person may not take, possess, or transport turtles without a resident angling license, except as provided in subdivision 2c.
+(a) A person may not take, possess, or transport turtles without a resident angling license and a recreational turtle license.
 
-### Subd. 2. Turtle seller's license.
+(b) Turtles taken from the wild are for personal use only and may not be resold.
 
-(a) A person may not take, possess, buy, or transport turtles for sale; sell turtles; or take turtles for sale using commercial equipment without a turtle seller's license, except as provided in subdivision 2c.
+### Subd. 2.
 
-(b) Except for renewals, no new turtle seller's licenses may be issued after August 1, 2002.
+MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-(c) A turtle seller's license is transferable by the turtle seller licensee by making application to the commissioner. A turtle seller's license may be transferred only once under this paragraph and the transfer must be to a child of the person holding the turtle seller's license.
+[See Note.]
 
-### Subd. 2a. Recreational turtle license.
+### Subd. 2a.
 
-A person who does not possess a turtle seller's license must obtain a recreational turtle license to take turtles for personal use with commercial equipment.
+MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-### Subd. 2b. Turtle seller's apprentice license.
+[See Note.]
 
-(a) A person with a turtle seller's license may list one person as an apprentice on the license. A person acting as an apprentice for a turtle seller licensee must have an apprentice license and may assist the turtle licensee in all licensed activities.
+### Subd. 2b.
 
-(b) The turtle seller licensee or turtle seller's apprentice licensee must be present at all turtle operations conducted under the turtle seller's license. Turtle operations include going to and from turtle harvest locations; setting, lifting, and removing commercial turtle equipment; taking turtles out of equipment; and transporting turtles from harvest locations.
+MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-(c) A turtle seller's apprentice license is transferable by the turtle seller licensee by making application to the commissioner. A person listed as an apprentice by a turtle seller licensee must not be listed as an apprentice by another turtle seller licensee nor may an apprentice possess a turtle seller's license or a recreational turtle license.
+[See Note.]
 
 ### Subd. 2c. License exemptions.
 
-A person does not need a turtle seller's license or an angling license:
+(a) A person does not need the licenses specified under subdivision 1:
 
-(1) when buying turtles for resale at a retail outlet;
+(1) when buying turtles from a licensed aquatic farm or licensed private fish hatchery for resale at a retail outlet or restaurant;
 
 (2) when buying a turtle at a retail outlet;
 
-(3) if the person is a nonresident buying a turtle from a licensed turtle seller for export out of state. Shipping documents provided by the turtle seller must accompany each shipment exported out of state by a nonresident. Shipping documents must include: name, address, city, state, and zip code of the buyer; number of each species of turtle; and name and license number of the turtle seller; or
+(3) to take, possess, and rent up to 25 turtles greater than four inches in length for the purpose of providing the turtles to participants at a nonprofit turtle race, if the person is a resident under age 18. The person is responsible for the well-being of the turtles; or
 
-(4) to take, possess, and rent or sell up to 25 turtles greater than four inches in length for the purpose of providing the turtles to participants at a nonprofit turtle race, if the person is a resident under age 18. The person is responsible for the well-being of the turtles.
+(4) if under 16 years of age when possessing turtles. Notwithstanding any other law to the contrary, a person under the age of 16 may possess, without a license, up to three snapping or western painted turtles, provided the turtles are possessed for personal use and are within the applicable length and width requirements.
+
+(b) A person with an aquatic farm license with a turtle endorsement or a private fish hatchery license with a turtle endorsement may sell, obtain, possess, transport, and propagate turtles and turtle eggs without the licenses specified under subdivision 1.
+
+(c) Turtles possessed under this subdivision may not be released back into the wild.
 
 ### Subd. 3. Taking; methods prohibited.
 
-(a) A person may not take turtles by using:
+A person may not take turtles by using:
 
 (1) explosives, drugs, poisons, lime, and other harmful substances;
 
-(2) traps, except as provided in paragraph (b) and rules adopted under this section;
+(2) traps;
 
 (3) nets other than anglers' fish landing nets;
 
-(4) commercial equipment, except as provided in rules adopted under this section;
+(4) commercial equipment;
 
 (5) firearms and ammunition;
 
@@ -1768,25 +1802,15 @@ A person does not need a turtle seller's license or an angling license:
 
 (7) spears, harpoons, or any other implements that impale turtles.
 
-(b) Until new rules are adopted under this section, a person with a turtle seller's license may take turtles with a floating turtle trap that:
-
-(1) has one or more openings above the water surface that measure at least ten inches by four inches; and
-
-(2) has a mesh size of not less than one-half inch, bar measure.
-
 ### Subd. 4.
 
 [Repealed, 2002 c 351 s 34 ]
 
-### Subd. 5. Interfering with commercial or recreational turtle operations.
+### Subd. 5.
 
-A person may not:
+MS 2022 [Repealed, 2023 c 60 art 4 s 112 ]
 
-(1) knowingly place or maintain an obstruction that will hinder, prevent, or interfere with a licensed turtle operation;
-
-(2) remove turtles, other wild animals, or fish from a floating or submerged trap licensed under the game and fish laws; or
-
-(3) knowingly damage, disturb, or interfere with a licensed turtle operation.
+[See Note.]
 
 ### Subd. 6. Rules.
 
@@ -1794,31 +1818,33 @@ The commissioner may adopt rules for taking turtles. The commissioner may prescr
 
 ### History:
 
-1986 c 386 art 3 s 53 ; 1989 c 266 s 2 ,3; 1Sp1995 c 1 s 43 ; 2000 c 495 s 44 ,45; 2002 c 351 s 23 ; 2003 c 107 s 28 ; 2004 c 215 s 30 ,31; 1Sp2021 c 6 art 2 s 75
+1986 c 386 art 3 s 53 ; 1989 c 266 s 2 ,3; 1Sp1995 c 1 s 43 ; 2000 c 495 s 44 ,45; 2002 c 351 s 23 ; 2003 c 107 s 28 ; 2004 c 215 s 30 ,31; 1Sp2021 c 6 art 2 s 75 ; 2023 c 60 art 4 s 72 -74
+
+NOTE: The repeal of subdivisions 2, 2a, 2b, and 5 is effective January 1, 2024. The text may be viewed at MS 2022 in the statutes archives.
 
 ## 97C.611 TURTLE SPECIES; LIMITS.
 
 ### Subdivision 1. Snapping turtles.
 
-A person may not possess more than three snapping turtles of the species Chelydra serpentina without a turtle seller's license. Until new rules are adopted under section 97C.605 , a person may not take snapping turtles of a size less than ten inches wide including curvature, measured from side to side across the shell at midpoint. After new rules are adopted under section 97C.605 , a person may only take snapping turtles of a size specified in the adopted rules.
+A person may not possess more than three snapping turtles of the species Chelydra serpentina . Until new rules are adopted under section 97C.605 , a person may not take snapping turtles of a size less than ten inches wide including curvature, measured from side to side across the shell at midpoint. After new rules are adopted under section 97C.605 , a person may only take snapping turtles of a size specified in the adopted rules.
 
 ### Subd. 2. Western painted turtles.
 
-(a) A person may not possess more than three Western painted turtles of the species Chrysemys picta without a turtle seller's license. Western painted turtles must be between 4 and 5-1/2 inches in shell length.
+(a) A person may not possess more than three Western painted turtles of the species Chrysemys picta . Western painted turtles must be between 4 and 5-1/2 inches in shell length.
 
-(b) This subdivision does not apply to persons acting under section 97C.605, subdivision 2c, clause (4).
+(b) This subdivision does not apply to persons acting under section 97C.605, subdivision 2c, paragraph (a).
 
-### Subd. 3. Spiny softshell.
+### Subd. 3.
 
-A person may not possess spiny softshell turtles of the species Apalone spinifera after December 1, 2021, without an aquatic farm or private fish hatchery license with a turtle endorsement.
+MS 2022 [Repealed by amendment, 2023 c 60 art 4 s 75 ]
 
 ### Subd. 4. Other species.
 
-A person may not possess any other species of turtle without an aquatic farm or private fish hatchery license with a turtle endorsement or as specified under section 97C.605, subdivision 2c .
+A person may not possess any other species of turtle except with an aquatic farm or private fish hatchery license with a turtle endorsement or as specified under section 97C.605, subdivision 2c .
 
 ### History:
 
-1986 c 386 art 3 s 54 ; 1989 c 266 s 4 ; 2002 c 351 s 24 ; 1Sp2021 c 6 art 2 s 76
+1986 c 386 art 3 s 54 ; 1989 c 266 s 4 ; 2002 c 351 s 24 ; 1Sp2021 c 6 art 2 s 76 ; 2023 c 60 art 4 s 75
 
 97C.615 [Repealed, 1989 c 266 s 5 ]
 
@@ -2174,11 +2200,11 @@ The commissioner may issue special permits to duly licensed commercial fishing o
 
 ## 97C.836 LAKE SUPERIOR LAKE TROUT; EXPANDED ASSESSMENT HARVEST.
 
-The commissioner shall provide for taking of lake trout by licensed commercial operators in Lake Superior management zones MN-3 and MN-2 for expanded assessment and sale. The commissioner shall authorize expanded assessment taking and sale of lake trout in Lake Superior management zone MN-3 beginning annually in 2007 and zone MN-2 beginning annually in 2010. Total assessment taking and sale may not exceed 3,000 lake trout in zone MN-3 and 2,000 lake trout in zone MN-2 and may be reduced when necessary to protect the lake trout population or to manage the effects of invasive species or fish disease. Taking lake trout for expanded assessment and sale shall be allowed from June 1 to September 30, but may end earlier in the respective zones if the quotas are reached. The quotas must be reassessed at the expiration of the current ten-year Fisheries Management Plan for the Minnesota Waters of Lake Superior.
+The commissioner shall provide for taking of lake trout by licensed commercial operators in Lake Superior management zones MN-3 and MN-2 for expanded assessment and sale. The commissioner shall authorize expanded assessment taking and sale of lake trout in Lake Superior management zone MN-3 beginning annually in 2007 and zone MN-2 beginning annually in 2010. Total assessment taking and sale may not exceed 3,000 lake trout in zone MN-3 and 2,000 lake trout in zone MN-2 and may be reduced when necessary to protect the lake trout population or to manage the effects of invasive species or fish disease. Taking lake trout for expanded assessment and sale shall be allowed from June 1 through September 30, but may end earlier in the respective zones if the quotas are reached. The quotas must be reassessed at the expiration of the current ten-year Fisheries Management Plan for the Minnesota Waters of Lake Superior.
 
 ### History:
 
-2007 c 131 art 1 s 54 ; 1Sp2021 c 6 art 2 s 78
+2007 c 131 art 1 s 54 ; 1Sp2021 c 6 art 2 s 78 ; 2023 c 60 art 4 s 76
 
 ## 97C.841 APPRENTICE LICENSE.
 
