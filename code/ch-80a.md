@@ -1288,9 +1288,11 @@ It is unlawful for a person to offer or sell a security in this state unless:
 
 (6) Copy to purchaser. A copy of the offering document as filed with the administrator must be delivered to each person purchasing the securities prior to sale of the securities to such person.
 
+(c) Offering limit. Offers and sales of securities under a small corporate offering registration as set forth in this section are allowed up to the limit prescribed by Code of Federal Regulations, title 17, part 230.504 (b)(2), as amended.
+
 ### History:
 
-2006 c 196 art 1 s 11 ,52; 2008 c 256 s 4
+2006 c 196 art 1 s 11 ,52; 2008 c 256 s 4 ; 2023 c 57 art 3 s 68
 
 ## 80A.51 SECTION 303; SECURITIES REGISTRATION BY COORDINATION.
 
