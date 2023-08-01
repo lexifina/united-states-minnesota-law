@@ -44,7 +44,9 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 
 
 ### Subd. 4. Food.
 
-"Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients, except that edible cannabinoid products, as defined in section 151.72, subdivision 1 , paragraph (c), are not food.
+"Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients, except that edible cannabinoid products, as defined in section 151.72, subdivision 1 , paragraph (g), are not food.
+
+[See Note.]
 
 ### Subd. 5. Frozen food.
 
@@ -86,7 +88,15 @@ The definitions in this section and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 
 
 ### History:
 
-2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34 ; 2022 c 98 art 13 s 1
+2012 c 244 art 2 s 23 ; 2017 c 88 art 3 s 34 ; 2022 c 98 art 13 s 1 ; 2023 c 63 art 6 s 6 ; art 7 s 1
+
+NOTE: Subdivision 4 was also amended by Laws 2023, chapter 63, article 6, section 6, to read as follows:
+
+### "Subd. 4. Food.
+
+"Food" means every ingredient used for, entering into the consumption of, or used or intended for use in the preparation of food, drink, confectionery, or condiment for humans or other animals, whether simple, mixed, or compound; and articles used as components of these ingredients, except that edible cannabis products, as defined in section 342.01, subdivision 20 , lower-potency hemp edibles as defined in section 342.01, subdivision 50 , and hemp-derived consumer products, as defined in section 342.01, subdivision 37 , that are intended to be eaten or consumed as a beverage are not food."
+
+The amendment to subdivision 4 by Laws 2023, chapter 63, article 6, section 6, is effective March 1, 2025. Laws 2023, chapter 63, article 6, section 6, the effective date.
 
 ## 34A.012 EXCLUSIONS.
 
@@ -194,11 +204,11 @@ Food is adulterated if:
 
 ### Subdivision 1. Enforcement required.
 
-(a) The commissioner shall enforce this chapter and chapters 28, 28A, 29, 30, 31, 31A, and 34. To carry out the enforcement duties under these chapters, the commissioner may, upon presenting appropriate credentials, during regular working hours and at other reasonable times, inspect premises subject to the commissioner's enforcement and licensing authority; require information from persons with information relevant to an inspection; and inspect and copy relevant papers and records, including business records.
+(a) The commissioner shall enforce this chapter and chapters 28, 28A, 29, 30, 31, 31A, 32D, and 34. To carry out the enforcement duties under these chapters, the commissioner may, upon presenting appropriate credentials, during regular working hours and at other reasonable times, inspect premises subject to the commissioner's enforcement and licensing authority; require information from persons with information relevant to an inspection; and inspect and copy relevant papers and records, including business records.
 
 (b) The commissioner may administer oaths, take and cause to be taken depositions of witnesses, and issue subpoenas, and may petition the district court in the county in which the premises is located to compel compliance with subpoenas or to permit an inspection.
 
-(c) Violations of chapters 28, 28A, 29, 30, 31, 31A, and 34, or rules adopted under chapters 28, 28A, 29, 30, 31, 31A, and 34, are a violation of this chapter.
+(c) Violations of chapters 28, 28A, 29, 30, 31, 31A, 32D, and 34, or rules adopted under chapters 28, 28A, 29, 30, 31, 31A, 32D, and 34, are a violation of this chapter.
 
 (d) Upon the request of the commissioner, county attorneys, sheriffs, and other officers having authority in the enforcement of the general criminal laws shall take action to the extent of their authority necessary or proper for the enforcement of this chapter or standards, stipulations, and agreements of the commissioner.
 
@@ -220,7 +230,7 @@ Each county attorney or city attorney to whom the commissioner reports any viola
 
 ### History:
 
-2012 c 244 art 2 s 27
+2012 c 244 art 2 s 27 ; 2023 c 43 art 2 s 121
 
 ## 34A.05 FALSE STATEMENT OR RECORD.
 
