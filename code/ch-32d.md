@@ -64,15 +64,15 @@ PROCESSING AND MANUFACTURING REQUIREMENTS
 
 DAIRY TRADE PRACTICES
 
-32D.24 | DAIRY TRADE PRACTICES; DEFINITIONS.
+32D.24 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-32D.25 | DUTIES AND POWERS OF COMMISSIONER; DATA PRIVACY.
+32D.25 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-32D.26 | SALES BELOW COST PROHIBITED; EXCEPTIONS.
+32D.26 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-32D.27 | REDRESS FOR INJURY OR THREATENED INJURY.
+32D.27 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-32D.28 | ANNUAL SUSPENSION OF DAIRY TRADE PRACTICES ACT.
+32D.28 | MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 32D.30 | DAIRY DEVELOPMENT AND PROFITABILITY ENHANCEMENT.
 
@@ -164,7 +164,7 @@ The commissioner is charged with the enforcement of this chapter.
 
 ### Subd. 2. Power and authority.
 
-For the purpose of enforcing this chapter, the commissioner and the commissioner's assistants, agents, and employees have the power and authority granted under sections 31.02 to 31.171 .
+For the purpose of enforcing this chapter, the commissioner and the commissioner's assistants, agents, and employees have the power and authority granted under chapter 34A and sections 31.02 to 31.171 .
 
 ### Subd. 3. Inspection of dairies.
 
@@ -206,7 +206,7 @@ Industry personnel may be certified to perform any inspection, to the extent all
 
 ### History:
 
-2017 c 88 art 3 s 7
+2017 c 88 art 3 s 7 ; 2023 c 43 art 2 s 119
 
 ## MILK HAULERS AND SAMPLERS
 
@@ -228,9 +228,9 @@ An initial bulk milk hauler and sampler license issued by the commissioner expir
 
 The fee for an initial or renewal bulk milk hauler and sampler license is $60. The fee shall be paid to the commissioner before the commissioner issues an initial or renewal bulk milk hauler and sampler license. If a bulk milk hauler and sampler license renewal is not applied for on or before January 1, a fee of $30 shall be imposed. A person who does not renew a bulk milk hauler and sampler license within one year following its December 31 expiration date, except those persons who do not renew the bulk milk hauler and sampler license while engaged in active military service, shall be required to prove competency and qualification under subdivision 2 before a bulk milk hauler and sampler license is issued. The commissioner may require any other person who renews a bulk milk hauler and sampler license to prove competency and qualification in the same manner.
 
-### Subd. 5. Suspension or cancellation.
+### Subd. 5.
 
-The commissioner is empowered to conduct enforcement action, suspend, or cancel any bulk milk hauler and sampler license pursuant to section 34A.06 .
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### History:
 
@@ -306,7 +306,7 @@ A dairy plant must obtain a license as required under section 28A.04 .
 
 ### Subd. 2. Permitting.
 
-No person shall operate a dairy plant in this state unless the dairy plant, equipment, and water supply and plumbing system have been first approved by the commissioner and a permit issued to operate the same. A permit may be revoked by the commissioner for due cause pursuant to section 34A.06 .
+No person shall operate a dairy plant in this state unless the dairy plant, equipment, and water supply and plumbing system have been first approved by the commissioner and a permit issued to operate the same.
 
 ### Subd. 3. Approval.
 
@@ -320,7 +320,7 @@ At the time of filing the application for a permit, the applicant shall submit t
 
 ### History:
 
-2017 c 88 art 3 s 14
+2017 c 88 art 3 s 14 ; 2023 c 43 art 2 s 120
 
 ## 32D.10 INSPECTIONS.
 
@@ -654,113 +654,15 @@ Milk or cream from non-rBGH-treated cows used in manufacturing or processing of 
 
 ## DAIRY TRADE PRACTICES
 
-## 32D.24 DAIRY TRADE PRACTICES; DEFINITIONS.
+32D.24 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-### Subdivision 1. Application.
+32D.25 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-The definitions in this section apply to sections 32D.24 to 32D.28 .
+32D.26 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-### Subd. 2. Basic cost.
+32D.27 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
-(a) "Basic cost," for a processor, means the actual cost of the raw milk plus 75 percent of the actual processing and handling costs for a selected class I or class II dairy product.
-
-(b) Basic cost, for a wholesaler, means the actual cost of the selected class I or class II dairy product purchased from the processor or another wholesaler.
-
-(c) Basic cost, for a retailer, means the actual cost of the selected class I or class II dairy product purchased from a processor or wholesaler.
-
-### Subd. 3. Bona fide charity.
-
-"Bona fide charity" means a corporation, trust, fund, or foundation organized and operated exclusively for religious, charitable, scientific, literary, or educational purposes.
-
-### Subd. 4. Processor.
-
-"Processor" means a person engaged in manufacturing or processing selected class I or class II dairy products in the person's own plant for sale in Minnesota.
-
-### Subd. 5. Producer.
-
-"Producer" means a person who operates a dairy herd or herds in Minnesota producing milk or cream commercially and whose milk or cream is sold to, or received or handled by, a distributor or processor. Producer does not include an incorporated or unincorporated association of producers.
-
-### Subd. 6. Responsible person.
-
-"Responsible person" means the business entity that makes payment to an individual Grade A or Grade B milk producer.
-
-### Subd. 7. Selected class I dairy products.
-
-"Selected class I dairy products" means milk for human consumption in fluid form and all other class I dairy products as defined by the Upper Midwest Milk Marketing Order, Code of Federal Regulations, title 7, part 1030.40, or successor orders.
-
-### Subd. 8. Selected class II dairy products.
-
-"Selected class II dairy products" means milk for human consumption processed into fluid cream, eggnog, yogurt, and all other class II dairy products as defined by the Upper Midwest Milk Marketing Order, Code of Federal Regulations, title 7, part 1030.40, or successor orders.
-
-### Subd. 9. Sell at retail; sale at retail; retail sales.
-
-"Sell at retail," "sale at retail," or "retail sales" means a retail sale or offer for retail sale of a selected class I or class II dairy product for ultimate consumption or use.
-
-### Subd. 10. Sell at wholesale; sale at wholesale; wholesale sales.
-
-"Sell at wholesale," "sale at wholesale," or "wholesale sales" means sale or offer for sale of a selected class I dairy product for purposes of resale or further processing or manufacturing but does not include a producer selling or delivering milk to a processor.
-
-### Subd. 11. Wholesaler.
-
-"Wholesaler" means a person including a distributor in the business of making sales of selected class I or class II dairy products at wholesale in Minnesota. In the case of a person making sales at both retail and wholesale, wholesaler applies only to the sales at wholesale.
-
-### History:
-
-2017 c 88 art 3 s 29
-
-## 32D.25 DUTIES AND POWERS OF COMMISSIONER; DATA PRIVACY.
-
-### Subdivision 1. Duties; rules.
-
-The commissioner shall adopt rules to implement and administer sections 32D.24 to 32D.28 .
-
-### Subd. 2. Data privacy.
-
-Financial and production information received by the commissioner on processors, wholesalers, or retailers, including but not limited to financial statements, fee reports, price schedules, cost documentation, books, papers, records, or other documentation for the purpose of administration and enforcement of this chapter is classified private data or nonpublic data pursuant to chapter 13. The classification shall not limit the use of the information in the preparation, institution, or conduct of a legal proceeding by the commissioner in enforcing this chapter.
-
-### History:
-
-2017 c 88 art 3 s 30
-
-## 32D.26 SALES BELOW COST PROHIBITED; EXCEPTIONS.
-
-### Subdivision 1. Policy; processors; wholesalers; retailers.
-
-(a) It is the intent of the legislature to accomplish partial deregulation of milk marketing with a minimum negative impact on small-volume retailers.
-
-(b) A processor or wholesaler may not sell or offer for sale selected class I or class II dairy products at a price lower than the processor's or wholesaler's basic cost.
-
-(c) A retailer may not sell or offer for sale selected class I or class II dairy products at a retail price lower than (1) 105 percent of the retailer's basic cost until June 30, 1994; and (2) the retailer's basic cost beginning July 1, 1994, and thereafter. A retailer may not use any method or device in the sale or offer for sale of a selected dairy product that results in a violation of this section.
-
-### Subd. 2. Exceptions.
-
-The minimum processor, wholesaler, and retailer prices of subdivision 1 do not apply:
-
-(1) to a sale complying with section 325D.06 ;
-
-(2) to a retailer giving away selected class I and class II dairy products for free if the customer is not required to make a purchase; or
-
-(3) to a processor, wholesaler, or retailer giving away selected class I and class II dairy products for free or at a reduced cost to a bona fide charity.
-
-### History:
-
-2017 c 88 art 3 s 31
-
-## 32D.27 REDRESS FOR INJURY OR THREATENED INJURY.
-
-A person injured by a violation of sections 32D.24 to 32D.28 may commence a legal action based on the violation in a court of competent jurisdiction and may recover economic damages and the costs of the action, including reasonable attorney fees. A person injured or who is threatened with injury or loss by reason of violation of sections 32D.24 to 32D.28 may commence a legal action based on the violation and obtain injunctive relief in a court of competent jurisdiction against persons involved in a violation or threatened violation of sections 32D.24 to 32D.28 to prevent and restrain violations or threatened violations of sections 32D.24 to 32D.28 without alleging or proving actual damages or that an adequate remedy at law does not exist, so that injunctive relief can be obtained promptly and without awaiting evidence of injury or actual damage. The injunctive relief does not abridge and is not in lieu of any other civil remedy provided in sections 32D.24 to 32D.28 .
-
-### History:
-
-2017 c 88 art 3 s 32
-
-## 32D.28 ANNUAL SUSPENSION OF DAIRY TRADE PRACTICES ACT.
-
-The provisions of section 32D.26 are suspended during the month of June each year in honor of "Dairy Month."
-
-### History:
-
-2017 c 88 art 3 s 33
+32D.28 MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ## 32D.30 DAIRY DEVELOPMENT AND PROFITABILITY ENHANCEMENT.
 
