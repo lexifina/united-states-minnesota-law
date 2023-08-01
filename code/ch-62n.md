@@ -280,7 +280,7 @@ In addition to the requirements of section 62D.06 , at least 51 percent of the m
 
 ### Subd. 5. Benefits.
 
-Community integrated service networks must offer the health maintenance organization benefit set, as defined in chapter 62D, and other laws applicable to entities regulated under chapter 62D. Community networks and chemical dependency facilities under contract with a community network shall use the assessment criteria in Minnesota Rules, parts 9530.6600 to 9530.6655 , when assessing enrollees for chemical dependency treatment.
+Community integrated service networks must offer the health maintenance organization benefit set, as defined in chapter 62D, and other laws applicable to entities regulated under chapter 62D. Community networks and chemical dependency facilities under contract with a community network shall use the assessment criteria in section 245G.05 when assessing enrollees for chemical dependency treatment.
 
 ### Subd. 6. Solvency.
 
@@ -310,7 +310,7 @@ A community integrated service network may enroll enrollees in excess of 50,000 
 
 ### History:
 
-1994 c 625 art 1 s 5 ; 1995 c 234 art 1 s 27 ; 1997 c 187 art 1 s 6 ; 1997 c 203 art 4 s 2 ; 1997 c 225 art 2 s 34 ; 2001 c 170 s 2 ; 2004 c 285 art 3 s 7 ; 2016 c 158 art 1 s 214
+1994 c 625 art 1 s 5 ; 1995 c 234 art 1 s 27 ; 1997 c 187 art 1 s 6 ; 1997 c 203 art 4 s 2 ; 1997 c 225 art 2 s 34 ; 2001 c 170 s 2 ; 2004 c 285 art 3 s 7 ; 2016 c 158 art 1 s 214 ; 2023 c 50 art 2 s 1
 
 62N.255 [Renumbered 62Q.095 ]
 
