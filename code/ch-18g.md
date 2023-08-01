@@ -48,7 +48,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 2. Biological control agent.
 
-"Biological control agent" means a parasite, predator, pathogen, or competitive organism intentionally released by humans for the purpose of biological control with the intent of causing a reduction of a host or prey population.
+"Biological control agent" means a parasitoid, predator, pathogen, or competitive organism intentionally released by humans for the purpose of biological control with the intent of causing a reduction of a host or prey population.
 
 ### Subd. 3. Certificate.
 
@@ -64,7 +64,7 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 6. Compliance agreement.
 
-"Compliance agreement" means a written agreement between a person and a regulatory agency to achieve compliance with regulatory requirements.
+"Compliance agreement" means a written agreement between an entity and a regulatory agency to achieve compliance with regulatory requirements.
 
 ### Subd. 7. Conveyance.
 
@@ -86,9 +86,13 @@ The definitions in this section apply to this chapter.
 
 "Exotic species" means a species that is not native to the area. Exotic species also means a species occurring outside its natural range.
 
-### Subd. 12. Harmful plant pest.
+### Subd. 12.
 
-"Harmful plant pest" means a plant pest that constitutes a significant threat to the agricultural, forest, or horticultural interests of Minnesota or the general environmental quality of the state.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
+
+### Subd. 12a. Individual.
+
+"Individual" means a single human being who is not the sole proprietor of a registered business related to plant protection or export certification.
 
 ### Subd. 13. Infected.
 
@@ -104,31 +108,19 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 14. Infested.
 
-"Infested" means a plant has been overrun by plant pests, including weeds, or contains or harbors plant pests in a quantity that may threaten other plants.
+"Infested" means a plant that contains an unacceptable level of plant pests, including weeds, or contains or harbors plant pests in a quantity that may threaten other plants.
 
 ### Subd. 15. Invasive species.
 
-"Invasive species" means an exotic or nonnative species whose introduction and establishment causes, or may cause, economic or environmental harm or harm to human health.
+"Invasive species" means an exotic species whose introduction and establishment causes, or may cause, economic or environmental harm or harm to human health.
 
 ### Subd. 16. Mark.
 
-"Mark" means an official indicator affixed by the commissioner for purposes of identification or separation, to, on, around, or near, plants or plant material known or suspected to be infected with a plant pest. This includes, but is not limited to, paint, markers, tags, seals, stickers, tape, ribbons, signs, or placards.
+"Mark" means an official indicator affixed by the commissioner for purposes of identification or separation, to, on, around, or near, plants or plant material known or suspected to be infested or infected with a plant pest or that otherwise needs to be distinguished from other plants or materials. This includes, but is not limited to, paint, markers, tags, seals, stickers, tape, ribbons, signs, or placards.
 
-### Subd. 17. Nursery stock.
+### Subd. 17.
 
-"Nursery stock" means a plant intended for planting or propagation, including, but not limited to, trees, shrubs, vines, perennials, biennials, grafts, cuttings, and buds that may be sold for propagation, whether cultivated or wild, and all viable parts of these plants. Nursery stock does not include:
-
-(1) field and forage crops;
-
-(2) the seeds of grasses, cereal grains, vegetable crops, and flowers;
-
-(3) vegetable plants, bulbs, or tubers;
-
-(4) cut flowers, unless stems or other portions are intended for propagation;
-
-(5) annuals; or
-
-(6) Christmas trees.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 18. Owner.
 
@@ -138,17 +130,17 @@ The definitions in this section apply to this chapter.
 
 "Permit" means a document issued by a regulatory official that allows the movement of any regulated item from one location to another in accordance with specified conditions or requirements and for a specified purpose.
 
-### Subd. 20. Person.
+### Subd. 20. Entity.
 
-"Person" means an individual, firm, corporation, partnership, association, trust, joint stock company, or unincorporated organization; the state; a state agency; or a political subdivision.
+" Entity " means a registered business such as a firm, corporation, partnership, association, trust, joint stock company, unincorporated organization, or sole proprietorship; the state; a state agency; or a political subdivision.
 
-### Subd. 21. Pest.
+### Subd. 21.
 
-"Pest" means any living agent capable of reproducing itself that causes or may potentially cause harm to plants or other biotic organisms.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 22. Phytosanitary certificate or export certificate.
 
-"Phytosanitary certificate" or "export certificate" means a document authorized or prepared by a duly authorized federal or state official that affirms, declares, or verifies that an article, nursery stock, plant, plant product, shipment, or any other officially regulated article meets applicable, legally established, plant pest regulations, including this chapter.
+"Phytosanitary certificate" or "export certificate" means a document authorized or prepared by a duly authorized federal or state official that affirms, declares, or verifies that an article, plant, plant product, shipment, or any other officially regulated article meets applicable, legally established, plant pest regulations, including this chapter.
 
 ### Subd. 23. Plant.
 
@@ -156,11 +148,11 @@ The definitions in this section apply to this chapter.
 
 ### Subd. 24. Plant pest.
 
-"Plant pest" includes, but is not limited to, an invasive species or any pest of plants, agricultural commodities, horticultural products, nursery stock, or noncultivated plants by organisms such as insects, snails, nematodes, fungi, viruses, bacterium, microorganisms, mycoplasma-like organisms, weeds, plants, and parasitic plants.
+"Plant pest" means any organism determined by the commissioner to be capable of causing harm to terrestrial plants, including but not limited to insects, snails, nematodes, fungi, viruses, bacterium, microorganisms, mycoplasma-like organisms, weeds, and parasitic plants.
 
-### Subd. 25. Preclearance.
+### Subd. 25.
 
-"Preclearance" means an agreement between quarantine officials of exporting and importing states to pass plants, plant material, or other items through quarantine by allowing the exporting state to inspect the plants preshipment, rather than the importing state inspecting the shipment upon arrival.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 26. Public nuisance.
 
@@ -178,17 +170,17 @@ The definitions in this section apply to this chapter.
 
 "Regulated article" means any item, the movement of which is governed by quarantine or this chapter.
 
-### Subd. 29. Regulated nonquarantine pest.
+### Subd. 29.
 
-"Regulated nonquarantine pest" means a plant pest that has not been quarantined by state or federal agencies and whose presence in plants or articles may pose an unacceptable risk to nursery stock, other plants, the environment, or human activities.
+MS 2022 [Repealed, 2023 c 43 art 2 s 142 ]
 
 ### Subd. 30. Significant damage or harm.
 
-"Significant damage" or "harm" means a level of adverse impact that results in economic damage, injury, or loss that exceeds the cost of control for a particular crop.
+"Significant damage" or "harm" means a level of adverse impact that results in unacceptable economic damage, injury, or loss for a particular plant.
 
 ### History:
 
-2003 c 128 art 4 s 2 ; 2012 c 244 art 1 s 7
+2003 c 128 art 4 s 2 ; 2012 c 244 art 1 s 7 ; 2023 c 43 art 2 s 47 -56
 
 ## 18G.03 POWERS AND DUTIES OF COMMISSIONER.
 
@@ -198,11 +190,11 @@ The definitions in this section apply to this chapter.
 
 (b) If the owner fails to properly comply with a directive of the commissioner, the commissioner may have any necessary work done at the owner's expense. The commissioner shall notify the owner of the deadline for paying those expenses. If the owner does not reimburse the commissioner for an expense within a time specified by the commissioner, the expense is a charge upon the county as provided in subdivision 4.
 
-(c) If a harmful plant pest infestation or infection threatens plants of an area in the state, the commissioner may take any measures necessary to eliminate or alleviate the potential significant damage or harm.
+(c) If a plant pest infestation or infection threatens plants of an area in the state, the commissioner may take any measures necessary to eliminate or alleviate the potential significant damage or harm.
 
 (d) The commissioner may collect fees required by this chapter.
 
-(e) The commissioner may issue and enforce written or printed "stop-sale" orders, compliance agreements, and other directives and requests to the owner or custodian of any plants or articles infested or infected with a harmful plant pest.
+(e) The commissioner may issue and enforce written or printed "stop-sale" orders, compliance agreements, and other directives and requests to the owner or custodian of any plants or articles infested or infected with a plant pest.
 
 ### Subd. 2. Rules.
 
@@ -222,7 +214,7 @@ This chapter does not apply to exotic aquatic plants and wild animal species reg
 
 ### History:
 
-2003 c 128 art 4 s 3 ; 1Sp2005 c 1 art 1 s 28 ; 2007 c 57 art 1 s 15
+2003 c 128 art 4 s 3 ; 1Sp2005 c 1 art 1 s 28 ; 2007 c 57 art 1 s 15 ; 2023 c 43 art 2 s 57
 
 ## 18G.04 ERADICATION, CONTROL, AND ABATEMENT OF NUISANCES; ISSUING CONTROL ORDERS.
 
@@ -232,19 +224,19 @@ Any premises, plant, appliance, conveyance, or article that is infected or infes
 
 ### Subd. 2. Control order.
 
-In order to prevent the introduction or spread of harmful or dangerous plant pests, the commissioner may issue orders for necessary control measures. These orders may indicate the type of specific control to be used, the compound or material, the manner or the time of application, and who is responsible for carrying out the control order. Control orders may include directions to control or abate the plant pest to an acceptable level; eradicate the plant pest; restrict the movement of the plant pest or any material, article, appliance, plant, or means of conveyance suspected to be carrying the plant pest; or destroy plants or plant products infested or infected with a plant pest. Material suspected of being infested or infected with a plant pest may be confiscated by the commissioner.
+In order to prevent the introduction or spread of plant pests, the commissioner may issue orders for necessary control measures. These orders may indicate the type of specific control to be used, the compound or material, the manner or the time of application, and who is responsible for carrying out the control order. Control orders may include directions to control or abate the plant pest to an acceptable level; eradicate the plant pest; restrict the movement of the plant pest or any material, article, appliance, plant, or means of conveyance suspected to be carrying the plant pest; or destroy plants or plant products infested or infected with a plant pest. Material suspected of being infested or infected with a plant pest may be confiscated by the commissioner.
 
 ### History:
 
-2003 c 128 art 4 s 4
+2003 c 128 art 4 s 4 ; 2023 c 43 art 2 s 58
 
 ## 18G.05 DISCOVERY OF PLANT PESTS; OFFICIAL MARKING OF INFESTED OR INFECTED ARTICLES.
 
-Upon knowledge of the existence of a dangerous or injurious plant pest or invasive species within the state, the commissioner may conspicuously mark all plants, infested areas, materials, and articles known or suspected to be infected or infested with the plant pest or invasive species. Persons, owners, or tenants in possession of the premises or area in which the existence of the plant pest or invasive species is suspected must be notified by the commissioner with prescribed control measures. A person must comply with the commissioner's control order within the prescribed time. If the commissioner determines that satisfactory control or mitigation of the pest has been achieved, the order must be released.
+Upon knowledge of the existence of a plant pest within the state, the commissioner may conspicuously mark all plants, infested areas, materials, and articles known or suspected to be infected or infested with the plant pest. An entity or individual in possession of the premises or area in which the existence of the plant pest is suspected must be notified by the commissioner with prescribed control measures. An entity or individual must comply with the commissioner's control order within the prescribed time. If the commissioner determines that satisfactory control or mitigation of the pest has been achieved, the order must be released.
 
 ### History:
 
-2003 c 128 art 4 s 5
+2003 c 128 art 4 s 5 ; 2023 c 43 art 2 s 59
 
 ## 18G.06 ESTABLISHMENT OF QUARANTINE RESTRICTIONS.
 
@@ -258,7 +250,7 @@ The commissioner may impose a quarantine restricting or regulating the productio
 
 (b) The commissioner may place an emergency regulation or quarantine in effect without prior public notice in order to take immediate regulatory action to prevent the introduction or establishment of a plant pest.
 
-(c) The commissioner may enter into cooperative agreements with the United States Department of Agriculture and other federal, state, city, or county agencies to assist in the enforcement of federal quarantines. The commissioner may adopt a quarantine or regulation against a pest or an area not covered by a federal quarantine. The commissioner may seize, destroy, or require treatment of products moved from a federally regulated area if they were not moved in accordance with the federal quarantine regulations or, if certified, they were found to be infested with the pest organism.
+(c) The commissioner may enter into cooperative agreements with the United States Department of Agriculture and other federal, state, city, or county agencies to assist in the enforcement of federal quarantines. The commissioner may adopt a quarantine or regulation against a plant pest or an area not covered by a federal quarantine. The commissioner may seize, destroy, or require treatment of products moved from a federally regulated area if they were not moved in accordance with the federal quarantine regulations or, if certified, they were found to be infested with the pest organism.
 
 (d) The commissioner may impose a quarantine against a plant pest that is not quarantined in other states to prevent the spread of the plant pest within this state. The commissioner may enact a quarantine against a plant pest of regional or national significance even when no federal domestic quarantine has been adopted. These quarantines regulate intrastate movement between quarantined and nonquarantined areas of this state. The commissioner may enact a parallel state quarantine if there is a federal quarantine applied to a portion of the state.
 
@@ -282,9 +274,9 @@ The commissioner may impose a quarantine restricting or regulating the productio
 
 ### Subd. 5. Public notification of a state quarantine or emergency regulation.
 
-(a) For pest threats of imminent concern, the commissioner may declare an emergency quarantine or enact emergency orders.
+(a) For plant pest threats of imminent concern, the commissioner may declare an emergency quarantine or enact emergency orders.
 
-(b) If circumstances permit, public notice and a public hearing must be held to solicit comments regarding the proposed state quarantine. If a pest threat is of imminent concern and there is insufficient time to allow full public comment on the proposed quarantine, the commissioner may impose an emergency quarantine until a state quarantine can be implemented.
+(b) If circumstances permit, public notice and a public hearing must be held to solicit comments regarding the proposed state quarantine. If a plant pest threat is of imminent concern and there is insufficient time to allow full public comment on the proposed quarantine, the commissioner may impose an emergency quarantine until a state quarantine can be implemented.
 
 (c) Upon establishment of a state quarantine, and upon institution of modifications or repeal, notices must be sent to the principal parties of interest, including federal and state authorities, and to organizations representing the public involved in the restrictive measures.
 
@@ -294,7 +286,7 @@ A quarantine may be repealed when its purpose has been accomplished. If a quaran
 
 ### History:
 
-2003 c 128 art 4 s 6
+2003 c 128 art 4 s 6 ; 2023 c 43 art 2 s 60 ,61
 
 ## 18G.07 TREE CARE AND TREE TRIMMING COMPANY REGISTRATION.
 
@@ -354,9 +346,9 @@ The commissioner may enter into cooperative agreements with federal and state ag
 
 ### Subd. 4. Phytosanitary and export certificates.
 
-An exporter of plants or plant products desiring to originate shipments from Minnesota to a foreign country requiring a phytosanitary certificate or export certificate must submit an application to the commissioner. Application for phytosanitary certificates or export certificates must be made on forms provided or approved by the commissioner. The commissioner may conduct inspections of plants, plant products, or facilities for persons that have applied for or intend to apply for a phytosanitary certificate or export certificate from the commissioner.
+An exporter of plants or plant products desiring to originate shipments from Minnesota to a foreign country requiring a phytosanitary certificate or export certificate must submit an application to the commissioner. Application for phytosanitary certificates or export certificates must be made on forms provided or approved by the commissioner or the USDA. The commissioner may conduct inspections of plants, plant products, or facilities for persons that have applied for or intend to apply for a phytosanitary certificate or export certificate from the commissioner.
 
-The commissioner may issue a phytosanitary certificate or export certificate if the plants or plant products satisfactorily meet the requirements of the importing foreign country and the United States Department of Agriculture requirements. The requirements of the destination countries must be met by the applicant.
+The commissioner may issue a phytosanitary certificate or export certificate if the plants or plant products satisfactorily meet the requirements of the importing state or foreign country and the United States Department of Agriculture requirements. The requirements of the destination states or countries must be met by the applicant.
 
 ### Subd. 5. Certificate fees.
 
@@ -364,7 +356,7 @@ The commissioner may issue a phytosanitary certificate or export certificate if 
 
 (b) If laboratory analysis or other technical analysis is required to issue a certificate, the commissioner must set and collect the fee to recover this additional cost.
 
-(c) The certificate fee is $75 or a fee amount, not to exceed $300, that is sufficient to recover all processing costs for each phytosanitary or export certificate issued in addition to any mileage or inspection time charges that are assessed.
+(c) The certificate fee is $75 or a fee amount, not to exceed $300, that is sufficient to recover all processing costs for each phytosanitary or export certificate issued. The certificate fee is in addition to any mileage or inspection time charges that are assessed.
 
 (d) For services provided for in subdivision 7 that are goods and services provided for the direct and primary use of a private individual, business, or other entity, the commissioner must set and collect the fees to cover the cost of the services provided.
 
@@ -372,7 +364,7 @@ The commissioner may issue a phytosanitary certificate or export certificate if 
 
 The commissioner may deny or cancel the issuance of a phytosanitary or export certificate for any of the following reasons:
 
-(1) failure of the plants or plant products to meet quarantine, regulations, and requirements imposed by the country for which the phytosanitary or export certificate is being requested;
+(1) failure of the plants or plant products to meet quarantine, regulations, and requirements imposed by the country, state, or other jurisdiction for which the phytosanitary or export certificate is being requested;
 
 (2) failure to completely or accurately provide the information requested on the application form;
 
@@ -394,15 +386,15 @@ The commissioner may deny or cancel the issuance of a phytosanitary or export ce
 
 ### History:
 
-2003 c 128 art 4 s 9 ; 1Sp2005 c 1 art 1 s 29 ,30; 2012 c 244 art 1 s 9 ,10; 1Sp2015 c 4 art 2 s 12 -14
+2003 c 128 art 4 s 9 ; 1Sp2005 c 1 art 1 s 29 ,30; 2012 c 244 art 1 s 9 ,10; 1Sp2015 c 4 art 2 s 12 -14; 2023 c 43 art 2 s 62 -64
 
 ## 18G.11 COOPERATION WITH OTHER JURISDICTIONS.
 
 ### Subdivision 1. Detection and control agreements.
 
-The commissioner may enter into cooperative agreements with organizations, persons, civic groups, governmental agencies, or other organizations to adopt and execute plans to detect and control areas infested or infected with harmful plant pests. The cooperative agreements may include provisions of joint funding of any control treatment.
+The commissioner may enter into cooperative agreements with organizations, entities, civic groups, governmental agencies, or other organizations to adopt and execute plans to detect and control areas infested or infected with plant pests. The cooperative agreements may include provisions of joint funding of any control treatment.
 
-If a harmful plant pest infestation or infection occurs and cannot be adequately controlled by individual persons, owners, tenants, or local units of government, the commissioner may conduct the necessary control measures independently or on a cooperative basis with federal or other units of government.
+If a plant pest infestation or infection occurs and cannot be adequately controlled by individuals, entities, owners, tenants, or local units of government, the commissioner may conduct the necessary control measures independently or on a cooperative basis with federal or other units of government.
 
 ### Subd. 2. New and emerging plant pest programs.
 
@@ -410,17 +402,17 @@ The commissioner may make grants to municipalities or enter into contracts with 
 
 ### History:
 
-2003 c 128 art 4 s 10 ; 2007 c 57 art 1 s 16
+2003 c 128 art 4 s 10 ; 2007 c 57 art 1 s 16 ; 2023 c 43 art 2 s 65
 
 ## 18G.12 INVASIVE SPECIES MANAGEMENT AND INVESTIGATION.
 
 ### Subdivision 1. Plant pest and invasive species research.
 
-The commissioner shall conduct research to prevent the introduction or spread of invasive species and plant pests into the state and to investigate the feasibility of their control or eradication.
+The commissioner shall conduct research to prevent the introduction or spread of plant pests that are also terrestrial invasive species into the state and to investigate the feasibility of their control or eradication.
 
 ### Subd. 2. Statewide program.
 
-The commissioner shall establish a statewide program to prevent the introduction and the spread of harmful plant pest and terrestrial invasive species. To the extent possible, the program must provide coordination of efforts among governmental entities and private organizations.
+The commissioner shall establish a statewide program to prevent the introduction and the spread of plant pests that are also terrestrial invasive species. To the extent possible, the program must provide coordination of efforts among governmental entities and private organizations.
 
 ### Subd. 3. Invasive species management plan.
 
@@ -444,7 +436,7 @@ The commissioner shall seek cooperation with other states and Canadian provinces
 
 ### History:
 
-2003 c 128 art 4 s 11
+2003 c 128 art 4 s 11 ; 2023 c 43 art 2 s 66 ,67
 
 ## 18G.13 LOCAL PEST CONTROL.
 
