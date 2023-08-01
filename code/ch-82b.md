@@ -940,7 +940,7 @@ In addition to the requirements of subdivisions 1 and 2, an appraiser must:
 
 (vi) use adjustments to the comparable sales that do not reflect the market's reaction to the differences between the subject property and the comparables, or fail to make adjustments when they are clearly indicated;
 
-(vii) develop a valuation conclusion that is based either partially or completely on factors identified in chapter 363A, including race, color, creed, religion, sex, marital status, status with regard to public assistance, disability, sexual orientation, familial status of the owner or occupants of nearby property, or national origin of either the prospective owners or occupants of the properties in the vicinity of the subject property; or
+(vii) develop a valuation conclusion that is based either partially or completely on factors identified in chapter 363A, including race, color, creed, religion, sex, gender identity, marital status, status with regard to public assistance, disability, sexual orientation, familial status of the owner or occupants of nearby property, or national origin of either the prospective owners or occupants of the properties in the vicinity of the subject property; or
 
 (viii) develop a valuation conclusion that is not supported by available market data;
 
@@ -958,7 +958,7 @@ When providing an evaluation, a licensed real estate appraiser is not required t
 
 ### History:
 
-2009 c 63 s 75 ; 2012 c 187 art 1 s 14 ; 2019 c 59 s 5 ; 1Sp2019 c 7 art 10 s 11 ; 2021 c 16 s 9
+2009 c 63 s 75 ; 2012 c 187 art 1 s 14 ; 2019 c 59 s 5 ; 1Sp2019 c 7 art 10 s 11 ; 2021 c 16 s 9 ; 2023 c 52 art 19 s 43
 
 ## 82B.20 PROHIBITED PRACTICES.
 
@@ -1030,7 +1030,7 @@ If the commissioner finds that any licensee or applicant is no longer in existen
 
 ## 82B.201 CRIMINAL PENALTY.
 
-A person is guilty of a gross misdemeanor and may be sentenced to imprisonment for not more than one year or to payment of a fine of not more than $3,000, or both, if the person:
+A person is guilty of a gross misdemeanor and may be sentenced to imprisonment for not more than 364 days or to payment of a fine of not more than $3,000, or both, if the person:
 
 (1) violates section 82B.20, subdivision 2 , clause (4);
 
@@ -1040,7 +1040,7 @@ A person is guilty of a gross misdemeanor and may be sentenced to imprisonment f
 
 ### History:
 
-1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80
+1999 c 137 s 5 ; 1999 c 209 s 1 ; 1999 c 223 art 2 s 15 ,80; 2023 c 52 art 6 s 16
 
 ## 82B.21 CLASSIFICATION OF SERVICES.
 
@@ -1135,5 +1135,3 @@ A real property appraiser shall provide to the commissioner evidence of satisfac
 ### History:
 
 2021 c 16 s 10 ; 2022 c 87 s 3
-
-NOTE: A real property appraiser who has received a license prior to September 1, 2021, must complete the course required by this section by August 31, 2023. Laws 2021, chapter 16, section 10, the effective date.
