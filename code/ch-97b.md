@@ -34,7 +34,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.036 | CROSSBOW HUNTING DURING FIREARMS SEASON.
 
-97B.037 | CROSSBOW HUNTING; AGE 60 OR OVER.
+97B.037 | CROSSBOW HUNTING.
 
 97B.041 | POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
@@ -52,7 +52,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.066 | CHEMICAL TESTING.
 
-97B.071 | CLOTHING REQUIREMENTS; BLAZE ORANGE OR BLAZE PINK.
+97B.071 | CLOTHING AND GROUND BLIND REQUIREMENTS; BLAZE ORANGE OR BLAZE PINK.
 
 97B.075 | HUNTING RESTRICTED BETWEEN EVENING AND MORNING.
 
@@ -202,7 +202,7 @@ ANIMALS CAUSING DAMAGE; THREATS TO PUBLIC SAFETY
 
 97B.667 | REMOVING BEAVERS, BEAVER DAMS, AND LODGES; ROAD AUTHORITIES AND LOCAL GOVERNMENT UNITS.
 
-97B.668 | GAME BIRDS CAUSING DAMAGE.
+97B.668 | ANIMALS CAUSING DAMAGE.
 
 97B.671 | PREDATOR-CONTROL PROGRAM.
 
@@ -227,6 +227,8 @@ BIRDS
 97B.725 | GUIDING HUNTERS.
 
 97B.731 | MIGRATORY BIRDS.
+
+97B.735 | SWANS.
 
 MIGRATORY WATERFOWL
 
@@ -602,17 +604,17 @@ A person born after December 31, 1989, and who has not been issued a trapping li
 
 A person may take big game and wolves with a firearm only if:
 
-(1) the rifle, shotgun, and handgun used is a caliber of at least .22 inches and with centerfire ignition;
+(1) any rifle, shotgun, or handgun used is a caliber of at least .22 inches and has centerfire ignition;
 
 (2) the firearm is loaded only with single projectile ammunition;
 
 (3) a projectile used is a caliber of at least .22 inches and has a soft point or is an expanding bullet type;
 
-(4) the muzzleloader used is incapable of being loaded at the breech;
+(4) any muzzleloader used has the projectile loaded only at the muzzle;
 
-(5) the smooth-bore muzzleloader used is a caliber of at least .45 inches; and
+(5) any smooth-bore muzzleloader used is a caliber of at least .45 inches; and
 
-(6) the rifled muzzleloader used is a caliber of at least .40 inches.
+(6) any rifled muzzleloader used is a caliber of at least .40 inches.
 
 ### Subd. 2. Handguns for small game.
 
@@ -636,7 +638,7 @@ A person may use a muzzleloader with a scope to take deer during the muzzleloade
 
 ### History:
 
-1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20; 2017 c 93 art 2 s 93
+1986 c 386 art 2 s 7 ; 1989 c 153 s 1 ; 1989 c 287 s 7 ; 2000 c 473 s 7 ; 2002 c 351 s 15 ; 2004 c 215 s 19 ; 2005 c 102 s 1 ; 2005 c 146 s 28 ,29; 2007 c 131 art 1 s 36 ; 2008 c 368 art 2 s 39 ; 1Sp2011 c 2 art 5 s 39 ; 2012 c 277 art 1 s 50 ,51; 2014 c 290 s 38 ; 1Sp2015 c 4 art 5 s 19 ,20; 2017 c 93 art 2 s 93 ; 2023 c 60 art 4 s 55
 
 ## 97B.035 RESTRICTIONS ON ARCHERY EQUIPMENT.
 
@@ -674,13 +676,15 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, b
 
 2007 c 131 art 1 s 38 ; 2008 c 368 art 2 s 41 ; 1Sp2021 c 6 art 2 s 64
 
-## 97B.037 CROSSBOW HUNTING; AGE 60 OR OVER.
+## 97B.037 CROSSBOW HUNTING.
 
-Notwithstanding section 97B.035, subdivisions 1 and 2, a person age 60 or over may take deer, bear, turkey, or rough fish by crossbow during the respective regular archery seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular archery deer, bear, turkey, or rough fish season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person age 60 or over taking deer, bear, turkey, or rough fish by crossbow under this section must have a valid license to take the respective game.
+(a) Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, bear, turkey, or rough fish by crossbow during the respective regular archery seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular archery deer, bear, turkey, or rough fish season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person taking deer, bear, turkey, or rough fish by crossbow under this section must have a valid license to take the respective game.
+
+(b) This section expires June 30, 2025.
 
 ### History:
 
-2014 c 290 s 39
+2014 c 290 s 39 ; 2023 c 60 art 4 s 56
 
 ## 97B.041 POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
@@ -830,13 +834,15 @@ The commissioner shall annually administer the collection of hunter information 
 
 (2) when the person is under the influence of a controlled substance, as defined in section 152.01, subdivision 4 ;
 
-(3) when the person is under the influence of a combination of any two or more of the elements in clauses (1) and (2);
+(3) when the person is under the influence of a combination of any two or more of the elements in clauses (1), (2), and (7);
 
 (4) when the person's alcohol concentration is 0.08 or more;
 
-(5) when the person's alcohol concentration as measured within two hours of the time of taking is 0.08 or more; or
+(5) when the person's alcohol concentration as measured within two hours of the time of taking is 0.08 or more;
 
-(6) when the person is under the influence of an intoxicating substance as defined in section 169A.03, subdivision 11a , and the person knows or has reason to know that the substance has the capacity to cause impairment.
+(6) when the person is under the influence of an intoxicating substance as defined in section 169A.03, subdivision 11a , and the person knows or has reason to know that the substance has the capacity to cause impairment; or
+
+(7) when the person is under the influence of cannabis flower, a cannabis product, a lower-potency hemp edible, a hemp-derived consumer product, an artificially derived cannabinoid, or tetrahydrocannabinols, as those terms are defined in section 342.01 .
 
 (b) An owner or other person having charge or control of a firearm or bow may not authorize or permit an individual the person knows or has reason to believe is under the influence of alcohol or a controlled substance, as provided under paragraph (a), to possess the firearm or bow in this state or on a boundary water of this state.
 
@@ -874,7 +880,7 @@ The state or political subdivision that employs an officer who is authorized und
 
 ### History:
 
-1986 c 386 art 2 s 14 ; 1987 c 149 art 1 s 45 ; 1992 c 570 art 5 s 1 ; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7 ; 2002 c 323 s 7 -9; 2004 c 283 s 1 ; 2018 c 195 art 3 s 1
+1986 c 386 art 2 s 14 ; 1987 c 149 art 1 s 45 ; 1992 c 570 art 5 s 1 ; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7 ; 2002 c 323 s 7 -9; 2004 c 283 s 1 ; 2018 c 195 art 3 s 1 ; 2023 c 63 art 4 s 1
 
 ## 97B.066 CHEMICAL TESTING.
 
@@ -986,19 +992,25 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 1992 c 570 art 5 s 2 ; 1Sp1997 c 2 s 8 -13; 2000 c 478 art 2 s 7 ; 2002 c 323 s 10 ; 2004 c 283 s 2 ; 2017 c 83 art 3 s 1 -7
 
-## 97B.071 CLOTHING REQUIREMENTS; BLAZE ORANGE OR BLAZE PINK.
+## 97B.071 CLOTHING AND GROUND BLIND REQUIREMENTS; BLAZE ORANGE OR BLAZE PINK.
 
-(a) Except as provided in rules adopted under paragraph (c), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange or blaze pink. Blaze orange or blaze pink includes a camouflage pattern of at least 50 percent blaze orange or blaze pink within each foot square. This section does not apply to migratory-waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
+(a) Except as provided in rules adopted under paragraph (d), a person may not hunt or trap during the open season where deer may be taken by firearms under applicable laws and ordinances, unless the visible portion of the person's cap and outer clothing above the waist, excluding sleeves and gloves, is blaze orange or blaze pink. Blaze orange or blaze pink includes a camouflage pattern of at least 50 percent blaze orange or blaze pink within each foot square. This section does not apply to migratory-waterfowl hunters on waters of this state or in a stationary shooting location or to trappers on waters of this state.
 
-(b) Except as provided in rules adopted under paragraph (c), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange or blaze pink. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
+(b) Except as provided in rules adopted under paragraph (d), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange or blaze pink. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
 
-(c) The commissioner may, by rule, prescribe an alternative color in cases where paragraph (a) or (b) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141.
+(c) A person in a fabric or synthetic ground blind on public land must have:
 
-(d) A violation of paragraph (b) shall not result in a penalty, but is punishable only by a safety warning.
+(1) a blaze orange safety covering on the top of the blind that is visible for 360 degrees around the blind; or
+
+(2) at least 144 square inches of blaze orange material on each side of the blind.
+
+(d) The commissioner may, by rule, prescribe an alternative color in cases where paragraph (a) or (b) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141.
+
+(e) A violation of paragraph (b) does not result in a penalty, but is punishable only by a safety warning.
 
 ### History:
 
-1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54 ; 2017 c 93 art 2 s 94
+1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54 ; 2017 c 93 art 2 s 94 ; 2023 c 60 art 4 s 57
 
 ## 97B.075 HUNTING RESTRICTED BETWEEN EVENING AND MORNING.
 
@@ -1396,7 +1408,7 @@ A person may not take deer without a license. A person must have a firearms deer
 
 ### Subd. 2. Limit of one deer.
 
-A person may obtain one regular firearms season deer license, one muzzleloader season deer license, and one archery season deer license in the same license year, but may not tag more than one deer except as provided in subdivisions 3 and 4.
+A person may obtain one regular firearms season deer license, one muzzleloader season deer license, and one archery season deer license in the same license year, but may not take more than one deer except as provided in subdivisions 3 and 4.
 
 ### Subd. 3. Party hunting.
 
@@ -1420,7 +1432,7 @@ The commissioner may, by rule, allow a person to take more than one deer. The co
 
 ### Subd. 6. Residents or nonresidents under age 18; taking either-sex deer.
 
-A resident or nonresident under the age of 18 may take a deer of either sex except in those antlerless permit areas and seasons where no antlerless permits are offered. In antlerless permit areas where no antlerless permits are offered, the commissioner may provide a limited number of youth either sex permits to residents or nonresidents under age 18, under the procedures provided in section 97B.305 , and may give preference to residents or nonresidents under the age of 18 that have not previously been selected. This subdivision does not authorize the taking of an antlerless deer by another member of a party under subdivision 3.
+A resident or nonresident under the age of 18 may take a deer of either sex except in those antlerless permit areas and seasons where no antlerless permits are offered. In antlerless permit areas where no antlerless permits are offered, the commissioner may provide a limited number of youth either sex permits to residents or nonresidents under age 18, under the procedures provided in section 97B.305 , and may give preference to residents or nonresidents under the age of 18 that have not previously been selected. This subdivision does not authorize the taking of a deer by another member of a party under subdivision 3.
 
 ### Subd. 7.
 
@@ -1436,7 +1448,7 @@ A resident age 84 or over may take a deer of either sex. This subdivision does n
 
 ### History:
 
-1986 c 386 art 2 s 26 ; 1987 c 35 s 1 ; 1989 c 335 art 1 s 125 ; 1991 c 259 s 23 ; 1993 c 269 s 16 ,17; 1993 c 310 s 6 ; 1994 c 465 art 3 s 67 ; 1995 c 32 s 1 ; 1997 c 226 s 32 ; 2000 c 341 s 10 ; 2000 c 473 s 11 ; 2000 c 495 s 39 ; 2002 c 351 s 17 ; 2004 c 215 s 21 ,22; 2006 c 281 art 2 s 38 ; 2007 c 131 art 1 s 42 ; 2008 c 368 art 2 s 46 -50; 1Sp2015 c 4 art 5 s 25
+1986 c 386 art 2 s 26 ; 1987 c 35 s 1 ; 1989 c 335 art 1 s 125 ; 1991 c 259 s 23 ; 1993 c 269 s 16 ,17; 1993 c 310 s 6 ; 1994 c 465 art 3 s 67 ; 1995 c 32 s 1 ; 1997 c 226 s 32 ; 2000 c 341 s 10 ; 2000 c 473 s 11 ; 2000 c 495 s 39 ; 2002 c 351 s 17 ; 2004 c 215 s 21 ,22; 2006 c 281 art 2 s 38 ; 2007 c 131 art 1 s 42 ; 2008 c 368 art 2 s 46 -50; 1Sp2015 c 4 art 5 s 25 ; 2023 c 60 art 4 s 58 ,59
 
 ## 97B.303 VENISON DONATIONS.
 
@@ -2084,13 +2096,39 @@ Traps used under subdivision 1 or 2 must be identified with tags provided by the
 
 1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51; 1Sp2019 c 4 art 3 s 66 -69
 
-## 97B.668 GAME BIRDS CAUSING DAMAGE.
+## 97B.668 ANIMALS CAUSING DAMAGE.
+
+### Subdivision 1. Game birds causing damage.
 
 Notwithstanding sections 97B.091 and 97B.805, subdivisions 1 and 2, a person or agent of that person on lands and nonpublic waters owned or operated by the person may nonlethally scare, haze, chase, or harass game birds that are causing property damage or to protect a disease risk at any time or place that a hunting season for the game birds is not open. This section does not apply to public waters as defined under section 103G.005, subdivision 15 . This section does not apply to migratory waterfowl on nests and other federally protected game birds on nests, except ducks and geese on nests when a permit is obtained under section 97A.401 .
 
+### Subd. 2. Deer and elk causing damage.
+
+(a) Notwithstanding section 97B.091 , a property owner, the property owner's immediate family member, or an agent of the property owner may nonlethally scare, haze, chase, or harass deer or elk that are causing damage to agricultural crops that are propagated under generally accepted agricultural practices.
+
+(b) Paragraph (a) applies only:
+
+(1) in the immediate area of the crop damage; and
+
+(2) during the closed season for taking deer or elk.
+
+(c) Paragraph (a) does not allow:
+
+(1) using poisons;
+
+(2) using dogs;
+
+(3) conduct that drives a deer or elk to the point of exhaustion;
+
+(4) activities that require a permit under section 97A.401 ; or
+
+(5) conduct that causes the death of or that is likely to cause the death of a deer or elk.
+
+(d) A property owner or the owner's agent must report the death of a deer or elk to staff in the Division of Fish and Wildlife within 24 hours of the death if the death resulted from actions taken under paragraph (a).
+
 ### History:
 
-2014 c 290 s 52 ; 1Sp2015 c 4 art 4 s 70
+2014 c 290 s 52 ; 1Sp2015 c 4 art 4 s 70 ; 2023 c 60 art 4 s 60
 
 ## 97B.671 PREDATOR-CONTROL PROGRAM.
 
@@ -2283,6 +2321,14 @@ The commissioner shall prescribe a 124-day open season and restrictions for taki
 ### History:
 
 1986 c 386 art 2 s 63 ; 1988 c 588 s 8 ; 1991 c 259 s 20 ; 1Sp1995 c 1 s 30 ; 2014 c 290 s 53
+
+## 97B.735 SWANS.
+
+A person who takes, harasses, destroys, buys, sells, possesses, transports, or ships a native swan in violation of the game and fish laws is guilty of a gross misdemeanor.
+
+### History:
+
+2023 c 60 art 4 s 61
 
 ## MIGRATORY WATERFOWL
 
