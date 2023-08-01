@@ -166,17 +166,19 @@ CAPITAL IMPROVEMENTS
 
 16B.31 | COMMISSIONER MUST APPROVE PLANS.
 
+16B.312 | CONSTRUCTION MATERIALS; ENVIRONMENTAL ANALYSIS.
+
 16B.32 | ENERGY USE.
 
 16B.321 | DEFINITIONS.
 
 16B.322 | STATE ENERGY IMPROVEMENT FINANCING PROGRAM.
 
-16B.323 | SOLAR ENERGY IN STATE BUILDINGS.
+16B.323 | MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 16B.325 | SUSTAINABLE BUILDING GUIDELINES.
 
-16B.326 | HEATING AND COOLING SYSTEMS; STATE-FUNDED BUILDINGS.
+16B.326 | MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 16B.327 | RECYCLING CONSTRUCTION AND DEMOLITION WASTE FROM STATE BUILDINGS; REQUIREMENT.
 
@@ -196,9 +198,15 @@ SERVICES TO STATE AGENCIES
 
 16B.36 | INVESTIGATIONS.
 
+16B.361 | OFFICE OF COLLABORATION AND DISPUTE RESOLUTION.
+
 16B.37 | REORGANIZATION OF AGENCIES.
 
 16B.371 | ASSISTANCE TO SMALL AGENCIES.
+
+16B.372 | ENVIRONMENTAL SUSTAINABILITY GOVERNMENT OPERATIONS; OFFICE CREATED.
+
+16B.373 | OFFICE OF ENTERPRISE TRANSLATIONS.
 
 16B.38 | DISSOLVED OR SUSPENDED AGENCIES.
 
@@ -373,6 +381,8 @@ GRANT PROCESS
 16B.97 | GRANTS MANAGEMENT.
 
 16B.98 | GRANTS MANAGEMENT PROCESS.
+
+16B.981 | FINANCIAL REVIEW OF GRANT AND BUSINESS SUBSIDY RECIPIENTS.
 
 16B.99 | MS 2010 [Renumbered 16E.30 ]
 
@@ -750,9 +760,9 @@ When a fluorescent lamp containing mercury is removed from service in a building
 
 The commissioner must provide free rehearsal and storage space in the same building in the Capitol Area to an entity known as the Minnesota State Band, which is a tax-exempt organization under section 501(c)(3) of the Internal Revenue Code.
 
-### Subd. 13. Electric vehicle charging.
+### Subd. 13.
 
-The commissioner shall require that a user of a charging station located on the State Capitol complex used to charge a private electric vehicle pay an electric service fee. The commissioner shall set the electric service fee rate to cover the electricity costs for charging an electric vehicle and for the administrative costs associated with providing electric charging stations.
+MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ### History:
 
@@ -1258,19 +1268,19 @@ State agencies and other public bodies considering Capitol Area projects shall c
 
 (a) Article XI, section 5, clause (a), of the constitution requires that state general obligation bonds be issued to finance only the acquisition or betterment of public land, buildings, and other public improvements of a capital nature. Money appropriated for asset preservation, whether from state bond proceeds or from other revenue, is subject to the following additional limitations:
 
-(b) An appropriation for asset preservation may not be used to acquire new land nor to acquire or construct new buildings, additions to buildings, or major new improvements.
+(b) An appropriation for asset preservation may not be used to acquire new land nor to acquire or construct new buildings or additions to buildings.
 
 (c) An appropriation for asset preservation may be used only for a capital expenditure on a capital asset previously owned by the state, within the meaning of generally accepted accounting principles as applied to public expenditures. The commissioner of administration will consult with the commissioner of management and budget to the extent necessary to ensure this and will furnish the commissioner of management and budget a list of projects to be financed from the account in order of their priority. The legislature assumes that many projects for preservation and replacement of portions of existing capital assets will constitute betterments and capital improvements within the meaning of the constitution and capital expenditures under generally accepted accounting principles, and will be financed more efficiently and economically under this section than by direct appropriations for specific projects.
 
 (d) Categories of projects considered likely to be most needed and appropriate for asset preservation appropriations are the following:
 
-(1) projects to remove life safety hazards, like building code violations or structural defects. Notwithstanding paragraph (b), a project in this category may include an addition to an existing building if it is a required component of the hazard removal project;
+(1) major projects to address life safety hazards for existing buildings and sites, including but not limited to security, building code violations, or structural defects. Notwithstanding paragraph (b), a project in this category may include an addition to an existing building if it is a required component of the hazard abatement project;
 
 (2) projects to eliminate or contain hazardous substances like asbestos or lead paint;
 
-(3) major projects to replace or repair roofs, windows, tuckpointing, mechanical or electrical systems, utility infrastructure, tunnels, site renovations necessary to support building use, and structural components necessary to preserve the exterior and interior of existing buildings; and
+(3) major projects to address accessibility and building code violations; replace or repair roofs, windows, tuckpointing, mechanical, electrical, plumbing or other building systems, utility infrastructure, and tunnels; make site improvements necessary to support building use; and repair structural components necessary to preserve the exterior and interior of existing buildings; and
 
-(4) projects to renovate parking structures.
+(4) major projects to repair parking facilities and surface lots.
 
 (e) Up to ten percent of an appropriation subject to this section may be used for design costs for projects eligible to be funded under this section in anticipation of future asset preservation appropriations.
 
@@ -1280,7 +1290,7 @@ By January 15 of each year, the commissioner of an agency that has received an a
 
 ### History:
 
-2006 c 258 s 30 ; 2009 c 101 art 2 s 109
+2006 c 258 s 30 ; 2009 c 101 art 2 s 109 ; 2023 c 62 art 2 s 63
 
 ## 16B.31 COMMISSIONER MUST APPROVE PLANS.
 
@@ -1354,15 +1364,219 @@ Notwithstanding any law to the contrary, the Department of Administration may ke
 
 1984 c 544 s 36 ; 1986 c 444 ; 1989 c 300 art 1 s 25 ,26; 1990 c 610 art 1 s 41 ; 1992 c 514 s 7 ; 1992 c 558 s 35 ; 1996 c 395 s 18 ; 1996 c 457 s 6 ; 1999 c 250 art 1 s 56 ; 2002 c 393 s 37 ; 2003 c 17 s 2 ; 2004 c 284 art 2 s 8 ; 2005 c 10 art 1 s 11 ; 2005 c 78 s 1 ; 2009 c 101 art 2 s 109
 
+## 16B.312 CONSTRUCTION MATERIALS; ENVIRONMENTAL ANALYSIS.
+
+### Subdivision 1. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Carbon steel" means steel in which the main alloying element is carbon and whose properties are chiefly dependent on the percentage of carbon present.
+
+(c) "Commissioner" means the commissioner of administration.
+
+(d) "Electric arc furnace" means a furnace that produces molten alloy metal and heats the charge materials with electric arcs from carbon electrodes.
+
+(e) "Eligible material" means:
+
+(1) carbon steel rebar;
+
+(2) structural steel;
+
+(3) concrete; or
+
+(4) asphalt paving mixtures.
+
+(f) "Eligible project" means:
+
+(1) new construction of a state building larger than 50,000 gross square feet of occupied or conditioned space;
+
+(2) renovation of more than 50,000 gross square feet of occupied or conditioned space in a state building whose renovation cost exceeds 50 percent of the building's assessed value; or
+
+(3) new construction or reconstruction of two or more lane-miles of a trunk highway.
+
+(g) "Environmental product declaration" means a supply chain specific type III environmental product declaration that:
+
+(1) contains a material production life cycle assessment of the environmental impacts of manufacturing a specific product by a specific firm, including the impacts of extracting and producing the raw materials and components that compose the product;
+
+(2) is verified by a third party; and
+
+(3) meets the ISO 14025 standard developed and maintained by the International Organization for Standardization (ISO).
+
+(h) "Global warming potential" has the meaning given in section 216H.10, subdivision 6.
+
+(i) "Greenhouse gas" has the meaning given to "statewide greenhouse gas emissions" in section 216H.01, subdivision 2 .
+
+(j) "Integrated steel production" means the production of iron and subsequently steel primarily from iron ore or iron ore pellets.
+
+(k) "Material production life cycle" means an analysis that includes the environmental impacts of all stages of a specific product's production, from mining and processing the product's raw materials to the process of manufacturing the product.
+
+(l) "Rebar" means a steel reinforcing bar or rod encased in concrete.
+
+(m) "Secondary steel production" means the production of steel from primarily ferrous scrap and other metallic inputs that are melted and refined in an electric arc furnace.
+
+(n) "State building" means a building owned by the state of Minnesota or a Minnesota state agency.
+
+(o) "Structural steel" means steel that is used in structural applications in accordance with industry standard definitions.
+
+(p) "Supply chain specific" means an environmental product declaration that includes specific data for the production processes of the materials and components composing a product that contribute at least 80 percent of the product's material production life cycle global warming potential, as defined in ISO standard 21930.
+
+### Subd. 2. Standard; maximum global warming potential.
+
+(a) The commissioner shall, after reviewing the recommendations from the Environmental Standards Procurement Task Force made under subdivision 5, paragraph (c), establish and publish a maximum acceptable global warming potential for each eligible material used in an eligible project, in accordance with the following schedule:
+
+(1) for concrete used in buildings, no later than January 15, 2026; and
+
+(2) for carbon steel rebar and structural steel and, after conferring with the commissioner of transportation, for asphalt paving mixtures and concrete pavement, no later than January 15, 2028.
+
+(b) The commissioner shall, after considering nationally or internationally recognized databases of environmental product declarations for an eligible material, establish the maximum acceptable global warming potential for the eligible material.
+
+(c) The commissioner may set different maximum global warming potentials for different specific products and subproduct categories that are examples of the same eligible material based on distinctions between eligible material production and manufacturing processes, such as integrated versus secondary steel production.
+
+(d) The commissioner must establish maximum global warming potentials that are consistent with criteria in an environmental product declaration.
+
+(e) Not later than three years after establishing the maximum global warming potential for an eligible material under paragraph (a), and not longer than every three years thereafter, the commissioner, after conferring with the commissioner of transportation with respect to asphalt paving mixtures and concrete pavement, shall review the maximum acceptable global warming potential for each eligible material and for specific eligible material products. The commissioner may adjust any of the values downward to reflect industry improvements if, based on the process described in paragraph (b), the commissioner determines the industry average has declined.
+
+### Subd. 3. Procurement process.
+
+The Department of Administration and the Department of Transportation shall, after reviewing the recommendations of the Environmental Standards Procurement Task Force made under subdivision 5, paragraph (c), establish processes for incorporating the maximum allowable global warming potential of eligible materials into bidding processes by the effective dates listed in subdivision 2. The Department of Administration and Department of Transportation must also incorporate into the bidding process a preference for materials mined, made, or assembled in Minnesota.
+
+### Subd. 4. Pilot program.
+
+(a) No later than July 1, 2024, the Department of Administration must establish a pilot program that seeks to obtain from vendors an estimate of the material production life cycle greenhouse gas emissions of products selected by the departments from among those procured. The pilot program must encourage, but may not require, a vendor to submit the following data for each selected product that represents at least 90 percent of the total cost of the materials or components composing the selected product:
+
+(1) the quantity of the product purchased by the department;
+
+(2) a current environmental product declaration for the product;
+
+(3) the name and location of the product's manufacturer;
+
+(4) a copy of the vendor's Supplier Code of Conduct, if any;
+
+(5) the names and locations of the product's actual production facilities; and
+
+(6) an assessment of employee working conditions at the product's production facilities.
+
+(b) The Department of Administration must construct or provide access to a publicly accessible database, which shall be posted on the department's website and contain the data reported to the department under this subdivision.
+
+### Subd. 5. Environmental Standards Procurement Task Force.
+
+(a) No later than October 1, 2023, the commissioners of administration and transportation must establish an Environmental Standards Procurement Task Force to examine issues surrounding the implementation of a program requiring vendors of certain construction materials purchased by the state to:
+
+(1) submit environmental product declarations that assess the material production life cycle environmental impacts of the materials to state officials as part of the procurement process; and
+
+(2) meet standards established by the commissioner of administration that limit greenhouse gas emissions impacts of the materials.
+
+(b) The task force must examine, at a minimum, the following:
+
+(1) which construction materials should be subject to the program requirements and which construction materials should be considered to be added, including lumber, mass timber, aluminum, glass, and insulation;
+
+(2) what factors should be considered in establishing greenhouse gas emissions standards, including distinctions between eligible material production and manufacturing processes, such as integrated versus secondary steel production;
+
+(3) a schedule for the development of standards for specific materials and for incorporating the standards into the purchasing process, including distinctions between eligible material production and manufacturing processes;
+
+(4) the development and use of financial incentives to reward vendors for developing products whose greenhouse gas emissions are below the standards;
+
+(5) the provision of grants to defer a vendor's cost to obtain environmental product declarations;
+
+(6) how to ensure that lowering environmental product declaration values does not negatively impact the durability or longevity of construction materials or built structures;
+
+(7) how to create and manage a database for environmental product declaration data that is consistent with data governance procedures of the state and is compatible for data sharing with other states and federal agencies;
+
+(8) how to account for differences among geographical regions with respect to the availability of covered materials, fuel, and other necessary resources, and the quantity of covered materials that the department uses or plans to use;
+
+(9) coordinating with the federal Buy Clean Task Force established under Executive Order 14057 and representatives of the United States Departments of Commerce, Energy, Housing and Urban Development, and Transportation; Environmental Protection Agency; General Services Administration; White House Office of Management and Budget; and the White House Domestic Climate Policy Council;
+
+(10) how the issues in clauses (1) to (9) are addressed by existing programs in other states and countries; and
+
+(11) any other issues the task force deems relevant.
+
+(c) The task force shall make recommendations to the commissioners of administration and transportation regarding:
+
+(1) how to implement requirements that maximum global warming impacts for eligible materials be integrated into the bidding process for eligible projects;
+
+(2) incentive structures that can be included in bidding processes to encourage the use of materials whose global warming potential is below the maximum established under subdivision 2;
+
+(3) how a successful bidder for a contract notifies the commissioner of the specific environmental product declaration for a material used on a project;
+
+(4) a process for waiving the requirements to procure materials below the maximum global warming potential resulting from product supply problems, geographic impracticability, or financial hardship;
+
+(5) a system for awarding grants to manufacturers of eligible materials located in Minnesota to offset the cost of obtaining environmental product declarations or otherwise collect environmental product declaration data from manufacturers based in Minnesota;
+
+(6) whether to use an industry average or a different method to set the maximum allowable global warming potential, or whether that average could be used for some materials but not others; and
+
+(7) any other items the task force deems necessary in order to implement this section.
+
+(d) Members of the task force must include but are not limited to representatives of:
+
+(1) the Departments of Administration and Transportation;
+
+(2) the Center for Sustainable Building Research at the University of Minnesota;
+
+(3) the Aggregate and Ready Mix Association of Minnesota;
+
+(4) the Concrete Paving Association of Minnesota;
+
+(5) the Minnesota Asphalt Pavement Association;
+
+(6) the Minnesota Board of Engineering;
+
+(7) the Minnesota iron mining industry;
+
+(8) building and transportation construction firms;
+
+(9) the American Institute of Steel Construction;
+
+(10) the Institute of Scrap Metal Recycling Industries;
+
+(11) suppliers of eligible materials;
+
+(12) organized labor in the construction trades;
+
+(13) organized labor in the manufacturing or industrial sectors;
+
+(14) environmental advocacy organizations; and
+
+(15) environmental justice organizations.
+
+(e) The Department of Administration must provide meeting space and serve as staff to the task force.
+
+(f) The commissioner of administration or the commissioner's designee shall serve as chair of the task force. The task force must meet at least four times annually and may convene additional meetings at the call of the chair.
+
+(g) The commissioner of administration shall summarize the findings and recommendations of the task force in a report submitted to the chairs and ranking minority members of the senate and house of representatives committees with primary jurisdiction over state government, transportation, and energy no later than December 1, 2025, and annually thereafter for as long as the task force continues its operations.
+
+(h) The task force is subject to section 15.059, subdivision 6 .
+
+(i) Meetings of the task force are subject to chapter 13D.
+
+(j) The task force expires on January 1, 2029.
+
+### Subd. 6. Environmental product declarations; grant program.
+
+A grant program is established in the Department of Administration to award grants to assist manufacturers to obtain environmental product declarations or otherwise collect environmental product declaration data from manufacturers in Minnesota. The commissioner of administration shall develop procedures to process and evaluate grant applications, and to make grant awards. Grant applicants must submit an application to the commissioner on a form prescribed by the commissioner. The commissioner shall act as fiscal agent for the grant program and is responsible for receiving and reviewing grant applications and awarding grants under this subdivision.
+
+### History:
+
+2023 c 60 art 12 s 1
+
 ## 16B.32 ENERGY USE.
 
 ### Subdivision 1. Alternative energy sources.
 
-Plans prepared by the commissioner for a new building or for a renovation of 50 percent or more of an existing building or its energy systems must include designs which use active and passive solar energy systems, earth sheltered construction, and other alternative energy sources where feasible.
+(a) If the incorporation of cost-effective energy efficiency measures into the design, materials, and operations of a building or major building renovation subject to section 16B.325 is not sufficient to meet Sustainable Building 2030 energy performance standards required under section 216B.241, subdivision 9 , cost-effective renewable energy sources or solar thermal energy systems, or both, must be deployed to achieve those standards.
+
+(b) The commissioners of administration and commerce shall review compliance of building designs and plans subject to this section with Sustainable Building 2030 performance standards developed under section 216B.241, subdivision 9 , and shall make recommendations to the legislature as necessary to ensure that those performance standards are met.
+
+(c) For the purposes of this section:
+
+(1) "energy efficiency" has the meaning given in section 216B.2402, subdivision 7 ;
+
+(2) "renewable energy" has the meaning given in section 216B.2422, subdivision 1 , paragraph (c), and includes hydrogen generated from wind, solar, or hydroelectric; and
+
+(3) "solar thermal energy systems" has the meaning given to "qualifying solar thermal project" in section 216B.2411, subdivision 2 , paragraph (e).
 
 ### Subd. 1a. Onsite energy generation from renewable sources.
 
-A state agency that prepares a predesign for a new building must consider meeting at least two percent of the energy needs of the building from renewable sources located on the building site. For purposes of this subdivision, "renewable sources" are limited to wind and the sun. The predesign must include an explicit cost and price analysis of complying with the two-percent requirement compared with the present and future costs of energy supplied by a public utility from a location away from the building site and the present and future costs of controlling carbon emissions. If the analysis concludes that the building should not meet at least two percent of its energy needs from renewable sources located on the building site, the analysis must provide explicit reasons why not. The building may not receive further state appropriations for design or construction unless at least two percent of its energy needs are designed to be met from renewable sources, unless the commissioner finds that the reasons given by the agency for not meeting the two-percent requirement were supported by evidence in the record.
+The total aggregate nameplate capacity of all renewable energy sources utilized to meet Sustainable Building 2030 standards in a state-owned building or facility, including any subscription to a community solar garden under section 216B.1641 , may not exceed 120 percent of the average annual electric energy consumption of the state-owned building or facility.
 
 ### Subd. 2. Energy conservation goals.
 
@@ -1374,7 +1588,7 @@ The commissioner may accept gifts for energy efficiency improvements in state-ow
 
 ### History:
 
-1984 c 544 s 37 ; 1991 c 235 art 5 s 1 ,3; 1994 c 632 art 3 s 32 ; 1994 c 634 art 1 s 3 ; 1995 c 254 art 1 s 91 ; 1999 c 250 art 1 s 57 ,115; 2001 c 162 s 4 ; 2001 c 212 art 1 s 1 ; 1Sp2001 c 4 art 6 s 7 ; 2002 c 379 art 1 s 114 ; 2008 c 179 s 29
+1984 c 544 s 37 ; 1991 c 235 art 5 s 1 ,3; 1994 c 632 art 3 s 32 ; 1994 c 634 art 1 s 3 ; 1995 c 254 art 1 s 91 ; 1999 c 250 art 1 s 57 ,115; 2001 c 162 s 4 ; 2001 c 212 art 1 s 1 ; 1Sp2001 c 4 art 6 s 7 ; 2002 c 379 art 1 s 114 ; 2008 c 179 s 29 ; 2023 c 62 art 2 s 64 ,65
 
 ## 16B.321 DEFINITIONS.
 
@@ -1470,7 +1684,7 @@ The commissioner may approve an energy improvement project for a financing agree
 
 (7) if a geothermal energy improvement, the project is calculated to produce savings in terms of nongeothermal energy and costs.
 
-For the purpose of clause (6), "renewable energy" is energy produced by an eligible energy technology as defined in section 216B.1691, subdivision 1 , paragraph (a), clause (1).
+For the purpose of clause (6), "renewable energy" is energy produced by an eligible energy technology as defined in section 216B.1691, subdivision 1 , paragraph (c), clause (1).
 
 ### Subd. 6. Program costs.
 
@@ -1494,37 +1708,9 @@ Beginning January 15, 2009, and each year thereafter, the commissioner of admini
 
 ### History:
 
-2008 c 356 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 138 art 2 s 9 -11; 2010 c 369 s 2 -6
+2008 c 356 s 2 ; 2009 c 101 art 2 s 109 ; 2009 c 138 art 2 s 9 -11; 2010 c 369 s 2 -6; 2023 c 7 s 32
 
-## 16B.323 SOLAR ENERGY IN STATE BUILDINGS.
-
-### Subdivision 1. Definitions.
-
-(a) For purposes of this section, the following terms have the meanings given.
-
-(b) "Major renovation" means a substantial addition to an existing building, or a substantial change to the interior configuration or the energy system of an existing building.
-
-(c) "Solar energy system" means photovoltaic devices alone or installed in conjunction with a solar thermal system.
-
-(d) "Photovoltaic device " has the meaning given in section 216C.06, subdivision 16 .
-
-(e) "Solar thermal system" has the meaning given "qualifying solar thermal project" in section 216B.2411, subdivision 2 , paragraph (e).
-
-(f) "State building" means a building whose construction or renovation is paid wholly or in part by the state from the bond proceeds fund.
-
-### Subd. 2. Solar energy system.
-
-(a) As provided in paragraphs (b) and (c), a project for the construction or major renovation of a state building, after the completion of a cost-benefit analysis, may include installation of solar energy systems of up to 300 kilowatts capacity on, adjacent, or in proximity to the state building.
-
-(b) The capacity of a solar energy system must be less than 300 kilowatts to the extent necessary to match the electrical load of the building, or the capacity must be no more than necessary to keep the costs for the installation below the five percent maximum set by paragraph (c).
-
-(c) The cost of the solar energy system must not exceed five percent of the appropriations from the bond proceeds fund for the construction or renovation of the state building. Purchase and installation of a solar thermal system may account for no more than 25 percent of the cost of a solar energy system installation.
-
-(d) A project subject to this section is ineligible to receive a rebate for the installation of a solar energy system under section 116C.7791 or from any utility.
-
-### History:
-
-2012 c 293 s 32 ; 2012 c 298 s 6 ; 2017 c 94 art 10 s 2
+16B.323 MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ## 16B.325 SUSTAINABLE BUILDING GUIDELINES.
 
@@ -1534,7 +1720,21 @@ The Department of Administration and the Department of Commerce, with the assist
 
 ### Subd. 2. Lowest possible cost; energy conservation.
 
-The guidelines must focus on achieving the lowest possible lifetime cost for new buildings and major renovations, and allow for changes in the guidelines that encourage continual energy conservation improvements in new buildings and major renovations. The guidelines shall define "major renovations" for purposes of this section. The definition may not allow "major renovations" to encompass less than 10,000 square feet or to encompass less than the replacement of the mechanical, ventilation, or cooling system of the building or a section of the building. The design guidelines must establish sustainability guidelines that include air quality and lighting standards and that create and maintain a healthy environment and facilitate productivity improvements; specify ways to reduce material costs; and must consider the long-term operating costs of the building, including the use of renewable energy sources and distributed electric energy generation that uses a renewable source or natural gas or a fuel that is as clean or cleaner than natural gas.
+The guidelines must:
+
+(1) focus on achieving the lowest possible lifetime cost, considering both construction and operating costs, for new buildings and major renovations;
+
+(2) allow for revisions that encourage continual energy conservation improvements in new buildings and major renovations;
+
+(3) define "major renovations" for purposes of this section to encompass not less than 10,000 square feet or not less than the replacement of the mechanical, ventilation, or cooling system of a building or a building section;
+
+(4) establish sustainability guidelines that include air quality and lighting standards and that create and maintain a healthy environment and facilitate productivity improvements;
+
+(5) establish resiliency guidelines to encourage design that allows buildings to adapt to and accommodate projected climate-related changes that are reflected in both acute events and chronic trends, including but not limited to changes in temperature and precipitation levels;
+
+(6) specify ways to reduce material costs; and
+
+(7) consider the long-term operating costs of the building, including the use of renewable energy sources and distributed electric energy generation that uses a renewable source or natural gas or a fuel that is as clean or cleaner than natural gas.
 
 ### Subd. 3. Development of guidelines; applicability.
 
@@ -1546,17 +1746,9 @@ The commissioners of administration and commerce shall review the guidelines per
 
 ### History:
 
-2001 c 212 art 1 s 2 ; 2008 c 179 s 30 ; 2008 c 278 s 1 ; 2008 c 365 s 9
+2001 c 212 art 1 s 2 ; 2008 c 179 s 30 ; 2008 c 278 s 1 ; 2008 c 365 s 9 ; 2023 c 60 art 12 s 2
 
-## 16B.326 HEATING AND COOLING SYSTEMS; STATE-FUNDED BUILDINGS.
-
-The commissioner must review project proposer's study for geothermal and solar thermal applications as possible uses for heating or cooling for all building projects subject to a predesign review under section 16B.335 that receive any state funding for replacement of heating or cooling systems. When practicable, geothermal and solar thermal heating and cooling systems must be considered when designing, planning, or letting bids for necessary replacement or initial installation of cooling or heating systems in new or existing buildings that are constructed or maintained with state funds. The predesign review must include a written plan for compliance with this section from a project proposer.
-
-For the purposes of this section, "solar thermal" means a flat plate or evacuated tube with a fixed orientation that collects the sun's radiant energy and transfers it to a storage medium for distribution as energy for heating and cooling.
-
-### History:
-
-2007 c 77 s 1 ; 2008 c 277 art 1 s 1
+16B.326 MS 2022 [Repealed, 2023 c 62 art 2 s 133 ]
 
 ## 16B.327 RECYCLING CONSTRUCTION AND DEMOLITION WASTE FROM STATE BUILDINGS; REQUIREMENT.
 
@@ -1676,7 +1868,7 @@ The commissioner of administration, in consultation with the commissioner of com
 
 (j) "Primary designer" means the designer who is to have primary design responsibility for a project, and does not include designers who are merely consulted by the user agency and do not have substantial design responsibility, or designers who will or may be employed or consulted by the primary designer.
 
-(k) "Project" means an undertaking to construct, erect, or remodel a building by or for the state or an agency.
+(k) "Project" means an undertaking to construct, erect, or remodel a building by or for the state or an agency. Capital projects exempt from the requirements of this section include demolition or decommissioning of state assets; hazardous materials abatement; repair and replacement of utility infrastructure, parking lots, and parking structures; security upgrades; building systems replacement or repair, including alterations to building interiors needed to accommodate the systems; and other asset preservation work not involving remodeling of occupied space.
 
 (l) "User agency" means the agency undertaking a specific project. For projects undertaken by the state of Minnesota, "user agency" means the Department of Administration or a state agency with an appropriate delegation to act on behalf of the Department of Administration.
 
@@ -1696,7 +1888,7 @@ The commissioner of administration, in consultation with the commissioner of com
 
 ### Subd. 3. Agencies must request designer.
 
-(a) Application. Upon undertaking a project with an estimated cost greater than $2,000,000 or a planning project with estimated fees greater than $200,000, every user agency, except the Capitol Area Architectural and Planning Board, shall submit a written request for a primary designer for its project to the commissioner, who shall forward the request to the board. The University of Minnesota and the Minnesota State Colleges and Universities shall follow the process in subdivision 3a to select designers for their projects. The written request must include a description of the project, the estimated cost of completing the project, a description of any special requirements or unique features of the proposed project, and other information which will assist the board in carrying out its duties and responsibilities set forth in this section.
+(a) Application. Upon undertaking a project with an estimated cost greater than $4,000,000 or a planning project with estimated fees greater than $400,000, every user agency, except the Capitol Area Architectural and Planning Board, shall submit a written request for a primary designer for its project to the commissioner, who shall forward the request to the board. The University of Minnesota and the Minnesota State Colleges and Universities shall follow the process in subdivision 3a to select designers for their projects. The written request must include a description of the project, the estimated cost of completing the project, a description of any special requirements or unique features of the proposed project, and other information which will assist the board in carrying out its duties and responsibilities set forth in this section.
 
 (b) Reactivated project. If a project for which a designer has been selected by the board becomes inactive, lapses, or changes as a result of project phasing, insufficient appropriations, or other reasons, the commissioner, the Minnesota State Colleges and Universities, or the University of Minnesota may, if the project is reactivated, retain the same designer to complete the project.
 
@@ -1704,7 +1896,7 @@ The commissioner of administration, in consultation with the commissioner of com
 
 ### Subd. 3a. Higher education projects.
 
-(a) When the University of Minnesota or the Minnesota State Colleges and Universities undertakes a project involving construction or major remodeling, as defined in section 16B.335, subdivision 1 , with an estimated cost greater than $2,000,000 or a planning project with estimated fees greater than $200,000, the system shall submit a written request for a primary designer to the commissioner, as provided in subdivision 3.
+(a) When the University of Minnesota or the Minnesota State Colleges and Universities undertakes a project involving construction or major remodeling, as defined in section 16B.335, subdivision 1 , with an estimated cost greater than $4,000,000 or a planning project with estimated fees greater than $400,000, the system shall submit a written request for a primary designer to the commissioner, as provided in subdivision 3.
 
 (b) When the University of Minnesota or the Minnesota State Colleges and Universities undertakes a project involving renovation, repair, replacement, or rehabilitation, the system office may submit a written request for a primary designer to the commissioner as provided in subdivision 3.
 
@@ -1728,9 +1920,13 @@ The commissioner of administration, in consultation with the commissioner of com
 
 [Expired]
 
+### Subd. 6. Rate of inflation.
+
+No later than December 31 of every fifth year starting in 2025, the commissioner shall determine the percentage increase in the rate of inflation, as measured by the Means Quarterly Construction Cost Index, during the four-year period preceding that year. The thresholds in subdivisions 3, paragraph (a); and 3a, paragraph (a), shall be increased by the percentage calculated by the commissioner to the nearest ten-thousandth dollar.
+
 ### History:
 
-1984 c 544 s 38 ; 1985 c 285 s 5 ; 1986 c 444 ; 1992 c 514 s 8 ; 1996 c 398 s 7 -10; 2000 c 384 s 1 ,2; 2001 c 33 s 1 ; 2002 c 393 s 38 ; 1Sp2003 c 8 art 1 s 4 ; 2005 c 78 s 2 ; 2005 c 156 art 2 s 20
+1984 c 544 s 38 ; 1985 c 285 s 5 ; 1986 c 444 ; 1992 c 514 s 8 ; 1996 c 398 s 7 -10; 2000 c 384 s 1 ,2; 2001 c 33 s 1 ; 2002 c 393 s 38 ; 1Sp2003 c 8 art 1 s 4 ; 2005 c 78 s 2 ; 2005 c 156 art 2 s 20 ; 2023 c 62 art 2 s 66 -69
 
 ## 16B.335 REVIEW OF PLANS AND PROJECTS.
 
@@ -1900,6 +2096,50 @@ The commissioner shall recommend to the legislature any necessary changes in the
 
 1984 c 544 s 41 ; 1Sp1985 c 13 s 123 ; 1991 c 345 art 1 s 61 ; 1996 c 398 s 12
 
+## 16B.361 OFFICE OF COLLABORATION AND DISPUTE RESOLUTION.
+
+### Subdivision 1. Duties of the office.
+
+The commissioner of administration shall maintain the Office of Collaboration and Dispute Resolution within the Department of Administration. The office must:
+
+(1) assist state agencies; offices of the executive, legislative, and judicial branches; Tribal governments; and units of local government in improving collaboration, dispute resolution, and public engagement;
+
+(2) promote and utilize collaborative dispute resolution models and processes based on documented best practices to foster trust, relationships, mutual understanding, consensus-based resolutions, and wise and durable solutions, including but not limited to:
+
+(i) using established criteria and procedures for identifying and assessing collaborative dispute resolution projects;
+
+(ii) designing collaborative dispute resolution processes;
+
+(iii) preparing and training participants; and
+
+(iv) facilitating meetings and group processes using collaborative techniques and approaches;
+
+(3) support collaboration and dispute resolution in the public and private sectors by providing technical assistance and information on best practices and new developments in dispute resolution fields;
+
+(4) build capacity and educate the public and government entities on collaboration, dispute resolution approaches, and public engagement;
+
+(5) promote the broad use of community mediation in the state; and
+
+(6) ensure that all areas of the state have access to services by providing grants to private nonprofit entities certified by the state court administrator under chapter 494 that assist in resolution of disputes.
+
+### Subd. 2. Awarding grants to assist in resolution of disputes.
+
+(a) The commissioner shall, to the extent funds are appropriated for this purpose, make grants to private nonprofit community mediation entities certified by the state court administrator under chapter 494 that assist in resolution of disputes under subdivision 1, clause (6). The commissioner shall establish a grant review committee to assist in the review of grant applications and the allocation of grants under this section.
+
+(b) To be eligible for a grant under this section, a nonprofit organization must meet the requirements of section 494.05, subdivision 1 , clauses (1), (2), (4), and (5).
+
+(c) A nonprofit entity receiving a grant must agree to comply with guidelines adopted by the state court administrator under section 494.015, subdivision 1 . Policies adopted under sections 16B.97 and 16B.98 apply to grants under this section. The exclusions in section 494.03 apply to grants under this section.
+
+(d) Grantees must report data required under chapter 494 to evaluate quality and outcomes.
+
+### Subd. 3. Accepting funds.
+
+The commissioner may apply for and receive money made available from federal, state, or other sources for the purposes of carrying out the mission of the Office of Collaboration and Dispute Resolution. Funds received under this subdivision are appropriated to the commissioner for their intended purpose.
+
+### History:
+
+2023 c 62 art 2 s 70
+
 ## 16B.37 REORGANIZATION OF AGENCIES.
 
 ### Subdivision 1. Commissioner's authority.
@@ -1939,6 +2179,52 @@ With the approval of the governor and by agreement of the heads of the departmen
 ### History:
 
 2012 c 278 art 2 s 7 ; 2015 c 77 art 2 s 87
+
+## 16B.372 ENVIRONMENTAL SUSTAINABILITY GOVERNMENT OPERATIONS; OFFICE CREATED.
+
+### Subdivision 1. Enterprise sustainability.
+
+The Office of Enterprise Sustainability is established to assist all state agencies in making measurable progress toward improving the sustainability of government operations by reducing the impact on the environment, controlling unnecessary waste of natural resources and public funds, and spurring innovation. The office shall create new tools and share best practices, assist state agencies to plan for and implement improvements, and monitor progress toward achieving intended outcomes. Specific duties include but are not limited to:
+
+(1) managing a sustainability metrics and reporting system, including a public dashboard that allows Minnesotans to track progress and is updated annually;
+
+(2) assisting agencies in developing and executing sustainability plans; and
+
+(3) implementing the state building energy conservation improvement revolving loan in Minnesota Statutes, sections 16B.86 and 16B.87 .
+
+### Subd. 2. State agency responsibilities.
+
+Each cabinet-level agency is required to participate in the sustainability effort by developing a sustainability plan and by making measurable progress toward improving associated sustainability outcomes. State agencies and boards that are not members of the cabinet shall take steps toward improving sustainability outcomes. However, they are not required to participate at the level of cabinet-level agencies.
+
+### Subd. 3. Local governments.
+
+The Office of Enterprise Sustainability shall make reasonable attempts to share tools and best practices with local governments.
+
+### History:
+
+2023 c 62 art 2 s 71
+
+## 16B.373 OFFICE OF ENTERPRISE TRANSLATIONS.
+
+### Subdivision 1. Office establishment.
+
+(a) The commissioner shall establish an Office of Enterprise Translations. The office must:
+
+(1) provide translation services for written material for executive agencies;
+
+(2) create and maintain language-specific landing webpages in Spanish, Hmong, and Somali and other languages that may be determined by the commissioner, in consultation with the state demographer, with links to translated materials at state agency websites; and
+
+(3) serve as a resource to executive agencies in areas such as best practices and standards for the translation of written materials.
+
+(b) The commissioner shall determine the process and requirements for state agencies to request translations of written materials.
+
+### Subd. 2. Language access service account established.
+
+The language access service account is created in the special revenue fund for reimbursing state agencies for expenses incurred in providing language translation services.
+
+### History:
+
+2023 c 62 art 2 s 72
 
 ## 16B.38 DISSOLVED OR SUSPENDED AGENCIES.
 
@@ -2084,7 +2370,7 @@ If the general services revolving funds are abolished or liquidated, the total n
 
 (2) reasonable accommodations for employees for services that will need to be provided on a periodic or ongoing basis; or
 
-(3) reasonable accommodations that involve onetime expenses that total more than $1,000 for an employee in a fiscal year.
+(3) reasonable accommodations that involve onetime expenses that total more than $500 for an employee in a fiscal year.
 
 ### Subd. 2. Reimbursement for making reasonable accommodation.
 
@@ -2124,7 +2410,7 @@ By January 31 of each year, the commissioner of administration must report to th
 
 ### History:
 
-2015 c 77 art 2 s 8 ; 1Sp2017 c 4 art 2 s 22
+2015 c 77 art 2 s 8 ; 1Sp2017 c 4 art 2 s 22 ; 2023 c 62 art 2 s 73
 
 ## 16B.481 FEES FOR TRAINING AND MAINTENANCE.
 
@@ -2432,9 +2718,13 @@ The provisions of this section do not affect rules of parking adopted by resolut
 
 [Repealed, 1997 c 202 art 2 s 64 ]
 
+### Subd. 9. Electric vehicle charging.
+
+The commissioner may require that a user of a charging station located on the State Capitol complex used to charge an electric vehicle pay an electric service fee as determined by the commissioner.
+
 ### History:
 
-1984 c 544 s 63 ; 1984 c 597 s 30 ; 1984 c 655 art 2 s 13 subd 1; 1986 c 444 ; 1990 c 572 s 9 ; 1992 c 514 s 13 ; 1994 c 628 art 3 s 6 ; 1998 c 359 s 10 ; 2016 c 158 art 1 s 11
+1984 c 544 s 63 ; 1984 c 597 s 30 ; 1984 c 655 art 2 s 13 subd 1; 1986 c 444 ; 1990 c 572 s 9 ; 1992 c 514 s 13 ; 1994 c 628 art 3 s 6 ; 1998 c 359 s 10 ; 2016 c 158 art 1 s 11 ; 2023 c 62 art 2 s 74
 
 ## 16B.581 DISTINCTIVE TAX-EXEMPT LICENSE PLATES.
 
@@ -2668,7 +2958,7 @@ The State Building Energy Conservation Improvement Loan Committee consists of th
 
 (1) be at or below the market rate of interest, including a zero interest loan; and
 
-(2) have a term no longer than seven years.
+(2) have a term no longer than ten years.
 
 (c) In making awards, the committee shall give preference to:
 
@@ -2686,7 +2976,7 @@ An agency receiving a loan under this section shall repay the loan according to 
 
 ### History:
 
-1987 c 365 s 17 ; 2008 c 204 s 6 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 8 s 2
+1987 c 365 s 17 ; 2008 c 204 s 6 ; 2009 c 101 art 2 s 109 ; 1Sp2021 c 4 art 8 s 2 ; 2023 c 62 art 2 s 75
 
 ## 16B.875 REVIEW BY COMMISSIONER OF ADMINISTRATION.
 
@@ -2750,21 +3040,27 @@ The commissioner of administration shall review on a regular basis the duties an
 
 ### Subd. 2. Grants governance.
 
-The commissioner shall provide leadership and direction for policy related to grants management in Minnesota in order to foster more consistent, streamlined interaction between executive agencies, funders, and grantees that will enhance access to grant opportunities and information and lead to greater program accountability and transparency. The commissioner has the duties and powers stated in this section. An executive agency must do what the commissioner requires under this section.
+The commissioner shall provide leadership and direction for policy related to grants management in Minnesota in order to foster more consistent, streamlined interaction between executive agencies, funders, and grantees that will enhance access to grant opportunities and information and lead to greater program accountability and transparency. The commissioner has the duties and powers stated in this section. Executive agencies shall fully cooperate with the commissioner in the creation, management, and oversight of state grants and must do what the commissioner requires under this section. The commissioner may adopt rules to carry out grants governance, oversight, and management.
 
 ### Subd. 3. Discretionary powers.
 
 The commissioner has the authority to:
 
-(1) review grants management practices and propose policy and procedure improvements to the governor, legislature, executive agencies, and the federal government;
+(1) review grants management practices and establish and enforce policy and procedure improvements;
 
 (2) sponsor, support, and facilitate innovative and collaborative grants management projects with public and private organizations;
 
 (3) review, recommend, and implement alternative strategies for grants management;
 
-(4) collect and disseminate information, issue reports relating to grants management, and sponsor and conduct conferences and studies; and
+(4) collect and disseminate information, issue reports relating to grants management, and sponsor and conduct conferences and studies;
 
-(5) participate in conferences and other appropriate activities related to grants management issues.
+(5) participate in conferences and other appropriate activities related to grants management issues;
+
+(6) suspend or debar grantees from eligibility to receive state-issued grants for up to three years for reasons specified in Minnesota Rules, part 1230.1150 , subpart 2. A grantee may obtain an administrative hearing pursuant to sections 14.57 to 14.62 before a suspension or debarment is effective by filing a written request for hearing within 20 days of notification of suspension or debarment;
+
+(7) establish offices for the purpose of carrying out grants governance, oversight, and management; and
+
+(8) require granting agencies to submit grant solicitation documents for review prior to issuance at dollar levels determined by the commissioner.
 
 ### Subd. 4. Duties.
 
@@ -2778,7 +3074,7 @@ The commissioner has the authority to:
 
 (4) ensure grants management needs are considered in the development, upgrade, and use of statewide administrative systems and leverage existing technology wherever possible;
 
-(5) oversee and approve future professional and technical service contracts and other information technology spending related to executive agency grants management activities;
+(5) oversee and approve future professional and technical service contracts and other information technology spending related to executive agency grants management systems and activities;
 
 (6) provide a central point of contact for comments about executive agencies violating statewide grants governance policies and about fraud and waste in grants processes;
 
@@ -2798,7 +3094,7 @@ Data maintained by the commissioner that identify a person providing comments to
 
 ### History:
 
-2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9 ; 2015 c 77 art 2 s 9
+2007 c 148 art 2 s 22 ; 2010 c 365 art 1 s 9 ; 2015 c 77 art 2 s 9 ; 2023 c 62 art 7 s 2 -4
 
 ## 16B.98 GRANTS MANAGEMENT PROCESS.
 
@@ -2838,13 +3134,15 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 ### Subd. 5. Creation and validity of grant agreements.
 
-(a) A grant agreement is not valid and the state is not bound by the grant unless:
+(a) A grant agreement and amendments are not valid and do not bind unless:
 
-(1) the grant has been executed by the head of the agency or a delegate who is party to the grant;
+(1) the grant agreement and amendments have been executed by the head of the agency or a delegate who is party to the grant;
 
-(2) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner except as provided in subdivision 11; and
+(2) the grant agreement and amendments have been approved by the commissioner;
 
-(3) the grant agreement includes an effective date that references either section 16C.05, subdivision 2 , or 16B.98, subdivisions 5 and 7, as determined by the granting agency.
+(3) the accounting system shows an encumbrance for the amount of the grant in accordance with policy approved by the commissioner except as provided in subdivision 11; and
+
+(4) the grant agreement and amendments include an effective date that references either section 16C.05, subdivision 2 , or 16B.98, subdivisions 5 and 7, as determined by the granting agency.
 
 (b) The combined grant agreement and amendments must not exceed five years without specific, written approval by the commissioner according to established policy, procedures, and standards, or unless the commissioner determines that a longer duration is in the best interest of the state.
 
@@ -2854,9 +3152,11 @@ A state employee who discovers evidence of violation of laws or rules governing 
 
 (e) The attorney general may periodically review and evaluate a sample of state agency grants to ensure compliance with applicable laws.
 
+[See Note.]
+
 ### Subd. 6. Grant administration.
 
-A granting agency shall diligently administer and monitor any grant it has entered into.
+A granting agency shall diligently administer and monitor any grant it has entered into. A granting agency must report to the commissioner at any time at the commissioner's request on the status of any grant to which the agency is a party.
 
 ### Subd. 7. Grant payments.
 
@@ -2864,7 +3164,7 @@ Payments to the grantee may not be issued until the grant agreement is fully exe
 
 ### Subd. 8. Audit.
 
-(a) A grant agreement made by an executive agency must include an audit clause that provides that the books, records, documents, and accounting procedures and practices of the grantee or other party that are relevant to the grant or transaction are subject to examination by the granting agency and either the legislative auditor or the state auditor, as appropriate, for a minimum of six years from the grant agreement end date, receipt and approval of all final reports, or the required period of time to satisfy all state and program retention requirements, whichever is later. If a grant agreement does not include an express audit clause, the audit authority under this subdivision is implied.
+(a) A grant agreement made by an executive agency must include an audit clause that provides that the books, records, documents, and accounting procedures and practices of the grantee or other party that are relevant to the grant or transaction are subject to examination by the commissioner, the granting agency and either the legislative auditor or the state auditor, as appropriate, for a minimum of six years from the grant agreement end date, receipt and approval of all final reports, or the required period of time to satisfy all state and program retention requirements, whichever is later. If a grant agreement does not include an express audit clause, the audit authority under this subdivision is implied.
 
 (b) If the granting agency is a local unit of government, and the governing body of the local unit of government requests that the state auditor examine the books, records, documents, and accounting procedures and practices of the grantee or other party according to this subdivision, the granting agency shall be liable for the cost of the examination. If the granting agency is a local unit of government, and the grantee or other party requests that the state auditor examine all books, records, documents, and accounting procedures and practices related to the grant, the grantee or other party that requested the examination shall be liable for the cost of the examination.
 
@@ -2880,16 +3180,110 @@ Notwithstanding any other law, an agency may not require an Indian tribe or band
 
 Notwithstanding subdivision 5, paragraph (a), clause (2), or section 16C.05, subdivision 2 , paragraph (a), clause (3), agencies may permit a specifically named, legislatively appropriated, noncompetitive grant recipient to incur eligible expenses based on an agreed upon work plan and budget for up to 60 days prior to an encumbrance being established in the accounting system.
 
+### Subd. 12. Grantee evaluations.
+
+(a) The head of the agency or delegate entering into a grant agreement in excess of $25,000 must submit a report to the commissioner who must make the report publicly available online.
+
+(b) The report must:
+
+(1) summarize the purpose of the grant;
+
+(2) state the amount provided to the grantee; and
+
+(3) include a written performance evaluation of the work done under the grant. The evaluation must include an appraisal of the grantee's timeliness, quality, and overall performance in meeting the terms and objectives of the grant. Grantees may request copies of evaluations prepared under this subdivision and may respond in writing. Grantee responses must be maintained with the grant file.
+
+[See Note.]
+
+### Subd. 13. Limitations on actions.
+
+No action may be maintained by a grantee against an employee or agency who discloses information about a current or former grantee under subdivision 12, unless the grantee demonstrates by clear and convincing evidence that:
+
+(1) the information was false and defamatory;
+
+(2) the employee or agency knew or should have known the information was false and acted with malicious intent to injure the current or former grantee; and
+
+(3) the information was acted upon in a manner that caused harm to the current or former grantee.
+
+### Subd. 14. Administrative costs.
+
+Unless amounts are otherwise appropriated for administrative costs, a state agency may retain up to five percent of the amount appropriated to the agency for grants enacted by the legislature and formula grants and up to ten percent for competitively awarded grants. This subdivision applies to appropriations made for new grant programs enacted on or after July 1, 2023. This subdivision does not apply to grants funded with an appropriation of proceeds from the sale of state general obligation bonds.
+
 ### History:
 
-2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11
+2007 c 148 art 2 s 23 ; 2012 c 264 art 5 s 1 ,2; 2014 c 187 s 1 ,2; 2015 c 77 art 2 s 10 ,11; 2023 c 62 art 7 s 5 -10; 2023 c 69 s 9
+
+NOTE: The amendment to subdivision 5 by Laws 2023, chapter 62, article 7, section 5, is effective April 1, 2024, and applies to grants issued on or after that date. Laws 2023, chapter 62, article 7, section 5, the effective date.
+
+NOTE: Subdivision 12, as added by Laws 2023, chapter 62, article 7, section 8, is effective April 1, 2024, and applies to grants issued on or after that date. Laws 2023, chapter 62, article 7, section 8, the effective date.
+
+## 16B.981 FINANCIAL REVIEW OF GRANT AND BUSINESS SUBSIDY RECIPIENTS.
+
+### Subdivision 1. Definitions.
+
+(a) As used in this section, the following terms have the meanings given.
+
+(b) "Grant" means a grant of $50,000 or more as defined in section 16B.97, subdivision 1, paragraph (a); or business subsidy of $50,000 or more as defined in section 116J.994 , subdivision 3, paragraph (b).
+
+(c) "Grantee" means a political subdivision, as defined in section 471.345, subdivision 1; a nonprofit, as defined in chapter 317A; or a business entity, as defined in section 5.001 , subdivision 2.
+
+### Subd. 2. Financial information required; determination of ability to perform.
+
+For grants of $50,000 or more and subject to sections 16B.97 and 16B.98 , before an agency awards a competitive, legislatively named, single-source, or sole-source grant, the agency must complete a preaward risk assessment to assess the risk that a potential grantee cannot or would not perform the required duties. In making this assessment, the agency must review the following information as applicable:
+
+(1) the potential grantee's history of performing duties similar to those required by the grant, whether the grant requires the potential grantee to perform services at a significantly increased scale, and whether the grant will require significant changes to the operation of the potential grantee's organization;
+
+(2) for a potential grantee that is a nonprofit organization, the potential grantee's most recent Form 990 or Form 990-EZ filed with the Internal Revenue Service. If the potential grantee has not been in existence long enough or is not required to file Form 990 or Form 990-EZ, the potential grantee must demonstrate to the agency's satisfaction that the potential grantee is exempt and must instead submit the potential grantee's most recent board-reviewed financial statements and documentation of internal controls or, if there is no such board, by the applicant's managing group;
+
+(3) for a potential grantee that is a for-profit business, the potential grantee's most recent federal and state tax returns, current financial statements, certification that the business is not under bankruptcy proceedings, and disclosure of any liens on its assets. If a business has not been in business long enough to have a tax return, the grantee must demonstrate to the agency's satisfaction that the grantee has appropriate internal financial controls;
+
+(4) evidence of good standing with the secretary of state under chapter 317A, or other applicable law;
+
+(5) if the potential grantee is required to complete an audit under section 309.53 , subdivision 3, the potential grantee's most recent audit report performed by an independent third party in accordance with generally accepted accounting principles; and
+
+(6) certification, provided by the potential grantee, that none of its current principals have been convicted of a felony financial crime in the last ten years. For this section, a principal is defined as a public official, a board member, or staff with the authority to access funds provided by this agency or determine how those funds are used.
+
+### Subd. 3. Additional measures for some grantees.
+
+The agency may require additional information and may provide enhanced oversight for grantees that have not previously received state or federal grants for similar amounts or similar duties and have not yet demonstrated the ability to perform the duties required under the grant on the scale required.
+
+### Subd. 4. Agency authority to not award grant.
+
+(a) If, while performing the required steps in subdivision 2 and pursuant to sections 16B.97 , 16B.98 , and 16B.991 , the agency requires additional information to determine whether there is a substantial risk that the potential grantee cannot or would not perform the required duties of the grant agreement, the agency must give the grantee 30 business days within which the grantee can respond to the agency for the purpose of satisfying the agency's concerns or work with the agency to develop a plan to satisfy the concerns.
+
+(b) If, after performing the required steps in subdivision 2 and pursuant to sections 16B.97 , 16B.98 , and 16B.991 , and after reviewing any additional requested information from the grantee, the agency still has concerns that there is a substantial risk that a potential grantee cannot or would not perform the required duties under the grant agreement, the agency must either create a plan to satisfy remaining concerns with the grantee or must not award the grant.
+
+(c) If, pursuant to paragraphs (a) and (b), the agency does not award a competitive, single-source, or sole-source grant, the agency must provide notification to the grantee and the commissioner of administration of the determination. The notification to the grantee must include the agency's reason for postponing or forgoing the grant, including information sufficient to explain and support the agency's decision, and notify the applicant of the process for contesting the agency's decision with the agency and the applicant's options under paragraph (d). If the applicant contests the agency's decision no later than 15 business days after receiving the notice, the agency must consider any additional written information submitted by the grantee. The agency has 15 business days to consider this information, during which the agency may reverse or modify the agency's initial decision to postpone or forgo the grant.
+
+(d) The final decision by an agency under paragraph (c) may be challenged as a contested case under chapter 14. The contested case proceeding must be initiated within 30 business days of the date of written notification of a final decision by the agency.
+
+(e) If, pursuant to paragraphs (a) and (b), the agency does not award a legislatively named grant, the agency must delay award of the grant until adjournment of the next regular or special legislative session for action from the legislature. The agency must provide notification to the potential grantee, the commissioner of administration, and the chairs and ranking minority members of the Ways and Means Committee in the house of representatives and the chairs and ranking minority members of the Finance Committee in the senate. The notification to the grantee must include the agency's reason for postponing or forgoing the grant, including information sufficient to explain and support the agency's decision and notify the applicant of the process for contesting the agency's decision. If the applicant contests the agency's decision no later than 15 business days after receiving the notice, the agency must consider any additional written information submitted by the grantee. The agency has 15 business days to consider this information, during which the agency may reverse or modify the agency's initial decision to postpone or forgo the grant. The notification to the commissioner of administration and legislators must identify the legislatively named potential grantee and the agency's reason for postponing or forgoing the grant. After hearing the concerns of the agency, the legislature may reaffirm the award of the grant or reappropriate the funds to a different legislatively named grantee. Based on the action of the legislature, the agency must award the grant to the legislatively named grantee. If the legislature does not provide direction to the agency on the disposition of the grant, the funds revert to the original appropriation source.
+
+### Subd. 5. Authority to award subject to additional assistance and oversight.
+
+An agency that identifies an area of significant concern regarding an applicant's financial standing or management may award a grant to the applicant if the agency provides or the potential grantee otherwise obtains necessary technical assistance. If the agency cannot provide and the grantee cannot otherwise reasonably obtain necessary technical assistance, the agency may award the grant if the agency establishes additional requirements in the grant agreement. Additional requirements may include but are not limited to enhanced monitoring, additional reporting, or other reasonable requirements imposed by the agency to protect the interests of the state.
+
+### Subd. 6. Grants with Indian Tribes and bands.
+
+Notwithstanding any other law, an agency may not require an Indian Tribe or band to deny its sovereignty as a requirement or condition of a grant with an agency.
+
+### History:
+
+2023 c 62 art 7 s 11
+
+NOTE: This section, as added by Laws 2023, chapter 62, article 7, section 11, is effective January 15, 2024. Laws 2023, chapter 62, article 7, section 11, the effective date.
 
 16B.99 MS 2010 [Renumbered 16E.30 ]
 
 ## 16B.991 TERMINATION OF GRANT.
 
+### Subdivision 1. Criminal conviction.
+
 Each grant agreement subject to sections 16B.97 and 16B.98 must provide that the agreement will immediately be terminated if the recipient is convicted of a criminal offense relating to a state grant agreement.
+
+### Subd. 2. Authority.
+
+A grant agreement must by its terms permit the commissioner to unilaterally terminate the grant agreement prior to completion if the commissioner determines that further performance under the grant agreement would not serve agency purposes or is not in the best interests of the state.
 
 ### History:
 
-1Sp2017 c 4 art 2 s 23
+1Sp2017 c 4 art 2 s 23 ; 2023 c 62 art 7 s 12
