@@ -50,6 +50,10 @@ For the purposes of sections 53C.01 to 53C.14 , the terms defined in this sectio
 
 "Finance charge" means any charge payable directly or indirectly by the buyer and imposed directly or indirectly by the seller as a condition of the extension of credit under a retail installment contract, and includes a time price differential. The term does not include the cost of any insurance and other benefits included in the retail installment contract and any other permissible cost or expense incidental to the retail installment sale or any charge of a type payable in a comparable cash transaction, or any taxes, fees, or charges that actually are or will be paid to public officials or government agencies for determining the existence of or for perfecting, releasing, or satisfying a security interest. The term also does not include premiums for insurance against loss of or damage to property, or against liability arising out of the ownership or use of property if the insurance coverage may be obtained from a person of the buyer's choice.
 
+### Subd. 4a. Global positioning system starter interrupt device.
+
+"Global positioning system starter interrupt device" or "GPS starter interrupt device" means a device installed on a motor vehicle by a motor vehicle dealer that enables an individual who is not in possession of the motor vehicle to remotely disable the motor vehicle's ignition. GPS starter interrupt device includes a device commonly referred to as a fuel or ignition kill switch.
+
 ### Subd. 5. Motor vehicle.
 
 "Motor vehicle" means any device propelled or drawn by any power other than muscular power, in, upon, or by which any person or property is, or may be transported or drawn upon a highway, excepting building and road construction equipment not subject to motor vehicle registration fees, snowmobiles, three-wheel off-road vehicles, boat, snowmobile, and other utility trailers, farm tractors, and agricultural machinery not designed primarily for highway transportation, but which may incidentally transport persons or property on a public highway, or any other device which may not be lawfully operated upon a highway at the time of sale.
@@ -108,11 +112,9 @@ Words in the singular include the plural and vice versa.
 
 (3) a body part marking product;
 
-(4) a steering lock;
+(4) a steering lock; or
 
-(5) a pedal or ignition lock; or
-
-(6) a fuel or ignition kill switch.
+(5) a pedal or ignition lock.
 
 ### Subd. 13. Total of payments.
 
@@ -124,7 +126,7 @@ Words in the singular include the plural and vice versa.
 
 ### History:
 
-1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13 ; 1Sp2017 c 3 art 3 s 1 ; 2020 c 80 art 1 s 6
+1957 c 266 s 1 ; 1959 c 54 s 1 ; 1961 c 438 s 1 ; 1971 c 577 s 11 ; 1980 c 614 s 95 ; 1982 c 473 s 27 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1987 c 349 art 2 s 3 -8; 2003 c 128 art 14 s 2 ; 2005 c 19 s 1 ; 2005 c 45 s 4 ,5; 2007 c 99 s 1 -3; 2008 c 344 s 1 ; 2010 c 382 s 13 ; 1Sp2017 c 3 art 3 s 1 ; 2020 c 80 art 1 s 6 ; 2023 c 57 art 4 s 1 ,2
 
 ## 53C.02 SALES FINANCE COMPANY; LICENSE, FEES, REFUND.
 
@@ -236,11 +238,13 @@ Prior to the execution of a retail installment contract, the seller shall provid
 
 (v) a surface protection product;
 
-(2) the amount that would be calculated under the contract as the regular installment payment if charges for the items referenced under clause (1) are not included in the contract;
+(2) whether a GPS starter interrupt device is installed on the motor vehicle, regardless of whether the contract includes a charge for the GPS starter interrupt device;
 
-(3) the amount that would be calculated under the contract as the regular installment payment if charges for the items referenced under clause (1) are included in the contract; and
+(3) the amount that would be calculated under the contract as the regular installment payment if charges for the items referenced under clause (1) are not included in the contract;
 
-(4) the disclosures required under this subdivision must be in at least ten-point type and must be contained in a single document that is separate from the retail installment contract and any other vehicle purchase documents.
+(4) the amount that would be calculated under the contract as the regular installment payment if charges for the items referenced under clause (1) are included in the contract; and
+
+(5) the disclosures required under this subdivision must be in at least ten-point type and must be contained in a single document that is separate from the retail installment contract and any other vehicle purchase documents.
 
 ### Subd. 2. Contents.
 
@@ -278,7 +282,7 @@ An acknowledgment by the retail buyer of the delivery of any such copy or notice
 
 ### History:
 
-1957 c 266 s 6 ; 1965 c 812 s 26 ; 1986 c 444 ; 1987 c 349 art 2 s 10 ; 1989 c 341 art 2 s 4 ; 1996 c 414 art 1 s 33 ; 1999 c 151 s 41 ; 2003 c 128 art 14 s 3 ; 2005 c 19 s 1 ; 2007 c 99 s 4
+1957 c 266 s 6 ; 1965 c 812 s 26 ; 1986 c 444 ; 1987 c 349 art 2 s 10 ; 1989 c 341 art 2 s 4 ; 1996 c 414 art 1 s 33 ; 1999 c 151 s 41 ; 2003 c 128 art 14 s 3 ; 2005 c 19 s 1 ; 2007 c 99 s 4 ; 2023 c 57 art 4 s 3
 
 ## 53C.083 CONSUMER REPORT DISCLOSURE.
 
@@ -374,7 +378,7 @@ The holder of a precomputed retail installment contract may, upon written agreem
 
 ### Subdivision 1. Criminal violations.
 
-Any person engaged in the business of a sales finance company in this state without a license therefor as provided in sections 53C.01 to 53C.14 shall be guilty of a gross misdemeanor and punished by a fine not exceeding $3,000, or by imprisonment for a period not to exceed one year, or by both such fine and imprisonment in the discretion of the court.
+Any person engaged in the business of a sales finance company in this state without a license therefor as provided in sections 53C.01 to 53C.14 shall be guilty of a gross misdemeanor and punished by a fine not exceeding $3,000, or by imprisonment for a period not to exceed 364 days, or by both such fine and imprisonment in the discretion of the court.
 
 ### Subd. 2. Fraudulent violations.
 
@@ -386,7 +390,7 @@ In case of a failure to comply with any provision of sections 53C.01 to 53C.14 ,
 
 ### History:
 
-1957 c 266 s 10 ; 1971 c 398 s 2 ; 1984 c 628 art 3 s 11 ; 2003 c 128 art 14 s 4 ; 2005 c 19 s 1
+1957 c 266 s 10 ; 1971 c 398 s 2 ; 1984 c 628 art 3 s 11 ; 2003 c 128 art 14 s 4 ; 2005 c 19 s 1 ; 2023 c 52 art 6 s 16
 
 ## 53C.13 SEVERABILITY CLAUSE.
 
