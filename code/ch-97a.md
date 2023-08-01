@@ -478,6 +478,10 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 "Muzzleloader season" means the deer season open only for legal muzzle-loading firearms, as prescribed by the commissioner.
 
+### Subd. 32b. Native swan.
+
+"Native swan" means a trumpeter swan or a tundra swan but does not include a mute swan.
+
 ### Subd. 33. Nonresident.
 
 "Nonresident" means a person who is not a resident.
@@ -588,7 +592,15 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### Subd. 51. Unloaded.
 
-"Unloaded" means, with reference to a firearm, without ammunition in the barrels and magazine, if the magazine is in the firearm. A muzzle-loading firearm with a flintlock ignition is unloaded if it does not have priming powder in a pan. A muzzle-loading firearm with percussion ignition is unloaded if it does not have a percussion cap on a nipple.
+"Unloaded" means, with reference to a firearm, without ammunition in the barrels and magazine, if the magazine is in the firearm. A muzzle-loading firearm is unloaded if:
+
+(1) for a flintlock ignition, it does not have priming powder in a pan;
+
+(2) for a percussion ignition, it does not have a percussion cap on a nipple;
+
+(3) for an electronic ignition system, the battery is removed and is disconnected from the firearm; and
+
+(4) for an encapsulated powder charge ignition system, the primer and powder charge are removed from the firearm.
 
 ### Subd. 52. Unprotected birds.
 
@@ -608,7 +620,7 @@ The terms defined in this section apply to this chapter and chapters 97B and 97C
 
 ### History:
 
-1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9 ; 2017 c 93 art 2 s 62 -67; 1Sp2019 c 4 art 3 s 44 ,45
+1986 c 386 art 1 s 2 ; 1987 c 149 art 1 s 2 -6; 1988 c 588 s 1 ; 1990 c 391 art 8 s 21 ; 1991 c 254 art 2 s 25 ; 1992 c 462 s 4 ,5; 1993 c 269 s 4 ,5; 1994 c 623 art 1 s 20 ,21; 1Sp1995 c 1 s 15 -17; 1996 c 410 s 22 ,23; 1997 c 216 s 77 ; 1997 c 226 s 12 -14; 2000 c 463 s 22 ; 2002 c 270 s 1 ; 2002 c 323 s 2 ,3; 2004 c 215 s 1 ; 2005 c 104 s 1 ; 2005 c 146 s 6 ,7; 2006 c 214 s 20 ; 2006 c 281 art 1 s 20 ; art 2 s 10-16; 2007 c 131 art 1 s 19 ,20; 2008 c 307 s 11 ; 2008 c 368 art 2 s 8 -10; 2009 c 176 art 2 s 10 ; 1Sp2011 c 2 art 5 s 15 -19; 2012 c 277 art 1 s 19 ,20,90; 1Sp2015 c 4 art 5 s 9 ; 2017 c 93 art 2 s 62 -67; 1Sp2019 c 4 art 3 s 44 ,45; 2023 c 60 art 4 s 38 ,39
 
 ## 97A.021 CONSTRUCTION.
 
@@ -678,11 +690,13 @@ The commissioner shall establish a statewide program to provide technical assist
 
 ## 97A.031 WANTON WASTE.
 
-Unless expressly allowed, a person may not wantonly waste or destroy a usable part of a protected wild animal.
+(a) Unless expressly allowed, a person may not wantonly waste or destroy a usable part of a protected wild animal.
+
+(b) This section does not apply to common carp.
 
 ### History:
 
-1986 c 386 art 1 s 5
+1986 c 386 art 1 s 5 ; 2023 c 60 art 4 s 40
 
 ## 97A.035 REMOVING SIGNS PROHIBITED.
 
@@ -796,7 +810,11 @@ The commissioner may regulate the taking, possession, and transportation of wild
 
 ### Subd. 5. Power to prescribe form of permits and licenses.
 
-The commissioner may prescribe the form of permits, licenses, and tags issued under the game and fish laws.
+(a) Except as provided in paragraph (b), the commissioner may prescribe the form of permits, licenses, and tags issued under the game and fish laws.
+
+(b) The commissioner must offer an applicant for an angling, trapping, or hunting license, including a special permit issued under section 97A.401 , the option of receiving the license in either a paper or paperless format and must provide an applicant with a paperless license unless the applicant requests a paper license. This paragraph applies to both annual and lifetime licenses. The commissioner must ensure that a person authorized to issue an annual license described in this paragraph has the ability to issue paperless licenses.
+
+[See Note.]
 
 ### Subd. 6. Duty to disseminate information.
 
@@ -856,7 +874,9 @@ Notwithstanding section 16A.1283 , the commissioner may, by written order publis
 
 ### History:
 
-1985 c 248 s 70 ; 1986 c 386 art 1 s 8 ; 1989 c 19 s 1 ; 1991 c 259 s 11 ; 1993 c 231 s 5 ,6; 1993 c 269 s 6 ; 1995 c 233 art 2 s 56 ; 1Sp1995 c 1 s 18 ; 1997 c 226 s 15 ; 1Sp2001 c 2 s 104 ; 2003 c 128 art 1 s 49 ; 2005 c 146 s 8 ; 2006 c 281 art 5 s 1 ; 2007 c 57 art 1 s 79 ; 2008 c 274 s 3 ,4; 2008 c 368 art 2 s 11 ; 2009 c 94 art 1 s 89 ; 1Sp2015 c 4 art 5 s 10 ; 2017 c 93 art 2 s 68
+1985 c 248 s 70 ; 1986 c 386 art 1 s 8 ; 1989 c 19 s 1 ; 1991 c 259 s 11 ; 1993 c 231 s 5 ,6; 1993 c 269 s 6 ; 1995 c 233 art 2 s 56 ; 1Sp1995 c 1 s 18 ; 1997 c 226 s 15 ; 1Sp2001 c 2 s 104 ; 2003 c 128 art 1 s 49 ; 2005 c 146 s 8 ; 2006 c 281 art 5 s 1 ; 2007 c 57 art 1 s 79 ; 2008 c 274 s 3 ,4; 2008 c 368 art 2 s 11 ; 2009 c 94 art 1 s 89 ; 1Sp2015 c 4 art 5 s 10 ; 2017 c 93 art 2 s 68 ; 2023 c 60 art 4 s 41
+
+NOTE: The amendment to subdivision 5 by Laws 2023, chapter 60, article 4, section 41, is effective March 1, 2026. Laws 2023, chapter 60, article 4, section 41, the effective date.
 
 ## 97A.0451 AUTHORITY FOR USING EMERGENCY RULES PROCEDURE; EXPIRATION OF AUTHORITY.
 
@@ -1144,7 +1164,7 @@ For the purpose of appropriations from the outdoor heritage fund, "recipient" me
 
 (6) one public member appointed by the speaker of the house for a term ending the first Monday in January 2013.
 
-(f) Terms, compensation, and removal of public members are as provided in section 15.0575 . A vacancy on the council may be filled by the appointing authority for the remainder of the unexpired term.
+(f) Terms, compensation, and removal of public members are as provided in section 15.0575 , except that a public member may be compensated at the rate of up to $125 a day. A vacancy on the council may be filled by the appointing authority for the remainder of the unexpired term.
 
 (g) Members shall elect a chair, vice-chair, secretary, and other officers as determined by the council. The chair may convene meetings as necessary to conduct the duties prescribed by this section.
 
@@ -1231,6 +1251,8 @@ MS 2020 [Repealed, 2022 c 55 art 1 s 187 ]
 (b) When practicable, a direct recipient of an appropriation from the outdoor heritage fund shall prominently display on the recipient's website home page the legacy logo required under Laws 2009, chapter 172, article 5, section 10, as amended by Laws 2010, chapter 361, article 3, section 5, accompanied by the phrase "Click here for more information." When a person clicks on the legacy logo image, the website must direct the person to a web page that includes both the contact information that a person may use to obtain additional information, as well as a link to the Legislative Coordinating Commission website required under section 3.303, subdivision 10 .
 
 (c) Future eligibility for money from the outdoor heritage fund is contingent upon a state agency or other recipient satisfying all applicable requirements in this section, as well as any additional requirements contained in applicable session law. If the Office of the Legislative Auditor, in the course of an audit or investigation, publicly reports that a recipient of money from the outdoor heritage fund has not complied with the laws, rules, or regulations in this section or other laws applicable to the recipient, the recipient must be listed in an annual report to the legislative committees with jurisdiction over the legacy funds. The list must be publicly available. The legislative auditor shall remove a recipient from the list upon determination that the recipient is in compliance. A recipient on the list is not eligible for future funding from the outdoor heritage fund until the recipient demonstrates compliance to the legislative auditor.
+
+(d) A project or program receiving funding from the outdoor heritage fund must include an assessment of whether the funding celebrates cultural diversity or reaches diverse communities in Minnesota, including reaching low- and moderate-income households.
 
 ### Subd. 12. Accomplishment plans.
 
@@ -1352,7 +1374,7 @@ Lands acquired with money appropriated from the outdoor heritage fund may not be
 
 ### Subd. 22. Revenues.
 
-(a) A recipient must disclose to the Lessard-Sams Outdoor Heritage Council and the commissioner all revenues that are received by the recipient before the availability of the appropriation ends and that are generated from activities on land acquired in fee title or easement, restored, or enhanced with money from the outdoor heritage fund. The revenues must be disclosed to the council and commissioner no later than 60 days after the availability of the appropriation ends.
+(a) A recipient must disclose to the Lessard-Sams Outdoor Heritage Council and the commissioner all revenues that are received by the recipient before the availability of the appropriation ends and that are generated from activities on land acquired in fee title or easement, restored, or enhanced with money from the outdoor heritage fund. The revenues must be disclosed to the council and commissioner no later than 90 days after the availability of the appropriation ends.
 
 (b) For all revenues disclosed under paragraph (a), a recipient must:
 
@@ -1360,7 +1382,7 @@ Lands acquired with money appropriated from the outdoor heritage fund may not be
 
 (2) use the revenues for other purposes as approved in the accomplishment plan by the Lessard-Sams Outdoor Heritage Council; or
 
-(3) transfer the revenues to the outdoor heritage fund no later than 60 days after the availability of the appropriation ends, unless otherwise approved by the council.
+(3) transfer the revenues to the outdoor heritage fund no later than 90 days after the availability of the appropriation ends, unless otherwise approved by the council.
 
 (c) Paragraph (b), clause (3), does not apply to the state and its departments and agencies.
 
@@ -1374,7 +1396,7 @@ Any state agency or organization requesting a direct appropriation from the outd
 
 ### History:
 
-2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4; 2020 c 104 art 1 s 3 ; 1Sp2021 c 1 art 1 s 3
+2008 c 368 art 2 s 14 ; 2009 c 172 art 1 s 3 -6,8; 2010 c 361 art 1 s 4 -8; 1Sp2011 c 6 art 1 s 4 -9; art 5 s 3; 2012 c 264 art 1 s 3 -10; 2014 c 196 art 1 s 5 ; 2014 c 256 art 1 s 3 -5; 1Sp2015 c 2 art 1 s 4 -6; art 5 s 3; 2016 c 172 art 1 s 3 ,4; 2017 c 91 art 1 s 3 -5; 2018 c 208 s 3 ,4; 2020 c 104 art 1 s 3 ; 1Sp2021 c 1 art 1 s 3 ; 2023 c 40 art 1 s 3 -5
 
 ## 97A.057 FEDERAL LAW COMPLIANCE; RESTRICTION ON LICENSE REVENUE.
 
@@ -1904,19 +1926,19 @@ The commissioner may enter into agreements with landowners to develop or improve
 
 ### Subdivision 1. Establishment.
 
-A walk-in access program is established to provide public access to wildlife habitat on private land for hunting, excluding trapping, as provided under this section. The commissioner may enter into agreements with other units of government and landowners to provide private land hunting access.
+A walk-in access program is established to provide public access to wildlife habitat on private land for hunting, bird-watching, nature photography, and similar compatible uses, excluding trapping, as provided under this section. The commissioner may enter into agreements with other units of government and landowners to provide private land hunting access.
 
 ### Subd. 2. Use of enrolled lands.
 
-(a) From September 1 to May 31, a person must have a walk-in access hunter validation in possession to hunt on private lands, including agricultural lands, that are posted as being enrolled in the walk-in access program.
+(a) From September 1 to May 31, a person must have a walk-in access validation in possession to hunt, photograph, and watch wildlife on private lands, including agricultural lands, that are posted as being enrolled in the walk-in access program.
 
-(b) Hunting on private lands that are posted as enrolled in the walk-in access program is allowed from one-half hour before sunrise to one-half hour after sunset.
+(b) Hunting, bird-watching, nature photography, and similar compatible uses on private lands that are posted as enrolled in the walk-in access program is allowed from one-half hour before sunrise to one-half hour after sunset.
 
-(c) Hunter access on private lands that are posted as enrolled in the walk-in access program is restricted to nonmotorized use, except by hunters with disabilities operating motor vehicles on established trails or field roads who possess a valid permit to shoot from a stationary vehicle under section 97B.055, subdivision 3 .
+(c) Access on private lands that are posted as enrolled in the walk-in access program is restricted to nonmotorized use, except by persons with disabilities operating motor vehicles on established trails or field roads who possess a valid permit to shoot from a stationary vehicle under section 97B.055, subdivision 3 .
 
-(d) The general provisions for use of wildlife management areas adopted under sections 86A.06 and 97A.137 , relating to overnight use, alcoholic beverages, use of motorboats, firearms and target shooting, hunting stands, abandonment of trash and property, destruction or removal of property, introduction of plants or animals, and animal trespass, apply to hunters on lands enrolled in the walk-in access program.
+(d) The general provisions for use of wildlife management areas adopted under sections 86A.06 and 97A.137 , relating to overnight use, alcoholic beverages, use of motorboats, firearms and target shooting, hunting stands, abandonment of trash and property, destruction or removal of property, introduction of plants or animals, and animal trespass, apply to use of lands enrolled in the walk-in access program.
 
-(e) Any use of enrolled lands other than hunting according to this section is prohibited, including:
+(e) Any use of enrolled lands other than use authorized under this section is prohibited, including:
 
 (1) harvesting bait, including minnows, leeches, and other live bait;
 
@@ -1924,13 +1946,13 @@ A walk-in access program is established to provide public access to wildlife hab
 
 (3) constructing or maintaining any building, dock, fence, billboard, sign, hunting blind, or other structure, unless constructed or maintained by the landowner.
 
-### Subd. 3. Walk-in-access hunter validation; fee.
+### Subd. 3. Walk-in-access validation; fee.
 
-The fee for a walk-in-access hunter validation is $3.
+The fee for a walk-in-access validation is $3.
 
 ### History:
 
-2012 c 277 art 1 s 27 ; 1Sp2021 c 6 art 2 s 52
+2012 c 277 art 1 s 27 ; 1Sp2021 c 6 art 2 s 52 ; 2023 c 60 art 4 s 42
 
 ## 97A.127 FINANCING WATERFOWL DEVELOPMENT.
 
@@ -2580,13 +2602,9 @@ Wildlife management areas are open to hunting and fishing unless closed by rule 
 
 The commissioner may, by posting in accordance with section 97B.001, subdivision 4 , designate areas within wildlife management areas that are closed to entry for the purpose of providing areas where disturbance of wildlife can be minimized. A person may not enter an area posted under this subdivision except as authorized by rule or a permit issued by the commissioner.
 
-### Subd. 3. Use of motorized vehicles by disabled hunters.
+### Subd. 3. Use of motorized vehicles by people with disabilities.
 
-The commissioner may issue a special permit, without a fee, authorizing a hunter with a permanent physical disability to use a snowmobile, highway-licensed vehicle, all-terrain vehicle, or motor boat in wildlife management areas. To qualify for a permit under this subdivision, the disabled person must possess:
-
-(1) the required hunting licenses; and
-
-(2) a permit to shoot from a stationary vehicle under section 97B.055, subdivision 3 .
+The commissioner may provide an accommodation by issuing a special permit, without a fee, authorizing a person with a disability to use an other power-driven mobility device, as defined under Code of Federal Regulations, title 28, section 35.104 , or a motor boat in wildlife management areas. To qualify for a permit under this subdivision, the person must provide credible assurance to the commissioner that the device or motor boat is used because of a disability.
 
 ### Subd. 4. Exemption from certain local ordinances.
 
@@ -2614,7 +2632,7 @@ The commissioner may issue a special permit, without a fee, authorizing a hunter
 
 State Trunk Highway 1 from the west boundary of the state to State Trunk Highway 89; then north along State Trunk Highway 89 to Fourtown; then north on County State-Aid Highway 44, Beltrami County, to County Road 704, Beltrami County; then north on County Road 704 to Dick's Parkway State Forest Road; then north on Dick's Parkway to County State-Aid Highway 5, Roseau County; then north on County State-Aid Highway 5 to Warroad; then north on State Trunk Highway 11 to State Trunk Highway 313; then north on State Trunk Highway 313 to the north boundary of the state.
 
-A person leaving a portable stand overnight under this paragraph must affix a tag with: (1) the person's name and address; (2) the licensee's driver's license number; or (3) the "MDNR#" license identification number issued to the licensee. The tag must be affixed to the stand so that it can be read from the ground and must be made of a material sufficient to withstand weather conditions. A person leaving a portable stand overnight in a wildlife management area under this paragraph may not leave more than two portable stands in any one wildlife management area. Unoccupied portable stands left overnight under this paragraph may be used by any member of the public. This paragraph expires December 31, 2019.
+A person leaving a portable stand overnight under this paragraph must affix a tag with: (1) the person's name and address; (2) the licensee's driver's license number; or (3) the "MDNR#" license identification number issued to the licensee. The tag must be affixed to the stand so that it can be read from the ground and must be made of a material sufficient to withstand weather conditions. A person leaving a portable stand overnight in a wildlife management area under this paragraph may not leave more than two portable stands in any one wildlife management area. Unoccupied portable stands left overnight under this paragraph may be used by any member of the public.
 
 ### Subd. 6. Crossing state lands.
 
@@ -2624,7 +2642,7 @@ A person leaving a portable stand overnight under this paragraph must affix a ta
 
 ### History:
 
-1991 c 259 s 18 ; 1993 c 231 s 15 ; 2000 c 265 s 1 ; 2009 c 176 art 2 s 15 ,16; 2012 c 277 art 1 s 28 ; 2014 c 290 s 17 ,18; 2017 c 93 art 2 s 71
+1991 c 259 s 18 ; 1993 c 231 s 15 ; 2000 c 265 s 1 ; 2009 c 176 art 2 s 15 ,16; 2012 c 277 art 1 s 28 ; 2014 c 290 s 17 ,18; 2017 c 93 art 2 s 71 ; 2023 c 60 art 4 s 43 ,44
 
 ## 97A.141 PUBLIC-WATER ACCESS SITES.
 
@@ -3156,11 +3174,11 @@ Unless a different penalty is prescribed, a person is guilty of a misdemeanor if
 
 ### Subd. 2. Gross misdemeanor.
 
-Unless a different penalty is prescribed, a person convicted of violating a provision of the game and fish laws that is defined as a gross misdemeanor is subject to a fine of not less than $100 nor more than $3,000 and imprisonment in the county jail for not less than 90 days or more than one year.
+Unless a different penalty is prescribed, a person convicted of violating a provision of the game and fish laws that is defined as a gross misdemeanor is subject to a fine of not less than $100 nor more than $3,000 and imprisonment in the county jail for not less than 90 days or more than 364 days.
 
 ### History:
 
-1986 c 386 art 1 s 45 ; 1991 c 259 s 23 ; 2017 c 93 art 2 s 75
+1986 c 386 art 1 s 45 ; 1991 c 259 s 23 ; 2017 c 93 art 2 s 75 ; 2023 c 52 art 6 s 16
 
 ## 97A.305 IMPERSONATING ENFORCEMENT OFFICER.
 
@@ -3224,7 +3242,7 @@ The commissioner may correct a license or license type and refund the difference
 
 ### Subdivision 1. Criminal penalties.
 
-(a) A person that violates a provision of section 97B.001 , relating to trespass is guilty of a misdemeanor except as provided in paragraph (b).
+(a) Except as provided in paragraph (b), a person that violates a provision of section 97B.001 , relating to trespass is guilty of a misdemeanor.
 
 (b) A person is guilty of a gross misdemeanor if the person:
 
@@ -3234,6 +3252,8 @@ The commissioner may correct a license or license type and refund the difference
 
 (3) is convicted of violating this section more than once in a three-year period.
 
+(c) Notwithstanding section 609.101, subdivision 4 , clause (2), for a misdemeanor violation, the minimum fine for a person who operates an off-highway motorcycle, off-road vehicle, all-terrain vehicle, or snowmobile in violation of this section must not be less than the amount set forth in section 84.775 .
+
 ### Subd. 2. License revocations.
 
 (a) If a person is convicted of trespassing under subdivision 1 while exercising or attempting to exercise an activity licensed under the game and fish laws or requiring snowmobile registration under section 84.82 , the applicable license and registration are null and void.
@@ -3242,7 +3262,7 @@ The commissioner may correct a license or license type and refund the difference
 
 ### History:
 
-1986 c 386 art 1 s 48 ; 1987 c 149 art 1 s 22
+1986 c 386 art 1 s 48 ; 1987 c 149 art 1 s 22 ; 2023 c 60 art 4 s 45
 
 ## 97A.321 DOGS PURSUING, WOUNDING, OR KILLING BIG GAME.
 
@@ -3400,7 +3420,7 @@ The court administrator shall forward restitution collected under this section t
 
 ### Subdivision 1. Commissioner's authority.
 
-The commissioner may issue special permits for the activities in this section. A special permit may be issued in the form of a general permit to a governmental subdivision or to the general public to conduct one or more activities under subdivisions 2 to 8.
+The commissioner may issue special permits for the activities in this section. A special permit may be issued in the form of a general permit to a governmental subdivision or to the general public to conduct one or more activities under subdivisions 2 to 9.
 
 ### Subd. 2. Collecting zoological specimens.
 
@@ -3434,9 +3454,13 @@ The commissioner shall prescribe conditions and may issue permits for persons to
 
 The commissioner must prescribe conditions and may issue permits to breed, propagate, and sell snakes, lizards, and salamanders. A snake, lizard, or salamander that is obtained from a permitted breeder or that was possessed before August 1, 2021, may be possessed as a pet.
 
+### Subd. 9. Taking wild animals with federal incidental take permit.
+
+The commissioner must prescribe conditions for and may issue a permit to a person for taking wild animals during activities covered under a federal incidental take permit issued under section 10(a)(1)(B) of the federal Endangered Species Act, including to a landowner for taking wild animals during activities covered by a certificate of inclusion issued by the commissioner under Code of Federal Regulations, title 50, section 13.25 (e).
+
 ### History:
 
-1986 c 386 art 1 s 53 ; 1986 c 450 s 2 ; 1989 c 287 s 2 ; 1993 c 231 s 17 ; 1Sp1995 c 1 s 21 ; 1996 c 410 s 24 ; 2003 c 128 art 1 s 55 ; 2005 c 146 s 9 ; 2007 c 131 art 1 s 21 ; 2012 c 272 s 24 ; 2013 c 114 art 4 s 65 ; 1Sp2021 c 6 art 2 s 53 ,54
+1986 c 386 art 1 s 53 ; 1986 c 450 s 2 ; 1989 c 287 s 2 ; 1993 c 231 s 17 ; 1Sp1995 c 1 s 21 ; 1996 c 410 s 24 ; 2003 c 128 art 1 s 55 ; 2005 c 146 s 9 ; 2007 c 131 art 1 s 21 ; 2012 c 272 s 24 ; 2013 c 114 art 4 s 65 ; 1Sp2021 c 6 art 2 s 53 ,54; 2023 c 60 art 4 s 46 ,47
 
 ## 97A.405 LICENSE REQUIREMENTS.
 
@@ -3446,13 +3470,23 @@ Unless allowed under the game and fish laws, a person may not take, buy, sell, t
 
 ### Subd. 2. Personal possession.
 
-(a) A person acting under a license or traveling from an area where a licensed activity was performed must have in personal possession either: (1) the proper license, if the license has been issued to and received by the person; (2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ; or (3) the proper license identification number or stamp validation, if the license has been sold to the person by electronic means but the actual license has not been issued and received.
+(a) A person acting under a license or traveling from an area where a licensed activity was performed must have in personal possession:
 
-(b) If possession of a license or a license identification number is required, a person must exhibit, as requested by a conservation officer or peace officer, either: (1) the proper license if the license has been issued to and received by the person; (2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ; or (3) the proper license identification number or stamp validation and a valid state driver's license, state identification card, or other form of identification provided by the commissioner, if the license has been sold to the person by electronic means but the actual license has not been issued and received. A person charged with violating the license possession requirement shall not be convicted if the person produces in court or the office of the arresting officer, the actual license previously issued to that person, which was valid at the time of arrest, or satisfactory proof that at the time of the arrest the person was validly licensed. Upon request of a conservation officer or peace officer, a licensee shall write the licensee's name in the presence of the officer to determine the identity of the licensee.
+(1) the proper paper license, if the license has been issued to and received by the person;
 
-(c) Except as provided in paragraph (a), clause (2), if the actual license has been issued and received, a receipt for license fees, a copy of a license, or evidence showing the issuance of a license, including the license identification number or stamp validation, does not entitle a licensee to exercise the rights or privileges conferred by a license.
+(2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ;
 
-(d) A license issued electronically and not immediately provided to the licensee shall be mailed to the licensee within 30 days of purchase of the license. A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional fee that covers the costs of producing and mailing a pictorial stamp. A pictorial turkey stamp may be purchased for a fee that covers the costs of producing and mailing the pictorial stamp. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees for providing the pictorial stamps. The fees must be set in an amount that does not recover significantly more or less than the cost of producing and mailing the stamps. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
+(3) the proper paper license identification number or stamp validation, if the license has been sold to the person by electronic means but the actual license has not been issued and received; or
+
+(4) electronic or other evidence satisfactory to the commissioner that the person has the proper paperless license.
+
+(b) If possession of a license or a license identification number is required, a person must exhibit, as requested by a conservation officer or peace officer: (1) the proper paper license if the license has been issued to and received by the person; (2) a driver's license or Minnesota identification card that bears a valid designation of the proper lifetime license, as provided under section 171.07, subdivision 19 ; (3) the proper paper license identification number or stamp validation and a valid state driver's license, state identification card, or other form of identification provided by the commissioner, if the license has been sold to the person by electronic means but the actual license has not been issued and received; or (4) electronic or other evidence satisfactory to the commissioner that the person has the proper paperless license. A person charged with violating the license possession requirement shall not be convicted if the person produces in court or the office of the arresting officer, the actual license previously issued to that person, which was valid at the time of arrest, or satisfactory proof that at the time of the arrest the person was validly licensed. Upon request of a conservation officer or peace officer, a licensee shall write the licensee's name in the presence of the officer to determine the identity of the licensee.
+
+(c) Except as provided in paragraph (a), clauses (2) and (4), if the actual license has been issued and received, a receipt for license fees, a copy of a license, or evidence showing the issuance of a license, including the license identification number or stamp validation, does not entitle a licensee to exercise the rights or privileges conferred by a license.
+
+(d) A paper license issued electronically and not immediately provided to the licensee shall be mailed to the licensee within 30 days of purchase of the license. A pictorial migratory waterfowl, pheasant, trout and salmon, or walleye stamp shall be provided to the licensee after purchase of a stamp validation only if the licensee pays an additional fee that covers the costs of producing and mailing a pictorial stamp. A pictorial turkey stamp may be purchased for a fee that covers the costs of producing and mailing the pictorial stamp. Notwithstanding section 16A.1283 , the commissioner may, by written order published in the State Register, establish fees for providing the pictorial stamps. The fees must be set in an amount that does not recover significantly more or less than the cost of producing and mailing the stamps. The fees are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply.
+
+[See Note.]
 
 ### Subd. 3. Duplicate licenses.
 
@@ -3486,13 +3520,23 @@ The commissioner shall prescribe rules for issuing duplicate licenses to persons
 
 ### Subd. 5. Resident licenses.
 
-To obtain a resident license, a resident 21 years of age or older must:
+(a) To obtain a resident license, an individual 21 years of age or older must be a resident and:
 
-(1) possess a current Minnesota driver's license;
+(1) possess a current Minnesota driver's license or a valid application receipt for a driver's license that is at least 60 days past the issuance date;
 
-(2) possess a current identification card issued by the commissioner of public safety; or
+(2) possess a current identification card issued by the commissioner of public safety or a valid application receipt for an identification card that is at least 60 days past the issuance date;
 
-(3) present evidence showing proof of residency in cases when clause (1) or (2) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141.
+(3) present evidence showing proof of residency in cases when clause (1) or (2) would violate the Religious Freedom Restoration Act of 1993, Public Law 103-141; or
+
+(4) possess a Tribal identification card as provided in paragraph (b).
+
+(b) For purposes of this subdivision, "Tribal identification card" means an unexpired identification card as provided under section 171.072 , paragraphs (b) and (c). The Tribal identification card:
+
+(1) must contain the enrolled Tribal member's Minnesota residence address; and
+
+(2) may be used to obtain a resident license under paragraph (a) only if the Tribal member does not have a current driver's license or state identification card in any state.
+
+(c) A person must not have applied for, purchased, or accepted a resident hunting, fishing, or trapping license issued by another state or foreign country within 60 days before applying for a resident license under this section.
 
 ### Subd. 6. Application deadline.
 
@@ -3500,7 +3544,9 @@ When an application deadline is specified, including an application deadline for
 
 ### History:
 
-1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37 ; 1Sp2019 c 4 art 3 s 50
+1986 c 386 art 1 s 54 ; 1987 c 149 art 1 s 25 ; 1997 c 216 s 81 ; 2000 c 495 s 31 ; 1Sp2001 c 2 s 106 ; 2005 c 146 s 10 ,11; 2006 c 281 art 2 s 28 ; 2007 c 57 art 1 s 84 ; 2007 c 131 art 1 s 22 ,23; 2008 c 368 art 2 s 20 ; 2009 c 176 art 2 s 18 ; 1Sp2011 c 2 art 5 s 26 ; 2012 c 277 art 1 s 29 ,30; 2014 c 290 s 21 ; 2016 c 189 art 3 s 37 ; 1Sp2019 c 4 art 3 s 50 ; 2023 c 60 art 4 s 48 ,49
+
+NOTE: The amendment to subdivision 2 by Laws 2023, chapter 60, article 4, section 48, is effective March 1, 2026. Laws 2023, chapter 60, article 4, section 48, the effective date.
 
 ## 97A.408 ANATOMICAL GIFT OPTION; EDUCATION.
 
@@ -3596,6 +3642,10 @@ Wherever the game and fish laws specifically provide for the issuance of a permi
 
 (c) A person may not take wild animals covered by a license seized under this subdivision until an action is taken under subdivision 6.
 
+(d) The commissioner must make a means of seizing and releasing a paperless license under this section available to enforcement officers.
+
+[See Note.]
+
 ### Subd. 2. Administrative review.
 
 (a) At any time after the seizure of a license under subdivision 1 and before revocation under section 97A.421 , a person may request in writing a review of the seizure under this section. Upon receiving the request for review, the commissioner shall review the seizure, the evidence upon which it was based, and other material information brought to the attention of the commissioner, and determine whether sufficient cause exists to sustain the seizure.
@@ -3636,7 +3686,9 @@ At any time during the period that a game or fish license is seized under subdiv
 
 ### History:
 
-2002 c 270 s 5 ; 2004 c 215 s 8 ; 2013 c 121 s 29 ; 2017 c 93 art 2 s 77
+2002 c 270 s 5 ; 2004 c 215 s 8 ; 2013 c 121 s 29 ; 2017 c 93 art 2 s 77 ; 2023 c 60 art 4 s 50
+
+NOTE: The amendment to subdivision 1 by Laws 2023, chapter 60, article 4, section 50, is effective March 1, 2026. Laws 2023, chapter 60, article 4, section 50, the effective date.
 
 ## 97A.421 VALIDITY AND ISSUANCE OF LICENSES AFTER CONVICTION.
 
@@ -3682,7 +3734,7 @@ A person may not obtain a license to take any wild animal or take wild animals u
 
 ### Subd. 3. Issuance after conviction; big game.
 
-(a) A person may not obtain any big-game license or take big game under a lifetime license, issued under section 97A.473 , for three years after the person is convicted of:
+(a) A person may not use a big-game license purchased before conviction, obtain a big-game license, or take big game under a lifetime license, issued under section 97A.473 , for three years after the person is convicted of:
 
 (1) a gross misdemeanor violation under the game and fish laws relating to big game;
 
@@ -3754,7 +3806,7 @@ A person who takes a protected wild animal during the time the person is prohibi
 
 ### History:
 
-1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3 ; 2017 c 93 art 2 s 78 ; 1Sp2021 c 6 art 2 s 55 ,56
+1986 c 386 art 1 s 57 ; 1987 c 149 art 1 s 27 ; 1987 c 373 s 3 ; 1992 c 589 s 1 ; 1997 c 226 s 21 ; 2000 c 341 s 4 ; 2001 c 185 s 26 ; 2002 c 270 s 6 ,7; 2002 c 351 s 6 ; 2004 c 215 s 9 ; 2007 c 131 art 1 s 25 ; 2009 c 176 art 2 s 19 ; 2012 c 272 s 25 ; 2012 c 277 art 1 s 31 ; 2015 c 65 art 3 s 3 ; 2017 c 93 art 2 s 78 ; 1Sp2021 c 6 art 2 s 55 ,56; 2023 c 60 art 4 s 51
 
 ## 97A.425 RECORD AND REPORTING REQUIREMENTS FOR DEALERS, TANNERS, AND TAXIDERMISTS.
 
@@ -4194,9 +4246,11 @@ Notwithstanding section 97A.405, subdivision 5 , the spouse of a resident who is
 
 A nonresident who is in the military and in training at Camp Ripley may obtain a resident license to take fish.
 
-### Subd. 3. Nonresidents stationed in state.
+### Subd. 3. Nonresidents stationed in state; spouses.
 
-The commissioner may issue a resident license to take fish or game to a person in the armed forces of the United States that is stationed in the state. This subdivision does not apply to the taking of moose or elk.
+(a) The commissioner may issue a resident license to take game to a person in the armed forces of the United States that is stationed in the state. This paragraph does not apply to taking moose or elk.
+
+(b) The commissioner may issue a resident angling license to a person in the armed forces of the United States that is stationed in the state and to the spouse of a person in the armed forces of the United States that is stationed in the state.
 
 ### Subd. 4. Discharged resident; obtaining deer license during season.
 
@@ -4228,13 +4282,17 @@ The commissioner may by rule establish criteria, special seasons, and limits for
 
 (b) A person may assist a Minnesota veterans home resident during the firearms or muzzleloader deer season without having a deer-hunting license, but the person may not shoot a deer.
 
-### Subd. 8. Nonresident active members of National Guard.
+### Subd. 8. Nonresident active members of National Guard; spouses.
 
-A nonresident that is an active member of the state's National Guard may obtain a resident license to take fish or game. This subdivision does not apply to the taking of moose or elk.
+(a) A nonresident that is a member of the National Guard may obtain a resident license to take game. This paragraph does not apply to taking moose or elk.
+
+(b) A nonresident that is a member of the National Guard or that is the spouse of a member of the National Guard may obtain a resident license to take fish.
+
+(c) For purposes of this section, the term "member of the National Guard" means an active member of the state's National Guard or an active member of another state's National Guard who is temporarily stationed in this state.
 
 ### History:
 
-1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32 ; 1Sp2015 c 4 art 5 s 17 ; 2016 c 189 art 3 s 38
+1986 c 386 art 1 s 66 ; 1987 c 373 s 6 ,7; 1987 c 384 art 1 s 9 ; 1997 c 226 s 22 ; 2005 c 146 s 17 ; 2006 c 281 art 2 s 29 ; 2007 c 57 art 1 s 87 ,88; 2009 c 176 art 2 s 25 ; 1Sp2011 c 2 art 5 s 32 ; 1Sp2015 c 4 art 5 s 17 ; 2016 c 189 art 3 s 38 ; 2023 c 60 art 4 s 52 ,53
 
 ## 97A.471 NONRESIDENT COURTESY LICENSES.
 
@@ -4862,13 +4920,9 @@ The fee for a license to prepare dressed game fish for transportation or shipmen
 
 The fee for a license to use a motor vehicle to sell fish is $70.
 
-### Subd. 41. Turtle licenses.
+### Subd. 41. Turtle license.
 
-(a) The fee for a turtle seller's license to sell turtles and to take, transport, buy, and possess turtles for sale is $250.
-
-(b) The fee for a recreational turtle license to take, transport, and possess turtles for personal use is $25.
-
-(c) The fee for a turtle seller's apprentice license is $100.
+The fee for a recreational turtle license to take, transport, and possess turtles for personal use is $25.
 
 ### Subd. 42. Frog dealers.
 
@@ -4898,7 +4952,7 @@ The application fee for the Camp Ripley archery deer hunt is $14.
 
 ### History:
 
-1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8; 1Sp2021 c 6 art 2 s 57 -60
+1986 c 386 art 1 s 68 ; 1987 c 149 art 1 s 32 ; 1987 c 318 s 2 ; 1987 c 373 s 9 ; 1987 c 404 s 122 -131; 1988 c 437 s 1 ,2; 1989 c 266 s 1 ; 1989 c 335 art 1 s 87 -123; 1990 c 605 s 5 ; 1991 c 254 art 2 s 30 -32; 1993 c 172 s 56 ; 1993 c 231 s 27 ; 1994 c 561 s 16 -20; 1994 c 623 art 1 s 24 ; 1Sp1995 c 1 s 23 ,24; 1996 c 364 s 4 ; 1996 c 410 s 29 -36; 1997 c 216 s 83 ; 1997 c 226 s 23 ,24; 1999 c 57 s 1 ; 2000 c 341 s 8 ; 2000 c 463 s 5 -13; 2000 c 473 s 5 ; 2000 c 495 s 34 ,35; 1Sp2001 c 2 s 113 -115; 2002 c 351 s 11 ,12; 2003 c 128 art 1 s 58 -73; 2004 c 215 s 12 -15; 2004 c 255 s 31 ,51; 2005 c 146 s 18 ,19; 1Sp2005 c 1 art 2 s 100 ; 2006 c 281 art 2 s 30 -32; 2007 c 57 art 1 s 91 -95; 2007 c 131 art 1 s 29 ,30; 2008 c 363 art 5 s 13 ; 2008 c 368 art 2 s 30 -35; 2009 c 176 art 2 s 31 -36; 1Sp2011 c 2 art 5 s 33 ; 2012 c 277 art 1 s 42 -47; art 2 s 16-27,38; 2013 c 121 s 38 -40; 2014 c 290 s 31 ,32; 2017 c 93 art 2 s 87 -92; 2018 c 182 art 1 s 7 ,8; 1Sp2021 c 6 art 2 s 57 -60; 2023 c 60 art 4 s 54
 
 ## 97A.481 LICENSE APPLICATIONS; PENALTY.
 
