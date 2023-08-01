@@ -56,6 +56,8 @@ Section | Headnote
 
 1.147 | STATE GEMSTONE.
 
+1.1471 | STATE FIRE MUSEUM.
+
 1.1475 | STATE FRUIT.
 
 1.148 | STATE GRAIN.
@@ -344,7 +346,9 @@ This section prescribes the design and states the historical symbolism of the Gr
 
 ### Subd. 2. Official seal.
 
-The seal described in subdivision 3 is the "Great Seal of the State of Minnesota." When the seal, the impression of the seal, the scene within the seal, or its likeness is reproduced at state expense, it must conform to subdivision 3 and section 4.04 . A seal, impression, scene, or likeness which does not conform to these provisions is not official.
+The seal described in subdivision 3a is the "Great Seal of the State of Minnesota." When the seal, the impression of the seal, the scene within the seal, or its likeness is reproduced at state expense, it must conform to subdivision 3 and section 4.04 . A seal, impression, scene, or likeness which does not conform to these provisions is not official.
+
+[See Note.]
 
 ### Subd. 3. Design.
 
@@ -374,21 +378,41 @@ The design of the seal is as described in this subdivision.
 
 (6) In quadrant four, a white barefoot male pioneer wearing clothing and a hat of that period is plowing the earth, using an animal-drawn implement from that period. The animal is not visible. The torso of the man continues into quadrant two, and he has his legs spread apart to simulate movement. He is looking at the Indian.
 
+[See Note.]
+
+### Subd. 3a. Official seal; May 11, 2024, and thereafter.
+
+The Great Seal of the State of Minnesota is the design as certified in the report of the State Emblems Redesign Commission, as established by Laws 2023, chapter 62, article 2, section 118.
+
+[See Note.]
+
 ### Subd. 4. Additional effects; size.
 
-Every effort shall be made to reproduce the seal with justification to the 12 o'clock position and with attention to the authenticity of the illustrations used to create the scene within the seal. The description of the scene in this section does not preclude the graphic inclusion of the effects of movement, sunlight, or falling water when the seal is reproduced. Nor does this section prohibit the enlargement, proportioned reduction, or embossment of the seal for its use in unofficial acts.
+Every effort shall be made to reproduce the seal with justification to the 12 o'clock position. This section does not prohibit the enlargement, proportioned reduction, or embossment of the seal for its use in unofficial acts.
+
+[See Note.]
 
 ### Subd. 5. Historical symbolism of seal.
 
 The sun, visible on the western horizon, signifies summer in the northern hemisphere. The horizon's visibility signifies the flat plains covering much of Minnesota. The Indian on horseback is riding due south and represents the great Indian heritage of Minnesota. The Indian's horse and spear and the Pioneer's ax, rifle, and plow represent tools that were used for hunting and labor. The stump symbolizes the importance of the lumber industry in Minnesota's history. The Mississippi River and St. Anthony Falls are depicted to note the importance of these resources in transportation and industry. The cultivated ground and the plow symbolize the importance of agriculture in Minnesota. Beyond the falls three pine trees represent the state tree and the three great pine regions of Minnesota; the St. Croix, Mississippi, and Lake Superior.
 
+[See Note.]
+
 ### Subd. 6. State's duties.
 
-State agencies and departments using the seal, its impression, the scene within the seal or its likeness shall make every effort to bring any seal, impression, scene, or likeness currently fixed to a permanent object into accordance with this section and section 4.04 . Expendable material to which the seal or any impression, scene, or likeness is currently affixed may be used until the supply is exhausted. All unused dies and engravings of the Great Seal shall be given to the Minnesota Historical Society, along with all historical information available about the seal, to be retained in the society's permanent collection.
+State agencies and departments using the seal, its impression, or its likeness shall make every effort to bring any seal, impression, or likeness currently fixed to a permanent object into accordance with this section and section 4.04 . Expendable material to which the seal in effect prior to May 11, 2024, or any impression, scene, or likeness of that seal is currently affixed may be used until the supply is exhausted or until January 1, 2025, whichever occurs first. All unused dies and engravings of the Great Seal shall be given to the Minnesota Historical Society, along with all historical information available about the seal, to be retained in the society's permanent collection.
+
+[See Note.]
 
 ### History:
 
-1983 c 119 s 1 ; 1987 c 384 art 1 s 1
+1983 c 119 s 1 ; 1987 c 384 art 1 s 1 ; 2023 c 62 art 2 s 1 -4
+
+NOTE: The amendments to subdivisions 2, 4, and 6 by Laws 2023, chapter 62, article 2, sections 1, 3, and 4, are effective May 11, 2024. Laws 2023, chapter 62, article 2, sections 1, 3, and 4, the effective dates.
+
+NOTE: Subdivisions 3 and 5 are repealed by Laws 2023, chapter 62, article 2, section 133, effective May 11, 2024. Laws 2023, chapter 62, article 2, section 133, the effective date.
+
+NOTE: Subdivision 3a, as added by Laws 2023, chapter 62, article 2, section 2, is effective May 11, 2024. Laws 2023, chapter 62, article 2, section 2, the effective date.
 
 1.14 [Repealed, 1961 c 561 s 17 ]
 
@@ -396,7 +420,9 @@ State agencies and departments using the seal, its impression, the scene within 
 
 ### Subdivision 1. Adoption.
 
-The design of the state flag proposed by the Legislative Interim Commission acting under Laws 1955, chapter 632 , is adopted as the official state flag.
+The design of the state flag as certified in the report of the State Emblems Redesign Commission, as established by Laws 2023, chapter 62, article 2, section 118, is adopted as the official state flag.
+
+[See Note.]
 
 ### Subd. 2. Photograph.
 
@@ -408,9 +434,13 @@ The design of the flag shall conform substantially to the following description:
 
 The coloring is the same on both sides of the flag, but the lettering and the figures appear reversed on one side.
 
+[See Note.]
+
 ### Subd. 4. Official flag.
 
 The flag described above is the official flag of the state of Minnesota.
+
+[See Note.]
 
 ### Subd. 5. Hours of flying.
 
@@ -420,13 +450,19 @@ The official state flag shall be flown on the State Capitol grounds at all times
 
 The following procedures constitute the proper way to fold the Minnesota State Flag for presentation or display. Fold the flag four times lengthwise so that one section displays the three stars of the state crest and the text "L'Etoile du Nord." Fold each side behind the displayed section at a 90-degree angle so that the display section forms a triangle. Take the section ending with the hoist and fold it at a 90-degree angle across the bottom of the display section and then fold the hoist back over so it is aligned with the middle of the display section. Fold the other protruding section directly upwards so that its edge is flush with the display section and then fold it upwards along a 45-degree angle so that a mirror of the display section triangle is formed. Fold the mirror section in half from the point upwards, then fold the remaining portion upwards, tucking it between the display section and the remainder of the flag.
 
+[See Note.]
+
 ### Subd. 7. Folding of state flag for storage.
 
 When folding the Minnesota State Flag for storage, the proper procedure is to fold and store the flag in the same manner as the national colors.
 
 ### History:
 
-1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444 ; 2010 c 333 art 2 s 1 ,2
+1957 c 155 s 1 -4; 1959 c 371 s 1 ; 1984 c 628 art 1 s 1 ; 1986 c 444 ; 2010 c 333 art 2 s 1 ,2; 2023 c 62 art 2 s 5
+
+NOTE: The amendment to subdivision 1 by Laws 2023, chapter 62, article 2, section 5, is effective May 11, 2024. Laws 2023, chapter 62, article 2, section 5, the effective date.
+
+NOTE: Subdivisions 3, 4, and 6 are repealed by Laws 2023, chapter 62, article 2, section 133, effective May 11, 2024. Laws 2023, chapter 62, article 2, section 133, the effective date.
 
 ## 1.142 STATE FLOWER.
 
@@ -513,6 +549,14 @@ A photograph and a typical specimen of the Lake Superior agate shall be preserve
 ### History:
 
 1969 c 404 s 1 ; 1984 c 628 art 1 s 1
+
+## 1.1471 STATE FIRE MUSEUM.
+
+The Bill and Bonnie Daniels Firefighters Hall and Museum in the city of Minneapolis is designated as the official state fire museum.
+
+### History:
+
+2023 c 62 art 2 s 6
 
 ## 1.1475 STATE FRUIT.
 
