@@ -68,6 +68,8 @@ BREACH OF POLICY
 
 60A.0811 | BREACH OF INSURANCE POLICY; RECOVERY OF INTEREST.
 
+60A.0812 | PROPERTY AND CASUALTY POLICY EXCLUSIONS.
+
 GROUP POLICIES
 
 60A.082 | GROUP INSURANCE; BENEFITS CONTINUED IF INSURER CHANGED.
@@ -1796,7 +1798,9 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (e) All forms, rates, and related information filed with the commissioner under section 79.56 shall be nonpublic data until the filing becomes effective.
 
-(f) Notwithstanding paragraphs (b) and (c), for all rate increases subject to review under section 2794 of the Public Health Services Act and any amendments to, or regulations, or guidance issued under the act that are filed with the commissioner on or after September 1, 2011, the commissioner:
+(f) All forms, rates, and related information filed with the commissioner under section 65A.298 are nonpublic data until the filing becomes effective.
+
+(g) Notwithstanding paragraphs (b) and (c), for all rate increases subject to review under section 2794 of the Public Health Services Act and any amendments to, or regulations, or guidance issued under the act that are filed with the commissioner on or after September 1, 2011, the commissioner:
 
 (1) may acknowledge receipt of the information;
 
@@ -1806,7 +1810,7 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 (4) must provide notice to the public on the Department of Commerce's website of the review of the proposed rate, which must include a statement that the public has 30 calendar days to submit written comments to the commissioner on the rate filing subject to review.
 
-(g) Notwithstanding paragraphs (b) and (c), for all proposed premium rates filed with the commissioner for individual health plans, as defined in section 62A.011, subdivision 4 , and small group health plans, as defined in section 62K.03, subdivision 12 , the commissioner must provide public access on the Department of Commerce's website to compiled data of the proposed changes to rates, separated by health plan and geographic rating area, within ten business days after the deadline by which health carriers, as defined in section 62A.011 , subdivision 2, must submit proposed rates to the commissioner for approval.
+(h) Notwithstanding paragraphs (b) and (c), for all proposed premium rates filed with the commissioner for individual health plans, as defined in section 62A.011, subdivision 4 , and small group health plans, as defined in section 62K.03, subdivision 12 , the commissioner must provide public access on the Department of Commerce's website to compiled data of the proposed changes to rates, separated by health plan and geographic rating area, within ten business days after the deadline by which health carriers, as defined in section 62A.011 , subdivision 2, must submit proposed rates to the commissioner for approval.
 
 ### Subd. 16. Foreign language policies and advertising.
 
@@ -1816,7 +1820,7 @@ This coverage can be excess over any and all specific motor vehicle coverage tha
 
 ### History:
 
-1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5 ; 2013 c 84 art 1 s 3 ; 2013 c 130 s 1 ; 2017 c 2 art 2 s 1
+1967 c 395 art 1 s 8 ; 1973 c 634 s 5 ; 1975 c 359 s 23 ; 1977 c 195 s 1 ; 1979 c 115 s 1 ; 1983 c 289 s 114 subd 1; 1984 c 655 art 1 s 92 ; 1985 c 251 s 1 ; 1986 c 444 ; 1Sp1986 c 3 art 1 s 82 ; 1988 c 611 s 1 ; 1989 c 260 s 2 ,3; 1991 c 131 s 1 ; 1996 c 446 art 1 s 1 ; 2001 c 215 s 2 ; 2005 c 74 s 1 ; 2006 c 202 s 2 ; 2009 c 178 art 1 s 5 ; 2013 c 84 art 1 s 3 ; 2013 c 130 s 1 ; 2017 c 2 art 2 s 1 ; 2023 c 57 art 2 s 1
 
 ## AIRCRAFT INSURANCE
 
@@ -1887,6 +1891,78 @@ This section applies to a court action or arbitration proceeding, including an a
 ### History:
 
 2009 c 148 s 1 ; 2012 c 187 art 1 s 10
+
+## 60A.0812 PROPERTY AND CASUALTY POLICY EXCLUSIONS.
+
+### Subdivision 1. Short title.
+
+This section may be cited as the "Family Protection Act."
+
+### Subd. 2. Definitions.
+
+(a) For purposes of this section, the following terms have the meanings given.
+
+(b) "Boat" means a motorized or nonmotorized vessel that floats and is used for personal, noncommercial use on waters in Minnesota.
+
+(c) "Boat insurance policy" means an insurance policy that provides liability coverage for bodily injury resulting from the ownership, maintenance, or use of a boat, although the policy may also provide for property insurance coverage for the boat for noncommercial use.
+
+(d) "Insured" means an insured under a policy specified in subdivision 3, clauses (1) to (4), including the named insured and the following persons not identified by name as an insured while residing in the same household with the named insured:
+
+(1) a spouse of a named insured;
+
+(2) a relative of a named insured; or
+
+(3) a minor in the custody of a named insured, spouse of a named insured, or of a relative residing in the same household with a named insured.
+
+For purposes of this section, a person resides in or is a member of the same household with the named insured if the person's home is usually in the same family unit, even if the person is temporarily living elsewhere.
+
+(e) "Permitted exclusion" means an exclusion of or limitation on liability for damages for bodily injury resulting from fraud, intentional conduct, criminal conduct that intentionally causes an injury, and other exclusions permitted by law, including a permitted exclusion contained in a boat insurance policy issued in this state pursuant to subdivision 6.
+
+(f) "Prohibited exclusion" means an exclusion of or limitation on liability for damages for bodily injury because the injured person is:
+
+(1) an insured other than a named insured;
+
+(2) a resident or member of the insured's household; or
+
+(3) related to the insured by blood or marriage.
+
+### Subd. 3. Prohibited exclusions.
+
+A prohibited exclusion contained in a plan or policy identified in clauses (1) to (4) is against public policy and is void. The following insurance coverage issued in this state must not contain a prohibited exclusion, unless expressly provided otherwise under this section:
+
+(1) a plan of reparation security, as defined under section 65B.43 ;
+
+(2) a boat insurance policy;
+
+(3) a personal excess liability policy; and
+
+(4) a personal umbrella policy.
+
+### Subd. 4. Permitted exclusions.
+
+An insurance policy listed in this section may contain a permitted exclusion for bodily injury to an insured.
+
+### Subd. 5. Underlying coverage requirement.
+
+An excess or umbrella policy may contain a requirement that coverage for family or household members under an excess or umbrella policy governed by this section is available only to the extent coverage is first available from an underlying policy that provides coverage for damages for bodily injury.
+
+### Subd. 6. Election of coverage for boat insurance policies.
+
+(a) An insurer issuing bodily injury liability coverage for a boat insurance policy under this section must notify a person at the time of sale of the person's rights under this section to decline coverage for insureds and be provided an updated quote reflecting the appropriate premium for the coverage provided.
+
+(b) Named insureds must affirmatively make an election to decline coverage, in a form approved by the commissioner, after being informed that an updated quote will be provided. The election must be signed and dated, and is binding on all persons insured under the policy and to any renewal of the policy.
+
+(c) An insurer offering an election of coverage under this subdivision must have the disclosure approved by the commissioner. The notice must be in 14-point bold type, in a conspicuous location of the notice document, and contain at least the following:
+
+ELECTION TO DECLINE COVERAGE: YOU HAVE THE RIGHT TO DECLINE BODILY INJURY COVERAGE FOR INJURIES TO YOUR FAMILY AND HOUSEHOLD MEMBERS FOR WHICH YOU WOULD OTHERWISE BE ENTITLED TO UNDER MINNESOTA LAW. IF YOU ELECT TO DECLINE THIS COVERAGE, YOU WILL RECEIVE AN UPDATED PREMIUM QUOTE BASED ON THE COVERAGE YOU ARE ELECTING TO PURCHASE. READ YOUR POLICY CAREFULLY TO DETERMINE WHICH FAMILY AND HOUSEHOLD MEMBERS WOULD NOT BE COVERED FOR BODILY INJURY IF YOU ELECT TO DECLINE COVERAGE.
+
+### Subd. 7. No endorsement required.
+
+An endorsement, rider, or contract amendment is not required for this section to be effective.
+
+### History:
+
+2023 c 57 art 2 s 2
 
 ## GROUP POLICIES
 
@@ -4340,13 +4416,13 @@ In addition to the fees and charges provided for examinations, the following fee
 
 (2) for filing certified copy of certificate of articles of incorporation, $100;
 
-(3) for filing annual statement, $225;
+(3) for filing annual statement, $300;
 
 (4) for filing certified copy of amendment to certificate or articles of incorporation, $100;
 
 (5) for filing bylaws, $75 or amendments thereto, $75;
 
-(6) for each company's certificate of authority, $575, annually;
+(6) for each company's certificate of authority, $750, annually;
 
 (c) the following general fees apply:
 
@@ -4356,7 +4432,7 @@ In addition to the fees and charges provided for examinations, the following fee
 
 (3) for license to procure insurance in unadmitted foreign companies, $575;
 
-(4) for valuing the policies of life insurance companies, one cent per $1,000 of insurance so valued, provided that the fee shall not exceed $13,000 per year for any company. The commissioner may, in lieu of a valuation of the policies of any foreign life insurance company admitted, or applying for admission, to do business in this state, accept a certificate of valuation from the company's own actuary or from the commissioner of insurance of the state or territory in which the company is domiciled;
+(4) for valuing the policies of life insurance companies, two cents per $1,000 of insurance so valued, provided that the fee shall not exceed $26,000 per year for any company. The commissioner may, in lieu of a valuation of the policies of any foreign life insurance company admitted, or applying for admission, to do business in this state, accept a certificate of valuation from the company's own actuary or from the commissioner of insurance of the state or territory in which the company is domiciled;
 
 (5) for receiving and filing certificates of policies by the company's actuary, or by the commissioner of insurance of any other state or territory, $50;
 
@@ -4364,7 +4440,7 @@ In addition to the fees and charges provided for examinations, the following fee
 
 (7) for filing forms, rates, and compliance certifications under section 60A.315 , $140 per filing, or $125 per filing when submitted via electronic filing system. Filing fees may be paid on a quarterly basis in response to an invoice. Billing and payment may be made electronically;
 
-(8) for annual renewal of surplus lines insurer license, $300.
+(8) for annual renewal of surplus lines insurer license, $400.
 
 The commissioner shall adopt rules to define filings that are subject to a fee.
 
@@ -4374,7 +4450,7 @@ When, by the laws of any other state or nation, any fines, penalties, licenses, 
 
 ### History:
 
-1967 c 395 art 1 s 14 ; 1969 c 7 s 17 ; 1969 c 291 s 4 ; 1974 c 5 s 1 ; 1978 c 470 s 2 ; 1978 c 793 s 59 ; 1981 c 307 s 2 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 3 ; 1984 c 592 s 9 ; 1984 c 655 art 1 s 92 ; 1987 c 358 s 94 ; 1Sp1989 c 1 art 10 s 2 ; 1991 c 233 s 42 ; 1991 c 325 art 10 s 8 ; 1992 c 513 art 3 s 24 ; 1994 c 485 s 9 ; 1994 c 632 art 4 s 23 ; 1999 c 223 art 2 s 4 ; 2001 c 117 art 2 s 4 ; 2001 c 215 s 5 ; 2002 c 330 s 1 ; 2002 c 336 s 3 ; 2005 c 74 s 2 ; 2005 c 132 s 1 ; 1Sp2005 c 1 art 4 s 4 ; 2009 c 37 art 2 s 6 ; 2013 c 85 art 6 s 2
+1967 c 395 art 1 s 14 ; 1969 c 7 s 17 ; 1969 c 291 s 4 ; 1974 c 5 s 1 ; 1978 c 470 s 2 ; 1978 c 793 s 59 ; 1981 c 307 s 2 ; 1983 c 289 s 114 subd 1; 1983 c 328 s 3 ; 1984 c 592 s 9 ; 1984 c 655 art 1 s 92 ; 1987 c 358 s 94 ; 1Sp1989 c 1 art 10 s 2 ; 1991 c 233 s 42 ; 1991 c 325 art 10 s 8 ; 1992 c 513 art 3 s 24 ; 1994 c 485 s 9 ; 1994 c 632 art 4 s 23 ; 1999 c 223 art 2 s 4 ; 2001 c 117 art 2 s 4 ; 2001 c 215 s 5 ; 2002 c 330 s 1 ; 2002 c 336 s 3 ; 2005 c 74 s 2 ; 2005 c 132 s 1 ; 1Sp2005 c 1 art 4 s 4 ; 2009 c 37 art 2 s 6 ; 2013 c 85 art 6 s 2 ; 2023 c 57 art 2 s 3
 
 60A.15 [Repealed, 2000 c 394 art 2 s 28 ]
 
@@ -5506,7 +5582,7 @@ A resident of this state may obtain insurance from an ineligible surplus lines i
 
 ### Subd. 2. Penalty.
 
-Except as provided in this section, a person who assists or in any manner aids directly or indirectly in the procurement of insurance from an ineligible surplus lines insurer in this state is guilty of a misdemeanor, punishable by imprisonment for not more than one year, or by a fine of not more than $1,000, or both.
+Except as provided in this section, a person who assists or in any manner aids directly or indirectly in the procurement of insurance from an ineligible surplus lines insurer in this state is guilty of a misdemeanor, punishable by imprisonment for not more than 364 days, or by a fine of not more than $1,000, or both.
 
 ### Subd. 3. Duty to report.
 
@@ -5526,7 +5602,7 @@ Except with respect to placement pursuant to section 60A.198, subdivision 4 , if
 
 ### History:
 
-1981 c 221 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1987 c 268 art 2 s 11 ,12; 2000 c 394 art 2 s 8 ; 2010 c 389 art 6 s 1 ; 2011 c 108 s 30
+1981 c 221 s 14 ; 1983 c 289 s 114 subd 1; 1984 c 628 art 3 s 11 ; 1984 c 655 art 1 s 92 ; 1987 c 268 art 2 s 11 ,12; 2000 c 394 art 2 s 8 ; 2010 c 389 art 6 s 1 ; 2011 c 108 s 30 ; 2023 c 52 art 6 s 16
 
 ## 60A.2095 CONSTRUCTION.
 
