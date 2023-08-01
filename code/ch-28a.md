@@ -384,9 +384,13 @@ License fees, penalties for late renewal of licenses, and penalties for not obta
 
 9. | A milk marketing organization without facilities for processing or manufacturing that purchases milk from milk producers for delivery to a licensed wholesale food processor or manufacturer |  | $ 50 | $ 15 | $ 25
 
+### Subd. 4. Food handler license account; appropriation.
+
+A food handler license account is established in the agricultural fund. Fees paid under subdivision 3 must be deposited in this account. Money in the account, including interest, is appropriated to the commissioner for expenses relating to licensing and inspecting food handlers under chapters 28 to 34A or rules adopted under one of those chapters.
+
 ### History:
 
-1971 c 339 s 8 ; 1975 c 412 s 12 ; 1977 c 114 s 2 ; 1981 c 356 s 266 ; 1983 c 293 s 53 ; 1987 c 396 art 11 s 4 ; 1991 c 254 art 3 s 15 ; 1992 c 513 art 2 s 17 ; 1995 c 220 s 43 ; 1996 c 407 s 19 ; 1997 c 216 s 53 ; 1999 c 59 s 2 ; 1999 c 231 s 52 ; 2003 c 128 art 3 s 28 ; 2008 c 297 art 1 s 12 ; 2014 c 181 s 7 ; 2019 c 38 s 14 ; 2019 c 50 art 1 s 13
+1971 c 339 s 8 ; 1975 c 412 s 12 ; 1977 c 114 s 2 ; 1981 c 356 s 266 ; 1983 c 293 s 53 ; 1987 c 396 art 11 s 4 ; 1991 c 254 art 3 s 15 ; 1992 c 513 art 2 s 17 ; 1995 c 220 s 43 ; 1996 c 407 s 19 ; 1997 c 216 s 53 ; 1999 c 59 s 2 ; 1999 c 231 s 52 ; 2003 c 128 art 3 s 28 ; 2008 c 297 art 1 s 12 ; 2014 c 181 s 7 ; 2019 c 38 s 14 ; 2019 c 50 art 1 s 13 ; 2023 c 43 art 2 s 116
 
 ## 28A.081 CERTIFICATE FEES.
 
@@ -408,17 +412,21 @@ A food certificate account is established in the agricultural fund. Money in the
 
 ### Subdivision 1. Fees; application.
 
-The fees for review of food handler facility floor plans under the Minnesota Food Code are based upon the square footage of the structure being newly constructed, remodeled, or converted. The fees for the review shall be:
+(a) The fees for review of food handler facility floor plans under the Minnesota Food Code are based upon the square footage of the structure being newly constructed, remodeled, or converted. The fees for the review shall be:
 
  | square footage |  | review fee | 
 
- | 0 - 4,999 . | $ | 200.00 | 
+ | 0 -  999 . | $ | 200.00 | 
 
- | 5,000 - 24,999 . | $ | 275.00 | 
+ | 1,000 - 4,999 . | $ | 400.00 | 
 
- | 25,000 plus . | $ | 425.00 | 
+ | 5,000 - 24,999 . | $ | 800.00 | 
 
-The applicant must submit the required fee, review application, plans, equipment specifications, materials lists, and other required information on forms supplied by the department at least 30 days prior to commencement of construction, remodeling, or conversion. The commissioner may waive this fee after determining that the facility's principal mode of business is not the sale of food and that the facility sells only prepackaged foods.
+ | 25,000 plus . | $ | 1,000.00 | 
+
+(b) The applicant must submit the required fee, review application, plans, equipment specifications, materials lists, and other required information on forms supplied by the department at least 30 days prior to commencement of construction, remodeling, or conversion. The commissioner may waive this fee after determining that the facility's principal mode of business is not the sale of food and that the facility sells only prepackaged foods.
+
+(c) The fee for a remodel of a licensed food establishment by the license holder is based on the total square footage in paragraph (a) of the remodeled food preparation, service, display, and storage areas only. This paragraph does not apply to a retail food handler who is applying for a new license that includes the conversion of an existing building or structure that was previously licensed as a food establishment.
 
 ### Subd. 2. Food handler plan review account; appropriation.
 
@@ -430,7 +438,7 @@ If the governor declares a disaster in an area of the state, the commissioner of
 
 ### History:
 
-1Sp2001 c 2 s 46 ; 2007 c 45 art 1 s 38 ; 2008 c 297 art 1 s 13 ; 2010 c 333 art 1 s 11
+1Sp2001 c 2 s 46 ; 2007 c 45 art 1 s 38 ; 2008 c 297 art 1 s 13 ; 2010 c 333 art 1 s 11 ; 2023 c 43 art 2 s 117
 
 ## 28A.085 REINSPECTION FEES.
 
@@ -480,9 +488,13 @@ Every food vending machine is subject to an annual state inspection fee of $25 f
 
 The commissioner may require that a vending machine must be identified in accordance with rules promulgated pursuant to chapter 14.
 
+### Subd. 3. Vending machine inspection account; appropriation.
+
+A vending machine inspection account is established in the agricultural fund. Fees paid under subdivision 1 must be deposited in this account. Money in the account, including interest, is appropriated to the commissioner for expenses relating to identifying and inspecting food vending machines under chapters 28 to 34A or rules adopted under one of those chapters.
+
 ### History:
 
-1971 c 339 s 9 ; 1978 c 502 s 2 ; 1982 c 424 s 130 ; 1983 c 293 s 54 ; 1983 c 300 s 4 ; 1984 c 503 s 1 ; 1986 c 375 s 2 ; 1987 c 58 s 1 ; 1987 c 384 art 3 s 15 ; 1996 c 407 s 20 ; 2003 c 128 art 3 s 30 ; 2008 c 297 art 1 s 14
+1971 c 339 s 9 ; 1978 c 502 s 2 ; 1982 c 424 s 130 ; 1983 c 293 s 54 ; 1983 c 300 s 4 ; 1984 c 503 s 1 ; 1986 c 375 s 2 ; 1987 c 58 s 1 ; 1987 c 384 art 3 s 15 ; 1996 c 407 s 20 ; 2003 c 128 art 3 s 30 ; 2008 c 297 art 1 s 14 ; 2023 c 43 art 2 s 118
 
 ## 28A.10 POSTING OF LICENSE; RULES.
 
