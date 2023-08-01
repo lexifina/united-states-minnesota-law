@@ -132,7 +132,7 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (b) No unit shall be authorized as a state park unless its proposed location substantially satisfies the following criteria:
 
-(1) exemplifies the natural characteristics of the major landscape regions of the state, as shown by accepted classifications, in an essentially unspoiled or restored condition or in a condition that will permit restoration in the foreseeable future; or contains essentially unspoiled natural resources of sufficient extent and importance to meaningfully contribute to the broad illustration of the state's natural phenomena; and
+(1) exemplifies the natural characteristics of the major landscape regions of the state, as shown by accepted classifications, in an essentially unspoiled or restored condition or in a condition that will permit restoration in the foreseeable future; or contains essentially unspoiled natural resources of sufficient extent and importance to meaningfully contribute to the broad illustration of the state's natural phenomena;
 
 (2) contains natural resources, sufficiently diverse and interesting to attract people from throughout the state; and
 
@@ -168,11 +168,11 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (iii) travel over a route designed to enhance and utilize the unique qualities of a particular manner of travel in harmony with the natural environment;
 
-(iv) travel along a route which is historically significant as a route of migration, commerce, or communication;
+(iv) travel along a route which is historically significant as a route of migration, commerce, or communication; or
 
-(v) travel between units of the state outdoor recreation system or the national trail system; and
+(v) travel between units of the state outdoor recreation system or the national trail system;
 
-(2) utilizes, to the greatest extent possible consistent with the purposes of this subdivision, public lands, rights-of-way, and the like; and
+(2) utilizes, to the greatest extent possible consistent with the purposes of this subdivision, public lands, rights-of-way, and the like;
 
 (3) provides maximum potential for the appreciation, conservation, and enjoyment of significant scenic, historical, natural, or cultural qualities of the areas through which the trail may pass; and
 
@@ -256,7 +256,7 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (b) No unit shall be authorized as a state water-access site unless its proposed location substantially satisfies the following criteria:
 
-(1) the body of water to which access is being provided and surrounding lands can withstand additional recreational use without undue damage to the environment or undue risks to the health and safety of water users;
+(1) the body of water to which access is being provided and surrounding lands can withstand additional recreational use without undue damage to the environment or undue risks to the health and safety of water users; and
 
 (2) public access to the body of water is either nonexistent or inadequate.
 
@@ -274,11 +274,11 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (b) No unit shall be authorized as a state historic site unless it is historically important for any of the following reasons:
 
-(1) is the site of or directly associated with a significant historical event; or
+(1) is the site of or directly associated with a significant historical event;
 
-(2) is associated with persons whose lives and accomplishments are historically unique or important; or
+(2) is associated with persons whose lives and accomplishments are historically unique or important;
 
-(3) embodies the distinctive characteristics of an architectural style or method of construction which represents a particular and significant historical period, or the work of a master builder, designer, or architect; or
+(3) embodies the distinctive characteristics of an architectural style or method of construction which represents a particular and significant historical period, or the work of a master builder, designer, or architect;
 
 (4) has yielded, or is likely to yield, historical or archaeological artifacts, records, or other original data or information; or
 
@@ -294,7 +294,7 @@ The outdoor recreation system shall be comprised of units classified as follows,
 
 (1) is adjacent to or in near proximity to a trunk or interstate highway;
 
-(2) is developed at appropriate intervals based on the type of road system, traffic and traffic projections and known or projected usage of the proposed development;
+(2) is developed at appropriate intervals based on the type of road system, traffic and traffic projections and known or projected usage of the proposed development; and
 
 (3) may be near or associated with a place or area of natural, scientific, cultural, or historic interest.
 
@@ -342,7 +342,7 @@ All other state parks which, though not meeting the resource and site qualificat
 
 ### History:
 
-1975 c 353 s 5 ; 1976 c 166 s 7 ; 1984 c 599 s 5 ; 1986 c 444 ; 1990 c 391 art 8 s 17 ; 1992 c 462 s 3 ; 1992 c 566 s 16 ; 1993 c 172 s 39 ,40; 1993 c 285 s 5 ; 2004 c 221 s 22 ; 2004 c 262 art 2 s 4 ; 2009 c 176 art 1 s 17
+1975 c 353 s 5 ; 1976 c 166 s 7 ; 1984 c 599 s 5 ; 1986 c 444 ; 1990 c 391 art 8 s 17 ; 1992 c 462 s 3 ; 1992 c 566 s 16 ; 1993 c 172 s 39 ,40; 1993 c 285 s 5 ; 2004 c 221 s 22 ; 2004 c 262 art 2 s 4 ; 2009 c 176 art 1 s 17 ; 2023 c 25 s 13 -17
 
 ## 86A.055 PROHIBITION ON SALES OF OUTDOOR RECREATION SYSTEM LANDS FOR CERTAIN PURPOSES.
 
@@ -540,11 +540,11 @@ For the purposes of sections 86A.20 to 86A.24 , the terms defined in this sectio
 
 (3) provide the public within the boundaries of small craft harbors, through leases of public property, with mooring facilities and marinas developed and operated by public or nonpublic entities at no cost to the state or its political subdivisions;
 
-(4) charge fees for both seasonal and daily moorage at state-operated or state-assisted small craft harbors and mooring facilities;
+(4) charge fees for both seasonal and daily moorage at state-operated or state-assisted small craft harbors and mooring facilities; and
 
 (5) collect the proceeds from the sale of marine fuel at small craft harbors or mooring facilities operated by the state.
 
-(b) Fees and proceeds collected under paragraph (a) must be credited to the water recreation account. The sale prices of marine fuel and petroleum supplies and fees under paragraph (a) are not subject to the rulemaking provisions of chapter 14 and section 14.386 does not apply. The commissioner may establish the fees under paragraph (a) notwithstanding section 16A.1283 . The fees and proceeds are appropriated to the commissioner of natural resources and must be used for purposes relating to mooring facilities and small craft harbors, including:
+(b) Fees and proceeds collected under paragraph (a) must be credited to the water recreation account. The sale prices of marine fuel and petroleum supplies and fees under paragraph (a) are not subject to the rulemaking provisions of chapter 14, and section 14.386 does not apply. The commissioner may establish the fees under paragraph (a) notwithstanding section 16A.1283 . The fees and proceeds are appropriated to the commissioner of natural resources and must be used for purposes relating to mooring facilities and small craft harbors, including:
 
 (1) operation and maintenance;
 
@@ -564,7 +564,7 @@ For the purposes of sections 86A.20 to 86A.24 , the terms defined in this sectio
 
 ### History:
 
-1993 c 333 s 3 ; 1Sp2001 c 2 s 89 ; 2004 c 221 s 24
+1993 c 333 s 3 ; 1Sp2001 c 2 s 89 ; 2004 c 221 s 24 ; 2023 c 25 s 18
 
 ## 86A.22 AUTHORITY OF LOCAL UNITS OF GOVERNMENT.
 
