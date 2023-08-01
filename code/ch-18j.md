@@ -192,7 +192,7 @@ The commissioner may cancel or revoke a registration, permit, license, or certif
 
 ### Subdivision 1. Notice of appeal.
 
-(a) After service of an order, a person has 45 days from receipt of the order to notify the commissioner in writing that the person intends to contest the order.
+(a) After service of an order, a person has 20 days from receipt of the order to notify the commissioner in writing that the person intends to contest the order.
 
 (b) If the person fails to notify the commissioner that the person intends to contest the order, the order is a final order of the commissioner and not subject to further judicial or administrative review.
 
@@ -206,7 +206,7 @@ Judicial review of a final decision in a contested case is available as provided
 
 ### History:
 
-2003 c 128 art 6 s 8
+2003 c 128 art 6 s 8 ; 2023 c 43 art 2 s 110
 
 ## 18J.09 CREDITING OF PENALTIES, FEES, AND COSTS.
 
