@@ -28,6 +28,8 @@ Section | Headnote
 
 62V.11 | LEGISLATIVE OVERSIGHT COMMITTEE.
 
+62V.13 | EASY ENROLLMENT HEALTH INSURANCE OUTREACH PROGRAM.
+
 ## 62V.01 TITLE.
 
 This chapter may be cited as the "MNsure Act."
@@ -332,11 +334,11 @@ For purposes of this paragraph, "solicitation" means any contact by a producer, 
 
 (b) The board may initiate the background studies required by paragraph (a) using the online NETStudy 2.0 system operated by the commissioner of human services.
 
-(c) The board shall not permit any individual to provide any service or function listed in paragraph (a) until the board has received notification from the commissioner of human services indicating that the individual:
+(c) The board shall not permit any individual to provide any service or function listed in paragraph (a) until:
 
-(1) is not disqualified under chapter 245C; or
+(1) the board has evaluated any notification received from the commissioner of human services indicating the individual's potential disqualifications and has determined that the individual is not disqualified under chapter 245C; or
 
-(2) is disqualified, but has received a set aside from the board of that disqualification according to sections 245C.22 and 245C.23 .
+(2) the board has determined that the individual is disqualified but has granted a set aside of that disqualification according to sections 245C.22 and 245C.23 .
 
 (d) The board or its delegate shall review a reconsideration request of an individual in paragraph (a), including granting a set aside, according to the procedures and criteria in chapter 245C. The board shall notify the individual and the Department of Human Services of the board's decision.
 
@@ -458,7 +460,7 @@ The report must include the statutory citation authorizing the agreement, transf
 
 ### History:
 
-2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 2 s 1
+2013 c 9 s 7 ; 2013 c 108 art 1 s 67 ; 2013 c 134 s 30 ; 2013 c 142 art 3 s 36 ; 2015 c 71 art 12 s 3 -6; 2016 c 189 art 19 s 2 ; 2021 c 31 art 2 s 16 ; 1Sp2021 c 7 art 2 s 1 ; 2023 c 70 art 17 s 1
 
 ## 62V.051 MNSURE; CONSUMER RETROACTIVE APPOINTMENT OF A NAVIGATOR OR PRODUCER PERMITTED.
 
@@ -689,3 +691,41 @@ The committee shall review quarterly reports submitted by the Minnesota Eligibil
 ### History:
 
 2013 c 9 s 13 ; 2013 c 108 art 1 s 67 ; 2016 c 163 art 4 s 3
+
+## 62V.13 EASY ENROLLMENT HEALTH INSURANCE OUTREACH PROGRAM.
+
+### Subdivision 1. Establishment.
+
+The board, in cooperation with the commissioner of revenue, must establish the easy enrollment health insurance outreach program to:
+
+(1) reduce the number of uninsured Minnesotans and increase access to affordable health insurance coverage;
+
+(2) allow the commissioner of revenue to provide return information, at the request of the taxpayer, to MNsure to provide the taxpayer with information about the taxpayer's potential eligibility for financial assistance and health insurance enrollment options through MNsure;
+
+(3) allow MNsure to estimate taxpayer potential eligibility for financial assistance for health insurance coverage; and
+
+(4) allow MNsure to conduct targeted outreach to assist interested taxpayer households in applying for and enrolling in affordable health insurance options through MNsure, including connecting interested taxpayer households with a navigator or broker for free enrollment assistance.
+
+### Subd. 2. Screening for eligibility for insurance assistance.
+
+Upon receipt of and based on return information received from the commissioner of revenue under section 270B.14 , subdivision 22, MNsure may make a projected assessment on whether the interested taxpayer's household may qualify for a financial assistance program for health insurance coverage.
+
+### Subd. 3. Outreach letter and special enrollment period.
+
+(a) MNsure must provide a written letter of the projected assessment under subdivision 2 to a taxpayer who indicates to the commissioner of revenue that the taxpayer is interested in obtaining information on access to health insurance.
+
+(b) MNsure must allow a special enrollment period for taxpayers who receive the outreach letter in paragraph (a) and are determined eligible to enroll in a qualified health plan through MNsure. The triggering event for the special enrollment period is the day the outreach letter under this subdivision is mailed to the taxpayer. An eligible individual, and their dependents, have 65 days from the triggering event to select a qualifying health plan and coverage for the qualifying health plan is effective the first day of the month after plan selection.
+
+(c) Taxpayers who have a member of the taxpayer's household currently enrolled in a qualified health plan through MNsure are not eligible for the special enrollment under paragraph (b).
+
+(d) MNsure must provide information to the general public about the easy enrollment health insurance outreach program and the special enrollment period described in this subdivision.
+
+### Subd. 4. Appeals.
+
+(a) Projected eligibility assessments for financial assistance under this section are not appealable.
+
+(b) Qualification for the special enrollment period under this section is appealable to MNsure under this chapter and Minnesota Rules, chapter 7700.
+
+### History:
+
+2023 c 70 art 16 s 7
