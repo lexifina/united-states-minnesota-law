@@ -380,8 +380,6 @@ Notwithstanding any law to the contrary, insurers and producers are prohibited f
 
 72A.08 MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
 
-NOTE: The repeal of this section is effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
-
 ## 72A.09 VIOLATIONS WHERE OFFENSE IS NOT SPECIFICALLY DESIGNATED.
 
 Whoever violates any provision of the insurance law where the nature of the offense is not specifically designated herein shall be guilty, for the first offense, of a misdemeanor, and for each subsequent offense, of a gross misdemeanor.
@@ -704,8 +702,6 @@ Making or permitting any unfair discrimination between individuals of the same c
 
 MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
 
-[See Note.]
-
 ### Subd. 11. Application to certain sections.
 
 Violating any provision of the following sections of this chapter not set forth in this section shall constitute an unfair method of competition and an unfair and deceptive act or practice: sections 72A.12, subdivisions 2, 3, and 4 , 72A.16, subdivision 2 , 72A.03 and 72A.04 , 72A.071 , 72A.201 , and 72A.49 to 72A.505 .
@@ -777,8 +773,6 @@ An insurance agent refusing to supply a requested application form for homeowner
 ### Subd. 15.
 
 MS 2020 [Repealed, 2022 c 93 art 2 s 43 ]
-
-[See Note.]
 
 ### Subd. 16. Discrimination based on sex or marital status.
 
@@ -1037,8 +1031,6 @@ A life insurance, long-term care insurance, or disability insurance carrier is p
 ### History:
 
 1967 c 395 art 12 s 20 ; 1973 c 474 s 1 ; 1975 c 139 s 1 ; 1979 c 207 s 6 ; 1Sp1981 c 4 art 2 s 7 ; 1983 c 285 s 1 ; 1984 c 555 s 1 -3; 1984 c 592 s 73 ; 1Sp1985 c 10 s 71 ; 1986 c 444 ; 1987 c 113 s 1 ; 1987 c 337 s 116 -119; 1989 c 170 s 3 ; 1989 c 260 s 17 -20; 1989 c 316 s 1 ; 1989 c 330 s 27 -32; 1990 c 467 s 1 ; 1991 c 188 s 1 ; 1992 c 524 s 1 ; 1992 c 564 art 1 s 46 ,54; art 4 s 14; 1992 c 569 s 6 ; 1993 c 343 s 26 ; 1994 c 475 s 1 ; 1994 c 485 s 54 ,55,65; 1994 c 625 art 3 s 20 ; 1995 c 186 s 17 ; 1995 c 234 art 8 s 21 ,22; 1995 c 258 s 52 ,53; 1996 c 278 s 1 ; 1996 c 433 s 1 ; 1996 c 446 art 1 s 61 -65; 1997 c 77 s 3 ; 1999 c 121 s 1 ; 1999 c 177 s 70 ; 1999 c 199 art 2 s 1 ; 2000 c 422 s 3 ; 2000 c 483 s 21 ,22; 2001 c 28 s 1 ; 2002 c 357 s 1 ; 2004 c 268 s 11 ; 2004 c 288 art 7 s 4 ; 2005 c 56 s 1 ; 2005 c 132 s 22 ,23; 1Sp2005 c 1 art 5 s 12 ; 2006 c 255 s 59 ; 1Sp2007 c 2 art 2 s 3 ; 2008 c 277 art 1 s 4 ; 2009 c 178 art 1 s 40 ,41; 2010 c 384 s 31 -33; 2011 c 108 s 38 ; 2013 c 84 art 1 s 91 ; 2021 c 10 s 1 ; 2022 c 93 art 2 s 31 ; 2022 c 97 s 1
-
-NOTE: The repeals of subdivisions 10 and 15 are effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.201 REGULATION OF CLAIMS PRACTICES.
 
@@ -1388,8 +1380,6 @@ For purposes of sections 72A.203 to 72A.2036 , the terms defined in this section
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-[See Note.]
-
 ### Subd. 3a. Cash compensation.
 
 "Cash compensation" means any discount, concession fee, service fee, commission, sales charge, loan, override, or cash benefit received by an insurance producer from an insurer, intermediary, or consumer in connection with recommending or selling an annuity.
@@ -1472,8 +1462,6 @@ MS 2020 [Repealed, 2022 c 84 s 24 ]
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-[See Note.]
-
 ### Subd. 10. Replacement.
 
 "Replacement" means a transaction in which a new annuity is to be purchased and it is known or should be known to the proposing insurance producer or the proposing insurer, whether or not an insurance producer is involved, that by reason of the transaction an existing annuity or other insurance policy has been or is to be any of the following:
@@ -1492,21 +1480,15 @@ MS 2020 [Repealed, 2022 c 84 s 24 ]
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-[See Note.]
-
 ### History:
 
 2013 c 54 s 2 ; 2022 c 84 s 1 -9
-
-NOTE: The repeals of subdivisions 3, 9, and 11 are effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.2032 DUTIES OF INSURERS AND INSURANCE PRODUCERS.
 
 ### Subdivision 1.
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
-
-[See Note.]
 
 ### Subd. 1a. Best interest obligations.
 
@@ -1620,13 +1602,9 @@ Any requirement applicable to an insurance producer under this section applies t
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
 
-[See Note.]
-
 ### Subd. 3.
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
-
-[See Note.]
 
 ### Subd. 4. Transactions not based on recommendation.
 
@@ -1645,8 +1623,6 @@ MS 2020 [Repealed, 2022 c 84 s 24 ]
 ### Subd. 5.
 
 MS 2020 [Repealed, 2022 c 84 s 24 ]
-
-[See Note.]
 
 ### Subd. 6. Insurer duties.
 
@@ -1721,8 +1697,6 @@ An insurance producer or insurer shall not dissuade, or attempt to dissuade, a c
 ### History:
 
 2013 c 54 s 3 ; 2014 c 275 art 1 s 12 ; 2022 c 84 s 10 -19
-
-NOTE: The repeals of subdivisions 1, 2, 3, and 5 are effective January 1, 2023. The text may be viewed at MS 2021 in the statutes archives.
 
 ## 72A.2033 INSURANCE PRODUCER TRAINING.
 
@@ -2876,11 +2850,11 @@ Upon application by an aggrieved person, a court of competent jurisdiction may g
 
 ## 72A.504 OBTAINING INFORMATION UNDER IMPROPER MEANS.
 
-Any person who knowingly and willfully obtains information about a person in violation of section 72A.493 is subject to a fine not to exceed $3,000 or imprisonment not to exceed one year, or both.
+Any person who knowingly and willfully obtains information about a person in violation of section 72A.493 is subject to a fine not to exceed $3,000 or imprisonment not to exceed 364 days, or both.
 
 ### History:
 
-1989 c 316 s 16
+1989 c 316 s 16 ; 2023 c 52 art 6 s 16
 
 ## 72A.505 IMMUNITY.
 
