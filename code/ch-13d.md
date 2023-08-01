@@ -192,7 +192,7 @@ If telephone or interactive technology is used to conduct a regular, special, or
 
 (1) the member is serving in the military and is at a required drill, deployed, or on active duty; or
 
-(2) the member has been advised by a health care professional against being in a public place for personal or family medical reasons. This clause only applies when a state of emergency has been declared under section 12.31 , and expires 60 days after the removal of the state of emergency.
+(2) the member has been advised by a health care professional against being in a public place for personal or family medical reasons.
 
 ### Subd. 1a. Meeting exception.
 
@@ -224,7 +224,7 @@ The minutes for a meeting conducted under this section must reflect the names of
 
 ### History:
 
-1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1 ; 2019 c 33 s 1 -3; 2020 c 74 art 1 s 1 ; 2021 c 14 s 5
+1957 c 773 s 1 ; 1967 c 462 s 1 ; 1973 c 123 art 5 s 7 ; 1973 c 654 s 15 ; 1973 c 680 s 1 ,3; 1975 c 271 s 6 ; 1981 c 174 s 1 ; 1983 c 137 s 1 ; 1983 c 274 s 18 ; 1984 c 462 s 27 ; 1987 c 313 s 1 ; 1990 c 550 s 2 ,3; 1991 c 292 art 8 s 12 ; 1991 c 319 s 22 ; 1994 c 618 art 1 s 39 ; 1997 c 154 s 2 ; 1Sp2011 c 11 art 2 s 1 ; 2019 c 33 s 1 -3; 2020 c 74 art 1 s 1 ; 2021 c 14 s 5 ; 2023 c 62 art 3 s 1
 
 ## 13D.021 MEETINGS DURING PANDEMIC OR CHAPTER 12 EMERGENCY.
 
