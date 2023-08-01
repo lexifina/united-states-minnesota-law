@@ -144,9 +144,15 @@ To the extent that state funds on deposit at the close of a depository's banking
 
 (b) The Executive Council shall not approve any collateral except:
 
-(1) bonds and certificates of indebtedness, other than bonds secured by real estate, that are legal investments for savings banks under any law of the state; and
+(1) United States government treasury bills, treasury notes, and treasury bonds;
 
-(2) bonds of any insular possession of the United States, of any state, or of any agency of this state, the payment of the principal and interest of which is provided for by other than direct taxation.
+(2) issues of United States government agencies and instrumentalities, as quoted by a recognized industry quotation service available to the state;
+
+(3) general obligation securities of any state other than the state and its agencies or local government with taxing powers that is rated "A" or better by a national bond rating service, or revenue obligation securities of any state other than the state and its agencies or local government with taxing powers that is rated "AA" or better by a national bond rating service;
+
+(4) irrevocable standby letters of credit issued by Federal Home Loan Banks to the state accompanied by written evidence that the bank's public debt is rated "AA" or better by Moody's Investors Service, Inc., or Standard & Poor's Corporation; and
+
+(5) time deposits that are fully insured by any federal agency.
 
 (c) The collateral deposited shall be accompanied by an assignment thereof to the state, which assignment shall recite that:
 
@@ -159,6 +165,8 @@ To the extent that state funds on deposit at the close of a depository's banking
 (e) A depository may deposit collateral of less value than the total designation and may, at any time during the period of its designation, deposit additional collateral, withdraw excess collateral, and substitute other collateral for all or part of that on deposit. Approval of the Executive Council is not necessary for the withdrawal of excess collateral.
 
 (f) If the depository is not in default the commissioner of management and budget shall pay the interest collected on the deposited collateral to the depository.
+
+(g) In lieu of depositing collateral with the commissioner of management and budget, collateral may also be placed in safekeeping in a restricted account at a Federal Reserve bank, or in an account at a trust department of a commercial bank or other financial institution that is not owned or controlled by the financial institution furnishing the collateral. The selection shall be approved by the commissioner.
 
 ### Subd. 4. Bonds and collateral.
 
@@ -222,7 +230,7 @@ Banks and trust companies designated as depositories must have received ratings 
 
 ### History:
 
-1953 c 492 s 3 ; 1965 c 32 s 1 ; 1965 c 45 s 1 ; 1976 c 239 s 1 ; 1986 c 444 ; 1991 c 42 s 1 ; 1992 c 587 art 2 s 1 ; 1995 c 171 s 1 ; 1996 c 414 art 1 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109 ; 2011 c 106 s 3 ,4
+1953 c 492 s 3 ; 1965 c 32 s 1 ; 1965 c 45 s 1 ; 1976 c 239 s 1 ; 1986 c 444 ; 1991 c 42 s 1 ; 1992 c 587 art 2 s 1 ; 1995 c 171 s 1 ; 1996 c 414 art 1 s 1 ; 2003 c 112 art 2 s 50 ; 2009 c 101 art 2 s 109 ; 2011 c 106 s 3 ,4; 2023 c 62 art 2 s 29
 
 9.035 [Expired]
 
