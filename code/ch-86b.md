@@ -36,11 +36,21 @@ REGULATING USE OF SURFACE WATER
 
 86B.211 | WATER SAFETY RULES.
 
+86B.30 | DEFINITIONS.
+
 WATERCRAFT OPERATION
 
 86B.301 | WATERCRAFT LICENSES REQUIRED.
 
+86B.302 | WATERCRAFT OPERATOR'S PERMIT.
+
+86B.303 | OPERATING PERSONAL WATERCRAFT AND OTHER MOTORBOATS.
+
+86B.304 | WATERCRAFT SAFETY PROGRAM.
+
 86B.305 | YOUTH OPERATORS.
+
+86B.306 | MOTORBOAT RENTAL BUSINESSES.
 
 86B.311 | GENERAL RULES FOR OPERATION.
 
@@ -244,6 +254,10 @@ The definitions in this section apply to this chapter.
 
 "Operator" means the person who operates or controls the navigation or use of a watercraft.
 
+### Subd. 11a. Other commercial operation.
+
+"Other commercial operation" means use of a watercraft for work, rather than recreation, to transport equipment, goods, and materials on public waters.
+
 ### Subd. 12. Owner.
 
 "Owner" means a person having a property right or title to a watercraft other than a security interest. Owner includes a person entitled to the use or possession of a watercraft, subject to an interest in another person, reserved or created by agreement that secures payment or performance of an obligation, but owner does not include a lessee under a lease not intended as security.
@@ -304,7 +318,7 @@ The definitions in this section apply to this chapter.
 
 ### History:
 
-1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23; 2016 c 189 art 3 s 23 -25; 2018 c 115 s 1
+1990 c 391 art 9 s 2 ; 1991 c 225 s 1 ,2; 2013 c 121 s 21 -23; 2016 c 189 art 3 s 23 -25; 2018 c 115 s 1 ; 2023 c 60 art 4 s 22 ; 2023 c 69 s 5
 
 ## GENERAL PROVISIONS
 
@@ -331,6 +345,8 @@ The commissioner may enter into reciprocity agreements or otherwise certify boat
 ### History:
 
 1990 c 391 art 9 s 3 ; 1993 c 310 s 1 ; 1998 c 400 s 1 ; 1998 c 401 s 27 ; 2003 c 28 art 1 s 11
+
+NOTE: This section is repealed by Laws 2023, chapter 60, article 4, section 112, effective July 1, 2025. Laws 2023, chapter 60, article 4, section 112, the effective date.
 
 ## 86B.105 SHERIFF'S SAFETY PROGRAM.
 
@@ -626,6 +642,68 @@ The commissioner shall adopt rules that relate to:
 
 1990 c 391 art 9 s 11 ; 1991 c 259 s 10
 
+## 86B.30 DEFINITIONS.
+
+### Subdivision 1. Applicability.
+
+The definitions in this section apply to sections 86B.30 to 86B.341 .
+
+### Subd. 2. Accompanying operator.
+
+"Accompanying operator" means a person 21 years of age or older who:
+
+(1) is in a personal watercraft or other type of motorboat;
+
+(2) is within immediate reach of the controls of the motor; and
+
+(3) possesses a valid operator's permit or is an exempt operator.
+
+### Subd. 3. Adult operator.
+
+"Adult operator" means a motorboat operator, including a personal watercraft operator, who is 12 years of age or older and who was:
+
+(1) effective July 1, 2025, born on or after July 1, 2004;
+
+(2) effective July 1, 2026, born on or after July 1, 2000;
+
+(3) effective July 1, 2027, born on or after July 1, 1996; and
+
+(4) effective July 1, 2028, born on or after July 1, 1987.
+
+### Subd. 4. Exempt operator.
+
+"Exempt operator" means a motorboat operator, including a personal watercraft operator, who is 12 years of age or older and who:
+
+(1) possesses a valid license to operate a motorboat issued for maritime personnel by the United States Coast Guard under Code of Federal Regulations, title 46, part 10, or a marine certificate issued by the Canadian government;
+
+(2) is not a resident of the state, is temporarily using the waters of the state for a period not to exceed 60 days, and:
+
+(i) meets any applicable requirements of the state or country of residency; or
+
+(ii) possesses a Canadian pleasure craft operator's card;
+
+(3) is operating a motorboat under a dealer's license according to section 86B.405 ; or
+
+(4) is operating a motorboat during an emergency.
+
+### Subd. 5. Motorboat rental business.
+
+"Motorboat rental business" means a person engaged in the business of renting or leasing motorboats, including personal watercraft, for a period not exceeding 30 days. Motorboat rental business includes a person's agents and employees but does not include a resort business.
+
+### Subd. 6. Resort business.
+
+"Resort business" means a person that is engaged in the business of providing lodging and recreational services to transient guests and that is classified as a resort under section 273.13, subdivision 22 or 25. A resort business includes a person's agents and employees.
+
+### Subd. 7. Young operator.
+
+"Young operator" means a motorboat operator, including a personal watercraft operator, younger than 12 years of age.
+
+### History:
+
+2023 c 60 art 4 s 23
+
+NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 23, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 23, the effective date.
+
 ## WATERCRAFT OPERATION
 
 ## 86B.301 WATERCRAFT LICENSES REQUIRED.
@@ -672,6 +750,90 @@ A person may operate a watercraft and allow another person to operate a watercra
 
 1990 c 391 art 9 s 12 ; 2010 c 361 art 4 s 38 ; 2012 c 277 art 1 s 12 ; 2013 c 121 s 25 ; 2017 c 93 art 2 s 38
 
+## 86B.302 WATERCRAFT OPERATOR'S PERMIT.
+
+### Subdivision 1. Generally.
+
+The commissioner must issue a watercraft operator's permit to a person 12 years of age or older who successfully completes a water safety course and written test according to section 86B.304 , paragraph (a), or who provides proof of completing a program subject to a reciprocity agreement or certified by the commissioner as substantially similar.
+
+### Subd. 2. Issuing permit to certain young operators.
+
+The commissioner may issue a permit under this section to a person who is at least 11 years of age, but the permit is not valid until the person becomes an adult operator.
+
+### Subd. 3. Personal possession required.
+
+(a) A person who is required to have a watercraft operator's permit must have in personal possession:
+
+(1) a valid watercraft operator's permit;
+
+(2) a driver's license that has a valid watercraft operator's permit indicator issued under section 171.07, subdivision 20 ; or
+
+(3) an identification card that has a valid watercraft operator's permit indicator issued under section 171.07, subdivision 20 .
+
+(b) A person who is required to have a watercraft operator's permit must display one of the documents described in paragraph (a) to a conservation officer or peace officer upon request.
+
+### Subd. 4. Using electronic device to display proof of permit.
+
+If a person uses an electronic device to display a document described in subdivision 3 to a conservation officer or peace officer:
+
+(1) the officer is immune from liability for any damage to the device, unless the officer does not exercise due care in handling the device; and
+
+(2) this does not constitute consent for the officer to access other contents on the device.
+
+### History:
+
+2023 c 60 art 4 s 24
+
+NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 24, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 24, the effective date.
+
+## 86B.303 OPERATING PERSONAL WATERCRAFT AND OTHER MOTORBOATS.
+
+### Subdivision 1. Adult operators.
+
+An adult operator may not operate a motorboat, including a personal watercraft, unless:
+
+(1) the adult operator possesses a valid watercraft operator's permit;
+
+(2) the adult operator is an exempt operator; or
+
+(3) an accompanying operator is in the motorboat.
+
+### Subd. 2. Young operators.
+
+(a) A young operator may not operate a personal watercraft or any motorboat powered by a motor with a factory rating of more than 75 horsepower.
+
+(b) A young operator may operate a motorboat that is not a personal watercraft and that is powered by a motor with a factory rating of less than 75 horsepower if an accompanying operator is in the motorboat.
+
+### Subd. 3. Accompanying operators.
+
+For purposes of this section and section 169A.20 , an accompanying operator, as well as the actual operator, is operating and is in physical control of a motorboat.
+
+### Subd. 4. Owners may not allow unlawful use.
+
+An owner or other person in lawful control of a motorboat may not allow the motorboat to be operated contrary to this section.
+
+### Subd. 5. Exception for low-powered motorboats.
+
+Notwithstanding the other provisions of this section, a person of any age may operate a motorboat that is not a personal watercraft that is powered by a motor with a factory rating of 25 horsepower or less without possessing a valid watercraft operator's permit and without an accompanying operator in the motorboat.
+
+### History:
+
+2023 c 60 art 4 s 25
+
+NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 25, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 25, the effective date.
+
+## 86B.304 WATERCRAFT SAFETY PROGRAM.
+
+(a) The commissioner must establish a water safety course and testing program for personal watercraft and watercraft operators and must prescribe a written test as part of the course. The course must be approved by the National Association of State Boating Law Administrators and must be available online. The commissioner may allow designated water safety courses administered by third parties to meet the requirements of this paragraph and may enter into reciprocity agreements or otherwise certify boat safety education programs from other states that are substantially similar to in-state programs. The commissioner must establish a working group of interested parties to develop course content and implementation. The course must include content on best management practices for mitigating aquatic invasive species, reducing conflicts among user groups, and limiting the ecological impacts of watercraft.
+
+(b) The commissioner must create or designate a short boater safety examination to be administered by motorboat rental businesses, as required by section 86B.306, subdivision 3. The examination developed under this paragraph must be one that can be administered electronically or on paper, at the option of the motorboat rental business administering the examination.
+
+### History:
+
+2023 c 60 art 4 s 26
+
+NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 26, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 26, the effective date.
+
 ## 86B.305 YOUTH OPERATORS.
 
 ### Subdivision 1. Under age 12.
@@ -691,6 +853,38 @@ An owner of a watercraft may not allow a watercraft to be operated contrary to t
 ### History:
 
 1990 c 391 art 9 s 13 ; 1993 c 269 s 2 ,3; 1993 c 310 s 2 ,3; 1996 c 396 s 2 ,3; 1Sp1997 c 2 s 67 ; 2000 c 478 art 2 s 7
+
+NOTE: This section is repealed by Laws 2023, chapter 60, article 4, section 112, effective July 1, 2025. Laws 2023, chapter 60, article 4, section 112, the effective date.
+
+## 86B.306 MOTORBOAT RENTAL BUSINESSES.
+
+### Subdivision 1. Requirements.
+
+A motorboat rental business must not rent or lease a motorboat, including a personal watercraft, to any person for operation on waters of this state unless the renter or lessee:
+
+(1) has a valid watercraft operator's permit or is an exempt operator; and
+
+(2) is 18 years of age or older.
+
+### Subd. 2. Authorized operators.
+
+A motorboat rental business must list on each motorboat rental or lease agreement the name and age of each operator who is authorized to operate the motorboat or personal watercraft. The renter or lessee of the motorboat must ensure that only listed authorized operators operate the motorboat or personal watercraft.
+
+### Subd. 3. Summary of boating regulations; examination.
+
+(a) A motorboat rental business must provide each authorized operator a summary of the statutes and rules governing operation of motorboats and personal watercraft in the state and instructions for safe operation.
+
+(b) Each authorized operator, other than those holding a valid watercraft operator's permit or an exempt operator, must review the summary provided under this subdivision and must take a short boater safety examination in a form approved by the commissioner before the motorboat or personal watercraft leaves the motorboat rental business premises, unless the authorized operator has taken the examination during the previous 180 days.
+
+### Subd. 4. Safety equipment for personal watercraft.
+
+A motorboat rental business must provide to all persons who rent a personal watercraft, at no additional cost, a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water-skiing and any other required safety equipment.
+
+### History:
+
+2023 c 60 art 4 s 27
+
+NOTE: This section, as added by Laws 2023, chapter 60, article 4, section 27, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 27, the effective date.
 
 ## 86B.311 GENERAL RULES FOR OPERATION.
 
@@ -778,11 +972,15 @@ When approaching and passing a law enforcement watercraft with its emergency lig
 
 Except in the case of an emergency, a person under the age of 13 years may not operate or be permitted to operate a personal watercraft, regardless of horsepower. It is unlawful for the owner of a personal watercraft to permit the personal watercraft to be operated contrary to this subdivision.
 
+[See Note.]
+
 ### Subd. 3. Operator's permit; adult supervision.
 
 Except in the case of an emergency, a person 13 years of age or over but less than 18 years of age may not operate a personal watercraft, regardless of horsepower, without possessing a valid watercraft operator's permit as required by section 86B.305 , unless there is a person 21 years of age or older on board the craft. In addition to the permit requirement, a person 13 years of age operating a personal watercraft must remain under visual supervision by a person who is 21 years of age or older. An owner of a personal watercraft may not permit the personal watercraft to be operated contrary to this subdivision.
 
-### Subd. 4. Dealers and rental operations.
+[See Note.]
+
+### Subd. 4. Dealers.
 
 (a) A dealer of personal watercraft shall distribute a summary of the laws and rules governing the operation of personal watercraft and, upon request, shall provide instruction to a purchaser regarding:
 
@@ -790,19 +988,17 @@ Except in the case of an emergency, a person 13 years of age or over but less th
 
 (2) the safe operation of personal watercraft.
 
-(b) A person who offers personal watercraft for rent:
+(b) Each dealer of personal watercraft shall have the person who purchases a personal watercraft sign a form provided by the commissioner acknowledging that the purchaser has been provided a copy of the laws and rules regarding personal watercraft operation and has read them. The form must be retained by the dealer for six months following the date of signature and must be made available for inspection by sheriff's deputies or conservation officers during normal business hours.
 
-(1) shall provide a summary of the laws and rules governing the operation of personal watercraft and provide instruction regarding the laws and rules and the safe operation of personal watercraft to each person renting a personal watercraft;
-
-(2) shall provide a United States Coast Guard (USCG) approved wearable personal flotation device with a USCG label indicating it either is approved for or does not prohibit use with personal watercraft or water-skiing and any other required safety equipment to all persons who rent a personal watercraft at no additional cost; and
-
-(3) shall require that a watercraft operator's permit from this state or from the operator's state of residence be shown each time a personal watercraft is rented to any person younger than age 18 and shall record the permit on the form provided by the commissioner.
-
-(c) Each dealer of personal watercraft or person offering personal watercraft for rent shall have the person who purchases or rents a personal watercraft sign a form provided by the commissioner acknowledging that the purchaser or renter has been provided a copy of the laws and rules regarding personal watercraft operation and has read them. The form must be retained by the dealer or person offering personal watercraft for rent for a period of six months following the date of signature and must be made available for inspection by sheriff's deputies or conservation officers during normal business hours.
+[See Note.]
 
 ### History:
 
-1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4; 1Sp2015 c 4 art 5 s 6 ,7; 2017 c 93 art 2 s 39
+1991 c 225 s 3 ; 1992 c 573 s 4 ; 1993 c 219 s 1 ; 1996 c 396 s 4 ; 1998 c 400 s 2 -4; 1Sp2015 c 4 art 5 s 6 ,7; 2017 c 93 art 2 s 39 ; 2023 c 60 art 4 s 28
+
+NOTE: Subdivisions 2 and 3 are repealed by Laws 2023, chapter 60, article 4, section 112, effective July 1, 2025. Laws 2023, chapter 60, article 4, section 112, the effective date.
+
+NOTE: The amendment to subdivision 4 by Laws 2023, chapter 60, article 4, section 28, is effective July 1, 2025. Laws 2023, chapter 60, article 4, section 28, the effective date.
 
 ## 86B.315 TOWING PERSON ON WATER SKIS OR OTHER DEVICE.
 
@@ -1148,47 +1344,47 @@ The commissioner shall issue distinguishable government watercraft licenses with
 
 ### Subdivision 1. Watercraft 19 feet or less.
 
-(a) Except as provided in paragraph (b) and subdivision 1a, the fee for a watercraft license for watercraft 19 feet or less in length is $27.
+(a) Except as provided in paragraph (b) and subdivision 1a, the fee for a watercraft license for watercraft 19 feet or less in length is $59.
 
-(b) The watercraft license fee:
+(b) The watercraft license fee is:
 
-(1) for watercraft, other than personal watercraft, 19 feet in length or less that is offered for rent or lease, the fee is $9;
+(1) for watercraft, other than personal watercraft, 19 feet in length or less that is offered for rent or lease, $14;
 
-(2) for a sailboat, 19 feet in length or less, the fee is $10.50;
+(2) for a sailboat, 19 feet in length or less, $23;
 
-(3) for a watercraft 19 feet in length or less used by a nonprofit corporation for teaching boat and water safety, the fee is as provided in subdivision 4;
+(3) for a watercraft 19 feet in length or less used by a nonprofit corporation for teaching boat and water safety, as provided in subdivision 4;
 
-(4) for a watercraft owned by a dealer under a dealer's license, the fee is as provided in subdivision 5;
+(4) for a watercraft owned by a dealer under a dealer's license, as provided in subdivision 5;
 
-(5) for a personal watercraft, the fee is $37.50; and
+(5) for a personal watercraft, including one offered for rent or lease, $85; and
 
-(6) for a watercraft less than 17 feet in length, other than a watercraft listed in clauses (1) to (5), the fee is $18.
+(6) for a watercraft less than 17 feet in length, other than a watercraft listed in clauses (1) to (5), $36.
 
 ### Subd. 1a. Canoes, kayaks, sailboards, paddleboards, paddleboats, or rowing shells.
 
-The fee for a watercraft license for a canoe, kayak, sailboard, paddleboard, paddleboat, or rowing shell over ten feet in length is $10.50.
+The fee for a watercraft license for a canoe, kayak, sailboard, paddleboard, paddleboat, or rowing shell over ten feet in length is $23.
 
 ### Subd. 2. Watercraft over 19 feet.
 
 Except as provided in subdivisions 1a, 3, 4, and 5, the watercraft license fee:
 
-(1) for a watercraft more than 19 feet but less than 26 feet in length is $45;
+(1) for a watercraft more than 19 feet but less than 26 feet in length is $113;
 
-(2) for a watercraft 26 feet but less than 40 feet in length is $67.50; and
+(2) for a watercraft 26 feet but less than 40 feet in length is $164; and
 
-(3) for a watercraft 40 feet in length or longer is $90.
+(3) for a watercraft 40 feet in length or longer is $209.
 
-### Subd. 3. Watercraft over 19 feet for hire.
+### Subd. 3. Watercraft for commercial use.
 
-The license fee for a watercraft more than 19 feet in length for hire with an operator is $75 each.
+The license fee for watercraft used primarily for charter fishing, commercial fishing, commercial passenger carrying, or other commercial operation is $164 each.
 
 ### Subd. 4. Watercraft used by nonprofit corporation for teaching.
 
-The watercraft license fee for a watercraft used by a nonprofit organization for teaching boat and water safety is $4.50 each.
+The watercraft license fee for a watercraft used by a nonprofit organization for teaching boat and water safety is $8 each.
 
 ### Subd. 5. Dealer's license.
 
-There is no separate fee for watercraft owned by a dealer under a dealer's license. The fee for a dealer's license is $67.50.
+There is no separate fee for watercraft owned by a dealer under a dealer's license. The fee for a dealer's license is $142.
 
 ### Subd. 6. Transfer or duplicate license.
 
@@ -1230,7 +1426,7 @@ The commissioner may issue a refund on a license or title, not including any iss
 
 ### History:
 
-1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34
+1990 c 391 art 9 s 24 ; 1991 c 199 art 1 s 12 ; 1991 c 254 art 2 s 19 ; 1992 c 594 s 10 ; 1993 c 235 s 3 ; 1995 c 220 s 73 ,74; 1998 c 401 s 28 ,29; 1999 c 231 s 112 ; 2003 c 128 art 1 s 47 ; 2004 c 243 s 37 ; 1Sp2005 c 1 art 2 s 58 -64; 2009 c 176 art 2 s 9 ; 2012 c 277 art 1 s 13 -15; 1Sp2019 c 4 art 3 s 34 ; 2023 c 60 art 4 s 29-34 ; 2023 c 69 s 5
 
 ## 86B.421 LICENSING BY POLITICAL SUBDIVISIONS.
 
