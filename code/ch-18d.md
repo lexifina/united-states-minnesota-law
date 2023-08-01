@@ -474,7 +474,7 @@ If the commissioner did not have probable cause for an administrative action, in
 
 ### Subdivision 1. Notice of appeal.
 
-(a) After service of an order, a person has 45 days from receipt of the order to notify the commissioner in writing that the person intends to contest the order.
+(a) After service of an order, a person has 20 days from receipt of the order to notify the commissioner in writing that the person intends to contest the order.
 
 (b) If the person fails to notify the commissioner that the person intends to contest the order, the order is a final order of the commissioner and not subject to further judicial or administrative review.
 
@@ -488,7 +488,7 @@ Judicial review of a final decision in a contested case is available as provided
 
 ### History:
 
-1989 c 326 art 7 s 12 ; 1990 c 597 s 8
+1989 c 326 art 7 s 12 ; 1990 c 597 s 8 ; 2023 c 43 art 2 s 41
 
 ## 18D.323 CREDITING OF PENALTIES, FEES, AND COSTS.
 
