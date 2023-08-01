@@ -48,6 +48,10 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 "Cost-effective" means that the economic costs of using a particular service, device, or health technology to achieve improvement or prevent a decline in a patient's health outcome are justified given the comparison to both the economic costs and the improvement or prevention of decline in patient health outcome resulting from the use of an alternative service, device, or technology, or from not providing the service, device, or technology. This definition shall not be used to exclude or deny technology or treatment necessary to preserve life on the basis of an individual's age or expected length of life or of the individual's present or predicted disability, degree of medical dependency, or quality of life.
 
+### Subd. 5a. Dental organization.
+
+"Dental organization" has the meaning given in section 62Q.76, subdivision 7 .
+
 ### Subd. 6. Group purchaser.
 
 "Group purchaser" has the meaning provided in section 62J.03 .
@@ -86,7 +90,7 @@ For purposes of this chapter, the terms defined in this section have the meaning
 
 ### History:
 
-2008 c 358 art 4 s 4 ; 2009 c 159 s 4 ; 2016 c 158 art 2 s 30 ; 2018 c 180 s 1
+2008 c 358 art 4 s 4 ; 2009 c 159 s 4 ; 2016 c 158 art 2 s 30 ; 2018 c 180 s 1 ; 2023 c 70 art 2 s 34
 
 ## 62U.02 PAYMENT RESTRUCTURING; QUALITY INCENTIVE PAYMENTS.
 
@@ -158,13 +162,13 @@ Health plan companies shall use the standardized set of measures established und
 
 (c) "Health plan company" has the meaning provided in section 62Q.01, subdivision 4 .
 
-(d) "Personal clinician" means a physician licensed under chapter 147, a physician assistant licensed and practicing under chapter 147A, or an advanced practice nurse licensed and registered to practice under chapter 148.
+(d) "Personal clinician" means a physician licensed under chapter 147, a physician assistant licensed and practicing under chapter 147A, or an advanced practice registered nurse licensed and registered to practice under chapter 148.
 
 ### Subd. 3. Development and implementation of standards.
 
 (a) The commissioner of health shall develop and implement standards of certification for health care homes. In developing these standards, the commissioner shall consider existing standards developed by national independent accrediting and medical home organizations. The standards developed by the commissioner must meet the following criteria:
 
-(1) emphasize, enhance, and encourage the use of primary care, and include the use of primary care physicians, advanced practice nurses, and physician assistants as personal clinicians;
+(1) emphasize, enhance, and encourage the use of primary care, and include the use of primary care physicians, advanced practice registered nurses, and physician assistants as personal clinicians;
 
 (2) focus on delivering high-quality, efficient, and effective health care services;
 
@@ -250,7 +254,7 @@ The commissioner of human services shall implement a pediatric care coordination
 
 ### History:
 
-2008 c 358 art 2 s 1 ,art 4 s 6; 2009 c 101 art 2 s 109 ; 2009 c 159 s 91 ; 1Sp2011 c 9 art 6 s 54 ,55; 2012 c 247 art 1 s 11 ; 2014 c 312 art 24 s 36 ; 2016 c 158 art 2 s 93 ; 2016 c 163 art 3 s 7 ; 2020 c 115 art 3 s 2 ,29,39
+2008 c 358 art 2 s 1 ,art 4 s 6; 2009 c 101 art 2 s 109 ; 2009 c 159 s 91 ; 1Sp2011 c 9 art 6 s 54 ,55; 2012 c 247 art 1 s 11 ; 2014 c 312 art 24 s 36 ; 2016 c 158 art 2 s 93 ; 2016 c 163 art 3 s 7 ; 2020 c 115 art 3 s 2 ,29,39; 2023 c 25 s 9 ,10
 
 ## 62U.04 PAYMENT REFORM; HEALTH CARE COSTS; QUALITY OUTCOMES.
 
@@ -352,17 +356,19 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 ### Subd. 4. Encounter data.
 
-(a) All health plan companies and third-party administrators shall submit encounter data on a monthly basis to a private entity designated by the commissioner of health. The data shall be submitted in a form and manner specified by the commissioner subject to the following requirements:
+(a) All health plan companies, dental organizations, and third-party administrators shall submit encounter data on a monthly basis to a private entity designated by the commissioner of health. The data shall be submitted in a form and manner specified by the commissioner subject to the following requirements:
 
 (1) the data must be de-identified data as described under the Code of Federal Regulations, title 45, section 164.514;
 
-(2) the data for each encounter must include an identifier for the patient's health care home if the patient has selected a health care home and, for claims incurred on or after January 1, 2019, data deemed necessary by the commissioner to uniquely identify claims in the individual health insurance market; and
+(2) the data for each encounter must include an identifier for the patient's health care home if the patient has selected a health care home, data on contractual value-based payments, and data deemed necessary by the commissioner to uniquely identify claims in the individual health insurance market;
 
-(3) except for the identifier described in clause (2), the data must not include information that is not included in a health care claim or equivalent encounter information transaction that is required under section 62J.536 .
+(3) the data must include enrollee race and ethnicity, to the extent available, for claims incurred on or after January 1, 2023; and
+
+(4) except for the data described in clauses (2) and (3), the data must not include information that is not included in a health care claim, dental care claim, or equivalent encounter information transaction that is required under section 62J.536 .
 
 (b) The commissioner or the commissioner's designee shall only use the data submitted under paragraph (a) to carry out the commissioner's responsibilities in this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
 
-(c) Data on providers collected under this subdivision are private data on individuals or nonpublic data, as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this subdivision may be derived from nonpublic data. The commissioner or the commissioner's designee shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
+(c) Data on providers collected under this subdivision are private data on individuals or nonpublic data, as defined in section 13.02 . Notwithstanding the data classifications in this paragraph, data on providers collected under this subdivision may be released or published as authorized in subdivision 11. The commissioner or the commissioner's designee shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
 
 (d) The commissioner or the commissioner's designee shall not publish analyses or reports that identify, or could potentially identify, individual patients.
 
@@ -370,15 +376,33 @@ In achieving these thresholds, the commissioner shall not aggregate clinics that
 
 ### Subd. 5. Pricing data.
 
-(a) All health plan companies and third-party administrators shall submit, on a monthly basis, data on their contracted prices with health care providers to a private entity designated by the commissioner of health for the purposes of performing the analyses required under this subdivision. The data shall be submitted in the form and manner specified by the commissioner of health.
+(a) All health plan companies, dental organizations, and third-party administrators shall submit, on a monthly basis, data on their contracted prices with health care providers and dental care providers to a private entity designated by the commissioner of health for the purposes of performing the analyses required under this subdivision. Data on contracted prices submitted under this paragraph must include data on supplemental contractual value-based payments paid to health care providers. The data shall be submitted in the form and manner specified by the commissioner of health.
 
 (b) The commissioner or the commissioner's designee shall only use the data submitted under this subdivision to carry out the commissioner's responsibilities under this section, including supplying the data to providers so they can verify their results of the peer grouping process consistent with the recommendations developed pursuant to subdivision 3c, paragraph (d), and adopted by the commissioner and, if necessary, submit comments to the commissioner or initiate an appeal.
 
-(c) Data collected under this subdivision are nonpublic data as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this section may be derived from nonpublic data. The commissioner shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
+(c) Data collected under this subdivision are private data on individuals or nonpublic data as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this section may be derived from nonpublic data. Notwithstanding the data classifications in this paragraph, data on providers collected under this subdivision may be released or published as authorized in subdivision 11. The commissioner shall establish procedures and safeguards to protect the integrity and confidentiality of any data that it maintains.
 
 ### Subd. 5a. Self-insurers.
 
-The commissioner shall not require a self-insurer governed by the federal Employee Retirement Income Security Act of 1974 (ERISA) to comply with this section.
+(a) The commissioner shall not require a self-insurer governed by the federal Employee Retirement Income Security Act of 1974 (ERISA) to comply with this section.
+
+(b) A third-party administrator must annually notify the self-insurers whose health plans are administered by the third-party administrator that the self-insurer may elect to have the third-party administrator submit encounter data, data on contracted prices, and data on nonclaims-based payments under subdivisions 4, 5, and 5b, from the self-insurer's health plan for the upcoming plan year. This notice must be provided in a form and manner specified by the commissioner. After receiving responses from self-insurers, a third-party administrator must, in a form and manner specified by the commissioner, report to the commissioner:
+
+(1) the number of self-insured clients that elected to have the third-party administrator submit encounter data, data on contracted prices, and data on nonclaims-based payments from the self-insurer's health plan for the upcoming plan year, along with the number of covered lives, claims volume, and aggregated claim value;
+
+(2) the number of self-insured clients that declined to have the third-party administrator submit encounter data, data on contracted prices, and data on nonclaims-based payments from the self-insurer's health plan for the upcoming plan year, along with the number of covered lives, claims volume, and aggregated claim value; and
+
+(3) data deemed necessary by the commissioner to assure the quality of the submitted data.
+
+(c) Data collected under this subdivision are private data on individuals or nonpublic data as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this subdivision may be derived from nonpublic data. The commissioner shall establish procedures and safeguards to protect the integrity and confidentiality of any data maintained by the commissioner.
+
+### Subd. 5b. Nonclaims-based payments.
+
+(a) Beginning January 1, 2025, all health plan companies and third-party administrators shall submit to a private entity designated by the commissioner of health all nonclaims-based payments made to health care providers. The data shall be submitted in a form, manner, and frequency specified by the commissioner. Nonclaims-based payments are payments to health care providers designed to pay for value of health care services over volume of health care services and include alternative payment models or incentives, payments for infrastructure expenditures or investments, and payments for workforce expenditures or investments. Nonclaims-based payments submitted under this subdivision must, to the extent possible, be attributed to a health care provider in the same manner in which claims-based data are attributed to a health care provider and, where appropriate, must be combined with data collected under subdivisions 4 to 5a in analyses of health care spending.
+
+(b) Data collected under this subdivision are private data on individuals or nonpublic data as defined in section 13.02 . Notwithstanding the definition of summary data in section 13.02, subdivision 19 , summary data prepared under this subdivision may be derived from nonpublic data. The commissioner shall establish procedures and safeguards to protect the integrity and confidentiality of any data maintained by the commissioner.
+
+(c) The commissioner shall consult with health plan companies, hospitals, health care providers, and the commissioner of human services in developing the data reported under this subdivision and standardized reporting forms.
 
 ### Subd. 6. Contracting.
 
@@ -412,7 +436,7 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 ### Subd. 11. Restricted uses of the all-payer claims data.
 
-(a) Notwithstanding subdivision 4, paragraph (b), and subdivision 5, paragraph (b), the commissioner or the commissioner's designee shall only use the data submitted under subdivisions 4 and 5 for the following purposes:
+(a) Notwithstanding subdivision 4, paragraph (b), and subdivision 5, paragraph (b), the commissioner or the commissioner's designee shall only use the data submitted under subdivisions 4, 5, 5a, and 5b for the purposes authorized in this subdivision and in subdivision 13:
 
 (1) to evaluate the performance of the health care home program as authorized under section 62U.03, subdivision 7 ;
 
@@ -420,27 +444,21 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (3) to analyze variations in health care costs, quality, utilization, and illness burden based on geographical areas or populations;
 
-(4) to evaluate the state innovation model (SIM) testing grant received by the Departments of Health and Human Services, including the analysis of health care cost, quality, and utilization baseline and trend information for targeted populations and communities; and
+(4) to evaluate the state innovation model (SIM) testing grant received by the Departments of Health and Human Services, including the analysis of health care cost, quality, and utilization baseline and trend information for targeted populations and communities;
 
 (5) to compile one or more public use files of summary data or tables that must:
 
 (i) be available to the public for no or minimal cost by March 1, 2016, and available by web-based electronic data download by June 30, 2019;
 
-(ii) not identify individual patients, payers, or providers;
+(ii) not identify individual patients but that may identify the rendering or billing hospital, clinic, or medical practice so long as no individual health professionals are identified and the commissioner finds the data to be accurate, valid, and suitable for publication for such use;
 
-(iii) be updated by the commissioner, at least annually, with the most current data available;
+(iii) be updated by the commissioner, at least annually, with the most current data available; and
 
 (iv) contain clear and conspicuous explanations of the characteristics of the data, such as the dates of the data contained in the files, the absence of costs of care for uninsured patients or nonresidents, and other disclaimers that provide appropriate context; and
 
-(v) not lead to the collection of additional data elements beyond what is authorized under this section as of June 30, 2015.
+(6) to conduct analyses of the impact of health care transactions on health care costs, market consolidation, and quality under section 145D.01, subdivision 6 .
 
-(b) The commissioner may publish the results of the authorized uses identified in paragraph (a) so long as the data released publicly do not contain information or descriptions in which the identity of individual hospitals, clinics, or other providers may be discerned.
-
-(c) Nothing in this subdivision shall be construed to prohibit the commissioner from using the data collected under subdivision 4 to complete the state-based risk adjustment system assessment due to the legislature on October 1, 2015.
-
-(d) The commissioner or the commissioner's designee may use the data submitted under subdivisions 4 and 5 for the purpose described in paragraph (a), clause (3), until July 1, 2023.
-
-(e) The commissioner shall consult with the all-payer claims database work group established under subdivision 12 regarding the technical considerations necessary to create the public use files of summary data described in paragraph (a), clause (5).
+(b) The commissioner may publish the results of the authorized uses identified in paragraph (a). The data published under this paragraph may identify hospitals, clinics, and medical practices so long as no individual health professionals are identified and the commissioner finds the data to be accurate, valid, and suitable for publication for such use.
 
 ### Subd. 12. All-payer claims database work group.
 
@@ -478,9 +496,27 @@ Notwithstanding subdivisions 3, 3a, 3b, 3c, and 3d, the commissioner shall suspe
 
 (c) The commissioner of health shall submit a report on the recommendations of the work group to the chairs and ranking minority members of the legislative committees and divisions with jurisdiction over health and human services, judiciary, and civil law by February 1, 2015. In considering the recommendations provided in the report, the legislature may consider whether the currently authorized uses of the all-payer claims data under this section should continue to be authorized.
 
+### Subd. 13. Expanded access to and use of the all-payer claims data.
+
+(a) The commissioner or the commissioner's designee shall make the data submitted under subdivisions 4, 5, 5a, and 5b, including data classified as private or nonpublic, available to individuals and organizations engaged in research on, or efforts to effect transformation in, health care outcomes, access, quality, disparities, or spending, provided the use of the data serves a public benefit. Data made available under this subdivision may not be used to:
+
+(1) create an unfair market advantage for any participant in the health care market in Minnesota, including health plan companies, payers, and providers;
+
+(2) reidentify or attempt to reidentify an individual in the data; or
+
+(3) publicly report contract details between a health plan company and provider and derived from the data.
+
+(b) To implement paragraph (a), the commissioner shall:
+
+(1) establish detailed requirements for data access; a process for data users to apply to access and use the data; legally enforceable data use agreements to which data users must consent; a clear and robust oversight process for data access and use, including a data management plan, that ensures compliance with state and federal data privacy laws; agreements for state agencies and the University of Minnesota to ensure proper and efficient use and security of data; and technical assistance for users of the data and for stakeholders;
+
+(2) develop a fee schedule to support the cost of expanded access to and use of the data, provided the fees charged under the schedule do not create a barrier to access or use for those most affected by disparities; and
+
+(3) create a research advisory group to advise the commissioner on applications for data use under this subdivision, including an examination of the rigor of the research approach, the technical capabilities of the proposed user, and the ability of the proposed user to successfully safeguard the data.
+
 ### History:
 
-2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16 ; 2020 c 115 art 3 s 3 ,39; 1Sp2021 c 7 art 3 s 8 ,9
+2008 c 358 art 4 s 7 ; 2009 c 101 art 2 s 109 ; 2010 c 344 s 1 ,2; 1Sp2011 c 9 art 6 s 15 ,16; 2012 c 164 s 2 -7; 2014 c 178 s 1 -4; 2014 c 275 art 1 s 10 ,11; 2015 c 71 art 8 s 8 ; 2016 c 179 s 2 ; 2018 c 180 s 2 ,3; 1Sp2019 c 9 art 8 s 16 ; 2020 c 115 art 3 s 3 ,39; 1Sp2021 c 7 art 3 s 8 ,9; 2023 c 66 s 1 ; 2023 c 70 art 2 s 35 -40
 
 ## 62U.05 PROVIDER PRICING FOR BASKETS OF CARE.
 
@@ -638,29 +674,17 @@ When accumulated savings accruing to state-administered health care programs, as
 
 (c) "State-administered health care program" means medical assistance, MinnesotaCare, and the state employee group insurance program.
 
-### Subd. 6. Projected spending baseline.
+### Subd. 6.
 
-Beginning February 15, 2016, and each February 15 thereafter, the commissioner of health shall report the projected impact on spending from specified health indicators related to various preventable illnesses and death. The impacts shall be reported over a ten-year time frame using a baseline forecast of private and public health care and long-term care spending for residents of this state, beginning with calendar year 2009 projected estimates of costs, and updated annually for each of the following health indicators:
+MS 2022 [Repealed, 2023 c 70 art 4 s 113 ]
 
-(1) costs related to rates of obesity, including obesity-related cancers, coronary heart disease, stroke, and arthritis;
+### Subd. 7.
 
-(2) costs related to the utilization of tobacco products;
+MS 2022 [Repealed, 2023 c 70 art 4 s 113 ]
 
-(3) costs related to hypertension;
+### Subd. 8.
 
-(4) costs related to diabetes or prediabetes; and
-
-(5) costs related to dementia and chronic disease among an elderly population over 60, including additional long-term care costs.
-
-### Subd. 7. Outcomes reporting; savings determination.
-
-(a) Beginning November 1, 2016, and each November 1 thereafter, the commissioner of health shall determine the actual total private and public health care and long-term care spending for Minnesota residents related to each health indicator projected in subdivision 6 for the most recent calendar year available. The commissioner shall determine the difference between the projected and actual spending for each health indicator and for each year, and determine the savings attributable to changes in these health indicators. The assumptions and research methods used to calculate actual spending must be determined to be appropriate by an independent actuarial consultant. If the actual spending is less than the projected spending, the commissioner, in consultation with the commissioners of human services and management and budget, shall use the proportion of spending for state-administered health care programs to total private and public health care spending for each health indicator for the calendar year two years before the current calendar year to determine the percentage of the calculated aggregate savings amount accruing to state-administered health care programs.
-
-(b) The commissioner may use the data submitted under section 62U.04, subdivisions 4 and 5, to complete the activities required under this section, but may only report publicly on regional data aggregated to granularity of 25,000 lives or greater for this purpose.
-
-### Subd. 8. Transfers.
-
-When accumulated annual savings accruing to state-administered health care programs, as calculated under subdivision 7, meet or exceed $50,000,000 for all health indicators in aggregate statewide, the commissioner of health shall certify that event to the commissioner of management and budget, no later than December 15 of each year. In the next fiscal year following the certification, the commissioner of management and budget shall transfer $50,000,000 from the general fund to the health care access fund. This transfer shall repeat in each fiscal year following subsequent certifications of additional cumulative savings, up to $50,000,000 per year. The amount necessary to make the transfer is appropriated from the general fund to the commissioner of management and budget.
+MS 2022 [Repealed, 2023 c 70 art 4 s 113 ]
 
 ### History:
 
