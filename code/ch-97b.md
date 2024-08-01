@@ -22,7 +22,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.0215 | PARENT OR GUARDIAN RESPONSIBILITY; VIOLATION.
 
-97B.022 | APPRENTICE-HUNTER VALIDATION.
+97B.022 | APPRENTICE-HUNTER/TRAPPER VALIDATION.
 
 97B.025 | HUNTER AND TRAPPER EDUCATION.
 
@@ -34,7 +34,7 @@ HUNTING RESTRICTIONS AND REQUIREMENTS
 
 97B.036 | CROSSBOW HUNTING DURING FIREARMS SEASON.
 
-97B.037 | CROSSBOW HUNTING.
+97B.037 | CROSSBOW HUNTING AND FISHING.
 
 97B.041 | POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
@@ -218,7 +218,7 @@ BIRDS
 
 97B.716 | PRAIRIE CHICKENS.
 
-97B.721 | LICENSE REQUIRED TO TAKE TURKEY; TAGGING AND REGISTRATION REQUIREMENTS.
+97B.721 | LICENSE REQUIRED TO TAKE TURKEY; REGISTRATION REQUIREMENTS.
 
 97B.722 | POSSESSING FIREARMS; HUNTING TURKEY.
 
@@ -234,7 +234,7 @@ MIGRATORY WATERFOWL
 
 97B.801 | MINNESOTA MIGRATORY-WATERFOWL STAMP REQUIRED.
 
-97B.802 | SPECIAL CANADA-GOOSE SEASON; LICENSE REQUIRED.
+97B.802 | MS 2022 [Repealed, 2024 c 116 art 3 s 58 ]
 
 97B.803 | [Repealed, 2014 c 290 s 70 ]
 
@@ -556,7 +556,7 @@ A parent or guardian of a minor may not knowingly direct, allow, or permit the m
 
 1Sp2011 c 2 art 5 s 37 ; 2013 c 121 s 42
 
-## 97B.022 APPRENTICE-HUNTER VALIDATION.
+## 97B.022 APPRENTICE-HUNTER/TRAPPER VALIDATION.
 
 ### Subdivision 1. Definition.
 
@@ -564,21 +564,21 @@ For the purpose of this section, "accompanied" means to stay within a distance o
 
 ### Subd. 2. Requirements.
 
-(a) A resident or nonresident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate may be issued an apprentice-hunter validation. An apprentice-hunter validation may be purchased two license years in a lifetime and used to obtain hunting licenses during the same license year that the validation is purchased.
+(a) A resident or nonresident born after December 31, 1979, who is age 12 or over and who does not possess a hunter education firearms safety certificate or a resident or nonresident born after December 31, 1989, who does not possess a trapper education certificate may be issued an apprentice-hunter/trapper validation. An apprentice-hunter/trapper validation may be purchased two license years in a lifetime and used to obtain hunting or trapping licenses during the same license year that the validation is purchased.
 
-(b) An individual in possession of an apprentice-hunter validation may hunt small game, deer, and bear only when accompanied by an adult who has a valid license to hunt the same species of game in Minnesota and whose license was not obtained using an apprentice-hunter validation.
+(b) An individual in possession of an apprentice-hunter/trapper validation may take small game, deer, and bear only when accompanied by an adult who has a valid license to take the same species of game in Minnesota and whose license was not obtained using an apprentice validation.
 
-(c) When an individual in possession of an apprentice-hunter validation is hunting turkey or prairie chicken under paragraph (b), the accompanying adult may be licensed for another permit area or time period but must be licensed for the same season as the apprentice hunter. If the accompanying adult is not licensed for the same permit area or time period as the apprentice hunter, the accompanying adult may not shoot or possess a firearm or bow while accompanying the apprentice hunter under this paragraph.
+(c) When an individual in possession of an apprentice-hunter/trapper validation is hunting turkey or prairie chicken under paragraph (b), the accompanying adult may be licensed for another permit area or time period but must be licensed for the same season as the apprentice hunter. If the accompanying adult is not licensed for the same permit area or time period as the apprentice hunter, the accompanying adult may not shoot or possess a firearm or bow while accompanying the apprentice hunter under this paragraph.
 
-(d) An apprentice-hunter-validation holder must obtain all required licenses and stamps.
+(d) An apprentice-hunter/trapper-validation holder must obtain all required licenses and stamps.
 
-### Subd. 3. Apprentice-hunter validation; fee.
+### Subd. 3. Apprentice-hunter/trapper validation; fee.
 
-The fee for an apprentice-hunter validation is $3.50. Fees collected must be deposited in the firearms safety training account, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , and issuing fees collected under section 97A.485, subdivision 6, and are appropriated annually to the Enforcement Division of the Department of Natural Resources for administering the firearm safety course program.
+The fee for an apprentice-hunter/trapper validation is $3.50. Fees collected must be deposited in the firearms safety and trapper education training account, except for the electronic licensing system commission established by the commissioner under section 84.027, subdivision 15 , and issuing fees collected under section 97A.485, subdivision 6, and are appropriated annually to the Enforcement Division of the Department of Natural Resources for administering the firearm safety course and trapper education programs.
 
 ### History:
 
-2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38 ; 2013 c 121 s 43 ; 1Sp2021 c 6 art 2 s 63
+2007 c 131 art 1 s 35 ; 1Sp2011 c 2 art 5 s 38 ; 2013 c 121 s 43 ; 1Sp2021 c 6 art 2 s 63 ; 2024 c 116 art 3 s 37 ,38
 
 ## 97B.025 HUNTER AND TRAPPER EDUCATION.
 
@@ -676,15 +676,15 @@ Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, b
 
 2007 c 131 art 1 s 38 ; 2008 c 368 art 2 s 41 ; 1Sp2021 c 6 art 2 s 64
 
-## 97B.037 CROSSBOW HUNTING.
+## 97B.037 CROSSBOW HUNTING AND FISHING.
 
-(a) Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, bear, turkey, or rough fish by crossbow during the respective regular archery seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular archery deer, bear, turkey, or rough fish season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person taking deer, bear, turkey, or rough fish by crossbow under this section must have a valid license to take the respective game.
+(a) Notwithstanding section 97B.035, subdivisions 1 and 2, a person may take deer, bear, turkey, common carp, or native rough fish by crossbow during the respective regular archery seasons. The transportation requirements of section 97B.051 apply to crossbows during the regular archery deer, bear, turkey, common carp, or native rough fish season. Crossbows must meet the requirements of section 97B.106, subdivision 2 . A person taking deer, bear, turkey, common carp, or native rough fish by crossbow under this section must have a valid license to take the respective game.
 
 (b) This section expires June 30, 2025.
 
 ### History:
 
-2014 c 290 s 39 ; 2023 c 60 art 4 s 56
+2014 c 290 s 39 ; 2023 c 60 art 4 s 56 ; 2024 c 90 art 2 s 17
 
 ## 97B.041 POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES.
 
@@ -784,7 +784,7 @@ Except as specified under section 97B.055, subdivision 2 , a person may not tran
 
 (2) discharging an arrow from a bow from a motor vehicle.
 
-(c) Notwithstanding section 97B.091 , a person may transport a bow uncased while in a motorized watercraft and may take rough fish while in the boat as provided in section 97C.376, subdivision 3 .
+(c) Notwithstanding section 97B.091 , a person may transport a bow uncased while in a motorized watercraft and may take native rough fish and common carp while in the boat as provided in section 97C.376, subdivision 3 .
 
 ### Subd. 3. Hunting from vehicle by disabled hunters.
 
@@ -812,7 +812,7 @@ The commissioner may issue a special permit, without fee, to take animals that t
 
 ### History:
 
-1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44 ; 1Sp2021 c 6 art 2 s 65 ; 2022 c 58 s 21
+1986 c 386 art 2 s 12 ; 1990 c 558 s 2 ; 1991 c 241 s 7 ; 1991 c 259 s 23 ; 1994 c 561 s 23 ; 1Sp1995 c 1 s 27 ; 1997 c 226 s 28 ; 2000 c 265 s 2 ; 2000 c 428 s 2 ; 2001 c 185 s 30 ; 2009 c 176 art 2 s 42 ; 1Sp2011 c 2 art 5 s 42 ; 2013 c 121 s 44 ; 1Sp2021 c 6 art 2 s 65 ; 2022 c 58 s 21 ; 2024 c 90 art 2 s 18
 
 97B.061 [Repealed, 2014 c 290 s 70 ]
 
@@ -998,7 +998,7 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 (b) Except as provided in rules adopted under paragraph (d), and in addition to the requirement in paragraph (a), a person may not take small game other than turkey, migratory birds, raccoons, and predators, except while trapping, unless a visible portion of at least one article of the person's clothing above the waist is blaze orange or blaze pink. This paragraph does not apply to a person when in a stationary location while hunting deer by archery or when hunting small game by falconry.
 
-(c) A person in a fabric or synthetic ground blind on public land must have:
+(c) A person hunting deer in a fabric or synthetic ground blind on public land must have:
 
 (1) a blaze orange safety covering on the top of the blind that is visible for 360 degrees around the blind; or
 
@@ -1010,7 +1010,7 @@ The civil penalty imposed under subdivision 2 must be paid to the political subd
 
 ### History:
 
-1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54 ; 2017 c 93 art 2 s 94 ; 2023 c 60 art 4 s 57
+1986 c 386 art 2 s 15 ; 1993 c 196 s 1 ; 1993 c 269 s 13 ; 1994 c 623 art 1 s 30 ; 1994 c 632 art 2 s 26 ; 1996 c 410 s 39 ; 2000 c 473 s 9 ; 2008 c 368 art 2 s 43 ; 2012 c 277 art 1 s 54 ; 2017 c 93 art 2 s 94 ; 2023 c 60 art 4 s 57 ; 2024 c 116 art 3 s 39
 
 ## 97B.075 HUNTING RESTRICTED BETWEEN EVENING AND MORNING.
 
@@ -1236,7 +1236,7 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 ### Subdivision 1. Eligibility.
 
-(a) The commissioner may issue a special permit, without a fee, to take big game, small game, or rough fish with a crossbow to a person that is unable to hunt or take rough fish by archery because of a permanent or temporary physical disability. A crossbow permit issued under this section also allows the permittee to use a bow with a mechanical device that draws, releases, or holds the bow at full draw as provided in section 97B.035, subdivision 1 , paragraph (a).
+(a) The commissioner may issue a special permit, without a fee, to take big game, small game, native rough fish, or common carp with a crossbow to a person that is unable to hunt or take native rough fish or common carp by archery because of a permanent or temporary physical disability. A crossbow permit issued under this section also allows the permittee to use a bow with a mechanical device that draws, releases, or holds the bow at full draw as provided in section 97B.035, subdivision 1 , paragraph (a).
 
 (b) To qualify for a crossbow permit under this section, a temporary disability must render the person unable to hunt or fish by archery for a minimum of two years after application for the permit is made. The permanent or temporary disability must be established by medical evidence, and the inability to hunt or fish by archery for the required period of time must be verified in writing by (1) a licensed physician, licensed advanced practice registered nurse, or licensed physician assistant; or (2) a licensed chiropractor. A person who has received a special permit under this section because of a permanent disability is eligible for subsequent special permits without providing medical evidence and verification of the disability.
 
@@ -1256,11 +1256,11 @@ A person who obtains a firearms hunting license under subdivision 2 must be acco
 
 (b) An arrow or bolt used to take big game or turkey under the provisions of this section must meet the legal arrowhead requirements in section 97B.211, subdivision 2 .
 
-(c) An arrow or bolt used to take rough fish with a crossbow under the provisions of this section must be tethered or controlled by an attached line.
+(c) An arrow or bolt used to take native rough fish or common carp with a crossbow under the provisions of this section must be tethered or controlled by an attached line.
 
 ### History:
 
-1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44 ; 1Sp2019 c 4 art 3 s 59 ; 2022 c 58 s 22
+1988 c 588 s 6 ; 1991 c 241 s 8 ; 1993 c 69 s 1 ; 2000 c 428 s 3 ; 2008 c 368 art 2 s 44 ; 1Sp2011 c 2 art 5 s 44 ; 1Sp2019 c 4 art 3 s 59 ; 2022 c 58 s 22 ; 2024 c 90 art 2 s 19
 
 ## 97B.111 SPECIAL FIREARM HUNTING SEASONS FOR PHYSICALLY DISABLED.
 
@@ -1452,11 +1452,13 @@ A resident age 84 or over may take a deer of either sex. This subdivision does n
 
 ## 97B.303 VENISON DONATIONS.
 
-An individual who legally takes a deer may donate the deer, for distribution to charitable food assistance programs, to a meat processor that is licensed under chapter 28A. An individual donating a deer must supply the processor with the tag number under which the deer was taken.
+An individual who legally takes a deer may donate the deer, for distribution to charitable food assistance programs, to a meat processor that is licensed under chapter 28A. An individual donating a deer must supply the processor with the licensee's DNR number under which the deer was taken.
 
 ### History:
 
-2007 c 57 art 1 s 97
+2007 c 57 art 1 s 97 ; 2024 c 90 art 1 s 42
+
+NOTE: The amendment to this section by Laws 2024, chapter 90, article 1, section 42, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97B.305 COMMISSIONER MAY LIMIT NUMBER OF DEER HUNTERS.
 
@@ -1566,11 +1568,13 @@ A person otherwise in compliance with this section who is hunting on private or 
 
 (b) A person may not place bait for bears on or after the Friday nearest August 14 unless the person has a bear license or is operating under the direction of a person with a valid bear license.
 
-(c) An application for a bear license must be on a form provided by the commissioner and accompanied by a $4 application fee. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
+(c) An application for a bear license must be made in the manner prescribed by the commissioner and accompanied by a $4 application fee. A person may not make more than one application for each season. If a person makes more than one application, the person is ineligible for a license for that season after determination by the commissioner, without a hearing.
 
 ### History:
 
-1986 c 386 art 2 s 32 ; 2008 c 368 art 2 s 52 ; 2012 c 277 art 1 s 59
+1986 c 386 art 2 s 32 ; 2008 c 368 art 2 s 52 ; 2012 c 277 art 1 s 59 ; 2024 c 90 art 1 s 43
+
+NOTE: The amendment to this section by Laws 2024, chapter 90, article 1, section 43, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97B.405 COMMISSIONER MAY LIMIT NUMBER OF BEAR HUNTERS.
 
@@ -1766,11 +1770,13 @@ A nonresident may take small game, except wolves, by trapping only on land owned
 
 (a) While two or more persons are taking small game as a party and maintaining unaided visual and vocal contact, a member of the party may take and possess more than one limit of small game, but the total number of small game taken and possessed by the party may not exceed the limit of the number of persons in the party that may take and possess small game.
 
-(b) This section does not apply to hunting wolves, migratory game birds, or turkeys, except that a licensed turkey hunter may assist another licensed turkey hunter and a licensed wolf hunter may assist another licensed wolf hunter for the same zone and time period as long as the hunter does not shoot or tag a turkey or wolf for the other hunter.
+(b) This section does not apply to hunting wolves, migratory game birds, or turkeys, except that a licensed turkey hunter may assist another licensed turkey hunter and a licensed wolf hunter may assist another licensed wolf hunter for the same zone and time period as long as the hunter does not shoot or register a turkey or wolf for the other hunter.
 
 ### History:
 
-1989 c 153 s 2 ; 1990 c 605 s 6 ; 1996 c 364 s 5 ; 2001 c 206 s 2 ; 2012 c 277 art 1 s 62
+1989 c 153 s 2 ; 1990 c 605 s 6 ; 1996 c 364 s 5 ; 2001 c 206 s 2 ; 2012 c 277 art 1 s 62 ; 2024 c 90 art 1 s 44
+
+NOTE: The amendment to this section by Laws 2024, chapter 90, article 1, section 44, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97B.605 COMMISSIONER MAY RESTRICT TAKING SMALL GAME ANIMALS.
 
@@ -2076,7 +2082,7 @@ If a beaver dam causes a threat to personal safety or a serious threat to damage
 
 (b) A road authority or government unit that kills or arranges to have killed a beaver under this section must notify a conservation officer or employee of the Fish and Wildlife Division within ten days after the animal is killed.
 
-(c) Unless otherwise directed by a conservation officer, the road authority, local government unit, or their agent may dispose of or retain beaver killed under this section.
+(c) Unless otherwise directed by a conservation officer, the road authority, local government unit, the landowner, or their agent may dispose of or retain beaver killed under this section. Human consumption of a retained beaver is prohibited.
 
 ### Subd. 4. Beaver control programs.
 
@@ -2094,7 +2100,7 @@ Traps used under subdivision 1 or 2 must be identified with tags provided by the
 
 ### History:
 
-1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51; 1Sp2019 c 4 art 3 s 66 -69
+1994 c 623 art 1 s 33 ; 1997 c 216 s 84 ; 1Sp2011 c 2 art 5 s 52 ; 2012 c 277 art 1 s 66 ; 2014 c 290 s 50 ,51; 1Sp2019 c 4 art 3 s 66 -69; 2024 c 116 art 3 s 40
 
 ## 97B.668 ANIMALS CAUSING DAMAGE.
 
@@ -2246,9 +2252,11 @@ A person may not take pheasants between the evening time that the commissioner e
 
 A person may not take a prairie chicken without a prairie-chicken license.
 
-### Subd. 2. Tagging and registration.
+### Subd. 2. Registration.
 
-The commissioner may by rule prescribe requirements for the tagging and registration of prairie chickens.
+The commissioner may by rule prescribe requirements for the registration of prairie chickens.
+
+[See Note.]
 
 ### Subd. 3. Limited number of prairie-chicken hunters.
 
@@ -2256,19 +2264,23 @@ The commissioner may establish a method, including a drawing, to impartially sel
 
 ### History:
 
-2002 c 351 s 19
+2002 c 351 s 19 ; 2024 c 90 art 1 s 45
 
-## 97B.721 LICENSE REQUIRED TO TAKE TURKEY; TAGGING AND REGISTRATION REQUIREMENTS.
+NOTE: The amendment to subdivision 2 by Laws 2024, chapter 90, article 1, section 45, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
+
+## 97B.721 LICENSE REQUIRED TO TAKE TURKEY; REGISTRATION REQUIREMENTS.
 
 (a) Except as provided in paragraph (b) or section 97A.405, subdivision 2 , a person may not take a turkey without possessing a turkey license.
 
 (b) An unlicensed adult age 18 or older may assist a licensed wild-turkey hunter. The unlicensed adult may not shoot or possess a firearm or bow while assisting a hunter under this paragraph and may not charge a fee for the assistance.
 
-(c) The commissioner may by rule prescribe requirements for the tagging and registration of turkeys.
+(c) The commissioner may by rule prescribe requirements for the validation and registration of turkeys.
 
 ### History:
 
-1986 c 386 art 2 s 61 ; 1991 c 254 art 2 s 35 ; 1993 c 231 s 43 ; 1996 c 364 s 6 ; 1997 c 216 s 86 ; 1Sp2001 c 2 s 118 ; 2004 c 215 s 26 ; 2004 c 255 s 38 ; 2008 c 368 art 2 s 58
+1986 c 386 art 2 s 61 ; 1991 c 254 art 2 s 35 ; 1993 c 231 s 43 ; 1996 c 364 s 6 ; 1997 c 216 s 86 ; 1Sp2001 c 2 s 118 ; 2004 c 215 s 26 ; 2004 c 255 s 38 ; 2008 c 368 art 2 s 58 ; 2024 c 90 art 1 s 46
+
+NOTE: The amendment to this section by Laws 2024, chapter 90, article 1, section 46, is effective upon full implementation of the replacement electronic license system. The commissioner of natural resources must notify the revisor of statutes when the replacement electronic license system is fully implemented. Laws 2024, chapter 90, article 1, section 52.
 
 ## 97B.722 POSSESSING FIREARMS; HUNTING TURKEY.
 
@@ -2344,13 +2356,7 @@ A person who takes, harasses, destroys, buys, sells, possesses, transports, or s
 
 1986 c 386 art 2 s 64 ; 1997 c 216 s 87 ; 2002 c 323 s 14 ; 2007 c 57 art 1 s 100 ; 2012 c 277 art 2 s 31 ,38; 1Sp2021 c 6 art 2 s 68
 
-## 97B.802 SPECIAL CANADA-GOOSE SEASON; LICENSE REQUIRED.
-
-Except as provided in this section, a person required to possess a small-game license may not take Canada geese during a special season without a valid special-season Canada-goose license in possession. Residents under age 18 or over age 65 and persons hunting on their own property are not required to possess the license.
-
-### History:
-
-1997 c 226 s 34
+97B.802 MS 2022 [Repealed, 2024 c 116 art 3 s 58 ]
 
 97B.803 [Repealed, 2014 c 290 s 70 ]
 
